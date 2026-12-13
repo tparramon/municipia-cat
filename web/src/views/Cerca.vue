@@ -33,6 +33,10 @@ const absents = ref([])
 // s'ha hagut de buscar cada paraula per separat, 'cap' sense consulta.
 const mode = ref('')
 const limit = ref(30)
+// Cerques de mostra per quan encara no s'ha escrit res: totes donen resultats
+// i ensenyen els dos casos que la gent no sap que existeixen (un nom sencer i
+// una expressió amb apòstrof).
+const exemples = ['josep maria', 'acta de ple', "pla d'igualtat", 'bonificació fotovoltaica']
 const llistaResultats = ref(null)
 
 const municipi = computed(() => municipis.value.find((m) => m.ine === ine.value) ?? null)
@@ -389,16 +393,43 @@ function enllacPagina(doc, fragment) {
       </p>
     </template>
 
-    <p v-else class="buit">
-      Escriu almenys dues lletres per cercar a tot el corpus, o tria un municipi
-      per veure què hi ha publicat. La cerca és sobre el text transcrit, no sobre
-      el títol: el fragment de sota et mostra on surt la paraula i en quina
-      pàgina.
-    </p>
+    <div v-else class="buit">
+      <p>
+        Escriu almenys dues lletres per cercar a tot el corpus, o tria un
+        municipi per veure què hi ha publicat. La cerca és sobre el text
+        transcrit, no sobre el títol: el fragment et mostra on surt la paraula i
+        en quina pàgina.
+      </p>
+      <p class="suggeriments-titol mono">Per començar</p>
+      <ul class="suggeriments">
+        <li v-for="exemple in exemples" :key="exemple">
+          <button type="button" class="boto" @click="consulta = exemple">
+            {{ exemple }}
+          </button>
+        </li>
+      </ul>
+    </div>
   </div>
 </template>
 
 <style scoped>
+.suggeriments-titol {
+  margin: 1.5rem 0 0.6rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+
+.suggeriments {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
 .cap {
   margin: 0 0 1.5rem;
 }
