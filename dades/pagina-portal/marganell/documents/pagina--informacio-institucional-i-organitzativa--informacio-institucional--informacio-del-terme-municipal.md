@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio
 data: "2026-12-13"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 75
+paraules: 79
 extraccio: "html"
 motor: "3"
 ---
@@ -20,6 +20,8 @@ c/ Sant Esteve s/n
 Municipi
 
 Marganell
+
+Telèfon
 
 93-8357063
 
@@ -59,6 +61,8 @@ Superfície
 
 13,52
 
+Tipus
+
 Municipis
 
 Codi postal
@@ -70,6 +74,8 @@ Altura
 291
 
 E-mail
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Web
 

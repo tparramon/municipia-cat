@@ -14,18 +14,18 @@
  "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
-  "total": 175,
+  "total": 183,
   "pagines": 135,
   "pagines_text": 130,
-  "documents": 40,
-  "documents_text": 31,
+  "documents": 48,
+  "documents_text": 39,
   "sense_text": 5,
   "errors": 9,
-  "paraules": 312538,
+  "paraules": 315763,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 100,
   "seccions_antigues": 2,
-  "pagines_pdf": 754
+  "pagines_pdf": 769
  },
  "documents": [
   {
@@ -2200,7 +2200,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El servidor ha respost buit: https://seu-e.cat/documents/3283976/18224586/Decrets+del+18+de+noivembre+2023+A+L%271+de+mar%C3%A7+de+2024/58e88102-5503-426b-83a7-73b2f27b2a88"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3283976/18224586/Decrets+del+18+de+noivembre+2023+A+L%271+de+mar%C3%A7+de+2024/58e88102-5503-426b-83a7-73b2f27b2a88"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--fea7cf",
@@ -2268,7 +2268,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%27expedients+actual/3f563937-d76d-4ff8-ada9-1128073d22fa"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%27expedients+actual/3f563937-d76d-4ff8-ada9-1128073d22fa (https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%27expedients+actual/3f563937-d76d-4ff8-ada9-1128073d22fa: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents--64b07a",
@@ -2282,7 +2282,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Detall+fons+eliminat/8a217953-cf5a-42fb-94da-a636a81356d5"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3283976/18224586/Detall+fons+eliminat/8a217953-cf5a-42fb-94da-a636a81356d5 (https://seu-e.cat/documents/3283976/18224586/Detall+fons+eliminat/8a217953-cf5a-42fb-94da-a636a81356d5: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Detall+fons+eliminat/8a217953-cf5a-42fb-94da-a636)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--f6731f",
@@ -2425,7 +2425,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El servidor ha respost buit: https://seu-e.cat/documents/3283976/18272210/Normativa+de+les+normes+subsidi%C3%A0ries+de+Setcases/c7c42a10-8b9d-40a1-bfec-6b3d33506799"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3283976/18272210/Normativa+de+les+normes+subsidi%C3%A0ries+de+Setcases/c7c42a10-8b9d-40a1-bfec-6b3d33506799"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--333540",
@@ -2439,7 +2439,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El servidor ha respost buit: https://seu-e.cat/documents/3283976/18272210/Pl%C3%A0nols+d%27informaci%C3%B3+Normes+subsidi%C3%A0ries+Setcases/9d7c46e2-c5b8-4b16-b949-ded60b83c786"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3283976/18272210/Pl%C3%A0nols+d%27informaci%C3%B3+Normes+subsidi%C3%A0ries+Setcases/9d7c46e2-c5b8-4b16-b949-ded60b83c786"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7e44ac",
@@ -2472,7 +2472,7 @@
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
    "estat": "error",
    "paraules": 0,
-   "motiu": "URLError: <urlopen error [Errno 60] Operation timed out>"
+   "motiu": "ValueError: No s'ha pogut llegir http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf (http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf: <urlopen error [Errno 60] Operation timed out>)"
   },
   {
    "id": "doc--gestio-economica--pressupost--compte-general--454ce1",
@@ -2721,7 +2721,7 @@
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Informaci%C3%B3+de+les+campanyes+institucionals+2024+-+Ajuntament+de+Setcases/99d66a54-f2b3-4f62-8615-224184938ac7"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3283976/18224586/Informaci%C3%B3+de+les+campanyes+institucionals+2024+-+Ajuntament+de+Setcases/99d66a54-f2b3-4f62-8615-224184938ac7 (https://seu-e.cat/documents/3283976/18224586/Informaci%C3%B3+de+les+campanyes+institucionals+2024+-+Ajuntament+de+Setcases/99d66a54-f2b3-4f62-8615-224184938ac7: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Informaci%C3%B3+de+les+campanyes+institucionals+2)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--e30dd1",
@@ -2753,7 +2753,159 @@
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/0/Retribucions%2C+indemnitzacions+i+dietes+dels+empleats+p%C3%BAblics+2024/f57d6d08-ba86-4f18-b2c3-6541fb86d001"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3283976/0/Retribucions%2C+indemnitzacions+i+dietes+dels+empleats+p%C3%BAblics+2024/f57d6d08-ba86-4f18-b2c3-6541fb86d001 (https://seu-e.cat/documents/3283976/0/Retribucions%2C+indemnitzacions+i+dietes+dels+empleats+p%C3%BAblics+2024/f57d6d08-ba86-4f18-b2c3-6541fb86d001: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/0/Retribucions%2C+indemnitzacions+i+dietes+dels+empleats+p)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--831e02",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial (BOPG 216)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/216/202321609570.pdf",
+   "data": "2023-11-10",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/216/202321609570.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 454,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e002e627d411facba8c72d37282effb8e7af4bbc1f933df09ae1492afea10dce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--831e02.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--cb8b7f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva (BOPG 247)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010939.pdf",
+   "data": "2023-12-29",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010939.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 372,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f53909dc94b62049c755ce9ea8292420b0c3ac168919e6ad20bfbd1b7251413c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--cb8b7f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--25cc53",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPG 88)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/88/20248803751.pdf",
+   "data": "2024-05-07",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/88/20248803751.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 422,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "36cb51a32a02f64adfc61e23df7b4aeb1f231dc65cc7c1aef933ce7890ceed11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--25cc53.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--6f91a8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 3/24 (BOPG 124)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/124/202412405450.pdf",
+   "data": "2024-06-27",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/124/202412405450.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 404,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dc99d0837e6587e09dd91fa249b6df155754db39f27bc03933dc30d6af675a7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--6f91a8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--204e28",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 4/24 (BOPG 124)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/124/202412405454.pdf",
+   "data": "2024-06-27",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/124/202412405454.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 436,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "26a9855d97c973c4842a02c45512c5f9ac4adecf09fb6152fea1dcd1b605b1f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--204e28.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--c77c7d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 3SC 4/2024 (BOPG 238)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/238/2024238010857.pdf",
+   "data": "2024-12-12",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/238/2024238010857.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 466,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5e037f78c5b1a240314e0e067c1643eb8c5495f6b38720d0a73d97cfa67682ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--c77c7d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--eb8e53",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 3SC 4/2024 (BOPG 12)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/12/2025120204.pdf",
+   "data": "2025-01-20",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/12/2025120204.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 523,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ca17cf2167b6c3f9802a85d33d24398f02028bd4cbca454ff8ddc36380db06e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--eb8e53.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--289db0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "17192",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPG 129)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/129/202512906086.pdf",
+   "data": "2025-07-08",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/129/202512906086.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349235/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-setcases",
+   "paraules": 148,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7eacbe6ebab23ec0c196d42fe37325f1412886642324954047e623cf3e705403",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--289db0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi--9603a6",
@@ -2857,7 +3009,7 @@
    "dins_de": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-cedc8cecf956"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-cedc8cecf956 (https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-cedc8cecf956: ZIP que no sabem llegir a https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-)"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--calendari-dies-inhabils--1c9408",

@@ -33,7 +33,7 @@ C/ Nou, 169
 
 [Com arribar](https://maps.google.com/?q=42.26487,2.96358)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#51303d25343c213e2335301129303d3e323638233e3f307f323025)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a574f5e564b54495f5a7b435a5754585c524954555a15585a4f)
 
 Horari d'atenció al públic:
 
@@ -49,7 +49,7 @@ Podeu contactar amb aquesta empresa a través de la seva delegació per a la Gar
 
 C. Cistella, 1 - 17744 Navata
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2243464f4b4c4b51565043414b4d6252504d46434b51430c414d4f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#86e7e2ebefe8eff5f2f4e7e5efe9c6f6f4e9e2e7eff5e7a8e5e9eb)
 
 Atenció al client: 972 20 20 78
 

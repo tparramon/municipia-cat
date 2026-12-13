@@ -25,4 +25,4 @@ Horari: dilluns, dimarts i dijous de 10 a 14h.i els dimecres de 16 a 20h
 
 - Atenció telefònica a través del telèfon: 972 63 41 32
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4911111109111111672a283d)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f4acacacb4acacacda979580)

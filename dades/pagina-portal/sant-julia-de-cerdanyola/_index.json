@@ -18,14 +18,14 @@
   "pagines": 135,
   "pagines_text": 31,
   "documents": 10,
-  "documents_text": 6,
+  "documents_text": 8,
   "sense_text": 104,
-  "errors": 4,
-  "paraules": 24979,
+  "errors": 2,
+  "paraules": 28279,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 88,
   "seccions_antigues": 1,
-  "pagines_pdf": 66
+  "pagines_pdf": 72
  },
  "documents": [
   {
@@ -2268,11 +2268,16 @@
    "titol": "Estatuts de l'Agrupació de Municipis de la Pobla de Lillet i Sant Julià de Cerdanyola — Aprovació definitiva (DOGC 7980)",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=859081&type=01&language=ca_ES",
    "data": "2019-10-14",
-   "pdf": null,
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=859081&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=859081&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=859081&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)"
+   "fitxa": "https://cido.diba.cat/normativa_local/8869805/estatuts-de-lagrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola-agrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola",
+   "paraules": 1690,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "89da7901fa27f8e1072468c3e095cbbccb33f1580bf0bb0d5200e578fa9b6ef1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1a3195.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e2a277",
@@ -2300,11 +2305,16 @@
    "titol": "Estatuts de l'Agrupació de Municipis de la Pobla de Lillet i Sant Julià de Cerdanyola — Aprovació definitiva de dissolució (DOGC 9137)",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982674&type=01&language=ca_ES",
    "data": "2024-04-08",
-   "pdf": null,
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982674&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982674&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982674&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)"
+   "fitxa": "https://cido.diba.cat/normativa_local/8869805/estatuts-de-lagrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola-agrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola",
+   "paraules": 1610,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c69dc8db263006ba6a219e599d6ac92cab50b8ff74744b363d5aaa2103e923e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7c14ec.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio--29dcaf",

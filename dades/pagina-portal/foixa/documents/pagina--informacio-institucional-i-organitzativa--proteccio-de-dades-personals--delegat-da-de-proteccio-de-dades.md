@@ -9,10 +9,16 @@ url: "https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia/informacio-ins
 data: "2024-03-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 11
+paraules: 29
 extraccio: "html"
 motor: "3"
 ---
 CONTACTE DEL DELEGAT DE PROTECCIÓ DE DADES
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bececcd1cadbddddd7d1dadbdadfdadbcdfedadad9d790dddfca)
+Nom: Servei d'Assistència i Cooperació als Municipis
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cabab8a5beafa9a9a3a5aeafaeabaeafb98aaeaeada3e4a9abbe)
+
+Telèfon: 972.18.52.05
+
+Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio
 data: "2026-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 422
+paraules: 587
 extraccio: "html"
 motor: "3"
 ---
@@ -17,7 +17,33 @@ Les competències de l'Ajuntament de Marganell venen definides principalment a l
 
 El Municipi, per a la gestió dels seus interessos i en l’àmbit de les seves competències, pot promoure activitats i prestar els serveis públics que contribueixin a satisfer les necessitats i aspiracions de la comunitat veïnal en els termes previstos a aquest article.
 
+El Municipi exercirà en tot cas com a competències pròpies, en els termes de la legislació de l’Estat i de les Comunitats Autònomes les següents matèries:
+
 a) Urbanisme: planejament, gestió, execució i disciplina urbanística. Protecció i gestió del Patrimoni Històric. Promoció i gestió de l’habitatge de protecció pública amb criteris de sostenibilitat financera. Conservació i rehabilitació de l’edificació.
+
+b) Medi ambient urbà: en particular, parcs i jardins públics, gestió dels residus sòlids urbans i protecció contra la contaminació acústica, lumínica i atmosfèrica a les zones urbanes.
+
+c) Abastiment d’aigua potable a domicili i evacuació i tractament d’aigües residuals.
+
+d) Infraestructura viària i altres equipaments de la seva titularitat.
+
+e) Avaluació i informe de situacions de necessitat social i atenció immediata a persones en situació o risc d’exclusió social.
+
+f) Policia local, protecció civil, prevenció i extinció d’incendis.
+
+g) Trànsit, estacionament de vehicles i mobilitat. Transport col·lectiu urbà.
+
+h) Informació i promoció de l’activitat turística d’interès i àmbit local.
+
+i) Fires, abastiments, mercats, llotges i comerç ambulant.
+
+j) Protecció de la salubritat pública.
+
+k) Cementiris i activitats funeràries.
+
+l) Promoció de l’esport i instal·lacions esportives i d’ocupació del temps lliure.
+
+m) Promoció de la cultura i equipaments culturals.
 
 n) Participar en la vigilància del compliment de la escolaritat obligatòria i cooperar amb les Administracions educatives corresponents en l’obtenció dels solars necessaris per la construcció de nous centres docents. La conservació, manteniment i vigilància dels edificis de titularitat local destinats a centres públics d’educació infantil, d’educació primària o d’educació especial.
 

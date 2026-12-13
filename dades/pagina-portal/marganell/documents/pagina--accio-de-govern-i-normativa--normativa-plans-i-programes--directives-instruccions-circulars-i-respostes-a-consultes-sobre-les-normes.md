@@ -9,8 +9,10 @@ url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/accio-de-g
 data: "2026-03-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 27
+paraules: 29
 extraccio: "html"
 motor: "3"
 ---
+Legislatura 2023-2027
+
 - L'Ajuntament de Marganell no ha tingut cap consulta plantejada per particulars o altres òrgans administratius que comportin una interpretació del dret positiu o dels procediments vigents.
