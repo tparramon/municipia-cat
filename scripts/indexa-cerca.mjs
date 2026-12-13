@@ -10,89 +10,50 @@
 // La cerca és del client: es baixa un sol fitxer (uns quants MB) i no cal cap
 // servei. El fragment de text es treu després del mateix `.md` del document,
 // quan l'usuari obre el resultat o el vol veure al llistat.
+//
+// Els municipis són independents entre si, així que es poden indexar en paral·lel
+// (`PARALLEL`): mentre un llegeix fitxers, l'altre tokenitza. Dins d'un municipi
+// l'ordre mana, perquè la posició del document és el número que es desa.
 
-import { readFile, readdir, writeFile } from 'node:fs/promises'
+import { readFile, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
-import { dirname, join, resolve } from 'node:path'
+import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { termesDe, varints } from './lib/termes.mjs'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const TEXT = resolve(ARREL, 'web/public/text')
 
-// Mateixa normalització que el client (web/src/lib/cerca.js): minúscules,
-// sense accents i només lletres i xifres.
-export function normalitza(text) {
-  return String(text)
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim()
-}
-
-const PARAULES = /[\p{L}\p{N}]+/gu
-
-// Paraules que no aporten res i omplarien l'índex.
-const BUITS = new Set(
-  'a al als el els la les un una uns unes de del dels de les i o u en amb per pel pels pera que què com quan on no si es és son són ser estat esta està han ha he hem havia seu seva seus seves seu this the of and to in'.split(
-    /\s+/
-  )
-)
-
-function varints(numeros) {
-  const bytes = []
-  let anterior = 0
-  for (const n of numeros) {
-    let delta = n - anterior
-    anterior = n
-    while (delta >= 0x80) {
-      bytes.push((delta & 0x7f) | 0x80)
-      delta >>>= 7
-    }
-    bytes.push(delta)
-  }
-  return Buffer.from(bytes).toString('base64')
-}
+const PARALLEL = Number(process.env.PARALLEL ?? 4)
 
 const municipis = JSON.parse(await readFile(resolve(TEXT, 'index.json'), 'utf8'))
 
-let totalTermes = 0
-let totalBytes = 0
+// Els documents compartits (plans territorials i directors que afecten centenars
+// de municipis) no entren a l'índex de cada municipi: el mateix text de 400
+// planes pesaria 400 vegades i el navegador es baixaria un fitxer de desenes de
+// MB per cercar-hi exactament el mateix. Es troben per la cerca global, i el text
+// s'obre igual des de la fitxa del municipi.
+const compartit = (d) => String(d.ruta ?? '').includes('/_compartits/')
 
-for (const municipi of municipis.municipis) {
-  const cataleg = JSON.parse(
-    await readFile(resolve(TEXT, municipi.ine, 'index.json'), 'utf8')
-  )
-  // Els documents compartits (plans territorials i directors que afecten
-  // centenars de municipis) no entren a l'índex de cada municipi: el mateix
-  // text de 400 planes pesaria 400 vegades i el navegador es baixaria un fitxer
-  // de desenes de MB per cercar-hi exactament el mateix. Es troben per la cerca
-  // global, i el text s'obre igual des de la fitxa del municipi.
-  const compartit = (d) => String(d.ruta ?? '').includes('/_compartits/')
-  const documents = cataleg.documents.filter(
-    (d) => d.estat !== 'no-publicada' && !compartit(d)
-  )
+async function indexaMunicipi(municipi) {
+  const cataleg = JSON.parse(await readFile(resolve(TEXT, municipi.ine, 'index.json'), 'utf8'))
+  const documents = cataleg.documents.filter((d) => d.estat !== 'no-publicada' && !compartit(d))
   const postings = new Map()
 
   for (const [index, doc] of documents.entries()) {
     const cami = doc.ruta ? resolve(ARREL, doc.ruta) : null
     if (!cami || !existsSync(cami)) continue
     const text = await readFile(cami, 'utf8')
-    const vistes = new Set()
-    for (const paraula of normalitza(text).match(PARAULES) ?? []) {
-      if (paraula.length < 3 && !/^\d+$/.test(paraula)) continue
-      if (BUITS.has(paraula)) continue
-      if (vistes.has(paraula)) continue
-      vistes.add(paraula)
-      const llista = postings.get(paraula)
+    for (const terme of termesDe(text)) {
+      const llista = postings.get(terme)
       if (llista) llista.push(index)
-      else postings.set(paraula, [index])
+      else postings.set(terme, [index])
     }
   }
 
   const termes = {}
-  for (const [paraula, llista] of [...postings].sort((a, b) => a[0].localeCompare(b[0]))) {
-    termes[paraula] = varints(llista)
+  for (const paraula of [...postings.keys()].sort((a, b) => a.localeCompare(b))) {
+    termes[paraula] = varints(postings.get(paraula))
   }
 
   const sortida = {
@@ -108,11 +69,32 @@ for (const municipi of municipis.municipis) {
   }
   const json = `${JSON.stringify(sortida)}\n`
   await writeFile(resolve(TEXT, municipi.ine, 'cerca.json'), json, 'utf8')
-  totalTermes += Object.keys(termes).length
-  totalBytes += Buffer.byteLength(json)
+  return {
+    nom: municipi.nom,
+    ine: municipi.ine,
+    termes: Object.keys(termes).length,
+    documents: documents.length,
+    bytes: Buffer.byteLength(json),
+  }
+}
+
+// Es fa en tandes de `PARALLEL` per no obrir milers de fitxers alhora, i es
+// desa el resultat a la seva posició per poder-ho explicar en l'ordre de sempre.
+const resultats = new Array(municipis.municipis.length)
+for (let i = 0; i < municipis.municipis.length; i += PARALLEL) {
+  const tanda = municipis.municipis.slice(i, i + PARALLEL)
+  const fets = await Promise.all(tanda.map((municipi) => indexaMunicipi(municipi)))
+  for (const [j, fet] of fets.entries()) resultats[i + j] = fet
+}
+
+let totalTermes = 0
+let totalBytes = 0
+for (const r of resultats) {
+  totalTermes += r.termes
+  totalBytes += r.bytes
   console.log(
-    `${municipi.nom} (${municipi.ine}): ${Object.keys(termes).length} termes, ` +
-      `${documents.length} documents, ${(Buffer.byteLength(json) / 1e6).toFixed(1)} MB`
+    `${r.nom} (${r.ine}): ${r.termes} termes, ` +
+      `${r.documents} documents, ${(r.bytes / 1e6).toFixed(1)} MB`
   )
 }
 

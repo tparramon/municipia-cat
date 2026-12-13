@@ -6,8 +6,8 @@
    "nom": "Barcelona",
    "poblacio": 1731649,
    "documents": 620,
-   "amb_text": 59,
-   "amb_ocr": 0,
+   "amb_text": 61,
+   "amb_ocr": 2,
    "pendents": [
     {
      "id": "RPUC-281158",
@@ -43,17 +43,6 @@
      "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121475&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-153520",
-     "titol": "dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 60,
-     "pagines_text": null,
-     "pendents": 60,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153520&downloadType=attachment&idioma=ca"
-    },
-    {
      "id": "RPUC-121624",
      "titol": "dun.pdf",
      "tipus": "planejament-rpuc",
@@ -63,17 +52,6 @@
      "pendents": 13,
      "retallat": null,
      "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121624&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-155611",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 64,
-     "pagines_text": null,
-     "pendents": 64,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155611&downloadType=attachment&idioma=ca"
     },
     {
      "id": "RPUC-83123",
@@ -857,9 +835,9 @@
      "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=306520&downloadType=attachment&idioma=ca"
     }
    ],
-   "pagines_pendents": 2706,
+   "pagines_pendents": 2582,
    "per_tipus": {
-    "planejament-rpuc": 59
+    "planejament-rpuc": 61
    },
    "portal": null,
    "actualitzat": null,
@@ -1607,6 +1585,299 @@
    "pagines_pendents": 1709,
    "per_tipus": {
     "planejament-rpuc": 76
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08098",
+   "nom": "Sant Salvador de Guardiola",
+   "poblacio": 3612,
+   "documents": 291,
+   "amb_text": 53,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-272062",
+     "titol": "Memòria d'informació i ordenació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 189,
+     "pagines_text": null,
+     "pendents": 189,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272062&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272063",
+     "titol": "Memòria social.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 40,
+     "pagines_text": null,
+     "pendents": 40,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272063&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272056",
+     "titol": "Annex 1. Estudi d'inundabilitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 117,
+     "pagines_text": null,
+     "pendents": 117,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272056&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272057",
+     "titol": "Annex 2. Estudi per a la identificació de riscos geològics.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 47,
+     "pagines_text": null,
+     "pendents": 47,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272057&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272059",
+     "titol": "Annex 6. Tramitació de l'expedient. Informe sobre al·legacions presentades, els informes sectorials emesos en el tràmit d'informació pública i la resolució de la memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 92,
+     "pagines_text": null,
+     "pendents": 92,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272059&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272060",
+     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 208,
+     "pagines_text": null,
+     "pendents": 208,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272060&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272061",
+     "titol": "Memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 102,
+     "pagines_text": null,
+     "pendents": 102,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272061&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272112",
+     "titol": "Avaluació econòmica i financera. Agenda informe de sostenibilitat econòmica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 33,
+     "pagines_text": null,
+     "pendents": 33,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272112&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272065",
+     "titol": "Normes urbanístiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 151,
+     "pagines_text": null,
+     "pendents": 151,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272065&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272105",
+     "titol": "O.5.1. Catàleg de béns a protegir.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272105&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272106",
+     "titol": "O.5.2. Catàleg de béns a protegir.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272106&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272064",
+     "titol": "Annex 3. Estudi d'avaluació de la mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 99,
+     "pagines_text": null,
+     "pendents": 99,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272064&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-261374",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=261374&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185915",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 15,
+     "pagines_text": null,
+     "pendents": 15,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185915&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185908",
+     "titol": "Informe d'impacte ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185908&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185909",
+     "titol": "Memòria de l'estudi d'impacte i integració paisatgística.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 48,
+     "pagines_text": null,
+     "pendents": 48,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185909&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185910",
+     "titol": "Síntesi de l'estudi d'impacte i integració paisatgística.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 13,
+     "pagines_text": null,
+     "pendents": 13,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185910&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185911",
+     "titol": "Informe ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 49,
+     "pagines_text": null,
+     "pendents": 49,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185911&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185912",
+     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 62,
+     "pagines_text": null,
+     "pendents": 62,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185912&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185913",
+     "titol": "Síntesi de l'Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185913&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-185916",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=185916&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-275892",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 35,
+     "pagines_text": null,
+     "pendents": 35,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=275892&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-275889",
+     "titol": "Estudi d'impacte i integració paisatgística.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 120,
+     "pagines_text": null,
+     "pendents": 120,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=275889&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-275890",
+     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 69,
+     "pagines_text": null,
+     "pendents": 69,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=275890&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-275891",
+     "titol": "Memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 31,
+     "pagines_text": null,
+     "pendents": 31,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=275891&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1568,
+   "per_tipus": {
+    "planejament-rpuc": 53
    },
    "portal": null,
    "actualitzat": null,
@@ -2372,270 +2643,292 @@
    "pagines_antigues": 0
   },
   {
-   "ine": "08053",
-   "nom": "Castellbell i el Vilar",
-   "poblacio": 4159,
-   "documents": 397,
-   "amb_text": 60,
+   "ine": "08107",
+   "nom": "Lliçà d'Amunt",
+   "poblacio": 16540,
+   "documents": 258,
+   "amb_text": 75,
    "amb_ocr": 0,
    "pendents": [
     {
-     "id": "RPUC-269006",
-     "titol": "Document unitari. Text refós.pdf",
+     "id": "RPUC-266170",
+     "titol": "Memòria de l'ordenació.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 76,
+     "pagines": 75,
      "pagines_text": null,
-     "pendents": 76,
+     "pendents": 75,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269006&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266170&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269003",
-     "titol": "Estudi hidrològic del riu Llobregat.pdf",
+     "id": "RPUC-266171",
+     "titol": "Memòria social.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 138,
+     "pagines": 29,
      "pagines_text": null,
-     "pendents": 138,
+     "pendents": 29,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269003&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266171&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269004",
+     "id": "RPUC-266168",
      "titol": "Informe de sostenibilitat ambiental.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 50,
+     "pagines": 124,
      "pagines_text": null,
-     "pendents": 50,
+     "pendents": 124,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269004&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266168&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269005",
+     "id": "RPUC-266169",
      "titol": "Memòria ambiental.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 102,
+     "pagines": 33,
      "pagines_text": null,
-     "pendents": 102,
+     "pendents": 33,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269005&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266169&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269033",
-     "titol": "5. Programa d'actuació.pdf",
+     "id": "RPUC-266195",
+     "titol": "Informe de sostenibilitat econòmica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 37,
+     "pagines_text": null,
+     "pendents": 37,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266195&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-266189",
+     "titol": "O.05. Catàleg de béns protegits. Localització de béns protegits.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
      "pagines": 1,
      "pagines_text": null,
      "pendents": 1,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269033&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266189&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269022",
+     "id": "RPUC-266190",
+     "titol": "O.06. Catàleg de costruccions en sòl no urbanitzable. Localització de masies i cases rurals.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266190&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-266172",
      "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 45,
+     "pagines": 58,
      "pagines_text": null,
-     "pendents": 45,
+     "pendents": 58,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269022&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266172&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-135060",
-     "titol": "MEMÒRIA JUSTIFICATIVA I INFORME DE LES AL·LEGACIONS PRESENTADES EN LA FASE D'EXPOSICIÓ PÚBLICA.pdf",
+     "id": "RPUC-266166",
+     "titol": "Catàleg de béns protegits.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 86,
+     "pagines": 95,
      "pagines_text": null,
-     "pendents": 86,
+     "pendents": 95,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135060&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266166&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-135068",
-     "titol": "NORMATIVA.pdf",
+     "id": "RPUC-266167",
+     "titol": "Catàleg de construccions en sòl no urbanitzable.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 84,
+     "pagines": 170,
      "pagines_text": null,
-     "pendents": 84,
+     "pendents": 170,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135068&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266167&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-87987",
-     "titol": "dun.pdf",
+     "id": "RPUC-300846",
+     "titol": "Document unitari.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 9,
+     "pagines": 8,
      "pagines_text": null,
-     "pendents": 9,
+     "pendents": 8,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=87987&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=300846&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-88377",
-     "titol": "dun.pdf",
+     "id": "RPUC-214547",
+     "titol": "Memòria.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 10,
+     "pagines": 34,
      "pagines_text": null,
-     "pendents": 10,
+     "pendents": 34,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88377&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214547&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-94567",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 22,
-     "pagines_text": null,
-     "pendents": 22,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94567&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-112157",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 12,
-     "pagines_text": null,
-     "pendents": 12,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112157&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-113629",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 19,
-     "pagines_text": null,
-     "pendents": 19,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113629&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-114483",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 6,
-     "pagines_text": null,
-     "pendents": 6,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114483&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-114480",
-     "titol": "2_ INFORME MEDIAMBIENTAL MODIFICACIÓ PUNTUAL PLA ESPECIAL....pdf",
+     "id": "RPUC-214543",
+     "titol": "Estudi d'integració paisatgística.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
      "pagines": 24,
      "pagines_text": null,
      "pendents": 24,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114480&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214543&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-214590",
-     "titol": "Document unitari.pdf",
+     "id": "RPUC-214544",
+     "titol": "Estudi d'inundabilitat riera de Merdans.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 80,
+     "pagines": 61,
      "pagines_text": null,
-     "pendents": 80,
+     "pendents": 61,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214590&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214544&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269039",
-     "titol": "Document unitari. Text refós.pdf",
+     "id": "RPUC-214545",
+     "titol": "Informe de sostenibilitat.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 76,
+     "pagines": 151,
      "pagines_text": null,
-     "pendents": 76,
+     "pendents": 151,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269039&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214545&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269036",
-     "titol": "Estudi hidrològic del riu Llobregat.pdf",
+     "id": "RPUC-214553",
+     "titol": "Informe de sostenibilitat econòmica.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 138,
+     "pagines": 22,
      "pagines_text": null,
-     "pendents": 138,
+     "pendents": 22,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269036&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214553&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269037",
-     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "id": "RPUC-214549",
+     "titol": "Normativa.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 50,
+     "pagines": 15,
      "pagines_text": null,
-     "pendents": 50,
+     "pendents": 15,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269037&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214549&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-269038",
-     "titol": "Memòria ambiental.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 102,
-     "pagines_text": null,
-     "pendents": 102,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269038&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-269051",
-     "titol": "5. Programa d'actuació.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 1,
-     "pagines_text": null,
-     "pendents": 1,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269051&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-269040",
+     "id": "RPUC-214548",
      "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 42,
+     "pagines": 88,
      "pagines_text": null,
-     "pendents": 42,
+     "pendents": 88,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269040&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214548&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-119480",
+     "id": "RPUC-239909",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 92,
+     "pagines_text": null,
+     "pendents": 92,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239909&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-92615",
      "titol": "DUN.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 155,
+     "pagines": 29,
      "pagines_text": null,
-     "pendents": 155,
+     "pendents": 29,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119480&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92615&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-97894",
+     "titol": "INFORME.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97894&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-97895",
+     "titol": "MEMÒRIA.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 27,
+     "pagines_text": null,
+     "pendents": 27,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97895&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-99087",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 38,
+     "pagines_text": null,
+     "pendents": 38,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99087&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-100166",
+     "titol": "ordenances.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 90,
+     "pagines_text": null,
+     "pendents": 90,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=100166&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-108018",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108018&downloadType=attachment&idioma=ca"
     }
    ],
-   "pagines_pendents": 1328,
+   "pagines_pendents": 1309,
    "per_tipus": {
-    "planejament-rpuc": 60
+    "planejament-rpuc": 75
    },
    "portal": null,
    "actualitzat": null,
@@ -3057,6 +3350,310 @@
    "pagines_pendents": 1294,
    "per_tipus": {
     "planejament-rpuc": 59
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08101",
+   "nom": "Hospitalet de Llobregat",
+   "poblacio": 289510,
+   "documents": 425,
+   "amb_text": 125,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-232675",
+     "titol": "Memòria de l'ARE La Remunta.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 44,
+     "pagines_text": null,
+     "pendents": 44,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232675&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232676",
+     "titol": "Memòria general.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 74,
+     "pagines_text": null,
+     "pendents": 74,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232676&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232672",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 102,
+     "pagines_text": null,
+     "pendents": 102,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232672&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232671",
+     "titol": "Estudi mobilitat i memòria arqueològica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 116,
+     "pagines_text": null,
+     "pendents": 116,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232671&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232694",
+     "titol": "Avaluació de sostenibilitat econòmica de l'ARE La Remunta.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232694&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232695",
+     "titol": "Bases tècniques i econòmiques. Avaluació econòmica i financera.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 27,
+     "pagines_text": null,
+     "pendents": 27,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232695&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232696",
+     "titol": "Programació de les actuacions.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232696&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-232677",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 24,
+     "pagines_text": null,
+     "pendents": 24,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232677&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-262333",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 101,
+     "pagines_text": null,
+     "pendents": 101,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262333&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-153520",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 60,
+     "pagines_text": null,
+     "pendents": 60,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153520&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154519",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154519&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122254",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122254&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122327",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 190,
+     "pagines_text": null,
+     "pendents": 190,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122483",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122483&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-221642",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 35,
+     "pagines_text": null,
+     "pendents": 35,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221642&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-220659",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 37,
+     "pagines_text": null,
+     "pendents": 37,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220659&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-230172",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 26,
+     "pagines_text": null,
+     "pendents": 26,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=230172&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-230191",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 30,
+     "pagines_text": null,
+     "pendents": 30,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=230191&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-236185",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 25,
+     "pagines_text": null,
+     "pendents": 25,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=236185&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-250452",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 47,
+     "pagines_text": null,
+     "pendents": 47,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=250452&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-263799",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 55,
+     "pagines_text": null,
+     "pendents": 55,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=263799&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-273453",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 50,
+     "pagines_text": null,
+     "pendents": 50,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273453&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-274659",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=274659&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-297427",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 31,
+     "pagines_text": null,
+     "pendents": 31,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=297427&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-323710",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 83,
+     "pagines_text": null,
+     "pendents": 83,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=323710&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-344701",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 63,
+     "pagines_text": null,
+     "pendents": 63,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=344701&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1279,
+   "per_tipus": {
+    "planejament-rpuc": 125
    },
    "portal": null,
    "actualitzat": null,
@@ -3716,211 +4313,6 @@
    "pagines_pendents": 1202,
    "per_tipus": {
     "planejament-rpuc": 45
-   },
-   "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
-  },
-  {
-   "ine": "08073",
-   "nom": "Cornellà de Llobregat",
-   "poblacio": 92237,
-   "documents": 1294,
-   "amb_text": 286,
-   "amb_ocr": 0,
-   "pendents": [
-    {
-     "id": "RPUC-121437",
-     "titol": "MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ I.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 128,
-     "pagines_text": null,
-     "pendents": 128,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121437&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-121438",
-     "titol": "MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ II.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 186,
-     "pagines_text": null,
-     "pendents": 186,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121438&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-121439",
-     "titol": "MEMÒRIA. MUNICIPIS.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 83,
-     "pagines_text": null,
-     "pendents": 83,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121439&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-122042",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 24,
-     "pagines_text": null,
-     "pendents": 24,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122042&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-122327",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 190,
-     "pagines_text": null,
-     "pendents": 190,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-257838",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 4,
-     "pagines_text": null,
-     "pendents": 4,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=257838&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-280217",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 224,
-     "pagines_text": null,
-     "pendents": 224,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-341567",
-     "titol": "Document unitari transcripcions 1.2000 PGM.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 224,
-     "pagines_text": null,
-     "pendents": 224,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341567&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-341568",
-     "titol": "Memòria.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 4,
-     "pagines_text": null,
-     "pendents": 4,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341568&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-122980",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122980&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123028",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 45,
-     "pagines_text": null,
-     "pendents": 45,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123028&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-157941",
-     "titol": "dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157941&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123176",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 23,
-     "pagines_text": null,
-     "pendents": 23,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123176&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-159871",
-     "titol": "Dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 16,
-     "pagines_text": null,
-     "pendents": 16,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159871&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123380",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 12,
-     "pagines_text": null,
-     "pendents": 12,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123380&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123432",
-     "titol": "Memoria.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 12,
-     "pagines_text": null,
-     "pendents": 12,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123432&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123558",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123558&downloadType=attachment&idioma=ca"
-    }
-   ],
-   "pagines_pendents": 1196,
-   "per_tipus": {
-    "planejament-rpuc": 143
    },
    "portal": null,
    "actualitzat": null,
@@ -4723,6 +5115,328 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08073",
+   "nom": "Cornellà de Llobregat",
+   "poblacio": 92237,
+   "documents": 1294,
+   "amb_text": 290,
+   "amb_ocr": 4,
+   "pendents": [
+    {
+     "id": "RPUC-121437",
+     "titol": "MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ I.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 128,
+     "pagines_text": null,
+     "pendents": 128,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121437&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-121438",
+     "titol": "MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ II.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 186,
+     "pagines_text": null,
+     "pendents": 186,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121438&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-121439",
+     "titol": "MEMÒRIA. MUNICIPIS.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 83,
+     "pagines_text": null,
+     "pendents": 83,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121439&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122327",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 190,
+     "pagines_text": null,
+     "pendents": 190,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-280217",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 224,
+     "pagines_text": null,
+     "pendents": 224,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-341567",
+     "titol": "Document unitari transcripcions 1.2000 PGM.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 224,
+     "pagines_text": null,
+     "pendents": 224,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341567&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-341568",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341568&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122980",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122980&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157941",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157941&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-123176",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 23,
+     "pagines_text": null,
+     "pendents": 23,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123176&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-159871",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 16,
+     "pagines_text": null,
+     "pendents": 16,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159871&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-123380",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123380&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-123558",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123558&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1111,
+   "per_tipus": {
+    "planejament-rpuc": 147
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08096",
+   "nom": "Granollers",
+   "poblacio": 65341,
+   "documents": 340,
+   "amb_text": 84,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-261917",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 33,
+     "pagines_text": null,
+     "pendents": 33,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=261917&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238120",
+     "titol": "Memòria descriptiva i justificativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 45,
+     "pagines_text": null,
+     "pendents": 45,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238120&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238121",
+     "titol": "Memòria informativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 30,
+     "pagines_text": null,
+     "pendents": 30,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238121&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238122",
+     "titol": "Memòria social.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238122&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238114",
+     "titol": "Informe mediambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 216,
+     "pagines_text": null,
+     "pendents": 216,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238114&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238136",
+     "titol": "Agenda i Estudi econòmic i financer.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238136&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238124",
+     "titol": "Normes urbanístiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 203,
+     "pagines_text": null,
+     "pendents": 203,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238124&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238123",
+     "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 237,
+     "pagines_text": null,
+     "pendents": 237,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238123&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-238113",
+     "titol": "Catàleg de masies i cases rurals del sòl no urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 133,
+     "pagines_text": null,
+     "pendents": 133,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238113&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-263932",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 35,
+     "pagines_text": null,
+     "pendents": 35,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=263932&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-104857",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 59,
+     "pagines_text": null,
+     "pendents": 59,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104857&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-104870",
+     "titol": "18_ Annex Normativa Urbanística.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104870&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111344",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 74,
+     "pagines_text": null,
+     "pendents": 74,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111344&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1094,
+   "per_tipus": {
+    "planejament-rpuc": 84
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08070",
    "nom": "Collsuspina",
    "poblacio": 391,
@@ -4895,149 +5609,1176 @@
    "pagines_antigues": 0
   },
   {
-   "ine": "08056",
-   "nom": "Castelldefels",
-   "poblacio": 70057,
-   "documents": 380,
-   "amb_text": 47,
-   "amb_ocr": 0,
+   "ine": "08053",
+   "nom": "Castellbell i el Vilar",
+   "poblacio": 4159,
+   "documents": 397,
+   "amb_text": 65,
+   "amb_ocr": 5,
    "pendents": [
     {
-     "id": "RPUC-122042",
-     "titol": "DUN.pdf",
+     "id": "RPUC-269003",
+     "titol": "Estudi hidrològic del riu Llobregat.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 24,
+     "pagines": 138,
      "pagines_text": null,
-     "pendents": 24,
+     "pendents": 138,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122042&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269003&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-122212",
-     "titol": "Normativa.pdf",
+     "id": "RPUC-135060",
+     "titol": "MEMÒRIA JUSTIFICATIVA I INFORME DE LES AL·LEGACIONS PRESENTADES EN LA FASE D'EXPOSICIÓ PÚBLICA.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 213,
+     "pagines": 86,
      "pagines_text": null,
-     "pendents": 213,
+     "pendents": 86,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122212&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135060&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-122327",
-     "titol": "DUN.pdf",
+     "id": "RPUC-135068",
+     "titol": "NORMATIVA.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 190,
+     "pagines": 84,
      "pagines_text": null,
-     "pendents": 190,
+     "pendents": 84,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135068&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-257838",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 4,
-     "pagines_text": null,
-     "pendents": 4,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=257838&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-280217",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 224,
-     "pagines_text": null,
-     "pendents": 224,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-341861",
-     "titol": "Memòria (resolució 16.12.1986).pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 224,
-     "pagines_text": null,
-     "pendents": 224,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341861&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-341862",
-     "titol": "Memòria (resolució 26.07.1983).pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 18,
-     "pagines_text": null,
-     "pendents": 18,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341862&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-157395",
+     "id": "RPUC-87987",
      "titol": "dun.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 8,
+     "pagines": 9,
      "pagines_text": null,
-     "pendents": 8,
+     "pendents": 9,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157395&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=87987&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-158313",
+     "id": "RPUC-88377",
      "titol": "dun.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
-     "pagines": 8,
+     "pagines": 10,
      "pagines_text": null,
-     "pendents": 8,
+     "pendents": 10,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158313&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88377&downloadType=attachment&idioma=ca"
     },
     {
-     "id": "RPUC-123222",
+     "id": "RPUC-94567",
      "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 14,
-     "pagines_text": null,
-     "pendents": 14,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123222&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-159590",
-     "titol": "Dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 50,
-     "pagines_text": null,
-     "pendents": 50,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159590&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-123514",
-     "titol": "memòria.pdf",
      "tipus": "planejament-rpuc",
      "estat": "sense-text",
      "pagines": 22,
      "pagines_text": null,
      "pendents": 22,
      "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123514&downloadType=attachment&idioma=ca"
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94567&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-112157",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112157&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113629",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 19,
+     "pagines_text": null,
+     "pendents": 19,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113629&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114483",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114483&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114480",
+     "titol": "2_ INFORME MEDIAMBIENTAL MODIFICACIÓ PUNTUAL PLA ESPECIAL....pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 24,
+     "pagines_text": null,
+     "pendents": 24,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114480&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-214590",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 80,
+     "pagines_text": null,
+     "pendents": 80,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214590&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269039",
+     "titol": "Document unitari. Text refós.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 76,
+     "pagines_text": null,
+     "pendents": 76,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269039&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269036",
+     "titol": "Estudi hidrològic del riu Llobregat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 138,
+     "pagines_text": null,
+     "pendents": 138,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269036&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269037",
+     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 50,
+     "pagines_text": null,
+     "pendents": 50,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269037&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269038",
+     "titol": "Memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 102,
+     "pagines_text": null,
+     "pendents": 102,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269038&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269051",
+     "titol": "5. Programa d'actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269051&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-269040",
+     "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 42,
+     "pagines_text": null,
+     "pendents": 42,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269040&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119480",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 155,
+     "pagines_text": null,
+     "pendents": 155,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119480&downloadType=attachment&idioma=ca"
     }
    ],
-   "pagines_pendents": 999,
+   "pagines_pendents": 1054,
    "per_tipus": {
-    "planejament-rpuc": 47
+    "planejament-rpuc": 65
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08017",
+   "nom": "Balenyà",
+   "poblacio": 4021,
+   "documents": 861,
+   "amb_text": 734,
+   "amb_ocr": 17,
+   "pendents": [
+    {
+     "id": "RPUC-296876",
+     "titol": "Proposta d'acord.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=296876&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-328940",
+     "titol": "4.4.1_Annex. Mapes. Agrupació territorial.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=328940&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-328941",
+     "titol": "4.4.2_Annex. Mapes. Agrupació territorial.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=328941&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-328942",
+     "titol": "4.4.3_Annex. Mapes. Agrupació territorial.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=328942&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-328943",
+     "titol": "4.4.4_Annex. Mapes. Agrupació territorial.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=328943&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-328944",
+     "titol": "4.4.5_Annex. Mapes. Agrupació territorial.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=328944&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165008",
+     "titol": "MEMÒRIA.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 136,
+     "pagines_text": null,
+     "pendents": 136,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165008&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165007",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165007&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165005",
+     "titol": "CU-CEM_Correcció errada material 04-01.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165005&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165006",
+     "titol": "CU-CEM_Correcció errada material 07-02.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165006&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165019",
+     "titol": "NORMES URBANÍSTIQUES.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 241,
+     "pagines_text": null,
+     "pendents": 241,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165019&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165009",
+     "titol": "01.Estructura general i orgànica del territori.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165009&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165010",
+     "titol": "02.Règim Jurídic Sòl i Qualificacions Sòl Urbanitzable i Sòl No Utilitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165010&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165011",
+     "titol": "03.Planejamnet Derivat i Sistemes Nucli Urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165011&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165015",
+     "titol": "04a.Qualificaió Sòl Urbà i Sectors Sòl Urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165015&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165012",
+     "titol": "04a.1.Qualificació Sòl Urbà i Sectors Sòl Urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165012&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165013",
+     "titol": "04a.2.Qualificació Sòl Urbà i Sectors Sòl Urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165013&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165014",
+     "titol": "04a.3.Qualificació Sòl Urbà i Sectors Sòl Urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165014&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165016",
+     "titol": "04b.Qualificació Sòl Urbà i Sectors Sòl Urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165016&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-165017",
+     "titol": "05_Xarxa Sanejament Sòl Urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165017&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111599",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111599&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111597",
+     "titol": "CU-ASE_Aprovació suspenent executivitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111597&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111598",
+     "titol": "CU-DCP_Donar Conformitat i Publicar.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111598&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111955",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111955&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-111954",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111954&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-112730",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112730&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113445",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 20,
+     "pagines_text": null,
+     "pendents": 20,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113445&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113443",
+     "titol": "CU-ASE_Aprovació suspenent executivitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113443&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113444",
+     "titol": "CU-DCP_Donar Conformitat i Publicar.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113444&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113446",
+     "titol": "1_Situació i Emplaçament.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113446&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113447",
+     "titol": "2_Planol Segons NNSS de la UA9.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113447&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113448",
+     "titol": "3_Planol segons NNSS de la UA9, Translació de les dades al Planol Topografic.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113448&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113449",
+     "titol": "4_Planol de la Proposta de Modificació de la UA9.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113449&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113862",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113862&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113861",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113861&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114539",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114539&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114541",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114541&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114537",
+     "titol": "Estudi Seguretat i Salut.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 166,
+     "pagines_text": null,
+     "pendents": 166,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114537&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-114538",
+     "titol": "Projecte urbanització polígon actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 172,
+     "pagines_text": null,
+     "pendents": 172,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114538&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115599",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115599&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115598",
+     "titol": "CU-ADC_Aprovació definitiva condicionada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115598&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-116313",
+     "titol": "CU-ASE_Aprovació suspenent executivitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116313&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-116314",
+     "titol": "CU-DCP_Donar Conformitat i Publicar.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116314&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119939",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 35,
+     "pagines_text": null,
+     "pendents": 35,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119939&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119938",
+     "titol": "CU-AD_Aprovació definitiva.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119938&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151799",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151799&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151802",
+     "titol": "Acord.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151802&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151800",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151800&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151801",
+     "titol": "Plànols_informació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151801&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-202051",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 8,
+     "pagines_text": null,
+     "pendents": 8,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=202051&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-202053",
+     "titol": "Resolució Conseller Aprovació definitiva 08.01.10.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=202053&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-183929",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=183929&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-183930",
+     "titol": "Acord.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=183930&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-196933",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=196933&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-196934",
+     "titol": "Acord Donar conformitat CUN 10.06.09.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=196934&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-194394",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194394&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-194395",
+     "titol": "Acord Conformitat CUN 10.06.09.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194395&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-200031",
+     "titol": "Acord CUN Donar conformitat 22.09.09.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200031&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-200025",
+     "titol": "Annex 4.Informe ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200025&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-200028",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200028&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-200029",
+     "titol": "Plànols d'informació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 5,
+     "pagines_text": null,
+     "pendents": 5,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200029&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-200030",
+     "titol": "Plànols d'ordenació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200030&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1016,
+   "per_tipus": {
+    "actes-de-ple": 178,
+    "calendaris-padrons": 22,
+    "cartipas": 3,
+    "convenis-col-laboracio": 32,
+    "convenis-personal": 3,
+    "convocatories-personal": 29,
+    "convocatories-subvencions": 47,
+    "estatuts": 1,
+    "ordenances-reguladores": 42,
+    "planejament-rpuc": 72,
+    "plecs-clausules": 2,
+    "pressupost": 28,
+    "resultats-personal": 20
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 54,
+   "pagines_antigues": 7
+  },
+  {
+   "ine": "08091",
+   "nom": "Gelida",
+   "poblacio": 8198,
+   "documents": 462,
+   "amb_text": 73,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-248960",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 37,
+     "pagines_text": null,
+     "pendents": 37,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=248960&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270248",
+     "titol": "1. Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 200,
+     "pagines_text": null,
+     "pendents": 200,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270248&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270249",
+     "titol": "7. Memòria social.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 39,
+     "pagines_text": null,
+     "pendents": 39,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270249&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270304",
+     "titol": "6. Avaluació econòmica i agenda.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 45,
+     "pagines_text": null,
+     "pendents": 45,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270304&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270294",
+     "titol": "N-5.1. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 1 de 4.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270294&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270295",
+     "titol": "N-5.1. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 2 de 4.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270295&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270296",
+     "titol": "N-5.1. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 3 de 4.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270296&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270297",
+     "titol": "N-5.1. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 4 de 4.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270297&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270298",
+     "titol": "N-5.2. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 1 de 2.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270298&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270299",
+     "titol": "N-5.2. Catàleg de patrimoni arquitectònic, arqueològic i natural. Full 2 de 2.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270299&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-270250",
+     "titol": "8. Estudi de mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 71,
+     "pagines_text": null,
+     "pendents": 71,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270250&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-248805",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 63,
+     "pagines_text": null,
+     "pendents": 63,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=248805&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206467",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 63,
+     "pagines_text": null,
+     "pendents": 63,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206467&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206465",
+     "titol": "Estudi d'afectacions per inundacions.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 117,
+     "pagines_text": null,
+     "pendents": 117,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206465&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206466",
+     "titol": "Informe ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 72,
+     "pagines_text": null,
+     "pendents": 72,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206466&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206476",
+     "titol": "Informe de sostenibilitat econòmica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206476&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206470",
+     "titol": "Estudi de mobilitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206470&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-82368",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82368&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-143481",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 79,
+     "pagines_text": null,
+     "pendents": 79,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=143481&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-214206",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 40,
+     "pagines_text": null,
+     "pendents": 40,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214206&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-256236",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 130,
+     "pagines_text": null,
+     "pendents": 130,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=256236&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 1010,
+   "per_tipus": {
+    "planejament-rpuc": 73
    },
    "portal": null,
    "actualitzat": null,
@@ -5048,9 +6789,9 @@
    "ine": "08001",
    "nom": "Abrera",
    "poblacio": 13227,
-   "documents": 915,
-   "amb_text": 164,
-   "amb_ocr": 0,
+   "documents": 1069,
+   "amb_text": 310,
+   "amb_ocr": 19,
    "pendents": [
     {
      "id": "RPUC-205340",
@@ -5234,9 +6975,9 @@
     "planejament-rpuc": 164
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 70,
+   "pagines_antigues": 1
   },
   {
    "ine": "08077",
@@ -5843,6 +7584,112 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08056",
+   "nom": "Castelldefels",
+   "poblacio": 70057,
+   "documents": 380,
+   "amb_text": 51,
+   "amb_ocr": 4,
+   "pendents": [
+    {
+     "id": "RPUC-122212",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 213,
+     "pagines_text": null,
+     "pendents": 213,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122212&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-122327",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 190,
+     "pagines_text": null,
+     "pendents": 190,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-280217",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 224,
+     "pagines_text": null,
+     "pendents": 224,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-341861",
+     "titol": "Memòria (resolució 16.12.1986).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 224,
+     "pagines_text": null,
+     "pendents": 224,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341861&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-341862",
+     "titol": "Memòria (resolució 26.07.1983).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341862&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157395",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 8,
+     "pagines_text": null,
+     "pendents": 8,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157395&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-158313",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 8,
+     "pagines_text": null,
+     "pendents": 8,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158313&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-123514",
+     "titol": "memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 22,
+     "pagines_text": null,
+     "pendents": 22,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123514&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 907,
+   "per_tipus": {
+    "planejament-rpuc": 51
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08034",
    "nom": "Calders",
    "poblacio": 1122,
@@ -5975,6 +7822,200 @@
    "pagines_pendents": 895,
    "per_tipus": {
     "planejament-rpuc": 44
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08105",
+   "nom": "Llagosta",
+   "poblacio": 13280,
+   "documents": 492,
+   "amb_text": 146,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-155928",
+     "titol": "Memoria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 54,
+     "pagines_text": null,
+     "pendents": 54,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155928&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-155940",
+     "titol": "Normes Urbanistiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 175,
+     "pagines_text": null,
+     "pendents": 175,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155940&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-155935",
+     "titol": "O.06.Programa d'actuació i sectors de desenvoupament.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155935&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-155936",
+     "titol": "Plànol Normativa.Solució 1 Alçat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155936&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-155937",
+     "titol": "Plànol Normativa.Solució 2 Alçat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155937&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-155938",
+     "titol": "Plànol Normativa.Solució 3 Alçat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155938&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-159204",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 40,
+     "pagines_text": null,
+     "pendents": 40,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159204&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-160911",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 39,
+     "pagines_text": null,
+     "pendents": 39,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=160911&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-162213",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 75,
+     "pagines_text": null,
+     "pendents": 75,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162213&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-163035",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 29,
+     "pagines_text": null,
+     "pendents": 29,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163035&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166358",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 58,
+     "pagines_text": null,
+     "pendents": 58,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166358&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166370",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 81,
+     "pagines_text": null,
+     "pendents": 81,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166370&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-118444",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 42,
+     "pagines_text": null,
+     "pendents": 42,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118444&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-314730",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 38,
+     "pagines_text": null,
+     "pendents": 38,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=314730&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-118164",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 205,
+     "pagines_text": null,
+     "pendents": 205,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118164&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-84221",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 48,
+     "pagines_text": null,
+     "pendents": 48,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84221&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 888,
+   "per_tipus": {
+    "planejament-rpuc": 82
    },
    "portal": null,
    "actualitzat": null,
@@ -6363,6 +8404,200 @@
    "pagines_pendents": 863,
    "per_tipus": {
     "planejament-rpuc": 53
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08106",
+   "nom": "Llinars del Vallès",
+   "poblacio": 10956,
+   "documents": 226,
+   "amb_text": 69,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-96875",
+     "titol": "Normes urbanistiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 260,
+     "pagines_text": null,
+     "pendents": 260,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=96875&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-96873",
+     "titol": "N6 Programa d'Actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=96873&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-116275",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116275&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-188367",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 20,
+     "pagines_text": null,
+     "pendents": 20,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188367&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-188366",
+     "titol": "Estudi d'inundabilitat.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 118,
+     "pagines_text": null,
+     "pendents": 118,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188366&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-206083",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 16,
+     "pagines_text": null,
+     "pendents": 16,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206083&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-229888",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 52,
+     "pagines_text": null,
+     "pendents": 52,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=229888&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-213263",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=213263&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-286104",
+     "titol": "Informe de sostenibilitat ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 67,
+     "pagines_text": null,
+     "pendents": 67,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286104&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-286105",
+     "titol": "Memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 44,
+     "pagines_text": null,
+     "pendents": 44,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286105&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-286103",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 47,
+     "pagines_text": null,
+     "pendents": 47,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286103&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-286106",
+     "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 59,
+     "pagines_text": null,
+     "pendents": 59,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286106&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-372204",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 20,
+     "pagines_text": null,
+     "pendents": 20,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=372204&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-82328",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 56,
+     "pagines_text": null,
+     "pendents": 56,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82328&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-82333",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 13,
+     "pagines_text": null,
+     "pendents": 13,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82333&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-88466",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 41,
+     "pagines_text": null,
+     "pendents": 41,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88466&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 860,
+   "per_tipus": {
+    "planejament-rpuc": 69
    },
    "portal": null,
    "actualitzat": null,
@@ -7157,240 +9392,12 @@
    "pagines_antigues": 0
   },
   {
-   "ine": "08017",
-   "nom": "Balenyà",
-   "poblacio": 4021,
-   "documents": 861,
-   "amb_text": 718,
-   "amb_ocr": 19,
-   "pendents": [
-    {
-     "id": "RPUC-165008",
-     "titol": "MEMÒRIA.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 136,
-     "pagines_text": null,
-     "pendents": 136,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165008&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-165019",
-     "titol": "NORMES URBANÍSTIQUES.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 241,
-     "pagines_text": null,
-     "pendents": 241,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165019&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-111599",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111599&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-111955",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 12,
-     "pagines_text": null,
-     "pendents": 12,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111955&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-113445",
-     "titol": "Dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 20,
-     "pagines_text": null,
-     "pendents": 20,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113445&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-113862",
-     "titol": "Dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 10,
-     "pagines_text": null,
-     "pendents": 10,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113862&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-114541",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 28,
-     "pagines_text": null,
-     "pendents": 28,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114541&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-114537",
-     "titol": "Estudi Seguretat i Salut.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 166,
-     "pagines_text": null,
-     "pendents": 166,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114537&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-115599",
-     "titol": "Dun.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115599&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-119939",
-     "titol": "DUN.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 35,
-     "pagines_text": null,
-     "pendents": 35,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119939&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-151799",
-     "titol": "Memòria.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 7,
-     "pagines_text": null,
-     "pendents": 7,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151799&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-151800",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 6,
-     "pagines_text": null,
-     "pendents": 6,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151800&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-202051",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 8,
-     "pagines_text": null,
-     "pendents": 8,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=202051&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-183929",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 9,
-     "pagines_text": null,
-     "pendents": 9,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=183929&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-196933",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 18,
-     "pagines_text": null,
-     "pendents": 18,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=196933&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-194394",
-     "titol": "Document unitari.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 10,
-     "pagines_text": null,
-     "pendents": 10,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194394&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-200025",
-     "titol": "Annex 4.Informe ambiental.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 9,
-     "pagines_text": null,
-     "pendents": 9,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200025&downloadType=attachment&idioma=ca"
-    },
-    {
-     "id": "RPUC-200028",
-     "titol": "Normativa.pdf",
-     "tipus": "planejament-rpuc",
-     "estat": "sense-text",
-     "pagines": 9,
-     "pagines_text": null,
-     "pendents": 9,
-     "retallat": null,
-     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200028&downloadType=attachment&idioma=ca"
-    }
-   ],
-   "pagines_pendents": 738,
-   "per_tipus": {
-    "actes-de-ple": 178,
-    "calendaris-padrons": 22,
-    "cartipas": 3,
-    "convenis-col-laboracio": 32,
-    "convenis-personal": 3,
-    "convocatories-personal": 29,
-    "convocatories-subvencions": 47,
-    "estatuts": 1,
-    "ordenances-reguladores": 42,
-    "planejament-rpuc": 56,
-    "plecs-clausules": 2,
-    "pressupost": 28,
-    "resultats-personal": 20
-   },
-   "portal": null,
-   "actualitzat": "2026-12-13",
-   "pagines_amb_data": 54,
-   "pagines_antigues": 7
-  },
-  {
    "ine": "08067",
    "nom": "Centelles",
    "poblacio": 7864,
-   "documents": 924,
-   "amb_text": 791,
-   "amb_ocr": 70,
+   "documents": 926,
+   "amb_text": 793,
+   "amb_ocr": 72,
    "pendents": [
     {
      "id": "OR-2011-43c57f",
@@ -8031,6 +10038,133 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08109",
+   "nom": "Lluçà",
+   "poblacio": 281,
+   "documents": 400,
+   "amb_text": 306,
+   "amb_ocr": 44,
+   "pendents": [
+    {
+     "id": "RPUC-164958",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164958&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-164991",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 108,
+     "pagines_text": null,
+     "pendents": 108,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164991&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115358",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 11,
+     "pagines_text": null,
+     "pendents": 11,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115358&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119251",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 33,
+     "pagines_text": null,
+     "pendents": 33,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119251&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-120698",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 32,
+     "pagines_text": null,
+     "pendents": 32,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120698&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-190526",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 16,
+     "pagines_text": null,
+     "pendents": 16,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190526&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-201391",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 46,
+     "pagines_text": null,
+     "pendents": 46,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=201391&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272782",
+     "titol": "Document unitari 1.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 203,
+     "pagines_text": null,
+     "pendents": 203,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272782&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-272783",
+     "titol": "Document unitari 2.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 216,
+     "pagines_text": null,
+     "pendents": 216,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272783&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 679,
+   "per_tipus": {
+    "actes-de-ple": 118,
+    "calendaris-padrons": 22,
+    "cartipas": 3,
+    "convenis-col-laboracio": 27,
+    "convenis-personal": 1,
+    "convocatories-personal": 21,
+    "convocatories-subvencions": 4,
+    "ordenances-reguladores": 24,
+    "planejament-rpuc": 52,
+    "pressupost": 26,
+    "resultats-personal": 8
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 54,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08066",
    "nom": "Castellví de Rosanes",
    "poblacio": 2171,
@@ -8251,6 +10385,464 @@
    "pagines_pendents": 677,
    "per_tipus": {
     "planejament-rpuc": 61
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08108",
+   "nom": "Lliçà de Vall",
+   "poblacio": 6903,
+   "documents": 237,
+   "amb_text": 62,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-154259",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 99,
+     "pagines_text": null,
+     "pendents": 99,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154259&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154302",
+     "titol": "MEMÒRIA I NORMES URBANÍSTIQUES.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 235,
+     "pagines_text": null,
+     "pendents": 235,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154302&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154303",
+     "titol": "Normes urbanístiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 136,
+     "pagines_text": null,
+     "pendents": 136,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154303&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154282",
+     "titol": "O.D.Programa d'actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154282&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154283",
+     "titol": "O.F.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154283&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154284",
+     "titol": "O.F1.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154284&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154285",
+     "titol": "O.F10.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154285&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154286",
+     "titol": "O.F11.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154286&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154287",
+     "titol": "O.F12.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154287&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154288",
+     "titol": "O.F13.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154288&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154289",
+     "titol": "O.F14.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154289&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154290",
+     "titol": "O.F15.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154290&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154291",
+     "titol": "O.F2.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154291&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154292",
+     "titol": "O.F3.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154292&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154293",
+     "titol": "O.F4.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154293&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154295",
+     "titol": "O.F6.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154295&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154294",
+     "titol": "O.F6-17.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154294&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154296",
+     "titol": "O.F7.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154296&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154297",
+     "titol": "O.F8.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154297&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154298",
+     "titol": "O.F9.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154298&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-79562",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 50,
+     "pagines_text": null,
+     "pendents": 50,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=79562&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-156621",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 8,
+     "pagines_text": null,
+     "pendents": 8,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=156621&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157244",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 11,
+     "pagines_text": null,
+     "pendents": 11,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157244&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157246",
+     "titol": "A3.Ordenació vigent serie D.Programa d'actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157246&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157250",
+     "titol": "B5.Ordenació vigent serie F.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157250&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157252",
+     "titol": "A4.Modificació proposada serie D.Programa d'actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157252&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-157256",
+     "titol": "B5.Modificació proposada serie F.Estudi del sòl urbà.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157256&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-159163",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 2,
+     "pagines_text": null,
+     "pendents": 2,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159163&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-159170",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159170&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-85821",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 2,
+     "pagines_text": null,
+     "pendents": 2,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=85821&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-86183",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 26,
+     "pagines_text": null,
+     "pendents": 26,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=86183&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-161273",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161273&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-161275",
+     "titol": "2.Ordenació vigent. Series A (Estructura del territori) i D (Programa d'actuació).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161275&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-161278",
+     "titol": "3.Modificació proposada. Estructura del territori. Programa d'actuació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161278&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-93348",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=93348&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-221596",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221596&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-164064",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164064&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-105321",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105321&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-108456",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108456&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-108459",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 39,
+     "pagines_text": null,
+     "pendents": 39,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108459&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 674,
+   "per_tipus": {
+    "planejament-rpuc": 62
    },
    "portal": null,
    "actualitzat": null,
@@ -9151,6 +11743,211 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08097",
+   "nom": "Gualba",
+   "poblacio": 1766,
+   "documents": 178,
+   "amb_text": 47,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-161494",
+     "titol": "Memòria de l'informació.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161494&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-161495",
+     "titol": "Memòria descriptiva i justificativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161495&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-161510",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 185,
+     "pagines_text": null,
+     "pendents": 185,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161510&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115488",
+     "titol": "Estudi d'obres.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 151,
+     "pagines_text": null,
+     "pendents": 151,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115488&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115498",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 15,
+     "pagines_text": null,
+     "pendents": 15,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115498&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-115525",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115525&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-116960",
+     "titol": "MEMÒRIA.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 15,
+     "pagines_text": null,
+     "pendents": 15,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116960&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-147249",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=147249&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-147284",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=147284&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151489",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 26,
+     "pagines_text": null,
+     "pendents": 26,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151489&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151492",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151492&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-184711",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 15,
+     "pagines_text": null,
+     "pendents": 15,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184711&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-211477",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 22,
+     "pagines_text": null,
+     "pendents": 22,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=211477&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-209384",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 63,
+     "pagines_text": null,
+     "pendents": 63,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209384&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-220419",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 24,
+     "pagines_text": null,
+     "pendents": 24,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220419&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-222907",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=222907&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-229814",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 20,
+     "pagines_text": null,
+     "pendents": 20,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=229814&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 620,
+   "per_tipus": {
+    "planejament-rpuc": 47
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08092",
    "nom": "Gironella",
    "poblacio": 5083,
@@ -9682,6 +12479,273 @@
    "pagines_pendents": 603,
    "per_tipus": {
     "planejament-rpuc": 46
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08103",
+   "nom": "Jorba",
+   "poblacio": 850,
+   "documents": 432,
+   "amb_text": 64,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-271203",
+     "titol": "Memòria justificativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 184,
+     "pagines_text": null,
+     "pendents": 184,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271203&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-271204",
+     "titol": "Memòria social.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 33,
+     "pagines_text": null,
+     "pendents": 33,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271204&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-271202",
+     "titol": "Memòria ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 71,
+     "pagines_text": null,
+     "pendents": 71,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271202&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-271282",
+     "titol": "Agenda i avaluació econòmica i financera.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271282&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-271283",
+     "titol": "Informe de sostenibilitat econòmica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 25,
+     "pagines_text": null,
+     "pendents": 25,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271283&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-271205",
+     "titol": "Estudi de mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 71,
+     "pagines_text": null,
+     "pendents": 71,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271205&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-241480",
+     "titol": "Memòria i normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 35,
+     "pagines_text": null,
+     "pendents": 35,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=241480&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-241478",
+     "titol": "Catàleg d'edificacions en sòl no urbanitzable.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 150,
+     "pagines_text": null,
+     "pendents": 150,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=241478&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 597,
+   "per_tipus": {
+    "planejament-rpuc": 64
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08110",
+   "nom": "Malgrat de Mar",
+   "poblacio": 19714,
+   "documents": 317,
+   "amb_text": 83,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-273266",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 21,
+     "pagines_text": null,
+     "pendents": 21,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273266&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166901",
+     "titol": "MEMORIA DESCRIPTIVA.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 56,
+     "pagines_text": null,
+     "pendents": 56,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166901&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166932",
+     "titol": "NORMES URBANÍSTIQUES.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 193,
+     "pagines_text": null,
+     "pendents": 193,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166932&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-208036",
+     "titol": "Catàleg de béns protegits.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 118,
+     "pagines_text": null,
+     "pendents": 118,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=208036&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-144934",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 16,
+     "pagines_text": null,
+     "pendents": 16,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=144934&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-147032",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=147032&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-178074",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 12,
+     "pagines_text": null,
+     "pendents": 12,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=178074&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-178075",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=178075&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-184549",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 13,
+     "pagines_text": null,
+     "pendents": 13,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184549&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-184550",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184550&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-197826",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197826&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-229793",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=229793&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-218263",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 87,
+     "pagines_text": null,
+     "pendents": 87,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218263&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 570,
+   "per_tipus": {
+    "planejament-rpuc": 83
    },
    "portal": null,
    "actualitzat": null,
@@ -13148,6 +16212,348 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08100",
+   "nom": "Gurb",
+   "poblacio": 2741,
+   "documents": 211,
+   "amb_text": 56,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-166700",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 32,
+     "pagines_text": null,
+     "pendents": 32,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166700&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166729",
+     "titol": "Text Refòs.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 183,
+     "pagines_text": null,
+     "pendents": 183,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166729&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-166713",
+     "titol": "I.4.Estudi del sól no urbanizable. (Àrees D'Interès Natural).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166713&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119630",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 20,
+     "pagines_text": null,
+     "pendents": 20,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119630&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-119651",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 51,
+     "pagines_text": null,
+     "pendents": 51,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119651&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-227133",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 64,
+     "pagines_text": null,
+     "pendents": 64,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=227133&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-222359",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=222359&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-240821",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 11,
+     "pagines_text": null,
+     "pendents": 11,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=240821&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-267014",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 18,
+     "pagines_text": null,
+     "pendents": 18,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=267014&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-283066",
+     "titol": "Estudi d'avaluació de la mobilitat generada.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 16,
+     "pagines_text": null,
+     "pendents": 16,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=283066&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-287679",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=287679&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 423,
+   "per_tipus": {
+    "planejament-rpuc": 56
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08104",
+   "nom": "Llacuna",
+   "poblacio": 959,
+   "documents": 740,
+   "amb_text": 512,
+   "amb_ocr": 1,
+   "pendents": [
+    {
+     "id": "RPUC-154423",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 28,
+     "pagines_text": null,
+     "pendents": 28,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154423&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154424",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 156,
+     "pagines_text": null,
+     "pendents": 156,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154424&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-154472",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 128,
+     "pagines_text": null,
+     "pendents": 128,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154472&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-79998",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=79998&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-93793",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 21,
+     "pagines_text": null,
+     "pendents": 21,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=93793&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-99021",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99021&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-180670",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180670&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113261",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 27,
+     "pagines_text": null,
+     "pendents": 27,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113261&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113335",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 26,
+     "pagines_text": null,
+     "pendents": 26,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113335&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113339",
+     "titol": "10_Estudi Basic urbanització. Xarxa Electrica.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113339&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113340",
+     "titol": "11_Estudi Basic Urbanització. Enllumenat public.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113340&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113341",
+     "titol": "12_Estudi Basic Urbanització. Xarxa Telefonia.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113341&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113344",
+     "titol": "6_Estudi Basic Urbanització. Seccions longitudinals.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113344&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113345",
+     "titol": "7_Estudi basic Urbanització. Seccions Longitudinals.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113345&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113346",
+     "titol": "8_Estudi Basic Urbanització. Xarxa Clavegueram.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113346&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-113347",
+     "titol": "9_Estudi Basic Urbanització. Xarxa Aigua.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113347&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 420,
+   "per_tipus": {
+    "actes-de-ple": 89,
+    "calendaris-padrons": 71,
+    "cartipas": 2,
+    "convenis-col-laboracio": 12,
+    "convocatories-personal": 5,
+    "ordenances-fiscals": 5,
+    "ordenances-reguladores": 26,
+    "planejament-rpuc": 51,
+    "pressupost": 180,
+    "resultats-personal": 4
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 68,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08038",
    "nom": "Callús",
    "poblacio": 2180,
@@ -13781,6 +17187,178 @@
    "pagines_pendents": 380,
    "per_tipus": {
     "planejament-rpuc": 48
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
+   "ine": "08099",
+   "nom": "Guardiola de Berguedà",
+   "poblacio": 964,
+   "documents": 295,
+   "amb_text": 62,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-83959",
+     "titol": "Memoria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 23,
+     "pagines_text": null,
+     "pendents": 23,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83959&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-83987",
+     "titol": "Normes de planejament.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83987&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-83988",
+     "titol": "Normes Urbanístiques.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 137,
+     "pagines_text": null,
+     "pendents": 137,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83988&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-138015",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=138015&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-93351",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 2,
+     "pagines_text": null,
+     "pendents": 2,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=93351&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-95281",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=95281&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-151886",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 5,
+     "pagines_text": null,
+     "pendents": 5,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151886&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-183711",
+     "titol": "Memòria.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 14,
+     "pagines_text": null,
+     "pendents": 14,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=183711&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-183714",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 9,
+     "pagines_text": null,
+     "pendents": 9,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=183714&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-266729",
+     "titol": "Document unitari.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 5,
+     "pagines_text": null,
+     "pendents": 5,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=266729&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-120505",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 73,
+     "pagines_text": null,
+     "pendents": 73,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120505&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-89578",
+     "titol": "dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 59,
+     "pagines_text": null,
+     "pendents": 59,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89578&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-97361",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 24,
+     "pagines_text": null,
+     "pendents": 24,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97361&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-89964",
+     "titol": "Dun.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 3,
+     "pagines_text": null,
+     "pendents": 3,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89964&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 380,
+   "per_tipus": {
+    "planejament-rpuc": 62
    },
    "portal": null,
    "actualitzat": null,
@@ -14745,6 +18323,167 @@
    "pagines_antigues": 0
   },
   {
+   "ine": "08102",
+   "nom": "Igualada",
+   "poblacio": 42085,
+   "documents": 507,
+   "amb_text": 107,
+   "amb_ocr": 0,
+   "pendents": [
+    {
+     "id": "RPUC-187827",
+     "titol": "Memòria i plànols d'ordenació (A3).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 68,
+     "pagines_text": null,
+     "pendents": 68,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=187827&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-187826",
+     "titol": "Estudis justificatius i plànols d'informació (A3).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 70,
+     "pagines_text": null,
+     "pendents": 70,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=187826&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-204572",
+     "titol": "Memòria_ambiental.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 57,
+     "pagines_text": null,
+     "pendents": 57,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=204572&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-187846",
+     "titol": "Programació de les actuacions (hipòtesi d'evolució per fases).pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=187846&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-187828",
+     "titol": "Normativa.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 29,
+     "pagines_text": null,
+     "pendents": 29,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=187828&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-81461",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=81461&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-82411",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 4,
+     "pagines_text": null,
+     "pendents": 4,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82411&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-158022",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 17,
+     "pagines_text": null,
+     "pendents": 17,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158022&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-83932",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83932&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-83941",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 5,
+     "pagines_text": null,
+     "pendents": 5,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83941&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-84498",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 13,
+     "pagines_text": null,
+     "pendents": 13,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84498&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-84503",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84503&downloadType=attachment&idioma=ca"
+    },
+    {
+     "id": "RPUC-85831",
+     "titol": "DUN.pdf",
+     "tipus": "planejament-rpuc",
+     "estat": "sense-text",
+     "pagines": 10,
+     "pagines_text": null,
+     "pendents": 10,
+     "retallat": null,
+     "url": "https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=85831&downloadType=attachment&idioma=ca"
+    }
+   ],
+   "pagines_pendents": 305,
+   "per_tipus": {
+    "planejament-rpuc": 107
+   },
+   "portal": null,
+   "actualitzat": null,
+   "pagines_amb_data": 0,
+   "pagines_antigues": 0
+  },
+  {
    "ine": "08004",
    "nom": "Alpens",
    "poblacio": 267,
@@ -15646,9 +19385,9 @@
    "ine": "08165",
    "nom": "Pobla de Claramunt",
    "poblacio": 2350,
-   "documents": 1309,
-   "amb_text": 777,
-   "amb_ocr": 7,
+   "documents": 1614,
+   "amb_text": 918,
+   "amb_ocr": 8,
    "pendents": [
     {
      "id": "OR-2021-590183",
@@ -15666,6 +19405,7 @@
    "per_tipus": {
     "actes-de-ple": 206,
     "calendaris-padrons": 62,
+    "cartipas": 40,
     "convenis-col-laboracio": 16,
     "convenis-personal": 1,
     "convocatories-personal": 100,
@@ -15673,11 +19413,12 @@
     "ordenances-fiscals": 8,
     "ordenances-reguladores": 90,
     "planejament-rpuc": 66,
-    "pressupost": 205
+    "pressupost": 205,
+    "resultats-personal": 85
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 87,
    "pagines_antigues": 0
   },
   {
@@ -16667,6 +20408,56 @@
    "actualitzat": "2026-12-13",
    "pagines_amb_data": 34,
    "pagines_antigues": 1
+  },
+  {
+   "ine": "17140",
+   "nom": "Port de la Selva",
+   "poblacio": 1053,
+   "documents": 1287,
+   "amb_text": 897,
+   "amb_ocr": 11,
+   "pendents": [
+    {
+     "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--79d7b1",
+     "titol": "PLANOLS-2",
+     "tipus": "pagina-portal",
+     "estat": "sense-text",
+     "pagines": 7,
+     "pagines_text": null,
+     "pendents": 7,
+     "retallat": null,
+     "url": "https://seu-e.cat/documents/2091992/7205260/PLANOLS-2/0c761d04-c45c-4bab-ace4-860f6aa54d86"
+    },
+    {
+     "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e14219",
+     "titol": "PLANOLS-1",
+     "tipus": "pagina-portal",
+     "estat": "sense-text",
+     "pagines": 6,
+     "pagines_text": null,
+     "pendents": 6,
+     "retallat": null,
+     "url": "https://seu-e.cat/documents/2091992/7205260/PLANOLS-1/fffc4d54-c23c-4370-ae01-923a1548d260"
+    }
+   ],
+   "pagines_pendents": 13,
+   "per_tipus": {
+    "actes-de-ple": 137,
+    "calendaris-padrons": 60,
+    "convenis-col-laboracio": 16,
+    "convenis-personal": 1,
+    "convocatories-personal": 121,
+    "convocatories-subvencions": 8,
+    "ordenances-fiscals": 9,
+    "ordenances-reguladores": 143,
+    "planejament-rpuc": 52,
+    "pressupost": 253,
+    "resultats-personal": 37
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 40,
+   "pagines_antigues": 11
   },
   {
    "ine": "43041",
