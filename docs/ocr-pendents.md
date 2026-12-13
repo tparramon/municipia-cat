@@ -2,8 +2,8 @@
 
 Generat per `npm run informa:ocr` (municipia-cat-ops). No s'edita a mà.
 
-**1230 documents** de **97 municipis** tenen fulls sense
-llegir: **147689 pàgines** en total. La resta del corpus ja té text.
+**1673 documents** de **123 municipis** tenen fulls sense
+llegir: **168738 pàgines** en total. La resta del corpus ja té text.
 
 Només compten els documents on falta mitja part del text o tres fulls: una
 pàgina solta sense llegir sol ser la coberta o un full en blanc.
@@ -22,17 +22,29 @@ Els documents del Registre de Planejament Urbanístic surten aquí quan la
 passada de text natiu els ha baixat i no n'ha pogut llegir res: queden
 `sense-text` **amb el nombre de pàgines**, que és el que fa falta per
 planificar l'OCR. Els que encara no s'han baixat no hi surten (no se sap
-quantes pàgines tenen). Es transcriuen amb:
+quantes pàgines tenen).
+
+La cua es repesca amb la segona onada del crawler del registre:
 
 ```bash
 cd ../municipia-cat-ops
-node scripts/rpuc.mjs --tots --docs --propis --prioritari --workers 2
+node scripts/rpuc.mjs --ocr --limit 20 --max-pagines 120 --workers 2   # una tanda
+node scripts/rpuc.mjs --ocr --tots --workers 2                         # tota la cua
+node scripts/rpuc.mjs --ocr --ine 08017 --tots --workers 1             # un municipi
 ```
 
-`--prioritari` es queda amb la normativa i la memòria de cada expedient
-vigent (17.600 documents); els acords d'aprovació i els plànols en queden
-fora perquè no tenen text a cercar. L'URL del PDF és la de la API del
-registre (`documentId=<id>`): respon `application/pdf` sense autenticació.
+`--ocr` no torna a demanar metadades: llegeix els índexs, baixa el PDF que
+hi consta, passa Tesseract (`cat`, 300 dpi) només per les pàgines sense capa
+de text i deixa el `.md` amb `extraccio: "ocr"`. Els curts van primer, perquè
+donen senyal de seguida. Els documents compartits es transcribeixen un sol
+cop a `_compartits/`. Després, `node scripts/rpuc.mjs --religa` lliga el text
+nou a tots els municipis que hi apunten.
+
+`--prioritari` (a la primera onada) es queda amb la normativa i la memòria
+de cada expedient vigent (17.600 documents); els acords d'aprovació i els
+plànols en queden fora perquè no tenen text a cercar. L'URL del PDF és la de
+la API del registre (`documentId=<id>`): respon `application/pdf` sense
+autenticació.
 
 ## Detall per municipi
 
@@ -47,11 +59,12 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Municipi | INE | Docs pendents | Pàgines | Ja amb OCR |
 |---|---|---|---|---|
 | Centelles | 08067 | 113 | 3935 | 70 |
-| Balenyà | 08017 | 38 | 3849 | 17 |
+| Balenyà | 08017 | 36 | 3845 | 19 |
 | Alpens | 08004 | 27 | 3371 | 67 |
 | Argençola | 08008 | 24 | 3233 | 2 |
 | Masies de Roda | 08116 | 20 | 3229 | 33 |
 | Prats de Rei | 08170 | 18 | 3164 | 3 |
+| Pobla de Lillet | 08166 | 18 | 3162 | 50 |
 | Llacuna | 08104 | 18 | 3142 | 1 |
 | Fígols | 08080 | 18 | 3097 | 17 |
 | Sobremunt | 08271 | 17 | 3093 | 14 |
@@ -85,26 +98,51 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Granera | 08095 | 19 | 3019 | 11 |
 | Lluçà | 08109 | 16 | 2993 | 44 |
 | Tavèrnoles | 08275 | 15 | 2989 | 20 |
-| Sora | 08272 | 16 | 2973 | 28 |
+| Sora | 08272 | 16 | 2973 | 30 |
 | Sant Agustí de Lluçanès | 08195 | 15 | 2932 | 61 |
 | Tagamanent | 08276 | 16 | 2838 | 3 |
 | Talamanca | 08277 | 15 | 2823 | 28 |
 | Rubió | 08185 | 15 | 2816 | 49 |
+| Barcelona | 08019 | 77 | 2706 | 0 |
 | Alella | 08003 | 26 | 1769 | 0 |
+| Begues | 08020 | 22 | 1503 | 0 |
+| Caldes de Montbui | 08033 | 19 | 1297 | 0 |
 | Avinyonet del Penedès | 08013 | 18 | 1296 | 0 |
+| Badalona | 08015 | 39 | 1229 | 0 |
+| Campins | 08039 | 9 | 1204 | 0 |
+| Berga | 08022 | 50 | 1120 | 0 |
 | Abrera | 08001 | 19 | 991 | 0 |
 | Avià | 08011 | 15 | 963 | 0 |
+| Calders | 08034 | 11 | 895 | 0 |
+| Cabanyes | 08027 | 17 | 863 | 0 |
+| Bigues i Riells del Fai | 08023 | 20 | 793 | 0 |
 | Bagà | 08016 | 21 | 759 | 0 |
+| Bruc | 08025 | 15 | 656 | 0 |
 | Avinyó | 08012 | 15 | 610 | 0 |
+| Canovelles | 08041 | 16 | 603 | 0 |
 | Ametlla del Vallès | 08005 | 55 | 602 | 0 |
-| Santa Maria de Palautordera | 08259 | 17 | 546 | 119 |
+| Santa Maria de Palautordera | 08259 | 19 | 588 | 121 |
+| Cabrera de Mar | 08029 | 10 | 565 | 0 |
+| Calaf | 08031 | 15 | 548 | 0 |
 | Arenys de Munt | 08007 | 21 | 546 | 0 |
 | Aguilar de Segarra | 08002 | 11 | 531 | 0 |
+| Calella | 08035 | 11 | 515 | 0 |
 | Artés | 08010 | 14 | 491 | 0 |
 | Balsareny | 08018 | 12 | 469 | 0 |
+| Calldetenes | 08037 | 20 | 460 | 0 |
+| Cabrera d'Anoia | 08028 | 5 | 458 | 0 |
+| Caldes d'Estrac | 08032 | 12 | 445 | 0 |
 | Arenys de Mar | 08006 | 8 | 426 | 0 |
+| Callús | 08038 | 17 | 412 | 0 |
+| Capellades | 08044 | 12 | 312 | 0 |
 | Crespià | 17058 | 7 | 308 | 10 |
+| Canyelles | 08043 | 5 | 280 | 0 |
+| Cabrils | 08030 | 9 | 267 | 0 |
+| Brull | 08026 | 3 | 238 | 0 |
+| Canet de Mar | 08040 | 4 | 238 | 0 |
 | Castellfollit de Riubregós | 08060 | 10 | 161 | 5 |
+| Calonge de Segarra | 08036 | 4 | 122 | 0 |
+| Borredà | 08024 | 3 | 120 | 0 |
 | Argentona | 08009 | 7 | 95 | 0 |
 | Vilanova de Prades | 43168 | 1 | 45 | 17 |
 | Rocafort de Queralt | 43130 | 13 | 40 | 3 |
@@ -166,7 +204,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Balenyà (08017)
 
-38 documents pendents · 3849 pàgines · 17 ja llegits amb OCR de 861 documents.
+36 documents pendents · 3845 pàgines · 19 ja llegits amb OCR de 861 documents.
 
 - `calendaris-padrons/CF-2026-5a1dfe` — Calendari i padrons fiscals per a l'any 2026 · 4/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2025-cf23cc` — Calendari i padrons fiscals per a l'any 2025 · 4/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -180,7 +218,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2017-774d2c` — Calendari i padrons fiscals per a l'any 2017 · 4/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - `calendaris-padrons/CF-2016-587b04` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - `calendaris-padrons/CF-2015-60305d` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- … i 26 més a `dades/ocr-pendents.json`
+- … i 24 més a `dades/ocr-pendents.json`
 
 ### Alpens (08004)
 
@@ -254,9 +292,27 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2017-249cb1` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - … i 6 més a `dades/ocr-pendents.json`
 
+### Pobla de Lillet (08166)
+
+18 documents pendents · 3162 pàgines · 50 ja llegits amb OCR de 806 documents.
+
+- `calendaris-padrons/CF-2025-66b3e1` — Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2024-04e730` — Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2023-994f3f` — Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-a07da8` — Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-1f82a7` — Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2020-02cf10` — Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-b2f03f` — Calendari i padrons fiscals per a l'any 2020 · 4/50 pàg. · https://bop.diba.cat/temp/04_022020005128.pdf
+- `calendaris-padrons/CF-2020-c1431f` — Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/33 pàg. · https://bop.diba.cat/temp/03_022020004477.pdf
+- `calendaris-padrons/CF-2019-5fe0a7` — Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-5dcc2c` — Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-b3e76e` — Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-4f7676` — Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 6 més a `dades/ocr-pendents.json`
+
 ### Llacuna (08104)
 
-18 documents pendents · 3142 pàgines · 1 ja llegits amb OCR de 568 documents.
+18 documents pendents · 3142 pàgines · 1 ja llegits amb OCR de 584 documents.
 
 - `calendaris-padrons/CF-2025-66b3e1` — Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2024-04e730` — Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -274,7 +330,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Fígols (08080)
 
-18 documents pendents · 3097 pàgines · 17 ja llegits amb OCR de 429 documents.
+18 documents pendents · 3097 pàgines · 17 ja llegits amb OCR de 435 documents.
 
 - `calendaris-padrons/CF-2026-c7ea75` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2024-9ab418` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -508,7 +564,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Montmaneu (08133)
 
-16 documents pendents · 3085 pàgines · 2 ja llegits amb OCR de 439 documents.
+16 documents pendents · 3085 pàgines · 2 ja llegits amb OCR de 441 documents.
 
 - `calendaris-padrons/CF-2026-697ca4` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2025-764128` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -850,7 +906,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Sora (08272)
 
-16 documents pendents · 2973 pàgines · 28 ja llegits amb OCR de 590 documents.
+16 documents pendents · 2973 pàgines · 30 ja llegits amb OCR de 613 documents.
 
 - `calendaris-padrons/CF-2026-72d44b` — Calendari i padrons fiscals per a l'any 2026 · 11/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2025-21999c` — Calendari i padrons fiscals per a l'any 2025 · 11/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -886,7 +942,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Tagamanent (08276)
 
-16 documents pendents · 2838 pàgines · 3 ja llegits amb OCR de 521 documents.
+16 documents pendents · 2838 pàgines · 3 ja llegits amb OCR de 543 documents.
 
 - `calendaris-padrons/CF-2026-46ecfd` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2026-45f0ed` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -938,6 +994,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2014-3e848f` — Calendari i padrons fiscals per a l'any 2014 · 2/91 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030087.pdf&ca3006f6cf4a0bab663b9dff9837a5d59ee28872ee8a03dc58b385ec892f2221
 - … i 3 més a `dades/ocr-pendents.json`
 
+### Barcelona (08019)
+
+77 documents pendents · 2706 pàgines · 0 ja llegits amb OCR de 620 documents.
+
+- `planejament-rpuc/RPUC-281158` — Informe annex IA protecció civil. Mapa 3.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=281158&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153464` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153464&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-121475` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121475&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153520` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153520&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-121624` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121624&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-155611` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155611&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-83123` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=83123&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-72009` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=72009&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-72012` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=72012&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-72013` — Estudio de alineacion i rasantes para el emplazamientos de la nueva carcel de mujeres en el barrio de la trinidad.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=72013&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-72016` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=72016&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-72017` — Estudio de modificacion de alineacions y ordenacion de las manzanas de viviendas del congreso eucaristico.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=72017&downloadType=attachment&idioma=ca
+- … i 65 més a `dades/ocr-pendents.json`
+
 ### Alella (08003)
 
 26 documents pendents · 1769 pàgines · 0 ja llegits amb OCR de 264 documents.
@@ -956,6 +1030,42 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-262935` — P7.1. Catàleg de patrimoni, catàleg de masies en SNU, inventari de construccions en SNU i xarxa viària rural.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262935&downloadType=attachment&idioma=ca
 - … i 14 més a `dades/ocr-pendents.json`
 
+### Begues (08020)
+
+22 documents pendents · 1503 pàgines · 0 ja llegits amb OCR de 186 documents.
+
+- `planejament-rpuc/RPUC-163074` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163074&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163073` — memoria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163073&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163071` — informe mediambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163071&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163081` — Annex normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163081&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163082` — Normativa urbanística i ordenances.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163082&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163083` — ordenançes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163083&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102914` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102914&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102921` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102921&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106695` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106695&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114769` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114769&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114773` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114773&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-118722` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118722&downloadType=attachment&idioma=ca
+- … i 10 més a `dades/ocr-pendents.json`
+
+### Caldes de Montbui (08033)
+
+19 documents pendents · 1297 pàgines · 0 ja llegits amb OCR de 192 documents.
+
+- `planejament-rpuc/RPUC-193749` — Memòria de la informació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193749&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193748` — Memòria de l'ordenació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193748&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193738` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193738&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193753` — Normativa I.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193753&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193754` — Normativa II.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193754&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193751` — Normativa.Annex A.Polígons d'actuació i sectors.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193751&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-193752` — Normativa.Annex B.Fitxes de les Normes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=193752&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-200929` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200929&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-204228` — Estudi d'inundabilitat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=204228&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-217062` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=217062&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218595` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218595&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-219381` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=219381&downloadType=attachment&idioma=ca
+- … i 7 més a `dades/ocr-pendents.json`
+
 ### Avinyonet del Penedès (08013)
 
 18 documents pendents · 1296 pàgines · 0 ja llegits amb OCR de 290 documents.
@@ -973,6 +1083,56 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-180740` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180740&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-199525` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=199525&downloadType=attachment&idioma=ca
 - … i 6 més a `dades/ocr-pendents.json`
+
+### Badalona (08015)
+
+39 documents pendents · 1229 pàgines · 0 ja llegits amb OCR de 592 documents.
+
+- `planejament-rpuc/RPUC-280169` — Estudi econòmic i financer.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280169&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-280170` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280170&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-280189` — Programa d'actuació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280189&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209310` — 1.0.Memòria general aprovada 28.06.2010.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209310&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209311` — 1.3.Memòria ARE La Remunta de l'Hospitalet de Llobregat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209311&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209308` — 6.3.Estudis justificatius ARE La Remunta de l'Hospitalet de Llobregat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209308&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209316` — 2.Programació de les actuacions aprovada 28.06.2010.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209316&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209317` — 3.0 Bases tècniques i econòmiques.Avaluació económica financera aprovades 28.06.2010.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209317&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209318` — 3.3.Avaluació de sostenibilitat econòmica ARE La Remunta de l'Hospitalet de Llobregat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209318&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209313` — 5.Normativa aprovada 28.06.2010.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209313&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153501` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153501&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154051` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154051&downloadType=attachment&idioma=ca
+- … i 27 més a `dades/ocr-pendents.json`
+
+### Campins (08039)
+
+9 documents pendents · 1204 pàgines · 0 ja llegits amb OCR de 214 documents.
+
+- `planejament-rpuc/RPUC-272984` — Memòria descriptiva.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272984&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272983` — Memòria d'ordenació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272983&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272985` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272985&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272980` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272980&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-273008` — Programa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273008&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272988` — Normativa urbanística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272988&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272987` — Normativa urbanística. Fitxes dels béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272987&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272986` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272986&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-272979` — Catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272979&downloadType=attachment&idioma=ca
+
+### Berga (08022)
+
+50 documents pendents · 1120 pàgines · 0 ja llegits amb OCR de 470 documents.
+
+- `planejament-rpuc/RPUC-196585` — Llibre 6.04.02.Estudi d'inundabilitat.Plànols II_Sant Joan de Vilatorrada - SUBd-Coll Baix.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=196585&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221719` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221719&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-237342` — POUM de Berga. Correcció d'errada material a la zona Pedregals. Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=237342&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221685` — 01.Estudi d'ambientalització. Implantació territorial.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221685&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221686` — 02.Estudi d'ambientalització. Seccions del territori.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221686&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221687` — 03.Estudi d'ambientalització. Model digital d'elevacions.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221687&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221688` — 04.Estudi d'ambientalització. Model digital de pendents.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221688&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221689` — 05.Estudi d'ambientalització. Model digital d'orientacions.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221689&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221690` — 06.Estudi d'ambientalització. Mapa litològic.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221690&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221691` — 07.Estudi d'ambientalització. Mapa d'arees geomorfològiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221691&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221692` — 08.Estudi d'ambientalització. Mapa de perillositat geològica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221692&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221693` — 09.Estudi d'ambientalització. Xarxa hidrològica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221693&downloadType=attachment&idioma=ca
+- … i 38 més a `dades/ocr-pendents.json`
 
 ### Abrera (08001)
 
@@ -1010,6 +1170,58 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-269054` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269054&downloadType=attachment&idioma=ca
 - … i 3 més a `dades/ocr-pendents.json`
 
+### Calders (08034)
+
+11 documents pendents · 895 pàgines · 0 ja llegits amb OCR de 296 documents.
+
+- `planejament-rpuc/RPUC-228815` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228815&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228810` — Informe de sosteniblitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228810&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228811` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228811&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228812` — Síntesi informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228812&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228817` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228817&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228816` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228816&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-250981` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=250981&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-276027` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=276027&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-90167` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=90167&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-286415` — Informe de les prescripcions recollides.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286415&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-286417` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286417&downloadType=attachment&idioma=ca
+
+### Cabanyes (08027)
+
+17 documents pendents · 863 pàgines · 0 ja llegits amb OCR de 261 documents.
+
+- `planejament-rpuc/RPUC-97354` — MEMÒRIA JUSTIFICATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97354&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97359` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97359&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-101658` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=101658&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102638` — 1 Normativa unitat d'actuacio-7.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102638&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102639` — 3 Normativa projecte unitat d'actuacio-7.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102639&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102644` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102644&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104716` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104716&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104718` — 3 Normativa projecte unitat d'actuacio - 7.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104718&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105124` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105124&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110066` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110066&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116025` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116025&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188541` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188541&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Bigues i Riells del Fai (08023)
+
+20 documents pendents · 793 pàgines · 0 ja llegits amb OCR de 195 documents.
+
+- `planejament-rpuc/RPUC-192177` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192177&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192178` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192178&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192122` — Estudi d'impacte i integració paisatgística de l'activitat extractiva i de restauració de Can Margarit.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192122&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192126` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192126&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192211` — Agenda i avaluació econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192211&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192182` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192182&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192179` — Estudi de mobilitat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192179&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-192124` — Catàleg de béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=192124&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-203675` — Catàleg de Masies i Cases Rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=203675&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218570` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218570&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218573` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218573&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218769` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218769&downloadType=attachment&idioma=ca
+- … i 8 més a `dades/ocr-pendents.json`
+
 ### Bagà (08016)
 
 21 documents pendents · 759 pàgines · 0 ja llegits amb OCR de 168 documents.
@@ -1028,6 +1240,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-100403` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=100403&downloadType=attachment&idioma=ca
 - … i 9 més a `dades/ocr-pendents.json`
 
+### Bruc (08025)
+
+15 documents pendents · 656 pàgines · 0 ja llegits amb OCR de 206 documents.
+
+- `planejament-rpuc/RPUC-84531` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84531&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-159883` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159883&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-165559` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165559&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106872` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106872&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106927` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106927&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112105` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112105&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-120050` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120050&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-220226` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220226&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-217543` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=217543&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-292102` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=292102&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-292103` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=292103&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-292101` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=292101&downloadType=attachment&idioma=ca
+- … i 3 més a `dades/ocr-pendents.json`
+
 ### Avinyó (08012)
 
 15 documents pendents · 610 pàgines · 0 ja llegits amb OCR de 297 documents.
@@ -1045,6 +1275,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-113914` — INFORME MEDIAMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113914&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-113938` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113938&downloadType=attachment&idioma=ca
 - … i 3 més a `dades/ocr-pendents.json`
+
+### Canovelles (08041)
+
+16 documents pendents · 603 pàgines · 0 ja llegits amb OCR de 210 documents.
+
+- `planejament-rpuc/RPUC-173078` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173078&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173103` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173103&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-81600` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=81600&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157200` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157200&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157853` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157853&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-84266` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84266&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-85577` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=85577&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-86763` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=86763&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88728` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88728&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-89555` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89555&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-90042` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=90042&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98983` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98983&downloadType=attachment&idioma=ca
+- … i 4 més a `dades/ocr-pendents.json`
 
 ### Ametlla del Vallès (08005)
 
@@ -1066,7 +1314,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Santa Maria de Palautordera (08259)
 
-17 documents pendents · 546 pàgines · 119 ja llegits amb OCR de 1976 documents.
+19 documents pendents · 588 pàgines · 121 ja llegits amb OCR de 2081 documents.
 
 - `convenis-personal/CV-2026-4e549b` — Ajuntament de Santa Maria de Palautordera, empleats públics · 25/41 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/062011003225.pdf&2a749b49f3033448747b6003b727c9ccf4b64a9b4a987aad8d0a001d1646d181
 - `convocatories-personal/CP-2021-deb70c` — 1 plaça de Psicòleg per a la direcció tècnica del centre Afadis · cap text · https://www.smpalautordera.cat/pdf?file=/media/repository/noticies/Oferta_de_feina_Direccio_Tecnica.pdf&iframe=true&height=100%&width=100%
@@ -1080,7 +1328,40 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `ordenances-reguladores/OR-2020-63ffc2` — Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 · cap text · https://www.smpalautordera.cat/pdf?file=/media/repository/ajuntament/regidories/Cultura/Altres/Mesures_per_arees.pdf&iframe=true&height=100%&width=100%
 - `ordenances-reguladores/OR-2017-259309` — Ordenança de la instal·lació i ús de terrasses en espais públics i ocupació de la via pública — Aprovació definitiva (BOPB 0) · 15/31 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017014964.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - `ordenances-reguladores/OR-2015-226501` — Pla de seguretat viària · 108/122 pàg. · https://www.smpalautordera.cat/media/repository/import/documents/actions/2015-pla-local-seguretat-viaria.pdf
-- … i 5 més a `dades/ocr-pendents.json`
+- … i 7 més a `dades/ocr-pendents.json`
+
+### Cabrera de Mar (08029)
+
+10 documents pendents · 565 pàgines · 0 ja llegits amb OCR de 291 documents.
+
+- `planejament-rpuc/RPUC-271865` — Memòria de la informació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271865&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271864` — Memòria de l'ordenació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271864&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271866` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271866&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271861` — Informe de riscos geològics.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271861&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271862` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271862&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271863` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271863&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271904` — Agenda i avaluació econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271904&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271905` — Informe de sostenibilitat econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271905&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271888` — O08. Avaluació econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271888&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-271867` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271867&downloadType=attachment&idioma=ca
+
+### Calaf (08031)
+
+15 documents pendents · 548 pàgines · 0 ja llegits amb OCR de 154 documents.
+
+- `planejament-rpuc/RPUC-168016` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168016&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168013` — Informe Mediambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168013&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168053` — Annex i detalls normativa urbanística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168053&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168054` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168054&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168019` — Annex II-Catàleg béns.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168019&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168018` — Annex V-Catàleg específic de Masies.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168018&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190520` — Memòria descriptiva i justificativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190520&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190518` — Avaluació ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190518&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190524` — Agenda i avaluació econòmica i financera.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190524&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190521` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190521&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190673` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190673&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190669` — Memòria de la intervenció arqueològica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190669&downloadType=attachment&idioma=ca
+- … i 3 més a `dades/ocr-pendents.json`
 
 ### Arenys de Munt (08007)
 
@@ -1115,6 +1396,22 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-194103` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194103&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-194104` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194104&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-286536` — Memòria i normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286536&downloadType=attachment&idioma=ca
+
+### Calella (08035)
+
+11 documents pendents · 515 pàgines · 0 ja llegits amb OCR de 287 documents.
+
+- `planejament-rpuc/RPUC-188836` — I. Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188836&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188871` — Programa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188871&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-200135` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200135&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188843` — I-13,1 Normes Subsidàries Vigents.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188843&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188844` — I-13,2 Normes Subsidàries Vigents.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188844&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188833` — III. Catàleg.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188833&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188834` — IV. Catàleg de masies i cases rurals en sòl no urbanitzable.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188834&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-203410` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=203410&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-248324` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=248324&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-300343` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=300343&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-668232` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=668232&downloadType=attachment&idioma=ca
 
 ### Artés (08010)
 
@@ -1151,6 +1448,51 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-117912` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=117912&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-99581` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99581&downloadType=attachment&idioma=ca
 
+### Calldetenes (08037)
+
+20 documents pendents · 460 pàgines · 0 ja llegits amb OCR de 170 documents.
+
+- `planejament-rpuc/RPUC-173115` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173115&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173130` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173130&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-90928` — memoria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=90928&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-99921` — memoria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99921&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-99923` — Documentació complementària a la modificació puntual 1-99 de les normes subsidiàries de planejament de calldetenes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99923&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103130` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103130&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105727` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105727&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106280` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106280&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-117116` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=117116&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-118390` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118390&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-119611` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119611&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-181275` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=181275&downloadType=attachment&idioma=ca
+- … i 8 més a `dades/ocr-pendents.json`
+
+### Cabrera d'Anoia (08028)
+
+5 documents pendents · 458 pàgines · 0 ja llegits amb OCR de 233 documents.
+
+- `planejament-rpuc/RPUC-148684` — Memòria I.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=148684&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-148685` — Memòria II.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=148685&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-148712` — normativa+quadres resum.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=148712&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-270959` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270959&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103044` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103044&downloadType=attachment&idioma=ca
+
+### Caldes d'Estrac (08032)
+
+12 documents pendents · 445 pàgines · 0 ja llegits amb OCR de 268 documents.
+
+- `planejament-rpuc/RPUC-173105` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173105&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173113` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173113&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-150202` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=150202&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106462` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106462&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106465` — 10_Secció Transversal Aplicació De Normes (Clau 17F).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106465&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106466` — 11_Secciò Transversal aplicaciò De Normes ( Clau 17F).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106466&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-151713` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=151713&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-228044` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=228044&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-240606` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=240606&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-209363` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209363&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-230062` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=230062&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-309149` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=309149&downloadType=attachment&idioma=ca
+
 ### Arenys de Mar (08006)
 
 8 documents pendents · 426 pàgines · 0 ja llegits amb OCR de 320 documents.
@@ -1164,6 +1506,41 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-252542` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=252542&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-317330` — O.06. Estudis tipològics.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=317330&downloadType=attachment&idioma=ca
 
+### Callús (08038)
+
+17 documents pendents · 412 pàgines · 0 ja llegits amb OCR de 400 documents.
+
+- `planejament-rpuc/RPUC-161417` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161417&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-161423` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161423&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110074` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110074&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110495` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110495&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112223` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112223&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-115596` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115596&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116178` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116178&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116988` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116988&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-119542` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119542&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-147168` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=147168&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-179543` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=179543&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-179544` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=179544&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Capellades (08044)
+
+12 documents pendents · 312 pàgines · 0 ja llegits amb OCR de 416 documents.
+
+- `planejament-rpuc/RPUC-79617` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=79617&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-156190` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=156190&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-156938` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=156938&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158707` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158707&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-91267` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=91267&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-91334` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=91334&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-92302` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92302&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-162338` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162338&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-532102` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=532102&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97020` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97020&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97709` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97709&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98053` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98053&downloadType=attachment&idioma=ca
+
 ### Crespià (17058)
 
 7 documents pendents · 308 pàgines · 10 ja llegits amb OCR de 366 documents.
@@ -1175,6 +1552,47 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `ordenances-reguladores/OR-2009-34b7f9` — Ordenança reguladora de l'aplicació de fems i purins — Aprovació definitiva (BOPG 241) · 28/72 pàg. · https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091217_BOPG_20091217_060_131.pdf
 - `ordenances-reguladores/OR-2009-ddcf26` — Ordenança reguladora de l'activitat d'extracció d'àrids i terres — Aprovació definitiva (BOPG 241) · 28/72 pàg. · https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091217_BOPG_20091217_060_131.pdf
 - `ordenances-reguladores/OR-2009-727b57` — Ordenança de policia, bon govern i de circulació — Aprovació definitiva (BOPG 241) · 28/72 pàg. · https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091217_BOPG_20091217_060_131.pdf
+
+### Canyelles (08043)
+
+5 documents pendents · 280 pàgines · 0 ja llegits amb OCR de 223 documents.
+
+- `planejament-rpuc/RPUC-85857` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=85857&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255945` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255945&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-220146` — Annex IV.Informe gestions organismes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220146&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-220147` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220147&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-220145` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220145&downloadType=attachment&idioma=ca
+
+### Cabrils (08030)
+
+9 documents pendents · 267 pàgines · 0 ja llegits amb OCR de 229 documents.
+
+- `planejament-rpuc/RPUC-356216` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=356216&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104353` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104353&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-109577` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=109577&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97741` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97741&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105068` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105068&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-111835` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111835&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113823` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113823&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-115544` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115544&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116508` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116508&downloadType=attachment&idioma=ca
+
+### Brull (08026)
+
+3 documents pendents · 238 pàgines · 0 ja llegits amb OCR de 219 documents.
+
+- `planejament-rpuc/RPUC-158626` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158626&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173676` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173676&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110376` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110376&downloadType=attachment&idioma=ca
+
+### Canet de Mar (08040)
+
+4 documents pendents · 238 pàgines · 0 ja llegits amb OCR de 264 documents.
+
+- `planejament-rpuc/RPUC-138446` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=138446&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-140724` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=140724&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-240224` — Document unitari. Memòria, normativa urbanística i catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=240224&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221515` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221515&downloadType=attachment&idioma=ca
 
 ### Castellfollit de Riubregós (08060)
 
@@ -1190,6 +1608,23 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-149832` — 1.Classificació i Qualificació Sòl Urbà.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149832&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-149833` — 2.Règim jurídic del sòl. Estructura general i zonificació del sòl no urbanitzablee.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149833&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-149834` — 3.Infraestructures Sanejament.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149834&downloadType=attachment&idioma=ca
+
+### Calonge de Segarra (08036)
+
+4 documents pendents · 122 pàgines · 0 ja llegits amb OCR de 131 documents.
+
+- `planejament-rpuc/RPUC-197302` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197302&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-197298` — Estudi d'impacte paisatgístic.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197298&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-197299` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197299&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-197303` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197303&downloadType=attachment&idioma=ca
+
+### Borredà (08024)
+
+3 documents pendents · 120 pàgines · 0 ja llegits amb OCR de 83 documents.
+
+- `planejament-rpuc/RPUC-237216` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=237216&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-237217` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=237217&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-142861` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=142861&downloadType=attachment&idioma=ca
 
 ### Argentona (08009)
 
@@ -1237,7 +1672,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Sant Esteve de Palautordera (08207)
 
-2 documents pendents · 30 pàgines · 10 ja llegits amb OCR de 749 documents.
+2 documents pendents · 30 pàgines · 10 ja llegits amb OCR de 763 documents.
 
 - `convenis-personal/CV-2022-9ff5bb` — Ajuntament de Sant Esteve de Palautordera, empleats públics · 18/43 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3206353
 - `ordenances-fiscals/OF-2024-2c69f3` — Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres, OF núm. 8, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0) · 54/59 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710643
@@ -1432,7 +1867,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Torre de Fontaubella (43151)
 
-1 documents pendents · 4 pàgines · 4 ja llegits amb OCR de 340 documents.
+1 documents pendents · 4 pàgines · 4 ja llegits amb OCR de 341 documents.
 
 - `actes-de-ple/AP-2026-a15845` — Acta del Ple ordinària del 26 de juny de 2026 · 50/54 pàg. · https://media.seu-e.cat/acteca/4315150006/2026/b3aee4d7-ba31-42d5-943a-b551ac577d77/Acta_1_4315150006_2026_0000133.pdf
 
@@ -1494,592 +1929,592 @@ Una línia per municipi: portal, documents amb text per tipus i estat de l'OCR.
 El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 
 - **Abella de la Conca** (25001) · https://seu-e.cat/ca/web/abelladelaconca/govern-obert-i-transparencia
-  66 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  66 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: la data més recent és 2026-12-13, però 1 de 30 seccions amb data són d'abans del 2019
 - **Abrera** (08001) · https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia
-  915 documents, 128 amb text, 0 per OCR, **991 pàgines pendents** · planejament-rpuc 128
+  915 documents, 161 amb text, 0 per OCR, **991 pàgines pendents** · planejament-rpuc 161
   portal: cap secció no declara data d'actualització
 - **Àger** (25002) · https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia
-  138 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  138 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Agramunt** (25003) · https://seu-e.cat/ca/web/agramunt/govern-obert-i-transparencia
-  76 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  76 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Aguilar de Segarra** (08002) · https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia
   199 documents, 56 amb text, 0 per OCR, **531 pàgines pendents** · planejament-rpuc 56
   portal: la data més recent és 2026-12-13, però 0 de 88 seccions amb data són d'abans del 2019
 - **Agullana** (17001) · https://seu-e.cat/ca/web/agullana/govern-obert-i-transparencia
-  177 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  177 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Aiguafreda** (08014) · https://seu-e.cat/ca/web/aiguafreda/govern-obert-i-transparencia
   202 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Aiguamúrcia** (43001) · https://seu-e.cat/ca/web/aiguamurcia/govern-obert-i-transparencia
-  251 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  251 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Aiguaviva** (17002) · https://seu-e.cat/ca/web/aiguaviva/govern-obert-i-transparencia
-  353 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  353 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Aitona** (25038) · https://seu-e.cat/ca/web/aitona/govern-obert-i-transparencia
-  123 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  123 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Alamús** (25004) · https://seu-e.cat/ca/web/alamus/govern-obert-i-transparencia
-  213 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  213 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Alàs i Cerc** (25005) · https://seu-e.cat/ca/web/alasicerc/govern-obert-i-transparencia
-  154 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  156 documents, 47 amb text, 1 per OCR · planejament-rpuc 45
+  portal: la data més recent és 2026-12-13, però 10 de 38 seccions amb data són d'abans del 2019
 - **Albagés** (25006) · https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia
-  290 documents, 192 amb text, 1 per OCR · actes-de-ple 109, planejament-rpuc 30, ordenances-reguladores 18, pressupost 18, calendaris-padrons 14
+  290 documents, 199 amb text, 1 per OCR · actes-de-ple 109, planejament-rpuc 37, ordenances-reguladores 18, pressupost 18, calendaris-padrons 14
   portal: la data més recent és 2026-12-13, però 10 de 40 seccions amb data són d'abans del 2019
 - **Albanyà** (17003) · https://seu-e.cat/ca/web/albanya/govern-obert-i-transparencia
-  309 documents, 155 amb text, 5 per OCR · actes-de-ple 41, planejament-rpuc 30, pressupost 27, calendaris-padrons 23, ordenances-reguladores 20
+  309 documents, 165 amb text, 5 per OCR · actes-de-ple 41, planejament-rpuc 40, pressupost 27, calendaris-padrons 23, ordenances-reguladores 20
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Albatàrrec** (25007) · https://seu-e.cat/ca/web/albatarrec/govern-obert-i-transparencia
-  127 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  127 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Albesa** (25008) · https://seu-e.cat/ca/web/albesa/govern-obert-i-transparencia
-  114 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  114 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Albi** (25009) · https://seu-e.cat/ca/web/albi/govern-obert-i-transparencia
-  153 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  153 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Albinyana** (43002) · https://seu-e.cat/ca/web/albinyana/govern-obert-i-transparencia
-  196 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  196 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Albiol** (43003) · https://seu-e.cat/ca/web/albiol/govern-obert-i-transparencia
-  117 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  117 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Albons** (17004) · https://seu-e.cat/ca/web/albons/govern-obert-i-transparencia
-  179 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  179 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Alcanar** (43004) · https://seu-e.cat/ca/web/alcanar/govern-obert-i-transparencia
-  254 documents, 17 amb text, 0 per OCR · planejament-rpuc 17
+  254 documents, 24 amb text, 0 per OCR · planejament-rpuc 24
   portal: cap secció no declara data d'actualització
 - **Alcanó** (25010) · https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia
-  389 documents, 324 amb text, 3 per OCR, **22 pàgines pendents** · actes-de-ple 231, planejament-rpuc 30, calendaris-padrons 16, pressupost 15, ordenances-reguladores 13
+  389 documents, 331 amb text, 3 per OCR, **22 pàgines pendents** · actes-de-ple 231, planejament-rpuc 37, calendaris-padrons 16, pressupost 15, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 20 de 55 seccions amb data són d'abans del 2019
 - **Alcarràs** (25011) · https://seu-e.cat/ca/web/alcarras/govern-obert-i-transparencia
-  263 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  263 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Alcoletge** (25012) · https://seu-e.cat/ca/web/alcoletge/govern-obert-i-transparencia
-  210 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  210 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Alcover** (43005) · https://seu-e.cat/ca/web/alcover/govern-obert-i-transparencia
-  205 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  205 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Aldea** (43904) · https://seu-e.cat/ca/web/aldea/govern-obert-i-transparencia
-  194 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  194 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Aldover** (43006) · https://seu-e.cat/ca/web/aldover/govern-obert-i-transparencia
-  131 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  131 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Aleixar** (43007) · https://seu-e.cat/ca/web/aleixar/govern-obert-i-transparencia
-  118 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  118 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Alella** (08003) · https://seu-e.cat/ca/web/alella/govern-obert-i-transparencia
-  264 documents, 43 amb text, 0 per OCR, **1769 pàgines pendents** · planejament-rpuc 43
+  264 documents, 61 amb text, 0 per OCR, **1769 pàgines pendents** · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Alfara de Carles** (43008) · https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia
-  149 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  149 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Alfarràs** (25013) · https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia
-  99 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  99 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Alfés** (25014) · https://seu-e.cat/ca/web/alfes/govern-obert-i-transparencia
-  220 documents, 162 amb text, 89 per OCR · actes-de-ple 118, planejament-rpuc 30, calendaris-padrons 14
+  220 documents, 168 amb text, 89 per OCR · actes-de-ple 118, planejament-rpuc 36, calendaris-padrons 14
   portal: cap secció no declara data d'actualització
 - **Alforja** (43009) · https://seu-e.cat/ca/web/alforja/govern-obert-i-transparencia
-  145 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  145 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Algerri** (25015) · https://seu-e.cat/ca/web/algerri/govern-obert-i-transparencia
-  77 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  77 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Alguaire** (25016) · https://seu-e.cat/ca/web/alguaire/govern-obert-i-transparencia
-  162 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  162 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Alins** (25017) · https://seu-e.cat/ca/web/alins/govern-obert-i-transparencia
-  241 documents, 108 amb text, 8 per OCR · actes-de-ple 30, planejament-rpuc 30, calendaris-padrons 15, pressupost 15, ordenances-reguladores 10
+  241 documents, 115 amb text, 8 per OCR · planejament-rpuc 37, actes-de-ple 30, calendaris-padrons 15, pressupost 15, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Alió** (43010) · https://seu-e.cat/ca/web/alio/govern-obert-i-transparencia
-  153 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  153 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Almacelles** (25019) · https://seu-e.cat/ca/web/almacelles/govern-obert-i-transparencia
-  174 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  174 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Almatret** (25020) · https://seu-e.cat/ca/web/almatret/govern-obert-i-transparencia
-  265 documents, 181 amb text, 67 per OCR · actes-de-ple 130, planejament-rpuc 30, calendaris-padrons 9, ordenances-reguladores 7, convenis-col-laboracio 3
+  265 documents, 187 amb text, 67 per OCR · actes-de-ple 130, planejament-rpuc 36, calendaris-padrons 9, ordenances-reguladores 7, convenis-col-laboracio 3
   portal: cap secció no declara data d'actualització
 - **Almenar** (25021) · https://seu-e.cat/ca/web/almenar/govern-obert-i-transparencia
-  131 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  131 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Almoster** (43011) · https://seu-e.cat/ca/web/almoster/govern-obert-i-transparencia
-  222 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  222 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Alòs de Balaguer** (25022) · https://seu-e.cat/ca/web/alosdebalaguer/govern-obert-i-transparencia
-  306 documents, 201 amb text, 15 per OCR · actes-de-ple 120, planejament-rpuc 30, pressupost 17, calendaris-padrons 14, ordenances-reguladores 8
+  306 documents, 207 amb text, 15 per OCR · actes-de-ple 120, planejament-rpuc 36, pressupost 17, calendaris-padrons 14, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 36 de 68 seccions amb data són d'abans del 2019
 - **Alp** (17006) · https://seu-e.cat/ca/web/alp/govern-obert-i-transparencia
-  434 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  434 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Alpens** (08004) · https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia
   351 documents, 292 amb text, 67 per OCR, **3371 pàgines pendents** · actes-de-ple 113, planejament-rpuc 52, convenis-col-laboracio 39, pressupost 27, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 61 seccions amb data són d'abans del 2019
 - **Alpicat** (25023) · https://seu-e.cat/ca/web/alpicat/govern-obert-i-transparencia
-  229 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  229 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Alt Àneu** (25024) · https://seu-e.cat/ca/web/altaneu/govern-obert-i-transparencia
-  199 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  199 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Altafulla** (43012) · https://seu-e.cat/ca/web/altafulla/govern-obert-i-transparencia
-  324 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  324 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Amer** (17007) · https://seu-e.cat/ca/web/amer/govern-obert-i-transparencia
-  209 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  209 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Ametlla de Mar** (43013) · https://seu-e.cat/ca/web/ametllademar/govern-obert-i-transparencia
-  281 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  281 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Ametlla del Vallès** (08005) · https://seu-e.cat/ca/web/ametlladelvalles/govern-obert-i-transparencia
-  302 documents, 42 amb text, 0 per OCR, **602 pàgines pendents** · planejament-rpuc 42
+  302 documents, 46 amb text, 0 per OCR, **602 pàgines pendents** · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Ampolla** (43906) · https://seu-e.cat/ca/web/ampolla/govern-obert-i-transparencia
-  346 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  346 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Amposta** (43014) · https://seu-e.cat/ca/web/amposta/govern-obert-i-transparencia
-  423 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  423 documents, 63 amb text, 0 per OCR · planejament-rpuc 63
   portal: cap secció no declara data d'actualització
 - **Anglès** (17008) · https://seu-e.cat/ca/web/angles/govern-obert-i-transparencia
-  274 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  274 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Anglesola** (25027) · https://seu-e.cat/ca/web/anglesola/govern-obert-i-transparencia
-  148 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  148 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Arbeca** (25029) · https://seu-e.cat/ca/web/arbeca/govern-obert-i-transparencia
-  179 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  179 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Arboç** (43016) · https://seu-e.cat/ca/web/arboc/govern-obert-i-transparencia
-  220 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  220 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Arbolí** (43015) · https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia
-  348 documents, 205 amb text, 6 per OCR · actes-de-ple 127, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 5
+  348 documents, 209 amb text, 6 per OCR · actes-de-ple 127, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 8 de 53 seccions amb data són d'abans del 2019
 - **Arbúcies** (17009) · https://seu-e.cat/ca/web/arbucies/govern-obert-i-transparencia
-  276 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  276 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Arenys de Mar** (08006) · https://seu-e.cat/ca/web/arenysdemar/govern-obert-i-transparencia
-  320 documents, 62 amb text, 0 per OCR, **426 pàgines pendents** · planejament-rpuc 62
+  320 documents, 66 amb text, 0 per OCR, **426 pàgines pendents** · planejament-rpuc 66
   portal: cap secció no declara data d'actualització
 - **Arenys de Munt** (08007) · https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia
   204 documents, 46 amb text, 0 per OCR, **546 pàgines pendents** · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Argelaguer** (17010) · https://seu-e.cat/ca/web/argelaguer/govern-obert-i-transparencia
-  220 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  220 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Argençola** (08008) · https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia
-  390 documents, 177 amb text, 2 per OCR, **3233 pàgines pendents** · planejament-rpuc 59, pressupost 27, calendaris-padrons 22, ordenances-reguladores 18, actes-de-ple 14
+  390 documents, 183 amb text, 2 per OCR, **3233 pàgines pendents** · planejament-rpuc 65, pressupost 27, calendaris-padrons 22, ordenances-reguladores 18, actes-de-ple 14
   portal: la data més recent és 2026-12-13, però 1 de 96 seccions amb data són d'abans del 2019
 - **Argentera** (43017) · https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia
-  314 documents, 173 amb text, 5 per OCR · actes-de-ple 107, planejament-rpuc 30, calendaris-padrons 6, pressupost 6, convocatories-subvencions 2
+  314 documents, 177 amb text, 5 per OCR · actes-de-ple 107, planejament-rpuc 34, calendaris-padrons 6, pressupost 6, convocatories-subvencions 2
   portal: la data més recent és 2026-12-13, però 0 de 58 seccions amb data són d'abans del 2019
 - **Argentona** (08009) · https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia
   307 documents, 90 amb text, 0 per OCR, **95 pàgines pendents** · planejament-rpuc 90
   portal: cap secció no declara data d'actualització
 - **Armentera** (17011) · https://seu-e.cat/ca/web/armentera/govern-obert-i-transparencia
-  225 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  225 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Arnes** (43018) · https://seu-e.cat/ca/web/arnes/govern-obert-i-transparencia
-  266 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  266 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Arres** (25031) · https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia
-  286 documents, 55 amb text, 2 per OCR · planejament-rpuc 30, pressupost 13, calendaris-padrons 9, actes-de-ple 2, convenis-col-laboracio 1
+  286 documents, 63 amb text, 2 per OCR · planejament-rpuc 38, pressupost 13, calendaris-padrons 9, actes-de-ple 2, convenis-col-laboracio 1
   portal: la data més recent és 2026-12-13, però 3 de 34 seccions amb data són d'abans del 2019
 - **Arsèguel** (25032) · https://seu-e.cat/ca/web/arseguel/govern-obert-i-transparencia
-  281 documents, 179 amb text, 17 per OCR · actes-de-ple 91, planejament-rpuc 30, convenis-col-laboracio 20, pressupost 16, calendaris-padrons 15
+  281 documents, 198 amb text, 17 per OCR · actes-de-ple 91, planejament-rpuc 49, convenis-col-laboracio 20, pressupost 16, calendaris-padrons 15
   portal: la data més recent és 2026-12-13, però 7 de 26 seccions amb data són d'abans del 2019
 - **Artés** (08010) · https://seu-e.cat/ca/web/artes/govern-obert-i-transparencia
-  353 documents, 49 amb text, 0 per OCR, **491 pàgines pendents** · planejament-rpuc 49
+  353 documents, 55 amb text, 0 per OCR, **491 pàgines pendents** · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Artesa de Lleida** (25033) · https://seu-e.cat/ca/web/artesadelleida/govern-obert-i-transparencia
   157 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Artesa de Segre** (25034) · https://seu-e.cat/ca/web/artesadesegre/govern-obert-i-transparencia
-  267 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  267 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Ascó** (43019) · https://seu-e.cat/ca/web/asco/govern-obert-i-transparencia
-  204 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  204 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Aspa** (25036) · https://seu-e.cat/ca/web/aspa/govern-obert-i-transparencia
-  293 documents, 221 amb text, 2 per OCR · actes-de-ple 143, planejament-rpuc 30, pressupost 16, calendaris-padrons 14, ordenances-reguladores 10
+  293 documents, 228 amb text, 2 per OCR · actes-de-ple 143, planejament-rpuc 37, pressupost 16, calendaris-padrons 14, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 7 de 37 seccions amb data són d'abans del 2019
 - **Avellanes i Santa Linya** (25037) · https://seu-e.cat/ca/web/lesavellanesisantalinya/govern-obert-i-transparencia
-  61 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  61 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Avià** (08011) · https://seu-e.cat/ca/web/avia/govern-obert-i-transparencia
-  326 documents, 62 amb text, 0 per OCR, **963 pàgines pendents** · planejament-rpuc 62
+  326 documents, 68 amb text, 0 per OCR, **963 pàgines pendents** · planejament-rpuc 68
   portal: cap secció no declara data d'actualització
 - **Avinyó** (08012) · https://seu-e.cat/ca/web/avinyo/govern-obert-i-transparencia
   297 documents, 53 amb text, 0 per OCR, **610 pàgines pendents** · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Avinyonet de Puigventós** (17012) · https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia
-  252 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  252 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Avinyonet del Penedès** (08013) · https://seu-e.cat/ca/web/avinyonetdelpenedes/govern-obert-i-transparencia
-  290 documents, 51 amb text, 0 per OCR, **1296 pàgines pendents** · planejament-rpuc 51
+  290 documents, 57 amb text, 0 per OCR, **1296 pàgines pendents** · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Badalona** (08015) · https://seu-e.cat/ca/web/badalona/govern-obert-i-transparencia
-  592 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  592 documents, 100 amb text, 0 per OCR, **1229 pàgines pendents** · planejament-rpuc 100
   portal: cap secció no declara data d'actualització
 - **Badia del Vallès** (08904) · https://seu-e.cat/ca/web/badiadelvalles/govern-obert-i-transparencia
-  163 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  163 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Bagà** (08016) · https://seu-e.cat/ca/web/baga/govern-obert-i-transparencia
   168 documents, 49 amb text, 0 per OCR, **759 pàgines pendents** · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Baix Pallars** (25039) · https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia
-  108 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  108 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Balaguer** (25040) · https://seu-e.cat/ca/web/balaguer/govern-obert-i-transparencia
-  181 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  181 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Balenyà** (08017) · https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia
-  861 documents, 716 amb text, 17 per OCR, **3849 pàgines pendents** · actes-de-ple 178, planejament-rpuc 54, convocatories-subvencions 47, ordenances-reguladores 42, convenis-col-laboracio 32
+  861 documents, 718 amb text, 19 per OCR, **3845 pàgines pendents** · actes-de-ple 178, planejament-rpuc 56, convocatories-subvencions 47, ordenances-reguladores 42, convenis-col-laboracio 32
   portal: la data més recent és 2026-12-13, però 7 de 54 seccions amb data són d'abans del 2019
 - **Balsareny** (08018) · https://seu-e.cat/ca/web/balsareny/govern-obert-i-transparencia
-  436 documents, 76 amb text, 0 per OCR, **469 pàgines pendents** · planejament-rpuc 76
+  436 documents, 77 amb text, 0 per OCR, **469 pàgines pendents** · planejament-rpuc 77
   portal: cap secció no declara data d'actualització
 - **Banyeres del Penedès** (43020) · https://seu-e.cat/ca/web/banyeresdelpenedes/govern-obert-i-transparencia
-  318 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  318 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Banyoles** (17015) · https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia
-  293 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  293 documents, 89 amb text, 0 per OCR · planejament-rpuc 89
   portal: cap secció no declara data d'actualització
 - **Barbens** (25041) · https://seu-e.cat/ca/web/barbens/govern-obert-i-transparencia
-  70 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  70 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Barberà de la Conca** (43021) · https://seu-e.cat/ca/web/barberadelaconca/govern-obert-i-transparencia
-  144 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  144 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Barberà del Vallès** (08252) · https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia
-  274 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  274 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Barcelona** (08019) · https://seuelectronica.ajuntament.barcelona.cat/ca
-  620 documents, 11 amb text, 0 per OCR · planejament-rpuc 11
+  620 documents, 59 amb text, 0 per OCR, **2706 pàgines pendents** · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Baronia de Rialb** (25042) · https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia
-  409 documents, 245 amb text, 51 per OCR · actes-de-ple 91, planejament-rpuc 30, pressupost 19, calendaris-padrons 16, ordenances-reguladores 7
+  409 documents, 251 amb text, 51 per OCR · actes-de-ple 91, planejament-rpuc 36, pressupost 19, calendaris-padrons 16, ordenances-reguladores 7
   portal: la data més recent és 2026-12-13, però 4 de 34 seccions amb data són d'abans del 2019
 - **Bàscara** (17016) · https://seu-e.cat/ca/web/bascara/govern-obert-i-transparencia
-  194 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  194 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Bassella** (25044) · https://seu-e.cat/ca/web/bassella/govern-obert-i-transparencia
-  521 documents, 345 amb text, 20 per OCR, **6 pàgines pendents** · actes-de-ple 160, planejament-rpuc 30, convenis-col-laboracio 24, pressupost 16, calendaris-padrons 9
+  521 documents, 367 amb text, 20 per OCR, **6 pàgines pendents** · actes-de-ple 160, planejament-rpuc 52, convenis-col-laboracio 24, pressupost 16, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 6 de 37 seccions amb data són d'abans del 2019
 - **Batea** (43022) · https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia
-  163 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  163 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Bausen** (25045) · https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia
-  295 documents, 92 amb text, 7 per OCR · planejament-rpuc 30, actes-de-ple 26, pressupost 20, calendaris-padrons 9, convocatories-personal 2
+  295 documents, 100 amb text, 7 per OCR · planejament-rpuc 38, actes-de-ple 26, pressupost 20, calendaris-padrons 9, convocatories-personal 2
   portal: la data més recent és 2026-12-13, però 2 de 35 seccions amb data són d'abans del 2019
 - **Begues** (08020) · https://seu-e.cat/ca/web/begues/govern-obert-i-transparencia
-  186 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  186 documents, 48 amb text, 0 per OCR, **1503 pàgines pendents** · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Begur** (17013) · https://seu-e.cat/ca/web/begur/govern-obert-i-transparencia
-  416 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  416 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Belianes** (25046) · https://seu-e.cat/ca/web/belianes/govern-obert-i-transparencia
-  81 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  81 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Bell-lloc d'Urgell** (25048) · https://seu-e.cat/ca/web/bell-llocdurgell/govern-obert-i-transparencia
-  227 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  227 documents, 45 amb text, 0 per OCR · planejament-rpuc 45
   portal: cap secció no declara data d'actualització
 - **Bellaguarda** (25170) · https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia
-  307 documents, 185 amb text, 45 per OCR · actes-de-ple 120, planejament-rpuc 30, pressupost 16, calendaris-padrons 11, ordenances-reguladores 4
+  307 documents, 192 amb text, 45 per OCR · actes-de-ple 120, planejament-rpuc 37, pressupost 16, calendaris-padrons 11, ordenances-reguladores 4
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Bellcaire d'Empordà** (17018) · https://seu-e.cat/ca/web/bellcairedemporda/govern-obert-i-transparencia
-  215 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  215 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Bellcaire d'Urgell** (25047) · https://seu-e.cat/ca/web/bellcairedurgell/govern-obert-i-transparencia
-  94 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  94 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Bellmunt d'Urgell** (25049) · https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia
-  286 documents, 222 amb text, 15 per OCR · actes-de-ple 148, planejament-rpuc 30, pressupost 17, calendaris-padrons 12, ordenances-reguladores 5
+  286 documents, 229 amb text, 15 per OCR · actes-de-ple 148, planejament-rpuc 37, pressupost 17, calendaris-padrons 12, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 2 de 37 seccions amb data són d'abans del 2019
 - **Bellmunt del Priorat** (43023) · https://seu-e.cat/ca/web/bellmuntdelpriorat/govern-obert-i-transparencia
-  160 documents, 78 amb text, 1 per OCR · planejament-rpuc 30
+  160 documents, 86 amb text, 1 per OCR · planejament-rpuc 38
   portal: la data més recent és 2026-12-13, però 10 de 35 seccions amb data són d'abans del 2019
 - **Bellprat** (08021) · https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia
-  135 documents, 115 amb text, 0 per OCR, **3085 pàgines pendents** · planejament-rpuc 51, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 5, ordenances-reguladores 4
+  135 documents, 123 amb text, 0 per OCR, **3085 pàgines pendents** · planejament-rpuc 59, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 5, ordenances-reguladores 4
   portal: la data més recent és 2026-12-13, però 0 de 76 seccions amb data són d'abans del 2019
 - **Bellpuig** (25050) · https://seu-e.cat/ca/web/bellpuig/govern-obert-i-transparencia
-  213 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  213 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Bellvei** (43024) · https://seu-e.cat/ca/web/bellvei/govern-obert-i-transparencia
-  266 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  266 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Bellver de Cerdanya** (25051) · https://seu-e.cat/ca/web/bellverdecerdanya/govern-obert-i-transparencia
-  348 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  348 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Bellvís** (25052) · https://seu-e.cat/ca/web/bellvis/govern-obert-i-transparencia
-  149 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  149 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Benavent de Segrià** (25053) · https://seu-e.cat/ca/web/benaventdesegria/govern-obert-i-transparencia
-  194 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  194 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Benifallet** (43025) · https://seu-e.cat/ca/web/benifallet/govern-obert-i-transparencia
-  172 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  172 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Benissanet** (43026) · https://seu-e.cat/ca/web/benissanet/govern-obert-i-transparencia
-  139 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  139 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Berga** (08022) · https://seu-e.cat/ca/web/berga/govern-obert-i-transparencia
-  470 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  470 documents, 85 amb text, 0 per OCR, **1120 pàgines pendents** · planejament-rpuc 85
   portal: cap secció no declara data d'actualització
 - **Besalú** (17019) · https://seu-e.cat/ca/web/besalu/govern-obert-i-transparencia
-  229 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  229 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Bescanó** (17020) · https://seu-e.cat/ca/web/bescano/govern-obert-i-transparencia
-  423 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  423 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Beuda** (17021) · https://seu-e.cat/ca/web/beuda/govern-obert-i-transparencia
-  390 documents, 241 amb text, 4 per OCR · actes-de-ple 69, convenis-col-laboracio 30, planejament-rpuc 30, pressupost 26, ordenances-reguladores 22
+  390 documents, 255 amb text, 4 per OCR · actes-de-ple 69, planejament-rpuc 44, convenis-col-laboracio 30, pressupost 26, ordenances-reguladores 22
   portal: la data més recent és 2026-12-13, però 1 de 42 seccions amb data són d'abans del 2019
 - **Bigues i Riells del Fai** (08023) · https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia
-  195 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  195 documents, 50 amb text, 0 per OCR, **793 pàgines pendents** · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Biosca** (25055) · https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia
-  430 documents, 203 amb text, 63 per OCR · actes-de-ple 125, planejament-rpuc 30, pressupost 16, ordenances-reguladores 13, calendaris-padrons 9
+  430 documents, 210 amb text, 63 per OCR · actes-de-ple 125, planejament-rpuc 37, pressupost 16, ordenances-reguladores 13, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 5 de 37 seccions amb data són d'abans del 2019
 - **Bisbal d'Empordà** (17022) · https://seu-e.cat/ca/web/labisbaldemporda/govern-obert-i-transparencia
-  202 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  202 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Bisbal de Montsant** (43027) · https://seu-e.cat/ca/web/labisbaldemontsant/govern-obert-i-transparencia
-  259 documents, 151 amb text, 14 per OCR · actes-de-ple 48, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 2
+  259 documents, 159 amb text, 14 per OCR · actes-de-ple 48, planejament-rpuc 38, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 2
   portal: la data més recent és 2026-12-13, però 10 de 47 seccions amb data són d'abans del 2019
 - **Bisbal del Penedès** (43028) · https://seu-e.cat/ca/web/labisbaldelpenedes/govern-obert-i-transparencia
-  218 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  218 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Biure** (17234) · https://seu-e.cat/ca/web/biure/govern-obert-i-transparencia
-  328 documents, 184 amb text, 2 per OCR · actes-de-ple 59, planejament-rpuc 30, pressupost 27, calendaris-padrons 24, ordenances-reguladores 18
+  328 documents, 194 amb text, 2 per OCR · actes-de-ple 59, planejament-rpuc 40, pressupost 27, calendaris-padrons 24, ordenances-reguladores 18
   portal: la data més recent és 2026-12-13, però 1 de 36 seccions amb data són d'abans del 2019
 - **Blancafort** (43029) · https://seu-e.cat/ca/web/blancafort/govern-obert-i-transparencia
-  130 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  130 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Blanes** (17023) · https://seu-e.cat/ca/web/blanes/govern-obert-i-transparencia
-  349 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  349 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Boadella i les Escaules** (17029) · https://seu-e.cat/ca/web/boadellailesescaules/govern-obert-i-transparencia
-  226 documents, 31 amb text, 0 per OCR · planejament-rpuc 30
+  226 documents, 41 amb text, 0 per OCR · planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Bolvir** (17024) · https://seu-e.cat/ca/web/bolvir/govern-obert-i-transparencia
-  625 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  625 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Bonastre** (43030) · https://seu-e.cat/ca/web/bonastre/govern-obert-i-transparencia
-  135 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  135 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Bòrdes** (25057) · https://seu-e.cat/ca/web/esbordes/govern-obert-i-transparencia
-  243 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  243 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: la data més recent és 2026-12-13, però 2 de 33 seccions amb data són d'abans del 2019
 - **Bordils** (17025) · https://seu-e.cat/ca/web/bordils/govern-obert-i-transparencia
-  208 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  208 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Borges Blanques** (25058) · https://seu-e.cat/ca/web/lesborgesblanques/govern-obert-i-transparencia
-  226 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  226 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Borges del Camp** (43031) · https://seu-e.cat/ca/web/lesborgesdelcamp/govern-obert-i-transparencia
-  144 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  144 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Borrassà** (17026) · https://seu-e.cat/ca/web/borrassa/govern-obert-i-transparencia
-  277 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  277 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Borredà** (08024) · https://seu-e.cat/ca/web/borreda/govern-obert-i-transparencia
-  83 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  83 documents, 55 amb text, 0 per OCR, **120 pàgines pendents** · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Bossòst** (25059) · https://seu-e.cat/ca/web/bossost/govern-obert-i-transparencia
-  264 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  264 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Bot** (43032) · https://seu-e.cat/ca/web/bot/govern-obert-i-transparencia
-  127 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  127 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Botarell** (43033) · https://seu-e.cat/ca/web/botarell/govern-obert-i-transparencia
-  137 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  137 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Bovera** (25056) · https://seu-e.cat/ca/web/bovera/govern-obert-i-transparencia
-  253 documents, 186 amb text, 6 per OCR · actes-de-ple 118, planejament-rpuc 30, pressupost 18, calendaris-padrons 11, ordenances-reguladores 3
+  253 documents, 193 amb text, 6 per OCR · actes-de-ple 118, planejament-rpuc 37, pressupost 18, calendaris-padrons 11, ordenances-reguladores 3
   portal: la data més recent és 2026-12-13, però 8 de 38 seccions amb data són d'abans del 2019
 - **Bràfim** (43034) · https://seu-e.cat/ca/web/brafim/govern-obert-i-transparencia
-  198 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  198 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Breda** (17027) · https://seu-e.cat/ca/web/breda/govern-obert-i-transparencia
-  180 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  180 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Bruc** (08025) · https://seu-e.cat/ca/web/elbruc/govern-obert-i-transparencia
-  206 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  206 documents, 56 amb text, 0 per OCR, **656 pàgines pendents** · planejament-rpuc 56
   portal: cap secció no declara data d'actualització
 - **Brull** (08026) · https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia
-  155 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
-  portal: cap secció no declara data d'actualització
+  219 documents, 112 amb text, 0 per OCR, **238 pàgines pendents** · planejament-rpuc 53
+  portal: la data més recent és 2026-12-13, però 0 de 106 seccions amb data són d'abans del 2019
 - **Brunyola i Sant Martí Sapresa** (17028) · https://seu-e.cat/ca/web/brunyola/govern-obert-i-transparencia
-  983 documents, 597 amb text, 10 per OCR, **20 pàgines pendents** · actes-de-ple 138, pressupost 128, ordenances-reguladores 103, calendaris-padrons 65, planejament-rpuc 30
+  983 documents, 605 amb text, 10 per OCR, **20 pàgines pendents** · actes-de-ple 138, pressupost 128, ordenances-reguladores 103, calendaris-padrons 65, planejament-rpuc 38
   portal: la data més recent és 2026-12-13, però 20 de 91 seccions amb data són d'abans del 2019
 - **Cabacés** (43035) · https://seu-e.cat/ca/web/cabaces/govern-obert-i-transparencia
-  197 documents, 63 amb text, 3 per OCR · planejament-rpuc 30, pressupost 11, convenis-col-laboracio 5, ordenances-reguladores 4, convocatories-personal 1
+  202 documents, 72 amb text, 3 per OCR · planejament-rpuc 34, pressupost 11, convenis-col-laboracio 5, ordenances-reguladores 4, convocatories-personal 1
   portal: la data més recent és 2026-12-13, però 11 de 48 seccions amb data són d'abans del 2019
 - **Cabanabona** (25060) · https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia
-  241 documents, 183 amb text, 57 per OCR, **6 pàgines pendents** · actes-de-ple 106, planejament-rpuc 30, pressupost 17, calendaris-padrons 14, ordenances-reguladores 8
+  241 documents, 189 amb text, 57 per OCR, **6 pàgines pendents** · actes-de-ple 106, planejament-rpuc 36, pressupost 17, calendaris-padrons 14, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 6 de 43 seccions amb data són d'abans del 2019
 - **Cabanelles** (17031) · https://seu-e.cat/ca/web/cabanelles/govern-obert-i-transparencia
-  240 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  240 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Cabanes** (17030) · https://seu-e.cat/ca/web/cabanes/govern-obert-i-transparencia
-  233 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  233 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Cabanyes** (08027) · https://seu-e.cat/ca/web/lescabanyes/govern-obert-i-transparencia
-  261 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  261 documents, 53 amb text, 0 per OCR, **863 pàgines pendents** · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Cabó** (25061) · https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia
-  332 documents, 185 amb text, 19 per OCR · actes-de-ple 92, planejament-rpuc 30, convenis-col-laboracio 22, pressupost 17, calendaris-padrons 11
+  332 documents, 204 amb text, 19 per OCR · actes-de-ple 92, planejament-rpuc 49, convenis-col-laboracio 22, pressupost 17, calendaris-padrons 11
   portal: la data més recent és 2026-12-13, però 17 de 43 seccions amb data són d'abans del 2019
 - **Cabra del Camp** (43036) · https://seu-e.cat/ca/web/cabradelcamp/govern-obert-i-transparencia
-  163 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  163 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Cabrera d'Anoia** (08028) · https://seu-e.cat/ca/web/cabreradanoia/govern-obert-i-transparencia
-  233 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  233 documents, 57 amb text, 0 per OCR, **458 pàgines pendents** · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Cabrera de Mar** (08029) · https://seu-e.cat/ca/web/cabrerademar/govern-obert-i-transparencia
-  291 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  291 documents, 61 amb text, 0 per OCR, **565 pàgines pendents** · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Cabrils** (08030) · https://seu-e.cat/ca/web/cabrils/govern-obert-i-transparencia
-  229 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  229 documents, 65 amb text, 0 per OCR, **267 pàgines pendents** · planejament-rpuc 65
   portal: cap secció no declara data d'actualització
 - **Cadaqués** (17032) · https://seu-e.cat/ca/web/cadaques/govern-obert-i-transparencia
-  383 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  383 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Calaf** (08031) · https://seu-e.cat/ca/web/calaf/govern-obert-i-transparencia
-  154 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  154 documents, 60 amb text, 0 per OCR, **548 pàgines pendents** · planejament-rpuc 60
   portal: cap secció no declara data d'actualització
 - **Calafell** (43037) · https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia
-  527 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  527 documents, 88 amb text, 0 per OCR · planejament-rpuc 88
   portal: cap secció no declara data d'actualització
 - **Calders** (08034) · https://seu-e.cat/ca/web/calders/govern-obert-i-transparencia
-  296 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  296 documents, 44 amb text, 0 per OCR, **895 pàgines pendents** · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Caldes d'Estrac** (08032) · https://seu-e.cat/ca/web/caldetes/govern-obert-i-transparencia
-  268 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  268 documents, 52 amb text, 0 per OCR, **445 pàgines pendents** · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Caldes de Malavella** (17033) · https://seu-e.cat/ca/web/caldesdemalavella/govern-obert-i-transparencia
-  388 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  388 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Caldes de Montbui** (08033) · https://seu-e.cat/ca/web/caldesdemontbui/govern-obert-i-transparencia
-  192 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  192 documents, 50 amb text, 0 per OCR, **1297 pàgines pendents** · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Calella** (08035) · https://seu-e.cat/ca/web/calella/govern-obert-i-transparencia
-  287 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  287 documents, 57 amb text, 0 per OCR, **515 pàgines pendents** · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Calldetenes** (08037) · https://seu-e.cat/ca/web/calldetenes/govern-obert-i-transparencia
-  170 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  170 documents, 50 amb text, 0 per OCR, **460 pàgines pendents** · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Callús** (08038) · https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia
-  400 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  400 documents, 75 amb text, 0 per OCR, **412 pàgines pendents** · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Calonge de Segarra** (08036) · https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia
-  131 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  131 documents, 61 amb text, 0 per OCR, **122 pàgines pendents** · planejament-rpuc 61
   portal: la data més recent és 2026-12-13, però 0 de 100 seccions amb data són d'abans del 2019
 - **Calonge i Sant Antoni** (17034) · https://seu-e.cat/ca/web/calonge/govern-obert-i-transparencia
-  437 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  437 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Camarasa** (25062) · https://seu-e.cat/ca/web/camarasa/govern-obert-i-transparencia
-  107 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  107 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Camarles** (43903) · https://seu-e.cat/ca/web/camarles/govern-obert-i-transparencia
-  248 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  248 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Cambrils** (43038) · https://seu-e.cat/ca/web/cambrils/govern-obert-i-transparencia
-  451 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  451 documents, 84 amb text, 0 per OCR · planejament-rpuc 84
   portal: cap secció no declara data d'actualització
 - **Camós** (17035) · https://seu-e.cat/ca/web/camos/govern-obert-i-transparencia
-  271 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  271 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Campdevànol** (17036) · https://seu-e.cat/ca/web/campdevanol/govern-obert-i-transparencia
-  314 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  314 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Campelles** (17037) · https://seu-e.cat/ca/web/campelles/govern-obert-i-transparencia
-  547 documents, 264 amb text, 12 per OCR · actes-de-ple 105, ordenances-reguladores 39, planejament-rpuc 30, convenis-col-laboracio 27, pressupost 27
+  547 documents, 272 amb text, 12 per OCR · actes-de-ple 105, ordenances-reguladores 39, planejament-rpuc 38, convenis-col-laboracio 27, pressupost 27
   portal: la data més recent és 2026-12-13, però 13 de 52 seccions amb data són d'abans del 2019
 - **Campins** (08039) · https://seu-e.cat/ca/web/campins/govern-obert-i-transparencia
-  214 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  214 documents, 51 amb text, 0 per OCR, **1204 pàgines pendents** · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Campllong** (17038) · https://seu-e.cat/ca/web/campllong/govern-obert-i-transparencia
-  179 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  179 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Camprodon** (17039) · https://seu-e.cat/ca/web/camprodon/govern-obert-i-transparencia
-  184 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  184 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Canejan** (25063) · https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia
-  269 documents, 83 amb text, 0 per OCR · planejament-rpuc 30, actes-de-ple 16, pressupost 16, calendaris-padrons 9, ordenances-reguladores 6
+  269 documents, 91 amb text, 0 per OCR · planejament-rpuc 38, actes-de-ple 16, pressupost 16, calendaris-padrons 9, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 3 de 34 seccions amb data són d'abans del 2019
 - **Canet d'Adri** (17040) · https://seu-e.cat/ca/web/canetdadri/govern-obert-i-transparencia
-  182 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  182 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Canet de Mar** (08040) · https://seu-e.cat/ca/web/canetdemar/govern-obert-i-transparencia
-  264 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  264 documents, 65 amb text, 0 per OCR, **238 pàgines pendents** · planejament-rpuc 65
   portal: cap secció no declara data d'actualització
 - **Canonja** (43907) · https://seu-e.cat/ca/web/lacanonja/govern-obert-i-transparencia
-  338 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  338 documents, 79 amb text, 0 per OCR · planejament-rpuc 79
   portal: cap secció no declara data d'actualització
 - **Canovelles** (08041) · https://seu-e.cat/ca/web/canovelles/govern-obert-i-transparencia
-  210 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  210 documents, 46 amb text, 0 per OCR, **603 pàgines pendents** · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Cànoves i Samalús** (08042) · https://seu-e.cat/ca/web/canovesisamalus/govern-obert-i-transparencia
-  345 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  345 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Cantallops** (17041) · https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia
-  408 documents, 252 amb text, 57 per OCR · actes-de-ple 132, planejament-rpuc 30, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 11
+  408 documents, 262 amb text, 57 per OCR · actes-de-ple 132, planejament-rpuc 40, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 11
   portal: la data més recent és 2026-12-13, però 43 de 72 seccions amb data són d'abans del 2019
 - **Canyelles** (08043) · https://seu-e.cat/ca/web/canyelles/govern-obert-i-transparencia
-  223 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  223 documents, 68 amb text, 0 per OCR, **280 pàgines pendents** · planejament-rpuc 68
   portal: cap secció no declara data d'actualització
 - **Capafonts** (43039) · https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia
-  332 documents, 192 amb text, 2 per OCR · actes-de-ple 97, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
+  332 documents, 196 amb text, 2 per OCR · actes-de-ple 97, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
   portal: la data més recent és 2026-12-13, però 4 de 42 seccions amb data són d'abans del 2019
 - **Capçanes** (43040) · https://seu-e.cat/ca/web/capcanes/govern-obert-i-transparencia
-  124 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  124 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Capellades** (08044) · https://seu-e.cat/ca/web/capellades/govern-obert-i-transparencia
-  416 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  416 documents, 67 amb text, 0 per OCR, **312 pàgines pendents** · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Capmany** (17042) · https://seu-e.cat/ca/web/capmany/govern-obert-i-transparencia
-  206 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  206 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Capolat** (08045) · https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia
-  334 documents, 300 amb text, 37 per OCR, **3024 pàgines pendents** · actes-de-ple 99, planejament-rpuc 51, convenis-col-laboracio 25, calendaris-padrons 22, pressupost 22
+  334 documents, 309 amb text, 37 per OCR, **3024 pàgines pendents** · actes-de-ple 99, planejament-rpuc 60, convenis-col-laboracio 25, calendaris-padrons 22, pressupost 22
   portal: la data més recent és 2026-12-13, però 0 de 92 seccions amb data són d'abans del 2019
 - **Cardedeu** (08046) · https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia
-  258 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  258 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Cardona** (08047) · https://seu-e.cat/ca/web/cardona/govern-obert-i-transparencia
-  526 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  526 documents, 65 amb text, 0 per OCR · planejament-rpuc 65
   portal: cap secció no declara data d'actualització
 - **Carme** (08048) · https://seu-e.cat/ca/web/carme/govern-obert-i-transparencia
-  215 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  215 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Caseres** (43041) · https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia
-  488 documents, 246 amb text, 17 per OCR, **11 pàgines pendents** · actes-de-ple 154, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 6
+  488 documents, 257 amb text, 17 per OCR, **11 pàgines pendents** · actes-de-ple 154, planejament-rpuc 41, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 6
   portal: la data més recent és 2026-12-13, però 4 de 74 seccions amb data són d'abans del 2019
 - **Cassà de la Selva** (17044) · https://seu-e.cat/ca/web/cassadelaselva/govern-obert-i-transparencia
-  202 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  202 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Casserres** (08049) · https://seu-e.cat/ca/web/casserres/govern-obert-i-transparencia
-  264 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  264 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Castell d'Aro, Platja d'Aro i s'Agaró** (17048) · https://seu-e.cat/ca/web/castellplatjadaro/govern-obert-i-transparencia
-  324 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  324 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Castell de l'Areny** (08057) · https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia
   99 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 1 de 90 seccions amb data són d'abans del 2019
 - **Castell de Mur** (25904) · https://seu-e.cat/ca/web/castelldemur/govern-obert-i-transparencia
-  90 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  90 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Castellar de la Ribera** (25064) · https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia
   92 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
@@ -2091,28 +2526,28 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   254 documents, 213 amb text, 23 per OCR, **3085 pàgines pendents** · actes-de-ple 60, planejament-rpuc 51, pressupost 27, convenis-col-laboracio 23, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 84 seccions amb data són d'abans del 2019
 - **Castellar del Vallès** (08051) · https://seu-e.cat/ca/web/castellardelvalles/govern-obert-i-transparencia
-  361 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  361 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
   portal: cap secció no declara data d'actualització
 - **Castellbell i el Vilar** (08053) · https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia
-  397 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  397 documents, 59 amb text, 0 per OCR · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Castellbisbal** (08054) · https://seu-e.cat/ca/web/castellbisbal/govern-obert-i-transparencia
-  519 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  519 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Castellcir** (08055) · https://seu-e.cat/ca/web/castellcir/govern-obert-i-transparencia
-  151 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  151 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Castelldans** (25067) · https://seu-e.cat/ca/web/castelldans/govern-obert-i-transparencia
-  122 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  122 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Castelldefels** (08056) · https://seu-e.cat/ca/web/castelldefels/govern-obert-i-transparencia
-  380 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  380 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Castellet i la Gornal** (08058) · https://seu-e.cat/ca/web/castelletilagornal/govern-obert-i-transparencia
-  304 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  304 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Castellfollit de la Roca** (17046) · https://seu-e.cat/ca/web/castellfollitdelaroca/govern-obert-i-transparencia
-  215 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  215 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Castellfollit de Riubregós** (08060) · https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transparencia
   163 documents, 144 amb text, 5 per OCR, **161 pàgines pendents** · planejament-rpuc 51, pressupost 25, calendaris-padrons 22, actes-de-ple 17, ordenances-reguladores 11
@@ -2121,436 +2556,436 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   233 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Castellgalí** (08061) · https://seu-e.cat/ca/web/castellgali/govern-obert-i-transparencia
-  329 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  329 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Castellnou de Bages** (08062) · https://seu-e.cat/ca/web/castellnoudebages/govern-obert-i-transparencia
   246 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Castellnou de Seana** (25068) · https://seu-e.cat/ca/web/castellnoudeseana/govern-obert-i-transparencia
-  112 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  112 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Castelló d'Empúries** (17047) · https://seu-e.cat/ca/web/castellodempuries/govern-obert-i-transparencia
-  330 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  330 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Castelló de Farfanya** (25069) · https://seu-e.cat/ca/web/castellodefarfanya/govern-obert-i-transparencia
-  72 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  72 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Castellolí** (08063) · https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia
-  290 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  290 documents, 56 amb text, 0 per OCR · planejament-rpuc 56
   portal: cap secció no declara data d'actualització
 - **Castellserà** (25070) · https://seu-e.cat/ca/web/castellsera/govern-obert-i-transparencia
-  103 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  103 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Castellterçol** (08064) · https://seu-e.cat/ca/web/castelltercol/govern-obert-i-transparencia
-  176 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  176 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Castellvell del Camp** (43042) · https://seu-e.cat/ca/web/castellvelldelcamp/govern-obert-i-transparencia
-  189 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  189 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Castellví de la Marca** (08065) · https://seu-e.cat/ca/web/castellvidelamarca/govern-obert-i-transparencia
-  253 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  253 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Castellví de Rosanes** (08066) · https://seu-e.cat/ca/web/castellviderosanes/govern-obert-i-transparencia
-  419 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  419 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Catllar** (43043) · https://seu-e.cat/ca/web/elcatllar/govern-obert-i-transparencia
-  232 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  232 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Cava** (25071) · https://seu-e.cat/ca/web/cava/govern-obert-i-transparencia
-  203 documents, 130 amb text, 13 per OCR, **4 pàgines pendents** · actes-de-ple 44, planejament-rpuc 30, convenis-col-laboracio 23, pressupost 17, calendaris-padrons 9
+  203 documents, 137 amb text, 13 per OCR, **4 pàgines pendents** · actes-de-ple 44, planejament-rpuc 37, convenis-col-laboracio 23, pressupost 17, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 7 de 34 seccions amb data són d'abans del 2019
 - **Cellera de Ter** (17189) · https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia
-  199 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  199 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Celrà** (17049) · https://seu-e.cat/ca/web/celra/govern-obert-i-transparencia
   133 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Centelles** (08067) · https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia
-  924 documents, 787 amb text, 70 per OCR, **3935 pàgines pendents** · ordenances-reguladores 203, actes-de-ple 116, convocatories-personal 60, convocatories-subvencions 49, planejament-rpuc 49
+  924 documents, 791 amb text, 70 per OCR, **3935 pàgines pendents** · ordenances-reguladores 203, actes-de-ple 116, convocatories-personal 60, planejament-rpuc 53, convocatories-subvencions 49
   portal: la data més recent és 2026-12-13, però 28 de 69 seccions amb data són d'abans del 2019
 - **Cercs** (08268) · https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia
-  338 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  338 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Cerdanyola del Vallès** (08266) · https://seu-e.cat/ca/web/cerdanyoladelvalles/govern-obert-i-transparencia
-  439 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  439 documents, 81 amb text, 0 per OCR · planejament-rpuc 81
   portal: cap secció no declara data d'actualització
 - **Cervelló** (08068) · https://seu-e.cat/ca/web/cervello/govern-obert-i-transparencia
-  338 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  338 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Cervera** (25072) · https://seu-e.cat/ca/web/cervera/govern-obert-i-transparencia
-  376 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  376 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Cervià de les Garrigues** (25073) · https://seu-e.cat/ca/web/cerviadelesgarrigues/govern-obert-i-transparencia
-  81 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  81 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Cervià de Ter** (17050) · https://seu-e.cat/ca/web/cerviadeter/govern-obert-i-transparencia
   91 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
   portal: cap secció no declara data d'actualització
 - **Cistella** (17051) · https://seu-e.cat/ca/web/cistella/govern-obert-i-transparencia
-  405 documents, 239 amb text, 1 per OCR, **36 pàgines pendents** · actes-de-ple 169, planejament-rpuc 30, ordenances-reguladores 21, calendaris-padrons 19
+  405 documents, 249 amb text, 1 per OCR, **36 pàgines pendents** · actes-de-ple 169, planejament-rpuc 40, ordenances-reguladores 21, calendaris-padrons 19
   portal: cap secció no declara data d'actualització
 - **Ciutadilla** (25074) · https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia
-  292 documents, 209 amb text, 8 per OCR · actes-de-ple 133, planejament-rpuc 30, pressupost 15, calendaris-padrons 12, convenis-col-laboracio 6
+  292 documents, 216 amb text, 8 per OCR · actes-de-ple 133, planejament-rpuc 37, pressupost 15, calendaris-padrons 12, convenis-col-laboracio 6
   portal: la data més recent és 2026-12-13, però 9 de 45 seccions amb data són d'abans del 2019
 - **Clariana de Cardener** (25075) · https://seu-e.cat/ca/web/clarianadecardener/govern-obert-i-transparencia
   184 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Cogul** (25076) · https://seu-e.cat/ca/web/elcogul/govern-obert-i-transparencia
-  275 documents, 183 amb text, 1 per OCR · actes-de-ple 107, planejament-rpuc 30, pressupost 17, calendaris-padrons 14, ordenances-reguladores 12
+  275 documents, 189 amb text, 1 per OCR · actes-de-ple 107, planejament-rpuc 36, pressupost 17, calendaris-padrons 14, ordenances-reguladores 12
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Colera** (17054) · https://seu-e.cat/ca/web/colera/govern-obert-i-transparencia
-  306 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  306 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Coll de Nargó** (25077) · https://seu-e.cat/ca/web/colldenargo/govern-obert-i-transparencia
-  129 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  129 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Collbató** (08069) · https://seu-e.cat/ca/web/collbato/govern-obert-i-transparencia
-  350 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  350 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Colldejou** (43045) · https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia
-  378 documents, 231 amb text, 3 per OCR · actes-de-ple 153, planejament-rpuc 30, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6
+  378 documents, 235 amb text, 3 per OCR · actes-de-ple 153, planejament-rpuc 34, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 5 de 46 seccions amb data són d'abans del 2019
 - **Collsuspina** (08070) · https://seu-e.cat/ca/web/collsuspina/govern-obert-i-transparencia
   114 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
   portal: cap secció no declara data d'actualització
 - **Colomers** (17055) · https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia
-  543 documents, 426 amb text, 27 per OCR · actes-de-ple 130, planejament-rpuc 30, pressupost 25, calendaris-padrons 16, ordenances-reguladores 11
+  543 documents, 436 amb text, 27 per OCR · actes-de-ple 130, planejament-rpuc 40, pressupost 25, calendaris-padrons 16, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 3 de 68 seccions amb data són d'abans del 2019
 - **Coma i la Pedra** (25163) · https://seu-e.cat/ca/web/lacomailapedra/govern-obert-i-transparencia
   919 documents, 741 amb text, 13 per OCR · actes-de-ple 188, calendaris-padrons 188, pressupost 152, ordenances-reguladores 59, planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 11 de 55 seccions amb data són d'abans del 2019
 - **Conca de Dalt** (25161) · https://seu-e.cat/ca/web/concadedalt/govern-obert-i-transparencia
-  200 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  200 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Conesa** (43046) · https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia
-  421 documents, 201 amb text, 10 per OCR, **6 pàgines pendents** · actes-de-ple 108, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
+  421 documents, 205 amb text, 10 per OCR, **6 pàgines pendents** · actes-de-ple 108, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 6 de 60 seccions amb data són d'abans del 2019
 - **Constantí** (43047) · https://seu-e.cat/ca/web/constanti/govern-obert-i-transparencia
-  328 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  328 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Copons** (08071) · https://seu-e.cat/ca/web/copons/govern-obert-i-transparencia
-  675 documents, 362 amb text, 45 per OCR, **3085 pàgines pendents** · actes-de-ple 192, planejament-rpuc 51, ordenances-reguladores 27, pressupost 27, calendaris-padrons 23
+  675 documents, 368 amb text, 45 per OCR, **3085 pàgines pendents** · actes-de-ple 192, planejament-rpuc 57, ordenances-reguladores 27, pressupost 27, calendaris-padrons 23
   portal: cap secció no declara data d'actualització
 - **Corbera d'Ebre** (43048) · https://seu-e.cat/ca/web/corberadebre/govern-obert-i-transparencia
-  130 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  130 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Corbera de Llobregat** (08072) · https://seu-e.cat/ca/web/corberadellobregat/govern-obert-i-transparencia
-  296 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  296 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Corbins** (25078) · https://seu-e.cat/ca/web/corbins/govern-obert-i-transparencia
-  159 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  159 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Corçà** (17057) · https://seu-e.cat/ca/web/corca/govern-obert-i-transparencia
-  205 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  205 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Cornellà de Llobregat** (08073) · https://seu-e.cat/ca/web/cornella/govern-obert-i-transparencia
-  647 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  647 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Cornellà del Terri** (17056) · https://seu-e.cat/ca/web/cornelladelterri/govern-obert-i-transparencia
-  282 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  282 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Cornudella de Montsant** (43049) · https://seu-e.cat/ca/web/cornudellademontsant/govern-obert-i-transparencia
-  143 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  143 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Creixell** (43050) · https://seu-e.cat/ca/web/creixell/govern-obert-i-transparencia
-  274 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  274 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Crespià** (17058) · https://seu-e.cat/ca/web/crespia/govern-obert-i-transparencia
-  366 documents, 156 amb text, 10 per OCR, **308 pàgines pendents** · ordenances-reguladores 50, planejament-rpuc 30, convenis-col-laboracio 29, pressupost 23, calendaris-padrons 19
+  366 documents, 164 amb text, 10 per OCR, **308 pàgines pendents** · ordenances-reguladores 50, planejament-rpuc 38, convenis-col-laboracio 29, pressupost 23, calendaris-padrons 19
   portal: la data més recent és 2026-12-13, però 5 de 35 seccions amb data són d'abans del 2019
 - **Cruïlles, Monells i Sant Sadurní de l'Heura** (17901) · https://seu-e.cat/ca/web/cruillesmonellsisantsadurnidelheura/govern-obert-i-transparencia
-  216 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  216 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Cubelles** (08074) · https://seu-e.cat/ca/web/cubelles/govern-obert-i-transparencia
-  274 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  274 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Cubells** (25079) · https://seu-e.cat/ca/web/cubells/govern-obert-i-transparencia
-  258 documents, 172 amb text, 21 per OCR · actes-de-ple 101, planejament-rpuc 30, pressupost 15, calendaris-padrons 13, ordenances-reguladores 6
+  258 documents, 178 amb text, 21 per OCR · actes-de-ple 101, planejament-rpuc 36, pressupost 15, calendaris-padrons 13, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 7 de 37 seccions amb data són d'abans del 2019
 - **Cunit** (43051) · https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia
-  279 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  279 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Darnius** (17060) · https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia
-  206 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  206 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Das** (17061) · https://seu-e.cat/ca/web/das/govern-obert-i-transparencia
-  864 documents, 282 amb text, 0 per OCR · actes-de-ple 143, planejament-rpuc 30, pressupost 27, calendaris-padrons 24, ordenances-reguladores 16
+  864 documents, 303 amb text, 0 per OCR · actes-de-ple 143, planejament-rpuc 51, pressupost 27, calendaris-padrons 24, ordenances-reguladores 16
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Deltebre** (43901) · https://seu-e.cat/ca/web/deltebre/govern-obert-i-transparencia
-  266 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  266 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Dosrius** (08075) · https://seu-e.cat/ca/web/dosrius/govern-obert-i-transparencia
-  277 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  277 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Duesaigües** (43053) · https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia
-  301 documents, 198 amb text, 15 per OCR · actes-de-ple 128, planejament-rpuc 30, calendaris-padrons 6
+  301 documents, 202 amb text, 15 per OCR · actes-de-ple 128, planejament-rpuc 34, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 1 de 85 seccions amb data són d'abans del 2019
 - **Escala** (17062) · https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia
-  312 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  312 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Esparreguera** (08076) · https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia
-  453 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  453 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Espinelves** (17063) · https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia
-  330 documents, 269 amb text, 8 per OCR · actes-de-ple 116, planejament-rpuc 51, pressupost 26, ordenances-reguladores 21, calendaris-padrons 17
+  330 documents, 272 amb text, 8 per OCR · actes-de-ple 116, planejament-rpuc 54, pressupost 26, ordenances-reguladores 21, calendaris-padrons 17
   portal: la data més recent és 2026-12-13, però 3 de 40 seccions amb data són d'abans del 2019
 - **Espluga Calba** (25081) · https://seu-e.cat/ca/web/esplugacalba/govern-obert-i-transparencia
-  96 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  96 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
+  portal: la data més recent és 2026-12-13, però 11 de 41 seccions amb data són d'abans del 2019
 - **Espluga de Francolí** (43054) · https://seu-e.cat/ca/web/esplugadefrancoli/govern-obert-i-transparencia
-  281 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  281 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Esplugues de Llobregat** (08077) · https://seu-e.cat/ca/web/espluguesdellobregat/govern-obert-i-transparencia
-  725 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  725 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Espolla** (17064) · https://seu-e.cat/ca/web/espolla/govern-obert-i-transparencia
-  179 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  179 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Esponellà** (17065) · https://seu-e.cat/ca/web/esponella/govern-obert-i-transparencia
-  255 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  255 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Espot** (25082) · https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia
-  238 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  238 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Espunyola** (08078) · https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia
-  279 documents, 240 amb text, 16 per OCR, **3085 pàgines pendents** · actes-de-ple 84, planejament-rpuc 51, convenis-col-laboracio 29, pressupost 27, calendaris-padrons 22
+  279 documents, 243 amb text, 16 per OCR, **3085 pàgines pendents** · actes-de-ple 84, planejament-rpuc 54, convenis-col-laboracio 29, pressupost 27, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 85 seccions amb data són d'abans del 2019
 - **Esquirol** (08254) · https://seu-e.cat/ca/web/esquirol/govern-obert-i-transparencia
   170 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Estamariu** (25088) · https://seu-e.cat/ca/web/estamariu/govern-obert-i-transparencia
-  175 documents, 108 amb text, 15 per OCR · planejament-rpuc 30, convenis-col-laboracio 23, actes-de-ple 22, pressupost 17, calendaris-padrons 11
+  175 documents, 119 amb text, 15 per OCR · planejament-rpuc 41, convenis-col-laboracio 23, actes-de-ple 22, pressupost 17, calendaris-padrons 11
   portal: la data més recent és 2026-12-13, però 7 de 35 seccions amb data són d'abans del 2019
 - **Estany** (08079) · https://seu-e.cat/ca/web/estany/govern-obert-i-transparencia
   112 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Estaràs** (25085) · https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia
-  336 documents, 237 amb text, 53 per OCR · actes-de-ple 116, planejament-rpuc 30, ordenances-reguladores 21, pressupost 17, calendaris-padrons 9
+  336 documents, 243 amb text, 53 per OCR · actes-de-ple 116, planejament-rpuc 36, ordenances-reguladores 21, pressupost 17, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 8 de 40 seccions amb data són d'abans del 2019
 - **Esterri d'Àneu** (25086) · https://seu-e.cat/ca/web/esterrianeu/govern-obert-i-transparencia
-  136 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  136 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Esterri de Cardós** (25087) · https://seu-e.cat/ca/web/esterridecardos/govern-obert-i-transparencia
-  238 documents, 154 amb text, 0 per OCR · actes-de-ple 84, planejament-rpuc 30, pressupost 17, calendaris-padrons 9, ordenances-reguladores 4
+  238 documents, 165 amb text, 0 per OCR · actes-de-ple 84, planejament-rpuc 41, pressupost 17, calendaris-padrons 9, ordenances-reguladores 4
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Falset** (43055) · https://seu-e.cat/ca/web/falset/govern-obert-i-transparencia
-  252 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  252 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Far d'Empordà** (17005) · https://seu-e.cat/ca/web/elfardemporda/govern-obert-i-transparencia
-  847 documents, 342 amb text, 35 per OCR, **10 pàgines pendents** · actes-de-ple 160, pressupost 64, calendaris-padrons 33, planejament-rpuc 29, ordenances-reguladores 20
+  847 documents, 356 amb text, 35 per OCR, **10 pàgines pendents** · actes-de-ple 160, pressupost 64, planejament-rpuc 43, calendaris-padrons 33, ordenances-reguladores 20
   portal: la data més recent és 2026-12-13, però 7 de 42 seccions amb data són d'abans del 2019
 - **Farrera** (25089) · https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia
-  286 documents, 189 amb text, 1 per OCR · actes-de-ple 106, planejament-rpuc 30, pressupost 16, calendaris-padrons 15, ordenances-reguladores 5
+  286 documents, 200 amb text, 1 per OCR · actes-de-ple 106, planejament-rpuc 41, pressupost 16, calendaris-padrons 15, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Fatarella** (43056) · https://seu-e.cat/ca/web/lafatarella/govern-obert-i-transparencia
-  238 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  238 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Febró** (43057) · https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia
-  206 documents, 84 amb text, 0 per OCR, **1 pàgines pendents** · planejament-rpuc 30, actes-de-ple 28, pressupost 9, calendaris-padrons 6, ordenances-reguladores 2
+  206 documents, 92 amb text, 0 per OCR, **1 pàgines pendents** · planejament-rpuc 38, actes-de-ple 28, pressupost 9, calendaris-padrons 6, ordenances-reguladores 2
   portal: la data més recent és 2026-12-13, però 2 de 51 seccions amb data són d'abans del 2019
 - **Figaró-Montmany** (08134) · https://seu-e.cat/ca/web/figaro-montmany/govern-obert-i-transparencia
-  238 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  238 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Fígols** (08080) · https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia
-  429 documents, 241 amb text, 17 per OCR, **3097 pàgines pendents** · actes-de-ple 71, planejament-rpuc 51, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
+  435 documents, 252 amb text, 17 per OCR, **3097 pàgines pendents** · actes-de-ple 71, planejament-rpuc 57, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 84 seccions amb data són d'abans del 2019
 - **Fígols i Alinyà** (25908) · https://seu-e.cat/ca/web/figolsialinya/govern-obert-i-transparencia
-  375 documents, 211 amb text, 13 per OCR · actes-de-ple 129, planejament-rpuc 30, convenis-col-laboracio 20, pressupost 16, calendaris-padrons 10
+  375 documents, 230 amb text, 13 per OCR · actes-de-ple 129, planejament-rpuc 49, convenis-col-laboracio 20, pressupost 16, calendaris-padrons 10
   portal: la data més recent és 2026-12-13, però 6 de 28 seccions amb data són d'abans del 2019
 - **Figuera** (43058) · https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia
-  186 documents, 80 amb text, 1 per OCR · planejament-rpuc 30
+  186 documents, 84 amb text, 1 per OCR · planejament-rpuc 34
   portal: la data més recent és 2026-12-13, però 1 de 63 seccions amb data són d'abans del 2019
 - **Figueres** (17066) · https://seu-e.cat/ca/web/figueres/govern-obert-i-transparencia
-  519 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  519 documents, 39 amb text, 0 per OCR · planejament-rpuc 39
   portal: cap secció no declara data d'actualització
 - **Figuerola del Camp** (43059) · https://seu-e.cat/ca/web/figueroladelcamp/govern-obert-i-transparencia
-  130 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  130 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Flaçà** (17067) · https://seu-e.cat/ca/web/flaca/govern-obert-i-transparencia
   93 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
   portal: cap secció no declara data d'actualització
 - **Flix** (43060) · https://seu-e.cat/ca/web/flix/govern-obert-i-transparencia
-  211 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  211 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Floresta** (25092) · https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia
-  82 documents, 33 amb text, 0 per OCR · planejament-rpuc 30
+  82 documents, 39 amb text, 0 per OCR · planejament-rpuc 36
   portal: la data més recent és 2026-12-13, però 11 de 45 seccions amb data són d'abans del 2019
 - **Fogars de la Selva** (08082) · https://seu-e.cat/ca/web/fogarsdelaselva/govern-obert-i-transparencia
-  315 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  315 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Fogars de Montclús** (08081) · https://seu-e.cat/ca/web/fogarsdemontclus/govern-obert-i-transparencia
-  208 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  208 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Foixà** (17068) · https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia
-  417 documents, 228 amb text, 0 per OCR · actes-de-ple 129, planejament-rpuc 30, pressupost 25, calendaris-padrons 21, ordenances-reguladores 10
+  420 documents, 241 amb text, 0 per OCR · actes-de-ple 129, planejament-rpuc 40, pressupost 25, calendaris-padrons 21, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 1 de 45 seccions amb data són d'abans del 2019
 - **Folgueroles** (08083) · https://seu-e.cat/ca/web/folgueroles/govern-obert-i-transparencia
   156 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Fondarella** (25093) · https://seu-e.cat/ca/web/fondarella/govern-obert-i-transparencia
-  135 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  135 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Fonollosa** (08084) · https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia
   186 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Font-rubí** (08085) · https://seu-e.cat/ca/web/font-rubi/govern-obert-i-transparencia
-  250 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  250 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Fontanals de Cerdanya** (17069) · https://seu-e.cat/ca/web/fontanalsdecerdanya/govern-obert-i-transparencia
-  636 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  636 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Fontanilles** (17070) · https://seu-e.cat/ca/web/fontanilles/govern-obert-i-transparencia
-  239 documents, 89 amb text, 2 per OCR · planejament-rpuc 30, pressupost 27, calendaris-padrons 16, convenis-col-laboracio 10, ordenances-reguladores 4
+  239 documents, 99 amb text, 2 per OCR · planejament-rpuc 40, pressupost 27, calendaris-padrons 16, convenis-col-laboracio 10, ordenances-reguladores 4
   portal: la data més recent és 2026-12-13, però 0 de 35 seccions amb data són d'abans del 2019
 - **Fontcoberta** (17071) · https://seu-e.cat/ca/web/fontcoberta/govern-obert-i-transparencia
-  254 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  254 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Foradada** (25094) · https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia
-  454 documents, 367 amb text, 98 per OCR, **5 pàgines pendents** · actes-de-ple 165, planejament-rpuc 30, pressupost 17, calendaris-padrons 14, ordenances-reguladores 14
+  454 documents, 373 amb text, 98 per OCR, **5 pàgines pendents** · actes-de-ple 165, planejament-rpuc 36, pressupost 17, calendaris-padrons 14, ordenances-reguladores 14
   portal: la data més recent és 2026-12-13, però 43 de 92 seccions amb data són d'abans del 2019
 - **Forallac** (17902) · https://seu-e.cat/ca/web/forallac/govern-obert-i-transparencia
-  275 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  275 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Forès** (43061) · https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia
-  450 documents, 240 amb text, 8 per OCR · actes-de-ple 111, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
+  450 documents, 250 amb text, 8 per OCR · actes-de-ple 111, planejament-rpuc 40, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
   portal: la data més recent és 2026-12-13, però 16 de 41 seccions amb data són d'abans del 2019
 - **Fornells de la Selva** (17073) · https://seu-e.cat/ca/web/fornellsdelaselva/govern-obert-i-transparencia
-  241 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  241 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Fortià** (17074) · https://seu-e.cat/ca/web/fortia/govern-obert-i-transparencia
-  215 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  215 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Franqueses del Vallès** (08086) · https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia
-  184 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  184 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Freginals** (43062) · https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia
-  300 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  300 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Fuliola** (25096) · https://seu-e.cat/ca/web/lafuliola/govern-obert-i-transparencia
-  78 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  78 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Fulleda** (25097) · https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia
-  275 documents, 171 amb text, 30 per OCR · actes-de-ple 97, planejament-rpuc 30, pressupost 18, calendaris-padrons 15, ordenances-reguladores 7
+  275 documents, 177 amb text, 30 per OCR · actes-de-ple 97, planejament-rpuc 36, pressupost 18, calendaris-padrons 15, ordenances-reguladores 7
   portal: la data més recent és 2026-12-13, però 9 de 39 seccions amb data són d'abans del 2019
 - **Gaià** (08090) · https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia
-  644 documents, 360 amb text, 25 per OCR, **3085 pàgines pendents** · actes-de-ple 169, planejament-rpuc 51, convenis-col-laboracio 34, pressupost 26, calendaris-padrons 22
+  644 documents, 366 amb text, 25 per OCR, **3085 pàgines pendents** · actes-de-ple 169, planejament-rpuc 57, convenis-col-laboracio 34, pressupost 26, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 94 seccions amb data són d'abans del 2019
 - **Galera** (43063) · https://seu-e.cat/ca/web/lagalera/govern-obert-i-transparencia
-  152 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  152 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Gallifa** (08087) · https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia
-  372 documents, 225 amb text, 5 per OCR, **3085 pàgines pendents** · actes-de-ple 90, planejament-rpuc 30, pressupost 26, convenis-col-laboracio 24, calendaris-padrons 23
+  372 documents, 243 amb text, 5 per OCR, **3085 pàgines pendents** · actes-de-ple 90, planejament-rpuc 48, pressupost 26, convenis-col-laboracio 24, calendaris-padrons 23
   portal: la data més recent és 2026-12-13, però 0 de 69 seccions amb data són d'abans del 2019
 - **Gandesa** (43064) · https://seu-e.cat/ca/web/gandesa/govern-obert-i-transparencia
-  169 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  169 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Garcia** (43065) · https://seu-e.cat/ca/web/garcia/govern-obert-i-transparencia
-  137 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  137 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Garidells** (43066) · https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia
-  423 documents, 227 amb text, 12 per OCR · actes-de-ple 137, planejament-rpuc 30, convenis-col-laboracio 13, pressupost 11, calendaris-padrons 6
+  423 documents, 231 amb text, 12 per OCR · actes-de-ple 137, planejament-rpuc 34, convenis-col-laboracio 13, pressupost 11, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 1 de 44 seccions amb data són d'abans del 2019
 - **Garriga** (08088) · https://seu-e.cat/ca/web/lagarriga/govern-obert-i-transparencia
-  192 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  192 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Garrigàs** (17075) · https://seu-e.cat/ca/web/garrigas/govern-obert-i-transparencia
-  188 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  188 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Garrigoles** (17076) · https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia
-  313 documents, 175 amb text, 0 per OCR · actes-de-ple 58, planejament-rpuc 30, pressupost 26, ordenances-reguladores 17, calendaris-padrons 15
+  313 documents, 185 amb text, 0 per OCR · actes-de-ple 58, planejament-rpuc 40, pressupost 26, ordenances-reguladores 17, calendaris-padrons 15
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Garriguella** (17077) · https://seu-e.cat/ca/web/garriguella/govern-obert-i-transparencia
-  333 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  333 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Gavà** (08089) · https://seu-e.cat/ca/web/gava/govern-obert-i-transparencia
-  332 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  332 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Gavet de la Conca** (25098) · https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia
-  300 documents, 217 amb text, 21 per OCR · actes-de-ple 135, planejament-rpuc 30, pressupost 18, calendaris-padrons 11, convenis-col-laboracio 8
+  300 documents, 228 amb text, 21 per OCR · actes-de-ple 135, planejament-rpuc 41, pressupost 18, calendaris-padrons 11, convenis-col-laboracio 8
   portal: la data més recent és 2026-12-13, però 1 de 39 seccions amb data són d'abans del 2019
 - **Gelida** (08091) · https://seu-e.cat/ca/web/gelida/govern-obert-i-transparencia
-  462 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  462 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Ger** (17078) · https://seu-e.cat/ca/web/ger/govern-obert-i-transparencia
-  624 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  624 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Gimenells i el Pla de la Font** (25912) · https://seu-e.cat/ca/web/gimenellsielpladelafont/govern-obert-i-transparencia
-  116 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  116 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Ginestar** (43067) · https://seu-e.cat/ca/web/ginestar/govern-obert-i-transparencia
-  132 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  132 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Girona** (17079) · https://seu-e.cat/ca/web/girona/govern-obert-i-transparencia
-  341 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  341 documents, 82 amb text, 0 per OCR · planejament-rpuc 82
   portal: cap secció no declara data d'actualització
 - **Gironella** (08092) · https://seu-e.cat/ca/web/gironella/govern-obert-i-transparencia
-  265 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  265 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Gisclareny** (08093) · https://seu-e.cat/ca/web/gisclareny/govern-obert-i-transparencia
   294 documents, 248 amb text, 12 per OCR, **3091 pàgines pendents** · actes-de-ple 100, planejament-rpuc 51, convenis-col-laboracio 25, pressupost 25, calendaris-padrons 22
   portal: cap secció no declara data d'actualització
 - **Godall** (43068) · https://seu-e.cat/ca/web/godall/govern-obert-i-transparencia
-  146 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  146 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Golmés** (25099) · https://seu-e.cat/ca/web/golmes/govern-obert-i-transparencia
-  251 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  251 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Gombrèn** (17080) · https://seu-e.cat/ca/web/gombren/govern-obert-i-transparencia
-  406 documents, 276 amb text, 40 per OCR · actes-de-ple 119, convenis-col-laboracio 44, planejament-rpuc 30, pressupost 27, ordenances-reguladores 21
+  406 documents, 284 amb text, 40 per OCR · actes-de-ple 119, convenis-col-laboracio 44, planejament-rpuc 38, pressupost 27, ordenances-reguladores 21
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Gósol** (25100) · https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia
   322 documents, 243 amb text, 12 per OCR · actes-de-ple 132, planejament-rpuc 51, pressupost 17, convenis-col-laboracio 16, calendaris-padrons 15
   portal: la data més recent és 2026-12-13, però 1 de 89 seccions amb data són d'abans del 2019
 - **Granada** (08094) · https://seu-e.cat/ca/web/lagranada/govern-obert-i-transparencia
-  256 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  256 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Granadella** (25101) · https://seu-e.cat/ca/web/lagranadella/govern-obert-i-transparencia
-  134 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  134 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Granera** (08095) · https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia
-  405 documents, 262 amb text, 11 per OCR, **3019 pàgines pendents** · actes-de-ple 124, planejament-rpuc 30, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 18
+  405 documents, 276 amb text, 11 per OCR, **3019 pàgines pendents** · actes-de-ple 124, planejament-rpuc 44, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 18
   portal: la data més recent és 2026-12-13, però 0 de 97 seccions amb data són d'abans del 2019
 - **Granja d'Escarp** (25102) · https://seu-e.cat/ca/web/lagranjadescarp/govern-obert-i-transparencia
-  67 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  67 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Granollers** (08096) · https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia
-  340 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  340 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Granyanella** (25103) · https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia
-  240 documents, 112 amb text, 5 per OCR · actes-de-ple 48, planejament-rpuc 30, pressupost 16, calendaris-padrons 9, ordenances-reguladores 3
+  240 documents, 118 amb text, 5 per OCR · actes-de-ple 48, planejament-rpuc 36, pressupost 16, calendaris-padrons 9, ordenances-reguladores 3
   portal: la data més recent és 2026-12-13, però 8 de 39 seccions amb data són d'abans del 2019
 - **Granyena de les Garrigues** (25105) · https://seu-e.cat/ca/web/granyenadelesgarrigues/govern-obert-i-transparencia
-  77 documents, 42 amb text, 12 per OCR · planejament-rpuc 30
+  77 documents, 49 amb text, 12 per OCR · planejament-rpuc 37
   portal: la data més recent és 2026-12-13, però 8 de 38 seccions amb data són d'abans del 2019
 - **Granyena de Segarra** (25104) · https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia
-  283 documents, 61 amb text, 0 per OCR · planejament-rpuc 30, pressupost 16, calendaris-padrons 9, ordenances-reguladores 3, actes-de-ple 2
+  283 documents, 68 amb text, 0 per OCR · planejament-rpuc 37, pressupost 16, calendaris-padrons 9, ordenances-reguladores 3, actes-de-ple 2
   portal: la data més recent és 2026-12-13, però 7 de 38 seccions amb data són d'abans del 2019
 - **Gratallops** (43069) · https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia
-  284 documents, 153 amb text, 8 per OCR · actes-de-ple 89, planejament-rpuc 30, pressupost 12, calendaris-padrons 6, convenis-col-laboracio 5
+  284 documents, 157 amb text, 8 per OCR · actes-de-ple 89, planejament-rpuc 34, pressupost 12, calendaris-padrons 6, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 5 de 51 seccions amb data són d'abans del 2019
 - **Gualba** (08097) · https://seu-e.cat/ca/web/gualba/govern-obert-i-transparencia
-  178 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  178 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Gualta** (17081) · https://seu-e.cat/ca/web/gualta/govern-obert-i-transparencia
-  234 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  234 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Guardiola de Berguedà** (08099) · https://seu-e.cat/ca/web/guardioladebergueda/govern-obert-i-transparencia
-  295 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  295 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Guiamets** (43070) · https://seu-e.cat/ca/web/elsguiamets/govern-obert-i-transparencia
-  663 documents, 247 amb text, 2 per OCR · actes-de-ple 95, pressupost 58, planejament-rpuc 30, calendaris-padrons 18, convocatories-personal 4
+  663 documents, 251 amb text, 2 per OCR · actes-de-ple 95, pressupost 58, planejament-rpuc 34, calendaris-padrons 18, convocatories-personal 4
   portal: la data més recent és 2026-12-13, però 17 de 55 seccions amb data són d'abans del 2019
 - **Guils de Cerdanya** (17082) · https://seu-e.cat/ca/web/guilsdecerdanya/govern-obert-i-transparencia
-  587 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  587 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Guimerà** (25109) · https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia
-  288 documents, 227 amb text, 10 per OCR, **3 pàgines pendents** · actes-de-ple 148, planejament-rpuc 30, pressupost 18, calendaris-padrons 17, ordenances-reguladores 7
+  288 documents, 233 amb text, 10 per OCR, **3 pàgines pendents** · actes-de-ple 148, planejament-rpuc 36, pressupost 18, calendaris-padrons 17, ordenances-reguladores 7
   portal: la data més recent és 2026-12-13, però 10 de 44 seccions amb data són d'abans del 2019
 - **Guingueta d'Àneu** (25903) · https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia
-  129 documents, 55 amb text, 0 per OCR · planejament-rpuc 30
+  129 documents, 66 amb text, 0 per OCR · planejament-rpuc 41
   portal: la data més recent és 2026-12-13, però 6 de 50 seccions amb data són d'abans del 2019
 - **Guissona** (25110) · https://seu-e.cat/ca/web/guissona/govern-obert-i-transparencia
-  246 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  246 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Guixers** (25111) · https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia
   358 documents, 269 amb text, 22 per OCR, **25 pàgines pendents** · actes-de-ple 159, planejament-rpuc 51, pressupost 18, calendaris-padrons 14, ordenances-reguladores 13
@@ -2559,193 +2994,193 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   211 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Horta de Sant Joan** (43071) · https://seu-e.cat/ca/web/hortadesantjoan/govern-obert-i-transparencia
-  183 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  183 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Hospitalet de Llobregat** (08101) · https://seu-e.cat/ca/web/hospitaletdellobregat/govern-obert-i-transparencia
-  425 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  425 documents, 91 amb text, 0 per OCR · planejament-rpuc 91
   portal: cap secció no declara data d'actualització
 - **Hostalets de Pierola** (08162) · https://seu-e.cat/ca/web/hostaletsdepierola/govern-obert-i-transparencia
   165 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Hostalric** (17083) · https://seu-e.cat/ca/web/hostalric/govern-obert-i-transparencia
-  252 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  252 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Igualada** (08102) · https://seu-e.cat/ca/web/igualada/govern-obert-i-transparencia
-  507 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  507 documents, 84 amb text, 0 per OCR · planejament-rpuc 84
   portal: cap secció no declara data d'actualització
 - **Isona i Conca Dellà** (25115) · https://seu-e.cat/ca/web/isonaiconcadella/govern-obert-i-transparencia
-  113 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  113 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Isòvol** (17084) · https://seu-e.cat/ca/web/isovol/govern-obert-i-transparencia
-  590 documents, 206 amb text, 20 per OCR · actes-de-ple 103, planejament-rpuc 28, pressupost 25, calendaris-padrons 18, ordenances-reguladores 16
+  590 documents, 227 amb text, 20 per OCR · actes-de-ple 103, planejament-rpuc 49, pressupost 25, calendaris-padrons 18, ordenances-reguladores 16
   portal: la data més recent és 2026-12-13, però 3 de 37 seccions amb data són d'abans del 2019
 - **Ivars d'Urgell** (25113) · https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia
-  152 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  152 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Ivars de Noguera** (25112) · https://seu-e.cat/ca/web/ivarsdenoguera/govern-obert-i-transparencia
-  91 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  160 documents, 103 amb text, 2 per OCR · planejament-rpuc 36
+  portal: la data més recent és 2026-12-13, però 5 de 52 seccions amb data són d'abans del 2019
 - **Ivorra** (25114) · https://seu-e.cat/ca/web/ivorra/govern-obert-i-transparencia
-  238 documents, 182 amb text, 50 per OCR, **3 pàgines pendents** · actes-de-ple 111, planejament-rpuc 30, pressupost 16, ordenances-reguladores 11, calendaris-padrons 9
+  238 documents, 189 amb text, 50 per OCR, **3 pàgines pendents** · actes-de-ple 111, planejament-rpuc 37, pressupost 16, ordenances-reguladores 11, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 8 de 40 seccions amb data són d'abans del 2019
 - **Jafre** (17085) · https://seu-e.cat/ca/web/jafre/govern-obert-i-transparencia
-  264 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  264 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Jonquera** (17086) · https://seu-e.cat/ca/web/lajonquera/govern-obert-i-transparencia
-  238 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  238 documents, 39 amb text, 0 per OCR · planejament-rpuc 39
   portal: cap secció no declara data d'actualització
 - **Jorba** (08103) · https://seu-e.cat/ca/web/jorba/govern-obert-i-transparencia
-  432 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  432 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Josa i Tuixén** (25910) · https://seu-e.cat/ca/web/josaituixen/govern-obert-i-transparencia
-  371 documents, 274 amb text, 16 per OCR · actes-de-ple 137, ordenances-reguladores 54, planejament-rpuc 30, convenis-col-laboracio 24, pressupost 16
+  371 documents, 293 amb text, 16 per OCR · actes-de-ple 137, ordenances-reguladores 54, planejament-rpuc 49, convenis-col-laboracio 24, pressupost 16
   portal: la data més recent és 2026-12-13, però 8 de 37 seccions amb data són d'abans del 2019
 - **Juià** (17087) · https://seu-e.cat/ca/web/juia/govern-obert-i-transparencia
-  329 documents, 200 amb text, 1 per OCR · actes-de-ple 80, planejament-rpuc 30, pressupost 26, ordenances-reguladores 24, calendaris-padrons 18
+  329 documents, 208 amb text, 1 per OCR · actes-de-ple 80, planejament-rpuc 38, pressupost 26, ordenances-reguladores 24, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Juncosa** (25118) · https://seu-e.cat/ca/web/juncosa/govern-obert-i-transparencia
-  92 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  92 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Juneda** (25119) · https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia
-  175 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  175 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Les** (25121) · https://seu-e.cat/ca/web/les/govern-obert-i-transparencia
-  252 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  252 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Linyola** (25122) · https://seu-e.cat/ca/web/linyola/govern-obert-i-transparencia
-  85 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  85 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Llacuna** (08104) · https://seu-e.cat/ca/web/lallacuna/govern-obert-i-transparencia
-  568 documents, 445 amb text, 1 per OCR, **3142 pàgines pendents** · pressupost 180, actes-de-ple 89, calendaris-padrons 71, planejament-rpuc 51, ordenances-reguladores 26
-  portal: cap secció no declara data d'actualització
+  584 documents, 461 amb text, 1 per OCR, **3142 pàgines pendents** · pressupost 180, actes-de-ple 89, calendaris-padrons 71, planejament-rpuc 51, ordenances-reguladores 26
+  portal: la data més recent és 2026-12-13, però 0 de 68 seccions amb data són d'abans del 2019
 - **Lladó** (17088) · https://seu-e.cat/ca/web/llado/govern-obert-i-transparencia
-  231 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  231 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Lladorre** (25123) · https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia
-  398 documents, 231 amb text, 21 per OCR · actes-de-ple 135, planejament-rpuc 30, pressupost 16, convocatories-personal 12, ordenances-reguladores 11
+  398 documents, 250 amb text, 21 per OCR · actes-de-ple 135, planejament-rpuc 49, pressupost 16, convocatories-personal 12, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 17 de 53 seccions amb data són d'abans del 2019
 - **Lladurs** (25124) · https://seu-e.cat/ca/web/lladurs/govern-obert-i-transparencia
-  325 documents, 195 amb text, 7 per OCR · actes-de-ple 102, planejament-rpuc 51, pressupost 16, calendaris-padrons 9, convenis-col-laboracio 8
+  325 documents, 199 amb text, 7 per OCR · actes-de-ple 102, planejament-rpuc 55, pressupost 16, calendaris-padrons 9, convenis-col-laboracio 8
   portal: la data més recent és 2026-12-13, però 2 de 32 seccions amb data són d'abans del 2019
 - **Llagosta** (08105) · https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia
-  246 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  246 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Llagostera** (17089) · https://seu-e.cat/ca/web/llagostera/govern-obert-i-transparencia
-  213 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  213 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Llambilles** (17090) · https://seu-e.cat/ca/web/llambilles/govern-obert-i-transparencia
-  253 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  253 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Llanars** (17091) · https://seu-e.cat/ca/web/llanars/govern-obert-i-transparencia
-  210 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  210 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Llançà** (17092) · https://seu-e.cat/ca/web/llanca/govern-obert-i-transparencia
-  285 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  285 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Llardecans** (25125) · https://seu-e.cat/ca/web/llardecans/govern-obert-i-transparencia
-  114 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  114 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Llavorsí** (25126) · https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia
-  299 documents, 172 amb text, 7 per OCR · actes-de-ple 94, planejament-rpuc 30, pressupost 17, calendaris-padrons 11, convenis-col-laboracio 6
+  299 documents, 191 amb text, 7 per OCR · actes-de-ple 94, planejament-rpuc 49, pressupost 17, calendaris-padrons 11, convenis-col-laboracio 6
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Lleida** (25120) · https://seu-e.cat/ca/web/lleida/govern-obert-i-transparencia
-  286 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  286 documents, 43 amb text, 0 per OCR · planejament-rpuc 43
   portal: cap secció no declara data d'actualització
 - **Llers** (17093) · https://seu-e.cat/ca/web/llers/govern-obert-i-transparencia
-  222 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  222 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Lles de Cerdanya** (25127) · https://seu-e.cat/ca/web/llesdecerdanya/govern-obert-i-transparencia
-  533 documents, 57 amb text, 0 per OCR · planejament-rpuc 30
+  533 documents, 73 amb text, 0 per OCR · planejament-rpuc 46
   portal: la data més recent és 2026-12-13, però 1 de 39 seccions amb data són d'abans del 2019
 - **Lliçà d'Amunt** (08107) · https://seu-e.cat/ca/web/llicadamunt/govern-obert-i-transparencia
-  258 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  258 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Lliçà de Vall** (08108) · https://seu-e.cat/ca/web/llicadevall/govern-obert-i-transparencia
-  237 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  237 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Llimiana** (25128) · https://seu-e.cat/ca/web/llimiana/govern-obert-i-transparencia
-  278 documents, 164 amb text, 30 per OCR · actes-de-ple 86, planejament-rpuc 30, pressupost 18, calendaris-padrons 14, convenis-col-laboracio 9
+  278 documents, 183 amb text, 30 per OCR · actes-de-ple 86, planejament-rpuc 49, pressupost 18, calendaris-padrons 14, convenis-col-laboracio 9
   portal: la data més recent és 2026-12-13, però 2 de 26 seccions amb data són d'abans del 2019
 - **Llinars del Vallès** (08106) · https://seu-e.cat/ca/web/llinarsdelvalles/govern-obert-i-transparencia
-  226 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  226 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Llívia** (17094) · https://seu-e.cat/ca/web/llivia/govern-obert-i-transparencia
-  424 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  424 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Lloar** (43072) · https://seu-e.cat/ca/web/ellloar/govern-obert-i-transparencia
-  212 documents, 90 amb text, 32 per OCR · actes-de-ple 32, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, ordenances-reguladores 3
+  212 documents, 98 amb text, 32 per OCR · planejament-rpuc 38, actes-de-ple 32, pressupost 11, calendaris-padrons 6, ordenances-reguladores 3
   portal: la data més recent és 2026-12-13, però 0 de 43 seccions amb data són d'abans del 2019
 - **Llobera** (25129) · https://seu-e.cat/ca/web/llobera/govern-obert-i-transparencia
-  392 documents, 323 amb text, 6 per OCR · actes-de-ple 227, planejament-rpuc 51, pressupost 17, calendaris-padrons 9, convenis-col-laboracio 9
+  392 documents, 327 amb text, 6 per OCR · actes-de-ple 227, planejament-rpuc 55, pressupost 17, calendaris-padrons 9, convenis-col-laboracio 9
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Llorac** (43073) · https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia
-  415 documents, 206 amb text, 2 per OCR · actes-de-ple 109, planejament-rpuc 30, pressupost 11, convocatories-subvencions 8, calendaris-padrons 6
+  415 documents, 212 amb text, 2 per OCR · actes-de-ple 109, planejament-rpuc 36, pressupost 11, convocatories-subvencions 8, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 15 de 51 seccions amb data són d'abans del 2019
 - **Llorenç del Penedès** (43074) · https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia
-  206 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  206 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Lloret de Mar** (17095) · https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia
-  544 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  544 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Llosses** (17096) · https://seu-e.cat/ca/web/lesllosses/govern-obert-i-transparencia
-  398 documents, 266 amb text, 13 per OCR · actes-de-ple 129, convenis-col-laboracio 31, planejament-rpuc 30, pressupost 26, calendaris-padrons 18
+  398 documents, 274 amb text, 13 per OCR · actes-de-ple 129, planejament-rpuc 38, convenis-col-laboracio 31, pressupost 26, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Lluçà** (08109) · https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia
   400 documents, 305 amb text, 44 per OCR, **2993 pàgines pendents** · actes-de-ple 118, planejament-rpuc 51, convenis-col-laboracio 27, pressupost 26, ordenances-reguladores 24
   portal: la data més recent és 2026-12-13, però 0 de 54 seccions amb data són d'abans del 2019
 - **Maçanet de Cabrenys** (17102) · https://seu-e.cat/ca/web/macanetdecabrenys/govern-obert-i-transparencia
-  178 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  178 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Maçanet de la Selva** (17103) · https://seu-e.cat/ca/web/macanetdelaselva/govern-obert-i-transparencia
-  232 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  232 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Madremanya** (17097) · https://seu-e.cat/ca/web/madremanya/govern-obert-i-transparencia
-  259 documents, 146 amb text, 1 per OCR · actes-de-ple 41, planejament-rpuc 30, pressupost 27, calendaris-padrons 17, ordenances-reguladores 16
+  259 documents, 154 amb text, 1 per OCR · actes-de-ple 41, planejament-rpuc 38, pressupost 27, calendaris-padrons 17, ordenances-reguladores 16
   portal: la data més recent és 2026-12-13, però 2 de 33 seccions amb data són d'abans del 2019
 - **Maià de Montcal** (17098) · https://seu-e.cat/ca/web/maiademontcal/govern-obert-i-transparencia
-  262 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  262 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Maials** (25133) · https://seu-e.cat/ca/web/maials/govern-obert-i-transparencia
-  122 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  122 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Maldà** (25130) · https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia
-  393 documents, 260 amb text, 18 per OCR · actes-de-ple 139, convocatories-personal 31, planejament-rpuc 30, pressupost 16, calendaris-padrons 14
+  393 documents, 266 amb text, 18 per OCR · actes-de-ple 139, planejament-rpuc 36, convocatories-personal 31, pressupost 16, calendaris-padrons 14
   portal: la data més recent és 2026-12-13, però 7 de 43 seccions amb data són d'abans del 2019
 - **Malgrat de Mar** (08110) · https://seu-e.cat/ca/web/malgratdemar/govern-obert-i-transparencia
-  317 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  317 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Malla** (08111) · https://seu-e.cat/ca/web/malla/govern-obert-i-transparencia
   379 documents, 271 amb text, 8 per OCR, **3085 pàgines pendents** · actes-de-ple 167, planejament-rpuc 49, calendaris-padrons 22, convenis-col-laboracio 18, ordenances-reguladores 15
   portal: cap secció no declara data d'actualització
 - **Manlleu** (08112) · https://seu-e.cat/ca/web/manlleu/govern-obert-i-transparencia
-  323 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  323 documents, 74 amb text, 0 per OCR · planejament-rpuc 74
   portal: cap secció no declara data d'actualització
 - **Manresa** (08113) · https://seu-e.cat/ca/web/manresa/govern-obert-i-transparencia
-  707 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  707 documents, 104 amb text, 0 per OCR · planejament-rpuc 104
   portal: cap secció no declara data d'actualització
 - **Marçà** (43076) · https://seu-e.cat/ca/web/marca/govern-obert-i-transparencia
-  118 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  118 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Margalef** (43075) · https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia
-  391 documents, 206 amb text, 27 per OCR · actes-de-ple 63, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 2
+  391 documents, 214 amb text, 27 per OCR · actes-de-ple 63, planejament-rpuc 38, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 2
   portal: la data més recent és 2026-12-13, però 11 de 57 seccions amb data són d'abans del 2019
 - **Marganell** (08242) · https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia
   484 documents, 322 amb text, 38 per OCR, **3092 pàgines pendents** · actes-de-ple 120, planejament-rpuc 51, convenis-col-laboracio 34, pressupost 27, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 101 seccions amb data són d'abans del 2019
 - **Martorell** (08114) · https://seu-e.cat/ca/web/martorell/govern-obert-i-transparencia
-  890 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  890 documents, 148 amb text, 0 per OCR · planejament-rpuc 148
   portal: cap secció no declara data d'actualització
 - **Martorelles** (08115) · https://seu-e.cat/ca/web/martorelles/govern-obert-i-transparencia
-  243 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  243 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Mas de Barberans** (43077) · https://seu-e.cat/ca/web/masdebarberans/govern-obert-i-transparencia
-  119 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  119 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Masarac i Vilarnadal** (17100) · https://seu-e.cat/ca/web/masarac/govern-obert-i-transparencia
-  169 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  169 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Masdenverge** (43078) · https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia
-  156 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  156 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Masies de Roda** (08116) · https://seu-e.cat/ca/web/lesmasiesderoda/govern-obert-i-transparencia
   787 documents, 592 amb text, 33 per OCR, **3229 pàgines pendents** · actes-de-ple 152, pressupost 151, ordenances-reguladores 55, calendaris-padrons 51, planejament-rpuc 51
@@ -2754,169 +3189,169 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   209 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Masllorenç** (43079) · https://seu-e.cat/ca/web/masllorenc/govern-obert-i-transparencia
-  118 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  118 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Masnou** (08118) · https://seu-e.cat/ca/web/elmasnou/govern-obert-i-transparencia
-  287 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  287 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Masó** (43080) · https://seu-e.cat/ca/web/lamaso/govern-obert-i-transparencia
-  118 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  134 documents, 50 amb text, 1 per OCR · planejament-rpuc 34
+  portal: la data més recent és 2026-12-13, però 5 de 50 seccions amb data són d'abans del 2019
 - **Maspujols** (43081) · https://seu-e.cat/ca/web/maspujols/govern-obert-i-transparencia
-  142 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  142 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Masquefa** (08119) · https://seu-e.cat/ca/web/masquefa/govern-obert-i-transparencia
-  188 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  188 documents, 53 amb text, 0 per OCR · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Masroig** (43082) · https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia
-  110 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  110 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Massalcoreig** (25131) · https://seu-e.cat/ca/web/massalcoreig/govern-obert-i-transparencia
-  64 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  64 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Massanes** (17101) · https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia
-  193 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  193 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Massoteres** (25132) · https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia
-  421 documents, 192 amb text, 10 per OCR, **24 pàgines pendents** · actes-de-ple 67, ordenances-reguladores 35, planejament-rpuc 30, pressupost 16, calendaris-padrons 9
+  421 documents, 199 amb text, 10 per OCR, **24 pàgines pendents** · actes-de-ple 67, planejament-rpuc 37, ordenances-reguladores 35, pressupost 16, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 6 de 38 seccions amb data són d'abans del 2019
 - **Matadepera** (08120) · https://seu-e.cat/ca/web/matadepera/govern-obert-i-transparencia
-  366 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  366 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Mataró** (08121) · https://seu-e.cat/ca/web/mataro/govern-obert-i-transparencia
-  309 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  309 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Mediona** (08122) · https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia
-  237 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  237 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Menàrguens** (25134) · https://seu-e.cat/ca/web/menarguens/govern-obert-i-transparencia
-  121 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  121 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Meranges** (17099) · https://seu-e.cat/ca/web/meranges/govern-obert-i-transparencia
-  649 documents, 114 amb text, 0 per OCR · planejament-rpuc 30, actes-de-ple 28, pressupost 25, calendaris-padrons 18, ordenances-reguladores 8
+  649 documents, 131 amb text, 0 per OCR · planejament-rpuc 47, actes-de-ple 28, pressupost 25, calendaris-padrons 18, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Mieres** (17105) · https://seu-e.cat/ca/web/mieres/govern-obert-i-transparencia
-  551 documents, 390 amb text, 5 per OCR · actes-de-ple 175, convenis-col-laboracio 61, ordenances-reguladores 31, planejament-rpuc 30, convocatories-subvencions 26
+  551 documents, 404 amb text, 5 per OCR · actes-de-ple 175, convenis-col-laboracio 61, planejament-rpuc 44, ordenances-reguladores 31, convocatories-subvencions 26
   portal: la data més recent és 2026-12-13, però 0 de 54 seccions amb data són d'abans del 2019
 - **Milà** (43083) · https://seu-e.cat/ca/web/elmila/govern-obert-i-transparencia
-  279 documents, 153 amb text, 2 per OCR · actes-de-ple 84, planejament-rpuc 30, pressupost 11, ordenances-reguladores 10, convenis-col-laboracio 7
+  279 documents, 157 amb text, 2 per OCR · actes-de-ple 84, planejament-rpuc 34, pressupost 11, ordenances-reguladores 10, convenis-col-laboracio 7
   portal: la data més recent és 2026-12-13, però 1 de 39 seccions amb data són d'abans del 2019
 - **Miralcamp** (25135) · https://seu-e.cat/ca/web/miralcamp/govern-obert-i-transparencia
-  140 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  140 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Miravet** (43084) · https://seu-e.cat/ca/web/miravet/govern-obert-i-transparencia
-  187 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  187 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Moià** (08138) · https://seu-e.cat/ca/web/moia/govern-obert-i-transparencia
   191 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Molar** (43085) · https://seu-e.cat/ca/web/elmolar/govern-obert-i-transparencia
-  156 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  173 documents, 51 amb text, 1 per OCR · planejament-rpuc 34
+  portal: la data més recent és 2026-12-13, però 8 de 46 seccions amb data són d'abans del 2019
 - **Molins de Rei** (08123) · https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia
-  311 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  311 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Mollerussa** (25137) · https://seu-e.cat/ca/web/mollerussa/govern-obert-i-transparencia
-  177 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  177 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Mollet de Peralada** (17106) · https://seu-e.cat/ca/web/molletdeperalada/govern-obert-i-transparencia
-  332 documents, 184 amb text, 0 per OCR, **10 pàgines pendents** · actes-de-ple 77, planejament-rpuc 30, pressupost 27, calendaris-padrons 17, ordenances-reguladores 12
+  332 documents, 194 amb text, 0 per OCR, **10 pàgines pendents** · actes-de-ple 77, planejament-rpuc 40, pressupost 27, calendaris-padrons 17, ordenances-reguladores 12
   portal: la data més recent és 2026-12-13, però 1 de 38 seccions amb data són d'abans del 2019
 - **Mollet del Vallès** (08124) · https://seu-e.cat/ca/web/molletdelvalles/govern-obert-i-transparencia
-  332 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  332 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Molló** (17107) · https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia
-  585 documents, 354 amb text, 21 per OCR · actes-de-ple 155, convenis-col-laboracio 38, planejament-rpuc 30, pressupost 28, ordenances-reguladores 27
+  585 documents, 362 amb text, 21 per OCR · actes-de-ple 155, convenis-col-laboracio 38, planejament-rpuc 38, pressupost 28, ordenances-reguladores 27
   portal: la data més recent és 2026-12-13, però 18 de 72 seccions amb data són d'abans del 2019
 - **Molsosa** (25136) · https://seu-e.cat/ca/web/lamolsosa/govern-obert-i-transparencia
-  264 documents, 206 amb text, 12 per OCR · actes-de-ple 119, planejament-rpuc 51, pressupost 15, calendaris-padrons 9, convenis-col-laboracio 7
+  264 documents, 209 amb text, 12 per OCR · actes-de-ple 119, planejament-rpuc 54, pressupost 15, calendaris-padrons 9, convenis-col-laboracio 7
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Monistrol de Calders** (08128) · https://seu-e.cat/ca/web/monistroldecalders/govern-obert-i-transparencia
   119 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
   portal: cap secció no declara data d'actualització
 - **Monistrol de Montserrat** (08127) · https://seu-e.cat/ca/web/monistroldemontserrat/govern-obert-i-transparencia
-  383 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  383 documents, 59 amb text, 0 per OCR · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Mont-ral** (43091) · https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia
-  356 documents, 187 amb text, 20 per OCR, **4 pàgines pendents** · actes-de-ple 73, planejament-rpuc 30, pressupost 11, convenis-col-laboracio 8, calendaris-padrons 6
+  356 documents, 191 amb text, 20 per OCR, **4 pàgines pendents** · actes-de-ple 73, planejament-rpuc 34, pressupost 11, convenis-col-laboracio 8, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 5 de 53 seccions amb data són d'abans del 2019
 - **Mont-ras** (17110) · https://seu-e.cat/ca/web/mont-ras/govern-obert-i-transparencia
-  279 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  279 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Mont-roig del Camp** (43092) · https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia
-  348 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  348 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Montagut i Oix** (17109) · https://seu-e.cat/ca/web/montagutioix/govern-obert-i-transparencia
-  179 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  179 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Montblanc** (43086) · https://seu-e.cat/ca/web/montblanc/govern-obert-i-transparencia
-  297 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  297 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Montbrió del Camp** (43088) · https://seu-e.cat/ca/web/montbriodelcamp/govern-obert-i-transparencia
-  155 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  155 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Montcada i Reixac** (08125) · https://seu-e.cat/ca/web/montcadaireixac/govern-obert-i-transparencia
-  382 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  382 documents, 81 amb text, 0 per OCR · planejament-rpuc 81
   portal: cap secció no declara data d'actualització
 - **Montclar** (08130) · https://seu-e.cat/ca/web/montclar/govern-obert-i-transparencia
-  271 documents, 249 amb text, 15 per OCR, **3085 pàgines pendents** · actes-de-ple 85, planejament-rpuc 51, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
+  271 documents, 252 amb text, 15 per OCR, **3085 pàgines pendents** · actes-de-ple 85, planejament-rpuc 54, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
   portal: cap secció no declara data d'actualització
 - **Montellà i Martinet** (25139) · https://seu-e.cat/ca/web/montellaimartinet/govern-obert-i-transparencia
-  506 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  506 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Montesquiu** (08131) · https://seu-e.cat/ca/web/montesquiu/govern-obert-i-transparencia
   115 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Montferrer i Castellbò** (25140) · https://seu-e.cat/ca/web/montferrericastellbo/govern-obert-i-transparencia
-  214 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  214 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Montferri** (43089) · https://seu-e.cat/ca/web/montferri/govern-obert-i-transparencia
-  131 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  131 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Montgai** (25138) · https://seu-e.cat/ca/web/montgai/govern-obert-i-transparencia
-  89 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  89 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Montgat** (08126) · https://seu-e.cat/ca/web/montgat/govern-obert-i-transparencia
-  356 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  356 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Montmajor** (08132) · https://seu-e.cat/ca/web/montmajor/govern-obert-i-transparencia
   113 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Montmaneu** (08133) · https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia
-  439 documents, 329 amb text, 2 per OCR, **3085 pàgines pendents** · actes-de-ple 173, planejament-rpuc 51, pressupost 25, calendaris-padrons 22, convocatories-personal 9
+  441 documents, 331 amb text, 2 per OCR, **3085 pàgines pendents** · actes-de-ple 173, planejament-rpuc 51, pressupost 25, calendaris-padrons 22, convocatories-personal 9
   portal: la data més recent és 2026-12-13, però 1 de 105 seccions amb data són d'abans del 2019
 - **Montmell** (43090) · https://seu-e.cat/ca/web/elmontmell/govern-obert-i-transparencia
-  252 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  252 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Montmeló** (08135) · https://seu-e.cat/ca/web/montmelo/govern-obert-i-transparencia
-  336 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  336 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Montoliu de Lleida** (25142) · https://seu-e.cat/ca/web/montoliudelleida/govern-obert-i-transparencia
   80 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
   portal: cap secció no declara data d'actualització
 - **Montoliu de Segarra** (25141) · https://seu-e.cat/ca/web/montoliudesegarra/govern-obert-i-transparencia
-  114 documents, 42 amb text, 0 per OCR · planejament-rpuc 30
+  114 documents, 48 amb text, 0 per OCR · planejament-rpuc 36
   portal: la data més recent és 2026-12-13, però 5 de 37 seccions amb data són d'abans del 2019
 - **Montornès de Segarra** (25143) · https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia
-  372 documents, 144 amb text, 5 per OCR · actes-de-ple 36, planejament-rpuc 30, ordenances-reguladores 22, pressupost 16, calendaris-padrons 9
+  372 documents, 151 amb text, 5 per OCR · planejament-rpuc 37, actes-de-ple 36, ordenances-reguladores 22, pressupost 16, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 5 de 39 seccions amb data són d'abans del 2019
 - **Montornès del Vallès** (08136) · https://seu-e.cat/ca/web/montornesdelvalles/govern-obert-i-transparencia
-  236 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  236 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Montseny** (08137) · https://seu-e.cat/ca/web/montseny/govern-obert-i-transparencia
-  205 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  205 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Móra d'Ebre** (43093) · https://seu-e.cat/ca/web/moradebre/govern-obert-i-transparencia
-  224 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  224 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Móra la Nova** (43094) · https://seu-e.cat/ca/web/moralanova/govern-obert-i-transparencia
-  190 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  190 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Morell** (43095) · https://seu-e.cat/ca/web/elmorell/govern-obert-i-transparencia
-  181 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  181 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Morera de Montsant** (43096) · https://seu-e.cat/ca/web/lamorerademontsant/govern-obert-i-transparencia
-  373 documents, 200 amb text, 8 per OCR, **7 pàgines pendents** · actes-de-ple 98, planejament-rpuc 30, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6
+  373 documents, 204 amb text, 8 per OCR, **7 pàgines pendents** · actes-de-ple 98, planejament-rpuc 34, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 4 de 68 seccions amb data són d'abans del 2019
 - **Muntanyola** (08129) · https://seu-e.cat/ca/web/muntanyola/govern-obert-i-transparencia
   143 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
@@ -2925,85 +3360,85 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   436 documents, 321 amb text, 24 per OCR, **3085 pàgines pendents** · actes-de-ple 116, planejament-rpuc 51, convenis-col-laboracio 47, pressupost 25, ordenances-reguladores 23
   portal: la data més recent és 2026-12-13, però 0 de 96 seccions amb data són d'abans del 2019
 - **Nalec** (25145) · https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia
-  249 documents, 184 amb text, 6 per OCR, **5 pàgines pendents** · actes-de-ple 116, planejament-rpuc 30, pressupost 16, calendaris-padrons 12, convenis-col-laboracio 4
+  249 documents, 191 amb text, 6 per OCR, **5 pàgines pendents** · actes-de-ple 116, planejament-rpuc 37, pressupost 16, calendaris-padrons 12, convenis-col-laboracio 4
   portal: la data més recent és 2026-12-13, però 9 de 41 seccions amb data són d'abans del 2019
 - **Naut Aran** (25025) · https://seu-e.cat/ca/web/nautaran/govern-obert-i-transparencia
-  357 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  357 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Navarcles** (08140) · https://seu-e.cat/ca/web/navarcles/govern-obert-i-transparencia
-  348 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  348 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Navàs** (08141) · https://seu-e.cat/ca/web/navas/govern-obert-i-transparencia
-  460 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  460 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Navata** (17111) · https://seu-e.cat/ca/web/navata/govern-obert-i-transparencia
-  197 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  197 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Navès** (25146) · https://seu-e.cat/ca/web/naves/govern-obert-i-transparencia
   333 documents, 164 amb text, 58 per OCR · actes-de-ple 113, planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Nou de Berguedà** (08142) · https://seu-e.cat/ca/web/lanoudebergueda/govern-obert-i-transparencia
-  241 documents, 53 amb text, 0 per OCR · planejament-rpuc 51
+  241 documents, 59 amb text, 0 per OCR · planejament-rpuc 57
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Nou de Gaià** (43097) · https://seu-e.cat/ca/web/lanoudegaia/govern-obert-i-transparencia
-  143 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  143 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Nulles** (43098) · https://seu-e.cat/ca/web/nulles/govern-obert-i-transparencia
-  146 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  146 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Odèn** (25148) · https://seu-e.cat/ca/web/oden/govern-obert-i-transparencia
-  347 documents, 210 amb text, 8 per OCR · actes-de-ple 113, planejament-rpuc 51, pressupost 15, convenis-col-laboracio 10, calendaris-padrons 9
+  347 documents, 213 amb text, 8 per OCR · actes-de-ple 113, planejament-rpuc 54, pressupost 15, convenis-col-laboracio 10, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Òdena** (08143) · https://seu-e.cat/ca/web/odena/govern-obert-i-transparencia
-  369 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  369 documents, 56 amb text, 0 per OCR · planejament-rpuc 56
   portal: cap secció no declara data d'actualització
 - **Ogassa** (17112) · https://seu-e.cat/ca/web/ogassa/govern-obert-i-transparencia
-  390 documents, 246 amb text, 68 per OCR · actes-de-ple 123, planejament-rpuc 30, pressupost 26, convenis-col-laboracio 25, calendaris-padrons 18
+  390 documents, 254 amb text, 68 per OCR · actes-de-ple 123, planejament-rpuc 38, pressupost 26, convenis-col-laboracio 25, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 55 seccions amb data són d'abans del 2019
 - **Olèrdola** (08145) · https://seu-e.cat/ca/web/olerdola/govern-obert-i-transparencia
-  328 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  328 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Olesa de Bonesvalls** (08146) · https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia
-  313 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  313 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Olesa de Montserrat** (08147) · https://seu-e.cat/ca/web/olesademontserrat/govern-obert-i-transparencia
-  816 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  816 documents, 157 amb text, 0 per OCR · planejament-rpuc 157
   portal: cap secció no declara data d'actualització
 - **Oliana** (25149) · https://seu-e.cat/ca/web/oliana/govern-obert-i-transparencia
-  142 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  142 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Oliola** (25150) · https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia
-  242 documents, 167 amb text, 30 per OCR · actes-de-ple 96, planejament-rpuc 30, pressupost 16, calendaris-padrons 15, ordenances-reguladores 3
+  242 documents, 173 amb text, 30 per OCR · actes-de-ple 96, planejament-rpuc 36, pressupost 16, calendaris-padrons 15, ordenances-reguladores 3
   portal: la data més recent és 2026-12-13, però 8 de 38 seccions amb data són d'abans del 2019
 - **Olius** (25151) · https://seu-e.cat/ca/web/olius/govern-obert-i-transparencia
   304 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Olivella** (08148) · https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia
-  267 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  267 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Olost** (08149) · https://seu-e.cat/ca/web/olost/govern-obert-i-transparencia
   159 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Olot** (17114) · https://seu-e.cat/ca/web/olot/govern-obert-i-transparencia
-  267 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  267 documents, 90 amb text, 0 per OCR · planejament-rpuc 90
   portal: cap secció no declara data d'actualització
 - **Oluges** (25152) · https://seu-e.cat/ca/web/lesoluges/govern-obert-i-transparencia
-  273 documents, 32 amb text, 0 per OCR · planejament-rpuc 30
+  273 documents, 39 amb text, 0 per OCR · planejament-rpuc 37
   portal: la data més recent és 2026-12-13, però 6 de 40 seccions amb data són d'abans del 2019
 - **Olvan** (08144) · https://seu-e.cat/ca/web/olvan/govern-obert-i-transparencia
-  280 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  280 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Omellons** (25153) · https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia
-  283 documents, 207 amb text, 28 per OCR · actes-de-ple 132, planejament-rpuc 30, pressupost 18, calendaris-padrons 16, ordenances-reguladores 8
+  283 documents, 213 amb text, 28 per OCR · actes-de-ple 132, planejament-rpuc 36, pressupost 18, calendaris-padrons 16, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Omells de na Gaia** (25154) · https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia
-  86 documents, 33 amb text, 0 per OCR · planejament-rpuc 30
+  86 documents, 39 amb text, 0 per OCR · planejament-rpuc 36
   portal: la data més recent és 2026-12-13, però 7 de 43 seccions amb data són d'abans del 2019
 - **Ordis** (17115) · https://seu-e.cat/ca/web/ordis/govern-obert-i-transparencia
-  225 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  225 documents, 43 amb text, 0 per OCR · planejament-rpuc 43
   portal: cap secció no declara data d'actualització
 - **Organyà** (25155) · https://seu-e.cat/ca/web/organya/govern-obert-i-transparencia
-  232 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  232 documents, 45 amb text, 0 per OCR · planejament-rpuc 45
   portal: cap secció no declara data d'actualització
 - **Orís** (08150) · https://seu-e.cat/ca/web/oris/govern-obert-i-transparencia
   536 documents, 396 amb text, 21 per OCR, **3064 pàgines pendents** · actes-de-ple 147, convocatories-subvencions 99, planejament-rpuc 51, pressupost 25, calendaris-padrons 22
@@ -3012,232 +3447,232 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   142 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Orpí** (08152) · https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia
-  363 documents, 185 amb text, 1 per OCR, **3085 pàgines pendents** · planejament-rpuc 51, actes-de-ple 28, pressupost 26, calendaris-padrons 22, convocatories-personal 12
+  363 documents, 192 amb text, 1 per OCR, **3085 pàgines pendents** · planejament-rpuc 58, actes-de-ple 28, pressupost 26, calendaris-padrons 22, convocatories-personal 12
   portal: la data més recent és 2026-12-13, però 1 de 91 seccions amb data són d'abans del 2019
 - **Òrrius** (08153) · https://seu-e.cat/ca/web/orrius/govern-obert-i-transparencia
-  146 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  146 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Os de Balaguer** (25156) · https://seu-e.cat/ca/web/osdebalaguer/govern-obert-i-transparencia
-  197 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  197 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Osor** (17116) · https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia
-  139 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  139 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Ossó de Sió** (25157) · https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia
-  191 documents, 124 amb text, 2 per OCR · actes-de-ple 59, planejament-rpuc 30, pressupost 16, calendaris-padrons 9, convenis-col-laboracio 5
+  191 documents, 131 amb text, 2 per OCR · actes-de-ple 59, planejament-rpuc 37, pressupost 16, calendaris-padrons 9, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 7 de 39 seccions amb data són d'abans del 2019
 - **Pacs del Penedès** (08154) · https://seu-e.cat/ca/web/pacsdelpenedes/govern-obert-i-transparencia
-  299 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  299 documents, 53 amb text, 0 per OCR · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Palafolls** (08155) · https://seu-e.cat/ca/web/palafolls/govern-obert-i-transparencia
-  244 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  244 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Palafrugell** (17117) · https://seu-e.cat/ca/web/palafrugell/govern-obert-i-transparencia
-  493 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  493 documents, 106 amb text, 0 per OCR · planejament-rpuc 106
   portal: cap secció no declara data d'actualització
 - **Palamós i Sant Joan** (17118) · https://seu-e.cat/ca/web/palamos/govern-obert-i-transparencia
-  519 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  519 documents, 105 amb text, 0 per OCR · planejament-rpuc 105
   portal: cap secció no declara data d'actualització
 - **Palau d'Anglesola** (25158) · https://seu-e.cat/ca/web/elpalaudanglesola/govern-obert-i-transparencia
-  204 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  204 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Palau de Santa Eulàlia** (17119) · https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia
-  214 documents, 55 amb text, 0 per OCR · planejament-rpuc 30
+  219 documents, 70 amb text, 0 per OCR · planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 0 de 93 seccions amb data són d'abans del 2019
 - **Palau-sator** (17121) · https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia
-  459 documents, 293 amb text, 5 per OCR · actes-de-ple 151, planejament-rpuc 30, ordenances-reguladores 25, pressupost 25, calendaris-padrons 21
+  459 documents, 304 amb text, 5 per OCR · actes-de-ple 151, planejament-rpuc 40, ordenances-reguladores 25, pressupost 25, calendaris-padrons 21
   portal: la data més recent és 2026-12-13, però 3 de 42 seccions amb data són d'abans del 2019
 - **Palau-saverdera** (17120) · https://seu-e.cat/ca/web/palau-saverdera/govern-obert-i-transparencia
-  294 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  294 documents, 39 amb text, 0 per OCR · planejament-rpuc 39
   portal: cap secció no declara data d'actualització
 - **Palau-solità i Plegamans** (08156) · https://seu-e.cat/ca/web/palau-solitaiplegamans/govern-obert-i-transparencia
-  328 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  328 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Pallaresos** (43100) · https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia
-  326 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  326 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Pallejà** (08157) · https://seu-e.cat/ca/web/palleja/govern-obert-i-transparencia
-  250 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  250 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Palma d'Ebre** (43099) · https://seu-e.cat/ca/web/palmadebre/govern-obert-i-transparencia
-  120 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  120 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Palma de Cervelló** (08905) · https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia
-  221 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  221 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Palol de Revardit** (17123) · https://seu-e.cat/ca/web/palolderevardit/govern-obert-i-transparencia
-  240 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  240 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Pals** (17124) · https://seu-e.cat/ca/web/pals/govern-obert-i-transparencia
-  320 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  320 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Papiol** (08158) · https://seu-e.cat/ca/web/elpapiol/govern-obert-i-transparencia
-  328 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  328 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Pardines** (17125) · https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia
-  520 documents, 247 amb text, 39 per OCR · actes-de-ple 99, convenis-col-laboracio 39, planejament-rpuc 30, pressupost 27, calendaris-padrons 17
+  520 documents, 255 amb text, 39 per OCR · actes-de-ple 99, convenis-col-laboracio 39, planejament-rpuc 38, pressupost 27, calendaris-padrons 17
   portal: la data més recent és 2026-12-13, però 3 de 67 seccions amb data són d'abans del 2019
 - **Parets del Vallès** (08159) · https://seu-e.cat/ca/web/paretsdelvalles/govern-obert-i-transparencia
-  312 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  312 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Parlavà** (17126) · https://seu-e.cat/ca/web/parlava/govern-obert-i-transparencia
-  222 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  222 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Passanant i Belltall** (43101) · https://seu-e.cat/ca/web/passanantibelltall/govern-obert-i-transparencia
-  505 documents, 282 amb text, 7 per OCR · actes-de-ple 113, planejament-rpuc 30, pressupost 11, convenis-col-laboracio 7, calendaris-padrons 6
+  505 documents, 292 amb text, 7 per OCR · actes-de-ple 113, planejament-rpuc 40, pressupost 11, convenis-col-laboracio 7, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 14 de 43 seccions amb data són d'abans del 2019
 - **Pau** (17128) · https://seu-e.cat/ca/web/pau/govern-obert-i-transparencia
-  287 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  287 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Paüls** (43102) · https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia
-  135 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  135 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Pedret i Marzà** (17129) · https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia
-  567 documents, 364 amb text, 2 per OCR · actes-de-ple 125, planejament-rpuc 30, pressupost 26, ordenances-reguladores 16, calendaris-padrons 11
+  567 documents, 374 amb text, 2 per OCR · actes-de-ple 125, planejament-rpuc 40, pressupost 26, ordenances-reguladores 16, calendaris-padrons 11
   portal: la data més recent és 2026-12-13, però 1 de 47 seccions amb data són d'abans del 2019
 - **Penelles** (25164) · https://seu-e.cat/ca/web/penelles/govern-obert-i-transparencia
-  88 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  88 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Pera** (17130) · https://seu-e.cat/ca/web/lapera/govern-obert-i-transparencia
-  492 documents, 268 amb text, 16 per OCR, **1 pàgines pendents** · actes-de-ple 144, planejament-rpuc 29, pressupost 26, calendaris-padrons 24, ordenances-reguladores 14
+  492 documents, 278 amb text, 16 per OCR, **1 pàgines pendents** · actes-de-ple 144, planejament-rpuc 39, pressupost 26, calendaris-padrons 24, ordenances-reguladores 14
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Perafita** (08160) · https://seu-e.cat/ca/web/perafita/govern-obert-i-transparencia
   161 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Perafort** (43103) · https://seu-e.cat/ca/web/perafort/govern-obert-i-transparencia
-  301 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  301 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Peralada** (17132) · https://seu-e.cat/ca/web/peralada/govern-obert-i-transparencia
-  363 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  363 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Peramola** (25165) · https://seu-e.cat/ca/web/peramola/govern-obert-i-transparencia
-  416 documents, 252 amb text, 20 per OCR, **9 pàgines pendents** · actes-de-ple 151, planejament-rpuc 30, convenis-col-laboracio 24, pressupost 17, calendaris-padrons 13
+  416 documents, 270 amb text, 20 per OCR, **9 pàgines pendents** · actes-de-ple 151, planejament-rpuc 48, convenis-col-laboracio 24, pressupost 17, calendaris-padrons 13
   portal: la data més recent és 2026-12-13, però 7 de 37 seccions amb data són d'abans del 2019
 - **Perelló** (43104) · https://seu-e.cat/ca/web/elperello/govern-obert-i-transparencia
-  231 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  231 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Piera** (08161) · https://seu-e.cat/ca/web/piera/govern-obert-i-transparencia
-  344 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  344 documents, 59 amb text, 0 per OCR · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Piles** (43105) · https://seu-e.cat/ca/web/lespiles/govern-obert-i-transparencia
-  421 documents, 219 amb text, 10 per OCR, **9 pàgines pendents** · actes-de-ple 114, planejament-rpuc 30, pressupost 11, ordenances-reguladores 7, calendaris-padrons 6
+  421 documents, 225 amb text, 10 per OCR, **9 pàgines pendents** · actes-de-ple 114, planejament-rpuc 36, pressupost 11, ordenances-reguladores 7, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 6 de 63 seccions amb data són d'abans del 2019
 - **Pineda de Mar** (08163) · https://seu-e.cat/ca/web/pinedademar/govern-obert-i-transparencia
-  303 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  303 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Pinell de Brai** (43106) · https://seu-e.cat/ca/web/pinelldebrai/govern-obert-i-transparencia
-  195 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  195 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Pinell de Solsonès** (25166) · https://seu-e.cat/ca/web/pinelldesolsones/govern-obert-i-transparencia
-  356 documents, 257 amb text, 12 per OCR · actes-de-ple 165, planejament-rpuc 51, pressupost 17, calendaris-padrons 9, convenis-col-laboracio 7
+  356 documents, 260 amb text, 12 per OCR · actes-de-ple 165, planejament-rpuc 54, pressupost 17, calendaris-padrons 9, convenis-col-laboracio 7
   portal: la data més recent és 2026-12-13, però 3 de 34 seccions amb data són d'abans del 2019
 - **Pinós** (25167) · https://seu-e.cat/ca/web/pinos/govern-obert-i-transparencia
-  555 documents, 239 amb text, 9 per OCR · actes-de-ple 146, planejament-rpuc 51, pressupost 18, convenis-col-laboracio 11, calendaris-padrons 9
+  555 documents, 245 amb text, 9 per OCR · actes-de-ple 146, planejament-rpuc 57, pressupost 18, convenis-col-laboracio 11, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 2 de 32 seccions amb data són d'abans del 2019
 - **Pira** (43107) · https://seu-e.cat/ca/web/pira/govern-obert-i-transparencia
-  174 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  174 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Pla de Santa Maria** (43108) · https://seu-e.cat/ca/web/pladesantamaria/govern-obert-i-transparencia
-  170 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  170 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Pla del Penedès** (08164) · https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia
-  225 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  225 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Planes d'Hostoles** (17133) · https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia
-  204 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  833 documents, 622 amb text, 16 per OCR · calendaris-padrons 177, pressupost 120, actes-de-ple 115, ordenances-reguladores 83, convenis-col-laboracio 48
   portal: cap secció no declara data d'actualització
 - **Planoles** (17134) · https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia
-  640 documents, 331 amb text, 16 per OCR · actes-de-ple 165, convenis-col-laboracio 40, planejament-rpuc 30, pressupost 26, ordenances-reguladores 24
+  640 documents, 339 amb text, 16 per OCR · actes-de-ple 165, convenis-col-laboracio 40, planejament-rpuc 38, pressupost 26, ordenances-reguladores 24
   portal: la data més recent és 2026-12-13, però 3 de 44 seccions amb data són d'abans del 2019
 - **Plans de Sió** (25911) · https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia
-  256 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  256 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Poal** (25168) · https://seu-e.cat/ca/web/elpoal/govern-obert-i-transparencia
-  85 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  85 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Pobla de Cérvoles** (25169) · https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia
-  225 documents, 165 amb text, 3 per OCR · actes-de-ple 88, planejament-rpuc 30, pressupost 18, calendaris-padrons 13, ordenances-reguladores 13
+  225 documents, 171 amb text, 3 per OCR · actes-de-ple 88, planejament-rpuc 36, pressupost 18, calendaris-padrons 13, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Pobla de Claramunt** (08165) · https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia
-  416 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  416 documents, 66 amb text, 0 per OCR · planejament-rpuc 66
   portal: cap secció no declara data d'actualització
 - **Pobla de Lillet** (08166) · https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia
-  220 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  806 documents, 632 amb text, 50 per OCR, **3162 pàgines pendents** · pressupost 144, actes-de-ple 92, convocatories-personal 77, ordenances-reguladores 74, resultats-personal 64
   portal: cap secció no declara data d'actualització
 - **Pobla de Mafumet** (43109) · https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia
-  165 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  165 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Pobla de Massaluca** (43110) · https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia
-  136 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  136 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Pobla de Montornès** (43111) · https://seu-e.cat/ca/web/poblademontornes/govern-obert-i-transparencia
-  393 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  393 documents, 33 amb text, 0 per OCR · planejament-rpuc 33
   portal: cap secció no declara data d'actualització
 - **Pobla de Segur** (25171) · https://seu-e.cat/ca/web/lapobladesegur/govern-obert-i-transparencia
-  166 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  166 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Poboleda** (43112) · https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia
-  434 documents, 274 amb text, 10 per OCR · actes-de-ple 105, planejament-rpuc 30, pressupost 10, calendaris-padrons 6, convenis-col-laboracio 5
+  434 documents, 278 amb text, 10 per OCR · actes-de-ple 105, planejament-rpuc 34, pressupost 10, calendaris-padrons 6, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 0 de 68 seccions amb data són d'abans del 2019
 - **Polinyà** (08167) · https://seu-e.cat/ca/web/polinya/govern-obert-i-transparencia
-  193 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  193 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Pont d'Armentera** (43113) · https://seu-e.cat/ca/web/elpontdarmentera/govern-obert-i-transparencia
-  115 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  115 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Pont de Bar** (25030) · https://seu-e.cat/ca/web/elpontdebar/govern-obert-i-transparencia
-  279 documents, 158 amb text, 24 per OCR · actes-de-ple 74, planejament-rpuc 30, convenis-col-laboracio 24, pressupost 15, calendaris-padrons 9
+  279 documents, 165 amb text, 24 per OCR · actes-de-ple 74, planejament-rpuc 37, convenis-col-laboracio 24, pressupost 15, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 23 de 53 seccions amb data són d'abans del 2019
 - **Pont de Molins** (17135) · https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia
-  291 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  291 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Pont de Suert** (25173) · https://seu-e.cat/ca/web/elpontdesuert/govern-obert-i-transparencia
-  166 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  166 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Pont de Vilomara i Rocafort** (08182) · https://seu-e.cat/ca/web/elpontdevilomarairocafort/govern-obert-i-transparencia
-  432 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  432 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Pontils** (43141) · https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia
-  341 documents, 188 amb text, 7 per OCR, **6 pàgines pendents** · actes-de-ple 108, planejament-rpuc 30, pressupost 10, calendaris-padrons 6, ordenances-reguladores 5
+  341 documents, 192 amb text, 7 per OCR, **6 pàgines pendents** · actes-de-ple 108, planejament-rpuc 34, pressupost 10, calendaris-padrons 6, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 4 de 61 seccions amb data són d'abans del 2019
 - **Pontons** (08168) · https://seu-e.cat/ca/web/pontons/govern-obert-i-transparencia
-  325 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  325 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Pontós** (17136) · https://seu-e.cat/ca/web/pontos/govern-obert-i-transparencia
-  234 documents, 74 amb text, 0 per OCR · planejament-rpuc 30, calendaris-padrons 17, ordenances-reguladores 16, actes-de-ple 11
+  234 documents, 88 amb text, 0 per OCR · planejament-rpuc 44, calendaris-padrons 17, ordenances-reguladores 16, actes-de-ple 11
   portal: cap secció no declara data d'actualització
 - **Ponts** (25172) · https://seu-e.cat/ca/web/ponts/govern-obert-i-transparencia
-  177 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  177 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Porqueres** (17137) · https://seu-e.cat/ca/web/porqueres/govern-obert-i-transparencia
-  319 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  319 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Porrera** (43114) · https://seu-e.cat/ca/web/porrera/govern-obert-i-transparencia
-  115 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  115 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Port de la Selva** (17140) · https://seu-e.cat/ca/web/elportdelaselva/govern-obert-i-transparencia
-  454 documents, 165 amb text, 0 per OCR · actes-de-ple 137, planejament-rpuc 28
+  1224 documents, 837 amb text, 9 per OCR · pressupost 253, ordenances-reguladores 143, actes-de-ple 137, convocatories-personal 121, calendaris-padrons 60
   portal: cap secció no declara data d'actualització
 - **Portbou** (17138) · https://seu-e.cat/ca/web/portbou/govern-obert-i-transparencia
-  250 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  250 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Portella** (25174) · https://seu-e.cat/ca/web/laportella/govern-obert-i-transparencia
-  104 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  104 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Pradell de la Teixeta** (43115) · https://seu-e.cat/ca/web/pradelldelateixeta/govern-obert-i-transparencia
-  357 documents, 222 amb text, 3 per OCR, **4 pàgines pendents** · actes-de-ple 161, planejament-rpuc 30, pressupost 8, calendaris-padrons 6, ordenances-reguladores 6
+  357 documents, 230 amb text, 3 per OCR, **4 pàgines pendents** · actes-de-ple 161, planejament-rpuc 38, pressupost 8, calendaris-padrons 6, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 3 de 53 seccions amb data són d'abans del 2019
 - **Prades** (43116) · https://seu-e.cat/ca/web/prades/govern-obert-i-transparencia
-  196 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  196 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Prat de Comte** (43117) · https://seu-e.cat/ca/web/pratdecomte/govern-obert-i-transparencia
-  162 documents, 41 amb text, 1 per OCR, **1 pàgines pendents** · planejament-rpuc 30
+  162 documents, 52 amb text, 1 per OCR, **1 pàgines pendents** · planejament-rpuc 41
   portal: la data més recent és 2026-12-13, però 7 de 67 seccions amb data són d'abans del 2019
 - **Prat de Llobregat** (08169) · https://seu-e.cat/ca/web/elpratdellobregat/govern-obert-i-transparencia
-  738 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  738 documents, 145 amb text, 0 per OCR · planejament-rpuc 145
   portal: cap secció no declara data d'actualització
 - **Pratdip** (43118) · https://seu-e.cat/ca/web/pratdip/govern-obert-i-transparencia
-  169 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  169 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Prats de Lluçanès** (08171) · https://seu-e.cat/ca/web/pratsdellucanes/govern-obert-i-transparencia
   108 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
@@ -3246,43 +3681,43 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   699 documents, 504 amb text, 3 per OCR, **3164 pàgines pendents** · pressupost 134, actes-de-ple 86, calendaris-padrons 65, ordenances-reguladores 51, planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 1 de 95 seccions amb data són d'abans del 2019
 - **Prats i Sansor** (25175) · https://seu-e.cat/ca/web/pratsisansor/govern-obert-i-transparencia
-  1005 documents, 210 amb text, 25 per OCR · actes-de-ple 69, planejament-rpuc 28, pressupost 18, calendaris-padrons 14, ordenances-reguladores 10
+  1005 documents, 231 amb text, 25 per OCR · actes-de-ple 69, planejament-rpuc 49, pressupost 18, calendaris-padrons 14, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 9 de 44 seccions amb data són d'abans del 2019
 - **Preixana** (25176) · https://seu-e.cat/ca/web/preixana/govern-obert-i-transparencia
-  115 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  115 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Preixens** (25177) · https://seu-e.cat/ca/web/preixens/govern-obert-i-transparencia
-  93 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  93 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Premià de Dalt** (08230) · https://seu-e.cat/ca/web/premiadedalt/govern-obert-i-transparencia
-  220 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  220 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Premià de Mar** (08172) · https://seu-e.cat/ca/web/premiademar/govern-obert-i-transparencia
-  312 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  312 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Preses** (17139) · https://seu-e.cat/ca/web/lespreses/govern-obert-i-transparencia
-  165 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  439 documents, 316 amb text, 0 per OCR · actes-de-ple 135, calendaris-padrons 126, planejament-rpuc 42, ordenances-fiscals 9, estatuts 4
   portal: cap secció no declara data d'actualització
 - **Prullans** (25179) · https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia
-  740 documents, 189 amb text, 26 per OCR · actes-de-ple 100, planejament-rpuc 30, pressupost 17, calendaris-padrons 15, ordenances-reguladores 11
+  740 documents, 205 amb text, 26 per OCR · actes-de-ple 100, planejament-rpuc 46, pressupost 17, calendaris-padrons 15, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 13 de 53 seccions amb data són d'abans del 2019
 - **Puig-reig** (08175) · https://seu-e.cat/ca/web/puig-reig/govern-obert-i-transparencia
-  272 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  272 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Puigcerdà** (17141) · https://puigcerda.eadministracio.cat/
-  311 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  311 documents, 67 amb text, 0 per OCR · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Puigdàlber** (08174) · https://seu-e.cat/ca/web/puigdalber/govern-obert-i-transparencia
-  197 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  197 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Puiggròs** (25180) · https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia
-  241 documents, 159 amb text, 33 per OCR · actes-de-ple 88, planejament-rpuc 30, pressupost 17, calendaris-padrons 16, ordenances-reguladores 7
+  241 documents, 165 amb text, 33 per OCR · actes-de-ple 88, planejament-rpuc 36, pressupost 17, calendaris-padrons 16, ordenances-reguladores 7
   portal: la data més recent és 2026-12-13, però 9 de 40 seccions amb data són d'abans del 2019
 - **Puigpelat** (43119) · https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia
-  174 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  174 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Puigverd d'Agramunt** (25181) · https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia
-  164 documents, 88 amb text, 3 per OCR · planejament-rpuc 30, actes-de-ple 21, pressupost 17, calendaris-padrons 11, ordenances-reguladores 4
+  164 documents, 94 amb text, 3 per OCR · planejament-rpuc 36, actes-de-ple 21, pressupost 17, calendaris-padrons 11, ordenances-reguladores 4
   portal: la data més recent és 2026-12-13, però 2 de 35 seccions amb data són d'abans del 2019
 - **Puigverd de Lleida** (25182) · https://seu-e.cat/ca/web/puigverddelleida/govern-obert-i-transparencia
   97 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
@@ -3294,400 +3729,400 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   243 documents, 175 amb text, 14 per OCR, **3081 pàgines pendents** · planejament-rpuc 51, convenis-col-laboracio 26, ordenances-reguladores 25, pressupost 23, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 80 seccions amb data són d'abans del 2019
 - **Quart** (17142) · https://seu-e.cat/ca/web/quart/govern-obert-i-transparencia
-  172 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  172 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Queralbs** (17043) · https://seu-e.cat/ca/web/queralbs/govern-obert-i-transparencia
-  510 documents, 223 amb text, 12 per OCR · actes-de-ple 83, convenis-col-laboracio 40, planejament-rpuc 30, pressupost 25, ordenances-reguladores 23
+  510 documents, 231 amb text, 12 per OCR · actes-de-ple 83, convenis-col-laboracio 40, planejament-rpuc 38, pressupost 25, ordenances-reguladores 23
   portal: la data més recent és 2026-12-13, però 1 de 36 seccions amb data són d'abans del 2019
 - **Querol** (43120) · https://seu-e.cat/ca/web/querol/govern-obert-i-transparencia
-  125 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  125 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Rabós** (17143) · https://seu-e.cat/ca/web/rabos/govern-obert-i-transparencia
-  229 documents, 101 amb text, 0 per OCR · planejament-rpuc 30, pressupost 25, ordenances-reguladores 24, calendaris-padrons 20, convenis-col-laboracio 2
+  229 documents, 111 amb text, 0 per OCR · planejament-rpuc 40, pressupost 25, ordenances-reguladores 24, calendaris-padrons 20, convenis-col-laboracio 2
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Rajadell** (08178) · https://seu-e.cat/ca/web/rajadell/govern-obert-i-transparencia
   244 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Ràpita** (43136) · https://seu-e.cat/ca/web/larapita/govern-obert-i-transparencia
-  338 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  338 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Rasquera** (43121) · https://seu-e.cat/ca/web/rasquera/govern-obert-i-transparencia
-  113 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  113 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Regencós** (17144) · https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia
-  414 documents, 253 amb text, 6 per OCR · actes-de-ple 130, planejament-rpuc 30, pressupost 25, calendaris-padrons 21, ordenances-reguladores 18
+  414 documents, 263 amb text, 6 per OCR · actes-de-ple 130, planejament-rpuc 40, pressupost 25, calendaris-padrons 21, ordenances-reguladores 18
   portal: la data més recent és 2026-12-13, però 2 de 41 seccions amb data són d'abans del 2019
 - **Rellinars** (08179) · https://seu-e.cat/ca/web/rellinars/govern-obert-i-transparencia
-  175 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  175 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Renau** (43122) · https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia
-  396 documents, 240 amb text, 2 per OCR, **2 pàgines pendents** · actes-de-ple 139, planejament-rpuc 30, pressupost 11, calendaris-padrons 8, convenis-col-laboracio 5
+  396 documents, 244 amb text, 2 per OCR, **2 pàgines pendents** · actes-de-ple 139, planejament-rpuc 34, pressupost 11, calendaris-padrons 8, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 1 de 80 seccions amb data són d'abans del 2019
 - **Reus** (43123) · https://seu-e.cat/ca/web/reus/govern-obert-i-transparencia
-  314 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  314 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Rialp** (25183) · https://seu-e.cat/ca/web/rialp/govern-obert-i-transparencia
-  188 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  188 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Riba** (43124) · https://seu-e.cat/ca/web/lariba/govern-obert-i-transparencia
-  131 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  131 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Riba-roja d'Ebre** (43125) · https://seu-e.cat/ca/web/riba-rojadebre/govern-obert-i-transparencia
-  180 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  180 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Ribera d'Ondara** (25905) · https://seu-e.cat/ca/web/riberadondara/govern-obert-i-transparencia
-  204 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  204 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Ribera d'Urgellet** (25185) · https://seu-e.cat/ca/web/riberadurgellet/govern-obert-i-transparencia
-  201 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  201 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Ribes de Freser** (17145) · https://seu-e.cat/ca/web/ribesdefreser/govern-obert-i-transparencia
-  355 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  355 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Riells i Viabrea** (17146) · https://seu-e.cat/ca/web/riellsiviabrea/govern-obert-i-transparencia
-  453 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  453 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Riera de Gaià** (43126) · https://seu-e.cat/ca/web/rieradegaia/govern-obert-i-transparencia
-  167 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  167 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Riner** (25186) · https://seu-e.cat/ca/web/riner/govern-obert-i-transparencia
   366 documents, 220 amb text, 17 per OCR · actes-de-ple 114, planejament-rpuc 51, pressupost 15, calendaris-padrons 14, convenis-col-laboracio 13
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Ripoll** (17147) · https://seu-e.cat/ca/web/ripoll/govern-obert-i-transparencia
-  245 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  245 documents, 89 amb text, 0 per OCR · planejament-rpuc 89
   portal: cap secció no declara data d'actualització
 - **Ripollet** (08180) · https://seu-e.cat/ca/web/ripollet/govern-obert-i-transparencia
-  229 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  229 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Riu de Cerdanya** (25913) · https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia
-  625 documents, 111 amb text, 3 per OCR · actes-de-ple 45, planejament-rpuc 30, pressupost 16, calendaris-padrons 10, ordenances-reguladores 6
+  625 documents, 127 amb text, 3 per OCR · planejament-rpuc 46, actes-de-ple 45, pressupost 16, calendaris-padrons 10, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 12 de 42 seccions amb data són d'abans del 2019
 - **Riudarenes** (17148) · https://seu-e.cat/ca/web/riudarenes/govern-obert-i-transparencia
-  332 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  332 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Riudaura** (17149) · https://seu-e.cat/ca/web/riudaura/govern-obert-i-transparencia
-  159 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  159 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Riudecanyes** (43127) · https://seu-e.cat/ca/web/riudecanyes/govern-obert-i-transparencia
-  145 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  145 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Riudecols** (43128) · https://seu-e.cat/ca/web/riudecols/govern-obert-i-transparencia
-  141 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  141 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Riudellots de la Selva** (17150) · https://seu-e.cat/ca/web/riudellotsdelaselva/govern-obert-i-transparencia
-  292 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  292 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Riudoms** (43129) · https://seu-e.cat/ca/web/riudoms/govern-obert-i-transparencia
-  183 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  183 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Riumors** (17151) · https://seu-e.cat/ca/web/riumors/govern-obert-i-transparencia
-  239 documents, 107 amb text, 1 per OCR · planejament-rpuc 30, pressupost 23, calendaris-padrons 18, ordenances-reguladores 15, actes-de-ple 14
+  239 documents, 117 amb text, 1 per OCR · planejament-rpuc 40, pressupost 23, calendaris-padrons 18, ordenances-reguladores 15, actes-de-ple 14
   portal: la data més recent és 2026-12-13, però 2 de 33 seccions amb data són d'abans del 2019
 - **Roca del Vallès** (08181) · https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia
-  335 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  335 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Rocafort de Queralt** (43130) · https://seu-e.cat/ca/web/rocafortdequeralt/govern-obert-i-transparencia
-  349 documents, 201 amb text, 3 per OCR, **40 pàgines pendents** · actes-de-ple 119, planejament-rpuc 30, calendaris-padrons 11, pressupost 9, ordenances-reguladores 8
+  349 documents, 209 amb text, 3 per OCR, **40 pàgines pendents** · actes-de-ple 119, planejament-rpuc 38, calendaris-padrons 11, pressupost 9, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 5 de 52 seccions amb data són d'abans del 2019
 - **Roda de Berà** (43131) · https://seu-e.cat/ca/web/rodadebera/govern-obert-i-transparencia
-  233 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  233 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Roda de Ter** (08183) · https://seu-e.cat/ca/web/rodadeter/govern-obert-i-transparencia
   136 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Rodonyà** (43132) · https://seu-e.cat/ca/web/rodonya/govern-obert-i-transparencia
-  132 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  132 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Roquetes** (43133) · https://seu-e.cat/ca/web/roquetes/govern-obert-i-transparencia
-  154 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  154 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Roses** (17152) · https://seu-e.cat/ca/web/roses/govern-obert-i-transparencia
-  467 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  467 documents, 110 amb text, 0 per OCR · planejament-rpuc 110
   portal: cap secció no declara data d'actualització
 - **Rosselló** (25189) · https://seu-e.cat/ca/web/rossello/govern-obert-i-transparencia
-  207 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  207 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Rourell** (43134) · https://seu-e.cat/ca/web/elrourell/govern-obert-i-transparencia
-  168 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  168 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Rubí** (08184) · https://seu-e.cat/ca/web/rubi/govern-obert-i-transparencia
-  194 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  194 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Rubió** (08185) · https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia
-  559 documents, 284 amb text, 49 per OCR, **2816 pàgines pendents** · actes-de-ple 138, planejament-rpuc 49, pressupost 25, calendaris-padrons 22, ordenances-reguladores 19
+  559 documents, 290 amb text, 49 per OCR, **2816 pàgines pendents** · actes-de-ple 138, planejament-rpuc 55, pressupost 25, calendaris-padrons 22, ordenances-reguladores 19
   portal: la data més recent és 2026-12-13, però 1 de 98 seccions amb data són d'abans del 2019
 - **Rupià** (17153) · https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia
-  379 documents, 215 amb text, 33 per OCR · actes-de-ple 88, ordenances-reguladores 41, planejament-rpuc 30, pressupost 25, calendaris-padrons 16
+  379 documents, 225 amb text, 33 per OCR · actes-de-ple 88, ordenances-reguladores 41, planejament-rpuc 40, pressupost 25, calendaris-padrons 16
   portal: la data més recent és 2026-12-13, però 8 de 38 seccions amb data són d'abans del 2019
 - **Rupit i Pruit** (08901) · https://seu-e.cat/ca/web/rupitipruit/govern-obert-i-transparencia
   94 documents, 52 amb text, 0 per OCR · planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 4 de 72 seccions amb data són d'abans del 2019
 - **Sabadell** (08187) · https://seu-e.cat/ca/web/sabadell/govern-obert-i-transparencia
-  347 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  347 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
   portal: cap secció no declara data d'actualització
 - **Sagàs** (08188) · https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia
-  187 documents, 157 amb text, 15 per OCR, **3091 pàgines pendents** · planejament-rpuc 51, convenis-col-laboracio 27, pressupost 25, calendaris-padrons 22, convocatories-personal 9
+  187 documents, 160 amb text, 15 per OCR, **3091 pàgines pendents** · planejament-rpuc 54, convenis-col-laboracio 27, pressupost 25, calendaris-padrons 22, convocatories-personal 9
   portal: la data més recent és 2026-12-13, però 1 de 90 seccions amb data són d'abans del 2019
 - **Salàs de Pallars** (25190) · https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia
-  115 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  115 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Saldes** (08190) · https://seu-e.cat/ca/web/saldes/govern-obert-i-transparencia
   214 documents, 129 amb text, 0 per OCR · actes-de-ple 79, planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Sales de Llierca** (17154) · https://seu-e.cat/ca/web/salesdellierca/govern-obert-i-transparencia
-  221 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  221 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Sallent** (08191) · https://seu-e.cat/ca/web/sallent/govern-obert-i-transparencia
-  536 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  536 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Salomó** (43135) · https://seu-e.cat/ca/web/salomo/govern-obert-i-transparencia
-  147 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  147 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Salou** (43905) · https://seu-e.cat/ca/web/salou/govern-obert-i-transparencia
-  432 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  432 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Salt** (17155) · https://seu-e.cat/ca/web/salt/govern-obert-i-transparencia
-  240 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  240 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sanaüja** (25191) · https://seu-e.cat/ca/web/sanauja/govern-obert-i-transparencia
-  100 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  100 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Adrià de Besòs** (08194) · https://seu-e.cat/ca/web/santadriadebesos/govern-obert-i-transparencia
-  541 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  541 documents, 91 amb text, 0 per OCR · planejament-rpuc 91
   portal: cap secció no declara data d'actualització
 - **Sant Agustí de Lluçanès** (08195) · https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
-  381 documents, 314 amb text, 61 per OCR, **2932 pàgines pendents** · actes-de-ple 121, planejament-rpuc 51, ordenances-reguladores 41, convenis-col-laboracio 37, pressupost 25
+  381 documents, 317 amb text, 61 per OCR, **2932 pàgines pendents** · actes-de-ple 121, planejament-rpuc 54, ordenances-reguladores 41, convenis-col-laboracio 37, pressupost 25
   portal: la data més recent és 2026-12-13, però 1 de 101 seccions amb data són d'abans del 2019
 - **Sant Andreu de la Barca** (08196) · https://seu-e.cat/ca/web/santandreudelabarca/govern-obert-i-transparencia
-  358 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  358 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Sant Andreu de Llavaneres** (08197) · https://seu-e.cat/ca/web/santandreudellavaneres/govern-obert-i-transparencia
-  315 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  315 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Andreu Salou** (17157) · https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia
-  382 documents, 255 amb text, 22 per OCR · actes-de-ple 111, planejament-rpuc 30, pressupost 28, calendaris-padrons 17, ordenances-reguladores 13
+  382 documents, 266 amb text, 22 per OCR · actes-de-ple 111, planejament-rpuc 41, pressupost 28, calendaris-padrons 17, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 0 de 93 seccions amb data són d'abans del 2019
 - **Sant Aniol de Finestres** (17183) · https://seu-e.cat/ca/web/santanioldefinestres/govern-obert-i-transparencia
-  214 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  214 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Sant Antoni de Vilamajor** (08198) · https://seu-e.cat/ca/web/santantonidevilamajor/govern-obert-i-transparencia
-  220 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  220 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Sant Bartomeu del Grau** (08199) · https://seu-e.cat/ca/web/santbartomeudelgrau/govern-obert-i-transparencia
   191 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Boi de Llobregat** (08200) · https://seu-e.cat/ca/web/santboidellobregat/govern-obert-i-transparencia
-  774 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  774 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Sant Boi de Lluçanès** (08201) · https://seu-e.cat/ca/web/santboidellucanes/govern-obert-i-transparencia
   218 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Sant Cebrià de Vallalta** (08203) · https://seu-e.cat/ca/web/stcebria/govern-obert-i-transparencia
-  194 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  194 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Sant Celoni** (08202) · https://seu-e.cat/ca/web/santceloni/govern-obert-i-transparencia
-  297 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  297 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Sant Climent de Llobregat** (08204) · https://seu-e.cat/ca/web/santclimentdellobregat/govern-obert-i-transparencia
-  250 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  250 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Climent Sescebes** (17158) · https://seu-e.cat/ca/web/santclimentsescebes/govern-obert-i-transparencia
-  195 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  195 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Sant Cugat del Vallès** (08205) · https://seu-e.cat/ca/web/santcugatdelvalles/govern-obert-i-transparencia
-  542 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  542 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Cugat Sesgarrigues** (08206) · https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia
-  288 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  288 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Sant Esteve de la Sarga** (25196) · https://seu-e.cat/ca/web/santestevedelasarga/govern-obert-i-transparencia
-  91 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  91 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: la data més recent és 2026-12-13, però 2 de 28 seccions amb data són d'abans del 2019
 - **Sant Esteve de Palautordera** (08207) · https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transparencia
-  749 documents, 496 amb text, 10 per OCR, **30 pàgines pendents** · actes-de-ple 129, convocatories-personal 103, convocatories-subvencions 46, convenis-col-laboracio 34, ordenances-reguladores 30
+  763 documents, 528 amb text, 10 per OCR, **30 pàgines pendents** · actes-de-ple 129, convocatories-personal 103, convocatories-subvencions 46, planejament-rpuc 46, convenis-col-laboracio 34
   portal: la data més recent és 2026-12-13, però 1 de 56 seccions amb data són d'abans del 2019
 - **Sant Esteve Sesrovires** (08208) · https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia
-  611 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  611 documents, 65 amb text, 0 per OCR · planejament-rpuc 65
   portal: cap secció no declara data d'actualització
 - **Sant Feliu de Buixalleu** (17159) · https://seu-e.cat/ca/web/santfeliudebuixalleu/govern-obert-i-transparencia
-  287 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  287 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Feliu de Codines** (08210) · https://seu-e.cat/ca/web/santfeliudecodines/govern-obert-i-transparencia
-  199 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  199 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Sant Feliu de Guíxols** (17160) · https://seu-e.cat/ca/web/santfeliudeguixols/govern-obert-i-transparencia
-  463 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  463 documents, 106 amb text, 0 per OCR · planejament-rpuc 106
   portal: cap secció no declara data d'actualització
 - **Sant Feliu de Llobregat** (08211) · https://seu-e.cat/ca/web/sant-feliu-de-llobregat/govern-obert-i-transparencia
-  302 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  302 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Feliu de Pallerols** (17161) · https://seu-e.cat/ca/web/santfeliudepallerols/govern-obert-i-transparencia
-  194 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  194 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Sant Feliu Sasserra** (08212) · https://seu-e.cat/ca/web/santfeliusasserra/govern-obert-i-transparencia
   119 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Ferriol** (17162) · https://seu-e.cat/ca/web/santferriol/govern-obert-i-transparencia
-  381 documents, 195 amb text, 20 per OCR · actes-de-ple 69, planejament-rpuc 30, pressupost 26, convenis-col-laboracio 25, calendaris-padrons 19
+  381 documents, 209 amb text, 20 per OCR · actes-de-ple 69, planejament-rpuc 44, pressupost 26, convenis-col-laboracio 25, calendaris-padrons 19
   portal: la data més recent és 2026-12-13, però 1 de 38 seccions amb data són d'abans del 2019
 - **Sant Fost de Campsentelles** (08209) · https://seu-e.cat/ca/web/santfostdecampsentelles/govern-obert-i-transparencia
-  259 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  259 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Sant Fruitós de Bages** (08213) · https://seu-e.cat/ca/web/santfruitosdebages/govern-obert-i-transparencia
-  483 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  483 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Sant Gregori** (17163) · https://seu-e.cat/ca/web/santgregori/govern-obert-i-transparencia
-  308 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  308 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Guim de Freixenet** (25192) · https://seu-e.cat/ca/web/santguimdefreixenet/govern-obert-i-transparencia
-  115 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  115 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Sant Guim de la Plana** (25197) · https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia
-  356 documents, 135 amb text, 12 per OCR · actes-de-ple 54, planejament-rpuc 30, pressupost 17, convocatories-personal 13, calendaris-padrons 9
+  356 documents, 142 amb text, 12 per OCR · actes-de-ple 54, planejament-rpuc 37, pressupost 17, convocatories-personal 13, calendaris-padrons 9
   portal: la data més recent és 2026-12-13, però 8 de 42 seccions amb data són d'abans del 2019
 - **Sant Hilari Sacalm** (17164) · https://seu-e.cat/ca/web/santhilarisacalm/govern-obert-i-transparencia
-  252 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  252 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Hipòlit de Voltregà** (08215) · https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia
   206 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Iscle de Vallalta** (08193) · https://seu-e.cat/ca/web/santiscledevallalta/govern-obert-i-transparencia
-  297 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  297 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Sant Jaume d'Enveja** (43902) · https://seu-e.cat/ca/web/santjaumedenveja/govern-obert-i-transparencia
-  275 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  275 documents, 43 amb text, 0 per OCR · planejament-rpuc 43
   portal: cap secció no declara data d'actualització
 - **Sant Jaume de Frontanyà** (08216) · https://seu-e.cat/ca/web/santjaumedefrontanya/govern-obert-i-transparencia
   226 documents, 194 amb text, 11 per OCR, **3085 pàgines pendents** · actes-de-ple 58, planejament-rpuc 51, pressupost 25, calendaris-padrons 23, convenis-col-laboracio 17
   portal: la data més recent és 2026-12-13, però 10 de 84 seccions amb data són d'abans del 2019
 - **Sant Jaume de Llierca** (17165) · https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia
-  209 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  209 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Sant Jaume dels Domenys** (43137) · https://seu-e.cat/ca/web/santjaumedelsdomenys/govern-obert-i-transparencia
-  184 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  184 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Sant Joan de les Abadesses** (17167) · https://seu-e.cat/ca/web/santjoandelesabadesses/govern-obert-i-transparencia
-  244 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  244 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Joan de Mollet** (17168) · https://seu-e.cat/ca/web/santjoandemollet/govern-obert-i-transparencia
-  141 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  141 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Sant Joan de Vilatorrada** (08218) · https://seu-e.cat/ca/web/santjoandevilatorrada/govern-obert-i-transparencia
-  534 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  534 documents, 100 amb text, 0 per OCR · planejament-rpuc 100
   portal: cap secció no declara data d'actualització
 - **Sant Joan Despí** (08217) · https://seu-e.cat/ca/web/santjoandespi/govern-obert-i-transparencia
-  643 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  643 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Sant Joan les Fonts** (17185) · https://seu-e.cat/ca/web/santjoanlesfonts/govern-obert-i-transparencia
-  242 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  242 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Sant Jordi Desvalls** (17166) · https://seu-e.cat/ca/web/santjordidesvalls/govern-obert-i-transparencia
-  162 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  162 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Sant Julià de Cerdanyola** (08903) · https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparencia
-  521 documents, 344 amb text, 33 per OCR, **3085 pàgines pendents** · actes-de-ple 153, planejament-rpuc 51, convenis-col-laboracio 36, calendaris-padrons 25, pressupost 25
+  521 documents, 352 amb text, 33 per OCR, **3085 pàgines pendents** · actes-de-ple 153, planejament-rpuc 57, convenis-col-laboracio 36, calendaris-padrons 25, pressupost 25
   portal: la data més recent és 2026-12-13, però 1 de 88 seccions amb data són d'abans del 2019
 - **Sant Julià de Ramis** (17169) · https://seu-e.cat/ca/web/santjuliaderamis/govern-obert-i-transparencia
-  276 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  276 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Julià de Vilatorta** (08220) · https://seu-e.cat/ca/web/santjuliadevilatorta/govern-obert-i-transparencia
   188 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Sant Julià del Llor i Bonmatí** (17903) · https://seu-e.cat/ca/web/santjuliadellloribonmati/govern-obert-i-transparencia
-  238 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  238 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Just Desvern** (08221) · https://seu-e.cat/ca/web/santjustdesvern/govern-obert-i-transparencia
-  309 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  309 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Llorenç d'Hortons** (08222) · https://seu-e.cat/ca/web/santllorencdhortons/govern-obert-i-transparencia
-  332 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  332 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Llorenç de la Muga** (17171) · https://seu-e.cat/ca/web/santllorencdelamuga/govern-obert-i-transparencia
-  815 documents, 629 amb text, 13 per OCR · actes-de-ple 171, planejament-rpuc 30, pressupost 25, calendaris-padrons 18, convocatories-personal 16
+  815 documents, 639 amb text, 13 per OCR · actes-de-ple 171, planejament-rpuc 40, pressupost 25, calendaris-padrons 18, convocatories-personal 16
   portal: la data més recent és 2026-12-13, però 2 de 39 seccions amb data són d'abans del 2019
 - **Sant Llorenç de Morunys** (25193) · https://seu-e.cat/ca/web/santllorencdemorunys/govern-obert-i-transparencia
   135 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Sant Llorenç Savall** (08223) · https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia
-  228 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  228 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Martí d'Albars** (08225) · https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia
-  142 documents, 69 amb text, 0 per OCR · planejament-rpuc 51
+  142 documents, 72 amb text, 0 per OCR · planejament-rpuc 54
   portal: la data més recent és 2026-12-13, però 1 de 97 seccions amb data són d'abans del 2019
 - **Sant Martí de Centelles** (08224) · https://seu-e.cat/ca/web/santmartidecentelles/govern-obert-i-transparencia
   165 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Martí de Llémena** (17172) · https://seu-e.cat/ca/web/santmartidellemena/govern-obert-i-transparencia
-  233 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  233 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Martí de Riucorb** (25902) · https://seu-e.cat/ca/web/santmartideriucorb/govern-obert-i-transparencia
-  89 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  89 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Sant Martí de Tous** (08226) · https://seu-e.cat/ca/web/santmartidetous/govern-obert-i-transparencia
   101 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Martí Sarroca** (08227) · https://seu-e.cat/ca/web/santmartisarroca/govern-obert-i-transparencia
-  334 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  334 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Martí Sesgueioles** (08228) · https://seu-e.cat/ca/web/santmartisesgueioles/govern-obert-i-transparencia
-  79 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  79 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Sant Martí Vell** (17173) · https://seu-e.cat/ca/web/santmartivell/govern-obert-i-transparencia
-  166 documents, 31 amb text, 0 per OCR · planejament-rpuc 30
+  166 documents, 39 amb text, 0 per OCR · planejament-rpuc 38
   portal: la data més recent és 2026-12-13, però 1 de 50 seccions amb data són d'abans del 2019
 - **Sant Mateu de Bages** (08229) · https://seu-e.cat/ca/web/santmateudebages/govern-obert-i-transparencia
-  415 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  415 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Sant Miquel de Campmajor** (17174) · https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia
-  236 documents, 32 amb text, 0 per OCR · planejament-rpuc 30
+  236 documents, 40 amb text, 0 per OCR · planejament-rpuc 38
   portal: la data més recent és 2026-12-13, però 0 de 73 seccions amb data són d'abans del 2019
 - **Sant Miquel de Fluvià** (17175) · https://seu-e.cat/ca/web/santmiqueldefluvia/govern-obert-i-transparencia
-  169 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  169 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Sant Mori** (17176) · https://seu-e.cat/ca/web/santmori/govern-obert-i-transparencia
-  173 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  173 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Sant Pau de Segúries** (17177) · https://seu-e.cat/ca/web/santpaudeseguries/govern-obert-i-transparencia
-  171 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  171 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Ribes** (08231) · https://seu-e.cat/ca/web/santperederibes/govern-obert-i-transparencia
-  341 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  341 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Riudebitlles** (08232) · https://seu-e.cat/ca/web/santperederiudebitlles/govern-obert-i-transparencia
-  205 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  205 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Torelló** (08233) · https://seu-e.cat/ca/web/santperedetorello/govern-obert-i-transparencia
   196 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Vilamajor** (08234) · https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia
-  254 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  254 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Sant Pere Pescador** (17178) · https://seu-e.cat/ca/web/santperepescador/govern-obert-i-transparencia
-  326 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  326 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Pere Sallavinera** (08189) · https://seu-e.cat/ca/web/santperesallavinera/govern-obert-i-transparencia
   441 documents, 349 amb text, 4 per OCR, **3085 pàgines pendents** · actes-de-ple 211, planejament-rpuc 51, pressupost 25, calendaris-padrons 22, convenis-col-laboracio 21
   portal: la data més recent és 2026-12-13, però 0 de 94 seccions amb data són d'abans del 2019
 - **Sant Pol de Mar** (08235) · https://seu-e.cat/ca/web/santpoldemar/govern-obert-i-transparencia
-  263 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  263 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Quintí de Mediona** (08236) · https://seu-e.cat/ca/web/santquintidemediona/govern-obert-i-transparencia
-  256 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  256 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Quirze de Besora** (08237) · https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia
   137 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Quirze del Vallès** (08238) · https://seu-e.cat/ca/web/santquirzedelvalles/govern-obert-i-transparencia
-  169 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  169 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Sant Quirze Safaja** (08239) · https://seu-e.cat/ca/web/santquirzesafaja/govern-obert-i-transparencia
-  159 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  159 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Sant Ramon** (25194) · https://seu-e.cat/ca/web/santramon/govern-obert-i-transparencia
-  128 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  128 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sant Sadurní d'Anoia** (08240) · https://seu-e.cat/ca/web/santsadurnidanoia/govern-obert-i-transparencia
-  435 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  435 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Sant Sadurní d'Osormort** (08241) · https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
   308 documents, 239 amb text, 34 per OCR, **3085 pàgines pendents** · actes-de-ple 98, planejament-rpuc 51, pressupost 25, calendaris-padrons 22, convenis-col-laboracio 12
@@ -3696,37 +4131,37 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   291 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Vicenç de Castellet** (08262) · https://seu-e.cat/ca/web/santvicencdecastellet/govern-obert-i-transparencia
-  507 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  507 documents, 84 amb text, 0 per OCR · planejament-rpuc 84
   portal: cap secció no declara data d'actualització
 - **Sant Vicenç de Montalt** (08264) · https://seu-e.cat/ca/web/santvicencdemontalt/govern-obert-i-transparencia
-  256 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  256 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Vicenç de Torelló** (08265) · https://seu-e.cat/ca/web/santvicencdetorello/govern-obert-i-transparencia
   212 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Sant Vicenç dels Horts** (08263) · https://seu-e.cat/ca/web/santvicencdelshorts/govern-obert-i-transparencia
-  654 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  654 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Santa Bàrbara** (43138) · https://seu-e.cat/ca/web/santabarbara/govern-obert-i-transparencia
-  158 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  158 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Santa Cecília de Voltregà** (08243) · https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparencia
-  366 documents, 293 amb text, 4 per OCR, **3085 pàgines pendents** · actes-de-ple 98, planejament-rpuc 51, pressupost 26, calendaris-padrons 22, ordenances-reguladores 17
+  366 documents, 296 amb text, 4 per OCR, **3085 pàgines pendents** · actes-de-ple 98, planejament-rpuc 54, pressupost 26, calendaris-padrons 22, ordenances-reguladores 17
   portal: la data més recent és 2026-12-13, però 4 de 96 seccions amb data són d'abans del 2019
 - **Santa Coloma de Cervelló** (08244) · https://seu-e.cat/ca/web/santacolomadecervello/govern-obert-i-transparencia
-  677 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  677 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Santa Coloma de Farners** (17180) · https://seu-e.cat/ca/web/santacolomadefarners/govern-obert-i-transparencia
-  202 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  202 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Santa Coloma de Gramenet** (08245) · https://seu-e.cat/ca/web/santacolomadegramenet/govern-obert-i-transparencia
-  355 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  355 documents, 91 amb text, 0 per OCR · planejament-rpuc 91
   portal: cap secció no declara data d'actualització
 - **Santa Coloma de Queralt** (43139) · https://seu-e.cat/ca/web/santacolomadequeralt/govern-obert-i-transparencia
-  171 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  171 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Santa Cristina d'Aro** (17181) · https://seu-e.cat/ca/web/santacristinadaro/govern-obert-i-transparencia
-  299 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  299 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Santa Eugènia de Berga** (08246) · https://seu-e.cat/ca/web/santaeugeniadeberga/govern-obert-i-transparencia
   153 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
@@ -3735,19 +4170,19 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   106 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Santa Eulàlia de Ronçana** (08248) · https://seu-e.cat/ca/web/santaeulaliaderoncana/govern-obert-i-transparencia
-  196 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  196 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Santa Fe del Penedès** (08249) · https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia
-  189 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  189 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Santa Llogaia d'Àlguema** (17182) · https://seu-e.cat/ca/web/santallogaia/govern-obert-i-transparencia
-  272 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  272 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Santa Margarida de Montbui** (08250) · https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparencia
-  456 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  456 documents, 87 amb text, 0 per OCR · planejament-rpuc 87
   portal: cap secció no declara data d'actualització
 - **Santa Margarida i els Monjos** (08251) · https://seu-e.cat/ca/web/santamargaridaielsmonjos/govern-obert-i-transparencia
-  290 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  290 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Santa Maria d'Oló** (08258) · https://seu-e.cat/ca/web/santamariadolo/govern-obert-i-transparencia
   189 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
@@ -3756,172 +4191,172 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   77 documents, 52 amb text, 0 per OCR · planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 1 de 45 seccions amb data són d'abans del 2019
 - **Santa Maria de Martorelles** (08256) · https://seu-e.cat/ca/web/santamariademartorelles/govern-obert-i-transparencia
-  122 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  122 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Santa Maria de Merlès** (08255) · https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia
-  81 documents, 53 amb text, 0 per OCR · planejament-rpuc 51
+  81 documents, 56 amb text, 0 per OCR · planejament-rpuc 54
   portal: la data més recent és 2026-12-13, però 0 de 92 seccions amb data són d'abans del 2019
 - **Santa Maria de Miralles** (08257) · https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia
   374 documents, 290 amb text, 1 per OCR, **3085 pàgines pendents** · actes-de-ple 139, planejament-rpuc 51, pressupost 25, calendaris-padrons 23, ordenances-reguladores 15
   portal: la data més recent és 2026-12-13, però 0 de 95 seccions amb data són d'abans del 2019
 - **Santa Maria de Palautordera** (08259) · https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia
-  1976 documents, 1492 amb text, 119 per OCR, **546 pàgines pendents** · convenis-col-laboracio 392, ordenances-reguladores 367, actes-de-ple 207, convocatories-personal 184, convocatories-subvencions 128
+  2081 documents, 1613 amb text, 121 per OCR, **588 pàgines pendents** · convenis-col-laboracio 392, ordenances-reguladores 367, actes-de-ple 207, convocatories-personal 184, convocatories-subvencions 128
   portal: la data més recent és 2026-12-13, però 25 de 54 seccions amb data són d'abans del 2019
 - **Santa Oliva** (43140) · https://seu-e.cat/ca/web/santaoliva/govern-obert-i-transparencia
-  386 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  386 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Santa Pau** (17184) · https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia
-  275 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  275 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Santa Perpètua de Mogoda** (08260) · https://seu-e.cat/ca/web/santaperpetuademogoda/govern-obert-i-transparencia
-  281 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  281 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
   portal: cap secció no declara data d'actualització
 - **Santa Susanna** (08261) · https://seu-e.cat/ca/web/santasusanna/govern-obert-i-transparencia
-  324 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  324 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Santpedor** (08192) · https://seu-e.cat/ca/web/santpedor/govern-obert-i-transparencia
-  482 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  482 documents, 77 amb text, 0 per OCR · planejament-rpuc 77
   portal: cap secció no declara data d'actualització
 - **Sarral** (43142) · https://seu-e.cat/ca/web/sarral/govern-obert-i-transparencia
-  182 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  182 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Sarrià de Ter** (17186) · https://seu-e.cat/ca/web/sarriadeter/govern-obert-i-transparencia
-  227 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  227 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Sarroca de Bellera** (25201) · https://seu-e.cat/ca/web/sarrocadebellera/govern-obert-i-transparencia
-  346 documents, 216 amb text, 49 per OCR, **3 pàgines pendents** · actes-de-ple 122, planejament-rpuc 30, ordenances-reguladores 19, pressupost 17, calendaris-padrons 15
+  346 documents, 235 amb text, 49 per OCR, **3 pàgines pendents** · actes-de-ple 122, planejament-rpuc 49, ordenances-reguladores 19, pressupost 17, calendaris-padrons 15
   portal: la data més recent és 2026-12-13, però 2 de 30 seccions amb data són d'abans del 2019
 - **Sarroca de Lleida** (25200) · https://seu-e.cat/ca/web/sarrocadelleida/govern-obert-i-transparencia
-  71 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  71 documents, 31 amb text, 0 per OCR · planejament-rpuc 31
   portal: cap secció no declara data d'actualització
 - **Saus, Camallera i Llampaies** (17187) · https://seu-e.cat/ca/web/sauscamalleraillampaies/govern-obert-i-transparencia
-  194 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  194 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Savallà del Comtat** (43143) · https://seu-e.cat/ca/web/savalladelcomtat/govern-obert-i-transparencia
-  302 documents, 133 amb text, 1 per OCR, **7 pàgines pendents** · actes-de-ple 68, planejament-rpuc 30, pressupost 10, calendaris-padrons 6, ordenances-reguladores 5
+  302 documents, 143 amb text, 1 per OCR, **7 pàgines pendents** · actes-de-ple 68, planejament-rpuc 40, pressupost 10, calendaris-padrons 6, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 4 de 54 seccions amb data són d'abans del 2019
 - **Secuita** (43144) · https://seu-e.cat/ca/web/lasecuita/govern-obert-i-transparencia
-  158 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  158 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Selva de Mar** (17188) · https://seu-e.cat/ca/web/laselvademar/govern-obert-i-transparencia
-  238 documents, 93 amb text, 4 per OCR · planejament-rpuc 30, pressupost 25, calendaris-padrons 17, ordenances-reguladores 8, actes-de-ple 6
+  238 documents, 103 amb text, 4 per OCR · planejament-rpuc 40, pressupost 25, calendaris-padrons 17, ordenances-reguladores 8, actes-de-ple 6
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Selva del Camp** (43145) · https://seu-e.cat/ca/web/laselvadelcamp/govern-obert-i-transparencia
-  178 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  178 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Senan** (43146) · https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia
-  243 documents, 116 amb text, 4 per OCR, **6 pàgines pendents** · actes-de-ple 45, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
+  243 documents, 120 amb text, 4 per OCR, **6 pàgines pendents** · actes-de-ple 45, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 0 de 57 seccions amb data són d'abans del 2019
 - **Sénia** (43044) · https://seu-e.cat/ca/web/lasenia/govern-obert-i-transparencia
-  131 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  131 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Senterada** (25202) · https://seu-e.cat/ca/web/senterada/govern-obert-i-transparencia
-  295 documents, 208 amb text, 24 per OCR, **8 pàgines pendents** · actes-de-ple 118, planejament-rpuc 30, pressupost 16, calendaris-padrons 15, convenis-col-laboracio 11
+  295 documents, 215 amb text, 24 per OCR, **8 pàgines pendents** · actes-de-ple 118, planejament-rpuc 37, pressupost 16, calendaris-padrons 15, convenis-col-laboracio 11
   portal: la data més recent és 2026-12-13, però 8 de 36 seccions amb data són d'abans del 2019
 - **Sentiu de Sió** (25035) · https://seu-e.cat/ca/web/lasentiudesio/govern-obert-i-transparencia
-  121 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  121 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sentmenat** (08267) · https://seu-e.cat/ca/web/sentmenat/govern-obert-i-transparencia
-  184 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  184 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Serinyà** (17190) · https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia
-  251 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  251 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Seròs** (25204) · https://seu-e.cat/ca/web/seros/govern-obert-i-transparencia
-  122 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  122 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Serra de Daró** (17191) · https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia
-  363 documents, 205 amb text, 5 per OCR · actes-de-ple 41, planejament-rpuc 29, pressupost 27, ordenances-reguladores 21, calendaris-padrons 17
+  363 documents, 215 amb text, 5 per OCR · actes-de-ple 41, planejament-rpuc 39, pressupost 27, ordenances-reguladores 21, calendaris-padrons 17
   portal: la data més recent és 2026-12-13, però 11 de 46 seccions amb data són d'abans del 2019
 - **Setcases** (17192) · https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia
-  434 documents, 298 amb text, 83 per OCR · actes-de-ple 127, convenis-col-laboracio 38, planejament-rpuc 30, pressupost 26, calendaris-padrons 18
+  442 documents, 314 amb text, 83 per OCR · actes-de-ple 127, convenis-col-laboracio 38, planejament-rpuc 38, pressupost 26, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 2 de 100 seccions amb data són d'abans del 2019
 - **Seu d'Urgell** (25203) · https://seu-e.cat/ca/web/laseudurgell/govern-obert-i-transparencia
-  255 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  255 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Seva** (08269) · https://seu-e.cat/ca/web/seva/govern-obert-i-transparencia
-  223 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  223 documents, 53 amb text, 0 per OCR · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Sidamon** (25205) · https://seu-e.cat/ca/web/sidamon/govern-obert-i-transparencia
-  145 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  145 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Sils** (17193) · https://seu-e.cat/ca/web/sils/govern-obert-i-transparencia
-  283 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  283 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sitges** (08270) · https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia
-  489 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  489 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Siurana** (17052) · https://seu-e.cat/ca/web/siurana/govern-obert-i-transparencia
-  296 documents, 157 amb text, 1 per OCR · actes-de-ple 46, planejament-rpuc 30, ordenances-reguladores 27, pressupost 25, calendaris-padrons 18
+  296 documents, 167 amb text, 1 per OCR · actes-de-ple 46, planejament-rpuc 40, ordenances-reguladores 27, pressupost 25, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 39 seccions amb data són d'abans del 2019
 - **Sobremunt** (08271) · https://seu-e.cat/ca/web/sobremunt/govern-obert-i-transparencia
-  431 documents, 338 amb text, 14 per OCR, **3093 pàgines pendents** · actes-de-ple 136, ordenances-reguladores 60, planejament-rpuc 51, pressupost 27, convenis-col-laboracio 23
+  431 documents, 341 amb text, 14 per OCR, **3093 pàgines pendents** · actes-de-ple 136, ordenances-reguladores 60, planejament-rpuc 54, pressupost 27, convenis-col-laboracio 23
   portal: la data més recent és 2026-12-13, però 1 de 42 seccions amb data són d'abans del 2019
 - **Soleràs** (25206) · https://seu-e.cat/ca/web/elsoleras/govern-obert-i-transparencia
-  67 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
-  portal: cap secció no declara data d'actualització
+  80 documents, 50 amb text, 13 per OCR · planejament-rpuc 37
+  portal: la data més recent és 2026-12-13, però 13 de 44 seccions amb data són d'abans del 2019
 - **Solivella** (43147) · https://seu-e.cat/ca/web/solivella/govern-obert-i-transparencia
-  114 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  114 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Solsona** (25207) · https://seu-e.cat/ca/web/solsona/govern-obert-i-transparencia
-  391 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  391 documents, 53 amb text, 0 per OCR · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Sora** (08272) · https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia
-  590 documents, 524 amb text, 28 per OCR, **2973 pàgines pendents** · actes-de-ple 120, planejament-rpuc 51, pressupost 27, calendaris-padrons 23, convenis-col-laboracio 20
+  613 documents, 547 amb text, 30 per OCR, **2973 pàgines pendents** · actes-de-ple 120, planejament-rpuc 51, pressupost 27, calendaris-padrons 23, convenis-col-laboracio 20
   portal: la data més recent és 2026-12-13, però 0 de 113 seccions amb data són d'abans del 2019
 - **Soriguera** (25208) · https://seu-e.cat/ca/web/soriguera/govern-obert-i-transparencia
-  129 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  129 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Sort** (25209) · https://seu-e.cat/ca/web/sort/govern-obert-i-transparencia
-  173 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  173 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Soses** (25210) · https://seu-e.cat/ca/web/soses/govern-obert-i-transparencia
-  127 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  127 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Subirats** (08273) · https://seu-e.cat/ca/web/subirats/govern-obert-i-transparencia
-  463 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  463 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Sudanell** (25211) · https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia
-  89 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  89 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Sunyer** (25212) · https://seu-e.cat/ca/web/sunyer/govern-obert-i-transparencia
-  117 documents, 69 amb text, 1 per OCR · planejament-rpuc 30, ordenances-reguladores 29, calendaris-padrons 10
+  117 documents, 76 amb text, 1 per OCR · planejament-rpuc 37, ordenances-reguladores 29, calendaris-padrons 10
   portal: cap secció no declara data d'actualització
 - **Súria** (08274) · https://seu-e.cat/ca/web/suria/govern-obert-i-transparencia
-  425 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  425 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Susqueda** (17194) · https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia
-  464 documents, 344 amb text, 23 per OCR · actes-de-ple 120, planejament-rpuc 30, ordenances-reguladores 29, pressupost 26, calendaris-padrons 19
-  portal: cap secció no declara data d'actualització
+  573 documents, 442 amb text, 33 per OCR · actes-de-ple 120, planejament-rpuc 38, ordenances-reguladores 29, pressupost 26, calendaris-padrons 19
+  portal: la data més recent és 2026-12-13, però 2 de 99 seccions amb data són d'abans del 2019
 - **Tagamanent** (08276) · https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia
-  521 documents, 336 amb text, 3 per OCR, **2838 pàgines pendents** · actes-de-ple 171, ordenances-reguladores 37, planejament-rpuc 30, pressupost 25, calendaris-padrons 22
+  543 documents, 354 amb text, 3 per OCR, **2838 pàgines pendents** · actes-de-ple 171, planejament-rpuc 48, ordenances-reguladores 37, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Talamanca** (08277) · https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia
-  654 documents, 318 amb text, 28 per OCR, **2823 pàgines pendents** · actes-de-ple 153, planejament-rpuc 51, convenis-col-laboracio 30, pressupost 25, calendaris-padrons 22
+  654 documents, 344 amb text, 28 per OCR, **2823 pàgines pendents** · actes-de-ple 153, planejament-rpuc 77, convenis-col-laboracio 30, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 95 seccions amb data són d'abans del 2019
 - **Talarn** (25215) · https://seu-e.cat/ca/web/talarn/govern-obert-i-transparencia
-  137 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  137 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Talavera** (25216) · https://seu-e.cat/ca/web/talavera/govern-obert-i-transparencia
-  402 documents, 144 amb text, 27 per OCR · actes-de-ple 71, planejament-rpuc 30, pressupost 17, calendaris-padrons 9, ordenances-reguladores 6
+  402 documents, 151 amb text, 27 per OCR · actes-de-ple 71, planejament-rpuc 37, pressupost 17, calendaris-padrons 9, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 19 de 50 seccions amb data són d'abans del 2019
 - **Tallada d'Empordà** (17195) · https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia
-  1088 documents, 511 amb text, 19 per OCR, **9 pàgines pendents** · actes-de-ple 111, ordenances-reguladores 94, pressupost 59, calendaris-padrons 56, convocatories-personal 39
+  1088 documents, 521 amb text, 19 per OCR, **9 pàgines pendents** · actes-de-ple 111, ordenances-reguladores 94, pressupost 59, calendaris-padrons 56, planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 0 de 97 seccions amb data són d'abans del 2019
 - **Taradell** (08278) · https://seu-e.cat/ca/web/taradell/govern-obert-i-transparencia
   211 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Tarragona** (43148) · https://seu-e.cat/ca/web/tarragona/govern-obert-i-transparencia
-  360 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  360 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Tàrrega** (25217) · https://seu-e.cat/ca/web/tarrega/govern-obert-i-transparencia
-  168 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  168 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Tarrés** (25218) · https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia
-  318 documents, 210 amb text, 11 per OCR · actes-de-ple 126, planejament-rpuc 30, pressupost 18, calendaris-padrons 15, ordenances-reguladores 15
+  318 documents, 216 amb text, 11 per OCR · actes-de-ple 126, planejament-rpuc 36, pressupost 18, calendaris-padrons 15, ordenances-reguladores 15
   portal: la data més recent és 2026-12-13, però 9 de 39 seccions amb data són d'abans del 2019
 - **Tarroja de Segarra** (25219) · https://seu-e.cat/ca/web/tarrojadesegarra/govern-obert-i-transparencia
-  141 documents, 81 amb text, 0 per OCR · planejament-rpuc 30, pressupost 16, calendaris-padrons 14, ordenances-reguladores 12, actes-de-ple 5
+  141 documents, 88 amb text, 0 per OCR · planejament-rpuc 37, pressupost 16, calendaris-padrons 14, ordenances-reguladores 12, actes-de-ple 5
   portal: la data més recent és 2026-12-13, però 4 de 31 seccions amb data són d'abans del 2019
 - **Tavèrnoles** (08275) · https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia
   517 documents, 379 amb text, 20 per OCR, **2989 pàgines pendents** · actes-de-ple 140, planejament-rpuc 51, convocatories-subvencions 47, convenis-col-laboracio 31, ordenances-reguladores 29
@@ -3930,408 +4365,408 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   326 documents, 297 amb text, 31 per OCR, **3085 pàgines pendents** · actes-de-ple 91, planejament-rpuc 51, convenis-col-laboracio 25, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Teià** (08281) · https://seu-e.cat/ca/web/teia/govern-obert-i-transparencia
-  284 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  284 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Térmens** (25220) · https://seu-e.cat/ca/web/termens/govern-obert-i-transparencia
-  70 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  70 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Terrades** (17196) · https://seu-e.cat/ca/web/terrades/govern-obert-i-transparencia
-  273 documents, 147 amb text, 3 per OCR · actes-de-ple 37, planejament-rpuc 30, ordenances-reguladores 26, pressupost 23, calendaris-padrons 18
+  273 documents, 157 amb text, 3 per OCR · planejament-rpuc 40, actes-de-ple 37, ordenances-reguladores 26, pressupost 23, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Terrassa** (08279) · https://seuelectronica.terrassa.cat/web/seu/inici
-  436 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  436 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
   portal: cap secció no declara data d'actualització
 - **Tiana** (08282) · https://seu-e.cat/ca/web/tiana/govern-obert-i-transparencia
-  256 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  256 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Tírvia** (25221) · https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia
-  282 documents, 161 amb text, 0 per OCR · actes-de-ple 75, planejament-rpuc 30, pressupost 17, calendaris-padrons 15, convocatories-personal 5
+  282 documents, 180 amb text, 0 per OCR · actes-de-ple 75, planejament-rpuc 49, pressupost 17, calendaris-padrons 15, convocatories-personal 5
   portal: la data més recent és 2026-12-13, però 20 de 51 seccions amb data són d'abans del 2019
 - **Tiurana** (25222) · https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia
-  308 documents, 155 amb text, 13 per OCR · actes-de-ple 83, planejament-rpuc 30, pressupost 17, calendaris-padrons 8, ordenances-reguladores 5
+  308 documents, 172 amb text, 13 per OCR · actes-de-ple 83, planejament-rpuc 47, pressupost 17, calendaris-padrons 8, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 10 de 40 seccions amb data són d'abans del 2019
 - **Tivenys** (43149) · https://seu-e.cat/ca/web/tivenys/govern-obert-i-transparencia
-  175 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  175 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Tivissa** (43150) · https://seu-e.cat/ca/web/tivissa/govern-obert-i-transparencia
-  220 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  220 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Tona** (08283) · https://seu-e.cat/ca/web/tona/govern-obert-i-transparencia
-  286 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  286 documents, 76 amb text, 0 per OCR · planejament-rpuc 76
   portal: cap secció no declara data d'actualització
 - **Torà** (25223) · https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia
-  682 documents, 481 amb text, 2 per OCR · actes-de-ple 196, ordenances-reguladores 39, planejament-rpuc 30, convocatories-personal 22, pressupost 16
+  678 documents, 483 amb text, 2 per OCR · actes-de-ple 196, planejament-rpuc 36, ordenances-reguladores 35, convocatories-personal 22, pressupost 16
   portal: la data més recent és 2026-12-13, però 5 de 41 seccions amb data són d'abans del 2019
 - **Tordera** (08284) · https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia
-  300 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  300 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Torelló** (08285) · https://seu-e.cat/ca/web/torello/govern-obert-i-transparencia
   268 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Torms** (25224) · https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia
-  245 documents, 181 amb text, 11 per OCR, **11 pàgines pendents** · actes-de-ple 101, planejament-rpuc 30, pressupost 17, calendaris-padrons 15, ordenances-reguladores 3
+  245 documents, 188 amb text, 11 per OCR, **11 pàgines pendents** · actes-de-ple 101, planejament-rpuc 37, pressupost 17, calendaris-padrons 15, ordenances-reguladores 3
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Tornabous** (25225) · https://seu-e.cat/ca/web/tornabous/govern-obert-i-transparencia
-  115 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  115 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Torre de Cabdella** (25227) · https://seu-e.cat/ca/web/latorredecabdella/govern-obert-i-transparencia
-  183 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  183 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Torre de Claramunt** (08286) · https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia
-  354 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  354 documents, 62 amb text, 0 per OCR · planejament-rpuc 62
   portal: cap secció no declara data d'actualització
 - **Torre de Fontaubella** (43151) · https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia
-  340 documents, 192 amb text, 4 per OCR, **4 pàgines pendents** · actes-de-ple 119, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 3
+  341 documents, 196 amb text, 4 per OCR, **4 pàgines pendents** · actes-de-ple 119, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 3
   portal: la data més recent és 2026-12-13, però 1 de 62 seccions amb data són d'abans del 2019
 - **Torre de l'Espanyol** (43152) · https://seu-e.cat/ca/web/torredelespanyol/govern-obert-i-transparencia
-  128 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  128 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Torre-serona** (25233) · https://seu-e.cat/ca/web/torreserona/govern-obert-i-transparencia
-  159 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  159 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Torrebesses** (25226) · https://seu-e.cat/ca/web/torrebesses/govern-obert-i-transparencia
-  257 documents, 173 amb text, 5 per OCR · actes-de-ple 83, planejament-rpuc 30, pressupost 16, calendaris-padrons 15, ordenances-reguladores 12
+  257 documents, 180 amb text, 5 per OCR · actes-de-ple 83, planejament-rpuc 37, pressupost 16, calendaris-padrons 15, ordenances-reguladores 12
   portal: la data més recent és 2026-12-13, però 7 de 38 seccions amb data són d'abans del 2019
 - **Torredembarra** (43153) · https://seu-e.cat/ca/web/torredembarra/govern-obert-i-transparencia
-  278 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  278 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Torrefarrera** (25228) · https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia
-  135 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  135 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Torrefeta i Florejacs** (25907) · https://seu-e.cat/ca/web/torrefetaiflorejacs/govern-obert-i-transparencia
-  84 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  84 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Torregrossa** (25230) · https://seu-e.cat/ca/web/torregrossa/govern-obert-i-transparencia
-  116 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  116 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Torrelameu** (25231) · https://seu-e.cat/ca/web/torrelameu/govern-obert-i-transparencia
-  111 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  111 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Torrelavit** (08287) · https://seu-e.cat/ca/web/torrelavit/govern-obert-i-transparencia
-  281 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  281 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Torrelles de Foix** (08288) · https://seu-e.cat/ca/web/torrellesdefoix/govern-obert-i-transparencia
-  284 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  284 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Torrelles de Llobregat** (08289) · https://seu-e.cat/ca/web/torrellesdellobregat/govern-obert-i-transparencia
-  199 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  199 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Torrent** (17197) · https://seu-e.cat/ca/web/torrent/govern-obert-i-transparencia
-  431 documents, 266 amb text, 4 per OCR · actes-de-ple 135, planejament-rpuc 30, pressupost 26, calendaris-padrons 22, ordenances-reguladores 15
+  431 documents, 276 amb text, 4 per OCR · actes-de-ple 135, planejament-rpuc 40, pressupost 26, calendaris-padrons 22, ordenances-reguladores 15
   portal: la data més recent és 2026-12-13, però 3 de 38 seccions amb data són d'abans del 2019
 - **Torres de Segre** (25232) · https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia
-  177 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  177 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Torroella de Fluvià** (17198) · https://seu-e.cat/ca/web/torroelladefluvia/govern-obert-i-transparencia
-  221 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  221 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Torroella de Montgrí** (17199) · https://seu-e.cat/ca/web/torroellademontgri/govern-obert-i-transparencia
-  355 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  355 documents, 106 amb text, 0 per OCR · planejament-rpuc 106
   portal: cap secció no declara data d'actualització
 - **Torroja del Priorat** (43154) · https://seu-e.cat/ca/web/torrojadelpriorat/govern-obert-i-transparencia
-  116 documents, 33 amb text, 0 per OCR · planejament-rpuc 30
+  116 documents, 37 amb text, 0 per OCR · planejament-rpuc 34
   portal: la data més recent és 2026-12-13, però 1 de 48 seccions amb data són d'abans del 2019
 - **Tortellà** (17200) · https://seu-e.cat/ca/web/tortella/govern-obert-i-transparencia
-  251 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  251 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Tortosa** (43155) · https://seu-e.cat/ca/web/tortosa/govern-obert-i-transparencia
   423 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Toses** (17201) · https://seu-e.cat/ca/web/toses/govern-obert-i-transparencia
-  551 documents, 279 amb text, 24 per OCR · actes-de-ple 129, convenis-col-laboracio 45, planejament-rpuc 30, pressupost 26, calendaris-padrons 18
+  551 documents, 287 amb text, 24 per OCR · actes-de-ple 129, convenis-col-laboracio 45, planejament-rpuc 38, pressupost 26, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 3 de 47 seccions amb data són d'abans del 2019
 - **Tossa de Mar** (17202) · https://seu-e.cat/ca/web/tossademar/govern-obert-i-transparencia
-  485 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  485 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Tremp** (25234) · https://seu-e.cat/ca/web/ajuntamentdetremp/govern-obert-i-transparencia
-  195 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  195 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Ullà** (17204) · https://seu-e.cat/ca/web/ulla/govern-obert-i-transparencia
-  178 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  178 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Ullastrell** (08290) · https://seu-e.cat/ca/web/ullastrell/govern-obert-i-transparencia
-  224 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  224 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Ullastret** (17205) · https://seu-e.cat/ca/web/ullastret/govern-obert-i-transparencia
-  324 documents, 178 amb text, 2 per OCR · actes-de-ple 67, planejament-rpuc 30, pressupost 26, calendaris-padrons 24, ordenances-reguladores 13
+  324 documents, 188 amb text, 2 per OCR · actes-de-ple 67, planejament-rpuc 40, pressupost 26, calendaris-padrons 24, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Ulldecona** (43156) · https://seu-e.cat/ca/web/ulldecona/govern-obert-i-transparencia
-  179 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  179 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Ulldemolins** (43157) · https://seu-e.cat/ca/web/ulldemolins/govern-obert-i-transparencia
-  125 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  125 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Ultramort** (17203) · https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia
-  523 documents, 349 amb text, 2 per OCR · planejament-rpuc 30, pressupost 26, actes-de-ple 22, calendaris-padrons 20, ordenances-reguladores 8
+  537 documents, 373 amb text, 2 per OCR · planejament-rpuc 40, pressupost 26, actes-de-ple 22, calendaris-padrons 20, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 7 de 55 seccions amb data són d'abans del 2019
 - **Urús** (17206) · https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia
-  908 documents, 352 amb text, 18 per OCR, **1 pàgines pendents** · actes-de-ple 148, planejament-rpuc 30, pressupost 26, calendaris-padrons 24, ordenances-reguladores 14
+  908 documents, 373 amb text, 18 per OCR, **1 pàgines pendents** · actes-de-ple 148, planejament-rpuc 51, pressupost 26, calendaris-padrons 24, ordenances-reguladores 14
   portal: la data més recent és 2026-12-13, però 15 de 56 seccions amb data són d'abans del 2019
 - **Vacarisses** (08291) · https://seu-e.cat/ca/web/vacarisses/govern-obert-i-transparencia
-  347 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  347 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vajol** (17014) · https://seu-e.cat/ca/web/lavajol/govern-obert-i-transparencia
-  163 documents, 31 amb text, 0 per OCR · planejament-rpuc 30
+  163 documents, 41 amb text, 0 per OCR · planejament-rpuc 40
   portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Vall d'en Bas** (17207) · https://seu-e.cat/ca/web/lavalldenbas/govern-obert-i-transparencia
-  277 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  277 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vall de Bianya** (17208) · https://seu-e.cat/ca/web/valldebianya/govern-obert-i-transparencia
-  187 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  187 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vall de Boí** (25043) · https://seu-e.cat/ca/web/lavalldeboi/govern-obert-i-transparencia
-  153 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  153 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Vall de Cardós** (25901) · https://seu-e.cat/ca/web/valldecardos/govern-obert-i-transparencia
-  186 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  186 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Vall-llobrega** (17209) · https://seu-e.cat/ca/web/vall-llobrega/govern-obert-i-transparencia
-  320 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  320 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Vallbona d'Anoia** (08292) · https://seu-e.cat/ca/web/vallbonadanoia/govern-obert-i-transparencia
-  293 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  293 documents, 59 amb text, 0 per OCR · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Vallbona de les Monges** (25238) · https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia
-  394 documents, 258 amb text, 9 per OCR · actes-de-ple 135, planejament-rpuc 30, pressupost 17, calendaris-padrons 15, ordenances-reguladores 15
+  394 documents, 264 amb text, 9 per OCR · actes-de-ple 135, planejament-rpuc 36, pressupost 17, calendaris-padrons 15, ordenances-reguladores 15
   portal: la data més recent és 2026-12-13, però 7 de 42 seccions amb data són d'abans del 2019
 - **Vallcebre** (08293) · https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia
-  775 documents, 580 amb text, 24 per OCR, **3085 pàgines pendents** · actes-de-ple 91, planejament-rpuc 51, convenis-col-laboracio 39, pressupost 25, ordenances-reguladores 24
+  775 documents, 708 amb text, 24 per OCR, **3085 pàgines pendents** · actes-de-ple 91, planejament-rpuc 51, convenis-col-laboracio 39, pressupost 25, ordenances-reguladores 24
   portal: la data més recent és 2026-12-13, però 1 de 96 seccions amb data són d'abans del 2019
 - **Vallclara** (43158) · https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia
-  380 documents, 232 amb text, 39 per OCR · actes-de-ple 114, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
+  380 documents, 236 amb text, 39 per OCR · actes-de-ple 114, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 4
   portal: la data més recent és 2026-12-13, però 8 de 50 seccions amb data són d'abans del 2019
 - **Vallfogona de Balaguer** (25240) · https://seu-e.cat/ca/web/vallfogonadebalaguer/govern-obert-i-transparencia
-  119 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  119 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vallfogona de Ripollès** (17170) · https://seu-e.cat/ca/web/vallfogonaderipolles/govern-obert-i-transparencia
-  468 documents, 297 amb text, 27 per OCR · actes-de-ple 151, convenis-col-laboracio 37, planejament-rpuc 30, pressupost 26, calendaris-padrons 18
+  468 documents, 305 amb text, 27 per OCR · actes-de-ple 151, planejament-rpuc 38, convenis-col-laboracio 37, pressupost 26, calendaris-padrons 18
   portal: la data més recent és 2026-12-13, però 1 de 49 seccions amb data són d'abans del 2019
 - **Vallfogona de Riucorb** (43159) · https://seu-e.cat/ca/web/vallfogonaderiucorb/govern-obert-i-transparencia
-  357 documents, 204 amb text, 3 per OCR · actes-de-ple 121, planejament-rpuc 30, pressupost 12, calendaris-padrons 8, ordenances-reguladores 5
+  357 documents, 210 amb text, 3 per OCR · actes-de-ple 121, planejament-rpuc 36, pressupost 12, calendaris-padrons 8, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 14 de 48 seccions amb data són d'abans del 2019
 - **Vallgorguina** (08294) · https://seu-e.cat/ca/web/vallgorguina/govern-obert-i-transparencia
-  163 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  163 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Vallirana** (08295) · https://seu-e.cat/ca/web/vallirana/govern-obert-i-transparencia
-  197 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  197 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vallmoll** (43160) · https://seu-e.cat/ca/web/vallmoll/govern-obert-i-transparencia
-  254 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  254 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Vallromanes** (08296) · https://seu-e.cat/ca/web/vallromanes/govern-obert-i-transparencia
-  219 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  219 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Valls** (43161) · https://seu-e.cat/ca/web/valls/govern-obert-i-transparencia
-  320 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  320 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
   portal: cap secció no declara data d'actualització
 - **Valls d'Aguilar** (25906) · https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia
-  241 documents, 78 amb text, 31 per OCR · planejament-rpuc 30
+  241 documents, 93 amb text, 31 per OCR · planejament-rpuc 45
   portal: la data més recent és 2026-12-13, però 15 de 42 seccions amb data són d'abans del 2019
 - **Valls de Valira** (25239) · https://seu-e.cat/ca/web/lesvallsdevalira/govern-obert-i-transparencia
-  201 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  201 documents, 45 amb text, 0 per OCR · planejament-rpuc 45
   portal: cap secció no declara data d'actualització
 - **Vandellòs i l'Hospitalet de l'Infant** (43162) · https://seu-e.cat/ca/web/vandellosilhospitaletdelinfant/govern-obert-i-transparencia
-  376 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  376 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Vansa i Fórnols** (25909) · https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia
-  226 documents, 146 amb text, 24 per OCR · convenis-col-laboracio 30, planejament-rpuc 30, actes-de-ple 26, pressupost 17, ordenances-reguladores 16
+  226 documents, 157 amb text, 24 per OCR · planejament-rpuc 41, convenis-col-laboracio 30, actes-de-ple 26, pressupost 17, ordenances-reguladores 16
   portal: la data més recent és 2026-12-13, però 7 de 36 seccions amb data són d'abans del 2019
 - **Veciana** (08297) · https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia
-  593 documents, 291 amb text, 37 per OCR, **3083 pàgines pendents** · actes-de-ple 97, ordenances-reguladores 73, planejament-rpuc 51, pressupost 25, calendaris-padrons 22
+  593 documents, 297 amb text, 37 per OCR, **3083 pàgines pendents** · actes-de-ple 97, ordenances-reguladores 73, planejament-rpuc 57, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 73 seccions amb data són d'abans del 2019
 - **Vendrell** (43163) · https://seu-e.cat/ca/web/elvendrell/govern-obert-i-transparencia
-  463 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  463 documents, 88 amb text, 0 per OCR · planejament-rpuc 88
   portal: cap secció no declara data d'actualització
 - **Ventalló** (17210) · https://seu-e.cat/ca/web/ventallo/govern-obert-i-transparencia
-  188 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  188 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Verdú** (25242) · https://seu-e.cat/ca/web/verdu/govern-obert-i-transparencia
-  88 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  88 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Verges** (17211) · https://seu-e.cat/ca/web/verges/govern-obert-i-transparencia
-  192 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  192 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Vespella de Gaià** (43164) · https://seu-e.cat/ca/web/vespelladegaia/govern-obert-i-transparencia
-  213 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  213 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vic** (08298) · https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia
-  290 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  290 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
   portal: cap secció no declara data d'actualització
 - **Vidrà** (17212) · https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia
   488 documents, 411 amb text, 12 per OCR · actes-de-ple 189, planejament-rpuc 51, calendaris-padrons 25, pressupost 25, convenis-col-laboracio 12
   portal: la data més recent és 2026-12-13, però 9 de 42 seccions amb data són d'abans del 2019
 - **Vidreres** (17213) · https://seu-e.cat/ca/web/vidreres/govern-obert-i-transparencia
-  251 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  251 documents, 89 amb text, 0 per OCR · planejament-rpuc 89
   portal: cap secció no declara data d'actualització
 - **Vielha e Mijaran** (25243) · https://seu-e.cat/ca/web/vielhaemijaran/govern-obert-i-transparencia
-  233 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  233 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
   portal: cap secció no declara data d'actualització
 - **Vila-rodona** (43170) · https://seu-e.cat/ca/web/vila-rodona/govern-obert-i-transparencia
-  168 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  168 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vila-sacra** (17230) · https://seu-e.cat/ca/web/vila-sacra/govern-obert-i-transparencia
-  275 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  275 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vila-sana** (25252) · https://seu-e.cat/ca/web/vila-sana/govern-obert-i-transparencia
-  134 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  134 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vila-seca** (43171) · https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia
-  426 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  426 documents, 84 amb text, 0 per OCR · planejament-rpuc 84
   portal: cap secció no declara data d'actualització
 - **Vilabella** (43165) · https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia
-  155 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  155 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilabertran** (17214) · https://seu-e.cat/ca/web/vilabertran/govern-obert-i-transparencia
-  211 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  211 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vilablareix** (17215) · https://seu-e.cat/ca/web/vilablareix/govern-obert-i-transparencia
-  250 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  250 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilada** (08299) · https://seu-e.cat/ca/web/vilada/govern-obert-i-transparencia
   118 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Viladamat** (17217) · https://seu-e.cat/ca/web/viladamat/govern-obert-i-transparencia
-  165 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  165 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Viladasens** (17216) · https://seu-e.cat/ca/web/viladasens/govern-obert-i-transparencia
-  349 documents, 231 amb text, 2 per OCR · actes-de-ple 124, planejament-rpuc 30, pressupost 27, calendaris-padrons 23, ordenances-reguladores 13
+  349 documents, 239 amb text, 2 per OCR · actes-de-ple 124, planejament-rpuc 38, pressupost 27, calendaris-padrons 23, ordenances-reguladores 13
   portal: cap secció no declara data d'actualització
 - **Viladecans** (08301) · https://seu-e.cat/ca/web/viladecans/govern-obert-i-transparencia
-  359 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  359 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Viladecavalls** (08300) · https://seu-e.cat/ca/web/viladecavalls/govern-obert-i-transparencia
-  295 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  295 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vilademuls** (17218) · https://seu-e.cat/ca/web/vilademuls/govern-obert-i-transparencia
-  308 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  308 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Viladrau** (17220) · https://seu-e.cat/ca/web/viladrau/govern-obert-i-transparencia
   123 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Vilafant** (17221) · https://seu-e.cat/ca/web/vilafant/govern-obert-i-transparencia
-  246 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  246 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vilafranca del Penedès** (08305) · https://seu-e.cat/ca/web/vilafrancadelpenedes/govern-obert-i-transparencia
-  330 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  330 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vilagrassa** (25244) · https://seu-e.cat/ca/web/vilagrassa/govern-obert-i-transparencia
-  126 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  126 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilajuïga** (17223) · https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia
-  235 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  235 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Vilalba dels Arcs** (43175) · https://seu-e.cat/ca/web/vilalbadelsarcs/govern-obert-i-transparencia
-  156 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  156 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Vilalba Sasserra** (08306) · https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia
-  181 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  181 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Vilaller** (25245) · https://seu-e.cat/ca/web/vilaller/govern-obert-i-transparencia
-  92 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  92 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Vilallonga de Ter** (17224) · https://seu-e.cat/ca/web/vilallongadeter/govern-obert-i-transparencia
-  203 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  203 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Vilallonga del Camp** (43166) · https://seu-e.cat/ca/web/vilallongadelcamp/govern-obert-i-transparencia
-  180 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  180 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilamacolum** (17225) · https://seu-e.cat/ca/web/vilamacolum/govern-obert-i-transparencia
-  186 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  186 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Vilamalla** (17226) · https://seu-e.cat/ca/web/vilamalla/govern-obert-i-transparencia
-  261 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  261 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Vilamaniscle** (17227) · https://seu-e.cat/ca/web/vilamaniscle/govern-obert-i-transparencia
-  296 documents, 145 amb text, 0 per OCR · actes-de-ple 56, planejament-rpuc 30, pressupost 20, calendaris-padrons 18, ordenances-reguladores 11
+  296 documents, 155 amb text, 0 per OCR · actes-de-ple 56, planejament-rpuc 40, pressupost 20, calendaris-padrons 18, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Vilamòs** (25247) · https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia
-  483 documents, 273 amb text, 0 per OCR · pressupost 126, actes-de-ple 85, planejament-rpuc 30, calendaris-padrons 15, ordenances-reguladores 11
+  483 documents, 281 amb text, 0 per OCR · pressupost 126, actes-de-ple 85, planejament-rpuc 38, calendaris-padrons 15, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 3 de 34 seccions amb data són d'abans del 2019
 - **Vilanant** (17228) · https://seu-e.cat/ca/web/vilanant/govern-obert-i-transparencia
-  205 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  205 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: cap secció no declara data d'actualització
 - **Vilanova d'Escornalbou** (43167) · https://seu-e.cat/ca/web/vilanovadescornalbou/govern-obert-i-transparencia
-  148 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  148 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilanova de Bellpuig** (25248) · https://seu-e.cat/ca/web/vilanovadebellpuig/govern-obert-i-transparencia
-  151 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  151 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilanova de l'Aguda** (25249) · https://seu-e.cat/ca/web/vilanovadelaguda/govern-obert-i-transparencia
-  260 documents, 161 amb text, 47 per OCR · actes-de-ple 87, planejament-rpuc 30, pressupost 18, calendaris-padrons 15, ordenances-reguladores 8
+  260 documents, 167 amb text, 47 per OCR · actes-de-ple 87, planejament-rpuc 36, pressupost 18, calendaris-padrons 15, ordenances-reguladores 8
   portal: la data més recent és 2026-12-13, però 7 de 37 seccions amb data són d'abans del 2019
 - **Vilanova de la Barca** (25254) · https://seu-e.cat/ca/web/vilanovadelabarca/govern-obert-i-transparencia
-  145 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  145 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilanova de Meià** (25250) · https://seu-e.cat/ca/web/vilanovademeia/govern-obert-i-transparencia
-  78 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  78 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Vilanova de Prades** (43168) · https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia
-  519 documents, 336 amb text, 17 per OCR, **45 pàgines pendents** · actes-de-ple 132, planejament-rpuc 30, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
+  519 documents, 340 amb text, 17 per OCR, **45 pàgines pendents** · actes-de-ple 132, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 9 de 48 seccions amb data són d'abans del 2019
 - **Vilanova de Sau** (08303) · https://seu-e.cat/ca/web/vilanovadesau/govern-obert-i-transparencia
-  160 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
-  portal: cap secció no declara data d'actualització
+  162 documents, 51 amb text, 0 per OCR · planejament-rpuc 49
+  portal: la data més recent és 2026-12-13, però 0 de 77 seccions amb data són d'abans del 2019
 - **Vilanova de Segrià** (25251) · https://seu-e.cat/ca/web/vilanovadesegria/govern-obert-i-transparencia
-  218 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  218 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilanova del Camí** (08302) · https://seu-e.cat/ca/web/vilanovadelcami/govern-obert-i-transparencia
-  553 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
+  553 documents, 67 amb text, 0 per OCR · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Vilanova del Vallès** (08902) · https://seu-e.cat/ca/web/vilanovadelvalles/govern-obert-i-transparencia
-  248 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  248 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vilanova i la Geltrú** (08307) · https://seu-e.cat/ca/web/vilanovailageltru/govern-obert-i-transparencia
-  341 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  341 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Vilaplana** (43169) · https://seu-e.cat/ca/web/vilaplana/govern-obert-i-transparencia
-  134 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  134 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilassar de Dalt** (08214) · https://seu-e.cat/ca/web/vilassardedalt/govern-obert-i-transparencia
-  247 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  247 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Vilassar de Mar** (08219) · https://seu-e.cat/ca/web/vilassardemar/govern-obert-i-transparencia
-  292 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  292 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Vilaür** (17222) · https://seu-e.cat/ca/web/vilaur/govern-obert-i-transparencia
-  401 documents, 252 amb text, 3 per OCR · actes-de-ple 151, planejament-rpuc 29, pressupost 26, ordenances-reguladores 20, calendaris-padrons 17
+  401 documents, 262 amb text, 3 per OCR · actes-de-ple 151, planejament-rpuc 39, pressupost 26, ordenances-reguladores 20, calendaris-padrons 17
   portal: la data més recent és 2026-12-13, però 1 de 31 seccions amb data són d'abans del 2019
 - **Vilaverd** (43172) · https://seu-e.cat/ca/web/vilaverd/govern-obert-i-transparencia
-  215 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  215 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vilella Alta** (43173) · https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia
-  236 documents, 108 amb text, 3 per OCR · actes-de-ple 52, planejament-rpuc 30, pressupost 8, calendaris-padrons 6, convenis-col-laboracio 3
+  236 documents, 116 amb text, 3 per OCR · actes-de-ple 52, planejament-rpuc 38, pressupost 8, calendaris-padrons 6, convenis-col-laboracio 3
   portal: la data més recent és 2026-12-13, però 7 de 38 seccions amb data són d'abans del 2019
 - **Vilella Baixa** (43174) · https://seu-e.cat/ca/web/lavilellabaixa/govern-obert-i-transparencia
-  223 documents, 107 amb text, 2 per OCR · actes-de-ple 38, planejament-rpuc 30, ordenances-reguladores 14, pressupost 11, calendaris-padrons 6
+  223 documents, 115 amb text, 2 per OCR · actes-de-ple 38, planejament-rpuc 38, ordenances-reguladores 14, pressupost 11, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 4 de 44 seccions amb data són d'abans del 2019
 - **Vilobí d'Onyar** (17233) · https://seu-e.cat/ca/web/vilobidonyar/govern-obert-i-transparencia
-  272 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  272 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilobí del Penedès** (08304) · https://seu-e.cat/ca/web/vilobidelpenedes/govern-obert-i-transparencia
-  215 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  215 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Vilopriu** (17232) · https://seu-e.cat/ca/web/vilopriu/govern-obert-i-transparencia
-  352 documents, 189 amb text, 0 per OCR · actes-de-ple 107, planejament-rpuc 30, pressupost 26, calendaris-padrons 16, ordenances-reguladores 6
+  352 documents, 199 amb text, 0 per OCR · actes-de-ple 107, planejament-rpuc 40, pressupost 26, calendaris-padrons 16, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Vilosell** (25253) · https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia
-  310 documents, 226 amb text, 0 per OCR · actes-de-ple 142, planejament-rpuc 30, pressupost 18, calendaris-padrons 16, ordenances-reguladores 11
+  310 documents, 232 amb text, 0 per OCR · actes-de-ple 142, planejament-rpuc 36, pressupost 18, calendaris-padrons 16, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Vimbodí i Poblet** (43176) · https://seu-e.cat/ca/web/vimbodiipoblet/govern-obert-i-transparencia
-  160 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  160 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vinaixa** (25255) · https://seu-e.cat/ca/web/vinaixa/govern-obert-i-transparencia
-  84 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  84 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vinebre** (43177) · https://seu-e.cat/ca/web/vinebre/govern-obert-i-transparencia
-  116 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
+  116 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Vinyols i els Arcs** (43178) · https://seu-e.cat/ca/web/vinyolsielsarcs/govern-obert-i-transparencia
-  199 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  199 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Viver i Serrateix** (08308) · https://seu-e.cat/ca/web/viveriserrateix/govern-obert-i-transparencia
-  81 documents, 52 amb text, 0 per OCR · planejament-rpuc 51
+  81 documents, 55 amb text, 0 per OCR · planejament-rpuc 54
   portal: la data més recent és 2026-12-13, però 1 de 88 seccions amb data són d'abans del 2019
 - **Xerta** (43052) · https://seu-e.cat/ca/web/xerta/govern-obert-i-transparencia
-  180 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  180 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 

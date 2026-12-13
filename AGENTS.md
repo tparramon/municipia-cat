@@ -322,6 +322,13 @@ El que queda `sense-text` **amb pàgines** és un escaneig i és la cua d'OCR:
 `docs/ocr-pendents.md` la llista municipi a municipi. No es fa OCR de tot perquè
 la majoria de documents ja tenen capa de text.
 
+La segona onada és `node scripts/rpuc.mjs --ocr`: no torna a demanar metadades,
+llegeix els índexs, baixa el PDF, passa Tesseract (`cat`, 300 dpi) només per les
+pàgines sense capa de text i deixa el `.md` amb `extraccio: "ocr"`. Els documents
+compartits es transcribeixen un cop. Després, `--religa` lliga el text nou a tots
+els municipis que hi apunten. `--limit` fa tandes curtes i `--max-pagines` deixa
+fora els PDFs enormes, que es poden comptar però no es poden llegir de pressa.
+
 `--prioritari` limita la baixada a `normativa` i `memòria` (17.622 documents en
 lloc de 83.597): els acords i resolucions són mig registre i els plànols són
 imatges de 20 MB que no donen text.
@@ -333,6 +340,7 @@ node scripts/rpuc.mjs --tots --workers 4                         # metadades del
 node scripts/rpuc.mjs --compartits --workers 3                   # plans de la Generalitat, un cop
 node scripts/rpuc.mjs --tots --docs --propis --prioritari --workers 2
 node scripts/rpuc.mjs --religa                                   # lliga textos sense xarxa
+node scripts/rpuc.mjs --ocr --limit 20 --max-pagines 120 --workers 2   # segona onada: Tesseract
 node scripts/rpuc.mjs --repara-propis                            # si canvia esMateixMunicipi()
 ```
 
