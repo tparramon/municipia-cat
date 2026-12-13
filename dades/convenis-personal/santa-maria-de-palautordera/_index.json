@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "08259",
+  "nom": "Santa Maria de Palautordera",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.smpalautordera.cat",
+  "slug_portal": "santamariadepalautordera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 31,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-4e549b",
+   "titol": "Ajuntament de Santa Maria de Palautordera, empleats públics",
+   "data": "2026-04-15",
+   "url": "https://cido.diba.cat/convenis_collectius/17040",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/062011003225.pdf&2a749b49f3033448747b6003b727c9ccf4b64a9b4a987aad8d0a001d1646d181",
+   "fitxer": "documents/CV-2026-4e549b.md",
+   "pagines": 41,
+   "paraules": 16188,
+   "sha256": "0ed300a0f3ea38a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (41 pàgines). S'ha transcrit el que fa referència a Santa Maria de Palautordera (pàg. 1–6, 13–14, 16–18, 20–23, 25–27, 29–35); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–6, 13–14, 16–18, 20–23, 25–27, 29–35",
+   "pagines_text": 25,
+   "motor": "3"
+  },
+  {
+   "id": "CV-2003-2b1c54",
+   "titol": "Ajuntament de Santa Maria de Palautordera, personal funcionari",
+   "data": "2003-09-02",
+   "url": "https://cido.diba.cat/convenis_collectius/9381",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_09_20030902_DOGC_20030902_024_029.pdf",
+   "fitxer": "documents/CV-2003-2b1c54.md",
+   "pagines": 6,
+   "paraules": 8262,
+   "sha256": "1e44d03ed1d4d79a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

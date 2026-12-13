@@ -9,15 +9,29 @@ url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/gestio-economic
 data: "2016-05-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 18
+paraules: 72
 extraccio: "html"
 motor: "3"
 ---
 Marca
 
+|
+ |
+
 Model
 
+|
+ |
+
+Tipus
+
+|
+ |
+
 Abscripció
+
+|
+ |
 
 Quantitat
 
@@ -27,11 +41,17 @@ AUSA
 
 NISSAN
 
+|
+ |
+
 DH-200
 
 M300 H
 
 PATROL
+
+|
+ |
 
 DUMPER
 
@@ -39,8 +59,23 @@ CAMIO MULTIFUNC.
 
 JEEP
 
-Brigada
+|
+ |
 
 Brigada
 
 Brigada
+
+Brigada
+
+|
+ |
+
+1
+
+1
+
+1
+
+| Marca | Model | Tipus | Abscripció | Quantitat |
+| AGRIA AUSA NISSAN | DH-200 M300 H PATROL | DUMPER CAMIO MULTIFUNC. JEEP | Brigada Brigada Brigada | 1 1 1 |

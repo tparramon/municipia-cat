@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25181",
+  "nom": "Puigverd d'Agramunt",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.puigverdagramunt.cat",
+  "slug_portal": "puigverdagramunt"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2026-bc2077",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Urgell i l'Ajuntament de Puigverd d'Agramunt en matèria de serveis socials i altres programes relatius al benestar social.",
+   "data": "2026-03-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_11_0186/2026_11_0186_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_11_0186/2026_11_0186_1.pdf",
+   "fitxer": "documents/CVL-2026-bc2077.md",
+   "pagines": 5,
+   "paraules": 2595,
+   "sha256": "3e006785348c6e6d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2019-55fb73",
+   "titol": "Conveni entre el Departament de Territori i Sostenibilitat, l'Ajuntament de Puigverd d'Agramunt i l'Institut Català del Sòl (INCASOL) per a les obres de rehabilitació de la coberta de l'església parroquial de Sant Pere, 5a fase, al terme municipal de Puigverd d'Agramunt (Urgell).",
+   "data": "2019-01-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0055/2019_5_0055_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0055/2019_5_0055_0.pdf",
+   "fitxer": "documents/CVL-2019-55fb73.md",
+   "pagines": 7,
+   "paraules": 3674,
+   "sha256": "645f89723f97b1cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2016-07d324",
+   "titol": "Conveni de col·laboració per a l'organització de la trobada joves de la comarca.",
+   "data": "2016-11-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "fitxer": "documents/CVL-2016-07d324.md",
+   "pagines": 7,
+   "paraules": 2327,
+   "sha256": "281acf4ce37a26ee",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

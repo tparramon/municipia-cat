@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "25238",
+  "nom": "Vallbona de les Monges",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.vallbonadelesmonges.cat",
+  "slug_portal": "vallbonadelesmonges"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-3c0012",
+   "titol": "1 plaça d'Auxiliar administratiu a l'Oficina d'Atenció Ciutadana",
+   "data": "2026-04-16",
+   "url": "https://cido.diba.cat/oposicions/21011426",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/34/20263401252.pdf",
+   "fitxer": "documents/CP-2026-3c0012.md",
+   "pagines": 11,
+   "paraules": 6720,
+   "sha256": "00a32f72e68f0271",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2026-e53d9e",
+   "titol": "1 plaça de Subaltern",
+   "data": "2026-01-30",
+   "url": "https://cido.diba.cat/oposicions/21011429",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/21011429 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1035536&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-673430",
+   "titol": "1 plaça de Subaltern",
+   "data": "2023-02-21",
+   "url": "https://cido.diba.cat/oposicions/13630158",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/30/pdfs/BOE-A-2022-24350.pdf",
+   "fitxer": "documents/CP-2023-673430.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "9c963bce8e6421b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2017-a9a1ca",
+   "titol": "1 plaça d'Administratiu (Patrimoni) - Tècnic de Turisme",
+   "data": "2017-07-06",
+   "url": "https://cido.diba.cat/oposicions/7072179",
+   "pdf": "http://www.boe.es/boe/dias/2017/07/06/pdfs/BOE-A-2017-7853.pdf",
+   "fitxer": "documents/CP-2017-a9a1ca.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "6c3edb47a99864cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

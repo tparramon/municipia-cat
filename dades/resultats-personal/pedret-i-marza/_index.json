@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "17129",
+  "nom": "Pedret i Marzà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.pedret-marza.cat",
+  "slug_portal": "pedretimarza"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-49f7c8",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2025-06-04",
+   "url": "https://cido.diba.cat/oposicions/19311850",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/76/20257603586.pdf",
+   "fitxer": "documents/RP-2025-49f7c8.md",
+   "pagines": 17,
+   "paraules": 5177,
+   "sha256": "674977171b28bf91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-63adf3",
+   "titol": "1 plaça d'Agutzil-peó",
+   "data": "2023-03-30",
+   "url": "https://cido.diba.cat/oposicions/13543540",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204759.pdf",
+   "fitxer": "documents/RP-2023-63adf3.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "b1c732e06b3e1746",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

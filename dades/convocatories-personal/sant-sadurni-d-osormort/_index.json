@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "08241",
+  "nom": "Sant Sadurní d'Osormort",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.santsadurnidosormort.cat",
+  "slug_portal": "santsadurnidosormort"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-e3df31",
+   "titol": "1 plaça de Tècnic d'administració general (TAG)",
+   "data": "2023-09-27",
+   "url": "https://cido.diba.cat/oposicions/15777012",
+   "pdf": "https://www.boe.es/boe/dias/2023/07/27/pdfs/BOE-A-2023-17342.pdf",
+   "fitxer": "documents/CP-2023-e3df31.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "b39be14375c26648",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-b20e29",
+   "titol": "1 plaça d'Auxiliar de neteja",
+   "data": "2023-03-06",
+   "url": "https://cido.diba.cat/oposicions/13629740",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/21/pdfs/BOE-A-2023-1806.pdf",
+   "fitxer": "documents/CP-2023-b20e29.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "dc9ac2bda534a24d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-791443",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-03-06",
+   "url": "https://cido.diba.cat/oposicions/13629722",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/13/pdfs/BOE-A-2023-871.pdf",
+   "fitxer": "documents/CP-2023-791443.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "212d0517e9b21c17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-1a60bd",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de Sant Sadurní d'Osormort i Tavèrnoles",
+   "data": "2018-03-06",
+   "url": "https://cido.diba.cat/oposicions/7581825",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018002742.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CP-2018-1a60bd.md",
+   "pagines": 4,
+   "paraules": 2897,
+   "sha256": "8661d893004cc84e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  }
+ ]
+}

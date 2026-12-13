@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "17106",
+  "nom": "Mollet de Peralada",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.molletperalada.cat",
+  "slug_portal": "molletdeperalada"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/molletdeperalada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 45,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-ef28ce",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Mollet de Peralada i la Comissió Central de Subministraments, en què s'estableixen les condicions de participació en el Sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2025-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0250/2025_5_0250_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0250/2025_5_0250_0.pdf",
+   "fitxer": "documents/CVL-2025-ef28ce.md",
+   "pagines": 4,
+   "paraules": 1408,
+   "sha256": "cb857a975ddbc873",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-fd9fce",
+   "titol": "Conveni marc de col·laboració entre l'Associació per al Desenvolupament Rural Integral de la zona Nord-Oriental de Catalunya (ADRINOC), el Consell Comarcal de l'Alt Empordà i els 44 municipis rurals inclosos en l'àmbit d'actuació LEADER, per al finançament d'ADRINOC per a la gestió del programa LEADER en el període PEPAC 2023-2027.",
+   "data": "2023-06-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2583/2023_11_2583_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2583/2023_11_2583_0.pdf",
+   "fitxer": "documents/CVL-2023-fd9fce.md",
+   "pagines": 19,
+   "paraules": 13187,
+   "sha256": "b4cb43247680e59c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "5 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-48b9d6",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament de Mollet de Peralada.",
+   "data": "2021-05-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3553/2021_11_3553_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3553/2021_11_3553_0.pdf",
+   "fitxer": "documents/CVL-2021-48b9d6.md",
+   "pagines": 9,
+   "paraules": 3765,
+   "sha256": "4704e52b84d86cd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-acd38d",
+   "titol": "Conveni a subscriure entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Mollet de Peralada per l'encàrrec de gestió del servei d'assistència tècnica",
+   "data": "2021-02-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1451/2021_11_1451_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1451/2021_11_1451_0.pdf",
+   "fitxer": "documents/CVL-2021-acd38d.md",
+   "pagines": 13,
+   "paraules": 4006,
+   "sha256": "1b35b752c5ad2de4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3"
+  }
+ ]
+}

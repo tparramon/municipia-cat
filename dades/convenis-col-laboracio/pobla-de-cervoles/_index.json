@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "25169",
+  "nom": "Pobla de Cérvoles",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://poblacervoles.cat",
+  "slug_portal": "lapobladecervoles"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-b274dd",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de la Pobla de Cérvoles per a la itinerància de l'exposició Tota pedra fa paret. La pedra seca a Catalunya.",
+   "data": "2024-06-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1319/2024_5_1319_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1319/2024_5_1319_0.pdf",
+   "fitxer": "documents/CVL-2024-b274dd.md",
+   "pagines": 3,
+   "paraules": 1412,
+   "sha256": "9587b33f42eef67e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2018-9ed441",
+   "titol": "Conveni de col·laboració entre la Diputació de Lleida i l'Ajuntament de la Pobla de Cérvoles pel traspàs de la travessera de la Pobla de Cérvoles Carretera LP-7013a.",
+   "data": "2018-10-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2290/2018_11_2290_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2290/2018_11_2290_0.pdf",
+   "fitxer": "documents/CVL-2018-9ed441.md",
+   "pagines": 6,
+   "paraules": 1595,
+   "sha256": "7a4d53211e6e6a75",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

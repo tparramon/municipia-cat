@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "17188",
+  "nom": "Selva de Mar",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.selvamar.cat",
+  "slug_portal": "laselvademar"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/laselvademar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CP-2023-394c7b",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-12-11",
+   "url": "https://cido.diba.cat/oposicions/16485235",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/232/2023232010399.pdf",
+   "fitxer": "documents/CP-2023-394c7b.md",
+   "pagines": 13,
+   "paraules": 5749,
+   "sha256": "ab1e18240eadbf5e",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 13 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3"
+  }
+ ]
+}

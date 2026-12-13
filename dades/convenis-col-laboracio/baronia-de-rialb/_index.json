@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25042",
+  "nom": "Baronia de Rialb",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.baroniarialb.cat",
+  "slug_portal": "labaroniaderialb"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-8537a8",
+   "titol": "Conveni entre el Consorci Segre Rialb i l'Ajuntament de la Baronia de Rialb per a l'execució de l'actuació local finançada pels Fons Europeus Next Generation NGEU, dins del Pla de Sostenibilitat Turística en Destinacions. Convocatòria extraordinària de 2021, dins del marc del component 14 inversió 1 del 'Pla de Recuperació, Transformació i Resiliència'.",
+   "data": "2024-05-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2445/2024_11_2445_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2445/2024_11_2445_0.pdf",
+   "fitxer": "documents/CVL-2024-8537a8.md",
+   "pagines": 11,
+   "paraules": 4671,
+   "sha256": "4cc4b44098cd2fe8",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}

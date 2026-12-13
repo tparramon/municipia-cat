@@ -27,4 +27,4 @@ Plaça Major, s/n, 25318, Ossó de Sió
 
 - Fax: 973390790
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d1c170813091c101813093d120e0e120e14125319191153131809)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e6878c938892878b838892a689959589958f89c882828ac8888392)

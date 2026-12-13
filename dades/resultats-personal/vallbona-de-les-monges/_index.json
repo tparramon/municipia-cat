@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25238",
+  "nom": "Vallbona de les Monges",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.vallbonadelesmonges.cat",
+  "slug_portal": "vallbonadelesmonges"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-3c0012",
+   "titol": "1 plaça d'Auxiliar administratiu a l'Oficina d'Atenció Ciutadana",
+   "data": "2026-04-16",
+   "url": "https://cido.diba.cat/oposicions/21011426",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/34/20263401252.pdf",
+   "fitxer": "documents/RP-2026-3c0012.md",
+   "pagines": 11,
+   "paraules": 6720,
+   "sha256": "00a32f72e68f0271",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}
