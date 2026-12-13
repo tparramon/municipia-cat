@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 37
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)
-
 | Any | Compleix els objectius | Import balanç no financer | Remissió de la informació | Data de la remissió |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 2020 | Sí | 1204795.05 | Sí | 30-07-2021 |

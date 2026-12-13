@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 174
+paraules: 171
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 QUALITAT DE L'AIRE
 
@@ -26,5 +26,3 @@ Consulta en línia de la qualitat de l'aire a Santa Maria de Palautordera: [http
 MAPA DE CAPACITAT ACÚSTICA
 
 - [Descarrega Plànol contaminació acústica](https://seu-e.cat/documents/1900196/0/Pl%C3%A0nol+contaminaci%C3%B3+ac%C3%BAstica/05a6e723-ecdb-4a70-ae38-560d1b015fe2)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

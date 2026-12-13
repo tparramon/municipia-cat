@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 10
+paraules: 7
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Relació contractes temporals i d'interinatge](https://seu-e.cat/documents/1900196/2774166/Relaci%C3%B3+contractes+temporals+i+d%27interinatge/0fbcb4ef-9681-46b8-9ae7-04948e45f560)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 151
+paraules: 160
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Convenis urbanístics derivats del Pla d'ordenació urbanística municipal, aprovat definitivament per la Comissió Territorial d'Urbanisme de Barcelona en data 27 de gener de 2011:
 
@@ -31,11 +31,9 @@ Convenis urbanístics derivats del Pla d'ordenació urbanística municipal, apro
 
 - [Descarrega 2011-POUM_PsVitamenia.pdf](https://seu-e.cat/documents/1900196/2777406/2011-POUM_PsVitamenia.pdf/a1625fb8-c032-489c-9354-a267d421aef9)
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)
-
 | Instrument | Tema | Núm Expedient | Competències | Data aprovació | Data publicació | Publicacions butlletins oficials | Enllaç | Documents |
-|---|---|---|---|---|---|---|---|---|
-| Planejament urbanístic | Modificació puntual de POUM | X2021002187 |  | 30-09-2021 |  |  |  | 2021-MADevesa_MediterraneanEnjoyLife [2021-MADevesa_MediterraneanEnjoyLife](https://seu-e.cat/documents/1900196/2777406/2021-MADevesa_MediterraneanEnjoyLife/b294eaa7-96f2-4d31-9de2-c7f0ae49f89a) |
-| Planejament urbanístic | Modificació puntual de POUM |  |  |  |  |  |  | soler.pdf [soler.pdf](https://seu-e.cat/documents/1900196/2777406/soler.pdf/73e95171-b70e-45c9-9612-d01995b1fa84) |
-| Gestió urbanística | Junta de compensació |  |  |  |  |  |  | can guinau.pdf [can guinau.pdf](https://seu-e.cat/documents/1900196/2777406/can+guinau.pdf/7f0d0475-2a03-4e42-881b-8517f36a8874) |
-| Planejament urbanístic | Projecte d'urbanització |  |  |  |  |  |  | can paga.pdf [can paga.pdf](https://seu-e.cat/documents/1900196/2777406/can+paga.pdf/df7bca0e-996c-44ed-b492-b0db05bcf562) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Planejament urbanístic | Modificació puntual de POUM | X2021002187 |  | 30-09-2021 |  |  |  | [2021-MADevesa_MediterraneanEnjoyLife](https://seu-e.cat/documents/1900196/2777406/2021-MADevesa_MediterraneanEnjoyLife/b294eaa7-96f2-4d31-9de2-c7f0ae49f89a) |
+| Planejament urbanístic | Modificació puntual de POUM |  |  |  |  |  |  | [soler.pdf](https://seu-e.cat/documents/1900196/2777406/soler.pdf/73e95171-b70e-45c9-9612-d01995b1fa84) |
+| Gestió urbanística | Junta de compensació |  |  |  |  |  |  | [can guinau.pdf](https://seu-e.cat/documents/1900196/2777406/can+guinau.pdf/7f0d0475-2a03-4e42-881b-8517f36a8874) |
+| Planejament urbanístic | Projecte d'urbanització |  |  |  |  |  |  | [can paga.pdf](https://seu-e.cat/documents/1900196/2777406/can+paga.pdf/df7bca0e-996c-44ed-b492-b0db05bcf562) |

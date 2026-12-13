@@ -8,12 +8,10 @@ titol: "Tècnics/es de l'ens"
 url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens"
 data: "2016-01-26"
 pagines: 1
-paraules: 34
+paraules: 39
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)
-
 | Nom del tècnic | Càrrec | Correu electrònic | Telèfon | Prioritat |
-|---|---|---|---|---|
-| Jordi Tomasa i Juyol | Arquitecte municipal | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |  |  |
+| --- | --- | --- | --- | --- |
+| Jordi Tomasa i Juyol | Arquitecte municipal | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |  |  |

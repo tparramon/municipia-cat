@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 92
+paraules: 89
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 El contingut detallat dels contractes menors subscrits per l'Ajuntament de Santa Maria de Palautordera corresponents a propostes de despesa d'import superior a 3.000 € i inferior a 18.000 € en cas de serveis o subministraments o inferior a 50.000 € en cas d'obres.
 
@@ -28,5 +28,3 @@ Anys anteriors:
 - [Descarrega Contractes menors any 2012](https://seu-e.cat/documents/1900196/4047962/Contractes+menors+any+2012/90dfbce2-c626-464d-8b1f-10866272a4a3)
 
 - [Descarrega Contractes menors any 2011](https://seu-e.cat/documents/1900196/4048101/Contractes+menors+any+2011/fab6143e-8d3a-4f12-a462-44ffeef567d6)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

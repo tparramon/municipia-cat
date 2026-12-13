@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 26
+paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)
-
 | Resum | Data publicació | Enllaç |
-|---|---|---|
-| Modificacions de crèdit del pressupost municipal vigent. | 16-03-2026 | https://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal- [https://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal-](https://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal-) |
+| --- | --- | --- |
+| Modificacions de crèdit del pressupost municipal vigent. | 16-03-2026 | [https://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal-](https://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal-) |

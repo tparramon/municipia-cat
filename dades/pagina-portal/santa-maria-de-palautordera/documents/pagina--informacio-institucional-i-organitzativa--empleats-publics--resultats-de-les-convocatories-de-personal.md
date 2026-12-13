@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2026-12-12"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 6
+paraules: 3
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega 1_Resultats_conserge_notificador](https://seu-e.cat/documents/1900196/2774166/1_Resultats_conserge_notificador/a0a5daec-7532-422b-8d18-9e2b61b1610d)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

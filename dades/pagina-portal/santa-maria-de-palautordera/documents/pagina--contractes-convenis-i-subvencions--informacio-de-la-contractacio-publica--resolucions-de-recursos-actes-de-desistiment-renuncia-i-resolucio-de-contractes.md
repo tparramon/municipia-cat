@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2017-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 La informació la trobareu en aquests Links:
 
 Perfil del contractant de l'ajuntament de santa Maria de Palautordera
 
 Registre públic de contractes de la Generalitat de Catalunya
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

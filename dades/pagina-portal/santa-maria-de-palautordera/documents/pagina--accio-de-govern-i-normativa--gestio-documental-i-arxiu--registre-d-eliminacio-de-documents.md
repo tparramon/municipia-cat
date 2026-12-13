@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 8
+paraules: 5
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega SMP- Registre d'eliminacions.pdf](https://seu-e.cat/documents/1900196/2774213/SMP-+Registre+d%27eliminacions.pdf/e0686798-4e65-4f94-baf6-52831e54ead0)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

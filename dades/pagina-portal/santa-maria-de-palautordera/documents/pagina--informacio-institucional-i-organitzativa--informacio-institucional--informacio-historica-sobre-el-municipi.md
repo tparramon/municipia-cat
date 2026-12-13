@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-01-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1432
+paraules: 1429
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Les primeres dades que tenim ens fa pensar que aquests indrets foren ja poblats en la prehistòria; aquestes dades són petites eines de sílex, forns rudimentaris, etc.
 
@@ -48,5 +48,3 @@ Hem anomenat l'ocell com a un colom, ja que segons la descripció que ens fa Don
 El fet que l'escut de Palau es de caràcter parlant, fa que sigui el propi municipi el que defineixi la identitat de l'ocell, marcant el punt d'inici de futures descripcions. Al 1989, la Generalitat imposa determinats emblemes heràldics als municipis que no tinguessin o que volguessin modificar-los. Palautordera va rebre un projecte de modificació de l'emblema en forma caironada timbrada amb una corona mural i on en camp d'or apareix un palau de color sable (color negre). L'ocell de color atzur (color blau fent al·lusió a la Tordera) té les ales esteses i mira en sentit contrari, amb els arbres de color sinoble (verd) però sense estar terrassats.
 
 L'emblema de Santa Maria de Palautordera té acreditada una antiguitat històrica de més de 250 anys.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

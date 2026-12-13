@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2017-05-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 14
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Enquestes](http://www.smpalautordera.cat/enquestes.php?id_menu=91)
 
 Consell Municipal de Medi Ambient - [Reglament](http://www.smpalautordera.cat/pl216/ajuntament/informacio-municipal/ordenances/id603/2009-reglament-del-consell-municipal-de-medi-ambient.htm)
 
 Consell Escolar Municipal (CEM) - [Reglament](http://www.smpalautordera.cat/pl216/ajuntament/informacio-municipal/ordenances/id3833/2013-reglament-de-regim-intern-del-consell-escolar-municipal.htm)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

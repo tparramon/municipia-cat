@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2017-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 121
+paraules: 118
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Informació de l'entitat
 
@@ -23,7 +23,7 @@ Pl. de la Vila 1
 
 Tel. 938479620
 
-c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ea8b809f848b878f849eaa99879a8b868b9f9e85988e8f988bc4898b9e)
+c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8c9c2ddc6c9c5cdc6dce8dbc5d8c9c4c9dddcc7dacccddac986cbc9dc)
 
 Òrgans de contractació (disposició addicional 2a del TRLCSP)
 
@@ -32,5 +32,3 @@ L'alcalde: Quan l'import de la contractacó i concessió no superi el 10% del re
 El Ple de l'Ajuntament: En la resta de supòsits.
 
 Junta de Govern Local: Per delegació del Ple de l'Ajuntament
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

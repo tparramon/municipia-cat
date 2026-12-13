@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2017-03-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 48
+paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Twitter: àrea de Medi ambient: @mediambpalau / Policia Local: @PL_Palautordera / ajuntament: @aj_smp
 
 Facebook: Ajuntament de Santa Maria de Palautordera / Ajuntament de Santa Maria de Palautordera - Àrea d'Ensenyament / Emm Palau (escola municipal de música) / Policia Local De Santa Maria De Palautordera
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

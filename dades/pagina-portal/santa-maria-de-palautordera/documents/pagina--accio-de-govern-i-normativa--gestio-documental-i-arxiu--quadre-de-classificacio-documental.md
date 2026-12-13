@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 13
+paraules: 10
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Cuadre de classificació arxiu Santa Maria de Palautordera.pdf](https://seu-e.cat/documents/1900196/2774213/Cuadre+de+classificaci%C3%B3+arxiu+Santa+Maria+de+Palautordera.pdf/d9e96b99-ae8e-410b-b715-ec1924eae9e3)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 271
+paraules: 268
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Protocol pel compliment de la Llei orgànica de protecció de dades de caràcter personal (LOPD) pel que fa a la recollida de dades personals en els formularis i contractes i d'aplicació en aquest ajuntament.](https://www.seu-e.cat/documents/1900196/2774203/02_+llegendes+informatives01_2014.pdf/dbbe31d8-4282-4730-ad3d-ebe4c50e00fb)
 
@@ -34,5 +34,3 @@ motor: "3"
 [Circular de funcions i obligacions del personal de l'ajuntament.](https://www.seu-e.cat/documents/1900196/2774203/2014-Circular.pdf/0a200a2c-5262-4422-a39e-922d8189fb74)
 
 [Es pot accedir al contingut d'una carpeta i/o bústia de correu personal o departamental ? ](https://www.seu-e.cat/documents/1900196/2774203/2015-Carpeta_bustia_correu_personal_departamental.pdf/912a0832-4ad4-4fb9-b8e6-b63e396c0b75)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)

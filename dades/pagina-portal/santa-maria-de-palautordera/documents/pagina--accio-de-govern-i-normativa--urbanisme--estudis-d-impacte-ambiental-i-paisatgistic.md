@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-11-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 12
+paraules: 9
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Memòria ambiental del Pla d'ordenació urbanística municipal](http://www.smpalautordera.cat/files/doc987/memoria-ambiental-tr-ap-definitiva.pdf) (abril 2011)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariadepalautordera/indicadors-de-transparencia)
