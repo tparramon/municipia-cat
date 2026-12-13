@@ -26,7 +26,10 @@ concurrency:
 jobs:
   desplega:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Regenerar els derivats d'un corpus de 100.000 documents costava uns 25
+    # minuts al runner i el build, uns 10 més. Amb el topall de 45 el
+    # desplegament s'ha tallat a mig camí mes d'un cop.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
