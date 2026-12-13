@@ -195,7 +195,8 @@ const barresDocuments = computed(() =>
       <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
       <p class="nota-dades">
         De les seccions que declaren una data, quantes no s'han tocat des del
-        2019. Només compten els {{ formataNombre(manteniment.amb_data) }} municipis
+        2019. Dels {{ formataNombre(manteniment.amb_contingut ?? ingerits) }}
+        municipis amb contingut, els {{ formataNombre(manteniment.amb_data) }}
         que en declaren alguna.
       </p>
       <Histograma :items="manteniment.franges" etiqueta="Municipis per proporció de seccions parades" />
@@ -203,7 +204,8 @@ const barresDocuments = computed(() =>
         {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de la
         meitat de les seccions datades aturades. La data més recent del portal no
         serveix per a això: les seccions que alimenta un dataset es refresquen
-        totes soles. I {{ formataNombre(manteniment.sense_data) }} municipis no
+        totes soles. Els altres {{ formataNombre(manteniment.sense_data) }}
+        dels {{ formataNombre(manteniment.amb_contingut ?? ingerits) }} no
         declaren cap data: no se'n pot dir res.
       </p>
     </section>

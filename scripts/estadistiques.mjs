@@ -189,6 +189,10 @@ const sortida = {
     return {
       amb_data: ambData.length,
       sense_data: municipis.length - ambData.length,
+      // Denominador de la frase: els municipis amb contingut, que són els que
+      // es poden preguntar si mantenen el portal. Si no hi és, «144 municipis
+      // no declaren cap data» sembla que parli dels 947.
+      amb_contingut: municipis.length,
       amb_data_propia: municipis.filter((m) => m.actualitzat_propi).length,
       per_any: [...perAny.entries()]
         .map(([any, n]) => ({ any, municipis: n }))
