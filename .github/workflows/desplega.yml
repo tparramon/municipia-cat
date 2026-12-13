@@ -30,14 +30,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # El bucle d'ingesta fa un push cada 20-30 minuts i un desplegament triga
+      # uns 12. Si mentrestant n'ha arribat un de més nou, aquest run construïa
+      # un estat que ja no és el de main i ocupava el torn del que sí que ho és.
+      # Es mira abans de res i, si ja no som el cap, s'atura aquí.
+      - name: Mira si aquest commit encara és el cap de main
+        id: fresc
+        run: |
+          git fetch --quiet --depth=1 origin main
+          ultim=$(git rev-parse origin/main)
+          aquest=$(git rev-parse HEAD)
+          if [ "$ultim" != "$aquest" ]; then
+            echo "Aquest run és per a ${aquest:0:8} i main ja és a ${ultim:0:8}."
+            echo "salta=si" >> "$GITHUB_OUTPUT"
+            echo "::notice::Hi ha un commit més nou a main; el desplegament en curs el publicarà."
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.fresc.outputs.salta != 'si'
         with:
           node-version: '22'
           cache: npm
 
       - run: npm ci
+        if: steps.fresc.outputs.salta != 'si'
 
       - name: Regenera els derivats
+        if: steps.fresc.outputs.salta != 'si'
         run: |
           npm run indexa
           npm run publica
@@ -46,9 +65,11 @@ jobs:
           node scripts/estadistiques.mjs
 
       - name: Tests
+        if: steps.fresc.outputs.salta != 'si'
         run: npm test
 
       - name: Build
+        if: steps.fresc.outputs.salta != 'si'
         run: npm run build
 
       # Cloudflare Pages admet 20.000 fitxers per desplegament. El text dels
@@ -57,6 +78,7 @@ jobs:
       # municipis son uns 2.900 fitxers. Si algun dia se supera el topall, es
       # millor saber-ho abans de desplegar.
       - name: Comprova el nombre de fitxers
+        if: steps.fresc.outputs.salta != 'si'
         run: |
           n=$(find web/dist -type f | wc -l)
           echo "Fitxers al desplegament: $n"
@@ -66,6 +88,7 @@ jobs:
           fi
 
       - name: Publica a Cloudflare Pages
+        if: steps.fresc.outputs.salta != 'si'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
