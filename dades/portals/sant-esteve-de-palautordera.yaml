@@ -90,6 +90,43 @@ arengades:
     comprovat: "2026-12-13"
     nota: "Enllaç «Normativa / Ordenances» del menú del web municipal; pendent de comprovar quants PDFs té."
 
+
+  # El pressupost és al web municipal, any a any (el portal no en té la pàgina).
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: els tres pressupostos surten amb 39 documents i 460 pàgines de PDF, tot amb text natiu."
+
+  # Pressupost 2020, al web municipal.
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2020.html"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 4 documents. La convocatòria no és al portal ni al dataset; només al web."
+
+  # Pressupost 2021, al web municipal.
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 4 documents. La convocatòria no és al portal ni al dataset; només al web."
+
+  # Convocatòria de selecció de personal, al web municipal.
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 4 documents. La convocatòria no és al portal ni al dataset; només al web."
+
 notes: >
   El portal de l'AOC d'aquest municipi és gairebé buit a la part de govern: 18
   seccions només amb l'enllaç d'indicadors (3 paraules). La informació de govern

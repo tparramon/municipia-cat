@@ -93,6 +93,50 @@ arengades:
     comprovat: "2026-12-13"
     nota: "El ple ja celebrat és al dataset; la convocatòria viva només surt al tauler i als avisos del web. Caldrà capturar-la quan hi sigui: el tauler no té historial."
 
+  # Transcrit: la informació econòmica surt amb 13 documents (pressupost i liquidacions).
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "http://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: la informació econòmica surt amb 13 documents (pressupost i liquidacions)."
+
+  # Segona pàgina de pressupost del web; els documents es dedupliquen per URL.
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "http://www.smpalautordera.cat/ajuntament/informacio-oficial/informacio-economica/pressupost-municipal-"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Segona pàgina de pressupost del web; els documents es dedupliquen per URL."
+
+  # Transcrit: 4 documents de l'inventari, que el portal no té.
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "web"
+    metode: "crawl-web"
+    url: "http://www.smpalautordera.cat/ajuntament/informacio-oficial/inventari-general-de-patrimoni"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 4 documents de l'inventari, que el portal no té."
+
+  # Transcrit: 25 documents de la Junta de Govern, que el portal no té.
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    url: "http://www.smpalautordera.cat/ajuntament/organs-collegiats/junta-de-govern-local"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 25 documents de la Junta de Govern, que el portal no té."
+
+  # Transcrit: 35 documents del Ple al web, a més dels 187 del dataset de l'AOC.
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "http://www.smpalautordera.cat/ajuntament/organs-collegiats/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-14"
+    nota: "Transcrit: 35 documents del Ple al web, a més dels 187 del dataset de l'AOC."
 notes: >
   Municipi sense Gestiona ni cap portal propi de govern: el que hi ha és el
   dataset de l'AOC (actes completes) i el tauler per a les convocatòries. És el
