@@ -434,8 +434,15 @@ npm run informa:ocr          # regenera docs/ocr-pendents.md
 
 `npm run build` encadena `indexa-web` i Vite; si s'ha interromput un `indexa`
 anterior, cal tornar-lo a executar sencer abans del build. El bundle fa un chunk
-per municipi i per taula (uns 5.000 fitxers, ~450 MB a `web/dist`), i per això el
-`Desplega` triga uns 12 minuts: no és un error, és el preu de no tenir servidor.
+per municipi i per taula (uns 5.000 fitxers, ~450 MB a `web/dist`): això és el
+que fa que el `Desplega` no sigui instantani, no és cap error, és el preu de no
+tenir servidor.
+
+Els derivats es fan amb `npm run deriva`, que els llança en dues onades (vegeu la
+decisió 42 de `docs/decisions.md`): `indexa` i `publica` alhora, i després
+`cerca` i `cerca:global` alhora. Si algun dia es torna a encadenar tot, el
+desplegament torna a trigar el triple. Els temps de cada pas surten al final del
+pas a l'Action.
 
 ## Com ho fa servir un agent
 

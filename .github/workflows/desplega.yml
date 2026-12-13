@@ -58,6 +58,11 @@ jobs:
       - run: npm ci
         if: steps.fresc.outputs.salta != 'si'
 
+      # Els derivats van en dues onades (`scripts/deriva.mjs`): `indexa` i
+      # `publica` alhora, i després `cerca` i `cerca:global` alhora. El que no
+      # es pot fer és encadenar-los tots, que era el que es feia abans. Al final
+      # del pas surten els temps de cada un: si el desplegament torna a créixer,
+      # ja se sap quin és.
       - name: Regenera els derivats
         if: steps.fresc.outputs.salta != 'si'
         env:
@@ -66,12 +71,7 @@ jobs:
           # regeneració mor amb «JavaScript heap out of memory» i el
           # desplegament no arriba mai.
           NODE_OPTIONS: --max-old-space-size=8192
-        run: |
-          npm run indexa
-          npm run publica
-          npm run cerca
-          npm run cerca:global
-          node scripts/estadistiques.mjs
+        run: npm run deriva
 
       - name: Tests
         if: steps.fresc.outputs.salta != 'si'

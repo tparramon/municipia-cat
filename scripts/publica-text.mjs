@@ -120,6 +120,9 @@ async function origenDelFitxer(ruta) {
 await rm(DESTI, { recursive: true, force: true })
 
 const resumMunicipis = []
+// Els catàlegs que s'acaben d'escriure, per municipi. El sitemap els necessita i
+// tornar-los a llegir del disc era recórrer 947 fitxers per res.
+const catalegs = new Map()
 let totalDocuments = 0
 let totalFitxers = 0
 
@@ -182,6 +185,8 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     }
     await writeFile(resolve(carpeta, 'plens.json'), `${JSON.stringify(cos)}\n`, 'utf8')
   }
+
+  catalegs.set(entrada.ine, documents)
 
   resumMunicipis.push({
     ine: entrada.ine,
@@ -267,8 +272,7 @@ for (const m of resumMunicipis) {
 }
 let fora = 0
 for (const m of resumMunicipis) {
-  const cataleg = JSON.parse(await readFile(resolve(DESTI, m.ine, 'index.json'), 'utf8'))
-  for (const doc of cataleg.documents) {
+  for (const doc of catalegs.get(m.ine) ?? []) {
     // Els documents compartits surten a centenars de municipis: al sitemap hi
     // anirien 400 vegades la mateixa pàgina i traurien les altres.
     if (String(doc.ruta ?? '').includes('/_compartits/')) continue

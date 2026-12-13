@@ -943,3 +943,38 @@ cada document hi és un cop.
 
 **Cost de canviar-ho.** Si algun dia un document ha de tenir metadades diferents
 per a cada secció, `seccions` no n'hi ha prou i caldrà una entrada per secció.
+
+## 42. Els derivats es fan en dues onades, i la cerca no rellegeix el text compartit
+
+**El problema.** El desplegament trigava 18 minuts, i el pas que els gastava
+(«Regenera els derivats») anava creixent sol: 3,6 minuts al matí, 17 a la tarda,
+a mesura que el corpus s'omplia. Dues causes, totes dues de disseny:
+
+1. Els cinc generadors anaven en sèrie (`indexa && publica && cerca &&
+   cerca:global && estadistiques`) quan només hi ha dues dependències reals.
+2. `indexa-cerca-global.mjs` llegia el text de cada document una vegada per
+   municipi on consta. Amb el planejament del RPUC això són 43.709 ocurrències
+   per a 785 fitxers: 9,4 GB llegits i tokenitzats on n'hi ha 1,5.
+
+**Decisió.** `scripts/deriva.mjs` llança els generadors en dues onades —`indexa` i
+`publica` alhora; després `cerca` i `cerca:global` alhora— i l'índex global
+agrupa les ocurrències per fitxer: cada fitxer es llegeix i es tokenitza un cop i
+els seus termes s'apunten a totes les ocurrències. Perquè les llistes de postings
+continuïn sent creixents (el client les desxifra amb deltes), els documents que
+comparteixen fitxer van seguits al manifest; l'ordre del manifest és intern i el
+client només el fa servir per numerar els resultats.
+
+De passada, la tokenització (`scripts/lib/termes.mjs`) fa servir una classe de
+diacrítics literal en lloc de `\p{Diacritic}` (115 MB/s contra 36) i deduplica
+abans de normalitzar. `tests/termes.test.js` comprova que els termes són
+exactament els de `normalitza()`, amb documents reals del corpus.
+
+**Per què no es pot encadenar.** `cerca` i `indexa` no comparteixen res; `cerca`
+només necessita la sortida de `publica`. Encadenar-los no és més segur, només és
+més lent. I `estadistiques` ja s'executa al final d'`indexa-web`, així que el pas
+explícit que hi havia al workflow era una segona passada per res.
+
+**Què costaria canviar-ho.** Res: `npm run indexa`, `npm run publica`… continuen
+existint un a un. L'única cosa que no s'ha de fer és tornar a fer servir
+`\p{Diacritic}` sobre el text sencer ni tornar a comptar ocurrències com a
+fitxers.
