@@ -37,6 +37,7 @@ jobs:
           npm run indexa
           npm run publica
           npm run cerca
+          npm run cerca:global
           node scripts/estadistiques.mjs
 
       - name: Tests

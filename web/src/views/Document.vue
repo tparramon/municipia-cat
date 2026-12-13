@@ -51,6 +51,7 @@ async function carrega() {
   carregant.value = true
   observador?.disconnect()
   observador = null
+  amagaBadge(true)
   contingut.value = ''
   index.value = []
   totalPagines.value = 0
@@ -115,6 +116,199 @@ function preparaPagines() {
 function vesAPagina(numero) {
   const desti = contenidor.value?.querySelector(`.marca-pagina[data-pagina="${numero}"]`)
   desti?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+// ── Pàgina del text seleccionat ──
+// El text transcrit porta marques de pàgina (`id="p12"`, `data-pagina="12"`).
+// Quan se'n selecciona un tros, la pàgina és la de l'última marca que queda
+// abans del punt on comença la selecció: no cal preguntar res al PDF.
+
+const badge = ref(null) // { pagina, x, y }
+const badgeEl = ref(null)
+const potCopiar = ref(false)
+const estatCopia = ref('')
+
+let rangeSeleccio = null
+let temporitzador = null
+let temporitzadorCopia = null
+// Tocar el badge al mòbil desfà la selecció abans que arribi el `click`: durant
+// uns instants no s'amaga, perquè el clic es pugui completar.
+let protegitFins = 0
+
+onMounted(() => {
+  potCopiar.value = Boolean(globalThis.navigator?.clipboard?.writeText)
+  document.addEventListener('selectionchange', onSelectionChange)
+  document.addEventListener('mouseup', onMouseUp)
+  document.addEventListener('touchend', onTouchEnd)
+  document.addEventListener('pointerdown', onPointerDown)
+  document.addEventListener('keydown', onKeyDown)
+  window.addEventListener('scroll', repositiona, { passive: true })
+  window.addEventListener('resize', repositiona)
+})
+
+onBeforeUnmount(() => {
+  document.removeEventListener('selectionchange', onSelectionChange)
+  document.removeEventListener('mouseup', onMouseUp)
+  document.removeEventListener('touchend', onTouchEnd)
+  document.removeEventListener('pointerdown', onPointerDown)
+  document.removeEventListener('keydown', onKeyDown)
+  window.removeEventListener('scroll', repositiona)
+  window.removeEventListener('resize', repositiona)
+  clearTimeout(temporitzador)
+  clearTimeout(temporitzadorCopia)
+  amagaBadge(true)
+})
+
+function programa(delay) {
+  clearTimeout(temporitzador)
+  if (delay === 0) {
+    actualitzaSeleccio()
+    return
+  }
+  temporitzador = setTimeout(actualitzaSeleccio, delay)
+}
+
+// `selectionchange` també salta amb el teclat: es deixa reposar perquè el
+// navegador acabi d'ajustar el `Range` abans de mesurar-lo.
+function onSelectionChange() {
+  programa(100)
+}
+
+function onMouseUp() {
+  programa(0)
+}
+
+// Al mòbil, els tiradors de la selecció es mouen una estona després del dit.
+function onTouchEnd() {
+  programa(220)
+}
+
+function onPointerDown(event) {
+  if (!badge.value) return
+  if (badgeEl.value?.contains(event.target)) {
+    protegitFins = Date.now() + 800
+    return
+  }
+  amagaBadge(true)
+}
+
+function onKeyDown(event) {
+  if (event.key === 'Escape') amagaBadge()
+}
+
+function actualitzaSeleccio() {
+  const seleccio = document.getSelection()
+  if (!contenidor.value || !seleccio || seleccio.isCollapsed || seleccio.rangeCount === 0) {
+    amagaBadge()
+    return
+  }
+  const range = seleccio.getRangeAt(0)
+  if (!contenidor.value.contains(range.commonAncestorContainer) || !range.toString().trim()) {
+    amagaBadge()
+    return
+  }
+  const numero = paginaDelRange(range)
+  const rect = rectDelRange(range)
+  if (!numero || !rect) {
+    amagaBadge()
+    return
+  }
+  rangeSeleccio = range.cloneRange()
+  if (!badge.value || badge.value.pagina !== numero) estatCopia.value = ''
+  posaBadge(numero, rect)
+}
+
+// Les marques surten en ordre de document: la pàgina és la de l'última que
+// queda abans de l'inici de la selecció. Si la selecció comença dins d'una
+// marca (l'usuari ha seleccionat «pàg. 12»), també compta.
+function paginaDelRange(range) {
+  const article = contenidor.value
+  if (!article || !article.contains(range.startContainer)) return 0
+  let numero = 0
+  for (const marca of article.querySelectorAll('.marca-pagina')) {
+    const relacio = marca.compareDocumentPosition(range.startContainer)
+    if (!(relacio & Node.DOCUMENT_POSITION_FOLLOWING)) break
+    numero = Number(marca.dataset.pagina) || numero
+  }
+  if (numero) return numero
+  // Xarxa de seguretat: un bloc amb `data-pagina` val tant com una marca.
+  let node =
+    range.startContainer.nodeType === Node.ELEMENT_NODE
+      ? range.startContainer
+      : range.startContainer.parentElement
+  while (node && node !== article) {
+    const valor = Number(node.dataset?.pagina)
+    if (valor) return valor
+    node = node.parentElement
+  }
+  return 0
+}
+
+// Una selecció pot ocupar diverses línies: s'ancora a l'últim rectangle, que és
+// on sol acabar el gest del ratolí o del dit.
+function rectDelRange(range) {
+  // Els navegadors afegeixen un rectangle buit al final de la selecció (el
+  // cursor); no ha de fer d'àncora.
+  const rects = [...range.getClientRects()].filter((r) => r.width > 1 && r.height > 1)
+  if (rects.length) return rects[rects.length - 1]
+  const rect = range.getBoundingClientRect()
+  return rect.width || rect.height ? rect : null
+}
+
+function posaBadge(numero, rect) {
+  const marge = 8
+  const amplada = Math.min(300, window.innerWidth - marge * 2)
+  const alcada = 42
+  // La barra de verificació és fixa a baix: el badge no hi ha de caure a sobre.
+  const limit = window.innerHeight - 76
+  const x = Math.max(marge, Math.min(rect.left, window.innerWidth - amplada - marge))
+  let y = rect.bottom + marge
+  if (y + alcada > limit) y = rect.top - marge - alcada
+  y = Math.max(marge, Math.min(y, Math.max(marge, limit - alcada)))
+  badge.value = { pagina: numero, x, y }
+}
+
+// Si es fa scroll amb la selecció viva, el badge segueix el text.
+function repositiona() {
+  if (!badge.value || !rangeSeleccio) return
+  const rect = rectDelRange(rangeSeleccio)
+  if (rect) posaBadge(badge.value.pagina, rect)
+}
+
+function amagaBadge(forca = false) {
+  if (!badge.value || (!forca && Date.now() < protegitFins)) return
+  badge.value = null
+  estatCopia.value = ''
+  rangeSeleccio = null
+}
+
+const textPagina = computed(() => {
+  if (!badge.value) return ''
+  const numero = formataNombre(badge.value.pagina)
+  return totalPagines.value
+    ? `pàg. ${numero} de ${formataNombre(totalPagines.value)}`
+    : `pàg. ${numero}`
+})
+
+const textBoto = computed(() => {
+  if (estatCopia.value === 'copiat') return 'Copiat'
+  if (estatCopia.value === 'error') return "No s'ha pogut copiar"
+  return 'Enllaçar aquesta pàgina'
+})
+
+async function copiaEnllac() {
+  if (!badge.value || !potCopiar.value) return
+  const url = `${location.origin}${location.pathname}#p${badge.value.pagina}`
+  try {
+    await navigator.clipboard.writeText(url)
+    estatCopia.value = 'copiat'
+  } catch {
+    estatCopia.value = 'error'
+  }
+  clearTimeout(temporitzadorCopia)
+  temporitzadorCopia = setTimeout(() => {
+    estatCopia.value = ''
+  }, 2200)
 }
 
 const potNavegar = computed(() => totalPagines.value > 0)
@@ -337,6 +531,28 @@ const metode = computed(() => {
         <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>.
       </p>
     </template>
+
+    <div
+      v-if="badge"
+      ref="badgeEl"
+      class="badge-seleccio"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      :style="{ left: `${badge.x}px`, top: `${badge.y}px` }"
+    >
+      <span class="mono">{{ textPagina }}</span>
+      <button
+        v-if="potCopiar"
+        type="button"
+        class="boto-enllac"
+        :class="estatCopia"
+        @mousedown.prevent
+        @click="copiaEnllac"
+      >
+        {{ textBoto }}
+      </button>
+    </div>
   </div>
 </template>
 
@@ -679,6 +895,76 @@ const metode = computed(() => {
   background: var(--paper);
   color: var(--negre);
   border-color: var(--paper);
+}
+
+.badge-seleccio {
+  position: fixed;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: min(18rem, calc(100vw - 1.5rem));
+  padding: 0.3rem 0.45rem 0.3rem 0.55rem;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--ink) 16%, transparent);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  /* El text de sota ha de continuar rebent el gest de selecció i el scroll. */
+  pointer-events: none;
+  animation: apareix-badge 120ms ease-out;
+}
+
+.badge-seleccio > span {
+  white-space: nowrap;
+}
+
+.boto-enllac {
+  pointer-events: auto;
+  font: inherit;
+  font-size: 0.66rem;
+  line-height: 1.2;
+  padding: 0.22rem 0.4rem;
+  background: var(--groc);
+  color: var(--negre);
+  border: 1px solid var(--groc);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.boto-enllac:hover,
+.boto-enllac:focus-visible {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.boto-enllac.copiat {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+  cursor: default;
+}
+
+.boto-enllac.error {
+  background: transparent;
+  border-color: var(--rule-strong);
+  color: var(--ink-soft);
+}
+
+@keyframes apareix-badge {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge-seleccio {
+    animation: none;
+  }
 }
 
 @media (max-width: 900px) {

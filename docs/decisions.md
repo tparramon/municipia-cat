@@ -237,3 +237,35 @@ necessita `MUNICIPIA_TOKEN` (PAT amb `contents: write` sobre aquest repositori)
 per poder comitejar-hi: sense token, els workflows d'ingesta no fan res i tot es
 fa en local. El paquet Python llegeix `MUNICIPIA_CAT` per saber on són les
 dades, així el mateix motor val per als dos repositoris.
+
+## 18. El graf de fonts per municipi
+
+**Decisió.** Cada municipi té un fitxer `dades/portals/<slug>.yaml` amb els
+nodes on publica —portal de l'AOC, web municipal, Gestiona, eTauler, sede,
+datasets de l'AOC i Wayback— i les arengades que uneixen cada secció del
+catàleg amb el node que li correspon: mètode (`dataset`, `enllac-manual`,
+`crawl-web`, `wayback`), URL i confiança (`verificat` o `deduit`). El fitxer no
+copia el catàleg: `base: cataleg` fa que les seccions sense arengada es resolguin
+amb el mapeig global, i només s'hi escriuen les desviacions. El contracte és a
+`dades/portals/README.md` i el model a `docs/graf-portals.md`.
+
+**Per què.** La mateixa secció no viu al mateix lloc a tots els municipis:
+Centelles publica les ordenances fiscals al web propi i Balenyà al portal. Un
+directori de webs no ho pot dir. El graf és l'única peça que pot respondre "on
+miro per a aquesta secció d'aquest municipi" sense tornar a investigar, i ho pot
+fer amb la data i la confiança de cada dada. És per municipi perquè la resolució
+és local, encara que el catàleg sigui global: el catàleg diu quin dataset toca;
+el graf diu si en aquest municipi el document és al dataset, en un enllaç manual,
+al web o enlloc.
+
+**Alternativa descartada.** Una llista global d'URLs, una versió ampliada
+d'`urls-municipis.json` amb totes les seus i tots els webs. Descartada perquè diu
+on és el municipi, no on és cada secció; no pot guardar el mètode ni la
+confiança; barreja municipis i s'ha de llegir sencera per saber què falta; i
+convida a tornar a crawlejar tot el que ja sabíem.
+
+**Conseqüència.** Cada municipi nou comença per escriure el seu graf, encara que
+sigui per dir "base: cataleg i cap desviació". La ingesta el llegeix abans de
+tornar a buscar i només crawleja el que el graf no resol. El que és `deduit` es
+veu com a pendent, no com a fet. `urls-municipis.json` queda com a llavor del
+directori, no com a graf.

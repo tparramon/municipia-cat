@@ -1,11 +1,14 @@
 <script setup>
-import { computed, ref } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, ref, watch } from 'vue'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import directori from '@dades/municipis.json'
 import resums from '@/dades/resum.json'
 import estadistiques from '@/dades/estadistiques.json'
 import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
 import { nivellCobertura, NIVELLS } from '@/lib/cobertura.js'
+
+const route = useRoute()
+const router = useRouter()
 
 const consulta = ref('')
 const comarca = ref('')
@@ -32,9 +35,166 @@ function resumDe(ine) {
   return resums[String(ine)] ?? null
 }
 
-function nivellDe(ine) {
-  const resum = resumDe(ine)
-  return resum ? nivellCobertura(resum) : null
+// ---- Ordenació del llistat ----
+//
+// En entrar, l'ordre és el del directori, com sempre. Cada encapçalament ordena
+// pel seu camp i, si es torna a clicar, inverteix el sentit. Un enllaç pot
+// arribar ja ordenat: `?ordre=poblacio` (de menys a més) o `?ordre=poblacio-desc`
+// (de més a menys). La URL es manté al dia sense recarregar ni moure la pàgina.
+
+// Claus ordenables, en el mateix ordre que les columnes.
+const RETOLS = {
+  codi: 'codi',
+  nom: 'municipi',
+  comarca: 'comarca',
+  poblacio: 'població',
+  documents: 'documents',
+  cobertura: 'cobertura',
+}
+
+function llegeixOrdre(valor) {
+  const text = String((Array.isArray(valor) ? valor[0] : valor) ?? '')
+  const trobat = /^(codi|nom|comarca|poblacio|documents|cobertura)(-desc)?$/.exec(text)
+  if (!trobat) return null
+  return { clau: trobat[1], sentit: trobat[2] ? 'desc' : 'asc' }
+}
+
+function textOrdre(valor) {
+  if (!valor) return ''
+  return valor.sentit === 'desc' ? `${valor.clau}-desc` : valor.clau
+}
+
+const ordre = ref(llegeixOrdre(route.query.ordre))
+const valorOrdre = computed(() => textOrdre(ordre.value))
+
+function esActiva(clau) {
+  return ordre.value?.clau === clau
+}
+
+function ariaSort(clau) {
+  if (!esActiva(clau)) return 'none'
+  return ordre.value.sentit === 'asc' ? 'ascending' : 'descending'
+}
+
+function fletxa(clau) {
+  if (!esActiva(clau)) return '↕'
+  return ordre.value.sentit === 'asc' ? '▲' : '▼'
+}
+
+// El text visible (▲/▼) és decoratiu; el nom del botó ja diu l'estat.
+function etiquetaOrdre(clau) {
+  const retol = RETOLS[clau]
+  if (!esActiva(clau)) return `Ordena per ${retol}`
+  if (ordre.value.sentit === 'asc') {
+    return `Ordena per ${retol}, ascendent. Torna a clicar per invertir-ho.`
+  }
+  return `Ordena per ${retol}, descendent. Torna a clicar per tornar a l'ordre del directori.`
+}
+
+function ordena(clau) {
+  const actual = ordre.value
+  // Columna nova: de menys a més. La mateixa: primer s'inverteix i, al tercer
+  // clic, es torna a l'ordre del directori (i el paràmetre desapareix de la URL).
+  if (!actual || actual.clau !== clau) return aplicaOrdre({ clau, sentit: 'asc' })
+  if (actual.sentit === 'asc') return aplicaOrdre({ clau, sentit: 'desc' })
+  return aplicaOrdre(null)
+}
+
+function aplicaOrdre(nou) {
+  ordre.value = nou
+  sincronitzaUrl()
+}
+
+function canviaOrdre(valor) {
+  aplicaOrdre(llegeixOrdre(valor))
+}
+
+function sincronitzaUrl() {
+  const valor = textOrdre(ordre.value) || undefined
+  const actual = String(route.query.ordre ?? '') || undefined
+  if (valor === actual) return
+  const query = { ...route.query }
+  if (valor) query.ordre = valor
+  else delete query.ordre
+  // El `scrollBehavior` de l'encaminador torna a dalt a cada navegació, i aquí
+  // no volem moure la pàgina: es desa la posició i es restaura abans que es
+  // pinti el fotograma.
+  const y = window.scrollY
+  router
+    .replace({ query })
+    .catch(() => {})
+    .then(() => {
+      // Al fotograma següent, l'encaminador ja ha fet el seu `scrollTo`: es
+      // torna a la posició de partida abans que el navegador pinti res.
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: y, left: 0, behavior: 'auto' })
+      })
+    })
+}
+
+// Si l'ordre canvia des de fora (enrere/endavant del navegador), s'aplica igual.
+watch(
+  () => route.query.ordre,
+  (valor) => {
+    const nou = llegeixOrdre(valor)
+    if (textOrdre(nou) === textOrdre(ordre.value)) return
+    ordre.value = nou
+  }
+)
+
+function numero(valor) {
+  if (valor === null || valor === undefined || valor === '') return null
+  const xifra = Number(valor)
+  return Number.isFinite(xifra) ? xifra : null
+}
+
+function comparaText(a, b, factor) {
+  return factor * String(a ?? '').localeCompare(String(b ?? ''), 'ca')
+}
+
+// Els valors que falten (sense població, sense documents, portal encara no
+// revisat) van al final tant si s'ordena de menys a més com de més a menys.
+function comparaXifra(a, b, factor) {
+  if (a === null || b === null) {
+    if (a === b) return 0
+    return a === null ? 1 : -1
+  }
+  return factor * (a - b)
+}
+
+function compara(clau, a, b, factor) {
+  if (clau === 'codi') return factor * (Number(a.ine) - Number(b.ine))
+  if (clau === 'nom') return factor * String(a.nom).localeCompare(String(b.nom), 'ca')
+  if (clau === 'comarca') {
+    return comparaText(a.comarca, b.comarca, factor) || comparaText(a.nom, b.nom, 1)
+  }
+  const camp = clau === 'poblacio' ? 'poblacioOrdenable' : clau
+  return comparaXifra(a[camp], b[camp], factor) || comparaText(a.nom, b.nom, 1)
+}
+
+// Cada fila porta les xifres que es mostren i que serveixen per ordenar: així
+// el comparador no les ha de recalcular a cada comparació.
+const files = computed(() => {
+  const llista = resultats.value.map((municipi) => {
+    const resum = resumDe(municipi.ine)
+    const nivellMunicipi = resum ? nivellCobertura(resum) : null
+    return {
+      ...municipi,
+      resum,
+      nivell: nivellMunicipi,
+      poblacioOrdenable: numero(municipi.poblacio),
+      documents: resum ? numero(resum.documents) : null,
+      cobertura: nivellMunicipi ? nivellMunicipi.cobertura : null,
+    }
+  })
+  const actual = ordre.value
+  if (!actual) return llista
+  const factor = actual.sentit === 'desc' ? -1 : 1
+  return llista.sort((a, b) => compara(actual.clau, a, b, factor))
+})
+
+function percentatge(valor) {
+  return valor === null || valor === undefined ? '—' : `${valor}%`
 }
 
 // Quants municipis hi ha a cada nivell: surt de la cobertura real de cada
@@ -292,42 +452,131 @@ function neteja() {
         </select>
       </label>
 
+      <!-- A la pantalla estreta no hi cap la capçalera de columnes: l'ordre
+           es tria amb aquest desplegable. -->
+      <label class="camp ordena-camp">
+        <span class="etiqueta">Ordena per</span>
+        <select :value="valorOrdre" @change="canviaOrdre($event.target.value)">
+          <option value="">Ordre del directori</option>
+          <option value="nom">Municipi (A–Z)</option>
+          <option value="nom-desc">Municipi (Z–A)</option>
+          <option value="poblacio">Població (de menys a més)</option>
+          <option value="poblacio-desc">Població (de més a menys)</option>
+          <option value="documents">Documents (de menys a més)</option>
+          <option value="documents-desc">Documents (de més a menys)</option>
+          <option value="cobertura">Cobertura (de menys a més)</option>
+          <option value="cobertura-desc">Cobertura (de més a menys)</option>
+          <option value="comarca">Comarca (A–Z)</option>
+          <option value="codi">Codi INE</option>
+        </select>
+      </label>
+
       <p class="recompte mono" aria-live="polite">
-        {{ formataNombre(resultats.length) }} de
+        {{ formataNombre(files.length) }} de
         {{ formataNombre(directori.municipis.length) }}
       </p>
     </div>
 
     <div class="registre" role="region" aria-label="Llistat de municipis">
-      <div class="capçalera-registre mono" aria-hidden="true">
-        <span>Codi</span>
-        <span>Municipi</span>
-        <span>Comarca</span>
-        <span class="dreta">Població</span>
+      <div class="capçalera-registre mono" role="row">
+        <span class="cela" role="columnheader" :aria-sort="ariaSort('codi')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('codi') }"
+            :aria-label="etiquetaOrdre('codi')"
+            @click="ordena('codi')"
+          >
+            <span>Codi</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('codi') }}</span>
+          </button>
+        </span>
+        <span class="cela" role="columnheader" :aria-sort="ariaSort('nom')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('nom') }"
+            :aria-label="etiquetaOrdre('nom')"
+            @click="ordena('nom')"
+          >
+            <span>Municipi</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('nom') }}</span>
+          </button>
+        </span>
+        <span class="cela" role="columnheader" :aria-sort="ariaSort('comarca')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('comarca') }"
+            :aria-label="etiquetaOrdre('comarca')"
+            @click="ordena('comarca')"
+          >
+            <span>Comarca</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('comarca') }}</span>
+          </button>
+        </span>
+        <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('poblacio')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('poblacio') }"
+            :aria-label="etiquetaOrdre('poblacio')"
+            @click="ordena('poblacio')"
+          >
+            <span>Població</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('poblacio') }}</span>
+          </button>
+        </span>
+        <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('documents')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('documents') }"
+            :aria-label="etiquetaOrdre('documents')"
+            @click="ordena('documents')"
+          >
+            <span>Documents</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('documents') }}</span>
+          </button>
+        </span>
+        <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('cobertura')">
+          <button
+            type="button"
+            class="orden"
+            :class="{ actiu: esActiva('cobertura') }"
+            :aria-label="etiquetaOrdre('cobertura')"
+            @click="ordena('cobertura')"
+          >
+            <span>Cobertura</span>
+            <span class="fletxa" aria-hidden="true">{{ fletxa('cobertura') }}</span>
+          </button>
+        </span>
       </div>
 
       <ol class="llistat">
-        <li v-for="municipi in resultats" :key="municipi.ine">
+        <li v-for="municipi in files" :key="municipi.ine">
           <RouterLink class="fila" :to="`/municipi/${municipi.ine}`">
             <span class="codi mono">{{ municipi.ine }}</span>
             <span class="nom">
               {{ municipi.nom }}
               <span
-                v-if="nivellDe(municipi.ine)"
+                v-if="municipi.nivell"
                 class="badge mono"
-                :class="nivellDe(municipi.ine).clau"
-                :title="`${nivellDe(municipi.ine).descripcio} Cobertura: ${nivellDe(municipi.ine).cobertura}%. ${formataNombre(resumDe(municipi.ine).documents)} documents.`"
+                :class="municipi.nivell.clau"
+                :title="`${municipi.nivell.descripcio} Cobertura: ${municipi.nivell.cobertura}%. ${formataNombre(municipi.resum.documents)} documents.`"
               >
-                {{ nivellDe(municipi.ine).nom }}
+                {{ municipi.nivell.nom }}
               </span>
             </span>
             <span class="comarca">{{ municipi.comarca }}</span>
             <span class="poblacio mono">{{ formataNombre(municipi.poblacio) }}</span>
+            <span class="documents mono">{{ formataNombre(municipi.documents) }}</span>
+            <span class="cobertura mono">{{ percentatge(municipi.cobertura) }}</span>
           </RouterLink>
         </li>
       </ol>
 
-      <div v-if="resultats.length === 0" class="buit">
+      <div v-if="files.length === 0" class="buit">
         <p>Cap municipi coincideix amb aquesta cerca.</p>
         <button type="button" class="boto" @click="neteja">Neteja els filtres</button>
       </div>
@@ -694,6 +943,12 @@ function neteja() {
   flex: 1 1 20rem;
 }
 
+/* L'ordre també es pot triar des d'aquí quan la capçalera de columnes no hi
+   cap (pantalla estreta). */
+.ordena-camp {
+  display: none;
+}
+
 .etiqueta {
   font-family: var(--mono);
   font-size: 0.72rem;
@@ -760,9 +1015,9 @@ select {
 .capçalera-registre,
 .fila {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr) 12rem 7rem;
+  grid-template-columns: 5.5rem minmax(0, 1fr) 10.5rem 6.5rem 5.5rem 5rem;
   align-items: baseline;
-  gap: 1rem;
+  gap: 0.9rem;
 }
 
 .capçalera-registre {
@@ -770,6 +1025,66 @@ select {
   font-size: 0.7rem;
   color: var(--ink-faint);
   border-bottom: var(--vora);
+}
+
+/* Cada encapçalament és un botó: el primer clic ordena i el segon inverteix.
+   És un botó de veritat, així que Enter i Espai ja funcionen. */
+.cela {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+}
+
+.cela.dreta {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.orden {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0.1rem 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+}
+
+.orden:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink-faint);
+}
+
+.orden:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.orden.actiu {
+  color: var(--ink);
+  font-weight: 700;
+  border-bottom-color: var(--groc);
+}
+
+.fletxa {
+  font-size: 0.62rem;
+  line-height: 1;
+  color: var(--ink-faint);
+}
+
+.orden:hover .fletxa {
+  color: var(--ink);
+}
+
+.orden.actiu .fletxa {
+  color: var(--vermell);
 }
 
 .dreta {
@@ -824,6 +1139,13 @@ select {
   color: var(--ink-soft);
 }
 
+.documents,
+.cobertura {
+  text-align: right;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
 .buit {
   padding: 3rem 0.5rem;
   text-align: center;
@@ -864,6 +1186,15 @@ select {
   }
 }
 
+/* Les sis columnes hi caben, però justes: s'estrenyen abans de plegar-se. */
+@media (max-width: 900px) {
+  .capçalera-registre,
+  .fila {
+    grid-template-columns: 4.75rem minmax(0, 1fr) 8rem 5.75rem 4.75rem 4.25rem;
+    gap: 0.7rem;
+  }
+}
+
 @media (max-width: 720px) {
   .nivells-llista {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -875,6 +1206,17 @@ select {
 
   .nivells-llista li:nth-child(n + 3) {
     border-top: 1px solid var(--ink);
+  }
+
+  /* Encara més estret: el codi INE cedeix l'espai al nom. */
+  .capçalera-registre > .cela:first-child,
+  .fila > .codi {
+    display: none;
+  }
+
+  .capçalera-registre,
+  .fila {
+    grid-template-columns: minmax(0, 1fr) 7rem 5.5rem 5rem 4.5rem;
   }
 }
 
@@ -888,18 +1230,40 @@ select {
   }
 
   .fila {
-    grid-template-columns: 4.25rem minmax(0, 1fr);
+    grid-template-columns: 4.25rem minmax(0, 1fr) 4.75rem;
     gap: 0.25rem 0.75rem;
     padding: 0.7rem 0.25rem;
   }
 
+  /* El codi torna a la fila: aquí el nom ocupa dues columnes i dues línies. */
+  .fila > .codi {
+    display: block;
+    grid-area: 1 / 1;
+  }
+
+  .nom {
+    grid-area: 1 / 2 / 2 / 4;
+  }
+
   .comarca {
-    grid-column: 2;
+    grid-area: 2 / 2;
     font-size: 0.8rem;
   }
 
   .poblacio {
+    display: block;
+    grid-area: 2 / 3;
+    font-size: 0.78rem;
+  }
+
+  /* La cobertura ja la diu la insígnia del nom, i els documents no hi caben. */
+  .documents,
+  .cobertura {
     display: none;
+  }
+
+  .ordena-camp {
+    display: flex;
   }
 
   .recompte {

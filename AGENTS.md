@@ -172,6 +172,16 @@ Els PDFs oficials no es poden incrustar (`X-Frame-Options: SAMEORIGIN`). Els
 serveix `functions/api/pdf.js` des del nostre origen, amb llista blanca d'hosts
 i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
 
+## Graf de fonts
+
+`dades/portals/<slug>.yaml` diu, per a cada municipi, on publica cada secció del
+catàleg: portal de l'AOC, web municipal, Gestiona, eTauler, sede, datasets de
+l'AOC o Wayback, amb el mètode i la confiança de cada arengada. **Abans de
+tornar a investigar un ajuntament, llegeix-lo.** Si la secció hi és, ja saps on
+mirar; si hi falta i la trobes, afegeix-hi l'arengada amb la prova. El contracte
+és a `dades/portals/README.md` i el model a `docs/graf-portals.md`. No escriguis
+una llista global d'URLs: el graf és per municipi.
+
 ## Estructura
 
 ```
