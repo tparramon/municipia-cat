@@ -240,7 +240,7 @@ function externUrl(d) {
             >
               <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
-              <span class="doc-meta mono">PDF ↗</span>
+              <span class="doc-meta mono">{{ d.extern ? 'Fitxa oficial ↗' : 'PDF ↗' }}</span>
             </a>
 
             <div v-else class="doc-enllac pendent">

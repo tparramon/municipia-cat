@@ -126,18 +126,21 @@ async function exercicisDe(origen) {
 }
 
 // Un tipus de `dades/` -> llista de grups de documents per a la web.
+// Les ordenances fiscals son el cas rar: el portal publica els enllacos de cada
+// ordenanca com a contingut de la pagina (els recull `pagina-portal`) i el
+// resum anual com a fila del dataset obert (a `exercicis/`). Per aixo els
+// resums surten tambe als municipis que no tenen el recull de les 37 posicions.
 async function grupsDe(tipus, origen, index) {
+  const exercicis = await exercicisDe(origen)
+  const grups = []
   if (Array.isArray(index.ooff)) {
-    const grups = [{ nom: 'Ordenances', documents: index.ooff.map((d) => ({ ...d })) }]
+    grups.push({ nom: 'Ordenances', documents: index.ooff.map((d) => ({ ...d })) })
     if (index.anuncis?.length) grups.push({ nom: 'Anuncis de modificació', documents: index.anuncis })
-    const exercicis = await exercicisDe(origen)
-    if (exercicis.length > 0) grups.push({ nom: 'Resums per exercici', documents: exercicis })
-    return grups
+  } else if (Array.isArray(index.documents) && index.documents.length > 0) {
+    grups.push({ nom: NOMS_TIPUS[tipus] ?? 'Documents', documents: index.documents })
   }
-  if (Array.isArray(index.documents)) {
-    return [{ nom: NOMS_TIPUS[tipus] ?? 'Documents', documents: index.documents }]
-  }
-  return []
+  if (exercicis.length > 0) grups.push({ nom: 'Resums per exercici', documents: exercicis })
+  return grups
 }
 
 // El text no es copia al bundle: es desa la ruta dins `dades/` i la web el
@@ -301,9 +304,15 @@ for (const [ine, dadesMunicipi] of municipis) {
         const pagina = pagines.get(seccio.id)
         let nPortal = 0
         if (pagina) {
+          // El portal sovint enllaca a ma el mateix document que ja ens ha
+          // arribat pel dataset (les ordenances fiscals en son el cas clar).
+          // Un document amb la mateixa URL no es repeteix: es queda el que te
+          // mes metadades, que es el del tipus.
+          const jaHiEs = new Set(grups.flatMap((g) => g.documents.map((d) => d.url)).filter(Boolean))
           const docsPortal = []
           for (const doc of pagina.documents) {
             const net = normalitza(doc, 'pagina-portal', origenPagines)
+            if (jaHiEs.has(net.url)) continue
             if (net.ruta) totalDocs += 1
             docsPortal.push(net)
             if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
