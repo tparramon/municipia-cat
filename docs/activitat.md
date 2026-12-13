@@ -32,8 +32,8 @@ cada ajuntament, i no per embellir la cobertura.
 ## Cobertura (13 de desembre de 2026)
 
 - **273** municipis amb el portal ingerit.
-- **237** tenen alguna pàgina amb text i data; **227** tenen data pròpia.
-- **3.364** seccions amb data, de les quals **2.379** són pròpies.
+- **238** tenen alguna pàgina amb text i data; **228** tenen data pròpia.
+- **3.221** seccions amb data, de les quals **2.365** són pròpies.
 - **36** municipis no tenen cap data perquè no tenen cap pàgina amb text: el
   portal els dona buit (Cistella, Fontanilles, Gombrèn, Juià, Madremanya…).
   No és una fallada d'extracció; és el que hi ha.
