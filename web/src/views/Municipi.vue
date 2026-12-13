@@ -6,6 +6,7 @@ import { formataData, formataNombre } from '@/lib/dades.js'
 import { documentsDe } from '@/lib/ooff.js'
 import { nomTipus } from '@/lib/tipus.js'
 import { nivellCobertura } from '@/lib/cobertura.js'
+import Barres from '@/components/Barres.vue'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -49,7 +50,10 @@ const perTipus = computed(() =>
     .map(([id, n]) => ({ id, nom: nomTipus(id), n }))
     .sort((a, b) => b.n - a.n)
 )
-const maximPerTipus = computed(() => perTipus.value[0]?.n ?? 0)
+// Les barres del component necessiten nom, valor i text; el màxim el calcula ell.
+const barresTipus = computed(() =>
+  perTipus.value.map((t) => ({ nom: t.nom, valor: t.n, text: formataNombre(t.n) }))
+)
 
 // Mateixa vara que a la portada: cap municipi té tracte especial.
 const nivell = computed(() => (resum.value ? nivellCobertura(resum.value) : null))
@@ -204,14 +208,14 @@ async function copia() {
           <span :style="{ width: `${percent(resum.amb_dades, resum.seccions)}%` }"></span>
         </div>
         <p class="peu-cobertura mono">
-          revisat {{ dades.revisat }} · les seccions sense dades s'enllacen al portal oficial
+          revisat {{ formataData(dades.revisat) }} · les seccions sense dades s'enllacen al portal oficial
         </p>
       </section>
 
       <section v-if="perTipus.length" class="publica" aria-labelledby="publica-titol">
         <div class="publica-cap">
           <h2 id="publica-titol">Què hi ha publicat</h2>
-          <p class="publica-nota">
+          <p class="nota-dades">
             Documents amb text per tipus.
             <template v-if="resum.tipus_dominant">
               El més nombrós: <strong>{{ resum.tipus_dominant.nom }}</strong>
@@ -219,20 +223,7 @@ async function copia() {
             </template>
           </p>
         </div>
-        <ol class="barres">
-          <li v-for="t in perTipus" :key="t.id">
-            <span class="barra-fila">
-              <span class="barra-nom">{{ t.nom }}</span>
-              <span class="barra-pista" aria-hidden="true">
-                <span
-                  class="barra"
-                  :style="{ width: `${percent(t.n, maximPerTipus)}%` }"
-                ></span>
-              </span>
-              <span class="barra-valor mono">{{ formataNombre(t.n) }}</span>
-            </span>
-          </li>
-        </ol>
+        <Barres :items="barresTipus" etiqueta="Documents per tipus" llargues />
       </section>
 
       <section v-if="dades" class="portal">
@@ -451,6 +442,11 @@ async function copia() {
   color: var(--negre);
 }
 
+.nivell-etiqueta.en-marxa {
+  border-color: var(--ink-soft);
+  color: var(--ink);
+}
+
 .nivell-etiqueta.primera-passa {
   border-color: var(--ink);
   color: var(--ink);
@@ -471,36 +467,6 @@ async function copia() {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1.5rem;
-}
-
-.boto-fort,
-.boto-pla {
-  display: inline-block;
-  padding: 0.55rem 0.95rem;
-  font-size: 0.9rem;
-  text-decoration: none;
-  border: 1px solid var(--ink);
-}
-
-.boto-fort {
-  background: var(--ink);
-  color: var(--paper);
-}
-
-.boto-fort:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--blanc);
-}
-
-.boto-pla {
-  background: transparent;
-  color: var(--ink);
-}
-
-.boto-pla:hover {
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .cobertura {
@@ -589,19 +555,6 @@ async function copia() {
   margin: 0;
 }
 
-.publica-nota {
-  margin: 0;
-  max-width: 46ch;
-  font-size: 0.8rem;
-  color: var(--ink-faint);
-}
-
-.publica .barres {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: 2px solid var(--ink);
-}
 
 .publica .barra-fila {
   display: grid;

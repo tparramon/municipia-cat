@@ -87,7 +87,7 @@ const eines = [
 
     <section class="bloc">
       <h2>Eines disponibles</h2>
-      <ul class="eines">
+      <ul class="llista-eines">
         <li v-for="eina in eines" :key="eina.nom">
           <code class="nom-eina mono">{{ eina.nom }}</code>
           <p>{{ eina.descripcio }}</p>
@@ -174,7 +174,7 @@ const eines = [
   margin-bottom: 1.25rem;
 }
 
-.eines {
+.llista-eines {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -182,7 +182,7 @@ const eines = [
   gap: 1.25rem;
 }
 
-.eines li {
+.llista-eines li {
   border-left: 2px solid var(--rule);
   padding-left: 1rem;
 }
@@ -192,7 +192,7 @@ const eines = [
   color: var(--accent);
 }
 
-.eines p {
+.llista-eines p {
   margin: 0.3rem 0 0;
   color: var(--ink-soft);
   max-width: 62ch;

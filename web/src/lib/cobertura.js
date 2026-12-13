@@ -2,6 +2,12 @@
 // indexat: seccions del portal que tenen documents propis o text de la pàgina
 // oficial. No hi ha cap municipi de mostra ni cap excepció: tots es mesuren
 // amb la mateixa vara.
+//
+// Els talls són els de la distribució real del corpus (el 2026, amb 284
+// portals revisats): màxim 67%, mediana 23%. Amb talls de 95 i 75 —els que hi
+// havia— les dues primeres categories quedaven sempre buides i el rànquing deia
+// que cap ajuntament no arribava enlloc. Cada nivell ha de tenir municipis o no
+// serveix per a res.
 
 export function coberturaDe(resum) {
   if (!resum?.seccions) return 0
@@ -12,26 +18,32 @@ export const NIVELLS = [
   {
     clau: 'capdavanter',
     nom: 'Capdavanter',
-    minim: 95,
-    descripcio: 'Gairebé totes les seccions del portal tenen text o documents.',
+    minim: 50,
+    descripcio: 'Més de la meitat del portal és consultable en text.',
   },
   {
     clau: 'amb-dades',
-    nom: 'Amb dades',
-    minim: 75,
-    descripcio: 'La major part del portal és consultable en text.',
+    nom: 'Consolidat',
+    minim: 30,
+    descripcio: 'Una part important del portal és consultable en text.',
+  },
+  {
+    clau: 'en-marxa',
+    nom: 'En marxa',
+    minim: 10,
+    descripcio: 'Hi ha força seccions amb contingut, però encara en falten.',
   },
   {
     clau: 'primera-passa',
     nom: 'Primera passa',
     minim: 1,
-    descripcio: 'Hi ha documents transcrits, però encara falten seccions.',
+    descripcio: 'Hi ha documents transcrits, però gairebé tot el portal queda per fer.',
   },
   {
     clau: 'sense-dades',
-    nom: 'Sense dades',
+    nom: 'Pendent',
     minim: 0,
-    descripcio: 'El portal encara no té cap document indexat.',
+    descripcio: 'Encara no n’hem transcrit cap document.',
   },
 ]
 

@@ -200,6 +200,374 @@ h3 {
   padding: 1.5rem;
 }
 
+/* Text només per a lectors de pantalla. És aquí perquè el fan servir
+   mitja dotzena de components i no cal repetir-lo a cada fitxer. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------------------------
+   Peces compartides de les pàgines de dades
+   ------------------------------------------------------------------
+   Les xifres, les barres, els histogrames i els rètols es veuen igual a la
+   portada, a la fitxa del municipi i a l'estat del corpus. Són aquí i no a
+   cada vista perquè un canvi de criteri no s'hagi de fer set vegades. */
+
+.subtitular {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.nota-dades {
+  margin: 0.35rem 0 1rem;
+  max-width: 52ch;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-faint);
+}
+
+.peu-dades {
+  margin: 0.9rem 0 0;
+  max-width: 70ch;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+
+/* Xifres grans en una fila: sempre amb el nom a sota i, si cal, una nota. */
+.xifres {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1px;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+.xifres li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem;
+  background: var(--paper);
+}
+
+.xifra {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.xifra-nom {
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: var(--ink-faint);
+}
+
+/* Rànquings i repartiments: una llista de barres, amb enllaç o sense. */
+.barres {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+
+.barra-fila {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(6rem, 11rem) minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0.2rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
+}
+
+a.barra-fila:hover,
+a.barra-fila:focus-visible {
+  background: var(--paper-alt);
+  color: var(--ink);
+}
+
+.barra-posicio {
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
+.barra-nom {
+  font-family: var(--display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+a.barra-fila:hover .barra-nom {
+  color: var(--accent);
+}
+
+.barra-pista {
+  display: block;
+  height: 0.85rem;
+  background: color-mix(in srgb, var(--rule) 45%, transparent);
+}
+
+.barra {
+  display: block;
+  height: 100%;
+  min-width: 1px;
+  background: var(--ink);
+}
+
+.barres li:first-child .barra {
+  background: var(--vermell);
+}
+
+/* Una barra de forat, no de volum: mateixa amplada, una altra textura. */
+.barra.buida {
+  background: repeating-linear-gradient(45deg, var(--rule-strong) 0 3px, transparent 3px 6px);
+}
+
+.barres li:first-child .barra.buida {
+  background: repeating-linear-gradient(45deg, var(--vermell) 0 3px, transparent 3px 6px);
+}
+
+.barra-valor {
+  text-align: right;
+  font-size: 0.78rem;
+}
+
+.barra-secundari {
+  display: block;
+  margin: 0.1rem 0 0 2.6rem;
+  font-size: 0.68rem;
+  color: var(--ink-faint);
+}
+
+/* Els noms llargs («Ordenances reguladores i reglaments») van a dues línies. */
+.barres.llargues .barra-fila {
+  grid-template-columns: 1.5rem minmax(0, 16rem) minmax(0, 1fr) 5rem;
+}
+
+.barres.llargues .barra-nom {
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.histograma {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+
+.histograma li {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.3rem;
+  height: 11rem;
+  padding-top: 0.4rem;
+}
+
+.histograma-xifra {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.histograma-pista {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent calc(25% - 1px),
+    color-mix(in srgb, var(--rule) 70%, transparent) calc(25% - 1px),
+    color-mix(in srgb, var(--rule) 70%, transparent) 25%
+  );
+}
+
+.histograma-barra {
+  display: block;
+  width: 100%;
+  background: var(--ink);
+}
+
+.histograma li:last-child .histograma-barra {
+  background: var(--groc);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.histograma-etiqueta {
+  font-size: 0.65rem;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
+/* Barra d'eines: els filtres de qualsevol pàgina. */
+.eines {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: var(--vora);
+}
+
+.camp {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.camp.cerca {
+  flex: 1 1 20rem;
+}
+
+.etiqueta {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+
+.camp input,
+.camp select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-strong);
+  padding: 0.55rem 0.7rem;
+  border-radius: 0;
+  width: 100%;
+}
+
+.camp select {
+  min-width: 13rem;
+}
+
+.recompte {
+  margin: 0 0 0.55rem auto;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
+/* Insígnies d'estat (nivells de cobertura), iguals a tot arreu. */
+.badge {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-soft);
+  font-size: 0.65rem;
+  font-weight: 500;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.badge.capdavanter {
+  border-color: var(--vermell);
+  background: var(--vermell);
+  color: var(--blanc);
+}
+
+.badge.amb-dades {
+  border-color: var(--groc);
+  background: var(--groc);
+  color: var(--negre);
+}
+
+.badge.en-marxa {
+  border-color: var(--ink-soft);
+  color: var(--ink);
+}
+
+.badge.primera-passa {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.badge.sense-dades {
+  border-style: dashed;
+  color: var(--ink-faint);
+}
+
+/* Botons i estats buits. */
+.boto,
+.enllac-boto {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 1px solid var(--rule-strong);
+  padding: 0.45rem 0.9rem;
+  color: var(--ink);
+}
+
+.boto:hover,
+.enllac-boto:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.enllac-boto {
+  border: 0;
+  border-bottom: 1px solid var(--rule-strong);
+  padding: 0 0 0.1rem;
+}
+
+/* Accions principals: una de forta (el portal oficial, cercar) i una de plana. */
+.boto-fort,
+.boto-pla {
+  display: inline-block;
+  padding: 0.55rem 0.95rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: 1px solid var(--ink);
+}
+
+.boto-fort {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.boto-fort:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--blanc);
+}
+
+.boto-pla {
+  background: transparent;
+  color: var(--ink);
+}
+
+.boto-pla:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.buit {
+  padding: 2.5rem 0.5rem;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;

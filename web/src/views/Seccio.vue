@@ -210,7 +210,7 @@ function externUrl(d) {
 
       <!-- Documents -->
       <section v-else class="bloc">
-        <div v-if="documents.length" class="barra-eines">
+        <div v-if="documents.length" class="eines">
           <div v-if="anysDocuments.length > 1" class="anys" role="tablist" aria-label="Any">
             <button
               type="button"
@@ -231,14 +231,20 @@ function externUrl(d) {
               {{ any }}
             </button>
           </div>
-          <label class="cerca">
-            <span class="sr-only">Cercar documents</span>
-            <input v-model="cercaDocs" type="search" placeholder="Cercar pel títol…" />
+          <label class="camp cerca cerca-seccio">
+            <span class="etiqueta">Cercar pel títol</span>
+            <input v-model="cercaDocs" type="search" placeholder="Ordenances, pressupostos…" />
           </label>
         </div>
 
-        <p class="recompte mono">
-          {{ formataNombre(documentsVisibles.length) }} documents
+        <p class="recompte mono" aria-live="polite">
+          <template v-if="documentsVisibles.length === documents.length">
+            {{ formataNombre(documents.length) }} documents
+          </template>
+          <template v-else>
+            {{ formataNombre(documentsVisibles.length) }} de
+            {{ formataNombre(documents.length) }} documents
+          </template>
         </p>
 
         <section v-for="grup in grupsVisibles" :key="grup.nom" class="grup-docs">
@@ -368,15 +374,7 @@ function externUrl(d) {
 }
 
 
-/* Barra d'eines de la llista de documents (les taules tenen les seves) */
-.barra-eines {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1rem;
-}
+/* La barra d'eines és la compartida (`.eines`); aquí només hi ha els anys. */
 
 .anys {
   display: flex;
@@ -395,49 +393,18 @@ function externUrl(d) {
   color: var(--ink-soft);
 }
 
+.cerca-seccio {
+  flex: 0 1 24rem;
+  margin-left: auto;
+}
+
 .any-boto.actiu {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--paper);
 }
 
-.cerca {
-  display: inline-flex;
-  align-items: center;
-}
 
-.cerca input {
-  font: inherit;
-  font-size: 0.85rem;
-  padding: 0.35rem 0.6rem;
-  border: 1px solid var(--rule-strong);
-  background: var(--paper-alt);
-  color: var(--ink);
-  min-width: 14rem;
-}
-
-.cerca input:focus {
-  outline: 2px solid var(--groc);
-  outline-offset: 1px;
-}
-
-.recompte {
-  font-size: 0.72rem;
-  color: var(--ink-faint);
-  margin: 0 0 0.75rem;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
 
 .subtitular {
   font-size: 1.05rem;

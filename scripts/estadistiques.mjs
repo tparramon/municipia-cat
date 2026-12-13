@@ -108,6 +108,8 @@ const sortida = {
     paraules: municipis.reduce((n, m) => n + m.paraules, 0),
     pagina_buida: municipis.reduce((n, m) => n + m.pagina_buida, 0),
     seccions: municipis.reduce((n, m) => n + m.seccions, 0),
+    seccions_amb_contingut: municipis.reduce((n, m) => n + m.amb_dades + m.amb_pagina, 0),
+    seccions_amb_documents: municipis.reduce((n, m) => n + m.amb_dades, 0),
   },
   // Què publiquen els ajuntaments, sumat: quants documents de cada tipus hi ha
   // al corpus i en quants municipis apareix. Es el que respon "publiquen més
@@ -171,9 +173,9 @@ const sortida = {
   manteniment: (() => {
     const ambData = municipis.filter((m) => m.pct_antigues !== null)
     const talls = [
-      { etiqueta: 'cap de parada', min: 0, max: 1 },
-      { etiqueta: 'fins a 1/5', min: 1, max: 21 },
-      { etiqueta: '1/5 a la meitat', min: 21, max: 51 },
+      { etiqueta: 'cap secció aturada', min: 0, max: 1 },
+      { etiqueta: 'fins a una de cinc', min: 1, max: 21 },
+      { etiqueta: 'una de cinc a la meitat', min: 21, max: 51 },
       { etiqueta: 'més de la meitat', min: 51, max: 101 },
     ]
     // Per a la gràfica d'activitat: quants ajuntaments es van tocar per última
@@ -210,12 +212,42 @@ const sortida = {
   menys_actius: [...municipis]
     .filter((m) => m.actualitzat_propi && m.seccions_propies_amb_data >= 5)
     .sort((a, b) => a.actualitzat_propi.localeCompare(b.actualitzat_propi)),
-  mes_portal_en_blanc: [...municipis].sort(
-    (a, b) => b.portal_en_blanc - a.portal_en_blanc || b.pagina_buida - a.pagina_buida
-  ),
+  // Les pàgines en blanc només diuen alguna cosa dels portals que s'han
+  // revisat de debò: un municipi amb una sola secció amb contingut surt al
+  // 99% no perquè el portal estigui buit, sinó perquè gairebé no l'hem mirat.
+  mes_portal_en_blanc: municipis
+    .filter((m) => m.amb_dades + m.amb_pagina >= 10)
+    .sort((a, b) => b.portal_en_blanc - a.portal_en_blanc || b.pagina_buida - a.pagina_buida),
   menys_cobertura: [...municipis].sort((a, b) => a.cobertura - b.cobertura),
+  // Les mateixes xifres que surten a la portada, calculades una vegada i amb el
+  // denominador al costat. A la vista no s'ha de dividir res a mà: si un número
+  // i el seu total no surten del mateix lloc, la portada diu coses que no
+  // quadren.
+  xifres: {
+    municipis: directori.municipis.length,
+    amb_documents: municipis.filter((m) => m.documents > 0).length,
+    revisats: municipis.length,
+    documents: municipis.reduce((n, m) => n + m.documents, 0),
+    pagines: municipis.reduce((n, m) => n + m.pagines, 0),
+    paraules: municipis.reduce((n, m) => n + m.paraules, 0),
+    seccions: municipis.reduce((n, m) => n + m.seccions, 0),
+    seccions_amb_contingut: municipis.reduce((n, m) => n + m.amb_dades + m.amb_pagina, 0),
+    seccions_amb_documents: municipis.reduce((n, m) => n + m.amb_dades, 0),
+    seccions_en_blanc: municipis.reduce((n, m) => n + m.pagina_buida, 0),
+    documents_de_dades: 0, // es completa més avall amb per_tipus
+    documents_de_pagina: 0,
+    portals_parats: municipis.filter((m) => m.pct_antigues !== null && m.pct_antigues >= 50).length,
+    municipis_amb_manteniment: municipis.filter((m) => m.pct_antigues !== null).length,
+  },
   municipis,
 }
+
+// Quants documents venen dels conjunts de dades (els que tenen tipus) i quants
+// de la pàgina oficial i del web municipal. Sense això, la portada deia 56.676
+// documents i la suma per tipus en donava 47.605, i no s'explicava enlloc.
+const ambTipus = sortida.per_tipus.reduce((n, t) => n + t.documents, 0)
+sortida.xifres.documents_de_dades = ambTipus
+sortida.xifres.documents_de_pagina = sortida.xifres.documents - ambTipus
 
 await writeFile(DESTI, `${JSON.stringify(sortida, null, 2)}\n`, 'utf8')
 console.log(

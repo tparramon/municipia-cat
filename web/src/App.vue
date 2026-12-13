@@ -19,6 +19,9 @@ const meta = directori.meta
         <RouterLink to="/" :aria-current="route.name === 'llistat' ? 'page' : null">
           Municipis
         </RouterLink>
+        <RouterLink to="/dades" :aria-current="route.name === 'dades' ? 'page' : null">
+          Dades
+        </RouterLink>
         <RouterLink to="/cerca" :aria-current="route.name === 'cerca' ? 'page' : null">
           Cerca
         </RouterLink>

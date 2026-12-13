@@ -1,0 +1,289 @@
+<script setup>
+import { computed } from 'vue'
+import { RouterLink } from 'vue-router'
+import estadistiques from '@/dades/estadistiques.json'
+import { formataData, formataDecimal, formataNombre } from '@/lib/dades.js'
+import Xifres from '@/components/Xifres.vue'
+import Barres from '@/components/Barres.vue'
+import Histograma from '@/components/Histograma.vue'
+
+// L'estat del corpus, amb una secció per pregunta. Les xifres surten totes de
+// `estadistiques.json`, que les calcula amb el mateix denominador: aquí no es
+// suma ni es divideix res que no vingui ja resolt.
+//
+// Cada secció té la mateixa estructura (títol, nota, gràfic, peu) perquè la
+// pàgina es pugui llegir de dalt a baix sense haver de desxifrar cada bloc.
+
+const xifres = computed(() => estadistiques.xifres ?? {})
+const totals = computed(() => estadistiques.totals ?? {})
+const ingerits = computed(() => estadistiques.ingerits ?? 0)
+
+function percentatge(part, total) {
+  if (!total) return 0
+  return Math.round((part / total) * 100)
+}
+
+// ---- Les quatre xifres de capçalera ----
+
+const capcalera = computed(() => {
+  const x = xifres.value
+  return [
+    {
+      valor: formataNombre(x.revisats ?? ingerits.value),
+      etiqueta: 'municipis revisats',
+      nota: `de ${formataNombre(x.municipis ?? 0)}`,
+    },
+    { valor: formataNombre(x.documents ?? 0), etiqueta: 'documents amb text' },
+    { valor: formataNombre(x.pagines ?? 0), etiqueta: 'pàgines transcrites' },
+    {
+      valor: formataNombre(x.seccions_amb_contingut ?? 0),
+      etiqueta: 'seccions del portal amb contingut',
+      nota: `de ${formataNombre(x.seccions ?? 0)} revisades`,
+    },
+  ]
+})
+
+// ---- Què hi ha a les seccions ----
+
+const seccions = computed(() => {
+  const x = xifres.value
+  const ambDocuments = x.seccions_amb_documents ?? 0
+  const ambPagina = (x.seccions_amb_contingut ?? 0) - ambDocuments
+  const enBlanc = x.seccions_en_blanc ?? 0
+  const total = x.seccions ?? 0
+  const altres = Math.max(0, total - ambDocuments - ambPagina - enBlanc)
+  return [
+    {
+      nom: 'Amb documents transcrits',
+      valor: ambDocuments,
+      text: formataNombre(ambDocuments),
+      nota: `${percentatge(ambDocuments, total)}% de les seccions`,
+    },
+    {
+      nom: 'Només amb el text de la pàgina oficial',
+      valor: ambPagina,
+      text: formataNombre(ambPagina),
+      nota: `${percentatge(ambPagina, total)}% de les seccions`,
+    },
+    {
+      nom: 'Amb la pàgina en blanc',
+      valor: enBlanc,
+      text: formataNombre(enBlanc),
+      nota: `${percentatge(enBlanc, total)}% · la pàgina existeix però no hi ha res publicat`,
+      buit: true,
+    },
+    {
+      nom: 'Sense dades ni text',
+      valor: altres,
+      text: formataNombre(altres),
+      nota: `${percentatge(altres, total)}% · ni documents ni pàgina`,
+      buit: true,
+    },
+  ]
+})
+
+// ---- Què publiquen, per tipus ----
+
+const tipus = computed(() => (estadistiques.per_tipus ?? []).slice(0, 8))
+
+const barresTipus = computed(() =>
+  tipus.value.map((t) => ({
+    nom: t.nom,
+    valor: t.documents,
+    text: formataNombre(t.documents),
+    nota: `${formataNombre(t.municipis)} municipis (${t.cobertura}%) · ${formataDecimal(t.mitjana)} de mitjana`,
+  }))
+)
+
+const documentsDeDades = computed(() => xifres.value.documents_de_dades ?? 0)
+const documentsDePagina = computed(() => xifres.value.documents_de_pagina ?? 0)
+
+// ---- Manteniment ----
+
+const manteniment = computed(() => estadistiques.manteniment ?? null)
+
+const barresParats = computed(() =>
+  (estadistiques.mes_parats ?? []).slice(0, 6).map((m) => ({
+    nom: m.nom,
+    valor: m.pct_antigues,
+    text: `${m.pct_antigues}%`,
+    nota: `${formataNombre(m.seccions_antigues)} de ${formataNombre(m.seccions_amb_data)} seccions amb data són anteriors al 2019`,
+    to: `/municipi/${m.ine}`,
+  }))
+)
+
+// ---- Planejament ----
+
+const rpuc = computed(() => estadistiques.rpuc ?? null)
+
+const xifresRpuc = computed(() => {
+  const r = rpuc.value
+  if (!r) return []
+  return [
+    { valor: formataNombre(r.municipis), etiqueta: 'municipis amb expedients' },
+    { valor: formataNombre(r.expedients), etiqueta: 'expedients' },
+    { valor: formataNombre(r.documents), etiqueta: 'documents enllistats' },
+    {
+      valor: formataNombre(r.amb_text),
+      etiqueta: 'amb el text transcrit',
+      nota: `${percentatge(r.amb_text, r.documents)}% del total`,
+    },
+  ]
+})
+
+// ---- Qui publica més ----
+
+const barresDocuments = computed(() =>
+  (estadistiques.mes_documents ?? []).slice(0, 10).map((m) => ({
+    nom: m.nom,
+    valor: m.documents,
+    text: formataNombre(m.documents),
+    nota: `${formataNombre(m.pagines)} pàgines · ${m.comarca ?? '—'}`,
+    to: `/municipi/${m.ine}`,
+  }))
+)
+</script>
+
+<template>
+  <div class="marc">
+    <header class="cap-dades">
+      <p class="eyebrow">Dades · estat del corpus</p>
+      <h1 class="titular">Com està el corpus, sense adornos</h1>
+      <p class="entradeta">
+        Què s'ha pogut transcriure dels portals de transparència dels
+        {{ formataNombre(xifres.municipis ?? 0) }} municipis, què s'hi publica i
+        què continua sent una pàgina buida. Totes les xifres surten de la
+        mateixa revisió dels portals.
+      </p>
+      <Xifres :items="capcalera" />
+    </header>
+
+    <section class="bloc-dades" aria-labelledby="seccions-titol">
+      <h2 id="seccions-titol" class="subtitular">Què hi ha a cada secció del portal</h2>
+      <p class="nota-dades">
+        Cada portal de transparència té les mateixes {{ formataNombre(estadistiques.totals?.seccions ? Math.round(estadistiques.totals.seccions / ingerits) : 0) }}
+        seccions. Aquesta és la suma de les dels
+        {{ formataNombre(ingerits) }} municipis revisats.
+      </p>
+      <Barres :items="seccions" etiqueta="Seccions del portal per estat" llargues />
+      <p class="peu-dades">
+        Una secció amb la pàgina en blanc no és informació: és un forat de
+        transparència, i no compta per al nivell de cobertura. Les que només
+        tenen el text de la pàgina sí que compten: hi ha quelcom llegible. El
+        portal existeix a totes: el que falta és el contingut.
+      </p>
+    </section>
+
+    <section class="bloc-dades" aria-labelledby="tipus-titol">
+      <h2 id="tipus-titol" class="subtitular">Què publiquen els ajuntaments</h2>
+      <p class="nota-dades">
+        Documents dels conjunts de dades oberts, per tipus, sumats als
+        {{ formataNombre(ingerits) }} municipis revisats. La nota de sota diu a
+        quants municipis arriba cada tipus i quants documents en publica cadascun.
+      </p>
+      <Barres :items="barresTipus" etiqueta="Documents per tipus" llargues />
+      <p class="peu-dades">
+        {{ formataNombre(documentsDeDades) }} documents venen dels conjunts de
+        dades (actes, pressupostos, ordenances…) i
+        {{ formataNombre(documentsDePagina) }} són documents i pàgines de la web
+        oficial, que no tenen un tipus comú. Els actes de ple són el tipus més
+        nombrós perquè els portals en publiquen un per sessió.
+      </p>
+    </section>
+
+    <section v-if="manteniment" class="bloc-dades" aria-labelledby="manteniment-titol">
+      <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
+      <p class="nota-dades">
+        De les seccions que declaren una data, quantes no s'han tocat des del
+        2019. Només compten els {{ formataNombre(manteniment.amb_data) }} municipis
+        que en declaren alguna.
+      </p>
+      <Histograma :items="manteniment.franges" etiqueta="Municipis per proporció de seccions parades" />
+      <p class="peu-dades">
+        {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de la
+        meitat de les seccions datades aturades. La data més recent del portal no
+        serveix per a això: les seccions que alimenta un dataset es refresquen
+        totes soles. I {{ formataNombre(manteniment.sense_data) }} municipis no
+        declaren cap data: no se'n pot dir res.
+      </p>
+    </section>
+
+    <section class="bloc-dades" aria-labelledby="parats-titol">
+      <h2 id="parats-titol" class="subtitular">Els portals més parats</h2>
+      <p class="nota-dades">
+        Municipis amb més proporció de seccions amb data anterior al 2019, entre
+        els que tenen almenys vint seccions datades.
+      </p>
+      <Barres :items="barresParats" etiqueta="Municipis amb més seccions parades" llargues />
+      <p class="peu-dades">
+        Una secció de 2017 vol dir que el document que hi ha penjat és el que hi
+        havia fa vuit anys: a la fitxa del municipi s'hi pot anar i citar.
+      </p>
+    </section>
+
+    <section v-if="rpuc" class="bloc-dades" aria-labelledby="rpuc-titol">
+      <h2 id="rpuc-titol" class="subtitular">El planejament urbanístic de tots els municipis</h2>
+      <p class="nota-dades">
+        El POUM o les normes subsidiàries no els publica l'ajuntament: són al
+        Registre de Planejament Urbanístic de Catalunya, que és de la
+        Generalitat. És l'única cosa que hi ha als 947 municipis.
+      </p>
+      <Xifres :items="xifresRpuc" />
+      <p class="peu-dades">
+        El planejament municipal és on hi ha els escaneigs: les NNSS dels
+        vuitanta no tenen capa de text. La transcripció hi va per tandes, i el
+        que queda pendent s'apunta a l'informe d'OCR.
+      </p>
+    </section>
+
+    <section class="bloc-dades" aria-labelledby="publica-titol">
+      <h2 id="publica-titol" class="subtitular">Qui publica més documents</h2>
+      <p class="nota-dades">
+        Els deu municipis amb més documents transcrits, de
+        {{ formataNombre(ingerits) }} revisats. La nota diu quantes pàgines són i
+        de quina comarca.
+      </p>
+      <Barres :items="barresDocuments" etiqueta="Municipis amb més documents transcrits" llargues />
+      <p class="peu-dades">
+        {{ formataNombre(totals.documents) }} documents i
+        {{ formataNombre(totals.pagines) }} pàgines en total. Un ajuntament petit
+        amb un portal complet en pot tenir més que un de gran que no hi penja res.
+      </p>
+    </section>
+
+    <p class="enllac-dades">
+      <RouterLink to="/">Torna al directori</RouterLink> ·
+      <RouterLink to="/cerca">Cerca dins del text</RouterLink>
+    </p>
+  </div>
+</template>
+
+<style scoped>
+.cap-dades {
+  padding: 3.5rem 0 2.5rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.cap-dades .xifres {
+  margin-top: 2rem;
+}
+
+.bloc-dades {
+  padding: 2.5rem 0;
+  border-bottom: var(--vora);
+}
+
+.bloc-dades .subtitular {
+  margin-bottom: 0.35rem;
+}
+
+.bloc-dades .barres + .peu-dades,
+.bloc-dades .histograma + .peu-dades {
+  margin-top: 1rem;
+}
+
+.enllac-dades {
+  margin: 2.5rem 0 0;
+  font-size: 0.85rem;
+}
+</style>

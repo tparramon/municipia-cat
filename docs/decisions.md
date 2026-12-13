@@ -1200,3 +1200,37 @@ descripció de la secció (la del planejament, la del registre de tractament) i
 mai una taula de personal. I una pàgina que, treta la plantilla, encara diu
 alguna cosa seva **no es reescriu**: només es marca buida quan no queda res.
 Si es torna a executar, dona el mateix resultat.
+
+## 51. Una paraula per a cada cosa, i un badge només quan diu alguna cosa
+
+**El problema.** La mateixa cosa tenia tres noms segons la pàgina («documents
+transcrits», «documents amb text», «documents al corpus»), la fitxa del municipi
+ensenyava la data de revisió en ISO mentre la resta de dates anaven en català, i
+el llistat penjava 675 insígnies «Sense dades» seguides. A més, el mateix PDF
+sortia dues vegades als resultats quan el portal el té en dues seccions
+(`preparaGlobal()` deduplicava per id, i aquests dos fitxers tenen ids
+diferents), i a la gràfica de manteniment les franges es deien «cap de parada» i
+«fins a 1/5».
+
+**Decisió.**
+
+- **Vocabulari.** El corpus és «el text transcrit»; el que se suma és «documents
+  amb text» i «pàgines transcrites». No es diu «documents al corpus».
+- **El cinquè nivell es diu «Pendent»**, no «Sense dades»: el portal no és buit,
+  és que encara no l'hem transcrit. I al llistat l'etiqueta no es pinta quan el
+  nivell és aquest, perquè repetir 675 vegades el mateix no informa.
+- **Un document, una entrada.** La deduplicació té dues claus: `id|títol|data`
+  (el mateix fitxer penjat a diversos portals → «També al portal de…») i
+  `municipi|títol|data` (el mateix PDF en dues seccions del mateix portal → es
+  queda una entrada, sense nota). Amb la primera clau, «josep maria» passava de
+  4.379 a 4.157 resultats i la primera pàgina deixava de repetir el mateix
+  document.
+- **Una sola barra d'eines.** Les pàgines amb filtres fan servir `.eines`,
+  `.camp` i `.recompte` (definides a `styles.css`), i `.sr-only` viu allà i no
+  copiat a tres components. A la secció, el camp de cerca no creix: un filtre de
+  títol no ha d'ocupar mitja pantalla.
+- **Les franges es diuen en paraules**: «cap secció aturada», «fins a una de
+  cinc», «una de cinc a la meitat», «més de la meitat».
+
+**Cost de canviar-ho.** Cap dada nova. El que canvia és el que es llegeix: menys
+soroll a les taules i una sola paraula per a cada cosa a tot el lloc.

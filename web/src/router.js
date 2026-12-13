@@ -7,6 +7,11 @@ export const router = createRouter({
   routes: [
     { path: '/', name: 'llistat', component: Llistat },
     {
+      path: '/dades',
+      name: 'dades',
+      component: () => import('./views/Dades.vue'),
+    },
+    {
       path: '/municipi/:ine/seccio/:slug',
       name: 'seccio',
       component: () => import('./views/Seccio.vue'),
