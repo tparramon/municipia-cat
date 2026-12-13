@@ -1053,3 +1053,111 @@ text. Per a comptar, un document ha de tenir `estat: extret`, `publicada` o
 cadascun) i la dels municipis petits és la que més ho nota, que és exactament on
 la xifra era més enganyosa. Si algun dia es transcriu el contingut de les fitxes
 del CIDO, aquests documents deixaran de ser `extern` i comptaran sols.
+
+## 46. La cerca per nom és una expressió, no un AND de paraules
+
+**El problema.** L'índex invertit és a nivell de document: diu que «josep» i
+«maria» són al mateix document, però no si van junts. Buscar «josep maria»
+retornava 13.875 documents —la majoria «Santa Maria de Palautordera» amb un
+Josep a qualsevol pàgina— i el nom que la persona buscava quedava enterrat. A
+més, les variants morfològiques es feien amb «la paraula sense l'última
+lletra», i «maria» arrossegava «marit», «marina» i «marisc».
+
+**Decisió.** Dues peces, totes dues al mateix índex:
+
+1. **Parelles de noms propis.** `parellesDe()` (a `scripts/lib/termes.mjs`)
+   desa com un terme més cada parella de paraules seguides que comencen amb
+   majúscula («josep·maria», «santa·maria», «pla·territorial»), separades només
+   per espais. No calen posicions de totes les paraules —multiplicarien l'índex
+   per vint— i cobreix el cas que importa. El punt volat no surt mai del
+   tokenitzador, així que no xoca amb cap terme normal.
+2. **Variants de plural, no arrels.** `variantsDe()` (a `web/src/lib/cerca.js`)
+   genera les formes regulars del català (ordenança/ordenances,
+   pressupost/pressupostos, bonificació/bonificacions) i només les fa servir si
+   són a l'índex. El prefix queda només per a les arrels escrites a mitges
+   («bonific»), i només quan la paraula sencera no hi és.
+
+La consulta prova primer l'expressió sencera. Si hi és, aquell és el resultat i
+la interfície ho diu. Si no hi és, es busquen les paraules per separat i també
+es diu. Amb cometes, l'expressió és obligatòria i no es cau a la cerca solta.
+
+**Cost de canviar-ho.** L'índex creix unes desenes de MB (parelles) i el
+desplegament uns segons. El que no es pot fer és prometre la frase quan la
+paraula és en minúscula al text: la parella no hi és i es torna al AND, que és
+el que la interfície explica.
+
+## 47. Les estadístiques es calculen una vegada i les pàgines les expliquen
+
+**El problema.** La portada tenia nou blocs de gràfics i el llistat de municipis
+al final, després de tres pantalles de dades. Dues seccions mesuraven el mateix
+(histograma de cobertura i nivells), una altra ensenyava un rànquing dominat per
+municipis que gairebé no s'havien ingerit («99% de pàgines en blanc» amb un sol
+document), i les xifres no quadraven: 56.676 documents al titular i 47.605 a la
+suma per tipus, sense dir per què.
+
+**Decisió.** La portada és el directori: capçalera amb quatre xifres, els nivells
+de cobertura i el llistat per buscar. Les dades de context viuen a `/dades`, amb
+una secció per pregunta i la mateixa estructura a totes (títol, nota, gràfic,
+peu). `estadistiques.json` porta un bloc `xifres` amb els numeradors i els
+denominadors ja calculats, i la diferència entre documents de conjunts de dades
+i documents de la pàgina oficial. Els nivells es tornen a tallar amb la
+distribució real (50/30/10/1): amb talls de 95 i 75, les dues primeres
+categories eren sempre buides. Els rànquings de pàgines en blanc només inclouen
+portals amb contingut; si no, classifiquen la nostra feina, no la del
+ajuntament.
+
+**Cost de canviar-ho.** `/dades` és una pàgina nova i `estadistiques.json` té
+camps que abans no hi eren. Qui llegeixi el JSON directament (el MCP del
+navegador) ha de fer servir `xifres` per a les xifres de capçalera.
+
+## 48. La fusteria de pàgina es queda una vegada, al principi
+
+**El problema.** Un PDF oficial repeteix a cada full el mateix capçal («Normes
+Subsidiàries de Planejament de Balenyà»), el mateix peu del butlletí («Pàg. 3-5»,
+«CVE 2020031915», «Data 12-11-2020», l'adreça del BOP), el número i la data del
+DOGC o l'identificador digital del document. En un PDF de 200 pàgines, això són
+1.000 línies que no diuen res de nou, allarguen el text i embruten la cerca: qui
+busca «CVE 2020031915» el troba 40 vegades al mateix document.
+
+**Decisió.** `ingest/municipia/furnitura.py` treu la repetició durant
+l'extracció, i `scripts/neta-furnitura.py` la treu dels 64.000 fitxers que ja hi
+havia (13.776 fitxers, 470.597 línies). La regla és estreta a posta:
+
+- Només es miren les **vores** de cada pàgina (les tres primeres línies i les
+  quatre últimes). Una frase que es repeteix al mig d'un text és contingut.
+- La línia ha de sortir a la **vora del 60% de les pàgines** o més, i el
+  document ha de tenir com a mínim quatre fulls.
+- Es compara **sense els números** («Pàg. 3-5» i «Pàg. 12-5» són la mateixa
+  línia), i es queda la **primera aparició**, que és al principi del document.
+- No es toca res que comenci per `|`, `#`, `>` o guionet (taules, títols,
+  cites, llistes) ni cap línia sense cap lletra: els números sols poden ser una
+  dada del final del full.
+
+**Cost de canviar-ho.** El recompte de paraules del text baixa (a Balenyà, unes
+500 per document). `scripts/recompta-paraules.py` torna a comptar el que s'ha
+tocat, perquè la fitxa i l'índex no diguin un número que ja no és. Un document
+sense fusteria no canvia: el procés és idempotent.
+
+## 49. El PDF es deduplica pel sha256, no pel nom ni per la URL
+
+**El problema.** El mateix PDF arriba per camins diferents: dos ids del registre
+per al mateix document adjunt a dos expedients, el mateix document publicat per
+deu ajuntaments, o un PDF que ja s'havia transcrit a mà i que viu en un altre
+tipus de `dades/`. El RPUC no calculava cap hash, així que la cua d'OCR hi
+tornava: les 241 pàgines de les normes de Balenyà eren a la cua tot i que el
+text ja era al corpus (transcrit a mà), i el web ensenyava el mateix pla dues
+vegades.
+
+**Decisió.** `scripts/rpuc.mjs` calcula el `sha256` del PDF abans de
+transcriure'l (16 caràcters, el mateix format que la ingesta del portal) i el
+desa a l'entrada. Abans de passar-hi Tesseract mira si aquell hash ja és al
+corpus; si hi és, el document queda `duplicat`, amb `dins_de` apuntant a l'altre
+i el motiu escrit. Les transcripcions a mà declaren `sha256_pdf` a la capçalera
+perquè també comptin. Un `duplicat` no té fitxer propi però **no compta com a
+feina pendent** (`resum.sense_text` el descompta), i el crawler no el torna a
+baixar a cada passada.
+
+**Cost de canviar-ho.** L'índex del RPUC porta un camp més per document (16
+bytes). La deduplicació és per contingut: dos documents amb el mateix hash i
+textos diferents no existeixen, però si mai n'hi hagués, el segon es marcaria
+com a duplicat i caldria `--forca`.
