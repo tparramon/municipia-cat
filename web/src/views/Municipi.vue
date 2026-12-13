@@ -187,10 +187,9 @@ async function copia() {
             v-if="resum.actualitzat_extern && resum.actualitzat_extern !== resum.actualitzat_propi"
             class="manteniment nota"
           >
-            Les seccions que venen d'un dataset oficial es refresquen totes soles
-            <template v-if="resum.actualitzat">
-              (la més recent, {{ formataData(resum.actualitzat) }})
-            </template>.
+            Les seccions que venen d'un dataset oficial es refresquen totes soles<template
+              v-if="resum.actualitzat"
+            > (la més recent, {{ formataData(resum.actualitzat) }})</template>.
           </p>
           <p v-if="pctAntigues" class="manteniment">
             <strong>{{ pctAntigues }}%</strong> de les seccions amb data no s'han tocat des de
