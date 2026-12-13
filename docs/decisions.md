@@ -363,3 +363,77 @@ córrer mentre el recol·lector treballa.
 
 `seccions_antigues` compta les pàgines amb data anterior a 2019: és un llindar
 de treball, no una llei. El que importa és la data, no el tall.
+
+## 22. Les taules del portal es transcriuen, siguin on siguin
+
+**La decisió.** A més del text dels articles (`div.journal-content-article`), la
+transcripció desa **totes** les `<table>` de la pàgina, en markdown, amb els
+enllaços de cada cel·la. El contingut de la taula entra al `.md` de la pàgina
+(compta com a text, entra a la cerca, es pot contrastar) i, a part, es passa pel
+model de sessions.
+
+**Per què.** Torà tenia 90 convocatòries de ple en una DataTable i el `.md` de la
+pàgina tenia 759 paraules: només l'acord de ple del 2022. El portlet `101` de
+Liferay (l'*asset publisher*) **no és dins de cap `journal-content-article`**, i
+el parser només capturava dins d'aquell `div`. La pèrdua era estructural, no un
+filtre de soroll: cap dels 15 PDFs de la taula es transcrigué. Amb les taules,
+la mateixa pàgina passa a 12.389 paraules i 150 documents.
+
+**Alternatives descartades.** Fer una excepció per al portlet `101` (el mateix
+patró apareix en altres portlets i en webs que no són Liferay: el problema no és
+el portlet, és que el contingut no és al lloc on el parser mirava). Desar la
+taula només com a estructura i no com a text (llavors la informació no és
+buscable ni contrastable, que és el motiu de ser del corpus).
+
+**Conseqüència.** `ingest/municipia/taules.py` llegeix `<table>` de tot l'HTML,
+descarta les taules d'una sola columna (maquetació) i sap dir si un enllaç és un
+document. `taules.md` i `plens.py` en depenen.
+
+## 23. Els plens són un tipus de dades propi, amb una plantilla de columnes
+
+**La decisió.** Cada ajuntament publica els plens com vol, però **un ple és
+sempre el mateix objecte**: algú es reuneix un dia, a una hora, en un lloc, per
+tractar uns punts i deixar uns documents. La ingesta el desa a
+`dades/plens/<municipi>/_index.json` amb un model únic (òrgan, número, data,
+hora, hora de fi, lloc, tipus, ordre del dia, documents) i la web el publica a
+`/municipi/<ine>/plens`, llegint només aquest índex.
+
+La «plantilla» no és una llista d'ajuntaments ni un selector per municipi: és un
+diccionari de sinònims d'encapçalament de columna (`Òrgan`, `Número de sessió`,
+`Data d'inici de la sessió`, `Hora`, `Lloc`, `Tipus`, `Ordre del dia`,
+`Documents`, `Acords`, `Enllaç`, `Assumptes`, `Punts del dia`…) i uns
+normalitzadors de data, hora i tipus. Quan un encapçalament no es reconeix, **la
+fila es desa igual** i l'encapçalament queda a `avisos`: així el recol·lector es
+va nodrint del que troba sense que nosaltres hàgim d'anar afegint municipis.
+
+**Per què.** Si el model visqués dins de `pagina-portal`, la web i la IA haurien
+de saber com publica cada ajuntament. Amb un índex estandarditzat només han de
+llegir un fitxer. I el número de sessió és l'únic que lliga la convocatòria amb
+l'acta del mateix ple.
+
+**Tres detalls que costaven sessions de més o de menys.**
+
+1. **El mateix ple pot sortir dues vegades** amb el número escrit de dues
+   maneres (`16/2022` a la taula d'actes i `2022/16` a la de convocatòries). Es
+   fusiona comparant nombre i any, no text: Torà passa de 181 files a 162
+   sessions sense perdre cap dels 137 documents.
+2. **Dos documents el mateix dia no són el mateix ple.** Trenta decrets
+   d'alcaldia del mateix dia s'haurien convertit en una sola sessió amb trenta
+   documents. Només es fusiona si hi ha data **i** (òrgan **o** número).
+3. **L'òrgan pot no ser enlloc de la fila.** Moltes taules no el porten i el títol
+   de la secció sí (`Actes de Ple` → Ple). Deduir-lo fa que la convocatòria i
+   l'acta del mateix ple es trobin.
+
+Els documents es recullen de **totes** les cel·les de la fila (filtrats per si
+són documents), no només de la columna «Documents»: hi ha taules que posen
+l'acta a «Enllaç» i la deixa buida a la fila.
+
+**Alternatives descartades.** Un extractor per ajuntament (no escala a 947 i
+caduca a la primera mudança de plantilla); deixar els plens només al text del
+`.md` (és llegible però no es pot ordenar, filtrar ni comptar); un model amb
+camps lliures (la gràcia és que tots els municipis responguin el mateix).
+
+**Conseqüència.** `ingest/municipia/plens.py` no té cap llista d'ajuntaments. Els
+municipis ja ingerits es repassen amb `npm run repassa` (o
+`refes-pagines.sh`, `SALTA_FETS=plens ORDRE=poblacio`), que a més descobreix els
+PDFs de les taules que abans no es veien.
