@@ -26,7 +26,11 @@ test('cada municipi publicat té índex de cerca', opcions, () => {
     assert.ok(existsSync(new URL(`.${municipi.index}`, ARREL)), `falta ${municipi.index}`)
     const cercaIndex = JSON.parse(readFileSync(new URL(`${municipi.ine}/cerca.json`, TEXT), 'utf8'))
     assert.equal(cercaIndex.ine, municipi.ine)
-    assert.ok(Object.keys(cercaIndex.termes).length > 1000, `${municipi.nom} té molt pocs termes`)
+    // Un portal petit pot tenir quatre pàgines curtes: la Vajol té 518 termes i
+    // Castell de l'Areny, 957. El que no pot passar és un índex buit o gairebé
+    // buit, que és el que deixa un indexador trencat.
+    const termes = Object.keys(cercaIndex.termes).length
+    assert.ok(termes > 100, `${municipi.nom} té l'índex de cerca buit (${termes} termes)`)
     for (const doc of cercaIndex.documents) {
       assert.ok(doc.fitxer?.startsWith('/text/'), `${doc.id} sense fitxer de text`)
     }
