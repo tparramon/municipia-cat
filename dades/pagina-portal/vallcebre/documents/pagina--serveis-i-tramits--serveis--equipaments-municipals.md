@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 520
+paraules: 523
 extraccio: "html"
 motor: "3"
 ---
@@ -88,6 +88,8 @@ Municipi: Vallcebre
 Telèfon: 938227666
 
 Fax: 938827031
+
+a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Web: [http://escolavallcebre.blogspot.com.es/](http://escolavallcebre.blogspot.com.es/)
 

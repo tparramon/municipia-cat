@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "17171",
+  "nom": "Sant Llorenç de la Muga",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.santllorençdelamuga.cat",
+  "slug_portal": "santllorencdelamuga"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santllorencdelamuga/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2021-65827d",
+   "titol": "Ajuntament de Sant Llorenç de la Muga, empleats públics",
+   "data": "2021-02-05",
+   "url": "https://cido.diba.cat/convenis_collectius/11254040",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240641.pdf",
+   "fitxer": "documents/CV-2021-65827d.md",
+   "pagines": 3,
+   "paraules": 1220,
+   "sha256": "08d02968027dfa4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

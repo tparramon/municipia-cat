@@ -25,4 +25,4 @@ Horari: Matins de dilluns a divendres de 09.00 h a 13.00 h i tardes dimarts, dim
 
 Atenció telefònica a través del telèfon: 972 611369 - 972 611516
 
-Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#05646f706b716468606b7145776062606b666a762b666471)
+Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0a6b607f647e6b676f647e4a786f6d6f6469657924696b7e)

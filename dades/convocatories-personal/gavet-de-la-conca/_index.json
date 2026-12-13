@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25098",
+  "nom": "Gavet de la Conca",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "http://www.gavet.cat",
+  "slug_portal": "gavetdelaconca"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 36,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-744ba9",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-10-09",
+   "url": "https://cido.diba.cat/oposicions/13575068",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/195/202419508130.pdf",
+   "fitxer": "documents/CP-2024-744ba9.md",
+   "pagines": 2,
+   "paraules": 565,
+   "sha256": "9dae51bd591edc57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-0c6ea0",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic",
+   "data": "2024-09-23",
+   "url": "https://cido.diba.cat/oposicions/18101595",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/184/202418407585.pdf",
+   "fitxer": "documents/CP-2024-0c6ea0.md",
+   "pagines": 18,
+   "paraules": 6880,
+   "sha256": "a1f0f3fd421509ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-82720b",
+   "titol": "1 plaça de Tècnic per a la realització de projectes de repoblament",
+   "data": "2023-12-05",
+   "url": "https://cido.diba.cat/oposicions/16496181",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/234/2023234010235.pdf",
+   "fitxer": "documents/CP-2023-82720b.md",
+   "pagines": 16,
+   "paraules": 7029,
+   "sha256": "017b20fd46890788",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3"
+  }
+ ]
+}

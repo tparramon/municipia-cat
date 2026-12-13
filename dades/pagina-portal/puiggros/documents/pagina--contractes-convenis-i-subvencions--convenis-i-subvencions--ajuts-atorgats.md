@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/contractes-
 data: "2016-10-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 31
+paraules: 56
 extraccio: "html"
 motor: "3"
 ---
@@ -22,3 +22,7 @@ motor: "3"
 | TOTAL |
  | 2.000 EUROS |
  | |
+
+| Parroquia, escola, marató | 500 euros |  |
+| Esports, futbol, ciclisme | 1.500 euros |  |
+| TOTAL | 2.000 EUROS |  |

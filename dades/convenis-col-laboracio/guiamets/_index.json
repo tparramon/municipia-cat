@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43070",
+  "nom": "Guiamets",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.guiamets.altanet.org",
+  "slug_portal": "elsguiamets"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/elsguiamets/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 29,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-80eea2",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament dels Guiamets per a l'execució del Pla ImpulsDipta 2024-2027 al municipi dels Guiamets.",
+   "data": "2024-10-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2471/2024_11_2471_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2471/2024_11_2471_0.pdf",
+   "fitxer": "documents/CVL-2024-80eea2.md",
+   "pagines": 10,
+   "paraules": 3021,
+   "sha256": "e6b4c00a1be3b6c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-afdd86",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament dels Guiamets en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4089/2021_11_4089_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4089/2021_11_4089_0.pdf",
+   "fitxer": "documents/CVL-2021-afdd86.md",
+   "pagines": 19,
+   "paraules": 8683,
+   "sha256": "1fc9750045c16075",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-2d50ad",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament dels Guiamets.",
+   "data": "2021-04-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4406/2021_11_4406_0.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4406/2021_11_4406_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4406/2021_11_4406_0.pdf: HTTP Error 504: Gateway Time-out)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

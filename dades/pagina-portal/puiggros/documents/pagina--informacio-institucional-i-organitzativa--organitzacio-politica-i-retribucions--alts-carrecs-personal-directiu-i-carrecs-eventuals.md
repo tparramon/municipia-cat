@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/informacio-
 data: "2016-10-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
+RETRIBUCIONS, INDEMNITZACIONS I DIETES DELS EMPLEATS PÚBLICS
+
 PRIMER TINENT D'ALCALDE Ramon Queralt Llobet
 
 Jornada: 50 %

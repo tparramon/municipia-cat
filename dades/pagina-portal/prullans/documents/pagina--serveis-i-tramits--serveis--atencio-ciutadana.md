@@ -19,6 +19,6 @@ Puig, NÚM. 2, Prullans - 25727
 
 Telèfon: 973 510255
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#34555e415a405559515a40744446415858555a471a5050581a5a5140)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c3d362932283d313932281c2c2e2930303d322f7238383072323928)
 
 Horari d'atenció al públic de 10 a 14 h de dilluns a divendres

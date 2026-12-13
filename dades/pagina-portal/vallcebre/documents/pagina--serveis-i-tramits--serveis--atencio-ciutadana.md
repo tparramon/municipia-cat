@@ -21,6 +21,6 @@ Tel: 93 822 70 31
 
 Fax: 93 822 70 94
 
-a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#90e6f1fcfcf3f5f2e2f5d0f4f9f2f1bef3f1e4)
+a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8ef8efe2e2edebecfcebceeae7ecefa0edeffa)
 
 Altres [adreces i telèfons d'interès](http://www.vallcebre.cat/telefons-i-adreces-d-interes)

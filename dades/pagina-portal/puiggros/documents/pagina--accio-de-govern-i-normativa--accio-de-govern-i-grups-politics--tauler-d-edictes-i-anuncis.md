@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/accio-de-go
 data: "2024-06-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 21
+paraules: 29
 extraccio: "html"
 motor: "3"
 ---
+Per accedir al tauler d'edictes seleccionar l'enllaç següent:
+
 [Tauler d'edictes](https://puiggros.eadministracio.cat/board)
 
 Per consultar els edictes amb data anterior del 27 de juny de 2024 heu de seleccionar l'enllaç següent:

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 196
+paraules: 198
 extraccio: "html"
 motor: "3"
 ---
@@ -82,6 +82,8 @@ Sistema de provisió: Indefinit
 Grup: C1
 
 Requisits:Graduat escolar/ ESO/ Formació professional/equivalent
+
+Jornada: Parcial
 
 Situació plaça: ocupada
 

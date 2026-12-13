@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/informacio-
 data: "2016-10-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 50
+paraules: 52
 extraccio: "html"
 motor: "3"
 ---
@@ -26,6 +26,8 @@ Jornada: Completa
 Sou brut anual (14 pagues): 28.280,60 euros
 
 PLAÇA LABORAL PERSONAL NETEJA
+
+Jornada: Parcial
 
 Sou brut anual (14 pagues): 11.581,54 euros
 

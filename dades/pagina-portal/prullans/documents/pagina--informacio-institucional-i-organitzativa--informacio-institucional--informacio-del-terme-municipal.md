@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-
 data: "2016-04-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 65
+paraules: 122
 extraccio: "html"
 motor: "3"
 ---
@@ -29,3 +29,12 @@ motor: "3"
  | PUIGCERDÀ |
 | Distància a Lleida en km |
  | 170 |
+
+| Característiques | POBLE TURÍSTIC DE MUNTANYA I RAMADER |
+| Partit judicial | LA SEU D'URGELL |
+| Comarca | LA CERDANYA |
+| Extensió en km2 | 21.1 |
+| Altitud | 1100 |
+| Habitants | 226 |
+| Capital de comarca | PUIGCERDÀ |
+| Distància a Lleida en km | 170 |

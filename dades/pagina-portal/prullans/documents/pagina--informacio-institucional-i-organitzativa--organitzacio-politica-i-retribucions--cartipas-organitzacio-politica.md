@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 160
+paraules: 193
 extraccio: "html"
 motor: "3"
 ---
@@ -28,3 +28,7 @@ L’alcalde estableix les àrees competencials, configurades com a delegacions e
 - Serveis Socials. Regidores delegades: Albert Maurell Ribot, Maria Gemma Isern Pallarés.
 
 - Cultura i festes i joventut. Regidors delegats: Albert Maurell Ribot, Francisca Sarret Domingo i Maria Gemma Isern Pallarés
+
+| Resum | Data publicació | Enllaç | Documents | Més informació |
+|---|---|---|---|---|
+| Cartipàs 2023 | 20-08-2025 | https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf [https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf](https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf) | Acta sessió organitzativa 2023 [Acta sessió organitzativa 2023](https://seu-e.cat/documents/2803490/0/Acta+sessi%C3%B3+organitzativa+2023/37a30f3a-e748-4c64-aad9-719191204fe5) |  |

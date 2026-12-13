@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "17162",
+  "nom": "Sant Ferriol",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.santferriol.cat",
+  "slug_portal": "santferriol"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santferriol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-d91fb7",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-01-23",
+   "url": "https://cido.diba.cat/oposicions/13573605",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404935.pdf",
+   "fitxer": "documents/RP-2025-d91fb7.md",
+   "pagines": 1,
+   "paraules": 433,
+   "sha256": "b3bf63b719121a55",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-a230ef",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2024-05-07",
+   "url": "https://cido.diba.cat/oposicions/17032762",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/50/20245001782.pdf",
+   "fitxer": "documents/RP-2024-a230ef.md",
+   "pagines": 11,
+   "paraules": 4790,
+   "sha256": "e2054c80ecbab8e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "17162"
+titol: "Convenis de col·laboració"
+url: "https://seu-e.cat/ca/web/santferriol/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2025-06-10"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 69
+extraccio: "html"
+motor: "3"
+---
+- [Descarrega ADDENDA ECONÒMICA, PER L’EXERCICI 2025, AL CONVENI DE DELEGACIÓ DE LES COMPETÈNCIES MUNICIPALS DE L’AJUNTAMENT DE SANT FERRIOL EN MATÈRIA DE RECOLLIDA I CUSTÒDIA D’ANIMALS DE COMPANYIA](https://seu-e.cat/documents/1054117/0/ADDENDA+ECON%C3%92MICA%2C+PER+L%E2%80%99EXERCICI+2025%2C+AL+CONVENI+DE+DELEGACI%C3%93+DE+LES+COMPET%C3%88NCIES+MUNICIPALS+DE+L%E2%80%99AJUNTAMENT+DE+SANT+FERRIOL+EN+MAT%C3%88RIA+DE+RECOLLIDA+I+CUST%C3%92DIA+D%E2%80%99ANIMALS+DE+COMPANYIA/dc8f50b7-93ae-4375-867c-a4790cf4dcaf)
+
+- [Descarrega ADDENDA ECONÒMICA, PER L’EXERCICI 2025, AL CONVENI D’ENCÀRREC DE GESTIÓ ENTRE EL CONSELL COMARCAL DE LA GARROTXA I L’AJUNTAMENT DE SANT FERRIOL PER A L’ASSISTÈNCIA TÈCNICA EN MATÈRIA DE SALUT PÚBLICA PER TATUATGES, SEGURETAT ALIMENTÀRIA I PLAGUES URBANES](https://seu-e.cat/documents/1054117/0/ADDENDA+ECON%C3%92MICA%2C+PER+L%E2%80%99EXERCICI+2025%2C+AL+CONVENI+D%E2%80%99ENC%C3%80RREC+DE+GESTI%C3%93+ENTRE+EL+CONSELL+COMARCAL+DE+LA+GARROTXA+I+L%E2%80%99AJUNTAMENT+DE+SANT+FERRIOL+PER+A+L%E2%80%99ASSIST%C3%88NCIA+T%C3%88CNICA+EN+MAT%C3%88RIA+DE+SALUT+P%C3%9ABLICA+PER+TATUATGES%2C+SEGURETAT+ALIMENT%C3%80RIA+I+PLAGUES+URBANES/78ea841a-5b76-4a70-923b-a6121d2bc3b8)
