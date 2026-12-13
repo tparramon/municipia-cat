@@ -287,6 +287,15 @@ for (const [ine, dadesMunicipi] of municipis) {
               documents.push(net)
               if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) nDocuments += 1
             }
+            // Del més recent al més antic: una llista de decrets o d'actes
+            // que arriba en l'ordre en què el crawler els va trobar no diu
+            // de quin any és res. Els que no porten data, al final i per títol.
+            documents.sort((a, b) => {
+              if (a.data && b.data && a.data !== b.data) return a.data < b.data ? 1 : -1
+              if (a.data && !b.data) return -1
+              if (!a.data && b.data) return 1
+              return String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
+            })
             grups.push({ nom: grup.nom, documents })
           }
         }
