@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "17021",
+  "nom": "Beuda",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.beuda.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/beuda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-0fcc98",
+   "titol": "Ajuntament de Beuda, empleats públics",
+   "data": "2025-09-26",
+   "url": "https://cido.diba.cat/convenis_collectius/20326269",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408501.pdf",
+   "fitxer": "documents/CV-2025-0fcc98.md",
+   "pagines": 2,
+   "paraules": 758,
+   "sha256": "a00bbbe1428eb9e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+municipi: "08176"
+titol: "Òrgans de contractació"
+url: "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+pagines: 1
+paraules: 16
+extraccio: "html"
+motor: "3"
+---
+La informació relativa a aquest apartat es troba en fase d'elaboració de continguts.
+
+Disculpeu les molèsties.

@@ -8,247 +8,686 @@ titol: "Execucions 4t trimestre 2022"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d"
 pagines: 39
-paraules: 23177
-extraccio: "text-natiu"
+paraules: 17890
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
 
-|��
-<br>�
-��<br><br>/012345267813918:17;917<=>73?@A4=>7;917B?<br>NOO<br>ST��U<br>VW|����
-<br>���<br>
-<br>)<br>C?7?;9D7E91:127?F130?87?7<br>O�P� <br>XWYZ[\]X^_Y`abXcdeZ[abf<br>MM<br><br><br><br><br>|�<br>(&,-&'.)&*)<br>=08=>7F=8@9<?84=>G73=@=7E<br>M<br>�<br>QR� <br>Xaeg]`X\]Xahae\WeabX]Y<br>M<br><br><br>|�
-�<br>=871H1@E<=71<7I?<12:?84=7J<br>�R<br>XiWbj_Yab[W<br>|����<br>�<br> <br>7K81>9E91>0=7:1701>=818D?<br>|<br>!"#$�<br>%&'&(&)*+<br>L|
-|---|---|---|---|---|---|
-|pq<br><br>|� <br>SU�
-R<br> <br><br><br>|
-<br> <br>||�<br><br>||
-|klmP�non<br><br>pr
-<br><br><br><br><br>|pq<br>Q
-q<br>Q<br>|SsUtu<br>P<br>l
-SU|PR<br>vSU|PR<br>vSU|tqR<br>SsUwSUO<sup>oxq</sup>|
-|<br><br><br><br>|SOU|||||
-|)<br>yz{|}~~}~<br>OO<br><br><br><br>|OO||||<br>|
-|'<br>yz{|}~~}~<br>O<br><br><br><br>|O|OOOO|OOOO||<br>|
-|,<br>~~~}~~<br>OOO<br><br><br><br><br>|OOO|O|OO|O|<br>O|
-|-<br>~}}~}}~<br>O<br><br><br><br><br><br>|O|O|||<br>O|
-|.<br>y}~~{z}~<br>O<br><br><br><br><br>|O|OO|OO||<br>|
-|<br>}}%}~}~}}~<br><br><br><br>||||||
-|*<br>~}}~}{<br>OOO<br><br><br>|O<br>|OO<br>|||<br>OO|
-|<br>%~}~<br><br><br>|<br><br><br>|<br><br>|<br><br>|<br>|<br>O<br>|
-|<br>~%~}~<br><br>|<br><br><br><br><br>|<br><br><br>|<br><br>|<br>|<br><br>|
-|
-k<br>|OOO<br><br><br><br><br><br>|O<br><br><br>|OO<br><br>|OO<br>|<br><br>|
-||� <br><br><br><br><br>|
-<br><br>||�<br><br>||
-|
-<br> <br><br>|SU�
-R<br>
-<br><br><br><br>|SsUox<br>|<br>||<br>|
-|mnon<br><br>pr
-<br><br><br><br><br><br>|<br>Q
-q<br>Q<br>SOU<br>|<br>P<br>l
-SU|<br>pv<br>SU|pv<br>SU|<br>tqR<br>SsUwSUO<sup>oxq</sup>|
-|)<br>~~}{}~<br>O<br><br><br><br>||OO|O|OO|<br>O|
-|'<br>~~}}}~}}~~}%~<br><br><br><br><br>|O|O|OO|OO|<br>|
-|,<br>~~}~<br><br><br><br><br>||OO|OO||<br>O|
-|-<br>~}}~}}~<br><br><br><br><br>|||||<br>|
-|.<br>}}~<br>z{}%~~<br><br><br><br><br><br>|||||<br>O|
-|<br>y%}~}~}}~<br>O<br><br><br><br>|OO|OO|OO|OO|<br>|
-|*<br>~}}~}{<br><br><br><br> <br><br><br><br>|<br> <br>|O<br> <br><br>|O<br> <br>|<br> <br>|<br><br> <br>|
-|<br>%~}~<br><br><br>~%~}~<br><br><br><br><br>|<br><br><br>|<br><br><br><br>|<br><br><br>|<br><br>|<br>O<br> <br>|
-|
-m
-<br><br><br><br>|OOO<br><br>|<br><br><br>|<br><br>|O<br>|<br>|
-|)~z}%~}~}%~}}+}~|{|}~|<br>'£~}}}||z|~}z}~}%}<br>||}~z<br><br>|}~z~¡<br><br><br>|{}%~~z¢~<br>|}}}||
-|VW|XWYZ[\]X^_Y`abXcdeZ[abf<br>MM|M<br>Xaeg]`X\]Xahae\WeabX]Y<br>M|iWbj_Yab[W|||
+XP
+4 Í
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-067-AA-000) (Centelles
+
+10.34.251.71
+
+Atención: recuerde que los cambios que haga aquí pueden afectar a otros formularios, como por ejemplo el Calendario y Presupuesto de tesorería.
+
+(Unidad: Euros)
+
+F.1.1.1 Resumen Clasificación Económica
+
+j18620): v2047-
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Ejercicio Corriente Ejercicios
+cerrados
+: (A) Estimación
+Previsiones Previsiones (B) Derechos
+INGRESOS iniciales definitivas al Reconocidos Recaudación Recaudación Desviación Observaciones
+Presupuesto . Liquida (2) Liquida (2) (B)/(A)-1
+final de Netos (2)
+2022 deies
+ejercicio (1)
+1 Impuestos directos 2.851.412,53 2.851.412,53 2.683.407,07 2.560.232,32 96.775,67 -0,06
+2 lImpuestos indirectos 130.000,00 130.000,00 118.502,11 118.502,11 0,00 -0,09
+3 lTasas y otros ingresos 1.290.265,11 1.290.265,11 1.560.954,57 1.405.098,10 297.208,15 0,21
+4 ransferencias corrientes 2.134.094,00 2.361.638,72 3.093.158,33 2.757.509,09 47.645,76 0,31
+5 lIngresos patrimoniales 123.692,64 140.427,79 51.219,26 34.484,11 559.703,70 -0,64
+6 lEnajenación de inversiones reales
+7 —Nransferencias de capital 517.411,77 975.177,55 2.541.783,51 243.440,28 200.232,32 1,61
+8 (Activos financieros 0,00 4.266.879,39 0,00 0,00 0,00 -1,00
+9 —Pasivos financieros 200.000,00 200.000,00 200.000,00 200.000,00 0,00 0,00
+Total Ingresos 7.246.876,05 12.215.801,09 10.249.024,85 7.319.266,01 1.201.565,60 0,00
+
+Ejercicio
+
+Corriente
+
+Ejercicios
+cerrados
+
+(A) Estimación
+
+Créditos 4: : :
+iniciales créditos (B) Obligaciones Pagos Liquidos / Pagos Liquidos (Desviación .
+GASTOS definitivos al Reconocidas Observaciones
+Presupuesto . (2) (2) (B)/(A)-1
+2022 final de Netos (2)
+ejercicio (1)
+1 (Gastos de personal 2.219.950,86 2.326.597,79 1.994.613,43 1.993.072,27 1.813,26 -0,14
+2 Gastos en bienes corrientes y servicios 3.568.733,23 4.614.949,49 4.807.975,81 4.618.234,17 108.650,19 0,04
+3 —IGastos financieros 800,00 20.800,00 18.136,20 18.136,20 0,00 -0,13
+4 lTransferencias corrientes 537.730,00 857.362,62 899.206,69 899.056,69 0,00 0,05
+5. Fondo de contingencia y Otros 30.000,00Í/ 30.000,00ÍÍ 0,00) 0,00ÍÍ o,00/Í -1,00
+imprevistos
+6 Inversiones reales 827.661,96 4.289.091,19 1.130.662,53 1.074.166,04 204.211,60 -0,74
+7 —NTransferencias de capital 0,00 9.000,00 44.841,59 44.841,59 0,00 3,98
+8 IActivos financieros 0,00 6.000,00 0,00 0,00 0,00 -1,00
+9 —Pasivos financieros 62.000,00 62.000,00 59.036,57 59.036,57 0,00 -0,05
+Total Gastos 7.246.876,05 12.215.801,09 8.954.472,82 8.706.543,53 314.675,05 0,00
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado , incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio
+
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 2 -->
 
-|��
-��� <br>�
-��<br>���<br>
-<br>011�23<br>5�5�
-<br>89��:<br>;<=<>?@AB=CD>EF<br>//<br>�
-<br>|�
-�<br><br>)(&,-&'.)&*)<br>/<br>�<br>��43<br>�<br> �6<br>G=HIJ?@FGK=FJLBE=AB=F<br>/<br>���<br>|�<br>�<br>
-��7� <br>MFJA<JFG=B>=N<GOD>FG<br>/<br> ��5/<br><br><br><br><br>|
-����<br>
-�<br>
-�<br>@<<br><br><br><br>|�<br>�<br>!"#$ ��<br><br>|<br>�<br>%&'&(&)*+<br><br><br><br><br>|
-|---|---|---|---|---|---|
-|233
-<br>||� <br>�
-5<br><br><br>|
-<br><br>||�<br><br><br><br>|
-||PQ<br><br>P6
-<br>|<br>PQ<br>R
-Q<br>R<br>81:|2S<br>T<br>U
-<br>8:|T5<br>VW8:|T5<br>VW8:|
-|1 4XP9�YZY24T�ZY<br><br><br><br><br><br><br><br><br><br>|[11\[]|[11\[]|]\|[]\]|[\|
-|146
-^T<br><br><br><br><br><br><br><br><br><br>||||||
-|)((_`abcdefddfghcijkclejmcijdnchdfljdopdqrjd<br><br><br><br><br><br><br><br><br><br>||||||
-|)()_`abcdefdfghcsfrqcmjmcd<br><br><br><br><br><br><br><br><br><br>||||||
-|)('_`abcdefdfghcijkclejmctfkcdqmclecd<br><br><br><br><br><br><br><br><br><br><br>||||||
-|1146
-^6
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|1\|1\|]1\|]][\[|[\|
-|))(_`abcdefdfghcsbrcdqflcduvfljrqflcd<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)))_`abcdefdfghcnjehq`flqf<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|))'<sup>_`abcdefdfghcwqclcd_l`bcgicd&wqclcd_l`bgicdmc</sup><br>tjebhjicxjkydeqrj&<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|1\|1\|1[\]|111\1|\[|
-|)),<sup>_`abcdefdfghcwqclcd_l`bcgicd&wqclcdql`bcgicdmc</sup><br>tjebhjicxjzhgjlj&<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|1[]\[|1[]\[|1][\|1[\]|[[\|
-|))-<sup>_`abcdefdfghcwqclcd_l`bcgicd&wqclcd_l`bcgicdmc</sup><br>rjhjrechpdeqrjdcdacrqjicd&<br><br><br><br><br><br><br><br><br><br><br>||||||
-|))._`abcdefdfghc{c|prbifdmc}hjrrq~lcrlqrj<br><br><br><br><br><br><br><br><br><br><br>|]1\1|]1\1|\]|]1\[|]\|
-|))<sup>_`abcdefdfghc_lrhc`clefmci{jifhmcifd}chhclfdmc</sup><br>tjebhjicxjzhgjlj<br><br><br><br><br><br><br><br><br>|1[\|1[\|]1\]|]11\|1[\|
-|))*_`abcdefdfghc%q%qclmjdmcdfrbajmjd<br><br><br><br><br><br><br><br><br>||||||
-|1]46
-^
-Q�5<br><br><br><br><br><br><br><br><br><br><br>|]\|]\|]\|1\|[\|
-|),(_`abcdefdfghcreq%qmjmcdrfl~`qrjd<br><br><br><br><br><br><br><br><br>|]\|]\|]\|1\|[\|
-|1<sup>T3^6
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-�
-</sup><br>
-5<br><br><br><br><br><br><br><br><br><br><br>||||||
-|)(sfghcq`abcdefdmcidejmf<br><br><br><br><br><br><br><br><br><br>||||||
-|))sfghcq`abcdefdmcijf`blqmjmbe~lf`j<br><br><br><br><br><br><br><br><br><br>||||||
-|1T3^6
+Entidad Local:
 
+09-08-067-AA-000) iCentelles I 18620) va0a7-
 
-<br><br><br><br><br><br><br><br><br><br><br>||||||
-|)*(lci_`abcdefdfghcwqclcd_l`bcgicd<br><br><br><br><br><br><br><br><br><br>||||||
-|)*)<sup>kcrjhfahf%qlrqjiclci_`abcdefdfghcreq%qmjmcd</sup><br>rfl~`qrjd<br><br><br><br><br><br><br><br>||||||
-|)*<sup>ehfdhcrjhfddfghcq`abcdefdmqhcrefdmcfehfdclecd</sup><br>ifrjicd&<br><br><br><br><br><br>||||||
-|146
+10.34.251.71
 
-
-3<br><br>1Z
-6
+F.1.1.2 Desglose de Ingresos corrientes
 
-<br><br><br><br><br><br>||||||
-| 4XP9�YZY4U24T�ZY<br><br><br><br><br><br><br><br>|1]\|1]\|11[\11|11[\11|\|
-|146
-^<br><br><br><br><br><br><br><br><br><br><br>||||||
-|')(_`abcdefdfghcci{jifhjmqmf<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Y^6VR<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|46
-�6<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|''(&((_`abcdefdfghccijirf|fiugcgqmjdmchq%jmjd<br><br><br><br>''(&()_`abcdefdfghcijrch%cxj<br><br><br><br>||||||
-|/<br>/<br>/<br>''(&('_`abcdef/dfghc/ci/%qlf/u/gcgqmjd/ch`clejmjd||||||
+Comunicación ejecución trimestral correspondiente al 40 trimestre del ejercicio 2022
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Desglose de los ingresos corrientes
+
+Ejercicio Corriente
+
+Ejercicios
+cerrados
+
+Previsiones
+iniciales
+Presupuesto
+2022
+
+Estimación
+Previsiones
+definitivas
+
+al final de
+ejercicio (1)
+
+Derechos
+Reconocidos
+Netos
+(2)
+
+Recaudación
+Líquida (2)
+
+Recaudación
+Líquida (2)
+
+1 IMPUESTOS DIRECTOS
+
+2.851.412,53)
+
+2.851.412,53)
+
+2.683.407,07)
+
+2.560.232,321
+
+96.775,67
+
+10
+
+Impuesto sobre la Renta
+
+100 Impuestos sobre la Renta de las Personas Físicas
+
+101 Impuesto sobre Sociedades
+
+102 Impuesto sobre la Renta de No Residentes
+
+11
+
+Impuestos sobre el capital
+
+2.621.968,69)
+
+2.621.968,69)
+
+2.480.317,40)
+
+2.360.305,85)
+
+92.275,67
+
+110 Impuesto sobre Sucesiones y Donaciones
+
+111 Impuesto sobre Patrimonio
+
+Impuesto sobre Bienes Inmuebles. Bienes Inmubles de
+
+ul Naturaleza Rústica.
+
+N
+
+12.246,001
+
+12.246,001
+
+12.295,391
+
+11.921,12)
+
+267,57
+
+Impuesto sobre Bienes Inmuebles. Bienes inmuebles de
+
+u Naturaleza Urbana.
+
+u
+
+1.922.853,57)
+
+1.922.853,57)
+
+1.968.385,92)
+
+1.905.076,83)
+
+52.850,40
+
+Impuesto sobre Bienes Inmuebles. Bienes Inmuebles de
+
+11 Taps :
+características especiales.
+
+ES
+
+115 Impuesto sobre Vehículos de Tracción Mecànica
+
+497.301,12)
+
+497.301,12)
+
+494.904,36)
+
+446.319,57)
+
+24.307,22
+
+Impuesto sobre Incremento del Valor de los Terrenos de
+
+u Naturaleza Urbana
+
+o
+
+189.568,00)
+
+189.568,00)
+
+4.731,73)
+
+-3.011,67)
+
+14.850,48
+
+117 Impuesto sobre viviendas desocupadas
+
+13
+
+Impuesto sobre las Actividades Económicas
+
+229.443,84)
+
+229.443,84)
+
+203.089,67)
+
+199.926,47)
+
+4.500,00
+
+130 Impuesto sobre Actividades Económicas
+
+229.443,84)
+
+229.443,84)
+
+203.089,67)
+
+199.926,47)
+
+4.500,00
+
+16
+
+Recargos sobre impuestos directos del Estado y de la
+Comunidad Autónoma
+
+160 Sobre impuestos del Estado
+
+161 Sobre impuestos de la Comunidad Autónoma
+
+17
+
+Recargos sobre impuestos directos de otros entes locales
+
+170 En el Impuesto sobre Bienes Inmuebles
+
+Recargo provincial en el Impuesto sobre Actividades
+
+171 Dei
+Económicas
+
+Otros recargos sobre impuestos directos de otros entes
+
+17
+locales.
+
+o
+
+18
+
+Impuestos directos extinguidos
+
+19
+
+Otros impuestos directos
+
+IMPUESTOS INDIRECTOS
+
+130.000,00
+
+130.000,00
+
+118.502,11
+
+118.502,11
+
+21
+
+Impuestos sobre el Valor Afiadido
+
+210 Impuesto sobre el Valor Afiadido
+
+22
+
+Sobre consumos específicos
+
+220 Impuestos Especiales
+
+220.00iImpuesto sobre el alcohol y bebidas derivadas
+
+220.01 Impuesto sobre la cerveza
+
+220.02iImpuesto sobre el vino y bebidas fermentadas
 
 <!-- pàgina 3 -->
 
-|�<br>�<br>�<br>���� �<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|   
-<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|
-<br><br><br><br>    <br><br><br><br><br><br><br><br><br>||||||
-| !
-<br><br><br><br><br><br><br><br><br>||||||
-|"#<sup>$%&'()*++*-(%./01%+2*+.34.(%&2*+4%56+2'4*74%5'</sup><br>8*/13.4'4912:3*/';<br><br><br><br><br><br><br><br><br><br>||||||
-|< <br><br><br>      <br><br><br><br><br><br>||||||
-|=<>?!<br><br><br><br><br><br><br>||||||
-|"@<sup>$%&'()*++*-(%./01%+2*+.34.(%&2*+4%*2(*+%32%+</sup><br>5*&'5%+;<br><br><br><br><br><br><br><br><br>||||||
-|<<br><br><br><br><br><br><br><br><br><br>||||||
-|"AB/01%+2*+.34.(%&2*+%C2.3)1.4*+<br><br><br><br><br><br><br><br><br><br><br>||||||
-|"DE2(*+./01%+2*+.34.(%&2*+<br><br><br><br><br><br><br><br><br><br><br><br><br>|FGH;HHHIHH|FGH;HHHIHH|FFA;JH"IFF|FFA;JH"IFF|HIHH|
-|
- 
-K
-L<br><br><br>       <br><br><br><br><br><br><br><br><br><br><br>|FGH;HHHIHH|FGH;HHHIHH|FFA;JH"IFF|FFA;JH"IFF|HIHH|
-|=M>NL 
-O<br><br><br><sup>?
-       </sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|  <sup>L         </sup><br>>M?PO<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|   MQ>O<br><br><br><sup>
-  !
-  !</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>         KL    </sup><br>MR<O> LP <br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><sup> 
+220.03 Impuesto sobre las labores del tabaco
 
+220.04 Impuesto sobre hidrocarburos
 
- </sup><br><br><br><br><br><br>||||||
-|<sup>L</sup><br>S <br><br><br><br><br><br><br><br><br><br><br>||||||
-|T <br><br><br><br><br><br><br><br>||||||
-|G U9V9VWEU$EVBXY$6VEV<br><br><br><br><br><br><br><br><br><br><br><br><br>|F;"DH;"#JIFF<br>|F;"DH;"#JIFF<br>|F;J#H;DJZIJ@<br>|F;ZHJ;HDAIFH<br>|"D@;"HAIFJ<br>|
-|GHU'+'+0*(5'0(%+2'&.:34%+%([.&.*+0\-5.&*+-]+.&*+;<br><br><br><br><br><br><br><br><br><br><br><br>|A#D;"DJIFF|A#D;"DJIFF|AAG;JGHIHH|AGH;DAAI#Z|GA;DD@IJA|
-|< 
-  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=< <br><br><br><br><br><br><br><br><br><br><br><br><br>|GFH;@"GI#F|GFH;@"GI#F|GFG;HHAIJH|GHF;J@HIJJ|FH;ZDDI#A|
-|<  
-<br><br><br>     <br><br><br><br><br><br><br><br><br><br><br>|JJA;J@FIJH|JJA;J@FIJH|J@H;J"FIJH|J"D;ZFAIHD|"A;ZD@IDH|
-|<   
-<br><br><br><br><br><br><br><br><br><br><br>||||||
-|>  <br><br><br><br><br><br><br><br><br><br><br>||||||
-|T
- 
-!^
+220.05iImpuesto sobre determinados medios de transporte
 
-<br><sup>U'+'+0*(5'0(%+2'&.:34%+%([.&.*+0\-5.&*+4%&'(]&2%(</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|GF<br>+*&.'570(%_%(%32%;<br><br><br><br><br><br><br><br><br><br><br><br><br>|"J";D@HIHH|"J";D@HIHH|"#Z;FG#IZZ|"#";Z@FIZZ|F;ZZZIZ@|
-|=< 
-<br><br><br>  <br><br><br><br><br><br><br><br><br><br>||||||
-|==< 
+220.06iImpuesto sobre productos intermedios
 
- <br><br><br><br><br><br><br><br><br><br>|"H;D@HIHH|"H;D@HIHH|"@;FGFI#A|"J;Z##I#A|F;FJGIZG|
-|=< <br><br><br>  <br><br><br><br><br><br><br>|FDJ;HHHIHH|FDJ;HHHIHH|"H";ZGJIFA|"H";ZGJIFA|"DFIHZ|
-|=<  <br><br><br> <sup>T
- 
-! 
-  ^ </sup><br><br><br><br><br><br><br>|GH;HHHIHH<br>|GH;HHHIHH<br>|GZ;"Z"IGH<br>|GZ;"Z"IGH<br>|HIHH<br>|
-|=  <br> `   <br><sup>U'+'+*(5'(%'5.a'&.:34%'&2.[.4'4%+4%&*/%2%3&.'</sup><br><br><br><br><br><br><br><br><br><br><br><br>|@;HHHIHH|@;HHHIHH|G"@I"A|G"@I"A|HIHH|
-|G"<sup>00</sup><br>5*&'5<br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br>|"G;HHHIHH|"G;HHHIHH|Z@;HHGIAH|Z@;HHGIAH|HIHH|
-|b NL 
-<br><br><br>=b 
-<br><br><br><br><br><br><br><br><br><br><br><br>|"HHHHHH|"HHHHHH|ZZADJD@|ZZADJD@|HHH|
-|<br><br><br>> L  !<br><br><br><br><br><br><br><br><br><br><br><br><br>|;I|;I|;I|;I|I|
-|c
+220.07/Impuesto sobre la energia
 
-<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|c
-S <br><br><br>     <br><br><br><br><br><br><br><br>||||||
-|c
- ! 
-<br><br><br><br><br><br><br><br><br><br><br>|";HHHIHH|";HHHIHH|F;"ZJI"Z|F;"ZJI"Z|HIHH|
-|c
- 
-<br><br><br> <sup>T
- N!    </sup><br><br><br><br><br><br><br><br><br>|F;HHHIHH|F;HHHIHH|A#"IJD|A#"IJD|HIHH|
-|         <br><br><sup>U'+'+*(5'12.5.a'&.:3(.['2.['*%5'(*[%&d'/.%32*</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|GG<sup>000</sup><br>%+0%&.'54%54*/.3.*0\-5.&*5*&'5<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|D@;HHHIHH|D@;HHHIHH|FJ";@""IJA|FGZ;AFGIF#|#;HF#I"J|
-|c
- <br><br><br> <br><br><br><br><br><br><br><br><br><br><br>||||||
-|=c
-<br><br><br> <sup>c
-N!   
- </sup><br><br><br><br><br><br><br><br><br><br><br><br>|GD;JHHIHH<br>|GD;JHHIHH<br>|ZH;"HFI@Z<br>|GA;"JHI#G<br>|F;#G"IAF<br>|
-|        <br> 
- 
+220.08/Impuesto sobre ventas minoristas de hidrocarburos
 
-<br><br><br> <sup>c
-N!   
- </sup><br><br><br><br><br><br><br><br><br><br><br>|G@;HHHIHH|G@;HHHIHH|D@;DG#IF@|AF;D@@IA#|Z;GAGIZZ|
-|        <br> 
-   
-<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|c
- LNS<br><br><br>       <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|c
-!eN<br><br><br><sup>c
-! e
+220.09lExacción sobre la gasolina
 
- 
-!</sup><br> ^`<br><br><br><br><br><br><br><br><br><br>|FA;HHHIHH|FA;HHHIHH|F";@#GIFG|F";@#GIFG|HIHH|
-|c
-    <br><br><br>      <br><br><br><br>||||||
-|�<br>�<br>> 
-!��c  `!��f�<?<br>�<br>�<br>T�
-��N!�� ��e<br>GZg(%&.*+,0\-5.&*+|";JHHIHH|";JHHIHH|F;A"FIJZ|F;A"FIJZ|HIHH|
+26
+
+Recargos sobre impuestos indirectos del Estado y de la
+Comunidad Autónoma.
+
+260 Sobre impuestos del Estado
+
+261 Sobre impuestos de la Comunidad Autónoma
+
+27
+
+Recargos sobre impuestos indirectos de otros entes
+locales.
+
+270 Sobre impuestos de otros entes locales
+
+28
+
+Impuestos indirectos extinguidos
+
+29
+
+Otros impuestos indirectos
+
+130.000,001
+
+130.000,001
+
+118.502,111
+
+118.502,11
+
+0,00
+
+290 Impuesto sobre construcciones, instalaciones y obras
+
+130.000,00
+
+130.000,00
+
+118.502,11
+
+118.502,11
+
+0,00
+
+291 Impuesto sobre gastos suntuarios (Cotos de caza y pesca)
+
+Arbitrio sobre importaciones y entregas de mercancías en
+
+292 Canarias (AIEM)
+
+293 Impuesto general indirecto canario (IGIC)
+
+294 Impuesto sobre la producción, los servicios y la importación
+(IPSI) de Ceuta y Melilla
+
+295 (Impuesto sobre primas de seguros
+
+Impuesto sobre transmisiones patrimoniales y actos
+
+29 jurídicos documentados
+
+Le)
+
+299 lOtros Impuestos indirectos
+
+TASAS Y OTROS INGRESOS
+
+1.290.265,11
+
+1.290.265,11
+
+1.560.954,57
+
+1.405.098,10
+
+297.208,15
+
+30
+
+Tasas por la prestación de servicios públicos bàsicos.
+
+869.295,11)
+
+869.295,11)
+
+883.530,00)
+
+830.988,64
+
+38.997,58
+
+300 Servicio de abastecimiento de agua
+
+301 Servicio de alcantarillado
+
+310.723,61
+
+310.723,61
+
+313.008,50
+
+301.570,55
+
+10.499,68
+
+302 (Servicio de recogida de basuras
+
+558.571,50
+
+558.571,50
+
+570.521,50
+
+529.418,09
+
+28.497,90
+
+303 Servicio de tratamiento de residuos
+
+304 (Canon de saneamiento
+
+309 (Otras tasas por prestación de servicios bàsicos.
+
+31
+
+Tasas por la prestación de servicios públicos de caràcter
+social y preferente.
+
+252.970,00)
+
+252.970,00)
+
+264.136,44)
+
+262.471,44
+
+1.444,47
+
+310 Servicios hospitalarios
+
+311 Servicios asistenciales
+
+20.970,00
+
+20.970,00
+
+27.131,68
+
+25.466,68
+
+1.153,43
+
+312 Servicios educativos
+
+195.000,00
+
+195.000,00
+
+202.435,18
+
+202.435,18
+
+291,04
+
+313 Servicios deportivos
+
+30.000,00
+
+30.000,00
+
+34.242,30
+
+34.242,30
+
+0,00
+
+Otras tasas por prestación de servicios de caràcter
+
+319 preferente.
+
+7.000,00)
+
+7.000,00)
+
+327,28)
+
+327,28
+
+0,00
+
+32
+
+Tasas por la realización de actividades de competencia
+local
+
+23.000,00)
+
+23.000,00)
+
+47.003,80)
+
+47.003,80
+
+0,00
+
+320 Licencias de caza y pesca
+
+321 Licencias urbanísticas
+
+20.000,00
+
+20.000,00
+
+44.895,97
+
+44.895,97
+
+0,00
+
+322 Cedulas de habitabilidad y licencias de primera ocupación
+
+323 Tasas por otros servicios urbanísticos
+
+324 (Tasas sobre el juego
+
+325/Tasa por expedición de documentos.
+
+2.000,00
+
+2.000,00
+
+1.245,24
+
+1.245,24
+
+0,00
+
+326 Tasa por retirada de vehículos.
+
+1.000,00
+
+1.000,00
+
+862,59
+
+862,59
+
+0,00
+
+Otras tasas por la realización de actividades de competencia
+
+329 local
+
+33
+
+Tasas por la utilización privativa o el aprovechamiento
+especial del dominio público local
+
+97.000,00)
+
+97.000,00)
+
+152.722,58)
+
+134.813,16
+
+6.016,25
+
+330 Tasa de estacionamiento de vehículos
+
+331 Tasa por entrada de vehículos
+
+39.500,00
+
+39.500,00
+
+40.201,74
+
+38.250,63
+
+1.632,81
+
+332 Tasa por utilización privativa o aprovechamiento especial por
+empresas explotadoras de servicios de suministros.
+
+37.000,00)
+
+37.000,00)
+
+97.936,17)
+
+81.977,86
+
+4.383,44
+
+Tasa por utilización privativa o aprovechamiento especial por
+
+333 empresas explotadoras de servicios de telecomunicaciones.
+
+334 (Tasa por apertura de calas y zanjas
+
+335 Tasa por ocupación de la vía pública con terrazas
+
+18.000,00
+
+18.000,00
+
+12.763,13
+
+12.763,13
+
+0,00
+
+Tasa por ocupación de la vía pública con suspensión
+temporal del tràfico rodado.
+
+337 (Tasas por aprovechamiento del vuelo
+
+338 (Compensación de Telefónica de Espafia S.A.
+
+339 Otras tasas por utilización privativa del dominio público
+
+2.500,00
+
+2.500,00
+
+1.821,54
+
+1.821,54
+
+0,00
+
+34
+
+Precios públicos
 
 <!-- pàgina 4 -->
 
@@ -348,939 +787,1747 @@ JKi<br><br><br><br>      <br> <br><br><br><br><br><br>||||||
 
 <!-- pàgina 5 -->
 
-|�<br>�<br>�<br>� 
-� <br><br><br><br><br><br> <br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|<br> 
- <br>       <br> <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br>
-  <br>    !  <br><br><br><br><br><br><br><br><br><br><br><br> <br><br><br><br>||||||
-|<br><br><br><br>"<br> 
- <br>
-  <br> # <br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br>  <br><br><br><br><br> 
- <br>
-  <br>       <br><br><br><br><br><br><br><br><br><br><br><br><br>|%&'&&&(&&|)&'*%*(%+|,-.'-+/(0/|,,&',&,(+.|,-'.&&(&&|
-|<br><br><br><br><br><br><br><br><br><br><br><br> # $
-  <br><br><br><br> 1<sup> 
-</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br> <br><br><br><br><br>
-  <br><br><br><br><sup>
- 3 
- </sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br>2 <sup>    </sup><br>4   <br><br><br> <sup>$! 
- ! </sup><br><br><br><br><br><br><br><br><br>|*%%'&&&(&&|*/-',.%(/-|*-/'.&0(0+|*-/'.&0(0+|,*',.%(/-|
-|<br><br><br><br><br><br><br><br><br><br><br><br><br>   <br> 
-<br><br><br>$  <br><br><br><br><br><br><br><br><br>||||||
-|"<br>$  
-5 63<br>
-   ! 
-63<br><br><br><br><br><br><br><br><br><br><br>|,%'&&&(&&|,%'&&&(&&|,0)',%%(+)|%-',)%(+)|&(&&|
-|  
-<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|.-78:;<=>?>8@ABC?D8@<br><br><br>1$$  
-E 3<br><br><br><br><br><br><br><br><br><br><br><br>|0%.'&&&(&&<br>,+)&&&&&|.&*',&0(0.<br>00-,&00.|-.,'%,)(00<br>.-&.0)/.|%0-'&,.(-,<br>.,/,/)/.|&(&&<br>&&&|
-|         5   <br><br><br>1$ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|'(|'(|'(|'(|(|
-|1"$F  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|1$GF<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|1$ <br><br><br><br><br><br><br><br><br><br><br><br><br>|-%'&&&(&&|-%'&&&(&&|*&+'/..(++|*&+'/..(++|&(&&|
-|11$# H!F<br><br><br><br><br><br><br><br><br><br><br>||||||
-|1I$
-<br><br><br><br><br><br><br><br>|&(&&|&(&&|/0'0..(/*|&(&&|&(&&|
-|12$#  F<br><br><br><br><br><br><br><br><br><br><br>||||||
-|./78:JKL8@?@KL=M?>?@<br><br><br><br><br><br><br><br><br>||||||
-|.+78N?J=D=?@8=;@<=<OC=B;8@@=;N=;8@>8DOCLB<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|.)78D8P<8L=BL<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q$R #<br><br><br>Q$R$
- S! <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q$RT
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q"$R#!4  UR#4V<br><br><br>        <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q$R#!$
- S UR#$#SV<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q$R#4W <br><br><br><br><br><br><br><br><br><br>||||||
-|Q1$R#UR#V<br><br><br><br><br><br><br><br>||||||
-|QI 
-X# <br><br><br><sup> 
-YY X</sup><br><br><br><br><br>||||||
-|QQ   <sup>5  </sup><br>#<br>% Z[\]:^_^`ab]Zc_[ZaA:^<br><br><br><br><br><br><br><br><br><br><br>|*,0'-),(-.|*.&'.,/(/)|%*',*)(,-|0.'.+.(**|%%)'/&0(/&|
-|%&Z;<8L8@8@>8<d<ODB@eM?DBL8@<br><br><br><br><br><br><br><br><br><br>  <br><br><br>||||||
-|$#
- <br><br><br>     <br><br><br><br>  <br><br><br><br><br><br><br><br><br>||||||
-|$! 
- ! 
-<br><br><br>     <sup>6</sup><br>  <br><br><br><br><br><br><br><br><br>||||||
-|<sup>$   
-  
-5 3</sup><br>
-   !
-63<br><br><br>   <br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>$ <br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br>1$#  <br><br><br>  <br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br>I$ <br><br><br><br><br><br><br><br> <br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br>%*Z;<8L8@8@>8?;<=C=KB@eKLf@<?JB@CB;C8>=>B@<br><br><br>    <br><br><br><br> <br><br><br><br><br>||||||
-|! 
- ! 
-<br><br><br><sup>
-   63 
-
-  </sup><br> <br><br><br><br><br><br>||||||
-|  <sup>5 </sup><br>!
-63<br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>2 
-g<br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br>%,Z;<8L8@8@>8>8Kh@=<B@<br><br><br><br><br><br><br><br><br><br><br><br><br>|*'&&&(&&|*'&&&(&&|&(&&|&(&&|&(&&|
-|<br><br><br><br><br><br>%07=M=>8;>B@eK?L<=C=K?C=h;i8;8N=C=B@<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|)+'&*,(-.|)+'&*,(-.|*0'-..(%%|*0'-..(%%|%%)'/&0(/&|
-|<br><br><br><br><br><br><br><br><br>"$! 
- ! 
-<br><br><br><sup>78^BC=8>?>8@J8LC?;<=D8@8;<=>?>8@KjiD=C?@</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|%0.<sup>(</sup><br>8JKL8@?L=?D8@eB<LB@BLk?;=@JB@KjiD=CB@'<br><br><br><br> <sup>$   </sup><br><br><br><br><br><br><br><br><br><br>|)+'&*,(-.<br>|)+'&*,(-.<br>|*0'-..(%%<br>|*0'-..(%%<br>|%%)'/&0(/&<br>|
-|"       <br>  <br><br><br><br> <sup>$   </sup><br><br><br><br><br><br><br><br><br><br><br>|)+'&*,(-.|)+'&*,(-.|*0'-..(%%|*0'-..(%%|%%)'/&0(/&|
-|"        <br>  <br><br><br><br><br><br><br><br><br><br>||||||
-|"I$ <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|%.]8;<?@>8i=8;8@=;JO8iD8@<br><br><br>    <br><br><br><br><br><br><br><br><br>|*+'*+&(&&<br>|*+'*+&(&&<br>|*%'&,.(/)<br>|*%'&,.(/)<br>|&(&&<br>|
-| 3<br><br><br><br><br><br><br><br><br>|*+'*+&(&&|*+'*+&(&&|*%'&,.(/)|*%'&,.(/)|&(&&|
-| 6
-<br><br><br><br><br><br>||||||
-|�<br>�<br>
-<br>�<br>�<br>Q���3�3<br>%%`LB>OC<B@9>89CB;C8@=B;8@9e9?KLBM8Cl?J=8;<B@98@K8C=?D8@||||||
+450.01 Otras transferencias incondicionadas
+
+Transferencias corrientes en cumplimiento de
+450.02 convenios suscritos con la Comunidad Autónoma en
+materia de Servicios Sociales y Políticas de Igualdad.
+
+Transferencias corrientes en cumplimiento de
+450.30 convenios suscritos con la Comunidad Autónoma en
+materia de Educación.
+
+Transferencias corrientes en cumplimiento de
+450.50 convenios suscritos con la Comunidad Autónoma en
+materia de Empleo y Desarrollo local.
+
+50.000,00)
+
+90.151,58)
+
+264.687,37)
+
+220.202,84)
+
+26.400,00)
+
+Otras transferencias corrientes en cumplimiento de
+
+450.60 convenios suscritos con la Comunidad Autónoma.
+
+Otras subvenciones corrientes de la Administración
+
+450.80 General de la Comunidad Autónoma.
+
+155.000,00)
+
+176.245,76)
+
+167.403,38)
+
+167.403,38)
+
+21.245,76)
+
+451
+
+De Organismos Autónomos y agencias de las Comunidades
+Autónomas.
+
+452
+
+De fundaciones de las Comunidades Autónomas
+
+453
+
+De sociedades mercantiles, entidades públicas
+empresariales y otros organismos públicos dependientes de
+las Comunidades Autónomas.
+
+25.000,00)
+
+25.000,00)
+
+239.255,89)
+
+56.295,89)
+
+0,00)
+
+46
+
+De Entidades Locales
+
+354.000,00)
+
+401.203,34)
+
+642.529,33)
+
+536.024,62)
+
+0,00)
+
+461
+
+De Diputaciones, Consejos o Cabildos
+
+289.000,00
+
+336.203,34
+
+460.439,74
+
+427.279,74
+
+0,00
+
+462
+
+De Ayuntamientos
+
+463
+
+De Mancomunidades
+
+464
+
+De Àreas Metropolitanas
+
+465
+
+De Comarcas
+
+65.000,00
+
+65.000,00
+
+108.744,88
+
+108.744,88
+
+0,00
+
+466
+
+De Entidades que agrupen Municipios
+
+467
+
+De Consorcios
+
+0,00
+
+0,00
+
+73.344,71
+
+0,00
+
+0,00
+
+468
+
+De Entidades locales Menores
+
+47
+
+De Empresas privadas
+
+48
+
+De familias e instituciones sin fines de lucro
+
+49
+
+Del exterior
+
+490
+
+Del Fondo Social Europeo
+
+491
+
+Del Fondo de Desarrollo Regional
+
+492
+
+Del Fondo de Cohesión
+
+493
+
+Del Fondo Europeo Agrícola de Garantía (FEAGA)
+
+494
+
+Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)
+
+495
+
+Del FEOGA-Orientación
+
+496
+
+Del Fondo Europeo de la Pesca (FEP)
+
+497
+
+Otras transferencias de la Unión Europea.
+
+499
+
+Otras tansferencias del exterior, excluyendo la Unión
+
+Europea.
+
+INGRESOS PATRIMONIALES
+
+123.692,64)
+
+140.427,79)
+
+51.219,26
+
+34.484,11)
+
+559.703,70)
+
+50
+
+Inte
+
+reses de títulos y valores
+
+500
+
+Del Estado
+
+501
+
+De Organismos Autónomos y agencias.
+
+504
+
+De sociedades mercantiles estatales, entidades públicas
+empresariales y otros organismos públicos
+
+505
+
+De Comunidades Autónomas
+
+506
+
+De Entidades locales
+
+507
+
+De empresas privadas
+
+51
+
+Inte
+
+reses de anticipos y préstamos concedidos
+
+511
+
+A Organismos Autónomos y agencias.
+
+514
+
+A sociedades mercantiles, entidades públicasempresariales y
+otros organismos públicos
+
+518
+
+A familias e instituciones sin ànimo de lucro
+
+52
+
+Inte
+
+reses de depósitos
+
+1.000,00
+
+1.000,00
+
+0,00
+
+0,00
+
+0,00
+
+53
+
+Dividendos y participación beneficios
+
+98.012,641
+
+98.012,64)
+
+13.644,551
+
+13.644,551
+
+559.703,70)
+
+531
+
+De Organismos Autónomos y agencias.
+
+B
+
+53
+
+De Sociedades mercantiles, entidades públicas
+empresariales y otros or i públicos.
+
+98.012,64)
+
+98.012,64)
+
+13.644,551
+
+13.644,551
+
+559.703,70)
+
+De sociedades y entidades dependientes de las
+
+534.00 entidades locales
+
+98.012,641
+
+98.012,641
+
+13.644,551
+
+13.644,551
+
+559.703,70)
+
+De sociedades y entidades no dependientes de las
+
+534.10 entidades locales
+
+537
+
+De empresas privadas
+
+54
+
+Rentas de bienes inmuebles
+
+18.180,001
+
+18.180,001
+
+15.024,79)
+
+15.024,79)
+
+0,001
+
+541
+
+Arrendamientos de fincas urbanas
+
+18.180,00
+
+18.180,00
+
+15.024,79
+
+15.024,79
+
+0,00
+
+542
+
+Arrendamientos de fincas rústicas
+
+544
+
+Censos
+
+549
+
+Otras rentas de bienes inmuebles
+
+55
+
+Productos de concesiones y aprovechamientos especiales
 
 <!-- pàgina 6 -->
 
-||<sup>����</sup><br><br><br><br>|�||  |
-||
-|---|---|---|---|---|---|---|
-|| <br> <br> <sup></sup><br><br><br><br><br>||||||
-||<br> <br><br><br><br><br><br><br>||||||
-|| !"<br>  <br><br><br><br><br><br>||||||
-||# !"<br><br><br><br><br><br><br>||||||
-||%&'()*+,-./*01(2-3'4+(5-267('*21-5*2<br><br><br><br><br><br><br>||||||
-||89:!;<"<<br><br><br><br><br><br>||||||
-||89=><br> <br><br><br><br>||||||
-||? <<br>   <br><br><br><br>||||||
-||@AB <br><br><br><br><br>|�||  |
-||
-|<br><br><br><br><br><br><br>|C1'(2/03'*2(2&-1'/.(0/-5*2<br><br><br><br>||||||
-||@D"<E"<br><br><br><br><br>||||||
-||@FGH"<br>   <br><br><br>||||||
-||@@AG<<br><br><br>||||||
-|ICI%<br>TU�V<br>TU�|J$KLMNOPCP$QO$CRON%SKCLOP$SCNNKOLIOP<br>�:�"�<�"<�>�W�:!!�!<EX�<br>��>!�!!<��"<�<��<br>J(2$1(1-5<br>\]^]_`abc^de_fg<br>|� �<br><!B�<�"<br>�<br>�<br>�<br>*2$+(/0+/Z*0$+(0$5-<br>h^ijk`aghl^gkmcf^bc^g<br>|�<br>�B��BY� <br>$O+(0[./+-�<br>ngkb]kgh^c_^o]hpe_gha]|<br>��<br>|�
+all j 6.500,00/Í 23.235,15Í/ 22.549,921/ 5.814,77Íl 0,00)
+ol 550 De concesiones administrativas con contraprestación li li li I
+periódica
+551 De concesiones administrativas con contraprestación no I I I I
+periódica
+552 Derecho de superficie con contraprestación periódica
+553 Derecho de superficie con contraprestación no periódica
+554/Aprovechamientos agrícolas y forestales
+554.00 Producto de explotaciones forestales
+554.10/Fondo de mejora de montes
+555 Aprovechamientos especiales con contraprestación
+559 (Otras concesiones y aprovechamientos 6.500,00 23.235,15 22.549,92 5.814,77 0,00
+El I59/Otros ingresos patrimoniales I I I I
+591 Beneficios por realización de inversiones financieras
+592 Ingresos por operaciones de intercambio financiero
+599 Otros ingresos patrimoniales
+TOTAL INGRESOS DE OPERACIONES CORRIENTES 6.529.464,28 6.773.744,15 7.507.241,34 6.875.825,73 1.001.333,28
 
-<br> �"<��>9||
-||��|�|||||
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 7 -->
 
-|��
-��� <br>�
-��<br>���<br>
-<br>0112�34�<br>9�9�
-<br>;<��=<br>>?@?ABCDE@FGAHI<br>//<br>�
-<br>|�
-�<br><br>)(&,-&'.)&*)<br>/<br>�<br>�54�<br>�<br> �6<br>J@KLMBCIJN@IMOEH@DE@I<br>/<br>���<br>|�<br>�6
-�7� <br>
-��:� <br>PIMD?MIJ@EA@Q?JRGAI<br>/<br> �9/<br><br><br><br><br>|
-����<br>8�<br>
-�<br>JC?<br><br><br><br>|�<br>�<br>!"#$ <br>��<br><br>|<br>�<br>%&'&(&)*+<br><br><br><br><br>|
-|---|---|---|---|---|---|
-|34466
-7<br>8<br>||� <br>�
-9<br><br><br>|
-<br><br>||�<br><br><br><br>|
-||ST<br><br>S6
-<br>|<br>ST<br>8
-T<br>8<br>;1=|3U<br>V<br>W
-<br>;=|V9<br>XY;=|V9<br>XY;=|
-| �WZ�W5[W3�5W\�V]5^W�]V��]<br><br><br><br><br><br><br><br><br><br>|_|<br>_|_|_|_|
-|3<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`((abcdefbghiejbg<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`()abcdefbklcmegjngdlmeg<br><br><br>`('oejmbiegghpjecdbgfbie%qernpilme<br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|`(,oedjlshclhrnpilmhfbigtbih<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`(uvdjhgdbjjbchg&<br><br><br><br><br><br><br><br><br><br>||||||
-|13wT<br><br><br><br><br><br><br><br><br><br>||||||
-|`))xblc%bjglhcbgfbmejymdbjlcsedbjlei<br><br><br><br><br><br><br><br><br><br>||||||
-|`)'xbhpzbdhg%eilhghg<br><br><br><br><br><br><br><br><br><br>||||||
-|`)uxbhdjeglc%bjglhcbgjbeibg<br><br><br><br><br><br><br>||||||
-|V
-4666
-<br><br><br><br><br><br><br><br>||||||
-|`{(xbbzbjmlmlhgmbjjefhg<br><br><br><br><br><br>||||||
-| VW]0�V�W5]3�S5<br><br><br><br><br><br><br><br>||111_||1_||||12_|1|2_|2_2|
-|3
-9}�
-<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|13^4
-9�
-<br><br><br><br><br><br><br><br><br><br><br>||||||
-|3
-9�
-<br><br><br>*'(xbie~fslclgdjemlcbcbjeifbigdefh<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|&<br><br><br>13^4
-974
+SOBERNO reste)
+Es é DE HAC TENDA 1 z
+DE ESPANA ri MN PÚBLICA
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|*')&((xbibj%lmlhonpilmhfbsribhgdedei<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|*')&u(xbhdjhgvjeclgshg~tdchshgebcmleg&<br><br><br>*''xkfli<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|btcemhcbgbgdedebg&<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|2<sup>3
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
+Entidad Local:
 
-_
-</sup><br>
-<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|6  6 7  4 6<br><br><br><br>*',&((xbhdbjqeg~rtbgdegfbigdefh<br><br><br><br><br><br><br><br><br><br><br>||||||
-|*',&u(<sup>xbhdjegghmlbfefbgsbjmecdlibgbgdedeibgbcdlfefbg</sup><br>rnpilmegbsrjbgejleibghdjhghjeclgshgrnpilmhg<br><br><br><br><br><br><br><br><br>||||||
-|23]4]<br>        <br><br><br><br><br><br><br>||||||
-|<sup>3
-67
-�
-</sup><br><br><br><br>*-(xbbcdbgrnpilmhg&<br><br><br><br><br><br><br><br><br><br><br>||||||
-|*-)xbghmlbfefbgsbjmecdlibg<br>|3
-9<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|_<br>|12_||12_||2|_|2_1|
-||<sup>3
-9}</sup><br>
-9<br><br><br><br><br><br><br><br><br><br><br>|_<br>|12_||12_||2|_|2_1|
-|<br><br><br><br>*.(&((<sup>tp%bcmlhcbgekbmdegeieeshjdlemlcfb</sup><br>rjgdeshghrbjemlhcbgklcecmlbjeg&<br><br><br><br><br><br>||||||
-|*.(&('<br>jecgkbjbcmlegfbmerldeibcmtsrilslbcdhfb<br>mhc%bclhggtgmjldhgmhciehstclfef~tdchsebc<br>||||||
-|sedbjle/fb/bj%lmlhg/hmleibg//ohiqdlmeg/fb/teifef&||||||
+09-08-067-AA-000) iCentelles I 18620) va0a7-
+
+10.34.251.71
+
+F.1.1.3 Desglose de Ingresos de capital y financieros
+
+Comunicación ejecución trimestral correspondiente al 40 trimestre del ejercicio 2022
+
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Desglose de los ingresos de operaciones de capital y
+financieras
+
+Ejercicios
+
+Ejercicio Corriente
+cerrados
+
+Previsiones Estimación
+Previsiones
+
+iniciales definiti
+Presupuesto etinitivas Netos Líquida (2) Líquida (2)
+al final de
+2022 DS (2)
+ejercicio (1)
+
+Derechos
+
+Reconocidos i Recaudación j Recaudación
+
+6 (ENAJENACIÓN DE INVERSIONES REALES I 0,00ÍÍ 0,00ÍÍ 0,00ÍÍ 0,00/Í 0,00)
+
+El l60
+
+I I I
+
+De terrenos ji
+
+600 (Venta de solares
+
+601 Venta de fincas rústicas
+
+602 Parcelas sobrantes de la vía pública
+
+603 Patrimonio público del suelo
+
+609 (Otros terrenos.
+
+De las demàs inversiones reales I
+
+611 De inversiones de caràcter inmaterial
+
+612 (De objetos valiosos
+
+619 De otras inversiones reales
+
+Reintegros por operaciones de capital I
+
+680 De ejercicios cerrados
+
+7 ITRANSFERENCIAS DE CAPITAL 517.411,77 975.177,55 2.541.783,51 243.440,28 200.232,32
+
+70
+
+De la Administración General de la Entidad Local.
+
+71
+
+De Organismos Autónomos de la Entidad Local
+
+El 172
+
+De la Administración del Estado I
+
+720 De la Administración General del Estado.
+
+721iDe Organismos Autónomos y agencias estatales.
+
+721.00 Del Servicio Público de Empleo Estatal
+
+721.90/De otros Organismos Autónomos y agencias.
+
+722 (De fundaciones estatales.
+
+De sociedades mercantiles estatales, entidades
+
+72. públicas empresariales y otros org públicos.
+
+(5)
+
+723.00 De Loterías y Apuestas del Estado
+
+723.90
+
+públicas empresariales y otros organismos públicos
+
+73
+
+De la Seguridad Social.
+
+De entes públicos y sociedades mercantiles de la Entidad
+
+De otras sociedades mercantiles estatales, entidades
+local. I
+
+740 De entes públicos.
+
+741 (De sociedades mercantiles
+
+De Comunidades Autónomas 42.464,78)) —401.843,561).—401.843,56/).—237.995,28Íl 69.832,811
+
+De la Administración General de las Comunidades
+
+750 Autónomas
+
+42.464,78Í) —401.843,56)).— 401.843,56Íl 237.995,281Í 69.832,811
+
+Subvenciones afectas a la amortización de ll
+
+I I I
+
+750.00
+
+préstamos y operaciones financieras.
+
+Transferencias de capital en cumplimiento de
+
+I I I
+
+750.02iconvenios suscritos con la Comunidad Autónoma en I II
+
+materia de Servicios Sociales y Políticas de Igualdad.
 
 <!-- pàgina 8 -->
 
-|�<br>�<br>�<br> 
- ��� � �<br>  �
-��� � � <br>   <br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-| <br><br><br><br><br> 
-   <br>  
-   <br> <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><sup> 
-   </sup><br>     <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br> <br>  
-  <br><br><br><br> <sup> 
-  
-</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br> <br>  <br><br><br> <sup>. 
- .  </sup><br><br><br><br><br><br><br><br><br>|!"#!$!%&'|!()#'!*%+$|!()#'!*%+$|"*&#,,+%"'|$,#'*"%')|
-|<br><br><br><br><br><br><br><br><br><br><br><br><br>-        <br> 
-<br><br><br>/   <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>  
-012<br>       <br><br><br><br><br><br><br><br>||||||
-|<br><br>
-. 
-12  <br>  
-<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|&$346789:;:4<=>?;@4<<br><br><br>- 
-0 
-A2<br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br>|!&!#,!$%,,<br>!&!#,!$%,,|+&*#***%,,<br>+&*#***%,,|"#)*,#,*,%,+<br>"#))'#&&'%,,|+#!!+%((<br>+#!!+%((|)*(#*,,%+)<br>)*(#*,,%+)|
-|/  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|B  <br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|CDB <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| E.B <br><br><br>      <br><br><br><br><br><br><br><br>||||||
-| 
- <br><br><br><br><br><br><br><br>|(%((|(%((|")#)$(%,$|(%((|(%((|
-| B <br><br><br><br><br><br><br><br>||||||
-|&&344FGH4<;<GH9I;:;<<br><br><br><br><br><br><br><br><br>||||||
-|&'34J;F9@9;<497<898K?9>74<<97J974<:4@K?H><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|&,34@4L84H9>H<br><br><br>MN O<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|M-N P. <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|M/N Q
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|MN .R RSN T<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|MCN .RPSNPT<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|MN U <br><br><br>       <br><br><br><br><br><br><br><br>||||||
-|MN V
-SNVT<br><br><br> <br><br><br><br><br>||||||
-|M 
- W <br><br><br>  <sup>          </sup><br><br><br><br><br>||||||
-|MM<sup> 
-  X0X    W </sup><br><br>'YZ[\]^_`\aYaZ\6b^_<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(%((|!#"$$#'&,%*,|(%((|(%((|(%((|
-|'(67;c47;?9d7:4:4K:;:4@<4?8>HGef@9?><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|'((67;c47;?9d7:4:4K:;:4@<4?8>HGef@9?>;?>H8>G@;g><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/ <br><br><br>'()67;c47;?9d7:4:4K:;:4@<4?8>HGef@9?>;@;Hh>G@;g><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-
-<br><br><br><br> <br><br><br><br><br><br><br><br><br>||||||
-|--  <br><br><br><br>-/ <br><br><br><br><br> <br><br><br><br>||||||
-|<br><br><br><br><br> <br><br><br><br> <br>||||||
-|')<sup>67;c47;?9d7:4>f@9h;?9>74<if>7><JK4H;:4@<4?8>H</sup><br>Gef@9?><br><br><br><sup>       1</sup><br> <br><br><br><br> <br><br><br><br><br>||||||
-|-<sup> A 2 .2  
-2 </sup><br>j<br><br><br><sup> A 2 2 
- 12</sup><br> <br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>--  <sup>.</sup><br>.j<br><sup>b49784hH>:4GHk<8;F><i;789?9G><?>7?4:9:><;@<4?8>H</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br> <br>'"<br>Gef@9?><br><br><br>'"(<sup>b49784hH>:4GHk<8;F><i;789?9G><?>7?4:9:><;@</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br> <br><br><br><br><br><4?8>HGef@9?>;?>H8>G@;g><br><br><br><br>/
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br>/-  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|// <br><br><br>'")<sup>b49784hH>:4GHk<8;F><i;789?9G><?>7?4:9:><;@</sup><br><4?8>HGef@9?>;@;Hh>G@;g><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/-
-<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/--  <br><br><br><br>   <br><br><br><br><br><br><br>||||||
-|/-/ <br><br><br><br><br><br><br><br>||||||
-|'*b49784hH><:4GHk<8;F><:4JK4H;:4@<4?8>HGef@9?><br><br><br>          <br><br><br><br><br><br><br>||||||
-|<sup>P .l
+750.30/Transferencias de capital en cumplimiento de
+convenios suscritos con la Comunidad Autónoma en
+materia de Educación.
 
-12</sup><br>j<br><br><br><sup>P     l       12 </sup><br><br><br><br>||||||
-|�<br>�<br>-<sup>.� �
- � � ��
- �  �� .</sup><br>j<br>'!34I>@K?9d75:45:4Gd<98><5i5J9;7g;<5?>7<898K9:><<br>�<br>�<br>C��
-||||||
+Transferencias de capital en cumplimiento de
+750.50/convenios suscritos con la Comunidad Autónoma en
+materia de Empleo y Desarrollo local.
+
+Otras transferencias de capital en cumplimiento de
+
+750.60 convenios suscritos con la Comunidad Autónoma. I
+750.80 Qras tansierencias de capital de la Administración. / 42.464,78) 401.843,561 401.843,56) 237.995,28) 69.832,811
+751 De organismos Autónomos y agencias de las Comunidades I
+752 (De fundaciones de las Comunidades Autónomas
+De sociedades mercantiles, entidades públicas
+753 lempresariales y otros organismos públicos dependientes de I i i i ji ji
+las Comunidades Autónomas.
+
+76 De Entidades Locales l óoO474.946,99) 573.333,99/Í.— 2.139.939,95) 5.445,00) 130.399,511
+761 (De Diputaciones, Consejos o Cabildos 474.946,99 573.333,99 2.118.778,99 5.445,00 130.399,51
+762 (De Ayuntamientos
+763 De Mancomunidades
+764 IDe Àreas Metropolitanas
+765 (De Comarcas
+766 IDe otras Entidades que agrupen Municipios
+767 (De Consorcios 0,00 0,00 21.160,96 0,00 0,00
+768 De Entidades locales Menores
+
+77iDe empresas privadas
+
+78 De familias e instituciones sin fines de lucro
+
+79 Del exterior
+790 Del Fondo Social Europeo
+791 (Del Fondo de Desarrollo Regional
+792 (Del Fondo de Cohesión
+793 Del Fondo Europeo Agrícola de Garantía (FEAGA)
+
+794 (Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)
+
+795 Del FEOGA-Orientación
+
+796 (Del Fondo Europeo de la Pesca (FEP)
+
+797 lOtras transferencias de la Unión Europea
+
+799 Oiras transferencias del exterior, excluyendo la Unión
+pea
+
+ACTIVOS FINANCIEROS I 0,00//.—4.266.879,39) 0,00) 0,00) 0,00)
+
+so
+
+Enajenación de deuda del sector público
+
+800 Enajenación de deuda del sector público a corto plazo
+
+800.00 Del Estado
+
+800.10/De Comunidades Autónomas
+
+800.20 De Entidades locales
+
+801 Enajenación de deuda del sector público a largo plazo
+
+801.00 Del Estado
+
+801.10/De Comunidades Autónomas
+
+801.20 De Entidades locales
+
+81
+
+Enajenación de obligaciones y bonos fuera del sector
+público
+
+810 Enajenación de obligaciones y bonos fuera del sector público
+a corto plazo
+
+Enajenación de obligaciones y bonos fuera del sector público
+
+su a largo plazo
+
+82
+
+Reintegro de préstamos y anticipos concedidos al sector
+público
+
+82 Reintegro de préstamos y anticipos concedidos al
+sector público a corto plazo
+
+o
+
+820.00 Del Estado
+
+820.10/De Comunidades Autónomas
+
+820.20 De Entidades locales
+
+Reintegro de préstamos y anticipos concedidos al
+
+821 sector público a largo plazo
+
+821.00 Del Estado
+
+821.10/De Comunidades Autónomas
+
+821.20 De Entidades locales
+
+83
+
+Reintegros de préstamos de fuera del sector público
+
+Reintegros de préstamos de fuera del sector público a corto
+
+830 plazo.
+
+Reintegros de préstamos de fuera del sector público a largo
+
+831 plazo.
+
+84
+
+Devolución de depósitos y fianzas constituidos
+
+840 Devolución de depósitos
 
 <!-- pàgina 9 -->
 
-|�<br>�<br>��<br>�<br><sup>���!�"#$"�%� $#</sup><br>"&'%<br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|(<br><br>)<sup>!"#$"*+#% $#</sup><br> <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>"&'%(<br>,-.$$ ##/<br><br><br><br><br><br><br><br><br><br><br><br>|000|23)),454|000|000|000|
-|<br><br><br>,0-.$$ ##/<br><br><br><br><br><br><br><br><br><br>|1<br>000|(( 1<br>23)),454|1<br>000|1<br>000|1<br>000|
-|(<br><br><br><br>   <br><br><br><br><br><br><br><br><br>|1<br>|(( 1<br>|1<br>|1<br>|1<br>|
-|678779:;<;:<br><br><br><br>     <br><br><br><br><br><br><br><br>|0100<br>|3(5,)(021=<br>|0100<br>|0100<br>|0100<br>|
-|67879:;<
+841 Devolución de fianzas
 
-<<br>4>?@ABC@DAE?EFA-C@<br><br><br><br><br><br><br><br>|0100<br>30000000|=(40(5,132<br>30000000|0100<br>30000000|0100<br>30000000|0100<br>000|
-|<br>      <br><br><br><br><br><br><br><br><br><br>|(1|(1|(1|(1|1|
-|40. G+>&'%+#<br><br><br>H77IJ 9KL
- ::<<br><br><br><br><br><br><br><br>||||||
-|M    8<br><br><br>H7IJ 9KL
- ::<br><br><br><br><br><br><br>||||||
-|;M    8<br>4=>#N $.#'+#<br><br><br><br><br><br><br><br><br><br><br>|300(000100|300(000100|300(000100|300(000100|0100|
-|H7<sup>9:O<J:
-L
-:<M<
-<:</sup><br> <br><br><br><br><br><br><br><br><br><br><br>||||||
-|MKL
-8<br><br><br>H<sup>9:O<J:
-L:;M<
-<:</sup><br> <br><br><br><br><br><br><br><br><br><br>|300(000100|300(000100|300(000100|300(000100|0100|
-|MKL
-8<br><br><br>HP<sup>9:O<J:
-L
-:<M< :</sup><br>
-<:KL
-<br><br><br><br><br><br><br><br><br><br>||||||
-|M8<br><br><br>HQ<sup>9:O<J:
-L:;M< :</sup><br> <br><br><br><br><br><br><br><br><br>||||||
-|<br>
-<:MKL
-8<br>43. G+>&'%. $$%+#<br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>HP7<sup>IJ 9KL
-J<< :</sup><br>:<<br><br><br><br><br><br><br><br><br>||||||
-|M8<br><br><br>HP<sup>IJ 9KL
-J<< :</sup><br>  <br><br><br><br><br><br><br>||||||
-|<br>:;M8<br>45>#N $.#'. $$%+#<br><br><br><br><br><br><br>||||||
-|<br><br><br>HQ7<sup>9:O<J:
-LJ<< :
-:<</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|M8<br><br><br>HQ<sup>9:O<J:
-LJ<< ::;</sup><br> <br><br><br><br><br><br><br><br>||||||
-|<br>M8<br>   <br><br><br><br><br><br><br>||||||
-|42G" $!*R#'<br><br><br>H7M<:
-L<br><br><br><br><br><br>||||||
-|<br><br><br>HS:
-L<br><br><br>||||||
-|�<br>�<br> � <br>TCT?U�AEV-@C@�G�C>-?FACE@�G�F?>AT?U�W<br>DAE?EFA-?@<br>XY�I<J�9:�<���Z:
+5 Enajenación de acciones y participaciones del sector
 
-�[�9: M <�
-< \�<br>XPY�<��Z�
- J ����<:J<:�
-<br>U�$$%<br>`abacdefgbhicjklb<br>��|,=,(2==1,,<br>]��J
-<br>�<br>�<br>�<br> ���%<br>mnodeklpbkoqgjbfgbk<br>�|(223(0)142<br>�]�<:J<�]^<br> �.(�<br>rkofaoklbgcbsaltick|3(,2=(,51=<br> �M:<�<:J<:�_<� <br>lea|225(22013<br>��Z:
+público.
 
-8|300(353153|
+86
+
+público.
+
+Enajenación de acciones y participaciones fuera del sector
+
+Remanente de tesorería
+
+0,00)
+
+4.266.879,39)
+
+0,00)
+
+0,00)
+
+0,00)
+
+870 Remanente de tesorería.
+
+0,00
+
+4.266.879,39
+
+0,00
+
+0,00
+
+0,00
+
+870.00/Para gastos generales
+
+0,00
+
+2.376.504,15
+
+0,00
+
+0,00
+
+0,00
+
+870.10/Para gastos con financiación afectada
+
+0,00
+
+1.890.375,24
+
+0,00
+
+0,00
+
+0,00
+
+9 (PASIVOS FINANCIEROS
+
+200.000,00
+
+200.000,00
+
+200.000,00
+
+200.000,00
+
+0,00
+
+El 190
+
+Emisión de Deuda Pública en euros
+
+900 Emisión de Deuda Pública en euros a corto plazo.
+
+901 Emisión de Deuda Pública en euros a largo plazo.
+
+Préstamos recibidos en euros
+
+200.000,00)
+
+200.000,00)
+
+200.000,00)
+
+200.000,00)
+
+Préstamos recibidos a corto plazo de entes del sector
+
+91 público.
+
+o
+
+Préstamos recibidos a largo plazo de entes del sector
+
+91 público.
+
+H
+
+200.000,00)
+
+200.000,00)
+
+200.000,00)
+
+200.000,00)
+
+Préstamos recibidos a corto plazo de entes de fuera del
+
+91 sector público.
+
+N
+
+Préstamos recibidos a largo plazo de entes de fuera del
+
+91 sector público.
+
+u
+
+Emisión de Deuda Pública en moneda distinta del euro
+
+Emisión de Deuda Pública en moneda distinta del euro a
+
+920 corto plazo.
+
+Emisión de Deuda Pública en moneda distinta del euro a
+
+92 largo plazo.
+
+par
+
+Préstamos recibidos en moneda distinta del euro
+
+Préstamos recibidos en moneda distinta del euro a corto
+
+930 plazo.
+
+Préstamos recibidos en moneda distinta del euro a largo
+
+931 plazo.
+
+Depósitos y fianzas recibidos
+
+940 (Depósitos recibidos
+
+941 Fianzas recibidas
+
+TOTAL INGRESOS DE OPERACIONES DE CAPITAL Y
+FINANCIERAS
+
+717.411,77)
+
+5.442.056,941
+
+2.741.783,511
+
+443.440,28)
+
+200.232,32
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 10 -->
 
-|��
-��� <br>�
-��<br>���<br><br>011�2<br>5�5�
-<br>89��:<br>;<=<>?@AB=CD>EF<br>//<br>�
-<br>|�
-�<br><br>)(&,-&'.)&*)<br>/<br>�<br>3��4<br>�<br> �6<br>G=HIJ?@FGK=FJLBE=AB=F<br>/<br>���<br>|�<br>
-�<br>
-��7� <br>MFJA<JFG=B>=N<GOD>FG<br>/<br> ��5/<br><br><br><br><br>|
-����<br>�<br>
-�<br>@<<br><br><br><br>|�<br>�<br>!"#$ ��<br><br><br>|<br>�<br>%&'&(&)*+<br><br><br><br>|
-|---|---|---|---|---|---|
-|233
+(Unidad
 
-<br>||� <br>�
-5<br><br><br><br>|
-<br><br>||�<br><br><br>|
-||P
-<br><br>Q6
-<br>|<br>P
-<br>R
-S<br>R<br>81:|TU3<br>V<br>W
-<br>8:|Q3<br>XY8:|Q3<br>XY8:|
-|1 4ZTZ2�Q�VZTW<br><br><br><br><br><br><br><br><br><br><br><br><br>|1[\|][\|11]\]|1]\|11]\|
-|1^33U_6
-S<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|1<sup>V
-UU`_
-</sup><br>U533U<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)((&((abcdefgheijbkflkehmk<br><br><br><br>)((&()ncdmkdbogjbdmheijbk<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|11<sup>V
-UU`_
-</sup><br>6
-S<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)()&((abcdefgheijbkflkehmk<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)()&()ncdmkdbogjbdmheijbk<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|1
-U 6_R6<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)(*&((pbqikoebofdikrbqiksdtmjikrbtifebdji<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)(*&()pbqubdkijmqredbhce%i<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|11QS
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|][[\]1|][[\]1|[[\1|[[\1|\|
-|11<sup>V
-UU`_
-</sup><br>6S
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|][[\]1|][[\]1|[[\1|[[\1|\|
-|))(&((abcdefgheijbkflkehmk<br><br><br><br><br><br><br><br><br><br><br><br>|111]\]|111]\]|1\]|1\]|\|
-|))(&()abcdefgheijbkhiouqbobjcmdemk<br><br><br><br><br><br><br><br><br><br><br>|]\|]\|]1]\1|]1]\1|\|
-|))(&('ncdmkdbogjbdmheijbk<br><br><br><br><br><br><br><br><br><br><br>|\]|\]|][\|][\|\|
-|))*vijcdefgheijbkmuqmjbkwxijrikrbubjkeijbk<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|1Q0<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|[[\[|[[\[|[[\|[[\|\|
-|1V
-UU`<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|][]\[|][]\[|1]\|1]\|\|
-|)'(&((ygbqrikrbqzdgui{)<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|[]1\1|[]1\1|\]]|\]]|\|
-|)'(&()ygbqrikrbqzdgui{'<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|1\1|1\1|[[\|[[\|\|
-|)'(&('ygbqrikrbqzdgui|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|)'(&(,ygbqrikrbqzdguiv)<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|][\]|][\]|[]\1|[]\1|\|
-|)'(&(-ygbqrikrbqzdguiv'<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|11\|11\|[[\|[[\|\|
-|)'(&(.ygbqrikrbqzdgui}<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|1[\11|1[\11|1[\1|1[\1|\|
-|)'(&(~debjeik<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|]]\1|]]\1|1[1\|1[1\|\|
-|)'(&(ncdmkdbcdefgheijbkflkehmk<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|\[|\[|]\|]\|\|
-|11V
-U6
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|]1]\|]1]\|1[\|1[\|\|
-|)')&((viouqbobjcirbrbkceji<br><br><br><br>)')&()viouqbobjcibkubhxehi<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|11\<br>1]\[|11\<br>1]\[|]]]\<br>[[[\[|]]]\<br>[[[\[|\<br>\|
-|)')&(,ncdikhiouqbobjcik<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|11]1\|11]1\|1]\|1]\|\|
-|)''abcdefgheijbkbjbkubheb<br><br><br>1V
-UR`
-<br><br><br><br><br><br><br><br>||||||
-|6<br><br><br><br><br><br><br><br>||||||
-|)'-&((ygbqrikrbqzdgui{)<br><br><br><br>||||||
-|/<br>/<br>/<br>)'-&()ygbqrik/rbq/zdgui/{'||||||
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-067-AA-000) iCentelles I 18620) va0a7-
+
+10.34.251.71
+
+F.1.1.4 Desglose de Gastos corrientes
+
+Comunicación ejecución trimestral correspondiente al 40 trimestre del ejercicio 2022
+
+: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Desglose de los gastos corrientes Ejercicio Corriente Ejercicios
+cerrados
+Créditos Devia Obligaciones
+iniciales definitivos al Reconocidas Pagos Pagos
+Presupuesto final de Netos Líquidos (2) / Líquidos (2)
+2022 ei Li (2)
+jercicio (1)
+1 (GASTOS DE PERSONAL ( O2.219.950,86ÍÍ.— 2.326.597,79ÍÍ.— 1.994.613,43ÍÍ.— 1.993.072,27ÍÍ 1.813,26)
+El /10l6rganos de gobierno y personal directivo ll ll ll I
+100 Retribuciones bàsicas y otras r iones de los I I I I
+iembros de los órganos de gobierno
+100.00 Retribuciones bésicas
+100.01 Otras remuneraciones
+101 Retribuciones bàsicas y otras r iones del li li li li
+personal directivo
+101.00/Retribuciones bésicas
+101.01 Otras remuneraciones
+107 Contribuciones a planes y fondos de pensiones
+107.00/De los miembros de los órganos de gobierno
+107.01 Del personal directivo
+El 111/Personal eventual 359.250,31ÍÍ 359.250,31ÍÍ 576.956,911Í 576.956,91ÍÍ 0,00)
+110 Retribuciones bésicas y otras r iones de l o 359.250,51/).—359.250,51/).—576.956,91/l.—576.956,91Í 0,00)
+personal eventual
+110.00 Retribuciones bésicas 111.397,34 111.397,34 186.274,30 186.274,30 0,00
+110.01 Retribuciones complementarias 200.783,74 200.783,74 317.630,14 317.630,14 0,00
+110.02 Otras remuneraciones 47.069,23 47.069,23 73.052,47 73.052,47 0,00
+117 Contribuciones a planes y fondos de pensiones
+El /12/Personal Funcionario 659.856,25/).——659.856,25Il 255.796,49ÍÍ 255.796,49ÍÍ 0,00
+120 Retribuciones bàsicas 347.536,25 347.536,25 132.940,07 132.940,07 0,00
+120.00 Sueldos del Grupo A1 75.319,17 75.319,17 484,33 484,33 0,00
+120.01 Sueldos del Grupo A2 68.721,17 68.721,17 9.255,27 9.255,27 0,00
+120.02 Sueldos del Grupo B
+120.03 Sueldos del Grupo C1 38.256,36 38.256,36 29.573,12 29.573,12 0,00
+120.04 Sueldos del Grupo C2 41.197,72 41.197,72 24.455,98 24.455,98 0,00
+120.05 Sueldos del Grupo E 21.856,11 21.856,11 14.075,41 14.075,41 0,00
+120.06 Trienios 23.307,16 23.307,16 15.127,72 15.127,72 0,00
+120.09/Otras retribuciones bàsicas 78.878,56 78.878,56 39.968,24 39.968,24 0,00
+121 Retribuciones complementarias 312.320,00 312.320,00 122.856,42 122.856,42 0,00
+121.00 /Complemento de destino 101.924,68 101.924,68 36.833,69 36.833,69 0,00
+121.01/Complemento específico 198.263,52 198.263,52 75.655,65 75.655,65 0,00
+121.03/Otros complementos 12.131,80 12.131,80 10.367,08 10.367,08 0,00
+122 Retribuciones en especie
+124 Retribuciones de funcionarios en pràcticas
+124.00 Sueldos del Grupo A1
+124.01 Sueldos del Grupo A2
 
 <!-- pàgina 11 -->
 
-|�<br>�<br>�<br>���<br><br><br><br>    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|   !"<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|#$%&'()*+,.+/)'+,<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|012314$5$$|20#3678560|2#63862582|2#63862582|9599|
-|#$9.+/)'+,:;<)<br><br><br><br>=<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|#0139805#2<br>#6$3$14521|#0139805#2<br>#6$3$14521|01392$528<br>7437025#2|01392$528<br>7437025#2|9599<br>9599|
-|>?
-<br><br><br><br> @<br><br><br><br><br><br><br><br><br><br>|442##$8|442##$8|#$79006|#$79006|999|
-| <br><br><br>  <br><br><br><br><br><br><br><br><br><br>|35<br>|35<br>|35<br>|35<br>|5<br>|
-|A@<br><br><br>=<br><br><br>     <br><br><br><br><br><br><br><br>|7#832425#0|78$3#0$598|04431745#1|04431745#1|9599|
-|   !"<br>#4BC')D&'()*+,<br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|<br><br><br><br><br><br><br><br><br><br><br>||||||
-|   !"<br><br><br><br><br><br><br><br><br><br><br>||||||
-|#7E*F&*C;G)(+,'&*H;I;&*C)<br><br><br><br><br><br><br><br><br><br><br>|#93494599|#93494599|836#1564|836#1564|9599|
-|J
-K<br><br><br> <br><br><br><br><br><br><br>||||||
-|"<br><br><br>    <br><br><br><br><br><br><br>|#93494599|#93494599|836#1564|836#1564|9599|
-|K 
-@<br><br><br>@ @
-L<br><sup>MCC;C;,H,</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|#0<sup>N)+(5D'&(+F)*&(OP+()(()F+&(+F+'P)&</sup><br>&ID,&+H)'<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|7963780582|7$73162582|4$832#$516|4$13#26500|#31#$560|
-|#09MN)C+(()F;+,&(<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|4283876582|7#$3#1$582|4$$37$25#6|4$$37$25#6|9599|
-|Q<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|4283876582|7#$3#1$582|4$$37$25#6|4$$37$25#6|9599|
-|<br><br><br><br>RS@T
-U"@T<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|#0#%'&(C+F;)*&(()F;+,&(<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J? <br><br><br><br>      <br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>V
-@W  X </sup><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J Q  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| S@T
-U"@T <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|#06Y+(C)(()F;+,&(H&,D&'()*+,<br><br><br><br> Z@L!"@<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|663044599<br>#7$9999|663044599<br>#7$9999|03#20529<br>999|430$7574<br>999|#31#$560<br>999|
-|   <br><br><br><br>@!@
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|35|35|5|5|5|
-|<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br>||||||
-|SL<br><br><br><br> <br><br><br><br><br><br><br><br><br>|2$4499|2$4499|0#2029|40$774|#1#$60|
-|    Q<br><br><br><br>Q <br><br><br><br><br><br><br><br>|35|35|35|35|35|
-|@ @"@ <br><br><br><br><br><br><br><br><br><br><br>||||||
-|6 Y[\]B\^_`E^_^\MBaaE^_]^\b\^acEMEB\<br>69[''&*H+I;&*C)(OFd*)*&(<br><br><br><br><br><br><br><br><br><br><br><br>|$370132$$56$ 6#$3$#9599|430#43848548<br>66#3700597|43192382751#<br>6#93$0$588|430#136$45#2<br>6#93$0$588|#9130795#8<br>9599|
-|S
-@! <br><br><br>     <br><br><br><br><br><br><br><br><br><br><br><br>|$23999599|443#685$7|62329#547|62329#547|9599|
-|S
-@
-"!<br><br><br><br><br><br><br><br><br><br><br><br>|#4#3$99599|#4#3$99599|#493244598|#493244598|9599|
-|S
-@@ef !  X<br><br><br>     <br><br><br><br><br><br><br><br><br><br><br>|13999599<br>|13999599<br>|23822587<br>|23822587<br>|9599<br>|
-|S
-@@<br><br><br>S
-@@ !<br><br><br>     <br><br><br><br><br><br><br><br><br>|#$3779599|#43020529|#$3769549|#$3769549|9599|
-|S
-@e"@L<br><br><br>RS
-@@K W@<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br>|#$3409599|#$3409599|6934695#9|6934695#9|9599|
-|6#a&D+'+F;)*&(5I+*C&*;I;&*C)OF)*(&'G+F;g*<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|7243699599|02$3827514|1103##0506|1613116596|6$37$75#0|
-|V"! <br><br><br>   <br><br><br><br><br><br><br><br><br><br><br>|6$73999599|$683#24588|79$371159$|407314$504|##3$6#51$|
-|
-"!<br><br><br><br><br><br><br><br><br><br><br>|6263699599|6223199517|$#73#1250$|688341751$|##3$0759$|
-|hef T!  X<br><br><br><br><br><br><br><br>|#73999599|#73999599|##31895$0|##31895$0|1415$9|
-| @<br><br><br><br><br>|$3799599|$3799599|43299519|43299519|9599|
-|h <br><br><br>||||||
-|�<br>�<br>e����"@L|413799599|413799599|41392$561|40380#5$8|9599|
+124.02 Sueldos del Grupo B
+
+124.03 Sueldos del Grupo C1
+
+124.04 Sueldos del Grupo C2
+
+124.05 Sueldos del Grupo E
+
+124.06 Trienios
+
+124.09/Otras retribuciones bàsicas
+
+127 (Contribuciones a planes y fondos de pensiones
+
+13 Personal Laboral 687.843,33)).—761.259,261).—712.927,971) —O712.927,97ÍÍ 0,00
+130 Laboral Fijo 168.096,17 168.096,17 68.073,79 68.073,79 0,00
+130.00 Retribuciones bésicas 123.384,78 123.384,78 54.567,17 54.567,17 0,00
+130.01 Horas extraordinarias
+130.02 Otras remuneraciones 44.711,39 44.711,39 13.506,62 13.506,62 0,00
+131 Laboral temporal 519.747,16 593.163,09 644.854,18 644.854,18 0,00
+132 Retribuciones en especie
+137 (Contribuciones a planes y fondos de pensiones
+14/Otro personal i li li I
+143 Otro personal
+147 (Contribuciones a planes y fondos de pensiones
+15(Incentivos al rendimiento 10.404,001l 10.404, 001) 9.218,24l 9.218,24Í 0,00
+150 Productividad
+151 Gratificaciones 10.404,00 10.404,00 9.218,24 9.218,24 0,00
+152 Otros incentivos al rendimiento
+153 Complemento de dedicación especial
+16 Cuotas, prestaciones y gastos sociales a cargo del 502.596,97Í).—535.827,971).—439.713,821).— 438.172,661) 1.813,26
+empleador
+160 Cuotas sociales 479.952,97 513.183,97 433.537,12 433.537,12 0,00
+160.00 Seguridad Social 479.952,97 513.183,97 433.537,12 433.537,12 0,00
+160.08 Asistencia médico-farmacéutica
+160.09 Otras cuotas
+161 Prestaciones sociales
+161.03 Pensiones excepcionales
+Indemnizaciones al personal laboral por jubilaciones
+161.04 anticipadas I I I I
+161.05 Pensiones a cargo de la Entidad local
+161.07 Asistencia médico-farmacéutica a pensionistas
+162 Gastos sociales del personal 22.644,00 22.644,00 6.176,70 4.635,54 1.813,26
+162.00/Formación y perfeccionamiento del personal 15.300,00 15.300,00 0,00 0,00 0,00
+162.01 Economatos y comedores
+162.02 Transporte de personal
+162.04 Acción social
+162.05 Seguros 7.344,00 7.344,00 6.176,70 4.635,54 1.813,26
+162.09 Otros gastos sociales
+164 Complemento familiar
+GASTOS EN BIENES CORRIENTES Y SERVICIOS 3.568.733,23 4.614.949,49 4.807.975,81 4.618.234,17 108.650,19
+20/Arrendamientos y cànones 213.310,00/Í.—221.566,05)Í.—210.363,99J).—210.363,991) 0,00
+200 (Arrendamientos de terrenos y bienes naturales 37.000,00 44.129,35 27.701,45 27.701,45 0,00
+202 (Arrendamientos de edificios y otras construcciones 141.300,00 141.300,00 140.744,09 140.744,09 0,00
+203 (Arrendamientos de maquinaria, instalaciones y utillaje 8.000,00 8.000,00 7.977,95 7.977,95 0,00
+204 (Arrendamientos de material de transporte 13.550,00 14.676,70 13.520,40 13.520,40 0,00
+205 (Arrendamientos de mobiliario y enseres
+206 (Arrendamientos de equipos para procesos de información
+208 Arrendamientos de otro inmovilizado material
+209 Cànones 13.460,00 13.460,00 20.420,10 20.420,10 0,00
+21 lReparaciones, mantenimiento y conservación 574.200,00)Í.—673.975,841).—886.116,62l).—828.882,02ÍÍ 23.535,16
+210 Infraestructuras y bienes naturales 235.000,00 329.174,99 503.588,03 465.843,64 11.321,83
+212 Edificios y otras construcciones 272.200,00 277.800,85 315.187,63 299.485,83 11.365,03
+213 Maquinaria, instalaciones técnicas y utillaje 15.000,00 15.000,00 11.890,36 11.890,36 848,30
+214 Elementos de transporte 3.500,00 3.500,00 4.700,80 4.700,80 0,00
+215 Mobiliario
+216 (Equipos para procesos de información 48.500,00 48.500,00 48.073,28 46.961,39 0,00
 
 <!-- pàgina 12 -->
 
-|�<br>�<br>� 
-�<br><br><br><br><br><br><br><br><br><br><br><br>| | |  | | |
-|---|---|---|---|---|---|
-||||   |||
-|!"# $%$$ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|&'((|(&&(|(())&|(&'''|)**(|
-|+$,-#<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*|*|*()(|*(')||
-|./..   0<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*|*|*&)*|**(((||
-|./.1 23223024256077 2<br><br><br><br>..8 9
-:7  0<br><br><br><br><br><br><br><br><br><br><br><br>|||*|*||
-|/   <br><br><br>*;!"# $ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|&)&|)&*|))*&'|))&&'(|'(|
-|/..< =>?77<br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(**|&|*&)|*&)||
-|/.@=6<br><br><br><br>/.A2<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|'  |*  |' (' )|' ) | |
-|<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|   <br>|   <br>| <br>|  <br>|<br>|
-|/.BC
-062024706 2<br><br><br><br>/.DE26<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|'<br>*|''''<br>*|*('(<br>&()*&)|*('(<br>&()*&)|<br>|
-|/.F1672
- 72<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/.G16729
-7?67242 <br><br><br><br>    <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/.1672
-542<br><br><br><br> <sup>H6
- 225622
-I6 36J4</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(*|(*|&**(|&**(|'(|
-|/   <br>
- 2 25<br><br><br><br>/<sup>H6
- 22
-7K 73?774</sup><br>7
-6 77 2<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/B8 6 7K 
-2<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/226
- 22<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|L$"!#--$#<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br><br>|||(*|(''(||
-|/..H72M7
-6 77 2<br><br><br><br><br><br><br><br><br><br><br><br><br>|(|(|(*)|*)&&||
-|/.122<br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br>|(|(|')|')||
-|/.M=:972<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/.BN 9
-:72<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/2=227
-6 77 2<br><br><br><br><br><br><br><br><br><br><br>||||||
-|BM 252<br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*|*||||
-|D1
-22=62<br><br><br>OP!$ <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|)|)|(**|(**||
-|<br><br><br><br>F/..M06222<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|F/.M0622C
-6 2@6K 
-2<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|F/.M0622< 272<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Q $+R$ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|)&&(|*&&')|**)*&()|***'(*|((*'|
-|G/.@ 7 2572452 2<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G/.1607455= <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|)&|'&'('*|*((&*&|*)(&|(*|
-|G/.B16077KS2972<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G/.DT6>7237  722<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(|(('|&(&')|&(&')||
-|G/.GU6  237 9 7247622<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G/.V527 245602272<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G/.@727662452<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*'|(*((|(&*'*|((&)*(|**'|
-|G/2=2222<br><br><br> <sup>OPW$X+$Y$$"Y %</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*(<br>|'''('<br>|)<br>|*(*<br>|*)**'<br>|
-|   <br>Y$, $#<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*('((|*)**(&|*(*&'&'|*&()*'*|&'''|
-|V/..Z
-542<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*('((|*&')(|*(')|**''()|&|
-|V/.H=6<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|*|(|)(|)(||
-|V/.E7 245J2<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(|*()('|*&&|*&(&|&((|
-|V/.DC6235K24
-7 J<br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|V/.F172272<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|V/.G<26240J2?7 72<br><br><br><br><br><br><br><br><br><br><br>|(|)&|(&|(&||
-|V/.[H72767K9 <br><br><br><br><sup>  0        </sup><br><br><br><br><br><br><br>|)(|)(|'***'|'***'||
-|V/<sup>2 J2   25 2
-5224</sup><br>592 2<br><br><br><br><br><br><br><br><br><br><br>|||()(|*&(||
-|(\#+"#X-$#Y$X]#+R-$ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|(*|()|()*|())||
-|(^<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||(|((|((||
-|B./..S2
-022K= 2=0 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>||(|((|((||
-|B./.S52 7<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|B./.S52 7<br><br><br>(*_$-$"$-]#<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||&&*|&&&)||
-|B/..S2
-022K= 2=0 <br><br><br><br>   <br><br><br><br><br><br><br>|||(&((|(&((||
-|�<br>�<br>�<br>B/.S�52 �7<br>�<br>�<br>�<br>B/.S�52 ��7<br>�<br>�<br>BB2� 
- 7 2|&<br>|&<br>*|(((<br>|*&(<br>|<br>|
+219 Otro inmovilizado material
+
+0,00) 0,00)l 2.676,521l 0,001l 0,00)
+22lMaterial, suministros y otros 2.749.623,23)Í.—3.465.542,531l— 3.673.288,04/Í.— 3.540.979,90ll 85.115,03)
+220 Material de oficina 10.600,00 10.600,00 13.728,35 12.563,98 0,00
+220.00 Ordinario no inventariable 10.600,00 10.600,00 12.468,10 11.303,73 0,00
+220.01 Prensa, revistas, libros y otras publicaciones 0,00 0,00 1.260,25 1.260,25 0,00
+220.02 Material informàtico no inventariable
+221 Suministros 485.400,00 786.074,21 885.154,09 884.492,03 93,65
+221.00 Energia eléctrica 371.100,00 662.475,00 766.621,48 766.621,48 0,00
+221.01i/Agua
+221.02IGas 92.200,00 100.506,25 96.390,68 95.728,62 0,00
+221.03iCombustibles y carburantes 9.000,00 9.992,96 12.359,32 12.359,32 0,00
+221.04iVestuario 10.000,00 10.000,00 4.381,48 4.381,48 0,00
+221.05 Productos alimenticios
+221.06 Productos farmacéuticos y material sanitario
+221.10/ Productos de limpieza y aseo 3.100,00 3.100,00 5.401,13 5.401,13 93,65
+221.11 Suministros de repuestos de maquinaria, utillaje y li li I
+porte
+221.12 Suministros de material electrónico, eléctrico y de I I I
+221.13iManutención de animales
+221.99/1Otros suministros
+222 iComunicaciones 26.500,00 26.500,00 30.552,71 30.099,30 0,00
+222.00IServicios de Telecomunicaciones 23.500,00 23.500,00 27.631,85 27.178,44 0,00
+222.01 Postales 3.000,00 3.000,00 2.920,86 2.920,86 0,00
+222.02 Telegràficas
+222.03 Informàticas
+222.99i1Otros gastos en comunicaciones
+223 (Transportes 1.000,00 1.000,00 0,00 0,00 0,00
+224 i(Primas de seguros 28.000,00 28.000,00 32.211,72 32.211,72 0,00
+225 Tributos
+225.00/Tributos estatales
+225.01/Tributos de las Comunidades Autónomas
+225.02 Tributos de las Entidades locales
+226iGastos diversos 840.430,00 1.044.756,98 1.180.143,68 1.117.793,16 30.031,09
+226.01/Atenciones protocolarias y representativas
+226.02 Publicidad y propaganda 84.700,00 94.903,91 133.541,47 127.287,34 623,15
+226.03 Publicación en Diarios Oficiales
+226.04 Jurídicos, contenciosos 35.000,00 37.306,95 43.400,98 43.400,98 0,00
+226.06iReuniones, conferencias y cursos
+226.07iOposiciones y pruebas selectivas
+226.09/Actividades culturales y deportivas 219.500,00 313.276,73 347.519,21 330.481,63 11.592,75
+226.99/Otros gastos diversos 501.230,00 599.269,39 655.682,02 616.623,21 17.815,19
+227 Dra a mata os por otras empresas y 1.357.693,23ÍÍ.— 1.568.611,34)).— 1.531.497,49)Í.— 1.463.819,711l 54.990,29
+227.00iLimpieza y aseo 1.205.393,23 1.246.980,35 1.256.536,98 1.192.930,85 52.554,56
+227.01 Seguridad 10.000,00 30.000,00 27.252,83 27.252,83 0,00
+227.02 Valoraciones y peritajes 30.000,00 138.503,95 145.624,22 143.246,57 2.435,73
+227.04iCustodia, depósito y almacenaje
+227.05iProcesos electorales
+227.06 Estudios y trabajos técnicos 30.000,00 70.827,04 6.534,00 6.534,00 0,00
+227.08'Servicios de recaudación a favor de la entidad 82.300,00 82.300,00 91.711,69 91.711,69 0,00
+227.99 Drs ora realizados por otras empresas y 0,00) 0,00/) 3.837,77)Í 2.143,771Í 0,00)
+23lIndemnizaciones por razón del servicio 31.600,00) 253.865,07ÍÍ 38.207,16Íl 38.008,26/) 0,00)
+230 Dietas 25.000,00 35.000,00 33.560,00 33.560,00 0,00
+230.00 De los miembros de los órganos de gobierno 25.000,00 35.000,00 33.560,00 33.560,00 0,00
+230.10 Del personal directivo
+230.20 Del personal no directivo
+231 Locomoción 6.600,00 6.600,00 4.647,16 4.448,26 0,00
+231.00/De los miembros de los órganos de gobierno 2.000,00 2.000,00 2.343,63 2.343,63 0,00
+231.10 Del personal directivo
+231.20 Del personal no directivo 4.600,00 4.600,00 2.303,53 2.104,63 0,00
+233 (Otras indemnizaciones 0,00 212.265,07 0,00 0,00 0,00
 
 <!-- pàgina 13 -->
 
-|� <br><br><br><br><br><br> <br><br><br>||||||
-|---|---|---|---|---|---|
-|<br><br><br><br><br><br> <br><br><br>||||||
-| !"#<br><br>      <br> <br><br><br><br>||||||
-|�$<sup>%&'& (
-&)& 
-*+&</sup><br>  *<br><br><br><br><br><br>||||||
-|<br><br>�,%&'& (&- . &<br>/ 01%213-4045-6721<br><br><br><br><br><br><br><br><br>|899:99|�9;899:99|<8;</,:�9|<8;</,:�9|9:99|
-|<br><br><br><br>/9== >*&<br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br>?@!<br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br>?ABCBD E<br><br><br>     <br><br><br><br><br><br><br>||||||
-|?FG!HD!I#JK"E<br><br><br><br><br><br><br><br><br><br>||||||
-|/<=&L)+&
- & . &&<br><br><br><br><br><br><br><br><br><br>|899:99|899:99|�;�98:<9|�;�98:<9|9:99|
-|?A@!<br><br><br>      <br><br><br><br><br><br><br>|899:99|899:99|�;�98:<9|�;�98:<9|9:99|
-|?AAD!BEMCBD E<br><br><br><sup>G!HD!N!OB !N!</sup><br><br><br><br><br><br><br>||||||
-|?AF        <br>D!#!<br>/�== >*) &<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|?@!<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|?ABCBD E<br><br><br>   <br><br><br><br><br><br><br><br>||||||
-|?ID!B"<br><br><br> <sup>G!HD!I#JK"EB</sup><br><br><br><br><br><br><br><br>||||||
-|?F <br>E#!<br><sup>=
-&L)+&
- & . & ) </sup><br><br><br><br><br><br><br><br><br><br>||||||
-|//       <br>&<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|??@!<br><br><br><br><br><br><br><br><br><br><br>||||||
-|??AD!BEMCBD E<br><br><br>   <br><br><br><br><br><br><br><br>||||||
-|??ID!B"<br><br><br>??F<sup>G!HD!N!OB !N!</sup><br><br><br><br><br><br><br><br><br>||||||
-|D!BE#!<br><br><br><br><br><br><br><br>||||||
-|/= 
-P:.(+&<br><br><br><br><br><br><br><br><br><br>||||||
-|?@!N<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|?A@!DM<br>    <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/$- &   )&+&Q. &<br><br><br>?S@ <br><br><br><br><br><br><br><br><br><br><br><br>|9:99|�9;999:99|<$;R�8:<9|<$;R�8:<9|9:99|
-|!B!<br><br><br>?S?GN!!B"D!<br><br><br>   <br><br><br><br><br><br><br><br><br>||||||
-|?STUV#WE<br><br><br>?SX<sup>@!N!N!!!BD!</sup><br><br><br><br><br><br><br><br>||||||
-|YEHZ<br><br><br><br><br><br><br><br><br>||||||
-|?SFG!HD!<br><br><br><br><br><br>|9:99|�9;999:99|<$;R�8:<9|<$;R�8:<9|9:99|
-| %7041367645-015277-64%61<br><br><br><br><br><br><br><br>|$/[;[/9:99|8$[;/,�:,�|8RR;�9,:,R|8RR;9$,:,R|9:99|
-|900)&P  &6\<br><br>       <br><br><br><br><br><br><br><br><br><br><br>||||||
-|<02&Q)0P)6\<br><br><br><br><br><br><br><br><br><br><br>||||||
-|�00)&P6<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|]E]B!!EEU<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|�<02&Q)0P)+Q 6<br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br>||||||
-|A^]E_!WJK"EUBNEUE<br><br><br><br><br><br><br><br><br><br><br> <br><br><br><br>||||||
-|A^A]!!HB#B<br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br>||||||
-|]`#E<br><br><br> <sup>0  ) &   :  </sup><br> <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|�/ <br> *) & & +&&Q) *<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br>?^_#"WN!DBEBNE<br><br><br><br> <sup>_#"WN!"D! </sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br>?^A  <br>N!BH#!<br><br><br><br>?^<sup>_#"WN!!#!EN!NH!N!E</sup><br>#B!<br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br> <br><br><br><br>G!#"WB!E<br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>?^F<br><br>ECNK"EBN!!E !<br>!HBNK"E<br><br><br><br><br><br><br><br><br>||||||
-|/01 Q&1<br>       <br><br><br><br><br><br><br><br><br>||||||
-|<sup>0  
-*+  ) &  6</sup><br>\<br><br><br>     <br><br><br><br><br><br><br><br><br><br>||||||
-|_#"WN!DBEBNE<br><br><br><br><br><br><br><br><br><br><br>||||||
-|A<sup>_#"WN!"D! N!B</sup><br>H#!<br><br><br>         <br><br><br><br><br><br><br><br>||||||
-|<sup>_#"WN!!#!EN!NH!N!E</sup><br>#B!<br><br><br>       <br><br><br><br><br><br><br><br>||||||
-|F<sup>G!#"WNK"E </sup><br>B!EEUaE<br><br><br><br><br><br><br><br><br><br>||||||
-|$05) 0P)<br><br><br><br><br><br><br><br><br>||||||
-|�<br>�<br>S]�E�]B!�!E��E�bB#�]#B<br>�<br>�<br>SA<sup>]�G!HB�]#B� �H��E�bB#</sup><br>]#B<br>�<br>�<br>S]�D#��E�bB#�]#B||||||
+24
+
+Gastos de publicaciones
+
+I
+240 iGastos de edición y distribución
+
+25
+
+Trabajos realizados por administraciones públicas y otras
+entidades públicas
+
+26 Trabajos realizados por Instituciones sin fines de lucro
+GASTOS FINANCIEROS 800,00 20.800,00 18.136,20 18.136,20 0,00
+30IDe Deuda Pública en euros I I I I
+300 Intereses
+301 (Gastos de emisión, modificación y cancelación
+309 Otros gastos financieros de Deuda Pública
+31 De préstamos y otras operaciones financieras en euros 800,00 800,00 2.208,101Í 2.208,101Í 0,00
+310 Intereses 800,00 800,00 2.208,10 2.208,10 0,00
+311 Gastos de formalización, modificación y cancelación
+319 Qtros gastos financieros de préstamos y otras operaciones I I I I I
+32(De Deuda Pública en moneda distinta del euro I I ll ll ll
+320 Intereses
+321 Gastos de emisión, modificación y cancelación
+322 Diferencias de cambio
+329 Quros gastbs financieros de Deuda Pública en moneda li li li I
+33 De préstamos y otras operaciones financieras en moneda I I I I
+330 Intereses
+331 (Gastos de formalización, modificación y cancelación
+332 Diferencias de cambio
+34 De depósitos, fianzas y otros li li li li
+340 Intereses de depósitos
+341 Intereses de fianzas
+35lIntereses de demora y otros gastos financieros 0,00ll 20.000,001Í 15.928,10ll 15.928,10ll 0,00
+352 Intereses de demora
+353 (Operaciones de intercambio financiero
+357 Ejecución de avales
+358 tenció por operaciones de arrendamiento financiero I I I I
+9)
+359 lOtros gastos financieros 0,00 20.000,00 15.928,10 15.928,10 0,00
+TRANSFERENCIAS CORRIENTES 537.730,00 857.362,62 899.206,69 899.056,69 0,00
+
+40
+
+A la Administración General de la Entidad Local
+
+41
+
+A Organismos Autónomos de la Entidad Local
+
+42
+
+A la Administración del Estado
+
+420/A la Administración General del Estado
+
+421 A Organismos Autónomos y agencias del Estado
+
+421.00 Al Servicio Público de Empleo Estatal
+
+421.10 A otros organismos autónomos
+
+422 A Fundaciones estatales
+
+A sociedades mercantiles estatales, entidades
+
+42 públicas empresariales y otros org públicos
+
+(5)
+
+423.00 Subvenciones para fomento del empleo
+
+Subvenciones para bonificación de intereses y
+
+423,10 primas de seguros
+
+Subvenciones para reducir el precio a pagar por los
+
+423.20 consumidores
+
+Otras subvenciones a sociedades mercantiles
+423.90 estatales, entidades públicas empresariales y otros
+organismos públicos
+
+43
+
+A la Seguridad Social
+
+44
+
+A entes públicos y sociedades mercantiles de la Entidad
+Local
+
+440 Subvenciones para fomento del empleo
+
+Subvenciones para bonificación de intereses y primas de
+seguros
+
+441
+
+Subvenciones para reducir el precio a pagar por los
+
+442 :
+consumidores
+
+Otras subvenciones a entes públicos y sociedades
+
+44 mercantiles de la Entidad Local
+
+o
+
+45
+
+A Comunidades Autónomas
+
+450/A la Administración General de las Comunidades Autónomas
+
+A Organismos Autónomos y agencias de las Comunidades
+
+491 Autónomas
+
+452 lA fundaciones de las Comunidades Autónomas
 
 <!-- pàgina 14 -->
 
-|�<br>�<br><br>� 
+I DA j I
 
- � �
+A sociedades mercantiles, entidades públicas
+453 empresariales y otros organismos públicos ll
 
- �<br>  ����<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|<br><br>     <br> 
-   
+P tes de las Comunidades Autónomas
 
- <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| !"#$%&'(%$)*+,+-(.$%/(0$1$.*1$(<br><br><br><br><sup>!"#$%&'(%$)+,+"(%'-'&+&'3%0$'%/$,$)$)</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|2 <sup>*4</sup><br>*,'.+)0$)$5!,()<br><br><br><br> <br><br><br><br><br><br><br>||||||
-|6<sup>!"#$%&'(%$)*+,+,$0!&',$1*,$&'(+*+5+,*(,1()</sup><br>'0<br><br><br><br><br><br><br><br><br><br>||||||
-|&(%)!.(,$)<br><br><br><br>7<br>8/,+))!"#$%&'(%$)+)(&'$0+0$).$,&+%/'1$)9<br>$%/'0+0$)*:"1'&+)$.*,$)+,'+1$)4(/,()(,5+%').()<br>*:"1'&()0$*$%0'$%/$)0$1+);(.!%'0+0$)<br><br><br><br><br><br><br><br><br><br>||||||
-|<!/3%(.+)<br><br><br><br><br><br><br><br><br><br>||||||
-|=>
+453.00 Subvenciones para fomento del empleo I I
 
- ? <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|@ABCDEFFF|A@@CE=EA|@AC@=@|@AC@=@|FFF|
-|G2<H'*!/+&'(%$)9;(%)$I()(;+"'10()'%)!1+,$)<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G6<<4!%/+.'$%/()<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G<J+%&(.!%'0+0$)<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G<K,$+)J$/,(*(1'/+%+)<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|G<;(.+,&+)<br><br><br><br><br><br><br><br><br><br>|CFFFFF|A@C@D|@ECADBE|@ECADBE|FFF|
-|GG<(/,+)L%/'0+0$)M!$+5,!*$%.!%'&'*'()<br><br><br><br><br><br><br><br><br><br><br>|@@ACFFF|@FCFE=D|BACEFE|BACEFE|FFF|
-|GN<;(%)(,&'()<br><br><br><br><br><br><br><br><br><br>|@ACFFF|@ACFFF|@ACFA@@|@ACFA@@|FFF|
-|GO<L%/'0+0$)P(&+1$)J$%(,$)<br><br><br><br><br><br><br><br><br><br>|FFF|BCD@FA|ADC=@=|ADC=@=|FFF|
-|B> Q
-<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|N !"#$%&'(%$)*+,+-(.$%/(0$1$.*1$(<br><br><br> <br><br><br><br><br><br><br><br>||||||
-|N2<sup>!"#$%&'(%$)*+,+"(%'-'&+&'3%0$'%/$,$)$)4*,'.+)0$</sup><br>)$5!,()<br><br><br> <br><br><br><br><br><br><br>||||||
-|N6<sup>!"#$%&'(%$)*+,+,$0!&',$1*,$&'(+*+5+,*(,1()</sup><br>&(%)!.'0(,$)<br><br><br><br><br><br><br><br><br>||||||
-|N78/,+))!"#$%&'(%$)+L.*,$)+)*,'#+0+)<br><br><br><br><br><br>||||||
-|ER S T  <br><br><br><br><br><br><br><br>|FDCBFFF|=CDB|B==CEDF|B==CBF|FFF|
-|DU <br><br><br><br><br><br><br><br><br><br>||||||
-| RVWXVX>VWYSWZ>WS[VY\V]S^_\>`S]YV]<br><sup>X     R
-         
-      </sup><br><br><br><br><br><br><br><br>|FCFFFFF|FCFFFFF|FFF|FFF|FFF|
-|F<sup>            a   </sup><br> <br><br><br><sup>b00;/''</201P8'6c626</sup><br><br><br><br><br><br><br>|FCFFFFF<br>|FCFFFFF<br>|FFF<br>|FFF<br>|FFF|
-|<sup>(%($(%%5$%&+, $+$4,5+%&+ 9</sup><br>0$L)/+"'1'0+0d,$)!*!$)/+,'+4()/$%'"'1'0+0b'%+%&'$,+<br><br><br><br><br><br>|FCFFFFF<br><br><br>|FCFFFFF<br>|FFF<br>|FFF<br>|FFF|
-|28/,()'.*,$#')/()<br><br><br>||||||
-|YVY?�Z]YV]�X>�V_>\SVW>]�V\\S>WY>]<br>e2f�L)/'.+&'3%�;,$0'/()�0$-'%'/'#()�+1�-'%+1�$I$,&'&'(�g�d,$)!*!$)/(�+&/!+1'h+0(9�'%&1!4$ e6f�H+/()�0$�$I$&!&'3%�+&!.!1+0()�+�-'%+1�0$1�/,'.$)/,$�#$%&'0(<br>?�<br>jklkmnopqlrsmtuvl<br>��|=CBCA@FD<br>%0(�1+)�.(0'-'&+&'(%<br>�<br>�<br>�<br>�
- ��<br>wxynouvzluy{qtlpqlu<br>�|BCEDCBFDDF<br>$)�4+�/,+.'/+0+)�4c(�*,$#')<br> �>C�<br>|uypkyuvlqml}kv~smuvok|BCB@DCDA@<br>/+)�/,+.'/+,�i+)/+�-'%|BCAECDD<br>+1�0$�$I$,&'&'(|@@FC=|
+Subvenciones para bonificación de intereses y li
+
+493.10 primas de seguros
+
+Subvenciones para reducir el precio a pagar por los I I
+
+493.20 consumidores
+
+Otras subvenciones a sociedades mercantiles,
+
+453.90 entidades públicas empresariales y otros organismos I I I I I
+"7 Ipúblicos dependientes de las Comunidades
+Autónomas
+El /46/A Entidades Locales l oo 127.980,001).—211.868,251).—132.316,151Í.—132.316,45J 0,00)
+461 A Diputaciones, Consejos o Cabildos insulares
+462 A Ayuntamientos
+463 A Mancomunidades
+464 A Àreas Metropolitanas
+465 A Comarcas 3.000,00 21.194,54 18.297,84 18.297,84 0,00
+466 IA otras Entidades que agrupen municipios 112.530,00 130.308,69 72.380,84 72.380,84 0,00
+467 A Consorcios 12.450,00 12.450,00 12.023,11 12.023,11 0,00
+468 A Entidades Locales Menores 0,00 47.915,02 29.614,36 29.614,36 0,00
+El 47/A Empresas privadas I ll I I i ji
+470 Subvenciones para fomento del empleo li ll ll li
+471 Subvenciones para bonificación de intereses y primas de I li I I I
+seguros
+472 Subvenciones para reducir el precio a pagar por los I I I I
+consumidores
+479 (Otras subvenciones a Empresas privadas
+48/A Familias e Instituciones sin fines de lucro 409.750,00 645.494,37 766.890,54 766.740,54 0,00
+49 Al exterior
+5 (FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS 30.000,00 30.000,00 0,00 0,00 0,00
+El l50 Dotación al Fondo de Contingencia de ejecución 30.000,00ÍÍ 30.000,001Í o,00ÍÍ o,00ÍÍ 0,00)
+presupuestaria
+Fondo de Contingencia Art. 31 de la Ley Organica 2/2012,
+500 de Estabilidad Presupuestaria y Sostenibilidad Financiera I 30.000,001) 30.000,001) 0,001) 0,001) 0,00)
+501 (Otros imprevistos
+TOTAL GASTOS DE OPERACIONES CORRIENTES 6.357.214,09 7.849.709,90 7.719.932,13 7.528.499,33 110.463,45
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 15 -->
 
-|��
-��� <br>�
-��<br>���<br><br>0112�34�� <br>9�9�<br>;<��=<br>>?@?ABCDE@FGAHI<br>//<br>�
-<br>|�
-�<br><br>)(&,-&'.)&*)<br>/<br>�<br>56<br>�<br>�6<br>J@KLMBCIJN@IMOEH@DE@I<br>/<br>���<br>|�<br>��6
-�<br>
-��:� <br>PIMD?MIJ@EA@Q?JRGAI<br>/<br> ��9/<br><br><br><br><br>|
-����<br> 7�8<br>
-�<br>JC?<br><br><br><br>|�<br>�<br>!"#$ �<br>��<br><br><br>|<br>�<br>%&'&(&)*+<br><br><br><br>|
-|---|---|---|---|---|---|
-|344
-66
-7<br>8<br>|<br>|� <br>�
-9<br><br><br><br>|
-<br><br>||�<br><br><br>|
-||S
-<br><br>T6
-<br>|<br>S
-<br>8
-U<br>8<br>;1=|5V4<br>W<br>X
-<br>;=|T4<br>YZ;=|T4<br>YZ;=|
-| [X\�W][5X�]W��]<br><br><br><br><br><br><br><br><br><br><br>|1^|1^1|11_^2_|11^|11^|
-| <sup>[U9U8
+SOBIERNO MINISTERIO:
+DE ESPANA ri MN PÚBLICA
 
-7V
-</sup><br>4<br><br><br><br><br><br><br><br><br><br><br><br>|211^|_1^|_^1|_2^|1_^|
-|`(( ab%cdefgbcecbhcddcbge<br><br><br><br><br><br><br><br><br><br><br><br><br>|^|2_1^|^|^|^|
-|`(i <sup>jhdkefb%cdefgbceblc%kecbfbmdkcehdlnhldkeopfcbce</sup><br>qcehfbkqgekrlegscbcdkr<br><br><br><br><br><br><br><br><br><br><br>|211^|_2^|_^1|_2^|1_^|
-|1 <sup>[U698
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-7V</sup><br>
-4<br><br><br><br><br><br><br><br><br><br><br><br>|_1^|_2^|12^|12^|^|
-|`)( ab%cdefgbcecbhcddcbge<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`)i <sup>jhdkefb%cdefgbceqcdctgefnfubcbfbmdkcehdlnhldkeo</sup><br>pfcbceqcehfbkqgekrlegscbcdkr<br><br><br><br><br><br><br><br><br><br><br>|_1^|_2^|12^|12^|^|
-| <sup>[U9U8
-6
-U</sup><br>U<br><br><br><br><br><br><br><br><br><br><br><br>|2_2^|_1^|112^|11__^|1^|
-|`') vcddcbgeopfcbcebkhldkrce<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`'' wqfmfnfgeoghdkengbehdlnnfgbce<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`', xkylfbkdfkzfbehkrknfgbceh{nbfnkeolhfrrk|c<br><br><br><br><br><br><br><br><br><br><br><br>|2^|2^2|1^|21^|1^|
-|`'- wrc}cbhgeqchdkbetgdhc<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`'. xgpfrfkdfg<br><br><br><br><br><br><br><br><br><br><br><br>|^|^|1^2|1^2|^|
-|`'` wylftgetkdktdgncegeqcfbmgd}knfub<br><br><br><br><br><br><br><br><br><br><br><br>|2^|_^|12^1|12^1|^|
-|`'* ~dgocnhgeng}trc|ge<br><br><br><br><br><br><br><br><br><br><br><br>|^|^22|^22|^22|^|
-|`'i <sup>jhdkefb%cdefgbceblc%kekegnfkqkekrmlbnfgbk}fcbhg</sup><br>gtcdkhf%gqcrgeecd%fnfge<br><br><br><br><br><br><br><br><br><br><br>||||||
-|_ <sup>[U9698
-</sup><br>6
-UU<br><br><br><br><br><br><br><br><br><br><br><br>|^|2^2|^|^|^|
-|`,) vcddcbgeopfcbcebkhldkrce<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`,' wqfmfnfgeoghdkengbehdlnnfgbce<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`,, xkylfbkdfkzfbehkrknfgbceh{nbfnkeolhfrrk|c<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|^|2^2|^|^|^|
-|`,- wrc}cbhgeqchdkbetgdhc<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|`,. xgpfrfkdfg<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`,` wylftgetkdktdgncegeqcfbmgd}knfub<br><br><br>`,* ~dgocnhgeng}trc|ge<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`,i <sup>jhdkefb%cdefgbceqcdctgefnfubkegnfkqkekr</sup><br>mlbnfgbk}fcbhggtcdkhf%gqcrgeecd%fnfge<br><br><br><br><br><br><br><br><br><br><br>||||||
-| 
-U
+Entidad Local:
 
-<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`-( kehgecbfb%cdefgbceqcnkdnhcdfb}khcdfkr<br><br><br><br><br><br><br><br><br><br><br>||||||
-|`-) kehgecbktrfnknfgbcefbmgd}hfnke<br><br><br><br><br><br><br><br><br>||||||
-|`- <sup>lghkebchkeqcfbhcdcecetgdgtcdknfgbceqc</sup><br>kddcbqk}fcbhgmfbkbnfcdg rckefbs<br><br><br><br><br><br><br><br>||||||
-|2 [U4
-6
+09-08-067-AA-000) iCentelles I 18620) va0a7-
 
-6V<br><br><br><br><br><br><br>||||||
-|`.( <sup>kehgecbfb%cdefgbcescehfgbkqketkdkghdgecbhce</sup><br>tprfnge<br><br><br><br>||||||
-| 
-UV6
-<br><br><br>||||||
-|<br>/<br>/<br>`) vcddcbge/o/pfcbce/bkhldkrce||||||
+10.34.251.71
+
+F.1.1.5 Desglose de Operaciones de capital y financieras
+
+Comunicación ejecución trimestral correspondiente al 40 trimestre del ejercicio 2022
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Desglose de los gastos de operaciones de capital y
+financieras
+
+Ejercicios
+
+Ejercicio Corriente
+cerrados
+
+Créditos
+iniciales
+Presupuesto
+2022
+
+Estimación
+Créditos
+definitivos al
+final de
+ejercicio (1)
+
+Obligaciones
+Reconocidas
+Netos
+(2)
+
+Pagos
+Líquidos (2)
+
+Pagos
+Líquidos (2)
+
+INVERSIONES REALES
+
+827.661,961
+
+4.289.091,19)
+
+1.130.662,53Í
+
+1.074.166,04)
+
+204.211,60)
+
+60
+
+Inversión nueva en infraestructuras y bienes destinados
+al uso general
+
+456.161,961
+
+3.280.917,821
+
+739.098, 12)
+
+735.974,09)
+
+186.304,82)
+
+600 lInversiones en terrenos
+
+0,001
+
+450.318,92)
+
+0,001
+
+0,001
+
+0,001
+
+Otras inversiones nuevas en infraestructuras y bienes
+
+609 destinados al uso general
+
+456.161,961
+
+2.830.598,90)
+
+739.098, 12)
+
+735.974,09)
+
+186.304,82)
+
+61
+
+Inversiones de reposición de infraestructuras y bienes
+destinados al uso general
+
+318.000,00)
+
+630.457,99)
+
+220.158,69)
+
+220.158,69)
+
+0,001
+
+610 lInversiones en terrenos
+
+Otras inversiones de reposición en infraestructuras y
+
+619 bienes destinados al uso general
+
+318.000,00)
+
+630.457,99)
+
+220.158,69)
+
+220.158,69)
+
+0,00)
+
+62
+
+Inversión nueva asociada al funcionamiento operativo de
+los servicios
+
+53.500,00)
+
+301.746,84)
+
+171.405,72)
+
+118.033,26)
+
+17.906,78)
+
+621 Terrenos y bienes naturales
+
+622 Edificios y otras construcciones
+
+623 Maquinaria, instalaciones técnicas y utillaje
+
+28.500,00
+
+262.582,59
+
+148.499,46
+
+95.127,00
+
+17.906,78
+
+624 Elementos de transporte
+
+625 Mobiliario
+
+0,00
+
+2.000,00
+
+1.996,50
+
+1.996,50
+
+0,00
+
+626 Equipos para procesos de información
+
+25.000,00
+
+30.684,70
+
+18.665,21
+
+18.665,21
+
+0,00
+
+627 Proyectos complejos
+
+0,00
+
+6.479,55
+
+2.244,55
+
+2.244,55
+
+0,00
+
+Otras inversiones nuevas asociadas al funcionamiento
+
+629 operativo de los servicios
+
+63
+
+Inversión de reposición asociada al funcionamiento
+operativo de los servicios
+
+0,00)
+
+75.968,54)
+
+0,00)
+
+0,00)
+
+0,00)
+
+631 Terrenos y bienes naturales
+
+632 Edificios y otras construcciones
+
+633 Maquinaria, instalaciones técnicas y utillaje
+
+0,00
+
+75.968,54
+
+0,00
+
+0,00
+
+0,00
+
+634 Elementos de transporte
+
+635 Mobiliario
+
+636 Equipos para procesos de información
+
+637 Proyectos complejos
+
+Otras inversiones de reposición asociadas al
+
+639 funcionamiento operativo de los servicios
+
+64
+
+Gastos en inversiones de caràcter inmaterial
+
+640 IGastos en inversiones de caràcter inmaterial
+
+641 (Gastos en aplicaciones informàticas
+
+Cuotas netas de intereses por operaciones de
+
+648 arrendamiento financiero (leasing)
+
+65
+
+Inversiones gestionadas para otros entes públicos
+
+Gastos en inversiones gestionadas para otros entes
+
+650 públicos
+
+68
+
+Gastos en inversiones de bienes patrimoniales
+
+681 ÍTerrenos Y bienes naturales
+I
 
 <!-- pàgina 16 -->
 
-|�<br>�<br> � �� 
- <br><br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-| 
-  <br>    <br><br><br><br><br><br><br><br><br>||||||
-| !"#! %"!&#'()*!<br><br><br><br><br><br><br><br><br><br><br>||||||
-|+ , <br><br><br><br><br><br><br><br><br>||||||
-| -
-.
-<br><br><br><br><br><br>||||||
-|/ 01234561637248672902:<br><br><br><br><br><br><br><br><br><br><br>|;<;;|=;;;<;;|>>=?>@<A|>>=?>@<A|;<;;|
-|/; 2*)2B'""!C )&"DE )*B*)6C"B)B:#&)*<br><br><br><br><br><br><br><br><br>||||||
-|/@ 2F G)"!'#!2(CD#'#!B*)6C"B)B:#&)*<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|;<;;|=;;;<;;|>>=?>@<A|>>=?>@<A|;<;;|
-|/H 2*)2B'""!C )&"DB*6!C)B#<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|I+ JJ
-.K
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/H@ 2F G)"!'#!2(CD#'#!L)G&")!<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|IM++JO    PQ       <br><br><br><br><br><br><br><br><br><br><br>  <br><br>||||||
-|N    <br><br><br><br><br><br><br><br><br><br><br>  <br><br>||||||
-|IMN+ J 
-. <br><br><br>   <br><br><br><br>  <br><br><br><br>||||||
-|I J 
-<br><br><br>IR <sup>J
- 
+682 lEdificios y otras construcciones
 
-SQ</sup><br>   <br><br><br><br><br><br>||||||
-|<br>
-   
-Q<br><br><br><br><br><br><br><br>||||||
-|<br><br>/T 2*)4G( "B)B4#&")*<br><br><sup>2C!UV%*"&#!L!#&"B)B!' &)C"*!B*)6C"B)B</sup><br><br><br><br><br><br><br>||||||
-|<br><br><br><br>/>      <br>*#&)*<br>  <br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br>/A 27#'("B)B!2(CD#')!<br><br><br>IW+ <sup>JJ
-.KX </sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br> <br>J. <br><br><br>IWM <sup>J
-J. X </sup><br> <br><br><br><br><br><br><br><br><br>||||||
-|<br>J. <br><br><br>IW J X J. <br><br><br><br><br><br><br><br><br>||||||
-|IWR<br>J
-SQ<br>
-  
-Q<br><br><br><br><br><br><br><br><br><br><br>||||||
-|X J. <br><br><br><br><br><br><br><br><br><br>||||||
-|/ 26C"B)B!:#&)*!<br><br><br>IM JY 
-SX 
-Z X<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|IJJ<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|IR J[ <br><br><br>I\J][  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>IW JX <br><br><br><br><br><br><br><br><br><br><br>||||||
-|I J^[<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|II JX 
- <br><br><br><br><br><br><br><br><br>||||||
-|IJ_ [ <br><br><br><br><br><br><br>||||||
-|<br><br>// 2'U !)!U ")B)!<br><br><br><br><br><br>||||||
-|/? 2`)'"*")! "!C"C(&"#!!"`"!B*(& #<br><br><br><br><br><br><br>||||||
-|/ 2*aC "#<br>  <br><br><br><br><br><br><br><br>||||||
-|? 270bF45323761F4<br><br><br><br><br><br><br><br><br><br><br><br>|;<;;|=;;;<;;|;<;;|;<;;|;<;;|
-|?; 2Bc("!"&"DBB(B)B*!&C#UV%*"&#<br><br><br>      <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|?;;<sup>2Bc("!"&"DBB(B)B*!&C#UV%*"&#)&# C#</sup><br>U*)d#<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|++N++ J
-<br><br><br><br>++NM+ JX J. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|++N+ J <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|++N+ J 
- <br><br><br>      <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|?;@<sup>2Bc("!"&"DBB(B)B*!&C#UV%*"&#)*) G#</sup><br>U*)d#<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|+MN++ J
-<br><br><br><br>+MNM+ JX J. <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|+MN+ J <br><br><br><br><br><br><br><br><br>  <br><br><br><br>||||||
-|+MN+ J 
- <br><sup>2B"""DB F%*""e `B * C</sup><br><br><br><br>  <br><br><br><br>  <br>||||||
-|?@ <sup>c(!&G)&#!L##!( )!&#</sup><br>UV%*"&#<br><br><br> <sup>J^
-.   
-</sup><br>  <br><br><br><br>  <br><br><br><br>||||||
-|M+         <br>Qf NY
-   
-N<br><br><br> <sup>J^
-.   
-</sup><br>  <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>MM         <br>Q f NY
-   
-N<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br>  <br>?H7#&!"Dg!C)'#!)*!&C#V%*"&#<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br>  <br>  U U<br><br><br>?H; 9 g!C)'#!)&# C#U*)d#<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br>  <br><br><br><br><br><br><br><br>+N++ J
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br>+NM+ JX J. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>+N+ J <br><br><br><br><br><br><br><br><br><br><br>||||||
-|�<br>�<br>�<br>+N+ J� �
- <br>$ $ ?H@ 9 g!C)'#!$)$*) G#$U*)d#<br>�<br>�<br>�<br>MN++ J�
-||||||
+689 lOtros gastos en inversiones de bienes patrimoniales
+
+69 lInversiones en bienes comunales ll ll I I
+690 (Terrenos y bienes naturales
+692 lInversión en infraestructuras
+TRANSFERENCIAS DE CAPITAL 0,00 9.000,00 44.841,59 44.841,59 0,00
+70 A la Administración General de la Entidad Local
+71 (A Organismos Autónomos de la Entidad Local 0,00 9.000,00 44.841,59 44.841,59 0,00
+72 lA la Administración del Estado ll ll I I
+720 A la Administración General del Estado
+721 A Organismos Autónomos y agencias
+721.00 Al Servicio Público de Empleo Estatal
+721.09 (A otros organismos autónomos
+722 (A fundaciones estatales
+723 A sociedades mercantiles estatales, entidades públicas I I I I
+empresariales y otros organismos públicos
+73 IA la Seguridad Social ll ll ll ll
+A entes públicos y sociedades mercantiles de la Entidad
+74
+local
+75 lA Comunidades Autónomas I I I I
+750 A la Administración General de las Comunidades I I I I I
+Autónomas
+751 A Organismos Autónomos y agencias de las Comunidades I I I I I
+Autónomas
+752 IA fundaciones de las Comunidades Autónomas ll ll ll ll
+A sociedades mercantiles, entidades públicas
+753 lempresariales y otros organismos públicos dependientes I I I I
+de las Comunidades Autónomas
+76 (A Entidades Locales ll ll ll I
+761 IA Diputaciones, Consejos o Cabildos
+762 IA Ayuntamientos
+763 (A Mancomunidades
+764 IA Àreas Metropolitanas
+765 A Comarcas
+766 IA Entidades que agrupen Municipios
+767 (A Consorcios
+768 (A Entidades Locales Menores
+77 (A empresas privadas
+78 IA familias e instituciones sin fines de lucro
+79 (Al exterior
+ACTIVOS FINANCIEROS 0,00 6.000,00 0,00 0,00 0,00
+
+80
+
+Adquisición de deuda del sector público
+
+Adquisición de deuda del sector público a corto
+
+800 plazo
+
+800.00 Al Estado
+
+800.10 IA Comunidades Autónomas
+
+800.20 IA Entidades locales
+
+800.90 (A otros subsectores
+
+Adquisición de deuda del sector público a largo
+
+801 plazo
+
+801.00 (Al Estado
+
+801.10 IA Comunidades Autónomas
+
+801.20 IA Entidades locales
+
+801.90 (A otros subsectores
+
+81
+
+Adquisición de Obligaciones y Bonos fuera del sector
+público
+
+810 Adquisición de obligaciones y bonos fuera del sector
+público a corto plazo. Desarrollo por sectores.
+
+Adquisición de obligaciones y bonos fuera del sector
+
+su público a largo plazo. Desarrollo por sectores.
+
+82
+
+Concesión préstamos al sector público
+
+820 Préstamos a corto plazo
+
+820.00 (Al Estado
+
+820.10 IA Comunidades Autónomas
+
+820.20 IA Entidades locales
+
+820.90 (A otros subsectores
+
+821 Préstamos a largo plazo
+
+821.00 (Al Estado
 
 <!-- pàgina 17 -->
 
-|  
-
- <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|---|---|---|---|---|---|
-|    <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| <br><br><br><br>    <br><br><br><br><br><br><br><br>||||||
-| 
-<br>        <br><br><br><br><br><br><br><br><br>||||||
-|  !"$%&' ()*+,&)$-(&%./-!<br><br><br>012 45<br><br><br><br><br><br><br><br><br><br>||||||
-|3    3<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|0 12 63453<br>     <br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|7  (!(,!"$$%" !(8+!)9)<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|7: ;%" !(<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|< 34<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|< 634<br><br><br><br><br><br><br><br><br><br><br>||||||
-|7= >!)9)<br><br><br><br>  <br><br><br><br><br><br><br><br>||||||
-|< 34<br><br><br><br>    <br><br><br><br><br><br><br><br><br>||||||
-|< 634<br>? <sup>@$A,! !!"$)!8%)&(!!%)!$- (&</sup><br> <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>%./-!<br><br><br>?:<sup>@$A,! !!"$)!8%)&(!!%)!$- (&</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>%./-!<br><br><br><br>B  <sup>C
-D333</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| <br>332<br><br><br><br><sup>    </sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|B <sup>C
-    D3  3 3</sup><br>EF<br><br><br><br><sup>G
-</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|B   <sup>C  </sup><br>3H<br> <sup>@$A,! !!"$)!8%)&(!!%)!+,&)$- (&</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|I        <br>%./-!<br><br><br><sup>$! ! !"$   !! ! !+ $ -</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|I:<sup>@A,)8%)&(%),&)</sup><br>(&%./-!<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J 5 3<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J 5 3K
-3<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br>||||||
-|J 5 3<br>   <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|L @%&()!%)(&!*!)-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|:M::|IN:::M::|:M::|:M::|:M::|
-|O 3E
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|O 3<br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|LP @%&()!)(&(<br><br><br><br><br><br><br><br><br><br><br><br><br>|:M::|IN:::M::|:M::|:M::|:M::|
-|O 33 332<br><br><br><br><sup>EF</sup><br><br><br><br><br><br>||||||
-|O <sup>33  </sup><br><br><br><br><br><br><br><br><br><br>||||||
-|O G3<br><br><br><br><br><br><br><br>|:M::|IN:::M::|:M::|:M::|:M::|
-|Q R@STUVS>TW@WTXYVS<br><br><br><br><br><br><br><br>|IPN:::M::|IPN:::M::|?QN:IM?L|?QN:IM?L|:M::|
-|Q: @*&(!9)!"$;,$)R./-!) ,&<br><br><br><br><br><br><br><br><br><br><br>||||||
-|  45
-1H
-34<br><br><br>       <br><br><br><br><br><br><br><br><br>||||||
-|  45
-1H
-634<br>Q=@*&(!9)!"$%&' ()*8$%&)! ,&<br><br><br><br><br><br><br><br><br><br><br><br>|IPN:::::|IPN:::::|?QN:I?L|?QN:I?L|:::|
-|<br><br><br> <sup> 432 34</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>|M|M|M|M|M|
-|          <br>3H<br><br><br> <sup> 432 634</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>3H<br><br><br>  <sup> 432 34</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|   <br>E
-1H<br><br><br> <sup> 432 634</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|0          <br>E
-3H<br><sup>@*&(!9)!"$;,$)R./-!)*$)$! (!()$-</sup><br><br><br><br><br><br><br><br><br>|IPN:::M::|IPN:::M::|?QN:IM?L|?QN:IM?L|:M::|
-|QP         <br>,&<br><br><br> <sup> 45
-1H </sup><br><br><br><br><br><br><br><br><br><br>||||||
-|         <br>
-34<br><br><br><sup> 45
-1H </sup><br><br><br><br><br><br><br><br><br><br>||||||
-|         <br>
-634<br>       <br><br><br><br><br><br><br><br><br>||||||
-|Q @*&(!9)!"$%&' ()* *$)$! (!()$-,&<br><br><br>  <sup> 432  
-</sup><br><br><br><br><br><br><br><br><br>||||||
-|0  <br>34<br><br><br>  <sup> 432  
-</sup><br><br><br><br><br><br><br><br><br>||||||
-|0  <br>634<br>    <br><br><br><br><br><br><br>||||||
-|Q7 ;Z-,!"$$%" !(8+!)9)<br><br><br><br><br><br><br><br>||||||
-|< 5F
-3<br><br><br>    <br><br><br>||||||
-|�<br>�<br>< 5F
-��E4<br>[V[@\#]@S[VS#;X#VRXY@TVWXS#;X#@RT[@\#^<br>>TW@WTXY@S<br>_`� ��EF��E�a�b�1
-3
-�
-4c�
-D<br>_`�5��a
-�
- 
-��E�� �F<br>\#(()-<br>fiklis|QNII=MQI<br>��E <br>�<br>�<br>�<br> !!$# #-)#X<br>kvwlx|7NIIN:Q=M=Q<br>D� �Dd�3F<br>"*!)N�<br>liyik|=NP7N?7:MIQ<br>� �e�E|=N=LN:77MP:<br>��a|P:7NP==MI:|
+821.10 IA Comunidades Autónomas
 
+821.20 IA Entidades locales
 
-QNII=MQI 7NIIN:Q=M=Q 
-4c#^ <u>�
-D� � E�D� �Dd� � � �</u> \ #(()- #!!$# <u>#-)#X"*!)N�</u> fghgijklmhnoipqrhstujkqrvhquwmphlmhqxqulguqrhmihygrzoiqrkg
+821.90 (A otros subsectores
+
+El J 83 IConcesión de préstamos fuera del sector público
+
+830
+
+Préstamos a corto plazo. Desarrollo por sectores.
+
+831
+
+Préstamos a largo plazo. Desarrollo por sectores.
+
+El J 84 IConstitución de depósitos y fianzas
+
+840
+
+Depósitos
+
+840.00 IA corto plazo
+
+840.10 (A largo plazo
+
+841
+
+Fianzas
+
+841.00 IA corto plazo
+
+841.10 A largo plazo
+
+Adqu
+públi
+
+isición de acciones y participaciones del sector
+co
+
+850
+
+Adquisición de acciones y participaciones del sector
+público
+
+Adquisición de acciones y participaciones para
+
+850,10 compensar pérdidas
+
+Adquisición de acciones y participaciones para
+
+850.20 financiar inversiones no rentables
+
+Resto de adquisiciones de acciones dentro del
+
+850.90 sector público
+
+Adqu
+públi
+
+isición de acciones y participaciones fuera del sector
+co
+
+860
+
+Adquisición de acciones y participaciones fuera del
+sector público
+
+860.10 De empresas nacionales
+
+860.20 (De empresas de la Unión Europea
+
+860.90 De otras empresas
+
+El Í 87 lAportaciones patrimoniales 0,001) 6.000,001l 0,00ll 0,001 0,00
+870 Aportaciones a fundaciones
+871 Aportaciones a consorcios
+872 Aportaciones a otros entes 0,00 6.000,00 0,00 0,00 0,00
+872.10 lAportaciones para compensar pérdidas
+Aportaciones para financiar inversiones no
+872.20 rentables I I I
+872.90 lResto de aportaciones 0,00 6.000,00 0,00 0,00 0,00
+9 PASIVOS FINANCIEROS 62.000,00 62.000,00 59.036,57 59.036,57 0,00
+El / 90 Amortización de Deuda Pública en euros I I I
+900 lAmortización de Deuda Pública en euros a corto plazo
+901 lAmortización de Deuda Pública en euros a largo plazo
+El I 91 lAmortización de préstamos y de operaciones en euros 62.000,00/Í 62.000,00/Í 59.036,57ÍÍ 59.036,57) 0,00)
+Amortización de préstamos a corto plazo de entes del
+910 A tals
+sector público
+911 Amortización de préstamos a largo plazo de entes del I I I
+sector público
+912 Amortización de préstamos a corto plazo de entes de li li li
+fuera del sector Público
+913 Amortización de préstamos a largo plazo de entes de 62.000,001Í 62.000,001Í 59.036,571Í 59.036,57) 0,00)
+fuera del sector público
+El 192 Amortización de Deuda Pública en moneda distinta del li li li
+euro
+920 Amortización de Deuda Pública en moneda distinta del I I I
+euro a corto plazo
+921 Amortización de Deuda Pública en moneda distinta del I I I
+euro a largo plazo
+El / 93 Amortización de préstamos en moneda distinta del euro I I I
+930 Amortización de préstamos en moneda distinta del euro a li li li i ji
+corto plazo
+931 Amortización de préstamos en moneda distinta del euro a I I I
+largo plazo
+El J 94 IDevolución de depósitos y fianzas ll ll ll i ji
+940 Devolución de depósitos
+941 Devolución de fianzas
+TOTAL GASTOS DE OPERACIONES DE CAPITAL Y 889.661,961).— 4.366.091,19/).— 1.234.540,69/).— 1.178.044,20) 204.211,60
+
+FINANCIERAS
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 18 -->
 
@@ -1288,129 +2535,303 @@ D� � E�D� �Dd� � � �</u> \ #(()- #!!$# <u>#-)#X"*!)N�</u> 
 
 <!-- pàgina 19 -->
 
-%&'&(&)*+ )(&,-&'.)&*) �� <u>� � ��
-� � �</u> <u><mark>��</mark></u> � <u><mark>�</mark></u> �
-� <u>� ��� /</u> <u><mark>�</mark></u> !"#$ <u><mark>�</mark></u> :;<=> <u>�</u> STUV WXY <u>��9</u> 011�2
-� <u>�3�</u> SaUV XY <u>�</u> 4�4� <u>�5
-� �6�</u> <u><mark>� �</mark></u> ?
-4��@ <u><mark>�</mark> � � �A</u> IJKLJMHNOPQRLJM <u>HL\S\]^JMH_\KLR\KZ\MHL\H]J`SJ</u> 
+GOBIERNO MINISTERIÓ:
+5 DE ESPANA DE HACIENDA
+vi T FUNCIÓN PÚBLICA
 
-|/<br><br>0112
-3<br><br>44
-5
-6
-<br>78��9<br><br><br>|<br><br>|<br>@<br>|
-|---|---|---|
-|:;<=><br><br><br>|?
-4 @<br>
-A|<br>5
-<br>7B9|
-|CDEFGIJKLJMNOPQRLJM<br>STUV<br><br><br>|WXY||
-|TDEFGZJZ[NL\S\]^JM_\KLR\KZ\ML\]J`SJ<br>SaUV<br><br><br>|XY||
-|bcdefghifjklkfjmnoniipfqmf<br>SaC<br><br><br>|XY||
-|bcdefhifjklkfjmnjofiirsnj<br>SaT<br><br><br>|XXY||
-|bcdeftmirjnlfiropnqfjqnlifjklkfjmriprj<br>Sau<br><br><br>|YW||
-|vDEwGZJZ[NJ`NRx[]RJK\M_\KLR\KZ\ML\_[xJ<br>SCUV<br><br><br>|XY||
-|bcdefghifjklkfjmnoniipfqmf<br>SCC<br><br><br>|Y||
-|bcdefhifjklkfjmnjofiirsnj<br>SCT<br><br><br>|XY||
-|bcdeftlfiropnqfjqnlifjklkfjmriprj<br>SCy<br><br><br>|WY||
-|uDEFG_[SZRL[M_\KLR\KZ\ML\[_NR][]RzK<br>S{UV<br><br><br>|Y1||
-|b+d|n}injifrgp~rsnjlfqspfqmfjsfrlgporopqsfpqpmp%r<br>Sa<br><br> <br>|WWWYX||
-|bcdhrnjifrgp~rsnjlfqspfqmfjsfrlgporopqsfpqpmp%r<br>SC<br> <br><br>|11WY11||
-|<2���;��?>2�2>71W9<br>SvUV<br><br><br>|Y||
-|<br>&rgsnjsfsksnjnon}in<br>SuC<br><br><br>|1WY||
-|<br><br>&ofjnsfpqrqopropqrfomrsr<br>SuT<br><br><br>|Y||
-|<br><br><br><2���;��?>2�22=?>?=��2�?7<<<<<<9<br>SuUV<br><br><br>|XY||
-|&rgsnsfn}gpropnqfjlfqspfqmfjsfrlgporirghifjklkfjmnrpqrgsflfinsnb)d<br>SyUV<br><br><br>|Y||
-|&rgsnsfroiffsnifjlnisf%ngkopqsfpqifjnjrpqrgsflfipnsn<br>SUV<br><br><br>|Y<br>|<br>|
-|<<2���;��?>2�22=?>?=��2�?8?;>7<<9<br>SUV<br><br><br>|XY<br><br>|<br><br>|
-|bdpfgplnimfrifgfrifjofinriorifqfjmforlnlrironqpiri&<br><br><br><br>|||
-|b)d/jmf/plnimf/jf/oniifjlnqsf/onq/fg/jrgsn/sf/gr/okfqmr/-),)/oiffsnifj/lni/nlfiropnqfj/sf%fqrsrj/pqminskopsr/lni/gr/tisf<br>lni/gr/kf/jf/nspporq/gnj/lgrqfj/sf/okfqmrj/gnorgfj/rqfnj/r/grj/pqjmikoopnqfj/sf/gnj/nsfgnj/qnirg//jplgpporsn/sf/onqmr}pgps<br>gr/jk}sp%pjpq/sf/gr/okfqmr/-),/oiffsnifj/lni/nlfiropnqfj/sf%fqrsrj/fqmif/gr/-),(//-),)/fq/fjmf/rlrimrsn/jgn/jf/onqmr}<br>fkp%rgf/r/gr/-),)&<br> © «<br><br><br>|q/|),-'()/sf/)'/sf<br>rs/gnorg&/q/fg/orjn/sf/kf/q<br>pgp~ri/gr/lrimf/sf/gr/okfqmr/|spopf}if<br>n/jf/ifrgpof<br>-),/kf|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
+Entidad Local: /09-08-067-AA-000) (Centelles
 
-<u>/-),)/oiffsnifj/lni/nlfiropnqfj/sf%fqrsrj/</u> rqfnj/r/grj/pqjmikoopnqfj/sf/gnj/nsfgnj/qnirg//jplgpporsn nlfiropnqfj/sf%fqrsrj/fqmif/gr/-),(//-),)/fq/fjmf/rlrimrsn fkp%rgf/r/gr/-),)& KH ¡¢£H¤¥¦§¨H©\ª ¡§¨«H§ªV£¦H¢£H§¬§ª¢ª§¨H£H­¨®¥§¨¡ // / /
+(18620). v20a7-
+
+10.34.251.71
+
+F.1.1.8 Remanente de Tesorería
+
+Comunicación ejecución trimestral correspondiente al 49 trimestre del ejercicio 2022
+
+(Unidad: Euros)
+
+1.(4) FONDOS LÍQUIDOS
+
+2.(4) TOTAL DERECHOS PENDIENTES DE COBRO
+
+(4) Del Presupuesto corriente
+
+(Y) De Presupuestos cerrados
+
+(4) De Otras operaciones no presupuestarias
+
+3.(-) TOTAL OBLIGACIONES PENDIENTES DE PAGO
+
+(-) Del Presupuesto corriente
+
+(Y) De Presupuestos cerrados
+
+(4) De Operaciones no presupuestarias
+
+4.(4-) PARTIDAS PENDIENTES DE APLICACIÓN
+
+(-) Cobros realizados pendientes de aplicación definitiva
+
+(4) Pagos realizados pendientes de aplicación definitiva
+
+I. REMANENTE DE TESORERÍA TOTAL (142-3--4)
+
+II. Saldos de dudoso cobro
+
+III. Exceso de financiación afectada
+
+IV. REMANENTE DE TESORERÍA PARA GASTOS GENERALES (I-II-III)
+V. Saldo de obligaciones pendientes de aplicar al Presupuesto a final de período (1)
+VI. Saldo de acreedores por devolución de ingresos a final de periodo
+
+VII. REMANENTE DE TESORERÍA PARA GASTOS GENERALES AJUSTADO(IV-V-VI)
+
+CÓDIGO
+
+R29t
+
+RO9t
+
+R01
+
+R02
+
+R04
+
+R19t
+
+R11
+
+R12
+
+R15
+
+R89t
+
+R06
+
+R16
+
+R39t
+
+R41
+
+R42
+
+R49t
+
+R59t
+
+R69t
+
+R79t
+
+Situación a final
+trimestre vencido
+
+4.693.579,44)
+
+5.488.894,671
+
+2.929.758,841
+
+2.552.447,441
+
+6.688,39)
+
+600.275,94)
+
+247.929,29)
+
+85.662,79Í
+
+266.683,86)
+
+62.779,611
+
+43.343,50)
+
+106.123,11Í
+
+9.644.977,78)
+
+1.066.367,94)
+
+0,00)
+
+8.578.609,84)
+
+0,001
+
+0,001
+
+8.578.609,84)
+
+Confirm.
+importe
+cero (Y)
+
+(£) Si el importe a reflejar es cero, marcar en este campo para confirmar.
+
+(1) Este importe se corresponde con el saldo de la cuenta 4131 "Acreedores por operaciones devengadas" introducida por la Orden HAC/1364/2018, de 12 de diciembre,
+
+por la que se modifican los planes de cuentas locales anexos a las instrucciones de los modelos normal y simplificado de contabilidad local. En el caso de que no se realice
+
+la subdivisión de la cuenta 413 "Acreedores por operaciones devengadas" entre la 4130 y 4131 en este apartado sólo se contabilizarà la parte de la cuenta 413 que
+
+equivale a la 4131.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
 <!-- pàgina 21 -->
 
-)(&,-&'.)&*) � <u><mark>� � � �</mark></u> �
- <u><mark>� � ���</mark></u> � <u><mark>�</mark></u> �
- <u><mark>� � ��� �</mark></u> !"#$ <u><mark>�</mark></u> 45678976:;<=>?@<A;6?;86B@9;8687675%C@56@>9;=D9AE@=7597&6 /00 <u><mark>� �</mark></u> 1 <u><mark>�</mark></u> 23
- <u><mark>� � �</mark></u> FGHIJKLMNOMPO ]ZY^_`^YaWXb2^cWd�eZ^fZd 
+a DEPANA — DEHACIENDA
+I Y FUNCIÓN PÚBLICA
 
-%&'&(&)*+ 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-|<br>456<br><br><br><br>|<br>78976:;<=>?@<A;6?;86B@9;8687675%C@56@>9;=D9AE@=7597&6<br>]ZY^_`^YaWXb2^cWd�eZ^fZd<br>|FGHIJKLMNOMPOQRSTUV<br><br>|
-|---|---|---|
-|WXYZ[\W<br><br><br><br><br>|]ZY^_`^YagXb2^cWd^Y_h_f^`^i^d\^Zfj0b0|b<br>|
-||WeeaZX\Z<br>Zee^`Wd|W\^fk0l|
-|/mn3k0l<br><br><br><br><br><br>||opqrrpssqtou|
-|v33
-<br><br><br><br><br><br><br>|j0w0<br>00xxw|xj0w0|
-|)&y=z>789;8BA<7E9;8<br><br><br><br><br><br><br>|'&.{(&','|,'<br>}{&**.|{*|'&{.*&((*|}}|
-|'&y=z>789;8A5BA<7E9;8<br><br><br><br><br><br><br>|))~&.('|))<br>(|((|))~&.('|))|
-|,&@8@8;9<;8A5<78;8<br><br><br><br><br><br>|)&-(.&(}~|)(<br>'}*&'(~|).|)&*('&,({|'.|
-|-&<@58:7<75EA@8E;<<A75978<br><br><br><br><br><br>|'&*.*&.(}|(}<br>-*&{-.|*{|'&~(.&).-|~.|
-|.&y5<78;8z@9<A=;5A@?78<br><br><br><br><br><br>|,-&-~-|))<br>..}&*(,|*(|.}-&)~*|~)|
-|{&45@75@EA5B7A5%7<8A;578<7@?78<br><br><br><br><br>|(|((<br>(|((|(|((|
-|*&<@58:7<75EA@8B7E@zA9@?<br><br><br><br><br>|'-,&--(|'~<br>'((&','|,'|--,&{*'|{(|
-|~&E9A%;8:A5@5EA7<;8<br><br><br><br><br>|(|((<br>(|((|(|((|
-|}&@8A%;8:A5@5EA7<;8<br><br><br><br><br>|'((&(((|((<br>(|((|'((&(((|((|
-|v33
-<br><br><br><br><br><br>|psspqtr<br>t|j0w|
-|v3
-3<br>
-<br><br><br><br><br><br>|t<br>t|w|
-|223
-<br><br><br><br><br><br>|xjwxj<br>j0xwx|00wx|
-|)&@89;8B7z7<8;5@?<br><br><br><br><br><br>|)&}},&(*'|'*<br>)&~),|'{|)&}}-&~~.|.,|
-|'&@89;875A7578E;<<A7597887<%AEA;8<br><br><br><br><br><br><br>|-&{)~&',-|)*<br>)(~&{.(|)}|-&*'{&~~-|,{|
-|,&@89;8:A5@5EA7<;8<br><br><br><br><br><br>|)~&),{|'(<br>(|((|)~&),{|'(|
-|-&<@58:7<75EA@8E;<<A75978<br><br><br><br><br><br>|~}}&(.{|{}<br>(|((|~}}&(.{|{}|
-|.&;5B;B7E;59A575EA@9<;8A=z<7%A89;8<br><br><br><br><br><br>|(|((<br>(|((|(|((|
-|{&y5%7<8A;578<7@?78<br><br><br><br><br>|)&(*-&){{|(-<br>'(-&'))|{(|)&'*~&,**|{-|
-|*&<@58:7<75EA@8B7E@zA9@?<br><br><br><br><br>|--&~-)|.}<br>(|((|--&~-)|.}|
-|~&E9A%;8:A5@5EA7<;8<br><br><br><br>|(|((<br>(|((|(|((|
-|}&@8A%;8:A5@5EA7<;8<br><br><br>|.}&(,{|.*<br>(|((|.}&(,{|.*|
-|233
-<br><br>|purqprts<br>t|w|
-|23
-3<br>
-<br>|t<br>t|w|
-|/mn3<br>||jxw|
-|FVQPMJPMILJJPJNJNPJMIMKJJNMK<br>|dZe^YaWXZd<br>M¡M¢ K£MHIJKLMM¤NLMPLMJHMP¥JMM¢MKJ¦§¦¦F§¨§¨¦§¦¦V©<br>||
-|45|78976:;<=>?@<A;6?;86B@9;8687675%C@56@>9;=D9AE@=7597&6||
+Entidad Local:
+
+09-08-067-AA-000) (Centelles
+
+(18620). v20a7-
+
+10.34.251.71
+
+F.1.1.9 Calendario y Presupuesto de Tesoreria
+
+En este formulario los datos se envían automàticamente.
+
+(Importes en EUROS)
+
+RECAUDACION / PAGOS REALES
+CONCEPTO RECAUDACIÓN / PAGOS ACUMULADA HASTA EL 31/12/2022
+CORRIENTE CERRADOS TOTAL (1)
+Fondos líquidos al inicio del periodo (1) 5.299.662,57)
+Cobros presupuestarios 7.319.266,01 1.201.565,60 8.520.831,61
+1. Impuestos directos 2.560.232,32 96.775,67 2.657.007,99
+2. Impuestos indirectos 118.502,11 0,00 118.502,11
+3. Tasas y otros ingresos 1.405.098,10 297.208,15 1./02.306,25
+4. Transferencias corrientes 2.757.509,09 47.645,76 2.805.154,85
+5. Ingresos patrimoniales 34.484,11 559.703,70 594.187,81
+6. Enajenación de inversiones reales 0,00 0,00 0,00
+7. Transferencias de capital 243.440,28 200.232,32 443.672,60
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 200.000,00 0,00 200.000,00
+Cobros no presupuestarios 8.686.312,90) 0,00) 8.686.312,90
+Cobros realizados pendientes de aplicación 0,001 0,001 0,00
+Pagos Presupuestarios 8.706.543,53 314.675,05 9.021.218,58
+1. Gastos de personal 1.993.072,27 1.813,26 1.994.885,53
+2. Gastos en bienes corrientes y servicios 4.618.234,17 108.650,19 4.726.884,36
+3. Gastos financieros 18.136,20 0,00 18.136,20
+4. Transferencias corrientes 899.056,69 0,00 899.056,69
+5. Fondo de contingencia y Otros imprevistos 0,00 0,00 0,00
+6. Inversiones reales 1.074.166,04 204.211,60 1.278.377,64
+7. Transferencias de capital 44.841,59 0,00 44.841,59
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 59.036,57 0,00 59.036,57
+Pagos no presupuestarios 8.792.009,061 0,00) 8.792.009,06
+Pagos realizados pendientes de aplicación 0,00) 0,00) 0,00
+Fondos líquidos al final del periodo 4.693.579,44
+I OBSERVACIONES
+
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejarà el importe existente al comienzo del ejercicio 2022 (a 01-01-2022).
+
+En este formulario los datos se envían automàticamente.
 
 <!-- pàgina 22 -->
 
-)(&,-&'.)&*) �� <u>� � ��
-� � �����</u> �
-� <u>� ��� � !"#$�</u> /000 <u><mark>���</mark></u> 1�� <u>��
-��
-�� �2�2�� �33
-33
-</u> <u><mark>�</mark></u> EFGHIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLHIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLHGLHLMNOJMHJPKFQRKSTJQLMKLGLHLMNOJMHJPKFQRKSTJQLMKLHLMNOJMHJPKFQRKSTJQLMKLLMNOJMHJPKFQRKSTJQLMKLZiZY^b^b\HJPKFQRKSTJQLMKLJPKFQRKSTJQLMKLZiZY^b^b\[ <u>U</u> 
+Ll
 
-%&'&(&)*+ 
+id
 
-456789:;<=;>=?@ABCD=;>=?@ABCD;>=?@ABCD=?@ABCD?@ABCD 
+GOBERNO MINESTERIO:
+DE ESPANA DE HACIENDA
+Y FUNCIÓN FÚBLICA
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-<!-- Start of picture text -->
-/000 ��� 1�� ��
-��
-�� �2�2�� �33
-33
- � 456789:;<=;>=?@ABCD=;>=?@ABCD;>=?@ABCD=?@ABCD?@ABCD<br>]ZYZ^_\[<br>VWXYZ[\[ EFGHIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLHIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLIJKFGHGLHLMNOJMHJPKFQRKSTJQLMKLHGLHLMNOJMHJPKFQRKSTJQLMKLGLHLMNOJMHJPKFQRKSTJQLMKLHLMNOJMHJPKFQRKSTJQLMKLLMNOJMHJPKFQRKSTJQLMKLZiZY^b^b\HJPKFQRKSTJQLMKLJPKFQRKSTJQLMKLZiZY^b^b\[<br>\cek<br>^ZYYea\[j U ^ZYYea\[ ^\YYbZWcZ[<br>f0ftuf 0ut f0u0 00ttu ttu tu tu<br>) ]ZYZ^_\[  � '&,&-(*(* 1Z^enae^bpW'&.(&',','� 1Z^enae^bpW&**.*� ]ZYZ^_\[�`ZWabZWcZ[  �aZ�^\dY\)',&)*-*.�ek�f0g0g-&.'-)<br>' `ZWabZWcZ[�aZ��  YZ^\W\^ba\[))&.('))� kqrnbae))&.('))�aZk� kqrnbae�aZk(((�  ((( (((<br>^\dY\�e�f0g0g0� WZc\[�_e[ce�Zk�lbW<br>, hZiZY^b^b\[  � aZk)&.(&.-.*� ^\YYbZWcZ)&-(.&()(� ^ZYYea\['*&'().� ]Z�ZiZY^b^\[  � ]Z�)..&.-*ZiZY^b^\[� )&*'&-)(),<br>_e[ce�Zk�lbWek�aZk�_e[ce�Zk�lbWek�aZk�<br>-  em\�he^nonkea\j,&(,&).,, cYboZ[cYZ'&*.*&.((�he^aej cYboZ[cYZ-*&-.*�he^a\j  ,,.&-'- .)&*(<br>�Vs<br>.  .)&')' ,-&--)) ..&*(,*(  )&*,.). ,'&*,.).<br>vwxyz{|}{U~z|}{<br>zz{vwxyz{|}{U~z|}{  ((( ((( (((  ((( (((<br>* {{UU}|}{Uz{}{  '&.-)&*,.) '-,&--(' '((&',','  '&'&,-,', '&.,.&*-.)(<br> {zz{U}z|z{  ((( ((( (((  ((( (((<br> vz{}{Ux|w}z{  '((&((((( '((&((((( (((  ((( (((<br>zU~zU%z{}z{<br>{zz{U~zUx|<br>\W^Z`c\<br>|%}{Uz}{<br>0ut uf<br>{%}{Uz}{ 0u fffut<br>e�f0g0g0 e�f0g0g<br>]�3 `ZWabZWcZ[� �� �3YZ^\W\^ba\[3 ¥eX\[<br>£e[c\[� �3 e � �32�¡
-¢ ZiZY^b^b\[<br>^ZYYea\[ \cek<br>h^ZYYea\[j he^nonkea\j<br>¦\ ¦\<br>VW^knba\[<br>¦\ bW^knba\[ bW^knba\[ VW^knba\[<br>¤dkbXe^b\WZ[�¤dkbXe^b\WZ[� ^§k^nk\[ ^§k^nk\[<br>^§k^nk\[ ^§k^nk\[ ¤dkbXe^b\WZ[�`ZWabZWcZ[^§k^nk\[�aZ�`eX\^§k^nk\[�ek�f0g0g<br>\cek \cek \cek \cek \cek \cek \cek<br>aZ�`eX\� _e[ceWZc\[�Zk��lbW ¥eX\[�kqrnba\[�`Y\¨ZZaZk�ZiZY^b^b\�^\YYbZWcZ kqrnba\[�aZ� oZab\ oZab\`eX\ oZab\<br>f0g0g0� aZk�em\� `Y\¨ZZ `eX\]Z�ZiZY^b^b\[`Y\¨ZZ�^ZYYea\[ `eX\]Z�ZiZY^b^b\[`Y\¨ZZ�^\YYbZWcZ[<br>`Y\¨ZZ `Y\¨ZZ<br>ffu tuf00fuftu0 tfutf f0tut u0tttu tu 00u0fu0f u ffftu<br>)xz{}  )&-&),-,bW^knba\[  �ZW�VW^knba\[  �ZW� )&,&(*''* )&),' ZW  � ZW  � (((  ZW� ZW�  )&.-)) )&.-))<br>`ZYb\a\� `ZYb\a\�<br>'ªzz{  -&(*&*.) oZab\`ZYb\a\�`eX\  �  oZab\�`eX\  -&)&',-)* )(&.() `ZYb\a\  �   )&--, `ZYb\a\  �oZab\  `ZYb\a\�`eX\� )&*-)- '(&.('<br>{z%}{<br>©{|}{<br>,z}{�£
-  )&),'(   )&),'( (((   (((   ((( (((<br>{zz{©{|}{U~z<br>-}z|z{  &'(   &(. (((   *()   ).((( ',*()<br>©{|}{Uz<br>.}z|z{¬|}{ U  (((   ((( (((   (((   ((( (((<br>wxz%{|}{<br>v%z{}z{<br>zz{  )&),(&'.,   )&(*-&)(- '(-&'))(   &*,)-(   .&-- )',&''*<br>{zz{<br>*  --&-).   --&-). (((   (((   ((( (((<br>«}~}|%}{U~z<br>}|zz}{ U  (((   ((( (((   (((   ((( (((<br>{%}{<br>z}{z}{  .&(,.*   .&(,.* (((   (((   ((( (((<br>~zUx|<br><!-- End of picture text -->
+Entidad Local:
 
-<mark> </mark> 0u0u00 fuu 00ftuu 00fu00u0000 fututt <u>u u u</u> 0fuu 0fuu tuu <u>u</u> e�f0g0g0 e�f0g0g 
+09-08-067-AA-000) (Centelles
 
-{%}{ z}{z}{ <mark></mark> .&(,.* <mark></mark> \W^Z`c\ ¤s <u>�3 � �3 s � �3 3</u> ¥s <u>� �3 � �32�¡
-¢</u> ­� <u>�s �3 � �3 � �¥3</u> ­� <u>� �3 �¢2� � s ��¡� �3</u> ­� <u>� �</u> �®� <u>�¡2�¡
-</u> 1�s <u>�s</u> 1�s <u>�s �</u> 
+(18620) v2027-
 
-0u0u00 fuu 00ftuu 00fu00u0000 fututt <u>u u u</u> 0fuu 0fuu tuu <u>u</u> ttu tu tu tu
+10.34.251.71
+
+F1.1.10 - Resumen de Estado de ejecución del presupuesto
+
+Los datos se envían automàticamente
+
+(Importes en EUROS)
+
+DERECHOS DERECHOS RECAUDACIÓN RECAUDACIÓN DERECHOS PENDIENTES DE COBRO AL 31/12/2022
+PENDIENTES DE RECONOCIDOS emetin ame
+INGRESOS COBRO A 31/12/2021 NETOS HASTA EL FIN
+(EJERCICIOS DEL CORRIENTE CERRADOS DE EJERCICOS DE EJERCICOS TOTAL
+CERRADOS) ANO (ACUMULADO) HASTA EL FINAL DEL HASTA EL FINAL DEL CERRADOS CORRIENTES
+TRIMESTRE (ACDA) i TRIMESTRE (ACDO)
+Total Ingresos 3.791.735,32 10.249.024,85 7.319.266,01 1.201.565,60 2.552.447,44) 2.929.758,84) 5.482.206,28
+1/ Impuestos directos 96.775,67 2.683.407,07 2.560.232,32 96.775,67 376.350,16 123.174,75 499.524,91
+2) Impuestos indirectos 0,00 118.502,11 118.502,11 0,00 0,00 0,00 0,00
+3l Tasas y otros ingresos 297.208,15 1.560.954,57 1.405.098, 10 297.208,15 1.606.553,66 155.856,47/. 1.762.410,13
+4) Transferencias corrientes 47.645,76 3.093.158,33 2.757.509,09 47.645,76 316.141,75 335.649,24 651.790,99
+5i Ingresos patrimoniales 559.703,70 51.219,26 34.484,11 559.703,70 16.000,00 16.735,15 32.735,15
+6 Enajenación de inversiones 0,00/ 0,00 0,00 0,00 0,00/ 0,00 0,00
+reales : J
+7) Transferencias de capital 200.232,32 2.541.783,51 243.440,28 200.232,32 237.401,871 2.298.343,23) 2.535.745,10
+8) Activos financieros 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+9) Pasivos financieros 0,00 200.000,00 200.000,00 0,00 0,00 0,00 0,00
+CONCEPTO A 31/12/2021 A 31/12/2022
+Derechos pendi de cobro no pr ios 17,50 6.688,39
+Cobros realizados pendi de apli ón definitiva 167.708,64 43.343,50
+OBLIGACIONES OBLIGACIONES
+PENDIENTES j RECONOCIDOS PAGos OBLIGACIONES PENDIENTES DE PAGO AL 31/12/2022
+DE PAGO NETOS z LÍQUIDOS DE
+GAsTOs PAGos LIQUIDOS DEL EJERCICIO CORRIENTE
+A HASTA EL FIN EJERCICIOS
+31/12/2021 DEL ANO cl DE E. cl DE EJERCICIOS CORRIENTES TOTAL
+(CERRADOS) l (ACUMULADO)
+INCLUIDOS EN INcLUIDOS EN EN z EN EN EN
+ri CALCULOS z CALCULOS z z
+CALCULOS CALCULOS CALCULOS CALCULOS
+TOTAL TOTAL PERIODO TOTAL TOTAL PERIODO TOTAL TOTAL TOTAL
+PERIODO MEDIO PAGO PERIODO MEDIO PERIODO PERIODO
+MEDIO PAGO PROVEE. MEDIO PAGO MEDIO MEDIO PAGO
+PROVEE. " PAGO PROVEE. PAGO PROVEE.
+PROVEE. 7 PROVEE.
+Total Gastos 400.337,84) 8.954.472,82/3.014.143,32/5.692.400,21/ 8.706.543,53) 314.675,05 87,0185.575,78) 85.662,79) 1.691,161246.238,13) 247.929,29 333.592,08
+1 pereatal de 1.813,26) 1.994.613,4311.993.072,21 0,00/ 1.993.072,27/.— 1.813,26Í 0,00/ 0,001 0,001 1.541,18) 0,00) 1.541,16)— 1.541,16
+Gastos en Í
+denes — y 108.650,19) 4.807.975,811 0,00/4.618.234,11) 4.618.234,17/. 108.650,19Í 0,00/18.844,3€). 18.844,38Í 0,00/189.741,64) 189.741,64/. 208.586,02
+servicios i I
+Gastos 1 y ) , 1 ,
+3t PO 0,00). 18.136,20Í. 18.136,20Í 0,00). —18.136,20 o0oj 0,00 0,00) o00j.— 0,00) 0,00) 0,00 0,00
+inancieros À 4 À : 1 :
+Le lransferencias 899.206,69/. 899.056,69Í 0,00).—899.056,69 o,00/.—87,01Í 0,001 8z,01l. 150,00 0,00) 150,00 237,01
+Fondo de I l Í I
+seontingencay P 900 0,00Í 0,00) 0,00) 0,00 o of 0,00. 0,00) dol. — 0,00) 0,00/ 0,00 0,00
+imprevistos i I I i
+6 reriversiones 204.211,60) 1.130.662,531 0,00/1.074.166,04 1.074.166,04/. 204.211,60) 0,00/66.731,4( 66.731,20Í 0,00/ 56.496,49)  56.496,49/ 123.227,89
+1 T 1 T 1 T
+de ra cas 44.841,59(. 44.841,59/ 0,00). —/44.841,59 0,00/ 0,00/ 0,00) 0,001 0,00/ 0,00) 0,00 0,00
+8 Actives 0,00/ 0,001 0,001 0,00 0,00/ 0,00/ 0,001 0,001 0,00/ 0,00) 0,00 0,00
+inancieros A 4 À : J :
+Pasivos 1 y ) , 1 ,
+El Peó po 0,00) s9.036,57Í. 59.036,57Í 0,00). —/59.036,57 o00j 0,00 0,00) o00j.— 0,00) 0,00) 0,00 0,00
+inancieros l . 1 . I .
+CONCEPTO A 31/12/2021 a 31/12/2022
+Obligaciones pendi de pago no presupuestarias 248.716,10 266.683,86
+Pagos realizados pendientes de apli definitiva 113.495,22 106.123,11
+Saldo de obli pendientres de aplicar al Pr 23.026,65 0,00
+Saldo de acreedores por devolución de ingresos a final de periodo 0,00 0,00
+Idos de dudoso cobro 1.073.867,97. 1.066.367,94
+Exceso de financiación afectada 2.046.584,77 0,00
+IRT gastos generales 5.267.695,29 —8.578.609,84
+(RT gastos generales ajustado 5.244.668,64/ 8.578.609,84
 
 <!-- pàgina 23 -->
 
@@ -1418,51 +2839,85 @@ A|<br>5
 
 <!-- pàgina 24 -->
 
-|��� 
-�<br><br><br><br><br><br><br><br>^_:
-<br>^ 
-�`7g�|�� �<br><br><br><br><br><br><br><br>�
-;<br> <br>fhdfidfjkdl<br>|}<br>,�(& |<br><br> <br><br>7��7�^ 
-<br>ldfff���<br>T 77<br>wvtyztu{<br>a}a}e�d�5
-~��O7<br>�(�(�&��(�|<br> <br><br>�`7<br>wtxw<br>
-77�8�<br> ���|<br> <br>a�b
-;�c�d�^_<br>
-9:
- �<br> �)���!�<br>�<br><br><br><br><br><br>|
+E GOBIERNG MINISTERIÓ
+ç DE ESPARIÀ DE HACIERDA
+d Ed T FUNCIÓN PÚBLICA
 
-�efee<br>�<br>mnopqrs�<br>)tutvtwx<br><br>|
-|---|---|---|---|---|---|
-|<br>���<br>�$ �"�%&�'(<br>�,���#<br>�,�,�%&<br>�!()�/)�%<br>�!()��()<br>���0(<br>5��67 
-77�8�<br>|<br> ���!�"<br> �&�)� <br>��&<br>�'(�&�)<br>&�'(�&<br>�%&�'(�&<br>�%&�'(�&<br>
-9:
- ��:<br><br><br>|�#���<br>��$ *�" +<br>���-(� �,)�.<br> �)���/)+<br>�)���� �<br>�)��1(23�#�4(<br>;
- �<br><br><br><br><br><br><br>| ��, (<br>��()<br>+<br><br><br><br>|<br><br><br><br><br><br><br>�<br>�<br>�<br><br>�<br>�<br>�|�|
-|<br><=>?@?ABCDE?F@HI@I<br>|<br>CDJ=IJDK@B?=D=<br>|<br><br> <br><br> <br>LFEDJMCIABF=IAIEBFCIA<br><br><br><br><br>|<br> <br><br><br>|<br> <br><br><br><br><br><br><br><br>||
-|<br><br>N7�O��<br><br><br><br>|<br><br>��
-P
-<br>5<br><br>|<br><br> <br><br>�<br>�<br>�<br>�<br>�<br><br>|<br><br>.<br> <br><br>|<br>U���V)<br>-&���<br><br><br>�<br><br>|%&��!/QR,+<br>WX<br>YZZ[WY\][\<br><br><br>|
-|<br>S<br><br><br><br><br>|<br><br><br>|<br>}f}<br>|<br>}}e}}c}<br>|g<br> <br>|l<br>ST|
-|<br><br><br><br><br><br><br>|<br><br><br><br><br>|<br>T|<sup></sup><br>|6<br>6<br>b<br>|<br>e<br>|
-|( <br>R34<br><br><br><br><br>|wy|wu{tuyw<br>vvv|vvv|vvv<br>wu{tuyw|vvv|
-|$)<br><br><br><br><br>|v|vvv<br>vvv|vvv|vvv<br>vvv|vvv|
-|$)(<br><br><br><br><br>|v|vvv<br>vvv|vvv|vvv<br>vvv|vvv|
-|¡(<br><br><br><br><br><br>|ww|wyutzvvx<br>wuut¢{£zu|vvv|vvv<br>u{{tx£z|vvv|
-|¡(<br><br><br><br>|wv|u{tyu£xx<br>ywxt£yvwz|vvv|vvv<br>{x£t{£w|vvv|
-|¡(<br>&<br><br><br>|v|vvv<br>vvv|vvv|vvv<br>vvv|vvv|
-|<br><br><br><br><br><br>"4V1 <br><br>|<br>z|<br>{zt{£xwx<br>wyt{v££u|vvv|vvv<br>£¢tvxyx<br>|vvv|
-|<br><br><br><br><br><br>"4&<br>R&|<br>ux<br>v|<br>ywtx{yxx<br>uvtvuzxz<br>vvv<br>vvv|vvv<br>vvv|vvv<br>{u¢txx¢{w<br><br>vvv<br>vvv<br>|vvv<br><br>vvv|
-|<br><br><br><br><br><br>  <br>b7|<br><br>j <br>|<br><br><br> ih}aii}jh<br>jjaf}khe<br>|<br>fff<br>|<br><br>fff }acaihhj}<br><br>|<br>fff<br>|
-|ST;: 
- 
-<br><br><br><br><br><br><br>|
-9:
-O
-O<br><br>|O 7<br><br>||||
-|<br><br><br><br><br>|<br> <br>|<br>}j<br>|<br>|¤<br>|<br>|
-|<br>¥<br><br><br>|<br><br>|<br><br>|||vvv|
-|<br>  <br>,3(,<br>    <br>|<br><br>|<br><br>|||<br>zyyt{yxwu|
-|<br><br><br>Q*(w£¦ <br>&<br>|<br><br>Q§(&|<br><br>#3 3|||£twx£xv|
-|b7�¨�;: |||||chak}ie|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-067-AA-000) (Centelles
+
+10.34.251.71
+
+(18620). v20a7-
+
+F1.1.12 - Dotación de plantillas y retribuciones
+
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
+
+Sectores a considerar (X — con datos)
+
+X - Administracion General de la Entidad Local y resto de sectores
+
+- Policia Local (personal que presta servicios en la Policía Local)
+
+- Sector Asistencia social y de dependencia
+
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
+- Educativo Universitario (personal que presta servicio en las Universidades)
+
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
+
+Datos de Plantillas y retribuciones de un determinado sector
+
+l Administracion General de la Entidad Local y resto de sectores vi
+
+Número total de efectivos)
+
+65)
+
+Importe total de Gastos
+
+1994613,43)
+
+Modelo para cada sector de actividad
+
+(importe en EUROS)
+
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: ,
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE DE GOBIERNO (CAPÍTULO
+TRIMESTRE BASICAS ICOMPLEMENTARIAS INCENTIVOS AL j PLANES DE TOTAL 2)
+VENCIDO RENDIMIENTO j PENSIONES RETRIBUCIONES
+Titulares de los
+Organos de Gobierno 13 125.293,91 0,00 0,00 0,00 125.293,91 0,00
+Personal Directivo 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de 11 132.940,07 122.856,42 0,00 0,00) —/255.796,49 0,00
+carrera
+Funcionarios interinos 10) 259.326,77 317.630,14 0,00 0,00 576.956,91 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 4 54.567,17 13.506,62 0,00 0,00 68.073,79 0,00
+Laboral temporal 271 319.753,7/7 209.024,74 0,00 0,00 528.778,51 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 65) 891.881,69 663.017,92 0,00 0,00) 1.554.899,61 0,00
+
+Gastos Comunes sin distribuir por tipos de personal
+
+RETRIBUCIÓN (ARTÍCULO 16)
+
+OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+
+VENCIDO
+Acción social 0,00
+Seguridad Social 433.537,12
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del 6.176,70
+empleador :
+Total gastos comunes 439.713,82
 
 <!-- pàgina 25 -->
 
@@ -1473,80 +2928,65 @@ O<br><br>|O 7<br><br>||||
 
 <!-- pàgina 26 -->
 
-|��
-����
-<br><br><br>|�<br>|
- <br>|���<br><br>|�<br><br><br>|
-|---|---|---|---|---|
-|�
-<br><br>
-<br>||||!"#$ %&'&(&)*+<br>|
-|)(&,-&'<br>/0001�2�33�4�3
-�<br>IJKLMNI<br><br><br>|.)&*)<br>�53<br>2LOPQ�RSRQ<br>TSJQU�<br>NVSWLXNVL|��567<br>YLJKSWSLJ<br>|�
-�<br><br>NI�MVLRSXNI�PLU�M<br>|89:;<=>?@A?BACDEFGH<br>VSJKSMQU<br>|
-||RLJKSPI|�JLVI1|/LZVLVI1|[QV\I1|
-|]5^
- 
-5_`a5
-5
-5
-<br>
-_bcdb
-ef�5 g<br><br><br><br>|hihh|hihh|hihh|hihh|
-|<br>]5j<br><br><br><br>|hihh|hihh|hihh|hihh|
-|kb<br><br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|�
-5_<br><br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|]5^
- b5_`a5
-5
-5
-<br>
-_bcdb
-ef�5 g<br><br><br><br><br><br>|10llfl|f|f|0lf|
-|<br>mnopqrstuovrtuouxsyqyovyorpzysxtpovsyouxov<br><br><br><br><br><br>|{|}~|||}~||
-|mnopqrstuovrtuouxsyqyovyorpzysxtutpovsyouxovtoutqrssxou<br>sutpqrsuqqurtyovnqqursytvtuytvyosu%opvsuoxr&<br><br><br><br><br>|||||
-|oyqrtuo<br><br><br><br><br>|||||
-|mnopqrstuovrtuuvxsxxtvxtusrtvyosuquqvutrqvssrqytv<br>rtt<br><br><br><br>|||||
-|mxpqvtnopqrstuovyorpzysxt<br><br><br><br>|||||
-|�ab5_<br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|
-k<br><br><br><br> <br>|hihh|hihh|hihh|hihh|
-|5c53<br><br><br> <br><br>|hihh|hihh|hihh|hihh|
-|/
-bk 26�10<br>0<br><br> <br><br><br>|hihh|hihh|hihh|hihh|
-|d
+MINETERIÓ
+DE HACIENDA
+Y
 
-6bc26�10<br>0<br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|<br>]
-5<br><br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|<br><br>]2�2YaY2�`0g<br>Y�<br><br><br><br><br><br>|10llfl|f|f|0lf|
-|<br><br><br>5
-3353 
-5
-<br>k/<br><br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|<br><br><br><br><br>5
-3353 
-5
-<br>5
-k<br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|5
-3353 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-<br>5
-<br><br><br><br><br>|hihh|hihh|hihh|hihh|
-|da�]2�2a2]2�]Y�`g<br>]�da]�2�d 2a]/]d[a¡2¢]2a�`1g<br><br><br><br><br>|f<br>f|f<br>f|f<br>f|f<br>f|
-|rtpxtnqt<br><br><br><br><br>|||||
-|qp£tnqt<br><br><br><br><br>|||||
-|]�da]�2�d 2a]]2[aada]�¤¥a`g<br><br><br><br><br>|f|f|f|f|
-|¦tuqysusvxpqrstu§ouopqyovxqyt<br><br><br><br>|||||
-|¦tuq¦tusyqyxtutq<br><br><br><br><br>|||||
-|¦tuqsnxqrsupt%sursq¦q¨sytt¦tuvo©tuvqptxpqv<br><br><br><br>|~||||
-|¦tutxpqvysusvxpqrstuov¨srqv<br><br><br><br><br>|<br><br>|<br>|<br>|<br>|
-|]d2�2`lg<br><br><br><br><br>|hihh<br><br>|hihh<br>|hihh<br>|hihh<br>|
-|aYaY] �/�]2�dª]l12�dd«¢2�2/<br>10¬�01`0­­1­­lg<br><br><br>|l0llfl<br><br>|f<br>|f<br>|0lf<br>|
-|IJKLMNI<br>UTSJQU<br>NVSWLXNVLRLJ<br>|KSPI<br>�JLVI|YLJKSWSLJNIMV<br>1<br>/LZV|LRSXNIPLUMVSJKS<br>LVI1<br>|MQU<br>[QV\I1|
-|3�33��k��5�`3�g|hihh|hihh|hihh|hihh|
+Entidad Local:
+
+09-08-067-AA-000) (Centelles
+
+(18620). v20a7-
+
+10.34.251.71
+
+F.1.1.13 Deuda viva y vencimiento mensual previsto en próximo trimestre
+
+(Importes en EUROS)
+
+DEUDA VIVA VENCIMIENTO PREVISTO DEL PRINCIPAL
+CONCEPTO FINAL
+TRIMESTRE ENERO-2023 ( FEBRERO-2023 Í MARZO-2023
+VENCIDO
+operaconea de Cèlia cort Pera morts dispnea perdona de 200) 200) 000) 000)
+Operaciones de tesoreria 0,00 0,00 0,00 0,00)
+Confirming 0,00 0,00 0,00 0,00)
+Emisiones de deuda corto plazo 0,00 0,00 0,00 0,00)
+Operaciones con entidades de crédito residentes I 391 556,75) 0,001 0,001 14.945,42)
+información al Banco de Espafia (Incluidos BEL fondos de nversión etc) Í 0,00) 0,00) 0,00) 0,00)
+Deuda con el FFEL (4) I 0,00/ 0,00/ 0,001 0,00)
+pai es con Institutos Autonómicos de Finanzas no clasificados I 0,00) 0,00) 0,00) 0,00)
+Otras operaciones de crédito 0,00 0,00 0,00 0,001
+EmisIones de deuda largo plazo 0,00 0,00 0,00 0,00)
+Arrendamiento financiero 0,00 0,00 0,00 0,00)
+Asociaciones público-privadas 0,00 0,00 0,00 0,00)
+Factoring sin recurso conforme a la Decisión de Eurostat 31 de julio de I 0,00/ 0,00/ 0,00/ 0,00)
+I i I
+de ala de Z012) de deuda comercial según Decisión de Eurostat 31 I 0,00) 0,00) 0,00) 0,00)
+Otras operaciones de deuda I 0,00) 0,00) 0,00) 0,00)
+TOTAL DEUDA VIVA PDE (1) 391.556,75 0,00 0,00 14.945,42
+AVALES
+Capital vivo de las operaciones avaladas a entidades dependientes I 0,00/ 0,00/ 0,00/ 0,00)
+I I i I
+pa enter de atra avaladas a entidades dependientes I 0,00) 0,00) 0.00) 0,001
+dar dan tes las operaciones avaladas a otras entidades no I 0,00Í 0,00) 0,001 0,00)
+RIESGO DEDUCIDO DE LOS AVALES (2) 0,00 0,00 0,00 0,00
+OPERACIONES DE CRÈEDITO FORMALIZADAS Y NO DISPUESTAS (3) 0,00 0,00 0,00 0,00
+A corto plazo 0,00 0,00 0,00 0,00)
+A largo plazo 0,00 0,00 0,00 0,00)
+OPERACIONES DE CRÉDITO CON ADMINISTRACIONES PÚBLICAS (4) 200.000,00Í 0,00) 0,00) 0,00)
+Con la Administracion General del Estado 0,00 0,00 0,00 0,001
+Con la Comunidad Autonoma 0,00 0,00 0,00 0,00)
+Con la Diputación Provincial, Cabildo o Consejo Insular u otras EELL 200.000,00 0,00 0,00 0,00)
+Con otras Administraciones Publicas 0,00 0,00 0,00 0,00)
+OTRAS DEUDAS (5) 0,00 0,00 0,00 0,00)
+ss LPUE OI LI Z rs DE pe rcULO 53 DEL TRLRHL Y DE LA DF 591.556,75 0,00 0,00 14.945,42
+CONCEPTO AL FINAL VENCIMIENTO PREVISTO DEL PRINCIPAL
+TRIMESTRE VENCIDO ENERO-2023 —Í —FEBRERO-2023 7Í 0. MARz0-2023
+
+Avales vivos al final del periodo (valor nominal) 0,00) 0,001 0,001 0,00)
 
 <!-- pàgina 27 -->
 
@@ -1564,600 +3004,748 @@ bk 26�10<br>0<br><br> <br><br><br>|hihh|hihh|hihh|hihh|
 
 <!-- pàgina 28 -->
 
-%&'&(&)*+ )(&,-&'.)&*) � <u><mark>� � � �</mark></u> �
- <u><mark>� � ���</mark></u> � <u><mark>�</mark></u> �
-� <u>�</u> <u><mark>��� �</mark></u> !"#$ <u><mark>�</mark></u> JKLMNOJ < ^ < <0 < /000�12� <u><mark>�</mark></u> 3
- <u><mark>� � � � � �</mark></u> 45 <u><mark>�</mark></u> 0 <u><mark>�</mark></u> 6 <u><mark>�</mark></u> 74 <u><mark>� �</mark></u> 89 d d d >?@ABACDEd <u>FCGHID</u> d d d d d d 43
- <u><mark>�</mark></u> : <u><mark>�</mark></u> ; <u><mark>�</mark></u> <0909= <u><mark>�</mark></u> PMKLQRQMKOJS�NTMUQSOJS�MK�MV��WMTLQLQJ�7QKLVXYMKZJ�V[S�JNMT[LQJKMS�NTMUQSOJ�TM[VQ\[T�][SO[�<0909 <u>=</u> _4� <u>�`
- �4:�74
- �4
-� �ab</u> 
+8 GOBERNO — HINETERIO
+5 DE ESPARIA DE HACIENDA
+vi hg Y FUNCIÓN PÚBLICA
 
-%&'&(&)*+ 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-|/00012<br> <br><br><br><br><br><br>|3<br>PMKLQRQM|
- <br>4<br>KOJS�NTMUQS|<br>3
-<br>OJS�MK�MV��|)(&,-&'<br>  <br>:;<br>>?@ABACD<br>WMTLQLQJ�7QK|)&*)<br>45<br><090<br>EFCGHID<br>LVXYMKZJ�V|06<br>9<br>[S�JNMT[LQJ|74<br>=<br>KMS�NTMUQSOJ|<br>�TM[VQ\[T]|
+Entidad Local:
 
-<br>[SO[�<090|89<br> 9=|
-|---|---|---|---|---|---|---|---|---|---|---|
-|JKLMNOJ<br><br><br><br><br><br><br>|<||^|||||<|<0|<|
-|_4`
-<br><br><br><br><br><br>|||||||||||
-|
-4:74
-<br><br><br><br><br>|||||||||||
-|<br>4
-4
-<br>
-:ab<br>ca
-9d<br>�4 =<br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|_4<br>e<br><br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|2a<br>   <br><br><br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|�<br>
-4:<br><br><br><br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|_4`
-<br> a4:7f4
-<br>4
-4
-<br>
-:ab<br>ca
-9d<br>�4 =<br><br><br><br><br><br><br>|^0d|^0d|^0d|^0d|^0d|^0d|<d|d|d|d|
-|ghijklmnoiplno<br>iormsksipsiljtsmrn<br>jipmsiorip<br><br><br><br><br><br><br><br>|.u&*v)wxv<br>|.u&*v)wxv|.u&*v)wxv|.u&*v)wxv|.u&*v)wxv|.u&*v)wxv|,'&vxxwx*|(w((|(w((|(w((|
-|ghijklmnoiplno<br>iormsksipsiljtsmrnon<br>jipmsioripnyzion<br>{klm|mriomo{nj}klm~ok|<br>kolnsiphkk<br>ol|zmsnpw{nosnp<br>simo%ijpm~owirl<br><br><br><br><br><br>|(w((<br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|izsklnoi|<br><br><br><br><br><br><br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|ghijklmnoiplno<br>oprmrzrnpzrno~}mlnp<br>simokokpon<br>l|kpm{mlksnpln}n<br><br><br><br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|grjkpnhijklmnoipsi<br>ljtsmrn<br><br><br><br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|�<br>a4:<br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|
-<br>2<br><br><br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|4b<br>43<br><br><br><br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|/
-a<br>2 <br>�<0<br>0<br><br><br><br> <br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|c
+09-08-067-AA-000) (Centelles (18620). v20a7-
 
-<br>ab<br>�<0<br>0<br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|<br>_
-4<br><br><br><br><br>|d|d|d|d|d|d|d|d|d|d|
-|<br><br>
-3
-<br>1�70=<br><br><br><br>|^0d|^0d|^0d|^0d|^0d|^0d|<d|d|d|d|
-|<br><br><br><br>P�<br><br><br><br><br>|||||||||||
-|<br><br><br><br>khmrk|%m%nsi|kp<br>nhijklmnoipk%k|kskpk<br>iormsksip<br>sihiosmiorip<br>l|kpm{mlkskpln}n<br><br><br>|(w((<br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|khmrk|%m%nsi|kp<br>nhijklmnoipk%k|kskpk<br>iormsksip<br>siiosmiorip<br>|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|(w((|
-|h<br>hiosmioripqsiql|kpm{mlkj|||||||||||
+10.34.251.71
+
+F.1.1.14 Perfil de vencimiento de la deuda en los proximos 10 afios (operaciones contratadas y/o
+
+previsto realizar hasta 31/12/2022)
+
+Unidades: euros
+
+CONCEPTO
+
+VENCIMIENTOS PREVISTOS EN EL EJERCICIO (INCLUYENDO LAS OPERACIONES PREVISTO REALIZAR HASTA 31/12/2022)
+
+2023
+
+2024 2025 2026 2027 2028 2029 2030 2031 2032
+
+Operaciones de crédito
+a corto plazo (importe
+dispuesto pendinte de
+amortizar según
+Reglamento 479/ 2009,
+del Consejo de Europa)
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Operaciones de
+Tesorería
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Confirming
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Emisiones de deuda
+corto plazo
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Operaciones de crédito
+a largo plazo(Importe
+dispuesto pendiente de
+amortizar según
+Reglamento 479/ 2009,
+del Consejo de Europa)
+
+59.781,68
+
+59.781,68) 59.781,68 59.781,68 59.781,68 59.781,68 32.866,67 0,00 0,00 0,00
+
+Operaciones con
+entidades de crédito
+residentes
+
+59.781,68
+
+59.781,68I/ 59.781,68/ 59.781,68I/ 59.781,68 59.781,68Il 32.866,67 0,00 0,00 0,00
+
+Operaciones con
+entidades de crédito no
+residentes o que no
+faciliten información al
+Banco de Espafia
+(Incluidos BEI, fondos
+de inversión , etc)
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Deuda con el FFEL(Y)
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Operaciones con
+Institutos Autonómicos
+de Finanzas no
+clasificados como AAPP
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Otras operaciones de
+crédito
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Emisiones de deuda
+largo plazo
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Arrendamiento
+financiero
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Asociaciones público-
+privadas
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Factoring sin recurso
+conforme a la Decisión
+de Eurostat 31 de julio
+de 2012
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Restructuración de
+deuda comercial según
+Decisión de Eurostat 31
+de julio de 2012
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Otras operaciones de
+deuda
+
+0,00
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Total vencimientos
+deuda PDE (1)
+
+59.781,68
+
+59.781,68) 59.781,68 59.781,68 59.781,68 59.781,68 32.866,67 0,00 0,00 0,00
+
+AVALES
+
+Capital vivo de las
+operaciones avaladas a
+entidades
+dependientes
+clasificadas como SNF
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+Capital vivo de las
+operaciones avaladas a
+entidades
+dependientes
+pendientes de clasificar
+
+0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 <!-- pàgina 29 -->
 
-|� <br><br><br><br><br>| | | | |<br> | | |<br> |<br> |<br> |
-|---|---|---|---|---|---|---|---|---|---|---|
-|<br>
- <br>  <br><br><br><br>|||||<br>|||<br>|<br>|<br>|
-|    <br>  
-<br><br>   <br>  <br><br> <br> <br><br>|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|
-|#$<br>%&<br><br> <br> <br><br>|||||||||||
-|<br>'()*$<br> <br> <br><br>|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|!"!!|
-|#& + <br>,-<br>,.-<br>  <br><br><br><br><br>|<br><br>|<br>|<br>|<br>|<br><br> <br>|<br>|<br>|<br><br> <br>|<br><br> <br>|<br><br> <br>|
-|<br> <br>#$<br>%&$ ($&$<br>#/0 1 <br><br><br><br><br><br>|!2!!!"!!<br>|!2!!!"!!|!2!!!"!!|!2!!!"!!|!2!!!"!!|!2!!!"!!|!2!!!"!!|!2!!!"!!|<br>!2!!!"!!|<br>!2!!!"!!|
-|<br> <br><br><br>   <br>�<br>4 <br><br><br><br><br>|<br> <br>||||<br>|||<br>|<br>|<br>|
-|<br> <br><br><br><br>, 35
+Capital vivo de las 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+operaciones avaoladas
+a otras entidades no
+dependientes
+RIESGO DEDUCIDO DE
+LOS AVALES(2) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+OPERACIONES DE
+CRÈDITO
+FORMALIZADAS Y NO 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+DISPUESTAS(3)
+A Corto plazo 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+A largo plazo 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+OPERACIONES DE
+CREDITO CON 20.000,001 20.000,001 20.000,00/ 20.000,00/ 20.000,00) 20.000,00) 20.000,00) 20.000,00/ 20.000,00 20.000,00
+ADMINISTRACIONES 7 ' 7 7 " 7 7 ' 7 ' " 7 " ' 7 ' " 7 " 7
+PÚBLICAS(4)
+Con la
+Administración General 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+del Estado
+Con la Comunidad 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Autónoma Li Li La Ll Li Li Ll Li Li Ll
+Con la Diputación
+provincial, Cabildo o
+Consejo Insular u otras 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+EELL
+Con otras
+Administraciones 20.000,00/ 20.000,00) 20.000,00I 20.000,00) 20.000,00I/ 20.000,00/ 20.000,00Í 20.000,00/ 20.000,00I 20.000,00
+Públicas
+OTRAS DEUDAS(5) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Vencimientos a efectos
+de la aplicación del
+régimen de autorización
+recogido en el artículo 79.781,68/) 79.781,68 79.781,68i 79.781,68 79.781,68i 79.781,68 52.866,67i 20.000,00  20.000,00I 20.000,00
+53 TRLRHL y DF 312
+LPGE 2013 (1)€(2)-Y
+(3)7(4)7(5)
+CONCEPTO 202312024 2025/ 2026/2027 2028/2029 2030 2031 2032
+Avales vivos al final del periodo (valor nominal) 0,00) 0,00) 0,001 0,00 0,00) 0,00) 0,00) 0,00) 0,00 0,00
+Riesgos potenciales que pueden afectar a la solvencia de la entidad local 0,00: 0,00) 0,00 0,00 0,00: 0,00 0,00 0,00 0,00) 0,00
+Derivados de sentencias judiciales consecuencia de recursos de tramitación 0,00/ 0,00) 0,00) 0,001 0,00) 0,00) 0,00) 0,00 0,00) 0,00
+Derivados de expedientes de aplazamiento o fraccionamiento de deudas con la 0,001 0,001 0,001 0,001 0,001 0,00. 0.001 0,00) 0,00. 0,00
+AEAT ' ' ' ' ' ' ' ' ' '
+Derivados de expedientes de aplazamiento o fraccionamiento de deudas con la 0,001 0,001 0,001 0,001 0,001 0,00. 0.001 0,00) 0,00. 0,00
+Seguridad Social 7 ú ú ú ' ' ' ú ú ú
+Otros 0,00) 0,00) 0,00l 0,00) 0,00) 0,00) 0,00) 0,00l 0,00) 0,00
 
-<br>6 <br>��37 <br>,743<br>   <br><br><br><br>|<br><br><br>|<br>|<br>|<br>|<br><br> <br>|<br>|<br>|<br><br> <br>|<br><br> <br>|<br><br> <br>|
-|�874<br>  <br><br><br>|||||||||||
-|�9 <br>�
-:;77<br><br><br><br><br><br>|<br>||||<br>|||<br>|<br>|<br>|
-|66<<<br>�<br><br><br><br><br>|||||||||||
-|<br>, 3<br>=>9<br>& A <br>BCDEFEBCGHIJBKBDGHI<br>LBMJJNMEDJDEOCLBM<br><br><br><br>|?@<br>!"!!|?@<br>!"!!|?@<br>!"!!|?@<br>!"!!|<br>?@<br>!"!!|?@<br>!"!!|?@<br>!"!!|?@<br>!"!!|<br>?@<br><br>!"!!|<br>?@<br><br>!"!!|
-|PQREFBCLBJSGHPETJDEOC<br>PBDHRELHBCBMJPGUDSMH<br>  <br><br><br>|[\2[]X"^]<br> <br>|[\2[]X"^]<br><br>|[\2[]X"^]<br>|[\2[]X"^]<br>|[\2[]X"^]<br>|[\2[]X"^]|A2]^^"^[|!2!!!"!!|<br>!2!!!"!!|<br>!2!!!"!!|
-|A+&VW'+XY<br>#!X+X Z Z<br>      <br><br><br>|<br><br>||||||||||
-|+ Z 1 Z A <br><br><br><br>|<br><br><br>||||||||||
-||_`<br> <br><br><br><br>|abcd_<br><br><br><br><br>|||!+ <br><br><br>|!1 !A|!^ !|[ !]|!\ !+!|!+X !+|
-|eJMBIeEeHIJMKECJMLBMN<br>EBIRHINHGBCDEJMBIfSB<br><br><br><br>|BPEHLH eJMH<br>NSBLBCJKBD<br><br><br>|PCHFECJM <br>GJPJMJIHMe<br><br><br>|BCDEJLBMJ<br><br><br>|BCGELJLMHD<br><br><br>|!"!!<br>JM<br>!!!<br><br>|!"!!<br>!"!<br>!!!<br>!!|!<br>!"!!<br>!"<br><br>!!!<br>!|!!<br>!"!!<br><br>!!<br>!!!<br>|!"!!<br>!"!!<br>!!!<br>!!!|!"!!<br>!"!!<br>!!!<br>!!!|
-|<br>8
-  
-: <br>   <br><br><br>|<br><br>7 <br>   <br><br>|7
-  <br>  <br><br>|7 <br>   <br><br>|34<br>   <br><br>|"<br><br> <br><br>|"<br>"<br> <br><br><br>|"<br><br><br><br>  <br>|"<br><br><br><br> <br>|"<br>"<br><br><br>|"<br>"<br><br><br>|
-|8
-  g
- 
-<br>,6,i<br><br><br><br>|<br><br><br>  -3<br><br><br>|h<br><br><br>|3
-  <br><br><br>|7  <br><br><br>|<br><br><br><br>|<br><br><br><br>|<br><br><br><br>|<br><br> <br><br>|<br><br><br>|<br><br><br>|
-|8
- � �g
- 
-<br>j.7 �j<br>k<br>lmnopqorstouvwustoxyqorstozu{|q<br>pxyq{|xyovroyquyouvo~uvqs<br>yv~sx|qouvovquvwus{|vq}yox|<br><br><br><br> � �-3<br>|t}~sx|yqvto<br>x|qoovroyquy<br>y{yoso}~stouv|��h<br>r|xstoq|xs{vq<br>ovqor|w|usx|q<br>orsos~}|x|sx|<br>6�|3
-�  <br>}votvo|qxrw|~qo<br>s~sorso|qsqx|<br>qovqoryto}~|w}<br>�h37|7 � <br>ryto~t}s{yt<br>sx|qouvorytos<br>ytouvropt}suyol<br>���|<br><br><br>xyqovroyquyou<br>ytoso~yvvuy<br>pn<br> ��7|<br><br><br> <br><br><br>vo|qsqx|sx|qo<br>~vtouvoppov<br>33
-|<br><br><br><br><br>  <br>sopq}|usuvtoy<br>qovt}vor}|{yo}<br>@�|<br><br> <br><br><br> <br>xsrvtowvo|qx<br>sq}yot|otvosq|<br><br><br><br>rwvovroyquyou<br>o|qt}~w{vq}suy|<br><br><br><br>vo{wrty<br>o}~stouvowqs|
+(1) En las deudas con las Administraciones Públicas únicamente se incluiràn los préstamos con el Fondo de Financiación a Entidades Locales, que incluye el Fondo de Impulso
+Económico, el Fondo de Ordenación y el Fondo en liquidación para la financiación de los Pagos a Proveedores de EELL, en este último tanto si se han instrumentado través de una
+operación de endeudamiento, como a través de la participación en los tributos del Estado (PTE).
+
+En este formulario los datos se envían automàticamente.
 
 <!-- pàgina 30 -->
 
-|�<br>�
-<br><br>|�
-����
-��<br> ��<br>���<br>
-<br>)(&,-&'.)&*)<br><br><br>|
-��<br><br><br>|���<br>�<br>!"#$�<br>%&'&(&)*+<br><br><br>|
-|---|---|---|---|
-|/0010<br>37<br>|�
-�
-2���34���56�2� <br>�8�9
-�25
-� �4�����2<br>�4� ����:
-��<br>;<=>?@ABCADCAE?>BF<br><br><br>|�<br> ��<br>2��<br>32
-<br>
-<br><br><br><br>|��
+hi 8 GOBERNO — HINETERIO
+LE) Es DE ESFARNAÀ DE HACIEMDA
+vi hg T FUNCIÓN PÚBLICA
 
-�<br>��46<br>�<br>�
-6<br>�<br>
-<br><br><br><br><br>|
-|3
-4<br><br><br><br><br>|<br>2
-�
-6G
-24<br>H20 3720 9
-I 4<br> <br><br><br><br><br>|<br>2<br><br>22
-<br><br>|<br> 2 <br>2
-<br>78<br>7
- <br>  <br>LM5|
-|||HJKI|4<br>|
-|OP(((<br>OP(((d<br><br><br><br><br><br><br>|QRSTUVWXYYVZ[S\[Z]X^]^_YVTXT`[W]USaX)<br>QRSTUVWXYYVZ[S\[Z]X^]^_YVTXT`[W]USaX'<br><br><br><br><br><br>|+-.&,,*b((<br>(b((|+-'&cccb((<br><br>(b((|
-|OP(((Z<br>OP(()<br><br><br><br><br><br><br>|QRSTUVWXYYVZ[S\[Z]X^]^_YVTXT`[W]USaX,<br>ghiQRSTUVWXYa]jS]\[Z]X^klm+'((e<br><br><br><br><br><br>|+'(&.).b((<br>(((|+'-&e)fb((<br><br>(((|
-|OP(('<br><br><br><br><br><br>|ghiQRSTUVXYa]S]\[Z]X^klm+'((f<br><br><br><br><br>|b<br>(((|b<br><br>(((|
-|OP(('d<br>OP((c<br><br><br><br><br><br><br>|Wj<br>ghn+iQRSTUVWXYa]jS]\[Z]o^klm\VVRVYZ]Z]XT\]TU]^UXT['((ep'((f<br>q^UVYVTVT<br><br><br><br><br><br><br>|b<br>,*&..'b((<br>,((|b<br><br>f*&c()b((<br><br>(((|
-|OP((cd<br><br><br><br><br><br><br>|r]sVYV^Z][T\VZ[td]X<br><br><br><br><br><br><br>|b<br>(((|b<br><br>(((|
-|OP().<br>OP((f<br><br><br><br><br><br><br>|ghn+iQRSTUVWXY_Y[\X\VVRVZSZ]o^\Va_[TUX<br>q^%VYT]X^VTYV[a]u[\[TWXY`SV^U[\Va[`XYWXY[Z]o^vXZ[ag'i<br><br><br><br><br><br><br>|b<br>,(&(((b((<br>(b((|b<br><br>(b((<br><br>(b((|
-|OP((-<br><br><br><br><br><br>|q^_YVTXTWXYwV^U[T\VQZZ]X^VTgWY]%[U]u[Z]X^VTi<br><br><br><br><br><br><br>|(((|(((|
-|OP((,<br><br><br><br><br><br>|r]%]\V^\XTpk[YU]Z]W[Z]X^V^dV^Vs]Z]XT<br><br><br><br><br><br><br>|b<br>(b((<br>|b<br><br>(b((<br><br>|
-|OP()c<br>OP()*<br><br><br><br><br><br>|q^_YVTXTXdUV^]\XT\VaWYVTSWSVTUX\Va[x^]X^mSYXWV[<br>yWVY[Z]X^VT\VWVYtSU[s]^[^Z]VY[gz{Qkzi<br><br><br><br><br><br><br>|(b((<br>(b((|(b((<br><br>(b((|
-|OP()e<br><br><br><br><br><br>|yWVY[Z]X^VT\VYV]^UV_YXpVRVZSZ]X^\V[%[aVT<br><br><br><br><br><br><br>|(b((<br>|(b((<br><br>|
-|OP()'<br>OP(),<br><br><br><br><br>|QWXYU[Z]X^VT\V`[W]U[a<br>QTS^Z]o^pZ[^ZVa[Z]X^\V\VS\[T<br><br><br><br><br><br>|(b((<br>(b((|(b((<br><br>(b((|
-|OP()-<br><br><br><br><br><br>|O[TUXTYV[a]u[\XTV^VaVRVYZ]Z]XWV^\]V^UVT\V[Wa]Z[Y[WYVTSWSVTUXgZSV^U[-),TV_|^<br>yY\V^}Q`n),c-n'()ei<br><br><br><br><br>|(b((|(b((|
-|OP((e<br>OP((e[<br><br><br><br><br><br>|Q\jS]T]Z]X^VTZX^W[_X[Wa[u[\X<br>QYYV^\[t]V^UXs]^[^Z]VYX<br><br><br><br><br>|(b((<br>(b((|(b((<br><br>(b((|
-|OP((ed<br><br><br><br><br>|`X^UY[UXT\V[TXZ][Z]X^WSda]ZXWY]%[\[gQkkTi<br><br><br><br><br>|(b((|(b((|
-|OP()(<br><br><br><br><br>|q^%VYT]X^VTYV[a]u[\[TWXYa[ZXYWXY[Z]o^aXZ[aWXYZSV^U[\VXUY[Q\t]^]TUY[Z]X^kSda]Z[<br>g,i<br><br><br><br><br>|(b((<br>|(b((<br>|
-|OP()f<br><br><br><br><br>|kYVTU[tXT<br><br><br><br><br><br>|(b((<br>|(b((<br>|
-|OP('(<br><br><br><br>|rV%XaSZ]X^VT\V]^_YVTXTWV^\]V^UVT\V[Wa]Z[Y[WYVTSWSVTUX<br><br><br><br><br>|(b((<br>|(b((<br>|
-|OP(')<br><br><br><br><br>|`X^TXa]\[Z]o^\VUY[^TsVYV^Z][T`X^XUY[TQ\t]^]TUY[Z]X^VTk|da]Z[T<br><br><br><br><br><br>|(b((<br><br><br><br>|(b((<br><br><br>|
-|OPff<br>lXU[a<br><br><br><br><br>|yUYXTg)i<br>lXU[a\V[RSTUVT[kYVTSWSVTUX\Va[m^U]\[\<br><br><br><br><br>|(b((<br>)&*(,b((<br><br><br><br>|(b((<br><br>,(&))cb((<br>|
-|qtWXYUV\Va[<br>WYVTSWSVTU[Y]<br><br><br>|RSTUV~Z[^U]\[\ZX^T]_^Xghi]^ZYVtV^U[VaT[a\XWYVTSWSVTU[Y]Xg]^ZYVtV^U[a[Z[W[Z]\[\<br>Xg\]Tt]^SpVa[Z[W[Z]\[\\Vs]^[^Z][Z]X^i&<br><br><br>|\Vs]^[^Z][Z]X^ig<br><br><br>|+i\]Tt]^SpVVaT[a\X|
-|g)iNz]NTVN]^ZaS<br>g'iNQRSTUVNWXY<br>g,iNQRSTUVNWXY|pVNVTUVN[RSTUVbNV^NydTVY%[Z]X^VTbNTVN[Y[NS^[NdYV%VNVWa]Z[Z]X^N\VaNZX^UV^]\XN\VNVTUVN[RS<br>N]^%VYT]X^VTNYV[a]u[\[TNWXYNS^[NV^U]\[\N^XN]^UV_Y[\[NV^Na[N`XYWXY[Z]X^NvXZ[aNW[Y[Na[NV^U]\[\<br>N]^%VYT]X^VTNYV[a]u[\[TNWXYNa[NV^U]\[\NW[Y[NS^[NV^U]\[\N^XNWVYUV^VZ]V^UVN[Na[N`XYWXY[Z]X^NvX|TUV&N<br>NaXZ[a&N<br>Z[a&||
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad
+
+Local:
+
+09-08-067-AA-000) (Centelles
+
+l
+
+10.34.251.71
+
+(13620) —v.2.0.17-
+
+calculada conforme a las normas del Sistema Europeo de Cuentas.
+
+F1.1.B1 Ajustes contemplados en el Informe de Evaluación para relacionar el saldo resultante de
+Ingresos y Gastos previsto a final de ejercicio con la capacidad o necesidad de financiación
+
+Importes en euros.
+
+Estimación
+Importe de los
+Ajuste ajustes
+is Concepto: Estimación del Resultado operaciones no financieras del ejercicio aplicado al a aplicar a :
+Identificador (Cap 1 a 7 de Ingresos - Cap 1 87 de Gastos) a final del cjercicio presupuestario de iaraaca V Observaciones
+
+inicial gastos a
+
+2022 (Y/-) final del
+
+ejercicio.
+GR000 Ajuste por recaudacion ingresos Capitulo 1 -45.337,00 -42.666,00
+GR000b Ajuste por recaudacion ingresos Capitulo 2 0,00 0,00
+GR000c Ajuste por recaudacion ingresos Capitulo 3 -20.515,00 -24.819,00
+GR001 (4)Ajuste por liquidacion PTE - 2008 0,00 0,00
+GR002 (4)Ajuste por liquidacion PTE - 2009 0,00 0,00
+GR002b (4/-) Ajuste por liquidación PTE de ejercicios distintos a 2008 y 2009 37.552,00 97.601,00
+GR006 Intereses 3,00 0,00
+GR006b Diferencias de cambio 0,00 0,00
+GR015 (4/-) Ajuste por grado de ejecución del gasto 30.000,00 0,00
+GR009 Inversiones realizadas por Cuenta de la Corporación Local (2) 0,00 0,00
+GR004 Ingresos por Ventas de Acciones (privatizaciones) 0,00 0,00
+GR003 Dividendos y Participacion en beneficios 0,00 0,00
+GR016 Ingresos obtenidos del presupuesto de la Union Europea 0,00 0,00
+GR017 Operaciones de permuta financiera (SVVAPS) 0,00 0,00
+GR018 Operaciones de reintegro y ejecucion de avales 0,00 0,00
+GR012 Aportaciones de Capital 0,00 0,00
+GR013 Asunción y cancelacion de deudas 0,00 0,00
+
+Gastos realizados en el ejercicio pendientes de aplicar a presupuesto (cuenta 413 según
+
+GR014 Orden HAC/1364/2018) 7 P P presep 3 0,00 0,00
+GR008 Adquisiciones con pago aplazado 0,00 0,00
+GR008a Arrendamiento financiero 0,00 0,00
+GR008b Contratos de asociacion publico privada (APPS) 0,00 0,00
+GR010 Cd realizadas por la corporación local por cuenta de otra Administracion Publica 0,00 0,00
+GR019 Prestamos 0,00 0,00
+GR020 Devoluciones de ingresos pendientes de aplicar a presupuesto 0,00 0,00
+GR021 Consolidación de transferencias Con otras Administraciones Públicas 0,00 0,00
+GR99 Otros (1) 0,00 0,00
+Total Total de ajustes a Presupuesto de la Entidad 1./03,00 30.116,00
+
+Importe del ajuste : cantidad con signo (4) incrementa el saldo presupuestario (incrementa la capacidad de financiacion) (-) disminuye el saldo
+presupuestario (disminuye la capacidad de financiacion).
+
+(1) Si se incluye este ajuste, en "Observaciones", se hara una breve explicacion del contenido de este ajuste.
+(2) Ajuste por inversiones realizadas por una entidad no integrada en la Corporacion Local para la entidad local.
+(3) Ajuste por inversiones realizadas por la entidad para una entidad no perteneciente a la Corporacion Local.
+
+VOLVER
 
 <!-- pàgina 31 -->
 
-|��
-����
-�<br>�
-��<br>���<br>
-<br>|�
-� <br>|��<br><br>|�<br><br>!"#$�<br>%&'&(&)*+|
-|---|---|---|---|
-|)(&,-&'.)&*)<br>/�0�12�3��3<br>789:;<=>?=@?=A;:>B<br>C<br><br><br><br><br><br>|4���5��6<br><br><br>|
-<br>�
-4||
-|3
-<br> <br>�D<br>2<br><br><br><br><br><br><br>|C<br>�D<br>E3
-<br>|<br>C4<br>|FGH|
-|JKLMNOPQRSMTUVKPQR)M*NOWMRVQRX)Y<br>Z&[-)&.Z'\)]<br>^_`JabJcMPSKPQOLTPOQRdQeUdMdSUOfQRROWgdOPJbc<br>',&('[\[.<br><br><br><br><br><br><br>|Z&[-)&.Z'\)]<br>(\((<br><br>',&('[\[.<br>(\((|]&]Z,&'']\).<br>(\((||
-|X+YbdMhOdMSUidNOVOffOdQRjNOLkRUd%OfRUQdORfOMPOR<br>(\((<br><br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|Xlm+Ynd%OfRUQdORfOMPUoMNMRTQfSKOdVMNOPMcQfTQfMSUid<br>pQSMPX.Y<br>(\((<br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|Xlm+YbhOSKSUidNO^%MPOR<br>(\((<br>XlY^TQfVMSUQdORNOSMTUVMP<br>(\((<br><br><br><br><br><br>|(\((<br>(\((<br><br>(\((<br>(\((|(\((<br>(\((||
-|Xlm+Y^RKdSUidjSMdSOPMSUidNONOKNMR<br>(\((<br>lm+qVPUNPUUNUVN<br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|XYMRQRfOMoMQROdOOhOfSSQTOdOdORO<br>MPUSMfMPfORKKORVQXSKOdVM-),ROgdrfNOd<br>',('[[.<br><br><br><br><br><br>|',('[[.<br>(((|(((||
-|TTTW<br>s^cm),[-m'()]Y<br>&\<br><br><br><br><br><br><br><br>|&\<br>\|\||
-|Xlm+YtMWQRMRQSUQRTfU%MNQRfOMPUoMNQROdOPLMfSQNO<br>PMR^RQSUMSUQdORTguPUSQTfU%MNMR<br>(\((<br><br><br><br><br><br><br><br><br>|(\((<br>(\((<br><br><br>|(\((<br>||
-|Xlm+Y^NvKURUSUQdORSQdTMWQMTPMoMNQ<br>(\((<br><br><br><br><br><br><br><br>|(\((<br>(\((<br><br><br>|(\(<br>||
-|Xlm+Y^ffOdNMLUOdVQeUdMdSUOfQ<br>(\((<br><br><br><br><br><br><br><br>|(\((<br>(\((<br><br><br>|(\((<br>||
-|XlYtfwRVMLQR<br>(\((<br>X+YxOSMdURLQOyVfMQfNUdMfUQNOTMWQTfQ%OONQfOR'()'<br>(\((<br><br><br><br><br><br>|(\((<br>(\((<br><br>(\((<br>(\((|(\((<br>(\((||
-|X+Ynd%OfRUQdORfOMPUoMNMRTQfPMcQfTQfMSUidPQSMPTQf<br>SKOdVMNOQVfM^NLUdURVfMSUidtguPUSMX[Y<br>(\((<br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|Xlm+Y^hKRVOTQfWfMNQNOOhOSKSUidNOPWMRVQ<br>(\((<br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|Xlm+YrVfQRXbRTOSUeUSMfYX-Y<br>(\((<br><br><br><br><br><br>|(\((<br>(\((|(\((||
-|bLTPOQRdQeUdMdSUOfQRVOfLUdQRJbcOySOTVQUdVOfORORNOPM<br>NOKNM<br>Z&[[-&[)]\],<br><br><br><br><br><br><br>|Z&[[-&[)]\],<br>(\((|]&]Z,&'']\).||
-|X+YtMWQRTQfVfMdReOfOdSUMRXjQVfMRQTOfMSUQdORUdVOfdMRYM<br>QVfMROdVUNMNORvKOUdVOWfMdPMcQfTQfMSUQdpQSMPX'Y<br>(\((<br><br><br><br><br><br><br>|(\((<br>(\((|+--&]-)\.Z||
-|Xlm+YqMRVQeUdMdSUMNQSQdeQdNQReUdMPURVMRTfQSONOdVORNOPM<br>`dUidbKfQTOMQNOQVfMR^NLUdURVfMSUQdORTguPUSMR<br>+[)*&[.]\*Z<br><br><br><br><br><br><br>|+[)*&[.]\*Z<br>(\((<br><br><br>|+)&(]Z&-Z,\*)<br>||
-|`dUidbKfQTOM<br>(\((<br><br><br><br><br><br><br>|(\((<br>(\((<br><br><br>|(\((<br>||
-|bRVMNQ<br>+),&-.,\.'<br>cQLKdUNMN^KVQdQLM<br>+'Z-&[-)\.*<br><br><br><br>|+),&-.,\.'<br>(\((<br><br>+'Z-&[-)\.*<br>(\((|(\((<br>+[-'&,.,\')||
-|zUTKVMSUQdOR<br>+',*&Z)]\-]<br>rVfMR^NLUdURVfMSUQdORtKuPUSMR<br>+*)&[-.\''<br><br>|+',*&Z)]\-]<br>(\((<br><br>+*)&[-.\''<br>(\((|+--*&)-(\.(<br>(\((||
-|X+YafMdReOfOdSUMRTQfeQdNQRNOPQRRURVOLMRNOeUdMdSUMSUQd<br>X,Y<br>(\((<br><br>|(\((<br>(\((|(\((||
-|aQVMPNOqMRVQSQLTKVMuPONOPOhOfSUSUQ<br>Z&(-[&Z[(\(-<br><br>|Z&(-[&Z[(\(-<br>(\((<br>|*&*.]&]Z'\].<br>||
-|Xlm+YndSfOLOdVQRmNURLUdKSUQdORNOfOSMKNMSUidTQfSMLuUQRdQfLMVU%QR<br>{|{{<br><br><br><br><br><br><br><br><br><br>|{|{<br><br><br><br><br>|{<br><br>||
-|}
+hi E GOBERNO HINETERIÓ
+Et DE ESPANA DE HACIERDA
+T FUNCIÓN PÚBLICA
 
-~3
-<br><br><br><br><br><br><br><br><br>|43G<br><br><br><br>|HD<br>||
-|12<br>0H34<br>G
-H<br>13
-<br>1~<br><br>13<br>1~<br>|<br><br><br>C<br>G|34<br>4<br>F|GH|
-|<br><br><br>E3
-<br><br><br>C<br>|4<br><br> <br>|||
-|X+YIzURLUdKSUidIWMRVQISQLTKVMuPOITQfIUd%OfRUQdORIeUdMdSUOfMLOdV|OIRQRVOdUuPOR<br>{|{{|||
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-067-AA-000) (Centelles
+
+l
+
+10.34.251.71
+
+Anexo B2: Informacion para la aplicación de la regla del Gasto
+
+Importes en euros.
+
+(13620) — v.2.0.17-
+
+Liquidacion Liquidacion J Presupuesto Estimación
+Concepto Ejercicio 2021 Liquid ,resup Liquidación Observaciones
+: Ejercicio 2021/ inicial 2022
+firmada 2022
+Suma de los capitulos 1 a 7 de gastos (1) 9.641.592,18. —9.641.592,18 0,00 8.893.228,15
+AJUSTES Calculo empleos no financieros según el SEC 23.026,65 23.026,65 0,00 0,00
+(-) Enajenación de terrenos y demàs inversiones reales 0,00 0,00 0,00 0,00
+(Y/-) Inversiones realizadas por cuenta de la Corporación 0,00 0,00 0,00 0,00
+
+Local (5)
+
+(£/-) Ejecución de Avales 0,00 0,00 0,00 0,00
+(Y) Aportaciones de capital 0,00 0,00 0,00 0,00
+(4/-) Asunción y cancelación de deudas 0,00 0,00 0,00 0,00
+(Y/-) Gastos realizados en el ejercicio pendientes de
+
+aplicar al presupuesto (cuenta 413 según Orden 23.026,65 23.026,65 0,00 0,00
+
+HAC/1364/2018)
+
+(4) Pagos a socios privados realizados en el marco de 0,00 0,00 0,00 0,00
+las Asociaciones público privadas
+(Y/-) Adquisiciones con pago aplazado 0,00 0,00 0,00 0,00
+(Y/-) Arrendamiento financiero 0,00 0,00 0,00 0,00
+(4) Préstamos 0,00 0,00 0,00 0,00
+(-) Mecanismo extraordinario de pago proveedores 2012 0,00 0,00 0,00 0,00
+(-) Inversiones realizadas por la Corporación local por
+cuenta de otra Administración Pública (6) 0,00 0,00 0,00 0,00
+(4/-) Ajuste por grado de ejecución del gasto 0,00 0,00 0,00 0,00
+(4/-) Otros (Especificar) (4) 0,00 0,00 0,00 0,00
+de mpleos no financieros terminos SEC excepto intereses de la 9.664.618,83 —9.664.618,83 0,00 8.893.228,15
+(-) Pagos por transferencias (y otras operaciones internas) a .
+otras entidades que integran la Corporacion Local (2) 0,00 0,00 0,00 44.841,59
+(Y/-) Gasto financiado con fondos finalistas procedentes de la - - -
+
+Unión Europea o de otras Administraciones públicas 917.658,/9 917.658,/9 0,00 1.089.493,71
+Unión Europea 0,00 0,00 0,00 0,00
+Estado -13.453,52 -13.453,52 0,00 0,00
+Comunidad Autonoma -294.641,57 -294.641,57 0,00 -642.353,21
+Diputaciones -237.918,48 -237.918,48 0,00 -447.140,50
+Otras Administraciones Publicas -71.645,22 -71.645,22 0,00 0,00
+
+es Transferencias por fondos de los sistemas de financiacion 0,00 0,00 0,00 0,00
+
+Total de Gasto computable del ejercicio 9.046.960,04. —9.046.960,04 0,00 7.758.892,85
+I(4/-) Incrementos / disminuciones de recaudación por cambios normativosi 0, 00 (0,00 I
+
+Detalle de aumentos / disminuciones permanentes de recaudación por cambios normativos (art 12.4)
+
+Breve descripción Importe
+
+Id fila del cambio normativo
+
+Incr(-Y)/dismin(-) en
+Presupuesto inicial 2022
+
+Importe
+Incr(-Y)/dismin(-) en
+Liquidación 2022
+
+Normaf(s) que
+
+cambian
+
+Aplicación
+económica
+
+Observaciones
+
+IQ Disminución gasto computable por inversiones financieramente sostenibles 0,00
 
 <!-- pàgina 32 -->
 
-! * � <mark>� � � � � � � � �</mark> � <mark>� �</mark> %  <mark>� �</mark> %  <mark>� �</mark> # <mark>�</mark> &
- <mark>�</mark> ' <mark>�</mark> &
- <mark>�</mark> ' <mark>�</mark> � <mark>� � �</mark> $  <mark>� � � �</mark> ( <mark>� � � �</mark> ( <mark>� �</mark> " <mark>� � � � � � � �</mark> ) <mark>� � � �</mark> ) <mark>� � �</mark> +,- <mark>.</mark> /01 <mark>.</mark> 23456718 <mark>.</mark> 9 <mark>.</mark> /0 <mark>.</mark> :3;68; <mark>.</mark> <5=3=250>8; <mark>.</mark> 7=523?0=60 <mark>.</mark> ;0 <mark>.</mark> 3:>0:3>3= <mark>.</mark> 18; <mark>.</mark> :3;68; <mark>.</mark> /0 <mark>.</mark> 0?5;5@=A <mark>.</mark> <8>?315B325@=A <mark>.</mark> ?8/5<52325@= <mark>.</mark> C <mark>.</mark> 23=201325@= <mark>.</mark> /0 <mark>.</mark> 4>D;63?8;A <mark>.</mark> /07/3;A 86>3; <mark>.</mark> 840>3258=0; <mark>.</mark> <5=3=250>3;A <mark>.</mark> 86>8; <mark>.</mark> :3;68; <mark>.</mark> <5=3=250>8;A <mark>.</mark> 3;E <mark>.</mark> 28?8 <mark>.</mark> 18; <mark>.</mark> :3;68; <mark>.</mark> 48> <mark>.</mark> 0F02725@= <mark>.</mark> /0 <mark>.</mark> 3G310;H <mark>.</mark> ;7I28=20468; <mark>.</mark> +9J,K9,,K9L,K99,K9MNK9MO- <mark>.</mark> +L- <mark>.</mark> 3F7;60 <mark>.</mark> 3 <mark>.</mark> 0<0268; <mark>.</mark> /0 <mark>.</mark> 28=;815/3258=A <mark>.</mark> P3C <mark>.</mark> Q70 <mark>.</mark> /0;28=63>18 <mark>.</mark> 0= <mark>.</mark> 13 <mark>.</mark> 0=65/3/ <mark>.</mark> 43:3/8>3H <mark>.</mark> +9-.;818.341523I10.3.6>3=;<0>0=253;./01.;5;60?3./0.<5=3=253258=.Q70.>0315B3=./54763258=0;.<8>310;./01.435;.G3;28.3.13.28?7=5/3/.3768=8?3A.C.13;.Q70.>0315B3= 18;.23I51/8;.5=;713>0;.3.18;.3C7=63?50=68;.23=3>58;H. +R-.;5.;0.5=217C0.0;60.3F7;60.0=.S8I;0>G3258=0;S.;0.P3>3.7=3./0;2>54258=./01.3F7;60H. +M-.3F7;60.48>.5=G0>;58=0;.>0315B3/3;.3.6>3G0;./0.7=3.0=28?50=/3A.48>.7=3.0=65/3/.=8.5=60:>3/3.0=.13.28>48>325@=.18231A.43>3.13.28>48>325@=.18231H. +T-.3F7;60.48>.5=G0>;58=0;.>0315B3/3;.3.6>3G0;./0.7=3.0=28?50=/3.48>.13.28>48>325@=.18231A.27C8./0;65=363>58.0;.7=3.0=65/3/.=8.40>60=0250=60.3.13 28>48>325@=.18231H. +N-.U0I0>V=./063113>;0.13;.5=G0>;58=0;.<5=3=250>3?0=60.;8;60=5I10;.Q70.;0.3F7;60=.3.18./5;470;68.0=.13.UW.;0X63./0.13.YZ.L[LJ,L.5=6>8/725/3.48>.13.YZ O[LJ,9./0.28=6>81./0.13./07/3.28?0>2531A./063113=/8.7=3./0;2>5425@=./0.13;.?5;?3;A.;7.34152325@=.028=@?523A.01.:>748./0.4>8:>3?3.C.13;.8I15:3258=0; >028=825/3;.=063;A./5;65=:750=/8.13;.Q70.P3=.;5/8.<5=3=253/3;.28=.23>:8.31.;740>VG56./01.LJLJ.C./01.LJL,H. +\-.C.+O-.W1.=8.;0>./0.34152325@=.01.343>63/8.M./0.13./5;48;525@=.3/5258=31./025?8;0X63./01.]UY.L[LJJRA./0.M./0.?3>B8A.=8.;0.48/>V=.>028=820>.8I15:3258=0; 0=.:3;68;./0.5=G0>;5@=.<5=3=250>3?0=60.;8;60=5I10;.0=.01.LJLL.28=.23>:8.31.;740>VG56./01.LJLJ.C.LJL,H
+Detalle de disminución gasto computable por inversiones financieramente sostenibles (DA6 LO 9/2013)
+
+Estimación de Estimación de
+Obligaciones Obligaciones
+Laia i in Fi i i lA Grupo de Reconocidas Netas Reconocidas Netas
+Id / Descripción inversión financieramente J Aplicación : deies : leLeiai :
+: h —-n Programa al final del ejercicio al final del ejercicio Observaciones
+fila sostenible (7) económica : h : h
+de gasto financiadas con cargo financiadas con cargo
+al superàvit de 2020 al superàvit de 2021
+(8) (9)
+
+(1) del capitulo 3 de gastos financieros unicamente se agregaran los gastos de emisión, formalización, modificación y cancelación de préstamos, deudas,
+otras operaciones financieras, otros gastos financieros, así como los gastos por ejecución de avales. subconceptos (301-311-321-331-357-359)
+
+(2) ajuste a efectos de consolidacion, hay que descontarlo en la entidad pagadora.
+
+(3) solo aplicable a transferencias del sistema de financiacion que realizan diputaciones forales del pais vasco a la comunidad autonoma, y las que realizan
+los cabildos insulares a los ayuntamientos canarios.
+
+(4) si se incluye este ajuste en "observaciones" se hara una descripcion del ajuste.
+
+(5) ajuste por inversiones realizadas a traves de una encomienda, por una entidad no integrada en la corporación local, para la corporación local.
+
+(6) ajuste por inversiones realizadas a traves de una encomienda por la corporación local, cuyo destinatario es una entidad no perteneciente a la
+corporación local.
+
+(7) Deberàn detallarse las inversiones financieramente sostenibles que se ajusten a lo dispuesto en la DA sexta de la LO 2/2012 introducida por la LO
+9/2013 de control de la deuda comercial, detallando una descripción de las mismas, su aplicación económica, el grupo de programa y las obligaciones
+reconocidas netas, distinguiendo las que han sido financiadas con cargo al superàvit del 2020 y del 2021.
+
+(8) y (9) Al no ser de aplicación el apartado 5 de la disposición adicional decimosexta del RDL 2/2004, de 5 de marzo, no se podràn reconocer obligaciones
+en gastos de inversión financieramente sostenibles en el 2022 con cargo al superàvit del 2020 y 2021.
 
 <!-- pàgina 33 -->
 
-|��
-����
-�<br>  <br><br>|�
-����<br>|�<br><br><br>|
-|---|---|---|
-|�
-<br><br>
-<br>||!"#$ %&'&(&)*+<br>|
-|)(&,-&'.)&*)<br>/�01232/�4�5�564�/7282�/157�9�/:7<br>=>?@ABCDECFECGA@DH<br><br><br><br>|15�/�428�54�;:<br>|515<|
-||1IJKLMNKOPQRSQNOPONKTMR<br>PQUMR|2PUQSQRQR<br>TQVQPLMTOR|
-|1<br><br><br><br><br><br>|33WX|X3|
-|)&Z[\]^]_]_`]`]a`bcdefghbihj[h]c\j_,((k,'(l<br><br><br><br><br><br>|(m((|(m((|
-|'&Z[\]^]_]_`]c^n_\boj_kj\^b_jc]^bhgj[]_pg[b[hg]^b_ihj[h]c\j_,)(k,,(l<br><br><br><br><br><br>|'&'(qm)(|'&'(qm)(|
-|,&Z[\]^]_]_`]`]cr_g\j_mpgb[sb_ihj[h]c\j_,-(k,-)l<br><br><br><br><br><br>|(m((|(m((|
-|-&t\^j_g[\]^]_]_ihj[h]c\j_,.'m,.*m,.ql<br><br><br><br><br><br>|(m((|(m((|
-|-b&t\^j_g[\]^]_]_ihj[h]c\j_,.'m,.ql<br><br><br><br><br>|(m((|(m((|
-|-e&uv]hahgr[`]b%bf]_ihj[h]c\j,.*l<br><br><br><br>|(m((|(m((|
-|.&tc]^bhgj[]_`]g[\]^hboegjpg[b[hg]^jihj[h]c\j,.,l<br><br><br><br>|(m((<br>|(m((<br>|
-|w&xb_\j_`]pj^obfgsbhgr[m]og_gr[moj`gpghbhgr[khb[h]fbhgr[ihj[h]c\j_,()m,))m,')m<br>,,)l<br><br><br><br>|(m((<br><br>||
-|*&ygp]^][hgb_`]hboegjihj[h]c\j_,''k,,'l<br><br><br><br>|(m((<br><br><br>||
-|q&t\^j_zb_\j_pg[b[hg]^j_ihj[h]c\j_,({m,){m,'{m,,{k,.{l<br><br><br><br>|).&{'qm)(<br><br><br>||
-||F}~@}G>F~}~@FCDAC@F@~DFCB~DDCAC@CC}>?@ABCGCGACCF}~@}G>F~==|<br>F~@DH<br><br><br><br><br> <br>||=|F}GCF@CF~~~<br><br><br><br> <br>|?~AB~@}@D@FC?B@D<br><br><br><br> <br>|
-||F}~@}G>F~C=FBCACDCDCCF~@DDC@FDF~A?~A~}@D~?~AB~@D~C}>?@ABCGCGACCF}~<br>CA@DFBCACDCDCCF~@DF@CF@D>CF@D}@DFBCACDCD~FB?~@DFBCACDCD@FB~}~@D<br>CCF@~}CCA@DGCFBCH|}ACDB@C~?~AB~@D~F@DC@FDF~AH<br><br> <br>|@}G>F~==||=|<br>CFC}CCA@GC@AAC?@FCF?@A~?}~<br><br> <br>|>D}@DFBCACDCD<br>FC}?AF?@C<br><br> <br>|
-||FE}~E?A>CA~E@}G>F~E@}~@FCDEAC@F@~DE}@DE~DB@DE?@AEFBCACDCDEDCE@FDF~AFECFE}~DE~D}}~DEF<br>GCE?GC~FE~ADCECFE}~DECACFBCDE@?CA~@FCDEF~FCA~DEEGCEDCAFE@FDF~@DE FBCA~>CFBCECFE}~E~<br>BCFCAE}G~AECFE}~DE@?CA~@FCDECECG~EC}EC¢BCA@AE~E}~A@E?}~@EECEA£B@DEC}EC¢BCA@AE}~DEG~}CDECC|>CA@DEC}EE~}EEDFEF}GAE}@DE~DB@DECE@A><br>D}}~EF>CA@E¡EFEB~>?@@E}~DECACF~DEC<br>AFEACDBA~ADCE FBCA~>CFBCECFE}~E~D}}~EF>|~}~FECECG~D<br>~>@EGCE?GC~F<br>CA@E¤H|
+GOBIERNO MINETERIÓ
+ç DE ESPARIÀ DE HACIERDA
+vi T FUNCIÓN PÚBLICA
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local: /09-08-067-AA-000) (Centelles l 18620): v2047-
+
+10.34.251.71
+
+ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)
+
+Importes en euros.
+
+OBLIGACIONES RECONOCIDAS INTERESES
+NETAS DEVENGADOS
+
+TOTAL 18.136,20 2.208,10
+
+1. Intereses de deuda pública (conceptos 300 y 320) 0,00 0,00
+
+2. Intereses de préstamos y otras operaciones financieras (conceptos 310 y 330) 2.208,10 2.208,10
+
+3. Intereses de depósitos, fianzas (conceptos 340 y 341) 0,00 0,00
+
+4. Otros intereses (conceptos 352, 357, 358) 0,00 0,00
+
+4a. Otros intereses (conceptos 352, 358) 0,00 0,00
+
+4b. Ejecución de avales (concepto 357) 0,00 0,00
+
+5.Operaciones de intercambio financiero (concepto 353) 0,00 0,00
+sas de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321, 0,00
+7. Diferencias de cambio (conceptos 322 y 332) 0,00
+8. Otros gastos financieros (conceptos 309, 319, 329, 339 y 359) 15.928,10
+
+En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos
+indicados.
+
+En la columna de Intereses devengados se consignarà para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS més los "intereses
+diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de
+devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignarà.
+
+En la primera columna (obligaciones reconocidas) los gastos por intereses se consignaràn en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas
+que puedan darse en las diferentes operaciones financieras y que seràn consignados íntegramente en la casilla número 6, ni tampoco las diferencias de cambio que puedan
+tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberàn registrarse íntegramente en la casilla número 7.
 
 <!-- pàgina 34 -->
 
-%&'&(&)*+ )(&,-&'.)&*) � <u><mark>� � � �</mark></u> �
- <u><mark>� � ���</mark></u> � <u><mark>�</mark></u> �
- <u><mark>� � ��� �</mark></u> !"#$ <u><mark>�</mark></u> �JKLMNMNO SKUKRVWSOQ ,&f*fjf' ,&f*fjf' (j(( (j(( /�01 <u><mark>�</mark></u> 234 <u><mark>�</mark></u> 2/�5�6�6 <u><mark>�</mark></u> 7 <u><mark>�</mark></u> 5�/8292�/16>?@ABACDEFCGHID <u><mark>�</mark></u> 8�:�/;816 <u><mark>�</mark></u> <2/;5�616= <u><mark>�</mark></u> (j(( (j(( (j(( (j(( 1 rs rs 8KLKMPOQ� 2RTKLKQKQ� LKMOROMNSOQ�RKTOQ )&XYZ[\]\^\^X_\X_\`a]bXcdaZd\e[aX,f,+dg\Z[bX*hfi '&XYZ[\]\^\^X_\X[k[gla^XmX%bla]\^Xcb][kdglaX.(+dg\Z[bX*h)i ,&XYZ[\]\^\^X_\XbZ[ndnea^XmXe]o^[b`a^XdaZd\_n_a^Xcb][kdglaX.)+dg\Z[b^X*h'p*h,i -&XYZ[\]\^\^X_\X_\eq^n[a^Xcb][kdglaX.'+dg\Z[bX*hfi t?FuBFvIuGw?BFxyzy{|}~�zy{}}{}~�y}~FDCFHCvICFCuF@wIHCFGCF@GHCFC?FuBFvIuGw?BFttFtFtF@?vuGC?AIFC?FvBABFBBHBAIFuIDFvI?vCIDFI BHvGuIDF@?A@vBAID t?FuBFvIuGw?BFACFyzy~y~�yy}~FDCFvI?D@?BHFCuFDBuAIFACFuBDFvGC?BDFACF@?HCDIDFvIHHCDI?A@C?CDFt?FCuFvBDIFACF@?CHCDCDFACFACwIHBFCF@?CHCDCDFACFACID@IDFCu @wIHCFBFvI?D@?BHFDCHFuBFBHCFACuFDBuAIFACFuBFvGC?BFFGCFvIHHCDI?ABFBFvBABFG?IFACFCDIDF@?HCDID
+a DEPANA — DEHACIENDA
+I Y FUNCIÓN PÚBLICA
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local: /09-08-067-AA-000) (Centelles (18620). v20a7-
+
+10.34.251.71
+
+ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)
+
+Unidades: euros
+
+EJERCICIO DERECHOS INTERESES
+RECONOCIDOS NETOS DEVENGADOS
+1. Intereses de demora (concepto 393-cuenta 769) 3.979,92 3.979,92
+2. Intereses de títulos y valores (artículo 50-cuenta 761) 0,00 0,00
+3. Intereses de anticipos y préstamos concedidos (artículo 51-cuentas 762/763) 0,00 0,00
+4. Intereses de depósitos (artículo 52-cuenta 769) 0,00 0,00
+TOTAL 3.979,92 3.979,92
+
+En la columna Derechos reconocidos netos se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o
+artículos indicados.
+
+En la columna de Intereses devengados se consignarà el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el
+importe a consignar serà la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos.
 
 <!-- pàgina 35 -->
 
-|�<br>�
-<br>/�01�2<br>5=<br><br>|<br>��<br><br>34�5�<br>2/27;<br><br><br>|�<br><br>��5��6<br>21/�7�<<br>6BCDEC<br><br><br><br><br>|<br> <br>7<br>>3<br>|�<br>���<br> <br>17�82<br>27� <br>|���
-<br><br>
-<br>)(&,<br>//2517<br>?6717�1|��<br>-&'.)&*)<br> �1/�81/517�<br>/�82//22<br><br><br><br><br>|
-<br>5���9/2<br>:/�8�<br>2FGHICE<br>2FGHICEC�HIN<br>9��E�KI<br><br><br>|����<br>:/��9;1<br>5@�;A<br>C<br>LVLKEC�KI�MB<br>EDHBC<br>|<br>�<br> <br><��1<br>�<br><br>|�<br><br>!"#$�<br>%&'&(&)*+<br>�5��1;7<br> �A
-<br><br>|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||6BCDECH<br><br><br><br><br>|BM|PBKEC||9�S<br> <br><br><br><br><br>|KTLFLCD<br><br><br><br>|HBNLEFIC<br>|<br><br><br>|<br><br><br>|
-|JKLGEKIM<br>GBCDE?4@|5ICNHLONLJF<br>KIMGBCDE<br> <br><br><br><br>|||IXLNLIFDI|OMLNBNLJF<br><HICQOQICDBHLB<br><br>|KTLFLCDHBNLJF<br>OUVMLNBWQI<br><br><br><br><br>|<UVMLN<br><br><br><br>|BC?@<br>|OML<br>OHICQO<br> <br><br><br><br>|BNLJF<br>QICDBHLB<br> <br><br><br><br>|
-||?@<br><br><br><br><br>|6BCDEKIM<br><br><br><br><br><br>||<br>KI|?R@<br>|XLFBFNLBIMGBCDE<br> <br><br><br><br><br>|||<br><br><br><br><br>|@<br><br><br><br><br>|
-|||BYE?Z@<br><br><br><br><br><br>|XLF|BFNLBNLJF||?@<br><br><br><br><br>|�[IHNLNLE<br><br><br><br><br>|2TOEHDI|||
-|||||?@|||||||
-|\|]^_`abcdfgf<br><br><br><br><br><br>|\hijhklmn<br><br><br><br><br><br>||onnln|n<br>mmhopomonn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|\hijhklmn|hnhh<br><br><br><br><br><br>|\zonn<br><br><br><br><br><br>|
-|{|]dcda|cda|}<br><br><br><br><br><br>|\kihnmlm\<br><br><br><br><br><br>||onnln|n<br>h\opomon\|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|\kihnmlm\|hnhh<br><br><br><br><br><br>|\zonh<br><br><br><br><br><br>|
-|z|~cbgccf<br><br><br><br><br><br>|ohi{nnlnn<br><br><br><br><br><br>||onnln|n<br>oknphhznh|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|ohi{nnlnn|hnhh<br><br><br><br><br><br>|\zonn<br><br><br><br><br><br>|
-||ubgcd`^<br><br><br><br><br><br>|o{iznlmk<br><br><br><br><br><br>||zln|n<br>mooophhz|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|oinnnlnn|hnhh<br><br><br><br><br><br>|\zonn<br><br><br><br><br><br>|
-|on|^`g}n^<br><br><br><br><br><br>|minnlnn<br><br><br><br><br><br>||onnln|n<br>oknphhznm|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|minnlnn|hnhh<br><br><br><br><br><br>|\zonn<br><br><br><br><br><br>|
-|oo|u}`_|g|<br><br><br><br><br>|\innnlnn<br><br><br><br><br>||onnln|n<br>hmop\jnnn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|\innnlnn|hnhh<br><br><br><br><br><br>|\zonn<br><br><br><br><br><br>|
-|h\|~}fiv_^c|<br><br><br><br><br>|mionnlnn<br><br><br><br><br>||onnln|n<br>h\ophhzno|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|mionnlnn|hnhh<br><br><br><br><br><br>|\zonm<br><br><br><br><br><br>|
-|hz|~sfihh<br><br><br><br><br>|\iknnlnn<br><br><br><br><br>||jnln|n<br>hmophhzoz|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|mikznlnn|hnhh<br><br><br><br><br><br>|\zooo<br><br><br><br><br><br>|
-|hj|~}figgcd<br><br><br><br>|mijmklkk<br><br><br><br>||jkln|n<br>mmnphhk|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|mim\nlm{|hnhh<br><br><br><br><br><br>|\zon<br><br><br><br><br><br>|
-|\o|~}fiqryu<br><br><br><br>|h\innnlnn<br><br><br><br>||onnln|n<br>o{mmphonnn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|h\innnlnn|hnhh<br><br><br><br><br><br>|\zoon<br><br><br><br><br><br>|
-|\h|~}fi|ab`^<br><br><br><br>|mioznlnn<br><br><br><br>||onnln|n<br>mmhhphonn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|mioznlnn|hnhh<br><br><br><br><br><br>|\zooh<br><br><br><br><br><br>|
-|\m|~}fic_a^<br><br><br><br><br>|ooiknnlnn<br><br><br><br><br>||{oln|n<br>h\ophhznh|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|zinnnlnn|hnhh<br><br><br><br><br><br>|\zoom<br><br><br><br><br><br>|
-|\\|~}ficfgc<br><br><br><br><br>|oni\nlnh<br><br><br><br><br>||{hln|n<br>hmophnhnnno|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|{i\nnlnn|hnhh<br><br><br><br><br><br>|\{njn<br><br><br><br><br><br>|
-|\{|y^`_^cjn<br><br><br><br><br>|hzizkzl{o<br><br><br><br><br>||jnln|n<br>h\opomonk|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|hzizkzl{o|hnhh<br><br><br><br><br><br>|\{n{\<br><br><br><br><br><br>|
-|{\|gbcbc^b<br><br><br><br><br><br>|\jnij\nlkz<br><br><br><br><br><br>||hjln|n<br>mhmp\jnnn|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|om\i\nnlnn|hnhh<br><br><br><br><br><br>|\{njn<br><br><br><br><br><br>|
-|{{|]dca|}c|g<br><br><br><br><br><br>|\ni\{lhk<br><br><br><br><br><br>||onnln|n<br>h\opomon{|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|\ni\{lhk|hnhh<br><br><br><br><br><br>|\{n{h<br><br><br><br><br><br>|
-|{|]dca|}c|g<br><br><br><br><br><br>|ohihhol\n<br><br><br><br><br><br>||onnln|n<br>h\opoznnnnh|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|ohihhol\n|hnhm<br><br><br><br><br><br>|\{n{h<br><br><br><br><br><br>|
-|zo|rb_`c_|g<br><br><br><br><br><br>|mji\nnlnn<br><br><br><br><br><br>||onnln|n<br>mhmp\jnnn|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|mji\nnlnn|hnhh<br><br><br><br><br><br>|\{n{k<br><br><br><br><br><br>|
-|zh|^`cga_<br><br><br><br><br><br>|moiznnlnn<br><br><br><br><br><br>||onnln|n<br>mhmp\jnnn|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|moiznnlnn|hnhh<br><br><br><br><br><br>|\{n{k<br><br><br><br><br><br>|
-|zm|~}fivtn<br><br><br><br><br><br>|oihznlh{<br><br><br><br><br><br>||onnln|n<br>mmhophhnno|xxurtutqx<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|oihznlh{|hnhh<br><br><br><br><br><br>|\{n{z<br><br><br><br><br><br>|
-|hnhhhr|~}fic_|`<br><br><br><br><br><br>|nlnn<br><br><br><br><br><br>||nln|n<br>\h{pzhknn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br><br>|oionninnnln|n<br>hnhh<br><br><br><br><br><br>|kzook<br><br><br><br><br><br>|
-|hnhhhr|qryuiixix<br><br><br><br><br>|h{innnlnn<br><br><br><br><br>||onnln|n<br>o{mopzonj|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|h{innnlnn|hnhh<br><br><br><br><br><br>|kzooo<br><br><br><br><br><br>|
-|hnhnhr|~}fi_^cf<br><br><br><br><br>|mioh\lnm<br><br><br><br><br>||nln|n<br>hmopznnn|qr]stuvrwqxyu<br><br><br><br><br><br>|hinhh<br><br><br><br><br><br>|ojimjklnn|hnhh<br><br><br><br><br><br>|kzooz<br><br><br><br><br><br>|
-|hnhhhr|~}fig`c<br><br><br><br>|nlnn<br><br><br><br>||nln|n<br>m\hpzono|qr]stuvrwqxyu<br><br><br><br><br>|hinhh<br><br><br><br><br>|\ninnnlnn|hnhh<br><br><br><br><br>|kzooj<br><br><br><br><br>|
-|hnhhhr|~}fiqryu<br><br><br>|nlnn<br><br><br>||nln|n<br>o{mmpznn{|qr]stuvrwqxyu<br><br><br><br>|hinhh<br><br><br><br>|oz{innnlnn|hnhh<br><br><br><br>|kzoo<br><br><br><br>|
-|hnhhhr|~}fiqryu<br><br>|nlnn<br><br>||nln|n<br>o{mmpznnz|qr]stuvrwqxyu<br><br><br>|hinhh<br><br><br>|oz{innnlnn|hnhh<br><br><br>|kzoo<br><br><br>|
-|hnhhhr|qryuit^c_^<br>|kikl\o<br>||mzln|n<br>mmmpzhmnh|qr]stuvrwqxyu<br><br>|hinhh<br><br>|hji{nnlnn|hnhh<br><br>|kzooh<br><br>|
-|hnhhhr|qryui]r<br>|ohnimjhl{<br>||onnln|n<br>o{mmpzonk|qr]stuvrwqxyu<br>|hinhh<br>|ohnimjhl{|hnhh<br>|kzoom<br>|
-|hnhhhr|qryuibgc|\hihzlmm||onnln|n<br>o{mmpzonk|qr]stuvrwqxyu|hinhh|\hihzlmm|hnhh|kzoo\|
-|1<br><br> ¡||4Z4||||||4R|||
+dt GOBERNO
+S DE ESPANA
+L) LI
 
+MINESTERIÓ
+DE HACIEMDA
+T FUNCIÓN
 
-  ¡
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local: /09-08-067-AA-000) Centelles
+
+(18620). v20a7-
+
+10.34.251.71
+
+ANEXO IB12: DETALLE DE GASTOS FINANCIADOS CON FONDOS DE LA UNIÓN EUROPEA O DE OTRAS
+ADMINISTRACIONES PUBLICAS (GASTOS CON FINANCIACION AFECTADA). Regla de gasto
+
+GASTOS INGRESOS
+INGRESOS RECIBIDOS DE LA
+, GASTOS REALIZADOS . UE / . ADE ora .
+CóDIGO DEL DESCRIPCIÓN - APLICACIÓN ADMINISTRACIÓN PúBLICAS (7) APLICACIÓN
+DEL GASTO P UESTARIA PÚBLICA QUE PRESUPUESTARIA
+GASTO (1) (2) GASTO DEL COEFICIENTE (5) FINANCIA EL GASTO (8)
+ANO (3) —FINANCIACIÓN (6) EJERCICIO IMPORTE
+(4)
+4 Personal bi 42.827,30 100,00/3321-13100 IDIPUTACIO DE BA 2.022). 42.827,3012022 4610/ I
+5 Pla local oci. 47.203,34 100,001241-13104 DIPUTACIÓ DE BA 2.022). 47.203,3412022 4610 I
+6 Sanitat ambl.—12.500,00 100,00/170-2269902 IDIPUTACIO DE BA 2.022). 12.500,00/2022 4610/ I
+9 Animals del. 15.609,37 6,0013111-22699 —JDIPUTACIO DE BA 2.022 1.000,00/2022 4610/ I
+10 Residu 0 mé 3.900,00 100,001/170-2269903 IDIPUTACIO DE BA 2.022 3.900,00/2022 4610/ I
+11 Ajuts pràctic 4.000,00 100,001231-48000 DIPUTACIÓ DE BA 2.022 4.000,00/2022 4610/ I
+24 Subv. Creac 3.100,00 100,001/241-2269901 IDIPUTACIO DE BA 2.022 3.100,00/2022 4610 I
+26 SUbv. 22/Y/ 4.700,00 80,00/231-2269916 IDIPUTACIO DE BA 2.022 3.(60,0012022 46111 I
+28 Subv. digital 3.837,17 87,00/330-22799 DIPUTACIÓ DE BA 2.022 3.340,35/2022 4610: I
+41 Subv. DIBAJ 24.000,00 100,00/1533-21000IDIPUTACIO DE BA 2.022). 24.000,00/2022 4611( I
+42 Subv. conse 3.160,00 100,00/3322-21900:IDIPUTACIO DE BA 2.022 3.160,00/2022 46112 I
+43 Subv.apropg. —11.700,00 51,00/241-2269902 IDIPUTACIO DE BA 2.022 6.000,00/2022 46111 I
+44 Subv. habita. 10.409,02 52,00/231-2020001 IGENERALITAT DE 2.022 5.400,00/2022 4508I I
+45 Bestreta 801. 26.6/76,51 80,00/241-13107 GENERALITAT DE 2.022). 26.676,51/2022 4505: I
+54 Finançamerl 480.840,76 28,001323-48000 GENERALITAT DE 2.022) 134.400,00/2022 4508I I
+55 Pla ocupacil 40.945,27 100,001241-13105 GENERALITAT DE 2.022). 40.945,2712022 4505
+2023 — 4505 —
+2022/4505) —
+62 Resta impor —31.600,00 100,00/323-48000 GENERALITAT DE 2.022). 31.600,00/2022 4505
+63 Subv. CLTO0: 1.260,25 100,00/3321-22001  IGENERALITAT DE 2.022 1.260,25/2022 4505I /
+2022/2/INVISubv. parc s 0,00 0,00/425-62700 DIPUTACIÓ DE BA 2.02211.100.000,042022 1611: I
+2022/2/INVIDIBA. F.E. El. —25.000,00 100,00/1531-61908  IDIPUTACIO DE BA 2.022). 25.000,00/2022 16111 I
+2020/2/INVISubv. rehab 3.124,03 0,001/231-60900 DIPUTACIÓ DE BA 2.022). 18.387,0012022 16116
+2022/2/INVISubv. pista : 0,00 0,001342-61901 DIPUTACIÓ DE BA 2.022). 40.000,00/2022 16116 I
+2022/2/INVISubv. DIBA 0,00 0,0011533-60905  IDIPUTACIO DE BA 2.022) 165.000,00/2022 1611: I
+2022/2/INVISubv. DIBA 0,00 0,0011533-60906 IDIPUTACIO DE BA 2.022) 165.000,00/2022 1611: I
+2022/2/INVIDIBA. Teatrl— 79.799,41 36,00/333-62302 DIPUTACIÓ DE BA 2.022). 28.500,00/2022 1611: I
+2022/2/INVIDIBA.PGI 120.382,95 100,00/1533-61907.IDIPUTACIO DE BA 2.022) 120.382,95/2022 1611: I
+2022/2/INVIDIBA. Línial—42.296,33 100,00/1533-61907.IDIPUTACIO DE BA 2.022). 42.296,3312022 1611: I
+TOTAL I (1.089.493,71) (2.150.260,70) I
+
+NOTAS
+
+Gastos:
 
 <!-- pàgina 36 -->
 
-(
- �� �
-� �
-�
-�  �
- �
-�
-�
-�
-� 
-�
-� �
-� � ��
-�
-� �
-�
-��
+(1) Código del gasto: es el codigo identificativo que en el sistema contable tenga asignado el gasto.
 
-�
-�
-� 
- �
-� �
- � � �! � �
-�" �
-��
-� 
-� �
-��  
-�
-  �
-�
-�
-�
-#
- � 
- 
+(2) Descripción del gasto: se realizarà una breve descripción del proyecto del gasto realizado.
 
-�� 
- �
-� �
- �
-�  �
- � �$� 
+(3) Gasto total del afio: se indicarà el importe total de las obligaciones reconocidas netas durante el ejercicio correspondientes al proyecto de gasto descrito en la
+columna anterior.
 
+(4) Coeficiente de financiación obtenido como cociente entre los ingresos presupuestarios reconocidos y pendientes de reconocer por cada uno de los ingresos afectados
+a que se refiere este cuestionario y el importe total del gasto presupuestario (realizado y a realizar).
 
-�
-�� 
- �  � 
+(5) Aplicación presupuestaria: serà la aplicación o aplicaciones presupuestarias de gastos a las que se haya imputado el gasto realizado en el ano.
 
-�
+Ingresos:
 
-� �
- �
+(6) UE/Administración pública que financia el gasto: se indicarà si los ingresos proceden de la Unión Europea o de una Administración pública.
 
- �
-   ��
+En el caso de que los ingresos provengan de la UE, se sefialarà el fondo europeo que lo financia. En el caso de que los ingresos afectados procedan de una
+Administración pública, se indicarà el organo de la Administración o la entidad que lo financia.
+(7) Ingresos recibidos de la UE o de otras Administraciones Públicas: seràn los ingresos recibidos hasta el final del ejercicio de referencia del cuestionario, detallados por
+afio, de la UE o de una Administración Pública para financiar los gastos. Los ingresos pueden haberse obtenido en un afio distinto al de realización del gasto que
+financian.
+(8) Aplicación presupuestaria: serà la aplicación presupuestaria a la que se hayan imputado los ingresos afectados a la realización de los gastos.
 
-
-�
-�
-  
-� �� �
-� �
- �
- �
-�
-�
-
-
-�
-
-�
-  ��
-� 
-� �
-� �
-
- ��
- ���
-� �%�&�
-
-�
-��� � 
-�
-
-�
-� ���
-�
-�'� �
-� �
- �
-�
-�"  �)�*+,&�-�
-��
-� �
-��� �
- � 
-
-�
-��*�+ 
-� �
-��&�-� ����+�
-� �
-�
-� �
- � 
-�
-��*+.�
-�
-"�
-�  �
- 
- �
-� ��+�
-� �
-�
-� �
- �
- � 
-�
-� &�-.�
-��
-�  �
-��&� ��
-�
-� �� �/�(
- �
- �
-��*+� �
-� �& 
-�0-�
-� �
- �
- �'�
-��
-�
-#
- �
-�
-
-
-�
-�
-  .�
- �  " .�
-��*+� �
-��&�0-��� � �1 �
- �
-
-�'
-
-� 
- �
-��" � ��
-�
-�
-� � � �2�&�
-
-�
-���
-
-���
-�
-�'� � �
- �
- ���
-�
-� �  34567894565:6:;<=8;68>94?@9AB8?:;9: C
+Los datos se envían automàticamente
 
 <!-- pàgina 37 -->
 
-%&'&(&)*+ )(&,-&'.)&*) � <u><mark>�</mark> � � ��
-�</u> <u><mark>� ���</mark></u> � <u><mark>�</mark></u> �
- <u><mark>� �</mark> ��� /</u> <u><mark>�</mark></u> !"#$ <u><mark>�</mark> /</u> �
-01�23�
-4��56��7
-��
-8// <u>�9:
-</u> <u><mark>�</mark></u> ;: <u><mark>�</mark></u> 
-6 <u><mark>�</mark></u> 9<8 <u><mark>�</mark></u> =�� <u>� � �>� ��
-� � ��
-8��:� �2?�@�;
-� �0�@� � � �:
-8��3
-� �A
-��:� �
-B</u> )(&(-F&('-PG. <u>� �:G&GF.&-,HP'.� �</u> ,(&))HP(( (P(( )&)G,&*(-PH( <u>/</u> )&FH,&),FP') '&)-G&HF,P)' )H&'((P(( (P(( +)HF&,.,PF) <u>�A��: �</u> 2?� ;
-� :DE� <u>�3�=CB �3�=CB � �:�</u> 0��
- <u>: : ��
-�= B : �</u> (F+(G+(H*+II+(((/JKLMKNNKO (F+(G+(H*+IQ+(()/R&/STU&/VKO&/WUL/XUYZ[KN CC1kl <u>/</u> \)]/W[/KLM[^U^/M[KLK/_ZKO`_`KOMa/N[b[MUM[%a/+/TaZZKO_aL^KZc/TaL/NaO/dUOMaO/K/[LdZKOaO/La/e[LULT[KZaO/^K/NU/KOM[bUT[fL/^K/^KZKTgaOhaYN[dUT[aLKO/ZKTaLaT[^aO/LKMaO/U/,)h)'h'(''/\JU_&/)/U/*]&/ W[/KLM[^U^/TaL/TaLMUY[N[^U^/ib_ZKOUZ[UN/+/TaZZKO_aL^KZc/TaL/NaO/dUOMaO/K/[LdZKOaO/La/e[LULT[KZaO/\Uj`OMU^aO/UN/WiJ]& \']/WaNa/U_UZKTKZc/T`b_N[bKLMU^a/KL/KN/TUOa/^K/iLM[^U^/TaL/_ZKO`_`KOMa/N[b[MUM[%a& <u>/</u> :DE�06� <u>� �:6� � �8
-5�:� � � � �5?� � �m�DC� �m79m72nE�m�op9��mE���mqr�2sm</u> t���Aq22tt�97�Ao9o�A72��
-�:
-� <u>� �3
-5� �:� �?�3�:</u> C�@� <u>/ / /</u> uYOKZ%UT[aLKO/vha/TaLO[^KZUT[aLKO/UN/J`b_N[b[KLMahwLT`b_N[b[KLMa/^KN/uYjKM[%a/^K/iOMUY[N[^U^/SZKO`_`KOMUZ[U/^KN/XZ`_a/^K/iLM[^U^KO/ x`K/KOMcL/^KLMZa/^KN/WKTMaZ/I^b[L[OMZUT[aLKO/SyYN[TUO/^K/NU/JaZ_aZUT[fL/zaTUN/ <u>/</u> / / A
-6���
-?�:�8?6 / / /
+GOBERNO — MINESTERIO
+DE ESPANA —— DE HACIENDA
+5 Y FUNCIÓN PÚBLICA
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-067-AA-000) (Centelles f18620). 12047.
+
+10.34.251.71
+
+F.3.2 Informe actualizado Evaluación - Resultado Estabilidad Presupuestaria Grupo Administración Pública
+
+(En el caso de que la Entidad este sometida a Contabilidad Empresarial el Ingreso y Gasto no Financiero ya es directamente el computable a efectos del Sistema Europeo de Cuentas)
+- no aplican ajustes
+
+Ajuste S. Europeo Cuentas
+Entidad Ingreso Gasto Ajust Ajust Capac./Nec.
+no financiero (1) no financiero (1) , Ajustes justes por Financ. Entidad
+propia Entidad (2) operaciones internas
+09-08-067-AA-000 Centelles 10.049.024,85 8.895.436,25 30.116,00 0,00 1.183.704,60
+09-08-067-AV-001 F. Pca. Res. San Gabriel 1.963.139,21 2.148.693,12 16.200,00 0,00 -169.353,91
+
+(1) Si entidad tiene presupuesto limitativo - corresponderà con los gastos e ingresos no financieros de la estimación de derechos/obligaciones reconocidos netos a 31/12/2022 (Cap. 1 a 7).
+Si entidad con contabilidad Empresarial - corresponderà con los gastos e ingresos no financieros (ajustados al SEC).
+(2) Solo aparecerà cumplimentado en el caso de Entidad con presupuesto limitativo.
+
+Capacidad/ Necesidad Financiación de la Corporación Local 1.014.350,69
+
+Con los objetivos aplicados desde la entrada en vigor de la LO 2/2012 LA CORPORACIÓN LOCAL CUMPLE CON EL OBJETIVO
+DE ESTABILIDAD PRESUPUESTARIA. Este c plimi O es mer: e informativo al suspenderse las reglas fiscales para
+2021 y 2022.
+
+Observaciones y/o consideraciones al Cumplimiento/Incumplimiento del Objetivo de Estabilidad Presupuestaria del Grupo de Entidades
+que estàn dentro del Sector Administraciones Públicas de la Corporación Local
+
+Situación de la entrega: Cumplida obligación
 
 <!-- pàgina 38 -->
 
-|��
-����
-��
-�����<br>�
-��<br>���<br>
-<br>�<br>!"#$�<br>%&'&(&<br>)(&,-&'.)&*)<br>/00�12�
-3��4
-���56��7
-�<br>8�
-���9<br>�
-<br>7
-<br>4
-:�<br>;<��1/=�<br>>7<?�<br>><?<br>7
-<br>@�<br>2
-<br>
-:�<br>><?�<br>><<?<br>>?A�<br>>><?><<??B<br>><C5D1E?�<br>
-F�<br>�<br>>
-�<?�<br>D
+GOBIERNO —MINESTERIÓ
+DE ESPANA —— DE HACIENDA,
+Y FUNCIÓN
 
-��<br>>1G?�<br>>0?<br>7
-<br>@�<br>2
-�<br>
-:<br>>?�>?<br>(K+(L+(M*+NN+(((9OPQRPSSPT<br>K&(-M&KM(U(-<br>(U((<br>(U((<br>(U((<br>(K+(L+(M*+NV+(()9W&9XYZ&9[PT&9\ZQ9]Z^_`PS<br>)&KM)&.'*U*)<br>(U((<br>(U((<br>(U((<br>
-��6
-�4
-:<br><<aI<br>a<br>a<br>a<br><br><br>|)*+<br>H
-��<br>56�7
-�<br>>I?A>?C>0?<br>7
-<br>4
-:<br>;J�<br>>7<br>>?<br>*&*.L&L<br>'&)-(&M<br>I|
-|---|---|
-|b2�
-��cH
-���56��7
-c�d��c7
-�4
-:�;c�>7?�>I?>?<br>e�
-�6
-�4
-:��F�<<br>f��4J���D��J�/�>D�/?�@6
-��g<br>H
-���6��6
-��D�/�@6
-���>?<br>b2�
-��cH
-���6��6
-�D�/�@6
-��c�d��c7
-�4
-:�;c�>7?�>?>?<br>Gh�=���ij���klD1l1�Gh�b���h5Dh51mG�b���5�7�b��7=h�����h�F<�<br>4��6�2�4�<�d�a�4�����l
-����
-:���d�
-<br>�
-����6���b4
-����
-:��<br><br>n^TP_%ZY`oQPT9pqo9YoQT`rP_ZY`oQPT9ZS9OstuS`t`PQRoqvQYstuS`t`PQRo9rPS9n^wPR`%o9rP9xTRZ^`S`rZr9X_PTsusPTRZ_`Z9rPS9]_suo9rP9xQR`rZrPT9<br>ysP9PTRzQ9rPQR_o9rPS9\PYRo_9Nrt`Q`TR_ZY`oQPT9X{^S`YZT9rP9SZ9Oo_uo_ZY`|Q9}oYZS9<br> <br>|<br><a<br>G<br>9<br>|
-|=
-J���
-6�4�:6J<br>9<br>~<br>)9]O'(')9]ZTRo9YotusRZ^SP9PQ9SZ9S`ys`rZY`|Q9rPS9u_PTsusPTRo9rPS9PwP_Y`Y`o9'(')9Qo9TP9ZQ9_PTRZro9SZT9vW\9'(')&9\P9RotZ9rP9SoT9o_tsSZ_`oT9W&)&)&'9o9W&)&'&<br>PwP_Y`Y`o9'(')&<br>))9vtuo_RP9rP9SZT9vQ%P_T`oQPT9`QZQY`P_ZtPQRP9ToTRPQ`^SPT9}+'(')9ysP9r`Tt`QspPQ9PS9ZTRo9YotusRZ^SP9'(')&9\P9RotZ9rP9SoT9o_tsSZ_`oT9W&)&)&'9o9W&)&'&'9rP9}+<br>'9xTRZ9YoSstQZ9PTRz9^SoysPZrZ9ZS9TsTuPQrP_TP9SZT9_PSZT9`TYZSPT9uZ_Z9'(')9p9'(''9uo_9NYsP_ro9rP9OoQTPwo9rP9`Q`TR_oT9rP9M9rP9oYRs^_P9rP9'('(9p9RPQ`PQro9PQ9Y<br>SoT9`usRZroT9rP9'(9rP9oYRs^_P9rP9'('(&<br>,9vQYo_t'(''9NstPQRoTqr`Tt`QsY`oQPT9uP_tZQPQRPT9rP9_PYZsrZY`|Q9uo_9YZt^`oT9Qo_tZR`%oT9PQ9PS9Y`P__P9rPS9PwP_Y`Y`o9'(''&<br>-9vtuo_RP9rP9SZT9vQ%P_T`oQPT9`QZQY`P_ZtPQRP9ToTRPQ`^SPT9}+'(''9ysP9r`Tt`QspPQ9PS9ZTRo9YotusRZ^SP9'(''<br>.9xTRZ9YoSstQZ9PTRz9^SoysPZrZ9uo_9PS9toR`%o9PusPTRo9PQ9SZ9QoRZ9'9ZQRP_`o_&<br>M9]O'(''9]ZTRo9YotusRZ^SP9PQ9SZ9}`ys`rZY`|Q9rPS9PwP_Y`Y`o9'(''9PQ9ZuS`YZY`|Q9rP9SZ9N9M9rP9SZ9}n9'q'()'9TP9PS`t`QZ9PS9%ZSo_9Z^ToSsRo9rP9SZT9vQ%P_T`oQPT9W`QZQ<br>]O'(''&<br>9|9<br>'9rP9-'(')U9YoSstQZ9}`ys`rZY`<br>'(')&<br>sPQRZ9PS9NYsP_ro9rPS9OoQ_PTo9rP<br>Y`P_ZtPQRP9ToTRPQ`^SPT9rPS|
+Es
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
-9
+Entidad Local:
+
+09-08-067-AA-000/ (Centelles (18620) v2017-
+
+10.34.251.71
+
+F.3.3 Informe actualizado de cumplimiento de la Regla del Gasto
+40 Trimestre Ejercicio 2022
+
+Límite de la regla del gasto del PEF vigente en 2022 (7)
+Diferencia entre el "límite de la regla del gasto PEF vigente en 2022" y el "Gasto computable Liq.2022" (GC2022) (7)-(6)
+
+NO SE EVALÚA EL CUMPLIMIENTO DE LA CORPORACIÓN DE LA REGLA DEL GASTO de acuerdo con la LO 2/2012 al
+
+suspenderse las reglas fiscales para 2021 y 2022, por Acuerdo de Consejo de Ministros de 6 de octubre de 2020 y teniendo
+en cuenta el Acuerdo del Congreso de los Diputados de 20 de octubre de 2020.
+
+Observaciones y/o consideraciones al Cumplimiento/Incumplimiento del Objetivo de Estabilidad Presupuestaria del Grupo de Entidades
+que estàn dentro del Sector Administraciones Públicas de la Corporación Local
+
+Situación de la entrega: Cumplida obligación
+
+Notas:
+
+Gasto Aumentos/
+Gasto inversiones disminuciones Gasto Gasto
+computable financieramente (art. 12.4) inversiones computat
+Liq.2021 sin IFS sostenibles (2)2 Pto.Act. 2022 —financieramente Límite de la Liquidación
+(GC2021) (2021) ((1)-(11))Y (IncNorm2022) sostenibles Regla Gasto (GC202Z
+Entidad (1) (11) (14TRCPIB) (3) (2022) (4) (5)5(2)€(3) (6)
+09-08-067-AA-000 Centelles 9.046.960,04 0,00 0,00 0,00 7.758.€
+09-08-067-AV-001 F. Pca. Res. San Gabriel 1.961.527,71 0,00 0,00 0,00 2.140.€
+Total de gasto computable 11.008.487,75 0,00 0,00 0,00 9.899.5:
+Diferencia entre el "Límite de la Regla del Gasto" y el "Gasto computable Liq.2022" (GC2022) (5)-(6) Dant
+9/o incr gasto 2022 s/ 2021 -10,07
+èTienen la Corporación Local un Plan Económico Financiero (PEF) vigente en 20222 No
+
+(1) (GC2021) Gasto computable en la liquidación del presupuesto del ejercicio 2021 (no se han restado las IFS 2021). Se toma de los formularios F.1.1.B2 o F.1.2.B2 de 4T 2021, columna Liquidaci
+ejercicio 2021.
+
+(11) Importe de las Inversiones financieramente sostenibles L-2021 que disminuyen el gasto computable 2021. Se toma de los formularios F.1.1.B2 o F.1.2.B2 de L-2021.
+
+(2) Esta columna està bloqueada al suspenderse las reglas fiscales para 2021 y 2022 por Acuerdo de Consejo de Ministros de 6 de octubre de 2020 y teniendo en cuenta el Acuerdo del Congreso de
+los Diputados de 20 de octubre de 2020.
+
+(3) (IneNorm2022) Aumentos/disminuciones permanentes de recaudación por cambios normativos en el cierre del ejercicio 2022.
+(4) Importe de las Inversiones financieramente sostenibles L-2022 que disminuyen el gasto computable 2022
+(5) Esta columna està blogueada por el motivo expuesto en la nota (2) anterior.
+
+(6) (GC2022) Gasto computable en la Liquidación del ejercicio 2022 (en aplicación de la DA 62 de la LO 2/2012 se elimina el valor absoluto de las Inversiones Financieramente sostenibles del
+GC2022).
 
 <!-- pàgina 39 -->
 
-|��
-����
-<br>�
-��<br>���<br>
-<br>)(&,-&'<br>�<br>1�44�01���/��89<br><br><br><br><br><br>:8<br><br><br>|��<br>.)&*)<br>
-� �/
-��0
-<br>:8<br><br><br>  <br><br>|�����<br>�<br>!"#$�<br>%&'&(&)*+<br>��12/��34�51�01�67<br>:8<br>�B
+Entidad Local:
 
+OE GOBERNO — MINETERIO
+DE ESPANA —— DE HACIENDA,
+I 5 Y FUNCIÓN PÚBLICA
 
-<br><br><br>|@|
-|---|---|---|---|
-|�
-<br>:8<br>2
-<br> 
-8;<br>�<br><br> <0=<0<br>/><br> <br><br>�
-<br>2
-<br>
-<br><br><br>|<br><br>�
-<br>2
-<br>
-<br>1<br>
-<br>8?<br>@@��5A6|<br><br>
-C<br>@;<br><br>/<br>00<br>:
-<br>8<br>2
-<br>
-<br>/|<br>8D?<br>84<br><br><br><br>E|
-|(F+(G+(H*+II+(((JKLMKNNKO<br>(P((<br>(P((<br>(P((<br>,F)&..HP*.<br>(F+(G+(H*+IQ+(()RSVW<br>|(P((<br>(P(|(<br>(P((<br>(P((<br>(P((|(P((|
-|&TU&KO&UL<br>XUYZ[KN<br>(P((<br>(P((<br>(P((<br>(P((<br>|(P((<br>(P(|(<br>(P((<br>(P((<br>(P((<br>|(P((<br>|
-|
-8C<br>\<br>\<br>\<br>EA]]\]|\<br>\|<br>\<br>\<br>\<br>|\<br>|
-|dYOKZ%UT[_LKO7ef_7<br>mnopqrpstupvwxvtupyzrpstup{v|}r}u~ty}zrwups}ytupr}yt|wr~wpuwp}rysx}rpszupu~t<br>}rtry}ty}rpvwpszuptzuptpzwwvzwupvwpqqpwrpwu~wps~}|zp~tr~zpu}puwptrp}ru~x|T_LO[bKZUT[_LKO7UN7g[%KN7bK7`KabU7h<br>|zupyzrpwspzrvzpvwp}rtry}ty}rptpqr~<br>|wr~tvzp~tupvwpxrtpzwty}rpvwpwr<br>
-C���
-><br>|^_MUN7`<br>ZK%[OM_7UN7i[LUN7bKN7hKZ[_b_7bK7NU7J_Zh_ZUT[jL7k_TUNl7<br>}vtvwupzytswupxwp}rysxwpwspzrvzpvwp|xsuzpqyzr|}yz<br>vwxvt|}wr~zpyz|zptp~tupvwpstpt~}y}ty}rpwrpszup~}x~<br>�8�?>C|KabU7%[%U7S`c<br><br>pwspzrvzpvwpvwrty<br>zupvwspqu~tvzpmqo|
-||<br>7|||
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2022
 
+09-08-067-AA-000/ (Centelles
+
+10.34.251.71
+
+Í (18620): vaoa7-
+
+Endeudamiento a efectos del Protocolo de Déficit Excesivo (Deuda PDE)
+
+Deuda viva PDE al final del período
+
+Operaciones Fi
+Operaciones l Operaciones Deuda con con Institutos
+
+Operaciones (Emisiones de con con Administraci Autonómi Otras Arrendamiento Asociaciones / c
+
+Entidad de crédito deuda Confirming / Entidades de I Entidades de ublicas solo de Finanzas / operaciones financiero público I
+
+a corto plazo ( a C/P y L/P crédito crédito no Pe RErL (1) no de crédito privadas d
+
+residentes residentes clasificados l
+
+como AAPP
+
+09-08-067-AA-000 Centelles 0,00 0,00 0,001. —/391.556,75 0,00 0,00 0,00 0,00 0,00 0,00
+09,08:067-AV-001 F. Pca. Res, San 0,00 0,00 0,00 0,00 0,00 0,00) 0,00 0,00) 0,00 0,00)
+Total Corporación Local 0,00) 0,00 0,00). 391.556,75 0,00 0,00) 0,00 0,00) 0,00) 0,00)
+
+(1) En las deudas con las Administraciones Públicas únicamente se incluiràn los préstamos con el Fondo de Financiación a Entidades Locales, que incluye el Fondo de Impulso Económico, el Fondo de Ordenac
+i
+
+Total Deuda viva PDE
+
+Observaciones y/o consideraciones al Nivel de Deuda previsto al final del periodo de la Corporación Local:
+
+financiación de los Pagos a Proveedores de EELL, en este último tanto si se han instrumentado través de una operación de endeudamiento, como a través de la participación en los tributos del Estado (PTE).
+
+Situación de la entrega: Cumplida obligación

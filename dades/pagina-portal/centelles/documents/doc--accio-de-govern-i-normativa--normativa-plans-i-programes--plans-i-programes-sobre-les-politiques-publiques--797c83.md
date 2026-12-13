@@ -8,8 +8,8 @@ titol: "Pla de Prevenció en el Consum de Drogues"
 url: "https://www.centelles.cat/viure/benestar-i-salut/docs/salut/pla-prevencio-drogues.pdf"
 pdf: "https://www.centelles.cat/viure/benestar-i-salut/docs/salut/pla-prevencio-drogues.pdf"
 pagines: 25
-paraules: 7619
-extraccio: "text-natiu"
+paraules: 7640
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
@@ -198,45 +198,53 @@ ON REALITZEN LES ACTIVITATS D'OCI ELS<br>HABITANTS DE CENTELLES?<br>fóra comarc
 
 <!-- pàgina 10 -->
 
-- Manca un referent que doni cobertura fora dels tallers. Quant el jove té un dubte o problema els tècnics dels tallers no hi són. Els professors no són un referent en aquest àmbit. 
+- Manca un referent que doni cobertura fora dels tallers. Quant el jove té un
+dubte o problema els tècnics dels tallers no hi són. Els professors no són un
 
-#### <u>PROGRAMA EN L’ÀMBIT D’ESPORTS</u> 
+referent en aquest àmbit.
 
-- Xerrada a pares 
+PROGRAMA EN L'ÀMBIT D'ESPORTS
 
-- Tallers als joves de futbol del poble. 
+e Xerrada a pares
 
-- -  La resposta va ser molt bona, tan per part dels joves que van acudir com pels pares (tenint en compte que era un projecte pilot) i, sobretot cal valorar la iniciativa de la Unió Esportiva Centelles. 
+e — Tallers als joves de futbol del poble.
+- La resposta va ser molt bona, tan per part dels joves que van acudir com pels
+pares (tenint en compte que era un projecte pilot) i, sobretot cal valorar la
+iniciativa de la Unió Esportiva Centelles.
 
-#### <u>A TOTA PASTILLA (març de 2003)</u> 
+A TOTA PASTILLA (març de 2003)
+nu. — Taula Rodona de professionals
 
-- �� Taula Rodona de professionals 
+. Exposició sobre èxtasis
+. Programa d'oci alternatiu
+" Xerrada a professors
+- Va significar un precedent en el programa de prevenció en el consum de drogues
 
-- �� Exposició sobre èxtasis 
+de centelles, sobretot perles activitats paral-leles i la implicació de tot el poble.
 
-- �� Programa d’oci alternatiu 
+PROGRAMA OCI NOCTURN
+Muntatge d'estand Energy Control
 
-- �� Xerrada a professors 
+- Cal replantejar-se. Tot i que és una via d'accés als joves en el durant el seu
+temps d'oci, les festes que Centelles no acullen a joves potencialment
+consumidors. L'estand EC acaba de respondre a les possibilitats de l'oci a
+Centelles.
 
-- Va significar un  precedent en el programa de prevenció en el consum de drogues de centelles, sobretot perles activitats paral·leles i la implicació de tot el poble. 
+XERRADES A PARES
 
-#### <u>PROGRAMA OCI NOCTURN</u> 
+- Tenen bona resposta, encara que cal superar la limitació de l'assistència. Cal
 
-#### Muntatge d’estand Energy Control 
+tenir present que els pares que arriben son aquells més preparats.
 
-- Cal replantejar-se. Tot i que és una via d’accés als joves en el durant el seu temps d’oci, les festes que Centelles no acullen a joves potencialment consumidors. L’estand EC acaba de respondre a les possibilitats de l’oci a Centelles. 
+3.4. Valoració de la creació de la comissió de treball:
 
-#### <u>XERRADES A PARES</u> 
+e S'acorda procedir partint d'una metodologia comunitària i en la línia d'un pla de prevenció.
 
-- ��������������������������������������������������������������������������������� �������������������������������������������������������������������� 
+e Més que un dispositiu o nou servei d'orientació, s'establiran canals de comunicació i
+coordinació entre recursos i professionals del municipi, de manera que qualsevol
+demanda podrà ser abordada o derivada a través d'un protocol ràpid d'actuació.
 
-#### <u>3.4. Valoració de la creació de la comissió de treball:</u> 
-
-- S’acorda procedir partint d’una metodologia comunitària i en la línia d’un pla de prevenció. 
-
-- Més que un dispositiu o nou servei d’orientació, s’establiran canals de comunicació i coordinació entre recursos i professionals del municipi, de manera que qualsevol demanda podrà ser abordada o derivada a través d’un protocol ràpid d’actuació. 
-
-- Caldrà establir àrees d’intervenció, partint de les propostes que sorgeixin de la comissió. 
+e Caldrà establir àrees d'intervenció, partint de les propostes que sorgeixin de la comissió.
 
 10
 
@@ -748,15 +756,21 @@ El marc normatiu que regula la intervenció municipal en matèria de drogodepend
 
 <!-- pàgina 23 -->
 
-**<u>Lleis Comunitat Autònoma de Catalunya:</u>** 
+Lleis Comunitat Autònoma de Catalunya:
 
-- **Llei 20/1985, del 25 de juliol de 1985** , de prevenció i assistència en matèria de substàncies que poden generar dependència. Modificada per: 
+- Llei 20/1985, del 25 de juliol de 1985, de prevenció i assistència en matèria de
+substàncies que poden generar dependència. Modificada per:
 
-   - �� Llei 10/1991, de 10 de maig, de modificació de la Llei 20/1985, de prevenció i assistència en matèria de substàncies que poden generar dependència 
+mu Llei 10/1991, de 10 de maig, de modificació de la Llei 20/1985, de prevenció i
+assistència en matèria de substàncies que poden generar dependència
 
-   - �� Llei 8/1998, de 10 de juliol, de segona modificació de la Llei 20/1985, del 25 de juliol, de prevenció i assistència en matèria de substàncies que poden generar dependència. 
+mu — Llei 8/1998, de 10 de juliol, de segona modificació de la Llei 20/1985, del 25 de
+juliol, de prevenció i assistència en matèria de substàncies que poden generar
+dependència.
 
-   - �� Llei 1/2002, d'11 de març, de tercera modificació de la Llei 20/1985, de 25 de juliol, de prevenció i assistència en matèria de substàncies que poden generar dependència. 
+mu. — Llei 1/2002, d'11 de març, de tercera modificació de la Llei 20/1985, de 25 de juliol,
+de prevenció i assistència en matèria de substàncies que poden generar
+dependència.
 
 23
 
@@ -825,4 +839,3 @@ El consum segons les edats passa per:
 - De 25 a 30 anys: alcohol, tabac, cannabis i derivats, drogues de disseny i cocaïna. 
 
 25
-

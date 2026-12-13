@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "08176",
+  "nom": "Pujalt",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://pujalt.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 14,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-c9a3a9",
+   "titol": "1 plaça de Peó de la brigada municipal. Pla Local d'Ocupació",
+   "data": "2026-05-21",
+   "url": "https://cido.diba.cat/oposicions/21623897",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3946015",
+   "fitxer": "documents/CP-2026-c9a3a9.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "9685c93a5e6f8d6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2025-6d4648",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2025-02-21",
+   "url": "https://cido.diba.cat/oposicions/20764002",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3736036",
+   "fitxer": "documents/CP-2025-6d4648.md",
+   "pagines": 2,
+   "paraules": 490,
+   "sha256": "be66c59fc6273c48",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2025-0f8874",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-02-21",
+   "url": "https://cido.diba.cat/oposicions/18968765",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3736036",
+   "fitxer": "documents/CP-2025-0f8874.md",
+   "pagines": 2,
+   "paraules": 490,
+   "sha256": "be66c59fc6273c48",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-dda117",
+   "titol": "1 plaça de Peó de brigada. Pla Local d'Ocupació 2024",
+   "data": "2024-06-20",
+   "url": "https://cido.diba.cat/oposicions/17641760",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3643992",
+   "fitxer": "documents/CP-2024-dda117.md",
+   "pagines": 9,
+   "paraules": 3028,
+   "sha256": "defc71b088a1f97b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-6c0afd",
+   "titol": "1 plaça de Peó per a la Brigada Municipal",
+   "data": "2018-09-13",
+   "url": "https://cido.diba.cat/oposicions/8088970",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/8088970 (https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=826452&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
