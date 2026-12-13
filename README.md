@@ -113,6 +113,9 @@ Logs a `.ingesta/` (no versionat): `ingesta.log` i un fitxer per municipi.
 | `ingesta.yml` | ops | un o uns quants municipis per INE (cal `MUNICIPIA_TOKEN`) |
 | `ingesta-nuvol.yml` | ops | tanda en paral·lel amb una matriu de runners |
 
+Al repositori públic només hi ha d'haver workflows de producte (`ci.yml` i
+`desplega.yml`). L'adquisició s'engega des de `ops`.
+
 ## Desplegar la web
 
 ```bash

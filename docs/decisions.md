@@ -469,3 +469,28 @@ fan servir `indexa-web.mjs`, `estadistiques.mjs` i la web. Abans hi havia tres
 mapes que divergien: un tipus nou sortia amb nom a una pàgina i amb
 l'identificador a una altra. Un test comprova que cada carpeta de `dades/` té
 nom visible.
+
+## 25. Els workflows d'ingesta viuen només al repositori d'operació
+
+**El que va passar.** Quan el motor d'adquisició va marxar a
+`municipia-cat-ops` (entrada 17), els workflows `ingesta.yml` i
+`ingesta-nuvol.yml` es van quedar aquí. Ja no podien funcionar: el primer pas
+demana `ingest/` i `scripts/cua.mjs`, que aquest repositori no té ni ha de
+tenir. La tanda programada de les 03:10 UTC hauria fallat cada nit sense que
+ningú la mirés, perquè l'error surt en un repo que només hauria d'estar verd.
+
+**Decisió.** S'esborren del repositori públic. Les còpies bones són a `ops`,
+que és on viu el motor i on hi ha `scripts/cua.mjs`. El README i aquest mateix
+fitxer ja deien que hi viuen allà; ara el codi també ho diu.
+
+**Conseqüències.** Al repositori públic hi queden dos workflows i tots dos són
+de producte: `ci.yml` (tests) i `desplega.yml` (derivats, tests, build i
+Cloudflare Pages, a cada push i cada 12 h). Si algun dia cal ingerir al núvol,
+s'engega des de `ops` i necessita el secret `MUNICIPIA_TOKEN` (un PAT amb
+`contents: write` aquí).
+
+**I el push del bucle local.** Si la ingesta al núvol o qualsevol altra cosa
+puja un commit, el `git push` del bucle es rebota i, com que el bucle no torna
+a llegir mai, es quedaria rebotat per sempre. Ara `publica()` reintenta un sol
+cop amb `git pull --rebase --autostash` i, si el rebase no va, l'avorta i ho
+deixa per a la tanda següent.
