@@ -1,0 +1,80 @@
+name: Recull de dades
+
+# Els workers de la cua (municipia-cat-ops/scripts/cua.mjs) només empenyen a la
+# branca `dades`. `main` està protegit i només hi entra el que passa per una
+# pull request aprovada per una persona. Aquest workflow és el pont: posa
+# `dades` al dia amb `main` i obre o actualitza la pull request.
+#
+# Per què la pull request l'obre el bot i no el worker: GitHub no deixa que qui
+# obre una pull request l'aprovi. Si la obrís el teu compte, no la podries
+# aprovar mai; oberta pel bot, sí.
+#
+# Quan la fusiones, fes servir **Merge commit** (no Squash): si escataes, la
+# branca `dades` i `main` divergeixen i el recull següent arrossega conflictes a
+# cada fitxer.
+
+on:
+  push:
+    branches: [dades]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: recull-dades
+  cancel-in-progress: false
+
+jobs:
+  obre-la-pull-request:
+    runs-on: ubuntu-latest
+    # Aquest workflow també empeny a `dades`, i aquell push el tornaria a
+    # despertar. El missatge de fusió el marca i aquí es filtra.
+    if: ${{ !startsWith(github.event.head_commit.message || '', 'recull:') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dades
+          fetch-depth: 0
+
+      - name: Posa la branca al dia amb main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          if git merge-base --is-ancestor origin/main HEAD; then
+            echo "dades ja conté main."
+            exit 0
+          fi
+          git merge --no-edit -m "recull: fusiona main a dades" origin/main
+          git push origin HEAD:dades
+
+      - name: Obre o actualitza la pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fets=$(git rev-list --count origin/main..HEAD)
+          commits=$(git log --oneline origin/main..HEAD | head -20)
+          cos=$(printf '%s\n' \
+            "Recull automàtic dels workers d'OCR i de text natiu." \
+            "" \
+            "- Commits pendents d'entrar a \`main\`: **$fets**" \
+            "- Últims:" \
+            "" \
+            '```' \
+            "$commits" \
+            '```' \
+            "" \
+            "Fusiona amb **Merge commit**. Si escataes, la branca \`dades\` i \`main\` divergeixen." \
+            "" \
+            "_Oberta automàticament pel workflow Recull de dades._")
+
+          numero=$(gh pr list --base main --head dades --state open --json number --jq '.[0].number // empty')
+          if [ -z "$numero" ]; then
+            gh pr create --base main --head dades \
+              --title "dades: recull automàtic de la cua ($fets commits)" \
+              --body "$cos"
+          else
+            gh pr edit "$numero" --title "dades: recull automàtic de la cua ($fets commits)" --body "$cos"
+          fi
