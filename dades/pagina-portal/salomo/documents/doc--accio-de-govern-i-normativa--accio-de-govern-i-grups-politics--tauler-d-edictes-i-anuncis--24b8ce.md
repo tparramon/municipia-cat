@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--24b8ce"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+municipi: "43135"
+titol: "Anunci Aprovació Programa d'Actuació Municipal de l'Habitatge de Salomó."
+url: "https://seu-e.cat/documents/3612708/18054883/Anunci+aprovaci%C3%B3+municipal+Pla+d%27Habitatge..pdf/7cbdef98-389a-4594-a2f5-6a2db53c6df1"
+pdf: "https://seu-e.cat/documents/3612708/18054883/Anunci+aprovaci%C3%B3+municipal+Pla+d%27Habitatge..pdf/7cbdef98-389a-4594-a2f5-6a2db53c6df1"
+pagines: 1
+paraules: 405
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+L'Ajuntament, en sessió plenària de data 03/10/2024, va adoptar, entre d’altres, l’acord del qual es transcriu literalment la seva part resolutiva: 
+
+**“ Primer.-** Aprovar inicialment el Programa d’Actuació Municipal d’Habitatge de Salomó 2024-2029, el qual consta a l’expedient. 
+
+**Segon.-** Sotmetre el document aprovat a informació pública pel termini de trenta dies hàbils, a fi que els interessats puguin examinar l’expedient i formular les al.legacions o reclamacions que estimin oportunes. 
+
+L'anunci s'exposarà en el Butlletí Oficial de la província, en el Diari Oficial de la Generalitat de Catalunya, a un dels mitjans de comunicació escrita diària, a la seu electrònica municipal, així com en el portal de transparència d'aquest Ajuntament 
+
+El document podrà ser consultat per les persones interessades presencialment a les dependències de l’Ajuntament de Salomó (Avda Catalunya 4) en horari d’atenció al públic o bé telemàticament a través de la web municipal (www.salomo.cat). 
+
+El termini d’informació pública començarà a comptar des de l’endemà de la darrera de les publicacions oficials abans esmentades. 
+
+**Tercer.-** Finalitzat el termini d'exposició pública, en cas que no es presentin reclamacions o al.legacions, s'entendrà definitivament adoptat l'acord fins aleshores provisional, sense necessitat de nou acord plenari. En aquest cas, l’acord inicial elevat a definitiu juntament amb el text íntegre de l’ordenança s’han de publicar al BOP i a la seu electrònica municipal. També es publicarà al DOGC la referència del BOP en què es publiqui el text íntegre i al portal de transparència el text íntegre del PAMH. 
+
+**Quart.-** Donar trasllat del Programa d’Actuació Municipal d’Habitatge de Salomó 2024-2029 al Departament de Territori de la Generalitat de Catalunya, com a Departament competent en materia d’habitatge, als efectes del que disposa l’article 14.11 de la Llei 18/2007 de 28 de desembre, del dret a l’habitatge.” 
+
+Salomó, a la data de la signatura electrònica. 
+
+L'alcalde, 
+
+Firmado digitalmente por XAVIER FERRANDO BORONAT - DNI 39684515Q (TCAT) XAVIER FERRANDO BORONAT Nombre de reconocimiento (DN): c=ES, o=Ajuntament de Salomó, 2.5.4.97=VATES-P4313700I, ou=Treballador públic de nivell mig, title=Alcalde, sn=FERRANDO BORONAT - DNI 39684515Q, givenName=XAVIER, serialNumber=IDCES-39684515Q, - DNI 39684515Q (TCAT) cn=XAVIER FERRANDO BORONAT - DNI 39684515Q (TCAT) Fecha: 2024.10.07 17:26:47 +02'00' 
+
+F. Xavier Ferrando Boronat
+
