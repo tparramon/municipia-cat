@@ -1,0 +1,79 @@
+{
+ "municipi": {
+  "ine": "17060",
+  "nom": "Darnius",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://ca.darnius.cat",
+  "slug_portal": "darnius"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules"
+ },
+ "revisat": "2026-12-14",
+ "resum": {
+  "sessions": 2,
+  "amb_documents": 2,
+  "documents": 2,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2018": 1,
+   "2017": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": null,
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Descarrega actes fins 2018",
+     "url": "https://seu-e.cat/documents/3985982/0/Descarrega+actes+fins+2018/1292c959-e02a-44c2-bbe9-920080d1f7c0"
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "titol_seccio": "Actes de Ple",
+   "url": "https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
+   "id": "2018--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta Ple extraordinari 19 de maig de 2017",
+     "url": "https://seu-e.cat/documents/3985982/0/Acta+Ple+extraordinari+19+de+maig+de+2017/c224ce3f-cbe6-4d33-8977-d53e19e062cf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17b5cd",
+     "paraules": 1103
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "titol_seccio": "Actes de Ple",
+   "url": "https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
+   "id": "2017--ple"
+  }
+ ]
+}
