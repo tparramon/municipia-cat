@@ -9,13 +9,19 @@ name: Recull de dades
 # obre una pull request l'aprovi. Si la obrís el teu compte, no la podries
 # aprovar mai; oberta pel bot, sí.
 #
+# Per què va per rellotge i no a cada push: el repositori fa 4 GB i un checkout
+# sencer són minuts. Amb una tongada d'OCR hi ha un push cada pocs minuts per
+# màquina; llançar un runner a cada push seria cremar runners per res. Cada 20
+# minuts n'hi ha prou perquè la pull request sigui sempre fresca.
+#
 # Quan la fusiones, fes servir **Merge commit** (no Squash): si escataes, la
 # branca `dades` i `main` divergeixen i el recull següent arrossega conflictes a
-# cada fitxer.
+# cada fitxer. El repositori només permet Merge commit a `main`, així que la
+# resta de botons no surten.
 
 on:
-  push:
-    branches: [dades]
+  schedule:
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,9 +35,7 @@ concurrency:
 jobs:
   obre-la-pull-request:
     runs-on: ubuntu-latest
-    # Aquest workflow també empeny a `dades`, i aquell push el tornaria a
-    # despertar. El missatge de fusió el marca i aquí es filtra.
-    if: ${{ !startsWith(github.event.head_commit.message || '', 'recull:') }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,13 +46,24 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          if git merge-base --is-ancestor origin/main HEAD; then
-            echo "dades ja conté main."
-            exit 0
-          fi
-          git merge --no-edit -m "recull: fusiona main a dades" origin/main
-          git push origin HEAD:dades
+          for intent in 1 2 3; do
+            git fetch origin main dades
+            if git merge-base --is-ancestor origin/main HEAD; then
+              echo "dades ja conté main."
+              exit 0
+            fi
+            git merge --no-edit -m "recull: fusiona main a dades" origin/main
+            # Els workers empenyen mentre això corre: si ens han passat al davant,
+            # es torna a provar amb el que hi hagi al remot.
+            if git push origin HEAD:dades; then
+              exit 0
+            fi
+            echo "push rebutjat (intent $intent); torno a començar amb el remot"
+            git reset --hard origin/dades
+            sleep $((intent * 5))
+          done
+          echo "No s'ha pogut posar dades al dia; es reintentarà a la propera volta."
+          exit 1
 
       - name: Obre o actualitza la pull request
         env:
@@ -66,7 +81,7 @@ jobs:
             "$commits" \
             '```' \
             "" \
-            "Fusiona amb **Merge commit**. Si escataes, la branca \`dades\` i \`main\` divergeixen." \
+            "\`npm run cua:estat\` (a \`municipia-cat-ops\`) diu què estan fent les màquines ara mateix." \
             "" \
             "_Oberta automàticament pel workflow Recull de dades._")
 
