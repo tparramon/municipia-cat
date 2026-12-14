@@ -1,0 +1,57 @@
+{
+ "municipi": {
+  "ine": "43147",
+  "nom": "Solivella",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.solivella.cat",
+  "slug_portal": "solivella"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules"
+ },
+ "revisat": "2026-12-14",
+ "resum": {
+  "sessions": 1,
+  "amb_documents": 1,
+  "documents": 1,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2019": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": "Acta sessió dia 15/06/2019",
+   "data": "2019-06-15",
+   "any": "2019",
+   "hora": "12:00",
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "15_06_2019.pdf",
+     "url": "https://seu-e.cat/documents/1079456/0/15_06_2019.pdf/05716d37-c09b-4740-ad67-938d5d45571f",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd8422",
+     "paraules": 7088
+    }
+   ],
+   "hora_fi": "13:00",
+   "data_fi": "2019-06-15",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "titol_seccio": "Actes de Ple",
+   "url": "https://seu-e.cat/ca/web/solivella/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
+   "id": "2019-06-15--ple--acta-sessio-dia-15-06-20"
+  }
+ ]
+}
