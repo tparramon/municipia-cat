@@ -27,18 +27,18 @@ Identificació del responsable
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de l’Estany | C. Doctor Vilardell, 1 08148 l’Estany | 938 303 000 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#80e5f3f4e1eef9c0e5f3f4e1eef9aee3e1f4) |
+| Ajuntament de l’Estany | C. Doctor Vilardell, 1 08148 l’Estany | 938 303 000 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#45203631242b3c05203631242b3c6b262431) |
 
 Identificació del delegat de protecció de dades (DPD)
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e88c988cc689828d9b9c898691a88c818a89c68b899c) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d7b3a7b3f9b6bdb2a4a3b6b9ae97b3beb5b6f9b4b6a3) |
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de l’Estany | C. Doctor Vilardell, 1 08148 l’Estany | 938 303 000 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#80e5f3f4e1eef9c0e5f3f4e1eef9aee3e1f4) |
+| Ajuntament de l’Estany | C. Doctor Vilardell, 1 08148 l’Estany | 938 303 000 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#45203631242b3c05203631242b3c6b262431) |
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e88c988cc689828d9b9c898691a88c818a89c68b899c) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d7b3a7b3f9b6bdb2a4a3b6b9ae97b3beb5b6f9b4b6a3) |
