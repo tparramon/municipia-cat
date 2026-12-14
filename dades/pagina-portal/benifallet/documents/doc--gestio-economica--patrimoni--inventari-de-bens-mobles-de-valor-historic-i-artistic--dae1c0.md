@@ -1,0 +1,883 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--dae1c0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+municipi: "43025"
+titol: "01_Inventari_general_patrimoni_2025"
+url: "https://seu-e.cat/documents/1925815/13762229/01_Inventari_general_patrimoni_2025.pdf/90715ea0-cafb-4e9d-bd3a-e1689632fe59"
+pdf: "https://seu-e.cat/documents/1925815/13762229/01_Inventari_general_patrimoni_2025.pdf/90715ea0-cafb-4e9d-bd3a-e1689632fe59"
+pagines: 26
+paraules: 7060
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+Pàgina: 1 
+
+Data: 19/11/2026 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+111 -Parcs i jardins 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PARC INFANTIL|19.183,44|19.183,44|0,00|12.160,92|7.022,52|
+|00002|AREA LLEURE COVES|104.087,15|104.087,15|0,00|32.385,18|71.701,97|
+|00003|AREA LLEURE ROTONDA SUD|17.555,42|17.555,42|0,00|11.192,14|6.363,27|
+|00004|FAÇANA FLUVIAL|410.269,71|410.269,71|0,00|156.345,89|253.923,82|
+|00005|AREA LLEURE MAS CACHORRO|39.346,02|39.346,02|0,00|22.298,63|17.047,39|
+||**TOTAL PER EPÍGRAF:**|**590.441,74**|**590.441,74**|**0,00**|**234.382,76**|**356.058,97**|
+
+
+## **Epígraf** 
+
+112 -Places 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00003|PLAÇA FARNOS VIZCARRO|0,00|0,00|0,00|0,00|0,00|
+|00004|PLAÇA DE LES ROQUES|166.693,32|166.693,32|0,00|89.306,13|77.387,19|
+|00005|PLAÇA CONDUCTE|0,00|0,00|0,00|0,00|0,00|
+|00006|ROTONDA SUD|18.108,23|18.108,23|0,00|9.817,69|8.290,53|
+|00007|ROTONDA NORD|84.300,00|84.300,00|0,00|39.344,26|44.955,74|
+||**TOTAL PER EPÍGRAF:**|**269.101,55**|**269.101,55**|**0,00**|**138.468,08**|**130.633,46**|
+
+<!-- pàgina 2 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+Pàgina: 2 Data: 19/11/2026 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CARRER LES ROQUES|52.081,61|52.081,61|0,00|4.424,03|47.657,58|
+|00002|C/ NOU|46.150,56|46.150,56|0,00|10.861,15|35.289,41|
+|00003|CARRER PAU CASALS|11.279,49|11.279,49|0,00|5.132,16|6.147,33|
+|00004|CARRER ONCE DE SETEMBRE|78.176,10|78.176,10|0,00|44.304,82|33.871,28|
+|00005|AVINGUDA LLUIS COMPANYS|21.414,18|21.414,18|0,00|12.402,91|9.011,26|
+|00006|CARRER PRIMER DE MAIG|0,00|0,00|0,00|0,00|0,00|
+|00007|CARRER CATALUNYA|26.854,60|26.854,60|0,00|1.578,63|25.275,97|
+|00008|PASSEIG DEL RIU|16.617,80|16.617,80|0,00|9.553,57|7.064,23|
+|00009|CARRER MAJOR|0,00|0,00|0,00|0,00|0,00|
+|00010|CARRER FEDERICO GARCIA LORCA|0,00|0,00|0,00|0,00|0,00|
+|00011|CARRER ALFONS|0,00|0,00|0,00|0,00|0,00|
+|00012|CARRER RAMOS|0,00|0,00|0,00|0,00|0,00|
+|00013|CARRER ROVIRA I VIRGILI|19.482,69|19.482,69|0,00|4.592,73|14.889,96|
+|00014|CARRER DOCTOR SASTRE|202.378,69|202.378,69|0,00|134.017,41|68.361,28|
+|00015|CARRER TORTOSA|37.600,10|37.600,10|0,00|7.890,02|29.710,08|
+|00016|CARRER MARCEL.LI DOMINGO|224.109,36|224.109,36|0,00|74.716,75|149.392,61|
+|00017|CARRER MAGRIÑA|0,00|0,00|0,00|0,00|0,00|
+|00018|CARRER LA PAU|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 3 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00019|CARRER PISCINES|48.516,19|48.516,19|0,00|9.515,70|39.000,49|
+|00020|CARRER HOSPITAL|0,00|0,00|0,00|0,00|0,00|
+|00021|CARRER ESCALETA|25.955,67|25.955,67|0,00|11.263,05|14.692,62|
+|00022|CARRER ABADIA|0,00|0,00|0,00|0,00|0,00|
+|00023|CARRER DEL FORN|0,00|0,00|0,00|0,00|0,00|
+|00024|CARRER ERMITA|613,16|613,16|0,00|390,11|223,04|
+|00025|CARRER CARDO|0,00|0,00|0,00|0,00|0,00|
+|00026|CARRER LA ROSA|0,00|0,00|0,00|0,00|0,00|
+|00027|CARRER PLACETA|0,00|0,00|0,00|0,00|0,00|
+|00028|CARRER LA PERXADA|65.348,73|65.348,73|0,00|40.229,98|25.118,74|
+|00029|CARRER CARGOL|106.145,18|106.145,18|0,00|61.478,28|44.666,89|
+|00030|CAMÍ PESOLS|0,00|0,00|0,00|0,00|0,00|
+|00031|CAMI LLITXEM|0,00|0,00|0,00|0,00|0,00|
+|00032|CAMI PLA DE LA BARCA|918,72|918,72|0,00|552,68|366,03|
+|00033|CAMI PORTELL|27.213,55|27.213,55|0,00|7.655,42|19.558,13|
+|00034|CAMI VALLIPLANA|15.500,23|15.500,23|0,00|2.427,75|13.072,48|
+|00035|CAMI ESTACIO|0,00|0,00|0,00|0,00|0,00|
+|00036|CAMI ALIGAS|19.377,51|19.377,51|0,00|4.976,62|14.400,89|
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00037|CAMI MOLLET|5.009,00|5.009,00|0,00|1.134,76|3.874,24|
+|00038|CAMI ELS CLOTS|36.080,36|36.080,36|0,00|4.880,86|31.199,50|
+|00039|CAMI BASSETA ROJA O VENTAROJA|10.268,02|10.268,02|0,00|2.043,04|8.224,98|
+|00040|CAMI SEGURA|0,00|0,00|0,00|0,00|0,00|
+|00041|CAMI RITXE|2.169,29|2.169,29|0,00|1.031,87|1.137,42|
+|00042|CAMI MARELLES|4.338,58|4.338,58|0,00|1.451,62|2.886,96|
+|00043|CAMI ESPLANELLES - ROURES|0,00|0,00|0,00|0,00|0,00|
+|00044|CAMI COSTUMÀ|38.355,84|38.355,84|0,00|15.044,13|23.311,71|
+|00045|CAMI VALLAMPONS|0,00|0,00|0,00|0,00|0,00|
+|00046|CAMI FONT D'AIXECA|10.517,93|10.517,93|0,00|339,47|10.178,46|
+|00047|CAMI COVES|75.000,00|75.000,00|0,00|2.454,72|72.545,28|
+|00048|CAMI D'ALDOVESTA|34.150,00|34.150,00|0,00|14.800,34|19.349,65|
+|00049|CAMI COLL DE SOM|0,00|0,00|0,00|0,00|0,00|
+|00050|CAMI CARDO|0,00|0,00|0,00|0,00|0,00|
+|00051|CAMI RAELLES|0,00|0,00|0,00|0,00|0,00|
+|00052|CAMI FIGUERAL ASTET|19.086,10|19.086,10|0,00|2.887,98|16.198,12|
+|00053|CAMI FONTELLES|0,00|0,00|0,00|0,00|0,00|
+|00055|SOLAR PDA. FORMATGI|18.030,36|0,00|18.030,36|0,00|18.030,36|
+
+<!-- pàgina 5 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00056|TERRENYS URBANITZACIÓ ACCÉS NORD|214.504,11|214.504,11|0,00|122.658,12|91.845,99|
+|00057|ARRANJAMENT CAMINS|36.968,76|36.968,76|0,00|16.021,96|20.946,80|
+|00058|ACCES CEMENTIRI|70.828,86|70.828,86|0,00|40.837,80|29.991,06|
+|00059|ARRANJAMENT CAMINS 2009|60.606,39|60.606,39|0,00|32.327,86|28.278,53|
+|00060|C/ ROQUES, ERMITA I FORN|130.058,21|130.058,21|0,00|69.373,87|60.684,33|
+|00061|URBANITZACIÓ UA 10|6.000,00|6.000,00|0,00|3.211,11|2.788,89|
+|00062|URBANITZACIÓ UA10|294.589,42|294.589,42|0,00|137.489,98|157.099,44|
+|00063|CONNEXIÓ CARRER ESCALETA  - UA10|126.232,60|126.232,60|0,00|50.501,38|75.731,22|
+|00064|ARRANJAMENT CAMINS 2015|15.003,30|15.003,30|0,00|5.002,01|10.001,29|
+|00065|CAMÍ DE MARELLES|1.527,12|1.527,12|0,00|218,30|1.308,82|
+|00066|CAMÍ FONDAIXECA|4.469,44|4.469,44|0,00|638,84|3.830,60|
+|00067|CAMÍ DEL TOLL|9.873,62|9.873,62|0,00|1.415,61|8.458,01|
+||**TOTAL PER EPÍGRAF:**|**2.269.401,43**|**2.251.371,07**|**18.030,36**|**973.729,40**|**1.295.671,96**|
+
+
+## **Epígraf** 
+
+114 -Zona verda 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CAMINS 2012|10.061,81|10.061,81|0,00|4.360,72|5.701,08|
+
+<!-- pàgina 6 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+Pàgina: 6 
+
+Data: 19/11/2026 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+114 -Zona verda 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+||**TOTAL PER EPÍGRAF:**|**10.061,81**|**10.061,81**|**0,00**|**4.360,72**|**5.701,08**|
+|**Epígraf**|||||||
+|**Bé**<br>115 -Altres bens d|**Descripció del bé**<br>'ús públic|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|00001|ACCES COVA XAFARROQUES|10.573,99|10.573,99|0,00|5.993,06|4.580,92|
+||**TOTAL PER EPÍGRAF:**|**10.573,99**|**10.573,99**|**0,00**|**5.993,06**|**4.580,92**|
+|**Epígraf**|||||||
+
+
+121 -Edificis de serveis generals 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CASA CONSISTORIAL - C/ MAJOR, 1 (EXP. 06/025)|163.979,97|148.518,93|15.461,04|44.584,81|119.395,16|
+|00002|LLAR D'INFANTS|319.983,69|319.983,69|0,00|98.199,00|221.784,69|
+|00004|Adaptació serveis públics de les coves|9.629,69|9.629,69|0,00|1.237,07|8.392,62|
+|00005|Adaptació serveis públics coves|600,15|600,15|0,00|77,00|523,15|
+|00006|Adaptació serveis públics coves|829,52|829,52|0,00|104,24|725,28|
+
+<!-- pàgina 7 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+Pàgina: 7 
+
+Data: 19/11/2026 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+121 -Edificis de serveis generals 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|||**TOTAL PER EPÍGRAF:**|**495.023,02**|**479.561,98**|**15.461,04**|**144.202,12**|**350.820,90**|
+|**Epígraf**||||||||
+|122 -Edificis educació||||||||
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|00001|ESCOLA I PISTA - C/ H|OSPITAL, 11 (EXP. 01/025)|446.799,34|293.751,61|153.047,73|181.185,41|265.613,93|
+|||**TOTAL PER EPÍGRAF:**|**446.799,34**|**293.751,61**|**153.047,73**|**181.185,41**|**265.613,93**|
+|**Epígraf**||||||||
+|123 -Edificis sanitaris||||||||
+
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CONSULTORI-CASAL - C/ MARCEL·LÍ DOMINGO, 2|343.508,31|290.273,66|53.234,65|179.293,43|164.214,88|
+||(EXP. 1||||||
+||**TOTAL PER EPÍGRAF:**|**343.508,31**|**290.273,66**|**53.234,65**|**179.293,43**|**164.214,88**|
+
+<!-- pàgina 8 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+124 -Immobles culturals 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|Adquisició edifici del convent|186.757,34|186.757,34|0,00|11.118,44|175.638,90|
+|00002|REHABILITACIÓ EDIFICI POLIVALENT - ANTIGA SAT|1.150.632,51|1.100.632,51|50.000,00|111.534,12|1.039.098,39|
+||**TOTAL PER EPÍGRAF:**|**1.337.389,85**|**1.287.389,85**|**50.000,00**|**122.652,56**|**1.214.737,29**|
+
+
+## **Epígraf** 
+
+125 -Instal.lacions esportives 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CINTA CORRER GIMNAS|0,00|0,00|0,00|0,00|0,00|
+|00002|MOBILIARI CENTRE ESPORTIU|17.160,37|17.160,37|0,00|4.670,71|12.489,66|
+||**TOTAL PER EPÍGRAF:**|**17.160,37**|**17.160,37**|**0,00**|**4.670,71**|**12.489,66**|
+
+
+## **Epígraf** 
+
+127 -Edificis de benestar social 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PARC DE BOMBERS|31.000,00|31.000,00|0,00|11.054,35|19.945,65|
+|00002|CENTRE DE DIA|558.097,72|558.097,72|0,00|164.040,99|394.056,73|
+
+<!-- pàgina 9 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+127 -Edificis de benestar social 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+||**TOTAL PER EPÍGRAF:**|**589.097,72**|**589.097,72**|**0,00**|**175.095,34**|**414.002,38**|
+|**Epígraf**|||||||
+|128 -Altres immobles|||||||
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|00001|MAGATZEM MUNICIPAL - C/ HOSPITAL, 7 (EXP.<br>02/025)|31.643,29|24.340,99|7.302,30|13.598,11|18.045,18|
+|00002|OFICINA DE TURISME - C/ LLUÍS COMPANYS (EXP.<br>03/025)|138.631,12|130.247,01|8.384,11|65.204,89|73.426,23|
+|00003|RENTADORS - C/ DR. SASTRE, 30 (EXP. 04/025)|63.215,10|61.343,54|1.871,56|13.970,35|49.244,75|
+|00004|SOLAR PISTA ESTIU I MAGATZEM - PASSEIG<br>EBRE, 8 (EX|136.757,71|93.064,13|43.693,58|50.163,86|86.593,85|
+|00006|SOLAR - CR. DOCTOR SASTRE (EXP. 08/025)|4.911,73|0,00|4.911,73|0,00|4.911,73|
+|00007|CEMENTIRI MUNICIPAL - ZONA DISSEMINATS, 2<br>(EXP. 09|201.556,35|56.787,61|144.768,74|15.240,75|186.315,60|
+|00008|SOLAR - C/ ALFONS, 33 (EXP. 10/025)|1.604,20|0,00|1.604,20|0,00|1.604,20|
+|00009|PISCINES MUNICIPALS - C/ MARCEL·LÍ DOMINGO,<br>27 (EX|225.988,13|148.878,28|77.109,85|66.612,25|159.375,88|
+|00010|EDIFICI BOMBERS - PASSEIG EBRE (EXP. 12/025)|98.863,67|83.447,71|15.415,96|41.184,69|57.678,98|
+|00011|REFUGI (PAS DE BARQUES) - PARTIDA PLA DE LA<br>BARCA (EXP. 14/025)|1.205,15|1.081,82|123,33|604,34|600,81|
+|00012|CASETES LA BARCA - PARTIDA LA BARCA (EXP.<br>15/025)|1.205,15|1.081,82|123,33|604,34|600,81|
+
+<!-- pàgina 10 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+128 -Altres immobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00013|REPETIDOR TV-DIPÒSITS - PARTIDA PLANETA<br>(EXP. 16/025)|85.759,62|0,00|85.759,62|0,00|85.759,62|
+|00014|MONT PÚBLIC-COMUNS COLL DE SOM, COSTUMÀ<br>I PLANS DE SEGURA<br>(EXP. 17/025)|98.517,90|0,00|98.517,90|0,00|98.517,90|
+|00015|MONT PUBLIC-COMUNS "ALIGAS"-PARTIDA ALIGAS<br>(EXP. 18/025)|102.172,06|0,00|102.172,06|0,00|102.172,06|
+|00016|MONT PUBLIC-COMUNS "LLITGEM"-PARTIDA<br>LLITGEM (EXP. 19/025)|46.578,44|0,00|46.578,44|0,00|46.578,44|
+|00017|JACIMENT FENICI D'ALDOVESTA - PARTIDA<br>ALDOVESTA (EXP. 20/025)|3.641,53|0,00|3.641,53|0,00|3.641,53|
+|00018|JACIMENT IBÈRIC - PARTIDA COLL DE SOM (EXP.<br>21/025|13.049,72|0,00|13.049,72|0,00|13.049,72|
+|00019|POU COSTUMÀ|45.298,18|45.298,18|0,00|18.478,95|26.819,23|
+|00020|POBLAT IBERIC CASTELLOT DE LA ROCA ROJA|35.596,43|0,00|35.596,43|0,00|35.596,43|
+|00021|ARRANJAMENT ERMITA|8.897,40|0,00|8.897,40|0,00|8.897,40|
+|00022|MAGATZEM MUNICIPAL - ROTONDA SUD|66.850,46|66.850,46|0,00|24.576,02|42.274,44|
+|00023|MAGATZEM MUNICIPAL - ROTONDA SUD|21.595,61|21.595,61|0,00|8.018,70|13.576,91|
+|00024|DEIXALLERIA BASCULA|70.904,56|70.904,56|0,00|25.041,42|45.863,14|
+|00025|POBLAT IBÈRIC CASTELLOT ROCA ROJA|220.000,00|0,00|220.000,00|0,00|220.000,00|
+|00026|CENTRE D'INTERPRETACIÓ TURÍSTIC|184.263,34|184.263,34|0,00|35.985,81|148.277,53|
+|00027|FINCA CEMENTIRI POL 29, PARC 7|19.000,00|0,00|19.000,00|0,00|19.000,00|
+|00028|SOLAR ROQUES 26|8.625,48|2.992,93|8.625,48|0,00|8.625,48|
+
+<!-- pàgina 11 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+128 -Altres immobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00029|SOLAR ERMITA, 13|5.955,02|0,00|5.955,02|0,00|5.955,02|
+|00030|SOLAR CENTRE DE DIA I BIBLIOTECA|0,00|0,00|0,00|0,00|0,00|
+|00031|XARXA TALUS CAMP FUTBOL|26.059,17|26.059,17|0,00|3.476,86|22.582,31|
+||**TOTAL PER EPÍGRAF:**|**1.968.346,52**|**1.018.237,16**|**953.102,29**|**382.761,34**|**1.585.585,18**|
+
+
+## **Epígraf** 
+
+129 -Drets reals sobre immobles aliens 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|00001|CONVENI BISBAT 2025||5.000,00|0,00|5.000,00|0,00|5.000,00|
+|||**TOTAL PER EPÍGRAF:**|**5.000,00**|**0,00**|**5.000,00**|**0,00**|**5.000,00**|
+
+
+## **Epígraf** 
+
+131 -Equips informàtics 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|3 PC'S AMB 3 IMPRESSORES I ESCANER|0,00|0,00|0,00|0,00|0,00|
+|00002|PC|0,00|0,00|0,00|0,00|0,00|
+|00004|ORDINADOR AJUNTAMENT|2.180,06|2.180,06|0,00|2.180,06|0,00|
+
+<!-- pàgina 12 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+131 -Equips informàtics 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00005|ORDINADOR AJUNTAMENT|1.364,00|1.364,00|0,00|1.364,00|0,00|
+|00006|ORDINADOR AJUNTAMENT|2.498,07|2.498,07|0,00|2.498,07|0,00|
+|00007|ARMARI RACK 42U AN800 F800 AJUNTAMENT<br>(2017)|1.318,87|1.318,87|0,00|1.318,87|0,00|
+|00008|5 ORDINADOR ACER VERITON X2640G OFICINES<br>(2017)|4.561,34|4.561,34|0,00|4.561,34|0,00|
+|00009|ORDINADOR ACER VERITON X2640G I3<br>BIBLIOTECA (2017)|546,59|546,59|0,00|546,59|0,00|
+|00010|SERVIDOR DELL POWEREDGE T350 XEON E-2314<br>2.8 GHZ|3.702,60|3.702,60|0,00|1.413,32|2.289,28|
+|00011|ORDINADOR COVES|566,59|566,59|0,00|201,34|365,25|
+|00012|ORDINADORS AJUNTAMENT|1.697,17|1.697,17|0,00|537,44|1.159,73|
+|00013|ESCANER PLA SUPORT PUNT ACCES<br>PUBLIC-NEXT GENERATI|86,72|86,72|0,00|24,53|62,19|
+|00014|PANTALLA INTERACTIVA 65" TAULER<br>DIGITAL-NEXT GENER|2.219,65|2.219,65|0,00|622,35|1.597,30|
+|00015|ORDINADOR SUPORT PUNT ACCES DIGITAL-NEXT<br>GENERATIO|811,67|811,67|0,00|208,12|603,55|
+|00016|PC SOBRETAULA HP PRO 400 SALA<br>CAPCITACIO-NEXT GENE|1.236,62|1.236,62|0,00|338,68|897,94|
+|00017|PANTALLA 65" SALA CAPACITACIO DIGITAL-NEXT<br>GENERAT|1.095,05|1.095,05|0,00|299,91|795,14|
+|00018|VIDEOCONFERENCIA LOGITECH SALA<br>CAPACITACIO-NEXT GE|786,50|786,50|0,00|215,41|571,09|
+|00019|ORDINADOR FIX ACER VERITON N6710GT|1.217,80|1.217,80|0,00|11,26|1.206,54|
+
+<!-- pàgina 13 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+131 -Equips informàtics 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|||**TOTAL PER EPÍGRAF:**|**25.889,30**|**25.889,30**|**0,00**|**16.341,29**|**9.548,01**|
+
+
+## **Epígraf** 
+
+132 -Vehicles d'obres públiques 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|RICHER VR9H APISONADORA|9.015,18|9.015,18|0,00|9.015,18|0,00|
+|00002|MARREL K-3 PALA NIVELLADORA|1.202,02|1.202,02|0,00|1.202,02|0,00|
+||**TOTAL PER EPÍGRAF:**|**10.217,20**|**10.217,20**|**0,00**|**10.217,20**|**0,00**|
+
+
+## **Epígraf** 
+
+134 -Altres vehicles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|MERCEDES - BENZ L 338/42  (CAMIO CISTERNA<br>PER ALQUITRA)|0,00|0,00|0,00|0,00|0,00|
+|00002|PALA AMB PISTO PER AL TRACTOR|1.464,07|1.464,07|0,00|1.464,07|0,00|
+|00003|TRACTOR ADF|35.002,94|35.002,94|0,00|35.002,94|0,00|
+|00004|PALA RETRO PER AL TRACTOR|8.714,68|8.714,68|0,00|8.714,68|0,00|
+|00005|VEHICLE MULTIFUNCIÓ|61.034,48|61.034,48|0,00|61.034,48|0,00|
+
+<!-- pàgina 14 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+134 -Altres vehicles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00006|TRACTOR ESCOMBRARIES - LAMBORGHINI|16.000,00|16.000,00|0,00|9.350,22|6.649,78|
+|00007|NUEVA FORD TRANSIT COURIER BEV<br>WF04NCER24SC58770|28.223,02|28.223,02|0,00|0,00|28.223,02|
+||**TOTAL PER EPÍGRAF:**|**150.439,19**|**150.439,19**|**0,00**|**115.566,39**|**34.872,80**|
+
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|3 BOMBES SUBMERGIBLES DE 14, 7 i 7 C.V.|0,00|0,00|0,00|0,00|0,00|
+|00002|XARXA DE CLAVEGUERAM|0,00|0,00|0,00|0,00|0,00|
+|00003|XARXA D'ENLLUMENAT PUBLIC|45.770,06|45.770,06|0,00|12.149,52|33.620,54|
+|00004|XARXA D'ABASTAMENT D'AIGUA|0,00|0,00|0,00|0,00|0,00|
+|00005|TRACTEL|0,00|0,00|0,00|0,00|0,00|
+|00006|DIPÒSITS D'AIGUA|0,00|0,00|0,00|0,00|0,00|
+|00007|CASETA MOTOR D'AIGUA I POUS|0,00|0,00|0,00|0,00|0,00|
+|00008|2 BOMBETES SUBMERGIBLES|0,00|0,00|0,00|0,00|0,00|
+|00009|LLAGUTS I EMBARCADOR|80.912,02|80.912,02|0,00|75.505,53|5.406,49|
+|00010|TALADRO|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 15 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00011|RADIAL|0,00|0,00|0,00|0,00|0,00|
+|00012|SERRA|0,00|0,00|0,00|0,00|0,00|
+|00013|RADIAL PETITA|0,00|0,00|0,00|0,00|0,00|
+|00014|CONTENIDORS DE BROSSA  I ARNES DE<br>TRANSPORT|0,00|0,00|0,00|0,00|0,00|
+|00015|2 FORMIGONERES|0,00|0,00|0,00|0,00|0,00|
+|00016|EQUIP DE SOLDAR|0,00|0,00|0,00|0,00|0,00|
+|00017|MAQUINA DESEMBOSSADORA PER<br>CLAVEGUERAM|0,00|0,00|0,00|0,00|0,00|
+|00018|MAQUINA DESBROSSADORA|0,00|0,00|0,00|0,00|0,00|
+|00019|ALTERNADOR AMB RODES|0,00|0,00|0,00|0,00|0,00|
+|00020|NEVERA A GAS|0,00|0,00|0,00|0,00|0,00|
+|00021|EQUIP PLAQUES SOLARS|42.955,00|42.955,00|0,00|8.986,87|33.968,13|
+|00022|CUBA PER EXTINCIÓ D'INCENDIS|10.081,14|10.081,14|0,00|10.081,14|0,00|
+|00023|EQUIP MEGAFONIA|19.026,54|19.026,54|0,00|19.026,54|0,00|
+|00024|CONEXIÓ ENLLUMENAT POU AIGUA|894,79|894,79|0,00|894,79|-0,01|
+|00025|REMOLC|1.300,00|1.300,00|0,00|1.300,00|0,00|
+|00026|AIRE CONDICIONAT PLANTA BAIXA AJUNTAMENT|2.187,68|2.187,68|0,00|2.125,96|61,72|
+|00027|FITXADOR TERMINAL PROFESSIONAL COVES|471,90|471,90|0,00|458,59|13,31|
+|00028|BOMBA PISCINES|2.106,68|2.106,68|0,00|1.953,91|152,77|
+
+<!-- pàgina 16 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00031|BOMBA DIPÒSIT AIGUA|1.945,00|1.945,00|0,00|1.134,95|810,05|
+|00032|APARELLS AIRE CONDICIONAT CENTRE<br>INTERPRETACIÓ|14.217,50|14.217,50|0,00|6.603,86|7.613,64|
+|00033|MÒDUL AUTOMÀTIC CLORACIÓ|3.025,00|3.025,00|0,00|2.272,06|752,94|
+|00034|Equip de mesura - Xarxa aigua potable|3.125,00|3.125,00|0,00|1.740,79|1.384,21|
+|00035|Instal·lació Bomba Pou i renovació quadre elec.|8.767,00|8.767,00|0,00|4.883,67|3.883,33|
+|00036|Enllumenat de les coves - Certifacio 1|9.958,01|9.958,01|0,00|4.529,25|5.428,76|
+|00037|Enllumenat Coves - Certificacio 2|19.674,82|19.674,82|0,00|10.906,01|8.768,81|
+|00038|Enllumenat Coves - Certificacio 3|34.632,93|34.632,93|0,00|19.150,06|15.482,87|
+|00039|Enllumenat Coves - Certificacio 4|27.345,01|27.345,01|0,00|14.558,62|12.786,39|
+|00040|Enllumenat Coves - Certificacio 5|9.993,84|9.993,84|0,00|5.320,77|4.673,07|
+|00041|FITXADOR  COVES|562,86|562,86|0,00|198,48|364,38|
+|00042|EQUIPS CLIMATITZADORS LLAR INFANTS|4.216,25|4.216,25|0,00|173,17|4.043,08|
+|00043|BALISA TOMSK 1000MM|6.347,25|6.347,25|0,00|682,24|5.665,01|
+|00044|CARREGADOR VEHICLES ELECTRICS|12.677,96|12.677,96|0,00|1.252,75|11.425,21|
+|00045|EQUIP CLIMATITZACIO CENTRE DIA|11.893,96|11.893,96|0,00|526,57|11.367,39|
+|00046|EQUIP CLIMATITZACIO ESCOLES|12.784,86|12.784,86|0,00|320,93|12.463,93|
+|00047|BOMBES CALOR GEOTERMIA CENTRE<br>POLIVALENT|302.139,07|302.139,07|0,00|4.343,85|297.795,22|
+|00048|REIXAT I VALLAT POU CAPTACIO AIGUA|8.712,81|8.712,81|0,00|17,89|8.694,92|
+
+<!-- pàgina 17 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00049|MODERNITZACIÓ COMPTADORS AIGUA|90.768,63|90.768,63|0,00|0,00|90.768,63|
+||**TOTAL PER EPÍGRAF:**|**788.493,57**|**788.493,57**|**0,00**|**211.098,77**|**577.394,79**|
+
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|TAULA ESCRIPTORI|0,00|0,00|0,00|0,00|0,00|
+|00002|20 CADIRES|0,00|0,00|0,00|0,00|0,00|
+|00003|12 PRESTATGERIES|0,00|0,00|0,00|0,00|0,00|
+|00004|5 TAULES ESCRIPTORI|0,00|0,00|0,00|0,00|0,00|
+|00005|ARMARI DE FUSTA|0,00|0,00|0,00|0,00|0,00|
+|00006|2 PRESTATGERIRES DE FUSTA|0,00|0,00|0,00|0,00|0,00|
+|00007|2 BUTAQUES GIRATORIES|0,00|0,00|0,00|0,00|0,00|
+|00008|MAQUINA D'ESCRIURE OLIVETTI LINEA 98|0,00|0,00|0,00|0,00|0,00|
+|00009|MAQUINA D'ESCRIURE ELECTRONICA|0,00|0,00|0,00|0,00|0,00|
+|00010|PRESTATGERIES METAL.LIQUES|0,00|0,00|0,00|0,00|0,00|
+|00011|CADIRES|0,00|0,00|0,00|0,00|0,00|
+|00012|20 CADIRES|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 18 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00013|APARELL DE FAX AMB TELEFON|0,00|0,00|0,00|0,00|0,00|
+|00014|FOTOCOPIADORA|0,00|0,00|0,00|0,00|0,00|
+|00015|CALCULADORA|0,00|0,00|0,00|0,00|0,00|
+|00016|MODEM|0,00|0,00|0,00|0,00|0,00|
+|00017|SAI ELECTRIC|0,00|0,00|0,00|0,00|0,00|
+|00018|2 ARXIVADORS|0,00|0,00|0,00|0,00|0,00|
+|00019|2 TAULES ESCRIPTORI|0,00|0,00|0,00|0,00|0,00|
+|00020|2 BUTAQUES|0,00|0,00|0,00|0,00|0,00|
+|00021|4 CADIRES|0,00|0,00|0,00|0,00|0,00|
+|00022|TAMBORET|0,00|0,00|0,00|0,00|0,00|
+|00023|TAULA ESCRIPTORI|0,00|0,00|0,00|0,00|0,00|
+|00024|PRESTATGERIA|0,00|0,00|0,00|0,00|0,00|
+|00027|PRESTATGERIES METAL·LIQUES ARXIU<br>AJUNTAMENT (2016)|102,85|102,85|0,00|94,68|8,17|
+|00028|8 CADIRA SALA PLENS GIRATORIA NEGRA H8078F<br>(2017)|499,20|499,20|0,00|438,22|60,98|
+|00029|5 CADIRA OFICINA AJUNTAMENT GRENADA<br>STAPLES (2017)|310,29|310,29|0,00|267,20|43,09|
+|00030|TAULA CHOPIN 183 X 75 GRIS/MARRON|6.341,38|6.341,38|0,00|4.618,86|1.722,52|
+|00031|IMPRESSORA BROTHER LASER MONOCROM -<br>HL-5200DW|300,00|300,00|0,00|116,92|183,08|
+
+<!-- pàgina 19 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|||**TOTAL PER EPÍGRAF:**|**7.553,72**|**7.553,72**|**0,00**|**5.535,88**|**2.017,84**|
+|**Epígraf**||||||||
+
+
+142 -Mobiliari i parament d'escoles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|EQUIP DE CALEFACCIÓ|0,00|0,00|0,00|0,00|0,00|
+|00002|1 BILLAR|0,00|0,00|0,00|0,00|0,00|
+|00003|INSTAL·LACIÓ PARQUET I CANVI SÒCUL LLAR<br>INFANTS|6.521,90|6.521,90|0,00|286,81|6.235,09|
+|00004|INSTAL·LACIO PAVIMENT ESMORTEÏDOR PATI<br>LLAR INFANT|17.040,79|17.040,79|0,00|685,76|16.355,03|
+||**TOTAL PER EPÍGRAF:**|**23.562,69**|**23.562,69**|**0,00**|**972,57**|**22.590,12**|
+
+
+## **Epígraf** 
+
+143 -Mobiliari i parament sanitari 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|2 CAMILLES DE RECONEIXEMENT|0,00|0,00|0,00|0,00|0,00|
+|00002|1 TAMBURET|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 20 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+143 -Mobiliari i parament sanitari 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00003|1 TERMO ELECTRIC|0,00|0,00|0,00|0,00|0,00|
+|00004|1 FORN ESTERILITZADOR|0,00|0,00|0,00|0,00|0,00|
+|00005|2 LLUMS DE PEU|0,00|0,00|0,00|0,00|0,00|
+|00006|1 ELECTROCARDIOGRAMA|0,00|0,00|0,00|0,00|0,00|
+|00007|1 TAULA|0,00|0,00|0,00|0,00|0,00|
+|00008|1 NEVERA|0,00|0,00|0,00|0,00|0,00|
+|00009|3 APARELLS D'AIRE CONDICIONAT AMB<br>COMANDAMENT A DISTÀNCIA|0,00|0,00|0,00|0,00|0,00|
+|00010|MATERIAL CONSULTORI MÈDIC|2.537,81|2.537,81|0,00|2.537,81|0,00|
+|00011|MATERIAL DIVERS CONSULTORI 2015|3.795,57|3.795,57|0,00|3.795,57|0,00|
+|00012|2 ARMARIS VITRINA CONSULTORI MEDIC (2017)|2.266,81|2.266,81|0,00|1.937,75|329,06|
+|00013|CAMILLA CONSULTORI|1.700,05|1.700,05|0,00|1.278,29|421,76|
+|00015|Mobiliari consultori mèdic|2.116,41|2.116,41|0,00|1.294,65|821,76|
+|00016|MOBILIARI CENTRE DIA|13.988,99|13.988,99|0,00|3.891,78|10.097,21|
+|00017|GRUA BIPEDESTACION WY UP BLUE + ARNES<br>T/MED|1.382,70|1.382,70|0,00|0,00|1.382,70|
+||**TOTAL PER EPÍGRAF:**|**27.788,34**|**27.788,34**|**0,00**|**14.735,85**|**13.052,49**|
+
+<!-- pàgina 21 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+144 -Mobiliari i parament de cultura 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PISSARRA DE PEU|0,00|0,00|0,00|0,00|0,00|
+|00002|MOLINET DE CAFE, TELEFONS i VENTILADORS<br>(COVES)|0,00|0,00|0,00|0,00|0,00|
+|00003|1 MAQUINA REGISTRADORA|0,00|0,00|0,00|0,00|0,00|
+|00004|TAULES I CADIRES|0,00|0,00|0,00|0,00|0,00|
+|00005|1 PRESTATGERIA, 1 CUINA i 1 FREGIDORA|0,00|0,00|0,00|0,00|0,00|
+|00006|1 ESTRACTOR DE FUM|0,00|0,00|0,00|0,00|0,00|
+|00007|2 ESTRACTORS GRANS|0,00|0,00|0,00|0,00|0,00|
+|00008|1 AMPOLLER|0,00|0,00|0,00|0,00|0,00|
+|00009|1 FUTBOLIN i 2 BILLARS|0,00|0,00|0,00|0,00|0,00|
+|00010|CALDERA DE CALEFACCIÓ DE GAS-OIL i 2<br>RADIADORS D'AIRE|0,00|0,00|0,00|0,00|0,00|
+|00011|1 EQUIP DE SO ALIER|0,00|0,00|0,00|0,00|0,00|
+|00012|2 TELEVISORS, TAULA TELEVISOR, VIDEO I<br>TELEFON|0,00|0,00|0,00|0,00|0,00|
+|00013|BARANES COVES|60.961,65|60.961,65|0,00|60.961,65|0,00|
+|00014|REPRODUCCIONS FIGURES CENTRE<br>INTERPRETACIO|157,10|157,10|0,00|157,10|0,00|
+|00015|PANTALLA CENTRE INTERPRETACIO|260,18|260,18|0,00|260,18|0,00|
+|00016|MATERIALS TELECOMUNIC CENTRE<br>INTERPRETACIO|708,52|708,52|0,00|708,52|0,00|
+|00017|CORTINES CENTRE INTERPRETACIO|2.139,30|2.139,30|0,00|2.139,30|0,00|
+
+<!-- pàgina 22 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+144 -Mobiliari i parament de cultura 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00018|CONTINGUTS CENTRE INTERPRETACIO|3.898,98|3.898,98|0,00|3.898,98|0,00|
+|00019|PRETATGERIES MODULARS  200 cm BIBLIOTECA<br>(2017)|8.338,30|8.338,30|0,00|7.431,61|906,69|
+|00020|5 TAULA MELAMINA NOGUERA 3cm POTES CROM<br>BIBLIOTECA|1.153,89|1.153,89|0,00|998,40|155,49|
+|00021|20 CADIRA SHELL BLANC BIBLIOTECA (2017)|459,56|459,56|0,00|394,48|65,08|
+|00022|4 CADIRA SHELL NEGRE BIBLIOTECA (2017)|97,96|97,96|0,00|84,09|13,87|
+|00023|2 BUTACA LIBERTY POLIPELL BLANCA BIBLIOTECA<br>(2017)|399,30|399,30|0,00|319,69|79,61|
+|00024|ARMARI METAL·LIC 2 PORTES - SIMONRACK|2.400,64|2.400,64|0,00|26,30|2.374,34|
+||**TOTAL PER EPÍGRAF:**|**80.975,38**|**80.975,38**|**0,00**|**77.380,30**|**3.595,08**|
+
+
+## **Epígraf** 
+
+145 -Mobiliari i parament d'esports 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|EQUIP D'ESCALFADOR D'AIGUA AMB<br>CALENTADOR DE PROPÀ I DOS<br>ACUMULADORS|0,00|0,00|0,00|0,00|0,00|
+|00002|DOSIFICADORS DE CLOR|0,00|0,00|0,00|0,00|0,00|
+|00003|2 MOTORS AMB 2 BOMBES I 3 FILTRES|0,00|0,00|0,00|0,00|0,00|
+|00004|1 BOMBA SUBMERGIBLE|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 23 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+145 -Mobiliari i parament d'esports 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00005|1 AMPOLLER, 1 PRESTATGERIA DE FRED i 1<br>ESTRACTOR|0,00|0,00|0,00|0,00|0,00|
+|00006|MULTISTATION BS92 4 STATIONS 1 TOWER|7.943,14|7.943,14|0,00|424,24|7.518,90|
+|00007|MANCUERNAS HEXAGONALS|731,81|731,81|0,00|39,09|692,72|
+||**TOTAL PER EPÍGRAF:**|**8.674,95**|**8.674,95**|**0,00**|**463,33**|**8.211,62**|
+
+
+## **Epígraf** 
+
+146 -Mobiliari i parament de benestar social 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|00001|CUINA PARC BOMBERS||3.298,46|3.298,46|0,00|3.298,46|0,00|
+|00002|TAULES CASAL||10.440,00|10.440,00|0,00|10.440,00|0,00|
+|00003|MOBILIARI TELECENTRE||3.151,14|3.151,14|0,00|3.151,14|0,00|
+|00004|MOBILIARI CASAL||9.791,56|9.791,56|0,00|9.791,56|0,00|
+|||**TOTAL PER EPÍGRAF:**|**26.681,16**|**26.681,16**|**0,00**|**26.681,16**|**0,00**|
+
+<!-- pàgina 24 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+147 -Altres bens mobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|ESTUFA DE GAS BUTA|0,00|0,00|0,00|0,00|0,00|
+|00002|ESTUFA ELECTRICA TIPUS RADIADOR D'OLI|0,00|0,00|0,00|0,00|0,00|
+|00003|22 METRES DE PRESTATGERIES DE FUSTA|0,00|0,00|0,00|0,00|0,00|
+|00004|TAULA|0,00|0,00|0,00|0,00|0,00|
+|00005|BUTACA|0,00|0,00|0,00|0,00|0,00|
+|00006|24 CADIRES DE FUSTA|0,00|0,00|0,00|0,00|0,00|
+|00007|3 TAULES DE 2*3*3 METRES|0,00|0,00|0,00|0,00|0,00|
+|00008|REVISTER|0,00|0,00|0,00|0,00|0,00|
+|00009|PRESTATGERIES METAL.LIQUES|0,00|0,00|0,00|0,00|0,00|
+|00010|ESTUFA ELECTRICA|0,00|0,00|0,00|0,00|0,00|
+|00011|2 ESTUFES|0,00|0,00|0,00|0,00|0,00|
+|00012|24 CADIRES FIXES|0,00|0,00|0,00|0,00|0,00|
+|00013|6 TAULES DE PLASTIC|0,00|0,00|0,00|0,00|0,00|
+|00014|24 CADIRES DE PLASTIC|0,00|0,00|0,00|0,00|0,00|
+|00015|3 BANCS DE PLASTIC|0,00|0,00|0,00|0,00|0,00|
+|00016|NEVERA TIPUS AMPOLLERA|0,00|0,00|0,00|0,00|0,00|
+|00017|PRESTATGERIA METAL.LICA|0,00|0,00|0,00|0,00|0,00|
+|00018|CAFETERA EXPRESS DE 2 CASQUILLES|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 25 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+147 -Altres bens mobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00019|2 CAIXES REGISTRADORES|0,00|0,00|0,00|0,00|0,00|
+|00020|PLANXA DE GAS BUTA|0,00|0,00|0,00|0,00|0,00|
+|00021|CARRETO DE 2 RODES DE 1000 KG.|0,00|0,00|0,00|0,00|0,00|
+|00022|ORGUE ELÈCTRIC|0,00|0,00|0,00|0,00|0,00|
+|00023|VENTILADOR DE PEU|0,00|0,00|0,00|0,00|0,00|
+|00024|2 WALKIE-TALKIE|0,00|0,00|0,00|0,00|0,00|
+|00025|EQUIP DE VEU PÚBLICA|0,00|0,00|0,00|0,00|0,00|
+|00026|2 ESCALES METÀL.LIQUES|0,00|0,00|0,00|0,00|0,00|
+|00027|BANCS METÀL.LICS I DE FUSTA|0,00|0,00|0,00|0,00|0,00|
+|00028|RELLOTGE CAMPANAR|0,00|0,00|0,00|0,00|0,00|
+|00029|RETOL SENYALITZACIO OFICINA TURISME|69,21|69,21|0,00|67,11|2,10|
+|00030|COL·LOCACIÓ BARANES CARRERS MUNICIPI|6.500,00|6.500,00|0,00|2.482,88|4.017,12|
+|00031|COL·LOCACIÓ BARANES CARRERS MUNICIPI|309,88|309,88|0,00|136,02|173,86|
+|00032|ESCENARI DE 90 M2|18.144,88|18.144,88|0,00|2.922,26|15.222,62|
+|00033|CORTINES SALA CENTRE POLIVAENT|851,96|851,96|0,00|91,47|760,49|
+|00034|ADQUIDSICIÓ MOBILIARI URBA|2.236,08|2.236,08|0,00|4,90|2.231,18|
+||**TOTAL PER EPÍGRAF:**|**28.112,01**|**28.112,01**|**0,00**|**5.704,64**|**22.407,37**|
+
+<!-- pàgina 26 -->
+
+# **AJUNTAMENT DE BENIFALLET** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+152 -Altres drets de propietat inmaterial 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PROJECTE D'ORDENACIÓ FORESTAL|19.906,63|19.906,63|0,00|19.906,63|0,00|
+|00002|PROGRAMA INFORMATIC TIQUETS COVES|1.006,22|1.006,22|0,00|1.006,22|0,00|
+||**TOTAL PER EPÍGRAF:**|**20.912,85**|**20.912,85**|**0,00**|**20.912,85**|**0,00**|
+
+
+## **Epígraf** 
+
+311 -Patrimoni municipal del sol 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PARCEL·LA R4 - UA10 PATRIMONI  MUNICIPAL DEL<br>SOL|13.926,03|0,00|13.926,03|0,00|13.926,03|
+||**TOTAL PER EPÍGRAF:**|**13.926,03**|**0,00**|**13.926,03**|**0,00**|**13.926,03**|
+
+
+## **Epígraf** 
+
+322 -Altres bens mobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PROJECTOR VIVITEK DH856 4800L. FULL HF|6.362,91|6.362,91|0,00|2.551,45|3.811,46|
+||**TOTAL PER EPÍGRAF:**|**6.362,91**|**6.362,91**|**0,00**|**2.551,45**|**3.811,46**|
+||**Total:**|**9.571.494,95**|**8.312.685,78**|**1.261.802,10**|**3.054.956,61**|**6.516.538,22**|
+
