@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--95b296"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43084"
+titol: "Enllaç acta"
+url: "https://seu-e.cat/documents/28743/21325305/Extracte_Acords_Junta_Govern_Local_01+2026.pdf/31238843-a076-407b-b25d-e5d09811063f"
+data: "2026"
+pdf: "https://seu-e.cat/documents/28743/21325305/Extracte_Acords_Junta_Govern_Local_01+2026.pdf/31238843-a076-407b-b25d-e5d09811063f"
+pagines: 1
+paraules: 206
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EXTRACTE DELS ACORDS DE LA JUNTA DE GOVERN AJUNTAMENT DE MIRAVET 13 DE FEBRER DE 2026** 
+
+**1.- APROVACIÓ, SI S'ESCAU, DE L'ACTA DE LA JUNTA DE GOVERN LOCAL 20/2025 (22 /12/2025).** 
+
+**2.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT DE PARADA D'EMBOTITS, FORMATGES I BACALLÀ.** 
+
+**3.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA ANUAL: VENDA AMBULANT DE FRUITA I VERDURA.** 
+
+**4.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT DE ROBA INTERIOR.** 
+
+**5.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT DE CALÇATS.** 
+
+**6.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA ANUAL: VENDA AMBULANT DE FORMATGES.** 
+
+**7.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT DE TÈXTIL I ROBA PER LA LLAR.** 
+
+**8.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT DE REPOSTERIA ARTESANAL.** 
+
+**9.- AUTORITZACIÓ OCUPACIÓ VIA PÚBLICA OCASIONAL: VENDA AMBULANT D'OLI I FRUITA DOLÇA.** 
+
+**10.- AUTORITZACIÓ CANVI DE NOM DEL REBUT DE LA BROSSA D'UN IMMOBLE.** 
+
+**11.- AUTORITZACIÓ CANVI DE NOM DELS REBUTS DE L'AIGUA I LA BROSSA D'UN IMMOBLE.** 
+
+**12.- AUTORITZACIÓ PER L'ÚS DE DIVERSES DEPENDÈNCIES MUNICIPALS AL CEM LA CAMETA COIXA PER LA CELEBRACIÓ DE LA III EBREGAINE.** 
+
+Secretària Interventora 
+
+Anna Jornet Jornet 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Anna Jornet Jornet ** (TCAT) el dia 02/06/2026 a les 08:14:24
+```
+
