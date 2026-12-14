@@ -9,10 +9,13 @@ name: Recull de dades
 # obre una pull request l'aprovi. Si la obrís el teu compte, no la podries
 # aprovar mai; oberta pel bot, sí.
 #
-# Per què va per rellotge i no a cada push: el repositori fa 4 GB i un checkout
-# sencer són minuts. Amb una tongada d'OCR hi ha un push cada pocs minuts per
-# màquina; llançar un runner a cada push seria cremar runners per res. Cada 20
-# minuts n'hi ha prou perquè la pull request sigui sempre fresca.
+# Per què hi ha un guard: el repositori fa ~800 MB i un checkout sencer són
+# minuts. Amb una tongada d'OCR hi ha un push cada pocs minuts per màquina;
+# llançar un runner a cada push seria cremar runners per res. Per això el primer
+# pas (que no fa checkout, costa uns segons) mira si la pull request s'ha
+# actualitzat fa menys de 12 minuts i, si és així, s'atura aquí. El rellotge de
+# cada 20 minuts queda com a xarxa: si un dia els pushos s'aturen, la pull
+# request s'actualitza igualment.
 #
 # Quan la fusiones, fes servir **Merge commit** (no Squash): si escataes, la
 # branca `dades` i `main` divergeixen i el recull següent arrossega conflictes a
@@ -22,6 +25,8 @@ name: Recull de dades
 on:
   schedule:
     - cron: '*/20 * * * *'
+  push:
+    branches: [dades]
   workflow_dispatch:
 
 permissions:
@@ -37,12 +42,38 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # Aquest pas no fa checkout (costa segons, no minuts): mira si la pull
+      # request s'ha actualitzat fa poc i, si és així, s'atura aquí.
+      - name: Val la pena fer res?
+        id: fresca
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "saltar=no" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            exit 0
+          fi
+          actualitzada=$(gh api \
+            "repos/${GITHUB_REPOSITORY}/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:dades&per_page=1" \
+            --jq '.[0].updated_at // empty')
+          if [ -z "$actualitzada" ]; then
+            echo "Encara no hi ha pull request oberta: es fa la feina."
+            exit 0
+          fi
+          minuts=$(( ( $(date -u +%s) - $(date -u -d "$actualitzada" +%s) ) / 60 ))
+          echo "La pull request es va actualitzar fa ${minuts} minuts."
+          if [ "$minuts" -lt 12 ]; then
+            echo "saltar=si" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.fresca.outputs.saltar != 'si'
         with:
           ref: dades
           fetch-depth: 0
 
       - name: Posa la branca al dia amb main
+        if: steps.fresca.outputs.saltar != 'si'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -66,6 +97,7 @@ jobs:
           exit 1
 
       - name: Obre o actualitza la pull request
+        if: steps.fresca.outputs.saltar != 'si'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
