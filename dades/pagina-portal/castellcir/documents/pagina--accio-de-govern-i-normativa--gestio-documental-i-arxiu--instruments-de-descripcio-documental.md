@@ -1,0 +1,20 @@
+---
+id: "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+municipi: "08055"
+titol: "Instruments de descripció documental"
+url: "https://seu-e.cat/ca/web/castellcir/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+data: "2025-03-06"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 49
+extraccio: "html"
+motor: "6"
+---
+Per poder identificar i localitzar documentació pública tenim al nostre abast tot un seguit d'instruments de gestió documental.
+
+El servei d'arxiu municipal posa a la vostra disposició els següents instruments de descripció:
+
+- El Quadre de classificació documental, que estructura de forma jeràrquica i ordenada tota la documentació municipal.
