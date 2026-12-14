@@ -1,0 +1,587 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--4512b3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "43102"
+titol: "INVENTARI GENERAL 2020"
+url: "https://seu-e.cat/documents/1600520/0/INVENTARI+GENERAL+2020.pdf/74b06792-e8cf-41ca-8c60-f94301ef7a87"
+data: "2020"
+pdf: "https://seu-e.cat/documents/1600520/0/INVENTARI+GENERAL+2020.pdf/74b06792-e8cf-41ca-8c60-f94301ef7a87"
+pagines: 17
+paraules: 4618
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+Pàgina: 1 
+
+Data: 23/11/2021 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+111 -Parcs i jardins 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00004|PARC INFANTIL|15.295,03|15.295,03|0,00|3.632,41|11.662,62|
+|00005|CONDICIONAMENT PARC INFANTIL SANT ROC|4.032,66|4.032,66|0,00|3,75|4.028,91|
+|00006|PARC INFANTIL ZONA SANT ROC (2020)|12.920,82|12.920,82|0,00|127,40|12.793,42|
+||**TOTAL PER EPÍGRAF:**|**32.248,51**|**32.248,51**|**0,00**|**3.763,56**|**28.484,95**|
+
+
+## **Epígraf** 
+
+112 -Places 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00002|PLAÇA DEL SERRALL|0,00|0,00|0,00|0,00|0,00|
+|00003|PLAÇA MOSSÈN RAMON NOGUÉS|0,00|0,00|0,00|0,00|0,00|
+|00004|URBANITZACIÓ MALLADA|108.120,04|108.120,04|0,00|21.883,54|86.236,50|
+|00005|PLAÇA MAJOR|208.750,05|208.750,05|0,00|31.321,81|177.428,24|
+||**TOTAL PER EPÍGRAF:**|**316.870,09**|**316.870,09**|**0,00**|**53.205,35**|**263.664,74**|
+
+<!-- pàgina 2 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+Pàgina: 2 Data: 23/11/2021 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CARRER DE CALAVILA|70.255,43|70.255,43|0,00|1.382,67|68.872,76|
+|00002|CARRER DE LA CANAL|97.911,77|97.911,77|0,00|22.266,74|75.645,03|
+|00003|CARRER DE CAPDEVILA|0,00|0,00|0,00|0,00|0,00|
+|00004|CARRER DE LA CARRETERA|1.263,24|1.263,24|0,00|315,86|947,38|
+|00005|CARRER DE LA CREU|7.051,89|7.051,89|0,00|3.390,47|3.661,42|
+|00006|CARRER DE LA CRUERA|0,00|0,00|0,00|0,00|0,00|
+|00007|CARRER DE LA DIPUTACIÓ|93.359,50|93.359,50|0,00|3.686,77|89.672,73|
+|00008|CARRER DE L'ERETA|39.164,70|39.164,70|0,00|8.876,76|30.287,94|
+|00009|CARRER DE LES ESCOLES|67.742,58|67.742,58|0,00|15.557,68|52.184,90|
+|00010|CARRER DE LA JURADERIA|0,00|0,00|0,00|0,00|0,00|
+|00011|CARRER DE MONTSAGRE|0,00|0,00|0,00|0,00|0,00|
+|00012|CARRER DEL MUR|69.583,36|69.583,36|0,00|10.440,60|59.142,76|
+|00013|CARRER DEL PORTALET|0,00|0,00|0,00|0,00|0,00|
+|00014|CARRER DE LA PLACETA|31.585,30|31.585,30|0,00|681,30|30.904,00|
+|00015|CARRER DE LA REMULLA|97.911,77|97.911,77|0,00|22.191,97|75.719,80|
+|00016|CARRER DE SANT ANTONI|6.985,57|6.985,57|0,00|139,29|6.846,28|
+|00017|CARRER DE SANT FABIÀ|27.784,70|27.784,70|0,00|560,41|27.224,29|
+|00018|CARRER DE SANT ISIDRE|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 3 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+113 -Vials urbans 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00019|CARRER DE SANT ROC|0,00|0,00|0,00|0,00|0,00|
+|00020|CARRER DE LA SERRETA|0,00|0,00|0,00|0,00|0,00|
+|00021|CARRER DE SOLDEVILA|123.302,72|123.302,72|0,00|47.428,08|75.874,64|
+|00022|CARRER DEL SOTO|69.770,78|69.770,78|0,00|4.132,33|65.638,45|
+|00023|CARRER DE LES VOLTES|0,00|0,00|0,00|0,00|0,00|
+|00024|CARRER MALLADA|215.661,99|215.661,99|0,00|48.534,30|167.127,69|
+|00025|ZONA FAIDOR|85.377,90|85.377,90|0,00|12.890,76|72.487,14|
+|00028|APARCAMENT ESCOLES|13.550,54|13.550,54|0,00|3.537,66|10.012,88|
+|00029|CARRER JURADERIA|9.016,09|9.016,09|0,00|2.353,84|6.662,25|
+|00030|APARCAMENTS CAMI CEMENTIRI|4.268,80|4.268,80|0,00|1.105,04|3.163,76|
+|00031|CARRETERA NOVA|38.417,09|38.417,09|0,00|10.652,34|27.764,75|
+|00032|ACCESSOS CEMENTIRI|412.181,94|412.181,94|0,00|103.064,26|309.117,68|
+|00033|FRANJA PERIMETRAL DEL MUNICIPI|24.152,38|0,00|24.152,38|2.542,24|21.610,14|
+||**TOTAL PER EPÍGRAF:**|**1.606.300,04**|**1.582.147,66**|**24.152,38**|**325.731,37**|**1.280.568,67**|
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+114 -Zona verda 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CAMÍ VALL DE VINYES|74.390,63|74.390,63|0,00|2.971,56|71.419,07|
+|00002|CAMÍ MAS DE L'ARREL|42.754,61|42.754,61|0,00|3.468,97|39.285,64|
+|00003|CAMÍ DE MONTSAGRE (DE LA REFOIA I)|0,00|0,00|0,00|0,00|0,00|
+|00004|CAMÍ DE MONTSAGRE (DE LA REFOIA II)|18.714,08|18.714,08|0,00|3.077,47|15.636,61|
+|00005|CAMÍ DE LES TIRES|25.941,78|25.941,78|0,00|3.323,20|22.618,58|
+|00006|CAMÍ TORREDAR|0,00|0,00|0,00|0,00|0,00|
+|00007|CAMÍ MAS DEL LLOBREC|23.972,10|23.972,10|0,00|5.027,65|18.944,45|
+|00008|CAMÍ DELS BORDÀS|21.242,13|21.242,13|0,00|1.249,87|19.992,26|
+|00009|CAMÍ DE SANT ROC DE DALT|71.470,88|71.470,88|0,00|1.425,13|70.045,75|
+|00010|CAMÍ PLANS DELS PALLISSERS|12.237,42|12.237,42|0,00|2.310,28|9.927,14|
+|00011|CAMÍ DE SANT ROC|349.427,43|349.427,43|108.015,56|61.625,56|287.801,87|
+|00012|CAMÍ DEL AMETLERAL|242,00|242,00|0,00|42,81|199,19|
+|00013|CAMÍ DE LES SORTS|89.964,88|89.964,88|0,00|9.532,06|80.432,82|
+|00014|CAMÍ DE LA COMA|10.154,61|10.154,61|0,00|203,88|9.950,73|
+|00015|CAMÍ DE LES AUBAGUES|0,00|0,00|0,00|0,00|0,00|
+|00016|CAMÍ DE LES OMBRIES|14.530,12|14.530,12|0,00|2.772,46|11.757,66|
+|00017|CAMÍ DEL CAMP (CAMI VALL DEL LUGAR)|54.842,35|54.842,35|0,00|5.657,56|49.184,79|
+|00018|CAMÍ D'ALFARA|0,00|0,00|0,00|0,00|0,00|
+
+<!-- pàgina 5 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+114 -Zona verda 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00019|CAMÍ DEL MORELLÀ|27.151,86|27.151,86|0,00|8.268,61|18.883,25|
+|00023|CAMI SOL DE LA MOLA|56.605,66|56.605,66|0,00|3.730,10|52.875,56|
+|00024|CAMI DE L'AUBADAR|504,00|504,00|0,00|153,08|350,92|
+|00026|ARRANJAMENT CAMINS 2015 (PEIS)|14.000,00|14.000,00|0,00|2.619,34|11.380,66|
+|00027|CAMÍ COLL DE LA PALA|9.643,53|9.643,53|0,00|1.227,19|8.416,34|
+|00028|CAMÍ DE LES FERRERES|10.276,77|10.276,77|0,00|660,40|9.616,37|
+|00029|CAMÍ DE LES FONTANASSES|11.358,80|11.358,80|0,00|126,27|11.232,53|
+|00030|CAMÍ DEL COLL VENTÓS|18.613,88|18.613,88|0,00|72,37|18.541,51|
+||**TOTAL PER EPÍGRAF:**|**958.039,52**|**958.039,52**|**108.015,56**|**119.545,82**|**838.493,70**|
+
+
+## **Epígraf** 
+
+115 -Altres bens d'ús públic 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|PLAFONS AL CASTELL|10.497,54|0,00|10.497,54|0,00|10.497,54|
+|00002|XARXA ENLLUMENAT PUBLIC|23.350,39|23.350,39|0,00|6.699,43|16.650,96|
+|00003|SONDA DIPÒSIT MUNICIPAL D'AIGUA (2019)|1.498,86|1.498,86|0,00|233,53|1.265,33|
+||**TOTAL PER EPÍGRAF:**|**35.346,79**|**24.849,25**|**10.497,54**|**6.932,96**|**28.413,83**|
+
+<!-- pàgina 6 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+121 -Edificis de serveis generals 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CASA CONSISTORIAL - PLAÇA MAYOR, 3<br>(AJUNTAMENT)|191.686,55|183.572,89|8.113,66|61.192,11|130.494,44|
+|00002|REPARACIO AJUNTAMENT|3.650,00|3.650,00|0,00|1.168,15|2.481,85|
+|00003|TANCAMENT DESPATX SECRETARIA<br>AJUNTAMENT (2019)|1.893,65|1.893,65|0,00|189,78|1.703,87|
+|00004|INSTAL·LACIÓ ZONA WIFI (2019)|1.415,70|1.415,70|0,00|88,68|1.327,02|
+||**TOTAL PER EPÍGRAF:**|**198.645,90**|**190.532,24**|**8.113,66**|**62.638,72**|**136.007,18**|
+
+
+## **Epígraf** 
+
+122 -Edificis educació 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|ESCOLES MUNICIPALS - C/ ESCOLES, 3 (EXP.<br>03/104)|166.121,05|146.832,77|19.288,28|75.163,32|90.957,73|
+|00002|GUARDERIA|24.912,61|24.912,61|0,00|12.834,64|12.077,97|
+|00003|MAQUINES AIRE ESCOLES MUNICIPALS (2019)|6.000,00|6.000,00|0,00|791,89|5.208,11|
+||**TOTAL PER EPÍGRAF:**|**197.033,66**|**177.745,38**|**19.288,28**|**88.789,85**|**108.243,81**|
+
+<!-- pàgina 7 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+Pàgina: 7 
+
+Data: 23/11/2021 
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+123 -Edificis sanitaris 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|ESCOLA DE MUSICA - C/ DIPUTACIÓ, 8|168.344,06|156.924,83|11.419,23|66.953,98|101.390,08|
+||**TOTAL PER EPÍGRAF:**|**168.344,06**|**156.924,83**|**11.419,23**|**66.953,98**|**101.390,08**|
+
+
+## **Epígraf** 
+
+124 -Immobles culturals 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|CENTRE CULTURAL-CASAL - C/ CARRETERA, 12<br>(EXP. 05/|597.059,27|545.845,37|51.213,90|168.746,18|428.313,09|
+|00002|CASAL DE JOVENTUT|273.703,96|269.703,96|4.000,00|69.290,30|204.413,66|
+||**TOTAL PER EPÍGRAF:**|**870.763,23**|**815.549,33**|**55.213,90**|**238.036,48**|**632.726,75**|
+
+
+## **Epígraf** 
+
+125 -Instal.lacions esportives 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|ZONA EQUIPAMENTS ESPORTIUS - C/ AFORES,<br>S/N (EXP.|372.771,99|243.437,41|129.334,58|114.586,93|258.185,06|
+|00002|PISCINES MUNICIPALS|45.783,03|45.783,03|0,00|4.797,88|40.985,15|
+|00003|NETEJA FONS PISCINA (2019)|2.994,75|2.994,75|0,00|423,95|2.570,80|
+
+<!-- pàgina 8 -->
+
+**AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+125 -Instal.lacions esportives 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|||**TOTAL PER EPÍGRAF:**|**421.549,77**|**292.215,19**|**129.334,58**|**119.808,76**|**301.741,01**|
+|**Epígraf**||||||||
+|128 -Altres immobles||||||||
+
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|MAGATZEM A.D.F. - C/ MONTSAGRE, 2 (EXP.<br>04/104)|12.217,07|10.804,69|1.412,38|4.124,30|8.092,77|
+|00002|DIPÒSIT D'AIGUA - C/ CAPDEVILA, 14 (EXP. 06/104)|43.050,22|43.050,22|0,00|8.085,29|34.964,93|
+|00003|CEMENTIRI MUNICIPAL - PARTIDA COMES (EXP.<br>07/104)|146.563,86|31.079,38|115.484,48|1.847,23|144.716,63|
+|00004|ERMITA SANT ROC - PARTIDA SANT ROC (EXP.<br>08/104)|116.248,49|7.293,99|108.954,50|1.304,08|114.944,41|
+|00005|MONTS COMUNS - TERME MUNICIPAL (EXP.<br>09/104)|269.046,14|0,00|269.046,14|0,00|269.046,14|
+|00006|MONTS PROPIS - TERME MUNICIPAL (EXP. 10/104)|84.052,80|0,00|84.052,80|0,00|84.052,80|
+|00007|BÀSCULA MUNICIPAL - C/ CARRETERA, S/N (EXP.<br>11/104)|15.421,61|13.979,18|1.442,43|5.334,06|10.087,55|
+|00008|Aberuada Font dels Ullals|1.803,04|1.803,04|0,00|618,75|1.184,28|
+|00009|ABS-MIRADOR|2.704,55|2.704,55|0,00|819,57|1.884,97|
+|00010|PUB "LO CORRALET"|7.054,33|7.054,33|0,00|7.054,33|0,00|
+|00011|SOSTRE TAULELL D'ESCACS|12.947,00|12.947,00|0,00|2.892,98|10.054,02|
+
+<!-- pàgina 9 -->
+
+**AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+128 -Altres immobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+||**TOTAL PER EPÍGRAF:**|**711.109,11**|**130.716,38**|**580.392,73**|**32.080,59**|**679.028,50**|
+|**Epígraf**|||||||
+|131 -Equips inform|àtics||||||
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|00001|EQUIP INFORMÀTIC|3.786,38|3.786,38|0,00|3.786,38|0,00|
+|00002|ORDINADOR AJUNTAMENT|3.002,91|3.002,91|0,00|3.002,91|0,00|
+|00003|PORTATIL, MALETI I RATOLI|1.136,90|1.136,90|0,00|1.136,90|0,00|
+|00004|ORDINADORS CASAL JOVENTUT|8.691,88|8.691,88|0,00|8.691,88|0,00|
+|00005|ORDINADOR AJUNTAMENT ANTEC -ANTIC<br>SECRETARIA|1.978,36|1.978,36|0,00|1.978,36|0,00|
+|00006|ORDINADORS AJUNTAMENT 2015<br>(SECRETARI+ALCALDE)|1.826,47|1.826,47|0,00|1.161,16|665,31|
+|00007|ORDINADOR SERVIDOR AUXILIAR ADMIN (2017)|729,33|729,33|0,00|350,31|379,02|
+|00008|ORDINADOR PORTÀTIL ACER (2018)|2.417,76|2.417,76|0,00|803,44|1.614,32|
+||**TOTAL PER EPÍGRAF:**|**23.569,99**|**23.569,99**|**0,00**|**20.911,34**|**2.658,65**|
+
+<!-- pàgina 10 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+134 -Altres vehicles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|COTXE PICK UP - NISSAN|18.401,21|18.401,21|0,00|18.401,21|0,00|
+|00002|TRACTOR ADF (2018)|22.500,00|22.500,00|0,00|5.692,77|16.807,23|
+||**TOTAL PER EPÍGRAF:**|**40.901,21**|**40.901,21**|**0,00**|**24.093,98**|**16.807,23**|
+
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|UNA FORMIGONERA|721,21|721,21|0,00|721,21|0,00|
+|00002|ESCALA EXTENSIBLE|150,25|150,25|0,00|150,25|0,00|
+|00003|MATERIAL DIVERS PER A L'ENLLUMENAT DE<br>NADAL|510,86|510,86|0,00|510,86|0,00|
+|00004|MATERIAL DIVERS D´ÚS DE L'OPERARI|300,51|300,51|0,00|300,51|0,00|
+|00005|ADEQUACIO TRANSFORMADOR ELECTRIC|4.363,03|4.363,03|0,00|4.363,03|0,00|
+|00006|AIRE ACONDICIONAT AJUNTAMENT|1.345,25|1.345,25|0,00|1.345,25|0,00|
+|00007|DIPOSIT  AIGUA NOU|330.573,86|1.386,73|329.187,12|327,87|330.245,99|
+|00008|MILLORA  MEGAFONIA|3.302,35|3.302,35|0,00|3.302,35|0,00|
+|00009|CLAVEGUERAM|6.844,84|6.844,84|0,00|5.018,88|1.825,96|
+|00010|CLIMATITZACIÓ CASAL|6.079,86|6.079,86|0,00|6.079,86|0,00|
+
+<!-- pàgina 11 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00012|XARXA AIGUA|4.933,29|0,00|4.933,29|0,00|4.933,29|
+|00013|CENTRALETA CLOR AUTOMÀTIC|9.066,23|9.066,23|0,00|9.066,23|0,00|
+|00014|AIRE CONDICIONAT CENTRE D'ACTIVITATS|6.800,93|6.800,93|0,00|6.800,93|0,00|
+|00015|EQUIP DISCO MÒBIL, PROJECTO I PANTALLA|3.364,08|3.364,08|0,00|3.364,08|0,00|
+|00016|MICROONES|49,00|49,00|0,00|49,00|0,00|
+|00017|EINES TALLER|285,41|285,41|0,00|285,41|0,00|
+|00018|VIGA ANIVELLADORA|1.331,00|1.331,00|0,00|759,90|571,10|
+|00019|BRAÇ TRACTOR (PEIM 2015)|9.055,94|9.055,94|0,00|4.562,70|4.493,24|
+|00020|MAQUINARIA AIRE CONDICIONAT CASAL|8.874,09|8.874,09|0,00|3.624,02|5.250,07|
+|00021|MOTOSSERRES AJJUNTAMENT (2016)|677,60|677,60|0,00|302,52|375,08|
+|00022|2 x MALETI CONTROL CLOR - TURBIDIMETRE I<br>FOTOMETRE|2.619,20|2.619,20|0,00|1.003,44|1.615,76|
+|00023|MAQUINARIA AIRE CONDICIONAT AJUNTAMENT<br>(2016)|11.153,78|11.153,78|0,00|4.930,75|6.223,03|
+|00024|DESFIBRIL·LADOR (2017)|1.774,81|1.774,81|0,00|637,93|1.136,88|
+|00025|TELEFON MOBIL ALCALDIA (2017)|299,00|299,00|0,00|110,72|188,28|
+|00026|BUFADORA AJUNTAMENT (2017)|519,20|519,20|0,00|172,36|346,84|
+|00027|PROJECTOR CASAL (2017)|498,68|498,68|0,00|149,97|348,71|
+|00028|AIRE CONDICIONAT JUBILATS (2018)|1.761,43|1.761,43|0,00|516,22|1.245,21|
+|00029|TAULONS PER TANQUES CORREBOUS (2018)|1.573,00|1.573,00|0,00|0,00|1.573,00|
+
+<!-- pàgina 12 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+135 -Maquinaria, instal.lacions i utillatge 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00030|DESFIBRIL·LADOR (2018)|4.992,99|4.992,99|0,00|1.324,45|3.668,54|
+|00031|BOMBA VICTORIA PLUS 1,5CV 230V|634,23|634,23|0,00|190,39|443,84|
+|00032|AIRE CONDICIONAT CASAL MUNICIPAL 2017|6.055,81|6.055,81|0,00|1.817,90|4.237,91|
+|00033|MÀQUINA AIRE CASAL (2020)|5.605,93|5.605,93|0,00|462,17|5.143,76|
+|00034|PALA TRACTOR (2020)|7.623,00|7.623,00|0,00|62,64|7.560,36|
+||**TOTAL PER EPÍGRAF:**|**443.740,65**|**109.620,23**|**334.120,41**|**62.313,80**|**381.426,85**|
+
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|MÀQUINA FOTOCOPIADORA CANON 120|751,27|751,27|0,00|751,27|0,00|
+|00002|CALCULADORA ELÈCTRICA MODEL BROTHER 12<br>PDX|84,14|84,14|0,00|84,14|0,00|
+|00003|TRES TAULES D'OFICINA I TRES BUTAQUES|721,21|721,21|0,00|721,21|0,00|
+|00004|TAULA DE LA SALA DE SESSIONS I SET CADIRES|991,67|991,67|0,00|991,67|0,00|
+|00005|MÀQUINA D'ESCRIURE MARCA ADDO|30,05|30,05|0,00|30,05|0,00|
+|00006|MÀQUINA D'ESCRIURE ELÈCTRICA TA COMPACT<br>400 DS|546,92|546,92|0,00|546,92|0,00|
+|00007|ÚTILS DIVERSOS D'OFICINA|90,15|90,15|0,00|90,15|0,00|
+
+<!-- pàgina 13 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00008|CAIXA DE CABALS EMPOTRADA|180,30|180,30|0,00|180,30|0,00|
+|00009|TAULA RENO 120 I BUC DE 3 CALAIXOS|136,56|136,56|0,00|136,55|0,01|
+|00010|PRESTATGERIA SUPERVIC DE 370 X 2500 X 40<br>AMB 5 PRESTATGES|216,74|216,74|0,00|216,73|0,01|
+|00011|PRESTATGERIA SUPERVIC DE 400 X 250 X 40 CMS.<br>AMB 5 PRESTATGERIES|247,85|247,85|0,00|247,84|0,01|
+|00012|TAULA PLANNER 152 X 80 I BUC DE 3 CALAIXOS|283,55|283,55|0,00|283,54|0,01|
+|00013|2 ARMARIS PLANNER|281,89|281,89|0,00|281,88|0,01|
+|00014|UNA BUTACA S-1007-G TAP. ARAN NEGRO|68,02|68,02|0,00|68,01|0,01|
+|00015|2 BUTAQUES S-1007-F TAP. ARAN NEGRO|89,55|89,55|0,00|89,54|0,01|
+|00016|UN MOSTRADOR I BUC DE TRES CALAIXOS|459,71|459,71|0,00|459,70|0,01|
+|00017|TAULA PLANNER 60 X 40|75,28|75,28|0,00|75,27|0,01|
+|00018|TAULA PLANNER 80 X 80|123,02|123,02|0,00|123,01|0,01|
+|00019|CONJUNT PLANNER, TAULA 152 + ANGLE 90º +<br>TAULA 120 I BUC DE TRES<br>CALAIXOS|529,31|529,31|0,00|529,30|0,01|
+|00020|2 ARMARIS PP-20-124 GRIS|558,34|558,34|0,00|558,33|0,01|
+|00021|2 CADIRES CAPRI GR. TAP.ARAN AZUL 229|227,86|227,86|0,00|227,85|0,01|
+|00022|TAULA PLANNER 152 + ANGLE 90º + TAULA CAOBA<br>I BUC DE TRES CALAIXOS|757,23|757,23|0,00|757,22|0,01|
+|00023|LLIBRERIA PLANNER CAOBA|793,17|793,17|0,00|793,16|0,01|
+|00024|BUTACA CADI GR.TAP.ANTRACITA 7|189,30|189,30|0,00|189,29|0,01|
+
+<!-- pàgina 14 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+141 -Mobiliari i parament d'oficina 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00025|2 BUTAQUES CADI F. TAP.ANTRACITA 7|296,71|296,71|0,00|296,70|0,01|
+|00026|IMPRESSORA A3 EPSON STYLUS PHOTO R 1800|696,02|696,02|0,00|696,02|0,00|
+||**TOTAL PER EPÍGRAF:**|**9.425,82**|**9.425,82**|**0,00**|**9.425,65**|**0,17**|
+
+
+## **Epígraf** 
+
+142 -Mobiliari i parament d'escoles 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|00001|MOBILIARI GUARDERIA||1.335,59|1.335,59|0,00|1.335,59|0,00|
+|||**TOTAL PER EPÍGRAF:**|**1.335,59**|**1.335,59**|**0,00**|**1.335,59**|**0,00**|
+
+
+## **Epígraf** 
+
+143 -Mobiliari i parament sanitari 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|INSTRUMENTAL I EQUIPAMENT MÈDIC|5.709,61|5.709,61|0,00|5.709,61|0,00|
+|00002|UN TRIQUINOSCOPI|9,02|9,02|0,00|9,02|0,00|
+|00003|TRESAM MATERIAL MEDIC|1.934,56|1.934,56|0,00|1.934,56|0,00|
+|00004|ASCENSOR CONSULTORI|3.236,40|3.236,40|0,00|3.236,40|0,00|
+
+<!-- pàgina 15 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+143 -Mobiliari i parament sanitari 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00005|COMPRA ELECTROCARDIOGRAF|3.229,37|3.229,37|0,00|3.229,37|0,00|
+||**TOTAL PER EPÍGRAF:**|**14.118,96**|**14.118,96**|**0,00**|**14.118,96**|**0,00**|
+
+
+## **Epígraf** 
+
+144 -Mobiliari i parament de cultura 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|300 BUTAQUES|3.606,07|3.606,07|0,00|3.606,07|0,00|
+|00002|EQUIP DE SO|4.417,44|4.417,44|0,00|4.417,44|0,00|
+|00003|PROJECTOR I VIDEO|9.790,49|9.790,49|0,00|9.790,49|0,00|
+|00004|ENCICLOPÈDIA ESPASA|108,18|108,18|0,00|108,18|0,00|
+|00005|ESCENARI DESMUNTABLE PER A FESTES|1.772,99|1.772,99|0,00|1.772,99|0,00|
+|00006|EQUIPAMENT CASAL|11.464,46|11.464,46|0,00|11.464,46|0,00|
+|00007|TAULES I CADIRES, CASAL DE JOVENTUT|5.086,58|5.086,58|0,00|5.086,58|0,00|
+|00008|MOBILIARI CASAL DE JOVENTUT|6.504,76|6.504,76|0,00|6.504,76|0,00|
+|00009|88 CADIRES FESTES APILABLES RESINA VERDA<br>(2016)|951,93|951,93|0,00|392,93|559,00|
+|00010|116 SILLON FESTES APILABLES RESINA VERDA<br>(2016)|1.115,86|1.115,86|0,00|460,59|655,27|
+|00011|20 TAULES FESTES PLEGABLES 200x90 COLOR<br>GRIS|1.790,80|1.790,80|0,00|739,17|1.051,63|
+
+<!-- pàgina 16 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+144 -Mobiliari i parament de cultura 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00012|45 TAULES FESTES PLEGABLES 200x90 COLOR<br>GRIS (2012|4.029,30|4.029,30|0,00|3.224,86|804,44|
+|00013|289 CADIRES FESTES APILABLES RESINA BLANCA<br>(2012)|3.126,23|3.126,23|0,00|2.502,09|624,14|
+|00014|ESCALA ESCENARI CASAL MUNICIPAL (2017)|892,98|892,98|0,00|311,60|581,38|
+||**TOTAL PER EPÍGRAF:**|**54.658,07**|**54.658,07**|**0,00**|**50.382,21**|**4.275,86**|
+
+
+## **Epígraf** 
+
+145 -Mobiliari i parament d'esports 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|BANC VESTIDOR PISCINA (2017)|638,76|638,76|0,00|212,22|426,54|
+||**TOTAL PER EPÍGRAF:**|**638,76**|**638,76**|**0,00**|**212,22**|**426,54**|
+
+
+## **Epígraf** 
+
+147 -Altres bens mobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00001|EQUIP DE MEGAFONIA I BOTZINES|2.704,55|2.704,55|0,00|2.704,55|0,00|
+|00002|DUES ESTUFES DE CALEFACCIÓ|192,32|192,32|0,00|192,32|0,00|
+
+<!-- pàgina 17 -->
+
+# **AJUNTAMENT DE PAÜLS** 
+
+
+# **INVENTARI GENERAL (RESUM)** 
+
+## **Epígraf** 
+
+147 -Altres bens mobles 
+
+|**Bé**|**Descripció del bé**|**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|
+|00003|BANDERES|90,15|90,15|0,00|90,15|0,00|
+|00004|RELLOTGE DE TORRE|1.502,53|0,00|1.502,53|0,00|1.502,53|
+|00005|TRIPTICS  2007|4.011,74|4.011,74|0,00|4.011,74|0,00|
+|00006|ILUMINACIÓ NADAL|263,37|263,37|0,00|158,07|105,30|
+|00007|PAPERERES CARRER MOD LOGICA<br>SEMICIRCULAR|1.398,76|1.398,76|0,00|572,77|825,99|
+|00008|SENYALS ORIENTACIO URBANA  1,50|3.096,24|3.096,24|0,00|1.224,52|1.871,72|
+|00009|TRES CANVIADORS DE BOLQUERS (2019)|716,32|716,32|0,00|101,41|614,91|
+|00010|REFORÇ XARXA D'ITINERARIS (2020)|5.912,06|5.912,06|0,00|27,53|5.884,53|
+||**TOTAL PER EPÍGRAF:**|**19.888,04**|**18.385,51**|**1.502,53**|**9.083,06**|**10.804,98**|
+
+
+## **Epígraf** 
+
+341 -Drets de propietat intel.lectual, cial. ind. 
+
+|**Bé**|**Descripció del bé**||**Valor**|**Valor Amortitz.**|**Valor No Amor.**|**Amort. Acumula.**|**Valor Net**|
+|---|---|---|---|---|---|---|---|
+|00001|PROJECTE PLA ORDE<br>MUNICIPAL|NACIÓ URBANÍSTIC|22.098,00|22.098,00|0,00|22.098,00|0,00|
+|||**TOTAL PER EPÍGRAF:**|**22.098,00**|**22.098,00**|**0,00**|**22.098,00**|**0,00**|
+|||**Total:**|**6.146.625,77**|**4.972.590,52**|**1.282.050,80**|**1.331.462,25**|**4.815.163,50**|
+
