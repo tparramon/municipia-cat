@@ -518,6 +518,20 @@ interfície. Vegeu `docs/arquitectura.md`.
 - **Com funciona** → aquest fitxer i `docs/arquitectura.md`.
 - **Dates i activitat dels ajuntaments** → `docs/activitat.md`.
 
+## Branques i protecció de `main`
+
+`main` està protegit: pull request obligatòria, una aprovació, converses
+resoltes, sense force push. Ningú no hi empeny directament, ni tan sols
+l'administrador.
+
+- **Canvis de codi** → branca pròpia i pull request.
+- **Feina automàtica** (OCR, text natiu, crawlers) → branca `dades`, que el
+  workflow `Recull de dades` converteix en pull request. La fusió es fa amb
+  *Merge commit* i no amb *Squash*: si s'escatés, `dades` i `main` divergirien.
+- La cua que reparteix la feina entre màquines viu a `municipia-cat-ops`
+  (`scripts/cua.mjs`, Worker `municipia-cua`) i el runbook és
+  `runbooks/cua-distribuida.md` allà.
+
 ## Adquisició i operació
 
 El motor de recopilació (ingesta de portals, OCR, cua de municipis, índex d'URLs,
