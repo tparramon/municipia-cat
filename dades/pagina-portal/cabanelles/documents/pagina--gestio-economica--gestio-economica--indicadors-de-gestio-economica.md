@@ -1,0 +1,26 @@
+---
+id: "pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+municipi: "17031"
+titol: "Indicadors de gestió econòmica"
+url: "https://seu-e.cat/ca/web/cabanelles/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+data: "2025-11-17"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 62
+extraccio: "html"
+motor: "6"
+---
+- [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2023](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2023/da9c7048-c4bf-43b9-b9f9-c0be69c7087d)
+
+- [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2022](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2022/e2c1ca3a-3b6d-4e3a-8d8c-56216c9f6367)
+
+- [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2022](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2022/e2c1ca3a-3b6d-4e3a-8d8c-56216c9f6367)
+
+- [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2021](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2021/64bd30e8-4ad2-4bc0-a340-348aa695c620)
+
+- [Descarrega INFORME SINDICATURA EXERCICI CONTROL INTERN CORPORACIONS LOCALS EXERCICIC 2019-2021](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+EXERCICI+CONTROL+INTERN+CORPORACIONS+LOCALS+EXERCICIC+2019-2021/efa2d53e-cb91-4f5c-b7e8-4d417dddfff1)
+
+- [Descarrega INFORME SINDICATURA EXERCICI CONTROL INTERN CORPORACIONS LOCALS EXERCICIS 2004-2021.pdf](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+EXERCICI+CONTROL+INTERN+CORPORACIONS+LOCALS+EXERCICIS+2004-2021.pdf/60c0055e-89b4-4b08-b06d-5c64bd7ebf6d)
