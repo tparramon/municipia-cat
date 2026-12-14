@@ -1243,3 +1243,31 @@ diferents), i a la gràfica de manteniment les franges es deien «cap de parada�
 
 **Cost de canviar-ho.** Cap dada nova. El que canvia és el que es llegeix: menys
 soroll a les taules i una sola paraula per a cada cosa a tot el lloc.
+
+## 52. El que ja és a la cua d'OCR no es torna a baixar
+
+**El problema.** La passada de text natiu del RPUC descarregava cada PDF a cada
+volta. Amb 8.600 documents sense capa de text i 407.000 pàgines, això volia dir
+tornar a baixar centenars de gigues d'escaneig que ja sabíem que no donarien
+text, i la passada anava a 80 segons per municipi. A més, com que `rpuc.mjs` es
+carrega en arrencar, un job que porta hores corrent reescriu els índexs amb el
+codi vell: el 13-14 de desembre va deixar 2.416 documents que tenien el `.md` al
+disc com a `sense-text` i va esborrar el `duplicat` de Balenyà.
+
+**Decisió.**
+
+- Si l'índex anterior ja té el nombre de pàgines d'un document `sense-text`,
+  l'entrada es conserva i no es baixa res. Baixar només serveix per saber quantes
+  pàgines té, i això ja ho diu.
+- La capçalera del `.md` és l'única font de veritat de si un text és natiu o de
+  Tesseract i de quantes pàgines fa. `--religa` la llegeix **sempre**, no només
+  en lligar un document nou, i treu el `motiu` dels documents que ja tenen text.
+- `--religa --forca` no salta els índexs escrits fa menys de quinze minuts, per
+  poder recompondre just després d'aturar un crawler.
+
+**Cost de canviar-ho.** La passada baixa de 80 s a 6 s per municipi. Els índexs
+del corpus s'han de reescriure una vegada perquè `extraccio` i `motiu` quedin bé
+(ho fa `--religa`). Els documents que ja tenien text no es tornen a baixar mai
+més, i el que no es pot recuperar sense baixar és el `sha256` dels PDFs que es
+van descarregar amb el codi vell: aquells no es deduplicaran fins que una passada
+amb `--forca` els torni a llegir.
