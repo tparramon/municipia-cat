@@ -1,0 +1,26 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+municipi: "17149"
+titol: "Delegat/da de Protecció de Dades"
+url: "https://seu-e.cat/ca/web/riudaura/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2026-07-07"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 55
+extraccio: "html"
+motor: "6"
+---
+Decret d’Alcaldia pel qual es designa Delegat de Protecció de Dades (DPD) d’aquest Ajuntament al Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona
+
+Nom: Servei d’Assistència i Cooperació als Municipis
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
+Telèfon: 972.18.52.05
+
+Adreça: Pujada de Sant Martí, núm. 4-5, 17004 Girona
+
+- [Descarrega Decret d'alcaldia designant el DPD](https://seu-e.cat/documents/2542015/0/Decret+d%27alcaldia+designant+el+DPD/c026f910-eaa6-45c9-b004-977010c6320f)

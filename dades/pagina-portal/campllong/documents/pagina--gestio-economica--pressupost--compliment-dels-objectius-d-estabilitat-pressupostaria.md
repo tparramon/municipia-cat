@@ -1,0 +1,26 @@
+---
+id: "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
+municipi: "17038"
+titol: "Compliment dels objectius d’estabilitat pressupostària"
+url: "https://seu-e.cat/ca/web/campllong/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
+data: "2026-11-05"
+font_ens: "https://www.hacienda.gob.es"
+pagines: 1
+paraules: 89
+extraccio: "html"
+motor: "6"
+---
+2025
+
+Després de realitzar la liquidació del pressupost de l'any 2025, s'ha constatat que l'Ajuntament no compleix amb la regla de despesa ni l'estabilitat pressupostària.
+
+Per aquest motiu, el ple de l'Ajuntament va aprovar el 24 de setembre de 2026 un pla econòmic financer per complir amb la regla de despesa en els exercicis 2026 i 2027. Consulta el pla aprovat i l'acord de ple a continuació:
+
+[Acord de ple](https://seu-e.cat/documents/591776/20582218/Cert.+acord+Ple+Pla+Econ%C3%B2mic+i+Financer+2026-27/837a6194-a527-4410-a1b9-ec75138abfb1)
+
+[Informe i memòria justificativa del pla econòmic i financer per al període 2026-2027](https://seu-e.cat/documents/591776/20582218/Mem%C3%B2ria+Pla+Econ%C3%B2mic+i+Financer+2026-27/bc8ef360-e345-4998-8770-78d39dffb406)
+
+[Anunci de l'Acord del Ple ](https://seu-e.cat/documents/591776/20582218/PLA+ECONOMIC+202619708613.pdf/338afc60-f824-4922-a9dd-90aa130b5323)
