@@ -1271,3 +1271,42 @@ del corpus s'han de reescriure una vegada perquè `extraccio` i `motiu` quedin b
 més, i el que no es pot recuperar sense baixar és el `sha256` dels PDFs que es
 van descarregar amb el codi vell: aquells no es deduplicaran fins que una passada
 amb `--forca` els torni a llegir.
+
+## 53. `main` es protegeix i els workers entren per una branca amb pull request
+
+**El problema.** La feina automàtica (ingesta, OCR, crawlers) comitejava
+directament a `main`, i la feina humana hi comitejava igual. Res impedia que una
+sessió amb el codi vell, o un `git add -A` de pressa, deixés a `main` un índex
+a mitges o 30.000 fitxers barrejats. Amb 407.000 pàgines d'OCR repartides entre
+diverses màquines, el risc ja no és teòric.
+
+**Decisió.**
+
+- `main` té una regla de protecció: pull request obligatòria, una aprovació,
+  converses resoltes, sense *force push* i sense esborrar la branca. **Cap actor
+  pot saltar-se-la**, administradors inclosos: el que entra a `main` passa per
+  una persona.
+- Els workers **no empenyen a `main`**. Comitejen a la branca `dades`, que no
+  està protegida, amb una clau SSH de desplegament del repositori (no el compte
+  de ningú). El workflow `Recull de dades` posa `dades` al dia amb `main` i obre
+  o actualitza la pull request.
+- La pull request l'obre el bot i no el worker, perquè GitHub no deixa aprovar
+  la pròpia pull request. Si la obrís el compte de la persona, mai no es podria
+  aprovar.
+- La fusió es fa amb **Merge commit**, no amb *Squash*: si s'escatés, `dades` i
+  `main` divergirien i el recull següent arrossegaria conflictes a cada fitxer.
+- La cua de feina viu fora del repositori (Worker + D1, `municipia-cua`) perquè
+  el que ha de ser atòmic és la reclamació d'un municipi, i un `git push` no és
+  una bona cua: cada reserva seria un commit.
+
+**Per què la unitat de feina és el municipi.** `_index.json` és un sol fitxer
+per municipi i no admet dos escriptors (decisió 52, regla 1). Reclamar el
+municipi sencer fa que la regla es compleixi per construcció, i la mida és raonable:
+mediana de 546 pàgines, uns vint minuts per tasca.
+
+**Cost de canviar-ho.** Tota la feina automàtica queda pendent d'una aprovació.
+Com que el volum de dades és gran, la pull request de `dades` és gran i no es pot
+llegir sencera: es revisa pel resum de commits i pel fet que la CI i els tests
+passen. Si algun dia es vol fusionar automàticament quan la CI estigui verda,
+s'ha de treure l'aprovació obligatòria de la regla, i llavors `main` torna a
+acceptar canvis sense ulls humans.
