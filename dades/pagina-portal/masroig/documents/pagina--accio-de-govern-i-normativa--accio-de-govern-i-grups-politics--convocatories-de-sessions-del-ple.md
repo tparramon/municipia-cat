@@ -1,0 +1,22 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43082"
+titol: "Convocatòries de sessions del Ple"
+url: "https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2016-10-21"
+pagines: 1
+paraules: 535
+extraccio: "html"
+motor: "6"
+---
+| Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ple | 24_2016 | 29-04-2016 | 20:00 | Casa de la Vila | Ordinària | ORDRE DEL DIA: Previ. CONFERIR, SI S'ESCAU, CARÀCTER ORDINARI A LA SESSIÓ. 1r. APROVACIÓ ACTES SESSIONS ANTERIORS ( Ordinària 28 d'abril i Extraordinària d'1 de juny de 2016). 2n. DESPATX D'ALCALDIA. 3r. APROVACIÓ COMPTE GENERAL PRESSUPOSTARI 2015. 4r. APROVACIÓ CERTIFICACIÓ NÚM. 1 OBRES RENOVACIÓ PAVIMENTACIÓ I SERVEIS CARRER PINYERES I PLAÇA DE LA BASSA. 5è. APROVACIÓ ACTA ADDICIÓ NOVES UNITATS OBRA PROJECTE RENOVACIÓ PAVIMENTACIÓ I SERVEIS CARRER PINYERES I PLAÇA DE LA BASSA 6è. APROVACIÓ CERTIFICACIÓ NÚM. 2 OBRES RENOVACIÓ PAVIMENTACIÓ I SERVEIS CARRER PINYERES I PLAÇA DE LA BASSA. 7è. PROPOSTA FESTES LOCALS 2017. 8è. ADHESIÓ II PLA D'ACCIÓ I DESENVOLUPAMENT DE POLÍTIQUES DE DONES CONSELL COMARCAL PRIORAT 2016/2019. 9è. APROVACIÓ CONVENI GENERALITAT DEPARTAMENT ENSENYAMENT OBRA SERVEIS ESCOLES. 10è. ADHESIÓ 3a PRÒRROGA ACORD MARC SUBMINISTRAMENT ELÈCTRIC ACM. 11è ADHESIÓ PLA EXTRAORDINARI D'ASSISTÈNCIA FINANCERA LOCAL 2016. 12è. RETIRADA TÍTOL ALCALDE HONORARI I PERPETU DEL MASROIG ATORGAT PER ACORD DEL PLE DE 6 ABRIL 1964. 13è. PRECS I PREGUNTES. | [Convocatoria_24_2016](https://seu-e.cat/documents/1192941/0/Convocatoria_24_2016/bc3aba65-6cf0-4af7-830f-f6665220a4bd) |
+| Ple | 18_2016 | 01-06-2016 | 20:00 | Casa de la Vila | Extraordinària | ORDRE DEL DIA: 1r. SORTEIG FORMACIÓ MESA ELECCIONS GENERALS 26 JUNY 2016. 2n. DESIGNACIÓ REPRESENTANTS AJUNTAMENT EN JUNTA AGRUPACIÓ PEL SOSTENIMENT EN COMÚ LLOC DE TREBALL ÚNIC DE SECRETARIA INTERVENCIÓ. 3r. MOCIÓ REBUIG DE LA IMPUGNACIÓ LLEI MESURES URGENTS PER AFRONTAR L'EMERGÈNCIA EN L'AMBIT DE L'HABITATGE I LA PROBRESA ENERGÈTICA. | [Convocatoria_18_2016](https://seu-e.cat/documents/1192941/0/Convocatoria_18_2016/0eec2d41-4c81-49b1-ba0c-05c89413db99) |
+| Ple | 17_2016 | 28-04-2016 | 20:00 | Casa de la Vila | Ordinària | ORDRE DEL DIA: 1r. APROVACIÓ ACTES SESSIONS ANTERIORS (Ordinària 28 de gener, Extraordinàries 3 de març (1a), 3 de març (2a), i 14 d'abril 2016) 2n. DESPATX D'ALCALDIA. 3r. MOCIÓ SUPORT RESOLUCIÓ 1/XI PARLAMENT CATALUNYA. 4r. APORVACIÓ XIFRES OFICIALS DE POBLACIÓ 31 DESEMBRE 2015. 5è. APROVACIÓ RECTIFICACIÓ INVENTARI MUNICIPAL. 6è. COMPTE APROVACIÓ LIQUIDACIÓ PRESSUPOST 2015. 7è. PRECS I PREGUNTES. | [Convocatoria_17_2016](https://seu-e.cat/documents/1192941/0/Convocatoria_17_2016/e29670b2-418e-412a-96ec-6e2dce591c6d) |
+| Ple | 7_2016 | 03-03-2016 | 19:45 | Casa de la Vila | Extraordinària | ORDRE DEL DIA: 1r. ADJUDICACIÓ LICITACIÓ CONCESSIÓ ADMINISTRATIVA RECINTE I INSTAL·LACIONS BAR CAFETERIA CASAL MUNICIPAL. 2n. APROVACIÓ PLA PRESSUPOSTARI MIG TERMINI PERÍODE 2017-2019. | [Convocatoria_7](https://seu-e.cat/documents/1192941/0/Convocatoria_7/e76ccdb9-8539-407e-95aa-d71da36f86ee) |
+| Ple | 5/2016 | 03-03-2016 | 19:30 | Casa de la Vila | Extraordinària | ORDRE DEL DIA 1r. EXPOSICIÓ DELS MOTIUS DE DEIXAR CARTERES EN L'EQUIP DE GOVER. 2n. PRESENTACIÓ DIMISSIÓ COM A TITULARS DE LES CARTERES. | [Convocatoria_5](https://seu-e.cat/documents/1192941/0/Convocatoria_5/d47cadfb-2098-4ff1-97e8-eec49923705c) |
+| Ple | 3/2016 | 28-01-2016 | 19:30 | Casa de la Vila | Ordinària | ORDRE DEL DIA: 1r. APROVACIÓ ACTES SESSIONS ANTERIORS (Ordinària 5 de novembre, Extraordinàries 23 de novembre i 29 desembre 2015). 2n. DESPATX D'ALCALDIA. 3r. ADJUDICACIÓ LICITACIÓ OBRA PAVIMENTACIÓ I SERVEIS CARRER PINYERES I PLAÇA DE LA BASSA. 4r. RETORN PART ENCARA PENDENT PAGA EXTRAORDINÀRIA NADAL 2012 ( Disp. Addic. 12a Llei 48/2015, de 29 d'octubre, de PGE 2016) 5è. PRECS I PREGUNTES. | [convocatòria_3](https://seu-e.cat/documents/1192941/0/convocat%C3%B2ria_3/60e68e93-efe2-43b8-9ede-83d125075342) |
