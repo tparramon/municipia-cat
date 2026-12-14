@@ -1,0 +1,19 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+municipi: "43113"
+titol: "Memòries i documents dels projectes normatius en curs"
+url: "https://seu-e.cat/ca/web/elpontdarmentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2026-09-14"
+pagines: 1
+paraules: 422
+extraccio: "html"
+motor: "6"
+---
+| Núm expedient | Títol projecte | Descripció | Documents | Prioritat |
+| --- | --- | --- | --- | --- |
+| 4311350006-2026-0000466 | Establiment del servei municipal de recàrrega de vehicles elèctrics i del Reglament municipal de l’ús dels carregadors per a vehicles elèctrics | El Ple de l’Ajuntament del Pont d’Armentera, en sessió extraordinària celebrada el dia 14 de setembre de 2026, ha acordat l’aprovació amb caràcter inicial de l’establiment del servei municipal de recàrrega de vehicles elèctrics del Pont d’Armentera, d’acord amb la memòria justificativa i el projecte d’establiment que figuren a l’expedient. Així mateix, s’aprova inicialment el Reglament municipal de l’ús dels carregadors per a vehicles elèctrics al municipi del Pont d’Armentera, que figura a l’annex. Se sotmet a informació pública el present acord per termini de 30 dies hàbils, a comptar de la publicació al BOPT. | [Establiment i reglament servei vehicles elèctrics _ Aprovació inicial](https://seu-e.cat/documents/2708913/19590535/Establiment+i+reglament+servei+vehicles+el%C3%A8ctrics+_+Aprovaci%C3%B3+inicial/4f1a5a12-a3d2-44a4-8c3f-dfb615fed254) |  |
+| 4311350006-2026-0000254 | Aprovació inicial del Pla Director d’abastament d’aigua potable del municipi | Es fa públic que en el Ple municipal en sessió ordinària celebrada el 13 de juliol de 2026 va aprovar inicialment el Pla Director d’abastament d’aigua potable del municipi del Pont d’Armentera, redactat per l’empresa ECOSTUDI SIMA SLP. Se sotmet l’expedient al tràmit d’informació pública per un termini de trenta dies, mitjançant la publicació d’anuncis en el BOPT, al tauler d'edictes electrònic municipal i al portal de transparència municipal, a fi de què qualsevol persona interessada pugui presentar les al·legacions o reclamacions que consideri escaients. Establir que en el cas de què no es presentin al·legacions durant el termini d'informació pública, l’acord d’aprovació inicial s’elevarà a definitiu. | [Anunci aprovacio inicial Pla Director](https://seu-e.cat/documents/2708913/19590535/Anunci+aprovacio+inicial+Pla+Director/7c3dc789-c313-4e1a-b4ea-ae7258e2b343) |  |
+| 4311350006-2025-0000326 | Aprovació inicial de la forma de gestió dels serveis municipals d'abastament d'aigua potable i clavegueram | Se sotmet a informació pública l'expedient per determinar la forma de gestió del servei públic d’abastament domiciliari d'aigua potable i del servei de clavegueram del municipi del Pont d'Armentera, pel termini de trenta dies hàbils, mitjançant la publicació de l'anunci d'informació pública al Diari Oficial de la Generalitat de Catalunya, al Butlletí Oficial de la Província de Tarragona, al tauler d’edictes electrònic municipal, al portal de transparència i en un diari de major difusió escrit del territori, als efectes de presentació d'al·legacions o reclamacions, si s'escau. El termini d’informació pública començarà a comptar a partir de l’endemà del dia de la publicació de l’anunci al BOPT. | [Documents _ Forma de gestio serveis aigua i clavegueram](https://seu-e.cat/documents/2708913/19590535/Documents+_+Forma+de+gestio+serveis+aigua+i+clavegueram/72aedd5e-0139-4e03-aa96-885ef6ba52a1) |  |
