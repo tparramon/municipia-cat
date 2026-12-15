@@ -21,7 +21,7 @@ Comarca: Alt Empordà
 
 Telèfon: 972 525 176
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1066797c717d717c7c715066797c717d717c7c713e737164)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f086999c919d919c9c91b086999c919d919c9c91de939184)
 
 Pagina Web: [http://www.vilamalla.cat/](http://www.vilamalla.cat/)
 

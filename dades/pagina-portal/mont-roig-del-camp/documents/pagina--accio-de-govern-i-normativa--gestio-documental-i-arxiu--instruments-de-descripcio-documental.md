@@ -45,10 +45,10 @@ El AMMC está ubicado en la tercera planta de la Casa de Cultura
 
 Telèfon 977 83 81 55
 
-A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a4943524e7b5654554f164954525c15585a4f)
+A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#9afbe8e2f3efdaf7f5f4eeb7e8f5f3fdb4f9fbee)
 
 Per tal d’agilitar la consulta de documentació, es recomana contactar amb l’Arxiu prèviament, i concretar el dia i l’hora de visita tot detallant el tipus de documents que es volen consultar.
 
 ### Share on
 
-[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#4b74383e29212e283f760a3933223e6e797b063e252228223b2a276d2a263b7029242f3276233f3f3b387164642624253f663924222c65282a3f64272a213e253f2a262e253f642a3f2e252822246628223e3f2a2f2a252a642a3933223e66263e252228223b2a2764)
+[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#cef1bdbbaca4abadbaf38fbcb6a7bbebfcfe83bba0a7ada7beafa2e8afa3bef5aca1aab7f3a6bababebdf4e1e1a3a1a0bae3bca1a7a9e0adafbae1a2afa4bba0baafa3aba0bae1afbaaba0ada7a1e3ada7bbbaafaaafa0afe1afbcb6a7bbe3a3bba0a7ada7beafa2e1)

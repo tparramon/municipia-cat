@@ -23,7 +23,7 @@ Tel.: 93 866 61 88
 
 Fax.: 93 866 62 68
 
-e-mail: [castelltersol@](https://seu-e.cat/cdn-cgi/l/email-protection#fb989a888f9e97978f9e89889497bb9f92999ad5989a8f)castelltersol.cat
+e-mail: [castelltersol@](https://seu-e.cat/cdn-cgi/l/email-protection#284b495b5c4d44445c4d5a5b4744684c414a49064b495c)castelltersol.cat
 
 CIF: P0806300J
 

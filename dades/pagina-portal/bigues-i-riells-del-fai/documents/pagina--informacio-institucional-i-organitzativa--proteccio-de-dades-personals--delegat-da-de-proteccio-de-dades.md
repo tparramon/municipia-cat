@@ -15,6 +15,6 @@ motor: "6"
 ---
 El Delegat de Protecció de Dades (DPD) és la persona que supervisa el compliment de la política de protecció de dades. En el cas l’Ajuntament de Bigues i Riells aquesta funció la desnvolupa Joan Bernadó Casals i per tant vetlla perquè es tractin adequadament les dades personals i es protegeixin els drets de les persones. Entre les seves funcions figura la d’atendre qualsevol dubte, suggeriment, queixa o reclamació de les persones de qui es tracten dades.
 
-Es pot contactar amb el delegat de Protecció de Dades adreçant-se per escrit a Avinguda Prat de la Riba, 167, de Bigues i Riells (CP 08415), tel. 93 865 62 25 o a l’adreça electrònica [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1a7e6a7e5a78737d6f7f697368737f76766934797b6e).
+Es pot contactar amb el delegat de Protecció de Dades adreçant-se per escrit a Avinguda Prat de la Riba, 167, de Bigues i Riells (CP 08415), tel. 93 865 62 25 o a l’adreça electrònica [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1b5a1b591b3b8b6a4b4a2b8a3b8b4bdbda2ffb2b0a5).
 
 També podeu consultar el [RAT.](http://www.biguesiriells.cat/ca/ajuntament-1/proteccio-dades-9.htm)
