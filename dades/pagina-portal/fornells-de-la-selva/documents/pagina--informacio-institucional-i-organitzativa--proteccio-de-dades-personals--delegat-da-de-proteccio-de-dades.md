@@ -25,7 +25,7 @@ Delegat de protecció de dades:
 
 - Nom de l'ens: Consell Comarcal del Gironès
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f6b7f6b4f68667d60616a7c216c6e7b)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1276627652757b607d7c77613c717366)
 
 - Telèfon: 972 213 262
 
