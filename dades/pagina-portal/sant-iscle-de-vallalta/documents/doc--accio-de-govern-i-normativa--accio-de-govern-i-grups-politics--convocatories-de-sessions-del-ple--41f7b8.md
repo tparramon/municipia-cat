@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--41f7b8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08193"
+titol: "Avís Ple 27-06-2022"
+url: "https://seu-e.cat/documents/3453157/12845347/Av%C3%ADs+Ple+27-06-2022/cb4ca3f9-4565-4c75-ae0d-48bc46a6977f"
+data: "2022-06-27"
+pdf: "https://seu-e.cat/documents/3453157/12845347/Av%C3%ADs+Ple+27-06-2022/cb4ca3f9-4565-4c75-ae0d-48bc46a6977f"
+pagines: 1
+paraules: 215
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Sant Iscle de Vallalta 
+
+
+# **AVÍS** 
+
+## **DILLUNS 27 DE JUNY DE 2022 CONVOCATÒRIA D’UNA SESSIÓ ORDINÀRIA DEL PLE DE LA CORPORACIÓ ES REALITZARÀ A LA SALA DE PLENS A LES 19.00 HORES** 
+
+**L’ORDRE DEL DIA SERÀ EL  SEGÜENT:** 
+
+**1r PUNT.-** APROVACIÓ DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE DATA 23 DE MAIG DE 2022 (PLE 2022/3). 
+
+**2n PUNT.-** APROVACIÓ DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE DATA 30 DE MAIG DE 2022 (PLE 2022/4). 
+
+**3r PUNT.-** ESMENA D’ERROR EN EL PUNT 5è APROVAT EN SESSIÓ EXTRAORDINÀRIA DEL PLE DE LA CORPORACIÓ DE DATA 30 DE MAIG DE 2022 (EXP. 2021/1351). 
+
+**4t PUNT.-** MODIFICACIÓ DE LA CONVOCATÒRIA PER A L’ATORGAMENT D’AJUTS INDIVIDUALS DE CARÀCTER SOCIAL DURANT L’ANY 2022 (EXP. 2022/150). 
+
+**5è PUNT.-** APROVACIÓ DE LA PRÒRROGA DE LA CESSIÓ DE LA DELEGACIÓ DE COMPETÈNCIA PER A LA GESTIÓ DE LA DEIXALLERIA ENTRE ELS AJUNTAMENTS D’ARENYS DE MUNT, ARENYS DE MAR I SANT ISCLE DE VALLALTA (EXP. 2022/769). 
+
+**6è PUNT.-** SOL·LICITUD CONTINUACIÓ PRESTACIÓ SERVEI DE RECOLLIDA DE RESIDUS MUNICIPALS PER MOTIUS D’INTERÈS PÚBLIC (EXP. 2022/31). 
+
+**7è PUNT.-** RELACIÓ DE DECRETS D’ALCALDIA I JUNTES DE GOVERN LOCAL. 
+
+### US RECORDEM QUE LES SESSIONS DE PLE SÓN PÚBLIQUES
+
