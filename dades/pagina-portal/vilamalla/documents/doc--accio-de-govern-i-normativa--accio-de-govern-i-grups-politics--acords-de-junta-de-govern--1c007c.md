@@ -1,0 +1,135 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c007c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17226"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/1266780/7652050/JGL+24-07-2019/e0bc8120-65ad-42fc-a5f1-fb750f46aec6"
+data: "2019-07-24"
+pdf: "https://www.seu-e.cat/documents/1266780/7652050/JGL+24-07-2019/e0bc8120-65ad-42fc-a5f1-fb750f46aec6"
+pagines: 20
+paraules: 1400
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 1 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 2 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 3 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 4 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 5 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 6 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 7 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 8 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 9 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 10 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 11 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 12 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 13 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 14 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 15 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 16 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 17 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 18 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 19 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: bbc09817-4621-4c9c-96de-3373d8c11d5f Origen: Administració Identificador document original: ES_L01081000_2019_5910100 Data d'impressió: 11/10/2019 13:20:01 Pàgina 20 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1046-000015-2019 SIGNATURES 1.- MARTA MATEOS CASAMITJANA - DNI 40446474P (SIG) (Secretaria-acctal), 23/09/2019 13:11 2.- TCAT P CARLOS ALVAREZ GONZALEZ - DNI 34956832y (Alcalde), 24/09/2019 09:53
+
