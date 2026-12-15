@@ -19,7 +19,7 @@ Cap de Gabinet i de Comunicació.
 
 Telèfon: 936931502
 
-A/E [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2a4c4b58584f59476a5a584f47434b4e4f4e4b465e04494b5e)
+A/E [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ef898e9d9d8a9c82af9f9d8a82868e8b8a8b8e839bc18c8e9b)
 
 Serveis i tasques:
 
