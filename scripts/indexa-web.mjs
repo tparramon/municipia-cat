@@ -327,16 +327,19 @@ for (const [ine, dadesMunicipi] of municipis) {
   }
 
   // Les pagines escrites per l'ajuntament aporten text propi i documents
-  // enllacats a ma. N'hi ha de dues menes i totes dues cobreixen les 135
-  // seccions: `pagina-portal` (el portal de transparencia de l'AOC) i
+  // enllacats a ma. N'hi ha de tres menes i totes tres cobreixen les 135
+  // seccions: `pagina-portal` (el portal de transparencia de l'AOC),
   // `pagina-web` (el web municipal, quan l'ajuntament hi publica el que no
-  // penja al portal). Cada document declara la seva seccio i aqui es
-  // reparteix; el grup diu de quina de les dues webs ve.
+  // penja al portal) i `pagina-sede` (el portal de transparencia d'espublico,
+  // `eadministracio.cat`, que es el de molts ajuntaments sense portal de
+  // l'AOC). Cada document declara la seva seccio i aqui es reparteix; el grup
+  // diu de quina de les tres webs ve.
   const origenPagines = resolve(DADES, 'pagina-portal', dadesMunicipi.slug)
   const origenWeb = resolve(DADES, 'pagina-web', dadesMunicipi.slug)
+  const origenSede = resolve(DADES, 'pagina-sede', dadesMunicipi.slug)
   const pagines = new Map()
   for (const tipus of dadesMunicipi.tipus) {
-    if (tipus.id !== 'pagina-portal' && tipus.id !== 'pagina-web') continue
+    if (!['pagina-portal', 'pagina-web', 'pagina-sede'].includes(tipus.id)) continue
     for (const doc of tipus.index?.documents ?? []) {
       if (!doc.seccio) continue
       // Un document el pot enllacar mes d'una pagina del mateix municipi (els
@@ -349,9 +352,11 @@ for (const [ine, dadesMunicipi] of municipis) {
           pagina: null,
           documents: [],
           web: [],
+          seu: [],
         }
         if (doc.classe === 'pagina') entrada.pagina = doc
         else if (tipus.id === 'pagina-web') entrada.web.push(doc)
+        else if (tipus.id === 'pagina-sede') entrada.seu.push(doc)
         else entrada.documents.push(doc)
         pagines.set(seccio, entrada)
       }
@@ -397,7 +402,7 @@ for (const [ine, dadesMunicipi] of municipis) {
   for (const tipus of dadesMunicipi.tipus) {
     // Les dues webs de l'ajuntament no son un tipus de document: son el lloc on
     // son els documents. Ja compten dins de la seva seccio.
-    if (tipus.id === 'pagina-portal' || tipus.id === 'pagina-web') continue
+    if (['pagina-portal', 'pagina-web', 'pagina-sede'].includes(tipus.id)) continue
     if (tipus.taula || tipus.mode === 'taula') continue
     // El RPUC tampoc no compta a `per_tipus`: la portada diu «què publica més
     // aquest ajuntament», i el POUM l'aprova ell però el publica la Generalitat.
@@ -542,6 +547,33 @@ for (const [ine, dadesMunicipi] of municipis) {
           }
         }
 
+        // Els documents de la seu d'espublico: el portal de transparència
+        // d'`eadministracio.cat`, on publiquen molts ajuntaments que no tenen
+        // res al portal de l'AOC. Grup propi, com el web municipal, perquè qui
+        // consulta ha de saber on era el document si l'ha d'anar a buscar.
+        if (pagina?.seu?.length) {
+          const jaHiEs = new Set(
+            [
+              ...grups.flatMap((g) => g.documents.map((d) => d.url)),
+              ...(pagina.documents ?? []).map((d) => d.url),
+            ].filter(Boolean)
+          )
+          const docsSede = []
+          for (const doc of pagina.seu) {
+            const net = normalitza(doc, 'pagina-sede', origenSede)
+            if (jaHiEs.has(net.url)) continue
+            if (net.ruta) totalDocs += 1
+            docsSede.push(net)
+            if (net.estat === 'extret' || net.estat === 'duplicat') {
+              nPortal += 1
+              if (net.ruta) vistosText.add(net.ruta)
+            }
+          }
+          if (docsSede.length > 0) {
+            grups.push({ nom: 'Documents de la seu electrònica', documents: docsSede })
+          }
+        }
+
         for (const t of entrades) {
           // La varietat d'un ajuntament és el que ell publica; el planejament
           // del RPUC el tenen tots els municipis per igual, així que sumar-lo
@@ -558,6 +590,9 @@ for (const [ine, dadesMunicipi] of municipis) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
         }
         for (const doc of pagina?.web ?? []) {
+          if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
+        }
+        for (const doc of pagina?.seu ?? []) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
         }
 
