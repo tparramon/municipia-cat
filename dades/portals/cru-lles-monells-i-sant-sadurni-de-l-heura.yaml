@@ -1,0 +1,105 @@
+# Graf de fonts de Cruïlles, Monells i Sant Sadurní de l'Heura (Baix Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "17901"
+nom: "Cruïlles, Monells i Sant Sadurní de l'Heura"
+comarca: "Baix Empordà"
+revisat: "2026-12-15"
+
+# El portal de l'AOC té les 135 pàgines, però gairebé totes són navegació: els
+# documents són al web municipal (cmss.cat, plataforma Hooba), que els penja a
+# `docs.hoobaweb.com`. Les arengades hi van a buscar el que el portal no té.
+base: "cataleg"
+
+# Hooba serveix tots els PDFs des de docs.hoobaweb.com/<id-del-web>/.
+diposits:
+  - "https://docs.hoobaweb.com/2487/"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/cruillesmonellsisantsadurnidelheura"
+    nota: "Portal de transparència: les pàgines existeixen però no hi pengen documents."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.cmss.cat"
+    nota: "Web municipal (Hooba). Els documents són a docs.hoobaweb.com; alguns enllaços antics a www.cmss.cat/media/… ja no responen."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/ordenances-reglaments-i-normativa/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "Hi ha les ordenances i el text refós de les ordenances fiscals en PDF."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/el-ple/"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/el-ple/convocatories/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+    nota: "L'ajuntament en números: pressupostos i comptes."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/calendari-del-contribuent/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/subvencions-rebudes-per-l-ens/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/equip-de-govern/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.cmss.cat/ca/ajuntament/competencies-municipals/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+notes: >
+  El municipi és dels que tenen el portal de l'AOC ple de pàgines però sense
+  documents: la ingesta en treia 135 pàgines de navegació i cap fitxer, i el
+  deixava com a «sense dades». Els PDFs són al web municipal, a
+  docs.hoobaweb.com (el 2026-12-15 respon 200 i serveix els PDF). També té
+  portal propi a https://www.cmss.cat/ca/ i és al CIDO.
