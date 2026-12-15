@@ -1,0 +1,343 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--1ce16d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08085"
+titol: "Relació núm. 13"
+url: "https://seu-e.cat/documents/1630551/14035539/Relaci%C3%B3+de+factures+n%C3%BAm.+13-2020+-+R.A.+03-07-2020.pdf/8b0498ad-dfc2-4e77-951d-bb305adb8bbd"
+data: "2020-07-03"
+pdf: "https://seu-e.cat/documents/1630551/14035539/Relaci%C3%B3+de+factures+n%C3%BAm.+13-2020+-+R.A.+03-07-2020.pdf/8b0498ad-dfc2-4e77-951d-bb305adb8bbd"
+pagines: 11
+paraules: 4316
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/556|B60683471|IMAGI-ART, S.L.|20-000.139|Registrada|2020|326<br>22611|RC:22020000137|43,56||||43,56|
+|02/06/2020|FRA. 02-06-20<br>COL.LOCAR A<br>D'ENTRADA D<br>PREVENCIÓ<br>PASSAR -|, 3 ADHESIUS PER<br>2M DE LA PORTA<br>E LA LLAR D'INFANTS<br>COVID-19 - NO|02/06/2020||||||||||
+|F/2020/561|B60848223|PETROMIRALLES, S.L.|0006 0000012229|Registrada|2020|161<br>22103|RC:22020000098|35,14|7,38|||42,52|
+|02/06/2020|FRA. 31-05-20<br>LES MÀQUIN|, GASOLINA PER A<br>ES DE LA BRIGADA|31/05/2020||||||||||
+|F/2020/582<br>09/06/2020|B65130809<br>FRA. 09-06-20<br>- REUNIONS<br>VIDEOCONFE<br>REGIDORS D<br>UNTIATS)|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>, WEBCAM INNJOO 01<br>AMB<br>RENCIA PERSONAL I<br>E L'AJUNTAMENT (3|A 02000454<br>09/06/2020|Registrada|2020|920<br>22000|RC:22020000083|177,87||||177,87|
+|F/2020/583<br>09/06/2020|B65130809<br>FRA. 09-06-20<br>15.6 ASUS PE<br>PORTÀTILS (|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>, MALETI PORTATIL<br>R ALS ORDINADORS<br>2 UNITATS)|A 02000455<br>09/06/2020|Registrada|2020|920<br>22002|RC:22020000086|58,08||||58,08|
+|F/2020/584<br>09/06/2020|B65130809<br>FRA. 09-06-20<br>XARXA WIRE<br>(OFICINES)|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>,  ADAPTADOR DE<br>LESS USB AC|A 02000456<br>09/06/2020|Registrada|2020|920<br>22002|RC:22020000086|30,25||||30,25|
+|F/2020/585<br>09/06/2020|B65130809<br>FRA. 09-06-20<br>RBC6 - SERV<br>L'AJUNTAME|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>,  BATERIA SAI APC<br>IDOR DE XARXA DE<br>NT|A 02000457<br>09/06/2020|Registrada|2020|920<br>62600|AD:220200002450|252,89||||252,89|
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/586<br>09/06/2020|B63182760<br>FRA. 02-06-20<br>LA XARXA MU<br>GUARDIES I F<br>MANTENIMEN|INSTAL·LACIONS I<br>MANTENIMENTS<br>VILALLUM, S.L.<br>, MANTENIMENT DE<br>NICIPAL D'AIGÜES -<br>EINES DE<br>T MAIG 2020|20046<br>02/06/2020|Registrada|2020|161<br>21011|AD:220200000359|765,00|160,65|||925,65|
+|F/2020/587<br>09/06/2020|A58415779<br>FRA. 05-06-20<br>VEHICLES M<br>LITRES)|SOCIETAT CATALANA<br>DE PETROLIS, S.A.<br>, GASOIL PER ALS<br>UNICIPALS (1.856|500 2020.64500.2531<br>05/06/2020|Registrada|2020|920<br>22103|AD:220200002451|1.603,21||||1.603,21|
+|F/2020/589<br>10/06/2020|B59360818<br>FRA. 10-06-20<br>PUNTUAL DE<br>DELS EMBOR<br>CLAVEGUER<br>DE LA RIERA|GESTIOR QUIMICS,<br>S.L.<br>, TRACTAMENT<br>DESRATITZACIÓ<br>NALS DEL<br>AN I CAUS DEL VORAL|20 2020/20/521<br>10/06/2020|Registrada|2020|160<br>21005|AD:220200000194|148,32||||148,32|
+|F/2020/590|B60683471|IMAGI-ART, S.L.|20-000.153|Registrada|2020|920<br>22000|AD:220200002449|137,94||||137,94|
+|10/06/2020|FRA. 10-06-20<br>ANTICONTAG<br>JUTJAT (3 UN|, MAMPARES<br>I - SERVEIS SOCIALS I<br>ITATS)|10/06/2020||||||||||
+|F/2020/591<br>12/06/2020|A43058387<br>FRA. 11-06-20<br>DE NETEJA -|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>, MATERIAL HIGÈNIC I<br>ESCOLA FONT-RÚBIA|FB20090626<br>11/06/2020|Registrada|2020|323<br>22110|RC:22020000106|178,78||||178,78|
+|F/2020/592<br>12/06/2020|A43058387<br>FRA. 11-06-20<br>DE NETEJA -<br>ALTRES EDIF|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>, MATERIAL HIGÈNIC I<br>AJUNTAMENT I<br>ICIS MUNICIPALS|FB20090627<br>11/06/2020|Registrada|2020|920<br>22110|RC:22020000293|412,90||||412,90|
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/593<br>12/06/2020|A81948077<br>FRA. 08-06-20<br>ELÈCTRICA D<br>POU D'AIGUA<br>04-05-20 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL BOMBEIG DEL<br>DE CAL MANEL (DEL<br>1-05-20)|1022 PLR001N0265144<br>08/06/2020|Registrada|2020|161<br>22100|RC:22020000089|1.579,88|331,77|||1.911,65|
+|F/2020/594<br>12/06/2020|A81948077<br>FRA. 02-06-20<br>ELÈCTRICA D<br>POU D'AIGUA<br>(DEL 30-04-20|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL BOMBEIG DEL<br>DE CAN CASTELLVÍ<br>AL 31-05-20)|0932 PLR001N0246412<br>02/06/2020|Registrada|2020|161<br>22100|RC:22020000089|2.654,86|557,52|||3.212,38|
+|F/2020/595<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>ZONA ESPOR<br>FUTBOL (DEL|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT DE LA<br>TIVA/CAMP DE<br>30-04-20 AL 31-05-20)|1169 PLR001N0251122<br>03/06/2020|Registrada|2020|342<br>22100|RC:22020000096|307,52||||307,52|
+|F/2020/596<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>PÚBLIC DE G<br>FONT-RUBÍ (<br>31-05-20)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>UARDIOLA DE<br>DEL 30-04-20 AL|1173 PLR001N0251120<br>03/06/2020|Registrada|2020|165<br>22100|RC:22020000090|608,73||||608,73|
+|F/2020/597<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>PÚBLIC DE C<br>30-04-20 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>AN CASTELLVÍ (DEL<br>1-05-20)|1101 PLR001N0255478<br>03/06/2020|Registrada|2020|165<br>22100|RC:22020000090|296,90||||296,90|
+|F/2020/598<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>ELÈCTRICA D<br>MUNICIPAL (<br>31-05-20)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL MAGATZEM<br>DEL 30-04-20 AL|0445 PLR001N0253128<br>03/06/2020|Registrada|2020|920<br>22100|RC:22020000097|274,68||||274,68|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/599<br>12/06/2020|A81948077<br>FRA. 02-06-20<br>PÚBLIC DE L<br>RESPALL (DE<br>31-05-20)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>ES CASETES D'EN<br>L 30-04-20 AL|0608 PNR001N0182868<br>02/06/2020|Registrada|2020|165<br>22100|RC:22020000090|183,29||||183,29|
+|F/2020/601<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>PÚBLIC DE F<br>30-04-20 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>ONT-RUBÍ (DEL<br>1-05-20)|0627 PNR001N0186645<br>03/06/2020|Registrada|2020|165<br>22100|RC:22020000090|63,45||||63,45|
+|F/2020/602<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>PÚBLIC DE C<br>30-04-20 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>AN ROVIRETA (DEL<br>1-05-20)|0612 PNR001N0186644<br>03/06/2020|Registrada|2020|165<br>22100|RC:22020000090|326,29||||326,29|
+|F/2020/603<br>12/06/2020|A81948077<br>FRA. 03-06-20<br>PÚBLIC DEL<br>05-03-20 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>GRABUAC (DEL<br>0-04-20)|0475 PNR001N0190055<br>03/06/2020|Registrada|2020|165<br>22100|RC:22020000090|124,23||||124,23|
+|F/2020/605<br>12/06/2020|A81948077<br>FRA. 02-06-20<br>PÚBLIC DE G<br>31-01-20 AL 0|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>RABUACH (DEL<br>5-03-20)|0460 PNR008N0008759<br>02/06/2020|Registrada|2020|165<br>22100|RC:22020000090|166,31||||166,31|
+|F/2020/606<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>ELÈCTRICA D<br>METEOROLÒ<br>MONTJUIC (D<br>12-05-20)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESTACIÓ DE<br>GICA DEL BARRI<br>EL 05-03-20 AL|0325 PNR001N0168846<br>14/05/2020|Registrada|2020|170<br>22100|RC:22020000091|39,82||||39,82|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/607<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>ELÈCTRICA D<br>BOMBEIG EL<br>(DEL 05-03-20|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESTACIÓ DE<br>SERRAL DE DALT<br>AL 12-05-20)|0344 PNR001N0168844<br>14/05/2020|Registrada|2020|161<br>22100|RC:22020000089|59,57|12,51|||72,08|
+|F/2020/608<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>PÚBLIC DEL<br>05-03-20 AL 1|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI SABANELL (DEL<br>2-05-20)|0331 PNR001N0168847<br>14/05/2020|Registrada|2020|165<br>22100|RC:22020000090|9,75||||9,75|
+|F/2020/609<br>12/06/2020|A81948077<br>FRA. 27-05-20<br>PÚBLIC DE G<br>AL 31-01-20)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>RABUAC (DEL 30-11-19|0456 PNR001N0178380<br>27/05/2020|Registrada|2020|165<br>22100|RC:22020000090|329,86||||329,86|
+|F/2020/610<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>ELÈCTRICA D<br>CINTET (DEL|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'EDIFICI DE CAL<br>05-03-20 AL 11-05-20)|0331 PNR001N0168725<br>14/05/2020|Registrada|2020|337<br>22100|RC:22020000095|113,50||||113,50|
+|F/2020/611<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>ELÈCTRICA D<br>CINTET (DEL|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E LA VIVENDA DE CAL<br>05-03-20 AL 11-05-20)|0331 PNR001N0168726<br>14/05/2020|Registrada|2020|337<br>22100|RC:22020000095|14,80||||14,80|
+|F/2020/612<br>12/06/2020|A81948077<br>FRA. 14-05-20<br>ELÈCTRICA D<br>BOMBEIG DE<br>05-03-20 AL 1|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESTACIÓ DE<br>FONT-RUBÍ (DEL<br>2-05-20)|0344 PNR001N0168845<br>14/05/2020|Registrada|2020|161<br>22100|RC:22020000089|166,78|35,02|||201,80|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/613<br>13/06/2020|B61831848<br>FRA. 12-06-20<br>CAMÍ ENTRE<br>SERRAL DE D<br>AMB PEDRA)|CONSTRUCCIONS<br>JOAN CALIX, S.L.<br>, REPARACIÓ DE L<br>CAL SARDÀI EL<br>ALT (FER MARGE|0200038<br>12/06/2020|Registrada|2020|454<br>21002|AD:220200002455|2.067,03||||2.067,03|
+|F/2020/614<br>15/06/2020|B59360818<br>FRA. 10-06-20<br>DESINSECTA<br>DELS EDIFICI<br>TRACTAMEN|GESTIOR QUIMICS,<br>S.L.<br>, TRACTAMENT DE<br>CIÓ I DESRATITZACIÓ<br>S MUNICIPALS (4<br>TS A L'ANY)|20 2020/20/520<br>10/06/2020|Registrada|2020|311<br>22799|AD:220200000196|1.397,45||||1.397,45|
+|F/2020/615<br>15/06/2020|G66436064<br>FRA. 12-05-20<br>PER AL PERS<br>L'AJUNTAME|ASSOCIACIO<br>CATALANA DE<br>MUNICIPIS<br>, MASCARETES FP2<br>ONAL DE<br>NT (500 UNITATS)|M 2020/M/237<br>12/05/2020|Registrada|2020|312<br>22106|AD:220200002038|1.286,00||||1.286,00|
+|F/2020/616<br>16/06/2020|B60762697<br>FRA. 15-06-20<br>L'ENLLUMEN<br>TENNIS I PÀD|INSTAL·LACIONS<br>FONT-RUBI, S.L.<br>, REPARACIONS DE<br>AT DE LES PISTES DE<br>EL|008100076<br>15/06/2020|Registrada|2020|342<br>21313|RC:22020000270|119,92||||119,92|
+|F/2020/617<br>16/06/2020|B64056419<br>FRA. 15-06-20<br>PLANTAR A L<br>FONT-RUBÍ|VIVERS TORRENTS,<br>S.L.<br>, UNA MORERA PER<br>A CTRA. DE|FA20 447<br>15/06/2020|Registrada|2020|1531<br>21003|RC:22020000038|58,50||||58,50|
+|F/2020/618<br>16/06/2020|B65258261<br>FRA. 10-06-20<br>DIARI ARA-  A<br>LES NNSS|EDICIÓ DE PREMSA<br>PERIÒDICA ARA, S.L.<br>, PUBLICACIÓ AL<br>PROVACIÓ INICIAL DE|5110010168<br>10/06/2020|Registrada|2020|920<br>22603|AD:220200002453|338,80||||338,80|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/619|B66350471|GLOBAL SOLUTIONS<br>2014 SL|FACTURA 2020-0307|Registrada|2020|312<br>22106|RC:22020000291|82,04||||82,04|
+|16/06/2020|FRA. 16-06-20<br>- COVID-19|, MASCARETES FPP2|16/06/2020||||||||||
+|F/2020/620|B08542482|FERRET<br>CASULLERAS, S.L.|A1205552|Registrada|2020|161<br>22116|RC:22020000223|2,71|0,57|||3,28|
+|17/06/2020|FRA. 15-06-20<br>CLAUS DE CA|, CÒPIES DE LES<br>N SUÏES|15/06/2020||||||||||
+|F/2020/623<br>18/06/2020|B58265240<br>FRA. 17-06-20<br>RENAULT KA<br>FIATC MUTUA<br>GENERALES|FERRER OJEDA<br>CORREDURIA DE<br>SEGUROS, S.L.<br>, ASSEGURANÇA<br>MGO 9554 GNV -<br>DE SEGUROS<br>(VT. 01-08-20)|Reb- 1001075386<br>17/06/2020|Registrada|2020|920<br>22400|AD:220200000361|432,23||||432,23|
+|F/2020/624|A43025618|HIDRO TARRACO, S.A.|FR 413135|Registrada|2020|161<br>22116|RC:22020000223|129,07|27,10|||156,17|
+|18/06/2020|FRA. 15-06-20<br>PER AL MATE<br>MUNICIPAL D|, MATERIAL DIVERS<br>NIMENT DE LA XARXA<br>'AIGÜES|15/06/2020||||||||||
+|F/2020/625|A43025618|HIDRO TARRACO, S.A.|FR 413136|Registrada|2020|337<br>22114|RC:22020000325|13,50||||13,50|
+|18/06/2020|FRA. 15-06-20<br>MANTENIMEN<br>PISCINA MUN|, SAC SILEX 25 KG -<br>T DE L'AIGUA DE LA<br>ICIPAL|15/06/2020||||||||||
+|F/2020/626|B59360818|GESTIOR QUIMICS,<br>S.L.|20 2020/20/587|Registrada|2020|311<br>22799|AD:220200000195|158,92||||158,92|
+|18/06/2020|FRA. 18-06-20<br>DESINSECTA<br>DESINFECCI<br>MUNICIPAL|, TRACTAMEMENT DE<br>CIÓ, DESRATITZACIÓ i<br>Ó DE LA PISCINA|18/06/2020||||||||||
+|F/2020/628|B60263738|MOTOR ALBET, S.L.|20/5181|Registrada|2020|171<br>21305|RC:22020000060|5,92||||5,92|
+|19/06/2020|FRA. 18-06-20<br>MAQUINÀRIA|, RECANVI PER A LA<br>DE LA BRIGADA|18/06/2020||||||||||
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/629<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS I<br>CONTRA INC<br>FONT-RÚBIA|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT DELS<br>ALTRES SISTEMES<br>ENDIS DE L'ESCOLA|FPTAR2003349<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|469,60||||469,60|
+|F/2020/630<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>CINTET|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT DELS<br>E L'EDIFICI DE CAL|FPTAR2003350<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|24,87||||24,87|
+|F/2020/631<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>MUNICIPAL|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT DELS<br>EL MAGATZEM|FPTAR2003351<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|24,87||||24,87|
+|F/2020/632<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>L'AJUNTAME|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT<br>E L'EDIFICI DE<br>NT|FPTAR2003352<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|33,15||||33,15|
+|F/2020/633<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>LA BARRACA|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MATENIMENT DELS<br>EL CASAL DE JOVES|FPTAR2003353<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|24,70||||24,70|
+|F/2020/634<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>POLIESPORT|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT DEL<br>EL LA PISTA<br>IVA|FPTAR2003354<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|41,45||||41,45|
+|F/2020/635<br>19/06/2020|B43042118<br>FRA. 19-06-20<br>EXTINTORS D<br>RECREATIU|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>, MANTENIMENT DELS<br>EL CENTRE|FPTAR2003355<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|82,90||||82,90|
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|<br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/636<br>19/06/2020|PLANA FÀBREGA<br>TARRAGONA, S.L.<br>B43042118<br>FRA. 19-06-20, MANTENIMENT DELS<br>EXTINTORS I ALTRES SISTEMES<br>CONTRA INCENDI DE LA LLAR<br>D'INFANTS ELS PINELLS.|FPTAR2003357<br>19/06/2020|Registrada|2020|136<br>22701|AD:220200000866|217,72||||217,72|
+|F/2020/639<br>22/06/2020|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>B65130809<br>fFRA. 22-06-20,  DISC DUR HPE<br>1.8TB SAS PER INSTAL.LAR AL<br>SERVIDOR DE XARXA DE<br>L'AJUNTAMENT (2 UNITATS)|A 02000499<br>22/06/2020|Registrada|2020|920<br>62600|AD:220200002625|906,17||||906,17|
+|F/2020/641<br>22/06/2020|LAMPISTERIA RUBIO,<br>S.L.<br>B63343891<br>FRA. 22-06-20, SERVEIS DE<br>MANTENIMENT DE LA PISCINA<br>MUNICIPAL (1/2 QUOTA)- ACORD<br>JGL 17-06-2020|2020262<br>22/06/2020|Registrada|2020|337<br>21303|AD:220200002715|1.429,31||||1.429,31|
+|A/2020/7<br>02/06/2020|ENDESA ENERGIA,<br>S.A.U.<br>A81948077<br>FACTURA D'ABONAMENT<br>16-04-2020 - ABONAMENT DE LA<br>FACTURA NÚM F/2020/342 -<br>ENERGIA ELÈCTRICA BOMBEIG<br>POU CAL MANEL|P2Z002S0000010<br>16/04/2020|Registrada|2020|161<br>22100|RC:22020000089|996,44|209,25|||1.205,69|
+|A/2020/9<br>15/06/2020|GESTIOR QUIMICS,<br>S.L.<br>B59360818<br>FACTURA D'ABONAMENT<br>(F/2020/614) - EL MES DE MARÇ DE<br>2020 NO ES VA FER EL<br>TRACTAMENT PER LA PÀNDEMIA<br>DEL COVID-19|RE 2020/RE/8<br>15/06/2020|Registrada|2020|311<br>22799|AD:220200000196|349,36||||349,36|
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|A/2020/10|SERVICIO DE<br>CONTENEDORES<br>HIGIÉNICOS<br>SANITARIOS, S.A.U. -<br>SERKONTEN<br>A48148647|20A003348|Registrada|2020<br>323<br>22110|RC:22020000106|54,26||||54,26|
+|15/06/2020|FACTURA D'ABONAMENT -<br>ABONAMENT IMPORT TOTAL DE LA<br>FACTURA DE L'AGOST DE 2019|17/09/2019|||||||||
+|||||**Totals . . . . . . . .**||19.110,93|1.341,77|||20.034,20|
+
+
+FONT-RUBI , 
+
+2 de  Juliol 
+
+de 2020
+
+<!-- pàgina 11 -->
+
+**Ajuntament de Font-Rubí** 
+
+**03/07/2020** 
+
+**Número relació:** 
+
+**F/2020/13** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 13/2020 - R.A. 03-07-2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|
+|2020|136|22701|EXTINCIO D'INCENDIS FORESTALS, MANTEN EXTINTORS I ALTRES SER|8|919,26|
+|2020|1531|21003|MANTENIMENT ARBRAT, NETEJA VIARIA I SENYALITZACIO|1|58,50|
+|2020|160|21005|MANTENIMENT DEL CLAVEGUERAM|1|148,32|
+|2020|161|21011|MANTENIMENT XARXA D'AIGUA POTABLE|1|765,00|
+|2020|161|22100|ENERGIA ELECTRICA BOMBES POUS D'AIGUA|5|3.464,65|
+|2020|161|22103|COMBUSTIBLE I CARBURANT VEHICLE I MAQUINARIA SERV MUN AIGUA|1|35,14|
+|2020|161|22116|MATERIAL DIVERS PER LA XARXA D'AIGUA POTABLE|2|131,78|
+|2020|165|22100|ENERGIA ELECTRICA ENLLUMENAT PUBLIC|9|2.108,81|
+|2020|170|22100|ENERGIA ELECTRICA ESTACIO METEOROLOGICA|1|39,82|
+|2020|171|21305|MANTENIMENT TALLAGESPA, DESBROSSADORA I ALTRES UTILS I EINES|1|5,92|
+|2020|311|22799|DESINFECCIO, DESINSECTACIO I CONTROL LEGIONEL·LOSI|3|1.207,01|
+|2020|312|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|2|1.368,04|
+|2020|323|22110|PRODUCTES DE NETEJA I SANEJAMENT ESCOLES|2|124,52|
+|2020|326|22611|FUNCIONAMENT LLAR D'INFANTS|1|43,56|
+|2020|337|21303|MANTENIMENT INSTAL.LACIONS PISCINES|1|1.429,31|
+|2020|337|22100|ENERGIA ELECTRICA CAL CINTET I LOCAL DE JOVES|2|128,30|
+|2020|337|22114|PRODUCTES MANTENIMENT PISCINES MUNICIPALS|1|13,50|
+|2020|342|21313|MANTENIMENT INSTAL·LACIONS ESPORTIVES, PISTES TENNIS I PADEL|1|119,92|
+|2020|342|22100|ENERGIA ELECTRICA ZONA ESPORTIVA|1|307,52|
+|2020|454|21002|ARRANJAMENT DE CAMINS VEïNALS|1|2.067,03|
+|2020|920|22000|MATERIAL D'OFICINA ORDINARI NO INVENTARIABLE|2|315,81|
+|2020|920|22002|MATERIAL INFORMATIC NO INVENTARIABLE|2|88,33|
+|2020|920|22100|ENERGIA ELECTRICA AJUNTAMENT I MAGATZEM MUNICIPAL|1|274,68|
+|2020|920|22103|COMBUSTIBLE I CARBURANT AJUNTAMENT I VEHICLES MUNICIPALS|1|1.603,21|
+|2020|920|22110|PRODUCTES DE NETEJA I SANEJAMENT AJUNTAMENT I ALTRES EDIFICI|1|412,90|
+|2020|920|22400|ASSEGURANÇA VEHICLES MUNICIPALS|1|432,23|
+|2020|920|22603|PUBLICACIO EN DIARIS OFICIALS|1|338,80|
+|2020|920|62600|MAQUINARIA, UTILS INFORMATICS I NOVES TECNOLOGIES|2|1.159,06|
+
+
+FONT-RUBI , 2 de  Juliol de 2020
+
