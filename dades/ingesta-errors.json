@@ -1,26 +1,26 @@
 {
-  "17141": {
-    "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
-    "data": "2026-12-13"
-  },
-  "17223": {
-    "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/17223.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
-    "data": "2026-12-15"
-  },
-  "17901": {
-    "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/17901.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
-    "data": "2026-12-15"
-  },
-  "08019": {
-    "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
-    "data": "2026-12-13"
-  },
-  "08279": {
-    "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
-    "data": "2026-12-13"
-  },
-  "08154": {
-    "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/08154.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
-    "data": "2026-12-14"
-  }
+ "17141": {
+  "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
+  "data": "2026-12-13"
+ },
+ "17223": {
+  "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/17223.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
+  "data": "2026-12-15"
+ },
+ "17901": {
+  "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/17901.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
+  "data": "2026-12-15"
+ },
+ "08019": {
+  "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
+  "data": "2026-12-13"
+ },
+ "08279": {
+  "motiu": "Portal propi (no és a seu-e.cat). Cal una arengada `crawl-web` al graf de fonts (dades/portals/<slug>.yaml) abans de recórrer-lo.",
+  "data": "2026-12-13"
+ },
+ "08146": {
+  "motiu": "La ingesta no ha deixat cap dada: ni datasets de l'AOC ni cap pàgina del portal llegible. El portal pot estar caigut o bloquejar la IP. El motiu exacte és a .ingesta/08146.log; si el portal és un altre, cal afegir-lo a l'índex o al graf.",
+  "data": "2026-12-15"
+ }
 }
