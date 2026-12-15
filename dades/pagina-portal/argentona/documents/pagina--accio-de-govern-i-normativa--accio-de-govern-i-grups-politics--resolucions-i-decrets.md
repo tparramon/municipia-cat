@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08009"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
-data: "2026-12-14"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 827
+paraules: 839
 extraccio: "html"
 motor: "6"
 ---
@@ -26,6 +26,8 @@ Podeu consultar els decrets per anys:
 -
 
 #### Any 2026
+
+[DECRET 2026-3283 Autorització parades producte artesà Festa Major hivern St. Julià 2027](https://argentona.cat/ARXIUS/2027/DECRET_2026_3283_AUTORITZACIO_PARADES_PRODUCTE_ARTESA_FMH_S._JULIA_2027_RECTIFICAT.pdf)
 
 [DECRET 2026-3276 Autoritzar, disposar i reconèixer l’obligació per import de 2.500 € - Beca Burriac 2024](https://argentona.cat/ARXIUS/noticies/2026/DECRET_2026_3276_Autoritzar__disposar_i_reconeixer_l_obligacio_per_import_de_2.500___Beca_Burriac_2024.pdf)
 

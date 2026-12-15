@@ -1,0 +1,43 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--1ab5e2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
+municipi: "08285"
+titol: "Llistat actes"
+url: "https://seu-e.cat/documents/670907/0/Llistat+actes/a6c52c88-6061-438c-9efe-c84755579b4c"
+pdf: "https://seu-e.cat/documents/670907/0/Llistat+actes/a6c52c88-6061-438c-9efe-c84755579b4c"
+pagines: 1
+paraules: 478
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+01/07/2016 
+
+|||||**Quantitat**|**Quantitat**|||**Data**|**Data**|
+|---|---|---|---|---|---|---|---|---|---|
+|**Motiu**|**Observacions**<br>|**Emplaçament**|**Para-sols**|**Modul 1**|**Modul 2**|**m2**|**m l.**|**inici**|**finalització**|
+|VP GELATERIES|FRIGORÍFICS FERRER, Sa|PONT DEL (PL. PUJOL),|*|0|0|3,00|0,00|15/04/2016|30/09/2016|
+|VP GELATERIES|DISCONGEL, SA<br>|SARDANA,|*|0|0|6,00|0,00|21/03/2016|15/10/2016|
+|VP MERCADERIES|HERBA FLOR SÀLVIA|MONTSERRAT, 13|*|0|0|0,00|3,00|01/01/2016|31/12/2016|
+|VP TAULES I CADIRES|BAR COLLSACABRA|COLLSACABRA, 34|0|7|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|CAFETERIA BUGATTI|NOVA, 2|2|15|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|EL CASAL|NOVA, 14|0|4|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|ONIX GRANJA CAFETERIA|VALLESPIR, 1-bx|0|6|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|NO HO SE|NURIA, 14|0|4|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|EL GAT|ESTUDIS, 13|0|2|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|CABECICA|SARDANA, 6|0|10|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|LA TAVERNA<br>|SANT FELIU,|0|10|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|EL CAFETÓ|CABRERA, 1|0|4|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|CAN ZEPELINS|VELLA,<br>|0|9|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|L'ENGRUNA|VOLTREGÀ, 15|0|12|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|RESTAURANT-BAR PIGALLEM|CANIGO, 41|0|3|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|EL RACÓ JUVENIL<br>|JOANOT MARTORELL, 19|0|6|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|EL CAFÈ DE L'ESGLÉSIA<br>|MOSSEN PARASOLS, 1|0|10|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|CAL PAGÈS|GES AVALL, 4|0|0|4|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|L'ÀNEC MUT|VELLA, 3|0|10|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|BAR FRANKFURT MUNICH<br>|SANT FELIU, 2|0|5|0|0,00|0,00|01/04/2016|30/09/2016|
+|VP TAULES I CADIRES|BAR L'ARÀBIC|CATALUNYA, 39|0|3|0|0,00|0,00|01/04/2016|30/09/2016|
+
