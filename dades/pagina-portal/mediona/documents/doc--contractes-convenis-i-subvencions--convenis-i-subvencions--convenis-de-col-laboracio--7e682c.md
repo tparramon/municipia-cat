@@ -1,0 +1,53 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e682c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08122"
+titol: "Adden Conv area basica Serveis Socials 19102020"
+url: "https://seu-e.cat/documents/712907/7647049/Adden+Conv+area+basica+Serveis+Socials+19102020/3c57c125-b5af-483e-be04-a3d253b832fc"
+data: "2020-10-19"
+pdf: "https://seu-e.cat/documents/712907/7647049/Adden+Conv+area+basica+Serveis+Socials+19102020/3c57c125-b5af-483e-be04-a3d253b832fc"
+pagines: 5
+paraules: 520
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ADDEN 
+
+Codi Segur de Verificació: f9bb853e-27a9-49e7-9223-7e07ea380a25 Origen: Administració Identificador document original: ES_L01081228_2020_7489319 Data d'impressió: 21/10/2020 17:14:25 Pàgina 1 de 5 
+
+ÒRGAN REFERÈNCIA SERVEIS ECONOMICS 1374-000008-2020 SIGNATURES 1.- Xavier Rodado Honorato - DNI 77281854Z (AUT), 06/08/2020 14:43 2.- CPISR-1 C XAVIER LLUCH LLOPART, 07/08/2020 08:22 3.- OLIVIA ORTIZ ORTEGA - DNI 35040351N (SIG), 26/08/2020 12:14 4.- JULI SILVESTRE MARTINEZ - DNI 46229783J (SIG), 15/10/2020 11:50 5.- DISPOSITIU APLICACIO ASSEGURADA CDA - Classe 1. APROVAT PER EL PLE DEL 29/09/2020 X2020000286
+
+<!-- pàgina 2 -->
+
+DOCUMENT ADDEN Codi Segur de Verificació: f9bb853e-27a9-49e7-9223-7e07ea380a25 Origen: Administració Identificador document original: ES_L01081228_2020_7489319 Data d'impressió: 21/10/2020 17:14:25 Pàgina 2 de 5 
+
+ÒRGAN REFERÈNCIA SERVEIS ECONOMICS 1374-000008-2020 SIGNATURES 1.- Xavier Rodado Honorato - DNI 77281854Z (AUT), 06/08/2020 14:43 2.- CPISR-1 C XAVIER LLUCH LLOPART, 07/08/2020 08:22 3.- OLIVIA ORTIZ ORTEGA - DNI 35040351N (SIG), 26/08/2020 12:14 4.- JULI SILVESTRE MARTINEZ - DNI 46229783J (SIG), 15/10/2020 11:50 5.- DISPOSITIU APLICACIO ASSEGURADA CDA - Classe 1. APROVAT PER EL PLE DEL 29/09/2020 X2020000286
+
+<!-- pàgina 3 -->
+
+DOCUMENT ADDEN Codi Segur de Verificació: f9bb853e-27a9-49e7-9223-7e07ea380a25 Origen: Administració Identificador document original: ES_L01081228_2020_7489319 Data d'impressió: 21/10/2020 17:14:25 Pàgina 3 de 5 
+
+ÒRGAN REFERÈNCIA SERVEIS ECONOMICS 1374-000008-2020 SIGNATURES 1.- Xavier Rodado Honorato - DNI 77281854Z (AUT), 06/08/2020 14:43 2.- CPISR-1 C XAVIER LLUCH LLOPART, 07/08/2020 08:22 3.- OLIVIA ORTIZ ORTEGA - DNI 35040351N (SIG), 26/08/2020 12:14 4.- JULI SILVESTRE MARTINEZ - DNI 46229783J (SIG), 15/10/2020 11:50 5.- DISPOSITIU APLICACIO ASSEGURADA CDA - Classe 1. APROVAT PER EL PLE DEL 29/09/2020 X2020000286
+
+<!-- pàgina 4 -->
+
+DOCUMENT ADDEN Codi Segur de Verificació: f9bb853e-27a9-49e7-9223-7e07ea380a25 Origen: Administració Identificador document original: ES_L01081228_2020_7489319 Data d'impressió: 21/10/2020 17:14:25 Pàgina 4 de 5 
+
+ÒRGAN REFERÈNCIA SERVEIS ECONOMICS 1374-000008-2020 SIGNATURES 1.- Xavier Rodado Honorato - DNI 77281854Z (AUT), 06/08/2020 14:43 2.- CPISR-1 C XAVIER LLUCH LLOPART, 07/08/2020 08:22 3.- OLIVIA ORTIZ ORTEGA - DNI 35040351N (SIG), 26/08/2020 12:14 4.- JULI SILVESTRE MARTINEZ - DNI 46229783J (SIG), 15/10/2020 11:50 5.- DISPOSITIU APLICACIO ASSEGURADA CDA - Classe 1. APROVAT PER EL PLE DEL 29/09/2020 X2020000286
+
+<!-- pàgina 5 -->
+
+ÒRGAN 
+
+REFERÈNCIA 1374-000008-2020 
+
+SERVEIS ECONOMICS 
+
+DOCUMENT ADDEN Codi Segur de Verificació: f9bb853e-27a9-49e7-9223-7e07ea380a25 Origen: Administració Identificador document original: ES_L01081228_2020_7489319 Data d'impressió: 21/10/2020 17:14:25 Pàgina 5 de 5 
+
+SIGNATURES 1.- Xavier Rodado Honorato - DNI 77281854Z (AUT), 06/08/2020 14:43 2.- CPISR-1 C XAVIER LLUCH LLOPART, 07/08/2020 08:22 3.- OLIVIA ORTIZ ORTEGA - DNI 35040351N (SIG), 26/08/2020 12:14 4.- JULI SILVESTRE MARTINEZ - DNI 46229783J (SIG), 15/10/2020 11:50 5.- DISPOSITIU APLICACIO ASSEGURADA CDA - Classe 1. APROVAT PER EL PLE DEL 29/09/2020 X2020000286
+
