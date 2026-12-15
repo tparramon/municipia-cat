@@ -1,0 +1,582 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--27741e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17101"
+titol: "Certificat de l'acord de ple d'aprovació del pressupost"
+url: "https://seu-e.cat/documents/4762797/21829948/certificat+acord+ple.pdf/b0d107e5-4c6a-4c6b-b2d6-05a63bb0eaf0"
+pdf: "https://seu-e.cat/documents/4762797/21829948/certificat+acord+ple.pdf/b0d107e5-4c6a-4c6b-b2d6-05a63bb0eaf0"
+pagines: 15
+paraules: 5065
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT CERT_PLE 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 1 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+Expedient. X2025000832 
+
+Alicia Fuentes Company, secretària interventora de l’Ajuntament de Massanes, 
+
+**CERTIFICA:** 
+
+Que el **PLE** , en la **SESSIÓ ORDINÀRIA** celebrada el dia 27 de novembre de 2025 ha adoptat l’acord següent, que transcrit literalment diu: 
+
+**Expedient núm.:** X2025000832 
+
+**Assumpte:** Aprovació inicial, si s’escau, del pressupost de l’Ajuntament de Massanes per a l’exercici 2026, juntament amb els seus annexos i la documentació complementària. 
+
+# **1. Introducció** 
+
+L’article 162 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals (en endavant RDLEG 2/2004) estableix que els pressupostos generals de les entitats locals constitueixen l’expressió xifrada, conjunta i sistemàtica de les obligacions que, com a màxim, poden reconèixer l’entitat i els seus organismes autònoms, i dels drets que prevegin liquidar durant l’exercici corresponent, així com de les previsions d’ingressos i despeses de les societats mercantils el capital social de les quals pertanyi íntegrament a l’entitat local corresponent. 
+
+L’article 164 del RDLEG 2/2004 disposa que les entitats locals elaboren i aproven anualment un pressupost general en el qual s’integren: 
+
+- a) El pressupost de la mateixa entitat. 
+
+- b) Els dels organismes autònoms que en depenen. 
+
+- c) Els estats de previsió de despeses i ingressos de les societats mercantils el capital social de les quals pertanyi íntegrament a l’entitat local. 
+
+El pressupost general atendrà el compliment del principi d'estabilitat en els termes previstos a la normativa d’estabilitat pressupostària, i contindrà per a cadascun dels pressupostos que s'hi integrin: 
+
+- a) Els estats de despeses, que inclouran, amb la deguda especificació, els crèdits necessaris per atendre el compliment de les obligacions. 
+
+- b) Els estats d'ingressos, en els que hi figuraran les estimacions dels diferents recursos econòmics a liquidar durant l' exercici. 
+
+- c) Les bases d execució, que contindran l'adaptació de les disposicions generals en matèria pressupostària a l'organització i circumstàncies de la pròpia entitat, així com aquelles altres necessàries per a la seva adequada gestió. 
+
+La legislació aplicable per a l’aprovació del pressupost ve determinada pels articles 162 a 171 del RDLEG 2/2004, així com pels articles 2 a 23 del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol primer del Títol sisè de la Llei Major, 5 - 17452 Massanes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massanes.cat NIF:P1710700D
+
+<!-- pàgina 2 -->
+
+DOCUMENT CERT_PLE 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 2 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+39/1988, de 28 de desembre, reguladora de les hisendes locals, en matèria de pressupostos (en endavant RD 500/1990). 
+
+Per altra banda, l’article 29 de la Llei orgànica 2/2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera (LO 2/2012), disposa que les administracions públiques elaboraran un Pla pressupostari a mig termini, que abastarà un període mínim de tres anys i que s’inclourà en el programa d’estabilitat, en el qual s’emmarcarà l’elaboració dels pressupostos anuals i a través del qual es garantirà una programació pressupostària coherent amb els objectius d’estabilitat pressupostària i de deute públic i de conformitat amb la regla de la despesa. 
+
+Per tot això, vistos els annexos i la documentació complementària que conté l’expedient d’elaboració del pressupost, l’informe de la Intervenció, i en compliment del que disposa l’article 21 de la Llei 7/1985, de 2 d’abril, de bases del règim local, l'Alcalde proposa al Ple de la corporació l’adopció del següent: 
+
+# **ACORD,** 
+
+**PRIMER.-** Aprovar inicialment el pressupost de l’Ajuntament de Massanes per a l’exercici 2026, juntament amb els seus annexos i la documentació complementària que acompanyen aquesta proposta, d’import equilibrat en els seus estats d’ingressos i despeses en la quantitat de<sup>1</sup> : 
+
+1 Indicar l’import en números i lletres. Major, 5 - 17452 Massanes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massanes.cat NIF:P1710700D
+
+<!-- pàgina 3 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 3 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+Es detalla en l’annex d’aquesta proposta i, el desglossament del qual per capítols és el següent pel que fa al Pressupost d’ingressos: 
+
+
+Major, 5 - 17452 Massanes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massanes.cat NIF:P1710700D
+
+<!-- pàgina 4 -->
+
+DOCUMENT CERT_PLE 
+
+SERVEIS ECONÒMICS I TRESORERIA 
+
+ÒRGAN 
+
+EXPEDIENT 
+
+X2025000832 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 4 de 15 
+
+SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 
+
+2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+Es detalla en l’annex d’aquesta proposta i, el desglossament del qual per capítols és el següent pel que fa al Pressupost de despeses: 
+
+
+**SEGON.-** Aprovar l’import del límit de la despesa no financera de les entitats del sector públic de l’Ajuntament de Massanes per a l’exercici 2026, en compliment de l’article 30 de la LO 2/2012, de 27 d’abril, per import de 1.561.065,93€ (un milió cinc-cents seixanta-u mil seixanta-cinc amb noranta-tres euros)<sup>2</sup> , segons el detall que figura en l’expedient. 
+
+**TERCER.-** Donar compte de l’annex dels plans i programes d’inversió i finançament per a un termini de 4 anys, que seran objecte de revisió anual afegint un nou exercici a les seves previsions, seguint la normativa de l’article 166.3 del RDLEG 2/2004, i que consta com a annex a aquesta proposta. 
+
+**QUART.-** Donar-se per assabentat de l’informe de la Intervenció de control permanent sobre l’avaluació de l’objectiu d’estabilitat pressupostària i del límit del deute en l’aprovació del pressupost general de l’Ajuntament de Massanes per a l’exercici 2026, que consta a l’expedient, i segons el qual compleix l’objectiu d’estabilitat pressupostària i el nivell de deute públic. 
+
+**CINQUÈ.-** Sotmetre l'expedient a informació pública per un termini de quinze dies hàbils, mitjançant un edicte que es publicarà en el Butlletí Oficial de la Província de Girona i en el tauler d’anuncis electrònic, de conformitat amb el que disposa l'article 169.1 del RDLEG 2/2004. 
+
+> 2 Indicar l’import en números i lletres. Major, 5 - 17452 Massanes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massanes.cat NIF:P1710700D
+
+<!-- pàgina 5 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 5 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+**SISÈ.-** El pressupost general de l’Ajuntament de Massanes s’entendrà aprovat definitivament si no s’hi formula cap al·legació o reclamació en el termini d’exposició pública, segons disposa l’article 169.1 del RDLEG 2/2004. 
+
+**SETÈ.-** Trametre un exemplar de l'expedient als òrgans competents de l'Estat i Generalitat de Catalunya. 
+
+**VUITÈ.-** El pressupost general de l’Ajuntament de Massanes entrarà en vigor una vegada publicat l’edicte, resumit per capítols, en el Butlletí Oficial de la Província de Girona.
+
+<!-- pàgina 6 -->
+
+DOCUMENT CERT_PLE 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 6 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+**ANNEXOS a la proposta d’aprovació al Ple del Pressupost general de l’exercici 2026 de l’Ajuntament de Massanes** 
+
+# **1. PRESSUPOST D’INGRESSOS** 
+
+# **1.1. Resum per capítols** 
+
+
+## **1.2. Detall per aplicació pressupostària** 
+
+|Eco.|Descripció|**Pressup 2026**|
+|---|---|---|
+|11200|IMPOST SOBRE BENS IMMOBLES NATURALESA RUSTICA|14.300,00|
+|11300|IMPOST BENS IMMOBLES NATURALESA URBANA|470.000,00|
+|11500|IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA|68.000,00|
+|11600|IMPOST SOBRE INCREMENT DE TERRENYS DE NATURALESA<br>URBANA|26.000,00|
+|13000|IMPOST SOBRE ACTIVITATS ECONÒMIQUES|65.000,00|
+|29000|IMPOST SOBRE CONSTRUCCIONS|20.000,00|
+|30000|SERVEI D'ABASTAMENT D'AIGUA|65.100,00|
+|30001|CANON AIGUA POT|46.500,00|
+|30200|SERVEI DE RECOLLIDA D’ESCOMBRARIES|146.000,00|
+|30900|SERVEI DE CEMENTIRI|2.000,00|
+|32300|LLICENCIES URBANÍSTIQUES I ALTRES SERVEIS URB|3.500,00|
+|32500|EXPEDICIÓ DE DOCUMENTS|1.000,00|
+|32901|COMUNICACIÓ ACTIVITATS, LLIC.AMBIENTALS|8.000,00|
+|33100|TAXA LLICENCIES GUALS|2.500,00|
+|33300|OCUPACIÓ SUBSÒL, SOL I VOL DE LA VIA PUBLICA|62.500,00|
+
+<!-- pàgina 7 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 7 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|33800|Compensació de Telefónica de España S.A.|3.000,00|
+|---|---|---|
+|33900|OCUPACIÓ DE LA VIA PUBLICA PARADES|150,00|
+|34200|INGRESSOS ESCOLA DEL BOSC, CASALS,...|4.300,00|
+|34900|PREUS PUBLICS UTILITZACIO INSTAL. I ALTRES BENS MUN.|2.000,00|
+|34901|BÚSTIES URBANITZACIONS|200,00|
+|34902|ALTRES PREUS PÚBLICS (VENDA RECORDS EXPOSICIÓ)|100,00|
+|34903|PREU PÚBLIC ALTA CENS ANIMALS|100,00|
+|34904|PREU PÚBLIC NUMERO DE POLICIA|30,00|
+|34905|PREU PÚBLIC FOTOCOPIES|20,00|
+|34906|CUBELLS ESCOMBRARIES PORTA A PORTA|100,00|
+|34907|GIMNÀSTICA DOLÇA|450,00|
+|36001|VENDES TRACTAMENT DE RESIDUS|14.000,00|
+|38900|REINTEGRAMENTS EXERCICIS TANCATS|0,00|
+|39100|MULTES I SANCIONS|1.000,00|
+|39200|Recàrrecs per declaració extemporània|0,00|
+|39211|RECÀRREC CONSTRENYIMENT|13.000,00|
+|39300|Interessos de demora|5.500,00|
+|39610|QUOTES URBANITZACIÓ|0,00|
+|39900|ALTRES INGRESSOS DIVERSOS|500,00|
+|39902|INGRESSOS DIVERSOS FESTES  I ACTIVITATS POPULARS|6.000,00|
+|42000|PARTICIPACIÓ TRIBUTS DE ESTAT|225.629,54|
+|42090|ALTRES TRANF ADM.GEN.ESTAT|0,00|
+|42093|SUBVENCIÓ PACTE ESTAT|1.668,21|
+|45000|FONS DE COOPERACIÓ GENERALITAT|68.022,93|
+|45080|SUBVENCIONS CORRENTS GENERALITAT|0,00|
+|45081|SUBVENCIÓ GENERALITAT PREVENCIÓ INCENDIS|0,00|
+|46100|SUBVENCIONS DIPUTACIÓ GIRONA FONS COOP|77.267,60|
+|46101|SUBVENCIONS DIPUTACIÓ GIRONA SECRETÀRIA|15.000,00|
+|46102|SUBVENCIONS<br>DIPUTACIÓ<br>GIRONA<br>PARTICIPACIÓ<br>CIUTADANA|4.345,11|
+|46103|SUBVENCIONS<br>DIPUTACIÓ<br>GIRONA<br>ACTIVITATS<br>FISICOESPORTIVES<br>|<br>1.060,00|
+|46104|SUBVENCIONS<br>DIPUTACIÓ<br>GIRONA<br>PLAGUES<br>URBANES<br>(PT10)<br>|874,04|
+|46105|SUBVENCIONS DIPUTACIÓ GIRONA DESPESES CONSULTORI<br>(SAC)|2.189,00|
+|46106|SUBVENCIONS DIPUTACIÓ GIRONA PREVENCIÓ MATERIAL<br>FORESTAL|8.100,00|
+|46500|TRANF. CONSELL COMARCAL TEMPS X CURES|5.854,19|
+|46501|CONVENI CONSELL COMARCAL PROJECTE BENESTAR|2.700,00|
+|46502|SUBVENCIÓ JOVENTUT|1.240,31|
+|46700|CONSORCI DE COMERÇ ARTESANIA I MODA|2.715,00|
+
+<!-- pàgina 8 -->
+
+DOCUMENT CERT_PLE 
+
+EXPEDIENT X2025000832 
+
+ÒRGAN 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 8 de 15 
+
+SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 
+
+2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|47000|TRANSFERÈNCIES CORRENTS EMPRESES PRIVADES|5.050,00|
+|---|---|---|
+|52000|INTERESSOS DE DIPÒSITS|13.500,00|
+|76100|SUBVENCIÓ DIPUTACIÓ PRESIDÈNCIA|60.000,00|
+||SUBVENCIÓ DIPUTACIÓ MILLORA EQUIPAMENT ESPORTIUS||
+|76101|(A3)|15.000,00|
+|||**1.561.065,93**|
+
+
+## **2. PRESSUPOST DE DESPESES** 
+
+# **2.1. Resum per capítols** 
+
+
+# **2.2. Per programes** 
+
+|Pro.|Eco.|Descripció|Pressup 2026|
+|---|---|---|---|
+|133|21004|MILLORES SENYALITZACIONS<br>|5.000,00|
+|135|46500|CONVENI CCS - IMANTS CODIFICACIÓ PROTECCIÓ CIVIL<br>MASIES|150,00|
+|135|48000|SUBVENCIÓ ADF LA SELVA|1.000,00|
+|136|21003|NETEJA PARCEL·LES I FRANGES PERIMETRALS|33.000,00|
+|151|21007|MANTENIMENT I REPARACIONS URBANITZACIONS|10.000,00|
+|151|46509|CONSELL COMARCAL - CONVENI SERVEIS ARQUITECTE|15.000,00|
+|151|69200|ADQUISICIÓ BÚSTIES|34.260,00|
+|151|64000|PROJECTES TÈCNICS I DE  PLANIFICACIÓ|68.000,00|
+|151|77000|APORTACIÓ A ASSOCIACIONS URBANÍSTIQUES|5.000,00|
+|153|22501|CÀNON D'AIGUA|48.000,00|
+|1532|21000|CONSERVACIÓ I REPARACIÓ DE VIES PUBLIQUES|20.000,00|
+
+<!-- pàgina 9 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 9 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|160|21001|MANTENIMENT XARXA DE SANEJAMENT|10.000,00|
+|---|---|---|---|
+|161|21301|MANTENIMENT XARXA I DIPÒSITS D'AIGUA|80.000,00|
+|161|22101|ENERGIA ELÈCTRICA SERVEI AIGUA POTABLE|35.000,00|
+|1621|22700|RECOLLIDA SELECTIVA RESIDUS|150.000,00|
+|1621|62300|ADQUISICIÓ CÀMERES VÍDEO VIGILÀNCIA|10.000,00|
+|1623|22707|TRACTAMENT RESIDUS, ABOCADOR|40.000,00|
+|1641|21200|MANTENIMENT CEMENTIRI|4.000,00|
+|165|21002|MANTENIMENT ENLLUMENAT PÚBLIC|2.500,00|
+|165|22100|ENERGIA ELÈCTRICA|20.000,00|
+|171|21005|MANTENIMENT<br>JARDINS,<br>ZONES<br>VERDES,<br>DESBROSSAMENTS|3.000,00|
+|1721|21006|MANTENIMENT LLERES|2.500,00|
+|231|46505|CONSELL COMARCAL - SERVEIS SOCIALS|23.000,00|
+|311|22700|GESTIO DE COLÒNIES DE GATS I ALTRES SERVEIS|2.000,00|
+|311|22799|CONTROL PLAGUES|1.200,00|
+|311|46506|CONSELL COMARCAL - SERVEI RECOLLIDA ANIMALS<br>|4.500,00|
+|311|46507|CONSELL COMARCAL - CONVENI PLA GESTIÓ COLÒNIES<br>DE GATS|2.500,00|
+|311|48001|CAMPANYA XIPATGE I ESTERILITZACIÓ|1.000,00|
+|321|46302|CONVENI MANT. ESCOLA ALZINES BALLADORES|7.000,00|
+|321|48000|SUBVENCIÓ EEIP ALZINES BALLADORES|600,00|
+|323|46200|APORTACIÓ AJUNT HOSTALRIC - LLAR INFANTS<br>|5.000,00|
+|3230|48001|SUBV. AFA I AMICS CENTRE PÚBLIC D’EDUCACIÓ<br>VENTIJOL|500,00|
+|3240|48000|SUBV. INS. VESCOMTAT DE CABRERA PER MOSTRA TdR|75,00|
+|3240|48001|SUBV. AFA  INSTITUT VESCOMTAT DE CABRERA<br>|200,00|
+|327|46508|CONSELL<br>COMARCAL<br>-<br>TÈCNIC<br>COMPARTIT<br>DE<br>JOVENTUT I DINAMITZADOR|6.700,00|
+|3270|22699|ACTIVITATS DINAMITZACIÓ JUVENIL|7.000,00|
+|3322|46502|CONSELL COMARCAL - SERVEI PREST (ARXIU)|3.500,00|
+|334|48000|SUBV. ASSOCIACIÓ SALTAIRES D’ HOSTALRIC|200,00|
+|334|48001|SUBV. ASSOCIACIÓ  MANUALITATS CAN AVELLANEDA|200,00|
+|334|48002|SUBVENCIÓ ASSOCIACIÓ COLLA JA HO FAREM|200,00|
+|3341|22699|ACTIVITATS CULTURALS I FESTES - NADAL I REIS|6.500,00|
+|3342|22699|ACTIVITATS CULTURALS I FESTES - CARNAVAL|2.000,00|
+|3343|22699|ACTIVITATS CULTURALS I FESTES - DIADA CATALUNYA|2.800,00|
+|3344|22699|ACTIVITATS CULTURALS I FESTES - CASTANYADA I NIT<br>BRUIXES|1.000,00|
+|3345|22699|ACTIVITATS CULTURALS I FESTES - SANT JOAN|3.000,00|
+|3346|22699|ACTIVITATS CULTURALS I FESTES - TALLER RATAFIA|1.000,00|
+|3347|22699|ACTIVITATS<br>CULTURALS<br>I<br>FESTES<br>-<br>EXCURSIONS<br>CULTURALS|5.000,00|
+|337|22699|ACTIVITATS ADULTS, GENT GRAN|7.500,00|
+|Major, 5 -|17452 Massa|nes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massa<br>NIF:P1710700D|nes.cat|
+
+<!-- pàgina 10 -->
+
+DOCUMENT ÒRGAN EXPEDIENT CERT_PLE SERVEIS ECONÒMICS I TRESORERIA X2025000832 Codi Segur de Verificació: SIGNATURES ea85761f-723d-4b62-83c7-7e9e4bbf5f69 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 Origen: Administració 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 10 de 15 
+
+
+|337|22799|ACTIVITATS DINAMITZACIÓ INFANTIL|18.000,00|
+|---|---|---|---|
+|337|48000|SUBV. GRUP JUVENIL SANT ROC|200,00|
+|337|48001|SUBV. ASSOCIACIÓ JUVENIL AMICS DE MASSANES|200,00|
+|337|48002|SUBV. ASSOCIACIÓ RIUCLAR JOVEN|200,00|
+|337|48003|SUBV. PROPIETARIOS RIUCLAR DE MASSANES|200,00|
+|337|48005|SUBVENCIÓ ASSOCIACIÓ BROTS|200,00|
+|337|48006|SUBV. AJUTS SOCIALS|2.500,00|
+|3380|48000|SUBVENCIÓ ASSOCIACIÓ MASSANES FEST|200,00|
+|3381|22699|ACTIVITATS CULTURALS I FESTES - FESTA MAJOR|51.000,00|
+|3382|22699|ACTIVITATS CULTURALS I FESTES POPULARS -FIRA<br>SANT JORDI|2.000,00|
+|3383|22699|ACTIVITATS CULTURALS - HOMENATGE VELLESA I LOTS|12.000,00|
+|341|22609|PROMOCIÓ I FOMENT ESPORT|1.500,00|
+|341|48000|SUBV. ASSOCIACIÓ CLUB RIUCLAR PETANCA|200,00|
+|342<br>430|63200<br>46501|RENOVACIÓ INSTAL·LACIONS ESPORTIVES<br>CONSELL COMARCAL - CONVENI COMERÇ I EMPRESA I<br>ALTRES|70.280,67<br>2.500,00|
+|4311|22699|ACTIVITATS CULTURALS I FESTES POPULARS -FIRA<br>ARTESANIA|5.000,00|
+|432|46500|CONSELL COMARCAL - CONVENI RUTA TORDERA|1.800,00|
+|4411|22300|TRANSPORT PÚBLIC|7.500,00|
+|912|10000|RETRIBUCIONS ALTS CÀRRECS|32.964,82|
+|912|23000|INDEMNITZACIONS I DIETES|35.000,00|
+|920|12000|RETRIBUCIONS BÀSIQUES PERSONAL FUNCIONARI A1|35.292,92|
+|920|12003|RETRIBUCIONS BÀSIQUES PERSONAL FUNCIONARI C1|11.884,58|
+|920|12006|TRIENNIS PERSONAL FUNCIONARI|10.194,94|
+|920|12100|COMPLEMENT DESTÍ PERSONAL FUNCIONARI|38.899,56|
+|920|12101|COMPLEMENT ESPECÍFIC PERSONAL FUNCIONARI|61.759,46|
+|920|13000|RETRIBUCIONS PERSONAL LABORAL|114.272,40|
+|920|13100|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|34.285,28|
+|920|15000|PRODUCTIVITAT PERSONAL FUNCIONARI|8.196,30|
+|920|15001|PRODUCTIVITAT PERSONAL LABORAL|3.000,00|
+|920|15100|GRATIFICACIONS FUNCIONARI|1.000,00|
+|920|15101|GRATIFICACIONS PERSONAL|2.500,00|
+|920|16000|SEGURETAT SOCIAL|91.000,00|
+|920|16200|FORMACIÓ I PERFECCIONAMENT DEL PERSONAL|800,00|
+|920|16205|ASSEGURANCES VIDA, ACCIDENT I RC|5.000,00|
+|920|20300|LLOGUER MAQUINÀRIA|3.000,00|
+|920|20600|ARRENDAMENT EQUIPS PROCESSOS INFORMACIÓ|4.000,00|
+|920|21200|CONSERVACIÓ I REPARACIÓ D’INSTAL·LACIONS I EDIF.<br>MUNICIPALS|20.600,00|
+|920|21300|MANTENIMENT MAQUINÀRIA I UTILLATGE|3.500,00|
+|Major, 5 -|17452 Massa|nes - 972 86 44 80 - Fax 972 86 52 50 - www.massanes.cat - ajuntament@massa<br>NIF:P1710700D|nes.cat|
+
+<!-- pàgina 11 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 11 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|920|21400|MANTENIMENT VEHICLES<br>|3.000,00|
+|---|---|---|---|
+|||REPARACIÓ<br>I<br>MANTENIMENT<br>EQUIPAMENTS||
+|920|21600|INFORMÀTICS|6.700,00|
+|920|22000|MATERIAL OFICINA|2.500,00|
+|920|22001|PREMSA, REVISTES , PROGRAMES I SIMILARS|1.200,00|
+|920|22102|GAS|2.500,00|
+|920|22103|COMBUSTIBLES I CARBURANTS|4.000,00|
+|920|22104|VESTUARI|1.000,00|
+|920|22105|PRODUCTES ALIMENTARIS|1.800,00|
+|920|22106|PRODUCTES FARMACÈUTICS I MATERIAL SANITARI|300,00|
+|920|22110|PRODUCTES DE NETEJA I HIGIENE|2.000,00|
+|920|22200|SERVEIS DE TELECOMUNICACIONS, TELEFONIA I WIFI|3.000,00|
+|920|22201|SERVEIS POSTALS|1.900,00|
+|920|22400|ASSEGURANCES|6.000,00|
+|920|22601|ATENCIONS PROTOCOL·LÀRIES I REPRESENTATIVES|3.000,00|
+|920|22602|PUBLICACIÓ REVISTA EL SUROLÍ I PROGRAMES|1.900,00|
+|920|22603|PUBLICACIÓ DIARIS OFICIALS|2.000,00|
+|920|22604|DESPESES JURÍDIQUES, CONTENCIOSOS I NOTARIALS|25.000,00|
+|920|22607|PROVES SELECTIVES I OPOSICIONS|300,00|
+|920|22706|ESTUDIS I TREBALLS TÈCNICS|48.500,00|
+|920|22799|SEGURETAT I SALUT- ALTRES TREBALLS REALITZATS<br>PER ALTRES EMP|500,00|
+|920|46600|TRANSF A ENTITATS QUE AGRUPEN MUNICIPIS|800,00|
+|920|48000|AJUTS LLIBRES ESCOLARS|2.800,00|
+|920|62600|ADQUISICIÓ MATERIAL INFORMÀTIC|3.000,00|
+|920|62302|ADQUISICIÓ MAQUINÀRIA I UTILLATGE|2.500,00|
+|929|50000|FONS DE CONTINGÈNCIA|5.000,00|
+|934|25002|SERVEI RECAPTACIÓ COMARCAL|45.000,00|
+|934|35900|ALTRES DESPESES FINANCERES|1.650,00|
+||||**1.561.065,93**|
+
+
+# **2.3. Detall per aplicació pressupostària** 
+
+|**Pro.**|**Eco.**|**Descripció**|**Pressup 2026**|
+|---|---|---|---|
+|912|10000|RETRIBUCIONS ALTS CÀRRECS|32.964,82|
+|920|12000|RETRIBUCIONS BÀSIQUES PERSONAL FUNCIONARI A1|35.292,92|
+|920|12003|RETRIBUCIONS BÀSIQUES PERSONAL FUNCIONARI C1|11.884,58|
+|920|12006|TRIENNIS PERSONAL FUNCIONARI|10.194,94|
+|920|12100|COMPLEMENT DESTÍ PERSONAL FUNCIONARI|38.899,56|
+
+<!-- pàgina 12 -->
+
+DOCUMENT ÒRGAN EXPEDIENT CERT_PLE SERVEIS ECONÒMICS I TRESORERIA X2025000832 Codi Segur de Verificació: SIGNATURES ea85761f-723d-4b62-83c7-7e9e4bbf5f69 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 Origen: Administració 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 12 de 15 
+
+
+|920|12101|COMPLEMENT ESPECÍFIC PERSONAL FUNCIONARI|61.759,46|
+|---|---|---|---|
+|920|13000|RETRIBUCIONS PERSONAL LABORAL|114.272,40|
+|920|13100|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|34.285,28|
+|920|15000|PRODUCTIVITAT PERSONAL FUNCIONARI|8.196,30|
+|920|15001|PRODUCTIVITAT PERSONAL LABORAL|3.000,00|
+|920|15100|GRATIFICACIONS FUNCIONARI|1.000,00|
+|920|15101|GRATIFICACIONS PERSONAL|2.500,00|
+|920|16000|SEGURETAT SOCIAL|91.000,00|
+|920|16200|FORMACIÓ I PERFECCIONAMENT DEL PERSONAL|800,00|
+|920|16205|ASSEGURANCES VIDA, ACCIDENT I RC|5.000,00|
+|||**CAPÍTOL 1**|**451.050,26**|
+|920|20300|LLOGUER MAQUINÀRIA|3.000,00|
+|920|20600|ARRENDAMENT EQUIPS PROCESSOS INFORMACIÓ|4.000,00|
+|1532|21000|CONSERVACIÓ I REPARACIÓ DE VIES PUBLIQUES|20.000,00|
+|160|21001|MANTENIMENT XARXA DE SANEJAMENT|10.000,00|
+|165|21002|MANTENIMENT ENLLUMENAT PÚBLIC|2.500,00|
+|136|21003|NETEJA PARCEL·LES I FRANGES PERIMETRALS|33.000,00|
+|133|21004|MILLORES SENYALITZACIONS|5.000,00|
+|||MANTENIMENT<br>JARDINS<br>ZONES<br>VERDES||
+|171|21005|,<br> <br>,<br>DESBROSSAMENTS|3.000,00|
+|1721|21006|MANTENIMENT LLERES|2.500,00|
+|151|21007|MANTENIMENT I REPARACIONS URBANITZACIONS|10.000,00|
+|920|21200|CONSERVACIÓ I REPARACIÓ D’INSTAL·LACIONS I EDIF.<br>MUNICIPALS|20.600,00|
+|1641|21200|MANTENIMENT CEMENTIRI|4.000,00|
+|161|21301|MANTENIMENT XARXA I DIPÒSITS D'AIGUA|80.000,00|
+|920|21300|MANTENIMENT MAQUINÀRIA I UTILLATGE|3.500,00|
+|920|21400|MANTENIMENT VEHICLES<br>|3.000,00|
+|920|21600|REPARACIÓ<br>I<br>MANTENIMENT<br>EQUIPAMENTS<br>INFORMÀTICS|6.700,00|
+|920|22000|MATERIAL OFICINA|2.500,00|
+|920|22001|PREMSA, REVISTES , PROGRAMES I SIMILARS|1.200,00|
+|165|22100|ENERGIA ELÈCTRICA|20.000,00|
+|161|22101|ENERGIA ELÈCTRICA SERVEI AIGUA POTABLE|35.000,00|
+|920|22102|GAS|2.500,00|
+|920|22103|COMBUSTIBLES I CARBURANTS|4.000,00|
+|920|22104|VESTUARI|1.000,00|
+|920|22105|PRODUCTES ALIMENTARIS|1.800,00|
+|920|22106|PRODUCTES FARMACÈUTICS I MATERIAL SANITARI|300,00|
+|920|22110|PRODUCTES DE NETEJA I HIGIENE|2.000,00|
+|920|22200|SERVEIS DE TELECOMUNICACIONS, TELEFONIA I WIFI|3.000,00|
+
+<!-- pàgina 13 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 13 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|920|22201|SERVEIS POSTALS|1.900,00|
+|---|---|---|---|
+|4411|22300|TRANSPORT PÚBLIC|7.500,00|
+|920|22400|ASSEGURANCES|6.000,00|
+|153|22501|CÀNON D'AIGUA|48.000,00|
+|920|22601|ATENCIONS PROTOCOL·LÀRIES I REPRESENTATIVES|3.000,00|
+|920|22602|PUBLICACIÓ REVISTA EL SUROLÍ I PROGRAMES|1.900,00|
+|920|22603|PUBLICACIÓ DIARIS OFICIALS|2.000,00|
+|920|22604|DESPESES JURÍDIQUES, CONTENCIOSOS I NOTARIALS|25.000,00|
+|920|22607|PROVES SELECTIVES I OPOSICIONS|300,00|
+|341|22609|PROMOCIÓ I FOMENT ESPORT|1.500,00|
+|3341|22699|ACTIVITATS CULTURALS I FESTES - NADAL I REIS|6.500,00|
+|3342|22699|ACTIVITATS CULTURALS I FESTES - CARNAVAL|2.000,00|
+|3343|22699|ACTIVITATS CULTURALS I FESTES - DIADA CATALUNYA|2.800,00|
+|3344|22699|ACTIVITATS CULTURALS I FESTES - CASTANYADA I NIT<br>BRUIXES|1.000,00|
+|3345|22699|ACTIVITATS CULTURALS I FESTES - SANT JOAN|3.000,00|
+|3346|22699|ACTIVITATS CULTURALS I FESTES - TALLER RATAFIA|1.000,00|
+|3347|22699|ACTIVITATS<br>CULTURALS<br>I<br>FESTES<br>-<br>EXCURSIONS<br>CULTURALS|5.000,00|
+|3381|22699|ACTIVITATS CULTURALS I FESTES - FESTA MAJOR|51.000,00|
+|3382|22699|ACTIVITATS CULTURALS I FESTES POPULARS -FIRA<br>SANT JORDI|2.000,00|
+|3383|22699|ACTIVITATS CULTURALS - HOMENATGE VELLESA I LOTS|12.000,00|
+|337|22699|ACTIVITATS ADULTS, GENT GRAN|7.500,00|
+|4311|22699|ACTIVITATS<br>CULTURALS I FESTES POPULARS -FIRA<br>ARTESANIA|5.000,00|
+|3270|22699|ACTIVITATS DINAMITZACIÓ JUVENIL|7.000,00|
+|311|22700|GESTIO DE COLÒNIES DE GATS I ALTRES SERVEIS|2.000,00|
+|1621|22700|RECOLLIDA SELECTIVA RESIDUS|150.000,00|
+|920|22706|ESTUDIS I TREBALLS TÈCNICS|48.500,00|
+|1623|22707|TRACTAMENT RESIDUS, ABOCADOR|40.000,00|
+|311|22799|CONTROL PLAGUES|1.200,00|
+|337|22799|ACTIVITATS DINAMITZACIÓ INFANTIL|18.000,00|
+|920|22799|SEGURETAT I SALUT- ALTRES TREBALLS REALITZATS<br>PER ALTRES EMP|500,00|
+|912|23000|INDEMNITZACIONS I DIETES|35.000,00|
+|934|25002|SERVEI RECAPTACIÓ COMARCAL|45.000,00|
+|||**CAPÍTOL 2**|**827.200,00**|
+|934|35900|ALTRES DESPESES FINANCERES|1.650,00|
+|||**CAPÍTOL 3**|**1.650,00**|
+|323|46200|APORTACIÓ AJUNT HOSTALRIC - LLAR INFANTS|5.000,00|
+|321|46302|CONVENI MANT. ESCOLA ALZINES BALLADORES|7.000,00|
+
+<!-- pàgina 14 -->
+
+DOCUMENT CERT_PLE Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 14 de 15 
+
+ÒRGAN EXPEDIENT SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|135|46500|CONVENI CCS - IMANTS CODIFICACIÓ PROTECCIÓ CIVIL<br>MASIES|150,00|
+|---|---|---|---|
+|432|46500|CONSELL COMARCAL - CONVENI RUTA TORDERA|1.800,00|
+|430|46501|CONSELL COMARCAL - CONVENI COMERÇ I EMPRESA I<br>ALTRES|2.500,00|
+|3322|46502|CONSELL COMARCAL - SERVEI PREST (ARXIU)|3.500,00|
+|231|46505|CONSELL COMARCAL - SERVEIS SOCIALS|23.000,00|
+|311|46506|CONSELL COMARCAL - SERVEI RECOLLIDA ANIMALS<br>|4.500,00|
+|311|46507|CONSELL COMARCAL - CONVENI PLA GESTIÓ COLÒNIES<br>DE GATS<br>|2.500,00|
+|327|46508|CONSELL<br>COMARCAL<br>-<br>TÈCNIC<br>COMPARTIT<br>DE<br>JOVENTUT I DINAMITZADOR|6.700,00|
+|151|46509|CONSELL COMARCAL - CONVENI SERVEIS ARQUITECTE|15.000,00|
+|920|46600|TRANSF A ENTITATS QUE AGRUPEN MUNICIPIS|800,00|
+|135|48000|SUBVENCIÓ ADF LA SELVA|1.000,00|
+|321|48000|SUBVENCIÓ EEIP ALZINES BALLADORES|600,00|
+|334|48000|SUBV. ASSOCIACIÓ SALTAIRES D’ HOSTALRIC|200,00|
+|337|48000|SUBV. GRUP JUVENIL SANT ROC|200,00|
+|341|48000|SUBV. ASSOCIACIÓ CLUB RIUCLAR PETANCA|200,00|
+|920|48000|AJUTS LLIBRES ESCOLARS|2.800,00|
+|3240|48000|SUBV. INS. VESCOMTAT DE CABRERA PER MOSTRA TdR|75,00|
+|3380|48000|SUBVENCIÓ ASSOCIACIÓ MASSANES FEST|200,00|
+|311|48001|CAMPANYA XIPATGE I ESTERILITZACIÓ|1.000,00|
+|334|48001|SUBV. ASSOCIACIÓ  MANUALITATS CAN AVELLANEDA|200,00|
+|337|48001|SUBV. ASSOCIACIÓ JUVENIL AMICS DE MASSANES|200,00|
+|3230|48001|SUBV. AFA I AMICS CENTRE PÚBLIC D’EDUCACIÓ<br>VENTIJOL|500,00|
+|3240|48001|SUBV. AFA  INSTITUT VESCOMTAT DE CABRERA|200,00|
+|334|48002|SUBVENCIÓ ASSOCIACIÓ COLLA JA HO FAREM|200,00|
+|337|48002|SUBV. ASSOCIACIÓ RIUCLAR JOVEN|200,00|
+|337|48003|SUBV. PROPIETARIOS RIUCLAR DE MASSANES|200,00|
+|337|48005|SUBVENCIÓ ASSOCIACIÓ BROTS|200,00|
+|337|48006|SUBV. AJUTS SOCIALS|2.500,00|
+|||**CAPÍTOL 4**|**83.125,00**|
+|929|50000|FONS DE CONTINGÈNCIA|**5.000,00**|
+|||**CAPÍTOL 5**|**5.000,00**|
+|342|63200|RENOVACIÓ INSTAL·LACIONS ESPORTIVES|70.280,67|
+|920|62600|ADQUISICIÓ MATERIAL INFORMÀTIC|3.000,00|
+|920|62302|ADQUISICIÓ MAQUINÀRIA I UTILLATGE|2.500,00|
+|151|69200|ADQUISICIÓ BÚSTIES|34.260,00|
+|1621|62300|ADQUISICIÓ CÀMERES VÍDEO VIGILÀNCIA|10.000,00|
+|151|64000|PROJECTES TÈCNICS I DE  PLANIFICACIÓ|68.000,00|
+
+<!-- pàgina 15 -->
+
+DOCUMENT CERT_PLE 
+
+EXPEDIENT X2025000832 
+
+ÒRGAN 
+
+Codi Segur de Verificació: ea85761f-723d-4b62-83c7-7e9e4bbf5f69 Origen: Administració Identificador document: ES_L01171019_2025_33523796 Data d'impressió: 24/09/2026 16:55:10 Pàgina 15 de 15 
+
+SERVEIS ECONÒMICS I TRESORERIA X2025000832 SIGNATURES 1.- Alicia Fuentes Company (SIG) (Secretària - Interventora), 03/12/2025 14:08 
+
+2.- Joan Pou Lucea (TCAT) (Alcalde), 03/12/2025 14:15 
+
+
+|||**CAPÍTOL 6**|**188.040,67**|
+|---|---|---|---|
+|151|77000|APORTACIÓ A ASSOCIACIONS URBANÍSTIQUES|**5.000,00**|
+|||**CAPÍTOL 7**|**5.000,00**|
+||||**1.561.065,93**|
+
+
+# **3. PROGRAMA D’INVERSIONS I EL SEU FINANÇAMENT** 
+
+**Annex de les inversions a realitzar en l’exercici** 
+
+|**Prog.**|**Eco.**|**Denominació del projecte**|**2026**|**Total**<br>**projecte**|**Recursos**<br>**propis €**|**Recursos**<br>**propis %**|**Recursos**<br>**aliens €**|**Recursos**<br>**aliens %**|
+|---|---|---|---|---|---|---|---|---|
+|1621|62300|Adquisició<br>càmeres<br>de<br>vídeo<br>vigilància|10.000,00|**10.000,00**|1.000,00|10,00%|9.000,00|90,00%|
+|920|62302|Adquisició maquinària i utillatge - Aire<br>condicionat|2.500,00|**2.500,00**|2.500,00|100,00%|0,00|0,00%|
+|920|62600|Adquisició material informàtic|3.000,00|**3.000,00**|3.000,00|100,00%|0,00|0,00%|
+|342|63200|Renovació instal·lacions esportives|70.280,67|**70.280,67**|34.280,67|48,78%|36.000,00|51,22%|
+|151|64000|Projecte tècnics i deplanificació|68.000,00|**68.000,00**|68.000,00|100,00%|0,00|0,00%|
+|151|69200|Adquisició bústies|34.260,00|**34.260,00**|4.260,00|12,43%|30.000,00|87,57%|
+|**Total**|||**188.040,67**|**188.040,67**|**113.040,67**|**61,87%**|**75.000,00**|**38,13%**|
+
+
+Perquè així consti, i a reserva de l’aprovació definitiva de l’acta que contingui el present acord, tal i com determina l’article 206 del Reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals, signo aquest certificat amb el vistiplau de l’Alcalde. 
+
+Massanes, a data de signatura electrònica.
+
