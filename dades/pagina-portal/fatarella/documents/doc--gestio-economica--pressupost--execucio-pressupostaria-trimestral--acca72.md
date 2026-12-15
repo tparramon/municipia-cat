@@ -1,0 +1,137 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--acca72"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "43056"
+titol: "Execució trimestral_2023-4T_informe"
+url: "https://seu-e.cat/documents/1662184/15425641/Execuci%C3%B3+trimestral_2023-4T_informe.pdf/711f82ae-9826-4f3e-b040-9c9cd9356ac9"
+pdf: "https://seu-e.cat/documents/1662184/15425641/Execuci%C3%B3+trimestral_2023-4T_informe.pdf/711f82ae-9826-4f3e-b040-9c9cd9356ac9"
+pagines: 3
+paraules: 1391
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT Pressupost  2023 DE INFORME D’EXECUCIÓ TRIMESTRAL LA FATARELLA Període:  4-T/2023** 
+
+# **Informe de Secretaria Intervenció** 
+
+**(Expedient 244/2023)** 
+
+L’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d'informació que preveu la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat financera, determina les obligacions trimestrals de subministrament indicant que abans de l’últim dia del mes següent a la finalització de cada trimestre de l’any s’ha de trametre la informació que es relaciona a l’article 16 de la mateixa Ordre. 
+
+
+Les disposicions d’aplicació al present informe són les següents: 
+
+- Ordre Ministerial HAP/2015/2012, d'1 d’octubre, per la qual es Desenvolupen les Obligacions de Subministrament d’Informació Previstes en la LOEPSF (OM). 
+
+- Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera (LOEPSF). 
+
+- Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, per la qual s’Estableixen Mesures de Lluita contra la Morositat de les Operacions Comercials. 
+
+L’article 16 de l’Ordre HAP 2105/2012, d’1 d’octubre, estableix que abans de l’últim dia del mes següent a la finalització del trimestre caldrà trametre informació relativa a: 
+
+- L’actualització i grau d’execució del pressupost així com la previsió de la seva execució fins a la finalització de l’exercici. 
+
+- Les obligacions de tercers vençudes, líquides, exigibles, no imputades a pressupost. 
+
+- La informació trimestral relativa a informar en relació a les despeses pendents de pagar. 
+
+- La situació dels compromisos de despesa plurianual i a l’execució de l’annex d’inversions i el seu finançament., 
+
+- L’actualització del pla de tresoreria. 
+
+- La informació que permeti relacionar el saldo resultat dels ingressos i despeses del pressupost amb la capacitat o necessitat de finançament. 
+
+- L’actualització de l’informe de la intervenció del compliment de l’objectiu d’estabilitat, de la regla de la despesa i del límit del deute. 
+
+- La informació relativa a la plantilla de personal. 
+
+Segons determina l’apartat 10 del mateix article, les Corporacions locals de població no superior a 5.000 habitants queden excloses de les obligacions d’aquest precepte per als tres primers trimestres de cada exercici, a excepció de la informació determinada als apartats 7 i 8 (relativa al pla de tresoreria i al període mig de pagament). 
+
+Per la qual cosa s’emet informe sobre els següents conceptes del present exercici, a la data de referència 31/12/2023 (4t. trimestre) i com a resum dels diferents llistats i detalls que consten a l’expedient 244/2023 i en altres de relacionats. 
+
+## **<u>Personal</u>** 
+
+A data 31/12/2023, l’Ajuntament de la Fatarella té una plantilla de personal de 21 treballadors/es en actiu (tots ells adscrits al sector “ _administració general i resta de sectors_ ”). 
+
+L’execució en les despeses de personal (capítol 1), en termes acumulats i fins al 31/12/2023, és de 608.964,95 €. Aquest import inclou les retribucions bàsiques, les complementàries, el 
+
+
+1
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE LA FATARELLA** 
+
+**Pressupost  2023 INFORME D’EXECUCIÓ TRIMESTRAL Període:  4-T/2023** 
+
+
+fons social, la Seguretat Social, els endarreriments de retribucions reconeguts i les despeses corresponents als membres de la Corporació, i representen una execució del 97,00% sobre el total del capítol 1 de despeses. 
+
+Existeix variació, per aquest trimestre i en relació amb l’anterior 4T/2022, en els efectius de personal d’aquest Ajuntament, que passen en 24 persones a 21.  Aquesta variació ve determinada per la finalització d’un contracte temporal i per l’amortització de dos places del servei de la Llar d’Infants . 
+
+## **<u>Indicadors Pressupostaris</u>** 
+
+El _<u>grau d’execució del pressupost</u>_ d’ingressos, en termes acumulats al trimestre, és del 57,82%. El del pressupost de despeses, del 53,39%.  Aquesta diferència, que justifica el resultat en l’estabilitat pressupostària, ve motivada bàsicament per la no execució de les inversions més significatives (amb la corresponent no percepció de les subvencions associades) i amb el volum de despeses finançades amb romanent de tresoreria positiu de l’exercici anterior. 
+
+Sobre la _<u>realització dels cobraments /pagaments</u>_ <u>, és a dir, el grau de realització dels mateixos</u> en termes totals i per a aquest període, determina un nivell de pagament satisfactori, ja que els pagaments s’ajusten a les obligacions reconegudes netes (amb una execució del 97,63%), essent el saldo pendent de pagament corresponent, bàsicament, a factures entrades al registre a finals de l’exercici. El nivell de cobrament representa un 96,23% sobre els drets reconeguts nets acumulats de l’exercici. 
+
+Conseqüentment, per a l’exercici corrent i durant aquest trimestre, els _<u>pendents de cobrament i de pagament</u>_ <u>, en termes totals, són de 79.444,94 € i de 46.066,43 €, respectivament.</u> 
+
+Pel que fa als _<u>exercicis tancats</u>_ <u>, la recaptació acumulada del trimestre ha estat de 76.532,01 €</u> (52,26% del saldo inicial pendent). Havent-se aprovat unes modificacions (baixes) de (21.971,60€). Anàlogament, els pagaments totals durant el mateix període ascendeixen a 62.591,84 € (99,27%). Havent-se aprovat unes modificacions (baixes) de (214,00€). 
+
+L’Ajuntament té, a la data de referència d’aquest informe, _<u>despeses pendents d’aplicar</u>_ a pressupost  (comptes 413) per un import total de 29.955,42 €. 
+
+El _<u>romanent de tresoreria</u>_ per a despeses generals -ajustat, amb l’import anterior dels comptes 413- a la fi del trimestre és positiu (539.317,79 €). 
+
+El grau d’execució del capítol 6 d’inversions és, a 31/12/2023, del 25,91% (aquest baix percentatge ve motivat, com ja s’ha esmentat, per la no execució de diferents inversions significatives). 
+
+En relació a l’estat de la _<u>tresoreria de l’Ajuntament</u>_ <u>,</u> al final del trimestre es consigna un superàvit acumulat de 110.195,67 €, i un líquid disponible a final d’aquest període de 703.680,56 €. 
+
+## **<u>Morositat</u>** 
+
+En relació amb la normativa sobre morositat a les administracions públiques (articles 4 i 5 de la Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, per la qual s’estableixen mesures de lluita contra la morositat de les operacions comercials), i segons es desprèn de les dades trameses al Ministeri (OVEL) en data 05/02/2024 i referent al 4t. trimestre de 2023, no existeixen obligacions pendents de pagament que incompleixin els terminis establerts. 
+
+
+2
+
+<!-- pàgina 3 -->
+
+**AJUNTAMENT Pressupost  2023 DE INFORME D’EXECUCIÓ TRIMESTRAL LA FATARELLA Període:  4-T/2023** 
+
+
+El període mig de pagament (PMP) d’aquest Ajuntament, corresponent als quatre trimestres de l’exercici 2023, ha estat de: 
+
+|TRIMESTRE|DIES|
+|---|---|
+|Primer|21,88 dies|
+|Segon|18,46 dies|
+|Tercer|9,44 dies|
+|Quart|3,90 dies|
+|**PMP anual (2023)**|**13,06 dies**|
+
+
+## **<u>Compliment de les Regles Fiscals</u>** 
+
+A la data de referència, 31 de desembre de 2023, s’informa que: 
+
+1. Aquest Ajuntament complia l’objectiu d’estabilitat pressupostària, presentant una capacitat de finançament de 181.130,09 €. 
+
+2. Aquest Ajuntament incomplia l’objectiu de la regla de la despesa, amb un marge negatiu de -52.536,61 €. 
+
+3. Es compleix l’objectiu de sostenibilitat, atès que la ràtio del deute viu és del  0,00 % i el període mig de pagament no supera el termini previst a la normativa de morositat. 
+
+Fer constar que s’avaluen els compliments de les regles fiscals, tot i que per a l’exercici 2023 es manté la seva suspensió, no resultant d’aplicació l’establert als articles 12.5 i 32 de la Llei Orgànica 2/2012, de 27 d’abril. 
+
+La suspensió de les regles fiscals no implica la no aplicació dels principis d’estabilitat pressupostària i sostenibilitat financera. Igualment no implica renunciar a la prudència en la gestió i execució dels pressupostos, i en la gestió financera. 
+
+L’obligació de remissió de les dades corresponents a l’execució pressupostària del 4t trimestre de l’exercici 2023 s’ha complert en data 30/01/2024 (registre de sortida 2024-S-RC-54). 
+
+J. Begoña Sevilla Pérez SECRETÀRIA INTERVENTORA 
+
+
+3
+

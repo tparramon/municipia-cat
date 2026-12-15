@@ -1,0 +1,749 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dc738b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08304"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3608911/16737326/11_2023_ACTA-JGL_12-06-2023/ff3b6d57-bb76-467b-b6be-18af2fd30cc1"
+data: "2023"
+pdf: "https://www.seu-e.cat/documents/3608911/16737326/11_2023_ACTA-JGL_12-06-2023/ff3b6d57-bb76-467b-b6be-18af2fd30cc1"
+pagines: 12
+paraules: 4691
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE LA JUNTA DE GOVERN Nº 11 12 DE JUNY DE 2023** 
+
+Hora d’inici: A les 19:00 hores es reuneixen al despatx de l’alcaldia de l’Ajuntament els membres integrants de la Junta de Govern, a l’objecte de celebrar sessió ordinària en primera convocatòria, sota la presidència de l’alcalde el senyor Francesc Xavier Edo Vargas. <u>Assistents:</u> Sr. Agustí Ddíaz-Prieto 
+
+Sra. Elena Colet Gonzalo 
+
+Sr. Josep Lluis Arbos Alabreda 
+
+Sr. Sergi Muela Roig 
+
+<u>Secretari: Actua con a Secretari el Sr. Benjamín Vázquez Cerdá qui fa constar</u> que la Junta de Govern es constitueix vàlidament per existir el quòrum establert el reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals. 
+
+Tot seguir, el Sr. Alcalde-President obre la sessió per tractar els següents assumptes inclosos dins de l’orde del dia de la convocatòria: 
+
+# **ORDRE DEL DIA** 
+
+<u>1.- APROVACIÓ ACTA ANTERIOR ORDINÀRIA CELEBRADA EL DIA 5 DE JUNY DE 2023.</u> 
+
+Atès que ha estat redactada l’acta de la Junta de Govern de data 12.06.2023, d’acord amb allò que disposen els articles 109 i 110 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat per Reial Decret 2568/1986, de 28 de novembre. 
+
+La Junta de Govern Local adopta el següent acord: 
+
+Aprovar l’acta de la Junta de Govern celebrada en data 12 de juny de 2023. 
+
+# **Votació: unanimitat** 
+
+<u>2.- EXPEDIENT 347/2023. APROVACIÓ RELACIÓ COMPTABLE D’OBLIGACIONS I PROPOSTES DE MANAMENT DE PAGAMENT.</u>
+
+<!-- pàgina 2 -->
+
+CEU UHAV DOI
+
+GL DOC 011340 Lot 30 diaon04E
+H 3 Ooyd ESO SNEn EOOV (BE VENlIv:
+
+ELEILES SIOENAA LT
+mn Esc) nisodsa TiENDI LGSSUESO
+EEDE UNS SCI SD EE
+FMC Sa ad Regrgoe
+011341 sa ap GEL i aoemuel xx)
+Dovd EEUEGNEN PUNOY 'GdE TENII4:
+ELEILES SIOENAA LT
+
+EUGEE) purss BOSC TEE Exmel XRESSSENSE
+
+o EE c brins EoGEc Nre EEDE) MONRESSENSE Etucal nigosga M3ENDL TELESUESO DELOOIDEENEZ
+EE AN ANA
+TSHSAMN ALNBICSIC /'XS DLNNA
+GoeriaIcIar 011341 HOTOI SOAYAL I IVE SO06 NS ISOM
+TAGLLAIG ET SE Doyd EEDUPNSE AVNdE LENIQEBEL I ON ME VENIIYS cEntiaaIa
+15 'SSHMULNId
+EEES EL IEC EI CE aa
+16'Ps her C0ELZ Est EEDE) MONRESSENSE Ll INEVE, L'OBESTSS BLIODIDEENEZ
+BIO QUE CIU É GEL QUVE ESA
+GuiocIar 013Ha El 9p SUD DCONPAH EZDCENTE
+VRGULALO ET Sa DEyd EEOSFUOE IBMGERR IOS CSdE VENI IA:
+
+ELRIES ao
+LES EA pEsnSc C00Lz Os EcDel MEMEESSEVSS Lauii 1HAR 18511132 vEESOI Sa ELlOGuUEEne:
+EEDE HS V
+JP E CE RLU de et
+Gori oIccar 011341 PE CAS AE ES E JO d UI RR SOS aÇ
+quis vs3 dava ESUSPIUE VS LFLEBEOOV PEC VHNLIYA EEDEIGUIÓ
+LE TOMECTanI hè
+Ln'nsr Mena ners
+ELEIUEH INCIHS aa
+0a'rRE un vs On: EEDZE psser GO1E: DES EsDel MOXEESSEMSE les NE Enm JE LIOVNHAR EST ELS L'IOOnEEne:
+GL CONT 011340 SLAYEM HYIT ATE OHNA TA HS LA
+
+vs3 coa ESOEPIUIE Li L10y VEN1I43 EEDESQIIÓ
+
+ELLES 1'5'JHIYE ao
+LE Es cs EGaE: ESE Equel SNEESSEMSE EPBENEEIS) ELECMLELEL LE GSCIBEETA DSLlODECIE:
+Lee ley
+OLIaya aa EOSERÇ 1 cEnE alvyI epelua ea
+Oovd ESO SN LO méat L'IOH 'DiE vanliys ESDUGNEIÓ
+Li murs
+Le'paLL ARA menys
+ELEIUER TIVEOH aa
+EEES ETA LLIES ESDZE pusErt COEUE DES EEUEl) XEREESSEMSS Colles BD 3H JH3O1YE LUTdOM ACB LE SLOODDECUEE
+spelcud sdUCS UN Ded ep and, "DOP qua Gfoeodo. i ap adecuas Mefeeit sea
+aib ucduy suoduny GIUDOS Op 3a3do0uc3 GIS VAI 1podug sdeques JEN cau) 'Py dq UN me4
+vo03 TS HS Ary) lapetedgia 'Bud op CLlsOy TOP TUDN IEJ005 QG1 O EUDU j MUDUSOS GIAQUd "GO TUNN ASS UN
+ELL En "IN Ta"
+n
+-Q
+2
+ss 5 drEEcOcLSol Tmpodes CCOO EL TOT SS MN LOS OI H
+ran
+- gel Dvd 30 $ IN3MIV NM 30 5315 0d0HdISNO15V51180.0 318VLdHOS Q15V13H
+Q
+-
+53
+0)
+RS SdU4N1d 130 I8O NIA 40 LNSANVINNCV
+Lo Oh 8P EN CIccOcIÓ -OlEgal CIGLUNM hi - Pia aó
+
+TEOCISOIEO
+
+Plaça de la Vila, 1 : 08735 : Vilobí del Penedès : Barcelona : T 93 897 89 80 : F 93 897 83 11 : vilobiEdiba.cat : vvvvv.vilobi.cat
+
+<!-- pàgina 3 -->
+
+EURCU Day
+IPE: ei DLLEE EB Em) eines comesa qUrR nen mrzl LLEI:
+sreei0i 000 OgIaMn
+TMLIIFI ced EEDESUOL EESESES
+ELL EE Day
+Es brar DELS EE EE neeecen meres) CLNJNHDL ESSMA ELSGSS CE LUCE
+EECE THE UTC SEVIERLI SQL
+ngsaun
+Des EEOCHICE EL)
+EEES n 3 av
+LE GOE Lot HBLEZ Qi: EEl x TnaeeeaT ELECCIÓ EHf EXCEEPS GAVINCEDET
+OgI3un SdnyE 318 daLEH3eTd
+cera ESC EESDSNS
+CU ca
+ES EEL H'ErL BSEEE CE EE TER GEN SNUNDEDNZ
+ngsaun
+cera EEOCGIVEZ daus
+Le el av
+litza. EO. ICE HZ CES ml x enaca niguE h Hi SlGuEny d'ELONDEDEZ
+CEEC
+ceod ESO HUCE JOVE FHNLDVA EESDSNS
+EU VNHOSTÇ Dl Day
+Dis ti ZY DOLES Ens ESE TER GEN carme a) VOVUHd A OYONDS ENOVSESO SOLUNCEET
+GEN EIEAt cd PD AA (OP ETA ENT)
+OpI3Ha PREA proa 9p HNUDS "
+Desa EEOESICE vovdE E104 CME FHNLOYA EESESES
+EUR IY
+ur ssz brsie BGIEE CER mmal x Las ULL ses ren) 13 10E5 THEal: CESUXESS HLOODEIÓ
+ETT EFE TE SATONY YO ESSS TO
+cen ESO VIVCE POLS OR LED UN A EE O
+man
+CUUEE cav
+LE BEL Entt Bates EDEE ba us BOGEE FEE EEDE halciliiiiana: 1 DIN sia: FELODEDEE
+ngsaun
+Des EEOGUSE SASER LEVSDICGEDOV LEC FHNLOYd EE Ó
+rere manar rn
+ELL EE VELL Day
+til ic her EE: Le BIECE FEE mama) commesmarsn TAE rramel EDTAYN ESHM3S HPESFESSE EELOUDEDET
+nqualz,j dua mane 'Hai ap any nos mn quedo see deia rates ran
+mInESy uadimt suau RSE DI MBA MESSMTUCT, MIERREE VA) muedun mama qe may) ua "dr use many
+"ea san Ll mes Mary) sopat quia) "ad an missa) GP UN vc Ga Duc i mecuta PrArt dE UM EMAS ar
+— FALIACIEAn- area -
+dPECEOCILSBL qumpadxa EEOS'ADEL 10€ SARNLIYS QIOY TAN
+
+"Dvd 30 $€ INANVHVIN 10 $ALS CG dONd ES NI VM 190.0 18 VLdINOS IV TAN
+
+Sd4Q1Ndd 13€ ISO NA 4dQ LNSMNVILNNCV 4
+
+OL 8B £ ANA TICCOCIÓ COIDETES CIS .
+SEDEISUSO -
+n
+Ei SaJ0U QQ:E i SE ugepzz ja
+E. RIRLDICCOT OlIaHa EUGT UES
+Q TRTGLLESCIN Sa DEyd EEOEPNSE qu EENTSQIES
+o) 5 erecueg 153 nen
+€ na as DLz i bs'uszi E0sz: tEr canal NXXESSSEMSS MAT SDI ESC SIS LSILHS ESEBLZSSS EELOODUEEDEZ
+Q—
+Q
+ET
+o.—
+o SdU4N1d 13Q I8O NA JO LNSAVLNNV
+5,2 OE 3P £ 4 CICEDEIO COIDEJES DIGLUNN hi - FX,
+dado À
+
+coc 30/60
+
+<!-- pàgina 4 -->
+
+TENE EET
+enrere OLI3HI dia NIE EES NY HANBSE
+
+TMLREFES d Ceres EEDUFUCE SREORERYL DO VBE UN LIYA CEDA NSa
+
+EU EE TS'ENYGVI CaY
+
+Us EEL tiesió BGLES lEE EE) somesmes hiididiacideial mn Sal ESTIMACIÓ GEUGEFGOH BE
+
+EDUCA SE " EU AURE
+PRE NMOS ESTEVE
+
+esnironel 011348 SER D EO AOYMISIGE SAI YH
+THLREF ES 1 Cee EEES SO TROOAM ESE VALLS EEpaania
+EOUE VE IVIONZAL car
+FE LBE Latsc IE IE ES El cememen Lc Ll balt:Í mel MS EINaLE: SlGEEY DES
+SNOSSAH TGNLESA DC (PEE
+caire) OLn3Hn NLE1A DMARNDY VHDO (ENPOTE
+THLEEEIE T Cee EEDESUE HHH SFSLEPSSL DO PGEVHILLOYS EERDa La
+ERUUEE TE SEBENAA ca
+HTA 14111 BUEEE SEE EDEl remeses) —MMRSCE Esnum SRPHALYI LO BLOGESESE LS EE
+EE j er
+LLELADY LAIA DUR RGLLBNGOC APS y AIS
+eina OLIaMI HE TEA ò ÉS OD EE
+TMLREF ES d Cod ESO AUCE ESEESERC DO GEZ YHNLDYS CENEMU
+VANITTELVO
+Ei cal
+CRULEE QUINA MOT al
+luz va EE'LGIL DE CES EEDEl seumesmesn OCEn auaE UEC GAL EE LE DEE
+SUNGAMIEETÍ
+BEELESLÓ GETEDACIVHI FOOCED LI
+ETA EE c1134d El EEES
+PMLRRF IE d Cenyd EEES FEL El 104 CIE FHNLIYA EE N IM
+EUA VE LVOCM ca
+LP ESP Lirzsr EIX (EB EE) emeses Jeemacn sal MUISOd ESNALES SISEBEE: BEDUEDEE
+EINVAM
+EET VTILLEVA LOS HSINS HT TS
+TE OLI3I TE HE OHD / DE LNSELIARTIS
+FMLERFIT TE Desyd GDEENIE JEN SOPGGERCI OT FOE VHNLIYA Eina
+CEE cv
+331 Eris DLLEZ CEB EE) comer) TENEN EE) CURANATgO SEMISSIS FGEIE CEE
+STA EIRECTI DETETCC I aa ES
+vara Ced EEES El PEd GOEGRGF COR DE FHNLIYA EE N IM
+CEE cv
+El TE: EE 'EE REBRE CEE EE) comer) TENEN ms emel TE MONHSEIXANHSH TEPGGESS EB EE
+FULL QUE
+enrere OLn3Hn 313 MPElMaM i M3RATI v10153
+TMLREFEE 1 CENT d EEDESUSÓ DESISISPCION LE FHNLIYA TENEN
+ALNYHOI
+CIEVENYO
+SACSIHSF
+CU " DI NEIELEIÓ Dar
+EEES En DL LE (ES El cememen Lc Ll balt:Í dur) Eemil DIEEELL IDEES
+ci mirenl ETGETTel VTALEN TAHELSVA LD RES TI COES
+MLBSFIET Cee EEES GISIESSPCION CBIE VHNLIYS TEDEMU LO
+qual il das any) 'Had ap and mos man qumeada j EE adeua a Ctrés ga
+pinta uadisy natu ESAUDSRER BESSRTUCT, MIERES VA) mjucdu aemtuan qry many dra "Las aremy
+una — RE ms — ny) lanetimd qua) "Mad ap misuas "EGS LU INISGA GAL D UN I mcuta trad do LUny dE La y
+"RA LIMCIRAN- "EMT —
+LFECCDC LSBL quamadxa pm ESO AD EL 10€ S3AHNLIYS Dr AM
+
+OVd JU 8 INAINYNVIN JO $ LL OdO ds HO I VM 190. O IJ 18VLdINOT IV 134
+
+SdU4Ndd 13U ISO NA 4Q LNSMNVLNN CV
+
+UE SP F ANA CICEUEIÓ 01 E16L CISLUNN
+CEDEISINEO
+
+Ajuntament de
+Vilobí del Penedès
+
+<!-- pàgina 5 -->
+
+Ajuntament de
+
+Vilobí del Penedès
+
+dFENCCOCI SOL qumpadxa 'M ESOE'DEL 100 SA HNLI VA II TAN
+
+OVd 3U $€ LN3INVHVIN 10 $ ALS OdO 8 d l'E HC YH 180.0 I 18VLdMCI MIVIAN
+
+OE EP S ANA CITEOEIÓ 013E16L CUSLUNN
+CEDEISINEO
+
+IHOT
+creminicee OLz3Ha LE VE DEVHALT EHNINOS VEMAEA
+TMLETEFT CEE SOC SU LO Th BEESPSUSL ICT OF UN YS EEEEUEO
+THNLTIÓ
+1: TE'STRHNLYO
+CLETUEE SNC l'ESSHSITI caH
+lesió buttel EEEE lEE EETE TE EE VONTEVH RES VI SL SGIGSE LBUNDEOXE
+EM
+OLz3Ha TEHOBVT SIESLTM MI LEAMYNDET
+Card EEDESUCE TOSES IOMY EOF VUNLI A sues
+EURDUE 15 'QHORE353Y Day
+Euiel Ln'res BGLEE CES EE) vemesmesm Jempiuaca TEL vHyO Pl LEEGEEESE SUOEDEZ
+('Enyan
+SPA) SOLAR EOMAO € ED UA
+creminicee OLz3Ha AU LAN Id ESA) " EEDESUEZ
+TMLRIT EET Cera EEOESU FE ESBISSSEL IO EFE UNS MBUES
+'
+ERCUEE ' TE TIAHONEA Day
+luusis CIA EE LES EETE TE El SHSTIUS SESELSE SOBUNDEOXE
+TE
+OLz3Ha VALL AHANSE IO OMS El
+Cend Emenen HA TVL SOEGISIE LC LOT ERC THNLIYA MSuEI
+EL EE Day
+lourt bcier EE LES EE) xen TE E'dVTH GE SCIESE HIBNDEDEE
+RENO VOMPTDA
+HG SOS par dE pu RORVOL
+Farina OLz3Ha l'UE DOLADE L CNC SMS
+TMLRIT EET Cera ESC HULL SISEBISPCOY 'JIE VHNLOYA EEERUBO
+ALNYHCA
+COBEVHHVO
+SICEIHEAF
+BURUE " QIINSIELEIS ay
+ESE EE BE HE EEDE Jempiuaca LEiLel SAM DFERIELL EDEOEDEZ
+0L23Hú EE THEY FEU NEE P
+Cera ESIESUOL MEL EGEEFESI OS EEE VHNLYS MBUES
+ELECUEE HOTAHOY Day
+(us En ben BUEEZ FEE EE) sem AMESCAT CNVINGTIA VECH MOLFESSaT IBUNDESXE
+EEDE IES POR aun,
+CTE LD LE OLI34a IES ECA CLERIEC DO SS
+TMLRIT EET Cera ESOCHUCE SPPPSESRCAOy CTIE FHNLIYA EEERUE)
+nan
+ELRCUEE TLUYA PUIENSR ay
+lnE Li EisL lone EEUEE Enuzl BOGEE LEZ EE) crenemmesn enencet DA IVAEZ SEMECLL LOENDEN YZ
+EMDESEH
+CEOE PDE ESDEPOSE VATEO a
+Farina cLn3Ha co L VONVL CS -l'BELEFOY
+TMLRIT EET Cera ESOCHUCE Jani TI OT ESE YHNLIYA TSUES
+ERCUEE 133 (LE) Day
+DD EE botzl EE GEE EEDE) xeunes Ec TENEPET deter) la: VD Bileteeiel BINDENCZ
+qual il Educa un "Had ap andey nos an Gumado J BP dE DES pa
+pinta uadumy mutu ESCULLERA MESSSSUCI aIENRRE YAJ mpueduy admsuan qe may Mr pa "La man
+una — RE RS — nyl lapedrd gia "Bad an meua) "GP UI Itaca Gui a ima i macutan, mea da LU AE Lam
+"RA LIMCIRAN- "NE NP —
+
+SdU4Ndd 144 ISO NA 4Q LNSANVINNCV
+
+<!-- pàgina 6 -->
+
+CU EE TEA Day
+lors bn'Lse ICBT LEE EEDE recent 3n: Salsa ACÓ EBIGELGOS SIBUCESEE
+EAIA LU
+DRET El FP SS El ED Ú LO UAVEC
+Deod EEOESIU LE SSCOEFOSL AT TOP VHNIO VA EEDERU EB)
+ha
+El nan 1
+ELECUEE INCLLAE ay
+luz tec pors he EE bs'sEr SOLEE CES El comeses rescat EE 3103 LEOYNHSE d'EESISLST SIEONDEOEE
+HOMES IV SA E RES
+cremi CL3un EET EL ESA i'STHATAA EST
+TMLREF EF Cera EEDESUES VLIEIA JEEIIESPC NO PEE THNLIYA EDMSNES
+CLECUEE SIHSO AU SENM car
+lutstz Leare BEEZ LEE EE) crmesmes recent ut SAI NENA HEJSSEESS FLBNDESEE
+PETI SEO)
+MH ESTER TE VINYA UA,
+er ini Or3Mn VV JEUA AU EN Sal
+Cera EEDEGULE SEBOOPISL DOS DE VULL A EDMSMES
+CLROUEE qurttara TE THOHER Day
+luusiz bnisuE BUEEE LEE EE) cemesmes en El SHVIOITE SEEOUECSS CEOCEDEE
+DE SIUENSA TA ECA
+cremi CL3un TLLAHNE VdRM OLATINA LELUIMEN
+TMLREF EF Cera EEDEUVCE DD SESSSL DO TBE VIUS EDJSMES
+ELECUEE ds Da
+Hay: hresai BGERE FES EE) cemesmemt) TARSCET more) OPUDOSAMARRAOYT CGBLELTST I VNDEONE
+SIEICSSRELXS SBPLSI ES AJ Cd SIEIZE
+ETERR LD CEE : O113Ha SM UP LA patia
+IMLanY art DEna EEOESUCE TLENDEDIC OA PRE THNLIYA EDMSMES
+LROUEE ERTAMAd ITS Day
+(LS EEz bueez BIEEE LFE EE) comeses nerneeeaT cerem) NLEDESA TISENOS TESGUESO LEESEE
+cremi EET: PAC 30 LELMLIRTT 30 IOMDES
+TMLRRY EF A Cera EEDESUCE ELBIDEDIC TOT SE THNLIYA EDMSMES
+CUROUEE ERTAMAd ITS Day
+nn Las bo Lss BUEEZ FEE EE) comeses aeeeT eran) NLEDSSA TTSENOS TESGUESO DECCESEZ
+100 dues ap
+SUTRICO Ep FrÉ o op EEES
+aire OL13HO EN SAI ESP LERUESURIENS
+imanrart CEnça EZOCSIVLE BIEISTIGIOY lEE VHNLAYA EDMSNES
+CU av
+Lge:Ió Lotel HUEEE PEE EE) comes) TARCET : LELGISUSE SUNDESEE
+EETE FPA
+CLOT EA EE GEC nues
+aire OLI3un EE RE VOL) SP SOS EES
+TMLREF EF Cera ESDEULO OO PEPIERUDAMS PEA TER VUNIYS EDMSNES
+15 ETPENA
+ELELEE SIM3ra za
+hreser her HUBEE SEE mel vmesmemt) recent calen NOTETHYA LSEGUESSH ONNDEONE
+aqmala,l ada many "'Hed ap any "mas san quamada j ae dau Dr eartrSs mur
+pinta podem munduy ESC REN RRIÈRTUCS, aqnRES YAJ aquaduuy admi" qr many uuny dra "usay many
+us — RE MS — Uns) Olnnedrd gia "Bad ap Rius "BR UI Ima Gai a umu Il mcuHan mea do UM AAAAETS "Lam
+0 "RA LIMCIIRAN- "DUE NT —
+go)
+o Q
+SE
+£ L dFEECDC SAL qummpatixa H EEUS'ADEL 100 BAHNLI VA IO AH
+è o "DO vd JO 8 IN3INVHVIU 10 $ ALS GdONd ES NC IV M190.O I 18VLdNOD IV TAH
+mo)
+0.
+cc Q
+SL
+el
+Es SdO4Ndd 13€ ISO TA 3Q LNSNVILNNV
+DL 8P 3 Jn CICOCIÓ COIIEIEU CISLUNM ha i FS
+
+CED NEO
+
+<!-- pàgina 7 -->
+
+CU Cal
+luazen boter BEETE EEE ESE) xes ee Es HRUENNENEZ
+cL13Ha
+Cened ESOESOCE ESIOIUE
+CEE ca
+es butEl BEGEE EEE EE) semen) etat zen) El MHEDITISE FEHDCEDEE
+eina 012341 MSB3TI VIOIEADVZ QZ SHATIL
+TMLAIFEFT Cened EEES ODBEBG EL CAT LLE VHNLL A EES GUET
+CECUEE JHY A ETHENDNOT ca
+ge butce, BIEEE FEE EE) semen) etat 1 IMHUETES CEBIEr lar EERNCETEE
+IES EL
+vHOS- Tian maoyYev (escmeral
+cera cL13ua l'ESS El DO HHONA SANHONE i
+THLEFIFT Cod Emmemuesl NIE aoicisar av ELC THNLIYA ESO I UES
+CLECUEE 43 THELS NM cans
+sms Lees LLLEE CES El venem) — TCE JR ED) SA ENAA SISSESGSS CROET EE,
+DNA EEDE OP ESA EE ESP
+DE tteel OL13Ha FSE) JO EU EC) (ESE PER P
+TMLEIFEFT Cela EE CSI EO PLP i ESOS LOORSEF VULS TENEMOEO
+are
+aa ss mana n
+EUR sum Cal
+luczses bres pic EE: blues BGLEE GEE EE) semen) TE El EOUH LES vHER MEEDIEL EBICE EL
+TA Sal Ed SENFIPEE IN CT ES
+ETA LD EA el LE El TEA P ESE GOL FA P
+TULEFIET Cened EEES COSTE TENS GECLESDS LI OY SEP VHLA TENEMOEO
+hay
+aa vas mana n
+CEE sum Cas
+ro gE: baies hoc EEEE EES BGLEE SEE EE) semen) tt Elx EOUH LESTHET MEEDIEL EHDCEDEE
+eina LE El ei Esceó
+Cend EEDESULE DNS PDIEOSOSE DOVEL THNLANA CED GUET
+ELRUUEE TE PLMANIT il
+los: basi BGLEE EEE El vessa) eeeent CTE AN HEHS TEGESFLSS SLECETEE
+cera CEEC EEOE UNES nos
+TMLRIFIAT Ced EES DUES DES ERP COCIS LEE VHNLIYS EEIDGUES
+CRC E TE TLMAMITE cat
+(st is: brusel BGLEZ EEE EE) ves ee Lis ESE El POGESFISS BLANENEZ
+0s134d THEY nosa
+Cera EEDEEILE JS SSLESPSPE DO Di THNLIYA EEID IES
+CURES TE VLMIRITT cas
+DUrES: betesi BGLEE CEE EE) semsmem amena SE: TEGESEISS LETEZ
+DE tteel CNISHO H3O EHMTENY DANESE
+TULUFIE: Cela ESDESULE FIESLLUSEDOY tor YHDLIyA TENESOEO
+aqmalm, il dues uni, "Ha ap andey nos em quan da j aE audRiun GS EEES gue
+Bit uadusy munt ESCLLIOI RBA MESORTUICI aJQNREC YAJ mjuaduu eRMISA Je many, My da "use Dada
+as RE MS — ng) — smpatmt pia Mad ap mesy) "map tu qe Gar dunes mecuHa mai da Un EEES Le
+"a LIMCIRANT "DIETA
+n
+Ei LrEEEDCMSOL quamatxa HH EEDE'ODEL 100 SAHNLI SS QS An
+ss D "Ovd 30 5 LNSMNVNVIN JO $ ALS OdO UE d ES HM ID Y M180.O JS 18 VLdINOI IV 134
+xo. DV
+eo.
+è EO)
+ij o
+€ ci DE 8B £ Ans CECOCZIÓ CO12EJ61 CIS UI h -
+le)
+a - CTOTISOEO
+ps
+
+<!-- pàgina 8 -->
+
+PEA nos EE
+ET CIVLAN CPA CVMDELd
+P tieel REL Ll Vevd DMINYHTH HDIYna1a
+TMLEF EST cega EEDESUEE TSLLISER CI OY EEE THNLIVA ESID MEL
+ELETUEE A'SSEONAIHSS Dar
+legis bueez ICE IE (El EE) cemesmysa TAE peri AMISSH NESIO ITE ESE) TEBIUE EE
+ALL l'E OD IES
+l'EINYA l'ESCAMAd TC ECA
+Ei Dia OL13Hn dé TRHLNET IN ed AO ALTA
+TMLREFET Cera EEDESUOE AIT UPHGESGEL DC  GFE VHLA EENDINEL
+CURCUEE 15 HTIALEY IO NS can
+LS SEU FL LE EO ys IDE (Es EE) cemesmysa TAE sem) SNC ONA SEEEESSOS (BOE
+E MALL dE ECOUNY
+pep, FI opor, El SARA
+P tieel REL Ll STC AE das
+' FEFT Cova ESNUESE QUE lUSACd nt PE SSESLES:IOT EEES
+JEN HO
+EUR SE ROS OU cals
+la bszerz DOTE DES EE) cemesmysa TAE lec INS GLMASHOL CELBEL LL EHE EE
+TRMINET
+Ceed FA COT NY EH TT
+P tieel OuI3Ha Ha EU P PECOp EE ENS
+TMLREFET Cera EEDESUGE EINESEd LEGEDIIGS I DY 95€ FHNLIYA TEMERO ES
+EE
+here mamar vi
+EUR El TE calY
+ES via LE 055 lune EEEE puces i IDE (Es EE) cemesmysa TAE leaiel ENSTLA NOU ASHMEELL IEHIOUDE CEE
+ESTAR LL DEEE ' 011341 ESC NENS) oa
+fMLaaart cega EEOCILULE CLAU FGLEDLEF LOS BLE VH YS EENDINEL
+EUTUEE TE TIM3NITE ca
+SL iBS El lES BGLEE EEE EE) cemesmysa TAE LE AO JHYS TEGESTISE EHE EE
+majors
+EES ESE VIC De EE
+caminen REL Ll A EANOL L'Fl Las OUS ee
+fMLaaart Cera EEDESUFE "CS D DESPESA LFE VUILLIYS EENDINEL
+EEES Bs'una CaY
+El EEES DE LESL EE) cremen) TE El iliiel EHOLIYAYITS LHESESSS LHIUE EE
+EET Up LOEN GE EP
+a SAF) SE DESUE CCS SIRMNY
+P tieel OuI3Ha SNCÒNYO ('SAHOLEH acepads3
+TMLREFET Cera EEDUHUSE MOSOSLAC IO 'ELE THNLIVA TEMERO ES
+ue mamar
+EUR ROS GH calY
+lud ez: bos picue EEDEE En tzE BGECE EDE EE) emesiesm neeseaT eu JATXE VO CEDFSEEE EHE NEE
+NE X SUDESSIS qr S JUS UE
+P tieel REL Ll de ENÈCUICOIST Ll EIEASN El QITETAIQEAS 5
+En I Cd EEUHULE TELISIDECION "NE YHNLOYA TEDESOES
+aquel ij) dua any, "Hall ap and mas man cimada j ep idea GES gan
+pinta gades muméuuy ESSUIDT MBA BRSSRTUCS, aIRRRE VEJ mjucduuy aaaiuay qe men "Pny dr "Unsey arm4
+ua OR RS — ng) —lopetmd gin "Bad ap missa "ESP UM IRIS GAL D UlDU i mcuHa mea da UM MARE LL
+"RA LIMCIIRAN- "IE NT —
+n
+-Q
+go)
+o Q
+o) 5 dPEICEDC SE qumpadxa EEOEBDEL TOC SAHNLIY 4 QIOY AH
+-
+c O- .
+o — DO Vd JU $ INSINYNVIN JO 8 ALS CdO NS d ES NI VM 190. O 318 VLdMNCI MIV AH
+E
+GL
+cc Q
+XS S4QA4Ndd 14€ ISO NA 4Q LNSANVINNCVY
+I
+xos . cicegzió :
+DL 8P £ una CICEOZIO IOIDEIES OISUINN . FJ EA,
+
+CEDCIS NEU
+
+<!-- pàgina 9 -->
+
+ELETLEE sra car
+
+SET buzuLz DOOIE LESL EEDE sega ena Liieel ENCMIYARIEE LILESESSS BIOIENEE
+CRT) L AU ESE E EES
+cuD3Ma IP EF TEC HE l'ELE USA $
+
+CE EEDESUOL DIY LESCISEEIOY SEE THNLOVA EEES
+
+FEB sn ce
+
+EsSgs EE SES DOC LESL El qomesmes rea Lila) EMONITARIFE LESESSS IHIOCEEE
+tans
+l'EEES ERO EU DES SES) EE op
+quem inte csD3Ma NE (ES EDTEJOEIEL LEOATG SANS
+
+TMLRIY Art Cera EEDESUOL GLSE MERS I OR GIE THNLIYA EEES
+
+FEB sn cre
+
+lots: belga DOI LESL EE) crmesmes ena La iliial ENCLIYARIES LLESESSS EBUENEL
+EMNDESEM
+(S0r MI Te FO BE TE ADEECOF FH SL
+creminitee cuD3Ma "3 138312 HOTTHIN3S
+
+TMLET EET Cod ED HUCE El CID ME FHNLIYA FEU MES
+
+CEE T3 Ca
+
+lurs Ps les BOEEE SEE EE ll momesamemnt NEMDET) —Orcoerarel OLTHOM d'O IVA SEPESESUS EBDXELEL
+VO HOLTYEL
+cremi cuD3Ma HAd'SNYONE ST LL NEE
+
+TMLRIT EET Cod EEDUHICE VELL ESE OA ESE VILLA ESCALES
+
+RES cat
+
+ES Es EsEl OE CES EE) comet) —TACET nnrmEl 5 EPA COLL ET EHE EE
+
+GLNVANI HATT GAHL VM HL IIa
+USEE CRM VLAIÇ
+
+creminitee cuD3Ma SA VIMIE lLRENPRULS PONTS
+May art Cova ESO HICE MELEFFEP LO ESE VILLA FEINA UES
+ELEUUEE TE A1 CaY
+EnEns Eina IE EEE EE) comesmesn TEA MELITTEE SMOLIETITLEM GETEESISS EHDENEE
+En
+rai rnn OLI3Ma SE FET IC NE SOLA
+TMLEIT EST CE EEDESILE SIBUSE PLLSSEIS CD DY ESE THNLOVA EENO IES
+CLEUUEE NOTA ce
+(usen, CE) EEEE FEE EE) comet) —TAACET I ONMACTEA VEOH MAI FEESaT EHDENEE
+SIN LO OLOA ENRITTTTLEN
+LI ENS BLIFrO EA
+rai rnn LE REL El EE LM LES SANS
+tMLayart CE EEDEEMUFE SMOOIE PSSLSSSTL TOT 36 YHNLIVA EENOUES
+EE TOHINOD A .
+ELRUUEE RHNLIIUNOEN "el ca
+EEES ED Esrise BOE CES EE) comet) —TAACET rr) INSOMPEIINIALES EBFLELLSS FEBDNCEIEE
+Lo ul
+DP E US CETA UES EES
+creminitee cuD3Ma ESE 4 DISTTLITEAMAS GANDIA
+TMLRET EF I Cova EU d38 LOU OLGEF CID GE FHNLOYA EEDE MES
+FUUEE CaY
+LE blics DE LESL EE) comes met) TeeeT Ha NET EM3YH VERS LL IFESSS FEBENCEI EE
+aquell. dua ny) Mad ap andey "ee man qimmada je idea, Sanata ger
+pintey gades munduy ESC REN RRGÈRTUCS, PARES Y El mjucduy aqimauay qr many "ny dru "ussay ar
+urag RE MS — ng) —lanedrd gia Bad ap mia "BGR UINIM laca GR1 due lmcuHan mea da UI ADE LS
+"RA LIMCIRAN- "QUE
+n
+3 dFEECOC SOL quampaixa ESOEIEL TC SAR LI YS DO AH
+ss D Ovd 10 8 INSINVHVIN 10 $ ALS OdONd EES NC IV M180.O 3 18VLdINOD MIY 1AH
+xo. DV
+eo.
+ES
+52 Sd4U4N-dAd 13€ ISO NA 4Q LN3ANVLNNCV
+mi L OL 8P E ANA CIE COCIÓ O1IEJEU CISLUNM La Ll SR,
+4
+xx S CDEINEO
+
+<!-- pàgina 10 -->
+
+Ajuntament de
+
+Vilobí del Penedès
+
+ELRCUEE TEA aa
+Es rhs L'ERE OCDE SES EE) menen) TASCA car) SNCLIYTIELEM BEEZESOSE ESPRIU IEE,
+CON LTOADLOA SOU de S TEMA
+LA SENVIMOM ESCENED
+creien 011341 BE ODEZINE dNESSNd ENCCSS
+THE EET CEA EEDEEULE VELA LSSBSFOF LIC EL) VH A CENS INST
+ELEUEE TEA 1 cs
+EF ELSE FILS OCDE SES EE Bi laiiidal rararl SNCLIYTIELEM BEEZESOSE EPRUUEIEE
+EEETT LCD ICE TELAN VINOSS
+CEA EEOLEOLE AOBDFOFC DO PS) FHNLOYA EENEIDSL
+ELEUEE cs
+lEtiE priE EE (Et EE Treesent eemerel VS EFE TGD GLETE NEDINEDEL
+MEU Ca ESO" SITES PERE
+011341 OE LE TS HTA TO EFLOLIDE
+Cova EEES dSUEHBSE IO SEC VHILO VA CEN ICE
+ELEUEE cs
+lEEzs EES DOFIE CES EE momesme) —TENECAt mel OTALISIY HOLON BEJESEIgS MEPNEDEL
+SMOIVEUAH THELA
+QUPE MUTNQIIEt DHHE4 EMOIEV
+ori 01134€ UNAMINEINYYA DHEL ANTIGA
+TMLUE ET CEA EEDESUSL JOANA AH VLAN ET PEE UI A TENESNEL
+EE MEE DES TENS
+bs'esi MEC EB TENS
+foizs GaEc BEE TENS
+ELEUUCE 13 SVHATINEVS Dar
+Ei GE: Es'Er DLEE DES CEE) menen) — TAE crergrel lausan: 034 CEFEFSGOS SPA IEE
+EIHGHAIO TOTA LYVI LL 34
+'TELE DEPED HENSOTI CTE
+cremi 011341 BN LENSRTTIME LHEM MAL TN
+TMLEIF EET CEA EEUU FCE EBEFHE SL DOR LES VH CENS IDSA
+ERLEE TEA 1 Cas
+Laiteció Hesció OCDE SES EE) menen) TANCAT cramerl SNCLIYTIELEM BEEZESOSE EU IEE,
+CEREALS
+EE LO EE vl 0120341 PES LU DE IV ANHOL
+TMLEIF EET CEA EEES SE ERICOS LC ION JSE VHNLOYA JS
+ELEUEE cs
+Es EPL pren CO LES EE) menen) TANCAT Tac vi SULEGIESE EPA IEE
+cremi 011341 DA) E 1 SU AVE ULL
+IME EST CEA EEDUFUCE CEDECIO RO DE 'GLE FHNLOYA ELL
+ELEUEE ce
+rel busca DO LESL EE momesme) —TENECAt Les VHNOH 30193 EBFLEL IENEDEL
+tu gay ae
+SUCISIN I "(ESE ESE o Elamy
+ED DE ' 011341 PE EES REI "LED LOUS EA HA
+TMLUIT ET DH EEDESU SL BEBEGIENC ON 'SIE VHNLIYS TEUESOEU
+aquel il dama ny) "Head ap andy nes man Gimmada j ap dau ASS ena
+pinta uadesy muda PSI MAR RRSSRSUCT aSNRRS VA) quedi EqdmIua qe may) "May du "Laesey um
+"unas RE — BS — ny) — damatrd pipa) Bad ap mea) "mag UM puta Gas due imecuHan Ad de tuny SAN LE
+RA LIMCTIRAN- "UE NT. -
+dFECCOC LGS, qumpadxa 'H EZUE/ SU EL 100 SAHNLIYA QIOVIAN
+
+OVd 3U 8 INSINVNVIN AU $ ALS CO dO 4 d SMI Y A 180.0 318V1dINO I UI VAM
+
+SdU4N1d 140 I8O NA JO LNSANVINNV L4
+
+01 8P 01 AN3 CCC OCIÓ 0125161 CISLUNM
+cEDEISINEO
+
+<!-- pàgina 11 -->
+
+Ti que
+rugsadussad Jeugedusco
+GP UEIP GP GC (E (USEE
+
+cqoc ap dunr sp. El SIOANAd 130 (sona
+
+Ú SIMLLNSO SOC-VLNYLAS OP SONA NOM SINID FHLVNC UP SIS VLNYLSS Pena poden)
+
+SALLNSS LIMA LV NOT AMV SOUNA DNI VIA ANC SLNATSCA TP LI LNYLAS aug podi
+
+(SONNA FL'GOS DE PM UOdU) EO SIA ES BTT EL PP EINA ISIGUENÓ El URURECÓ ap JUGUIELEUI pp sasodrud i ssprésuazal Suc Hgo P posjes esants Fuoduu
+
+TE Re era I Ecsrris I erm)
+ene
+CLIC EE DE ans
+ESTER DE : OLIiHa ESC Up pen Ex en
+TL Cod ESESUEL EISESISE SON 38€ THNLIYS
+pu tsr OE CES TENE
+EIECUEE TE 'NSOERTA
+EN SB: Llser OnaIz LESL El mel TESCE Li EHIINHLENOI EDERITSE
+AD SH MEO TVICT SNC
+DA CON EAE VIC ESSARI
+crI3Hn OMBISY IA hi i'RHORNIES VIDA TER
+cova ESO HE l'TEEAQO OUS HA DGE VHNLOYS
+CEU EE
+ES FOL Es tol LLLEE CES EE) me emet f —qeess mes SISGEENY
+OLI34a E5 SP P
+Cod ESO E THNLAYA
+ERUE ES
+luzor, puto BUEEE PEE EE) vessa) ECA HE) DRNOS ELEISESUS
+TLIMOBHNS HVIHON E'HVIND MES
+rial OL3un NEENCOHNA MITE
+TMLRIFIF 1 Cod ESDESUSI ARENd CLESMLETCI OT dE THNLIVA ESIO US
+EUR Em 3 Car
+ESP Estar DOP CES EE) meses) (ECA Luri SNCOHETIFEHOL DICELSTÇ SBECETEE
+VA CUISTLITGARES
+cremen cLI3Ha OME UA SER IA 14 Oh i EHDEN
+TRLBIFIA $ cova EESUSO TL EEXLAT 04 HDE VHNLOYS EEES)
+EU ca
+EES SH DOUE LESL EE) mem) —(Teeeet vrenasil EM3YH vats LBLIFESSS BBDCETEE
+SI TOHYs
+CENS i'IHPHSSON SIN 4
+vl cLI3Ha l'ESHSTIS MERS LTEMITTIMS
+En i Cova ESOCEDLE SUHE MS DMBESISCI DA LA YHNLIYS EEES),
+aquell dmics un) "Ha ap andey "as mn qummada ja daIuan OO ger
+pinta nadius tuacal EG II RER MESRI UCI aIPNRES VAL mjucdun Da ei etat "JE REI ny dra use arm4
+ua EE HS — ny) — anpaHmigiis Ha ap mens "eR UM litca Gai a uni mecuHaY mini do Un SE "LU
+"RA LIMCIRANT "IE TE —
+drECEOC SSL qummpatxa MN EEDE'BUEL 19€ SSHNLIYS QUOVIAN
+
+DVd 3U 8 INSINVYNVIN JO $ ALS OdONd EE NM I VA 120.0 I 1SVLANOD MIT TAN
+
+SdU4Nd 14U J8O TA 4Q LNSAVINNV 4
+
+OE 8P LLA CICGOCIÓ 0125161 CISLUINY
+cEOCIa NEU
+
+Ajuntament de
+Vilobí del Penedès
+
+<!-- pàgina 12 -->
+
+Pel seu import, es tracta d’una despesa de 78.245,58 euros, per al qual existeix consignació pressupostària adequada i suficient en l’estat de Despeses del Pressupost d’aquesta Entitat exercici 2023. 
+
+El present informe el mana i signa el Secretari interventor, amb el vistiplau del Senyor Alcalde, qui manifesta la conforme realització de les prestacions descrites, l’adequació als preus de mercat i l’existència de crèdit adequat i suficient, ordenant la continuació de la tramitació del procediment de despesa i pagament, sobre la base del principi l’enriquiment injust. 
+
+I sense més assumptes a tractar, essent les 20:40 hores, s’aixecà la sessió i en constància del tractat s’estén la present acta, que en senyal de conformitat, signa l’Alcalde, amb mi que com a secretari, en dono fe. 
+
+Vist-i-plau L’Alcalde 
+
+El Secretari interventor 
+
+**(document signat electrònicament)**
+
