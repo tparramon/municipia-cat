@@ -1,0 +1,94 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--037d59"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43119"
+titol: "Enllaç acta"
+url: "https://seu-e.cat/documents/29030/21353259/23+Gener+JGL+2024-02/61c387d9-17af-43ba-b624-dfc39efdde7c"
+data: "2024"
+pdf: "https://seu-e.cat/documents/29030/21353259/23+Gener+JGL+2024-02/61c387d9-17af-43ba-b624-dfc39efdde7c"
+pagines: 3
+paraules: 629
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Acta Junta de govern** 
+
+## **Identificació de la sessió** 
+
+**Sessió: Sessió ordinària 02/2024, a celebrar el dia 23 de gener de 2024 Ens: Ajuntament de Puigpelat Òrgan:** Junta de govern **Caràcter:** Ordinària 
+
+**President/a:** Marta Blanch Figueras **Secretari/ària:** Josep Guinovart Mallafre **Dia:** 23 de gener de 2024 **Hora d'inici:** 20:00 **Lloc:** Despatx d'Alcaldia 
+
+## **Assistents:** 
+
+Sr. Iván Godoy Delgado (SpP-AM) 
+
+## **Excusen la seva assistència:** 
+
+Sr. Bernat Niubó Morán (SpP-AM) 
+
+Per manca de quòrum no es pot celebrar la Junta de Govern convocada per al dia d'avui. 
+
+## **ACORDS** 
+
+## **Secretaria** 
+
+**1.** APROVACIÓ, SI S'ESCAU, DE L'ACTA DE LA SESSIÓ ORDINÀRIA NÚM. 01/2024 A CELEBRAR EL DIA 16 DE GENER DE 2024 
+
+**Alcaldia** 
+
+**2.** APROVACIÓ, SI S'ESCAU, AUTORITZACIÓ UTILITZACIÓ DE LA SALA GRAN DEL CASAL PEL DIA 30 DE JUNY 2024 - JORDI MORERA FIGUEROLA - EXP. 4311910007-2024-0000057 
+
+**3.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE DE SUBMINISTRAMENT AMB L'EMPRESA INFORDISA PER L'ADQUISICIÓ DE TONER PER LA LLAR D'INFANTS - EXP. 2024/000030 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Jose Guinovart Mallafre - DNI ** (SIG) el dia 24/01/2024 a les 08:55:34 i MARTA BLANCH FIGUERAS - DNI ** (TCAT) el dia 24/01/2024 a les 18:34:38
+```
+
+<!-- pàgina 2 -->
+
+**4.** APROVACIÓ, SI S'ESCAU, AUTORITZACIÓ DE LA UTILITZACIÓ DE LES DUES SALES PETITES DEL CASAL PEL DIA 17 DE FEBRER DE 2024 JUNTAMENT AMB 10 TAULES I 60 CADIRES- MONTSERRAT SOLÉ 
+
+**5.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE DE SUBMINISTRAMENT PER A L'ADQUISICIÓ DE CLAUS, GUANTS I ROBA PER A LA BRIGADA - EXP. 2024/000026 
+
+**6.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SERVEIS AMB ANTONIO NAVARRETE OLLER PEL SERVEI D'AMUNTEGAR RESTES DE PODA A L'ABOCADOR - EXP. 2024/000028 
+
+**7.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR D'OBRES AMB CANALIZACIONES LA TORRE, SL, PER A LA CONSTRUCCIÓ D'UNA ESCOMESA DEL MIRADOR AL MUNICIPI - EXP. 2024/000060 
+
+**8.** APROVACIÓ, SI S'ESCAU, DE L''ADJUDICACIÓ DEL CONTRACTE MENOR DE SUBMINISTRAMENTS AMB JORDI MAÑÉ PER L'ADQUISICIÓ DE 6 ESPONGES I 20 PAQUETS DE TOVALLOLETES - EXP. 2024/000062 
+
+**9.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SUBMINISTRAMENTS AMB COMERCIAL PAPERERA VALLENCA PER L'ADQUISICIÓ DE 50 PAQUETS DE 500 FULLS DIN A4 - EXP. 2024/000059 
+
+**10.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SUBMINISTRAMENTS AMB EXPERTS SL PER L'ADQUISICIÓ D'UN CALEFACTOR PER L'ESCOLA. - EXP. 2024/000058 
+
+**11.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SERVEIS AMB JUDIT BOLTÀ FIGUEROLA PER LA DIRECCIÓ DE LES ACTIVITATS KIDS - EXP. 000071 
+
+**12.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SERVEIS AMB ARTISTAMENTE S.L. PER L'ACTUACIÓ DE DJ + MATERIAL PER LA CELEBRACIÓ DEL CARNESTOLTES. - EXP. 2024/000070 
+
+**13.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SERVEIS AMB NEREA BAREA VALENTÍ PER LES ACTIVITATS DE DIVENDRES AMB ELS JUNIORS I DE DIMARTS. - EXP. 2024/000073 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Jose Guinovart Mallafre - DNI ** (SIG) el dia 24/01/2024 a les 08:55:34 i MARTA BLANCH FIGUERAS - DNI ** (TCAT) el dia 24/01/2024 a les 18:34:38
+```
+
+<!-- pàgina 3 -->
+
+**14.** APROVACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ DEL CONTRACTE MENOR DE SERVES AMB INFORDISA, S.L PEL SERVEI D'UNA LÍNEA DE MÒVIL IL·LIMITADA DE 8 GB - EXP. 2024/000076 
+
+## **Activitat de control** 
+
+## **15.** ACTIVITAT DE CONTROL 
+
+Secretari Interventor Alcade Josep Guinovart Mallafre Marta Blanch Figueras 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Jose Guinovart Mallafre - DNI ** (SIG) el dia 24/01/2024 a les 08:55:34 i MARTA BLANCH FIGUERAS - DNI ** (TCAT) el dia 24/01/2024 a les 18:34:38
+```
+
