@@ -35,4 +35,4 @@ SI ÉS UN PROVEÏDOR HABITUAL, anualment, s'ha de fer arribar a l’Ajuntament u
 
 - En format paper, per correu postal o presencialment (document original) a l'[Oficina d'Atenció Ciutadana](http://santiscledevallalta.webmunicipal.diba.cat/serveis-i-tramits/oficines-municipals/oficina-datencio-ciutadana/oficina-datencio-ciutadana-oac.html).
 
-- En format pdf si es presenta via correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#91f8e5e4e3feffd1f0fbe2f0ffe5f8e2f2fdf4bff2f0e5aee2e4f3fbf4f2e5acc1e3f4e2f4ffe5f0f2f8b4d2a2b4d3a2b4a3a1f5f4b4a3a1f7f0f2e5e4e3f0)
+- En format pdf si es presenta via correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#375e434245585977565d445659435e44545b5219545643084442555d5254430a6745524452594356545e127404127504120507535212050751565443424556)
