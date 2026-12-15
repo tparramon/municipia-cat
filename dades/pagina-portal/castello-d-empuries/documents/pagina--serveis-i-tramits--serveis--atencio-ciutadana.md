@@ -30,4 +30,4 @@ Els canals d'accés als serveis de l'Ajuntament de Castelló d'Empúries són:
 |  | Horari: dilluns a divendres de 08:00h a 14:00h. |
 |  | Atenció telefònica a través del telèfon: 972 454 132 |
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a5c4cfd0cbd1c4c8c0cbd1e5c6c4d6d1c0c9c9ca8bc6c4d1)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d8b9b2adb6acb9b5bdb6ac98bbb9abacbdb4b4b7f6bbb9ac)

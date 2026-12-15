@@ -17,18 +17,18 @@ La regidoria de Comunicació s'encarrega de la gestió de la comunicació corpor
 
 La regidora de comunicació és la Sra. [Eva Mª Soler Guallar](https://www.seu-e.cat/ca/web/palau-solitaiplegamans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/7806?p_auth=T0JuPDFO).
 
-Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c0b3afaca5b2a7a580b0a1aca1b5b0aca5a7a1ada1aeb3eea3a1b4)
+Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aad9c5c6cfd8cdcfeadacbc6cbdfdac6cfcdcbc7cbc4d984c9cbde)
 
 La persona responsable del Gabinet de Comunicació és Jordi Tudela Gibert. Si desitgeu posar-vos en contacte disposeu dels següents correus:
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#27535243424b46404d6757464b4652574b4240464a46495409444653)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c9bdbcadaca5a8aea389b9a8a5a8bcb9a5acaea8a4a8a7bae7aaa8bd)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f4979b99819a9d9795979d9bb48495989581849891939599959a87da979580)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6c0f03011902050f0d0f05032c1c0d000d191c00090b0d010d021f420f0d18)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#59292b3c342a3819293835382c29353c3e383438372a773a382d)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f18183949c8290b181909d9084819d9496909c909f82df929085)
 
 Per altra banda, Ràdio Palau és l'emissora municipal de Palau-solità i Plegamans que ofereix una programació amb vocació de servei públic, que potencia la informació i el debat amb l'objectiu de ser un mitjà local de referència, plural, pròxim i immediat. La graella de programes combina els espais elaborats per periodistes professionals (informatius i magazine) amb els espais realitzats per col·laboradors i entitats del municipi.
 
 El Director de Radio Palau és el Sr. Eduard Garcia Ejarque
 
-Correu: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#52353320313b3337371222333e3327223e3735333f333c217c313326)
+Correu: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#fc9b9d8e9f959d9999bc8c9d909d898c90999b9d919d928fd29f9d88)
