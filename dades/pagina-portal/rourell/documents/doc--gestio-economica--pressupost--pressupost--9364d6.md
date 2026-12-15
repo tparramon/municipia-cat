@@ -1,0 +1,108 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--9364d6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43134"
+titol: "Estat de despeses"
+url: "https://seu-e.cat/documents/3195647/3369335/Estat+de+despeses.pdf/145dc61b-5d71-48c7-8d9a-d81d6ce4c568"
+pdf: "https://seu-e.cat/documents/3195647/3369335/Estat+de+despeses.pdf/145dc61b-5d71-48c7-8d9a-d81d6ce4c568"
+pagines: 2
+paraules: 1103
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**<u>CLASSIFICACIÓ ECONÒMICA DE DESPESA</u>** 
+
+|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**Grup de**<br>**Programa**|**DENOMINACIÓ**|**Import**|
+|---|---|---|---|---|---|---|
+||||||**CAPÍTOL 1: DESPESES DE PERSONAL**|**55.191,00**|
+|||||-|**ÒRGANS DE GOVERN I PERSONAL DIRECTIU**|**12.400,00**|
+||**10**|**100**|**TOTAL 100**<br>|**-**<br>|**RETRIBUCIONS BÀSIQUES I ALTRES REMUNERACIONS DELS MEMBRES DELS**<br>**ÒRGANS DE GOVERN**<br>|**12.400,00**<br>|
+||||**100.00**|**912**|RETRIBUCIONSBÀSIQUES<br>|12.400,00<br>|
+|**1**||||**-**|**PERSONAL LABORAL**<br>|**27.391,00**<br>|
+||**13**|**130**|**TOTAL 130**<br>**TOTAL 130.00**<br>|**-**<br>**-**<br>|**LABORAL FIX**<br>**RETRIBUCIONS BÀSIQUES**<br>|**15.531,00**<br>**15.531,00**<br>|
+|||**131**|**130.00**<br>**TOTAL 131.00**|**920**<br>**-**|RetribucionsBàsiques:Grup dePrograma<br>**LABORAL TEMPORAL**|15.531,00<br>**11.860,00**|
+||||**131.00**|**-**|Laboraltemporal:Grup dePrograma<br>**QUOTES, PRESTACIONS I DESPESES SOCIALS ACÀRREC DE L'OCUPADOR**|11.860,00<br>**15.400,00**|
+||**16**|**160**|**TOTAL 160**<br>**160.00**|**-**<br>**920**|**QUOTES SOCIALS**<br>SEGURETATSOCIAL|**15.400,00**<br>15.400,00|
+||||||**CAPÍTOL 2: DESPESES CORRENTS EN BÉNS I SERVEIS**|**186.650,00**|
+||**20**|||**-**<br>**-**|**ARRENDAMENTS I CÀNONS**<br>**REPARACIONS, MANTENIMENT I CONSERVACIÓ**|**1.600,00**<br>**18.300,00**|
+||||**TOTAL 210.00**|**-**|**INFRAESTRUCTURES I BÉNS NATURALS**|**10.000,00**|
+||||**210.00**<br>**21000**|**459**|**INFRAESTRUCTURES I BÉNS NATURALS: AIGUA**<br>**INFRAESTRUCTURES I BÉNS NATURALS: CLAVEGUERAM**|3.500,00|
+|||**210**|**.**<br>**210.00**|**459**|<br>**INFRAESTRUCTURES I BÉNS NATURALS: ENLLUMENAT**<br>|2.500,00<br>|
+||**21**||**210.00**|**459**|**INFRAESTRUCTURES I BÉNS NATURALS: NETEJA CARRERS**|2.000,00|
+||||**210.00**<br>**TOTAL 212**|**459**<br>**-**|**INFRAESTRUCTURES I BÉNS NATURALS: ALTRES**<br>**EDIFICIS I ALTRES CONSTRUCCCIONS**|2.000,00<br>**500000**|
+|||**212**|<br>||<br>|**.,**<br>|
+||||**212.00**|**920**|**EDIFICIS I ALTRES CONSTRUCCCIONS: GENERAL**<br>|5.000,00<br>|
+|||**213**|**213.00**|**920**|**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I UTILLATGE**|2.000,00|
+|||**216**|**216.00**|**920**|**EQUIPS PER A PROCESSOS D'INFORMACIÓ**<br>**MATERIAL SUBMINISTRAMENT I ALTRES**|1.300,00<br>**16115000**|
+||||**TOTAL 220**|**-**|**,**<br>**MATERIAL D'OFICINA**|**.,**<br>**1.600,00**|
+|||**220**|**220.00**<br>**220.01**|**920**<br>**920**|ORDINARI NO INVENTARIABLE<br>PREMSA,REVISTES,LLIBRES I ALTRES PUBLICACIONS|500,00<br>750,00|
+||||**22002**|**920**|MATERIAL INFORMÀTIC NO INVENTARIABLE|35000|
+||||**.**<br>**TOTAL 221**|**-**|<br>**SUBMINISTRAMENTS**<br>|,<br>**42.800,00**|
+||||**TOTAL 221.00**|**-**|**ENERGIA ELÈCTRICA**|**24.500,00**|
+||||**221.00**<br>**221.00**<br>|**920**<br>**165**|ENERGIA ELÈCTRICA:GENERAL<br>ENERGIA ELÈCTRICA:ENLLUMENAT PUBLIC<br>|15.500,00<br>9.000,00<br>|
+||||**TOTAL 221.01**|**-**|**AIGUA**|**17.000,00**|
+|||**221**|**221.01**<br>**TOTAL 221.02**<br>**22102**|**161**<br>**-**|AIGUA: GENERAL<br>**GAS**<br>GAS: GENERAL|17.000,00<br>**700,00**<br>70000|
+||||**.**<br>**TOTAL 221.10**|**-**|<br>**PRODUCTES DE NETEJA I ACONDICIONAMENT**|,<br>**300,00**|
+||||**221.10**|**920**|PRODUCTES DE NETEJA I ACONDICIONAMENT: GENERAL|300,00|
+||||**221.99**|**920**|**ALTRES SUBMINISTRAMENTS**|**300,00**|
+|**2**|||**TOTAL 222**||**COMUNICACIONS**|**285000**|
+|||**222**|<br>**TOTAL 222.00**|**-**<br>**-**|**SERVEIS DE TELECOMUNICACIONS**|**.,**<br>**2.600,00**|
+||**22**||**222.00**|**920**|SERVEIS DE TELECOMUNICACIONS: GENERAL|2.600,00|
+|||**223**|**222.01**<br>**22300**|**920**<br>|**POSTALS**<br>**TRANSPORTS**|250,00<br>**10000**|
+|||**224**|**.**<br>**224.00**|**920**<br>**920**|**PRIMES D'ASSEGURANCES**|**,**<br>5.000,00|
+|||**225**|**TOTAL 225**<br>**22501**|**-**<br>**932**|**TRIBUTS**<br>CANON ACA|**12.000,00**<br>1200000|
+||||**.**<br>**TOTAL 22**||<br>**DESPESES DIVERSES**|.,<br>**3980000**|
+||||**6**<br>|**-**<br>|<br>|**.,**<br>|
+||||**226.01**<br>**226.02**|**920**<br>**920**|ATENCIONS PROTOCOL·LÀRIES I REPRESENTATIVES<br>PUBLICITAT I PROPAGANDA|300,00<br>2.000,00|
+|||**226**|**226.03**|**920**|PUBLICACIÓ EN DIARIS OFICIALS|50000|
+||||**226.04**<br>|**920**<br>|<br>JURÍDICS,CONTENCIOSOS<br>|,<br>1.000,00<br>|
+||||**226.08**<br>**226.99**|**920**<br>**920**|FESTES POPULARS<br>ALTRES DESPESES DIVERSES|30.000,00<br>6.000,00|
+||||**TOTAL  227**<br>**22700**|**-**<br>**121**|**TREBALLS REALITZATS PER ALTRES EMPRESES I PROFESSIONALS**<br>NETEJA I ACONDICIONAMENT|**57.000,00**<br>3000000|
+||||**.**<br>|**6**<br>|<br>|.,<br>|
+||||**227.04**|**920**|DESPERES CCAC<br>|10.000,00<br>|
+|||**227**|**227.06**|**920**|ESTUDIS I TREBALLS TÈCNICS|1.500,00|
+||||**227.08**<br>**22799**|**920**|SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENTITAT<br>TREBALLS JARDINERIA|3.500,00<br>200000|
+||||**.**<br>**227.99**|**920**|<br>ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFESSIONALS<br>|.,<br>10.000,00<br>|
+|||||**-**|**INDEMNITZACIONS PER RAÓ DEL SERVEI**|**5.600,00**|
+||||**TOTAL 230**<br>**23000**|**-**<br>**912**|**DIETES**<br>DELS MEMBRES DELS ÒRGANS DE GOVERN|**1.500,00**<br>150000|
+||**23**|**230**|**.**<br>**230.10**<br>||<br>DEL PERSONAL DIRECTIU<br>|.,<br>0,00<br>|
+||||**230.20**||DELS PERSONAL NO DIRECTIU|0,00|
+|||**231**|**TOTAL 231**<br>**23120**|**-**<br>**920**|**LOCOMOCIÓ**<br>DEL PERSONAL NO DIRECTIU|**100,00**<br>10000|
+|||**233**|**.**<br>**233.00**|**912**|<br>**ASSISTENCIES PLENS**|,<br>4.000,00|
+||||||**CAPÍTOL 3: DEPESES FINANCERES**|**2.507,00**|
+|||||**-**|**DE DEUTE PÚBLIC EN EUROS**|**2.007,00**|
+|**3**|**30**|**300**|**TOTAL 300**|**-**|**INTERESSOS**|2.007,00|
+
+<!-- pàgina 2 -->
+
+|**3**|**300**|||||
+|---|---|---|---|---|---|
+|||**300.01**|**011**|**INTERESSOS PRÉSTECS**|2.007,00|
+|**35**|||**-**|**INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES**|**500,00**|
+||**359**|**359.00**|**934**|**ALTRES DESPESES FINANCERES**|500,00|
+|||||**CAPÍTOL 4: TRANSFERÈNCIES CORRENTS**|**2.650,00**|
+||||**-**|**A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE**|**2.650,00**|
+|**4**|**480**|**480.00**|**326**|**SUBVENCIO IES MORELL**|1.250,00|
+|**48**|||**326**|**SUBVENCIO CEIP VENTURA GASSOL**|300,00|
+||||**4312**|**SUBVENCIO BOTIGA**|600,00|
+||||**920**|**ALTRES SUBVENCIONS**|500,00|
+|||||**CAPÍTOL 6: INVERSIONS REALS**|**30.000,00**|
+|**6**<br>**61**|||**-**|**INVERSIONS DE REPOSICIÓ D'INFRAESTRUCTURES I BÉNS DESTINATS A L'ÚS**<br>**GENERAL**|**30.000,00**|
+||**619**|**619.00**|**1532**|**ARRANJAMENT ESPAIS URBANS**|30.000,00|
+|||||**CAPÍTOL 9: PASSIUS FINANCERS**|**5.745,00**|
+||||**-**|**AMORTITZACIÓ DE PRÉSTECS I OPERACIONS AMB EUROS**|**4.745,00**|
+|||**TOTAL 913**|**-**|**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC**|**4.745,00**|
+|||**913.00**|**011**|**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC (1)**|2.045,00|
+|**91**|**913**|**913.01**|**011**|**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC (2)**|2.700,00|
+|**9**||**913.02**||**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC (3)**|0,00|
+|||**913.03**||**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC (4)**|0,00|
+|||**913.04**||**AMORTITZACIÓ DE PRÉSTECS A LLARG TERMINI D'ENS DE FORA DEL SECTOR**<br>**PÚBLIC (5)**|0,00|
+||||**-**|**DEVOLUCIÓ DE DIPÒSITS I FIANCES**|**1.000,00**|
+|**94**|**940**|**940.00**||**DEVOLUCIÓ DE DIPÒSITS**|0,00|
+||**941**|**941.00**|**920**|**DEVOLUCIÓ DE FIANCES**|1.000,00|
+|||TOTAL PR|ESSUP|OST DE DESPESES|**282.743,00**|
+
