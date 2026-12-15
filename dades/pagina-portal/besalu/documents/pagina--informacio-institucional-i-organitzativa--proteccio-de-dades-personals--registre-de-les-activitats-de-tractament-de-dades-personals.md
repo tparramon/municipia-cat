@@ -63,7 +63,7 @@ Les persones interessades poden exercir els drets d’accés, rectificació, sup
 
 - Presencialment: Pl. Llibertat, 1, 17850, Besalú (Girona)
 
-- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4829223d263c29252d263c082a2d3b29243d662b293c)
+- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6c0d061902180d010902182c0e091f0d0019420f0d18)
 
 Política de galetes o cookies
 
