@@ -37,4 +37,4 @@ Principals serveis que ofereix:
 
 ### [977 170 440 / 638 57 73 15](tel: 977170440)
 
-### [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0b2b6864667e6562686a6862644b6664657f267964626c25686a7f)
+### [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f6d695999b83989f9597959f99b69b999882db84999f91d8959782)
