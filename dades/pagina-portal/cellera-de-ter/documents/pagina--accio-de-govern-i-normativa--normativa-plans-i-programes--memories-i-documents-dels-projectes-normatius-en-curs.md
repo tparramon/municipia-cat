@@ -1,0 +1,22 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+municipi: "17189"
+titol: "Memòries i documents dels projectes normatius en curs"
+url: "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2021-02-26"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 482
+extraccio: "html"
+motor: "6"
+---
+Podeu presentar les vostres propostes sobre els projectes normatius en curs adreçant-vos a les oficines de l'Ajuntament o bé a través del tràmit en línia de [Suggeriments, queixes i propostes](https://tramits.seu.cat/ABSIS/EAD/webspublicacion/eMiservicio/catala/VisorITs/C2FFC14F6BA849C28517F9729353E7D8.asp?codent=473&FIL_WTXIDTRAM=3CCE34B90A8144118B3ABE0C37EDC3D5&INF_WTXNOMTAB=F00000005&INF_WTXCHKTEL=S&INF_WTXIDSERT=F00000005&INF_WTXNOMTRA=Queixes,%20suggeriments%20i%20propostes).
+
+| Núm expedient | Títol projecte | Descripció | Documents | Prioritat |
+| --- | --- | --- | --- | --- |
+| 2024000826 | Projecte constructiu de millora de la conservació i infraestructures per a la visita de les coves del Pasteral | Per la present se sotmet a informació pública, per un termini d’un mes a comptar des del dia següent al de publicació d’aquest anunci en el Butlletí oficial de la província de Girona, el projecte d’actuació específica relatiu a les obres de Millora de la Conservació i infraestructures per a la visita de les coves del Pasteral, d’acord amb l’article 48 del Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el Text refós de la Llei d’urbanisme i 51 del Reglament de protecció de la legalitat urbanística, aprovat pel Decret 64/2014, de 13 de maig. (Termini fins el 10 d'octubre inclòs) | [Aprovació projecte actuació específica](https://seu-e.cat/documents/2923246/11395473/Aprovaci%C3%B3+projecte+actuaci%C3%B3+espec%C3%ADfica/de92c245-00fa-4a80-89bc-1e66793ee448) |  |
+| X2024000347 | Cessió d'un dret de superfície a favor d'una cooperativa d'habitatge | Per acord de Ple de 24 de juliol de 2024 s'ha aprovat inicialment la constitució d'un dret de superfície sobre la finca i l’edificació ubicada al carrer d’Avall, núm. 4 de la Cellera de Ter la finca urbana, amb referència cadastral 8764103/DG6486S/0001/AS, finca registral núm. 277, propietat d’aquest ajuntament, per un termini de setanta-cinc anys, a favor de l’entitat cooperativa sense ànim de lucre, denominada Sostre Cívic, SCCL, homologada com a promotora social d’habitatge per resolució del Director de Promoció de l’Habitatge de l’Agència de l’Habitatge de Catalunya, de data 12 de juliol de 2017, amb la finalitat, de gestió d’un edifici amb destí a habitatges en règim cooperatiu de cessió d’ús sota la qualificació d’habitatges en règim de protecció oficial en règim de lloguer o cessió d’ús. Se sotmet l’expedient a informació pública durant un termini de 30 dies hàbils (fins el 18 de setembre de 2024 inclòs) des de la publicació d’aquest anunci al Butlletí Oficial de la Província, així com a la seu electrònica municipal www.lacelleradeter.cat perquè durant l’esmentat termini es puguin formular les al·legacions i reclamacions que es considerin convenients. | [Acord Ple cessió dret superfície](https://seu-e.cat/documents/2923246/17792325/Acord+Ple+cessi%C3%B3+dret+superf%C3%ADcie/09b63f44-4104-4879-bd30-d364b4385321) [Anunci d'aprovació dret superficie](https://seu-e.cat/documents/2923246/17792325/Anunci+d%27aprovaci%C3%B3+dret+superficie/e95d87b6-1a93-4a8e-9dbf-5892297a78e9) |  |
+| X2023001084 | Ordenança no tributària reguladora de la prestació patrimonial de caràcter públic no tributari del servei públic de subministrament d'aigua potable i serveis accessoris | El Ple de l'Ajuntament en sessió del passat 3 d'abril de 2024 va aprovar inicialment l'Ordenança no tributària reguladora de les prestacions patrimonials de caràcter públic no tributari per la prestació dels serveis de proveïment domiciliari d'aigua potable i altres serveis. Es sotmet l'acord a informació pública pel termini de trenta dies hàbils. | [Anunci AI ordenança aigua](https://seu-e.cat/documents/2923246/11395473/Anunci+AI+ordenan%C3%A7a+aigua/e22eb630-b224-4028-9ef1-935d55f74cc0) |  |

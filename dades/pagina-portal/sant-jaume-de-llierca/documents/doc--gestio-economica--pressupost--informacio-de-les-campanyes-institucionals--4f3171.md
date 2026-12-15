@@ -1,0 +1,40 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--4f3171"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "17165"
+titol: "Relació publicitat i propaganda 2018"
+url: "https://www.seu-e.cat/documents/3145881/11475324/2021-25+CampPublic2018.pdf/aed4cd37-38d8-4366-af03-879dfd82dd70"
+data: "2018"
+pdf: "https://www.seu-e.cat/documents/3145881/11475324/2021-25+CampPublic2018.pdf/aed4cd37-38d8-4366-af03-879dfd82dd70"
+pagines: 1
+paraules: 231
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 27/08/2021 
+
+# **AJUNTAMENT DE SANT JAUME DE LLIERCA** 
+
+OPERACIONS DE PRESSUPOST DE DESP. 
+
+Pàg. 1 
+
+|N. Operació<br>N. Referència|Fase|N. Exped.<br>Document|Data<br>Operació|Any<br>Org.<br>Econòmica<br>Program<br>a<br>Aplicació Pressupostària|Descripció<br>Projecte|Explicació<br>Imports<br>Saldos<br>Tercer<br>Descompte|
+|---|---|---|---|---|---|---|
+|220180000196|P||09/02/2018|2018 1 920 22602||847,00 B17475898 / ITRAM COMUNICACIÓ, S.L.|
+|22018000080||20180001||PUBLICITAT I PROPAGANDA.||INSERCIÓ PUBLICITAT EMPRESA.CAT 4|
+|220180001698|P||22/05/2018|2018 1 920 22602||302,50 F98707953 / FACTOO (FIDELIS FACTU SOCIEDAD COOPERATIVA)|
+|22018000609||FA2018-A11264||PUBLICITAT I PROPAGANDA.||PUBLICACIÓ NOTÍCIES EL GARROTXÍ.CAT|
+|220180001945|P||12/06/2018|2018 1 920 22602||435,60 B25808890 / FRACTAL SOLUTIONS SL|
+|22018000695||C-7||PUBLICITAT I PROPAGANDA.||SUBSCRIPCIÓ SMARTVILA 500-1000|
+|220180003081|P||21/09/2018|2018 1 920 22602||918,28 A17374547 / HERMES COMUNICACIONS, SA -EL PUNT-|
+|22018001069||PUB 804956||PUBLICITAT I PROPAGANDA.||EL PUNT AVUI LES CIUTATS SON CAPITALS|
+|220180005167|P||31/12/2018|2018 1 920 22602||605,00 A28795631 / RADIO OLOT, SA|
+|22018001724||18 596||PUBLICITAT I PROPAGANDA.||100 FALQUES JORNADES ESPORTIVES, FESTA MAJOR I ALTRES<br>ACTIVITATS.<br>605,00|
+|220180005179|P||31/12/2018|2018 1 920 22602||217,80 B17039116 / EDICIONS EL BASSEGODA -LA COMARCA-|
+|22018001907||A/802408||PUBLICITAT I PROPAGANDA.||ANUNCI PUBLICITAT ACTIVITATS DE NADAL<br>217,80|
+

@@ -1,0 +1,32 @@
+---
+id: "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents"
+municipi: "17101"
+titol: "Registre d'eliminació de documents"
+url: "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents"
+data: "2026-09-16"
+font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
+pagines: 1
+paraules: 332
+extraccio: "html"
+motor: "6"
+---
+L’article 12 del decret 13/2008, de 22 de gener, sobre accés, avaluació i tria de documents estableix que tots el titulars de documents públics han de disposar d’un registre de destrucció de documents. Aquest registre ha de garantir la conservació, la integritat i l’actualització permanent de les dades del registre i ha d’estar a disposició de consulta de la Comissió Nacional d’Accés, Avaluació i Tria Documental i de la inspecció del departament competent en matèria de cultura. Totes les eliminacions de documentació que es portin a terme a l’organització cal anotar-les en aquest llibre registre, amb independència de si es tracta de documentació amb un termini de destrucció inferior a cinc anys o no, ja que si és superior als cinc anys, a més d’anotar-ho al llibre registre cal comunicar-ho prèviament a la CNAATD.
+
+La documentació s'elimina d'acord amb les Ordres de les Taules d'Avaluació i Accés Documental (TAAD). Aquestes taules són unes disposicions normatives que defineixen el període de conservació dels documents de les administracions públiques catalanes i el seu règim general d'accés. L'eliminació de documents consisteix en l'eliminació segura i definitiva de manera certificada dels documents que ja no tenen cap valor administratiu, fiscal, econòmic o històric, així com de les còpies i els esborranys sense valor.
+
+L’article 35 de la Llei 10/2001 respecte de la Publicitat activa i la transparència modificat per l'article 9 de la Llei 20/2015, de 29 de juliol, de modificació de la Llei 10/2001, de 13 de juliol, d'arxius i documents, mana fer públic el registre d’eliminació de documents.
+
+Principal normativa aplicable:
+
+- Decret 13/2008, de 22 de gener, sobre accés, avaluació i tria de documents
+
+- Llei 10/2001, de 13 de juliol, d'arxius i documents
+
+- Llei 20/2015, de 29 de juliol, de modificació de la Llei 10/2001, de 13 de juliol, d'arxius i documents
+
+- Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern
+
+L'Ajuntament de Massanes està treballant per oferir properament el Registre d'Eliminació Documental.

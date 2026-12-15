@@ -1,0 +1,25 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+municipi: "17200"
+titol: "Subvencions atorgades"
+url: "https://seu-e.cat/ca/web/tortella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2020-03-11"
+pagines: 1
+paraules: 438
+extraccio: "html"
+motor: "6"
+---
+| NIF del beneficiari | Beneficiari | Descripció | Data de concessió | Àmbit | Convocatòria | Base reguladora | Import concedit | Import pagat | Import retornat | Informe fiscalització | Enllaç | Documents | Més informació |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ESCOLA D'EDUCACIÓ INFANTIL I PRIMÀRIA JOAN ROURA PARELLA | Q6755260D | SUBVENCIÓ PISSARRES DIGITALS | 13-11-2019 | EDUCACIÓ |  |  | 4608.0 | 4608.0 |  |  |  |  |  |
+| Q6755260D | ESCOLA D'EDUCACIÓ INFANTIL I PRIMÀRIA JOAN ROURA PARELLA | SUBVENCIÓ | 29-10-2019 | EDUCACIÓ |  |  | 4971.0 | 4971.0 |  | [Informe fiscalització](https://seu-e.cat/documents/1753708/0/DECRET/a051765f-3ab3-4e90-a1cf-76dae15892a9) | [https://drive.google.com/file/d/1fUzO2D4TKyXZ30MxrI1qtmBCRX1HkEWi/view?usp=sharing](https://drive.google.com/file/d/1fUzO2D4TKyXZ30MxrI1qtmBCRX1HkEWi/view?usp=sharing) |  | hfhh |
+| G55304513 | ASSOCIACIÓ CENTRE D'ACTIVITATS DE LA VALL DEL LLIERCA-TRUC | SUBVENCIÓ PER LES ACTIVITATS CULTURALS I EDUCATIVES | 12-12-2018 | CULTURAL I EDUCACIÓ |  | PRESSUPOSTOS GENERALS | 1000.0 | 1000.0 |  |  | [https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing](https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing) | [DEC APROV.JUSTIFICACIO TRUC](https://seu-e.cat/documents/1753708/0/DEC+APROV.JUSTIFICACIO+TRUC/a0d904aa-e7c6-4194-b47e-83c13debe7da) |  |
+| G17132747 | CENTRE EXCURSIONISTA OLOT | SUBVENCIÓ PER LA CURSA DE MUNTANYA TREPITJA GARROTXA 2017 I 2018 | 19-12-2018 | CULTURAL |  | PRESSUPOSTOS GENERALS | 500.0 | 500.0 |  |  | [https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing](https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing) | [DEC APROVACIO JUSTIFICACIO TREPITJA](https://seu-e.cat/documents/1753708/0/DEC+APROVACIO+JUSTIFICACIO+TREPITJA/d2f48154-2ec5-42fe-b30c-a4d190a3dea1) |  |
+| Q6755260D | ESCOLA D'EDUCACIÓ INFANTIL I PRIMÀRIA JOAN ROURA I PARELLA | SUBVENCIÓ PER LES DESPESES DEL MATERIAL FUNGIBLE, LLIBRES RECICLATGE DELS ALUMNES DE 6È I LLIBRES DE SANT JORDI | 13-12-2018 | EDUCACIÓ |  | PRESSUPOSTOS GENERALS | 4500.0 | 4500.0 |  |  | [https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing](https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing) | [DEC APROVACIO JUSTIFICACIO ESCOLA](https://seu-e.cat/documents/1753708/0/DEC+APROVACIO+JUSTIFICACIO+ESCOLA/bfa8f5c7-b5fd-4684-8dc3-d2ec6664edc2) |  |
+| G17996042 | ASSOCIACIÓ MÚSICS ASOCIATS DEL LLIERCA (MALL) | 9ª ACORDIONADA EL 29 DE SETEMBRE DE 2018 | 13-09-2018 | CULTURAL |  | PRESSUPOSTOS GENERALS | 1000.0 | 250.0 |  |  | [https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing](https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing) | [DEC APROV.JUSTIFICACIO MALL](https://seu-e.cat/documents/1753708/0/DEC+APROV.JUSTIFICACIO+MALL/60501cdc-fe01-4be4-8fac-7f32e638afd4) |  |
+| S6700011G | ZER EL LLIERCA | SUBVENCIÓ PER LES DESPESES DE FUNCIONAMENT DEL CENTRE | 28-02-2018 | EDUCACIÓ |  | PRESSUPOSTOS GENERALS | 420.0 | 420.0 |  |  | [https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing](https://drive.google.com/file/d/1844XTmhldGFxb92HdtxPEgK1lnGxPhxM/view?usp=sharing) | [DEC APROVACIÓ JUSTIFICACIO](https://seu-e.cat/documents/1753708/0/DEC+APROVACI%C3%93+JUSTIFICACIO/992772e7-6713-4b43-bac6-ec03202429d4) |  |
+| Q6755260D | ESCOLA D'EDUCACIÓ INFANTIL I PRIMÀRIA JOAN ROURA I PARELLA | SUBVENCIÓ PER LES DESPESES DEL MATERIAL FUNGIBLE I QUOTA DELS LLIBRES DE RECICLATGE DELS ALUMNES DE 6È | 26-09-2017 | EDUCACIÓ |  | PRESSUPOSTOS GENERALS | 4287.0 | 4287.0 |  |  | [https://drive.google.com/file/d/1gOjGW4NpmGxFQn7ouTU3C0dFGmAa10wf/view?usp=sharing](https://drive.google.com/file/d/1gOjGW4NpmGxFQn7ouTU3C0dFGmAa10wf/view?usp=sharing) | [DEC APROVACIO JUSTIFICACIO](https://seu-e.cat/documents/1753708/8788677/DEC+APROVACIO+JUSTIFICACIO/1735d541-96fa-405f-bf9c-f3fffe883c3a) |  |
+| G17996042 | ASSOCIACIÓ MÚSICS ASSOCIATS DEL LLIERCA (MALL) | 8A ACORDIONADA DEL 30 SETEMBRE DE 2017 | 11-08-2017 | CULTURAL |  | PRESSUPOSTOS GENERALS | 1000.0 | 1000.0 |  |  | [https://drive.google.com/file/d/1gOjGW4NpmGxFQn7ouTU3C0dFGmAa10wf/view?usp=sharing](https://drive.google.com/file/d/1gOjGW4NpmGxFQn7ouTU3C0dFGmAa10wf/view?usp=sharing) | [DEC APROVACIÓ JUSTIFICACIÓ](https://seu-e.cat/documents/1753708/0/DEC+APROVACI%C3%93+JUSTIFICACI%C3%93/d0af66da-0859-4c99-a298-ae3dc435c268) |  |

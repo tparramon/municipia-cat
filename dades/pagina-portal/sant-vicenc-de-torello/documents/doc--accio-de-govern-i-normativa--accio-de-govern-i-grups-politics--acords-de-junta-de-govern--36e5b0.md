@@ -1,0 +1,1873 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e5b0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08265"
+titol: "Acta Junta de Govern Local 23 d'octubre de 2026"
+url: "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+23+d%27octubre+de+2026/40c66592-d048-4e44-b4d3-654c63807f70"
+data: "2026"
+pdf: "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+23+d%27octubre+de+2026/40c66592-d048-4e44-b4d3-654c63807f70"
+pagines: 29
+paraules: 11024
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+# **ACTA** 
+
+
+<!-- Start of picture text -->
+Expedient núm. Òrgan col·legiat<br>JGL/2026/36  La Junta de Govern Local<br>DADES DE CELEBRACIÓ DE LA SESSIÓ<br><!-- End of picture text -->
+
+## **Tipus de convocatòria:** 
+
+Ordinària 
+
+**Data i hora:** 
+
+23 d’octubre de 2026 
+
+## **Durada:** 
+
+Des de les 8:00 fins a les 8:56 
+
+## **Lloc:** 
+
+Plaça Ajuntament, 6 
+
+## **Presidida per:** 
+
+Enric Mayo Rodriguez 
+
+## **Secretària:** 
+
+Rosa Carné Puig 
+
+|**Nom i Cognoms**|**Tipus de membre**|**Assisteix**|**Observacions**|
+|---|---|---|---|
+|Albert Bover Solanas|Membre amb dret a vot|SÍ||
+|Enric Mayo Rodriguez|Membre amb dret a vot|SÍ||
+|Josefa Perez Tripiana|Membre amb dret a vot|SÍ||
+|Maria Soler Tor|Membre amb dret a vot|SÍ||
+
+
+Una vegada verificada per la secretària la constitució vàlida de l’òrgan, l’alcalde president obre la sessió, procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## **A) PART RESOLUTIVA** 
+
+|**1. Aprovació de l'acta de la sessió anterior**|
+|---|
+|L’acta de la sessió del dia 16 d’octubre de 2026 queda aprovada per unanimitat.|
+
+
+|**2. Aprovació**|**relació de factures**||
+|---|---|---|
+|**Favorable**|**Tipus de votació:**Ordinària|**Tipus de majoria:**Unanimitat|
+
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 1353/2026 
+
+**Assumpte:** Aprovació relació de factures 
+
+## **<u>Aprovació relació de factures</u>** 
+
+La Junta de Govern Local, com a òrgan competent de contractació, envers les factures que consten en la relació de factures O/2026/50 de data 22 d’octubre de 2026 i que s'adjunta a aquesta proposta d'acord, INFORMA el següent: 
+
+- La relació de factures que han estat objecte de contracte menor són necessàries pel funcionament correcte dels serveis públics municipals. 
+
+- Que amb aquestes contractacions no s'està alterant l'objecte del contracte per evitar les regles de la contractació. 
+
+- Que s'ha comprovat que el contractista no ha subscrit més contractes menors que individualment o conjuntament superin la xifra establerta a l'apartat primer de l'article 118 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Que s'han recepcionat de conformitat els subministraments, serveis o obres als quals fa referència aquestes factures. 
+
+Atès l'informe anterior que forma part de la proposta d'acords d'aprovació de factures. 
+
+Vista i analitzada per la corresponent regidoria la relació de factures O/2026/50 de data 22 d’octubre de 2026, la qual ascendeix a un import de 82.680,53 euros (import líquid: 82.226,26 euros) i que es corresponen a despeses realitzades a l'exercici 2026. 
+
+Atès que l'òrgan competent és la Junta de Govern Local, en virtut de la delegació efectuada per l'Alcalde mitjançant resolució núm. 2023-0387 de 29 de juny de 2023. 
+
+Per tot això es proposa a la Junta de Govern Local l'aprovació dels següents acords: 
+
+**PRIMER.** Aprovar el pagament de les relacions O/2026/50 de data 22 d’octubre de 2026,
+
+<!-- pàgina 3 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+d'import 82.680,53 euros (import líquid: 82.226,26 euros). 
+
+**SEGON.** Donar coneixement d'aquests acords a la tresoreria municipal per tal de fer efectiu el seu pagament.” 
+
+S’aprova per unanimitat i a continuació es relacionen les factures.
+
+<!-- pàgina 4 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+22/10/2026
+ci
+i Full: 1 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026
+APLICACIÓ -
+Núm. operac. Núm. op. prèvia Cognoms 1 nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. Prog. —Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports Import liquid
+Data comptabl Cor de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+2202B0007T71 — BOADA CASTELLS —O EES TMansterenca —(EEESMEON (2026 810 330 226090€ 3578) 3575
+ADO LAIA Bancara
+23/10/2025 GEL ARNICA 1D0ML / GASSES GRAN 18/09/2026 PAGO OO I
+CRUZ 100 UNITATS / FURASEPTIC DIRECTO
+TOMGIML SOLUCION CUTANEA 3034 /
+FESTA MAJOR SANT VICENC
+220260007772 SERVEIS A m6 Transferencia BEVAESAMIXXX (2026 100 912 226010C 767,38 767,38
+ADO FUNERARIS XICOY Bancada
+SL.
+23/10/2025 COMMENTIPRESTACIONS PROPIES: / 22/09/2026 PAGO ES 18.018250354
+SERVEI FUNEBRE N 6 / CERTIFICAT DIRECTO 19200126557
+MÈDIC l IMPRESOS VARIS / TRASLLAT
+DIFUNTA:
+220280007773 859972510 SUBMINISTRES 30720 Transterenca — BSVAESMXXX (2026 300 820 213000€ 4755 4755
+ADO INDUSTRIALS Bancaria
+LLORIANA SL
+2310/2025 BOQUILLA GADUABLE HUNTER 30/06/2026 PAGO ES 18.018250964
+0-36070FINS A 5.2 MT / DIFUSOR DIRECTO 10200120667
+HUNTER / NELSON 7.5 I
+2202800077/4 HERMEX IBERICA SL. — 06 117812 Transferencia BEVAESMMXXX (2026 500 323 625000C 5.982.62 599262
+o 220260006011 Bancada
+2310/2026 Sillo multiposicó contraxapat bedol / 24/09/2026 PAGO ES 16.01830384.
+Cadira faig europa t blanca / Taula DIRECTO ma0120657
+mediterrani abatible tt 140 x EXP.
+1090/2026
+220260007775 GOMEZ PINEDA ms 'Transferenca — ESVAESMMXX: (2026 510 330 226090C— 6132/ 6132
+ADO GLORIA PATRICIA Bancaria
+(CAL RECADER)
+23/10/2026 Aigua Ribes 1.5 Lis l Avelanas torrades / 05/09/2026 PAGO OO)
+Xocolata Valor Negro B096 / Mermelada DIRECTO
+de Maduixa / gols Miljans / FESTA
+MAJOR
+220260007716 A647 18877 SALTORI VIC SA jorseso Transterenca BBVAESMUXXX (2026 100 920 629000C 153065 152065
+o 220260007727 Bancaria
+23/10/2026 D'06800205JXOSNER CALDERA TITAN 26/09/2026 PAGO ES 18018250354
+HR 30/36 NAT / 0108890005/XIT DIRECTO msomzsss7
+EVACUACION TITAN HR 60/1009
+COAXIAL PPS
+220280007777 58492117 VICREU SA 01 9894 Transterenca BBVAESMAXIX (2026 300 920 626000C 1.077,52 107752
+Le) 220260007252 Bancena
+23/10/2026 ST-BGA250 - BUFADOR STIHL BGA250 28/09/2026 PAGO ES 18.018280354
+(ST-ALS01 - AL 501 CARREGADOR DIRECTO 10200126587
+RAPID STIHL / ST-AP3005 - BATERIA
+- 26
+220280007778 ALEMANY YLLA A tras Tiansterenca—BBVAESMBIXXX (2026 630 920 220020€ 2296 2296
+AD. MIQUEL Bancada
+23/10/2026 TRESPÀS DE DADES / CABLE ANTENA 29/09/2026 PAGO
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 5 -->
+
+Núm. operac.
+Fase
+
+Data comptabl
+220260007779
+ADO
+2310/0256
+220260007780
+o
+
+23/10/2026.
+220260007781
+
+0
+2310/2026
+
+220260007782
+
+2310/2026
+
+220260007783
+
+o
+2310/2026
+
+220260007 784
+
+o
+2310/2026
+
+220280007 785 —
+
+o
+
+23/10/2026
+220260007 786.
+Le)
+
+2310/2026
+
+220260007787
+
+L 9)
+23/10/2026
+
+Ajuntament de Sant Vicenç de Torelló
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIO FACTURES - JGL 23/10/2026
+
+Ajuntament de
+Sant Vicenç de Torelló
+Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador
+Núm. Op. Ant.
+Concepte de l'operació Data doc. Tipus de pag. Núm. compte
+339502954 BASCO VERGES es Transterenca —(BBVAESMUXX
+MARTA Bancara
+DIGITALITZACIONS / COPIES 15X20 / 30/09/2026 PAGO ES 18 018080354
+ALBUM COLORADO / POSAR DATES l DIRECTO cai
+863736989 EX PREVENCIÓ SL
+220260003408 Bancada
+Reconeixements mèdics 30/08/2026 PAGO ES 16.018280954
+DIRECTO 10200126657
+F20025318 ORONA SCOOP le 1 i
+220260003235 Bancaria
+SERVICIOS DE MAN ) PAGO ES 18018280954
+Contrato/PR: B85588CL AV SANT DIRECTO 10200126867
+VICENÇ DE TORELLO-VILA-SECA
+3168154 TORELLÓ ASC
+F20025318 ORONA SCOOP 04 280437183 'Tansferencs — jBBVAESMONO:
+220260003235 Bancara
+SERVICIOS DE MANTENIMIENTO 30/09/2026 PAGO ES 18018280364
+ContratoPR: 760848CL VILASECA T DIRECTO 10200126657
+ASC LA TORRE Contreta PR: ORONA
+SB Periodo
+F20025318 ORONA SCOOP 2804
+220260003235 Bancara
+SERVICIOS DE MANTENIMIENTO 30/09/2026 PAGO ES 15 018250354
+ContratoiPR: 760847PZ AJUNTAMENT 6 DIRECTO mama,
+ASCENSOR AJUNTAMENT
+Contrato'PR: ORONA SB
+20025316 ORONA SCOOP 04 2004571998— Transterenca ——BBVAESMPDOX
+220260003235 Bancaria
+SERVICIOS DE MANTENIMIENTO 3009/2026 PAGO ES 18015280354
+Contrato/PR: 760848CL CAL FERRER 14 DIRECTO 10200125657
+ASCENSOR CENTRE DE DIA
+855180071 IO MVASTE SL 28 1708 Transterenca —BBVAESMMIXXA
+220260000019 Bancana
+QUOTA MENSUAL MANTENIMENT 30/08/2026 PAGO ES 18018280954
+HARDINARE ( Desplaçament firs a la DIRECTO 10300128557
+base per al control dels diferents equips
+inst
+B63701775 BRAUT EIX
+220260004587 AMBIENTAL SL Bencoia
+Programa Legionel ta per Quota 30/09/2026 PAGO ES 18018280954
+Trimestral - 1 TRIMESTRE ( notas: 37 DIRECTO lesigsi
+2026. )
+ADB747388 SEMICONDUCTORES
+220260007141 Y SISTEMAS SA sal Bancada
+licència ALToCAD LT Singe-user 3-Year 30/08/2026 PAGO ES:18.018280954
+Subscription Reneual- anualitat 2026 DIRECTO l'omorzessr
+
+APLICACIÓ -
+Any Org. — Prog. Econ.
+Àrea Nat. Concepte Imports
+Projecte
+2025 500 323 2120001 38.16
+xos 120 820 160000€ 42400.
+2026 400 231 212000C 28040
+225 510 820 212090C 2t80
+2026 300 820:212000€ 21780)
+2026 400 231 212000€ 21780
+2026 410 1621 227000€ 14308)
+2026 640 311 227000€ 244118)
+2026 630 820 220020€ s61 04
+
+IVA deduible
+
+Número relació: 0/2026/50
+
+N. expedient:
+
+Conceptes descompte
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+22/10/2026
+Full: 2 de 13
+
+3916
+
+424 00
+
+290.0
+
+21780
+
+217.80
+
+217,80
+
+14398
+
+244118
+
+<!-- pàgina 6 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+8 22/10/2026
+vid Número relació: 0/2026/50 Full: 3 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedumble Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte Projecte
+220260007 788 AB0907397 VODAFONE se0tzeder Transterenca — (BBVAESMeXXX (2025 120 920 2220001 39294 38294
+ADO Bancada
+23/10/2025 Telefonia, Cast 2025 ZVU9/2026 PAGO ES 18 018080354
+DIRECTO jocadeeió
+220280007789 P58000151 CONSELL hm Tiansterenca —/BBVAESMMIOO (2026 410 1621 227000C 1618485) 16.18489
+ADO COMARCAL OSONA Bancada
+23/10/2026 09001 - Recollida de fracció orgànica / 30/08/2026 PAGO ES 18.018280954
+D0002 - Recallida ce multiproducte / DIRECTO 10200126657
+00003 - Recellida de vidre / l l l
+220250007 790 (Psaogo151 CONSELL " lTransferenca — BBVAESATAIX (2026 410 1621 227000C— 1255) T 13298
+ADO COMARCAL OSONA Bancaria
+23102026 D0026 - Moviment cel contenidor 8e Vidre 30/09/2026 FAGO ES 18018250354
+CiGirona (Borgonya) 525054 DIRECTO 120125557
+220260007791 P58000151 CONSELL ss Transferencia BBVAESNMEOL (2026 410 1621 227000C 490,78) 490,78
+ADO COMARCAL OSONA Bancaria
+23/10/2026 00026 - Gestió deixateria ce Toresó (cost 30/09/2026 PAGO ES 16.018280354
+addicioral) - any 2024. DIRECTO hàmaiianó
+220260007T92 P58000151 CONSELL 94 Transferenca BBVAESMXXX (2026 410 1621 227000C 3616€ 361,66
+ADO COMARCAL OSONA Bancaria
+23/10/2026 00028 - Recellida de repàs de fracció 30/09/2026 PAGO ES. 18 018250354
+resla de les drees segons pressupost DIRECTO 10200126557
+S24094
+220260007793 A81089197 XONICA MINOLTA 2026 100 820 206000C 18737 187,37
+ADO BUSINESS Bancara
+SOLUTIONS SPAIN
+sa
+2310/2025 1842465973 BIZHUB C851I Alquiler N'de 30/08/2026 PAGO ES 16.018280964
+serie: ADXEG2A0000304JUNTAMENT DIRECTO 10200126867
+DE SANT VICENÇ TORELL PZ
+AJUNTAMENT l I
+220260007794 M81089197 XONICA MINOLTA 2026 300 8920 212000C 5383 5383
+ADO BUSINESS Bancada
+SOLUTIONS SPAIN
+SA
+23/10/2026 9960DXTOBVi Copy 8 Print Total tor 30/09/2026 PAGO ES 16.018280384
+BSVV Lectura anter. 58434 Lectura act. DIRECTO mames:
+60174 N' de sene: ADXEUZAD00030AJ
+220280007795 OO CODINACH (aeoost2 Transterenca —BSVAESMmIXXA (2026 300 171 2279900 18701 1870
+ADO CASARAMONA Bancara
+MONTSERRAT
+2310/2026 TAXUS FAST. ROBUSTA C.7L 30/09/2026 PAGO mn
+DIRECTO I 1
+220260007796. 861218236 DISFARVIC MAEMA A 804 Transferencia BEVAESMPAXXX (2026 120 920 221050€ 11150 11,50
+ADO Bancara
+23/10/2026 AIGUA MINERAL MONTSENY 18,9 L 0110/2026 PAGO ES 18.018280954
+(AJUNTAMENT) / AIGUA MINERAL DIRECTO t0200126557
+MONTSENY 189L.  (BRIGADA
+MUNICIPAL)
+
+<!-- pàgina 7 -->
+
+sie
+
+Ajuntament de
+Sant Vicenç de Torelló
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social
+Fase Núm. Op. Ant.
+Data comptabl Concepte de l'operació
+220260007787 B10687661 ECITYCLIC
+ADO ESPUBLICO SL
+2310/2025 Servicios Tecnologia Gestiona:
+z
+220260007798 861299952 SUBMINISTRAMENTS
+ADO DE FERRETERIA TIO
+st.
+23/10/2026 PANY SOBREPOSAR JIS 11-14-D
+220260007789 861299952 SUBMINISTRAMENTS
+ADO DE FERRETERIA TIO
+SL
+2310/2025 CONJUNT CARGOLS SANITARIS TF 8
+FISCHER
+220260007800 861299952 SUBMINISTRAMENTS
+ADO DE FERRETERIA TIO
+mM
+23102026 COPIA CLAU SEGURETAT PUNTS /
+COPIA CLAU SERRETA LLARGA /
+ULLERES PROTECCIÓ MOD. OMEGA
+594
+220260007€01 861296952 SUBMINISTRAMENTS :
+ADO DE FERRETERIA TIO
+SN
+2310/2026 PICAPORT UNIFICAT TESA 134/U5R-Al
+( QUADRADILLO DE 6x150mm. /
+QUADRADILLO DE 8xt50mm.
+220260007E02 861295952 SUBMINISTRAMENTS
+ADO DE FERRETERIA TIO
+SL
+23/10/2026 COPIA CLAU SERRETA SIMPLE /
+COPIA CLAU SEGURETAT PUNTS /
+CLAUER PORTAETIQUETES COLORS
+220260007803 861298952 SUBMINISTRAMENTS 4
+ADO DE FERRETERIA TIO
+ES
+2310/2026 PENJADOR ADHESIU 2018 BLANC /
+PILA DURACELL BOOST R-03 déu. / 5
+PATINS BSD MOUSE 1002140 GR60 / 5
+PATINS PR
+220260007604 (861296952 SUBMINISTRAMENTS
+ADO DE FERRETERIA TIO
+SL
+2310/2026 COPIA CLAU SERRETA SIMPLE
+220260007805 858268240 FERRER OJEDA
+ADO CORREDURIA DE
+SEGUROS SL
+
+Ajuntament de Sant Vicenç de Torelló
+
+Núm. doc.
+
+22/10/2026
+Número relació: 0/2026/50 Full: 4 de 13
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+
+Any Org. — Prog. Econ.
+Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import liquid
+Projecte
+2026 630 820 2270501 156568 15655E
+226 140 342 212000C- 85,11 65,11
+2026 140 342 212000€ ex 6.32
+226 300 920 213000C 4340 4340
+2025 400 231 2120001 1500 1 1 1500
+2026 140 342 2120001 4558 4558
+225 500 323 2120001 20701 40,70
+2026 400 231 2120004 551 551
+226 120 920 224000€ S8585. 88595
+
+Forma de pag. —C/B pagador
+Data doc. Tipus de pag. Núm. compte
+Xos 20003227 Transferencia BBVAESMIXO
+Banceria
+30/08/2026 PAGO ES 18 018280354
+DIRECTO 10200128557
+man Transterenca —BBVAESMTIXXX
+Bancada
+30/09/2026 PAGO ES 16018250354
+DIRECTO 10200125557
+2r3410 Transferencia BEVAESAPEXXX
+Bancaria
+30/09/2026 PAGO ES 18018250354
+DIRECTO 10200126557
+23408 Transferenca BBVAESMEXXX
+Bancarda
+30/09/2026 PAGO ES 16018280964
+DIRECTO 102026557
+273407 Transferenca ——BSVAESNIXIX
+Banceda
+30/09/2026 PAGO ES 18018250954
+DIRECTO 10200126657
+273406 Transferenca BBVAESMIX
+Bancada
+30/08/2006 PAGO ES 10.018280354
+DIRECTO 10200126557
+zrM06 Transferenca OO BBVAESMUXXX
+Bancada
+30/09/2026 PAGO ES 16018250364
+DIRECTO 10200126557
+273408 Transferenca BB VAESAOCX
+Bancaria
+30/09/2026 PAGO ES 18 018280954
+DIRECTO 10200126557
+Bancaria
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 8 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+ui — 22/10/2026
+Número relació: 0/2026/50 Full: 5 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedumble Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+23/10/2026 ARAG SE. Sucursal en 01/10/2026 PAGO ES 18018280984
+
+Espana:551981743 DEFENSA JUR. DIRECTO 1020912646)
+
+DEFENSA JURÍDICA i RECLAMACIO DE
+
+DANYS I
+220260007206 81948077 ENDESA ENERGIA — 00 Transterenca —OBBVAESMBDOCI (2026 400 312 221000€ 21362) 21363
+ADO SA Sac dis 188 Bancaria
+2310/2026 Pot. P1 ( ARQUEBISBE DE 03/09/2006 PAGO ES 18018250354
+
+VILAMITJANA 15.08571.SANT VICENÇ DIRECTO mis
+
+DE TORELLO: 31/07/2026 al 31/08/2026
+220260007E07 A81948077 ENDESA ENERGIA — 000 Transterenca — BBVAESMDONX (2026 510 330 2120001 67,38 6736
+ADO SA PESCONESTSESt— Bancaria
+23/10/2026 Pot. P1 ( BORGONYA EDI CASINO 10 08/09/2026 PAGO ES 16018280954
+
+-:08571.BORGONYA: 31/07/2026 al DIRECTO 10200129557
+
+34/08/2026
+220260007808 AS8DBB380 COMERCIAL F6165 Transferenca ——BBVAESMHXXX (2025 300 8920 213000C 162 1620
+ADO REVMAVIC SA Bancara
+2310/2025 ALBARA 13301 DATA 22/09/2026 30/08/2026 PAGO ES: 16018050354
+
+RETIRAT PER SERGI PORTELL DIRECTO 10200128957
+eren IBOBINA C3 T30 I CONECTORES —)— er — el uu ul ns
+220260007209 M81948077 ENDESA ENERGIA — 2000 2026 140 342 221000: 1962.16. 1862.16
+ADO SA : Bancara
+23/10/2026 Pot. P1 ( LG ZONA ESPORTIVA 08/09/2026 PAGO ES 18018250354
+
+S/N:08571:SANT VICENÇ DE TORELLO: DIRECTO t0200126557
+
+34/07/2026 al 31/08/2026 I
+220260007810 POU VILALTA JOSEP.— 41 Transterenca —— BSVAESMMDO (2026 11D 8920 227060: 181500 32026 2000" 22500 1.580,00
+ADO Bancara
+
+Base importa 150000
+44 Descerate: 1500
+
+23/10/2026 Informe jurídic sobre l'expedient de 02/10/2026 PAGO OO I
+
+licència 5865/2026 per a la construcció de DIRECTO
+
+res edifici
+220260007811 M81948077 ENDESA ENERGIA — 0000 2026 300 170 Z21000C 25135 257,35
+ADO SA Hi Bancada
+23/10/2025 Pot. P1 ( CANIGO VEHÍCULO 08/09/2026 PAGO ES.18018280954
+
+001:08571:5ANT VICENÇ DE TORELLO: DIRECTO 10200120657
+
+31/07/2026 al 31/08/2026 i l l l
+220260007812 M81948077 ENDESA ENERGIA — 000 Transferenca —BSVAESAMDOOL (2026 SD 330 Z21000C 155,78. 155,78
+ADO SA ona Bancara
+23/10/2026 Pot. P1 ( BORGONYA EDI 08/09/2026 PAGO ES '6.018280354
+
+TEATRE CASIN08571:BORGONYA: DIRECTO 10200126887
+
+3107/2026 al 31/08/2026 i
+220260007813 481948077 ENDESA ENERGIA — 020 Transterenca —BBVAESMUXAX (2026 140 342 2210001 31720 37.0
+ADO SA am ó Bancada
+23/10/2026 Pot. P1 ( LG ZONA ESPORTIVA CAMP 08/09/2026 PAGO ES 18018250354
+
+FUTBOL LOC .08571-SANT VICENÇ DE DIRECTO M3o0126887
+
+TORELLO: 31/07/2026 al 31/08/2026
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 9 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+22/10/2026
+si Número relació: 0/2026/50 Full: 6 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedutbie Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220250007814 PICON GONZALEZ 8 Transterenca —(BSVMESMEXXX (2026 510 330 Z26080C 84,701 32026 2000" 070 84.00
+ADO JUAN JOSE Bancada
+Base impenixe: 70.00
+Ni Descomets: 100
+23/10/2026 Repartment del tutetó " Fem lloc" 30082006 — PAGO P)
+DIRECTO
+'220260007815 AB3052407 SOCIEDAD ESTATAL —(4001808254 Transferenca 226 120 920 222010€ 1950, 1950
+ADO CORREOS Y Bancaria
+ELEGRAFOS SA
+23/10/2026 CartafNj 0 - 50 gr DI(GRANS CIUTATS) 30/09/2026 FAGO ES 18018250354
+G-2 ( 01 EXENTO J l Carta(N) 0 - 50 gr DIRECTO t0300138557
+LOCAL G-2 ( 01 EXENTO ) l Cart
+220260007816 A83052407 SOCIEDAD ESTATAL — 304813514 Transterenca — BBVAESMMOX (2026 120 820 222010€ 21808) 21808
+ADO CORREOS Y Bancada
+TELEGRAFOS SA
+23/10/2026 Carta Certficada ES-PEE 0 - 20gr N 30/09/2026 FAGO ES 18018280964
+D'GRANS CIUTATS) G-0 (01 EXENTO DIRECTO 10200126887
+)/ Carta Certticada ES-PEE 0 -
+220280007817 865887903 PROCAM SL as (Transterenca — (BBVAESMIXOL (2026 400 231 212000C 7260 7260
+o 220260000035 Bancaria
+2310/2028 QUOTA OCTUBRE ALARMA 08/10/2026 PAGO ES 18.018280364
+D'INTRUSIÓ GESTIÓ DEL PAGAMENT DIRECTO 10200128557
+DE LA QUOTA A LA CENTRAL
+RECEPTORA D'ALARMES RESIDENCI I
+220260007818 65931610 LOOPS CLOUD 2026 630 8920 227080€ 1467.70Í 148770
+o 220260000020 COMPUTING SL Bancaria
+23/10/2026 8 - Servels d'intormètica Í serveis 21/09/2026 FAGO ES 16 018250354
+connexos Ajuntament de Sant Vicenç de DIRECTO ai
+Torelló expedient 1455/2023 1 Me
+220260007819 867348797 QUIMICEL HIGIENE C06: 2843 Transferenca BBVAESMUXOX (2026 500 323 212000C 961 11961
+ADO s Bancaria
+2310/2026 Ab: 28/5334 - Data: 09/09/2026 / 0140/2026 PAGO ES 18018280354
+Entrega ESCOLA LLORIANA / DIRECTO 10200126557
+EIXUGAMANS ECO 2F GC /6u, /
+HIGIENIC IND
+220280007820 A6923235/ ADAMO TELECOM 0611170913 Transterenca BBVAESMUXXX (2026 120 920 222000€ 59,29 59,29
+ADO IBERIA SAU Bancara
+23/10/2028 INTERNET MOVIL 833495934 D1/10/2006 PAGO ES 16 018250354
+(01/09/2026 - 30/09/2026) ( DIRECCIÓN DIRECTO tanisoaió
+DE SERVICIO: PZ DE L'AJUNTAMENT 6
+BA 08571
+220250007621 SUMAR Ve Transterenca BBVAESMMIXX (2025 400 231 227990C 19.13137/ 19413137
+ADO ACCIÓ SOCIAL FBVIRDOOSM — Bancada
+2310/2026 CENTRE DE SERVEIS RURALS DE ST. 30/09/2026 PAGO ES 16 018280354
+VICENÇ DE TORELLÓ / PERIODE: DIRECTO 1emorz6ss7
+SETEMBRE 2026 / USUARIS QUE HAN
+FET ÚS DEL SE l I -. 4
+220260007822 808874281 CARTONANGES N384 Transferenca — BBVAESMEAOX (2028 400 231 212000€ 63,33 6333
+00. FONT SL Bancara
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 10 -->
+
+i
+
+Núm. operac.
+Fase
+
+Data comptabl
+2310/2026
+
+220260007823
+ADO
+
+23/10/2026
+
+220260007824
+ADO
+23/10/2025
+
+220260007825
+ADO
+
+2310/2026
+
+220280007826.
+
+o
+2310/2026
+
+220260007827
+o
+23/10/2026
+
+220260007826
+o
+23/10/2026
+
+220260007829
+L9J
+23/10/2026
+
+220260007830
+ADO
+
+Ajuntament de
+
+Sant Vicenç de Torelló
+
+Núm. op. prèvia
+Núm. Op. Ant.
+
+220260007253
+
+220260003236
+
+220260003236
+
+220260003236
+
+(862145503
+
+Cognoms i nom o raó social
+
+Concepte de l'operació
+CAIXA STO N'6 DO 61x42X50
+
+ARCOS ARGEMI
+JAVIER
+
+Acluació del Pelil Circ de Messieu
+Moustache el dia 3 d'octubre a la tarda al
+muricipi de Sant Vicenç de T / FEM
+LLOC
+GINESTA MARCE
+MONTSERRAT
+Orquidea / Salvia / Lartana / Tulbaglia
+viotacsa / Penristeum advera /
+Agapantus / Engeron
+J67587295 FORN DE PA I
+PASTISSERIA GLINA
+SCP
+Festa primavera. Centre de dia
+29/08/2026 / Cromsant pebt / Bocata vena
+petit
+ELECTRICITAT
+BOQUET SL
+PRESSUPOST que correspon al
+gesmuntage / muntatge de varies
+lluminaries al Municipi de Sent Vicenç de
+Tore
+
+F20025318 ORONA SCOOP
+
+TRABAJOS DE RENOVACIÓN Y
+REPARACIÓN 10054 a la Finalización de
+los trabajas segon ofertaleontrata
+Contratot
+
+F20025316 ORONA SCOOP
+
+SERVICIOS DE REPARACIÓN
+Contrato/PR: 39030002911CL VILASECA
+7 ASC LA TORRE Contrato/PR.
+LUMINLUX T8 1844
+
+F20025318 ORONA SCOOP
+
+SERVICIOS DE REPARACIÓN
+
+Contrato/PR: 36030002915CL CAL
+
+FERRER 14 ASCENSOR CENTRE DE
+
+DIA Contato/PR: LUM
+
+MB1948077 ENDESA ENERGIA
+sA
+
+Ajuntament de Sant Vicenç de Torelló
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIO FACTURES - JGL 23/10/2026
+
+Núm. doc. Forma de pag. CIB pagador
+Data doc. Tipus de pag. Núm. compte
+30/09/2026 PAGO ES 16 01830364
+DIRECTO sl
+em Transferenca ——ESVAESMEDOL
+Bancada
+DIRECTO
+3 Transterenca —BBVAESMMIXXX
+Bancada
+08/10/2026 PAGO
+es ML
+xes Transferencia BEVAESNXXX
+Bancada
+31/07/2006. PAGO ES 15.018250354
+DIRECTO 10200126667
+Crucaeracooeó— Transierenca — EBVAESMPIX
+hi Bancaria
+07/10/2026 PAGO ES.18.018280354
+DIRECTO 10200126557
+Bancara
+04/07/2006 PAGO ES 16018280354
+DIRECTO 10200126557
+2806 280801106 Transferencia BBVAESAOA
+Bancara
+08/10/2026 PAGO ES. 16 018280354
+DIRECTO 10200128557
+306 2608011108.— Transferenca BB VAESAXAX
+Bancara
+08/10/2026 PAGO ES 16018280354
+DIRECTO 10200126557
+el Tiansterenca —BUVAESAPIOO
+PCONM272— ençara
+
+APLICACIÓ -
+Any Org. —Prog. Econ.
+Àrea Nat. Concepte
+Projecte
+26 510 330 226090€ 108900
+226 300 111 2P890€ 12958
+026 400 231 212000C 55,51
+026 300 920 218000€- 272855
+226 400 231 212000€ 678,12
+X26 510 820 212000€ M662
+2026 400 281 212000€ 128,38
+2026 140 342 2210001 48587
+
+Número relació: 0/2026/50
+
+N. expedient:
+
+Conceptes descompte
+
+3 2026 2000"
+
+Base impentie
+8 Descemete.
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+135,00
+
+90000
+1500
+
+22/10/2026
+Full: 7 de 13
+
+129,58
+
+5351
+
+272855
+
+678,12
+
+46,62
+
+128,38
+
+<!-- pàgina 11 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+A 22/10/2026
+si Número relació: 0/2026/50 Full: 8 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+2310/2026 Pot, P1 ( LG ZONA ESPORTIVA CAMP 06/10/2026 PAGO ES 18018280964 I
+FUTBOL LOC :08571:SANT VICENÇ DE DIRECTO 10200126887
+TORELLO: del 31/08/2026 al 30/08/2026
+220260007831 M81948077 OO ENDESA ENERGIA — 0000 'Transterenca —EBUBESAIXAX (2026 510 330 221000C 186,73) 166,73
+ADO SA pascONSI mera Bancaria
+23/10/2026 Pot, P1 ( BORGONYA EDI 08/10/2026 PAGO ES 15 018250354
+TEATRE 9RGONYA: DIRECTO mass
+CELONA,ES ) / Pot. P2 ( BORGONY
+EDI TEATRE CASINOB
+220260007832 A81948077 ENDESA ENERGIA — 0000 Transferenca — BEVAESMUXXX (2026 300 170 221000€ 24338 243,38
+ADO SA PCONMENETS — Bencarta
+23/10/2026 Pot. P1 ( CANIGO VEHÍCULO 06/10/2026 PAGO ES 18018280954
+D01:08571:SANT VICENÇ DE TORELLO: DIRECTO 10200129557
+del 31/08/2026 al 30/08/2026 I
+220260007833 AB1948077 ENDESA ENERGIA — 020 Trensterenca — BBVAESMMXXX (2025 140 342 221000: 73545 73515
+ADO SA poma Bancara
+23/10/2026 Pot. P1 ( LG ZONA ESPORTIVA 06/10/2026 PAGO ES 10018280354
+S/N:08571:8ANT VICENÇ DE TORELLO: DIRECTO 10200126657
+del 31/08/2026 al 30/08/2026
+220260007634 199305484 SOLUCIONES Em 285 Trensferença — BEVAESMUXCI (2025 400 231 212000C 33933 39/33
+ADO TECNICAS Bancaria
+FERNANDEZ
+CUCALON SL
+23/10/2028 Ud. llave maestra / Portes 08/10/2026 PAGO ES 15 018250954
+DIRECTO 10200126657 I
+220260007835 J67587295 FORN DE PAI atxes Transterenca —BBVAESMMDOX (2026 400 231 212000€ 1066. 1066
+ADO PASTISSERIA GLINA Bancaria I
+SCP
+2310/2026 Centre de dia. Taller Memona. Pepi 31/07/2026 PAGO ES 16 010280954
+19/06/2026 COCA TOVA l COCAT DIRECTO mmorassor
+XOCO
+220280007836 65265415 ALPMANET MAS SSOS Transferenca.—— 2026 150 130 227010€ 34877 M87T
+L) 220260000017 SECUEDY, Bancara
+SYSTEMS SL
+23/10/2026 Expedient rúm.: 1503/2024 SERVEI DE 08/10/2006
+MANTENIMENT l COMUNICACIONS
+Caorresponert al mes d'oclutxe 2028
+Quota 1 I
+220260007837— 167587295 OFORNDEPAI lemes Transferenca —BBUAESMMMOX (2026 510338 226091€— 340 nm i 2318
+ADO PASTISSERIA GLINA Bancaria
+scP
+23/10/2026 Flama Canigo / COCA 3U/07/2026 PAGO ES 18 018280954
+SUCRE DIRECTO 10300129867 al
+220260007838 J67587295 FORN DE PA I 43206 Transterencia BBVAESMMXXX 2026 500 323 2120001 572 5,72
+aD0 PASTISSERIA GLINA Bancarda
+scP
+23/10/2026 Llar d'infants, M.Angels, 31/07/2026 PAGO ES 10.018280964
+Excursió a la Granja, Coca S/Suere DIRECTO 10200126867
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 12 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+, 22/10/2026
+vid Número relació: 0/2026/50 Full: 9 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA deduible Conceptes descompte import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+2202600078389 J67587295 FORN DE PAI as Des Transferencia BBVAESMiXXX (2025 400 231 212000C 32 30.32
+ADO PASTISSERIA GLINA Bancaria
+SCP
+23/10/2026 28/07/2026 Centre de dia, Pepi Coca tova —— 31/07/2026 PAGO ES 16018280964
+DIRECTO 10200126557
+220260007640 862298179 RIPOLL I FILLS SL Maeciers Transferenca BEVAESMAXXX (2025 200 1532 2100001 298,70 298,70
+ADO Bancaria
+23/10/2025 SUPORT METÀL LIC PER TRAVESSER 08/10/2026 PAGO ESE D1E2E0354
+RODÓ 2 ALES / CARGOL ROSCA DE DIRECTO 10200126557
+LLIMA EXBO I
+220260007841 B17045618 CHAPER SL Accorance Transferenca ——ESMAESMMEOI (2026 300 1532 2100001 158,78 158,78
+ADO Bancara
+23/10/2028 Senyal de transt dirculer de 600 08/10/2026 PAGO ES 16 018250354
+de Elumini amb doble plec, reflex nivell 1, DIRECTO sors
+Ref R1DD / Caixetí de BODx200
+220250007842 o OO 1 ESPADA ROMAN somas Tansferenca — BSVAESMMXXX (2026 100 920 629000€ 381634 381634
+L) 220260006437 LUS FRANCISCO Sancaria 2026 /2/ SERVE 1/1
+23/10/2026 Taua HEXA, de 240x120em. sotre 09/10/2026 PAGO OO 1
+melamina. estructura metalica . / model: DIRECTO
+ABRIL. cadra fixe 4. peus metal. i
+220280007843 866709877 SENMARTIGESTIOI — A2CSBADOCSE — Transterenca — BBVAESMPAXO (2026 300 171 227990€ 42350 42350
+ADo: ASSESSORAMENT Bancana
+DE PLAGUES SLU
+2310/2025 MONITORATGE SANITAT VEGETAL ( 1310/2026 PAGO ES 18.018280954
+notes: 1er Monitoratge visual de DIRECTO 10200126887
+processionaria dels pins i cedres del
+munic
+220280007844 860335155 SERRA ALARM SL M02566 Tiansterenca —BBVAESMMOOI (2026 500 323 212000C 23858 239,58
+ADO Bancada
+23/10/2026 CONNEXIO CENTRAL RECEPTORA 08/10/2026 PAGO ES 18018280954
+ALARMES QUOTA ANUAL / ABONAT DIRECTO MI ZOBST
+NUM. 9204 / REF. ESCOLA LLORIANA
+220260007845 258492117 VICREU SA Ot tota" Transferenca —EBVAESMMOO (2026 300 920 213090C 10787. 107,87
+ADO Bancaria
+23/10/2026 1- Resguard: 332029 / ST-40037133001 10/10/2026 PAGO ES 18018280964
+- BOBINA / 8T-40037104310 - BOBINA DIRECTO horaottoció
+PUNTA METÀL.LICA STIHL / ST-00008
+220260007846. OO I DARNES COMELLAS —tza026 'Transferencia BBVAESMPD OO (2028 100 920 228020C 217801 217,80
+o 220260001342 MARIA DOLORS Banceria
+23/10/2026 EMISSIÓ PLE MUNICIPAL SETEMBRE 1310/2026 PAGO
+ms ms MD
+220250007847 860084851 CELESTI SOY SL Edu) Transferenca —BBVAESMMIO (2026 400 231 212000€ 332,08 3208
+ADO Bancaria
+2310/2026 Gasdleo A / Gesdleo A / Gasdleo A 3009/2026 PAGO ES 18 018050354
+DIRECTO 10200126557
+220260007848 DE LA PENA PARGA —/ZBMA Tiansterenca —BOVAESMTXIX (2026 120 920 226040€ 16238) 3 2026 200: 582 146,57
+AD0 ANTON Bancada
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 13 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+8 22/10/2026
+vid Número relació: 0/2026/50 Full: 10 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedumble Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+Bas ireenèle. 3883
+9 Decemeta 14599
+23/10/2026 BASE / SUPLERTS 08/10/2026 PAGO OO 1
+DIRECTO
+220260007849 843706498 SEGURDADES SL so (Transterenca —BBVAESMUXX (2026 630 820 227080C 465,08 465,05
+o 220260007767 Bancara
+23/10/2026 20 - TOTAL TRANSPARENCIA - 13/10/2026 PAGO ES 18 018050354
+Carrespondiente a periodo de 10/07/2026 DIRECTO Mao
+8 08/10/2026 TOTAL CUMPLIMENT DE L
+LLEI
+220260007850 A62420615 ELECTRA CALDENSE —EsSss0i4 Transterenca.— BBVAESAMIXIX (2026 640 312 221000€ 5904 5904
+ADO ENERGIA SA Bancada
+23/10/2028 Factura Electricitat AJUNTAMENT SANT 14/10/2026 PAGO ES 18 018280954
+VICENÇ DE TORELLÓ CAL DIRECTO cradateció
+FERRER,PL, 14 BXS. (CONSULTORI)
+31/08/2026 a 30/09/2026
+220260007851 AB2420815 ELECTRA CALDENSE —E2SG8015 Transferenca —BBVAESATIXXX (2025 400 231 2210001 24164/ 4164
+ADO ENERGIA SA Bancara
+2310/2026 Factura Electictat AJUNTAMENT SANT 14/10/2026 PAGO ES 16.018280354
+VICENÇ DE TORELLÓ CAL DIRECTO 10200126967
+FERRER,PL, 14 (CASAL AVIS)
+34/08/2026 a 30/09/2026
+220260007852 AB2420815 FLECTRA CALDENSE. —Ess5e05 'Transferenca —BSVAESMMXXX (2026 140 342 221000C 23231 23231
+ADO ENERGIA SA Bancara
+2310/2026 Factura Electricitat AJUNTAMENT SANT 14/10/2026 PAGO ES 16.018280354
+VICENÇ DE TORELLÓ DIRECTO 10290126667
+CASTELLAV. S/N (PAVELLÓ
+MUNICIPAL) 31/08/2026 a 30/08/2026 I
+220260007853 A62420815 ELECTRA CALDENSE — E2558371 Transferencia BBVAESMAXI (2026 120 820 221000C 206,65. 205,85
+ADO ENERGIA SA Bancada
+23102026 Factura Electricitat AJUNTAMENT SANT 14/10/2026. PAGO ES 16018250954
+VICENÇ DE TORELLÓ DIRECTO MAIam67
+AJUNTAMENT PL S/N (AJUNTAMENT)
+8 300:
+'220260007854 P0800157J CONSORCI DE LA 193 Transferenca BBVAESMAXCX (2026 120 820 162000€ 380,00 360,00
+ADO VALL DE GES ORIS I Bancari
+BISAURA
+23/10/2028 CURS NORMA GRANADA DE 16/10/2006 PAGO ES 16 018250354
+12HORES. METODE DE VALORACIÓ DIRECTO ercaó
+D'ARBRES l ARBUSTOS
+C ITALS DATES 112
+D'OCTUBRE
+220260007855 A95/58389 IBERDROLA 226 500 323 210001 19121 151,21
+ADO CUENTES SAU El Bancara
+23/10/2026 Potència facturada Purta 12,5 VV x 29 15/10/2026 PAGO ES 18.018280954
+dios 2 0,075903 (40 dia /16/08/2026 - DIRECTO 0200129597
+14/08/2026 C LLORIANA LOC l
+220260007856 A93758389 IBERDROLA 2026 400 231 221000: 41843 418,13
+ADO CUENTES SAU 75 Bancara
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 14 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+ji 22/10/2026
+si Número relació: 0/2026/50 Full: 11 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedutbie Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+23/10/2026 Potència lacturada Purta 15 xx 30 dies — 15/10/2026 PAGO ES 18018280964 i
+X 0075903 g MV) da / 15/08/2025 - DIRECTO 1020912646)
+14/09/2026 C GIRONA I
+220260007857 A95758389 — IBERDROLA Tl T 2026 610 333 221000C- 30413. 30.13
+ADO CUENTES SAU dé Bancana
+2310/2026 Potència l'acturada Purta 10 XVV x 28 dies 18/10/2026 PAGO ES 18.018280354
+X 0,075903 4 hÒN dia l 16/08/2026 - DIRECTO 10200128657
+13/08/2026 PG INDUSTRIAL COATS
+FABRA T2-N2-T I
+220260007858 495758389 IBERDROLA 2026 140 337 221000€ 13755/ 13755
+ADO CUENTES SAU ha Bancada
+23/10/2026 Potència facturada Purta 8.6 HI x 28 15/10/2026 PAGO ES 18018080954
+dies x 0.075803 4/0 dia / 18/08/2025 - DIRECTO iatandicanió
+13/08/2026 C CANAL 1
+220260007859 495758389 IBERDROLA M2BIDISOMCMO — Transterenca Ò OBBVAESMPDUX (2026 5Í0 820 221000C 10560 105,60
+ADO CUENTES SAU hi Bancaria
+23/10/2026 Potència facturada Punta 10,392 XV x 30 18/10/2026 PAGO ES 18018250354
+des x 0075903 i MV dia / 31/08/2026 - DIRECTO 1020012€557
+VILA-SECA 5
+BAIXOS el
+220280007860 A99758389 IBERDROLA 21261015030C177— Transferenca BBVAESMAXXX (2025 400 231 221000C 31500 31500
+00 CUENTES SAU : Bancana
+23/10/2026 Potència facturada Punta 10,392 XV x 30 18/10/2026 PAGO ES 16 018280354
+dies x 0075903 4 dia / 31/08/2028 - DIRECTO 10200126657
+PLACA CAL FERRER 14 1 1
+220260007861 A95758389 IBERDROLA 2026 640 312 2210001 5138) 51.39
+ADO CUENTES SAU 80 Bancada I
+2310/0265 Potència facturada Purta 6,6 EV x 30 15/10/2026 PAGO ES 18018050354
+dies x 0,075903 (RN dia / 31/08/2025 - DIRECTO 10200126587
+220260007862 M95758389 IBERDROLA 2026 530 337 221000C 748. 748
+ADO CUENTES SAU - Bancarna
+23/10/2028. Potència facturada Purta 2,2 XV x 30 1810/2026 PAGO ES 18018280954
+dies x 0075903 4 4AV dia / 31/08/2028 - DIRECTO 10200126557
+C MAJOR SN BAIXOS 7 I
+220260007663 A95758389 IBERDROLA Masioisa sc: 7 Ars 2026 530 337 221000C 4786 i 4786
+ADO CUENTES SAU so Bancara
+2310/2026 Potència facturada Purta 3 XVV x 30 dies 18/10/2026 FAGO ES. 16 018250354
+X 0,075903 4 (ci dia l 31/08/2026 - DIRECTO 10200126687
+C MAJOR SN BAIXOS 4 I
+220260007864 495758389 IBERDROLA f 2026 530 337 221000€ tot 1701
+ADO CUENTES SAU o Bancaria
+23/10/2026 Potència facturada Purta 5 XVV x 30 dies 18/10/2026 PAGO ES 16.018200954
+x 0075903 4 XVI da /'31/08/2026 - DIRECTO 10200120867
+C MAJOR 6 I
+220260007865 A93758389 IBERDROLA 226 530 337 221000C 10,10. 10,10
+ADO CUENTES SAU ui Bancara
+1
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 15 -->
+
+3 22/10/2026
+vid Número relació: 0/2026/50 Full: 12 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA deduible Conceptes descompte import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+23/10/2026 Potència facturada Purta 3 IV x 30 dies 15/10/2026 PAGO ES 18018280984
+X 0075903 q XVI da l 31/08/2025 - DIRECTO 1020912646)
+C MAJOR SN BAIXOS 8
+220260007866 825733007 NEOSALUS Hesss Transferenca — (EBAESMIXXX (2026 640 312 2180002 7087 7097
+ADO SOLUTIONS SL Bancaria
+23/10/2026 Rènting DEA AMOUL 15 Amb 19/10/2026 PAGO ES 18.018280354
+Connectivitat 112 - cuota 08/2026 ( inici DIRECTO 10200126557
+cobertura 15/08/26 )/ Rènting DEA AMO
+/EXP 9860/2025
+220280007867 AGUILAR SANZ YURI —/2-94 Transferencia BBVAESMUXXX (2026 610 330 2130001 707,65 32026 2000") 87.75 620,10
+ADO Bancaria
+Ba80 impenÈie: 58500
+ds Descompte 1500
+23/10/2026 Alquter copias de cine de 35mm octubre 19/10/2026 PAGO ol
+y noviembre de 2026 y enero de 2027 / DIRECTO
+Envios ida y vueta
+220260007868 PU8D00491 CONSORCIGESTIO —MUPR 1135 Transterenca —/BBVAESMMIXX (2026 410 1621 225000C 212131 212311
+ADO RESIDUS URBANS Bancaria
+OSONA
+23/10/2026 MPU01 - TRACTAMENT 19/10/2026 PAGO ES 16 018280964
+MULTIPRODUCTE DIRECTO Emgl
+220260007669 P08000481 CONSORCIGESTIO —FORM178 — Transferenca —EBURESMMIXXL (2026 410 1621 225000C- 171583 1 177583
+ADO RESIDUS URBANS Bancaria
+OSONA
+23/10/2026 FOC01 - FRACCIÓ FORM TRANSFER / 19/10/2026 PAGO ES 18 018280954
+FO002 - TRACTAMENT FORM AMB DIRECTO lectidicagó
+515096 IMP. - I
+220260007870 P0800048 CONSORCI GESTIO —RETRIZ0T Transterenca BBVAESMOX (2026 410 1621 225000€ 138485 136485
+ADO RESIDUS URBANS Bancara
+OSONA
+2310/2025 FRO01 - TRACT. RESTA CTR / FR002- 19/10/2026 PAGO ES 18018280954
+GESTIÓ OCORÍS REBUIG RESTA / DIRECTO 10200126857
+FRO03 - TRACT. LIXIVIATS / FRO04 -
+ANPLIA
+220260007893 A08228278 ARENES Y GRAVES — 2808183 Transferenca —EBVAESMMXXX (2026 130 1532 6190001 49485) 494,89
+ADO CASTELLOT SA Bancaria 2028/2/PACIF/ 111
+23/10/2026 RETRO PALA / CAMIO DUMPER / 30/09/2026 PAGO ES 18.018290964
+SOL LICITAT PER MIQUEL ARUMI DIRECTO 10200120867
+APARCAMENTS DE LES NAUS DE
+BORGONYA
+
+Ajuntament de Sant Vicenç de Torelló
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 16 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+ales 22/10/2026
+rar Número relació: 0/2026/50 Full: 13 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 23/10/2026 N. expedient
+Í APLICACIÓ - - DESCOMPTES -
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador. — Any Org. — Prog. —Econ.
+Fase Núm. Op. Ant. Àrea Nat, — Concepte Imports IVA dedutble Conceptes descompte Imports Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. —Núm.compte Projecte
+Totals........ 82.680,53 I q8427) 8222626
+importa ta relació d'obligacions gudes i prop
+
+de manament de pagament la quantitat bruta de 62.680,53 EUROS (Import líquid: 82.226,26 EUROS)
+
+Import Brut: VUITANTA-DOS MIL SIS-CENTS VUITANTA EUROS AMB CINQUANTA-TRES CÈNTIMS
+(Import liquid: VUITANTA-DOS MIL DOS-CENTS VINT-I-SIS EUROS AMB VINT-I-SIS CÈNTIMS .)
+
+SANT VICENÇ DE TORELLÓ 22 — d'Octubre de 2026
+
+Assentat al llibre de diari de
+comptabilitat pressupostària
+amb / /
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 17 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+**3. Aprovació relació de factures lligades a informe d'Intervenció Tipus de votació: Favorable Tipus de majoria:** Unanimitat Ordinària 
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 1355/2026 
+
+**Assumpte:** Aprovació relació de despeses lligades a Informe d’Intervenció 
+
+## **<u>Aprovació relació de factures lligades a informe d'Intervenció</u>** 
+
+La Junta de Govern Local, com a òrgan competent de contractació, envers les factures que consten en la relació que s’adjunta a aquesta proposta d’acord, emet el següent: 
+
+Atès l’informe de la intervenció que forma part de la proposta d’acords d’aprovació de factures. 
+
+Vista i analitzada per la corresponent regidoria la relació de factures O/2026/51 de data 22 d’octubre de 2026, la qual ascendeix a un import total de 4.459,01 euros (import líquid: 4.459,01 euros). 
+
+Atès que l’òrgan competent és la Junta de Govern Local, en virtut de la delegació efectuada per l’Alcalde mitjançant resolució núm. 2023-0387 de 29 de juny de 2023. 
+
+Per tot això es proposa a la Junta de Govern Local l’aprovació dels següents acords: 
+
+**PRIMER.** Aprovar el pagament de la relació de factures O/2026/51 de data 22 d’octubre de 2026, per l'import total de 4.459,01 euros (import líquid: 4.459,01 euros). 
+
+**SEGON.** Donar coneixement d’aquests acords a la tresoreria municipal per tal de fer efectiu el seu pagament.” 
+
+S’aprova per unanimitat i a continuació es relacionen les factures.
+
+<!-- pàgina 18 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+8 22/10/2026
+vid Full: 1 de 3
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES AMB INFORME INTERVENCIÓ - JGL 23/10/2026
+APLICACIÓ -
+Núm. operac. Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. Prog. —Econ.
+Fase Àrea Nat. Concepte Imports Import liquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+220280007871 ) lR08839094 METAL GRAPHIC SL 28280770215— Transferenca —ESVAESMAXC: (2026 510 380 226090C Full 2777
+ADO Banceria
+23/10/2025 Dorsals mida A5 - Curse 54 FESTA 15/09/2026 PAGO ES:16018280954
+MAJOR del 181 al 202 DIRECTO aualaiual 1
+220260007872 808839094 METAL GRAPHIC SL — 060769214 Transferenca BBVAESMMONX (2026 510 330 226090C 7663 76863
+ADO Bancaria
+23/10/2026 Dorsals mida A5 - Curse 5X FESTA 15/09/2026 PAGO ES 18018280964
+MAJOR DIRECTO i
+/220260007873 B08839094  METAL GRAPHIC SL. —XaBu7e8213 — Transterenca — BEVAESMMXXX (2026 51D 330 226090€ 10984) 109,94
+ADO Bancada
+23/10/2026 4 Trofeus metacrial amb peu de fusta 15/09/2026 PAGO ES 15 018250954
+1501200120mm. Festa Major DIRECTO 10200128867
+220260007874 808839094 METAL GRAPHIC SL —2Aes0801 220 Transterenca BBVAESMDOC (2026 510 330 226090C 34190. 341,90
+ADO Bancaria
+2310/2026 Rol up - 200x206cm - PROJECTE FEM 23/08/2026 PAGO ES 16.018280354
+LLOC DIRECTO Mas7
+220260007875 808839084 METAL GRAPHIC SL. —/ 060610221 Tiansterenca —BBVAESMTIXX (2026 410 170 618000C 2421 254,21
+ADO Bancara X026/2/MINE 1/4
+23/10/2026 Disseny i Mascara PETÓ l ADÉU / 28/09/2026 PAGO ES 18 018250354
+Pepet Disseny i Mascara FETÓ Í DIRECTO lana
+AD
+220260007876 808839094 METAL GRAPHIC SL. —/ 2080811 222 Transterenca —O BBVAESMUXXX 2026 510 380 226090€ 04 04
+ADO Banceria
+2310/2026 Cartells A3 - PROJECTE FEM LLOC, 28/09/2026 PAGO ES. 18.018080954
+tardor DIRECTO 10200128557
+220260007877 808839094 METAL GRAPHIC SL. —AGE0EITZ24 Tiansterenca ——BEVAESMXXX (2026 510 330 Z26090€ 24322) 24322
+ADO Bancara
+23/10/2026 Tripucs 100x210mm - PROJECTE FEM 28/09/2026 FAGO ES 15 018280364
+DIRECTO 10200126567
+220280007878 ó ÚÒUMBUGUUTSG AN IÓ Tansterenca—BBVAESMMEOCX (2026 300 820218000€ 40402 40402
+ADO EDUARD Bancaria
+2310/2426 COMMENTI24/08/2026 / 30/09/2026 PAGO
+Erra Casal das / DIRECTO rems
+COMMENTINetejar derrera casal / Hores
+Giratòra Petita Pa l l l
+220260007879 3 GIA CA Si OALLARETS Transferenca ——BBVAESMBIXOX (2026 500 323 2279901 128565 128965
+ADO as Bancada
+23/10/2026 SERVEI CATERING MENJADOR 30/09/2026 PAGO ES 15018250354
+ESCOLA LLAR INFANTIL GALLARETS DIRECTO Ed
+220260007880 A647 18877 SALTORI VIC SA rs624 Transferenca BSVAESMMOC 2026 140 342 212000€ 50,12, 50,12
+ADO Bancana
+23/10/2026 4583590901/XIT ELECTROVALVULA Y 30/09/2026 PAGO ES 18018280354
+MANDO MANUAL 11/2-3 DIRECTO 10200126557
+220260007681 A64718877 SALTORI VIC SA 0r6625 Transferenca BBVAESMMXXX (2026 300 920 212000C 4235 4235
+ADO Bancada
+
+<!-- pàgina 19 -->
+
+pd
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+Ajuntament de Sant Vicenç de Torelló
+
+RELACIÓ FACTURES AMB INFORME INTERVENCIÓ - JGL 23/10/2026
+
+Ajuntament de
+Sant Vicenç de Torelló
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Forma de pag. CIB pagador
+Fase Núm. Op. Ant.
+Data comptabl Concepte de l'operació Tipus de pag. — Núm. compte
+23/10/2026 4251000020/BOMBA DE PAGO ES 18018280984
+CONDENSADOS DECORATIVA DIRECTO 10200126857
+FLOMTA EVO
+220260007882 AB4718877 SALTORI VIC SA Trensterenca —EBVAESMMIC
+ADO Bancaria
+2310/2026 861 1500257JUNX BOLSA 100 BRIDAS PAGO ES 18.018280354
+4.8X370 NEGRAS 2249-0 DIRECTO 1az00126557
+220260007683 864718877 SALTORI VIC 54 Transferenca —BBVAESMMDOCX
+ADO Bancara
+23/10/2026 2111000103/LATIGUILLO EXTENSIBLE PAGO ES 18018250354
+AISLADO M-H 220/400MM 1/2 DN15 DIRECTO t0300138557
+BBAR IN / 21110001 13JLATIGULLO
+EXTENSIBLE CALDERA CASAL
+220260007884 464718877 SALTORI VIC SA Transterenca —BBVAESMUXIX
+ADO Bancara
+23/10/2026 4553590901/XIT ELECTROVALVULA Y PAGO ES.16.018280954
+MANDO MANUAL 11/2-3 DIRECTO 10200126557
+220260007685 AB4718877 SALTORI VIC SA Transferenca BS AESMXXX
+ADO Bancaria
+23/10/2025 0231506100/MANGUITO 807100 M-H PAGO ES 18 018280954
+COAXIAL CITOMA MUESTRAS DIRECTO 10200126567
+POLIPROPILENO / 0231508045ICODO
+45 E0/100 M-H COAXI
+220260007886 AB8082067 TC TORELLOS A
+ADO Bancara
+23/10/2026 SE034 - Servei contenidor 5m3 / PAGO ES 18018080354
+20020106 - R Blodegracables (tona) / DIRECTO 10200126557
+JREF: SOTA PISCINES l
+220260007887 A084722/6 VIURTH ESPANA SA i
+ADO Bancara
+23/10/2026 POLO-MC-LUMEN-PRO-AMARIGRIS-XS PAGO ES 18018250964
+DIRECTO 10200126567
+220280007888 OO Il BUJONS VILARO Transterenca ——BBVAESMMDOOL
+DO MIQUEL Bancaria
+23/10/2026 factura 26093 / alberà 136 data 04-09-26 PAGO
+Í plàtan / poma / pera / Xtar gold i alvocat DIRECTO rems
+l'albarà 146 data 18
+220260007889 859996629 EMPRESA Transferenca ( BBVAESMAXXX
+ADO CATALANA Bancara
+DESRATITZACIÓ SL
+2310/2028 RECOLLIDA DE MOSTRES LLAR PAGO ES 18 018250954
+INFANTS GALLARETS FULL DE DIRECTO ometés
+TREBALL 88887 DATA 29.9 2026 / PLA
+DDO GUARDERIA l ES l
+220260007890 A64748B77 SALTORI VIC SA Transterencia ——BBVAESMIXXX
+ADO Bancada
+
+920 219000C
+
+1532 210000C
+
+22/10/2026
+Full: 2 de 3
+
+63.25
+
+9767
+
+342 212000€
+
+1832 210000C
+
+1621 2270002
+
+820 Z21040C
+
+323 221050C
+
+311 227000
+
+231 2120001
+
+100,24
+
+19127)
+
+ni
+
+18187)
+
+236,50
+
+14097)
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+100,24
+
+8447
+
+191,27
+
+271
+
+187,87
+
+140,97
+
+<!-- pàgina 20 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+3
+253
+Ajuntament de
+Sant Vicenç de Torelló
+
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc.
+
+Fase Núm. Op. Ant.
+
+Data comptabl Concepte de l'operació Data doc.
+
+23/10/2026 T100020245/CELER DONVNLIGHT 10/10/2026
+NEOPANEL LED RED CTE 0210 15VV
+300 TRIAC BL / 7100045255(CELER
+PROYECTOR LEDEX
+
+220260007291 A84718877 SALTOXI VIC SA rai
+
+ADO
+
+2310/2026 859001021 1JJNG LSSG1AMA CAJA DE 1710/2026
+SUPERFICIE SIMPLE BLANCO ALPINO /
+5580000121JJNG 15Z1EINS BASE
+ENCHUFE SCH
+
+220260007892 808839094 METAL GRAPHIC SL. —AGE0887 Z2€
+
+ADO
+
+23/10/2026 Triptics VOTA NOM unital de convivència 2010/2026
+i Cartells VOTA NOM unitat de
+convivència
+
+importa aqi relació d'obligacions gudes i
+
+prop de manament de pagament la quantitat bruta de 4 459,01 EUROS (Im
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIÓ FACTURES AMB INFORME INTERVENCIÓ - JGL 23/10/2026
+
+Forma de pag.
+
+Tipus de pag.
+FAGO
+DIRECTO
+
+Transterenca
+Bancaria
+PAGO
+DIRECTO
+
+Transferencia
+Bancada
+PAGO
+DIRECTO
+
+CIB pagador
+
+Núm. compte
+ES 16 01880364
+10200126867
+
+'BBVAESAEXIOL
+
+E516.018280954
+10200126557
+
+BS VAESMMIXX
+
+ES 18018280354
+10200126557
+
+Import Brut: QUATRE MIL QUATRE-CENTS CINQUANTA-NOU EUROS AMB UN CÈNTIM .
+
+(Import liquid: QUATRE MIL QUATRE-CENTS CINQUANTA-NOU EUROS AMB UN CÈNTIM .)
+
+SANT VICENÇ DE TORELLÓ
+
+Assentat al llibre de diari de
+comptabilitat pressupostària
+amb
+
+— APLICACIÓ -
+Any Org. —Prog. Econ.
+Àrea Nat. — Concepte Imports IVA deduible
+Projecte
+2026 400 2831 212000€ 14621
+2026. 100 820 226020€ 293,84
+Totals aa5301.
+
+22 — d'Octubre de 2026
+
+Número relació: 0/2026/51
+
+N. expedient:
+
+Conceptes descompte
+
+port líquid: 4.459,01 EUROS)
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+22/10/2026
+Full: 3 de 3
+
+148,21
+
+29394
+
+445901
+
+<!-- pàgina 21 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+**4. Aprovació de la liquidació de l’impost sobre les emissions de CO2 dels vehicles de tracció mecànica de l’exercici 2025** 
+
+||**Tipus**|**de**||
+|---|---|---|---|
+|**Favorable**|**votació:**||**Tipus de majoria:**Unanimitat|
+||Ordinària|||
+
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 1320/2026 
+
+**Assumpte:** Liquidació de l’impost sobre les emissions de CO2 dels vehicles de tracció mecànica de l’exercici 2025 
+
+## **<u>Aprovació de la liquidació de l’impost sobre les emissions de CO2 dels vehicles de tracció mecànica de l’exercici 2025</u>** 
+
+Vista la liquidació presentada per l’Agència Tributària de Catalunya, corresponent a l’impost sobre les emissions de CO2 dels vehicles de tracció mecànica de l’exercici 2025 del qual aquest ajuntament és titular, corresponent a la relació de matrícules 2038KKD, l’import total de la qual és de 9,90 euros. 
+
+Atès que l’òrgan competent és la Junta de Govern Local, en virtut de la delegació efectuada per l’alcalde mitjançant resolució de 29 de juny de 2023. 
+
+Per tot això, es proposa a la Junta de Govern Local l’aprovació dels següents acords: 
+
+**PRIMER.** Aprovar el pagament a favor de l’Agència Tributària de Catalunya, per l’import de 9,90 euros, corresponent a l’impost sobre les emissions de CO2 dels vehicles de tracció mecànica de l’exercici 2025. 
+
+**SEGON.** Donar coneixement d’aquest acord a la tresoreria municipal per tal de fer efectiu els pagaments corresponents.” 
+
+S’aprova per unanimitat.
+
+<!-- pàgina 22 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+**5. Aprovació del conveni de col·laboració entre l’Ajuntament de Sant Vicenç de Torelló i l’Associació Agermanament sense fronteres pel projecte de suport a les associacions de dones de la zona rural del Camerun** 
+
+||**Tipus**<br>**de**||
+|---|---|---|
+|**Favorable**|**votació:**|**Tipus de majoria:**Unanimitat|
+||Ordinària||
+
+
+Vista la següent proposta: 
+
+## **“Aprovació del conveni de col·laboració entre l’Ajuntament de Sant Vicenç de Torelló i** **<u>l’Associació Agermanament sense fronteres pel projecte de suport a les associacions de dones de la zona rural del Camerun</u>** 
+
+Per ple del dia 27 de setembre de 2017 es va aprovar la nova ordenança de subvencions dins del marc legal de la llei 38/2003 de 17 de novembre, General de Subvencions i del Reial Decret 887/2006 de 21 de juliol, pel qual s’aprova el Reglament de la Llei General de Subvencions a fi d’establir les regles oportunes de la seva activitat subvencionadora i per aconseguir una major eficàcia i eficiència, i potenciant simultàniament el control i la transparència que el caràcter de públiques confereix a aquest tipus d’ajudes econòmiques. Vist que l’ajuntament de Sant Vicenç també va aprovar un pla estratègic de subvencions pel 2026. 
+
+Vist que en el pressupost per l’exercici 2026 hi ha prevista una subvenció a la partida 400.231.4800050 per l’import de 350,00 € a favor de: 
+
+## -ASSOCIACIÓ AGERMANAMENT SENSE FRONTERES 
+
+Vist que aquest acord pot ser una mesura adoptada per Junta de Govern local donat l’import d’atorgament de la subvenció. 
+
+Es per això que es proposa als membres de la Junta l’adopció dels següents acords: 
+
+**PRIMER.** Aprovar el conveni de col·laboració entre l’Ajuntament de Sant Vicenç de Torelló i l’entitat esmentada per l’any 2026: 
+
+**“CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE SANT VICENÇ DE TORELLÓ i l’ASSOCIACIÓ AGERMANAMENT SENSE FRONTERES PER AL PROJECTE “SUPORT A LES ASSOCIACIONS DE DONES DE LA ZONA RURAL DEL CAMERUN”** 
+
+Sant Vicenç de Torelló, 23 d’octubre de 2026 
+
+## **REUNITS**
+
+<!-- pàgina 23 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+D’una banda, el Sr. **Enric Mayo Rodríguez** , alcalde de l’Ajuntament de Sant Vicenç de Torelló, que actuen en el seu nom i representació. 
+
+I de l’altra banda el Sr. **Antoni Cabré Segarra** major d’edat, amb DNI  3289**** que actua en nom i representació de l’associació Agermanament sense fronteres amb NIF **G61221859** . 
+
+Assistits per la Sra. Rosa Carné Puig, secretària interventora de l’Ajuntament de Sant Vicenç de Torelló. 
+
+Ambdues parts a títol de preàmbul, 
+
+## **MANIFESTEN** 
+
+I. Que l’Ajuntament de Sant Vicenç de Torelló té la voluntat de destinar recursos a la cooperació internacional al desenvolupament, amb l’objectiu de contribuir a la millora de les condicions de vida de les poblacions més vulnerables. 
+
+II. Que l’Associació Agermanament sense Fronteres és una entitat sense ànim de lucre que regula les seves activitats d’acord amb la legislació vigent i els seus estatuts, i que té entre les seves finalitats promoure activitats solidàries i projectes de cooperació entre persones i pobles dels països del Nord i del Sud, així com sensibilitzar la població catalana sobre els valors de la solidaritat i les desigualtats existents. 
+
+III. Que l’Associació Agermanament sense Fronteres està inscrita al Registre d’Associacions del Departament de Justícia amb el número 18.695 i va ser declarada d’utilitat pública l’any 2012. 
+
+IV. Que l’Associació Agermanament sense Fronteres treballa al Camerun des de l’any 1987 i compta amb ASAFRO (Agermanament sans frontières) com a entitat sòcia local des de l’any 2000. Aquesta entitat identifica les necessitats de les associacions participants, proposa actuacions, en lidera l’execució i en fa el seguiment i l’avaluació. 
+
+V. Que des de l’any 2010 l’Associació Agermanament sense Fronteres, mitjançant la seva contrapart ASAFRO, desenvolupa el programa PAEF (Programme des Activités Économiques des Femmes), adreçat a donar suport a les associacions de dones de les zones rurals del Camerun, especialment a les dones agricultores, amb la finalitat de reforçar-ne les capacitats productives, organitzatives i econòmiques. 
+
+VI. Que el programa PAEF inclou actuacions de seguiment i assessorament a les associacions de dones, formació tècnica en agricultura, cooperativisme, comptabilitat i gestió econòmica, així com formació en gènere i governabilitat per afavorir la participació de les dones en la presa de decisions. 
+
+VII. Que el programa també preveu el suport a les activitats agrícoles mitjançant equipaments, eines i materials, la millora dels processos de transformació de la mandioca per incrementar
+
+<!-- pàgina 24 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+el valor de la producció, la formació en pràctiques agrícoles sostenibles i el desenvolupament d’activitats formatives a la Maison de la Femme de Boumnyebel. 
+
+VIII. Que el programa incorpora mecanismes de seguiment de les associacions participants i d’avaluació dels resultats socials i econòmics, amb l’objectiu de millorar les actuacions i afavorir l’autonomia de les dones i les seves famílies. 
+
+IX. Que els articles 303 i següents del Reglament d’obres, activitats i serveis dels ens locals de Catalunya, aprovat pel Decret 179/1995, de 13 de juny, preveuen la possibilitat que els ens locals formalitzin convenis de col·laboració per dur a terme actuacions d’interès públic. 
+
+X. Que és interès compartit per les parts col·laborar en el finançament del programa PAEF, considerat d’interès social i de cooperació internacional al desenvolupament. 
+
+En conseqüència les parts acorden ordenar la col·laboració mitjançant aquest conveni d’acord amb els següents 
+
+## **PACTES** 
+
+**Primer.-** Objecte del conveni 
+
+L’objecte d’aquest conveni és regular la col·laboració de l’Ajuntament de Sant Vicenç de Torelló en el finançament del programa PAEF (Programme des Activités Économiques des Femmes), desenvolupat per l’Associació Agermanament sense Fronteres en col·laboració amb la seva entitat sòcia local ASAFRO al Camerun, mitjançant la concessió d’una subvenció directa, d’acord amb la normativa reguladora en aquesta matèria. 
+
+El programa té com a finalitat donar suport a les associacions de dones de les zones rurals del Camerun, afavorir-ne l’autonomia econòmica i reforçar les seves capacitats agrícoles, productives i organitzatives. 
+
+**Segon.-** Obligacions de les parts: 
+
+1.- Obligacions de l’Associació Agermanament sense Fronteres, 
+
+L’Associació Agermanament sense Fronteres es compromet a realitzar les activitats que fonamenten la concessió de la subvenció, d’acord amb el projecte i el pressupost aprovats. 
+
+Les actuacions podran incloure: 
+
+-El seguiment i l’acompanyament de les associacions de dones participants. 
+
+-La formació i capacitació en tècniques agrícoles, cooperativisme, comptabilitat, gestió econòmica, gènere i governabilitat. 
+
+-La compra d’equipaments, materials i eines per al desenvolupament de les activitats agrícoles. 
+
+- -El suport a la transformació de la mandioca i a altres activitats productives que contribueixin
+
+<!-- pàgina 25 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+a millorar els ingressos de les associacions. 
+
+-La promoció de pràctiques agrícoles sostenibles i la formació en compostatge. 
+
+-El desenvolupament d’activitats formatives a la Maison de la Femme de Boumnyebel, d’acord amb les actuacions previstes en el projecte. 
+
+Així mateix, l’associació es compromet a: 
+
+-Presentar la sol·licitud de subvenció i els annexos corresponents segons els models facilitats per l’Ajuntament. 
+
+-Proporcionar la informació que li sigui requerida en relació amb la subvenció concedida. 
+
+-Justificar la realització de les activitats i l’aplicació dels fons rebuts dins del termini establert. 
+
+-Sotmetre’s a les actuacions de comprovació i control de l’Ajuntament, de la Sindicatura de Comptes i dels altres òrgans competents, d’acord amb la normativa aplicable. 
+
+-Comunicar l’obtenció d’altres subvencions o recursos destinats a finançar les mateixes actuacions. 
+
+-Fer constar la col·laboració de l’Ajuntament en els materials de comunicació i difusió del projecte. 
+
+2.- Obligacions de l’Ajuntament de Sant Vicenç de Torelló 
+
+L’Ajuntament de Sant Vicenç de Torelló es compromet a efectuar l’aportació corresponent a la subvenció atorgada a l’Associació Agermanament sense Fronteres, d’acord amb l’import, les condicions i els requisits establerts en aquest conveni. 
+
+**Tercer.-** Import de la subvenció 
+
+Per col·laborar en el finançament del programa PAEF, l’Ajuntament de Sant Vicenç de Torelló atorga a l’Associació Agermanament sense Fronteres una subvenció directa per a l’exercici 2026, per un import de tres-cents cinquanta euros (350,00 €). 
+
+La subvenció es carregarà a l’aplicació pressupostària següent: 
+
+400 2314800050 – SUBVENCIÓ COOPERATIVES RURALS DE DONES CAMERUNESES. 
+
+**Quart.-** Acceptació de la subvenció 
+
+S’entendrà acceptada la subvenció amb la signatura d’aquest conveni per part de l’Associació Agermanament sense Fronteres. 
+
+**Cinquè.-** Termini d’execució 
+
+La subvenció es destinarà a finançar les despeses que es produeixin durant l’execució de les actuacions previstes al pacte segon, les quals es duran a terme entre l’1 de gener de 2026 i el 31 de desembre de 2026, ambdós inclosos.
+
+<!-- pàgina 26 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Així mateix es presentarà una sol·licitud de subvenció amb el model de l’ajuntament de Sant Vicenç de Torelló. 
+
+**Sisè.-** Termini i forma de justificació 
+
+L’Associació Agermanament sense Fronteres haurà de justificar la realització de les activitats subvencionades com a màxim el dia 30 de novembre de 2026 mitjançant la presentació d’un compte justificatiu segons el model editat per l’ajuntament COMPTE JUSTIFICATIU AMB APORTACIÓ DE JUSTIFICANTS DE DESPESA” amb l’aportació de factures justificant la despesa objecte de la subvenció. Si no es justifica en aquest termini es perd el dret d’atorgament de la subvenció. 
+
+**Setè.-** Pagament 
+
+El pagament de la subvenció es farà un cop s’hagi rebut la justificació correctament. 
+
+**Vuitè.-** Publicitat i difusió 
+
+En tots els materials i intervencions relacionats amb la comunicació i publicitat general de les activitats previstes en aquest conveni hi constarà la col·laboració de l’Ajuntament de Sant Vicenç de Torelló. A més del seu logotip, s’haurà d’incloure l’expressió “amb el suport de l’Ajuntament de Sant Vicenç de Torelló”. 
+
+Els actes de presentació pública del projecte i qualsevol acte públic que tingui a veure amb el projecte subvencionat en el present conveni seran comunicats a l’Ajuntament de Sant Vicenç de Torelló que decidirà si escau assistir-hi. 
+
+**Novè.-** Vigència 
+
+El conveni serà vigent des del moment de la seva signatura fins a 31 de desembre de 2026 i prorrogable fins a 1 any més. 
+
+**Desè.-** Extinció o resolució del conveni 
+
+Són causes d’extinció o resolució del conveni les següents: 
+
+a)La realització del seu objecte o l’expiració dels seu termini. 
+
+b)L’incompliment de les obligacions que se’n deriven. 
+
+c)L’avinença de les parts signatàries, amb la pèrdua dels drets econòmics corresponents. 
+
+d)La impossibilitat de fer front a les obligacions que dimanen del conveni. 
+
+e)Les altres que legalment procedeixin. 
+
+**Onzè.-** Règim jurídic supletori 
+
+En tot allò no previst en el present conveni s’estarà al que estableix l’Ordenança General de Subvencions de la Ajuntament de Sant Vicenç de Torelló, la Llei General de subvencions i el
+
+<!-- pàgina 27 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+seu Reglament de desenvolupament. 
+
+**Dotzè.-** Jurisdicció competent 
+
+1.- Aquest conveni té naturalesa administrativa. Les parts es comprometen a resoldre de manera amistosa qualsevol desacord que pugui sorgir en el desenvolupament d’aquest conveni. 
+
+2.- En darrer terme, les parts se sotmetran a la jurisdicció contenciosa administrativa de la ciutat de Barcelona. 
+
+I en prova de conformitat, les parts signen dos exemplars d’aquest conveni a un sol efecte, en el lloc i la data que s’assenyalen.” 
+
+**SEGON.** Aprovar i disposar la despesa corresponent per import de 350,00 euros. 
+
+**TERCER.** Comunicar aquest acord al representant de l’entitat per la signatura electrònica del seu conveni.” 
+
+S’aprova per unanimitat. 
+
+|**6. Aprovació de l’Addenda del**|**Conveni de col·laboració entre l’Ajuntament de Sant**|
+|---|---|
+|**Vicenç de Torelló i la Comunitat**|**Energètica Lloriana SCCL 2024-2025 (i pròrroga 2026)**|
+|**Tipus**|**de**|
+|**Favorable**<br>**votació:**<br>Ordinària|**Tipus de majoria:**Unanimitat|
+
+
+Vista la següent proposta: 
+
+## **“Aprovació de l’Addenda del Conveni de col·laboració entre l’Ajuntament de Sant** **<u>Vicenç de Torelló i la Comunitat Energètica Lloriana SCCL 2024-2025 (i pròrroga 2026)</u>** 
+
+Per ple del dia 27 de setembre de 2017 es va aprovar la nova ordenança de subvencions dins del marc legal de la llei 38/2003 de 17 de novembre, General de Subvencions i del Reial Decret 887/2006 de 21 de juliol, pel qual s’aprova el Reglament de la Llei General de Subvencions a fi d’establir les regles oportunes de la seva activitat subvencionadora i per aconseguir una major eficàcia i eficiència, i potenciant simultàniament el control i la transparència que el caràcter de públiques confereix a aquest tipus d’ajudes econòmiques. 
+
+Vist que l’Ajuntament de Sant Vicenç de Torelló en data 3 de juliol de 2024 per Junta Govern es va aprovar el conveni de col·laboració entre l’Ajuntament i la Comunitat Energètica Lloriana SCCL, però hi ha un canvi en quant la quantitat a atorgar pel 2026.
+
+<!-- pàgina 28 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Per això s’ha considerat oportú efectuar el canvi del conveni 2024-2025 (i pròrroga fins 2026) en el punt TERCER relatiu a l’aportació econòmica de la subvenció prevista per l’any 2026 es va establir en 3.000,00 € es canvia per l’any 2026 en l’import 7.235,00€. 
+
+Vist que hi ha partida pressupostària amb núm. 410.425.4800000 (CONVENI COMUNITAT ENERGÈTICA LLORIANA). 
+
+És per això que es proposa als membres de la Junta l’adopció dels següents ACORDS: 
+
+**PRIMER.** Aprovar l’Addenda del Conveni de col·laboració entre l’Ajuntament de Sant Vicenç de Torelló i la Comunitat Energètica Lloriana SCCL, únicament en el sentit expressat en els antecedents: 
+
+**“ADDENDA DEL CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE SANT VICENÇ DE TORELLÓ I LA COMUNITAT ENERGÈTICA LLORIANA SCCL PEL 2024-2025** 
+
+Sant Vicenç de Torelló, dia 23 d’octubre de 2026 
+
+**TERCER. L’Ajuntament de Sant Vicenç de Torelló es compromet a:** 
+
+- A. A una aportació econòmica anual per part de la Regidoria de medi ambient de l’Ajuntament de Sant Vicenç de Torelló, destinada al funcionament ordinari d’activitats de l’entitat. La subvenció prevista per a l’any 2024 és de 1.000,00 €, l’any 2025 és de 3.000,00 € i l’any 2026 és de 7.235,00 €. 
+
+És requisit indispensable per a la concessió de subvencions que la cooperativa hagi justificat la subvenció feta efectiva l’anualitat anterior. 
+
+I en prova de conformitat, ambdues parts signen aquest conveni per duplicat i a un sol efecte, al lloc i la data indicats a l’encapçalament. 
+
+Per l’Ajuntament de Sant Vicenç de Torelló Per la Comunitat Energètica Lloriana SCCL L’alcalde El president de la cooperativa Enric Mayo Rodríguez Jaume Bigas Mas 
+
+## **Davant meu,** 
+
+La Secretària Interventora Rosa Carné Puig 
+
+**SEGON.** Aprovar i disposar la despesa corresponent per import de 7.235,00 euros. 
+
+**TERCER** . Comunicar aquests acords a la Comunitat Energètica Lloriana SCCL per tal de formalitzar aquest conveni.” 
+
+S’aprova per unanimitat.
+
+<!-- pàgina 29 -->
+
+# **<u>Ajuntament de Sant Vicenç de Torelló</u>** 
+
+**7. Aprovació adhesió al Pla Agrupat 2027 promogut per la Diputació de Barcelona** 
+
+|**Favorable**|**Tipus**<br>**de**<br>Ordinària|**votació:**|**Tipus de majoria:**Unanimitat|
+|---|---|---|---|
+
+
+Vista la següent proposta: 
+
+“ **Expedient Núm.:** 1351/2026 
+
+**Assumpte:** Aprovació adhesió al Pla Agrupat 2027 promogut per la Diputació de Barcelona. **Interessat:** Ajuntament de Sant Vicenç de Torelló 
+
+## **<u>Aprovació de l’adhesió al Pla Agrupat 2027 promogut per la Diputació de Barcelona</u>** 
+
+Vista la convocatòria per a la concessió d’ajuts destinats al finançament de plans de formació per a l’ocupació dels empleats públics de les administracions públiques locals per a l’any 2027. 
+
+Vista la necessitat d’adhesió de l’Ajuntament de Sant Vicenç de Torelló al Pla Agrupat 2027 promogut per la Diputació de Barcelona. 
+
+És per això que es proposa a la Junta de Govern Local l’adopció dels acords següents: 
+
+**PRIMER.-** Aprovar l’adhesió de l’Ajuntament de Sant Vicenç de Torelló al Pla Agrupat 2027 promogut per la Diputació de Barcelona. 
+
+**SEGON.-** Facultar el senyor alcalde, per la signatura de la sol·licitud d’adhesió. 
+
+**TERCER.-** Notificar aquest acord a la Diputació de Barcelona.” 
+
+S’aprova per unanimitat. 
+
+I no havent-hi més assumptes per tractar i complint l’objecte de l’acte, l’alcalde president, senyor Enric Mayo Rodriguez, aixeca la sessió essent les vuit hores i cinquanta-sis minuts, estenent-se la present acta que jo, com a secretària accidental, en dono fe. Document signat electrònicament al marge. 
+
+Vist i plau L’alcalde, 
+
+La secretària,
+

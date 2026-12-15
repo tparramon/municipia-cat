@@ -1,0 +1,148 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8515ea"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "17071"
+titol: "Relació Decrets 2n Trimestre 2026"
+url: "https://seu-e.cat/documents/977808/21567450/Relaci%C3%B3+Decrets+2n+Trimestre/838554c7-d06d-445f-a055-5618bbeb6e45"
+data: "2026"
+pdf: "https://seu-e.cat/documents/977808/21567450/Relaci%C3%B3+Decrets+2n+Trimestre/838554c7-d06d-445f-a055-5618bbeb6e45"
+pagines: 4
+paraules: 1639
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# RELACIÓ DECRETS 2N TRIMESTRE 2026 
+
+|NOM|DATA|NÚMERO|
+|---|---|---|
+|DEC obres Joan FelipEstany01042026|07/04/2026|2026DECR000149|
+|Sol·licitar subvenció lloc de treball tasques secretaria Diputació de Girona|07/04/2026|2026DECR000150|
+|DEC LLOGUER ESCOLES VELLES DE FONTCOBERTA PEL 23 DE MAIG 080420262026|08/04/2026|2026DECR000151|
+|DEC AUTORITZACIÓ PAVELLÓ PEL 18 DE JULIOL PATINATGE FONTCOBERTA 08042026|08/04/2026|2026DECR000152|
+|DEC AUTORITZACIÓ CASAL DE LA GENT GRAN 8 D'ABRIL 08042026|08/04/2026|2026DECR000153|
+|DEC AUTORITZACIÓ PUBLICITAT PAVELLÓ I-SEGUR  08042026|09/04/2026|2026DECR000154|
+|Decret aprovació modificació de crèditpergeneració de crèdit|10/04/2026|2026DECR000155|
+|Contracte menor compra de taules i cadires|10/04/2026|2026DECR000156|
+|DEC indemnització regidors 1r.trim/26 09042026|10/04/2026|2026DECR000157|
+|DEC ATORGAMENT TARGETES MES DE MARÇ09042026|10/04/2026|2026DECR000158|
+|DEC ADO PRÉSTECS SEGON TRIMESTRE 2026 13042026|13/04/2026|2026DECR000159|
+|DEC DECRET CONTRACTACIÓ PERSONAL PER LA BAIXA DE PERSONAL DE NETEJA<br>09042026|13/04/2026|2026DECR000160|
+|Decret d'adhesió al Pla d'acció de mobilitat del Pla de l'Estany|14/04/2026|2026DECR000161|
+|DEC AUTORITZACIÓ PARADA ANEGUETS FESTA DEL CARGOL 14042026|14/04/2026|2026DECR000162|
+|DEC obres Ernest Boronat 14042026|14/04/2026|2026DECR000163|
+|DECpròrroga d'obres NEMONA GLOBAL,SL 14042026|14/04/2026|2026DECR000164|
+|DEC aprovació bonificació familia nombrosa escola bressol 14042026|14/04/2026|2026DECR000165|
+|Revocació de la delegació de competències al Consell Comarcal del Pla de l'Estany<br>refent a la contractació dels vestidors|16/04/2026|2026DECR000166|
+|Aprovació bases i convocatòria delprocés de selecció d'un/a consergeper l'escola|16/04/2026|2026DECR000167|
+|DEC ajuda Associació de Veïns de vilavenut(Pessebre i Sant Sadurní 2025)15042026|16/04/2026|2026DECR000168|
+|DEC AUTORITZACIÓ PARADA DE VENDA DE PLANTES ALUMNES DE 5È 09042026|16/04/2026|2026DECR000169|
+|DEC AUTORITZACIÓ PAVELLÓ FESTA CLOENDA BÀSQUET 14 DE JUNY 16042026|17/04/2026|2026DECR000170|
+|Aprovació del pagament  derivat del conveni de col·laboració amb la Diputació de Girona|||
+|<br>per la inserció d’anuncis al Butlletí Oficial de la Província de Girona(BOPG)|17/04/2026|2026DECR000171|
+|Sol·licitud subvenció Generalitat de Catalunyaper creació deplaces|20/04/2026|2026DECR000172|
+|DEC AUTORITZACIÓ ZONA VERDA DEL PAVELLÓ PEL CAGABURRO 21042026|22/04/2026|2026DECR000173|
+|DEC AUTORITZACIÓ PAVELLÓ UE FONTCOBERTA 17 DE MAIG 21042026|22/04/2026|2026DECR000174|
+|Aprovació factures agri energia mes de marçde 2026|23/04/2026|2026DECR000175|
+
+<!-- pàgina 2 -->
+
+|Aprovació decret de factures|23/04/2026|2026DECR000176|
+|---|---|---|
+|DEC AUTORITZACIÓ LLOGUER ESCOLES VELLES DE VUILAVENUT PEL 31 DE MAIG<br>23042026|23/04/2026|2026DECR000177|
+|DEC AUTORITZACIÓ LLOGUER ESCOLES VELLES DE FONTCOBERTA EL 28 DE<br>NOVEMBRE 23042026|23/04/2026|2026DECR000178|
+|DEC AUTORITZACIÓ PARADA FESTA DEL CARGOL ROBA I COMPLEMENTS AFRICANS<br>23042026|24/04/2026|2026DECR000179|
+|DEC RECONEIXEMENT PRIMER TRIENNI FRANCESC CASTRO|27/04/2026|2026DECR000180|
+|DEC NÒMINES PERSONAL AJUNTAMENT ABRIL 2026 27042026|29/04/2026|2026DECR000181|
+|DEC INDEMNITZACIÓ CÀRREC ELECTE PAU MIGUEL ABRIL 2026 28042026|29/04/2026|2026DECR000182|
+|DEC REGULARITZACIÓ NÒMINA SR. PAU MIGUEL MARÇ27042026|29/04/2026|2026DECR000183|
+|Decret autorització llicència d'obres Gerard Paredes|30/04/2026|2026DECR000184|
+|Aprovar encomana de gestió al Consell Comarcal del Pla de l'Estany referent a la<br>contractació dels vestidors esportius a la zona Esportiva de Melianta|30/04/2026|2026DECR000185|
+|Aprovació expedient de contractació concessió de serveis Bar Piscina Municipal de<br>Fontcoberta|04/05/2026|2026DECR000186|
+|Llicènciaprimera ocupació a nom Sònia Juanola|05/05/2026|2026DECR000187|
+|Autorització llicència d'obres Laura Marca Moreno|05/05/2026|2026DECR000188|
+|Contracte menor subministrament de rètolspel municipi|06/05/2026|2026DECR000189|
+|Revocació del decret d'autorització del lloguer de les escoles velles de Fontcoberta|06/05/2026|2026DECR000190|
+|DEC ATORGAMENT TARGETES MES D'ABRIL 06052026|07/05/2026|2026DECR000191|
+|DEC AUTORITZACIÓ RENOVACIÓ TARGETA MODALITAT TITULAR NO CONDUCTOR BIEL<br>PONS 06052026|07/05/2026|2026DECR000192|
+|Decret de revocació del decret d'autorització d'utilització de les Escoles Velles de<br>Fontcoberta|12/05/2026|2026DECR000193|
+|Aprovació de l’Addenda Primera del Conveni d’encomana de gestió per a la realització de<br>determinades actuacions en matèria de Joventut entre el Consell Comarcal del Pla de<br>l’Estany i l’Ajuntament de Fontcoberta per a l’actualització de l’aportació per part de<br>l’Ajuntament de Fontcoberta al Consell Comarcalper a l’anualitat 2026|13/05/2026|2026DECR000194|
+|Aprovació conveni entre Ajuntament de Fontcoberta, parròquia de Fontcoberta i bisbat de<br>Girona, per l'ús dels baixos de l'edifici de la Rectoria de Fontcoberta|13/05/2026|2026DECR000195|
+|Aprovació convocatòria Comissió Especial de comptes 2025|13/05/2026|2026DECR000196|
+|Ajuda a AEIG Pla de l'Estany,any2026|14/05/2026|2026DECR000197|
+|Pagament subvenció a Banyoles solidària|14/05/2026|2026DECR000198|
+|Aportació col·laboració econòmica a la Unió d'Empresaris de la Construcció(UEC)|14/05/2026|2026DECR000199|
+|Pagament ajuda a l'Atlètic club bàsquet Fontcoberta anualitat 2026|14/05/2026|2026DECR000200|
+|DEC AUTORITZACIÓ PER PASSAR AL JULIOL 11052026|14/05/2026|2026DECR000201|
+|DEC AUTORITZACIÓ PAVELLÓ I MATERIAL PER A LA MARXA DE  LES FONTS EL 13 DE JUNY|14/05/2026|2026DECR000202|
+|DEC AUTORITZACIÓ PAVELLÓ EN CAS DE PLUJA EL 6 DE JUNY 20052026|20/05/2026|2026DECR000203|
+|DEC DECRET FACTURES AGRI ENERGIA 19052026|21/05/2026|2026DECR000204|
+|DEC DECRET DE FACTURES 19052026|21/05/2026|2026DECR000205|
+|DEC ORDRE DEL DIA 21052026|21/05/2026|2026DECR000206|
+|Rectificació i deixar sense efecte el decret 2026/203|27/05/2026|2026DECR000207|
+|DEC AUTORITZACIÓ TAULES I CADIRES  PEL 6 DE JUNY 26052026|27/05/2026|2026DECR000208|
+
+<!-- pàgina 3 -->
+
+|DEC AUTORITZACIÓ CAN JAN L'1 DE JULIOL PROMOCIÓ TERRITORIAL 26052026|27/05/2026|2026DECR000209|
+|---|---|---|
+|DEC AUTORITZACIÓ CAMP DE FUTBOL CONSELL ESPORTIU 26052026|27/05/2026|2026DECR000210|
+|DEC LLOGUER ESCOLES VELLES DE FONTCOBERTA  EL 18 DE JUNY DE 26052026|27/05/2026|2026DECR000211|
+|DEC LLOGUER ESCOLES VELLES DE VILAVENUT EL 30 DE JUNY 26052026|27/05/2026|2026DECR000212|
+|DEC CONTRACTE MENOR SOCORRISME ESTIU 2026|27/05/2026|2026DECR000213|
+|Autorització llicència d'obres reforma banyJosepM. Fernandez Pezzi|28/05/2026|2026DECR000214|
+|DEC NÒMINES PERSONAL AJUNTAMENT MAIG 2026 25052026|28/05/2026|2026DECR000215|
+|DEC INDEMNITZACIÓ CÀRREC ELECTE PAU MIGUEL MAIG 2026 25052026|28/05/2026|2026DECR000216|
+|Sol·licitud de designació de membres de tribunals de selecció<br>|29/05/2026|2026DECR000217|
+|DEC AUTORITZACIÓ PAVELLÓ EN CAS DE PLUJA 6 DE JUNY 28052026|01/06/2026|2026DECR000218|
+|DEC AUTORITZACIÓ PEL CASAL D'ESTIU AFA ALZINA RECLAMADORA 26052026|01/06/2026|2026DECR000219|
+|Decret llicència d'obres construcciópiscina Xavier Inglès Rubinat|01/06/2026|2026DECR000220|
+|Aprovació relació definitiva de persones aspirants admeses i excloses al procés de<br>selecció de Conserge, fixació de la data i lloc per la celebració de les proves i composició<br>del tribunal|02/06/2026|2026DECR000221|
+|Adjudicació de la concessió administrativa per a l'explotació del bar de la piscina<br>municipal de Fontcoberta|02/06/2026|2026DECR000222|
+|DEC PAGAMENTS A JUSTIFICAR MAIG 2026 02062026|02/06/2026|2026DECR000223|
+|DEC EXPEDIENT MATRIMONI GARCIA-CUFÍ 28052026|02/06/2026|2026DECR000224|
+|DEC DECRET LIQUIDACIONS DIPSALUT 04062026|05/06/2026|2026DECR000225|
+|DEC RECONEIXEMENT PRIMER TRIENNI NURIA GALCERAN 05062026|08/06/2026|2026DECR000226|
+|DEC JUBILACIÓ TREBALLADORA AJUNTAMENT LOURDESQUINTANA 05062026|08/06/2026|2026DECR000227|
+|Aprovaciópròrroga contracte de col·laboració amb el Diari el Punt|08/06/2026|2026DECR000228|
+|DEC LLOGUER ESCOLES VELLES DE VILAVENUT PEL 8 D'AGOST 05062026|08/06/2026|2026DECR000229|
+|DEC LLOGUER ESCOLES VELLES DE FONTCOBERTA  EL 23 DE JULIOL 05062026|08/06/2026|2026DECR000230|
+|DEC LLOGUER ESCOLES VELLES DE VILAVENUT EL 17 D'OCTUBRE 05062026|08/06/2026|2026DECR000231|
+|Autorització celebració de concerts de temporada cada dijous de juny a agost a Can<br>Maula|08/06/2026|2026DECR000232|
+|DEC LIQUIDACIÓ TRAMITACIÓ EXPEDIENT DE MATRIMONI ALBERT FERRÉS I LAURA<br>FERRÉS   08062026|08/06/2026|2026DECR000233|
+|Autorització llicència d'obres Can Maula S.L|11/06/2026|2026DECR000234|
+|Sol·licitud subvenció Diputació de Girona d'inversions financeres sostenibles|11/06/2026|2026DECR000235|
+|Contracte menor assessoramentjurídic Pla Territorial d'energies renovables - Plater|11/06/2026|2026DECR000236|
+|Contractaciójovesper la brigada municipal de Fontcoberta,estiu 2026<br>|12/06/2026|2026DECR000237|
+|DEC AUTORITZACIÓ PAVELLÓ EN CAS DE PLUJA  I FESTA FI DE CURS A LA PLAÇA EL 19<br>DE JUNY 05062026|12/06/2026|2026DECR000238|
+|DEC AUTORITZACIÓ REUNIÓ CASAL GENT GRAN ONCOLLIGA 16 DE JUNY 11062026<br>|12/06/2026|2026DECR000239|
+|DEC AUTORITZACIÓ LLOGUER ESCOLES VELLES DE VILAVENUT EL 20 DE JUNY<br>11062026|12/06/2026|2026DECR000240|
+|Autorització Festa Revetlla de Sant Joan|12/06/2026|2026DECR000241|
+|Contracte menor reparació teuladapavelló municipal|12/06/2026|2026DECR000242|
+|DEC ORDRE DEL DIA 12062026|12/06/2026|2026DECR000243|
+|Regularització i anul·lacióparcial d'operacions comptables AD|14/06/2026|2026DECR000244|
+|DEC DECRET FACTURES 15062026|17/06/2026|2026DECR000245|
+|Autorització ocupació viapública|18/06/2026|2026DECR000246|
+
+<!-- pàgina 4 -->
+
+|DEC PAGA EXTRA ESTIU PERSONAL AJUNTAMENT 18062026|18/06/2026|2026DECR000247|
+|---|---|---|
+|DEC NÒMINES PERSONAL AJUNTAMENT JUNY 2026 18062026|18/06/2026|2026DECR000248|
+|DEC INDEMNITZACIÓ CÀRREC ELECTE PAU MIGUEL JUNY 2026 18062026|18/06/2026|2026DECR000249|
+|Aprovació factura i ordenació delpagament del vehicle de la brigada|19/06/2026|2026DECR000250|
+|Llicència d'obrespintar façana Albert Gratacós Roura|19/06/2026|2026DECR000251|
+|DEC AUTORITZACIÓ PAVELLÓ PEL 19 DE JUNY 18062026|19/06/2026|2026DECR000252|
+|DEC AUTORITZACIÓ PAVELLÓ CASAL PATINATGE I PISCINA 19062026<br>|26/06/2026|2026DECR000253|
+|DEC RENOVACIÓ TARGETA D'APARCAMENT MODALITAT TITULAR NO CONDUCTOR<br>DOLORS MARQUETA 19062026|26/06/2026|2026DECR000254|
+|Llicènciaprimera ocupació a nom de Silvia Vila|26/06/2026|2026DECR000255|
+|DEC AUTORITZACIÓ SOPAR AL CARRER DELS 3 RIUS 19062026|29/06/2026|2026DECR000256|
+|DEC AUTORITZACIÓ ZONA BARBACOA DEL PAVELLÓ 26062026|29/06/2026|2026DECR000257|
+|Decret llicència d'obres Plaques Solars Aina Gràcia Viver|29/06/2026|2026DECR000258|
+|Decret requeriment llicència Obres Yasmina Costa|30/06/2026|2026DECR000259|
+|Decret de modificació parical del Decret d'Autorització campionat Europeu Multiesport<br>de Triatló|30/06/2026|2026DECR000260|
+|Contractació de personal laboral com a Conserge de l'Escola Alzina Reclamadora|30/06/2026|2026DECR000261|
+

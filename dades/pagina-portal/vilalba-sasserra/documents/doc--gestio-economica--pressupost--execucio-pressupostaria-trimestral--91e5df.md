@@ -1,0 +1,145 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--91e5df"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08306"
+titol: "1r trimestre"
+url: "https://seu-e.cat/documents/4868728/19314276/Ingressos+1r+T.pdf/3f072d3f-abbf-48f1-9132-cfc15f8a5eef"
+pdf: "https://seu-e.cat/documents/4868728/19314276/Ingressos+1r+T.pdf/3f072d3f-abbf-48f1-9132-cfc15f8a5eef"
+pagines: 3
+paraules: 1352
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_09/05/2025_ 
+
+_10:01:32_ 
+
+**Ajuntament de Vilalba Sasserra** 
+
+_1_ 
+
+2025 
+
+_Data obtenció_ 
+
+# PRESSUPOST D´INGRESSOS 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2025** 
+
+# **FINS A 31/3/2025** 
+
+_Pàg._ 
+
+|Classificació<br>Econ.<br>Org.|DENOMINACIÓ DE LES APLICACIONS|Previsions inicials|Modificacions|Previsions<br>definitives|Drets nets|Der/Prev|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida<br>Rec/Der|Pendent de<br>cobr.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|11200|Impto sobre Béns Immobles. Béns Inmueb<br>de Nat Rústica|1.624,00||1.624,00|||||||-1.624,00|
+|11300|IMPOST SOBRE BENS DE NATURALESA<br>URBANA|195.886,18||195.886,18|||||||-195.886,18|
+|11500|IMPOST SOBRE VEHICLES DE TRACCIO<br>MECANICA|52.000,00||52.000,00|||||||-52.000,00|
+|11600|IMPOST SOBRE INCREMENT DE<br>VALORS TERRENYS NATURALESA<br>URBANA|2.000,00||2.000,00|||||||-2.000,00|
+|13000|IMPOST SOBRE ACTIVITATS<br>ECONOMIQUES|3.000,00||3.000,00|||||||-3.000,00|
+|29000|IMPOST SOBRE CONSTRUCCIONS,<br>INSTAL.LACIONS I OBRES|25.500,00||25.500,00|559,60|2,19|559,60||559,60<br>100,00||-24.940,40|
+|30000|TAXES/SERVEIS D'ABASTAMENT<br>D'AIGUA|57.200,00||57.200,00|||||||-57.200,00|
+|30001|MANTENIMENT I CONSERVACIO XARXA<br>I COMPTADORS|1.560,00||1.560,00|||||||-1.560,00|
+|30002|TAXES/SERVEIS ESCOMESES D'AIGUA|1.040,00||1.040,00|||||||-1.040,00|
+|30004|TAXES/SERVEIS CÀNON AIGUA|24.960,00||24.960,00|||||||-24.960,00|
+|30100|TAXA SERVEIS DE CLAVEGUERAM|4.600,00||4.600,00|||||||-4.600,00|
+|30200|TAXA RECOLLIDA D'ESCOMBRARIES.|114.191,00||114.191,00|1.417,08|1,24|1.417,08||1.417,08<br>100,00||-112.773,92|
+|30901|TAXES/SERVEIS LLEI DE<br>DEPENDENCIA (prestació serveis bàsics)|900,00||900,00|||||||-900,00|
+|32100|TAXA SERVEIS LLICENCIES<br>URBANISTIQUES|10.087,13||10.087,13|653,51|6,48|653,51||653,51<br>100,00||-9.433,62|
+|32101|TAXA SERVEIS GRAL. ACTIVITATS<br>ECONÒMIQUES|500,00||500,00|||||||-500,00|
+|32600|TAXES/SERVEIS RETIRADA DE<br>VEHICLES|50,00||50,00|||||||-50,00|
+|32900|TAXA / SERVEIS GENERALS EXPEDICIÓ<br>DE DOCUMENTS|150,00||150,00|||||||-150,00|
+|32901|TAXES/SERVEIS GENERALS<br>(CEMENTIRI)|2.000,00||2.000,00|50,00|2,50|50,00||50,00<br>100,00||-1.950,00|
+|32903|TAXES/SERVEIS GENERALS CANON<br>GUINGUETA|3.500,00||3.500,00|291,00|8,31|291,00||291,00<br>100,00||-3.209,00|
+|32904|TAXES/SERVEIS GENERALS CAMINADA<br>POPULAR|2.884,00||2.884,00|||||||-2.884,00|
+|32905|TAXES/SERVEIS CASALS|50,00||50,00|||||||-50,00|
+|32907|TAXES/SERVEIS UTILITZACIÓ<br>INSTAL·LACIONS MUNICIPALS|50,00||50,00|||||||-50,00|
+||**Suma**|554.532,31||554.532,31|9.822,38|1,77|9.822,38||9.822,38<br>100,00||-544.709,93|
+
+<!-- pàgina 2 -->
+
+_09/05/2025_ 
+
+_10:01:32_ 
+
+**Ajuntament de Vilalba Sasserra** 
+
+_2_ 
+
+2025 
+
+_Data obtenció_ 
+
+# PRESSUPOST D´INGRESSOS 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2025 FINS A 31/3/2025** 
+
+|Classificació<br>Econ.<br>Org.|DENOMINACIÓ DE LES APLICACIONS|Previsions inicials|Modificacions|Previsions<br>definitives|Drets nets|Der/Prev|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida<br>Rec/Der|Pendent de<br>cobr.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|32908|TAXES/SERVEIS LLAR D'INFANTS "EL<br>CUCUT"|50.800,00||50.800,00|6.851,19|13,49|6.851,19||6.851,19<br>100,00||-43.948,81|
+|32909|TAXES/SERVEIS GUALS|3.500,00||3.500,00|||||||-3.500,00|
+|32911|TAXES/SERVEIS MENAJDOR EL CUCUT|13.000,00||13.000,00|5.564,65|42,81|5.564,65||5.564,65<br>100,00||-7.435,35|
+|32912|TAXES/SERVEIS ELECTRICITAT<br>GUINGUETA|2.586,00||2.586,00|||||||-2.586,00|
+|33200|TAXA UTILITZACIO DEMANIAL<br>SUBMINIST (ELECTRICITAT I GAS)|4.000,00||4.000,00|||||||-4.000,00|
+|33300|TAXA UTILITZACIO DEMANIAL<br>(TELEFONICA)|1.500,00||1.500,00|534,05|35,60|534,05||534,05<br>100,00||-965,95|
+|33900|TAXA OCUPACIO TERRENYS<br>MERCADERIES I MATERIALS<br>CONSTRUCCIO|50,00||50,00|||||||-50,00|
+|34900|ALTRES PREUS PUBLICS - S. GENERAL<br>(CALÇOTADA, ARROSSADA,...)|10.000,00||10.000,00|3.100,41|31,00|3.100,41||3.100,41<br>100,00||-6.899,59|
+|38900|Altres reintegraments d'operacions corrents|500,00||500,00|||||||-500,00|
+|39190|Altres multes i sancions|3.500,00||3.500,00|41,28|1,18|41,28||41,28<br>100,00||-3.458,72|
+|39211|Recàrrec de constrenyiment|200,00||200,00|||||||-200,00|
+|39300|INTERESSOS DE DEMORA.|1.000,00||1.000,00|||||||-1.000,00|
+|39900|RECURSOS EVENTUALS<br>(IMPREVISTOS)|1.500,00||1.500,00|||||||-1.500,00|
+|42000|Participació en Tributs de l'Estat|166.700,00||166.700,00|||||||-166.700,00|
+|45000|Participació en els tributs de la Comunitat<br>Autònoma|54.382,00||54.382,00|13.509,37|24,84|13.509,37||13.509,37<br>100,00||-40.872,63|
+|45001|SUBVENCIO GENERALITAT A CARRECS<br>ELECTES|11.000,00||11.000,00|||||||-11.000,00|
+|45002|SUBVENIO GENERALITAT - LLAR<br>D'INFANTS|20.000,00||20.000,00|||||||-20.000,00|
+|45004|GENERALITAT DE CATALUNYA -<br>FUNCIONS DE SECRETARIA INTERV.|6.000,00||6.000,00|||||||-6.000,00|
+|45080|SUBVENIO GENERALITAT - JUTJAT DE<br>PAU|860,00||860,00|||||||-860,00|
+|46100|SUBVENCIÓ DIPUTACIO XARXA<br>SERVEIS SOCIALS|11.000,00||11.000,00|||||||-11.000,00|
+|46101|SUBVENCIONS DIPUTACIO  CAMINADA<br>POPULAR|1.400,00||1.400,00|||||||-1.400,00|
+|46102|SUBVENCIO DIPUTACIO CASAL NADAL|500,00||500,00|||||||-500,00|
+|46103|SUBVENCIO DIPUTACIO ACTIVITATS|30.600,00||30.600,00|132,60|0,43|132,60||132,60<br>100,00||-30.467,40|
+|46104|SUBVENCIÓ ANIMALS DE COMPANYIA<br>(GOSSOS I GATS)|1.000,00||1.000,00|||||||-1.000,00|
+||**Suma**|899.310,31||899.310,31|32.704,74|3,64|32.704,74||32.704,74<br>100,00||-866.605,57|
+
+<!-- pàgina 3 -->
+
+_09/05/2025_ 
+
+_10:01:32_ 
+
+**Ajuntament de Vilalba Sasserra** 
+
+_3_ 
+
+2025 
+
+_Data obtenció_ 
+
+# PRESSUPOST D´INGRESSOS 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2025** 
+
+# **FINS A 31/3/2025** 
+
+_Pàg._ 
+
+|Classificació<br>Econ.<br>Org.|DENOMINACIÓ DE LES APLICACIONS|Previsions inicials|Modificacions|Previsions<br>definitives|Drets nets|Der/Prev|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida<br>Rec/Der|Pendent de<br>cobr.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|46110|AJUTS PROGRAMACIO ESPECTACLES<br>D'ARTS - GENERALITAT|||||||||||
+|46111|AJUT PROGRAMACIÓ D'ARTS<br>ESCENIQUES, MUSICA I ARTS VISUALS|||||||||||
+|46120|SUBVENCIÓ DIPUTACIÓ - PROGRAMA<br>FOMENT OCUPACIO LOCAL|8.000,00||8.000,00|||||||-8.000,00|
+|46122|SUBVENCIO DIPUTACIO - PLA DE<br>PROTECCIO CONTRA INCENDIS - PPI|2.900,00||2.900,00|818,76|28,23|818,76||818,76<br>100,00||-2.081,24|
+|46200|SUBVENCIO CONSELL COMARCAL|13.600,00||13.600,00|||||||-13.600,00|
+|52000|INTERESSOS DE DIPOSITS EN<br>COMPTES BANCS I CAIXES D'ESTALVIS|100,00||100,00|||||||-100,00|
+||Total d´operacions corrents:|923.910,31||923.910,31|33.523,50|3,63|33.523,50||100,00<br>33.523,50||-890.386,81|
+|76101|SUBVENCIO DIPUTACIO ADQUISICIO<br>MATERIAL ESPORTIU|1.100,00||1.100,00|||||||-1.100,00|
+|76102|Diputació programa sectorial millora xarxes<br>abast. aigua|100.000,00||100.000,00|25.000,00|25,00|25.000,00||25.000,00<br>100,00||-75.000,00|
+||Total d´operacions de capital:<br>**Suma**|101.100,00<br>1.025.010,31||101.100,00<br>1.025.010,31|25.000,00<br>58.523,50|24,73<br>5,71|25.000,00<br>58.523,50||25.000,00<br>100,00<br>58.523,50<br>100,00||-76.100,00<br>-966.486,81|
+

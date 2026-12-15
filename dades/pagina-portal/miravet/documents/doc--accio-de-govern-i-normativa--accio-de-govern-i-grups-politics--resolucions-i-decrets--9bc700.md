@@ -1,0 +1,741 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9bc700"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "43084"
+titol: "Decrets 185 2019 - 007 2020"
+url: "https://seu-e.cat/documents/28743/10135588/Decrets+185+2019+-+007+2020/70097539-6579-42a2-a19c-939751c76a9e"
+data: "2019"
+pdf: "https://seu-e.cat/documents/28743/10135588/Decrets+185+2019+-+007+2020/70097539-6579-42a2-a19c-939751c76a9e"
+pagines: 6
+paraules: 1200
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+2019-0000185
+
+2019-0000186
+
+2019-0000187
+
+2019-0000188
+
+2019-0000189
+
+2019-0000190
+
+2019-0000191
+
+2019-0000192
+
+2019-0000193
+
+2019-0000194
+
+2019-0000195
+
+2019-0000196
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+24/09/2019
+Àrea Secretaria
+Acceptació renúncia llicència obres C. Raval, 61B
+
+Data registre 24/09/2019
+
+24/09/2019
+ORDRE DE PAGAMENT 18/2019
+
+
+25/09/2019
+DEVOLUCIÓ INGRESSOS LLUM CASAL
+
+
+25/09/2019
+Convocatòria de 'PLE ORDINARI 12/2019 DE 30/09/2019
+
+
+27/09/2019
+APROVACIÓ NÒMINES SETEMBRE 2019
+
+
+27/09/2019
+
+APROVACIÓ DE L'ACTIVITAT I DE LA MEMÒRIA DE
+SEGURETAT DEL MIRAROCR SETEMBRE 2019
+
+
+30/09/2019
+
+ELECCIONS CORTS GENERALS 11/2019: RESERVA DE
+LLOCS COL:LOCACIÓ CARTELLS I PER ALS ACTES DE
+CAMPANYA
+
+
+04/10/2019
+
+Convocatòria de JUNTA DE GOVERN LOCAL 08/2019
+(07/10/2019)'
+
+
+07/10/2019
+TAXA MENJADOR ESCOLAR SETEMBRE
+
+
+07/10/2019
+APROVACIÓ PROGRAMA DE FESTES DE LA MARE DE DEU
+
+DE GRÀCIA 2019, FESTA DELS TRES TOMBS I MEMÒRIA
+DE SEGURETAT
+
+
+08/10/2019
+PROPOSTA DESIGNACIÓ DE REPRESENTANTS DE
+L'ADMINISTRACIÓ
+
+A LES ELECCIONS GENERALS DE 10 DE NOVEMBRE DE
+2019
+
+
+08/10/2019
+TAXA INSPECCIÓ SANITÀRIA ESCORXADOR
+
+<!-- pàgina 2 -->
+
+2019-0000197
+
+2019-0000198
+
+2019-0000199
+
+2019-0000200
+
+2019-0000201
+
+2019-0000202
+
+2019-0000204
+
+2019-0000205
+
+2019-0000206
+
+2019-0000208
+
+2019-0000209
+
+2019-0000210
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+09/10/2019
+
+LIQUIDACIÓ SUBVENCIÓ MENJADOR E.P.C. CURS
+2018-2019
+
+
+09/10/2019
+ORDRE DE PAGAMENT 20/2019
+
+
+09/10/2019
+ORDRE DE PAGAMENT 3T 2019
+
+
+09/10/2019
+ORDRE DE PAGAMENT 21/2019 PREMI PINTURA
+
+
+10/10/2019
+ORDRE DE PAGAMENT 22/2019 BECA MENJADOR
+
+
+10/10/2019
+BESTRETA FESTES D'OCTUBRE
+
+
+15/10/2019
+APROVACIÓ BASES CONVOCATÒRIA URGENT EPR AL
+PERFIL DE SOL:LICITUD D'OFERTA DE TREBALL PER AL
+
+CONTRACTE EN PRÀCTIQUES GARANTIA JUVENIL 2019 -
+PEÓ MANTENIMENT
+
+
+16/10/2019
+Convocatòria de 'PLE EXTRAORDINARI 14/2019:
+
+
+17/10/2019
+ESTABLIMENT DE SERVEIS MÍNIMS A L'AJUNTAMENT DE
+
+MIRAVET DURANT LA CONVOCATÒRIA DE VAGA
+GENERAL CONVOCADA PEL DIA 18 D'OCTUBRE DE 2019
+
+
+21/10/2019
+APROVACIÓ BASES CONVOCATÒRIA URGENT PER AL
+PERFIL DE SOL:LICITUD D'OFERTA DE TREBALL PER AL
+
+CONTRACTE EN PRÀCTIQUES GARANTIA JUVENIL 2019 -
+TÈNIC EN DINAMITZACIÓ SÒCIO-ECONÒMIC
+
+
+22/10/2019
+ORDRE DE PAGAMENT 22/2019
+
+
+22/10/2019
+INCOACIÓ EXPEDIENT DE DISTRIBUCIÓ DEL SUPERÀVIT
+
+<!-- pàgina 3 -->
+
+2019-0000211
+
+2019-0000212
+
+2019-0000213
+
+2019-0000214
+
+2019-0000215
+
+2019-0000216
+
+2019-0000217
+
+2019-0000218
+
+2019-0000219
+
+2019-0000220
+
+2019-0000221
+
+2019-0000222
+
+2019-0000223
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+22/10/2019
+
+INCOACIÓ EXPEDIENT CÀLCUL DE COSTOS DELS
+SERVEIS 2018
+
+
+25/10/2019
+NOVA DELEGACIÓ ESPECÍFICA EN LES REGIDORIES
+
+
+28/10/2019
+APROVACIÓ CONTRACTACIÓ PERSONAL LABORAL
+
+TEMPORAL EN PRÀCTIQUES DINS EL PROGRAMA DE
+GARANTIA JUVENIL 2019 (Expedient SOC048/19/00421)
+
+
+29/10/2019
+APROVACIÓ NÒMINES OCTUBRE
+
+
+30/10/2019
+
+AUTORITZACIÓ ACAMPADA CAMP DE FUTBOL 1 DE
+NOVEMBRE
+
+
+30/10/2019 Data registre 30/10/2019
+
+BAIXA PER CADUCITAT
+
+30/10/2019 Data registre 30/10/2019
+
+Aprovació dels càlculs dels costos dels serveis 2018
+
+05/11/2019
+TARGETA APARCAMENT M. Co 1. l
+
+
+07/11/2019
+TAXA MENJADOR ESCOLAR OCTUBRE
+
+
+07/11/2019
+
+ADJUDICACIÓ C. MENOR SERVEI DE PODA ARBRAT
+MIRAVET 2019
+
+
+14/11/2019
+SOL:LICITUD SUBVENCIÓ PUOSC 2010-2024
+
+
+14/11/2019
+
+INCOACIÓ EXPEDIENT MODIFICACIÓ DEL PRESSUPOST
+NUM. 2. SUPLEMENT DE CRÈDIT
+
+Data registre. 14/11/2019
+
+15/11/2019
+Convocatòria de 'PLE EXTRAORDINARI 15/2019 (20/11/2019)
+
+<!-- pàgina 4 -->
+
+2019-0000224
+
+2019-0000225
+
+2019-0000226
+
+2019-0000227
+
+2019-0000228
+
+2019-0000229
+
+2019-0000230
+
+2019-0000231
+
+2019-0000232
+
+2019-0000233
+
+2019-0000234
+
+2019-0000235
+
+2019-0000236
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+19/11/2019
+
+Convocatòria de 'JUNTA DE GOVERN LOCAL 10/2019
+(20/11/2019)
+
+
+22/11/2019
+ORDRE DE PAGAMENT 23/2019
+
+
+27/11/2019
+APROVACIÓ NÒMINES NOVEMBRE 2019
+
+
+27/11/2019
+
+RECTIFICACIÓ ERROR MATERIAL DECRET APROVACIÓ
+NÒMINES MES D'ABRIL
+
+
+27/11/2019
+REQUERIMENT DE MANCA DE DOCUMENTACIÓ
+
+
+28/11/2019
+Resolució aprovació nòmines novembre
+
+
+29/11/2019
+ORDRE DEPAGAMENT 24/2019 CCRE
+
+
+29/11/2019
+
+Convocatòria de JUNTA DE GOVERN LOCAL 11/2019
+(02/12/2019)'
+
+
+03/12/2019 Data registre 03/12/2019
+
+TAXA MENJADOR NOVEMBRE
+
+05/12/2019 Data registre 05/12/2019
+
+
+Sol-licitud de subvenció Consell Comarcal de la Ribera d'Ebre -
+Requilibri 2019
+
+09/12/2019
+TARGETA D'APARCAMENT M. G. 5,
+
+
+10/12/2019
+Incoació expedient aprovació pressupost 2020
+
+
+11/12/2019
+TARGETA APARCAMENT V. C..
+
+<!-- pàgina 5 -->
+
+2019-0000237
+
+2019-0000238
+
+2019-0000239
+
+2019-0000240
+
+2019-0000241
+
+2019-0000242
+
+2019-0000243
+
+2019-0000244
+
+2019-0000245
+
+2020-0000001
+
+2020-0000002
+
+2020-0000003
+
+2020-0000004
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+11/12/2019
+Convocatòria de 'PLE ORDINARI 16/2019 (16/12/2019):
+
+
+13/12/2019
+
+Convocatòria de 'JUNTA DE GOVERN LOCAL 12/2019
+(16/12/2019):
+
+
+18/12/2019
+APROVACIÓ NÒMINA EXTRA DESEMBRE
+
+
+19/12/2019
+ORDRE DE PAGAMENT JGL 02/12/2019
+
+
+20/12/2019
+
+Convocatòria de JUNTA DE GOVERN LOCAL 13/2019
+(23/12/2019)
+
+
+23/12/2019
+
+INCOACIO EXPEDIENT MODIFICACIO PRESSUPOST 3.
+TRANFERÈNCIA DE CREDIT
+
+
+30/12/2019
+APROVACIÓ NÒMINES DESEMBRE
+
+
+30/12/2019
+PROPOSTA CONCESSIÓ TARGETA D'ARMES J9 C., 2.
+
+
+30/12/2019
+ORDRE DE PAGAMENT 29/2019 ARNÓ
+
+
+03/01/2020
+ORDRE DE PAGAMENT 2/2020
+
+
+03/01/2020
+ORDRE DE PAGAMENT 1/2020 TAXA ESCORXADOR
+
+
+10/01/2020
+ORDRE DE PAGAMENT 3/2020 ARNÓ I TRASPÀS
+
+
+13/01/2020
+APROVACIÓ TAXA MENJADOR DESEMBRE 2019
+
+<!-- pàgina 6 -->
+
+2020-0000005
+
+2020-0000006
+
+2020-0000007
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+Data decret
+Unitat
+Extracte
+
+16/01/2020 Data registre 16/01/2020
+
+
+APROVACIÓ ACTES I MEMÒRIA DE SEGURETAT SANT
+ANTONI 2020
+
+16/01/2020 Data registre 16/01/2020
+
+
+SOL:LICITUD SUBVENCIÓ TRACTAMENT DE VEGETACIÓ
+EN URBANITZACIONS I NUCLIS URBANS - DARP
+
+16/01/2020 Data registre 16/01/2020
+
+PAGAMENT LIQUIDACIÓ 4T TRIMESTRE 2019 IVA
+

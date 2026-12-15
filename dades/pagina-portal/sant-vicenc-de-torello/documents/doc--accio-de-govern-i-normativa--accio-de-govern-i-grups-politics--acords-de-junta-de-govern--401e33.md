@@ -1,0 +1,2332 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--401e33"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08265"
+titol: "Acta Junta de Govern Local 5 d'octubre de 2026"
+url: "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++5+d%27octubre+de+2026/0f29c480-d836-48e4-be10-63a38d8814e1"
+data: "2026"
+pdf: "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++5+d%27octubre+de+2026/0f29c480-d836-48e4-be10-63a38d8814e1"
+pagines: 46
+paraules: 19339
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+# **ACTA** 
+
+
+<!-- Start of picture text -->
+Expedient núm. Òrgan col·legiat<br>JGL/2026/34  La Junta de Govern Local<br>DADES DE CELEBRACIÓ DE LA SESSIÓ<br><!-- End of picture text -->
+
+## **Tipus de convocatòria:** 
+
+Ordinària 
+
+## **Data i hora:** 
+
+5 d’octubre de 2026 
+
+## **Durada:** 
+
+Des de les 8:12 fins a les 8:24 
+
+## **Lloc:** 
+
+Plaça Ajuntament, 6 
+
+## **Presidida per l’alcalde:** 
+
+Enric Mayo Rodriguez 
+
+## **Secretària:** 
+
+Rosa Carné Puig 
+
+|**Nom i Cognoms**|**Tipus de membre**|**Assisteix**|**Observacions**|
+|---|---|---|---|
+|Albert Bover Solanas|Membre amb dret a vot|SÍ||
+|Enric Mayo Rodriguez|Membre amb dret a vot|SÍ||
+|Josefa Perez Tripiana|Membre amb dret a vot|SÍ||
+|Maria Soler Tor|Membre amb dret a vot|SÍ||
+
+
+Una vegada verificada per la secretària la constitució vàlida de l’òrgan, l’alcalde president obre la sessió, procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## **A) PART RESOLUTIVA** 
+
+## **1. Aprovació de l'acta de la sessió anterior** 
+
+L’acta de la sessió del dia 23 de setembre de 2026 queda aprovada per unanimitat. 
+
+## **2. Aprovació relació de factures** 
+
+|**Favorable**|**Tipus de**|**votació:**Ordinària<br>**Tipus de majoria:**|Unanimitat|
+|---|---|---|---|
+||A favor: 4|, En contra: 0, Abstencions: 0, Absents: 0||
+|**Votació**|**A favor**|**En contra**<br>**Abstencions**|**Absents**|
+|Primera|4|0<br>0<br>0||
+
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 1260/2026 
+
+**Assumpte:** Aprovació relació de factures 
+
+## **<u>Aprovació relació de factures</u>** 
+
+La Junta de Govern Local, com a òrgan competent de contractació, envers les factures que consten en la relació de factures O/2026/47 i O/2026/48 de data 2 d’octubre de 2026 i que s'adjunta a aquesta proposta d'acord, INFORMA el següent: 
+
+- La relació de factures que han estat objecte de contracte menor són necessàries pel funcionament correcte dels serveis públics municipals. 
+
+- Que amb aquestes contractacions no s'està alterant l'objecte del contracte per evitar les regles de la contractació. 
+
+- Que s'ha comprovat que el contractista no ha subscrit més contractes menors que individualment o conjuntament superin la xifra establerta a l'apartat primer de l'article 118 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Que s'han recepcionat de conformitat els subministraments, serveis o obres als quals fa referència aquestes factures. 
+
+Atès l'informe anterior que forma part de la proposta d'acords d'aprovació de factures. 
+
+Vista i analitzada per la corresponent regidoria la relació de factures O/2026/47 de data 2 d’octubre de 2026, la qual ascendeix a un import de 25.569,56 euros (import líquid: 25.503,56 euros) i O/2026/48 de data 2 d’octubre de 2026, la qual ascendeix a un import de 77,89 euros (import líquid: 77,89 euros), i que es corresponen a despeses realitzades a l'exercici 2026.
+
+<!-- pàgina 3 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Atès que l'òrgan competent és la Junta de Govern Local, en virtut de la delegació efectuada 
+
+per l'Alcalde mitjançant resolució núm. 2023-0387 de 29 de juny de 2023. 
+
+Per tot això es proposa a la Junta de Govern Local l'aprovació dels següents acords: 
+
+**PRIMER.** Aprovar el pagament de les relacions O/2026/47 de data 2 d’octubre de 2026, d'import 25.569,56 euros (import líquid: 25.503,56 euros), i O/2026/48 de data 2 d’octubre de 2026, d'import 77,89 euros (import líquid: 77,89 euros). 
+
+**SEGON.** Donar coneixement d'aquests acords a la tresoreria municipal per tal de fer efectiu el seu pagament.” 
+
+S’aprova per unanimitat i a continuació es relacionen les factures.
+
+<!-- pàgina 4 -->
+
+sie
+
+Núm. operac.
+Fase
+Data comptabl
+
+220260007421 J
+
+05/10/2026
+
+220260007422
+ADO
+08/10/2026
+
+220260007423
+ADO
+05/10/2028
+
+220260007424
+
+ADO
+05/10/2026
+
+220260007425
+ADO
+05/10/2026
+
+220280007426
+05/10/2026
+
+220280007427
+
+03/10/2026
+
+220260007428
+
+05/10/2026.
+
+220260007429
+
+03/10/2026
+
+Ajuntament de
+
+Sant Vicenç de Torelló
+
+Núm. op. prèvia
+Núm. Op. Ant.
+
+lBBonsasst
+
+Cognoms i nom o raó social
+
+Concepte de l'operació
+— CELESTI SOY SL
+SP 96 / SP 96 i Gasdleo A / GESUE0 A /
+SP 96 / SP 98 / SP 98 / Gasdieo A /
+Gasdleo A / SP 95 / SP 95/68
+866488149 MILLOR ENERGY
+SOLUTIONS SL
+Quota anual jacord marc ce Plagues
+
+lA58492117
+
+F de ACM. A 8
+no se li cobrarà cap comissió p
+OO VIGREU SA
+
+1- Sat: 2026/138730 - STIHL BATERIA
+AR 2000 / 15JG - MA D'OBRA ( MA
+D'OBRA FERDIAGNOSIS ORDINADOR,
+ACTUAL
+
+A95758389 IBERDROLA
+CUENTES SAU
+Potència lacturada Purta 12,5 XIV x 33
+
+dies / 14/07/2026 - 15/08/2026 C
+LLORIANA LOC
+A95758389 IBERDROLA
+CUENTES SAU
+Potència facturada Purta 10 XV x 32 dies
+/ 14/07/2026 - 15/08/2026 C
+
+MONTSERRAT POLIGON-BOMBEIG
+
+MOT
+
+M93758389 IBERDROLA
+CUENTES SAU
+
+Potència facturada Purta 10 RV x 33 dies
+l 44/07/2026 - 16/08/2026 CAMI
+PACIENCIA 2 NAU
+93758389 IBERDROLA
+CUIENTES SAU
+Potencia facturada Punta 6,828 Mi x 34
+dies / 13/07/2026 - 16/08/2026 C
+CERDANYA POU
+M95758389 IBERDROLA
+CUENTES SAU
+Potència facturada Purta 2,2 NN x 32
+dies / 14/07/2026 - 15/08/2026 XALET
+JUNT C ESCOCIA
+A95758389 IBERDROLA
+CUENTES SAU
+Potència facturada Purta 10,382 XVV x 31
+dies / 31/07/2026 - 31/08/2025 C
+ESPORTVA S/N BAIXOS 1
+
+Ajuntament de Sant Vicenç de Torelló
+
+Núm. doc.
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIO FACTURES - JGL 05/10/2026
+
+Forma de pag. —C/B pagador
+Data doc. Tipus de pag. Núm, compte
+Flama OO Mansterenca — ESVAESMBEOCA
+Bancara
+3108/2026 PAGO ES. 10.018280954
+DIRECTO 10200128557
+MEzG00zZ Tiansterença —EBVAESMEXXA
+Bancara
+28/06/2026. FAGO ES 16 018250354
+DIRECTO 10200126657
+Oisacs Transferenca — BEVAESMIXI
+Bancaria
+12/09/2026 P/ ES 18.018280354
+DIRECTO 10200126557
+P Bancana
+15/09/2026 PAGO ES 18 018280354
+DIRECTO 10200126557
+RF Bancaria
+15/09/2026 PAGO ES 16.018280354
+DIRECTO 10200126557
+xi Bancara
+18/08/2026 PAGO ES 18 018280954
+DIRECTO 10209126557
+xi Bancada
+15/09/2026 FAGO ES 18 018250364
+DIRECTO 10200126867
+Bancaria
+15/09/2026 PAGO ES 10.018200964
+DIRECTO 10200126657
+ia Bancaria
+15/09/2026 PAGO ES 18.018280354
+DIRECTO 102001268567
+
+APLICACIÓ -
+Any Org. — Prog. Econ.
+Àrea Nat. Concepte Imports
+Projecte
+2026 300 820 221030C
+2026 300 ors 882,38
+3025 300 IPE 18240
+2025 500 323 210001 228,11
+226 200 165 221000€ 19212
+2026 300 820 2210001 9977.
+2026 300 165 Z21000C 1442
+2026 300 165 221000€ "66
+2026 300 165 221000€ 2450
+
+IVA deduible
+
+Número relació: 0/2026/47
+
+02/10/2026
+Full: 1 de 13
+
+688,14
+
+682,38
+
+182,40
+
+28,11
+
+192,72
+
+124,42
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 5 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 2 de 13
+
+Ajuntament de
+Sant Vicenç de Torelló
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. Concepte imports IVA deduible Conceptes descompte imports import tiquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220260007430 A85758389 IBERDROLA 2026 300 165 Z21000C 14646 14646
+ADO CUENTES SAU ii Bancada
+05/10/2025 Potència facturada Purta 6.928 X/x 31 15/09/2026 PAGO ES 18 018080354
+dies / 31/07/2025 - 31/08/2025 C DIRECTO adocrasssT
+AMALRIC I
+220260007431 A85758389 IBERDROLA i 2026 300 165 221000C 11894/ 1894
+ADO CUENTES SAU he Bancara I
+05/10/2025 Potència facturada Purta 8.928 XV x 31 15/09/2026 PAGO ES 18018280954
+dies / 31/07/2026 - 31/08/2025 C DIRECTO 10200128657
+BELLMUNT I
+220260007432 / A85758389 IBERDROLA OO RMZBOBISONCIZS Trans DO (2025 300 165 221000C 471 Í i i 471
+ADO CUENTES SAU P Bancara
+05/10/2026 Potencia facturada Punta 5,976 Mix 31 19/09/2026 FAGO ES 16 018250354
+dies / 31/01/2026 - 31/08/2025 PLACA DIRECTO 10200126867
+DE CAN SALVANS ENLLPUBUC
+'220280007433 lagar58389 ———/ IBERDROLA OlMasocisòscia — Transterenca —BBVAESMIXXX (2026 5ID 820 221000C 10268 T - 10268
+ADO CUENTES SAU x Bancaria
+05/10/2026 Potència facturada Punta 10,392 XV x 31 18/09/2026 PAGO ES 18018280964
+dies i 31/07/2026 - 31/08/2025 DIRECTO III ÇOET.
+CARRETERA VILA-SECA 5 BAIXOS 1
+CENTRE CÍVIC I I
+220260007434 493758389 IBERDROLA 2026 300 165 221000C 118,65 11885
+ADO CUENTES SAU 18 Bancara
+05/10/2026 Potència lacturada Purta 6,82 XV x 31 15/09/2006 PAGO ES 18 018250354
+dies i 31/07/2026 - 31/08/2028 C FONT DIRECTO asomaesa7
+144 14 DIPOSIT AIGUA I
+220260007435 A95758389 IBERDROLA 226 300 165 221000€ 12101 12101
+ADO CUENTES SAU mm Bancaria
+05/10/2026 Potència facturada Punta 5,196 XV x31 1509/2026 PAGO ES 18018250354
+dies i 31/07/2026 - 31/08/2025 CR SANT DIRECTO amcdameó
+VICENÇ A VILASECA ESQ-VALL-MAJOR
+220260007436 M85758389 IBERDROLA 2026 300 165 221000C 125,28. 125,28
+ADO CUENTES SAU 82 Bancara
+05/10/2026 Potència facturada Punta 5.196 RV/x 31 15/09/2026 PAGO ES 18018280954
+dos i 31/07/2026 - 31/08/2026 AVDA DIRECTO 10300128557
+SANT VICENC GANTONADA TORELLO I
+220260007437 A95758389 IBERDROLA 1 X26 300 165 Z21000C 22965/ 29689
+ADO CUENTES SAU 3 Bancara
+05/10/2026 Potència facturada Purta 11,951 XV x 31 15/09/2026 PAGO ES 18 018280984
+dies / 31/07/2026 - 31/08/2026 C DIRECTO 10200120467
+CATALUNYA
+220280007438 495758389 IBERDROLA i 2026 300 165 221000C 195,20. 19520
+ADO CUENTES SAU 8 Bancera I
+05/10/2026 Potència facturada Punta 10,392 XV x 31 18/09/2026 PAGO ES:16.018280954
+dies /31/07/2026 - 31/08/2026 PLACA DIRECTO 10200120657
+CASTELL
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 6 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 3 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador. — Any Prog. —Econ.
+Fase Núm. Op. Ant. Àrea Nat. Concepte imports IVA deduible Conceptes descompte imports import tiquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220250007438 A85758389 IBERDROLA 2026 300 165 Z21000C 21677) 26.77
+ADO CUENTES SAU i Bancara I
+05/10/2025 Potència facturada Purta 6.928 X/x 31 15/09/2026 PAGO ES 18 018080354
+dies / 31/07/2026 - 31/08/2025 AVDA DIRECTO adocrasssT
+CASTELL
+220260007440 A83758389 IBERDROLA I 226 300 165 221000C 4224 4224
+ADO CUENTES SAU " Bancena
+05/10/2025 Potència facturada Purta 5,576 XV x 31 15/09/2026 PAGO ES 18018280954
+dies / 31/07/2026 - 31/08/2025 C DIRECTO 10200128657
+BORGONYA JUNT RENFE ENLLUM l l
+220260007441 / A85758389 IBERDROLA o RIZEOBISOICOS— Trans P (2026 165 221000C 10255) Í i i 10255
+ADO CUENTES SAU ms Bancara
+05/10/2026 Potencia facturada Punta 3,464 Mix 31 19/09/2026 FAGO ES 16 018250354
+dies / 31/01/2026 - 31/08/2025 C ORIS DIRECTO 10200126867
+CANTONADA CAMP VELL
+220280007442 la93758389 IBERDROLA OlMaSocisiscii — Transterenca —BBVAESMDOX (202 165 221000C— 25368 — 1 8 25368
+ADO CUENTES SAU os Bancaria
+05/10/2028 Potència facturada Punta 3,464 My x 31 18/09/2026 PAGO ES 18018280964
+dies i 31/07/2026 - 31/08/2025 CRUILLA DIRECTO III ÇOET.
+BV 5228 BV 5224 ENLL PUBLIC
+220260007443 A95758389 IBERDROLA 26 165 221000C 136.22 13622
+ADO CUENTES SAU z Bancara
+05/10/2026 Potència facturada Purta 3464 XV/ 231 15/09/2026 PAGO ES 18 018250354
+dies i 31/07/2028 - 31/08/2026 COLONIA DIRECTO mama,
+BORGONYA ENLL PUBLIC
+220260007444 495758389 IBERDROLA M28001S030143— Transterenca — BBVAESNIXX (2026 165 221000€ 28283) 26293
+ADO CLIENTES SAU pr Bancara
+05/10/2026. Potència facturada Punta 11,981 XV x 31 15/09/2026 PAGO ES 18 018250354
+dies / 31/07/2026 - 31/08/2025 C FABRA DIRECTO 1e200128957
+220260007445 A95758389 IBERDROLA 226 165 221000C 17647. 176,47
+ADO CUENTES SAU du Bancada
+05/10/2026 Potència facturada Purta 5,196 XV x 31 1509/2026 PAGO ES 18 018080354
+dies / 31/07/2026 - 31/08/2026 C DIRECTO lasmdiònncó
+PEDRAFORCA CANTONADA CANIGO l
+220260007446 95758389 IBERDROLA 026 165 221000C 20841 208,41
+ADO CUENTES SAU 59 Bencana
+05/10/2028 Potència facturada Purta 5,196 XiM/x 31 18/09/2026 PAGO ES 18 018280354
+dies i 31/07/2026 - 31/08/2026 POLIGON DIRECTO 10209126557
+LA TORRE ENLL PUBLIC SN FASE 1
+220260007447 M95758389 IBERDROLA i 026 165 Z21000C 88,98 88,98
+ADO CUENTES SAU xd Bancarda
+03/10/2026 Potència facturada Purta 6,928 XV x 31 13/09/2026 FAGO ES 16.018280384
+dies / 31/07/2026 - 31/08/2026 C DIRECTO 10200128567
+TORELLO I
+220280007448 M95758389 IBEROROLA 1 2028 920 221000€ 101,35 101,35
+A00 CUENTES SAU dl Bancaria
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 7 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 4 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte IVA dedutbie Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+05/10/2025 Potència lacturada Purta 10,382 XV x 31 15/08/2026 PAGO ES 1801830984 i
+dies / 31/07/2026 - 31/08/2025 POUIGON DIRECTO 10200126857
+INDUSTRIAL COATS FABRA
+OBRES-NAU Ed-A I
+220260007449 495758389 IBERDROLA 1 E 2026 300 165 221000C 12902. 129,02
+ADO CUENTES SAU sl Bancaria
+05/10/2026 Potència facturada Punta 2,425 Mit/x 31 1509/2026 PAGO ES 18018280954
+dies / 31/07/2026 - 31/08/2025 C DIRECTO i ed
+ESCOLES ENLL PUB I
+220260007450 495758389 IBERDROLA 2026 300 165 221000C 1245 1245
+ADO CLIENTES SAU i Bancara
+03/10/2026 Potència facturada Purta 3.464 Rx 31 15/08/2026 PAGO ES 18 018280954
+dies i 31/07/2025 - 31/08/2026 AVDA DIRECTO iatandicanió
+CASTELL 2
+220260007451 A93758389 IBEROROLA M2800ISOMCOO2—Transterenca Ò BBVAESMPAUX (2026 300 165 221000C 5881 s881
+ADO CUENTES SAU sl Bancaria
+05/10/2026 Potència facturada Purta 31 x 31 dies i — 15/09/2026 PAGO ES 18 018050354
+3V07/2026 - 31/08/2026 PLACA DIRECTO 10200126557
+ESGLESIA
+220260007462 A93/58389 IBERDROLA 2026 300 165 Z21000C 16,73) 16.73
+ADO CUENTES SAU et Bancada I
+05/10/2026 Potència facturada Purta SV x 31 dies i — 15/09/2006 PAGO ES 18 018250354
+34/07/2026 - 31/08/2026 C DIRECTO bai saió
+ESCORXADOR ENLL PUBLIC I
+220260007453 A98758389 IBERDROLA 2026 530 337 221000€ "44 744
+ADO CUENTES SAU al Bancara
+05/10/2025 Potència facturada Purta 2,2 RV x 31 15/09/2026 PAGO ES 18018280954
+dies / 31/07/2026 - 31/08/2025 C MAJOR DIRECTO 10200126887
+SN BAIXOS 7
+220260007454 VV0254006H AMAZON BUSINESS 26 530 337 2609 6886 6996
+ADO EU SARL SUCURSAL Bancera
+EN ESPANA
+08/10/2026 Deuvir - Sushi Go Party, Juego de Mesa, 16/09/2026 PAGO ES: 16.018280954
+de Cartas. con Amigos. pare Flestas, B DIRECTO 10200126657
+anos, Edicion Expandida del
+220260007455 VV0294006H AMAZON BUSINESS 2026 530 337 226091 3986. 3986
+ADO EU SARL SUCURSAL Bancaria
+EN ESPANA
+05/10/2026 Mercurio Distibuciones Pelusas 16/09/2026 PAGO ES 18018280354
+RevolutioniBODFXSGYSS9 / AXTIVE Balon DIRECTO 1Gs0o138887
+de fulbol PVC, 320-340 Gramos, 022 em I
+220260007456 A95158389 IBEROROLA 26 530 331 Z1000C 1044) 1044
+ADO CUENTES SAU 12 Bancaria
+05/10/2026 Potència facturada Purta 3 IV x 31 des i — 15/08/2026 PAGO ES 16018210954
+34/07/2026 - 31/08/2026 C MAJOR SN DIRECTO v0200126587
+BAIXOS 8 I l
+220280007457 M95758389 IBERDROLA 026 530 337 221000€ 16281 1629
+ADO CUENTES SAU 2 Bancerla 1
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 8 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 5 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+05/10/2026 Potència facturada Purta SV x 31 dies/ —— 15/08/2026 PAGO ES 18018280964 I
+34/01/2026 - 31/08/2026 C MAJOR 6 DIRECTO 10200126857
+220280007458 495758389 IBERDROLA f i i 2026 530 337 221000€ 4558 4658
+ADO CUENTES SAU a Bancara
+05/10/2026 Potència facdturada Purta 3 RV x 31 dies i 15/08/2026 PAGO ES 16 018250964
+34/07/2028 - 31/08/2026 C MAJOR SN DIRECTO 10200129857
+BAIXOS 4 I
+220260007458 493758389 IBERDROLA i 2025 300 165 Z21000€ 16767. 167,67
+ADO CUENTES SAU 3 Bancaria I
+05/10/2026 Potència faciurada Purta 10 XV x 31 dies — 15/09/2026 PAGO ES 18 018250354
+1 31/07/2026 - 31/08/2025 POLIGON LA DIRECTO t0300138557
+220260007460 A95758389 IBERDROLA 2026 300 165 221000€ 750 750
+ADO CUENTES SAU sl Bancana
+05/10/2026 Potència lacdturada Punta 1.982 xy x 31 1508/2026 PAGO ESE DE2EC354
+dies / 31/07/2026 - 31/08/2025 CTRA DIRECTO esomassar
+BV-5224
+220260007461 VVO254006H AMAZON BUSINESS X26 530 337 Zs0SC 1278) 1279
+ADO EU SARL SUCURSAL Bancaria
+EN ESPANA
+05/10/2026 SPORTBIT Bomba para Balones con 5 18/09/2026 PAGO ES18.018280954
+Aqujas - Sistema de mflado Push 8 Pul - DIRECTO 10200120657
+Ideal para Futbol, Balorcesto. l
+220260007462 VV024006H AMAZON BUSINESS 2026 530 337 226091€ 2498 2499
+ADO EU SARL SUCURSAL Banceria
+EN ESPANA
+05/10/2026 Sebildirot de Beisbol de Neoprena, —— 18/09/2006 PAGO ES 18018250354
+1 Bate de Bessbal y 1 Pelota, DIRECTO ee al
+970159(B09S3NEXFS I
+220260007463 AB2420815 ELECTRA CALDENSE —EZSi2imZ Transferenca — BBVAESMMIOC (2026 140 342 221000€ 3945 13945
+ADO ENERGIA SA Bancaria
+05/10/2026 Faclura Electictat AJUNTAMENT SANT 14/09/2026. PAGO ES 18 018250354
+VICENÇ DE TORELLÓ DIRECTO 10z00128857
+CASTELL.AV. S/N (PAVELLÓ
+MUNICIPAL) 31/07/2026 a 31/08/2026
+220280007464 A62420815 ELECTRA CALDENSE —E2312165 Transterenca —BEVAESMUXXA (2026 120 820 221000€ 21261 21257
+sa ENERGIA SA Bencana I
+05/10/2028 Faciura Elactictat AJUNTAMENT SANT 1409/2026 PAGO ES 18 018280354
+VICENÇ DE TORELLÓ DIRECTO 10209126557
+AJUNTAMENT PL. S/N (AJUNTAMENT)
+31/07/2026 a 31/08/2026 I
+220260007465 860566537 ARIDS I FORMIGO 1016 Tiansterenca —BBVAESMTAXXA (2026 300 1532 210000C 43.15 4315
+ADO CONANGLELL SL Bancara
+05/10/2026 4 SORRA VERMELLA (SAULO) 15/09/2026 PAGO ES 16 018240954
+DIRECTO 1020012€557 l
+220260007466 lBirameis HIPER ESCOLA sens Tiansterenca —EBVAESMMEOCX (2026 500 323 E25000C 80403) 604,03
+o 220260006537 GIRONA SL. Hancana
+05/10/2025. Contenidor de bolquers Large / AD: 16/08/2006 PAGO ES. 10.018290964
+7 l'exp 1138/21 DIRECTO 10200120867 I
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 9 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+ibut 02/10/2026
+rar Número relació: 0/2026/47 Full: 6 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 05/10/2026 N. expedient
+TAPUCACIÓ - - DESCOMPTES -
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador — Any Org. —Prog. Econ.
+Fase Núm. Op. At. Àrea Nat. — Concepte Imports IVA deduible Conceptes descompte import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220250007467 863313324 TRANSMUTUA 2003. — 8000402. Transterenca — (BBVMESMXXX (2026 510 330 Z26050C 505,00 505,00
+ADO x Bancera
+05/10/2025 FESTA MAJOR 2026 Cobertura santaria U9/09/2026 PAGO ES 16.018280354 I
+servei ambulàncies 28/08 Concerts 04/09. DIRECTO 10200126557
+Correfocs l
+220260007468 867206581 PROTECTA P326 138 Transferencia BBVAESMmXXX (2026 140 342 2279904 88244 68244
+SES SOCORRISHE SL Bancena I
+05/10/2025 SERVEIS A LA PISCINA MUNICIPAL 21/08/2026 PAGO ES 18018280954 I
+TEMPORADA 2026 DIRECTO taxes: — Í I
+220260007469 417054370 PINTURES M VICH T (BBVA: x le26 300 820 218000€- 3321 1 332
+ADO SA Bancaria
+05/10/2026 ACAR2502325 MASILLA MADERA TECA — 10/09/2026 PAGO ES reolemecase /
+120 GR / REF BANCS DIRECTO mel
+220260007470 FB6989906 TXARANGO SCCL 28153 Transferencia BBVAESMMIOL (xes 510 338 226091€ 968,00 968.00
+ADO Banceria
+05/10/2026 Acluació SARAUEJA en el marc del 21/09/2026 PAGO ES 18.018280354 I
+"Juliol a le tresca" a Vila-seca el 7 de DIRECTO ammtianó
+jutol de 2028 a les 20:30h I
+220250007471 (859972810 SUBMINISTRES 30938 Transferenca BEVAESAPDOOL (225 300 820 213000€ 2314 2314
+ADO INDUSTRIALS Bancaria
+LLORIANA SL I
+05/10/2026 10 BOQUILLA GRADUABLE HUNTER 15/09/2006 PAGO ES1BOtB2scase /
+DIRECTO 10200126557 I
+220260007472 B67206581 PROTECTA 528 44 Transterenca —ESVAESMMOOCI (2026. 140 342 2279904 5535,21 553521
+o 220260000016 SOCORRISME SL Bancaria
+05/10/2025 SERVEI DE SOCORRISME - 3016 21/09/2026 PAGO ESteotgaseose Í
+Adjudicació Temporada 2026 del 14 de DIRECTO 10200128557
+juny al T de setembre l l l 1
+220260007473 VAZQUEZ MILLAN 10071 Tiansterenca — BSVAESMMXXX (2026 300 820 214000C 384,76 38478
+ADO SANTIAGO Bancerda I
+05/10/2026 REPARAR SOPORTS MOTOR N'SSAN 241092006 —PAGO OO I I
+CABSTAR 9779CY8 131500XMS / DIRECTO
+SOPORT MOTOR I
+220260007474 VAZQUEZ MILLAN 10072 Transferenca —BSVAESMUXXI (2026 300 920 214000€ 51861 51861
+SANTIAGO Bancaria
+05/10/2026 REPARAR FUITA D'OLI NISSAN 24/08/2026 PAGO OO I I
+CABSTAR 9585DLN 137051145 / OLI DIRECTO
+MOTOR / BATERIA / REPARAR TUB
+PRESIO OLI I I I
+220280007475 VAZQUEZ MILLAN 10073 Transferenca — BSVAESMMAXOL (2026 300 920 214000C 57542 575,42
+ADO SANTIAGO Bancaria
+08/10/2026 REVISAR PER ITV NISSAN PIRUP. 24M9/2026 PAGO I
+D996XVS 426538MS / NEUMATIC / DIRECTO
+VALVULA / NFU 8 / EQUILIBRAT /
+ADBLUE / BOMBETA I
+220260007476 A17054370 PINTURES M VICH re 400 231 212000C 1453 14,53
+ADO SA Bancada
+I
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 10 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 7 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+05/10/2025 ACAR2502875 SINTOBOIS 33780 MAD 24/08/2026 PAGO ES 1801830984 I
+ABETO 170ML DIRECTO 10200126857
+220280007477 TÈCNICS EN i i 026 530 337 226091C 363/ 383
+o 220260004741 SEGURETAT I FOC Bancaria
+su
+05/10/2025 Marteniment TRBAESTRAL JUNY PUNT 24/09/2026 PAGO ES 16 018250354
+16 DIRECTO 10200126557 I
+220260007476 860401353 TÈCNICS EN 226 300 820 212000C 214 2118
+o 220260007248 SEGURETAT I FOC Bancara
+s I
+026 300 920 212000C 7.26
+2026 300 820 212000C 11,78,
+05/10/2026 Martenimert TRIMESTRAL SETEMBRE 24/09/2026 PAGO ES 18.018250354
+AJUNTAMENT DIRECTO ilió
+220260007479 (860401353 TÈCNICS EN A26 2806153 Transterenca BBVAESAMMXX 2026 300 820 212000C 2178 2178
+o 220260004741 SEGURETAT I FOC Bancana
+sL
+05/10/2025 Martenimert TREMESTRAL JUNY 24/09/2026 PAGO ES: 16018050354
+AJUNTAMENT l DIRECTO ació l
+220260007480 TECNICS EN A26 2806155 Transferencia BEVAESMIXXX (2026 400 231 2120002 21.78 21.78
+o 220260004741 SEGURETAT (FOC Banceda I
+si.
+05/10/2026 Martenimert TRUMESTRAL JUNY CASAL — 28/08/2026 PAGO ES 18018280354
+GENT GRAN BORGONYA DIRECTO 10300126557 I
+220260007481 860401353 TECNICS EN 226 530 337 226091 02 363
+o 220260007248 SEGURETAT IFOC Sonia
+sL
+206 530 337 2260910 343)
+05/10/2026 FAGO ES 16 018280354
+PUNT 16 DIRECTO J'0200128667 I
+220260007482 825733007 NEOSALUS 188270 Transferenca —EBVAESURXX (2026 640 312 2180002 7096 7096
+o 220260000026 SOLUTIONS SL Bancaria
+05/10/2026 Rènting DEA veluce policia amb 24/08/2096 PAGO ES 18018280964
+connectedtet AMOUL 15 - quota 37/2026 / DIRECTO 10200126657
+Linea ejuste redondeo l
+220260007483 60401353 TECNICS EN A26 2805199 Tiansforenca ——BBVAESMXXX (2026 640 312 212000C Q6t 1088
+o 220280007248 SEGURETAT I FOC Bancara
+SL /
+2026. 640 312 212000C 10.28.
+05/10/2026 Marteniment TRIMESTRAL SETEMBRE 24/09/2006 PAGO ES 18018280954
+CONSULTORI SANT VICENC DIRECTO 10200120667 l
+220280007484 860401353 TECNICS EN i 2026 640 312 212000C 1088) 1089
+o 220260004741 SEGURETAT I FOC Eancaia
+su
+03/10/2026 Marteniment TREMESTRAL JUNY 24/09/2026 FPAGO ES 16.018280354
+CONSULTORI SANT VICENC I DIRECTO lissatandi I
+220280007485 867348797 QUIMICEL HIGIENE —C28/2818 Transterenca —O BBVAESMMXO: (2026 500 323 212000C 4690. 4690
+ADO s Bancara
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 11 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+3 02/10/2026
+vid Número relació: 0/2026/47 Full: 8 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA deduible Conceptes descompte import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+05/10/2025 Alb.: (26/2785 - Deta: 11/05/2026 / 24/08/2026 PAGO ES 18018280984
+Entrega: ESCOLA LLORIANA / DIRECTO 1020912646)
+CEL. VERGE 2C. LM LT/
+6u.
+220260007486 67248797 QUIMICEL HIGIENE —G28/z818 Transterenca —BBVAESMmDOC (2026 300 920 212000€ 24230/ 42390
+ADO s Bancaria
+05/10/2026 Ab: Q28/2785 - Deta: 11/05/2026 / 24/08/2006 PAGO ES 18018280954
+Entrega: MAGATZEM AJUNTAMENT / DIRECTO 10200126557
+LLEIXIU APTE PER AL CONSUM PSM /
+3u."
+220260007487 B67348797 QUIMICEL HIGIENE — cos mm Transferenca —— EBMAESMMDO (2026 500 323 2120001 156,34. 156,34
+ADO sl Bancada
+05/10/2028 Alb: Q26/2873 - Deta 13/05/2026 / 24/09/2006 PAGO ES 18D18280954
+Entrege: LLAR O' INFANTS / DIRECTO sors
+EIXUGAMANS ECO 2F GC /6u./
+MOCADORS FAC
+220260007486 860401353 TECNICS EN 226 500 323 2120001 18,15 18.15
+o 220260004741 SEGURETAT I FOC Bancara
+05/10/2026 SETEMBRE 24/08/2026 PAGO ES 16 010280954
+LLAR INFANTS DIRECTO Memoress7 I
+220260007489 860401353 TECNICS EN 2026 500 323 2120001 18,15 18,15
+o 220260004741 SEGURETAT IFOC Bancaria
+SL
+05/10/2026 Manteniment TRIMESTRAL JUNY LLAR 24/08/2026 PAGO ES 018280954
+INFANTS DIRECTO Maomaesst
+220260007490 860401353 TÈCNICS EN A26 2805162 Transterenca — BBVAESMMAXX (2028 400 231 212000€ 1089. 1089.
+ADO SEGURETAT I FOC Bancaria
+SL
+05/10/2025 Marteniment TRIMESTRAL SETEMBRE 24/09/2026 PAGO ES 18 018050354
+CENTRE SERVEIS DIRECTO 10200126557 I l
+220260007491 860401353 TÈCNICS EN 2026 500 323 212000€ 42 24.20
+Le) 220260007248 SEGURETAT I FOC Bancena
+SL
+05/10/2025 Marteniment TRIMESTRAL SETEMBRE 24/09/2026 PAGO ES. 18.018280954
+ESCOLA DIRECTO 10200126587
+220260007492 60401353 TECNICS EN A26 2805163 Transferenca ——BEVAESMMX (2026 500 323 212000C 21 2420
+Le) 220280007248 SEGURETAT I FOC Bancada
+SL
+2025 500 323 212000C 2203
+05/10/2026 Martenimert TRIMESTRAL JUNY 24/09/2026 PAGO ES 18.011280954
+ESCOLA DIRECTO 10200120557
+220260007493 OO 1 AGUILERA DIAZ, 28 Transterenca —BBVAESMMIXXX (2025 510 388 2260917 8001 8001
+ADO MONTSERRAT Bencaria
+05/10/2025 OFRENA DIADA DE CATALUNYA 11 DE — 24/08/2026 PAGO OO i
+SETEMBRE'26 DIRECTO I
+220260007494 863735989 EIX PREVENCIÓ SL I i 2026 120 920 160000€ 158,00Í 159,00
+Le) 220260003108 Bancaria
+05/10/2026 Recomement mèdic 24/09/2026 FAGO E516.018280364
+DIRECTO 10200126567
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 12 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 9 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220260007495 860401353 TECNICS EN 2026 510 820 212000C oB1 1452
+Le) 220260007248 SEGURETAT I FOC Bones
+SL
+2026 510 920 212000€ 131)
+03/10/2026 Martenimert TRIMESTRAL SETEMBRE 28/09/2026 PAGO EE 15 018250354
+TORRE MONGES DIRECTO das EE
+220260007496 60401353 TECNICS EN 26 306199 Transterenca Ò BBUAESMEDOIX (2026 5ÍÓ 420 2120000 1452. 1452
+o 220260004741 SEGURETAT IFOC Sencara
+SL
+05/10/2025 Manteniment TRIMESTRAL JUNY 2508/2026 PAGO ES 18 018280954
+TORRE MONGES DIRECTO 10:00 20957
+220260007497 353 TÈCNICS EN 2026 140 342 212000€ LE 3863
+o 220260007248 SEGURETAT I FOC Bancara
+SL
+2026 140 342 212000€ 343.
+05/10/2026 SETEMBRE 25/09/2026 PAGO ES 18 018280354
+CAMP FUTBOL SANT VICENC DIRECTO Mesomssar
+220260007498 860401353 TÈCNICS EN R26 2605198 Transterenca —BBVAESMMXIX (2025 140 342 212000€ 363 363
+Le 220260004741 SEGURETAT I FOC Bancada
+sL
+05/10/2028 Marteniment TRIMESTRAL JUNY CAMP —— 25/08/2006 PAGO ES 16 018260964
+FUTBOL SANT VICENC DIRECTO 10200126557
+'220260007459 (880401353 OTECNICSEN Ale2805166 — Transferenca — EBVAESMPIIOl (2026 400 231 212000C T 3 10858.
+Le) 220260004741 SEGURETAT I FOC Bancada
+si
+05/10/2026 Marseniment TRIMESTRAL JUNY 25/09/2026 PAGO ES 15 018250354
+CENTRE SERVEIS DIRECTO Maamzessr
+220260007500 860401353 TÈCNICS EN I 2026 400 231 2120001 061 1089
+o 22026000T246 SEGURETAT I FOC Bancara
+st I
+2026 400 231 2120001 1028)
+05/10/2028 PAGO ES10018280954
+CASAL GENT GRAN SANT VICENC DIRECTO 000120657 I
+220280007501 860401353 TECNICS EN i 2026 400 231 2120002 551 2178
+o 220260007248 SEGURETAT I FOC Bancaria I
+x I
+2025 400 231 2120002 1671
+05/10/2026 Marteniment TRIMESTRAL SETEMBRE 25/09/2026 PAGO ES 16.01820954 /
+: CABAL GENT GRAN BORGONYA l IDIRECTO ltmitetm L l
+220260007502 860401353 TECNICS EN A28 2806195 Tiansterenca —BEVAESMPAXOL (2026 400 231 2120001 1089) 1089
+o 220260004741 SEGURETAT I FOC Bancana
+SL
+05/10/2026 Martenimert TRBMESTRAL JUNY CASAL — 25/08/2026 PAGO 518 018280964
+GENT GRAN SANT VICENC DIRECTO pesmznsr I
+220260007503 60917051 DISBUS 21 SL 2026 530 337 227990: 803,00 03.00
+ADO Bancada
+05/10/2026 15/07 SANT VICENÇ DE TORELLÓ FINS —— 15/07/2006 PAGO ES 18 018250354
+AQUADIVER I TORNADA DIRECTO and
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 13 -->
+
+i
+
+Ajuntament de Sant Vicenç de Torelló
+
+02/10/2026
+
+Número relació: 0/2026/47 Full: 10 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA deduible Conceptes descompte import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. — Núm. compte (Projecte
+220250007504 GOMEZ PINEDA Cid Transterenca — (BBVAESMIXXX (2025 510 338 2260317 1411 1411
+ADO GLORIA PATRICIA Bancaria
+(CAL RECADER)
+05/10/2026. Coca Cola dits / Fanta limona / Fanta 11/09/2026 PAGO
+Taronja DIRECTO I
+'Z0260007505 j mn — I SOLER BARNIOL 80828 Transferenca —BBVAESMAXIX (2026 640 312 2190001 22000 32026 —/ 20001 66.00 37400
+ADO MAR Bancaria
+Bae inperèss dsd6 00
+33 Descemete: 1500
+05/10/2026 Grup actiu promoció salut 31/08/2026 PAGO OO I
+DIRECTO
+220260007506 860401353 TÈCNICS EN A26 2808227 Transterencia BEVAESMAXOI (2026 510 330 2120001 21,78 2178
+ADO SEGURETAT I FOC Bancana
+s
+03/10/2026 Marteniment TRBAESTRAL JUNY 28/09/2026 PAGO ES. 16.018280354
+P TEATRE BORGONYA i DRECTO xa Ll ol Ll
+220260007507 860401353 TECNICS EN M€ 02 IS Trensterenca —BEVAESMTAXXX (2026 640 312 2120001 "2 726
+o 220260007248 SEGURETAT I FOC Banceia
+si
+05/10/2026 Manteniment TRMESTRAL SETEMBRE 28/09/2026 PAGO ES 18018280354
+CONSULTORI BORGONYA DIRECTO osemdiicenó
+220260007506 860401353 TÈCNICS EN A28 2808218 Transferenca BSVAESMUXXX (2025 640 312 2120001 1,73 726
+o 220260007248 SEGURETAT I FOC Bancaria
+SL
+2026 640 312 2120001 5.53
+05/10/2026 Martenimert TRIMESTRAL JUNY 28/08/2026 PAGO ES 18018280384
+CONSULTORI SORGONYA DIRECTO 10200126567
+/220260007808 (860401353 TECNICS EN A26 2808220 Transferenca BBVAESMA OO (2026 510 330 2120001 278 2178
+o 220260004741 SEGURETAT I FOC Bancaria
+SL
+05/10/2025 Martenimert TRIMESTRAL SETEMBRE 28/09/2026 PAGO ES 18 018050354
+TEATRE BORGONYA DIRECTO 0200126557 I
+220260007510 60401353 TÈCNICS EN A26 2806225 Transterenca—BBVAESMUXXX (2026 610 333 2120001 T26 726
+o 220260004741 SEGURETAT I FOC Bancena
+SL
+05/10/2025 Marteniment TRIMESTRAL JUNY CASA 28/09/2026 PAGO ES.18018280954
+METGE DIRECTO 10200120557 I
+220260007511 60401353 TECNICS EN A26 808723 Transferenca ——BBVAESMIXXX (2026 610 330 2130001 363 363
+o 220260004741 SEGURETAT I FOC Bancada
+SL
+05/10/2026 Marteniment TRBAESTRAL JUNY 28/09/2026 PAGO ES 18 018280354
+MAQUINA CINEMA DIRECTO 10200126557
+220260007512 860401353 TECNICS EN A2€ 2806223 Transferenca BBVAESMIXX (2026 610 333 2120007 041 72€
+o 220260007248 SEGURETAT IFOC Banara
+s.
+2026 610 333 2120007 6.65
+03/10/2026 Manteniment TRIMESTRAL SETEMBRE 28/09/2026 FAGO ES.16.018250354
+CASA METGE DIRECTO famosa
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 14 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+Ú 02/10/2026
+si Número relació: 0/2026/47 Full: 11 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220250007513 860401353 TECNICS EN 225 610 330 2130001 020: 363
+o 220280007248 SEGURETAT I FOC Bancaria
+SL
+2026 610 330 2130001 343.
+03/10/2026 Martenimert TRIMESTRAL SETEMBRE 28/09/2026 PAGO EE 15 018250354
+MAQUINA CINEMA DIRECTO 10200126557
+220260007514 60401353 TECNICS EN A26 Motzas Transterenca —O BBVAESMMOX (2026 300 920 212000€ 363 383
+o 220260004741 SEGURETAT IFOC Sonicana
+SL
+05/10/2025 PAGO ES 18 018280954
+GARATGE BRIGADA DIRECTO 10:00 20957
+220280007515 363 TÈCNICS EN 2026 300 820 213000C LE 3863
+o 220260007248 SEGURETAT I FOC Bancara
+SL
+3026 300 820 213000C 343.
+05/10/2026 SETEMBRE 28/09/2026 PAGO ES 18 018280354
+NAU BRIGADA DIRECTO Mesomssar
+220260007516 860401353 TECNICS EN A28 30227 Transterenca —BBVAESMMOX (2026 300 920 213000€ 363. 363
+Le 220260004741 SEGURETAT I FOC Bancada
+sL
+05/10/2026 Marteniment TRIMESTRAL JUNY NAU 2809/2006 PAGO ES 16 018280964
+BRIGADA DIRECTO 10200126557
+'220260007517 180401353 OTECNICSEN Ae280525:— Transterenca—— la26 300 820 212000C 363 T 3 383
+Le) 220260004741 SEGURETAT I FOC Bancada
+si
+05/10/2026 Marteniment TRIMESTRAL JUNY 28/09/2026 PAGO s7m
+GARATGE AJUNTAMENT DIRECTO
+220260007518 860401353 TÈCNICS EN 226 140 342 2120001 490 1088
+o 22026000T246 SEGURETAT I FOC Bancana
+st
+2025 140 342 2120001 599)
+05/10/2028 PAGO ES10018280954
+PAVELLO DIRECTO 000120657 I
+220280007519 860401353 TECNICS EN i 2026 140 342 2120001 10,68/ 1088
+o 220260004741 SEGURETAT I FOC Bancaria I
+sL
+05/10/2026 Martenimert TRIMESTRAL JUNY 28/09/2026 PAGO ES 18018280954
+PAVELLO DIRECTO 10300128557
+220260007520 B60401353 TECNICS EN A26 30236 Transterenca — BBVAESMUOOCX (2026 300 920 214000€ 363. 383
+o 20260004741 SEGURETAT I FOC Bancaria
+SL
+05/10/2026 JUNY 28/09/2026 PAGO ES 18018280954
+PATRULLA lORECIO — lOmmOrzess" -
+353 Transferencia 3.63
+220260007248 SEGURETAT I FOC Banceria
+st
+2026 300 8920 214000€ 146.
+05/10/2026 Marteniment TRIMESTRAL SETEMBRE 28/09/2026 PAGO ES 18018280354
+COTXE PATRULLA DIRECTO 103128857
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 15 -->
+
+-
+a
+nn,
+
+Núm. operac.
+Fase
+
+Data comptabl
+220260007522
+ADO
+03/10/2025
+
+220260007523
+ADO
+
+03/10/2026
+
+220260007524
+ADO
+
+05/10/2026
+
+2202B0007525—
+ADO
+05/10/2026
+
+220260007526
+ADO
+05/10/2026
+
+220260001527
+ADO
+05/10/2026
+
+Ajuntament de
+
+Sant Vicenç de Torelló
+
+RODRIGUEZ
+HIDALGO ROSA
+nigues de SL / aigues de 0.50mi / cereels
+i cereals l bastonceinis / paltos gurmet /
+
+formatge / llet / fa
+
+P08000481 CONSORCI GESTIO
+RESIDUS URBANS
+OSONA
+
+FOC01 - FRACCIÓ FORM TRANSFER /
+
+FOC02 - TRACTAMENT FORM AMB
+
+15 090 MP.
+
+P08000491 CONSORCI GESTIO
+RESIDUS URBANS
+OSONA
+
+FRO01 - TRACT. RESTA CTR / FRO02 -
+
+GESTIÓ OCORÍS REBUIG RESTA /
+
+FROU3 - TRACT. LIXIVIATS / FRO04 -
+
+ANPLIA
+
+P08000491 CONSORCI GESTIO
+RESIDUS URBANS
+OSONA
+
+MP001 - TRACTAMENT
+
+MULTIPRODUCTE
+
+860335155 SERRA ALARM SL
+
+REF. ESCOLA LLORIANA / ALBARA
+MANUAL 46752 - 23/07/2026 /- AJUST /
+RESSET DEL GOMUNICADOR DEL
+TELEFON AMB
+
+FONT SANCHEZ
+SADURNI
+
+NETEJAS FESTA MAJOR
+
+Ajuntament de Sant Vicenç de Torelló
+
+Núm. doc.
+
+Data doc.
+
+28/09/2026
+
+FORM 1054
+
+28/09/2026
+
+RETR 1088
+
+28/09/2026
+
+O MUER 01a
+
+28/08/2026
+
+(agnzase
+
+28/09/2026.
+
+25/EN
+
+28/09/2006
+
+Número relació: 0/2026/47
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIO FACTURES - JGL 05/10/2026 N. expedient
+. APL ICACIÓ - - DESCOMPTES .
+Forma de pag. — C/B pagador — Any Org. — Prog. Eco.
+Àrea Nat. Concepte Imports IVA deduible Conceptes descompte
+Tipus de pag. — Núm.compte (Projecte
+Transferencia BaVAESMmIxXX (2026 500 323 2120001 27621
+Bancera I
+un
+DIRECTO
+I
+Transterenca —OESVAESMMIXXA (2025 410 4621 225000 191987
+Bancera I
+PAGO ES 16 018280354 /
+DIRECTO 10200126557
+L J I
+Transterenca BBVAESMUXXX (2026 410 1621 225000C 1.619,20.
+Bancara
+PAGO ES16018250354 /
+DIRECTO 10200126587
+'Tiansterenca — ESVAESMIXXX las 0 1821 225000C— 151685
+Bancana
+PAGO ES 16.0182803964/
+DIRECTO tmozessr — j
+Tansterenca ——BEVAESMBIXAX (2026 500 323 212000C 62,82
+Bancada
+PAGO ES 16 018280964 /
+DIRECTO 10200126657
+t 4
+Transferenca BBVAESMMDOX (2026 300 163 227001€ 144540
+Bancaria
+ve, —
+DIRECTO j
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+02/10/2026
+Full: 12 de 13
+
+181987
+
+1619,20
+
+151686
+
+6282
+
+<!-- pàgina 16 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+solet 02/10/2026
+Lis Número relació: 0/2026/47 Full: 13 de 13
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES - JGL 05/10/2028 N. expedient
+- APLICACIÓ - - DESCOMPTES -
+Núm. oparac. — Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. —C/B pagador — Any Org. — Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat Concepte imports IVA deduibla Concaptes descompte imports Import liquid
+Data comptabl Concepte ce l'operació Data doc. Tipus de pag. Núm, compte — Projecte
+Totals 2556356) I s500/ 25.503,56
+importa aquesta relació d'obligacions reconegudes i prop: de t de
+
+Í
+la quantitat bruta de 25.569,56 EUROS (Import líquid: 25.503,56 EUROS)
+
+Import Brut: VINT-I-CINC MIL CINC-CENTS SEIXANTA-NOU EUROS AMB CINQUANTA-SIS CÈNTIMS ,
+(Import líquid: VINT-I-CINC MIL CINC-CENTS TRES EUROS AMB CINQUANTA-SIS CÈNTIMS .)
+
+SANT VICENÇ DE TORELLÓ
+
+Assentat ai llibre de diari de
+comptabilitat pressupostària
+amb LL
+
+2 — d'Octubre
+
+de 2026
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 17 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+x 02/10/2026
+sl Número relació: 0/2026/48 Full: 1 de 1
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS Il PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ 0/2026/48 FACTURES CAIXA CORPORACIÓ I DOMICILIADES - JGL 05/10/2026 N. expedient:
+Núm. operac. — Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. —(C/B pagador — lany Org. —OProg. Econ.
+Fase Núm. Op. Ant. Àrea Nat. Concepte Imports IVA deduibte Conceptes descompte import tiquid
+Data comptabl Concepte de l'operació Data doc. Tipus de peg. Núm. compte. — (Projecte
+220280007056 82846817 ENDESA 0 2026 300 166 Z21000C 6.33) 693
+ADO DISTRIBUCION '
+ELECTRICA SL
+070826 IMPUESTO ELECTRICO VARIOS ( 1807/2026 PAGO ES 180100954
+171262N000913377 )/ INSPECCION DIRECTO amat
+CNMC ( 171262N0009:3377 ) EXP.
+1118/2026
+220280007063 Í A2BB1261E IREA SABADELL Seat lEledivo a026 300 323 2120001 1a98Í 1498
+ADO
+2309/2026 VIVALLA SUPORT TABLET 29X15.5 OI082C26 PAGO ES 15018250354
+DIRECTO 10200128587
+220260007148 lESTONCSID APPLE Di 2026 630 820 227080€ 088) 039
+aD0 TIONS
+INTERNATIONAL LTD
+2409/2026 SUBSCRIPCIÓ ICLOUD $ (22/08/2026 - PS ICeE PAGO ES 18D1080944
+22/08/2025) TELEFON MOBIL ALCALDE DIRECTO hos
+220250007418 AD8728636 REVISIONS DE E 0120:685514.— lEfectiva a026 300890 214000€ sss8l 5498
+aDO VEHICLES SA
+309225 REVISIÓ ITV VEHICLE (888RVS ZP ICE PAGO smp
+DIRECTO
+(Totals. ..... La l T789) 183
+importa aquesta relació d'obliga g i propi de de pag: nt la quantitat bruta de 77,89 EUROS (Import líquid: 77,89 EUROS)
+
+Import Brut: SETANTA-SET EUROS AMB VUITANTA-NOU CÈNTIMS .
+(import líquid: SETANTA-SET EUROS AMB VUITANTA-NOU CÈNTIMS .)
+
+SANT VICENÇ DE TORELLÓ 2
+
+Assentat al llibre de diar de
+comptabilitat pressupostària
+amb
+
+d'Octubre de 2026
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 18 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## **3. Aprovació relació de factures lligades a informe d'Intervenció** 
+
+|**Favorable**|**Tipus**<br>**de**<br>**votació:**<br>Ordinària<br>**Tipus de majoria:**|Unanimitat|
+|---|---|---|
+||A favor: 4, En contra: 0, Abstencions: 0, Absent|s: 0|
+|**Votació**|**A favor**<br>**En contra**<br>**Abstencions**|**Absents**|
+|Primera|4<br>0<br>0|0|
+
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 1261/2026 
+
+**Assumpte:** Aprovació relació de despeses lligades a Informe d’Intervenció 
+
+## **<u>Aprovació relació de factures lligades a informe d'Intervenció</u>** 
+
+La Junta de Govern Local, com a òrgan competent de contractació, envers les factures que consten en la relació que s’adjunta a aquesta proposta d’acord, emet el següent: 
+
+Atès l’informe de la intervenció que forma part de la proposta d’acords d’aprovació de factures. 
+
+Vista i analitzada per la corresponent regidoria la relació de factures O/2026/49 de data 2 d’octubre de 2026, la qual ascendeix a un import total de 12.575,03 euros (import líquid: 12.575,03 euros). 
+
+Atès que l’òrgan competent és la Junta de Govern Local, en virtut de la delegació efectuada per l’Alcalde mitjançant resolució núm. 2023-0387 de 29 de juny de 2023. 
+
+Per tot això es proposa a la Junta de Govern Local l’aprovació dels següents acords: 
+
+**PRIMER.** Aprovar el pagament de la relació de factures O/2026/49 de data 2 d’octubre de 2026, per l'import total de 12.575,03 euros (import líquid: 12.575,03 euros). 
+
+**SEGON.** Donar coneixement d’aquests acords a la tresoreria municipal per tal de fer efectiu el seu pagament.” 
+
+S’aprova per unanimitat i a continuació es relacionen les factures.
+
+<!-- pàgina 19 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+i 02/10/2026
+si Número relació: 0/2026/49 Full: 1 de 3
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIÓ FACTURES AMB INFORME INTERVENCIÓ - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. — Concepte Imports IVA dedutbie Conceptes descompte Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte I
+/220260007528 AB8082987 TC TORELLÓ S A v ts X26 410 1621 2270007 16401 16401
+ADO Banceria
+05/10/2026 SE034 - Servei contenidor 5m3/ 15/09/2026 PAGO ES 16018280954
+20020107 - R Blodegradehles mínim (un) DIRECTO 10200126667
+( DOCO004 - Document BORGONYÀ-CAN
+SALVANS I
+220260007529 A58082967 TC TORELLO $ A v tat 2026 410 1621 2270002 29040 290,40
+ADO Bancara
+05/10/2026 TRO28 - Notilicació Previa NP 2756808 19/09/2026 PAGO ES 16018250264
+Merosols / TRO29 - Notificació Prèvia NP DIRECTO anar asssr
+2156811 Banals / TR029 - l I
+220260007530 464718877 SALTORI VIC SA Orser Transferenca — BBVAESMUXIX (2025 400 231 212000€ 8167 8187
+ADO Bancaria I
+05/10/2026 1903005130/ABN TUBO 20/09/2026 PAGO ES 18 018250354
+INSONORIZADO C40X3000 HT PHONO DIRECTO 10200126557
+PPR / 1903604045JABN CODO M-H 45"
+40 HT PHONO PP / 130
+220260007531 464718877 SALTORI VIC SA 0r3n6 Transterenca —BBVAESMEOX (2026 300 920 213000€ ITE 461,63
+ADO Bancaria
+05/10/2026. 27030 10207IMTB LIJADORA 26/09/2026 PAGO ES16.018250354
+TRIANGULAR FMS 200 INTEC 2004 / DIRECTO poe:
+TIMTB DISCO CORTF
+118X1X22,22MM INOX GRAN I I
+22026000/532 7 GESTIOI A 2026 300 171 Z21990C 145200 145200
+ADO ASSESSORAMENT Bancara I
+DE PLAGUES SLU
+05/10/2028 TRACTAMENT FITOSANITARI ( notas 28/09/2096 PAGO ES16018280964
+Execucio de tractaments insecticides DIRECTO 10200126657
+polvoritzats per a les fases immadur I
+220260007533 7 ESTIOI A 025 300 171 227980C 24200Í 24200
+ADO ASSESSORAMENT Bancaria
+DE PLAGUES SLU
+05/10/2026. MONITORATGE SANITAT VEGETAL ( 28/09/2006 PAGO ES 16018250964
+noles. Reaftzacio de manilortges visuals DIRECTO 10200120857
+dels boixos de Borgonya el dia 14
+220260007534 A08472276 VVURTH ESPANA SA 2026 300 8920 213000C 846,17 846,17
+ADO Bancaria
+05/10/2026 CANULA-MEZCLADORA / 2309/2026 PAGO ES 16 018280354
+RESINA-ANCLAJE-MVIT-PM200-300ML / DIRECTO t0200126557
+GUANTE-PROTECCION-SOFTFLEX-EC
+QUNE-T.8 / PANTALLA
+220260007535 864166384 NETEGES NIFIDUS — 26257 Transterenca — BBVAESMUXXX (2026 500 323 212000€ 268730 269730
+ADO su Bancana I
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES.18018080354
+MENSUAL ESCOLA LLORIANA DIRECTO Lamrciiiieió
+220260007536 64165384 NETEGES NIFIDUS — 26288 Transterenca —BBVAESMINIX (2026 140 342 2210011 16738) 16738
+ADO SL Bancaria
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES 16018280954
+MENSUAL CAMP DE FUTBOL SVT DIRECTO 10200126587
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 20 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+02/10/2026
+si Número relació: 0/2026/49 Full: 2 de 3
+
+Ajuntament de
+Sant Vicenç de Torelló
+
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+
+RELACIÓ FACTURES AMB INFORME INTERVENCIÓ - JGL 05/10/2026 N. expedient:
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. CIB pagador Any Org. —Prog. Econ.
+Fase Núm, Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte imports Import líquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm. compte — Projecte
+220250007537 864165384 NETEGES NIFIDUS — 2288 Transterenca — (BBVAESMTAXXX (2025 400 231 227000: s243 5243
+ADO s Bancera
+05/10/2025 SERVEI MANTENIMENT NETEJA 2809/2026 PAGO ES 18.018280354
+MENSUAL CASAL DE LA GENT GRAN DIRECTO "0200129557
+DE SVT I I
+220260007538 864166384 NETEGES NIFIDUS —/ 3281 Transterenca —BEVAESMMEXOL (2025 640 312 227000€ 56468. 56466
+ADO s. Bancada I
+05/10/2025 SERVEI MANTENIMENT NETEJA 28/08/2026 PAGO ES 18 D1EB0384
+MENSUAL CONSULTORI MÈDIC l DIRECTO Domorzessr l
+/220260007539 (864165384 NETEGES NIFIDUS — 2822. —(Transferenca — BEVAESMMXCX (2026 120 920 227000€ 47683) 476,93.
+ADO XL Bancaria
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2006 PAGO ES 18018250354
+MENSUAL AJUNTAMENT DIRECTO 102001:6557
+220260007540 864195384 NETEGES NIFIDUS — 28.283 Transferenca ——BSVAESAREXXA (2026 500 323 227000€ 1178,75Í 147976
+ADO s Bancara
+05/10/2026 SERVEI MANTENIMENT NETEJA 2809/2006 PAGO ES 18018280354
+MENSUAL LLAR D INFANTS DIRECTO 10200126557
+GALLARETS I
+220260007541 864165384 NETEGES NIFIDUS 86254 Transferenca BBVAESMMAXXX (2026 140 342 2270012 20268 20268
+ADO s Bancaria I
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES 18 018250354
+MENSUAL PAVELLO MUNICIPAL DIRECTO 10200126557 I
+220260007542 864195384 NETEGES NIFIDUS — 26285 Transferencia BOVAESMAXXX (2026 610 333 227000C 4.386 44.36
+ADO s. Bancana
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES 18 D1828C354
+MENSUAL CASA DEL METGE DIRECTO s0300128557
+220260007543 (864185384 NETEGES NIFIDUS — 26288 Transterenca — BBUMESMEMOIX (2026 400 231 2270001 8873 88.73
+ADO SL Banceda
+05/10/2025 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES.18.018050354
+MENSUAL CASAL DE LA GENT GRAN DIRECTO 10200126557
+DE BORGONYA
+220260007544 864169384 NETEGES NIFIDUS — 252857 Tiansterenca —BEVAESMTIXXX (2026 640 312 227000C 166,38 166,38
+ADO SN Bancara I
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES 18 018080954
+MENSUAL CAP BORGONYA DIRECTO ago0720867
+220260007545 64165384 NETEGES NIFIDUS — 28.288 Transferenca —EBVAESMMAXOL (2026 400 231 227000C 91252 91253
+00 SL Bancada
+05/10/2028 SERVEI MANTENIMENT NETEJA 28/08/2026 PAGO ES:18.018280954
+MENSUAL CENTRE DE DIA l DIRECTO Hamorzoss7 J
+220260007546 64165384 NETEGES NIFIDUS — 26.289 Transforenca ——BBVAESMTIXOX (2026 140 342 212000C 93.78) 9378
+ADO sx Bancaria
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO ES 18018280964
+MENSUAL CAMP DE FUTBOL DIRECTO v0200126887
+BORGONYA I
+220260007547 864185384 NETEGES NIFIDUS — 28270 Transferenca ——BSVAESMMXXX (2026 510 920 227000C 8251 I 6251
+ADO s. Bancaria
+1
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 21 -->
+
+Ajuntament de Sant Vicenç de Torelló
+
+es 02/10/2026
+ra Número relació: 0/2026/49 Full: 3 de 3
+Ajuntament de
+Sant Vicenç de Torelló
+RELACIÓ COMPTABLE D'OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.
+RELACIO FACTURES AMB INFORME INTERVENCIO - JGL 05/10/2026 N. axpedent
+- APLICACIÓ - - DESCOMPTES -
+Núm. operac. Núm. op. prèvia — Cognoms i nom o raó social Núm. doc. Forma de pag. — IC/(B pagador. — lany Org. — Prog. Econ.
+Fase Núm. Op. Ant. Àrea Nat. Concepte Imports IVA deduible Conceptes descompte Imports Import liquid
+Data comptabl Concepte de l'operació Data doc. Tipus de pag. Núm, compte — (Projecte
+0810/2025 SERVEI MANTENIMENT NETEJA 2809/2026 PAGO ES 18010280954
+MENSUAL TORRE DE LES MONGES DIRECTO conmió
+220260007588—— 864185364 NETEGES NIFIDUS. — (2827: Transterencie — (BBVAESUMXX (2026 530 337 22T000€ 12503 12503
+ADO SL Barcaria
+08/10/2025 SERVEI MANTENIMENT NETEJA 292026 PaGO ES 16218280954
+MENSUAL PUNT JOVE DIRECTO Uistdematóó
+220260007548 864165384 NETEGES NIFIDUS — (28272 Transterencia— (8ermEstamue J2026. 140 342 2270014 T86,50 T86,50
+ADO SL Bencaria
+05/10/2026 SERVEI MANTENIMENT NETEJA 28/09/2026 PAGO Es 16.018260354
+VESTIDORS PISCINA SANT VICENÇ DE DIRECTO haNoraer,
+l TORELLÓ
+220260007550/ FONT MARTI a iN Trarsterencia 12026 300 163 Z27001C 1.116,00 1.716.00
+ADO SEBASTIA Bancana
+05/10/2026 NETEJA VIARIA SEGONS PRESUPOST — (28/09/2026 PAGO sma
+DIRECTO
+(Totats....... l 1251503 l I 1251593
+Importa relació d'obligaci gudes i prop de de pag la quantitat bruta de 12.575,03 EUROS (Import líquid: 12.575,03 EUROS)
+
+Import Brut. DOTZE MIL CINC-CENTS SETANTA-CINC EUROS AMB TRES CÈNTIMS .
+(Import líquid: DOTZE MIL CINC-CENTS SETANTA-CINC EUROS AMB TRES CÈNTIMS .)
+
+SANT VICENÇ DE TORELLÓ 2 d'Octubre de 2026
+
+Assentat al llibre de diari de
+comptabilitat pressupostària
+amb
+
+Plaça de l'Ajuntament, 6 — 08571 Sant Vicenç de Torelló — Tel. 938590003 — e-mail: infoQsvdt.cat
+Seu electrònica: https://santvicencdetorello.eadministracio.cat/
+
+<!-- pàgina 22 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+|**4. Sol·licitud ap**|**licació tarifa**|**deixalles reduïda**||
+|---|---|---|---|
+|**Favorable**|**Tipus de**|**votació:**Ordinària|**Tipus de majoria:**Unanimitat|
+||A favor:|4, En contra: 0, Abste|ncions: 0, Absents: 0|
+|**Votació**|**A favor**|**En contra**|**Abstencions**<br>**Absents**|
+|Primera|4|0<br>0|0|
+
+
+Vista la següent proposta: 
+
+“Vista la instància presentada per la *, reg. d’entrada núm. 2026-E-RC-2119, de data 15 de setembre, en la qual es sol·licita l’aplicació de la tarifa corresponent a pensionista que viu sola. 
+
+Atès que aquesta senyora reuneix les condicions de pensionista i residir sola, tal i com s’observa a través del corresponent justificant d’empadronament, en el domicili situat al carrer Girona, *, tal i com estableix l’ordenança fiscal núm. 14 sobre Taxes per Recollida, tractament i eliminació d’escombraries i altres residus urbans article 6. 
+
+Per tot això es proposa a la Junta de Govern els següents ACORDS: 
+
+Únic.- Aprovar l’aplicació de la tarifa reduïda de jubilada que viu sola a, domiciliada al carrer Girona, , en reunir les condicions establertes a l’efecte, en l’ordenança reguladora de Taxes per Recollida, Tractament i Eliminació d’Escombraries i altres residus urbans, article 6, amb efectes a partir de l’any 2027.” 
+
+S’aprova per unanimitat. 
+
+**5. Denegació de la llicència urbanística per a les obres del Projecte tècnic per a la instal·lació d’una minipiscina privada en el pati posterior d’un habitatge unifamiliar existent. al C.Canal *** 
+
+|**Favorable**||**Tipus de votació:**<br>Ordinària|**Tipus de majoria:**Unanimitat|
+|---|---|---|---|
+|||A favor: 4, En contra|: 0, Abstencions: 0, Absents: 0|
+|**Votació**|**A favor**|**En contra**|**Abstencions**<br>**Absents**|
+|Primera|4|0<br>0|0|
+
+
+Vista la següent proposta: **“Expedient núm.:** 788/2026 **Procediment:** Llicència o Autorització Urbanística
+
+<!-- pàgina 23 -->
+
+**Ajuntament de Sant Vicenç de Torelló** **<u>Denegació de la llicència urbanística per a les obres del Projecte tècnic per a la instal·lació d’una minipiscina privada en el pati posterior d’un habitatge unifamiliar existent. al C.Canal *</u>** 
+
+Vist que, amb data 02/06/2026 18:36, va ser presentada per: 
+
+|Interessat<br>*|***3233**|
+|---|---|
+
+
+sol·licitud de Llicència Urbanística per a les obres del Projecte tècnic per a la instal·lació d’una minipiscina privada en el pati posterior d’un habitatge unifamiliar existent. al C.Canal d’aquesta localitat. 
+
+Vist que, de conformitat amb la Provisió d'Alcaldia de data 02/09/2026 va ser emès informe de Secretaria referent al procediment a seguir i a la Legislació aplicable en el procediment de concessió de Llicència Urbanística. 
+
+Vist que en compliment del que es disposa en la Provisió, i en l'article 188.3 del Text Refós de la Llei d'Urbanisme de Catalunya aprovat per Decret Legislatiu 1/2010, de 3 d'agost, es va emetre informe dels Serveis Tècnics en sentit favorable a l'adequació del projecte presentat a les determinacions del Decret 141/2012, de 30 d'octubre, pel qual es regulen les condicions mínimes d'habitabilitat dels habitatges i la cèdula d'habitabilitat. 
+
+Vist que en compliment del que es disposa en la Provisió d'Alcaldia, i en l'article 79 c) del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, es va rebre informe per les Administracions afectades sobre els aspectes de la seva competència. 
+
+Vist que en compliment del que es disposa en la Provisió d'Alcaldia, i en l'article 80 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, es va donar audiència als interessats que resulten identificats en l'expedient. 
+
+Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de conformitat amb l'establert en els articles 53.1 r) del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 72.1 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, 
+
+Per tot l’exposat, es proposa a la Junta de Govern Local l’adopció dels següents **ACORDS:** 
+
+**PRIMER.** Denegar Llicència Urbanística a *, per a les obres del Projecte tècnic per a la instal·lació d’una minipiscina privada en el pati posterior d’un habitatge unifamiliar existent. al
+
+<!-- pàgina 24 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+C.Canal *, i d'acord amb l’informe tècnic de l’arquitecte municipal: 
+
+## " **INFORME DELS SERVEIS TÈCNICS MUNICIPALS** 
+
+En relació amb l'expedient núm. 788/2026, vista la sol·licitud presentada el dia 02/06/2026 amb núm. de registre 2026-E-RC-463, presentada per *, amb DNI ***3233** per _la instal·lació d’una mini-piscina privada al pati posterior de l’habitatge_ al carrer Canal *, de Borgonyà. 
+
+De conformitat amb el que es disposa en l'article 188.3 del Text Refós de la Llei d'Urbanisme de Catalunya, aprovat per Decret Legislatiu 1/2010, de 3 d'agost, el Servei Tècnic Municipal que subscriu, conforme a la documentació presentada, emet el següent: 
+
+## **INFORME** 
+
+**PRIMER.** Que les obres es pretenen realitzar sobre un terreny la qualificació urbanística del qual conforme el _Pla d’Ordenació Urbanística Municipal de Sant Vicenç de Torelló_ , aprovat definitivament per la Comissió Territorial d’urbanisme de la Catalunya Central en sessió de 19 de desembre de 2018 i acordada la seva publicació a l’efecte d’executivitat en sessió de 15 de març de 2021, està classificat de **sòl urbà** , **zona M2,** **_Teixit urbà a protegir (Borgonya)._** Inclòs dins l’àmbit BCIN de Borgonyà. 
+
+## ANTECEDENTS 
+
+Acord GOV / 54/2013 de 30 d’abril, pel qual es declara bé cultural d’interès nacional, en la categoria de conjunt històric, la Colònia Borgonyà, a Sant Vicenç de Torelló i se’n delimita l’entorn de protecció. 
+
+## **SEGON.** Article 148. **Zona M2, Teixit urbà a protegir.** 
+
+Teixit urbà de la Colònia Borgonyà, parcel·les i/o edificacions que per les seves peculiaritats tipològiques i d’ús o pel seu valor històric i cultural, demanen un especial tractament i conservació. **Mentre no estigui desenvolupat el PE del BCIN només serà d’aplicació la conservació integral** . 
+
+Tipus d’obres permeses: conservació i restauració, que van destinades a canviar un o diversos elements malmesos, i s’hauran de limitar a una reposició utilitzant matèries de naturalesa semblant o iguals a les que ja hi havia. 
+
+Les actuacions sobre l’edifici mentre no sigui aprovat el PE caldrà que obtinguin l’autorització de la Direcció General de Patrimoni. 
+
+_Quadre paràmetres urbanístics **:** 
+
+- Sòl urbà. Qualificació M2. Teixit urbà a protegir (Borgonyà ) 
+
+- Vial urbanitzat 
+
+- Edifici existent.t Catàleg de béns a protegir: 
+
+   - Conjunt Carrer Catalunya
+
+<!-- pàgina 25 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+- Protecció patrimonial BCIL 
+
+- Nivell de protecció INTEGRAL 
+
+
+Les intervencions a dur a terme han de complir els criteris d’intervenció en els entorns de protecció d’un BCIN,  Art. 35.2 i 35.3 de la LPCC. 
+
+_35.2 / Les intervencions en els conjunts històrics d’interès nacional han de respectar els criteris següents:_ 
+
+_35.3 / El volum, la tipologia, la morfologia i el cromatisme de les intervencions en els entorns de protecció dels béns immobles d’interès nacional no poden alterar el caràcter arquitectònic i paisatgístic de l’àrea ni pertorbar la visualització del bé._ 
+
+Fins que no es disposi d’un pla especial que estableixi aquests aspectes, cal aportar un estudi històrico-arqueològic-arquitectònic per tal de poder valorar la proposta d’intervenció. 
+
+**TERCER.** Que l’objecte i les condicions de la sol·licitud s’ajusten a les prescripcions previstes en el Pla d’Ordenació Urbanística Municipal i la resta de Normativa urbanística aplicable. 
+
+L’objecte de la llicència és la _formació d’una mini-piscina al jardí_ . Tal i com estableix _el Text refós del Pla Especial urbanístic de Borgonyà_ , normativa, article 16 Edificis i elements regulats per les fitxes, Patis: 
+
+_Es permetrà la construcció d’elements de jardineria tipus piscines, estanys o basses seguint les següents característiques:_ 
+
+- _El pati ha de ser de titularitat i ús privat, no comunitari._ 
+
+- _L’element no ha de ser visible des de la via pública. Haurà d’estar enrasat al terreny natural, sense admetre cap tipus d’adaptació topogràfica._ 
+
+- _Separació igual o major a 1m dels límits de la parcel·la i igual o major de 2m dels murs de façanes patrimonials._ 
+
+- _Dimensions no que superin el 4 m2 i vas de màxim de 40 cm de fondària._ 
+
+- _Forma quadrada o rectangular._ 
+
+- _De color natural integrat a l’entorn. La maquinària haurà d’anar soterrada o dins uns edificació_
+
+<!-- pàgina 26 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+_existent._ 
+
+Actualment el Text refós del Pla Especial està pendent d’aprovació definitiva per part de la Comissió Territorial d’Urbanisme de la Catalunya Central. Expedient:2025 / 086413 / N 
+
+En conclusió a tot l'exposat, es conclou que no es pot informar la present sol·licitud fins que es disposi del _Text refós del Pla Especial urbanístic de Borgonyà_ definitivament aprovat i publicat a efectes d’executivitat. 
+
+S’emet el present informe als efectes que es corresponguin. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** " 
+
+**SEGON.-** Notificar la present resolució al titular i als interessats.” 
+
+S’aprova per unanimitat. 
+
+**6. Llicència urbanística per a les obres de reforma de l’habitatge al C. Catalunya, *** 
+
+|**Favorable**|**Tipus**<br>**de**<br>**votació:**<br>Ordinària<br>**Tipus de majoria:**|Unanimitat|
+|---|---|---|
+||A favor: 4, En contra: 0, Abstencions: 0, Abse|nts: 0|
+|**Votació**|**A favor**<br>**En contra**<br>**Abstencions**|**Absents**|
+|Primera|4<br>0<br>0|0|
+
+
+Vista la següent proposta: 
+
+**“Expedient núm.:** 816/2026 **Procediment:** Llicència o Autorització Urbanística 
+
+## **<u>Llicència urbanística per a les obres de reforma de l'habitatge al C. Catalunya, *</u>** 
+
+Vist que, amb data 03/06/2026 19:01, va ser presentada per: 
+
+|Interessat|*<br>***5146**|
+|---|---|
+|Representant|*<br>***5876**|
+
+
+sol·licitud de Llicència Urbanística per a les obres de reforma de l'habitatge al C. Catalunya, *, d’aquesta localitat.
+
+<!-- pàgina 27 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Vist que, de conformitat amb la Provisió d'Alcaldia de data 08/07/2026 va ser emès informe de Secretaria referent al procediment a seguir i a la Legislació aplicable en el procediment de concessió de Llicència Urbanística. 
+
+Vist que en compliment del que es disposa en la Provisió, i en l'article 188.3 del Text Refós de la Llei d'Urbanisme de Catalunya aprovat per Decret Legislatiu 1/2010, de 3 d'agost, es va emetre informe dels Serveis Tècnics en sentit favorable a l'adequació del projecte presentat a les determinacions del Decret 141/2012, de 30 d'octubre, pel qual es regulen les condicions mínimes d'habitabilitat dels habitatges i la cèdula d'habitabilitat. 
+
+Vist que en compliment del que es disposa en la Provisió d'Alcaldia, i en l'article 79 c) del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, es va rebre informe per les Administracions afectades sobre els aspectes de la seva competència. 
+
+Vist que en compliment del que es disposa en la Provisió d'Alcaldia, i en l'article 80 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, es va donar audiència als interessats que resulten identificats en l'expedient. 
+
+Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de conformitat amb l'establert en els articles 53.1 r) del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 72.1 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals de Catalunya aprovat per Decret 179/1995, de 13 de juny, 
+
+Per tot l’exposat, es proposa a la Junta de Govern Local l’adopció dels següents **ACORDS:** 
+
+**PRIMER.** Atorgar Llicència Urbanística a *, per a les obres de reforma de l'habitatge al C. Catalunya, *, i d'acord amb l’informe tècnic de l’arquitecte municipal: 
+
+## " **INFORME DELS SERVEIS TÈCNICS MUNICIPALS** 
+
+Vista la sol·licitud presentada el dia 03/06/2026, amb numero de registre 2026-E-RE-470, presentada per *, amb DNI ***5876**, en representació de *, amb DNI ***5146**, 
+
+Examinada la documentació que li acompanya, Projecte bàsic i executiu en relació a la sol·licitud de llicència d’obres de “ **_Rehabilitació integral d’una casa en filera a Borgonyà_** ”, al carrer Catalunya 4, 08571 Sant Vicenç de Torelló, 
+
+Agents de projecte:
+
+<!-- pàgina 28 -->
+
+# **<u>Ajuntament de Sant Vicenç de Torelló</u>** 
+
+|**Agent**|**Autor**|**Col·legiat**|
+|---|---|---|
+|Redactor de projecte|Jaume Mercader Llobera|COAC, col 78264-5|
+|Director de l’obra|Jaume Mercader Llobera|COAC, col 78264-5|
+|Director d’execució d’obra|Jaume Mercader Llobera|COAC, col 78264-5|
+|Coordinació de seguretat i salut|-|Col. -|
+
+
+En compliment de la Provisió d'Alcaldia de data 21 d’abril de 2026 i de conformitat amb el que es disposa en l'article 188.3 del Text Refós de la Llei d'Urbanisme de Catalunya, aprovat per Decret Legislatiu 1/2010, de 3 d'agost, el Servei Tècnic Municipal, conforme a la documentació presentada, emet el següent: 
+
+## **INFORME** 
+
+**PRIMER.** Que les obres es pretenen realitzar sobre un terreny la qualificació urbanística del qual conforme el _Pla d’Ordenació Urbanística Municipal de Sant Vicenç de Torelló_ , aprovat definitivament per la Comissió Territorial d’urbanisme de la Catalunya Central en sessió de 19 de desembre de 2018 i acordada la seva publicació a l’efecte d’executivitat en sessió de 15 de març de 2021, està classificat de **sòl urbà** , **zona M2,** **_Teixit urbà a protegir (Borgonya)._** Inclòs dins l’àmbit BCIN de Borgonyà. 
+
+## **SEGON.** Article 148. **Zona M2, Teixit urbà a protegir.** 
+
+Teixit urbà de la Colònia Borgonyà, parcel·les i/o edificacions que per les seves peculiaritats tipològiques i d’ús o pel seu valor històric i cultural, demanen un especial tractament i conservació. **Mentre no estigui desenvolupat el PE del BCIN només serà d’aplicació la conservació integral** . 
+
+Tipus d’obres permeses: conservació i restauració, que van destinades a canviar un o diversos elements malmesos, i s’hauran de limitar a una reposició utilitzant matèries de naturalesa semblant o iguals a les que ja hi havia. 
+
+Les actuacions sobre l’edifici mentre no sigui aprovat el PE caldrà que obtinguin l’autorització de la Direcció General de Patrimoni.
+
+<!-- pàgina 29 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## ANTECEDENTS 
+
+Acord GOV / 54/2013 de 30 d’abril, pel qual es declara bé cultural d’interès nacional, en la categoria de conjunt històric, la Colònia Borgonyà, a Sant Vicenç de Torelló i se’n delimita l’entorn de protecció. 
+
+_Quadre paràmetres urbanístics **:** Edifici existent. Catàleg de béns a protegir: 
+
+- Conjunt Carrer Catalunya. Fitxa 36 
+
+- Protecció patrimonial BCIL 
+
+- Nivell de protecció CONSERVACIÓ 
+
+- Protecció de l’entorn BCIN-CH_EN 
+
+Les intervencions a dur a terme han de complir els criteris d’intervenció en els entorns de protecció d’un BCIN,  Art. 35.2 i 35.3 de la LPCC. 
+
+_35.2 / Les intervencions en els conjunts històrics d’interès nacional han de respectar els criteris següents:_ 
+
+_35.3 / El volum, la tipologia, la morfologia i el cromatisme de les intervencions en els entorns de protecció dels béns immobles d’interès nacional no poden alterar el caràcter arquitectònic i paisatgístic de l’àrea ni pertorbar la visualització del bé._ 
+
+## PLA ESPECIAL 
+
+El _Pla especial urbanístic de Borgonyà,_ aprovat provisionalment per Acord de Ple del 21/11/2025, pendent d’aprovació definitiva per part de la CTUCC, regula les intervencions admeses a la fitxa corresponent i als plànols de detall. 
+
+Conjunt del carrer Catalunya. Fitxa 036. Intervencions admeses: 
+
+_Manteniment de volum façanes i cobertes. No s'admet la prolongació del vessant posterior de la coberta cap al pati posterior. Les façanes es pintaran d'un dels colors de la carta: E8.25.65, E4.15.65, o F6.10.80._ 
+
+_A la casa nº 2 caldrà modificar la coberta del volum existent en el pati per tal de recuperar el ràfec original de l'edifici principal._ 
+
+_S'admet la construcció de mansardes d'acord amb el plànol O-04-9 per ilꞏluminar els possibles espais de golfes lligades a l'habitatge de planta baixa._ 
+
+_A la façana principal cal conservar-hi les caixes d'allotjament de mànegues contra incendis existents entre els números 4 i 5 i entre els números 8 i 9.._ 
+
+_Usos admesos: Habitatge unifamiliar i compatibles (estudis professionals,...)._ 
+
+Filera regulada al plànol O-04-9.
+
+<!-- pàgina 30 -->
+
+# **<u>Ajuntament de Sant Vicenç de Torelló</u>** 
+
+
+**TERCER.** Que l’objecte i les condicions de la sol·licitud s’ajusten a les prescripcions previstes en el _Pla d’Ordenació Urbanística Municipal_ i al document del Pla especial de Borgonyà (aprovat provisionalment). 
+
+El redactor de projecte fa constar en el punt **_1.2 Marc legal_** de la memòria de projecte, que _el projecte s’adequa a les exigències de la normativa, especialment pel que fa a la protecció urbanística i patrimonial dels béns arquitectònics inclosos dins del conjunt de la Colònia de Borgonyà, declarat BCIN, i regulada a través de les Normes Urbanístiques del Pla Especial Urbanístic de Borgonyà (d’ara endavant, PEU)._ 
+
+_En aquest sentit, totes_ **_les intervencions proposades queden relegades a l’interior de l’edifici_** _, o en cas de produir-se en elements de l’envolupant, queden incloses dins de les intervencions admeses pel PEU (addició d’aïllament tèrmic a la coberta, substitució del fibrociment a les cobertes dels volums annexos...)_ 
+
+Tot i exposar que no s’afecta elements exteriors, als plànols s’observen dues velux a coberta i col·locació d’aïllament a coberta per la cara exterior. NO es podran executar fins que el PEU sigui executiu, o per contra, es tramiti a través dels _Serveis Territorials de la Catalunya Central_ del Departament de Cultura de la Generalitat. 
+
+En cas de qualsevol intervenció en elements exterior, caldrà sol·licitar la llicència d’obres corresponent i justificar el compliment del Pla Especial de Borgonyà: 
+
+### **_Article 17. Edificis en filera_** 
+
+_Les actuacions en les cases en filera queden regulades per allò que s’indica a l’apartat “Intervencions i usos admesos” de la pàgina 3 de la fitxa corresponent de les que formen part del cos normatiu d’aquest PEU, també per allò que s’ha grafiat al corresponent plànol de la sèrie O-2 d’aquest PEU i per les següents especificacions:_ 
+
+### **_OCUPACIÓ DE PARCEL·LA:_** 
+
+_a. Edificació principal: la grafiada en planta als plànols de la sèrie O-2_ 
+
+_b. Edificació al pati posterior: permesa, en planta baixa, fins a 100%._ 
+
+_A les parcel·les en testera; que no són rectangulars, la solució volumètrica final haurà de ser_
+
+<!-- pàgina 31 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+_informada favorablement per l’Ajuntament abans de la petició de llicència. Cal garantir que la proposta privilegiï un principis d’actuació d’homogeneïtat en els perímetre d’aquests patis, de cara a l’espai públic del carrer._ 
+
+### **_TEULADES:_** 
+
+_A la construcció original es mantindran les existents actualment i el tipus de teula per a reparacions serà com l’actual._ 
+
+_Les intervencions d’aïllament es faran per la cara interior. Només es podran modificar, elevant el seu nivell actual 20 cms com a màxim, quan l’actuació comprengui un tram complert de teulada dels grafiats als plànols de la sèrie O-04, excepcionalment es permetrà fer per fases de com a mínim dos edificis contigus. L’augment de la dimensió dels frontals es resoldrà amb la mateixa xapa del canaló._ 
+
+### **_OBERTURES:_** 
+
+_a. A la façana principal es mantindran les existents i grafiades als plànols de la sèrie O-2. b. A coberta es permet la formació de mansardes, segons posició, forma i dimensions senyalades als plànols d’ordenació corresponents i a l’annex 1. S’accepten les finestres tipus Velux, regulat a cada fitxa (màxima dimensió 1,20 m; mantindran una separació mínima d’1,00m respecte del carener). Exteriorment seran de color negre. S’accepten les solucions que incorporen persianes._ 
+
+_c. A façana, s’admet la colꞏlocació de passamans metàlꞏlics pintats segons la carta de colors (serralleria), per facilitar l’accés a l’habitatge._ 
+
+_d. Portes i finestres regulades a l’annex II de les normes urbanístiques._ 
+
+### **_PATIS POSTERIORS: COBERTS_** 
+
+_Als patis es permet, com a solució provisional, la substitució de les actuals cobertes de fibrociment per plaques metàl·liques, en la mateixa posició que les actuals, excepte les entregues amb la façana posterior que amaguin el canaló de recollida d’aigües del vessant, aquestes s’hauran d’abaixar fins quedar per sota del canaló._ 
+
+_Aquestes intervencions provisionals només admeten obres de conservació i manteniment (per exemples, davant de patologies com degoter) i acotat a una superfície d’actuació que no superi els 2,00 m2._ 
+
+_Aquests volums quedaran com a “fora d’ordenació”, si sobrepassen l’altura permesa del mur posterior de tancament._ 
+
+_Les plaques metàl·liques tindran un acabat setinat, i es pot escollir entre els dos colors següents. El sistema de codificació NCS (Natural Color System) serà el codi de color normatiu._ 
+
+### **_INSTAL·LACIONS_** 
+
+_Com a criteri general, les instal·lacions no podran situar-se a la coberta ni a la façana protegida. S’hauran de situar de forma integrada a l’edifici, evitant l’impacte visual des de la via pública._ 
+
+- _Els aparells exteriors d’instalꞏlacions com unitats exteriors d’aire condicionat i_ **_aerotèrmic_** _a o similars hauran de col·locar-se integrats als ampits dels terrats posteriors de les cases en filera. En cas que no es disposi de terrat, aquests aparells hauran de col·locar-se al pati, fora de les visuals de l’espai públic (el carrer)._ 
+
+- _Les antenes s’hauran de colꞏlocar adossades als nous xunts (xemeneies) de ventilació, tot buscant el seu perímetre d’obra. L’objectiu és reduir l’impacte visual i evitar possibles patologies en perforar la impermeabilització de coberta._ 
+
+### **_SÒCOLS_** 
+
+_Recuperació dels sòcols originals, la filada superior de maó s’haurà de deixar vista, si s’arrebossa la pedra s’haurà de fer amb morters de calç transpirables (no es permeten els arrebossats de pòrtland o similars) i el color serà el que es defineix a la Carta de Colors. Davant la recuperació dels sòcols en les tires de cases, s’ha de prioritzar els emmarcats per sobre els sòcols. Cal evitar que el sòcol retalli l’emmarcat de les obertures de maó._ 
+
+_En qualsevol cas cal mantenir tots els emmarcats històrics de les obertures i respectar els detalls de les cantoneres també de maó._
+
+<!-- pàgina 32 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+**QUART.** Que el projecte presentat juntament amb la sol·licitud compleix les determinacions del Decret 141/2012, de 30 d'octubre, pel qual es regulen les condicions mínimes d'habitabilitat dels habitatges i la cèdula d'habitabilitat. 
+
+El redactor de projecte, l’arquitecte Jaume Mercader Llobera, col·legiat nº 78264-5, fa constar a l’apartat _MD 3. PRESTACIONS DE L’EDIFICI:_ 
+
+_L’ habitatge queda regulat sota l’Annex 4 del Decret 141/2012 d’habitabilitat. El tipus d’intervenció el situa dins del grup J, Redistribució total de l’interior de l’habitatge sense modificació de la superfície”, segons el qual són d’aplicació les exigències de l’Annex 2, d’habitatges existents, amb l’excepció dels apartats que regulen les condicions interiors de les habitacions (Annex 1 3.8) i les cambres higièniques (Annex 1 3.11)._ 
+
+_L’habitatge satisfà totes les exigències corresponents al grup J de l’annex 4 del decret d’habitabilitat. El programa bàsic de l’habitatge queda resolt en planta baixa, quedant l’espai sota-coberta destinat a un ús indefinit amb categoria de “no habitable”._ 
+
+_El compliment de la normativa es justifica gràficament als plànols de distribució ._ D 141/2012, Grup J- _Intervencions: redistribució total de l’interior de l’habitatge sense modificació de la superfície._ 
+
+_Annex aplicable i excepcions: annex 2 amb les excepcions següents: Les habitacions hauran de tenir una superfície útil no inferior a 6 m² (habitació de l’annex 1). Si s’obté una habitació o una cambra higiènica (noves) haurà de complir de l’annex 1 els apartats_ 3.8,3.11. 
+
+**CINQUÈ.** No obstant això, és procedent fer les següents observacions que hauran de fer-se constar en l'acte d'atorgament de la llicència: 
+
+- Abans de començar les obres caldrà justificar els punts següents en relació a la normativa del POUM: 
+
+- Projecte executiu visat i firmat, que no pot canviar substancialment els continguts del projecte bàsic i executiu ara presentat. 
+
+- Nomenament dels tècnics competents que assumiran la direcció, la direcció d’execució de les obres, el control de qualitat i la coordinació de seguretat i salut. 
+
+- Cal adjuntar a l’expedient fotografies de la vorera abans de l’inici de les obres per tal de garantir-ne l’estat en relació a la garantia d’urbanització. 
+
+- El DAR; Document d’acceptació de residus signat per un gestor de residus autoritzat per tal de garantir la correcta destinació dels residus separats per tipus. 
+
+D’acord a l’article 11.c del Decret 89/2010, de 29 de juny, pel qual s’aprova el programa de gestió de residus de la construcció de Catalunya (PROGROC), que regula la producció i gestió de residus de la construcció i demolició, i el cànon sobre la deposició controlada dels residus de la construcció cal presentar davant de l’ajuntament, juntament amb la sol·licitud de llicència d’obres, un _Document d’acceptació de residus_ signat per un gestor de residus autoritzat per tal de garantir la correcta destinació dels residus. En aquest document hi ha de constar el codi gestor, el domicili de l’obra i l’import rebut en concepte de dipòsit per a la posterior gestió. 
+
+- En relació a la retirada d’elements amb amiant, caldrà acreditar que l’empresa que realitza els treballs està inscrita al RERA (Registre d’Empreses amb el risc d’Amiant) i
+
+<!-- pàgina 33 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+el Pla de treball previst en el Reial Decret 396/2006, de 31 de març, pel qual s’estableixen les disposicions mínimes de seguretat i salut aplicables als treballs amb risc d’exposició. 
+
+Una vegada finalitzades les obres, en el termini d’un mes, cal presentar el certificat acreditatiu de la gestió dels residus referent a la quantitat i tipus de residus lliurats, d’acord amb el que estableix l’article 15.2 del Decret 89/2010, de 29 de juny. 
+
+- **CONDICIONS** . Tot i exposar que no s’afecta elements exteriors, a la documentació de projecte s’ha detectat intervencions en elements de l’envolvent que NO es podran executar fins que el PEU sigui executiu, o per contra, es tramiti a través dels _Serveis Territorials de la Catalunya Central_ del Departament de Cultura de la Generalitat. 
+
+      - Col·locació de quatre velux a coberta. 
+
+   - Col·locació d’aïllament per la cara exterior de coberta. No s’admet fins que el PEU sigui executiu i donant compliment a l’articulat. “ _Excepcionalment es podrà fer en fases de com a mínim dos habitatges contigus_ ”. Si no es compleix, només es podrà aïllar per la cara interior. 
+
+_Article 17 de la normativa del PEU. Edificacions en filera._ **_Teulades._** 
+
+_A la construcció original es mantindran les existents actualment i el tipus de teula per a reparacions serà com l’actual._ 
+
+_Les intervencions d’aïllament es faran per la cara interior. Només es podran modificar, elevant el seu nivell actual 20 cms com a màxim, quan l’actuació comprengui un tram complert de teulada dels grafiats als plànols de la sèrie O_ ‐ _04, excepcionalment es permetrà fer per fases de com a mínim dos edificis contigus. L’augment de la dimensió dels frontals es resoldrà amb la mateixa xapa del canaló._ 
+
+- La rehabilitació de façana (sòcol, paraments i fusteria) igual. Es tracta d’elements exteriors, inclosos en el BCIN, regulats pel PEU. No s’hi pot actuar fins que el PEU sigui executiu. 
+
+- En cas de qualsevol intervenció a l’envolvent de l’edifici (afectació en elements exteriors de façana, finestres, coberta, xemeneies...) s’haurà de tramitar com a llicència d’obres condicionat a l’informe favorable per part de la _Direcció General de Patrimoni._ 
+
+- L'obra a realitzar s'adequarà en tot moment als requisits establerts en el RD 1627/97 sobre seguretat i salut en les obres de construcció. 
+
+- L’autor de projecte manifesta en l’apartat MD3 de la memòria que el projecte compleix amb els requisits bàsics de qualitat establerts per la _Llei d’ordenació de l’edificació_ (LOE, Llei 38/1999), desenvolupats principalment pel _Codi tècnic de l’edificació_ . 
+
+- En aplicació del punt 3 del capítol 1 del Codi Tècnic de l’Edificació caldrà donar compliment a totes les exigències bàsiques del CTE que siguin d’aplicació, sempre que siguin compatibles amb la naturalesa de la intervenció, tal com queda reflectit en el projecte i també en els aspectes que no s’hi detallen però que també siguin d’aplicació. 
+
+- Les obres es limitaran a les descrites en la sol·licitud presentada. 
+
+- En cas d’ocupació de via pública, caldrà comunicar-ho prèviament a l’Ajuntament especificant superfície i durada de l’ocupació. Tal i com estableix l’article 6 de la _Ordenança fiscal num 9_ , s’abonarà 1€/m2 i dia per la ocupació de la via pública. 
+
+- Cal garantir el compliment a l’article 67. _Elements tècnics de les instal·lacions_ i a l’article
+
+<!-- pàgina 34 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+65 _Instalꞏlacions d’aire condicionat, i captadors d’energia solar i fotovoltaica d_ e l’Annex Normativa –I. 
+
+- Caldrà deixar la vorera i calçada en perfecte estat, substituint les peces de vorada i paviments en mal estat. 
+
+- En cas d’haver d’actuar a la via pública (vorera o calçada) per fer la connexió de clavegueram, formació el gual o moure escocell, caldrà sol·licitar la llicència corresponent a l’ajuntament. 
+
+- No es poden alterar els nivells originals de les terres als límits perimetrals de la parcel·la al carrer i als veïns més enllà del previst a l’article 21 _Adaptació topogràfica del terreny_ . Les adaptacions topogràfiques han de quedar definides en el projecte bàsic amb el qual s’atorga la llicència 
+
+- Un cop acabades les obres caldrà sol·licitar la llicència de primera ocupació en el termini màxim d’un mes i executar el tram de vorera pendent d’executar. 
+
+- La concessió de la llicència no altera les situacions jurídiques privades existents entre els particulars i s’entén atorgada salvat el dret de propietat i sens perjudici del de tercer. 
+
+**SISÈ.** Segons l’article 7.1 de l’ordenança fiscal núm. 5, reguladora de _l’Impost sobre construccions instal·lacions i obres_ , cal aplicar el cost real i efectiu de l’obra. S’aporta un pressupost de **126.684,15** €, que es considera adequat. 
+
+Impost aplicable: **3,75 %** sobre la base imposable **126.684,15 €** = 4.750,65 € 
+
+Taxa; epígraf 3. Llicències d’obres, 3, Obres amb projecte tècnic 
+
+60,00 € 
+
+**<mark>TOTAL: 4.750,65 € (impost)  +  60,00 € (taxa)  = 4.810,65 €</mark>** 
+
+**SETÈ.** Abans de començar les obres cal aportar un aval bancari o altre garanties, corresponent  presentar un dipòsit previ en concepte de garantia per a l’execució pendents de voreres, per un valor de: 6,00 ml x 2,00 ml x 45 €/m2 = **540,00 €.** Cal acreditar-ne la seva constitució en el termini d’un mes. 
+
+Cal adjuntar a l’expedient fotografies de la vorera abans de l’inici de les obres per tal de garantir-ne l’estat en relació a la garantia d’urbanització. 
+
+**VUITÈ.** El termini de caducitat de la llicència serà, tal i com es sol·licita, **de 2 mesos per començar-les i de 18 mesos per acabar-les** . Ambdós terminis es computen **a partir de l’endemà de la notificació** de la llicència atorgada i es prorroguen automàticament per la meitat dels terminis fixats si la persona titular de la llicència urbanística ho sol·licita justificadament que hagi transcorregut el termini de què es tracti. 
+
+En conclusió a tot l'exposat, **informo favorablement** respecte de la concessió de la llicència sol·licitada d’obres de “ **_Rehabilitació integral d’una casa en filera a Borgonyà_** ”, al carrer Catalunya *, Borgonyà, 08571 Sant Vicenç de Torelló, donant compliment als condicionants exposat en el present informe; i per tant, excloent les obres que afectin els elements exteriors fins que el PEU, actualment en tramitació, sigui executiu.
+
+<!-- pàgina 35 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+L’interessat pot sol·licitar la tramitació als _Serveis Territorials de la Catalunya Central de Patrimoni_ l’autorització per intervenir en elements exteriors de l’edifici que formen part del BCIN. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** " 
+
+**SEGON.-** Notificar la present resolució al titular i als interessats, juntament amb la notificació de la liquidació tributària per la realització de les obres sol·licitades, en el ben entès de que serà condició necessària haver realitzat el pagament per iniciar les obres.” 
+
+S’aprova per unanimitat. 
+
+|**7. Pròrroga i**|**canvi de titular de la llicència**|**urbanística pel canvi d’ús de local a**|
+|---|---|---|
+|**habitatge del C**|**. Borgonyà,***||
+|**Favorable**|**Tipus**<br>**de**<br>**votació:**<br>Ordinària|**Tipus de majoria:**Unanimitat|
+||A favor: 4, En contra: 0|, Abstencions: 0, Absents: 0|
+|**Votació**|**A favor**<br>**En contra**|**Abstencions**<br>**Absents**|
+|Primera|4<br>0<br>0|0|
+
+
+Vista la següent proposta: 
+
+## **Expedient núm.:** 510/2022 
+
+**Assumpte:** Pròrroga llicència i canvi de titular del canvi d’ús de local a Habitatge del C. Borgonyà, * 
+
+**Procediment:** Sol·licitud de Llicència o Autorització Urbanística 
+
+Vist que, amb data 29 d’abril de 2022, va ser presentada per *, en representació de *, sol·licitud de Llicència Urbanística per a les obres de canvi d’ús de local a habitatge al carrer Borgonyà, *, d’aquesta localitat. 
+
+Vist que, per acord de la Junta de Govern Local de data 09/06/2023, es va atorgar llicència urbanística a *, per a les obres de canvi d’ús de local a habitatge al carrer Borgonyà, *, d’acord amb l’informe tècnic de l’arquitecte municipal i amb les condicions establertes en el mateix acord. 
+
+Vist que, en data 04/06/2026, es va sol·licitar la pròrroga del termini d’execució de les obres objecte de la llicència, abans de l’exhauriment del termini establert en la llicència urbanística. 
+
+Vist l’informe dels Serveis Tècnics municipals, de data 17/09/2026, emès en relació amb la sol·licitud de pròrroga del termini d’execució de les obres.
+
+<!-- pàgina 36 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Vist que l’article 189.4 del Text refós de la Llei d’urbanisme, aprovat pel Decret legislatiu 1/2010, de 3 d’agost, estableix que les persones titulars d’una llicència urbanística tenen dret a obtenir una pròrroga tant del termini de començament com del termini d’acabament de les obres, i que aquesta s’obté per la meitat del termini de què es tracti, si se sol·licita de manera justificada abans que s’exhaureixin els terminis establerts. 
+
+Vist que, en data 30/07/2026, s’ha presentat sol·licitud de canvi de titularitat de la llicència urbanística, a favor de ALDAMAR GESTIO DE PATRIMONI, SL, amb NIF B56169188. 
+
+Vist que l’article 86 del Reglament d’obres, activitats i serveis dels ens locals, aprovat pel Decret 179/1995, de 13 de juny, estableix que les llicències són transmissibles, llevat que el nombre de les que es puguin atorgar es trobi limitat, o que s’hagin concedit tenint en compte les característiques particulars del subjecte autoritzat. 
+
+Vist que no consta que la llicència objecte d’aquest expedient es trobi compresa en cap dels supòsits que impedeixen la seva transmissió. 
+
+Examinada la documentació que consta a l’expedient i de conformitat amb el que estableixen els articles 189 del Text refós de la Llei d’urbanisme, aprovat pel Decret legislatiu 1/2010, de 3 d’agost, i 86 del Reglament d’obres, activitats i serveis dels ens locals, aprovat pel Decret 179/1995, de 13 de juny, 
+
+Per tot l’exposat, es proposa a la Junta de Govern Local l’adopció dels següents 
+
+## **ACORDS** 
+
+**PRIMER.-** Aprovar el canvi de titularitat de la llicència urbanística atorgada per acord de la Junta de Govern Local de data 09/06/2023, per a les obres de canvi d’ús de local a habitatge al carrer Borgonyà*, d’aquesta localitat, a favor de ALDAMAR GESTIO DE PATRIMONI, SL, amb NIF B56169188. 
+
+**SEGON.-** Concedir a ALDAMAR GESTIO DE PATRIMONI, SL una pròrroga del termini d’execució de les obres objecte de la llicència urbanística, per un període equivalent a la meitat del termini inicialment concedit, d’acord amb el que estableix l’article 189.4 del Text refós de la Llei d’urbanisme. En conseqüència, el termini per a finalitzar les obres queda prorrogat fins al dia 14/12/2027. 
+
+**TERCER.-** Fer constar que el canvi de titularitat no comporta cap modificació de les obres autoritzades ni de les condicions establertes en la llicència urbanística, mantenint-se vigents en tots els seus termes l’acord de concessió de data 09/06/2023 i l’informe tècnic municipal que en forma part. El nou titular assumeix tots els drets i obligacions derivats de la llicència urbanística. 
+
+**QUART.-** Notificar el present acord al titular i als interessats, juntament amb la notificació de la liquidació tributària de la pròrroga de les obres.”
+
+<!-- pàgina 37 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+S’aprova per unanimitat. 
+
+**8. Aprovació del conveni d’agrupació d’entitats entre el Consell Comarcal d’Osona i l’Ajuntament de Sant Vicenç de Torelló per a la realització del programa Treball i Formació 2026 (Línia MG52)** 
+
+|**Favorable**||**Tipus de votació:**<br>Ordinària|**Tipus de majoria:**Unanimitat|
+|---|---|---|---|
+|||A favor: 4, En contra|: 0, Abstencions: 0, Absents: 0|
+|**Votació**|**A favor**|**En contra**|**Abstencions**<br>**Absents**|
+|Primera|4|0<br>0|0|
+
+
+Vista la següent proposta: 
+
+**Expedient núm.:** 1380/2025 **Procediment:** Convenis (Aprovació, Modificació o Extinció) 
+
+## **<u>Aprovació del conveni d’agrupació d’entitats entre el Consell Comarcal d’Osona i l’Ajuntament de Sant Vicenç de Torelló per a la realització del programa Treball i Formació 2026 (Línia MG52)</u>** 
+
+Vist que l’Ajuntament de Sant Vicenç de Torelló va aprovar, per acord de Junta de Govern Local, l’adhesió a l’agrupació d’entitats per portar a terme el programa Treball i Formació 2026. Atès que és necessari signar un conveni de col·laboració amb el Consell Comarcal d’Osona per aquest programa. 
+
+Es proposa als membres de la Junta de Govern Local els següents 
+
+## **ACORDS:** 
+
+**PRIMER.-** Aprovar el conveni d’agrupació d’entitats entre el Consell Comarcal d’Osona i l’Ajuntament de Sant Vicenç de Torelló per a la realització del programa Treball i Formació 2026 (Línia MG52), que és el que es transcriu: 
+
+## “ **CONVENI D’AGRUPACIÓ D’ENTITATS – PROGRAMA TREBALL I FORMACIÓ LINIA MG52** 
+
+## **Reunits** 
+
+Josep Maria Isern Casaramona, amb DNI ***4501**, en qualitat de persona representant legal de l’entitat Ajuntament de Sora, amb NIF P0827200G.
+
+<!-- pàgina 38 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+Pep De La Mora Costas, amb DNI ***4546**, en qualitat de persona representant legal de l’entitat Ajuntament de Tavèrnoles, amb NIF P0827500J. 
+
+Marc Sucarrats Sabatés, amb DNI ***7630**, en qualitat de persona representant legal de l’entitat Ajuntament d’Oristà, amb NIF P0815000E. 
+
+Carles Colomo Espona, amb DNI ***1286**, en qualitat de persona representant legal de l’entitat Ajuntament de Montesquiu, amb NIF P0813000G. 
+
+Margarida Feliu Portabella , amb DNI ***8548**, en qualitat de persona representant legal de l’entitat Ajuntament de Viladrau, amb NIF P1723400F. 
+
+Xavier Rovira Montells, amb DNI ***5313** en qualitat de persona representant legal de l’entitat Ajuntament de Santa Eulàlia de Riuprimer, amb NIF P0824700I. 
+
+Miquel Serra Malats, amb DNI ***5365**, en qualitat de persona representant legal de l’entitat Ajuntament de Folgueroles, amb NIF P0808200J. 
+
+Albert Marcé Pujol, amb DNI ***7628**, en qualitat de persona representant legal de l’entitat Ajuntament de Rupit i Pruit, amb NIF P0818500A. 
+
+Enric Mayo Rodríguez amb DNI ***0688** en qualitat de persona representant legal de l’entitat Ajuntament de Sant Vicenç de Torelló, amb NIF P0826500A. 
+
+Marçal Ortuño Jolis, amb DNI ***0664**, en qualitat de persona representant legal de l’entitat Consell Comarcal d’Osona, amb NIF P5800015I. 
+
+D’ara endavant, totes elles denominades de manera conjunta com “les parts”. 
+
+## **Exposen** 
+
+1. Que s'ha publicat l'Ordre EMT/89/2024, de 24 d'abril, per la qual s'aproven les bases reguladores per a la concessió de subvencions del Programa Treball i Formació (SOC - Treball i Formació), modificada per l’Ordre EMT/155/2024, de 8 de juliol. D’ara endavant, l’Ordre de bases. 
+
+2. Que s’ha publicat la  Resolució EMT/2210/2026, de 25 de juny, per la qual s'obre la convocatòria de subvencions per a l'any 2026 en relació amb les actuacions del programa Treball i Formació, per a la participació de les entitats locals, destinada a les persones de més de 52 anys (SOC-TRFO EELL MG52). D’ara endavant, la Resolució de la convocatòria. 
+
+3. Que les parts es reconeixen les facultats representatives que ostenten, així com la capacitat legal necessària per a la signatura del present conveni i manifesten la seva voluntat de presentar una sol·licitud de subvenció i executar conjuntament un projecte en la convocatòria esmentada en el marc del  Programa Treball i Formació. 
+
+4. Que les parts compleixen els requisits per obtenir la condició d’entitat beneficiària, previstos a la base 4 de l’Ordre de bases. 
+
+5. Que les parts subscriuen aquest conveni en els termes que preveuen la base 3 de l’Ordre de bases i l’article 11.3 de la Llei 38/2003, de 17 de novembre, general de subvencions.
+
+<!-- pàgina 39 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+6. Que aquest conveni es regeix per les clàusules les següents: 
+
+## **Clàusules** 
+
+## **Primera.- Objecte** 
+
+L’objecte d’aquest conveni és la constitució d’una agrupació d’entitats amb la finalitat de presentar una sol·licitud de subvenció i executar, de manera conjunta, un projecte ocupacional en el marc de la convocatòria del programa Treball i Formació 2026 – Línia MG52. 
+
+## **Segona.- Representació de l’agrupació** 
+
+Les parts acorden designar com a entitat promotora  el Consell Comarcal d’Osona, amb NIF P5800015I, la qual serà la representant de l’agrupació davant el Servei Públic d’Ocupació de Catalunya durant tota la vida de la subvenció, d’acord amb els terminis previstos en l’article 100.4 del Text refós de la Llei de finances públiques de Catalunya, aprovat pel Decret legislatiu 3/2002, de 24 de desembre. 
+
+L’entitat promotora té poders suficients per sol·licitar, gestionar i percebre les subvencions que corresponen a l'agrupació, d'acord amb el que preveu l'article 11.3 de la Llei 38/2003, de 17 de novembre, general de subvencions. En aquest sentit, l’entitat promotora: 
+
+- Ha de presentar la sol·licitud de subvenció en nom de l’agrupació i, si escau, el 
+
+- document d’acceptació de la subvenció. 
+
+- És la interlocutora de l’agrupació davant el Servei Públic d’Ocupació de Cata- 
+
+- lunya. 
+
+- És l’encarregada de percebre els pagaments i distribuir a la resta d’entitats de 
+
+- l’agrupació la quantia corresponent en funció de l’activitat desenvolupada i el seu cost associat. 
+
+- Coordina les intervencions de les diferents entitats agrupades. 
+
+- És l’encarregada de gestionar i coordinar el procés de selecció de les persones 
+
+- participants al programa. 
+
+- És l’encarregada de portar a terme l’acció d’acompanyament a les persones 
+
+- participants al programa. 
+
+- És l’encarregada de portar a terme l’acció de formació a les persones partici- 
+
+- pants al programa. 
+
+- És l’encarregada de presentar la justificació del programa davant el Servei Pú- 
+
+- blic d’Ocupació de Catalunya. 
+
+- Compleix la resta d’obligacions que, com a entitat beneficiària, li corresponen a 
+
+- l’agrupació. 
+
+## **Tercera.- Actuacions i compromisos d’execució** 
+
+Cada entitat agrupada executarà l’actuació o les actuacions que consten indicades a l’Annex d’aquest conveni. 
+
+Les actuacions es desenvoluparan d’acord amb les previsions establertes a l'Ordre de bases, la Resolució de la convocatòria, el projecte ocupacional aprovat mitjançant la memòria tècnica presentada i la Guia de prescripcions tècniques. A l’Annex, si escau, es concreten les actuacions a realitzar. 
+
+Els sistemes d’informació CTR, GALILEU i GIA seran gestionats per l’entitat promotora.
+
+<!-- pàgina 40 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+CTR: Sistema d’informació del SOC on s’informen les dades de les contractacions subvencionades d’acord amb l’atorgament. 
+
+GALILEU: aplicació de gestió del Servei Públic d’Ocupació de Catalunya que serveix per introduir les accions d’acompanyament del Programa de Treball i Formació GIA: Aplicació per a la gestió de les accions formatives. 
+
+Amb la finalitat que l’entitat promotora pugui presentar telemàticament (tràmits Gencat o EACAT) la documentació d’execució establerta a la Resolució de la convocatòria i la Guia de prescripcions tècniques, les parts hauran de posar a la seva disposició la documentació que correspongui a l’actuació que executin, en el temps suficient perquè l’entitat promotora pugui complir els terminis establerts pel SOC. 
+
+Igualment, en cas de que l’actuació de contractació laboral l’executi una entitat diferent a l’entitat promotora, aquesta entitat haurà de posar a disposició de l’entitat promotora la documentació referida a la seva actuació, a fi de que l’entitat promotora pugui mecanitzar les dades requerides al sistema d’informació CTR. 
+
+Cada entitat agrupada custodiarà la documentació indicada a la Resolució de la convocatòria i a la Guia de prescripcions tècniques de l’actuació que executi. Aquesta documentació serà posada a disposició de l’entitat promotora en cas de que li fos requerida a fi de complir amb la clàusula vuitena d’aquest Conveni. 
+
+Les parts han de sol·licitar mitjançant l’entitat promotora qualsevol canvi que, dins de la mateixa finalitat, es pugui produir en la destinació de la subvenció. 
+
+## **Quarta.- Procés de selecció de les persones participants al programa.** 
+
+L’entitat promotora gestionarà i coordinarà el procés de selecció de les persones participants al programa Treball i Formació. El procés de selecció es  realitzarà a la seu del Consell Comarcal d’Osona, situada al Carrer Historiador Ramon d’Abadal i de Vinyals, 5 3r de Vic (Barcelona). 
+
+El procés de selecció es durà a terme d’acord amb el que estableixi la Resolució de la convocatòria del programa, que en determinarà les condicions, els criteris i el procediment aplicable. 
+
+El procés de selecció tindrà caràcter comarcal, amb subjecció a la normativa vigent de personal, i respectant i garantint els principis constitucionals d’igualtat, mèrit i capacitat; així com de publicitat de les convocatòries i de les seves bases, de transparència, imparcialitat i professionalitat dels membres dels òrgans de selecció, independència i discrecionalitat tècnica en l’actuació d’aquests, adequació entre el contingut dels processos selectius i les funcions o tasques que s’han de desenvolupar, i agilitat, sens perjudici de l’objectivitat, tots ells establerts per la Llei 7/2007, de 12 d’abril, de l’Estatut bàsic de l’empleat públic (EBEP). 
+
+Es vetllarà per tal que, en la mesura del possible, a cada procés de selecció hi hagi, com a mínim, un representant de cada entitat beneficiària que porti a terme l’acció laboral de contractació, que podrà ser un/a treballador/a públic/a de l’entitat o un/a treballador/a públic d’un ens supramunicipal el qual l’entitat en formi part. 
+
+Un cop realitzat el procés de selecció, l’entitat promotora informarà per correu electrònic a l’Oficina de Treball del codi de resultat obtingut per cada persona candidata i derivarà les persones seleccionades a cada una de les entitats agrupades. Aquesta derivació es farà sempre respectant els criteris de proximitat geogràfica entre la persona seleccionada i l’entitat agrupada i amb anterioritat a la data d’inici del contracte de treball.
+
+<!-- pàgina 41 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## **Cinquena.-  Actuació de contractació laboral** 
+
+Les entitats que signen aquest conveni portaran a terme l’actuació de contractació laboral i hauran de formalitzar el corresponent contracte de treball a les persones participants al programa. Es determina que les persones participants del programa realitzaran funcions de peons de brigada municipal. 
+
+L’entitat promotora fixarà el dia d’inici dels contractes de treball de les persones participants al programa. 
+
+L’entitat promotora informarà a les entitats agrupades de la modalitat de contracte de treball que les entitats agrupades hauran de signar amb les persones participants. 
+
+Les entitats incorporaran el personal tècnic i/o de suport propi necessari per tal d’assegurar el correcte desenvolupament dels treballs a desenvolupar pel/s treballador/s. Les taques que realitzin aquests treballador/s seran activitats addicionals a l'activitat habitual del personal de l'entitat beneficiària i no podran substituir llocs de treball estructurals. 
+
+Les entitats han de garantir que el/s treballador/s contractats desenvoluparan únicament les tasques determinades en el seu contracte de treball, i a informar a l’entitat promotora de totes les incidències relatives a les actuacions subvencionades. 
+
+Les entitats es faran càrrec de l’adquisició de tots els equips de protecció individual, així com de qualsevol material, eina o similar que necessiti el/la treballador/a per prestar el seu servei eficientment i d’una manera segura des del punt de vista de la salut i la seguretat laboral. 
+
+Les entitats vetllaran per la correcta gestió i aplicació de les mesures de prevenció de riscos laborals. 
+
+## **Sisena.- Actuació de formació** 
+
+L’actuació de formació obligatòria es portarà a terme per l’entitat promotora segons el què preveu la base 5.2 de l’Ordre de bases. 
+
+## **Setena.- Actuació d’acompanyament** 
+
+L’actuació d’acompanyament es portarà a terme per l’entitat promotora segons el què preveu la base 5.3 de l’Ordre de bases. 
+
+- Coordinar el procés de selecció, l'actuació de contractació i la de formació de les persones participants al programa. 
+
+- Donar suport, dirigir i guiar a les persones contractades durant l'execució del Programa. 
+
+- Treballar tots aquells aspectes personals i/o competencials que per la vulnerabilitat del col·lectiu dificultin la continuïtat en el programa. 
+
+- Facilitar a les persones contractades una millor adaptació al lloc de treball i un reforç competencial, per al posterior retorn al mercat laboral. 
+
+- Mantenir la comunicació amb les persones participants, tant de manera individual com grupal, per contribuir en la seva integració en les actuacions del Programa. 
+
+- Presentar la sol·licitud i justificació de la subvenció del programa davant el SOC. 
+
+- Gestionar els sistemes d’informació CTR, GALILEU i GIA.
+
+<!-- pàgina 42 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+- Altres tasques necessàries per complir els objectius de l'acompanyament. 
+
+**Vuitena.- Terminis d’execució** 
+
+Els terminis d’execució del programa seran els indicats a la Resolució de la convocatòria. 
+
+## **Novena.- Despeses.** 
+
+Les entitats agrupades faran front a les despeses que figuren a l’annex del present conveni i que comprenen entre d’altres: 
+
+## <u>Entitats agrupades:</u> 
+
+- Les despeses de gestió de les nòmines del/s treballador/s. 
+
+- Les despeses de formació en riscos laborals. 
+
+- Les despeses de la revisió mèdica inicial del/s treballador/s, si escau. 
+
+- Les despeses de realització del contracte laboral del treballador. 
+
+- Certificat d’empresa a la finalització del contracte laboral. 
+
+- Les despeses de verificació administrativa. 
+
+- Les despeses de indemnització a la finalització del contracte laboral del/s treballador/s. 
+
+- Les despeses indirectes del programa que es quantifiquen en un import del 5 % del mòdul econòmic atorgat pel SOC per a l’acció laboral de cada persona participant en el programa. 
+
+- Les despeses derivades dels desperfectes, danys a tercers i responsabilitats patrimonials relacionades amb l’activitat laboral de/s treballador/s dins el seu terme municipal. 
+
+- Qualsevol despesa elegible que un cop justificat el programa no sigui acceptada pel SOC. 
+
+- Despeses que puguin sorgir en el desenvolupament de l’acció i no estiguin previstes a l’annex. 
+
+- Despeses salarials i de seguretat social de les persones participants. L’entitat promotora distribuirà la bestreta entre les parts un cop hagin realitzat el contracte de treball a les persones participants al programa. 
+
+## <u>Consell Comarcal d’Osona:</u> 
+
+- Els costos de les accions coordinació/acompanyament del programa derivats de les accions que figuren a base 7a de l’Ordre de bases. 
+
+- Els costos de la formació obligatòria que consisteix en la realització d'una activitat formativa dirigida a les persones destinatàries del programa. 
+
+Les despeses indirectes seran liquidades a cadascuna de les entitats agrupades mitjançant dues factures emeses pel Consell Comarcal d’Osona amb una periodicitat semestral. 
+
+Les entitats agrupades es faran càrrec de totes les despeses no subvencionables del programa, o que a conseqüència de verificacions administratives, fins i tot, posteriors a la finalització del Programa, hagin estat revocades i aquesta revocació no hagi estat responsabilitat directa de l’entitat promotora.
+
+<!-- pàgina 43 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+En cas que el SOC porti a terme una revisió de l'expedient i de les actuacions executades i resolgui que s'han de retornar diners de la subvenció, aquests seran reclamats per part de l’entitat promotora a les entitats agrupades responsables de dur a terme les accions subvencionades. A la quantia a retornar per part de les entitats agrupades se li sumaran els interessos pertinents. Aquesta reclamació  també es portarà a terme amb caràcter posterior a la finalització del programa. 
+
+Les entitats agrupades es faran càrrec de la revocacions notificades per part del SOC a l’entitat promotora en relació a les actuacions que hagin dut a terme durant l’execució del programa. 
+
+## **Desena.- Justificació.** 
+
+## • **Justificació per de les entitats agrupades.** 
+
+A fi de que l’entitat promotora pugui presentar la justificació de les actuacions subvencionades davant el SOC dins del termini que estableixi la resolució de la convocatòria, cadascuna de les entitats agrupades ha de presentar a l’entitat promotora tota la documentació justificativa, tant de caràcter tècnic com econòmic, de les actuacions que ha executat. Aquesta documentació justificativa s’ha de presentar a l’entitat promotora en el termini d’un mes des de la finalització del contracte laboral de la persona participant al programa i ha de complir amb els paràmetres regulats a l’Ordre de bases. 
+
+## • **Justificació de les actuacions per part del Consell** 
+
+La justificació del compliment de les condicions imposades i de la consecució de l'objecte de la subvenció es farà d'acord amb el que preveu la base 21 de l’Ordre de bases. 
+
+L’entitat promotora presentarà al Servei Públic d’Ocupació de Catalunya, en el termini màxim de tres mesos a comptar des de la finalització del termini d’execució, la documentació justificativa tècnica i econòmica del projecte subvencionat que preveu l’Ordre de bases, la Resolució de la convocatòria i la Guia de prescripcions tècniques. 
+
+Si el SOC requereix a l’entitat promotora altra documentació dins el termini de justificació del programa aquesta serà reclamada a les entitats agrupades en funció de l’acció que hagin portat a terme durant l’execució del programa. 
+
+## **Onzena.- Pagaments i terminis** 
+
+D’acord amb la base 17.2 de l’Ordre de bases, el Servei Públic d’Ocupació de Catalunya tramitarà, a partir de la concessió de la subvenció, una bestreta del 80% de l’import atorgat per a cadascuna de les actuacions a executar (contractació, formació i acompanyament). 
+
+L’entitat promotora distribuirà aquesta bestreta entre les entitats que formin part de l’agrupació, d’acord  amb l’actuació laboral que els correspongui executar a cadascuna d’elles i en els termes previstos en aquest conveni. Aquesta distribució es tramitarà una vegada les entitats formalitzin els contractes laborals amb les persones participants al programa i l’enviïn a través d’EACAT, juntament amb el número de contrat@, a l’entitat promotora. 
+
+Les entitats, si és necessari, avançaran l’import de les nòmines i de la quota patronal de la seguretat social amb l’antelació suficient mentre el Consell Comarcal d’Osona tramiti el repartiment de les quantitats sol·licitades per les entitats que hagin de ser destinades fer front a les despeses salarials i de la Seguretat Social.
+
+<!-- pàgina 44 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+El Servei Públic d’Ocupació de Catalunya tramitarà el pagament del 20% restant a l’entitat promotora un cop hagi estat degudament justificada i acceptada l’execució de les actuacions subvencionades i s’hagi complert la finalitat que en va motivar la concessió, d’acord amb el termini i la forma establerts a la base 21 de l’Ordre de bases. 
+
+L’entitat promotora distribuirà aquest pagament restant entre les parts, d’acord amb les accions que hagin executat i justificat cadascuna i en els termes previstos en aquest conveni. 
+
+## **Dotzena.- Control i seguiment de les actuacions** 
+
+Les parts se sotmetran a les actuacions de comprovació que corresponguin al Servei Públic d’Ocupació de Catalunya, i a les de control de l'activitat econòmica i financera que corresponguin a la Intervenció General de la Generalitat de Catalunya, a la Sindicatura de Comptes o a altres òrgans competents, tant nacionals com comunitaris, aportant tota la informació que els sigui requerida en l'exercici de les actuacions anteriors. 
+
+Les parts se sotmetran a les verificacions sobre el terreny que portin a terme Servei Públic d’Ocupació de Catalunya i el Consell Comarcal d’Osona per tal de comprovar l’efectiva realització de l’activitat subvencionada. 
+
+## **Tretzena: Comissió d’avaluació i seguiment** 
+
+Es constituirà una Comissió d’Avaluació i Seguiment que estarà formada per un/a tècnic/a del Servei de Promoció Econòmica del Consell Comarcal d’Osona i un/a tècnic o representant polític designat per l’òrgan competent de cada una de les entitats que formin part de l’agrupació. 
+
+## **Catorzena.- Publicitat del finançament** 
+
+Les parts, en tant que beneficiàries de la subvenció, han de donar l’adequada publicitat al caràcter públic del finançament del Programa, l’activitat, la inversió o l’actuació objecte de subvenció, d’acord amb el que preveuen l’article 31 del Reglament de la Llei 38/2003, de 17 de novembre, general de subvencions, la base 23.k) i la base 31 de l’Ordre de bases. 
+
+Les parts han d’incloure, en totes les mesures d’informació i comunicació que facin, el logotip del Servei Públic d’Ocupació de Catalunya i el senyal de la Generalitat de Catalunya. En cas de cofinançament de l’FSE, hauran d’incloure l’emblema de la Unió, acompanyat de l’expressió “Cofinançat per la Unió Europea”. 
+
+Així mateix, han d’adoptar les mesures de publicitat i informació indicades a la base 31 de l’Ordre de bases, la Resolució de la convocatòria i la Guia de prescripcions tècniques. 
+
+## **Quinzena.- Protecció de dades personals** 
+
+Les parts fan constar, de manera expressa, que s’abstindran de fer cap mena de tractament de les dades personals que disposin com a conseqüència de l’aplicació d’aquest Conveni. De la mateixa manera, fan constar que compliran amb la normativa de protecció de dades en els termes indicats a la base 32 de l’Ordre de bases. 
+
+## **Setzena.- Obligacions** 
+
+Les parts declaren que, atesa la seva condició d’entitats beneficiàries. compliran amb les obligacions establertes a la base 23 de l’Ordre de bases així com amb la resta d’obligacions que
+
+<!-- pàgina 45 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+pugui preveure la Resolució de la convocatòria, la Resolució d’atorgament de la subvenció o la Guia de prescripcions tècniques. 
+
+## **Dissetena.- Comunicacions i enviament de documentació entre les parts.** 
+
+La comunicacions i enviaments de documentació derivades d’aquest conveni es realitzaran per canals oficials, preferiblement a través d’EACAT. 
+
+## **Divuitena.- Règim jurídic** 
+
+L’agrupació es regula i justifica en base a l'interès social, al no afany de benefici econòmic i al valor de l'aportació al projecte per part de cada entitat agrupada. Per tant, no té naturalesa contractual i, en el supòsit que una entitat agrupada sigui una entitat de caràcter públic, no serà d'aplicació la Llei de contractes del sector públic. 
+
+Les parts es comprometen a respectar allò acordat en aquest conveni relatiu a les actuacions que s’han de desenvolupar segons estableixen l'Ordre de bases, la Resolució de la convocatòria i la Guia de prescripcions tècniques. 
+
+Les relacions entre les entitats que integren aquesta agrupació es regularan per aquest Conveni i, si escau, d’un desenvolupament reglamentari del mateix. 
+
+## **Dinovena.- Resolució i interpretació** 
+
+Seran causes de resolució d’aquest Conveni el mutu acord entre les parts o l’incompliment de les clàusules d’aquest Conveni, per alguna d’elles. 
+
+Les diferències que puguin sorgir sobre la interpretació i el compliment d’aquest Conveni seran resoltes de mutu acord entre les parts, sens perjudici de la competència de l’ordre jurisdiccional contenciós administratiu. 
+
+## **Vintena.- Vigència** 
+
+L’eficàcia d’aquest conveni queda condicionada a la concessió de la subvenció sol·licitada en els termes que determini la resolució d’atorgament. En aquest sentit, aquest conveni produirà efectes a partir de l’endemà de la resolució d’atorgament i s’estendrà durant tota la vida de la subvenció atorgada al projecte. 
+
+Aquesta agrupació d’entitats no es podrà dissoldre fins que no hagin transcorregut  els terminis de prescripció que preveuen l’article 100.4 del Text refós de la Llei de finances públiques de Catalunya, aprovat pel Decret legislatiu 3/2002, de 24 de desembre, i l’article 65 de la Llei 38/2003, de 17 de novembre, general de subvencions. 
+
+Les parts accepten les estipulacions precedents i, en prova de conformitat, signen aquest conveni. 
+
+## **ANNEX** 
+
+|**Nom entitat**|**NIF**|**Actuació**|**Nombre de**|**Import sol·li-**|
+|---|---|---|---|---|
+|||**que execu-**|**contractes**|**citat**|
+|||**tarà**|||
+
+<!-- pàgina 46 -->
+
+# **<u>Ajuntament de Sant Vicenç de Torelló</u>** 
+
+|Ajuntament de Sora|P0827200G|Acció labo-<br>ral|1|26.443,80€|
+|---|---|---|---|---|
+|Ajuntament de Tavèr-<br>noles|P0827500J|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament d’Oristà|P0815000E|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Mon-<br>tesquiu|P0813000G|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Vila-<br>drau|P1723400F|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Santa<br>Eulàlia de Riuprimer|P0824700I|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Fol-<br>gueroles|P0808200J|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Rupit i<br>Pruit|P0818500A|Acció labo-<br>ral|1|26.443,80€|
+|Ajuntament de Sant<br>Vicenç de Torelló|P0826500A|Acció labo-<br>ral|1|26.443,80€|
+|Consell Comarcal<br>d’Osona|P5800015I|Acció de<br>formació||4.098,60€|
+|Consell Comarcal<br>d’Osona|P5800015I|Acció<br>d’acompa-<br>nyament||28.328,94€|
+
+
+“ 
+
+**SEGON.-** Assumir els compromisos econòmics que corresponguin a l’Ajuntament en relació amb l’execució de l’actuació de contractació laboral, d’acord amb el que estableix el conveni i la resolució d’atorgament, i amb càrrec a les aplicacions pressupostàries que corresponguin, condicionat, si escau, a l’existència de crèdit adequat i suficient. 
+
+**TERCER.-** Habilitar el senyor alcalde, tan àmpliament com en dret sigui possible, per a la signatura del conveni d’agrupació d’entitats entre el Consell Comarcal d’Osona i l’Ajuntament de Sant Vicenç de Torelló per a la realització del programa Treball i Formació 2026 (Línia MG52). 
+
+**QUART.-** Comunicar aquests acords al Consell Comarcal d’Osona per al seu coneixement.” 
+
+S’aprova per unanimitat. 
+
+I no havent-hi més assumptes per tractar i complint l’objecte de l’acte, l’alcalde president, senyor Enric Mayo Rodriguez, aixeca la sessió essent les vuit hores i vint-i-quatre minuts, estenent-se la present acta que jo, com a secretària accidental, en dono fe. Document signat electrònicament al marge. 
+
+Vist i plau L’alcalde, 
+
+La secretària,
+

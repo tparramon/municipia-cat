@@ -1,0 +1,100 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "25255"
+titol: "Relació de proveïdors, adjudicataris i/o contractistes"
+url: "https://seu-e.cat/ca/web/vinaixa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+data: "2016-10-14"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 653
+extraccio: "html"
+motor: "6"
+---
+|  |  |  |
+| --- | --- | --- |
+| 43710330-A | TRANSPORTS M.MONTSERRAT ESTRADÉ MIRÓ |  |
+| 43722087-F | CARAMUNT |  |
+| 47676181-X | ARMINSTAL |  |
+| 47902500-D | MARCEL SALA SOLANES |  |
+| 52177855-D | RUBIO CORNET-PINTOR |  |
+| 77831294-F | ARTS GRÀFIQUES REQUESENS |  |
+| 78067180-M | HÈCTOR ROMÀ I PIRÓ |  |
+| 78067747-C | JOAN PENELLA TARRAGONA |  |
+| 78077199-L | PATFRAN, IVAN PADRÓ OBIOL |  |
+| 78078802-N | IMPREMTA MARTI |  |
+| 78079602-F | QUEVIURES CRISTINA |  |
+| 78087945-R | ALBERICH AVIA , LLUIS FACTORIA DEL BOCATA |  |
+| A08663619 | CAIXABANK, S.A. |  |
+| A25012386- | RÒMA INFRAESTRUCTURES I SERVEIS, S.A.U |  |
+| A25015132 | FRIDECAL |  |
+| A25020629- | DISTRIBUIDORA BOSCH HNOS., S.A. |  |
+| A25071408 | REIXACHS,SA |  |
+| A25244849 | EUROFINS |  |
+|  |  |  |
+| --- | --- | --- |
+| A26019992 | FCC AQUALIA |  |
+| A26106013 | SECURITAS DIRECT |  |
+| A28000719 | BANCO BILBAO VIZCAYA |  |
+| A43060607 | PIROTECNIA CATALANA,SA |  |
+| A43354315- | GESTION Y APLICACIONES HIDRAULICAS |  |
+| A62518121 | TOI TOI SANITARIOS MOBILES, S.A. |  |
+| A64604333 | SESAELEC LLEIDA, S.A. |  |
+| A78923125- | TELEFONICA MOVILES ESPAÑA, S.A. |  |
+| A81948077 | ENDESA ENERGIA |  |
+| A82018474- | MOVISTAR |  |
+| A82045683 | CRUZ ROJA ESPAÑOLA |  |
+| A83052407- | CORREOS Y TELEGRAFOS |  |
+| A95075586 | IBERDROLA GENERACION S.A. |  |
+| AIGUA- | CONTRIBUENTS SUBM.AIGUA |  |
+| B22240246 | PUBLIARTE |  |
+| B25009218 | CASA CURCÓ, S.L. |  |
+| B25036955 | AGROBORGES |  |
+| B25043779- | MATEU SERVEIS |  |
+| B25214164 | LAICONA |  |
+| B25237694 | ACUSTIELEC |  |
+| B25248352 | ABC MOLLERUSA, S.L. |  |
+| B25264821 | EXCAVACIONS VILALTA, S.L. |  |
+| B25275926 | DIARI SEGRE, SL |  |
+|  |  |  |
+| --- | --- | --- |
+| B25279985- | SEDYF COMERCIAL, S.L. |  |
+| B25302183 | ASCENSORS F. SALES, S.L. |  |
+| B25309774- | LA CLAU DEL CONFORT, S.L. |  |
+| B25315631 | CARBURANTS MIR |  |
+| B25316688 | INSTAL.LACIONS BALCELLS S.L. |  |
+| B25323106 | CASA TERÉS |  |
+| B25361197 | DESPATX SIMEO MIQUEL |  |
+| B25371345 | POMPAS FÚNEBRES BAIX URGELL, S.L. |  |
+| B25403437 | SUBIRÓS REPRESENTACIONS ARÍSTIQUES |  |
+| B25408642 | COTOS DE CAZA INTENSIVOS, S.L. |  |
+| B25425604 | ESPINA MAQUINARIA |  |
+| B25435264 | SARLE FUSTERIA |  |
+| B25492471 | XAVIER GARULO,SL |  |
+| B25495813 | GRAFIX DIGITAL |  |
+| B25497157 | ÀREA DE SUPORT EMPRESARIAL, S.L. |  |
+| B25498882 | CODETRAC S.L. |  |
+| B25499583 | MORAGUESFONTCUATRE, S.L. |  |
+| B25518077 | GEOTEST |  |
+| B25541202 | ILERSAP |  |
+| B25561929 | PROJEC D'OS 1998, SL |  |
+| B25572199 | ARMERIA GARRIGA,SL |  |
+| B25575689 | MATEU GRUES |  |
+| B25576935 | LIMPIEZAS VERPA, S.L. |  |
+|  |  |  |
+| --- | --- | --- |
+| P02500001-I | MANCOMUNITAT D'AIGUES DE LES GARRIGUES |  |
+| P07500004-B | CONSELL COMARCAL |  |
+| P5800043A | Consorci Localret |  |
+| PISCINES- | CONTRIBUENTS PER PISCINES |  |
+| Q00801031-P | AGENCIA CATALANA DE LïAIGUA |  |
+| Q0801031F | AGÈNCIA CATALANA DE L'AIGUA |  |
+| Q0801175A | Consorci Administració Oberta de Catalunya |  |
+| Q2866001G | Cruz Roja Española |  |
+| S2500025H | ATM ÀREA DE LLEIDA |  |
+| TGSS- | TRESORERIA GENERAL DE LA SEG.SOCIAL |  |
+| V25034190 | CONSELL ESPORTIU DE LES GARRIGUES |  |
+| V25264441 | LA MASSA CORAL ELS CANTAIRES DE JUNEDA |  |
+| W0013547E | BNP PARIBAS LEASE |  |

@@ -1,0 +1,267 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--c6f942"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08085"
+titol: "Relació núm.2"
+url: "https://seu-e.cat/documents/1630551/9553681/Relaci%C3%B3+de+factures+n%C3%BAm.+2-2019+-+R.A.+07-03-19.pdf/57259516-b2b4-46af-bea0-2ff9c4707317"
+data: "2019"
+pdf: "https://seu-e.cat/documents/1630551/9553681/Relaci%C3%B3+de+factures+n%C3%BAm.+2-2019+-+R.A.+07-03-19.pdf/57259516-b2b4-46af-bea0-2ff9c4707317"
+pagines: 8
+paraules: 2892
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/101<br>21/01/2019|ASSOCIACIÓ DE<br>MUNICIPIS PER LA<br>INDEPENDÈNCIA<br>FRA. 21-01-19, QUOTA ASSOCIAT A<br>L'ASSOCIACIÓ  DE MUNICIPIS PER<br>LA INDEPENDÈNCIA - ANY 2019|2019-257<br>21/01/2019|Registrada|2019|920<br>46601|AD:220190000527|113,00||||113,00|
+|F/2019/151|CREU ROJA|08305-2019-02-2-N|Registrada|2019|231<br>22605|AD:220190000302|48,18||||48,18|
+|06/02/2019|FRA. 5-2-19, SERVEIS<br>TELEASSISTENCIA CREU ROJA<br>MES DE GENER 2019|05/02/2019||||||||||
+|F/2019/186<br>14/02/2019|EDICIÓ DE PREMSA<br>PERIÒDICA ARA, S.L.<br>FRA. 10-02-19, PUBLICACIÓ OFICIAL<br>A L'ARA  - LLICÈNCIA URBANÍSTICA<br>NÚM. 36/2018 DE LA SRA. NÚRIA<br>GUTIÉRREZ|5110006845<br>10/02/2019|Registrada|2019|920<br>22603|AD:220190000291|169,40||||169,40|
+|F/2019/187<br>15/02/2019|JUDITH ROSELL GILI -<br>FLORS LLUNA<br>FRA. 15-02-19, CENTRE DE FLORS<br>PER PORTAR AL TANATORI -<br>ATENCIÓ A LA REGIDORA CARME<br>SIBIL PER LA DEFUNCIÓ DEL SEU<br>PARE|09/19<br>15/02/2019|Registrada|2019|920<br>22601|AD:220190000262|100,00||||100,00|
+|F/2019/188<br>17/02/2019|MANJON NEGRILLO,<br>JAVIER CARLOS<br>FRA. 17-02-19, REFRESCOS I<br>ALTRES PER LES JGL DE L'EQUIP<br>DE GOVERN|7<br>17/02/2019|Registrada|2019|912<br>23000|AD:220190000281|99,50||||99,50|
+|F/2019/189<br>18/02/2019|INSTAL·LACIONS<br>FONT-RUBI, S.L.<br>FRA. 15-02-19, REPARAR AVARIA<br>CAMPANA I ALTRES DE LA CUINA<br>DE L'ESCOLA FONT-RÚBIA.|908100020<br>15/02/2019|Registrada|2019|323<br>21302|RC:22019000064|86,79||||86,79|
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/190|GALIMANY BAGES,<br>MARC|1901|Registrada|2019|432<br>22619|AD:220190000265|2.783,00||||2.783,00|
+|18/02/2019|FRA. 18-02-19, FEINA DE MUNTAR I<br>DESMUNTAR LA FIRA VINÒLEUM<br>2018|18/02/2019||||||||||
+|F/2019/192<br>19/02/2019|TELEFONICA DE<br>ESPAÑA, S.A.<br>FRA. 19-02-19, TELÈFON DEL<br>CENTRE RECREATIU 93 897 95 43|TA6290090100<br>19/02/2019|Registrada|2019|330<br>22200|RC:22019000117|20,33||||20,33|
+|F/2019/193<br>19/02/2019|TELEFONICA DE<br>ESPAÑA, S.A.<br>FRA. 19-02-19, 2A LÍNIA ADSL DE<br>L'AJUNTAMENT 93 897 91 56|TA6290090103<br>19/02/2019|Registrada|2019|920<br>22200|RC:22019000119|55,01||||55,01|
+|F/2019/194<br>19/02/2019|TELEFONICA DE<br>ESPAÑA, S.A.<br>FRA. 19-02-19, LÍNIA DE TELÈFON<br>PER AL CONTROL DELS DISPÒSITS<br>D'AIGUA DEL MUNICIPI 93 897 90 33|TA6290090096<br>19/02/2019|Registrada|2019|920<br>22200|RC:22019000119|33,31|7,00|||40,31|
+|F/2019/195|TELEFONICA DE<br>ESPAÑA, S.A.|TA6290090099|Registrada|2019|326<br>22200|RC:22019000116|43,46||||43,46|
+|19/02/2019|FRA. 19-02-19, TELÈFON DE LA<br>LLAR D'INFANTS EL PINELLS 93 897<br>91 89|19/02/2019||||||||||
+|F/2019/196|TELEFONICA DE<br>ESPAÑA, S.A.|TA6290090102|Registrada|2019|337<br>22200|RC:22019000118|55,01||||55,01|
+|19/02/2019|FRA. 19-02-19, TELÈFON DEL<br>CASAL DE JOVES 93 897 92 36|19/02/2019||||||||||
+|F/2019/197|TELEFONICA DE<br>ESPAÑA, S.A.|TA6290090097|Registrada|2019|920<br>22200|RC:22019000119|80,01||||80,01|
+|19/02/2019|FRA.19-02-2019 LÍNEA DE FAX +<br>ADSL AJUNTAMENT 938979283|19/02/2019||||||||||
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/198<br>19/02/2019|TELEFONICA DE<br>ESPAÑA, S.A.<br>FRA. 19-02-19, LÍNIA DE TELÈFON<br>DE L'ASCENSOR DE L'ESCOLA<br>FONT-RÚBIA 93 897 95 88|TA6290090101<br>19/02/2019|Registrada|2019|323<br>22200|RC:22019000115|17,40||||17,40|
+|F/2019/199<br>28/01/2019|XTRA TELECOM,<br>S.A.U.<br>FRA. 1-1-19, SERVEI DE DADES I DE<br>VEU GENER 2019|A/1831832<br>01/01/2019|Registrada|2019|920<br>22200|RC:22019000119|106,21||||106,21|
+|F/2019/200|ORTEGA REY, LUIS|16/01|Registrada|2019|912<br>23100|RC:22019000161|33,68||||33,68|
+|30/01/2019|REGIDOR, DESPLAÇAMENT A<br>VILANOVA A LA REUNIO DE LA<br>MANCOMUNITAT PDES-GARRAF<br>15-1-19|16/01/2019||||||||||
+|F/2019/201<br>30/01/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190342283<br>25/01/2019|Registrada|2019|920<br>22201|RC:22019000120|2,70||||2,70|
+|F/2019/202<br>01/02/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190379572<br>30/01/2019|Registrada|2019|920<br>22201|RC:22019000120|9,52||||9,52|
+|F/2019/203<br>01/02/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190349987<br>26/01/2019|Registrada|2019|920<br>22201|RC:22019000120|7,00||||7,00|
+|F/2019/204<br>19/02/2019|LOPEZ TORRES,<br>FRANCISCO<br>FRA. 19-02-19, REPARAR BARANA<br>DEL PONT DE LA RIERA DE VILOBI -<br>CAN TON CONILL (SINISTRE)|022<br>19/02/2019|Registrada|2019|454<br>21002|AD:220190000289|1.645,60||||1.645,60|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/205<br>30/01/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190342632<br>25/01/2019|Registrada|2019|920<br>22201|RC:22019000120|8,91||||8,91|
+|F/2019/206<br>01/02/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190342385<br>25/01/2019|Registrada|2019|920<br>22201|RC:22019000120|9,42||||9,42|
+|F/2019/207<br>01/02/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS S/<br>JUSTIFICANTS|FRO20190342343<br>25/01/2019|Registrada|2019|920<br>22201|RC:22019000120|10,22||||10,22|
+|F/2019/208|FERRET<br>CASULLERAS, S.L.|A1183957|Registrada|2019|920<br>21205|RC:22019000059|53,81||||53,81|
+|19/02/2019|FRA. 15-02-19, MATERIAL DIVERS<br>PER REFORMAR EL QUARTET DE<br>NETEJA DE LA 1A PLANTA DE<br>L'AJUNTAMENT|15/02/2019||||||||||
+|F/2019/209<br>19/02/2019|SOCIETAT CATALANA<br>DE PETROLIS, S.A.<br>FRA. 26-01-19, GAS-OIL<br>CALEFACCIÓ LLAR D'INFANTS ELS<br>PINELLS (1.337 LITRES)|4500 2019.64500.524<br>26/01/2019|Registrada|2019|326<br>22103|AD:220190000252|883,89||||883,89|
+|F/2019/210<br>19/02/2019|SOCIETAT CATALANA<br>DE PETROLIS, S.A.<br>FRA. 26-01-19, GAS-OIL<br>CALEFACCIÓ CENTRE RECREATIU<br>(606 LITRES)|4500 2019.64500.525<br>26/01/2019|Registrada|2019|330<br>22103|AD:220190000253|400,63||||400,63|
+|F/2019/211|LA VANGUARDIA<br>EDICIONES, S.L.|1100241214|Registrada|2019|920<br>22001|RC:22019000091|125,00||||125,00|
+|17/01/2019|FRA. 1-1-2019, SUSCRIPCIO A LA<br>VANGUARDIA 1R TRIM 2019|01/01/2019||||||||||
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/212<br>19/02/2019|MARQUÉS SALA,<br>OSCAR<br>FRA. 21-04-18, PA - ESMORZAR<br>CURSA DE L'ENCANTADA 2018|145<br>21/04/2018|Registrada|2019|341<br>22609|AD:220190000272|153,50||||153,50|
+|F/2019/213<br>19/02/2019|MARQUÉS SALA,<br>OSCAR<br>FRA. 27-10-18, PA - ENTREPANS<br>CAMINADA DEL DIA 25-11-2018|180<br>27/10/2018|Registrada|2019|341<br>22609|AD:220190000270|34,94||||34,94|
+|F/2019/214<br>20/02/2019|LOCALRET,<br>CONSORCI LOCAL<br>FRA. 19-02-19, QUOTA ANUAL<br>LOCALRET - ANY 2019|Q2019/214<br>19/02/2019|Registrada|2019|920<br>46700|AD:220190000528|158,89||||158,89|
+|F/2019/215<br>20/02/2019|CASANELLAS I<br>CASANOVAS, JOSEP<br>FRA. 20-02-19, PROJECTE I<br>COMPOSSICIONS I ART FINAL<br>EDICIÓ MENÚ DEL SOPAR DE<br>NADAL 2018|14<br>20/02/2019|Registrada|2019|920<br>22000|AD:220190000266|240,31||||240,31|
+|F/2019/216<br>20/02/2019|ASSOCIACIO<br>CATALANA DE<br>MUNICIPIS<br>FRA. 20-02-19, QUOTA ANUAL<br>ASSOCIACIO CATALANA DE<br>MUNICIPIS - ANY 2019|Q 2019/Q/165<br>20/02/2019|Registrada|2019|920<br>46600|AD:220190000526|229,00||||229,00|
+|F/2019/261<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREOS<br>S/JUSTIFICANT|FRO20190528875<br>07/02/2019|Registrada|2019|920<br>22201|RC:22019000120|5,41||||5,41|
+|F/2019/262<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190762106<br>28/02/2019|Registrada|2019|920<br>22201|RC:22019000120|9,91||||9,91|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/263<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190761922<br>28/02/2019|Registrada|2019|920<br>22201|RC:22019000120|18,84||||18,84|
+|F/2019/264<br>20/02/2019|FERRE I GARRICH,<br>IRENE<br>FRA. 20-02-18, TERMÒMETRES I<br>ALTRES PER AL BOTIQUÍ QUE HI<br>HA A LA LLAR D'INFANTS|104/1<br>20/02/2019|Registrada|2019|326<br>22611|RC:22019000134|25,63||||25,63|
+|F/2019/265<br>05/03/2019|DIPUTACIÓ DE<br>BARCELONA<br>FRA. 12-02-19, PUBLICACIÓ OFICIAL<br>AL BOPB - EXPEDIENT URBANÍSTIC<br>DE REHABILITACIÓ DE LA MASIA<br>DEL ROMEU LLIC. NÚM. 36/18|2019020000427L<br>12/02/2019|Registrada|2019|920<br>22603|AD:220190000296|75,00||||75,00|
+|F/2019/266<br>05/03/2019|MONZO RAYA, M.<br>ISABEL<br>MATERIAL DIVERS PER A FER<br>MANUALITATS, FESTA DE LA<br>CASTANYADA, REGALS TIÓ I<br>FESTA DE NADAL DE LA LLAR<br>D'INFANTS|23-01<br>23/01/2019|Registrada|2019|326<br>22611|RC:22019000134|79,63||||79,63|
+|F/2019/267<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190595825<br>13/02/2019|Registrada|2019|920<br>22201|RC:22019000120|9,62||||9,62|
+|F/2019/268<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190394425<br>31/01/2019|Registrada|2019|920<br>22201|RC:22019000120|4,71||||4,71|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+## **Número relació:** 
+
+**F/2019/2** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/269<br>05/03/2019|XTRA TELECOM,<br>S.A.U.<br>FRA. 01-02-19, LÍNIA DE TELÈFON<br>DE L'AJUNTAMENT I EL<br>CONSULTORI MÈDIC|A/1839198<br>01/02/2019|Registrada|2019|920<br>22200|RC:22019000119|111,02||||111,02|
+|F/2019/270<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190544974<br>08/02/2019|Registrada|2019|920<br>22201|RC:22019000120|6,10||||6,10|
+|F/2019/271|PASCUAL ALBERTÍ,<br>LAURA|31-01|Registrada|2019|920<br>23120|RC:22019000162|39,30||||39,30|
+|05/03/2019|FRA. 31-01-19, DESPESES VIATGE<br>A BARCELONA - JORNADA<br>"ESTRATÈGIA CATALANA PER A<br>L'ACOLLIDA I I LA INCLUSIÓ DELS<br>INFANTS"|31/01/2019||||||||||
+|F/2019/272<br>05/03/2019|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS, S.A.<br>DESPESES DE CORREUS<br>S/JUSTIFICANTS|FRO20190544961<br>06/02/2019|Registrada|2019|920<br>22201|RC:22019000120|9,52||||9,52|
+|||||**Tot**|**als . . . . . . . .**||8.212,32|7,00|||8.219,32|
+
+
+FONT-RUBI , 7 
+
+de  Març de 2019
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Font-Rubí** 
+
+**07/03/2019** 
+
+**Número relació:** 
+
+**F/2019/2** 
+
+**Full:** 
+
+**8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 2/2019 - R.A. 07-03-2019 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|
+|2019|231|22605|PROJECTE DE SERVEIS SOCIALS, CASAL D'AVIS I TELEASSISTENCIA|1|48,18|
+|2019|323|21302|MANTENIMENT INSTAL·LACIO ELECTRICA I CALEFACCIO ESCOLES|1|86,79|
+|2019|323|22200|SERVEI DE TELECOMUNICACIONS ESCOLES|1|17,40|
+|2019|326|22103|COMBUSTIBLE I CARBURANT LLAR D'INFANTS|1|883,89|
+|2019|326|22200|SERVEI DE TELECOMUNICACIONS LLAR D'INFANTS|1|43,46|
+|2019|326|22611|FUNCIONAMENT LLAR D'INFANTS|2|105,26|
+|2019|330|22103|COMBUTIBLE I CARBURANT CENTRE RECREATIU|1|400,63|
+|2019|330|22200|SERVEI DE TELECOMUNICACIONS CENTRE RECREATIU|1|20,33|
+|2019|337|22200|SERVEI DE TELECOMUNICACIONS CAL CINTET I LOCAL DE JOVES|1|55,01|
+|2019|341|22609|ACTIV ESPORTIVES, GIMNASTICA I NATACIO ADULTS I ADQ MATERIAL|2|188,44|
+|2019|432|22619|PROMOCIO ECONOMICA I TURISTICA|1|2.783,00|
+|2019|454|21002|ARRANJAMENT DE CAMINS VEïNALS|1|1.645,60|
+|2019|912|23000|DIETES DE CARRECS ELECTES|1|99,50|
+|2019|912|23100|DESPLAÇAMENT DELS CARRECS ELECTES|1|33,68|
+|2019|920|21205|MANTENIMENT AJUNTAMENT I ALTRES EDIFICIS MUNICIPALS|1|53,81|
+|2019|920|22000|MATERIAL D'OFICINA ORDINARI NO INVENTARIABLE|1|240,31|
+|2019|920|22001|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS|1|125,00|
+|2019|920|22200|SERVEI DE TELECOMUNICACIONS AJUNTAMENT|5|385,56|
+|2019|920|22201|DESPESES POSTALS|13|111,88|
+|2019|920|22601|ATENCIONS PROTOCOLARIES I REPRESENTATIVES|1|100,00|
+|2019|920|22603|PUBLICACIO EN DIARIS OFICIALS|2|244,40|
+|2019|920|23120|DESPLAÇAMENTS DEL PERSONAL|1|39,30|
+|2019|920|46600|ASSOCIACIO CATALANA DE MUNICIPIS|1|229,00|
+|2019|920|46601|ASSOCIACIO DE MUNICIPIS PER A LA INDEPENDENCIA|1|113,00|
+|2019|920|46700|CONSORCI LOCAL LOCALRET|1|158,89|
+
+
+FONT-RUBI 
+
+7 de  Març de 2019
+

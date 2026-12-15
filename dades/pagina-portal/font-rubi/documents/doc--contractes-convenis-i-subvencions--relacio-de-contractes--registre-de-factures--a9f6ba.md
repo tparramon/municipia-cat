@@ -1,0 +1,313 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--a9f6ba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08085"
+titol: "Relació núm. 9"
+url: "https://seu-e.cat/documents/1630551/14409885/Relaci%C3%B3+de+factures+n%C3%BAm.+9-2021+-+R.A.+13-05-2021.pdf/776d22c0-7254-4118-a08b-bd951a6862af"
+data: "2021-05-13"
+pdf: "https://seu-e.cat/documents/1630551/14409885/Relaci%C3%B3+de+factures+n%C3%BAm.+9-2021+-+R.A.+13-05-2021.pdf/776d22c0-7254-4118-a08b-bd951a6862af"
+pagines: 10
+paraules: 3598
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/329|77098752S|LOPEZ TORRES,<br>FRANCISCO|027|Registrada|2021<br>2021|1531<br>21003<br>1622<br>21000|RC:22021000040<br>RC:22021000038|101,64<br>54,45||||156,09|
+|26/03/2021|FRA. 26-03-21<br>A 4 SENYALS<br>ESQUADRES<br>CONTENIDOR<br>GRABUAC|, FER SUPORTS PER<br>VIALS  I FER<br>PER ALS<br>S DEL BARRI DE|26/03/2021||||||||||
+|F/2021/336|B62105333|CANYISSOS VALLÈS,<br>S.L.|A/25281|Registrada|2021|171<br>21009|RC:22021000045|106,13||||106,13|
+|29/03/2021|FRA. 25-03-21<br>TORNILLERIA<br>MANTENIMEN<br>MUNICIPI|, PALS DE FUSTA I<br>PER AL<br>T DELS PARCS DEL|25/03/2021||||||||||
+|F/2021/364<br>06/04/2021|A08525388<br>FRA. 31-03-21<br>PER AL MANT<br>BÚSTIES DE<br>BARRIS|COMERCIAL REDIVA,<br>S.A.<br>, PINTURA I ALTRES<br>ENIMENT DE LES<br>CORREUS DELS|2100374<br>31/03/2021|Registrada|2021|925<br>21206|RC:22021000054|57,55||||57,55|
+|F/2021/365|A08525388|COMERCIAL REDIVA,<br>S.A.|2100375|Registrada|2021|1531<br>21003|RC:22021000040|186,03||||186,03|
+|06/04/2021|FRA. 31-03-21<br>SENYALITZA<br>GUARDIOLA I|, PINTURA PER A LA<br>CIÓ VIAL - NUCLI DE<br>BARRIS|31/03/2021||||||||||
+|F/2021/367|B60848223|PETROMIRALLES, S.L.|0006 0000006825|Registrada|2021|161<br>22103|RC:22021000098|38,08|8,00|||46,08|
+|06/04/2021|FRA. 31-03-21<br>MAQUINÀRIA<br>MUNICIPAL D|, GASOLINA -<br>DEL SERVEI<br>'AIGÜES|31/03/2021||||||||||
+|F/2021/371|37266909D|VIVES INÉS, TERESA|4|Registrada|2021|341<br>22609|AD:220210001844|122,21|2|021<br>20001<br>% Descuento:<br>Base Imponible:|15,15<br>101,00<br>15,00|122,21|
+|06/04/2021|FRA. 06-04-21<br>ESPORTIVES|, ACTIVITAT LÚDIC<br>- MARÇ 2021 (2 DIES)|06/04/2021||||||||||
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/376|A08191652|EMMS, S.A.|21012|Registrada|2021|920<br>62301|AD:220210001163|5.880,60||||5.880,60|
+|07/04/2021|FRA. 31-03-21<br>BRAÇ DESBR<br>TRACTOR MU<br>JGL 30-03-21|, ADQUISICIÓ D'UN<br>OSSADOR PER AL<br>NICIPAL - S/ACORD|31/03/2021||||||||||
+|F/2021/380<br>08/04/2021|A25018482<br>FRA. 31-03-21<br>MAQUINÀRIA<br>MUNICIPAL|FERRETERIA Y<br>PINTURAS EL FARO,<br>S.A.<br>, POLIDORA -<br>PER A LA BRIGADA|FP21-1082<br>31/03/2021|Registrada|2021|171<br>21305|AD:220210000769|202,92||||202,92|
+|F/2021/389|X0575944R|GASKELL, NICOLA<br>EMMA-JANE|309|Registrada|2021|341<br>22609|AD:220210001844|73,33|2|021<br>20001<br>% Descuento:<br>Base Imponible:|9,09<br>60,60<br>15,00|73,33|
+|12/04/2021|FRA. 31-03-21<br>ESPORTIVES|, ACTIVITATS LÚDIC<br>- MARÇ 2021 (2 DIES)|31/03/2021||||||||||
+|F/2021/425<br>19/04/2021|B08542482<br>FRA. 15-04-21<br>SERVEI MUNI<br>MARTELL PIC|FERRET<br>CASULLERAS, S.L.<br>, MAQUINÀRIA PER AL<br>CIPAL D'AIGÜES -<br>ADOR|A1219602<br>15/04/2021|Registrada|2021|920<br>62301|AD:220210001452|364,43|76,53|||440,96|
+|F/2021/428|J63474183|MÉSKELLEURE,<br>S.C.P.|2021-162|Registrada|2021|341<br>22609|AD:220210001844|91,96||||91,96|
+|19/04/2021|FRA. 26-03-21<br>ESPORTIVES|, ACTIVITATS LÚDIC<br>- MARÇ 2021 (2 DIES)|26/03/2021||||||||||
+|F/2021/429|J63474183|MÉSKELLEURE,<br>S.C.P.|2021-167.1|Registrada|2021|341<br>22609|AD:220210001844|101,64||||101,64|
+|19/04/2021|FRA. 26-03-21<br>ESPORTIVES|, ACTIVITATS LÚDIC<br>- MARÇ 2021 (2 DIES)|26/03/2021||||||||||
+|F/2021/432|77305798S|RAMON GÜELL<br>CAMPRUBÍ|3387/21|Registrada|2021|312<br>22106|AD:220200005595|1.043,61||||1.043,61|
+|20/04/2021|FRA. 20-04-21<br>SUBLIMADA (<br>NADAL 2020 I|, MASCARETA<br>250 UNITATS) - REGAL<br>ALTRES ATENCIONS|20/04/2021||||||||||
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/434<br>21/04/2021|B61271672<br>FRA. 20-04-21<br>PREVENCIÓ<br>- QUOTA 4R T<br>S/ADJUDICAC|ICESE PREVENCION,<br>S.L.<br>,SERVEI DE<br>DE RISCOS LABORALS<br>RIMESTRE<br>IÓ.|IFC2104-00693<br>20/04/2021|Registrada|2021|920<br>16209|AD:220200002407|579,83||||579,83|
+|F/2021/438<br>21/04/2021|B60762697<br>FRA. 15-04-21<br>VÀRIES A L'E<br>PANY AUTOM<br>ENTRADA, AI<br>ALTRES|INSTAL·LACIONS<br>FONT-RUBI, S.L.<br>, REPARACIONS<br>SCOLA FONT-RÚBIA -<br>ÀTIC PORTA<br>XETA DE LA CUINA I|108210042<br>15/04/2021|Registrada|2021|323<br>21302|RC:22021000059|480,37||||480,37|
+|F/2021/442<br>23/04/2021|B65130809<br>FRA. 23-04-21<br>INFORMÀTIC<br>TARGETES,<br>AURICULARS|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>, MATERIAL<br>- LECTORS DE<br>WEBCAMS,<br>I SUPORT PC.|A 02100373<br>23/04/2021|Registrada|2021|920<br>22002|AD:220210001454|335,17||||335,17|
+|F/2021/444<br>23/04/2021|B62879408<br>FRA. 22-04-21<br>ALTRES - CU<br>D'AGRICULTU|LA GRANJA FOODS<br>1959, S.L.<br>, PASTES DOLCES I<br>RS<br>RA/VINYA|A00946883<br>22/04/2021|Registrada|2021|912<br>23000|AD:220210000291|36,99||||36,99|
+|F/2021/447<br>25/04/2021|77319961X<br>FRA. 23-04-21<br>SANT JORDI<br>L'AJUNTAME<br>ALTRES ATE|ROSELL GILI, JUDIT -<br>FLORS LLUNA<br>, ROSES - DIADA<br>2021 - PERSONAL DE<br>NT, REGIDORS I<br>NCIONS|74/21<br>23/04/2021|Registrada|2021|920<br>22601|AD:220210001456|160,00||||160,00|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/449<br>26/04/2021|B65666786<br>FRA. 20-04-21<br>JORDI 2021 (<br>ALS TREBALL<br>ALTRES ATE|LA BEN NASCUDA<br>LLIBRES I ACCIONS<br>CULTURALS, S.L.-LA<br>CULTURAL<br>, LLIBRES SANT<br>43 UNITATS) - REGAL<br>ADORS, REGIDORS I<br>NCIONS|1 71<br>20/04/2021|Registrada|2021|920<br>22601|AD:220210001455|709,54||||709,54|
+|F/2021/451<br>27/04/2021|73760219R<br>FRA. 15-03-21<br>(1.500 UNITA|SANCHEZ ROCA,<br>ENCARNA<br>, PORTA COPES<br>TS) - FIRA VINÒLEUM|EX.20211503.4-1ºT 6<br>15/03/2021|Registrada|2021|432<br>22619|AD:220200005591|2.613,60||||2.613,60|
+|F/2021/459<br>28/04/2021|B58265240<br>FRA. 28-04-21<br>LA RETRO-EX<br>- ASSEGURA|FERRER OJEDA<br>CORREDURIA DE<br>SEGUROS, S.L.<br>, ASSEGURANÇA DE<br>CAVADORA 4595BBS<br>NÇA FIATC|Reb- 1001169653<br>28/04/2021|Registrada|2021|161<br>22409|AD:220200000362|193,23||||193,23|
+|F/2021/461<br>29/04/2021|B62879408<br>FRA. 29-04-21<br>CURS D'AGRI|LA GRANJA FOODS<br>1959, S.L.<br>, PASTES DOLCES -<br>CULTURA/VINYA|A00946942<br>29/04/2021|Registrada|2021|912<br>23000|AD:220210000291|13,04||||13,04|
+|F/2021/462<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>LA FOTOCOP<br>MUNICIPAL D|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>, MANTENIMENT DE<br>IADORA DEL SERVEI<br>'AIGÜES - ABRIL 2021|S 2021/S/1425<br>29/04/2021|Registrada|2021|161<br>21511|RC:22021000195|110,20|23,14|||133,34|
+|F/2021/463<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>LA FOTOCOP<br>PLANTA DE L|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>, MANTENIMENT DE<br>IAORA DE LA 2A<br>'AJUNTAMENT|S 2021/S/1426<br>29/04/2021|Registrada|2021|920<br>21500|RC:22021000075|33,09||||33,09|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/464<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>LA FOTOCOP<br>D'INFANTS -|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>, MANTENIMENT DE<br>IADORA DE LA LLAR<br>ABRIL 2021|S 2021/S/1427<br>29/04/2021|Registrada|2021|326<br>21502|RC:22021000077|5,47||||5,47|
+|F/2021/465<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>MAQUINES F<br>E87640 - SER<br>D'AIGÜES|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>,  LLOGUER<br>OTOCOPIADOHP<br>VEI MUNICIPAL|S 2021/S/1428<br>29/04/2021|Registrada|2021|161<br>20500|AD:220210000270|113,50|23,84|||137,34|
+|F/2021/466<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>FOTOCOPIAD<br>PLANTA AJU|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>, LLOGUER<br>ORA HP E57540 - 2A<br>NTAMET|S 2021/S/1429<br>29/04/2021|Registrada|2021|920<br>20500|AD:220210000272|26,32||||26,32|
+|F/2021/467<br>29/04/2021|U67273987<br>FRA. 29-04-21<br>FOTOCOPIAD<br>LLAR D'INFA|GIROCOPI, S.L. -<br>SISTEMES<br>D'ORGANITZACIO,<br>S.A. - UTE<br>, LLOGUER<br>ORA HP E77822 -<br>NTS|S 2021/S/1430<br>29/04/2021|Registrada|2021|326<br>20500|AD:220210000271|39,33||||39,33|
+|F/2021/476<br>04/05/2021|B65130809<br>FRA. 04-05-21<br>INFORMÀTIC|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>, SUPORT<br>ANY 2021|A 02100423<br>04/05/2021|Registrada|2021|920<br>22713|AD:220210000282|877,73||||877,73|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/477<br>04/05/2021|A28003119<br>FRA. 30-04-21<br>CALEFACCIÓ<br>(1.392 LITRES|COMPAÑÍA<br>ESPAÑOLA DE<br>PETRÓLEOS, S.A.U.<br>, GASOIL<br>- LLAR D'INFANTS<br>)|1120127462<br>30/04/2021|Registrada|2021|326<br>22103|AD:220210001842|874,79||||874,79|
+|F/2021/479<br>04/05/2021|A43058387<br>FRA. 30-04-21<br>NETEJA I ALT<br>D'INFANTS|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>, MATERIAL DE<br>RES - LLAR|FB21059728<br>30/04/2021|Registrada|2021|323<br>22110|RC:22021000105|152,27||||152,27|
+|F/2021/480<br>04/05/2021|A43058387<br>FRA. 30-04-21<br>NETEJA I ALT<br>FONT-RÚBIA|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>, MATERIAL DE<br>RES - ESCOLA|FB21059727<br>30/04/2021|Registrada|2021|323<br>22110|RC:22021000105|192,96||||192,96|
+|F/2021/481|A43058387|BUNZL DISTRIBUTION<br>SPAIN, S.A|FB21059726|Registrada|2021<br>2021|920<br>22110<br>920<br>22110|RC:22021000106<br>RC:22021000272|29,25<br>65,76||||95,01|
+|04/05/2021|FRA. 30-04-21<br>NETEJA I ALT<br>ALTRES EDIF|, PRODUCTES DE<br>RES - AJUNTAMENT I<br>ICIS|30/04/2021||||||||||
+|F/2021/482|47635835Y|VENTURA<br>SANTACANA, ESTEVE|485|Registrada|2021|326<br>22617|AD:220210000001|870,87||||870,87|
+|04/05/2021|FRA. 04-05-21<br>MENJADOR D<br>(174 MENÚS)|, SERVEI DE<br>E LA LLAR D'INFANTS<br>- ABRIL 2021|04/05/2021||||||||||
+|F/2021/483|77319416V|CASTELLÀ<br>ROMAGOSA, DAVID|21006009|Registrada|2021|337<br>21207|RC:22021000055|558,60||||558,60|
+|04/05/2021|FRA. 30-04-21<br>BANY DE CAL|, REPARACIÓ DEL<br>CINTET|30/04/2021||||||||||
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/486<br>04/05/2021|B65026775<br>FRA. 03-05-21<br>LA LLAR D'IN<br>ABRIL 2021|ESPORT I LLEURE DE<br>L'ALT PENEDÈS, S.L.<br>, SUPORT D'UNA TEI A<br>FANTS (18 DIES) -|213-21<br>03/05/2021|Registrada|2021|326<br>22611|AD:220210000262|788,40||||788,40|
+|F/2021/488<br>04/05/2021|B80925977<br>FRA. 30-04-21<br>TELEASSITÈ<br>TELEVIDA - Q|TELEVIDA SERVICIOS<br>SOCIOSANITARIOS,<br>S.L.<br>, SERVEIS DE<br>NCIA DOMICILIARIA<br>UOTES ABRIL 2021|FC-038524<br>30/04/2021|Registrada|2021|231<br>22605|AD:220210000293|232,70||||232,70|
+|F/2021/489<br>04/05/2021|B58265240<br>FRA. 01-05-21<br>D'ACCIDENT<br>REGIDORS -<br>31-05-22)|FERRER OJEDA<br>CORREDURIA DE<br>SEGUROS, S.L.<br>, ASSEGURANÇA<br>S PERSONAL I<br>ZURICH (31-05-21 AL|Reb- 1001242886<br>01/05/2021|Registrada|2021|920<br>16209|AD:220210000572|309,06||||309,06|
+|F/2021/490<br>04/05/2021|B58265240<br>FRA. 01-05-21<br>OPEL COMB<br>VEHICLE SER<br>D'AIGÜES|FERRER OJEDA<br>CORREDURIA DE<br>SEGUROS, S.L.<br>, ASSEGURANÇA<br>O VAN 1927JBG -<br>VEI MUNICIPAL|Reb- 1001245123<br>01/05/2021|Registrada|2021|161<br>22409|AD:220210000566|486,90||||486,90|
+|F/2021/491|F08226714|ABACUS, S.C.C.L.|9030320675|Registrada|2021|326<br>22611|RC:22021000191|24,93||||24,93|
+|04/05/2021|FRA. 30-04-21<br>LLIBRES I AL<br>A LA LLAR D'I|, COMPRA DE<br>TRES MATERIALS PER<br>NFANTS|30/04/2021||||||||||
+|F/2021/492<br>05/05/2021|B60762697<br>FRA. 30-04-21<br>VARIES A LA<br>(AIGUA CALE<br>AIXETA)|INSTAL·LACIONS<br>FONT-RUBI, S.L.<br>, REPARACIONS<br>CUINA DE L'ESCOLA<br>NTA I CANVIAR|108210055<br>30/04/2021|Registrada|2021|323<br>21302|RC:22021000059|118,52||||118,52|
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/493<br>05/05/2021|B60762697<br>FRA. 30-04-2<br>AVARIA DE L<br>PISTES DE P|INSTAL·LACIONS<br>FONT-RUBI, S.L.<br>1, REPARACIÓ D'UNA<br>'ENLLUMENAT DE LES<br>ÀDEL|108210056<br>30/04/2021|Registrada|2021|342<br>21313|RC:22021000068|15,73||||15,73|
+|F/2021/495|Q2866001G|CREU ROJA|08305-2021-05-2-N|Registrada|2021|231<br>22605|AD:220210000293|50,00||||50,00|
+|05/05/2021|FRA. 04-05-2<br>TELEASSIST<br>CREU ROJA -|1, SERVEIS DE<br>ÈNCIA DOMICILIÀRIA<br>QUOTES ABRIL 2021|04/05/2021||||||||||
+|F/2021/499|77317153P|GARCIA VIVES, Mª<br>ISABEL|03|Registrada|2021|341<br>22609|AD:220210001844|244,42||2021<br>20001<br>% Descuento:<br>Base Imponible:|30,30<br>202,00<br>15,00|244,42|
+|06/05/2021|FRA. 05-05-2<br>ESPORTIVES<br>DEL MUNICIP<br>2021|1, ACTIVITATS LÚDIC<br>PELS HABITANTS<br>I (4 HORES) - ABRIL|05/05/2021||||||||||
+|F/2021/500|X0575944R|GASKELL, NICOLA<br>EMMA-JANE|313|Registrada|2021|341<br>22609|AD:220210001844|219,98||2021<br>20001<br>% Descuento:<br>Base Imponible:|27,27<br>181,80<br>15,00|219,98|
+|06/05/2021|FRA. 30-04-2<br>ESPORTIVES<br>DEL MUNICIP<br>2021|1, ACTIVITATS LÚDIC<br>PELS HABITANTS<br>I (6 HORES) - ABRIL|30/04/2021||||||||||
+||||||**T**|**otals . . . . . . . .**||19.987,13|131,5|1|81,81|20.118,64|
+
+
+FONT-RUBI , 
+
+de  Maig de 2021 
+
+13
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació:** 
+
+**F/2021/9** 
+
+**Full:** 
+
+**9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|
+|2021|1531|21003|MANTENIMENT ARBRAT, NETEJA VIARIA I SENYALITZACIO|2|287,67|
+|2021|161|20500|RENTING EQUIP IMPRESSIO I MULTIFUNCIO SERV MUNICIPAL AIGÜES|1|113,50|
+|2021|161|21511|MANTENIMENT EQUIPS OFICINA SERV MUNICIPAL AIGÜES|1|110,20|
+|2021|161|22103|COMBUSTIBLE I CARBURANT VEHICLE I MAQUINARIA SERV MUN AIGUA|1|38,08|
+|2021|161|22409|ASSEGURANÇA VEHICLE SERV MUNICIPAL AIGUA I RETROEXCAVADORA|2|680,13|
+|2021|1622|21000|MANTENIMENT CONTENIDORS DE BROSSA I ESPAIS|1|54,45|
+|2021|171|21009|MANTENIMENT DE PLACES, PARCS I JARDINS|1|106,13|
+|2021|171|21305|MANTENIMENT TALLAGESPA, DESBROSSADORA I ALTRES UTILS I EINES|1|202,92|
+|2021|231|22605|PROJECTE DE SERVEIS SOCIALS, CASAL D'AVIS I TELEASSISTENCIA|2|282,70|
+|2021|312|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|1|1.043,61|
+|2021|323|21302|MANTENIMENT INSTAL·LACIO ELECTRICA I CALEFACCIO ESCOLES|2|598,89|
+|2021|323|22110|PRODUCTES DE NETEJA I SANEJAMENT ESCOLES|2|345,23|
+|2021|326|20500|RENTING EQUIP IMPRESSIO I MULTIFUNCIO LLAR D'INFANTS|1|39,33|
+|2021|326|21502|MANTENIMENT MOBILIARI I ESTRIS LLAR D'INFANTS|1|5,47|
+|2021|326|22103|COMBUSTIBLE I CARBURANT LLAR D'INFANTS|1|874,79|
+|2021|326|22611|FUNCIONAMENT LLAR D'INFANTS|2|813,33|
+|2021|326|22617|SERVEI DE MENJADOR DE LA LLAR D'INFANTS ELS PINELLS|1|870,87|
+|2021|337|21207|MANTENIMENT EDIFICI CAL CINTET I LOCAL JOVES|1|558,60|
+|2021|341|22609|ACTIV ESPORTIVES, GIMNASTICA I NATACIO ADULTS I ADQ MATERIAL|6|853,54|
+|2021|342|21313|MANTENIMENT INSTAL·LACIONS ESPORTIVES, PISTES TENNIS I PADEL|1|15,73|
+|2021|432|22619|PROMOCIO ECONOMICA I TURISTICA|1|2.613,60|
+|2021|912|23000|DIETES DE CARRECS ELECTES|2|50,03|
+|2021|920|16209|ASSEGURANCES I PREVENCIO DE RISCOS DEL PERSONAL|2|888,89|
+|2021|920|20500|RENTING EQUIP IMPRESSIO I MULTIFUNCIO 2ª PLANTA AJUNTAMENT|1|26,32|
+|2021|920|21500|MANTENIMENT MOBILIARI I ESTRIS AJUNTAMENT I ALTRES EDIFICIS|1|33,09|
+|2021|920|22002|MATERIAL INFORMATIC NO INVENTARIABLE|1|335,17|
+|2021|920|22110|PRODUCTES DE NETEJA I SANEJAMENT AJUNTAMENT I ALTRES EDIFICI|1|95,01|
+|2021|920|22601|ATENCIONS PROTOCOLARIES I REPRESENTATIVES|2|869,54|
+|2021|920|22713|CONTRACTES DE MANTENIMENT SERVEIS GENERALS AJUNTAMENT|1|877,73|
+|2021|920|62301|ADQUISICIO DE MAQUINARIA PER LA BRIGADA|2|6.245,03|
+|2021|925|21206|MANTENIMENT MARQUESINES I BUSTIES|1|57,55|
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Font-Rubí** 
+
+**13/05/2021** 
+
+**Número relació: F/2021/9 Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 9/2021 - R.A. 13-05-2021 
+
+FONT-RUBI , 13 de  Maig de 2021
+
