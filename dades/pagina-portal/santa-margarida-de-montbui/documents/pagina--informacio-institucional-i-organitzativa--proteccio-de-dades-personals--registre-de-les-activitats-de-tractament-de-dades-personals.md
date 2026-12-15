@@ -35,7 +35,7 @@ La gestió de la privacitat és coordinada pel Delegat de Protecció de Dades i 
 
 - Les dades es tractaran de manera que se’n garanteixi una seguretat adequada, inclosa la protecció contra el tractament no autoritzat o il·lícit i contra la seva pèrdua, destrucció o dany accidental, mitjançant l’aplicació de les mesures tècniques o organitzatives adequades (“integritat i confidencialitat”).
 
-Contacte: penasap[@montbui.cat](https://seu-e.cat/cdn-cgi/l/email-protection#2642564266494a43554742434b49485255435454475208454752)
+Contacte: penasap[@montbui.cat](https://seu-e.cat/cdn-cgi/l/email-protection#4622362206292a23352722232b29283235233434273268252732)
 
 En base a la informació requerida a l'art. 30 del RGPD, i l’article 31 LOPD, aquests tractaments (que per motius organitzatius i de comptabilitat estan vinculats als actuals fitxers) es detallen a la taula següent:
 
@@ -82,7 +82,7 @@ En cas que la persona interessada consideri que els seus drets no han estat ates
 
 Delegat de Protecció de Dades a l'Ajuntament de Santa Margarida de Montbui: Pere Peñas Alonso, Auxiliar Tècnic de Comunicació.
 
-- Correu electrònic: penasap[@montbui.cat](https://seu-e.cat/cdn-cgi/l/email-protection#8febffebcfe0e3eafceeebeae2e0e1fbfceafdfdeefba1eceefb)
+- Correu electrònic: penasap[@montbui.cat](https://seu-e.cat/cdn-cgi/l/email-protection#42263226022d2e27312326272f2d2c363127303023366c212336)
 
 -Adreça postal: Carretera de Valls 57, Santa Margarida de Montbui
 
