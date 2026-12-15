@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santperepescador/govern-obert-i-transparencia/acc
 data: "2026-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 595
+paraules: 605
 extraccio: "html"
 motor: "6"
 ---
@@ -97,6 +97,7 @@ Nota: La Junta de govern local és un òrgan que s'ha creat a l'inici de la legi
 
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 28-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/1634038/20885276/ACTA+JGL+DEL+28.10.2026.pdf/e25b9cdd-3a71-4b15-a5a6-26b2ffb637d8) | JGL2026000010 |
 | 23-09-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/1634038/20885276/ACTA+JGL+23-9-2026.pdf/0ed2adf0-1243-40ef-8788-5669992e948b) | JGL2026000009 |
 | 22-07-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/1634038/20885276/20260722+ACTA+JGL.pdf/d2cbd6a8-ccd2-46d5-9837-7b74ad7b614a) | JGL2026000007 |
 | 17-06-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/1634038/20885276/Acta+JGL+17+de+juny+2026/f597555a-5f11-4fb7-a81f-10e6966b30a8) | JGL2026000007 |

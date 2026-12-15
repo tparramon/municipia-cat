@@ -19,7 +19,7 @@ Plaça Major, 1 - 0862 Callús
 
 Telèfon: 93.693.00.00
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7516141919000635111c17145b161401)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e88b8984849d9ba88c818a89c68b899c)
 
 Horari: De dilluns a divendres de 9h a 14h.
 

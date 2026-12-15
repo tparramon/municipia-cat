@@ -19,6 +19,6 @@ Persona de contacte: Sònia Gràcia i Xuclà.
 
 Càrrec: Alcaldessa
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2a4b46494b464e434b6a4c4558444f4646594e4f464b594f465c4b04494b5e)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#97f6fbf4f6fbf3fef6d7f1f8e5f9f2fbfbe4f3f2fbf6e4f2fbe1f6b9f4f6e3)
 
 Telèfon: 972476163
