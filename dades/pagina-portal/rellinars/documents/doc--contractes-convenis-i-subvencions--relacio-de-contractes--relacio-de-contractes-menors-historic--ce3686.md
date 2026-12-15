@@ -1,0 +1,33 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--ce3686"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08179"
+titol: "Contractes menors 4t trimestre 2022"
+url: "https://seu-e.cat/documents/3315642/9160340/Contractes+menors+4t+trimestre+2022/7782d5da-4e86-4bbf-9c7d-0e236f2fdad1"
+data: "2022"
+pdf: "https://seu-e.cat/documents/3315642/9160340/Contractes+menors+4t+trimestre+2022/7782d5da-4e86-4bbf-9c7d-0e236f2fdad1"
+pagines: 1
+paraules: 253
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>LLISTAT CONTRACTES ADJUDICATS EXERCICI 2022</u>** 
+
+De l'1 d'octubre a 31 de desembre 
+
+|Nº General|Interessat|Tipus<br>Títol|Data aprovació|Import base|Import amb IVA Vigència|
+|---|---|---|---|---|---|
+|X2022000425|KONSTRUIM PROJECTES SL|SERVEIS CONTRACTE SERVEIS INSTAL·LACIO LLUMS DE NADAL|19/10/2022|2.452,00 €|2.452,00 €<br>puntual|
+|X2022000347|CATALANA D'INFRAESTRUCTURES I SERVEIS ASSOCIATS, SL|OBRES<br>CONTRACTE OBRES PGI REURBANITZACIO C/ HERIBERT PONS|19/10/2022|181.103,17 €|181.103,17 €<br>6 mesos|
+|X2022000432|ABEL GARCIA HERMOSO (XEROGARDEN)|SERVEIS CONTRACTE MENOR PODA ARBRAT ESPAIS PUBLICS|02/11/2022|5.580,00 €|5.580,00 €<br>puntual|
+|X2022000433|CONTRERAS  JANER JOSEP|SERVEIS CONTRACTE DIRECCIO FACULTATIVA OBRES REURBANITZACIO C. HERIBERT PONS|02/11/2022|5.715,08 €|5.715,08 €<br>1 any|
+|X2022000473|FELIU  RIBALTA GERARD|SUBM<br>CONTRACTE MENOR SUBMINISTRAMENT EQUIPAMENT INFORMATIC|23/11/2022|1.542,00 €|1.542,00 €<br>puntual|
+|X2022000478|KONSTRUIM PROJECTES SL|SERVEIS CONTRACTE INSTAL·LACIO ENLLUMENAT PUBLIC PASSATGE SOTA CARRETERA B122|30/11/2022|1.871,70 €|2.264,76 €<br>puntual|
+|X2022000467|**EXCAVACIONS I FINQUES SILVESTRE GINFERRER S.L**|OBRES<br>CONTRACTE MENOR MILLORA I MANTENIMENT CAMINS|30/11/2022|21.942,00 €|26.549,82 €<br>puntual|
+|X2022000496|SELLARES I SOLE SL|OBRES<br>CONTRACTE MENOR REPARACIÓ COL·LECTOR DE SANEJAMENT AL CARRER DEL PI|14/12/2022|1.765,00 €|2.135,65 €<br>puntual|
+|X2022000501|SALLES  BUIL JOAQUIM|SERVEIS CONTRACTE MENOR TALA ARBRES|14/12/2022|690,00 €|834,90 €<br>puntual|
+
