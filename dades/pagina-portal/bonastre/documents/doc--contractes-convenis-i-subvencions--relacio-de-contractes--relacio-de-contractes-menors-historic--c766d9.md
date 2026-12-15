@@ -1,0 +1,26 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c766d9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "43030"
+titol: "SEGON TRIMESTRE 2023"
+url: "https://seu-e.cat/documents/882163/13864606/SEGON+TRIMESTRE+2023/e8dd5b25-8668-4dd3-8594-4dcde9dde52d"
+data: "2023"
+pdf: "https://seu-e.cat/documents/882163/13864606/SEGON+TRIMESTRE+2023/e8dd5b25-8668-4dd3-8594-4dcde9dde52d"
+pagines: 1
+paraules: 137
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**TIPUS**|**ANY D'EXECUCIÓ**|**EXPEDIENT**|**DESCRIPCIÓ**|**ADJUDICATARI: NIF**|**ADJUDICATARI: NOM**|**ADJUDICATARI:**<br>**MUNICIPI**|**DATA ADJUDICACIÓ**|**IMPORT ADJUDICACIÓ**<br>**(SENSE IVA)**|**TIPUS IVA**|
+|---|---|---|---|---|---|---|---|---|---|
+|SERVEIS|2023|151/2023|TALLER RISOTERÀPIA|***3301**|VERONICA GARCIA<br>MARTINEZ|43850|06/04/2023|360,00 €|21|
+|SUBMINISTRAMENT|2023|238/2023|SUBMINISTRAMENT PAPERETES<br>ELECCIONS|***2223**|JAUME RAMO PINTO||28/04/2023|162,60 €|21|
+|SERVEIS|2023|228/2023|REVISIÓ EXTINTORS|B43993955|EXTINTORS RIOS SLU|43110|02/05/2023|595,05 €|21|
+|SERVEIS|2023|213/2028|CASAL ESTIU BONASTRE|G43063007|CONSELL ESPORTIU<br>BAIX PENEDES|43700|15/05/2023|2.479,34 €|21|
+|INTERPRETACIO<br>ARTISTICA|2023|294/2023|CONTRACTACIÓ ARTÍSTICA|B72718661|ECLIPSE PRODUCCIONS<br>MUSICALS|43007|18/05/2023|1.000,00 €|21|
+|INTERPRETACIO<br>ARTISTICA|2023|296/2023|CONTRACTACIÓ ARTÍSTICA|G43994730|PA-TXARANGA|43560|23/06/2023|500,00 €|0|
+

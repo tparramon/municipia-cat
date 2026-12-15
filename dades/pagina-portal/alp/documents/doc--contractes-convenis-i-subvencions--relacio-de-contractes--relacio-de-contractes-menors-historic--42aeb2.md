@@ -1,0 +1,51 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--42aeb2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "17006"
+titol: "MENOR 2019"
+url: "https://seu-e.cat/documents/1749922/13616007/MENOR+2019/cfb2aee1-b906-4d32-acd0-126e4d8f48d2"
+data: "2019"
+pdf: "https://seu-e.cat/documents/1749922/13616007/MENOR+2019/cfb2aee1-b906-4d32-acd0-126e4d8f48d2"
+pagines: 1
+paraules: 1188
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**ORGANISME**|**GRUP**|**TIPUS**|**ANY D'EXECUCIÓ**|**EXPEDIENT**|**DESCRIPCIÓ**|**ADJUDICATARI: NOM**|**ADJUDICATARI: PAÍS**|**ADJUDICATARI:**<br>**PROVÍNCIA**|**ADJUDICATARI:**<br>**MUNICIPI**|**IMPORT ADJUDICACIÓ**<br>**(SENSE IVA)**|**TIPUS IVA**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000130|NETEJA PAVELLO PARC NADAL|SER-NET CERDANYA SL|ES - SPAIN (España)|17 - Girona|17527|3.872,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019000134|ADEQUACIO ESCOMESA AIGUA<br>TRVA. MIGDIA ALP|RIGOLA TUSET XAVIER|ES - SPAIN (España)|17 - Girona|17538|4.095,90 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019000137|OBRES DAUS I RASA ENLLUMENAT<br>PISTA LLARGA|TECNIQUES DE MUNTANYA,<br>S.L.|<br>ES - SPAIN (España)|17 - Girona|17537|5.411,43 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000277|PRESTACIO SERVEIS ARQUITECTE|CAMPOS GARCIA JORDI|ES - SPAIN (España)|08 - Barcelona|08001|14.455,98 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000278|SERVEIS ARQUITECTE TECNIC|GONZALEZ BALLETBO ABDO|ES - SPAIN (España)|25 - Lleida|25720|15.999,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000279|SERVEIS ASSESSORAMENT JURIDIC|NADAL VIDAL GERARD|ES - SPAIN (España)|17 - Girona|17001|11.343,36 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000328|SERVEIS ENGINYERIA|ENGINYERIA CERDANYA,<br>SLP|ES - SPAIN (España)|17 - Girona|17520|4.680,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019000356|PARXEJAT CARRETERA COMA<br>ORIOLA|FLOTATS SA|ES - SPAIN (España)|17 - Girona|17520|18.988,45 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019000501|LLOGUER CARPA FESTA MAJOR I<br>ACORDIONISTES LA MOLINA|XAMOSIA SL|ES - SPAIN (España)|08 - Barcelona|08500|3.900,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019000511|REDACCIÓ PROJECTE EXECUTIU<br>TEATRE MUNICIPAL FEDER|Roser Fabra Puig|ES - SPAIN (España)|17 - Girona|17538|11.799,59 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019000697|ASSESSORAMENT JURIDIC OBTENCI<br>CONCESSIO CONJUNTA AIGUES<br>FONT GRAN I TORRENT RI|O<br>MENENDEZ Y ASOCIADOS<br>ABOGADOS SLP|ES - SPAIN (España)|08 - Barcelona|08008|8.125,15 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019000711|SUBMINISTRAMENT LLITERES<br>CONSULTORI|DISTRIBUCIONS, LYF SL|ES - SPAIN (España)|08 - Barcelona|08500|2.941,10 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019000969|COMPRA TANQUES|DESARROLLOS<br>EMPRESARIALES NEBRIJA SL|<sup>ES - SPAIN (España)</sup>|08 - Barcelona|08430|3.420,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001000|MANTENIMENT I MILLORES PISCIN|A <sup>CERDANYA INSTAL·LADORA</sup><br>S.L.|ES - SPAIN (España)|17 - Girona|17520|3.637,55 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001096|PAVIMENT PASSATGE ROMANI|TECNIQUES DE MUNTANYA,<br>S.L.|<br>ES - SPAIN (España)|17 - Girona|17537|14.407,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001232|SUBMINISTRAMENT I OBRA<br>ESTESADA  DE SOTABOSC I TALLAD<br>SELECTIVA GFS 2018|A<br>PERALTA ZARACHO,<br>MARCOS|ES - SPAIN (España)|08 - Barcelona|8260|13.708,50 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019001330|GESTIO DE RESIDUS I BIODIVERSITA<br>SL|T<br>GESTIO DE RESIDUS I<br>BIODIVERSITAT SL|ES - SPAIN (España)|08 - Barcelona|08552|6.200,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001357|OBRES MILLORA I CONSERVACIO<br>CEMENTIRI D'ALP|CONSTRUCCIONS CLAU<br>2007 SL|ES - SPAIN (España)|25 - Lleida|25700|20.047,18 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001468|SUBMINISTRE COLUMNES<br>ENLLUMENAT PLAÇA STA. CREU I A<br>SUPERMOLINA.|V.<br>NOVATILU SL|ES - SPAIN (España)|08 - Barcelona|08560|6.678,10 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001534|COMPRA VESTUARI BRIGADA OBRE|S CAVALMIMO SL|ES - SPAIN (España)|08 - Barcelona|8018|4.222,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001535|CLAVAGUERA CARRER ESPORT|TECNIQUES DE MUNTANYA,<br>S.L.|<br>ES - SPAIN (España)|17 - Girona|17537|23.092,80 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001536|XARXA AIGUA POTABLE SECTOR DE<br>LES ESCOLES|<br>RIPOLL OLIVERAS SL|ES - SPAIN (España)|17 - Girona|17539|21.532,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001602|TANCA RAMADERA|RAMOS MARGINET JOAN|ES - SPAIN (España)|25 - Lleida|25720|4.356,63 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001615|COMPRA LLUM EXPERIMENTAL<br>PARC NADAL|HERMEX IBERICA S.L|ES - SPAIN (España)|08 - Barcelona|8203|3.393,24 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019001674|ARQUITECTE NOVEMBRE 2019 OLG<br>CAMPAÑA|A<br>MESOMESA ARQUITECTES<br>SCP|ES - SPAIN (España)|08 - Barcelona|8037|14.400,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001682|SUBMINISTRAMENT PERRUQUES I<br>POSTISSOS REIS MAGS|CARACTERIZACIONES<br>ESCENICAS S.L.|ES - SPAIN (España)|08 - Barcelona|8012|3.175,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001695|OBRES MILLORA POU COLL SISE LA<br>MOLINA|<br>JARDINERIA GERMANS<br>CHIA S.L 2019|ES - SPAIN (España)|17 - Girona|17520|18.999,06 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001702|COMPRA CAFETERIA CASINO D'ALP|BOBER I BOBER D'ALP SL|ES - SPAIN (España)|17 - Girona|17538|5.000,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|OB - 1. OBRES|2019|X2019001707|OBRES DE MILLORA BARRERES<br>ARQUITECTONIQUES VESTIDORS<br>PISCINA|RIGOLA TUSET XAVIER|ES - SPAIN (España)|17 - Girona|17538|37.375,97 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SU - 3.<br>SUBMINISTRAMENTS|2019|X2019001731|LEGALITZACIO AMPLIACIO<br>INSTAL·LACIONS DIPOSIT<br>FONTRILLANS|PRODIEL ENERGY ESPAÑA,<br>S.L.|ES - SPAIN (España)|41 - Sevilla|41092|4.389,00 €|21|
+|90000349 - Ajuntament d'Alp|PU - 1. Contracte del Sector<br>Públic|SE - 5. SERVEIS|2019|X2019001784|SERVEIS TREURE NEU I TIRAR SAL<br>POBLE|CLAVERIA SANSA MARIA<br>ASUNCION|ES - SPAIN (España)|17 - Girona|17538|3.182,00 €|21|
+

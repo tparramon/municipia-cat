@@ -1,0 +1,110 @@
+---
+id: "doc--gestio-economica--pressupost--liquidacio-del-pressupost--e2d51a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
+municipi: "17165"
+titol: "Romanents de crèdit"
+url: "https://seu-e.cat/documents/3145881/20955312/LiqRomCr%C3%A8dit2018/799926d8-27b2-48fb-acbe-4fb81b6c532f"
+pdf: "https://seu-e.cat/documents/3145881/20955312/LiqRomCr%C3%A8dit2018/799926d8-27b2-48fb-acbe-4fb81b6c532f"
+pagines: 3
+paraules: 801
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 01/04/2019 11:11:26 
+
+# AJUNTAMENT DE SANT JAUME DE LLIER 
+
+Pag. 1 
+
+## Exercici: 2018 
+
+# SALDOS DE ROMANENTS QUE SERAN CANCEL.LATS EN EL TANC. 
+
+|Número<br>d'operació|Data|Codi<br>operació|Fase|Descripció|Aplicacions<br>Projecte|Saldo despeses<br>autoritzades|Saldo despeses<br>compromeses|Saldo Crédits<br>Retinguts|
+|---|---|---|---|---|---|---|---|---|
+|220180004889|29/12/2018|220|AD|OBRES COMPLEMENTARIES ORDENACIÓ DE LA<br>ZONA ESPORTIVA DE SANT JAUME DE LLIERCA|1<br>1532<br>60900||14.999,99||
+||||||Total Aplic.:||14.999,99||
+|220180004887|28/12/2018|220|AD|REPARACIO FUITA D'AIGUAI AFECTACIONS A<br>EDIFICACIONS VEINES, FASE 1|1<br>1532<br>62201||5.021,63||
+||||||Total Aplic.:||5.021,63||
+|220180005130|27/12/2018|220|AD|MILLORA I CONDICIONAMENT DE L'ENTRADA<br>SUD DEL MUNICIPI ANOMENAT TOSSOL DEL C/<br>ESGLESIA DE SANT JAUME DE LLIERCA|171 61900||8.050,00||
+||||||Total Aplic.:||8.050,00||
+|220180005132|27/12/2018|220|AD|MILLORA I CONDICIONAMENT DE LA SEGURETAT<br>AL CARRER BALMES DEL MUNICIPI DE SANT<br>JAUME DE LLIERCA|1<br>171<br>61902||2.805,99||
+||||||Total Aplic.:||2.805,99||
+|220180002986|31/07/2018|220|AD|DIRECCIÓ D'EXECUCIÓ DE LES OBRES<br>D'AMPLIACIÓ DE L'ESCOLA DE SANT JAUME DE<br>LLIERCA|1<br>321<br>63200||4.174,50||
+|220180002988|20/07/2018|220|AD|ESCOLES LES ESCOMES<br>ADJUDICACIÓ DE L'OBRA D'AMPLIACIÓ DE LES<br>S LES ESCOMES|321<br>63200||229.876,93||
+|2201<br>20180002993|31/07/2018|220|AD|DIRECCIÓ DE LES OBRES D'AMPLIACIÓ DE<br>L'ESCOLA DE SANT JAUME DE LLIERCA|321<br>63200||7.199,50||
+||||||Total Aplic.:||241.250,93||
+|22018000<br>004754|29/11/2018|220|AD|SUBVENCIO ZER EL LLIERCA|323<br>48014||420,00||
+||||||Total Aplic.:||420,00||
+|220180005<br>005133|28/12/2018|220|AD|ADQUISICIÓ ORDINADORS ESCOLA|323 62600||1.540,10||
+||||||Total Aplic.:||1.540,10||
+|220180<br>80005315|31/12/2018|200|A|SUBVENCIONS ASSOCIACIONS MUNICIPI 2018|334<br>48011|6.500,00|||
+|||||Rossec:||6.500,00|274.088,64||
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE SANT JAUME DE LLIER 
+
+01/04/2019 
+
+Data obtenció 
+
+11:11:27 
+
+Pag. 
+
+2 
+
+## Exercici: 2018 
+
+# SALDOS DE ROMANENTS QUE SERAN CANCEL.LATS EN EL TANC. 
+
+|Número<br>d'operació|Data|Codi<br>operació|Fase|Descripció|Aplicacions<br>Projecte|Saldo despeses<br>autoritzades|Saldo despeses<br>compromeses|Saldo Crédits<br>Retinguts|
+|---|---|---|---|---|---|---|---|---|
+||||||Total Aplic.:|6.500,00|||
+|220170004784|20/03/2018|220|AD|REDACCIO PROJECTE EXECUTIU REFORMA<br>CENTRE CIVIC|337<br>63204||16.667,82||
+||||||Total Aplic.:||16.667,82||
+|220180004771|14/12/2018|220|AD|SUBVENCIÓ ESPECIAL CASAL DE LA GENT GRAN|1<br>338<br>48012||1.200,00||
+||||||Total Aplic.:||1.200,00||
+|220180005131|27/12/2018|220|AD|SUBVENCIÓ SUFRAGAR DESPESES DERIVADES<br>TRIPLETA ARBITRAL|1<br>341<br>48013||500,00||
+||||||Total Aplic.:||500,00||
+|220180004888|27/12/2018|220|AD|MODIFICACIÓ INSTAL LACIONS ELÈCTRIQUES<br>ZONA ESPORTIVA|1<br>342<br>63202||19.935,44||
+||||||Total Aplic.:||19.935,44||
+|220180005310|31/12/2018|220|AD|OBRES COMPLEMENTÀRIES DIPÒSIT CAMP<br>FUTBOL|342<br>63204||2.750,00||
+||||||Total Aplic.:||2.750,00||
+|220180004256|12/11/2018|300|D|REPAVIMENTACIÓ D'UN TRAM DEL CAMI DE CAL<br>PEVISOR<br>REVISOR|1<br>454<br>61901||4.318,31||
+||||||Total Aplic.:||4.318,31||
+|2201<br>20180004257|31/10/2018|220|AD|CONVENI ESTUDI ALTERNATIVES DESAIGUA<br>CONQUES SUPERIORS AL BOSC D'EN PUIG|459<br>61904||1.475,00||
+||||||Total Aplic.:||1.475,00||
+|220**1**880001090|31/01/2018|220|AD|TREBALLS DE BRIGADA EN GENERAL-6 MESOS|920<br>2279900||2.341,35||
+|22018000|19/04/2018|220|AD|REFORÇ DEL SERVEI DE MANTENIMENT DE LA<br>BRIGADA MUNICIPAL 01/04/2018 A 01/08/2018|1<br>920<br>2279900||4.681,94||
+||||||Total Aplic.:||7.023,29||
+|2201800<br>80004890|27/12/2018|220|AD|ADQUISICIÓ PLAQUES I NÚMEROS CARRERS<br><br>NUCLI URBÀ|1<br>9231 63902||5.958,65||
+|||||Rossec:||6.500,00|333.917,15||
+
+<!-- pàgina 3 -->
+
+AJUJUNTAMENT DE SANT JAUME DE LLIER 
+
+Data obtenció 01/04/2019 11:11:27 
+
+Pag. 3 
+
+Exercici: 
+
+2018 
+
+# SALDOS DE ROMANENTS QUE SERAN CANCEL.LATS EN EL TANC. 
+
+|Número<br>d'operació|Data|Codi<br>operació|Fase|Descripció|Aplicacions<br>Projecte|Saldo despeses<br>autoritzades|Saldo despeses<br>compromeses|Saldo Crédits<br>Retinguts|
+|---|---|---|---|---|---|---|---|---|
+||||||Total Aplic.:<br>||5.958,65||
+|220180004886|29/12/2018|200|A|ADQUISICIO LOCAL BRIGADA|1<br>02<br>933<br>62200|63.515,45|||
+||||||Total Aplic.:|63.515,45|||
+|220180004609|29/11/2018|220|AD|CCG DESPLEGAMENT LECTORS MATRICULES|1<br>943 76500||1.694,00||
+|||||Suma Total.....|Total Aplic.:|70.015,45|1.694,00<br>335.611,15||
+

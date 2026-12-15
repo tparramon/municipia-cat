@@ -1,0 +1,94 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--bc8820"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "43152"
+titol: "01_2015_proveidors-adjudicataris-contractistes"
+url: "https://seu-e.cat/documents/681360/7862369/01_2015_proveidors-adjudicataris-contractistes.pdf/df6ec228-cc10-46f8-b566-0830b031350d"
+pdf: "https://seu-e.cat/documents/681360/7862369/01_2015_proveidors-adjudicataris-contractistes.pdf/df6ec228-cc10-46f8-b566-0830b031350d"
+pagines: 2
+paraules: 401
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de la Torre de l'Espanyol Relació de proveïdors/adjudicataris/contractistesExercici 2015 
+
+
+|Nom tercer<br>|DNI/<br>|NIF<br>|
+|---|---|---|
+|ADMINISTRACIÓ OBERTA DE CATALUNYA|Q00|801175A|
+|<br>AGROBOTIGA R POQUET|***|<br>29778 D|
+|AJUNTAMENT ASCÓ<br>|P04|301900<br>I|
+|ALOMÀ LLOSA ALICIA|***|35131 F|
+|ANGUERA CEDO,ENRIC|***|44062 N|
+|ARMERIA LLAVERIA LA TORRE|***|79156 P|
+|ART AMB ROBA|***|40698 Y|
+|ARTAL ESTIVILL,M MERCE|***|26387 E|
+|ASENS TRACTAMENTS D'AIGUES I PISCINES|***|06460 B|
+|AUBANELL CLUA,JOAN(BICISPORTS AUBANELL)|***|82872 L|
+|BARRUFET PEDROLA,JOAN|***|11176 N|
+|BASSA GIRALT OSCAR|***|16638 Y|
+|BASSA SANABRA JOSEP MARIA(KAPLA CATALUNYA)<br>|***|10617 J|
+|BELTRAN BARGALLÓ JOSEP MARIA|***|85646 N|
+|BLADE BLADE FRANCISCO(TALLER BLADE)|***|77047 P|
+|CANALDA DESCARREGA,JOAN ANTONI|***|53284 L|
+|CANALS DE DISTRIBUCIÓ OLIVA SL<br>|B43|359165<br>C|
+|COLL GARZÓN,JOSEP RAMON<br>|***|69668 L|
+|CONFEDERACIÓN HIDROGRÁFICA DEL EBRO<br>|Q05|017001 H|
+|CREU ROJA -OFICINA AUTONÒMICA|Q02|866001 G|
+|ESTIVILL JORNET RAFEL|***|29413 N|
+|FESTA CATALUNYA SCP|***|80144 R|
+|FUCHO BALSEBRE,ENRIQUE|***|08594 X|
+|GARCIA BALAGUER ADELA|***|25357 P|
+|GIBERT SACO MIQUEL|***|31062 M|
+|GIMENO GIL FERNANDO|***|23614 G|
+|GIRONES PEDRO,JORGINA<br>|***|25481 L|
+|GRAU CATALÀ RAMON|***|91809 L|
+|GREGORIO FERRUS,MARTA|***|11672 W|
+|GRUP CORAL LA PALMA D'EBRE - JOSEP M CUBELLS PIÑO|L***|28135 R|
+|JARDI TOMAS ANTONIO|***|33647 H|
+|JORNET ARTAL,EVA|***|33604 V|
+|LLOPART RIUS,GIL(GIL.RATATAPLAM)|***|48158 C|
+|MAPAMUNDI PRODUCCIONS SL|B64|424740<br>O|
+|MARQUES SALES JESUS|***|91427 Z|
+|MARTINEZ ARGILAGA NORMAN|***|83545 G|
+|MASIP SERRA,MARIA DOLORS|***|37026 Z|
+|MIEZA DEL VAL OSCAR|***|59143 W|
+|MOBLES RAMON- RAMON SANCHEZ VICENTE|***|63354 S|
+|MONTANE MONTANE CARLOS|***|57353 D|
+|MOSEGUI GARI,MARIA JOSE|***|79029 N|
+|NEWTON-SHOREY TANIA(L..A SERVEIS)<br>|***|27094 E|
+|NOGUÉS DOMÈNECH,JOSEP<br>|***|64831 N|
+|NOGUES SERVELLÓ CARMEN|***|27210 L|
+|ORFEÓ ASCÓ|***|10075J|
+|<br>OSUNA CARRANZA ANTONIO|***|<br>87746 L|
+|PERPINYA BRULL,RODERIC|***|31367 J|
+|RAFAEL PELEGRÍ BRULL|***|34819 J|
+|RODRIGUEZ RAMIREZ,JOSE LUIS|***|28588 Z|
+|ROMERO ESPUNY OSCAR<br>|***|24946 L|
+|ROSA SABATÉ|***|56710 X|
+|SABATÉ LOPEZ MARIA JOSE|***|80272 H|
+
+
+pag. 1/2
+
+<!-- pàgina 2 -->
+
+Ajuntament de la Torre de l'Espanyol Relació de proveïdors/adjudicataris/contractistesExercici 2015 
+
+
+|Nom tercer|DNI/NIF||
+|---|---|---|
+|SALADIE OLIVE,JOSEP|***<br>13043|R|
+|SANCHEZ FIGUERAS JOSE MANUEL|***<br>95991|F|
+|SAUER CAZORLA CARMEN|***<br>26208|E|
+|VENDRELL OLIVÉ JORDI|***<br>25373|A|
+|VIKING DIRECT|B80441306|Y|
+|ZURICH INSURANCE PLC,SUCURSAL EN ESPAÑA|W0072130|H|
+
+
+pag. 2/2
+

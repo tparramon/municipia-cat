@@ -1,0 +1,2442 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--67fbfd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08055"
+titol: "Inventari general de patrimoni de l'Ajuntament de Castellcir"
+url: "https://seu-e.cat/documents/1564488/0/Inventari+general+de+patrimoni+de+l%27Ajuntament+de+Castellcir/b2c3b839-6473-4eff-8c8b-2a87112b505e"
+pdf: "https://seu-e.cat/documents/1564488/0/Inventari+general+de+patrimoni+de+l%27Ajuntament+de+Castellcir/b2c3b839-6473-4eff-8c8b-2a87112b505e"
+pagines: 80
+paraules: 16491
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+Data obtenció 26/09/2024 14:46 Pàg. 1 
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**|**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|---|
+||**ETIQUETA**|**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERC**|**DATA**<br>**AT**|
+||**D- ALTA**||**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSE**|**DATA**<br>**GURAN**|
+|||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|100101||1<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||53.377,21||
+|||TERRENY EQUIPAMENT<br>EDUCATIU COSTAT ESCOLA<br>BRESSOL||PROPIETAT||0|0|
+||30/01/201|5||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||||53.377,21||
+|100101||3<br>0||CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ||6,60||
+|||TERRENYS EQUIPAMENT PLA<br>DE LA LLOSA||PROPIETAT<br>||0|0|
+||24/12/196|8||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||||6,60||
+|100101||5<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||7.449,68||
+|||TERRENY EQUIPAMENTS EL<br>PRAT. CARRER PONENT||PROPIETAT||0|0|
+||27/10/199|8||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||||7.449,68||
+|100101||6<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||7.893,08||
+|||ZONA EQUIPAMENTS EL<br>PRAT. CARRER FONT<br>CALENTS/PONENT||PROPIETAT||0|0|
+||27/10/199|8||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>7.893,08|0|
+
+<!-- pàgina 2 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**|**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**|**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|100101||9<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|2.723,50||
+|||ZONA EQUIPAMENTS CRTA<br>CASTELLTERÇOL/ CARRER|PROPIETAT|0|0|
+|||PONENT||||
+||31/01/201|5|DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||2.723,50||
+|100101|1|0<br>0|COMPRA|119.671,76||
+|||TERRENYS ZONA ESPORTIVA<br>LA QUINTANA|PROPIETAT|0|0|
+||09/09/199|1|DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>119.671,76|0|
+|100101|1|1<br>0|COMPRA|18.631,38||
+|||TERRENY ESCOLA BRESSOL I<br>CASAL CULTURAL|PROPIETAT|0|0|
+||19/07/199|7|DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>18.631,38|0|
+|100101|1|2<br>0|COMPRA|42.070,85||
+|||TERRENYS EDIFICI<br>AJUNTAMENT|PROPIETAT|0|0|
+||08/08/199|1|DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>42.070,85|0|
+
+<!-- pàgina 3 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|100101|14<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA|125.934,97||
+||TERRENYS EQUIPAMENTS<br>SOT DE LES MOLES||PROPIETAT|0|0|
+||17/05/2007||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||125.934,97||
+|100101|15<br>0||COMPRA|6,01||
+||TERRENYS ESCOLA||PROPIETAT|0|0|
+||11/05/1922||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||6,01||
+|100101|17<br>0||CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ|48.344,91||
+||TERRENY DIPOSIT<br>CASTELLCIR. POLÍGON 5||PROPIETAT|0|0|
+||PARCEL.LA 63|||||
+||21/11/1988||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||48.344,91||
+|100101|18<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1.261,59||
+||TERRENY URBANITZABLE<br>CRTA CASTELLTERÇOL||PROPIETAT|0|0|
+||31/01/2015||PATRIMONIAL|0<br>1.261,59|0|
+
+<!-- pàgina 4 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AM**<br>**V. MERC**|**DATA**<br>**ORT**<br>**AT**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|100101|19<br>0|CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ||1.275,65||
+||TERRENYS DEPURADORA|PROPIETAT||0|0|
+||29/11/1988|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||1.275,65||
+|100101|21<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||17.437,24||
+||TERRENY EQUIPAMENT<br>DOCENT ESPORTIU A LA<br>PENYORA|PROPIETAT<br>||0|0|
+||27/10/2008|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||17.437,24||
+|100101|22<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+||TERRENYS EQUIPAMENTS LA<br>PENYORA NORDEST DIPÓSIT|PROPIETAT<br>||0|0|
+||27/10/2008|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||1,00||
+|100101|23<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+||TERRENY EQUIPAMENTS LA<br>PENYORA SUDOEST DIPÓSIT|PROPIETAT||0|0|
+||27/10/2008|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>1,00|0|
+
+<!-- pàgina 5 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**|**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**|**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|100101|2|4<br>0|EXPROPIACIÓ||72.000,00||
+|||TERRENYS EQUIPAMENTS LA<br>PENYORA. PARCEL.LA 55|PROPIETAT||0|0|
+||10/01/201|4|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+||||||72.000,00||
+|100101|2|5<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+|||TERRENYS RESERVATS PER<br>EQUIPAMENT ESPORTIU LA|PROPIETAT||0|0|
+|||PENYORA|||||
+||27/10/200|8|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+||||||1,00||
+|100101|2|6<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+|||TERRENYS DIPÓSIT D'AIGUA<br>LA PENYORA|PROPIETAT||0|0|
+||27/10/200|8|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+||||||1,00||
+|100101|2|7<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1.483,19||
+|||TERRENY EQUIPAMENTS LA<br>PENYORA|PROPIETAT||0|0|
+||27/10/200|8|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>1.483,19|0|
+
+<!-- pàgina 6 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|100101|34<br>0||COMPRA||9.000,00||
+||PARCEL.LA 26 LA PENYORA||PROPIETAT||0|0|
+||27/10/2008||PATRIMONIAL||0|0|
+||||||9.000,00||
+|100101|35<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||22.283,51||
+||TERRENY AVGDA SANT<br>QUIRZE 21||PROPIETAT||0|0|
+||31/01/2014||PATRIMONIAL||0|0|
+||||||22.283,51||
+|100101|36<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1.893,08||
+||TERRENY CARRER LLEVANT||PROPIETAT||0|0|
+||31/01/2014||PATRIMONIAL||0|0|
+||||||1.893,08||
+|100101|37<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||2.300,72||
+||TERRENYS C/ LLEVANT 2||PROPIETAT||0|0|
+||31/01/2014||PATRIMONIAL||0|0|
+||||||2.300,72||
+|100101|38<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||12.508,01||
+||TERRENY C/ SOT DE LES||PROPIETAT||0|0|
+||MOLES 27||||||
+||31/01/2014||PATRIMONIAL||0|0|
+||||||12.508,01||
+
+<!-- pàgina 7 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|100101|39<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|11.671,71||
+||TERRENY C/ DE LES MOLES||PROPIETAT|0|0|
+||25|||||
+||31/01/2014||PATRIMONIAL|0|0|
+|||||11.671,71||
+|100101|196<br>0||EXPROPIACIÓ|11.227,77||
+||TERRENYS PRESA||PROPIETAT|0|0|
+||14/03/2012||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>11.227,77|0|
+|**TO**|**TAL CLASSIFICACIÓ:**|||**590.456,42**<br>**590.456,42**<br>**0**<br>**0**|**0**|
+|100102|40<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||TERRENY DIPÓSIT<br>CASTELLCIR. POLÍGON 3<br>PARCEL.LA 56||PROPIETAT|0|0|
+||31/01/2014||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||1,00||
+|100102|41<br>0||COMPRA|300,51||
+||TERRENYS CASETA RIU<br>TENES||PROPIETAT|0|0|
+||05/12/1975||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>300,51|0|
+
+<!-- pàgina 8 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**DATA**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R**|**DATA**<br>**.U.**|
+|100102|308<br>0||CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ|1,00||
+||PASTORIM DE SANTA<br>COLOMA I ROUDERA DEL||PROPIETAT|0|0|
+||GIOL|||||
+||12/03/2002||PATRIMONIAL|0|0|
+|||||1,00||
+|**TO**|**TAL CLASSIFICACIÓ:**|||**302,51**<br>**302,51**<br>**0**<br>**0**|**0**|
+|110101|43<br>0||COMPRA|75.070,36|1.501,37|
+||ESCOLA BRESSOL||PROPIETAT|33.278,44|0|
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>41.791,92|0|
+|110101|44<br>0||COMPRA|233.020,94|3.373,96|
+||CASAL CULTURAL||PROPIETAT|28.572,18|0|
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||204.448,76||
+|110101|45<br>0||COMPRA|681.768,70|6.670,98|
+||CASA DE LA VILA||PROPIETAT|140.014,66|0|
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>541.754,04|0|
+
+<!-- pàgina 9 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT**|**. AMORT**||
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**ERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R.**|**U.**|**DATA**|
+|110101|46<br>0||COMPRA|118.704,94|2.374,09||
+||ESCOLES||PROPIETAT|50.247,14|0||
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||68.457,80|||
+|110101|189<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|5.011,63|100,22||
+||MODULS ESCOLES||PROPIETAT|1.704,14|0||
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||3.307,49|||
+|110101|193<br>0||COMPRA|7.671,08|153,42||
+||COBERT - MAGATZEM<br>METAL.LIC DARRERA CASAL||PROPIETAT|2.301,72|0||
+||CULTURAL||||||
+||31/12/2008||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||5.369,36|||
+|110101|358<br>0||COMPRA|64.700,10|1.293,96||
+||EDIFICI LA QUINTANA||PROPIETAT|2.911,39|0||
+||19/07/2021||PATRIMONIAL|0|0||
+|||||61.788,71|||
+|110101|373<br>0||TREBALLS FETS AMB<br>MITJANS PROPIS|43.969,99|895,23||
+||LOCAL DE LA PENYORA||PROPIETAT|854,56|0||
+||01/01/2023||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>43.115,43|0||
+
+<!-- pàgina 10 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ D**|**E BÉNS**|||||
+|---|---|---|---|---|---|
+|**CLASSIFICACI**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**Ó**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**<br>**DO**<br>**V. M**|**DATA**<br>**T. AMORT**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R**|**DATA**<br>**.U.**|
+||**TOTAL CLASSIFICACIÓ:**|||**1.229.917,74**<br>**970.033,51**<br>**0**<br>**259.884,23**|**16.363,23**|
+|110103|42<br>0||COMPRA|115.965,03|87,75|
+||PISTA POLIESPORTIVA LA<br>QUINTANA||PROPIETAT|113.560,85|0|
+||19/08/1991||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+|||||2.404,18||
+|110103|190<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|38.715,43||
+||MIRADOR CAL CINTO||PROPIETAT|38.715,43|0|
+||31/12/2005||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>0|0|
+|110103|191<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|10.943,46||
+||MIRADOR DE "EL PUIG"||PROPIETAT|10.943,46|0|
+||31/12/2005||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>0|0|
+||**TOTAL CLASSIFICACIÓ:**|||**165.623,92**<br>**2.404,18**<br>**0**<br>**163.219,74**|**87,75**|
+
+<!-- pàgina 11 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT**|**. AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. M**|**DATA**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.**|**DATA**<br>**U.**|
+|110105|349<br>0||COMPRA||25.189,91|1.679,32|
+||MAGATZEM||PROPIETAT||9.220,16|0|
+||06/07/2018||PATRIMONIAL||0|0|
+||||||15.969,75||
+|**T**|**OTAL CLASSIFICACIÓ:**||||**25.189,91**<br>**15.969,75**<br>**0**<br>**9.220,16**|**1.679,32**|
+|120101|20<br>0||CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ||1,00||
+||APARCAMENT AVGDA SANTA<br>COLOMA||PROPIETAT||0|0|
+||04/02/1997||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||||1,00||
+|120101|28<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+||TERRENY APARCAMENT C/||PROPIETAT||0|0|
+||DEL PI||||||
+||27/10/2008||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||||1,00||
+|120101|29<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+||TERRENYS SEGÓN<br>APARCAMENT C/ DEL PI||PROPIETAT||0|0|
+||27/10/2008||DOMINI PÚBLIC - ÚS PÚBLIC||0<br>1,00|0|
+
+<!-- pàgina 12 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+|||Data obtenció|14:46<br>26/09/2024|
+|---|---|---|---|
+|||Pàg.|12|
+|**RELACIÓ DE BÉNS**||||
+|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**<br>**CLASSIFICACIÓ**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AMORT**||
+|**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCAT**|**DATA**|
+|**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**<br>**V. ASSEGURA**|**DATA**<br>**N**|
+||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|120101<br>32<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA|1,00||
+|TERRENY APARCAMENT LA<br>PENYORA CRUILLA C/ FONT-PI|PROPIETAT|0|0|
+|I ALZINA||||
+|27/10/2008|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+|||1,00||
+|120101<br>33<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA|1,00||
+|APARCAMENT CANTONADA<br>|PROPIETAT|0|0|
+|C/DELS XOPS-C/DELS XIPRÉS||||
+|27/10/2008|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+|||1,00||
+|**TOTAL CLASSIFICACIÓ:**||**5,00**|**0**|
+|||**0**||
+|||**0**||
+|||**5,00**||
+|120102<br>145<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|377.638,51||
+|CARRER DEL SOT DE LES|PROPIETAT|377.637,51|0|
+|MOLES||||
+|31/12/2005|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||ÚS COMÚ GENERAL|1,00||
+|120102<br>146<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+|CARRER DE LA BAUMA D'EN|PROPIETAT|0|0|
+|ROMA||||
+|31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||ÚS COMÚ GENERAL|1,00||
+
+<!-- pàgina 13 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120102|147<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA TORRASSA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|148<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE SAUVA NEGRE||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|149<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1.680,97||
+||CARRER D'ESTEVE<br>TORRENTÓ||PROPIETAT||1.679,97|0|
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|150<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER MAJOR||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|151<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE L'ESGLESIA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 14 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C**|**.**<br>**DOT. A**|**MORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MER**|**DATA**<br>**CAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSE**|**DATA**<br>**GURAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120102|152<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||495.056,00||
+||AVINGUDA DE SANT QUIRZE||PROPIETAT||495.055,00|0|
+||31/12/2005||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|153<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PLAÇA DE L'ABAD ESCARRÉ||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|154<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||707,97|70,69|
+||PLAÇA DE L'ERA||PROPIETAT||466,75|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||241,22||
+|120102|155<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA FONT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|156<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DEL FORN||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 15 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. A**|**MORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MER**|**DATA**<br>**CAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASS**|**DATA**<br>**EGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|120102|157<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE LA LUM||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|158<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1.101,58||
+||C ARRER DE SANT ANDREU||PROPIETAT|1.100,58|0|
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|159<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|3.704,54||
+||CARRER NOU||PROPIETAT|3.703,54|0|
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|160<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|3.873,00|387,20|
+||CARRER DE MARFÀ||PROPIETAT|1.999,64|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1.873,36||
+|120102|161<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|121.975,76||
+||AVINGUDA DE SANTA||PROPIETAT|121.974,76|0|
+||COLOMA|||||
+||31/12/2005||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+
+<!-- pàgina 16 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT.**|**AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**<br>|
+|120102|162<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|593,90|59,29|
+||CARRER DE LES SURERES||PROPIETAT|214,90|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|379,00||
+|120102|163<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE LA CASETA||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|164<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|2.716,06||
+||CARRER DE MATAGALLS||PROPIETAT|2.715,06|0|
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|165<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|116.764,00||
+||CARRER DEL PLA DE LA<br>LLOSA||PROPIETAT|116.763,00|0|
+||31/12/2005||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|166<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE SANTA COLOMA<br>SASSERRA||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+
+<!-- pàgina 17 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120102|167<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA ROURERA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|168<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LLEVANT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|169<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||8.220,41||
+||PLAÇA DEL TURÓ DE VILACÍS||PROPIETAT||8.219,41|0|
+||31/12/2005||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|170<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA ROCA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||||1,00||
+|120102|171<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA BASSA||PROPIETAT||0|0|
+||BLANCA||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 18 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|120102|172<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE MONTSERRAT||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|173<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE FONTSCALENS||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|174<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1.885.389,26||
+||CARRER DEL CASTELL DE LA||PROPIETAT|1.885.388,26|0|
+||POPA|||||
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|175<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DEL MONTSENY||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120102|176<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CARRER DE PERE TARRÉS||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+
+<!-- pàgina 19 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120102|177<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE PONENT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|178<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DELS ROSERS||PROPIETAT||0|0|
+||31/01/2014||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|179<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DELS AVETS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|180<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DELS XIPRES||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|181<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE BONAVISTA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 20 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120102|182<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DELS XOPS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|183<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE LA FONT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|184<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DE L'ALZINA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|185<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DELS ROURES||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120102|186<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CARRER DEL PÍ||PROPIETAT||0|0|
+||20/01/2014||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 21 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT.**|**AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U**|**DATA**<br>**.**|
+|120102|192<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|11.013,57||
+||CARRER BAIXADA DE CAL<br>PASTOR||PROPIETAT|11.013,57|0|
+||31/12/2005||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|0||
+|**TO**|**TAL CLASSIFICACIÓ:**|||**3.030.464,53**|**517,18**|
+|||||**2.532,58**<br>**0**<br>**3.027.931,95**||
+|120103|4<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA|198.428,00||
+||ZONA VERDA EL PRAT<br>CARRER PONENT||PROPIETAT|0|0|
+||27/10/1998||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|198.428,00||
+|120103|7<br>0||CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA|81.664,77||
+||ZONA VERDA CARRER DELS<br>MATAGALLS||PROPIETAT|0|0|
+||20/06/1997||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|81.664,77||
+|120103|8<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|9.393,39||
+||ZONA VERDA PLAÇA DEL<br>TURÓ DE VILACÒS||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|9.393,39||
+
+<!-- pàgina 22 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERC**|**DATA**<br>**AT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120103|13<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||58.996,72||
+||ZONA VERDA SOT DE LES<br>MOLES|PROPIETAT||0|0|
+||17/05/2007|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||||58.996,72||
+|120103|16<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||4.553,97||
+||ZONA VERDA FONT DEL BOSC|PROPIETAT||0|0|
+||31/01/2014|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||4.553,97||
+|120103|30<br>0|CESSIÓ URBANÍSTICA<br>OBLIGATÒRIA||1,00||
+||ZONA VERDA LA PENYORA<br>CARRER DELS ABETS|PROPIETAT||0|0|
+||27/10/2008|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120103|31<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ZONA VERDA LA PENYORA<br>CARRER NOVA|PROPIETAT||0|0|
+||27/10/2008|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|**TO**|**TAL CLASSIFICACIÓ:**|||**353.038,85**<br>**0**<br>**0**|**0**|
+
+
+**353.038,85**
+
+<!-- pàgina 23 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|49<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA CLARIANA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|50<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DELS VERDAGUER|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|51<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL VERDAGUER A LES<br>BERENGUERES|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|52<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA SERRADORA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|53<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LES POUES PER|PROPIETAT||0|0|
+||L'OBAGA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 24 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|54<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA TUTA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|55<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SERRAT DE LA||PROPIETAT||0|0|
+||BASSA BLANCA A CAMPS DEL||||||
+||PORTET||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|56<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE RIERA DE SANTA||PROPIETAT||0|0|
+||COLOMA A CASA NOVA DEL||||||
+||VERDAGUER||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|57<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ SOT DE LA BARRANCA||PROPIETAT||0|0|
+||DE LLAUNES||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|58<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL PRAT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 25 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+|||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|120104|59<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE MAS MONTSERRAT|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|60<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE MAS MONTSERRAT A|PROPIETAT||0|0|
+||MAS VERDAGUER|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|61<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SANT JERONI|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|62<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA ROCA LLOBA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|63<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||51.439,50|3.429,22|
+||CAMÍ D'ESPLUGUES|PROPIETAT||9.102,99|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||42.336,51||
+
+<!-- pàgina 26 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|64<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||C AMÍ DE LES BERENGUERES||PROPIETAT||0|0|
+||31/01/2014||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|65<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SANTA COLOMA A||PROPIETAT||0|0|
+||BERENGUERES||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|66<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL PRAT A CAMP||PROPIETAT||0|0|
+||GRAN D'ESPLUGUES||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|67<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ CRTA BV1310 A FONT||PROPIETAT||0|0|
+||DEL MOLÍ VELL||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|68<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE QUINTANA||PROPIETAT||0|0|
+||D'ESPLUGUES A FORNET DEL<br>VERDAGUER||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 27 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT**|**. AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. M**|**DATA**<br>**ERCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. A**|**DATA**<br>**SSEGURAN**|
+|||**ÚS**|**V.C.**|**V.R.**|**DATA**<br>**U.**|
+|120104|69<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||128.508,58|8.567,16|
+||CAMÍ DE SANT ANDREU|PROPIETAT||37.932,32|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||90.576,26||
+|120104|70<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA TALADELLA A LA|PROPIETAT||0|0|
+||ROCA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|71<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ CAL MANEL|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|72<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ CIRCUNVALACIÓ DEL<br>C/MATAGALLS A C/DE LA|PROPIETAT||0|0|
+||POPA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|73<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL SOLER DE L'ESPINA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 28 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**DATA**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R**|**DATA**<br>**.U.**|
+|120104|74<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CAMÍ DE COLLSUPINA||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120104|75<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|471.466,18|31.430,94|
+||CAMÍ DE SANTA COLOMA||PROPIETAT|214.577,72|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|256.888,46||
+|120104|76<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CAMÍ RIERA DE MONTRAS A<br>CAN GREGORI||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120104|77<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CAMÍ RIERA DE LA PENYORA||PROPIETAT|0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|1,00||
+|120104|78<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|6.172,00|411,40|
+||CAMÍ DE LA TUNA||PROPIETAT|2.167,45|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+||||ÚS COMÚ GENERAL|4.004,55||
+
+<!-- pàgina 29 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|79<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL TORRENT DE LA<br>SAUVA NEGRE||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|80<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SANT MARIA SAVALL||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|81<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE CAMÍ DE SANTA<br>COLOMA A TORRENT DEL||PROPIETAT||0|0|
+||SOLER||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|82<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE L'ERA DEL COLL PEL||PROPIETAT||0|0|
+||SOLELL||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|83<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LES ROQUES||PROPIETAT||0|0|
+||SITJANES||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 30 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|84<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE CAL TOMÀS A L'ERA|PROPIETAT||0|0|
+||DEL COLL|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|85<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE L'ERA DEL COLL PER|PROPIETAT||0|0|
+||OBAGA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|86<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL COLL DE LA SAUVA<br>NEGRE|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|87<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL CASTELL DE LA|PROPIETAT||0|0|
+||POPA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|88<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SANT MARTÍ DE<br>CENTELLES|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 31 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|89<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL PLA DE LA<br>FERRADURA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|90<br>0||INSPECCIÓ FÍSICA O||1,00||
+||||INVENTARI||||
+||CAMÍ AL DIPÓSIT D'AIGUA DE<br>CASTELLCIR||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|91<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL PLA DE LA<br>FERRADURA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|92<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE CAN SANTS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|93<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA VILETA AL BOSC||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 32 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|94<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL TORRENT DEL||PROPIETAT||0|0|
+||BOSC||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|95<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ TORRENT BAGÀ DE LA||PROPIETAT||0|0|
+||SERRA||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|96<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE VILARDELL A SANT<br>QUIRZE||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|97<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LES SOLANES||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|98<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LEES POUA DE||PROPIETAT||0|0|
+||BARNILS||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 33 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|120104|99<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE VILARDELL A<br>PUIGDOMÈNEC||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|100<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA CODINA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|101<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||20.417,00|1.349,98|
+||CAMÍ DE BRUGEROLES A LA<br>TORROELLA||PROPIETAT||19.066,02|0|
+||31/12/2007||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1.350,98||
+|120104|102<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ TORRENT DE<br>VALLISANA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|103<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE VALL-LLOSSANA A||PROPIETAT||0|0|
+||VILARDELL||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 34 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**<br>|
+|120104|104<br>0<br>|INSPECCIÓ FÍSICA O<br>INVENTARI||1.259,40|83,89|
+||CAMÍ DE LA FONT|PROPIETAT||322,46|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||936,94||
+|120104|105<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DELS CAMPS DE|PROPIETAT||0|0|
+||CERVERISSES|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|106<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ A CASANOVA DE LA|PROPIETAT||0|0|
+||VALL|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|107<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||RAMAL CAMÍ DE VILARDELL A<br>PUIGDOMÈNEC|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|108<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAM TRENCANT PLA DE LA<br>FERRADURA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 35 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|109<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ TORRENT DE<br>CERVERISSES||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|110<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TRENCANT CAMÍ GRAN DE<br>VILARDELL AMB PLA DE LA||PROPIETAT||0|0|
+||FERRADURA||||||
+||30/01/2014||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|111<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ RACÓ DE L'HOME MORT||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|112<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TRENCANT CAMÍ DE||PROPIETAT||0|0|
+||VALL-LLASANA A CAMÍ DE<br>TORRENT DE SERVERISES||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 36 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|113<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ FONT DE LA FANTASIA A<br>BOSC DE CAN SANTS|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|114<br>0|INSPECCIÓ FÍSICA O||1,00||
+|||INVENTARI||||
+||CAMÍ CAMPS DE TORROELLA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|115<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ FORNOT DE CAL<br>FANTASIA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|116<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE CAL FANTASIA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|117<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL FORNOT DE CAL<br>FANTASIA A COLL DE MOSCA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 37 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|118<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ SALT DE LA TOSCA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|119<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE MOIÀ||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|120<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE MARFÀ||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|121<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA CLUSELLA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|122<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE SERRAMITJA||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 38 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|120104|123<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DELS SORS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|124<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL XEI||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|125<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA SERRA DELS<br>LLAMPS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|126<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÓ DEL COLL DEL<br>LLOGRARI||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|127<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||60.442,94|4.029,45|
+||CAMÍ DE LA DATZIRA||PROPIETAT||3.718,58|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||56.724,36||
+
+<!-- pàgina 39 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|128<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DELS CAMPS DE MARFÀ|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|129<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA TOSCA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|130<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA TOSCA (TRAM<br>SECUNDARI)|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|131<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA COVA DE LA|PROPIETAT||0|0|
+||TOSCA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|132<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LA PUNTA DE|PROPIETAT||0|0|
+||L'ALIGA|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 40 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AM**|**ORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|133<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ AL PEDRÒS||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|134<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL SAIÒLIC A LES<br>VINYES||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|135<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE LES VINYES AL||PROPIETAT||0|0|
+||CODOL||||||
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|136<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DEL BOSC MITGER||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+|120104|137<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ SANT PERE MARFÀ||PROPIETAT||0|0|
+||31/01/2015||DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+||||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 41 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AM**<br>**V. MERCA**|**DATA**<br>**ORT**<br>**T**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|120104|138<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ TRENCAT DE LA DATZIA<br>A RIERA DE MARFÀ|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|139<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMÍ DE COLL DE MARFÀ A<br>BARCA DE LA CLUSELLA|PROPIETAT||0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|140<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TRENCANT DEL CAMÍ DE<br>MONISTROL A LA SERRA|PROPIETAT||0|0|
+||DELS LLAMPS|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+|120104|141<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TRENCANT CAMÍ DE<br>MONISTROL A VALL DE|PROPIETAT||0|0|
+||MARFÀ|||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC||0|0|
+|||ÚS COMÚ GENERAL||1,00||
+
+<!-- pàgina 42 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||
+|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**DATA**<br>**ERCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**<br>**V. A**|**DATA**<br>**SSEGURAN**|
+|||**ÚS**|**V.C.**<br>**V.R**|**DATA**<br>**.U.**|
+|120104|142<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||TRENCANT CAMÍ DE LA<br>CLUSELLA A SERRAT DE PUIG<br>ORRIS|PROPIETAT|0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+|||ÚS COMÚ GENERAL|1,00||
+|120104|143<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CAMÍ MONISTROL DE<br>CALDERS A LA CLUSELLA|PROPIETAT|0|0|
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+|||ÚS COMÚ GENERAL|1,00||
+|120104|144<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CAMÍ DE LA BAGA DE PUJALT<br>A SOLELLA DE LA VINYA DE|PROPIETAT|0|0|
+||LA CLUSELLA||||
+||31/01/2015|DOMINI PÚBLIC - ÚS PÚBLIC|0|0|
+|||ÚS COMÚ GENERAL|1,00||
+|**T**|**OTAL CLASSIFICACIÓ:**||**739.794,60**<br>**452.907,06**<br>**0**<br>**286.887,54**|**49.302,04**|
+
+<!-- pàgina 43 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||
+|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**DATA**<br>**V. MERCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**DATA**<br>**V. ASSEGURAN**|
+|||**ÚS**|**V.C.**|**DATA**<br>**V.R.U.**|
+|120105|187<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||16.363,01|
+||BASSÀ PETITA O<br>EMBASSAMENT DE SANT|PROPIETAT||16.362,01<br>0|
+||ANDREU||||
+||01/01/2000|DOMINI PÚBLIC - ÚS PÚBLIC||0<br>0|
+|||||1,00|
+|**T**|**OTAL CLASSIFICACIÓ:**|||**16.363,01**<br>**0**|
+|||||**0**<br>**16.362,01**|
+|||||**1,00**|
+|300101|311<br>0|COMPRA||650,00|
+||ORDINADOR DELL|PROPIETAT||650,00<br>0|
+||01/09/2008|PATRIMONIAL||0<br>0<br>0|
+|300101|312<br>0|COMPRA||650,00|
+||ORDINADOR DELL DIMENSION<br>E520|PROPIETAT||650,00<br>0|
+||31/08/2008|PATRIMONIAL||0<br>0<br>0|
+|300101|313<br>0|COMPRA||522,68|
+||ORDINADOR DELL OPTIPLEX|PROPIETAT||522,68<br>0|
+||330||||
+||30/06/2014|PATRIMONIAL||0<br>0<br>0|
+
+<!-- pàgina 44 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AM**<br>**V. MERCA**|**DATA**<br>**ORT**<br>**T**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|300101|314<br>0|COMPRA||528,68||
+||DELL OPTIPLEX 330|PROPIETAT||528,68|0|
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+|300101|315<br>0|COMPRA||528,68||
+||ORDINADOR DELL OPTIPLEX|PROPIETAT||528,68|0|
+||3080|||||
+||01/09/2008|PATRIMONIAL||0<br>|0|
+|300101|316<br>0|COMPRA||0<br>528,68||
+||ORDINADOR DELL DIMENSION|PROPIETAT||528,68|0|
+||E520|||||
+||30/06/2014|PATRIMONIAL||0<br>|0|
+|300101|317<br>0|COMPRA||0<br>515,67||
+||ORDINADOR DELL OPTIPLEX<br>3020|PROPIETAT||515,67|0|
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+|300101|318<br>0|COMPRA||515,67||
+||ORDINADOR DELL OPTIPLEX|PROPIETAT||515,67|0|
+||3020|||||
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 45 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AM**<br>**V. MERCA**|**DATA**<br>**ORT**<br>**T**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|300101|319<br>0|COMPRA||528,68||
+||ORDINADOR DELL OPTIPLEX|PROPIETAT||528,68|0|
+||330|||||
+||01/09/2008|PATRIMONIAL||0<br>0|0|
+|300101|320<br>0|COMPRA||847,00||
+||SERVIDOR DELL POWEREDGE|PROPIETAT||847,00|0|
+||4005|||||
+||31/12/2006|PATRIMONIAL||0<br>0|0|
+|300101|321<br>0|COMPRA||2.199,78||
+||SERVEIDOR DELL<br>POWEREDGE T320|PROPIETAT||2.199,78|0|
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+|300101|322<br>0|COMPRA||637,85||
+||CABINA DE DISCOS NAS|PROPIETAT||637,85|0|
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+|300101|323<br>0|COMPRA||303,71||
+||IMPRESSORA LENMARK|PROPIETAT||303,71|0|
+||M2310DN|||||
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 46 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|300101|324<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||IMPRESSORA HP LASERJET<br>1020|PROPIETAT||1,00|0|
+||01/01/2010|PATRIMONIAL||0<br>0|0|
+|300101|325<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||IMPRESSORA LASERJET 1020|PROPIETAT||1,00|0|
+||01/01/2010|PATRIMONIAL||0<br>0|0|
+|300101|326<br>0|COMPRA||87,79||
+||IMPRESSORA BROTHER<br>HL2130|PROPIETAT||87,79|0|
+||30/06/2014|PATRIMONIAL||0<br>0|0|
+|300101|327<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ORDINADOR HP COMPAQ|PROPIETAT||1,00|0|
+||01/01/2010|PATRIMONIAL||0<br>0|0|
+|300101|343<br>0|COMPRA||4.414,32||
+||EQUIPAMENT INFORMÀTIC|PROPIETAT||4.414,32|0|
+||24/02/2017|PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 47 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**<br>**DOT.**<br>**V. ME**|**AMORT**<br>**RCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. AS**|**SEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R.U**|**.**|**DATA**|
+|300101|356<br>0||COMPRA|562,65|72,46||
+||Automatització pista de pàdel||PROPIETAT|490,19|0||
+||08/07/2020||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||72,46|||
+|300101|371<br>0||COMPRA|1.177,84|294,46||
+||PC Dell Optiplex 3000 i monitor||PROPIETAT|324,30|0||
+||25/11/2022||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>853,54|0||
+|300101|377<br>0||COMPRA|2.054,14|513,53||
+||Dell portàtils vostro 3510||PROPIETAT|230,73|0||
+||21/07/2023||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>1.823,41|0||
+|**T**|**OTAL CLASSIFICACIÓ:**|||**17.256,82**<br>**0**<br>**14.507,41**|**880,45**||
+|||||**2.749,41**<br>|||
+|300102|194<br>0||COMPRA|2.464,92|||
+||XARXA INFORMÀTICA CASA<br>DE LA VILA||PROPIETAT|2.464,92|0||
+||28/03/2007||PATRIMONIAL|0<br>0|0||
+
+<!-- pàgina 48 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|300102|330<br>0||COMPRA||4.107,93||
+||ARMARI RACK DE<br>COMUNICACIONS||PROPIETAT||4.107,93|0|
+||30/06/2014||PATRIMONIAL||0<br>|0|
+|300102|348<br>0||COMPRA||0<br>1.597,20||
+||Antena punt a pun 5ACGb i||PROPIETAT||1.597,20|0|
+||antenes Ubiquiti PBE-5AC-620<br>26/04/2018||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>0|0|
+|**T**|**OTAL CLASSIFICACIÓ:**||||**8.170,05**<br>**0**<br>**8.170,05**|**0**|
+||||||**0**<br>||
+|300103|365<br>0||COMPRA||4.506,84|1.126,71|
+||3 PC's, 1 portàtil i 4 ratolins||PROPIETAT||2.324,41|0|
+||09/12/2021||PATRIMONIAL||0|0|
+||||||2.182,43||
+|300103|366<br>0||COMPRA||2.963,71|740,92|
+||3 Portàtils||PROPIETAT||1.528,52|0|
+||09/12/2021||PATRIMONIAL||0<br>1.435,19|0|
+
+<!-- pàgina 49 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ D**|**E BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACI**|**N. BÉ**<br>**QUANT**<br>**Ó**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT**|**. AMORT**||
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**ERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R.**|**U.**|**DATA**|
+||**TOTAL CLASSIFICACIÓ:**|||**7.470,55**|**1.867,63**||
+|||||**0**<br>**3.852,93**|||
+|||||**3.617,62**<br>|||
+|310101|238<br>0||COMPRA|15.280,00|||
+||TRACTOR AMB PALA<br>B-52796-VE||PROPIETAT|15.280,00|0||
+||27/03/2007||PATRIMONIAL|0<br>0|0||
+|310101|283<br>0||COMPRA|15.280,00|||
+||PICK UP TOYOTA||PROPIETAT|15.280,00|0||
+||27/03/2007||PATRIMONIAL|0<br>0|0||
+|310101|353<br>0||COMPRA|24.621,08|3.077,63||
+||FURGÓ||PROPIETAT|13.246,45|0||
+||12/09/2019||PATRIMONIAL|0|0||
+|||||11.374,63|||
+|310101|370<br>0||COMPRA|51.425,00|6.428,12||
+||TRACTOR I PALA||PROPIETAT|11.288,83|0||
+||31/03/2022||PATRIMONIAL|0|0||
+|||||40.136,17|||
+||**TOTAL CLASSIFICACIÓ:**|||**106.606,08**|**9.505,75**||
+|||||**55.095,28**|||
+|||||**51.510,80**<br>**0**|||
+
+<!-- pàgina 50 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|320101|239<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PALA BULLDOGER||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|241<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||DESCALCIFICADOR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|270<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1.765,29||
+||CALDERA ROCA||PROPIETAT||1.765,29|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|271<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||DIPÒSIT GASOIL 2000L||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|272<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CALDERA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 51 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**DATA**<br>**V. MERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**DATA**<br>**V. ASSEGURAN**|
+||||**ÚS**|**V.C.**|**DATA**<br>**V.R.U.**|
+|320101|273<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00|
+||DIPÒSIT GASOIL 700L||PROPIETAT||1,00<br>0|
+||31/12/2005||PATRIMONIAL||0<br>0<br>0|
+|320101|275<br>0||CESSIÓ D'ÚS TEMPORAL||1,00|
+||REMOLC DOS RODES||CEDIT A FAVOR||1,00<br>0|
+||31/12/2005||PATRIMONIAL||0<br>0<br>0|
+|320101|276<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00|
+||MOTO BOMBA||PROPIETAT||1,00<br>0|
+||31/12/2005||PATRIMONIAL||0<br>0<br>0|
+|320101|278<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00|
+||GENERADOR HONDA||PROPIETAT||1,00<br>0|
+||31/12/2005||PATRIMONIAL||0<br>0<br>0|
+|320101|279<br>0||COMPRA||5.074,00|
+||TALLA GESPA||PROPIETAT||5.074,00<br>0|
+||31/12/2003||PATRIMONIAL||0<br>0<br>|
+|320101|280<br>0||COMPRA||0<br>1.800,00|
+||TALLA GESPA||PROPIETAT||1.800,00<br>0|
+||10/10/2007||PATRIMONIAL||0<br>0<br>0|
+
+<!-- pàgina 52 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. A**<br>**V. MER**|**DATA**<br>**MORT**<br>**CAT**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSE**|**DATA**<br>**GURAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|320101|282<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||GENERADOR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>|0|
+|320101|284<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||0<br>1,00||
+||REMOLC PETIT 700KG||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|285<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MAQUINA FORMIGONERA||PROPIETAT||1,00|0|
+||31/12/2004||PATRIMONIAL||0<br>0|0|
+|320101|297<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MAQUINA PINTA RATLLES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|320101|340<br>0||COMPRA||949,04|79,08|
+||Desbrossadora||PROPIETAT||596,67|0|
+||16/06/2016||PATRIMONIAL||0<br>352,37|0|
+
+<!-- pàgina 53 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**|||||||
+|---|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT**|**. AMORT**||
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. M**|**ERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**|**V.R.**|**U.**|**DATA**|
+|320101|341<br>0||COMPRA||760,00|63,33||
+||Desbrossadora||PROPIETAT||468,64|0||
+||08/08/2016||PATRIMONIAL||0|0||
+||||||291,36|||
+|320101|344<br>0||COMPRA||1.918,00|159,83||
+||BUFADOR SH56 I TISSORA<br>ASA 65||PROPIETAT||1.015,46|0||
+||25/08/2017||PATRIMONIAL||0|0||
+||||||902,54|||
+|320101|363<br>0||COMPRA||13.449,82|1.120,81||
+||Equip climatització||PROPIETAT||2.339,88|0||
+||30/11/2021||PATRIMONIAL||0|0||
+||||||11.109,94|||
+|**T**|**OTAL CLASSIFICACIÓ:**||||**25.728,15**<br>**0**<br>**13.071,94**|**1.423,05**||
+||||||**12.656,21**<br>|||
+|320103|355<br>0||COMPRA||10.323,69|1.474,81||
+||Sistema d'alarmes mitjançant<br>lectors ALPR (càmeres de||PROPIETAT||5.087,08|0||
+||seguretat)|||||||
+||21/07/2020||DOMINI PÚBLIC - SERVEI||0|0||
+||||PÚBLIC||5.236,61|||
+
+<!-- pàgina 54 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**||
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V.**|**MERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R**|**.U.**|**DATA**|
+|**TO**|**TAL CLASSIFICACIÓ:**|||**10.323,69**<br><br>**5.087,08**|**1.474,81**||
+|||||**5.236,61**<br>**0**|||
+|320201|188<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|690.462,95|17.694,66||
+||XARXA D'AIGUA POTABLE||PROPIETAT|444.675,27|0||
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||245.787,68|||
+|320201|195<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|280.378,98|18.681,85||
+||XARXA ENLLUMENAT PÚBLIC||PROPIETAT|150.211,45|0||
+||01/01/2000||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||130.167,53|||
+|320201|307<br>0||COMPRA|8.531,80|548,61||
+||XARXA WIFI||PROPIETAT|7.983,19|0||
+||16/12/2009||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>548,61|0||
+|320201|309<br>0||CESSIÓ GRATUÏTA DE LA<br>PROPIETAT O DONACIÓ|28.823,77|1.921,51||
+||DIPÓSIT AIGUA CASTELLCIR||PROPIETAT|3.870,34|0||
+||21/11/1998||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>24.953,43|0||
+
+<!-- pàgina 55 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT**|**. AMORT**||
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**ERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R.**|**U.**|**DATA**|
+|320201|310<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|54.382,73|3.595,78||
+||DIPÓSIT URBANITZACIÓ LA<br>PENYORA||PROPIETAT<br>|50.786,95|0||
+||31/12/2008||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||3.595,78|||
+|320201|339<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|1.452,00|96,80||
+||BOMBA SUMERGIBLE||PROPIETAT|732,49|0||
+||08/06/2016||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||719,51|||
+|320201|357<br>0||COMPRA|6.609,73|440,64||
+||Punt de recàrrega de vehicles<br>electrics i instal·lació elèctrica||PROPIETAT|1.341,23|0||
+||16/12/2020||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||5.268,50|||
+|320201|364<br>0||COMPRA|2.843,50|189,56||
+||Bateria Propà||PROPIETAT|395,73|0||
+||30/11/2021||PATRIMONIAL|0|0||
+|||||2.447,77|||
+|320201|380<br>0||COMPRA|13.044,12|869,60||
+||Material fotovoltaic||PROPIETAT|28,58|0||
+||20/12/2023||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>13.015,54|0||
+
+<!-- pàgina 56 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+||||Data obtenció|14:46<br>26/09/2024|
+|---|---|---|---|---|
+||||Pàg.|56|
+|**RELACIÓ D**|**E BÉNS**||||
+|**CLASSIFICACI**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**<br>**Ó**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT**|**. AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**TITULAR**<br>**D- ALTA**|**NATURALESA**<br>**S. PATRIMONIAL**|**F.A.**<br>**F.P.**<br>**V. M**<br>**V. A**|**DATA**<br>**DATA**<br>**ERCAT**<br>**SSEGURAN**|
+|||**ÚS**|**V.C.**<br>**V.R.**|**DATA**<br>**U.**|
+||**TOTAL CLASSIFICACIÓ:**||**1.086.529,58**|**44.039,01**|
+||||**660.025,23**||
+||||**426.504,35**<br>**0**||
+|320301|269<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||ESCALA ALUMINI 6 METROS|PROPIETAT|1,00|0|
+||31/12/2005|PATRIMONIAL|0|0|
+||||0||
+|320301|376<br>0|COMPRA|339,16|48,45|
+||Bufador BG|PROPIETAT|20,44|0|
+||31/07/2023|DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0|
+||||318,72||
+||**TOTAL CLASSIFICACIÓ:**||**340,16**|**48,45**|
+||||**318,72**<br>**0**<br>**21,44**||
+|330102|197<br>69|INSPECCIÓ FÍSICA O<br>INVENTARI|1,00||
+||CADIRES|PROPIETAT|1,00|1,00 31/12/2005|
+||31/12/2005|PATRIMONIAL|0<br>0|0|
+
+<!-- pàgina 57 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. A**<br>**V. MER**|**DATA**<br>**MORT**<br>**CAT**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASS**|**DATA**<br>**EGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|198<br>14||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>|0|
+|330102|199<br>12||INSPECCIÓ FÍSICA O<br>INVENTARI||0<br>1,00||
+||ARMARI AUXILIAR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|200<br>5||COMPRA||748,00|46,52|
+||BUC CALAIXOS||PROPIETAT||701,48|0|
+||16/08/2014||PATRIMONIAL||0|0|
+||||||46,52||
+|330102|201<br>1||COMPRA||156,50|9,74|
+||TAULA RODONA||PROPIETAT||146,76|0|
+||16/08/2014||PATRIMONIAL||0|0|
+||||||9,74||
+|330102|202<br>3||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||SOFA-CADIRA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 58 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|203<br>4||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|204<br>3||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA AUXILIAR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|205<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ESTANTERIA FUSTA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|206<br>4||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI ESTANTERIA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|207<br>51||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRES PLEGABLES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 59 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. A**|**MORT**|
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MER**|**DATA**<br>**CAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASS**|**DATA**<br>**EGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|209<br>1||COMPRA||116,85||
+||TAQUILLA VESTIDOR||PROPIETAT||116,85|0|
+||28/02/2006||PATRIMONIAL||0<br>0|0|
+|330102|210<br>1||INSPECCIÓ FÍSICA O||1,00||
+||||INVENTARI||||
+||CAMILLA CONSULTORI||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|211<br>1||COMPRA||5.960,46|266,24|
+||ARXIVADOR MUDULAR MÒBIL||PROPIETAT||5.694,22|0|
+||13/06/2014||PATRIMONIAL||0|0|
+||||||266,24||
+|330102|212<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MOBLE PICA CONSULTORI||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>|0|
+|330102|213<br>1||COMPRA||0<br>1.124,43||
+||ARMARI VITRINA SANITARI||PROPIETAT||1.124,43|0|
+||28/02/2006||PATRIMONIAL||0<br>|0|
+|330102|215<br>3||INSPECCIÓ FÍSICA O<br>INVENTARI||0<br>1,00||
+||CADIRES PLEGABLES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 60 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AM**<br>**V. MERCA**|**DATA**<br>**ORT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|216<br>29||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||BUTAQUES TEATRE||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|217<br>4||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||BANC DE FUSTA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|218<br>6||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|219<br>2||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|242<br>1||COMPRA||3.101,26||
+||PARC INFANTIL DE JOCS||PROPIETAT||3.101,26|0|
+||05/04/2007||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 61 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|246<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|247<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI EMPOTRAT||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|248<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MOBLE CUINA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|249<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA RODONA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|250<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAMBIADOR INFANTIL||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 62 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|252<br>11||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|253<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PARC LLIT INFANTIL||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|254<br>7||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||LLIT INFANTIL||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|255<br>5||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|256<br>16||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRA INFANTIL||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 63 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|257<br>2|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TRONA INFANTIL|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+|330102|258<br>1|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PISSARRA INFANTIL|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+|330102|259<br>1|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI CUINA|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+|330102|264<br>1|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI PLÀSTIC|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+|330102|281<br>2|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ESTANTERIES METAL.LIQUES|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 64 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330102|288<br>6||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA MENJADOR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|289<br>39||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|290<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ARMARI PLÀSTIC||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|294<br>8||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CADIRA PLÀSTIC||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330102|299<br>2||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||BANC VESTUARI||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 65 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE B**|**ÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**||
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**RCAT**|**DATA**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. AS**|**SEGURAN**|**DATA**|
+|||**ÚS**|**V.C.**|**V.R.U**|**.**|**DATA**|
+|330102|304<br>1|COMPRA||220,57|||
+||MODUL ARXIVADOR SANITARI|PROPIETAT||220,57|0||
+||28/02/2006|PATRIMONIAL||0<br>|0||
+|330102|337<br>11|COMPRA||0<br>1.897,90|189,79||
+||CORTINES ENRROLLABLES|PROPIETAT||1.449,68|0||
+||13/05/2016|PATRIMONIAL||0|0||
+|||||448,22|||
+|330102|338<br>2|COMPRA||2.560,36|256,03||
+||Tendall motoritzat amb<br>comandament a distància|PROPIETAT||1.917,77|0||
+||06/07/2016|PATRIMONIAL||0|0||
+|||||642,59|||
+|330102|351<br>100|COMPRA||1.737,57|173,75||
+||cadires plegables  Intensive i<br>carro desmuntable Flexy|PROPIETAT||891,12|0||
+||15/11/2018|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0||
+|||||846,45|||
+|330102|362<br>37|COMPRA||2.743,68|274,36||
+||Taules, cadires i tamburets|PROPIETAT||566,00|0||
+||09/12/2021|PATRIMONIAL||0<br>2.177,68|0||
+
+<!-- pàgina 66 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT**|**. AMORT**||
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. M**|**ERCAT**|**DATA**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. A**|**SSEGURAN**|**DATA**|
+|||**ÚS**|**V.C.**|**V.R.**|**U.**|**DATA**|
+|330102|378<br>4|COMPRA||1.250,00|125,00||
+||Moble cafetera, moble amb<br>claixos, molinet de cafè i televisió|PROPIETAT||4,10|0||
+||20/12/2023|PATRIMONIAL||0|0||
+|||||1.245,90|||
+|**T**|**OTAL CLASSIFICACIÓ:**|||**21.653,58**|**1.341,43**||
+|||||**0**<br>**15.970,24**|**1,00**||
+|||||**5.683,34**|||
+|330105|268<br>2|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00|||
+||TAULA PING-PONG|PROPIETAT||1,00|0||
+||31/12/2005|PATRIMONIAL||0<br>|0||
+|330105|291<br>5|INSPECCIÓ FÍSICA O<br>INVENTARI||0<br>404,74|40,37||
+||CISTELLA BASQUET|PROPIETAT||329,04|0||
+||31/12/2005|PATRIMONIAL||0|0||
+|||||75,70|||
+|330105|292<br>4|INSPECCIÓ FÍSICA O<br>INVENTARI||1.501,00|150,00||
+||PORTERIA FUTBOL 11|PROPIETAT||1.219,90|0||
+||31/12/2005|PATRIMONIAL||0|0||
+|||||281,10|||
+
+<!-- pàgina 67 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|330105|293<br>2||COMPRA||1,00||
+||PORTERIA FUTBOL SALA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>|0|
+|330105|300<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI||0<br>1,00||
+||TAULA PING-PONG||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330105|301<br>1||COMPRA||8.724,59||
+||PARC INFANTIL||PROPIETAT||8.724,59|0|
+||22/08/2006||PATRIMONIAL||0<br>0|0|
+|330105|369<br>5||COMPRA||11.782,92|1.178,29|
+||Barres de tres alçades, anelles,<br>plataforma de salts, cartell -<br>Cal·listènia||PROPIETAT||2.204,85|0|
+||17/02/2022||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+||||||9.578,07||
+|**T**|**OTAL CLASSIFICACIÓ:**||||**22.416,25**|**1.368,66**|
+||||||**9.934,87**<br>**0**<br>**12.481,38**||
+
+<!-- pàgina 68 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**||
+|---|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**ERCAT**|**DATA**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**SSEGURAN**|**DATA**|
+||||**ÚS**|**V.C.**<br>**V.R**|**.U.**|**DATA**|
+|330108|331<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI|6.755,19|||
+||MOBILIARI URBÀ 2015||PROPIETAT|6.755,19|0||
+||02/10/2015||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0<br>0|0||
+|330108|342<br>0||COMPRA|4.647,48|580,93||
+||MARQUESINA MALTA I BANC<br>SENSE RESPATLLER OSLO||PROPIETAT|4.053,78|0||
+||09/01/2017||PATRIMONIAL|0|0||
+|||||593,70|||
+|330108|352<br>0||COMPRA|5.209,05|651,13||
+||Jocs pati Llar Infants||PROPIETAT|2.889,94|0||
+||25/07/2019||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||2.319,11|||
+|330108|354<br>0||COMPRA|9.608,61|1.201,07||
+||Equipament i instal·lació de jocs<br>infantils a la Quintana||PROPIETAT|4.317,27|0||
+||29/05/2020||DOMINI PÚBLIC - SERVEI<br>PÚBLIC|0|0||
+|||||5.291,34|||
+|**TO**|**TAL CLASSIFICACIÓ:**|||**26.220,33**<br>**8.204,15**<br>**0**<br>**18.016,18**|**2.433,13**||
+
+<!-- pàgina 69 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+||||Data o|btenció|14:46<br>26/09/2024|
+|---|---|---|---|---|---|
+||||Pàg.||69|
+|**RELACIÓ DE BÉNS**||||||
+|**N. BÉ**<br>**QUANT**<br>**CLASSIFICACIÓ**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. A**|**MORT**|
+|**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MER**|**DATA**<br>**CAT**|
+|**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASS**|**DATA**<br>**EGURAN**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330109<br>277<br>0||INSPECCIÓ FÍSICA O||1,00||
+|||INVENTARI||||
+|CARROSSA REIS||PROPIETAT||1,00|0|
+|31/12/2005||PATRIMONIAL||0|0|
+|||||0||
+|**TOTAL CLASSIFICACIÓ:**||||**1,00**|**0**|
+|||||**1,00**||
+|||||**0**||
+|||||**0**||
+|330201<br>306<br>0||COMPRA||988,45||
+|FOTOCOPIADORA||PROPIETAT||988,45|0|
+|31/12/2006||PATRIMONIAL||0|0|
+|||||0||
+|330201<br>350<br>0||COMPRA||1.076,90|134,61|
+|Centraleta oficines HP260 a||PROPIETAT||705,50|0|
+|108ns AMD||||||
+|05/10/2018||PATRIMONIAL||0|0|
+|||||371,40||
+|**TOTAL CLASSIFICACIÓ:**||||**2.065,35**|**134,61**|
+|||||**1.693,95**||
+|||||**371,40**<br>**0**||
+
+<!-- pàgina 70 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330202|214<br>0||COMPRA||3.118,59||
+||APARELL AIREA<br>ACONDICIONAT||PROPIETAT||3.118,59|0|
+||31/05/2007||PATRIMONIAL||0<br>0|0|
+|330202|229<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||LECTRO CD||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|243<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||NEVERA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|244<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MICROONES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|245<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CAFETERA NESPRESSO||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 71 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330202|251<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TERMO ELECTRIC 15 LITRES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|260<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||NEVERA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|261<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||RENTAVAIXELLES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|262<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||BOTELLER||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|263<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TERMO 15 LITRES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 72 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|330202|265<br>0||COMPRA||1.827,00||
+||ARMARI CALENT (ESCALFA<br>PLATS)||PROPIETAT||1.827,00|0|
+||31/12/2011||PATRIMONIAL||0<br>0|0|
+|330202|266<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||NEVERA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|286<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ESCALFAPLATS||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|287<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||RENTAPLATS||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|330202|295<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ESCALFADOR ELECTRIC 1||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 73 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**DATA**<br>**RCAT**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+|||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+|330202|296<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||ESCALFADOR ELECTRIC 2|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>0|0|
+|330202|298<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||NEVERA|PROPIETAT||1,00|0|
+||31/12/2005|PATRIMONIAL||0<br>|0|
+|330202|305<br>0|COMPRA||0<br>3.221,19||
+||APARELL AIRE|PROPIETAT||3.221,19|0|
+||ACONDICIONAT CONSULTORI|||||
+||31/12/2006|PATRIMONIAL||0<br>|0|
+|330202|346<br>0|COMPRA||0<br>2.601,50|260,15|
+||Radiadors elèctrics|PROPIETAT||1.506,01|0|
+||19/03/2018|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+|||||1.095,49||
+|330202|359<br>0|COMPRA||13.784,62|1.378,45|
+||Equipament de cuina|PROPIETAT||2.998,47|0|
+||28/10/2021|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>10.786,15|0|
+
+<!-- pàgina 74 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT**<br>**V. M**|**DATA**<br>**. AMORT**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.**|**DATA**<br>**U.**|
+|330202|361<br>0||COMPRA||145,20|14,52|
+||Nevera||PROPIETAT||31,34|0|
+||04/11/2021||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0<br>113,86|0|
+|**T**|**OTAL CLASSIFICACIÓ:**||||**24.713,10**<br>**0**<br>**12.717,60**|**1.653,12**|
+||||||**11.995,50**||
+|340101|208<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||EQUIP DE MÚSICA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|220<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PANTALLA CINEMA GRAN||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|221<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PANTALLA PRESENTACIONS<br>PETITA||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 75 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|340101|222<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TORRE ALTAVEU||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|223<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TORRE ALTAVEU||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|224<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||350,06||
+||ALTAVEUS PARED||PROPIETAT||350,06|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|225<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CANÓ IL.LUMINACIÓ||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|226<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||FOCUS IL.LUMINACIÓ||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 76 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|340101|227<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||PROJECTOR||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|228<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA SO||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|230<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TORRE CONTROL SO I LLUM||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|231<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||TAULA DE SO||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|232<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||DIMMER 4 SORTIDES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 77 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT. AMO**<br>**V. MERCA**|**DATA**<br>**RT**<br>**T**|
+|---|---|---|---|---|---|---|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|340101|233<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||CANÓ FUN||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|234<br>0||COMPRA||1.187,09||
+||ALTAVEUS AMB PEU||PROPIETAT||1.187,09|0|
+||30/05/2009||PATRIMONIAL||0<br>0|0|
+|340101|235<br>0||COMPRA||1,00||
+||TAULA DE SO||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|236<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MICROFON||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340101|237<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||MICROFONT INHALAMBRIC||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 78 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ D**|**E BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACI**|**N. BÉ**<br>**ETIQUETA**<br>**QUANT**<br>**DESCRIPCIÓ**<br>**Ó**|**C. COST**<br>**C. GESTOR**|**S. PATRIMONIAL**<br>**T. ADQUISICIÓ**|**F.A.**<br>**V.B.C.**|**DOT.**<br>**V. ME**|**DATA**<br>**AMORT**<br>**RCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. AS**|**DATA**<br>**SEGURAN**|
+||||**ÚS**|**V.C.**|**V.R.U**|**DATA**<br>**.**|
+||**TOTAL CLASSIFICACIÓ:**||||**1.553,15**|**0**|
+|340102|267<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||**0**<br>**0**<br>**1.553,15**<br>1,00||
+||PODIUM||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340102|274<br>0||INSPECCIÓ FÍSICA O<br>INVENTARI||1,00||
+||VALLE METAL.LIQUES||PROPIETAT||1,00|0|
+||31/12/2005||PATRIMONIAL||0<br>0|0|
+|340102|372<br>0||COMPRA||889,00|177,80|
+||EQUIP MICROFONIA PER<br>SALA DE PLENS||PROPIETAT||186,08|0|
+||15/12/2022||DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0|
+||||||702,92||
+||**TOTAL CLASSIFICACIÓ:**||||**891,00**|**177,80**|
+||||||**702,92**<br>**0**<br>**188,08**||
+
+<!-- pàgina 79 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**||||||
+|---|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>**C. GESTOR**<br>|**T. ADQUISICIÓ**|**V.B.C.**|**DOT.**|**AMORT**||
+||**ETIQUETA**<br>**DESCRIPCIÓ**<br>**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. ME**|**RCAT**|**DATA**|
+||**TITULAR**<br>**D- ALTA**|**NATURALESA**|**F.P.**|**V. AS**|**SEGURAN**|**DATA**|
+|||**ÚS**|**V.C.**|**V.R.U**|**.**|**DATA**|
+|340201|332<br>0|INSPECCIÓ FÍSICA O<br>INVENTARI||3.755,10|312,92||
+||DESFIBRILADOR|PROPIETAT||2.535,08|0||
+||25/11/2015|PATRIMONIAL||0|0||
+|||||1.220,02|||
+|340201|347<br>0|COMPRA||3.901,50|325,12||
+||Desfibril·ladors PA-1 per la<br>Quintana i el Casal|PROPIETAT||1.880,35|0||
+||21/03/2018|DOMINI PÚBLIC - SERVEI<br>PÚBLIC||0|0||
+|||||2.021,15|||
+|**T**|**OTAL CLASSIFICACIÓ:**|||**7.656,60**<br>**0**<br>**4.415,43**|**638,04**||
+|||||**3.241,17**|||
+|400101|368<br>0|COMPRA||3.770,66|377,06||
+||Elaboració estudi viabilitat servei<br>recollida porta a porta<br>14/12/2021|PROPIETAT<br>PATRIMONIAL||772,71<br>0|0<br>0||
+|||||2.997,95|||
+|**T**|**OTAL CLASSIFICACIÓ:**|||**3.770,66**<br><br>**772,71**|**377,06**||
+|||||**2.997,95**<br>**0**|||
+
+<!-- pàgina 80 -->
+
+# **<mark>0550-Ajuntament de Castellcir</mark>** 
+
+||||Pàg.<br>Data obten|8<br>26<br>ció|14:46<br>0<br>/09/2024|
+|---|---|---|---|---|---|
+|**RELACIÓ DE BÉNS**||||||
+|**N. BÉ**<br>**QUANT**<br>**CLASSIFICACIÓ**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMORT**||
+|**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. MERCAT**|**DATA**|
+|**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**V. ASSEGURAN**|**DATA**|
+|||**ÚS**|**V.C.**|**V.R.U.**|**DATA**|
+|**TOTAL GENERAL:**|||**7.524.**|**522,59**<br>**135.312,5**|**2**|
+||||**4.591.**|**1,0**<br>**146,71**|**0**|
+||||**2.933.**|**375,88**<br>**0**||
+

@@ -1,0 +1,315 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ed4f98"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08085"
+titol: "Relació núm. 19"
+url: "https://seu-e.cat/documents/1630551/14409885/Relaci%C3%B3+factures+num+19-2021.pdf/2ff01126-09ac-402f-ae0f-6f7eceda075a"
+data: "2021"
+pdf: "https://seu-e.cat/documents/1630551/14409885/Relaci%C3%B3+factures+num+19-2021.pdf/2ff01126-09ac-402f-ae0f-6f7eceda075a"
+pagines: 10
+paraules: 3907
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/977<br>10/09/2021|47635835Y<br>FRA. 09-09-20<br>2021|VENTURA<br>SANTACANA, ESTEVE<br>21. Menús diaris Juliol|489<br>09/09/2021|Registrada|2021|326<br>22617|AD:220210000001|840,84||||840,84|
+|F/2021/978<br>10/09/2021|B43850544<br>FRA. 10-9-21,<br>PORTES / AR<br>A LA BARRAC|ESPAI TOT PER<br>L'OFICINA, S.L.<br>ARMARI ALT AMB<br>MARI ALT S/ PORTES<br>A|21002200<br>07/09/2021|Registrada|2021|337<br>21507|AD:220210002845|477,22||||477,22|
+|F/2021/980<br>10/09/2021|B62105333<br>FRA. 07-09-21<br>FONT DE LA|CANYISSOS VALLÈS,<br>S.L.<br>. MATERIAL PARC<br>MINA|A 26076<br>07/09/2021|Registrada|2021|171<br>21009|RC:22021000412|256,33||||256,33|
+|F/2021/982|B62105333|CANYISSOS VALLÈS,<br>S.L.|A 26084|Registrada|2021|171<br>21009|RC:22021000412|96,07||||96,07|
+|10/09/2021|FRA. 10-9-21,<br>CM, PARC FO|TRAVESSER 5X9X400<br>NT DE LA MINA|10/09/2021||||||||||
+|F/2021/983|77320340K|GÜELL SANTACANA ,<br>SANDRA|128|Registrada|2021|337<br>21207|AD:220210004065|217,80||2021<br>20001<br>% Descuento:<br>Base Imponible:|27,00<br>180,00<br>15,00|217,80|
+|13/09/2021|FRA. 13-09-21<br>ORIGINAL DE<br>BARRACA DE|. PREPARAR<br>L LOGOTIP LA<br>FONT-RUBÍ|13/09/2021||||||||||
+|F/2021/987|G58056722|CONSELL ESPORTIU<br>DE L'ALT PENEDÈS|365/2021|Registrada|2021|341<br>25012|AD:220210004271|2.362,39||||2.362,39|
+|14/09/2021|FRA. 30-8-21,<br>d¿activitats es<br>joves.  Curs e|Organització i gestió<br>portives per a infants i<br>scolar 2020/21.|30/08/2021||||||||||
+|F/2021/988<br>14/09/2021|A25018482<br>FRA. 13-9-21,<br>DE 50 MT I 1<br>25 MT|FERRETERIA Y<br>PINTURAS EL FARO,<br>S.A.<br>2 ENROTLLACABES<br>ENROTLLACABLES DE|FP21-2897<br>13/09/2021|Registrada|2021|920<br>22115|AD:220210004269|171,46||||171,46|
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/989|B55733208|NOBUX GESTIÓ, S.L.|21 / 000104|Registrada|2021|1621<br>22799|AD:220210000318|936,76||||936,76|
+|14/09/2021|FRA 30-4-21,<br>TRANSPORT<br>VEGETALS, F|SERVEI DE<br>S DE RESTES<br>EBRER, MARÇ I ABRIL|30/04/2021||||||||||
+|F/2021/990<br>14/09/2021|A81948077<br>FRA. 03-09-21<br>POU BARRI A<br>31-07 A 31-08|ENDESA ENERGIA,<br>S.A.U.<br>ENLLUM. ROMEU<br>VELLA, PERIODE<br>-21|1187 PLR101N0320450<br>03/09/2021|Registrada|2021|161<br>22100|RC:22021000089|1.187,68|249,41|||1.437,09|
+|F/2021/992<br>14/09/2021|A81948077<br>FRA. 06-09-21<br>PERIODE 31-|ENDESA ENERGIA,<br>S.A.U.<br>ENLUM MAGATZEM,<br>07 A 31-08-21|0580 PLR101N0326466<br>06/09/2021|Registrada|2021|920<br>22100|RC:22021000097|137,49||||137,49|
+|F/2021/993<br>14/09/2021|A81948077<br>FRA. 07-09-21<br>MOSSEN VIC<br>31-07 A 31-08|ENDESA ENERGIA,<br>S.A.U.<br>ENLLUMENAT<br>ENÇ MARI, PERIODE<br>-21|1310 PLR101N0328780<br>07/09/2021|Registrada|2021|165<br>22100|RC:22021000090|556,55||||556,55|
+|F/2021/994<br>14/09/2021|A81948077<br>FRA. 20-08-21<br>CASTELLVI, P<br>31-07-21|ENDESA ENERGIA,<br>S.A.U.<br>AIGUA CAN<br>ERIODE 30-06 A|1079 PLR101N0308101<br>20/08/2021|Registrada|2021|161<br>22100|RC:22021000089|3.437,82|721,94|||4.159,76|
+|F/2021/995<br>14/09/2021|A81948077<br>FRA. 23-08-21<br>ELS PINELLS<br>17-08-21|ENDESA ENERGIA,<br>S.A.U.<br>LLUM LLAR INFANTS<br>, PERIODE 30-06 A|0701 PLR101N0310120<br>23/08/2021|Registrada|2021|326<br>22100|RC:22021000093|176,43||||176,43|
+|F/2021/996|A81948077|ENDESA ENERGIA,<br>S.A.U.|0572 P0Z102N0059276|Registrada|2021|165<br>22100|RC:22021000090|22,96||||22,96|
+|14/09/2021|FRA. 09-09-21<br>LES CASES N<br>A 28-02-21|ENLL. PUBLIC BARRI<br>OVES, PERIODE 02-01|09/09/2021||||||||||
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/997<br>14/09/2021|A81948077<br>FRA. 09-09-21<br>LES CASES N<br>A 31-12-20|ENDESA ENERGIA,<br>S.A.U.<br>ENLL. PUBLIC BARRI<br>OVES, PERIODE 31-10|0549 P0Z108Y0010623<br>09/09/2021|Registrada|2021|165<br>22100|RC:22021000090|30,89||||30,89|
+|F/2021/998<br>14/09/2021|A81948077<br>FRA. 16-08-21<br>CATALUNYA,<br>11-08-21|ENDESA ENERGIA,<br>S.A.U.<br>LLUM EDIFICI AV<br>PERIODE 31-05 A|0222 PNR101N0211418<br>16/08/2021|Registrada|2021|920<br>22100|RC:22021000097|46,63||||46,63|
+|F/2021/999<br>14/09/2021|A81948077<br>FRA. 23-08-21<br>RECRE, PERI|ENDESA ENERGIA,<br>S.A.U.<br>LLUM CENTRE<br>ODE 30-06 A 16-08-21|0460 PNR101N0215959<br>23/08/2021|Registrada|2021|330<br>22100|RC:22021000094|94,55||||94,55|
+|F/2021/1000<br>14/09/2021|A81948077<br>FRA. 23-08-21<br>GRABUAC, P<br>16-08-21|ENDESA ENERGIA,<br>S.A.U.<br>ENLL. PUBLIC BARRI<br>ERIODE 30-06 A|0441 PNR101N0215960<br>23/08/2021|Registrada|2021|165<br>22100|RC:22021000090|198,90||||198,90|
+|F/2021/1001<br>14/09/2021|A81948077<br>FRA. 23-08-21<br>RECREATIU,<br>18-08-21|ENDESA ENERGIA,<br>S.A.U.<br>LLUM CENTRE<br>PERIODE 30-06 A|0351 PNR101N0216021<br>23/08/2021|Registrada|2021|330<br>22100|RC:22021000094|73,90||||73,90|
+|F/2021/1002<br>14/09/2021|A81948077<br>FRA. 24-08-21<br>RECREATIU,<br>19-08-21|ENDESA ENERGIA,<br>S.A.U.<br>LLUM CENTRE<br>PERIODE 30-06 A|0460 PNR101N0217221<br>24/08/2021|Registrada|2021|330<br>22100|RC:22021000094|130,71||||130,71|
+|F/2021/1003<br>14/09/2021|A81948077<br>FRA. 02-09-21<br>FONT-RUBIA,<br>31-08-21|ENDESA ENERGIA,<br>S.A.U.<br>ESCOLA CEIP<br>PERIODE 31-07 A|0781 PNR101N0220813<br>02/09/2021|Registrada|2021|323<br>22100|RC:22021000092|669,92||||669,92|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/1004<br>14/09/2021|A81948077<br>FRA. 10-09-21<br>LES CASES N<br>A 30-04-21|ENDESA ENERGIA,<br>S.A.U.<br>ENLL. PUBLIC BARRI<br>OVES, PERIODE 28-02|0587 PNR101N0233286<br>10/09/2021|Registrada|2021|165<br>22100|RC:22021000090|23,03||||23,03|
+|F/2021/1005<br>14/09/2021|A81948077<br>FRA. 13-09-21<br>CASETES D'E<br>30-06 A 31-07|ENDESA ENERGIA,<br>S.A.U.<br>ENLL.PUBLIC LES<br>N RASPALL, PERIODE<br>-21|0758 PNR101N0233746<br>13/09/2021|Registrada|2021|165<br>22100|RC:22021000090|162,87||||162,87|
+|F/2021/1006<br>14/09/2021|A81948077<br>FRA. 13-09-21<br>ROVIRETA, P<br>31-07-21|ENDESA ENERGIA,<br>S.A.U.<br>ENLL.PUBLIC CAN<br>ERIODE 30-06 A|0777 PNR101N0233745<br>13/09/2021|Registrada|2021|165<br>22100|RC:22021000090|275,10||||275,10|
+|F/2021/1007<br>14/09/2021|A81948077<br>FRA. 09-09-21<br>BARRI LES C<br>PERIODE 31-|ENDESA ENERGIA,<br>S.A.U.<br>ENLLUM PUBLIC<br>ASES NOVES,<br>12-20 A 02-01-21|0568 P0Z102N0059272<br>09/09/2021|Registrada|2021|165<br>22100|RC:22021000090|0,97||||0,97|
+|F/2021/1008<br>14/09/2021|A81948077<br>FRA. 13-09-21<br>BARRI MONT<br>07-09-21|ENDESA ENERGIA,<br>S.A.U.<br>ESTACIO METEOR,<br>JUIC, PERIODE 30-06 A|0422 PNR101N0234438<br>13/09/2021|Registrada|2021|170<br>22100|RC:22021000091|35,22||||35,22|
+|F/2021/1010<br>14/09/2021|A81948077<br>FRA. 13-09-21<br>SABANELL, P<br>08-09-21|ENDESA ENERGIA,<br>S.A.U.<br>ENLL PUBLIC<br>ERIODE 30-06 A|0441 PNR101N0234469<br>13/09/2021|Registrada|2021|165<br>22100|RC:22021000090|8,86||||8,86|
+|F/2021/1012<br>14/09/2021|A81948077<br>FRA. 13-09-21<br>EXTERIORS,<br>07-09/21|ENDESA ENERGIA,<br>S.A.U.<br>, LLOC ZONA AFORES<br>PERIODE 30-06 A|0441 PNR101N0234437<br>13/09/2021|Registrada|2021|161<br>22100|RC:22021000089|179,61|17,96|||197,57|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/1013<br>14/09/2021|A81948077<br>FRA. 10-09-21<br>FONT-RUBI;B<br>31-05 A 30-06|ENDESA ENERGIA,<br>S.A.U.<br>ENLLUMENAT<br>ARCELONA, PERIODE<br>-21|0572 PNR108N0047307<br>10/09/2021|Registrada|2021|165<br>22100|RC:22021000090|42,77||||42,77|
+|F/2021/1014<br>14/09/2021|A81948077<br>FRA. 10-09-21<br>ROVIRETA, P<br>30-06-21|ENDESA ENERGIA,<br>S.A.U.<br>ENLL. PUBLIC CAN<br>ERIODE DE 31-05 A|0762 PNR108N0047217<br>10/09/2021|Registrada|2021|165<br>22100|RC:22021000090|264,44||||264,44|
+|F/2021/1015<br>14/09/2021|A81948077<br>FRA. 10-09-21<br>RASPALL 5 E<br>31-05-21 A 30|ENDESA ENERGIA,<br>S.A.U.<br>(LES CASETES D'EN<br>NLL PÚBLIC) PERÍODE<br>-06-21|0743 PNR108N0047218<br>10/09/2021|Registrada|2021|165<br>22100|RC:22021000090|157,70||||157,70|
+|F/2021/1016<br>14/09/2021|A81948077<br>FRA. 13-9-21,<br>LES CASES N|ENDESA ENERGIA,<br>S.A.U.<br>LLUM PUBLIC BARRI<br>OVES 30-4 A 31-5-21|0591 PNR108N0047378<br>13/09/2021|Registrada|2021|165<br>22100|RC:22021000090|10,43||||10,43|
+|F/2021/1017<br>15/09/2021|A78923125<br>FRA. 01-05-21<br>L'AJUNTAME<br>EMPRESA|TELEFONICA<br>MOVILES ESPAÑA,<br>S.A.<br>LÍNIES DE MÒBIL DE<br>NT - 6 LÍNIES FUSIÓ|28-E1M0-006631<br>01/05/2021|Registrada|2021|920<br>22200|RC:22021000415|166,98||||166,98|
+|F/2021/1018<br>15/09/2021|A78923125<br>FRA. 01/01/21<br>EMPRESES M|TELEFONICA<br>MOVILES ESPAÑA,<br>S.A.<br>- CONTRACTE<br>ÒBILS, 5 LÍNIES|28-E1M0-014628<br>01/05/2021|Registrada|2021|920<br>22200|RC:22021000415|96,80||||96,80|
+|F/2021/1019<br>15/09/2021|A78923125<br>FRA. 01-05-20<br>619245446 BÀ|TELEFONICA<br>MOVILES ESPAÑA,<br>S.A.<br>TELÈFON MÒBIL<br>SICA VEU 7|28-E1M0-326320<br>01/05/2021|Registrada|2021|920<br>22200|RC:22021000415|7,95||||7,95|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/1020<br>15/09/2021|A78923125<br>FRA. 01/05/21<br>ADSL/FIBRA|TELEFONICA<br>MOVILES ESPAÑA,<br>S.A.<br>TARIFA 23<br>TEL. 670415566|28-E1M0-359667<br>01/05/2021|Registrada|2021|920<br>22200|RC:22021000415|3,97||||3,97|
+|F/2021/1022<br>16/09/2021|B65130809<br>FRA. 13-09-21<br>COPIES DE S<br>22021000427|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>. ACTUACIO DE<br>EGURETAT / AD<br>0|A 02100747<br>13/09/2021|Registrada|2021|920<br>21600|AD:220210004270|181,50||||181,50|
+|F/2021/1023|B62105333|CANYISSOS VALLÈS,<br>S.L.|A 26096|Registrada|2021|171<br>21009|RC:22021000412|232,01||||232,01|
+|16/09/2021|FRA. 15-09-21|MATERIAL CAL SALA|15/09/2021||||||||||
+|F/2021/1024|B64070238|ENRIC OLLÉ MITJANS,<br>S.L.|21-021|Registrada|2021|161<br>21011|AD:220210003839|14.820,00|1.482,00|||16.302,00|
+|16/09/2021|FRA. 31-08-21<br>D'AIGUA AL D|. TRANSPORTS<br>IPOSIT MUNICIPAL|31/08/2021||||||||||
+|F/2021/1025<br>16/09/2021|B60487360<br>FRA. 15-09-21<br>ASSESSORA<br>MPAL / MATE<br>PRESSUPOS|FORNELL<br>CONSULTORS, S.L.P.<br>. QUOTA SERVEI<br>MENT INTERVENCIÓ<br>RIA<br>TARIA, ECONOMICA I F|FACT F-213282<br>15/09/2021|Registrada|2021|920<br>22604|AD:220210001160|2.722,50||||2.722,50|
+|F/2021/1026<br>16/09/2021|B06290241<br>FRA. 01-09-21<br>PREVENCIÓ,<br>COL·LECTIVA|PREVING<br>CONSULTORES,<br>S.L.U.<br>SERVEIS DE<br>VIGILÀNCIA SALUT<br>I SALUT INDIVIDUAL.|IFC2109-00173<br>01/09/2021|Registrada|2021|920<br>16209|AD:220210004404|579,84||||579,84|
+|F/2021/1030|A43025618|HIDRO TARRACO, S.A.|FR 458102|Registrada|2021|161<br>21011|RC:22021000429|352,19|130,94|||754,45|
+||||||2021|161<br>21011|RC:22021000456|271,32|||||
+|17/09/2021|FRA. 15-9-21,<br>ARRANJ XAR|MATERIAL DIVERS<br>XA AIGUA|15/09/2021||||||||||
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/1033<br>19/09/2021|A82018474<br>FRA. 19-09-21<br>D'INFANTS- P|TELEFONICA DE<br>ESPAÑA, S.A.<br>. TEL 938979189 LLAR<br>eriodo 01-09 A 30-09-21|TA6NJ0067507<br>19/09/2021|Registrada|2021|326<br>22200|RC:22021000110|41,97||||41,97|
+|F/2021/1034<br>19/09/2021|A82018474<br>FRA. 9389795<br>RECREATIU -|TELEFONICA DE<br>ESPAÑA, S.A.<br>43 CENTRE<br>01-09 A 30-09-21|TA6NJ0067508<br>19/09/2021|Registrada|2021|330<br>22200|RC:22021000111|21,40||||21,40|
+|F/2021/1035<br>19/09/2021|A82018474<br>FACTURA 19-<br>ASCENSOR E<br>30-09-21|TELEFONICA DE<br>ESPAÑA, S.A.<br>09-21 TEL. 938979588<br>SCOLA - 01-09 A|TA6NJ0067509<br>19/09/2021|Registrada|2021|323<br>22200|RC:22021000109|17,40||||17,40|
+|F/2021/1036|A82018474|TELEFONICA DE<br>ESPAÑA, S.A.|TA6NJ0067506|Registrada|2021|920<br>22200|RC:22021000415|86,41||||86,41|
+|19/09/2021|FRA. 19-09-21<br>FAX+ADSL A<br>30-09-21|TEL. 938979283<br>JUNTAMENT -01-09 A|19/09/2021||||||||||
+|F/2021/1037|A82018474|TELEFONICA DE<br>ESPAÑA, S.A.|TA6NJ0067511|Registrada|2021|920<br>22200|RC:22021000415|61,40||||61,40|
+|19/09/2021|FACTURA 19-<br>ADSL AJUNT<br>30-09-21|09-21 TEL. 938979156<br>AMENT -01-09 A|19/09/2021||||||||||
+|F/2021/1038|A82018474|TELEFONICA DE<br>ESPAÑA, S.A.|TA6NJ0067510|Registrada|2021|337<br>22200|RC:22021000112|61,40||||61,40|
+|19/09/2021|FACTURA 19-<br>CASAL DE JO|09-21 TEL. 938979236<br>VES -01-09 A 30-09-21|19/09/2021||||||||||
+|F/2021/1039|A82018474|TELEFONICA DE<br>ESPAÑA, S.A.|TA6NJ0067505|Registrada|2021|920<br>22200|RC:22021000415|34,32|7,21|||41,53|
+|19/09/2021|FRA. 19-09-21<br>DIPOSIT D'AI|TEL. 938979033<br>GUA - 01-09 A 30-09-21|19/09/2021||||||||||
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**O**<br>**Projecte**|**rg. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/1040|05230980K|DE CARLOS MUÑOZ,<br>MARGARITA MARIA|FM4 6241/2021|Registrada|2021|920<br>22604|RC:22021000432|3,64||2021<br>20001<br>% Descuento:<br>Base Imponible:|0,45<br>3,01<br>15,00|3,64|
+|20/09/2021|FRA. 17-09-21<br>COBERT SR.<br>DE RUNA CO|. NOTA SIMPLE<br>TORRENTS EN ESTAT<br>STAT LA BARRACA|17/09/2021||||||||||
+|F/2021/1049<br>22/09/2021|B06290241<br>FRFA. 26-7-2<br>PREVENCIO<br>A 31-8-21,|PREVING<br>CONSULTORES,<br>S.L.U.<br>1, SERVEI DE<br>SALUT, PERIODE 01-6|IFC2107-09045<br>26/07/2021|Registrada|2021|920<br>16209|AD:220210004404|579,84||||579,84|
+|F/2021/1051<br>22/09/2021|B65130809<br>FRA. 21-9-21,<br>ESPAI DE CO<br>ONLINE DE 1<br>AD220210004|IMPACTE SERVEIS<br>INFORMÀTICS<br>INTEGRALS, S.L.<br>AMPLIACIO DE L<br>PIES DE SEGURETAT<br>50GB A 300GB /<br>397|A 02100764<br>21/09/2021|Registrada|2021|920<br>21600|AD:220210004397|119,79||||119,79|
+|F/2021/1053|B64070238|ENRIC OLLÉ MITJANS,<br>S.L.|21-022|Registrada|2021|337<br>22114|AD:220210004398|815,10||||815,10|
+|22/09/2021|FRA. 31-8-21,<br>piscina munici<br>Transport d'ai|Transport d'aigua a la<br>pal. / 08/08/2021  1<br>gua a la piscina m|31/08/2021||||||||||
+|F/2021/1054|B66387341|LINK EDUCACION, S.L.|1-000151|Registrada|2021|323<br>22001|AD:220210004391|6,66||||6,66|
+|22/09/2021|FRA. 21-9-21,<br>DESPESES -|QUADERN PEIXOS 7 /<br>ESCOLA|21/09/2021||||||||||
+|A/2021/15|A81948077|ENDESA ENERGIA,<br>S.A.U.|0515 P0Z108S0010630|Registrada|2021|165<br>22100|RC:22021000090|32,22||||32,22|
+|14/09/2021|FRA. 9-9-21,<br>ELECTRICA E<br>CASES NOVE|ABONAMENT ENERGIA<br>NLLUM PUBLIC LES<br>S - 31-10-20 A 31-12-20|09/09/2021||||||||||
+||||||**Tot**|**als . . . . . . . .**||34.536,47|2.609,46||27,45|37.145,93|
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació: F/2021/19 Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+FONT-RUBI , 27 de  Setembre de 2021
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Font-rubí** 
+
+**27/09/2021** 
+
+**Número relació:** 
+
+**F/2021/19** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIO DE FACTURES NÚM. 19/2021 - R.A. 27-09-2021 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|
+|2021|161|21011|MANTENIMENT XARXA D'AIGUA POTABLE|2|15.443,51|
+|2021|161|22100|ENERGIA ELECTRICA BOMBES POUS D'AIGUA|3|4.805,11|
+|2021|1621|22799|SERVEI DE RECOLLIDA DE RESTES VEGETALS O DE PODA|1|936,76|
+|2021|165|22100|ENERGIA ELECTRICA ENLLUMENAT PUBLIC|14|1.723,25|
+|2021|170|22100|ENERGIA ELECTRICA ESTACIO METEOROLOGICA|1|35,22|
+|2021|171|21009|MANTENIMENT DE PLACES, PARCS I JARDINS|3|584,41|
+|2021|323|22001|ADQUISICIO DE MATERIAL EDUCATIU|1|6,66|
+|2021|323|22100|ENERGIA ELECTRICA ESCOLES|1|669,92|
+|2021|323|22200|SERVEI DE TELECOMUNICACIONS ESCOLES|1|17,40|
+|2021|326|22100|ENERGIA ELECTRICA LLAR D'INFANTS|1|176,43|
+|2021|326|22200|SERVEI DE TELECOMUNICACIONS LLAR D'INFANTS|1|41,97|
+|2021|326|22617|SERVEI DE MENJADOR DE LA LLAR D'INFANTS ELS PINELLS|1|840,84|
+|2021|330|22100|ENERGIA ELECTRICA CENTRE RECREATIU|3|299,16|
+|2021|330|22200|SERVEI DE TELECOMUNICACIONS CENTRE RECREATIU|1|21,40|
+|2021|337|21207|MANTENIMENT EDIFICI CAL CINTET I LOCAL JOVES|1|217,80|
+|2021|337|21507|MANTEN MOBILIARI, ESTRIS ED CAL CINTET, LOCAL JOVES I CAN CA|1|477,22|
+|2021|337|22114|PRODUCTES MANTENIMENT PISCINES MUNICIPALS|1|815,10|
+|2021|337|22200|SERVEI DE TELECOMUNICACIONS CAL CINTET I LOCAL DE JOVES|1|61,40|
+|2021|341|25012|CONSELL ESPORTIU ALT PDES, CASAL ESTIU, EEM I ALTRES ACTIVIT|1|2.362,39|
+|2021|920|16209|ASSEGURANCES I PREVENCIO DE RISCOS DEL PERSONAL|2|1.159,68|
+|2021|920|21600|MANTENIMENT I REPARACIO D'EQUIPS INFORMATICS|2|301,29|
+|2021|920|22100|ENERGIA ELECTRICA AJUNTAMENT I MAGATZEM MUNICIPAL|2|184,12|
+|2021|920|22115|MATERIAL DIVERS PER LA BRIGADA MUNICIPAL|1|171,46|
+|2021|920|22200|SERVEI DE TELECOMUNICACIONS AJUNTAMENT|7|457,83|
+|2021|920|22604|DESPESES JURIDIQUES I GESTORIA|2|2.726,14|
+
+
+FONT-RUBI 
+
+, 27 de  Setembre de 2021
+

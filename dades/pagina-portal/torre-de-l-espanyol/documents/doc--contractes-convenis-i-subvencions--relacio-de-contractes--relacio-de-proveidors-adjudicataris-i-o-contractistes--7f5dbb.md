@@ -1,0 +1,91 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--7f5dbb"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "43152"
+titol: "Llistat de proveïdors i adjudicataris - Total 2018"
+url: "https://seu-e.cat/documents/681360/7862369/Llistat+de+prove%C3%AFdors+i+adjudicataris+-+Total+2018.pdf/b8d30621-2b32-4c40-a2b9-7fc4fb59ab50"
+data: "2018"
+pdf: "https://seu-e.cat/documents/681360/7862369/Llistat+de+prove%C3%AFdors+i+adjudicataris+-+Total+2018.pdf/b8d30621-2b32-4c40-a2b9-7fc4fb59ab50"
+pagines: 2
+paraules: 462
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE LA TORRE DE L’ESPANYOL** _Ribera d’Ebre_ 
+
+
+# **<u>LLISTAT DE PROVEÏDORS I ADJUDICATARIS AMB VOLUM DE NEGOCI SUPERIOR A 3.000 €</u>** 
+
+# **Exercici 2018** 
+
+# **Llistat de proveïdors i adjudicataris (+ 3.000 euros anuals) Exercici 2018** 
+
+|**Proveïdor / adjudicatari**|**Import (IVA**<br>**inclòs)**|
+|---|---|
+|CONSTRUCCIONES 3G S.A.|159.426,06|
+|M.M.P.|120.000,00|
+|ANIME SCP<br>|85.918,72|
+|EDPR RENOVABLES ESPAÑA SL|71.149,06|
+|DELEGACIO HISENDA<br>|69.981,82|
+|FUNDACIÓ PRIVADA PER A L'ACCIÓ SOCIAL|60.621,48|
+|COMUNITAT DE REGANTS SANT JAUME|40.796,77|
+|AGENCIA CATALANA DE L'AIGUA|32.820,72|
+|CONSTE 3.0,S.L.|31.966,01|
+|CONSTRUCCIONS RIEBERA D'EBRE SCP- NOVA EMPRESA- 2011|28.537,80|
+|CONSELL COMARCAL DE LA RIBERA D'EBRE|<br>28.492,88|
+|SOM ENERGIA SCCL.|<br>27.176,10|
+|PAVIMENTOS ASFALTICOS MORA DE EBRO SA|26.498,88|
+|ENDESA ENERGIA SAU UNIPERSONAL|<br>20.810,62|
+|L.G.P.|16.214,90|
+|MBGRUP SERVICE MANAGEMENT SL|<br>14.812,10|
+|S.C.Q.|14.323,74|
+|FULTON SERVICIOS INTEGRALES  SA|13.623,72|
+|ROGLES AVENTURA, S.L|13.316,02|
+|E7V ESDEVENIMENTS COMERCIALS SL|13.000,00|
+|FERRER Y OJEDA ASOCIADOS CORREDURIA DE SEGUROS SL|<br>12.923,35|
+|CARBURANTS PERPINYA SL|12.610,82|
+|PRODUCCIONS ARTISTIQUES VICTORI SL|11.132,00|
+|SHOWSLAND S.L.U.|9.075,00|
+|SOCIETAT COOPERATIVA CATALANA LIMITADA|<br>9.075,00|
+|Defymusic s.l|7.865,00|
+|J.P.S.|7.417,75|
+|INSTAL.LACIONS BILBE SL|6.687,00|
+|ASENS TRACTAMENTS D'AIGUES I PISCINES|6.594,92|
+|Audivio Multimedia SLU|6.200,00|
+|E.J.A.|6.186,34|
+|COOPERATIVA AGRICOLA I CAIXA AGRARIA|6.000,00|
+|DISSENY BARRACA, S.L.|5.943,21|
+|J.C.G.|5.869,92|
+|JAVIER HOMEDES SL|5.808,00|
+|J.A.B.|<br>5.713,63|
+|A.O.C.<br>|5.666,42|
+|TELEVISIÓ TEVEON S.L|5.566,00|
+|JURISA-ROCA ASSOCIATS SL|5.029,76|
+|G.VILARASAU SA|4.952,49|
+|FERRETERIA CLUA  SCP|4.856,69|
+|TELEFONICA DE ESPAÑA SA|<br>4.644,48|
+|GUERIN REUS|<br>4.642,52|
+|M.A.E.|4.547,86|
+|ENAE MUSIC SL|4.356,00|
+|VODAFONE ESPAÑA SAU|<br>4.241,26|
+|ASSESSORAMENT MANTENIMENT I INSTAL.LACIO DEL GAS 1977 SL<br>|4.235,00|
+|DISENY I PUBLICITAT ÒPTIM GR SL|4.095,25|
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE LA TORRE DE L’ESPANYOL** _Ribera d’Ebre_ 
+
+|RESTAURANT LO MOLI SL|4.055,60|
+|---|---|
+|J.S.D.|3.887,06|
+|J.S.F.|3.872,00|
+|JERONI MORAGAS -CENTRE OCUPACIONAL|3.795,77|
+|COMERCIAL SERRA|3.388,37|
+|COBLA RIELLA D'AGRAMUNT|3.350,00|
+|ISERVEIS SL|3.176,27|
+|RAESGRA S.L|3.020,94|
+

@@ -1,0 +1,174 @@
+---
+id: "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--272dd3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+municipi: "43063"
+titol: "Gestio_economica_inventari_2014"
+url: "https://seu-e.cat/documents/1337833/2476690/Gestio_economica_inventari_2014/a9b331cf-aa57-4b67-b6cc-cd0864f81ac9"
+pdf: "https://seu-e.cat/documents/1337833/2476690/Gestio_economica_inventari_2014/a9b331cf-aa57-4b67-b6cc-cd0864f81ac9"
+pagines: 2
+paraules: 840
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT
+DE LA GALERA
+
+ANNEXI
+
+Relació d'altes, baixes i modificacions de l'inventari general de béns de l'Ajuntament de La
+Galera, des de l'1 de gener de 2014 fins a 31 de desembre de 2014.
+
+I. ALTES
+
+Sense moviments
+
+li. BAIXES
+
+Sense moviments
+
+lll. MODIFICACIONS
+
+DIARI DEL PATRIMONI des de 01/01/2014 fins 31/12/2014
+
+Data Movi.N Movi. Descripció operació Epigraf Element Descripció de l'element
+
+31/12/20141 Amortització anual 121 00001 CASA CONSISTORIAL - C/ SANT LLORENÇ, 36 (EXP. 03/064)
+31/12/20141 Amortització anual 121 00002 TREBALLS MILLORA CASAL DE LA VILA
+
+31/12/20141 Amortització anual 121 00003 TREBALLS MILLORA CASAL DE LA VILA
+
+31/12/20141 Amortització anual 121 00004 TREBALLS PINTURA LOCALS CITEGA
+
+31/12/20141 Amortització anual 121 00005 PARCIAL FACTURA MATERIALS CITEGA
+
+31/12/20141 Amortització anual 122 00001 C.E..P. SANT LLORENÇ - C/ CATALUNYA, 2-4 (EXP. 01/064)
+31/12/20141 Amortització anual 122 00003 LLAR D'INFANTS
+
+31/12/20141 Amortització anual 123 00001 CONSULTORI-CASA METGE - C/ CARASOL, 23 (EXP. 08/064)
+31/12/20141 Amortització anual 123 00002: TREBALLS AMPLIACIÓ CONSULTORI LOCAL
+
+31/12/20141 Amortització anual 123 00003 TREBALLS AMPLIACIÓ CONSULTORI LOCAL
+
+31/12/20141 Amortització anual 123 00004 OBRA AMPLIACIÓ CONSULTORI, EXTRES INVERSIÓ
+31/12/20141 Amortització anual 124 00001 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00002 TREBALLS CITEGA
+
+31/12/2014 1 Amortització anual 124 00003 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00004 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00005 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00006 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00007 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00008 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00009 TREBALLS CITEGA
+
+31/12/2014 1 Amortització anual 124 00010 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00011 TREBALLS CITEGA
+
+31/12/2014 1 Amortització anual 124 00012 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00013 TREBALLS CITEGA
+
+31/12/20141 Amortització anual 124 00014 DESPESES CITEGA
+
+31/12/20141 Amortització anual 125 00007 TREBALLS MILLORA PISTA POLIESPORTIVA COBERTA
+31/12/20141 Amortització anual 125 00008 PANELLS PISTA CASAL
+
+31/12/20144 Amortització anual 127 00004 MILLORA DE L'ESPAI DESTINAT CENTRE DE DIA
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT
+DE LA GALERA
+
+31/12/20141 Amortització anual 127 00002 MILLORA DE L'ESPAI DESTINAT CENTRE DE DIA
+
+31/12/20141 Amortització anual 127 00003 CASAL MUNICIPAL - C/ PEIXATERIA, 168 (EXP. 06/064)
+
+31/12/20141 Amortització anual 127 00004 CASAL AVIS "LA CASOTA"
+
+31/12/20141 Amortització anual 108 — 00002 MERCAT PÚBLIC - C/ MAJOR, 38B (EXP. 04/064)
+
+31/12/20141 Amortització anual 498 —00003 PEIXATERIA I MAGATZEM - C/ SANT LLORENÇ, 22 (EXP.
+05/064)
+
+31/12/20141 Amortització anual 128 00005 ESCORXADOR - C/ SANT VICENÇ, S/N (EXP. 09/064)
+
+31/12/20141 Amortització anual 1408 — 00007 MAGATZEM MUNICIPAL - C/ SANT ANTONI, 50 (EXP. 13/064)
+
+31/12/20141 Amortització anual 128 — 00009 DIPÒSIT REGULADOR-POU - CAMÍ DE CANTALLOPS (EXP.
+15/0864)
+
+31/12/20141 Amortització anual 428 00024 ADEQUACIÓ ESPAIS REUNIÓ P2 CASA DE LA VILA
+
+31/12/20141 Amortització anual 198 — 00027 J.FCO.GASULLA CER-1 OBRA 2003/118
+
+31/12/20141 Amortització anual 428 00028 PLA DE MONTSENY S.L.
+
+31/12/20141 Amortització anual 428 00030 REPARACIONS ESCORXADOR
+
+31/12/20141 Amortització anual 128 00032 ARRES CONTENIDORS SOTERRATS (C/PEIXATERIA I ROQUE)
+
+31/12/20141 Amortització anual 131 00010 ORDINADOR AJUNTAMENT
+
+31/12/20141 Amortització anual 131 00011 ORDINADOR
+
+31/12/20141 Amortització anual 131 00012 ORDINADORS 2010
+
+31/12/20141 Amortització anual 132 — 00001 CAMIÓ ELECTRIC
+
+31/12/20141 Amortització anual 135 — 00004 BOMBA NOVA POU AIGUA ABASTAMENT POBLACIÓ
+
+31/12/20141 Amortització anual 135 — 00006 MILLORA SERVEI MEGAFONIA VEU PÚBLICA
+
+31/12/20141 Amortització anual 135 — 00009 IT INSTAL:LACIÓ CARREGA TARJETES AIGUA
+
+31/12/20141 Amortització anual 135 — 00011 ENLLUMENAT PÚBLIC
+
+31/12/20141 Amortització anual 135 — 00012 BÀSCULA ETIQUETADORA ESCORXADOR
+
+31/12/20141 Amortització anual 135 — 00013 INSTAL:LACIÓ AIRE CONDICIONAT
+
+34/12/20141 Amortització anual 135 — 00014 BOMBA DE CALOR
+
+31/12/20141 Amortització anuai 135 — 00015 INSTAL:LACIÓ AIRE CONDICIONAT
+
+31/12/20141 Amortització anual 135 — 00016 ASCENSOR CASA DE LA VILA
+
+31/12/20141 Amortització anual 135 — 00017 DESPLAÇAMENT LINIA ELECTRICA
+
+31/12/20141 Amortització anual 135 — 00018 TREBALLS ELÈCTRICS LA CASOTA
+
+31/12/201414 Amortització anual 135 — 00019 ATORDIDOR ESCORXADOR
+
+31/12/20141 Amortització anual 141 00008 ADQUISICIÓ MATERIAL OFICINA
+
+31/12/20141 Amortització anual 141 00009 COMPRA MOBILIARI
+
+31/12/20141 Amortització anual 442 — 00001 MATERIAL AULA INFORMATICA
+
+31/12/20144 Amortització anual i44 — 00006 TAULES I CADIRES - AULA INFORMÀTICA
+
+31/12/20141 Amortització anual 145 —00003 TOLDOS POLIESPORTIU
+
+31/12/20141 Amortització anual 146 — 00001 COMPTADORS AIGUA
+
+31/12/20141 Amortització anual 146 — 00002 JOCS PARC INFANTIL
+
+341/12/20141 Amortització anual 147 00002 CARRO ACER INOX.ESCORXADOR
+
+31/12/20141 Amortització anual 147 00003 APARELL FRIGORIFIC ESCORXADOR
+
+11/03/20141 Regularització de valor1183 — 00053 URBANITZACIÓ VIVER
+

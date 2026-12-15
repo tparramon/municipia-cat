@@ -1,0 +1,55 @@
+{
+ "municipi": {
+  "ine": "43007",
+  "nom": "Aleixar",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.aleixar.altanet.org",
+  "slug_portal": "aleixar"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules"
+ },
+ "revisat": "2026-12-15",
+ "resum": {
+  "sessions": 1,
+  "amb_documents": 1,
+  "documents": 1,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2016": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-05-02",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "03 02052016.pdf",
+     "url": "https://seu-e.cat/documents/1586068/0/03+02052016.pdf/891894fe-0d6c-4f5a-97f6-1492d9a6d24f",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bd2b00",
+     "paraules": 299
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "titol_seccio": "Convocatòries de sessions del Ple",
+   "url": "https://seu-e.cat/ca/web/aleixar/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
+   "id": "2016-05-02--ple"
+  }
+ ]
+}

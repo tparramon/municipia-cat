@@ -1,0 +1,62 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4e4f83"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08131"
+titol: "5"
+url: "https://seu-e.cat/documents/2435666/20871451/ADJUNT_ESTAT_EXECUCIO_30092025.PDF/2a3f463b-f875-49c0-a7bc-8f7ba81aaf0a"
+pdf: "https://seu-e.cat/documents/2435666/20871451/ADJUNT_ESTAT_EXECUCIO_30092025.PDF/2a3f463b-f875-49c0-a7bc-8f7ba81aaf0a"
+pagines: 1
+paraules: 503
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Montesquiu
+
+Data obtenció 30/09/2025
+
+9:33:12AM
+
+PRESSUPOST D'INGRESSOS 2025 ESTAT D'EXECUCIÓ DES DE 1/4/2025 FINS A 30/6/2025 Pàg. 1
+I I I
+Classificació DENOMINACIÓ DELS CAPÍTOLS Previsions Modificacions / — Previsions Drets nets Ingressos I Devolucions — Recaptació / Pendentde — Estat d'execució
+CAPÍTO inicials — definitives lo realitzats d'ingressos /——— líquida l cobr.
+I
+
+4 lMPOSTOSDIRECTES un 318.009,88 OO 316.009,88—— 227.746,25 i 3.616,06. I) 3.616,06— 224.130,19 —/.88.263,13
+2 IMPOSTOS INDIRECTES 50.000,00 50.000,00/ 963,32 963,32 963,32. -49.036,68
+
+3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS 1.070.723,18. 1.070.723,18. 389.675,49— 241.955,69 24195589, 14771980 —-681.047,69
+
+4 ( TRANSFERÈNCIES CORRENTS 515.48275 103.885,03 619.367,78. 21748326 221483,26 4.000,001—/217.483,26 oo 401.884,52
+
+5 INGRESSOS PATRIMONIALS 12.568,00 12.568,00. 2.180,00. 2.180,00) 2.180,00 I -10.388,00
+
+7 TRANSFERÈNCIES DE CAPITAL 263.761,06 413.357,34 677.118,40. 97.008,08. 99.922,84 99.922,84 291476 —-580.110,32
+
+8 l ACTIUS FINANCERS 548.880,36 ——548.880,36 I I I Lo -548.880,36
+
+9 PASSIUS FINANCERS 150.000,00 150.000,00 l Lo 150.000,00
+a po I Suma total ingressos —/2:378.54437.—/1.086.122,73—/3.444.66710—/935.056,40—/570.121,17—/4.00000—/568.121.17. mn -2.509.610,70
+
+PRESSUPOST DE DESPESES 2025
+Classificació — DENOMINACIÓ DELS CAPÍTOLS Crèdits inicials Modificacions — Crèdits totals Obligacions (Pag. realitzats I Reintegr. de Pag. líquids Pendent de Estat
+CAPÍTOL reconegudes i. despeses / paa. d'execució
+
+1 DESPESES DE PERSONAL 496.407,35 62.196,10 558.603,45 145.536,91)—145.536,91 o 14553691) 413.066,54
+
+2 ( DESPESES CORRENTS EN BÉNS I SERVEIS 1.251.854,11 57.207,97.— 1.309.062,08 364.512,74 305.989,39 3473 30595466 —58.558,08 944.549,34
+
+3 DESPESES FINANCERES 2.100,00 I 2.100,00 672,34 683,23 683,23 -10,891 1.427,66
+
+4 ( TRANSFERÈNCIES CORRENTS 93.306,98 480,96) 93.787,94 8.114,64/ 8.634,64 8.634,64: -520,00) 85.673,30
+
+5 ( FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS 51.943,82 51.943,82 I I 51.943,82
+
+6 INVERSIONS REALS 482.932,11 946.237,70—/1.429.169,81 200.932,21 90.589,14/ 90.589,14— 110.343,07.—1.228.237,60
+I I Suma total despeses ——2.378.544,37.— 1.068.122,73.—/3.444.667,10—— 719.768,84—/551.433,31. OO 8478) OO 581898,58— 168.370,26— 2.724.898,26
+I Diferència. .. I Do 2828756) 18.687,86 —3.965,27, 14.72259 —/200.564,97 215.287,56.
+
