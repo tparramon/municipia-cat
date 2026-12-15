@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2c64ca"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08179"
+titol: "Execució trimestral 2T2019"
+url: "https://seu-e.cat/documents/3315642/9424330/Execuci%C3%B3+trimestral+2T2019/6c063925-6550-4a3b-a35f-9921c3d6ecf2"
+pdf: "https://seu-e.cat/documents/3315642/9424330/Execuci%C3%B3+trimestral+2T2019/6c063925-6550-4a3b-a35f-9921c3d6ecf2"
+pagines: 1
+paraules: 332
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Rellinars
+
+Data obtenció 08/07/2019 8:09:06AM
+
+PRESSUPOST D'INGRESSOS 2019 ESTAT D'EXECUCIÓ DES DE 1/1/2019 FINS A Pàg. 1
+Classificació DENOMINACIÓ DELS CAPÍTOLS Previsions Previsions Drets nets Pendentde Estat d'execució
+CAPÍTOL inicials definitives cobr. I
+1 IMPOSTOS DIRECTES 331.194,56 331.194,56 306.471,36. 243.074,50 -24.723,20
+2 IMPOSTOS INDIRECTES 8.000,00 8.000,00 7.006,93 -993,07/
+3 TAXES, PREUS PÚBLICS Il ALTRES INGRESSOS 135.922,55 135.922,55 125.696,70 92.606,58 -10.225,85
+4 TRANSFERÈNCIES CORRENTS 277.165,78 283.227,32 120.124,52 -163.102,80
+5 INGRESSOS PATRIMONIALS 2.200,00 2.200,00 494,19 -1.705,811
+FA TRANSFERENCIES UE CANAL ZU.UUU, UU 50/82007 PS ST ST SUrTe RES ICI I PRE I)
+8 ACTIUS FINANCERS 249.401,65 -249.401,65)
+9 PASSIUS FINANCERS 75.000,00 75.000,00 -75.000,00
+Suma total ingressos ——849.482,89 1.452.371,10 607.649,59 339.411,26 —-844.721,51
+PRESSUPOST DE DESPESES 2019
+Classificació DENOMINACIÓ DELS CAPÍTOLS Crèdits inicials Crèdits totals Obligacions Pendent de Estat
+CAPÍTOL reconegudes pag. d'execució I
+1 DESPESES DE PERSONAL 332.431,99 338.493,53 147.319,87 0,07 191.173.66)/
+2 DESPESES CORRENTS EN BÉNS I SERVEIS 379.414,39 436.635,00 181.119,10 24.214,04 255.515.901
+3 DESPESES FINANCERES
+4 TRANSFERÈNCIES CORRENTS 29.643,46 30.486,70 14.933,46 15.553,24
+5 FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS 4.793,05 4.793,05 4.793,05
+6 INVERSIONS REALS 103.200,00 641.962,82 231.180,76 38.083,43 410.782,06
+9 PASSIUS FINANCERS
+és es Suma total despeses 849.482,89. 1 o 145237110 57455319 — 92.297,54 8rr.817.91,
+Diferència. . 33.096,40 277.113,72 33.096,40
+
