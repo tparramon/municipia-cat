@@ -19,7 +19,7 @@ Delegat de protecció de dades:
 
 - Unitat encarregada: Servei d'Assistència i Cooperació als Municipis
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcccced3c8d9dfdfd5d3d8d9d8ddd8d9cffcd8d8dbd592dfddc8)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5323213c273630303a3c37363732373620133737343a7d303227)
 
 - Telèfon: 972 18 52 05
 
