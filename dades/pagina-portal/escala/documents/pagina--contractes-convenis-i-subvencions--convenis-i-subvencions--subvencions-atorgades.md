@@ -6,14 +6,26 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17062"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
-data: "2026-11-16"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 7194
+paraules: 7286
 extraccio: "html"
 motor: "6"
 ---
 Subvencions 2026
+
+Subvenció Nominativa atorgada a la universitat Autònoma de Barcelona 2026.(2026/4961)
+
+[Publicació Català](https://seu-e.cat/documents/2475467/20514489/2026-4961--Certif+JGL%2BConveni.pdf/bbada32f-4fa5-4031-a7f0-3485696b1d68) || [Publicación Castellano](https://seu-e.cat/documents/2475467/20514489/2026-4961--Certif+JGL%2BConvenio.pdf/7ecbba5a-761f-454b-9271-567dc3f58cb7)
+
+Subvenció Nominativa a la Fundació Anxova Peluda 2026 (2026/4896)
+
+[Publicació Català](https://seu-e.cat/documents/2475467/20514489/2026-4896--JGL%2BConveni_4896.pdf/36501e91-6a0a-43f1-988c-8071f8503e2f) || [Publicación Castellano](https://seu-e.cat/documents/2475467/20514489/2026-4896--JGL%2BConvenio_4896.pdf/8f64286c-9d56-401a-959d-2c2b92dd7f6d)
+
+Subvenció Nominativa a la CREU ROJA ESPANYOLA A FIGUERES-L'ESCALA-LA JONQUERA 2026. (2026/3429)
+
+[Publicació Català](https://seu-e.cat/documents/2475467/20514489/2026-3429--JGL%2BConveni_3429.pdf/c25fb8e8-3400-47bf-af80-c5dba49bc912) || [Publicación Castellano](https://seu-e.cat/documents/2475467/20514489/2026-3429--JGL%2BConvenio_3429.pdf/19d2987b-75f2-4bc2-81aa-a4f454b901f4)
 
 Subvenció Nominativa al Casal del jubilat Jardí del Pedró de l'Escala per fomentar la interacció social, el benestar emocional i el desenvolupament cognitiu. (Programa + 60 per desenvolupar activitats d’octubre de 2026 a setembre de 2027). (2026/4504)
 
@@ -188,6 +200,18 @@ Concessió de subvenció nominativa 2026 a favor de Protecció Civil, Exp 2026/4
 [Publicació Català](https://seu-e.cat/documents/2475467/20514489/2026-470--BDNS_Certif+JGL%2BConveni+CAT_+E26_470.pdf/ab241b54-1d31-44eb-98f9-038bd003a52e) || [Publicación Castellano](https://seu-e.cat/documents/2475467/20514489/2026-470--BDNS_Certif+JGL%2BConvenio+CAST_+E26_470.pdf/b02ef274-5855-492c-8560-f00034c52d7a)
 
 Subvencions 2025
+
+Subvenció Nominativa atorgada a Càritas Diocesana de Girona, per l'any 2025. (2025/1424)
+
+[Publicació Català](https://seu-e.cat/documents/2475467/18559689/2025-1424--Certif+JGL%2BConveni_1424.pdf/08e5dd2d-5fd7-42f1-b88e-25b1b4d55794) || [Publicación Castellano](https://seu-e.cat/documents/2475467/18559689/2025-1424--Certif+JGL%2BConvenio_1424.pdf/1e3c2bca-46b4-4980-8396-8cb4d7d86276)
+
+Subvenció Nominativa atorgada a l'Associació Batuscala, per l'any 2025.(2025/1064)
+
+[Publicació Català](https://seu-e.cat/documents/2475467/18559689/2025-1064--Certif+JGL%2BConveni_1064.pdf/442be003-806e-4e19-8f4a-ea822262226e) || [Publicación Castellano](https://seu-e.cat/documents/2475467/18559689/2025-1064--Certif+JGL%2BConvenio_1064.pdf/dec91504-7ab7-4c18-b2d5-ea52739ceee4)
+
+Ajut econòmic atorgat al Grup Municipal Junts per l'Escala, any 2025 (2025/1058)
+
+[Publicació Català ](https://seu-e.cat/documents/2475467/18559689/2025-1058--Certif+JGL.pdf/272aae89-42e9-4451-acf7-f29cc2e81b48)
 
 Concessió de subvenció nominativa 2025 de AFA Ballmanetes" , Exp 2025/52595
 

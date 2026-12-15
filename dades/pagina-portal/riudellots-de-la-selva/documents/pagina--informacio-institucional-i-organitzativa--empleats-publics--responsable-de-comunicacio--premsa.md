@@ -17,10 +17,10 @@ Per a qualsevol consulta podeu contactar amb:
 
 Marc Sureda i Pons
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#afdfddcac2dcceefddc6dacbcac3c3c0dbdc81cccedb)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0e7e7c6b637d6f4e7c677b6a6b6262617a7d206d6f7a)
 
 667 732 409
 
-Si ets un mitjà de comunicació i no reps les notes de premsa, envia un mail amb les teves dades a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a5d5d7c0c8d6c4e5d7ccd0c1c0c9c9cad1d68bc6c4d1).
+Si ets un mitjà de comunicació i no reps les notes de premsa, envia un mail amb les teves dades a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a3d3d1c6ced0c2e3d1cad6c7c6cfcfccd7d08dc0c2d7).
 
 L’Ajuntament de Riudellots de la Selva va adherir-se, mitjançant acord del Ple de la Corporació del dia 12 de gener de 2015, al [Decàleg de Bones Pràctiques de la Comunicació Local Pública](http://mapainfoparticipa.com/ca/page/dec%C3%A0leg-de-bones-pr%C3%A0ctiques-de-la-comunicaci%C3%B3-local-p%C3%BAblica).

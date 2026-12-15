@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "43051",
+  "nom": "Cunit",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "http://www.cunit.cat",
+  "slug_portal": "cunit"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules"
+ },
+ "revisat": "2026-12-15",
+ "resum": {
+  "sessions": 2,
+  "amb_documents": 2,
+  "documents": 2,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2026": 2
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": "11/5/2026",
+   "data": "2026-05-11",
+   "any": "2026",
+   "hora": "18:00",
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta ple 11.5.2026",
+     "url": "https://seu-e.cat/documents/4699041/21535861/Acta+ple+11.5.2026/9bc99da7-0f3e-4b96-a48c-a804781dd9ef",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ca6a5e",
+     "paraules": 7455
+    }
+   ],
+   "hora_fi": "19:30",
+   "data_fi": "2026-05-11",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "titol_seccio": "Actes de Ple",
+   "url": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
+   "id": "2026-05-11--ple--11-5-2026"
+  },
+  {
+   "organ": "Ple",
+   "numero": "26/3/2026",
+   "data": "2026-03-26",
+   "any": "2026",
+   "hora": "18:05",
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta ple 26.3.2026",
+     "url": "https://seu-e.cat/documents/4699041/21535861/Acta+ple+26.3.2026/2b4e9be9-aa3e-417c-bc1c-c4812486441c",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab64f6",
+     "paraules": 79346
+    }
+   ],
+   "hora_fi": "21:15",
+   "data_fi": "2026-03-26",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "titol_seccio": "Actes de Ple",
+   "url": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
+   "id": "2026-03-26--ple--26-3-2026"
+  }
+ ]
+}

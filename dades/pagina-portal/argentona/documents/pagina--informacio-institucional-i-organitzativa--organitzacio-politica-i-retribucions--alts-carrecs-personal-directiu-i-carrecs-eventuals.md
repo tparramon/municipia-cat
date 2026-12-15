@@ -19,7 +19,7 @@ L'Ajuntament d'Argentona disposa d'un càrrec eventual:
 
 Assumpta Boba Caballé (Asssessora de serveis personals):
 
-Dades de contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#591d383d3c2a793d3c793a36372d383a2d3c63793b363b383a3819382b3e3c372d363738773a382d)
+Dades de contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2f6b4e4b4a5c0f4b4a0f4c40415b4e4c5b4a150f4d404d4e4c4e6f4e5d484a415b40414e014c4e5b)
 
 Formació:
 

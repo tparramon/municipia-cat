@@ -1,0 +1,35 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d90af6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08105"
+titol: "Decrets juny"
+url: "https://seu-e.cat/documents/29295/20583465/Llistat+Decrets+Via+P%C3%BAblica+juny+24.pdf/2d239224-c0ad-4f37-bac4-a93f9b74efaa"
+pdf: "https://seu-e.cat/documents/29295/20583465/Llistat+Decrets+Via+P%C3%BAblica+juny+24.pdf/2d239224-c0ad-4f37-bac4-a93f9b74efaa"
+pagines: 1
+paraules: 294
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **RESOLUCIONS I DECRETS DE LA REGIDORIA DE VIA PÚBLICA I EQUIPAMENTS JUNY 2024** 
+
+## **(dades anonimitzades)** 
+
+|**Núm. DECRET**|**DATA**|**ASSUMPTE**<br>|
+|---|---|---|
+|VP E 2024-0018|04/06/24|AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>FINALITAT LUCRATIVA PER A L’ANY 2024 AL PG. JOAN MIRÓ, 9 LOCAL 3 (BAR BBTOTRA)<br>|
+|VP E 2024-0019|04/06/24|AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>FINALITAT LUCRATIVA PER A L’ANY 2024 AL C. MOGODA, 2-4 LOCAL 3 (RESTAURANT GENTILICIS)<br>|
+|VP E 2024-0020|04/06/24|AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>FINALITAT LUCRATIVA PER A L’ANY 2024 A L’AV. ONZE DE SETEMBRE, 39 ESC. B LC. 1 (BAR LA PARADA)<br>|
+|VP E 2024-0021|04/06/24|AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>FINALITAT LUCRATIVA PER A L’ANY 2024 A L’AV. DEL TURÓ, 36 BXS. 1 (BAR GRANJA EL TURÓ)<br>|
+|VP E 2024-0022|04/06/24|AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>FINALITAT LUCRATIVA PER A L’ANY 2024 AL C. CADAQUÉS, 6 LOCAL A (BAR LA CAFETERITA)<br>|
+|||AUTORITZAR L’OCUPACIÓ DE LA VIA PÚBLICA AMB LA INSTAL·LACIÓ DE TAULES I CADIRES AMB<br>|
+|VP E 2024-0023|04/06/24|FINALITAT LUCRATIVA PER A L’ANY 2024 AL PG. ALCALDE JOSÉ LUIS LÓPEZ SEGURA, 15 (GRANJA EL<br>RACONET)|
+
+
+**Ajuntament de La Llagosta** 
+
+Plaça Antoni Baqué, 1. La Llagosta. 08120 Barcelona. Tel. 935603911. Fax: 935741142
+
