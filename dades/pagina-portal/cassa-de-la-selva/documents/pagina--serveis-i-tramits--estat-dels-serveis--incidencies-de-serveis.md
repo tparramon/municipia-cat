@@ -1,0 +1,26 @@
+---
+id: "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+municipi: "17044"
+titol: "Incidències de serveis"
+url: "https://seu-e.cat/ca/web/cassadelaselva/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+data: "2026-07-17"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 32
+extraccio: "html"
+motor: "6"
+---
+En cas de produir-se alguna incidència en els serveis s'informarà a través dels canals oficials de comunicació de l'Ajuntament:
+
+- [Web municipal](https://cassa.cat/)
+
+- [Instagram](https://www.instagram.com/ajcassa/)
+
+- [Facebook](http://facebook.com/ajcassa)
+
+- [Twitter](https://x.com/ajcassa)
+
+- [App Cassà Connecta](https://play.google.com/store/apps/details?id=app.wetown.cassadelaselva&hl=es_419)
