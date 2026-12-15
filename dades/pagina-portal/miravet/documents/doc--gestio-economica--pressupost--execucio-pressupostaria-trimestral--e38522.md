@@ -1,0 +1,172 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e38522"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "43084"
+titol: "Estat execució despeses 3T 2017"
+url: "https://seu-e.cat/documents/28743/7719362/Estat+execuci%C3%B3+despeses+3T+2017.pdf/4020ebfb-718c-469e-a4cb-7508fce14934"
+data: "2017"
+pdf: "https://seu-e.cat/documents/28743/7719362/Estat+execuci%C3%B3+despeses+3T+2017.pdf/4020ebfb-718c-469e-a4cb-7508fce14934"
+pagines: 4
+paraules: 2991
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Pàgina: 1 Data: 13/12/2017 
+
+# **AJUNTAMENT DE MIRAVET** 
+
+### Exercici Comptable: 2017 
+
+# **SITUACIÓ DE DESPESES. PRESSUPOST DE DESPESES DE VINCULACIÓ des de 01/07/2017 fins 30/09/2017** 
+
+## **Liquidació del pressupost de despeses (Vinculació jurídica amb desenvolupament per Aps.Press.)** 
+
+|||||**CRÈDITS P**|**RESSUPOSTAR**|**IS**||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Org.**|**Prog.**|**Econ.**|**Sp.**<br>**Descripció**|**Inicials**<br>**Mo**|**dificacions**|**Definitius**|**Despeses**<br>**compromeses**|**Obligacions**<br>**reconegudes**<br>**netes**|**Pagaments**|**Obligacions**<br>**pendents de**<br>**pagament a**<br>**30/09/2017**|**Romanents de**<br>**crèdit**|
+|**Bossa: 000**|**01**<br>**`Org.`**|**`:1   Prg.:`**|**`9   Eco.:1`**|**0,00**|**0,00**|**0,00**|**46.837,06**|**46.837,06**|**46.837,06**|**0,00**|**-46.837,06**|
+|1|920|10000|01<br>`Retribucions bàsiques. regidors`|0,00|0,00|0,00|3.288,00|3.288,00|3.288,00|0,00|-3.288,00|
+|1|920|12000|01<br>`SOUS DEL GRUP A1`|0,00|0,00|0,00|3.484,57|3.484,57|3.484,57|0,00|-3.484,57|
+|1|920|12004|01<br>`SOUS DEL GRUP C2`|0,00|0,00|0,00|1.884,70|1.884,70|1.884,70|0,00|-1.884,70|
+|1|920|12005|01<br>`SOUS GRUP E`|0,00|0,00|0,00|2.645,70|2.645,70|2.645,70|0,00|-2.645,70|
+|1|920|12006|01<br>`TRIENNIS`|0,00|0,00|0,00|1.451,94|1.451,94|1.451,94|0,00|-1.451,94|
+|1|920|12100|01<br>`COMPLEMENT DE DESTINACIÓ`|0,00|0,00|0,00|3.089,51|3.089,51|3.089,51|0,00|-3.089,51|
+|1|920|12101|01<br>`COMPLEMENT ESPECÍFIC`|0,00|0,00|0,00|5.280,48|5.280,48|5.280,48|0,00|-5.280,48|
+|1|920|13000|01<br>`RETRIBUCIONS DEL PERSONAL LABORAL`|0,00|0,00|0,00|12.305,07|12.305,07|12.305,07|0,00|-12.305,07|
+|1|920|13001|01<br>`HORES EXTRAORDINÀRIES`|0,00|0,00|0,00|821,92|821,92|821,92|0,00|-821,92|
+|1|920|16000|01<br>`SEGURETAT SOCIAL`|0,00|0,00|0,00|11.788,65|11.788,65|11.788,65|0,00|-11.788,65|
+|1|920|16008|01<br>`ASSISTÈNCIA MEDICOFARMACÈUTICA`|0,00|0,00|0,00|796,52|796,52|796,52|0,00|-796,52|
+|**Bossa: 000**|**03**<br>**`Org.`**|**`:1   Prg.:`**|**`1   Eco.:2`**|**0,00**|**0,00**|**0,00**|**43.395,45**|**43.395,45**|**29.894,90**|**13.500,55**|**-43.395,45**|
+|1|150|25001|01<br>`CCRE SERVEI D'ARQUITECTE MUNICIPAL`|0,00|0,00|0,00|2.516,79|2.516,79|2.516,79|0,00|-2.516,79|
+|1|161|21001|01<br>`MANTENIMENT DE LA XARXA D'AIGUA POTABL`|0,00|0,00|0,00|13.293,75|13.293,75|929,27|12.364,48|-13.293,75|
+|1|161|22100|01<br>`ENERGIA ELÈCTRICA:MOTOR BOMBEIG AIGUA`|0,00|0,00|0,00|993,07|993,07|993,07|0,00|-993,07|
+|1|161|22501|01<br>`TRIBUTS DE LES COMUNITATS AUTONÒMES: C`|0,00|0,00|0,00|8.169,95|8.169,95|8.169,95|0,00|-8.169,95|
+|1|161|22710|01<br>`ANALÍTIQUES AIGUA POTABLE-PISCINA`|0,00|0,00|0,00|1.512,13|1.512,13|1.107,02|405,11|-1.512,13|
+|1|1621|22117|01<br>`SUBMINISTRAMENT BOSSES RECOLLIDA SELEC`|0,00|0,00|0,00|1.471,44|1.471,44|1.471,44|0,00|-1.471,44|
+|1|1622|21208|01<br>`MANTENIMENT DEIXALLERIA`|0,00|0,00|0,00|1.383,78|1.383,78|652,82|730,96|-1.383,78|
+|1|1623|25000|01<br>`CCRE RECOLLIDA ORGÀNICA I RSU`|0,00|0,00|0,00|5.112,45|5.112,45|5.112,45|0,00|-5.112,45|
+|1|163|25002|01<br>`CCRE VEHICLE NETEJA VIÀRIA`|0,00|0,00|0,00|1.400,26|1.400,26|1.400,26|0,00|-1.400,26|
+|1|165|21003|01<br>`ENLLUMENAT PÚBLIC`|0,00|0,00|0,00|838,60|838,60|838,60|0,00|-838,60|
+|1|165|22100|01<br>`ENERGIA ELÈCTRICA:ENLLUMENAT PÚBLIC`|0,00|0,00|0,00|4.777,29|4.777,29|4.777,29|0,00|-4.777,29|
+|1|170|22713|01<br>`SERVEIS DE DESINFECCIÓ, DESINSECTACIÓ`|0,00|0,00|0,00|1.776,28|1.776,28|1.776,28|0,00|-1.776,28|
+|1|171|21008|01<br>`MANTENIMENT DE PARCS I JARDINS`|0,00|0,00|0,00|149,66|149,66|149,66|0,00|-149,66|
+|**Bossa: 000**|**04**<br>**`Org.`**|**`:1   Prg.:`**|**`4   Eco.:2`**|**0,00**|**0,00**|**0,00**|**5.167,36**|**5.167,36**|**3.820,56**|**1.346,80**|**-5.167,36**|
+|1|419|22100|01<br>`ENERGIA ELÈCTRICA: ESCORXADOR`|0,00|0,00|0,00|116,10|116,10|116,10|0,00|-116,10|
+|1|419|22501|01<br>`TRIBUTS DE LES COMUNITATS AUTÒNOMES: T`|0,00|0,00|0,00|32,55|32,55|32,55|0,00|-32,55|
+
+<!-- pàgina 2 -->
+
+# **AJUNTAMENT DE MIRAVET** 
+
+### Exercici Comptable: 2017 
+
+# **SITUACIÓ DE DESPESES. PRESSUPOST DE DESPESES DE VINCULACIÓ des de 01/07/2017 fins 30/09/2017** 
+
+## **Liquidació del pressupost de despeses (Vinculació jurídica amb desenvolupament per Aps.Press.)** 
+
+|||||**CRÈDITS P**|**RESSUPOSTAR**|**IS**||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Org.**|**Prog.**|**Econ.**|**Sp.**<br>**Descripció**|**Inicials**<br>**Mo**|**dificacions**|**Definitius**|**Despeses**<br>**compromeses**|**Obligacions**<br>**reconegudes**<br>**netes**|**Pagaments**|**Obligacions**<br>**pendents de**<br>**pagament a**<br>**30/09/2017**|**Romanents de**<br>**crèdit**|
+|1|419|22711|01<br>`ANALÍTIQUES ESCORXADOR`|0,00|0,00|0,00|275,88|275,88|275,88|0,00|-275,88|
+|1|432|22100|01<br>`ENERGIA ELÈCTRICA: OFICINA INFORMACIÓ`|0,00|0,00|0,00|47,96|47,96|47,96|0,00|-47,96|
+|1|432|22602|01<br>`PUBLICITAT I PROPAGANDA`|0,00|0,00|0,00|363,00|363,00|363,00|0,00|-363,00|
+|1|432|22605|01<br>`ACTIVITATS TURÍSTIQUES`|0,00|0,00|0,00|25,00|25,00|25,00|0,00|-25,00|
+|1|432|22717|01<br>`SERVEI D'INFORMACIÓ TURÍSTICA`|0,00|0,00|0,00|3.936,80|3.936,80|2.590,00|1.346,80|-3.936,80|
+|1|4412|22100|01<br>`ENERGIA ELÈCTRICA. BARCA`|0,00|0,00|0,00|103,34|103,34|103,34|0,00|-103,34|
+|1|4412|22401|01<br>`PRIMES D'ASSEGURANCES: PAS DE BARCA`|0,00|0,00|0,00|266,73|266,73|266,73|0,00|-266,73|
+|**Bossa: 00**|**005**<br>**`Org.`**|**`:1   Prg.:`**|**`9   Eco.:2`**|**0,00**|**0,00**|**0,00**|**17.360,73**|**17.360,73**|**12.862,49**|**4.498,24**|**-17.360,73**|
+|1|912|23100|01<br>`DELS MEMEBRES DELS ÒRGANS DE GOVERN`|0,00|0,00|0,00|320,72|320,72|93,10|227,62|-320,72|
+|1|920|20500|01<br>`ARRENDAMENT FOTOCOPIADORA`|0,00|0,00|0,00|241,42|241,42|241,42|0,00|-241,42|
+|1|920|21005|01<br>`MANTENIMENT DE LA MEGAFONIA`|0,00|0,00|0,00|118,10|118,10|118,10|0,00|-118,10|
+|1|920|21200|01<br>`MANTENIMENT EDIFICI AJUNTAMENT`|0,00|0,00|0,00|76,84|76,84|0,00|76,84|-76,84|
+|1|920|21300|01<br>`MAQUINÀRIA, INSTAL.LACIONS TÈCNIQUES I`|0,00|0,00|0,00|617,53|617,53|413,89|203,64|-617,53|
+|1|920|21400|01<br>`ELEMENTS DE TRANSPORT`|0,00|0,00|0,00|222,16|222,16|158,62|63,54|-222,16|
+|1|920|21500|01<br>`MOBILIARI`|0,00|0,00|0,00|579,56|579,56|579,56|0,00|-579,56|
+|1|920|21600|01<br>`EQUIPS PER A PROCESSOS D'INFORMACIÓ`|0,00|0,00|0,00|203,08|203,08|149,55|53,53|-203,08|
+|1|920|21900|01<br>`PLAQUES, GUALS I EMBLEMES`|0,00|0,00|0,00|323,68|323,68|323,68|0,00|-323,68|
+|1|920|22000|01<br>`ORDINARI NO INVENTARIABLE`|0,00|0,00|0,00|443,79|443,79|443,79|0,00|-443,79|
+|1|920|22100|01<br>`ENERGIA ELÈCTRICA. CONSULTÒRI I AJUNTA`|0,00|0,00|0,00|830,01|830,01|830,01|0,00|-830,01|
+|1|920|22103|01<br>`COMBUSTIBLES I CARBURANTS:GENERAL`|0,00|0,00|0,00|33,18|33,18|33,18|0,00|-33,18|
+|1|920|22105|01<br>`PRODUCTES ALIMENTARIS`|0,00|0,00|0,00|70,82|70,82|70,82|0,00|-70,82|
+|1|920|22106|01<br>`PRODUCTES FARMACÈUTICS I MATERIAL SANI`|0,00|0,00|0,00|33,50|33,50|33,50|0,00|-33,50|
+|1|920|22110|01<br>`PRODUCTES DE NETEJA I ACONDICIONAMENT:`|0,00|0,00|0,00|319,01|319,01|114,31|204,70|-319,01|
+|1|920|22111|01<br>`SUBMINISTRAMENT DE RECANVIS DE MAQUINÀ`|0,00|0,00|0,00|894,19|894,19|880,11|14,08|-894,19|
+|1|920|22200|01<br>`SERVEIS DE TELECOMUNICACIONS: AJUNTAME`|0,00|0,00|0,00|2.357,73|2.357,73|2.297,23|60,50|-2.357,73|
+|1|920|22201|01<br>`POSTALS`|0,00|0,00|0,00|83,59|83,59|83,59|0,00|-83,59|
+|1|920|22400|01<br>`PRIMES D'ASSEGURANCES: RESPONSABILITAT`|0,00|0,00|0,00|1.403,52|1.403,52|1.403,52|0,00|-1.403,52|
+|1|920|22601|01<br>`ATENCIONS PROTOCOL.LÀRIES I REPRESENTA`|0,00|0,00|0,00|971,88|971,88|971,88|0,00|-971,88|
+|1|920|22603|01<br>`PUBLICACIÓ EN DIARIS OFICIALS`|0,00|0,00|0,00|105,00|105,00|105,00|0,00|-105,00|
+|1|920|22610|01<br>`JUTJAT DE PAU`|0,00|0,00|0,00|163,18|163,18|163,18|0,00|-163,18|
+|1|920|22700|01<br>`NETEJA I ACONDICIONAMENT`|0,00|0,00|0,00|2.858,24|2.858,24|20,78|2.837,46|-2.858,24|
+
+<!-- pàgina 3 -->
+
+# **AJUNTAMENT DE MIRAVET** 
+
+### Exercici Comptable: 2017 
+
+# **SITUACIÓ DE DESPESES. PRESSUPOST DE DESPESES DE VINCULACIÓ des de 01/07/2017 fins 30/09/2017** 
+
+## **Liquidació del pressupost de despeses (Vinculació jurídica amb desenvolupament per Aps.Press.)** 
+
+|||||**CRÈDITS P**|**RESSUPOSTAR**|**IS**||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Org.**|**Prog.**|**Econ.**|**Sp.**<br>**Descripció**|**Inicials**<br>**Mo**|**dificacions**|**Definitius**|**Despeses**<br>**compromeses**|**Obligacions**<br>**reconegudes**<br>**netes**|**Pagaments**|**Obligacions**<br>**pendents de**<br>**pagament a**<br>**30/09/2017**|**Romanents de**<br>**crèdit**|
+|1|920|22706|01<br>`ESTUDIS I TREBALLS TÈCNICS`|0,00|0,00|0,00|2.127,79|2.127,79|1.386,66|741,13|-2.127,79|
+|1|920|22709|01<br>`ASSESSORAMENT LABORAL`|0,00|0,00|0,00|431,55|431,55|431,55|0,00|-431,55|
+|1|920|23120|01<br>`DEL PERSONAL NO DIRECTIU`|0,00|0,00|0,00|28,88|28,88|13,68|15,20|-28,88|
+|1|932|22708|01<br>`SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENT`|0,00|0,00|0,00|1.501,78|1.501,78|1.501,78|0,00|-1.501,78|
+|**Bossa: 000**|**06**<br>**`Org.`**|**`:1   Prg.:`**|**`3   Eco.:2`**|**0,00**|**0,00**|**0,00**|**72.473,77**|**72.473,77**|**36.195,45**|**36.278,32**|**-72.473,77**|
+|1|312|22200|01<br>`SERVEIS DE TELECOMUNICACIONS: CONSULTO`|0,00|0,00|0,00|166,30|166,30|166,30|0,00|-166,30|
+|1|323|21205|01<br>`MANTENIMENT EDIFICI ESCOLA ROC LLOP`|0,00|0,00|0,00|65,40|65,40|0,00|65,40|-65,40|
+|1|323|22100|01<br>`ENERGIA ELÈCTRICA: ESCOLA ROC LLOP`|0,00|0,00|0,00|1.076,68|1.076,68|1.076,68|0,00|-1.076,68|
+|1|333|22100|01<br>`ENERGIA ELÈCTRICA: CASAL, SALA DE JOVE`|0,00|0,00|0,00|3.995,89|3.995,89|3.995,89|0,00|-3.995,89|
+|1|334|22609|01<br>`ACTIVITATS CULTURALS`|0,00|0,00|0,00|2.184,70|2.184,70|32,74|2.151,96|-2.184,70|
+|1|334|22611|01<br>`XXII FESTA DE LA CIRERA`|0,00|0,00|0,00|12.591,74|12.591,74|12.476,76|114,98|-12.591,74|
+|1|334|22614|01<br>`ACTIVITATS PLA LOCAL DE JOVENTUT`|0,00|0,00|0,00|839,49|839,49|289,85|549,64|-839,49|
+|1|334|22617|01<br>`MIRAROCK 2.0`|0,00|0,00|0,00|5.326,89|5.326,89|1.227,82|4.099,07|-5.326,89|
+|1|334|22618|01<br>`TRES TOMBS A MIRAVET`|0,00|0,00|0,00|1.210,00|1.210,00|1.210,00|0,00|-1.210,00|
+|1|337|21203|01<br>`MANTENIMENT PISCINES`|0,00|0,00|0,00|13.347,74|13.347,74|1.594,67|11.753,07|-13.347,74|
+|1|337|22612|01<br>`CASAL D'ESTIU I PARC DE NADAL`|0,00|0,00|0,00|3.163,00|3.163,00|508,00|2.655,00|-3.163,00|
+|1|338|22608|01<br>`FESTES POPULARS`|0,00|0,00|0,00|18.816,69|18.816,69|6.892,05|11.924,64|-18.816,69|
+|1|342|21207|01<br>`MANTENIMENT EDIFICI ALBERG DE JOVENTUT`|0,00|0,00|0,00|69,70|69,70|69,70|0,00|-69,70|
+|1|342|22100|01<br>`ENERGIA ELÈCTRICA: PISCINA, PISTA I CA`|0,00|0,00|0,00|2.077,34|2.077,34|2.077,34|0,00|-2.077,34|
+|1|342|22115|01<br>`SUBMINISTRAMENT PRODUCTES DE LA PISCIN`|0,00|0,00|0,00|2.547,32|2.547,32|2.205,08|342,24|-2.547,32|
+|1|342|22714|01<br>`SERVEI DE SOCORISME PISCINES MUNICIPAL`|0,00|0,00|0,00|4.994,89|4.994,89|2.372,57|2.622,32|-4.994,89|
+|**Bossa: 000**|**08**<br>**`Org.`**|**`:1   Prg.:`**|**`9   Eco.:3`**|**0,00**|**0,00**|**0,00**|**330,19**|**330,19**|**330,19**|**0,00**|**-330,19**|
+|1|934|35900|01<br>`ALTRES DESPESES FINANCERES`|0,00|0,00|0,00|330,19|330,19|330,19|0,00|-330,19|
+|**Bossa: 000**|**09**<br>**`Org.`**|**`:1   Prg.:`**|**`2   Eco.:4`**|**0,00**|**0,00**|**0,00**|**1.349,91**|**1.349,91**|**1.349,91**|**0,00**|**-1.349,91**|
+|1|231|46500|01<br>`CCRE-SERVEIS SOCIALS`|0,00|0,00|0,00|1.303,65|1.303,65|1.303,65|0,00|-1.303,65|
+|1|231|48000|01<br>`AJUTS SOCIALS`|0,00|0,00|0,00|46,26|46,26|46,26|0,00|-46,26|
+|**Bossa: 000**|**10**<br>**`Org.`**|**`:1   Prg.:`**|**`3   Eco.:4`**|**0,00**|**0,00**|**0,00**|**1.171,19**|**1.171,19**|**1.171,19**|**0,00**|**-1.171,19**|
+|1|321|46502|01<br>`CCRE - CONVENI GIMNÀSTICA DE LA GENT G`|0,00|0,00|0,00|635,69|635,69|635,69|0,00|-635,69|
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT DE MIRAVET** 
+
+### Exercici Comptable: 2017 
+
+# **SITUACIÓ DE DESPESES. PRESSUPOST DE DESPESES DE VINCULACIÓ des de 01/07/2017 fins 30/09/2017** 
+
+## **Liquidació del pressupost de despeses (Vinculació jurídica amb desenvolupament per Aps.Press.)** 
+
+||||||**CRÈD**|**ITS PRESSUPOSTAR**|**IS**||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Org.**|**Prog.**|**Econ.**|**Sp.**<br>**Descripció**||**Inicials**|**Modificacions**|**Definitius**|**Despeses**<br>**compromeses**|**Obligacions**<br>**reconegudes**<br>**netes**|**Pagaments**|**Obligacions**<br>**pendents de**<br>**pagament a**<br>**30/09/2017**|**Romanents de**<br>**crèdit**|
+|1|326|46501|01<br>`CCRE-TRANSPORT ESCOLAR`||0,00|0,00|0,00|535,50|535,50|535,50|0,00|-535,50|
+|**Bossa: 0001**|**1**<br>**`Org.:`**|**`1   Prg.:`**|**`9   Eco.:4`**||**0,00**|**0,00**|**0,00**|**-37,50**|**-37,50**|**-37,50**|**0,00**|**37,50**|
+|1|943|46602|01<br>`APORTACIÓ AMI`||0,00|0,00|0,00|-113,00|-113,00|-113,00|0,00|113,00|
+|1|943|48902|01<br>`APORTACIÓ AMI`||0,00|0,00|0,00|75,50|75,50|75,50|0,00|-75,50|
+|**Bossa: 0001**|**4**<br>**`Org.:`**|**`1   Prg.:`**|**`4   Eco.:6`**||**0,00**|**0,00**|**0,00**|**6.897,12**|**6.897,12**|**0,00**|**6.897,12**|**-6.897,12**|
+|1|454|61962|01<br>`CAMÍ DE LES ILLETES (FASE I)`||0,00|0,00|0,00|6.897,12|6.897,12|0,00|6.897,12|-6.897,12|
+|**Bossa: 0001**|**8**<br>**`Org.:`**|**`1   Prg.:`**|**`3   Eco.:6`**||**0,00**|**0,00**|**0,00**|**2.711,61**|**2.711,61**|**2.711,61**|**0,00**|**-2.711,61**|
+|1|312|62208|01<br>`AMPLIACIÓ SALA D'INFERMERIA`||0,00|0,00|0,00|2.711,61|2.711,61|2.711,61|0,00|-2.711,61|
+|**Bossa: 0001**|**9**<br>**`Org.:`**|**`1   Prog`**|**`.: 1   Eco: 6`**||**0,00**|**0,00**|**0,00**|**1.064,80**|**1.064,80**|**1.064,80**|**0,00**|**-1.064,80**|
+|1|161|62300|01<br>`MÀQUINA DE CLORACIÓ`||0,00|0,00|0,00|1.064,80|1.064,80|1.064,80|0,00|-1.064,80|
+|||||**TOTAL**|**0,00**|**0,00**|**0,00**|**198.721,69**|**198.721,69**|**136.200,66**|**62.521,03**|**-198.721,69**|
+
