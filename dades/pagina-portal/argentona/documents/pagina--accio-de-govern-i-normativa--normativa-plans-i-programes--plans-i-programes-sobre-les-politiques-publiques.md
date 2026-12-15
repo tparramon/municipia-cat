@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "08009"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
-data: "2026-12-02"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 624
+paraules: 634
 extraccio: "html"
 motor: "6"
 ---
@@ -86,6 +86,8 @@ Pla de Protecció civil municipal
 [Avaluació del III Pla de Justícia de Gènere](https://seu-e.cat/documents/28587/8981473/20251126_AVALUACI%C3%93+III+PLA+DE+JUSTICIA+DE+G%C3%88NERE+2022-2025.pdf/6f0131ed-2d82-4110-8dc1-13d02237db5e)
 
 - [I Pla intern d'Igualtat de gènere (2022-2025)](https://seu-e.cat/documents/28587/8981473/0006_PLA+INTERN+AJ+ARGENTONA.PDF/95f41268-8f8d-4113-a60d-9ec18298cb3e)
+
+[- Avaluació del I Pla Intern d'Igualtat de Gènere (2022/2025)](https://argentona.cat/ARXIUS/IGUALTAT/Avaluacio_I_Pla_Igualtat_2022_2025.pdf)
 
 [- II Pla intern d'Igualtat de gènere de l'Ajuntament d'Argentona (2026-2030)](https://seu-e.cat/documents/28587/8981473/II+PLA+INTERN+2026-2030.pdf/d4f01599-20af-4ff2-9b43-7d7eed42cf0d)
 

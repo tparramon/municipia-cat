@@ -43,7 +43,7 @@ El delegat de protecció de dades (DPD) és el garant del compliment de la norma
 
 Hi podeu contactar mitjançant:
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#086c786c2669626b697b7c6d64647c6d7a7b6764486c616a69266b697c)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#422632266c232821233136272e2e362730312d2e02262b20236c212336)
 
 Adreça: Servei d’Assistència Municipal i Suport Estratègic – DPD ENS LOCALS
 
