@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/pacsdelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-13"
+data: "2026-12-15"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 82
