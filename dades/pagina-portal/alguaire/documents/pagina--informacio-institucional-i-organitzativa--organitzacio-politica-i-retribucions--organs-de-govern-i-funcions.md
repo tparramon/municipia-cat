@@ -1,0 +1,40 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+municipi: "25016"
+titol: "Òrgans de govern i funcions"
+url: "https://seu-e.cat/ca/web/alguaire/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+data: "2024-02-05"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 1168
+extraccio: "html"
+motor: "6"
+---
+Junta de Govern Local. La Junta de Govern Local, com a òrgan col·legiat municipal, la qual quedarà integrada per l'Alcaldia i tres Regidors o Regidores, equivalents al terç del nombre legal de membres d’aquesta Corporació. De la composició de la Junta de Govern Local i de les facultats delegades per l’Alcaldia, se’n donarà compte al Ple, i es publicarà al Butlletí Oficial de la Província de Lleida, sense perjudici de la seva efectivitat a partir del dia següent al de l’acord pel Ple de l’Ajuntament. La Junta de Govern Local celebrarà les seves sessions ordinàries amb la periodicitat quinzenal que disposa l’article 112 del ROF, prèvia convocatòria a l’efecte realitzada per l’Alcaldia i d’acord amb el règim de sessions que estableixi el Ple. La Junta de Govern Local, com a òrgan col·legiat, gaudirà de les facultats següents: a) L’assistència a l’alcaldia en l’exercici de les seves atribucions. b) L’exercici de les atribucions que l’alcaldia, de forma expressa li delegui, les quals es materialitzaran mitjançant Decret. c) L’exercici de les competències que el Ple, de forma expressa li delegi.
+
+Sessions del ple i de la junta de govern local. El Ple de l'Ajuntament celebrarà les sessions ordinàries amb una periodicitat bimensual. El dia de celebració serà l’últim dijous dels mesos de gener, març, maig, juliol, setembre i novembre. Si el dia preestablert per a la celebració de la sessió és festiu o inhàbil, es podrà celebrar el Ple, amb idèntic caràcter d’ordinari, el dia hàbil anterior o posterior. L’hora de celebració serà a les 14 hores. El lloc de celebració serà la Sala d’Actes de l’Ajuntament o lloc habilitat a l’efecte. La Junta de Govern Local, per exercir les seves competències resolutòries, celebrarà les sessions ordinàries amb una periodicitat quinzenal. El dia de celebració serà el dijous. Si aquest coincideix amb festiu o inhàbil, es podrà celebrar, amb idèntic caràcter d’ordinari, el dia hàbil anterior o posterior. El lloc de celebració serà la Sala de Juntes de l’Ajuntament o lloc habilitat a l’efecte. L’hora de celebració serà a les 14 hores. Si bé, quan la Junta de Govern sigui coincident amb alguna sessió del Ple, la sessió de la Junta de Govern Local, es celebrarà a les 13 hores. Per a les sessions extraordinàries i les extraordinàries urgents seran d’aplicació les disposicions de caràcter general previstes a la legislació de règim local. Facultar a l'Alcaldia per a no convocar les sessions ordinàries del Ple i de la Junta de Govern Local dels períodes de vacances, quan això no afecti la gestió dels assumptes municipals, així com per a posposar o avançar la celebració de les sessions ordinàries del Ple i de la Junta de Govern Local, dins el mateix mes de la celebració, quan el dia fixat sigui festiu o, es trobi inclòs en un període de vacances.
+
+Comissió Especial de Comptes. Amb representació de tots els Grups Municipals i proporcionalment a la seva representativitat en l’Ajuntament. Nomenar membres integrants de la Comissió Especial de Comptes, a proposta dels Grups Municipals, els Regidors i Regidores, següents: Sra. Inmaculada Roca Vidal (Junts Impulsem Alguaire-CM), Sra. Gemma Massana i Cosialls (ERC-AM) i Sònia Moreno Cabrera (Horitzó Alguaire 31).El President de la Comissió Especial de Comptes serà l'Alcaldia.
+
+Delegació de competències del Ple en la Junta de Govern Local.
+
+L’exercici de les accions judicials i administratives i la defensa de la corporació en matèries de competència plenària. La declaració de lesivitat dels actes de l’Ajuntament. La concertació de les operacions de crèdit la quantia acumulada del qual, dins de cada exercici econòmic, excedeixi del 10 per cent dels recursos ordinaris del Pressupost -excepte les de tresoreria, que li correspondran quan l'import acumulat de les operacions vives a cada moment superi el 15 per cent dels ingressos corrents liquidats en l'exercici anterior- tot això de conformitat amb el que es disposa en la Llei Reguladora de les Hisendes Locals. Corresponen al Ple les competències com a òrgan de contractació respecte dels contractes esmentats en l'apartat anterior que celebri l'Entitat Local, quan pel seu valor o durada no corresponguin a l'Alcaldia, conforme a l'apartat anterior. Així mateix, correspon al Ple l'aprovació dels plecs de clàusules administratives generals als quals es refereix l'article 121 d'aquesta Llei. Correspon al Ple la competència per a celebrar contractes privats, l'adjudicació de concessions sobre els béns de la Corporació i l'adquisició de béns immobles i drets subjectes a la legislació patrimonial així com l'alienació del patrimoni quan no siguin atribuïdes a l'Alcalde o al President, i dels béns declarats de valor històric o artístic qualsevol que sigui el seu valor. L’aprovació dels projectes d’obres i serveis quan sigui competent per a la seva contractació o concessió, i quan encara no estiguin previstos en els pressupostos
+
+El text dels acords adoptats per la Junta de Govern Local en virtut d’aquesta delegació, s’haurà de fer constar aquesta circumstància mitjançant la inclusió, en la part expositiva, del text següent: “L’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de delegació efectuada pel Ple de l’Ajuntament, mitjançant acord de data 25 de juliol, i publicat al BOP de Lleida núm. ... de data.....”.
+
+Delegació en la Junta de Govern Local, l’exercici d’algunes de les competències d’Alcaldia.
+
+Aprovar l’oferta d’ocupació d’acord amb el pressupost i la plantilla aprovats pel Ple, aprovar les bases de les proves per a la selecció de personal i per als concursos de provisió de llocs de treball. Aprovar els instruments de planejament de desenvolupament del planejament general quan no estigui expressament atribuïda al Ple la competència, així com la dels instruments de gestió urbanística i dels projectes d’urbanització. Sancionar les faltes de desobediència a la seva autoritat o per infracció de les ordenances municipals, exceptuant els casos en què aquesta facultat estigui atribuïda a altres òrgans. L'aprovació de factures (fase O), així com delegació l'autorització i compromís de despeses dels contractes menors en què no hi hagi una resolució expressa (fase A i D) i l'ordenació dels pagaments respecte les obligacions reconegudes per la mateixa JGL.
+
+Els acords que adopti la Junta de Govern Local en relació amb els assumptes o matèries objecte de delegació, gaudiran d’idèntic valor que aquells acords que dicti l'Alcaldia en l’exercici de les atribucions no delegades, i per tant posaran fi a la via administrativa en els termes de l’article 52 de la LRBRL. A més, seran immediatament executius i presumptament legítims, i tenen caràcter indefinit.
+
+En el text dels acords adoptats per la Junta de Govern Local en virtut d’aquesta delegació, s’haurà de fer constar aquesta circumstància mitjançant la inclusió, en la part expositiva, del text següent: “Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de delegació efectuada per l’Alcaldia d’aquest Ajuntament mitjançant Decret d'Alcaldia 293/2023, de 26 de juliol.
+
+RÈGIM ECONÒMIC DELS MEMBRES DE LA CORPORACIÓ
+
+Per acord de Ple de data 25 de Gener de 2024, es va aprovar l'establiment del règim econòmic dels membres de la Corporació Local, el qual fou publicat al BOP de Lleida nú. 24 de 2.02.2024:
+
+https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/24/2024240808.pdf
