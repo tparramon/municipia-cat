@@ -1,0 +1,124 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--10c5a6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "25158"
+titol: "Indemnitzacions Jaume Timoneda_1S 2018"
+url: "https://seu-e.cat/documents/2227215/0/Indemnitzacions+Jaume+Timoneda_1S+2018.pdf/1b193f6e-0a11-4fdd-96fb-4627a3a27e4d"
+data: "2018"
+pdf: "https://seu-e.cat/documents/2227215/0/Indemnitzacions+Jaume+Timoneda_1S+2018.pdf/1b193f6e-0a11-4fdd-96fb-4627a3a27e4d"
+pagines: 3
+paraules: 556
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+INDEMNITZACIONS
+l AGENDA DE JAUME TIMONEDA
+
+PRIMER SEMESTRE DE L'ANY 2018:
+
+Cobrat en concepte d'indemnitzacions per assistències a Plens, Juntes de Govern, reunions i despeses de quilometratge.
+Total principal............... damarenanan davonaamonana .2.645,41 €
+
+A aquest import s'hi ha practicat les corresponents retencions en concepte d'IRPF.
+
+<!-- pàgina 2 -->
+
+Ll
+3 É
+
+- N2 REUNIÓ
+
+DIA CO NCEPTE LLOC RM.
+1 02/01/18 REUNIÓ LOCAL JOVES
+2 03/01/18 REUNIÓ MAGATZEM JOVES
+3 03/01/18 REUNIÓ
+4 04/01/18 REUNIÓ / MATERIAL MOLLERUSSA / 8
+5 05/01/18 REUNIÓ — I
+6 05/01/18 PREPARACIÓ CAVALCADA DE REIS
+7 10/01/18 REUNIÓ
+8 11/01/18 REUNIÓ SUBIROS MOLLERUSSA / 8
+12/01/18 JUNTA GOVERN
+9 16/01/18 REUNIÓ
+10 17/01/18 REUNIÓ
+11 19/01/18 REUNIÓ
+12 22/01/18 REUNIÓ SUBIRÓS F M MOLLERUSSA 8
+13 26/01/18 REUNIÓ —
+26/01/18 JUNTA DE GOVERN
+14 30/01/18 REUNIÓ CA LA CILETA
+15 31/01/18 REUNIÓ LE
+16 06/02/18 RECOLLIR MATERIAL LLEIDA 50
+17 07/02/18 REUNIÓ :
+09/02/18 JUNTA GOVERN
+18 09/02/18 REUNIÓ SUBIRÓS MOLLERUSSA 18
+19 10/02/18 REUNIÓ
+20 10/02/18 REUNIÓ PENYA
+21 12/02/18 REUNIÓ SUBIRÓS MOLLERUSSA 1 8
+122 14/02/18 REUNIÓ
+23 14/02/18 REUNIÓ
+24 16/02/18 REUNIÓ
+25 21/02/18 REUNIÓ
+26 23/02/18 REUNIÓ CONSELL ESCOLAR
+27 23/02/18 REUNIÓ -
+23/02/18 1 JUNTA DE GOVERN
+28 02/03/18 l REUNIÓ
+29 05/03/18 REUNIÓ SUBIRÓS MOLLERUSSA J 8
+30 06/03/18 REUNIÓ CRESPO — FESTA SALSA
+31 09/03/18 REUNIÓ
+09/03/18 JUNTA DE GOVERN
+32 14/03/18 REUNIÓ
+33 16/03/18 REUNIÓ
+34 19/03/18 REUNIÓ PENYA
+21/03/18 JUNTA DE GOVERN
+21/03/18 PLE
+35 21/03/18 REUNIÓ
+36 23/03/18 REUNIÓ
+37 28/03/18 REUNIÓ
+38 29/03/18 REUNIÓ B GRUP TARREGA 50
+39 30/03/18 REUNIÓ :
+40 03/04/18 REUNIÓ BORRAS LLEIDA 50
+41 04/04/18 REUNIÓ
+04/04/18 JUNTA DE GOVERN
+42 06/04/18 REUNIÓ
+43 11/04/18 REUNIÓ MOLLERUSSA 18
+44 12/04/18 REUNIÓ JOVES
+45 13/04/18 REUNIÓ
+
+<!-- pàgina 3 -->
+
+46 18/04/18 REUNIÓ
+47 19/04/18 REUNIÓ SUBIRÓS MOLLERUSSA
+20/04/18 JUNTA DE GOVERN
+148 25/04/18 REUNIÓ
+49 27/04/18 REUNIÓ
+50 04/05/18 REUNIÓ
+04/05/18 JUNTA DE GOVERN
+51 09/05/18 REUNIÓ
+52 11/05/18 REUNIÓ
+53 16/05/18 REUNIÓ
+54 16/05/18 REUNIÓ CONSELL CA LA CILETA
+55 18/05/18 REUNIÓ
+18/05/18 JUNTA DE GOVERN
+56 25/05/18 REUNIÓ
+57 28/05/18 ADAMO — FIBRA ÒPTICA
+58 30/05/18 REUNIÓ ADAMO — FIBRA ÒPTICA
+59 01/06/18 REUNIÓ
+01/06/18 JUNTA DE GOVERN
+60 06/06/18 REUNIÓ
+61 13/06/18 REUNIÓ
+62 15/06/18 REUNIÓ :
+15/06/18 JUNTA DE GOVERN
+63 20/06/18 REUNIÓ
+64 22/06/18 REUNIÓ
+27/06/18 JUNTA DE GOVERN
+27/06/18 PLE
+65 27/06/18 REUNIÓ
+66 29/06/18 REUNIÓ
+REUNIONS 66
+PLE 2
+JUNTA GOVERN 13
+RM. 214
+

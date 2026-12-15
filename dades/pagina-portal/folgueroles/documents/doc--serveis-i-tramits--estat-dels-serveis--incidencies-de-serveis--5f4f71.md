@@ -1,0 +1,52 @@
+---
+id: "doc--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis--5f4f71"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+municipi: "08083"
+titol: "Tall de llum 23 maig 2025"
+url: "https://seu-e.cat/documents/1061749/16946724/Tall+de+llum+23+maig+2025/6837ee01-fbf0-4299-b421-7f5a04951091"
+data: "2025"
+pdf: "https://seu-e.cat/documents/1061749/16946724/Tall+de+llum+23+maig+2025/6837ee01-fbf0-4299-b421-7f5a04951091"
+pagines: 1
+paraules: 321
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Folgueroles 
+
+
+# **AVÍS D'INTERRUPCIÓ DE SUBMINISTRAMENT PER TREBALLS DE MANTENIMENT A LES NOSTRES INSTALꞏLACIONS** **_AVISO DE INTERRUPCIÓN DE SUMINISTRO POR TRABAJOS DE MANTENIMIENTO EN NUESTRAS INSTALACIONES_** 
+
+EDISTRIBUCIÓN informa als seus clients i públic en general que, per incrementar la qualitat del servei elèctric, realitzarà uns treballs de manteniment i millora a la xarxa de distribució. Per aquest motiu, ens veiem obligats a interrompre temporalment el subministrament d´energia elèctrica a la zona, data i hora que a continuació es detallen: 
+
+_EDISTRIBUCIÓN informa a sus clientes y público en general que, para incrementar la calidad del servicio eléctrico, va a realizar unos trabajos de mantenimiento y mejora en nuestra red de distribución. Por este motivo, nos vemos obligados a interrumpir temporalmente el suministro de energía eléctrica en la zona, fecha y hora que a continuación se detallan:_ 
+
+**Aquest treball té la Referència Número:** **_Este trabajo tiene la Referencia Número:_** 
+
+**17423257** 
+
+**Període d´afectació /** **_Periodo de afectación_ :** 
+
+**23/05/2025 de 08:00 a 13:30** 
+
+# **Zona:** 
+
+Folgueroles - Diseminado Folgueroles C/ AF AFORES n° 0 CANGARBELLS, C/ AF MANSO MASDEUCOLL n° 0 S/N, C/ AF MASIA CAL GUARDA n° 0 S/N, C/ AF MASIA CAN TRAMUNTANA n° 0 S/N, C/ AF MASIA L'ARUMI n° 0 AS/N, 0 S/N, C/ AF POU D'AIGUES n° 0 S/N 
+
+Per qualsevol aclariment els oferim el nostre telèfon: _Para cualquier aclaración les ofrecemos nuestro teléfono:_ 
+
+**800 76 07 06** 
+
+Més informació disponible a / _Más información disponible en_ **www.edistribucion.com** 
+
+**Preguem disculpin les molèsties que aquestes interrupcions programades els puguin ocasionar** 
+
+**_Rogamos disculpen las molestias que estás interrupciones programadas les pudieran ocasionar_** 
+
+No obstant, EDISTRIBUCIÓN recorda que les línies es consideren en tensió, i per tant el subministrament es pot reposar en qualsevol moment 
+
+_No obstante, EDISTRIBUCIÓN recuerda que las líneas se consideran en tensión, por lo que el suministro puede reponerse en cualquier momento_
+
