@@ -17,7 +17,7 @@ Els diferents canals d'atenció ciutadana que ofereix l'Ajuntament de Badia del 
 
 - Electrònicament: a través de la seu electrònica de l'ajuntament ([http://badiadelvalles.sedelectronica.es](http://badiadelvalles.sedelectronica.es)).
 
-- Per correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#305f515370525154595154555c46515c5c55431e5e5544)
+- Per correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9cf3fdffdcfefdf8f5fdf8f9f0eafdf0f0f9efb2f2f9e8)
 
 - Presencialment. L'atenció presencial de l'Ajuntament de Badia del Vallès es materialitza principalment a través de l'Oficina d'Atenció Ciutadana, que ofereix un servei d'atenció personalitzada a la ciutadania i facilita informació genèrica del municipi i de l'Ajuntament.
 
