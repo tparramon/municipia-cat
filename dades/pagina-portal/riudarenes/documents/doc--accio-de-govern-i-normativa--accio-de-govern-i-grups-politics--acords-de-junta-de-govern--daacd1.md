@@ -1,0 +1,517 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--daacd1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17148"
+titol: "Enllaç acta"
+url: "https://seu-e.cat/documents/2991893/20811154/ACTA+JGL+29072026/fcc69b78-98c1-49b7-9d35-006d25817000"
+pdf: "https://seu-e.cat/documents/2991893/20811154/ACTA+JGL+29072026/fcc69b78-98c1-49b7-9d35-006d25817000"
+pagines: 12
+paraules: 6388
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ DE LA JUNTA DE GOVERN LOCAL DEL DIA 29 DE JULIOL DE 2026** 
+
+**Identificació de la sessió:** Núm. JGL2026000016 Caràcter: Sessió Ordinària Data: 29 de juliol de 2026 Hora d’inici: 18:00 h Hora de fi: 18:30 h Lloc: sala de juntes 
+
+**Hi assisteixen:** Josep Sole Turon, Alcalde Mireia Turon Masferrer, Tinent D'alcalde Primer Gloria Paradeda Bou, Regidora 
+
+Aida Rovira Balliu, Secretaria 
+
+**Amb veu i sense vot:** Ricard Serra Labrada, Regidor Bernadette Mompio de Trincheria, Regidora 
+
+**Han Excusat la seva absència: -** 
+
+**No han Excusat la seva absència: -** 
+
+# **Desenvolupament de la sessió.** 
+
+Una vegada comprovada per la secretaria l’existència del “quòrum” que cal, perquè pugui ser iniciada es passa a tractar dels assumptes inclosos en l’ordre del dia. 
+
+# **1.0.- Aprovació de l'esborrany de l'acta de la sessió ordinària de data 15 de juliol de 2026** 
+
+L’Alcalde ha sotmès a votació l’esborrany de l’acta de la sessió ordinària de data 15 de juliol de 2026 i l’acta s’ha aprovat per UNANIMITAT. 
+
+# **2.0.Aprovació, si s'escau, de la relació de factures del mes de juliol (X2026000920)** 
+
+# **Títol:** 
+
+Aprovació, si s'escau, de la relació de factures del mes de juliol (X2026000920)
+
+<!-- pàgina 2 -->
+
+# **Text:** 
+
+Vista la relació de despeses que s’han realitzat pels diferents procediments de contractació establerts a la Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la qual es transposen a l’ordenament jurídic espanyol les directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, i d’acord amb les bases d’execució del vigent pressupost municipal. 
+
+Vista la relació de factures que s’indiquen a continuació i que consten a les següents relacions comptables: 
+
+O/2026/86 – O/2026/95 
+
+|**REGISTRE**|**DATA**|**IMPORT**|**NOM**|**TEXT**|||
+|---|---|---|---|---|---|---|
+|F/2026/836|23/06/2026|1.012,24|ENDESA ENERGIA SAU|ZONA ESPORTIVA|165|2210003|
+|F/2026/837|23/06/2026|233,38|ENDESA ENERGIA SAU|LLAR INFANTS|165|2210003|
+|F/2026/838|23/06/2026|530,22|ENDESA ENERGIA SAU|AVDA MAS RECHS ESCOLA|165|2210003|
+|F/2026/839|23/06/2026|344,87|ENDESA ENERGIA SAU|LLAR JUBILATS|165|2210003|
+|F/2026/840|23/06/2026|424,73|ENDESA ENERGIA SAU|GAS ESCOLA 15052026 A 15062026|321|2210303|
+|F/2026/850|30/06/2026|227,49|ENDESA ENERGIA SAU|GAS LLAR INFANTS 21042026 A 20062026|321|2210304|
+|F/2026/872|03/07/2026|19,19|IBERDROLA CLIENTES SAU|PLAÇA POLIGON|165|2210001|
+|F/2026/873|03/07/2026|46,57|IBERDROLA CLIENTES SAU|PLAÇA VILA, 8|165|2210003|
+|F/2026/874|03/07/2026|16,12|IBERDROLA CLIENTES SAU|SANTA COLOMA, 12 SINDICAT|165|2210003|
+|F/2026/875|03/07/2026|410,02|IBERDROLA CLIENTES SAU|CAN FORNACA|165|2210002|
+|F/2026/876|03/07/2026|235,94|IBERDROLA CLIENTES SAU|CAN BRANQUEDA|165|2210001|
+|F/2026/877|03/07/2026|41,58|IBERDROLA CLIENTES SAU|CARRER SANTA COLOMA|165|2210001|
+|F/2026/878|03/07/2026|112,98|IBERDROLA CLIENTES SAU|PLAÇA DE LA VILA|165|2210001|
+|F/2026/879|03/07/2026|157,19|IBERDROLA CLIENTES SAU|CARRER INDUSTRIA|165|2210001|
+|F/2026/880|03/07/2026|185,01|IBERDROLA CLIENTES SAU|CRTA SANTA COLOMA|165|2210001|
+|F/2026/881|03/07/2026|177,79|IBERDROLA CLIENTES SAU|POL CAN PRUNA|165|2210001|
+|F/2026/882|03/07/2026|528,75|IBERDROLA CLIENTES SAU|CARRER TOMILLO|165|2210002|
+|F/2026/883|03/07/2026|29,40|IBERDROLA CLIENTES SAU|CARRER ACACIA|165|2210001|
+|F/2026/884|03/07/2026|12,38|IBERDROLA CLIENTES SAU|CARRER NOU|165|2210001|
+|F/2026/885|03/07/2026|497,14|IBERDROLA CLIENTES SAU|CARRER CASTOR|165|2210002|
+|F/2026/886|03/07/2026|104,60|IBERDROLA CLIENTES SAU|TRAV PL ESCOLES- CORREUS|165|2210003|
+|F/2026/887|03/07/2026|530,71|IBERDROLA CLIENTES SAU|CARRER ALAMO|165|2210002|
+|F/2026/888|03/07/2026|77,34|IBERDROLA CLIENTES SAU|CAN FALQUES|165|2210001|
+|F/2026/889|03/07/2026|535,20|IBERDROLA CLIENTES SAU|CARRER ARBOÇ|165|2210002|
+|F/2026/890|03/07/2026|198,06|IBERDROLA CLIENTES SAU|CARRER MALLORQUINES|165|2210001|
+|F/2026/891|03/07/2026|4,42|IBERDROLA CLIENTES SAU|AVDA ARGIMON 96|165|2210002|
+|F/2026/892|03/07/2026|24,10|IBERDROLA CLIENTES SAU|CARRER POU|165|2210002|
+|F/2026/893|03/07/2026|25,80|IBERDROLA CLIENTES SAU|PLAÇA VILA,8|165|2210001|
+|F/2026/894|03/07/2026|54,01|IBERDROLA CLIENTES SAU|L'ESPARRA|165|2210001|
+|F/2026/895|03/07/2026|22,95|IBERDROLA CLIENTES SAU|CARRER ACACIA|165|2210002|
+|F/2026/896|03/07/2026|297,60|IBERDROLA CLIENTES SAU|CAN FORNACA|165|2210002|
+|F/2026/897|03/07/2026|15,11|IBERDROLA CLIENTES SAU|AVDA MAS RECHS|165|2210001|
+|F/2026/898|03/07/2026|373,96|IBERDROLA CLIENTES SAU|CAN CAMPA|165|2210001|
+|F/2026/899|03/07/2026|16,03|IBERDROLA CLIENTES SAU|CARRER SANTA COLOMA|165|2210001|
+|F/2026/900|03/07/2026|61,38|IBERDROLA CLIENTES SAU|NAU CAN PRUNA|165|2210003|
+|F/2026/901|03/07/2026|3,13|IBERDROLA CLIENTES SAU|CAN FORNACA 31|165|2210002|
+|F/2026/902|03/07/2026|181,21|IBERDROLA CLIENTES SAU|CARRER ORIENT|165|2210001|
+|F/2026/903|03/07/2026|17,96|IBERDROLA CLIENTES SAU|CARRER SANTA COLOMA|165|2210001|
+
+<!-- pàgina 3 -->
+
+|F/2026/904<br>|03/07/2026<br>|367,33|IBERDROLA CLIENTES SAU<br>|CARRER HORTENSIA<br>|165|2210002|
+|---|---|---|---|---|---|---|
+|F/2026/905|03/07/2026|20,13|IBERDROLA CLIENTES SAU|SANTA COLOMA|165|2210001|
+|F/2026/906|03/07/2026|61,26|IBERDROLA CLIENTES SAU|IU PASCUAL|165|2210001|
+|F/2026/907|03/07/2026|151,63|IBERDROLA CLIENTES SAU|AVDA SEGADORS|165|2210001|
+|F/2026/908|03/07/2026|606,79|IBERDROLA CLIENTES SAU|CARRER SANT MARTI|165|2210001|
+|F/2026/910|03/07/2026|386,37|IBERDROLA CLIENTES SAU|CAN FORNACA|165|2210002|
+|F/2026/911|03/07/2026|167,59|IBERDROLA CLIENTES SAU|CAN BRANQUEDA|165|2210001|
+|F/2026/912|03/07/2026|38,54|IBERDROLA CLIENTES SAU|CARRER SANTA COLOMA|165|2210001|
+|F/2026/913|03/07/2026|13,92|IBERDROLA CLIENTES SAU|CAN BRANQUEDA|165|2210001|
+|F/2026/914|03/07/2026|24,42|IBERDROLA CLIENTES SAU|PLAÇA VILA, 8|165|2210003|
+|F/2026/915|03/07/2026|35,56|IBERDROLA CLIENTES SAU|PLAÇA VILA, 8|165|2210003|
+|F/2026/916|03/07/2026|165,09|IBERDROLA CLIENTES SAU|CRTA SANTA COLOMA|165|2210001|
+|F/2026/917|03/07/2026|24,82|IBERDROLA CLIENTES SAU|CARRER POU|165|2210002|
+|F/2026/918|03/07/2026|68,67|IBERDROLA CLIENTES SAU|CAN FALQUES|165|2210001|
+|F/2026/919|03/07/2026|180,21|IBERDROLA CLIENTES SAU|CARRER MALLORQUINES|165|2210001|
+|F/2026/920|03/07/2026|14,96|IBERDROLA CLIENTES SAU|AVDA MAS RECHS|165|2210001|
+|F/2026/921|03/07/2026|263,68|IBERDROLA CLIENTES SAU|CAN FORNACA|165|2210002|
+|F/2026/922|03/07/2026|530,09|IBERDROLA CLIENTES SAU|CARRER SANT MARTI|165|2210001|
+|F/2026/923|03/07/2026|67,20|IBERDROLA CLIENTES SAU|TRAV PL ESCOLES- CORREUS|165|2210003|
+|F/2026/924|03/07/2026|526,97|IBERDROLA CLIENTES SAU|CARRER ALAMO|165|2210002|
+|F/2026/925|03/07/2026|52,96|IBERDROLA CLIENTES SAU|IU PASCUAL|165|2210001|
+|F/2026/926|03/07/2026|157,12|IBERDROLA CLIENTES SAU|CARRER ORIENT|165|2210001|
+|F/2026/927|03/07/2026|48,86|IBERDROLA CLIENTES SAU|L'ESPARRA|165|2210001|
+|F/2026/928|03/07/2026|23,61|IBERDROLA CLIENTES SAU|CARRER ACACIA|165|2210001|
+|F/2026/929|03/07/2026|138,62|IBERDROLA CLIENTES SAU|CARRER INDUSTRIA|165|2210001|
+|F/2026/930|03/07/2026|25,87|IBERDROLA CLIENTES SAU|CARRER ACACIA|165|2210002|
+|F/2026/932|03/07/2026|192,17|IBERDROLA CLIENTES SAU|CAN PRUNA|165|2210001|
+|F/2026/933|03/07/2026|496,49|IBERDROLA CLIENTES SAU|CARRER TOMILLO|165|2210002|
+|F/2026/934|03/07/2026|478,31|IBERDROLA CLIENTES SAU|CARRER ARBOÇ|165|2210002|
+|F/2026/935|03/07/2026|333,31|IBERDROLA CLIENTES SAU|CAN CAMPA|165|2210003|
+|F/2026/936|03/07/2026|195,81|IBERDROLA CLIENTES SAU|AVDA SEGADORS|165|2210001|
+|F/2026/937|03/07/2026|440,72|IBERDROLA CLIENTES SAU|CARRER CASTOR|165|2210002|
+|F/2026/938|03/07/2026|68,09|IBERDROLA CLIENTES SAU|NAU CAN PRUNA|165|2210003|
+|F/2026/939|03/07/2026|322,10|IBERDROLA CLIENTES SAU|CARRER HORTENSIA|165|2210002|
+|F/2026/941|03/07/2026|4,56|IBERDROLA CLIENTES SAU|AVDA ARGIMON 96|165|2210002|
+|F/2026/950|03/07/2026|17,71|IBERDROLA CLIENTES SAU|PLAÇA POLIGON|165|2210001|
+|F/2026/951|03/07/2026|20,84|IBERDROLA CLIENTES SAU|SANTA COLOMA, 12 SINDICAT|165|2210003|
+|F/2026/952|03/07/2026|110,34|IBERDROLA CLIENTES SAU|PLAÇA VILA 8|165|2210003|
+|F/2026/953|03/07/2026|2,73|IBERDROLA CLIENTES SAU|CAN FORNACA 31|165|2210002|
+|F/2026/954|03/07/2026|14,97|IBERDROLA CLIENTES SAU|CARRER SANTA COLOMA|165|2210001|
+|F/2026/955|03/07/2026|22,86|IBERDROLA CLIENTES SAU|SANTA COLOMA|165|2210001|
+|F/2026/956|03/07/2026|17,52|IBERDROLA CLIENTES SAU|STA COLOMA - LLUIS RIBERA - CORREUS|165|2210003|
+|F/2026/844|25/06/2026|55,58|SISTEMAS DIGITALES|MANTENIMENT FOTOCOPIADORA|933|2130005|
+|F/2026/858|01/07/2026|146,79|SISTEMAS DIGITALES|RENTING FOTOCOPIADORA|920|2030001|
+|F/2026/849|29/06/2026|986,63|CONSELL COMARCAL SELVA|TREBALLADOR SOCIAL MAIG|231|4650001|
+|F/2026/854|30/06/2026|183,29|CONSELL COMARCAL SELVA|TELEASSISTENCIA ABRIL|231|4650001|
+|F/2026/866|02/07/2026|1.184,96|CONSELL COMARCAL SELVA|ASSESSORAMENT ENGINYER MAIG|151|2270601|
+|F/2026/868|02/07/2026|673,27|CONSELL COMARCAL SELVA|EDUCADOR SOCIAL MAIG|231|4650001|
+|F/2026/931|03/07/2026|9.666,01|CONSELL COMARCAL SELVA|TRACTAMENT REBUIG ABRIL|1623|2500000|
+|F/2026/947|03/07/2026|230,34|CONSELL COMARCAL SELVA|ADMINISTRATIU SERVEIS SOCIALS MAIG|231|4650001|
+|F/2026/963|06/07/2026|134,81|CONSELL COMARCAL SELVA|TELEASSISTENCIA GENER|231|4650001|
+|F/2026/972|07/07/2026|1.272,70|CONSELL COMARCAL SELVA|TRACTAMENT FRACCIO VEGETAL ABRIL|1623|2500000|
+
+<!-- pàgina 4 -->
+
+|F/2026/859<br>|01/07/2026<br>|8.007,20<br>|CORAL CLEANING SL<br>|NETEJA EDIFICIS MUNICIPALS JUNY<br>|920<br>|2270007<br>|
+|---|---|---|---|---|---|---|
+|F/2026/860|01/07/2026|418,49|CORAL CLEANING SL|NETEJA VESTUARIS I PISCINA|920|2270007|
+|F/2026/958|06/07/2026|1.133,70|JUBILUS GERONTOLOGIA SL|ESPAI RESPIR JUNY|231|2270606|
+|F/2026/959|06/07/2026|265,00|JUBILUS GERONTOLOGIA SL|TALLER MEMORIA JUNY|231|2270606|
+|F/2026/964|06/07/2026|3.629,88|MANSERMA INDUSTRIAL SL|MANTENIMENT PISCINA MUNICIPAL|340|2279901|
+|F/2026/965|06/07/2026|694,44|MANSERMA INDUSTRIAL SL|REJILLA PISCINA|340|2279901|
+|F/2026/983|10/07/2026|138,50|CONSELL COMARCAL SELVA|ASSISTENCIA OAC JUNY|932|2270801|
+|F/2026/853|30/06/2026|138,59|ALO SYSTEMS SL|VERIFICACIONS REMOTES|920|2160001|
+|F/2026/867|02/07/2026|499,13|EI ADAD L'ENCANT SLU|RECOLLIDA ROBA|1621|2270004|
+|F/2026/871|02/07/2026|423,50|TOI TOI SANITARIOS|LABAVOS APLEC SARDANA|334|2260902|
+|F/2026/946|03/07/2026|396,88|CROUS EXPERTS SL|XARXES DE PROTECCIO|340|6250003|
+|F/2026/949|03/07/2026|502,15|BRUC RIUDARENES SLU|REPARAR PARASOLS PISCINA|340|2120005|
+|F/2026/970|07/07/2026|244,42|PRODAISA S.A|ANALITIZA AIXETA PASSATGE GIRONA|161|2270003|
+|F/2026/977|08/07/2026|3.993,00|ABM|MEMORIA POU ZONA ESPORTIVA|151|6400001|
+|F/2026/978|08/07/2026|1.900,00|TRANSMUTUA 2003 SL|LLOGUER AMBULANCIES MOTOTERRA|338|2260905|
+|F/2026/980|08/07/2026|429,55|TOI TOI SANITARIOS|LAVABOS MOTOCROS|338|2260905|
+|F/2026/984|13/07/2026|3.170,20|ROCA MASSEGUR LLUIS|NETEJAPARCEL·LES I PARCS|||
+|F/2026/994|14/07/2026|43,49|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/995|14/07/2026|31,33|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/996|14/07/2026|2.850,64|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/997|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/998|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/999|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1000|14/07/2026|10,20|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1001|14/07/2026|10,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1002|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1003|14/07/2026|23,15|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1004|14/07/2026|359,21|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1005|14/07/2026|10,20|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1006|14/07/2026|65,82|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1007|14/07/2026|21,86|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1008|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1009|14/07/2026|10,20|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1010|14/07/2026|10,35|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1011|14/07/2026|12,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1012|14/07/2026|67,95|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1013|14/07/2026|19,17|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1014|14/07/2026|32,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1015|14/07/2026|312,85|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1016|14/07/2026|31,00|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1017|14/07/2026|31,00|PRODAISA S.A|CANO ACA|161|2090001|
+|F/2026/1018|14/07/2026|29,11|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1019|14/07/2026|124,54|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/1020|14/07/2026|34,62|PRODAISA S.A|CANON ACA|161|2090001|
+|F/2026/940|03/07/2026|854,44|CONSELL COMARCAL SELVA|TRACTAMENT REBUIG LLORET 2025|1623|2500000|
+|F/2026/968|07/07/2026|11,95|ARIDS COSTABELLA|GRESA PAU CASALS|1522|2100005|
+|F/2026/991|13/07/2026|40,15|BOLOUS TALLERS SL|4708HDP REPARACIO|150|2140001|
+|F/2026/992|13/07/2026|256,23|MUÑOZ RODRIGUEZ JM|REVESTIMENT EXTERIOR|1531|2100001|
+|F/2026/993|14/07/2026|348,40|ASS.LABORAL IMMA POL|ASSESSORAMENT LABORAL JULIOL|920|2270611|
+|F/2026/1023|16/07/2026|506,71|ENDESA ENERGIA SAU|LLAR JUBILATS|165|2210003|
+|F/2026/1024|16/07/2026|408,35|ENDESA ENERGIA SAU|AVDA ARGIMON DAVANT 73|165|2210002|
+|F/2026/1025|16/07/2026|2.457,10|ENDESA ENERGIA SAU|ZONA ESPORTIVA|165|2210003|
+
+<!-- pàgina 5 -->
+
+|F/2026/1026|16/07/2026|436,37|ENDESA ENERGIA SAU|AVDA MAS RECHS ESCOLA<br>|165|2210003|
+|---|---|---|---|---|---|---|
+|F/2026/1027|16/07/2026|511,52|ENDESA ENERGIA SAU|AVDA ARGIMON DAVANT 73|165|2210003|
+|F/2026/1031|16/07/2026|36,41|IBERDROLA CLIENTES SAU|CRTA SANTA COLOMA|165|2210001|
+|F/2026/1032|16/07/2026|126,84|IBERDROLA CLIENTES SAU|CARRER INDUSTRIA|165|2210001|
+|F/2026/1033|16/07/2026|63,31|IBERDROLA CLIENTES SAU|CAN FALQUES|165|2210001|
+|F/2026/1034|16/07/2026|516,97|IBERDROLA CLIENTES SAU|CARRER SANT MARTI|165|2210001|
+|F/2026/1035|16/07/2026|243,42|IBERDROLA CLIENTES SAU|CRTA SANTA COLOMA|165|2210001|
+|F/2026/1036|16/07/2026|43,78|IBERDROLA CLIENTES SAU|L'ESPARRA|165|2210001|
+|F/2026/1037|16/07/2026|164,66|IBERDROLA CLIENTES SAU|MALLORQUINES|165|2210001|
+|F/2026/1038|16/07/2026|60,38|IBERDROLA CLIENTES SAU|PLAÇA DE LA VILA|165|2210001|
+|F/2026/1039|16/07/2026|195,12|IBERDROLA CLIENTES SAU|CAN BRANQUEDA|165|2210001|
+|F/2026/1040|16/07/2026|155,51|IBERDROLA CLIENTES SAU|CRTA SANTA COLOMA|165|2210001|
+|F/2026/1041|16/07/2026|222,42|IBERDROLA CLIENTES SAU|CAN PRUNA|165|2210001|
+|F/2026/1042|16/07/2026|441,92|IBERDROLA CLIENTES SAU|CARRER ARBOÇ|165|2210002|
+|F/2026/1043|16/07/2026|14,06|IBERDROLA CLIENTES SAU|AVDA MAS RECHS|165|2210001|
+|F/2026/1044|16/07/2026|53,08|IBERDROLA CLIENTES SAU|IU PASCUAL|165|2210001|
+|F/2026/1045|16/07/2026|178,02|IBERDROLA CLIENTES SAU|AVDA SEGADORS|165|2210001|
+|F/2026/1046|16/07/2026|412,66|IBERDROLA CLIENTES SAU|CARRER CASTOR|165|2210002|
+|F/2026/1047|16/07/2026|51,12|IBERDROLA CLIENTES SAU|TRAV PL ESCOLES / CORREUS|165|2210003|
+|F/2026/1048|16/07/2026|455,66|IBERDROLA CLIENTES SAU|CARRER TOMILLO|165|2210002|
+|F/2026/1049|16/07/2026|24,27|IBERDROLA CLIENTES SAU|CARRER ACACIA|165|2210002|
+|F/2026/1050|16/07/2026|29,44|IBERDROLA CLIENTES SAU|CARRER NOU|165|2210001|
+|F/2026/1051|16/07/2026|28,48|IBERDROLA CLIENTES SAU|PLAÇA VILA, 8|165|2210003|
+|F/2026/1052|16/07/2026|317,00|IBERDROLA CLIENTES SAU|CAN CAMPA|165|2210001|
+|F/2026/1053|16/07/2026|69,20|IBERDROLA CLIENTES SAU|NAU CAN PRUNA|165|2210003|
+|F/2026/1054|16/07/2026|494,08|IBERDROLA CLIENTES SAU|CARRER ALAMO|165|2210002|
+|F/2026/1055|16/07/2026|145,62|IBERDROLA CLIENTES SAU|CARRER ORIENT|165|2210001|
+|F/2026/1056|16/07/2026|293,65|IBERDROLA CLIENTES SAU|CARRER HORTENSIA|165|2210002|
+|F/2026/1029|16/07/2026|414,79|XANDRI JUARDO DAVID|TANCA PARC CENTRE CIVIC|1522|2100005|
+|F/2026/1030|16/07/2026|5.898,75|XANDRI JUARDO DAVID|TANCA RECINTE GOSSOS AGILITY|171|6090002|
+|F/2026/1057|17/07/2026|500,00|FERRER OJEDA|ASSEGURANÇA MOTOCROS|920|2240001|
+|F/2026/1073|23/07/2026|61,02|SISTEMAS DIGITALES|MANTENIMENT FOTOCOPIADORA|933|2130005|
+|F/2026/1058|17/07/2026|756,25|REYES CASA I JARDI SLU|BUFADOR|150|6240001|
+|F/2026/1061|20/07/2026|586,15|INFORDISA 2.0 SL|LLICENCIES MICROSOFT|920|2220301|
+|F/2026/1071|23/07/2026|290,93|GESTIOR QUIMICS SL|DESRATITZACIO CASC URBA|311|2270002|
+|F/2026/1074|24/07/2026|2.259,07|PRODIUR SPORTS SL|CISTELLES MINIBASQUET|340|6250003|
+|F/2026/1075|24/07/2026|726,00|TRIAS CALL, MARIA ANGELA|ARRENDAMENT LOCAL CULTURA AGOST|330|2020001|
+|F/2026/1064|20/07/2026|986,63|CONSELL COMARCAL SELVA|TREBALL SOCIAL JUNY|231|4650001|
+|F/2026/1067|21/07/2026|2.685,22|CONSELL COMARCAL SELVA|TRACTAMENT FORM ABRIL|1623|2500000|
+|F/2026/1072|23/07/2026|2.542,33|CONSELL COMARCAL SELVA|TRACTAMENT FORM MAIG|1623|2500000|
+|F/2026/1078|24/07/2026|673,27|CONSELL COMARCAL SELVA|EDUCADOR SOCIAL JUNY|231|4650001|
+|F/2026/1079|27/07/2026|2.700,00|CONSELL COMARCAL SELVA|TRANSPORT ESCOLAR NO OBLIGATORI|321|2230001|
+|F/2026/856|01/07/2026|1.426,74|ELECTROMECANICA AMAT SL|REPARAR VEHICLE I REPASSAR|150|2140001|
+|F/2026/981|09/07/2026|443,36|CATALONIA AUDIOVISUAL|CONTINGUT AUDIVISUAL JUNY|||
+|F/2026/1082|27/07/2026|581,95|SOLER LLOBET TERESA|ASSESSORAMENT MUSICAL SANT PONÇ|338|2260906|
+|F/2026/1083|27/07/2026|12.546,67|CONSELL COMARCAL SELVA|TRACTAMENT FRACCIO VEGETAL MAIG|1623|2500000|
+|F/2026/1084|27/07/2026|499,20|CONSELL COMARCAL SELVA|TRANSPORT ADAPTAT MAIG|231|4650001|
+|F/2026/1085|27/07/2026|36.580,27|CONSELL COMARCAL SELVA|RECOLLIDA ESCOMBRARIES ABRIL|1621|2270005|
+|F/2026/1087|27/07/2026|1.233,42|CONSELL COMARCAL SELVA|TRACTAMENT FRACCIO VEGETAL MAIG|1623|2500000|
+|F/2026/1094|29/07/2026|36.580,27|CONSELL COMARCAL SELVA|RECOLLIDA ESCOMBRARIES MAIG|1621|2270005|
+|F/2026/1096|29/07/2026|369,96|CONSELL COMARCAL SELVA|TRACTAMENT FRACCIO VEGETAL JUNY|1623|2500000|
+|F/2026/1070|23/07/2026|91,02|ENDESA ENERGIA SAU|GAS ESCOLA 15062026 A 15072026|321|2210303|
+
+<!-- pàgina 6 -->
+
+|F/2026/1105|29/07/2026|350,00|COR DE DONES AMB VEU|DIJOUS A LA FRESCA|338|2260905|
+|---|---|---|---|---|---|---|
+||29/07/2026|5.745,94|ATM|QUOTA ATM 2026|941|4530001|
+|||**187.699,57**|||||
+
+
+Vista la relació de factures corresponent a pagaments menors i que consten a la relació comptable O/2026/90 
+
+|**REGISTRE**|**DATA**|**IMPORT**|**NOM**|**TEXT**|||
+|---|---|---|---|---|---|---|
+|F/2026/842|23/06/2026|119,85|ENRIC ROS S.A.|CIMENT RAPID|1533|2100004|
+|F/2026/843|24/06/2026|80,90|FONTMARTI SPIRIT SLU|APLEC SARDANA- PARAMENT|334|2260902|
+|F/2026/845|26/06/2026|393,14|CARNICA BATALLE SA|APLEC SARDANA - PERNIL|334|2260902|
+|F/2026/846|26/06/2026|36,36|QURION PREVENCION SLU|REVISIO MEDICA|920|2270603|
+|F/2026/847|26/06/2026|109,14|QURION PREVENCION SLU|REVISIONS MEDIQUES|920|2270603|
+|F/2026/848|29/06/2026|528,00|SERRA TORNES JOSEP MARIA|COQUES SANT JOAN|338|2260905|
+|F/2026/852|30/06/2026|84,22|SEMGRAF IMPREMTA|ORLES LLAR INFANTS|321|2200002|
+|F/2026/862|01/07/2026|451,37|COMERCIAL BOICA SL|MATERIAL VARI|150|2129901|
+|F/2026/864|01/07/2026|64,68|COMERCIAL ALEX 20-2002 SLU|MOTOTERRA - PATATES|338|2260905|
+|F/2026/865|02/07/2026|381,15|MUÑOZ RODRIGUEZ JM|PINTURA PER EXTERIORS|1522|2100005|
+|F/2026/870|02/07/2026|158,27|HIPER ESCOLA GIRONA S.L.|ANTI ATRAPADITS|321|2200002|
+|F/2026/942|03/07/2026|451,02|NIMBUS TELECOM SL|TELEFONS I WIFI|920|2220001|
+|F/2026/943|03/07/2026|57,78|MAFONSA|MATERIAL VARI|150|2129901|
+|F/2026/944|03/07/2026|34,64|INFORMATICA LA SELVA S.L.|MATERIAL VARI BIBLIOTECA|3321|2200006|
+|F/2026/960|06/07/2026|110,16|INVERSORA VIDRERES SL|PA MOTOTERRA|338|2260905|
+|F/2026/966|06/07/2026|526,71|REYES CASA I JARDI SLU|REPARAR MAQUINARIA|150|2140001|
+|F/2026/967|06/07/2026|291,61|MUÑOZ RODRIGUEZ JM|REVESTIMENT EXTERIOR|1522|2100005|
+|F/2026/973|07/07/2026|27,85|PNEUMATICS FARNERS S.L.|RODA PUNXADA|150|2140001|
+|F/2026/974|07/07/2026|8,49|FIBRACAT SL|MOBILS JULIOL|920|2220001|
+|F/2026/830|22/06/2026|137,21|EUROESTRELLAS TER SL|HOMENATGE A LA VELLESA|338|2260905|
+|F/2026/831|22/06/2026|217,80|EUROESTRELLAS TER SL|VI ROSER DE L'ESPARRA|338|2260905|
+|F/2026/832|22/06/2026|57,50|EUROESTRELLAS TER SL|VI HOMENATGE A LA VELLESA|338|2260905|
+|F/2026/833|22/06/2026|670,34|EUROESTRELLAS TER SL|BEGUDES SANT PONÇ|338|2260905|
+|F/2026/834|22/06/2026|291,21|EUROESTRELLAS TER SL|BEGUDES SANT PONÇ|338|2260905|
+|F/2026/841|23/06/2026|84,26|EUROESTRELLAS TER SL|BEGUDES APLEC SARDANA|334|2260902|
+|F/2026/945|03/07/2026|38,72|PACISA FIRE SERVICE SL|EXTINTOR|150|2129901|
+|F/2026/986|13/07/2026|275,80|EUROESTRELLAS TER SL|BEGUDES MARXA ARGIMON|340|2260901|
+|F/2026/987|13/07/2026|688,91|EUROESTRELLAS TER SL|BEGUDES SANT PONÇ|338|2260905|
+|F/2026/857|01/07/2026|139,02|HERMES COMUNICACIONS SL|SUBSCRIPCIO I PUBLICITAT|920|2260200|
+|F/2026/909|03/07/2026|32,71|CORREOS|CORRESPONDENCIA JUNY|920|2220101|
+|F/2026/855|30/06/2026|201,32|ARNAL|ROBA BRIGADA|920|2210401|
+|F/2026/1028|16/07/2026|490,00|MAFONSA|MATERIAL LAVABO OFICINES|933|2120001|
+|F/2026/1062|20/07/2026|239,48|ENRIC ROS S.A.|PANOTS|1533|2100004|
+|F/2026/1063|20/07/2026|178,89|MANRESA TIO|TOMAQUETS I VI|338|2260905|
+|F/2026/1065|20/07/2026|30,13|CERAMIQUES ENRIC|GUIX|150|2129901|
+|F/2026/1066|20/07/2026|237,47|MUÑOZ RODRIGUEZ JM|ESMALT|150|2129901|
+|F/2026/1077|24/07/2026|185,74|ALGESE|REPARAR SORTIDA EMERGENCIA|340|2120005|
+|F/2026/1080|27/07/2026|41,19|ARNAL|ROBA BRIGADA|920|2210401|
+|F/2026/1059|17/07/2026|188,29|TOTTEX UNIFORMES SL|ROBA GUARDIA MUNICIPAL|920|2210401|
+|F/2026/1060|19/07/2026|75,40|TELEFONICA|972194705|920|2220001|
+|F/2026/1076|24/07/2026|33,23|EUROESTRELLAS TER SL|XIBECA 1L SR PACK 6|338|2260905|
+|F/2026/1081|27/07/2026|948,47|EUROESTRELLAS TER SL|BEGUDES MOTOTERRA|338|2260905|
+|F/2026/1086|27/07/2026|114,95|CIS SERRA|REVISAR ALARMA CENTRE CIVIC|130|2270101|
+|F/2026/1090|28/07/2026|72,60|ARNAL|SABATES BRIGADA|920|2210401|
+
+<!-- pàgina 7 -->
+
+|F/2026/1091|28/07/2026|12,12|QURION PREVENCION SLU|REVISIO PERSONAL|920|2270603|
+|---|---|---|---|---|---|---|
+|F/2026/1092|28/07/2026|36,38|QURION PREVENCION SLU|REVISIO PERSONAL|920|2270603|
+|F/2026/1095|29/07/2026|139,02|HERMES COMUNICACIONS SL|SUBSCRIPCIO I PUBLICITAT PUNT|920|2260200|
+|F/2026/1093|28/07/2026|52,89|TORT ROVIRA S.L.|PREMIS FESTA MAJOR CAN FORNACA|338|2260905|
+|F/2026/1097|29/07/2026|204,07|GUELL|CARN MOTOTERRA|338|2260905|
+|F/2026/1098|29/07/2026|35,04|JAUME FERRER I FILLS SL|GEL MOTOTERRA|338|2260905|
+|F/2026/1099|29/07/2026|15,99|HISEP JUNLE SL|VARIS FESTES|338|2260905|
+|F/2026/1100|29/07/2026|2,98|HISEP JUNLE SL|VARIS FESTES|338|2260905|
+|F/2026/1101|29/07/2026|72,70|MERCADONA|GELATS VARIS(PAGAR GLORIA)|338|2260905|
+|F/2026/1104|29/07/2026|191,97<br>**10.349,14**|CARNICA BATALLE SA|ESPATLLES FESTA CAN FORNACA|338|2260905|
+
+
+Vista la relació de factures corresponent a despeses de contractació menor amb convalidació i que consten a la relació comptable O/2026/94 
+
+|**REGISTRE**|**DATA**|**IMPORT**|**NOM**|**TEXT**|||
+|---|---|---|---|---|---|---|
+|F/2026/813|18/06/2026|3.263,87|PRODAISA S.A|SANEJAMENT 1T 2026|161|2270003|
+|F/2026/969|07/07/2026|3.231,81|ARIDS COSTABELLA FREIXA|REBAIXAR TERRES ZONA ESPORTIVA|340|2120005|
+|F/2026/982|10/07/2026|950,00<br>**7.445,68**|ASSOCIACIO CULTURAL 2X4|SARDANES MONTGRINS A LA FRESCA|334|2260902|
+
+
+Atès que totes elles han estat proposades i conformades pel responsable de cada una de les àrees, i intervinguda per la Hisenda Municipal. 
+
+Vist l’informe FAVORABLE de la secretària interventora de data 29 de juliol de 2026 
+
+Vist que hi ha prou consignació al pressupost municipal. 
+
+# **<u>Fonaments de dret</u>** 
+
+Articles 183 a 185 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+Articles 52 a 60 del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el capítol I del títol sisè de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, en matèria de pressupostos. 
+
+Bases d’execució del pressupost municipal 
+
+# **Resolució** 
+
+En virtut de les competències delegades en base el Decret d’Alcaldia número 346 de 23 de juny de 2023, la Junta de Govern Local adopta els següents **ACORDS** : 
+
+**PRIMER** .- ACORDAR la convalidació de la contractació de les obres i serveis derivats de la relació comptable O/2026/94 per un import total de 7.445,68 Euros.
+
+<!-- pàgina 8 -->
+
+**SEGON** .- APROVAR I ORDENAR el pagament de les factures abans esmentades amb càrrec a l’aplicació pressupostària que consta en els documents comptables exposats anteriorment. 
+
+**TERCER** .- INFORMAR a la Intervenció i Tresoreria per tal que efectuïn els tràmits oportuns per procedir al pagament de les mateixes. 
+
+**QUART** .- DONAR compte al Ple a la propera sessió ordinària que se celebri. 
+
+<mark>Resultat: Aprovat per unanimitat</mark> 
+
+# **3.0.- Assumptes urgents** 
+
+**3.1.- Aprovació, si s'escau, de l'adjudicació del contracte de la producció artística “SAU, un concert de pel·lícula”, dins dels actes de la Festa Major de Riudarenes de l’any 2026, mitjançant procediment negociat sense publicitat (X2026000533)** 
+
+# **Inclusió del punt per urgència:** 
+
+S’acorda, per UNANIMITAT, incloure el punt per urgència en virtut del que disposa l’article 91 del Reial Decret 2568/1986, de 28 de novembre, pel que s’aprova el Reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals. 
+
+# **Títol:** 
+
+Aprovació, si s'escau, de l'adjudicació del contracte de la producció artística 
+
+# **Text:** **<u>Antecedents de fet</u>** 
+
+1.- En data 17 de juny de 2026, la Junta de Govern local en sessió ordinària va aprovar l’expedient de contractació mitjançant procediment negociat sense publicitat d’acord amb l’article 168.a).2 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per a la contractació de l’espectacle “SAU, un concert de pel·lícula” per la Festa Major de Riudarenes 2026, amb un pressupost base de licitació objecte de negociació és de 24.200,00 € IVA inclòs (20.000,00 € sense impostos i un import de 4.200,00 € corresponents a un 21% d’IVA), amb l’empresa BEN AISIT, SL amb NIF B16981797 ja que n’ostenta l’exclusivitat de representació. 
+
+2.- En data 18 de juny de 2026, es va enviar invitació a l’esmentada empresa per tal que presentés la seva proposta dins el termini esmentat, que va finalitzar en data 3 de juliol de 2026.
+
+<!-- pàgina 9 -->
+
+3.- En data 7 de juliol de 2026 es procedeix a l’obertura de la proposició presentada a través de l’eina de presentació telemàtica d’ofertes, per l’empresa BEN AISIT, SL amb NIF B16981797 i es comprova que conté els documents següents: 
+
+- Declaració responsable segons annex 5.1. 
+
+- Formulari de proposició segons annex 5.2. 
+
+El document de registre d’obertura telemàtica de la oferta emès per la Plataforma de Contractació consta en l’expedient administratiu X2026000533. 
+
+4.- En data 7 de juliol de 2026, s’emet informe on es conclou que l’empresa BEN AISIT, SL amb NIF B16981797 ha d’esmenar la documentació presentada, perquè falta identificar la persona que actua en representació de la societat (Annex 5.1), i a completar el camp corresponent a l’import ofert sense IVA. 
+
+5.- En data 7 de juliol de 2026, es requereix a l’empresa BEN AISIT, SL amb NIF B16981797, que esmeni la documentació presentada mitjançant registre de sortida S2026001447. Consta en l’expedient l’evidència de la notificació. 
+
+6.- En data 8 de juliol de 2026, mitjançant registre d’entrada E2026002663, l’empresa presenta els documents esmenats: 
+
+   - Declaració responsable segons annex 5.1. 
+
+- Formulari de proposició segons annex 5.2, per import de 24.200,00 € IVA inclòs. 
+
+7.- En data 8 de juliol de 2026, mitjançant registre de sortida S2026001473, s’inicia amb l’empresa BEN AISIT, SL amb NIF B16981797 la negociació, en els termes indicats en la clàusula 2.6 del PCAP. 
+
+8.- En data 10 de juliol de 2026, BEN AISIT, SL amb NIF B16981797 presenta la documentació corresponent a l’annex 5.3 mitjançant registre d’entrada E2026002690. Mitjançant registre de sortida S2026001494 de data 10 de juliol de 2026 es reclama a BEN AISIT, SL que esmeni l’oferta definitiva. 
+
+9.- En data 10 de juliol de 2026, mitjançant registre d’entrada E2026002696, l’empresa presenta la seva oferta final amb el contingut següent: 
+
+- Preu de l’actuació: 24.200,00 € IVA inclòs (20.000,00 € sense impostos i un import de 4.200,00 € corresponents a un 21% d’IVA). 
+
+- Millora de la durada del concert: 45 minuts. 
+
+10.- En data 14 de juliol de 2026, s’informa com a correcta la documentació presentada durant la ronda de negociació i es realitza la proposta d’adjudicació a favor de l’empresa BEN AISIT, SL amb NIF B16981797 de l’esmentat contracte, d’acord amb la proposició definitiva que es detalla a continuació:
+
+<!-- pàgina 10 -->
+
+# 1. **<u>Oferta econòmica:</u>** 
+
+|PREU<br>OBJECTE<br>DE NEGOCIACIÓ<br>SENSE IVA|20.000 €|
+|---|---|
+|IMPORT OFERT SENSE IVA|20.000 €|
+|IVA AL 21%|4.200 €|
+|TOTAL AMB IVA|24.200 €|
+
+
+# 2. **<u>Durada concert:</u>** 
+
+Així mateix, ofereixo una millora de durada de l’actuació (Prevista al PPT de 100 minuts) en 45 (indicar els minuts de més de la durada del concert). 
+
+En el mateix informe es demana que la unitat de contractació requereixi la documentació per a l’adjudicació a l’empresa BEN AISIT, SL. 
+
+11.- En data 14 de juliol de 2026, mitjançant registre de sortida S2026001518 es requereix a l’empresa BEN AISIT, SL amb NIF B16981797 la presentació de la documentació per a l’adjudicació. 
+
+12.- En data 28 de juliol de 2026, mitjançant registre d’entrada E2026002946 l’empresa presenta la documentació per a l’adjudicació. 
+
+13.- En data 28 de juliol de 2026, s’informa favorablement per a l’adjudicació del contracte de la producció artística “SAU, un concert de pel·lícula”, dins dels actes de la Festa Major de Riudarenes de l’any 2026 l’empresa BEN AISIT, SL amb NIF B16981797. 
+
+14.- Consta a l’expedient informe de conformitat de la Intervenció Municipal. 
+
+# **<u>Fonaments de dret</u>** 
+
+1.- D’acord amb la informació obrant a l’expedient, es tracta d’un contracte de naturalesa privada, i segons l’art. 26.2 LCSP, els contractes privats es regiran, pel que fa a la seva preparació i adjudicació, a falta de normes específiques, per aquesta llei i les seves disposicions de desenvolupament, aplicant-se supletòriament les restants normes de dret administratiu o, si escau, les normes de dret privat, segons correspongui per raó del subjecte o entitat contractant. 
+
+Pel que fa als seus efectes, modificació i extinció, aquests contractes es regeixen pel dret privat, llevat del que estableixen els articles de la LCSP relatius a les condicions especials d’execució, modificació, cessió, subcontractació i resolució dels contractes, sens perjudici de la seva naturalesa privada. 
+
+2.- Clàusula 2.8 _Adjudicació_ del Plec de Clàusules Administratives Particulars per a la contractació, per procediment negociat sense publicitat, de la producció artística “SAU,
+
+<!-- pàgina 11 -->
+
+un concert de pel·lícula”, dins dels actes de la Festa Major de Riudarenes de l’any 2026. 
+
+3.- Articles 150 a 154 i art. 166 a 171 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic (LCSP). 
+
+4.- De conformitat amb l’article 151 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, la resolució d’adjudicació ha de ser motivada i s’ha de notificar als candidats o licitadors, havent-se de publicar en el perfil del contractant en el termini de 15 dies. La notificació s’ha de realitzar per mitjans electrònics de conformitat amb tot allò que s’estableix en la disposició addicional quinzena. 
+
+5.- El contracte es perfeccionarà amb la seva formalització i aquesta serà requisit imprescindible per poder iniciar-ne l’execució. Aquest document serà títol suficient per accedir a qualsevol registre públic. El contractista podrà sol·licitar que el contracte s’elevi a escriptura pública, anant al seu càrrec les corresponents despeses. 
+
+6.- Un cop formalitzat el contracte es comunicaran les dades bàsiques del contracte al Registre Públic de Contractes de la Generalitat, de conformitat amb el que disposa l’article 346 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+7.- De conformitat amb la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, mitjançant la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE de 26 de febrer de 2014, i la seva normativa de desplegament, pel Decret Llei 3/016, de 31 de maig, de mesures urgents en matèria de contractació pública, així com per la resta de normativa legal aplicable. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’Alcalde d’aquest Ajuntament, mitjançant Decret 2023DECR000346 de data 23 de juny de 2023. 
+
+Per tot l’exposat la Junta de Govern Local adopta els següents acords: 
+
+# **ACORD** 
+
+**PRIMER.-** ADJUDICAR el contracte de la producció artística “SAU, un concert de pel·lícula” dins dels actes de la Festa Major de Riudarenes 2026 (El dia 19 de setembre a les 23:30h (nit del 19 al 20 de setembre)) a l’empresa BEN AISIT, SL amb NIF B16981797 d’acord amb la proposició que es detalla tot seguit: 
+
+# 1. **<u>Oferta econòmica:</u>** 
+
+|PREU<br>OBJECTE<br>DE NEGOCIACIÓ<br>SENSE IVA|20.000 €|
+|---|---|
+|IMPORT OFERT SENSE IVA|20.000 €|
+|IVA AL 21%|4.200 €|
+|TOTAL AMB IVA|24.200 €|
+
+<!-- pàgina 12 -->
+
+# 2. **<u>Durada concert:</u>** 
+
+Així mateix, ofereixo una millora de durada de l’actuació (Prevista al PPT de 100 minuts) en 45 (indicar els minuts de més de la durada del concert). 
+
+**SEGON.-** DISPOSAR la despesa derivada del contracte per import de 24.200,00 € IVA inclòs (20.000,00 € sense impostos i un import de 4.200,00 € corresponents a un 21% d’IVA), a favor de l’empresa adjudicatària BEN AISIT, SL amb NIF B16981797, amb càrrec a la partida 338.2260905 _FESTES I TRADICIO POPULAR – ACTIVITATS DIVERSES_ 
+
+**TERCER.-** DESIGNAR com a responsable del contracte al Sr. Xavier Gallart Garangou, Tècnic de Gestió de l’Ajuntament de Riudarenes, i comunicar-li la present resolució als efectes pertinents. 
+
+**QUART.-** NOTIFICAR aquest acord a BEN AISIT, SL amb NIF B16981797 i citar al representant de l’empresa perquè formalitzi el corresponent contracte, en el termini màxim de 15 dies hàbils des de la notificació de l’adjudicació. 
+
+**CINQUÈ.-** DONAR COMPTE d’aquest acord a la Intervenció Municipal i a la regidoria de Festes, als efectes pertinents. 
+
+**SISÈ.-** PUBLICAR l’adjudicació del contracte en el Perfil del contractant de conformitat amb el estableix l’article 151.1 de la LCSP. 
+
+**SETÈ.-** INSCRIURE les dades d’adjudicació del contracte, un cop formalitzat, en el Registre Públic de contractes de la Generalitat de Catalunya. 
+
+**VUITÈ.-** AQUEST contracte privat es regirà per les seves clàusules, supletòriament per les normes administratives i civils que li siguin aplicables. 
+
+<mark>Resultat: Aprovat per unanimitat</mark> 
+
+# **4.0.- Precs i preguntes** 
+
+No se’n formulen. 
+
+I, no havent altres assumptes a tractar objecte de la present convocatòria, L’Alcalde aixeca la sessió, de la qual com a secretari estenc aquesta acta. 
+
+Signat electrònicament,
+

@@ -1,0 +1,165 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d1da60"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08236"
+titol: "89 2016 DECRET PAGAMENTS"
+url: "https://seu-e.cat/documents/3442295/5742681/89+2016+DECRET+PAGAMENTS.pdf/45125ca1-cc58-4347-81b9-4692841100a8"
+data: "2016"
+pdf: "https://seu-e.cat/documents/3442295/5742681/89+2016+DECRET+PAGAMENTS.pdf/45125ca1-cc58-4347-81b9-4692841100a8"
+pagines: 3
+paraules: 975
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>DECRET D'ALCALDIA NÚM. 089 DE DATA 27 DE JULIOL DE 2016</mark>** 
+
+Degudament informades per la Intervenció municipal les factures/documents inclosos en la relació que s’adjunta i conformades per regidor/a delegat/da 
+
+Atès la intervenció municipal senyala que no s’ha seguit estrictament l’ordre cronològic de pagaments, cal dir que les variacions introduïdes obeeixen a la finalitat de fer prevaldre el bon funcionament de l’Ajuntament fent front a pagaments que han de ser satisfets amb rapidesa per garantir-lo 
+
+## RESOLC: 
+
+**APROVAR** , de conformitat amb el que s’estableix en l’article núm. 35 de les bases d’execució del pressupost, la relació de pagaments que ascendeix a l’ import 94.063,34€ i que es detalla a continuació: 
+
+|Nou set - Camí del riu|13.025,00|
+|---|---|
+|Ester Cerrillo|465,39|
+|Conveni amb Associacióprotectora|700,00|
+|Consell Comarcal de l'Alt Penedès|265,15|
+|Addenda al Conveni amb Mancomunitat Penedès-Garraf - colònies degats|751,00|
+|César Martín Nuñez -provisió de fons|900,00|
+|Beques Institut Vall del Mediona|204,00|
+|CONVENI C.F.QUINTINENC|800,00|
+|CONVENI CONSELL ESPORTIU DE L'ALT PENEDES<br>|2.466,13|
+|CONVENI MAS ALBORNÀ|2.487,23|
+|QUOTA MANCOMUNITAT PENEDES-GARRAF|2.546,68|
+|FECA|9,08|
+|SIMERSA|46,89|
+|SIMERSA|39,30|
+|CONSELL COMARCAL|609,40|
+|MAR GASCO BERNARDO|412,00|
+|WOLTERS KLUMBER EPAÑA,SA|1.997,84|
+|ARQUITECTURA INFORMATICS & OUTSOURCING,SL|598,95|
+|GABRIEL BUSQUETS ROMEU|636,00|
+|CONSELL COMARCAL ALT PENEDES|199,00|
+|RIBA-MARTINEZ ABOGADOS,SLP|1.452,00|
+|RIBA-MARTINEZ ABOGADOS,SLP|2.783,00|
+|TRANSPORTS GERMANS GARCIA SOLE,SL|181,50|
+|VOISIN MATEU|661,87|
+|SIMERSA PENEDES,S. L.|192,74|
+|EL CARGOL PUBLICACIONS,S. L.|605,00|
+|OBRAS EN GENERAL VALVERDE,SL|338,80|
+|CERAMICA CABESTANY S.L.|1.350,58|
+|SIMERSA PENEDES,S. L.|46,89|
+|AITOR FERRER MILLAS|423,50|
+|PAU VILLEGAS PASCUAL|200,00|
+|MANUSA DOOR SYSTEMS,S. L.U.|88,60|
+|MANCOMUNITAT PENEDES-GARRAF|3.517,61|
+|MANCOMUNITAT PENEDES-GARRAF|5.891,48|
+|SAMOA BLUE,SL|371,78|
+|RICOH SISTEMES UTE|101,71|
+|RICOH SISTEMES UTE|134,66|
+|TELEFONICA DE ESPANA,S. A.|454,74|
+|SERVEIS VIALS DEL VALLÈS,S. L.|350,90|
+|AQUASOS SERVEIS INTEGRALS,SL|363,00|
+|ANTONI RENOM NADAL|62,50|
+|AQUASOS SERVEIS INTEGRALS,SL|934,00|
+
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona 
+
+www.santquintimediona.cat 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat
+
+<!-- pàgina 2 -->
+
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.<br>P F TARRAGONAS L|90,45<br>15494|
+|---|---|
+|. .,. .<br>TALLERS SANTQUINTI,S. L.|, <br>75,76|
+|TALLERS SANTQUINTIS L|9455|
+|,. .<br>ASCENSORES ENINTER,S. L.|, <br>169,40|
+|ASCENSORES ENINTER,S. L.|169,40|
+|INSTAL·LACIONS GIRO,S. L.<br>|175,45<br>|
+|ESPORT I LLEURE ALT PENEDES|2.551,54|
+|ESPORT I LLEURE ALT PENEDES|2.477,47|
+|ESPORT I LLEURE ALT PENEDES<br>|1.275,12|
+|ARQUITECTURA INFORMÀTICA & OUTSOURCING,S. L.|459,99|
+|MARINA BARBA RAMOS|1.836,49|
+|NOU SET EMPRESA D'INSERCIOSCCL|30150|
+|,....<br>NOU SET EMPRESA D'INSERCIO,S.C.C.L.|, <br>34,05|
+|AGORA CATERING S.L.|438,83|
+|AGORA CATERING S.L.|483,52|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|15,73|
+|CARQUINYOLIS SANTQUINTI|49,50|
+|AJUNTAMENT DE SANT PERE DE RIUDEBITLLES|904,93|
+|ROS ESTEVE,ISAAC - COPYCAPE|559,02|
+|ROS ESTEVE,ISAAC - COPYCAPE|139,15|
+|TELEFONICA DE ESPANA,S. A.<br>|148,59<br>|
+|TELEFONICA DE ESPANA,S. A.|187,84|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.<br>'|120,60<br>|
+|NOU SET EMPRESA DINSERCIO,S.C.C.L.|180,90|
+|NOU SET EMPRESA D'INSERCIOS.C.C.L.|20433|
+|, <br>NOU SET EMPRESA D'INSERCIO,S.C.C.L.|, <br>643,64|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|39,20|
+|FUNDACIO ESPECIAL PINNAE|363,00|
+|MINISTRERS DEL RIUDEBITLLES|360,00|
+|FORN PONT DE MONISTROL,S. L.|16,00|
+|MARTINEZ MONTSERRAT,ALBERT|496,10|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.|1.402,16|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.|393,59|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.<br>|221,39<br>|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.|0,25|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.|319,79|
+|OBRES I CONSTRUCCIONS SALAT S.L.|1.035,03|
+|OBRES I CONSTRUCCIONS SALAT S.L.|1.207,22|
+|OBRES I CONSTRUCCIONS SALAT S.L.|1.210,00|
+|AITOR FERRER MILLAS|1.433,06|
+|TELEVIDA,SERVICIO SOCIOSANITARIOS,S. L.|517,38|
+|MANCOMUNITAT PENEDES-GARRAF|3.517,61|
+|MANCOMUNITAT PENEDES-GARRAF|5.891,48|
+|JAUME ROMEU DIEZ|195,30|
+|BIEL  BUSQUETS ROMEU|104,06|
+|MINIVANS DEL PENEDES,S. L.|611,38|
+|ERIC FORTES MARIN|1.529,11|
+|OSCAR MARTIN MONTENEGRO|807,31|
+|JOSEP CIERCOLES GUELL|364,00|
+|SIMERSA PENEDES,S. L.|46,89|
+|SIMERSA PENEDES,S. L.<br>JOAN CAÑIZ TUTUSAUS|56,39<br>967,35|
+|JOAN CAÑIZ TUTUSAUS|90048|
+|<br>JOAN CAÑIZ TUTUSAUS|, <br>900,48|
+|MANCOMUNITAT PENEDES-GARRAF|160,00|
+|BIEL  BUSQUETS ROMEU|726,00|
+|OM HIL PARDO<br>|1.500,00<br>|
+|SERGI ROSES SAUMELL|74,80|
+|TRANSPORTS GERMANS GARCIA SOLE,SL|90,75|
+|JOSEP ANTON ROMEU,SL|100,00|
+|PONS JULIAN,S. L. P.|760,27|
+|PONS JULIAN,S. L. P.<br>MAXIMINA CAMPOY HURTADO|363,00<br>177392|
+||., <br>94.063,34|
+
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona www.santquintimediona.cat 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat
+
+<!-- pàgina 3 -->
+
+Ho mana i signa el Sr. Alcalde, a Sant Quintí de Mediona a 27 de juliol de 2016. 
+
+L'ALCALDE-PRESIDENT EL SECRETARI-INTERVENTOR Pol Pagès i Pont Jordi Pino Pruna 
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona www.santquintimediona.cat 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat
+

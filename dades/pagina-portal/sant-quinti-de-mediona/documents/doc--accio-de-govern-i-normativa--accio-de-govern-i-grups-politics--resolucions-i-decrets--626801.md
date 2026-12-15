@@ -1,0 +1,180 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--626801"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08236"
+titol: "111 2016 DECRET PAGAMENTS"
+url: "https://seu-e.cat/documents/3442295/5742681/111+2016+DECRET+PAGAMENTS.pdf/2885b541-f08d-421a-8f7a-a9f5201cb2b9"
+data: "2016"
+pdf: "https://seu-e.cat/documents/3442295/5742681/111+2016+DECRET+PAGAMENTS.pdf/2885b541-f08d-421a-8f7a-a9f5201cb2b9"
+pagines: 3
+paraules: 982
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>DECRET D'ALCALDIA NÚM. 111 DE DATA 12 DE SETEMBRE DE 2016</mark>** 
+
+Degudament informades per la Intervenció municipal les factures/documents inclosos en la relació que s’adjunta i conformades per regidor/a delegat/da 
+
+Atès la intervenció municipal senyala que no s’ha seguit estrictament l’ordre cronològic de pagaments, cal dir que les variacions introduïdes obeeixen a la finalitat de fer prevaldre el bon funcionament de l’Ajuntament fent front a pagaments que han de ser satisfets amb rapidesa per garantir-lo 
+
+RESOLC: 
+
+**APROVAR** , de conformitat amb el que s’estableix en l’article núm. 35 de les bases d’execució del pressupost, la relació de pagaments que ascendeix a l’ import 131.433,77€ i que es detalla a continuació: 
+
+|Diputació de Barcelona - davant facturespendents|47.500,00|
+|---|---|
+|Mancomunitat de municipis de l'Alt Penedès|1.484,60|
+|CONVENI MAS ALBORNÀ|2.487,23|
+|QUOTA MANCOMUNITAT PENEDES-GARRAF|2.546,68|
+|EL DRAC D'OR|1.600,00|
+|FARRAN SYLVAN JAMES|424,00|
+|OBRES I CONSTRUCCIONS SALAT,SL|25.551,30|
+|FERRETERIA BADIA S.A.|55,93|
+|MAS ALBORNA|214,50|
+|MAS ALBORNA|214,50|
+|CERAMICA CABESTANY S.L.|714,43|
+|MªREMEI MARIMON MITJANS|97,57|
+|ALBERT PALOMO GIL - APLI-CONTROL DDD|278,30|
+|ICESE PREVENCIÓN,SL|1.392,19|
+|INSTAL·LACIONS GIRO,S. L.|999,46|
+|RAIMON SACALS CANALIAS|212,00|
+|PERE AMAT,SA|107,98|
+|TELEFONICA MOVILES ESPANA,S. A.<br>|365,09|
+|VODAFONE ESPAÑA,S. A.|88,91|
+|CONSORCI ADMINISTRACIO OBERTA DE CATALUNYA|59,77|
+|PIANOS CATALUNYA,S. L.|574,75|
+|WIFI PENEDES,SL|13,52|
+|AMBUMEDIC SERVICE,SL|174,00|
+|SAMOA BLUE,SL|153,48|
+|LLOPART SCP|217,80|
+|SUB.ST.PERE DE RIUDEBITLLES,SL|215,65|
+|SERVIMÀTICA VENTURA,S. L.|2.629,33|
+|SALTOKI REUS,SL|115,99|
+|ID WASTE,S. L.|977,44|
+|LLOPART SCP|418,72|
+|ELECTROMECANICA VILAFRANCA,J.F.,S.L.|266,20|
+|CERAMICA CABESTANY S.L.|46,32|
+|AQUASOS SERVEIS INTEGRALS,SL|456,17|
+|COVIAL|417,45|
+|BUNZL DISTRIBUTION SPAIN,S. A.|220,73|
+|FEDERACIO DE MUNICIPIS DE CATALUNYA|351,04|
+|PAULA CANALES CARRASCO|253,17|
+|ECOLOGIA PER LES FESTES,S.L. - ECOFESTES|834,96|
+|IURIS FORMA,S.L.P.|1.815,00|
+|FUSTERIA JORMON,S. L.|30,25|
+|ANTONI RENOM NADAL|83,10|
+|AQUASOS SERVEIS INTEGRALS,SL|252,89|
+
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona 
+
+www.santquintimediona.cat 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat
+
+<!-- pàgina 2 -->
+
+|SERVEIS VIALS DEL VALLÈS,S. L.<br>TALLERS SANTQUINTISL|46,59<br>11185|
+|---|---|
+|, <br>TECNI-POU S.L.|, <br>300,00|
+|JAVIER MONTEAGUDO ROBLEDO|914,76|
+|JAVIER MONTEAGUDO ROBLEDO|258335|
+|<br>OBRAS EN GENERAL VALVERDE,S.L.|., <br>217,80|
+|ESPAI TOT PER L'OFICINA,S. L.|605,45|
+|FERRETERIA BADIA S.A.|160,85|
+|RICOH SISTEMES UTE|101,71|
+|RICOH SISTEMES UTE|188,06|
+|TELEFONICA MOVILES ESPANA,S. A.<br>|170,61<br>|
+|PILAR MILLA ARREGUI<br>|85,43<br>|
+|AGORA CATERING S.L.|327,33|
+|BATA TOT BATA,SL|187,49|
+|SIMERSA PENEDES,S. L.|68,97|
+|SIMERSA PENEDES,S. L.|46,89|
+|FUNDACIO ESPECIAL PINNAE|363,00|
+|TELEVIDA,SERVICIO SOCIOSANITARIOS,S. L.|522,75|
+|ERIC FORTES MARIN|1.289,00|
+|PILAR MILLA ARREGUI|375,71|
+|ARQUITECTURA INFORMÀTICA & OUTSOURCING,S. L.<br>|459,99<br>|
+|MINIVANS DEL PENEDES,S. L.|611,38|
+|SARAU I MES - INICIATIVES JASSERA SLNE|6764|
+|<br>WIFI PENEDES,SL|, <br>11,18|
+|SERVICIOS AUXILIARES DE CONTROL INTEGRADOS XXI,S.L.|1.795,75|
+|PONS JULIAN,S. L. P.|760,27|
+|MARINA BARBA RAMOS|1.608,83|
+|OM HIL PARDO<br>|1.314,05<br>|
+|GABRIEL BUSQUETS ROMEU|318,00|
+|FINA BRUNA COMAS|220,00|
+|LLUIS ARAN MONERA|150,50|
+|QUEVIURES SOLER,S. A.<br>|58,42<br>|
+|QUEVIURES SOLER,S. A.<br>QUEVIURES SOLER,S. A.|5,71<br>16,85|
+|MIRIAM RIU ORTIZ DE URBINA|207,00|
+|MOTOR ALBET S.L.<br>SUB.ST.PERE DE RIUDEBITLLES,SL|36,66<br>3,39|
+|COMERCIAL BLAUTEC,S. L.|14,91|
+|AGORA CATERING S.L.<br>|2.628,00<br>|
+|MANCOMUNITAT PENEDES GARRAF|3.517,61|
+|MANCOMUNITAT PENEDES GARRAF|5.891,48|
+|FERRET CASULLERAS,S. L.|18,15|
+|Mª REMEI MARIMON MITJANS|130,91|
+|CATALANA DE CARBURANTES 96 S. L. - E.S. SANT PERE|320,05|
+|CERAMICA CABESTANY S.L.|15,40|
+|AITOR FERRER MILLAS|1.433,06|
+|AITOR FERRER MILLAS|208,56|
+|AITOR FERRER MILLAS|51,92|
+|ANTONI RENOM NADAL|5,00|
+|ANTONI RENOM NADAL|22,30|
+|RAMON RUBIO FERRE|48,40|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|90,45|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|301,50|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|120,60|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|180,90|
+|NOU SET EMPRESA D'INSERCIOSCCL|3405|
+|,....<br>NOU SET EMPRESA D'INSERCIO,S.C.C.L.|, <br>204,33|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|643,64|
+|NOU SET EMPRESA D'INSERCIO,S.C.C.L.|68,37|
+|SERGI ROSES SAUMELL|9,32|
+|TALLERS SANTQUINTI,SL|112,53|
+|JAUME ROMEU DIEZ<br>DIGITECNICSL|45,05<br>10043|
+|, <br>JAUME ROMEU DIEZ|, <br>109,90|
+
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat 
+
+www.santquintimediona.cat
+
+<!-- pàgina 3 -->
+
+|ANTONI RENOM NADAL|388,45|
+|---|---|
+|JAUME ROMEU DIEZ|61,21|
+|ELS PLATS DEL LENCIO|152,17|
+|BALL DE BASTONERS DE SANTQUINTI DE MEDIONA|150,00|
+|CONSELL ESPORTIU DE L'ALT PENEDES|1.129,50|
+||131.433,77|
+
+
+Ho mana i signa el Sr. Alcalde, a Sant Quintí de Mediona a 12 de setembre de 2016. 
+
+L'ALCALDE-PRESIDENT 
+
+EL SECRETARI-INTERVENTOR 
+
+Pol Pagès i Pont Jordi Pino Pruna 
+
+Plaça de l'Església 4 08777 Sant Quintí de Mediona 
+
+Tel. 938 998 028 Fax 938 998 400 
+
+st.quinti@diba.cat 
+
+www.santquintimediona.cat
+
