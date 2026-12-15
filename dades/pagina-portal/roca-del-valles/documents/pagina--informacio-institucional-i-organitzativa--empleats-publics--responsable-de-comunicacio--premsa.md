@@ -17,7 +17,7 @@ El servei de Comunicació de l’Ajuntament de la Roca del Vallès s’encarrega
 
 [ ](https://ca-es.facebook.com/AjuntamentLaRocaV) [](https://www.instagram.com/larocadelvalles/) [](https://twitter.com/larocav?lang=ca)
 
-Per a qualsevol qüestió relacionada amb la comunicació corporativa de l’Ajuntament de la Roca del Vallès, podeu contactar amb el tècnic de Comunicació, Xavier Rodríguez, al correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e3808c8e968d8a8082808a8ca38f82918c8082cd808297) o al telèfon 93 842 20 16 ext. 4
+Per a qualsevol qüestió relacionada amb la comunicació corporativa de l’Ajuntament de la Roca del Vallès, podeu contactar amb el tècnic de Comunicació, Xavier Rodríguez, al correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d0b3bfbda5beb9b3b1b3b9bf90bcb1a2bfb3b1feb3b1a4) o al telèfon 93 842 20 16 ext. 4
 
 Responsables:
 

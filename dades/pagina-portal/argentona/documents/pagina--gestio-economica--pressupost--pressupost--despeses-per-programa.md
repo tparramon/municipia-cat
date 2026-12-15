@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost/despeses-per-programa"
 municipi: "08009"
 titol: "Despeses per programa"
 url: "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa"
-data: "2026-11-06"
+data: "2026-12-15"
 font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 65
