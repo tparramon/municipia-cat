@@ -640,21 +640,21 @@
  "revisat": "2026-12-15",
  "motor": "6",
  "resum": {
-  "total": 3,
+  "total": 5,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 3,
-  "documents_text": 3,
+  "documents": 5,
+  "documents_text": 5,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 11179,
+  "paraules": 15085,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 21
+  "pagines_pdf": 29
  },
  "documents": [
   {
@@ -665,7 +665,6 @@
    "titol": "Conveni de col·laboració entre el Departament d’Interior de la Generalitat de Catalunya i l’Ajuntament de Pals per a la seva adhesió a la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (RESCAT)",
    "url": "https://pals.eadministracio.cat/preview-document/0c526eed-cea2-4ff0-9062-bfe6b0a84591",
    "data": null,
-   "pdf": "https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrzKd6wFxu3sbjkcRVCU4RRKU39HEM48tvhX96N8HTrxZGrJ-d22s8g79AcQrKQo52xBcahb6P1Bdm4H3A-xDMzzlRZELAAC3CYtokRPQgJb78073tT5ejqVvh3fFBiJeoLYmu4YggO-ZW7JZ4D-eN4.pdf",
    "dins_de": "https://pals.eadministracio.cat/transparency/7dec9600-00fd-48d7-aec1-807db16053f9/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -685,7 +684,6 @@
    "titol": "Conveni de col·laboració entre l’Ajuntament de Pals i l’Ajuntament de Begur per a la gestió de la xarxa d’aigua potable",
    "url": "https://pals.eadministracio.cat/preview-document/9fa08796-0d6f-4449-92c8-2834e3d2c924",
    "data": null,
-   "pdf": "https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmgNvw4_g6A29dDH8WgRLCKTI730c3NQTMRdLg1rDhFX7qytO05gYAmJw4AC-JoapGxBcahb6P1Bdm4H3A-xDMy93P67SDJDTfBx-ToFHtp6cuG-_yqqM60FegYdUkeAkS8Mw-H0CjB4Ak1SYLjEBz0.pdf",
    "dins_de": "https://pals.eadministracio.cat/transparency/7dec9600-00fd-48d7-aec1-807db16053f9/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -705,7 +703,6 @@
    "titol": "Conveni de cessió gratuïta d’ús de desfibril·ladors i gestió de la seva xarxa a favor de l’Ajuntament de Pals",
    "url": "https://pals.eadministracio.cat/preview-document/77e83e7c-1fd7-4c8f-8039-273f5e5eef81",
    "data": null,
-   "pdf": "https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoj6wbF1ixVkT2R-tmQHsGaPjk7fwNX8dRKDdN90FmAEyJxYMtl1eRhNRk8CBkh5pGxBcahb6P1Bdm4H3A-xDMwcD_xI7mCbHzCxhvnH43YF9kPiqrNadNHtHCMS2RrpyW02mi32WSqO-c8WPmX8en0.pdf",
    "dins_de": "https://pals.eadministracio.cat/transparency/7dec9600-00fd-48d7-aec1-807db16053f9/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -716,9 +713,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f657e7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ed8fbf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17124",
+   "titol": "Conveni de col·laboració pel pel cofinançament dels serveis destinats a la determinació del contingut del requeriment previ contra l&#039;aprovació definitiva del Pla director urbanístic de revisió dels sòls no sostenibles del litoral gironí",
+   "url": "https://pals.eadministracio.cat/preview-document/95fbfcfd-6b50-488e-a1d5-2556b68b96c0",
+   "data": null,
+   "dins_de": "https://pals.eadministracio.cat/transparency/7dec9600-00fd-48d7-aec1-807db16053f9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2451,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "be540d2c40225831a117a8c415d7d521da1abd7b3336d5876a43a0692fba119a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ed8fbf.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--17886b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17124",
+   "titol": "Conveni de formalització amb l’Ajuntament de Pals per a la incorporació com a membre del Consorci de les Vies Verdes de Girona",
+   "url": "https://pals.eadministracio.cat/preview-document/188f65e4-895a-44ea-aae8-3c4933466f7a",
+   "data": null,
+   "dins_de": "https://pals.eadministracio.cat/transparency/7dec9600-00fd-48d7-aec1-807db16053f9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1455,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a26e3526ac945bb0373e4323ab06313743f0e65663b77bd85c041df98d5b7bc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--17886b.md"
   }
  ],
+ "pendents": 1219,
  "avisos": [
-  "pals: 1221 dels 1224 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=3)."
+  "pals: 1219 dels 1221 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=2)."
  ]
 }
