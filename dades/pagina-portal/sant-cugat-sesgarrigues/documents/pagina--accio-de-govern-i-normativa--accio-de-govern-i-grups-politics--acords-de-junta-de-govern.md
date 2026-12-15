@@ -1,0 +1,108 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08206"
+titol: "Acords de Junta de Govern"
+url: "https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+data: "2025-12-03"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 376
+extraccio: "html"
+motor: "6"
+---
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 01.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+01.2016/7cfa4b8f-bdf0-46b8-9c8e-d9666dcbacc1)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 02.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+02.2016/ffd6c490-44db-4e07-a56d-6da8dfb1d580)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 03.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+03.2016/49a22046-9a7f-434a-a214-f9afb95f8b61)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 04.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+04.2016/885839b6-874a-4d8b-8c54-39d21bfe4798)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 05.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+05.2016/974fdea4-cc3e-4963-9a1c-c764284577d0)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 06.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+06.2016/763fa1de-0d61-4eb1-9044-616fe73bdf23)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 07.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+07.2016/7567a318-5dad-4014-a0f1-608a5f8e0f0c)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 08.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+08.2016/ff58b7af-3bd9-4a95-ad9b-90f63915fea9)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 09.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+09.2016/b3bf92d4-787b-4358-8e34-015d4bf08857)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 10.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+10.2016/42b382d3-a978-4cee-92cd-6b9026ae56a8)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 11.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+11.2016/ffd5aab0-01a4-44c4-b47a-e0d45c0f2eef)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 12.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+12.2016/04d69d30-c9f9-4e3b-88ba-34e4c44f18b3)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 13.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+13.2016/20d885b8-aa8e-4f9b-bc7b-ecd40139dcd9)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 14.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+14.2016/47272475-68cc-4f0c-ba05-398ba9e2e024)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 15.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+15.2016/21ee987d-c9d3-4924-a977-7876a12ced54)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 16.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+16.2016/622028d1-b56e-418f-9102-4a9d1597e22f)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 17.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+17.2016/33576888-6006-438e-a45e-f038af48d486)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 18.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+18.2016/f793260a-912a-4366-8ea1-57c6b2a2cb0b)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 19.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+19.2016/69231d21-1319-4eba-9f47-64d268b5a253)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 20.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+20.2016/16fe89d2-54a6-4443-8b3e-e0171496faba)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 21.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+21.2016/297e6f13-b55e-495f-b6ff-e2b16330a59f)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 22.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+22.2016/25599c49-4f0d-47fc-87ae-fbc4ec40d6d8)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 23.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+23.2016/fb2f1f0e-cd33-4d03-af56-240bb02b51a7)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 24.2016](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+24.2016/8b780e12-d7d1-40db-bed3-03b079745e6c)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 01.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+01.2017/53469fcb-709c-4398-abaa-d8af0b2cabe0)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 02.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+02.2017/8d911c0d-b511-450a-b422-b377b1f59787)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 03.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+03.2017/f8c9a953-548d-40e0-a24f-ed14d1175e1c)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 04.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+04.2017/e32ce280-a29f-4cfe-bd14-5bbeae3bfcf1)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 05.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+05.2017/90e4146a-0d6c-4344-bf69-85474df179b7)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 06.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+06.2017/7ff16c8c-c61a-4226-b327-05d1736f4180)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 07.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+07.2017/ca03ffa0-790e-42fc-b2d8-43dedc199107)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 08.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+08.2017/f6af5185-2ddd-49ea-af33-a4591f2362c5)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 09.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+09.2017/951f7cc8-1a48-4f75-9ea3-db677f76088e)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 10.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+10.2017/0d3eecf5-06eb-41fe-9be0-28c86c0e4592)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 11.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+11.2017/7a083691-9c67-412c-b743-906d5f98cf14)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 12.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+12.2017/e3f5bc1f-f018-4860-989a-cf11fd6f8622)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 13.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+13.2017/3c55f6bd-3194-462a-806f-f83232e77bc7)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 14.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+14.2017/83e51a0e-9d91-4091-b9f2-7e518c0a67a5)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 15.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+15.2017/c2eefdf1-75ac-4641-9e38-c1b1a8238c27)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 16.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+16.2017/d3af97c2-7a80-496b-8fc8-1d78eef8464f)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 17.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+17.2017/1aebba40-3486-426d-8356-3d3c6a393211)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 18.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+18.2017/b193ecb6-e9e7-4813-8b30-c0cf552c2c6b)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 19.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+19.2017/55460f5f-8bac-44c4-bbeb-e1b1a19a291a)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 20.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+20.2017/c41f5452-e234-4841-aef3-400f87e790a2)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 21.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+21.2017/dd493352-990a-4cdf-bcb3-18a477b3580a)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 22.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+22.2017/d7cf9e94-05fd-4bf2-b54b-9f5bf8880ff3)
+
+- [Descarrega ACTA JUNTA DE GOVERN LOCAL 23.2017](https://seu-e.cat/documents/857388/7729510/ACTA+JUNTA+DE+GOVERN+LOCAL+23.2017/f3d5067d-83e2-48bc-80c2-fec6968ea9f1)

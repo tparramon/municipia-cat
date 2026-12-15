@@ -1,0 +1,19 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+municipi: "08206"
+titol: "Memòries i documents dels projectes normatius en curs"
+url: "https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2026-10-08"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 175
+extraccio: "html"
+motor: "6"
+---
+| Núm expedient | Títol projecte | Descripció | Documents | Prioritat |
+| --- | --- | --- | --- | --- |
+| 2026_715 | Modificació ordenança fiscal núm. 14 reguladora de la taxa per la prestació delo servei escola bressol municipal |  | [ORDEN_OOFF 14 ORDENANÇA REGULADORA DE LA TAXA PER LA PRESTACIO DEL SERVEI ESCOLA BRESSOL MUNICIPAL.pdf](https://seu-e.cat/documents/857388/0/ORDEN_OOFF+14+ORDENAN%C3%87A+REGULADORA+DE+LA+TAXA+PER+LA+PRESTACIO+DEL+SERVEI+ESCOLA+BRESSOL+MUNICIPAL.pdf/c75b9e28-8dc6-4136-94c1-b6bb7b2ae18b) [ANUNCI_ANUNCI BOPB APROV PROVISIONAL MOD ORD FISCAL 14 TAXES LLAR.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_ANUNCI+BOPB+APROV+PROVISIONAL+MOD+ORD+FISCAL+14+TAXES+LLAR.pdf/4819a6de-9f76-49fa-80a4-4b448f6f11ed) [Certificat d'acord per l'arpovació de la modificació de l'ordenança fiscal núm 14..pdf](https://seu-e.cat/documents/857388/0/Certificat+d%27acord+per+l%27arpovaci%C3%B3+de+la+modificaci%C3%B3+de+l%27ordenan%C3%A7a+fiscal+n%C3%BAm+14..pdf/708af3e8-214a-4a38-836a-f61e89ff3169) [ANUNCI_ANUNCI BOPB APROV MOD ORDENANÇA FISCAL LLAR_05082026.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_ANUNCI+BOPB+APROV+MOD+ORDENAN%C3%87A+FISCAL+LLAR_05082026.pdf/dc46f285-f93d-4742-9df8-fd49681dfd2b) |  |
+| 2026 646 | Ordenança reguladora sobre el consum d’alcohol a la via pública del municipi de Sant Cugat Sesgarrigues. |  | [DECRET ALCALDIA INICI EXPEDIENT](https://seu-e.cat/documents/857388/0/DECRET+ALCALDIA+INICI+EXPEDIENT/f6c88aa7-7fad-42f9-b9c3-fb133c704e9a) [PROJECTE ORDENANÇA](https://seu-e.cat/documents/857388/0/PROJECTE+ORDENAN%C3%87A/8a5dcc9b-b526-4ea0-be82-8e653918ffb4) [MEMORIA CONSULTA PUBLICA](https://seu-e.cat/documents/857388/0/MEMORIA+CONSULTA+PUBLICA/3561c8f2-e566-4985-9206-02524259b31f) [ANUNCI_PUBLICAT BOPB ORDENANÇA ALCOHOL VIA PUBLICA_06072026.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_PUBLICAT+BOPB+ORDENAN%C3%87A+ALCOHOL+VIA+PUBLICA_06072026.pdf/90a52fb2-fc85-4b48-b198-30cc144939e5) [ANUNCI_DOGC APROVACIO INICIAL ORDENANÇA CONSUM ALCOHOL_06072026.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_DOGC+APROVACIO+INICIAL+ORDENAN%C3%87A+CONSUM+ALCOHOL_06072026.pdf/279ccd7f-b699-4807-b69d-d8505f6a8604) [PROJECT_PROJECTE ORDENANÇA CONSUM ALCOHOL VIA PUBLICA APROVACIO INICIAL_29062026.pdf](https://seu-e.cat/documents/857388/0/PROJECT_PROJECTE+ORDENAN%C3%87A+CONSUM+ALCOHOL+VIA+PUBLICA+APROVACIO+INICIAL_29062026.pdf/69355a78-afa6-45d2-a0c4-0becef0974b8) [CERTIFICAT ACORD ORDENANÇA REGULADORA SOBRE EL CONSUM D'ALCOHOL A LA VIA PÚBLICA.pdf](https://seu-e.cat/documents/857388/0/CERTIFICAT+ACORD+ORDENAN%C3%87A+REGULADORA+SOBRE+EL+CONSUM+D%27ALCOHOL+A+LA+VIA+P%C3%9ABLICA.pdf/4205cef5-439f-4f2b-bec7-114dcc759934) [ANUNCI_ANUNCI BOPB APROV DEF ORDENANÇA CONSUM ALCOHOL VIA PUBLICA_22092026.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_ANUNCI+BOPB+APROV+DEF+ORDENAN%C3%87A+CONSUM+ALCOHOL+VIA+PUBLICA_22092026.pdf/c07d9cd8-ef16-4326-aa33-1a4669989fc1) [ANUNCI_ANUNCI DOGC APROV DEF ORDENANÇA CONSUM ALCOHOL VIA PUBLICA_22092026.pdf](https://seu-e.cat/documents/857388/0/ANUNCI_ANUNCI+DOGC+APROV+DEF+ORDENAN%C3%87A+CONSUM+ALCOHOL+VIA+PUBLICA_22092026.pdf/e6843c94-1699-4265-b81d-62bff2ad6976) |  |
