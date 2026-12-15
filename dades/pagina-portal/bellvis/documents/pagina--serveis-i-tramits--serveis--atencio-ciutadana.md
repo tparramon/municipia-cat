@@ -21,7 +21,7 @@ Telèfon: 973 565000
 
 Fax: 973 565668
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e988839c879d88848c879da98b8c85859f809ac78d8d85c7878c9d)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#04656e716a706569616a704466616868726d772a6060682a6a6170)
 
 Horari: Oficines municipals: de dilluns a divendres de 8 del matí a 3 de la tarda
 
