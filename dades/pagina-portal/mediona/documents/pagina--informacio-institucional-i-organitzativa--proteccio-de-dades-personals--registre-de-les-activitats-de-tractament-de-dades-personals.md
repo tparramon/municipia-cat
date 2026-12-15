@@ -25,7 +25,7 @@ Les persones interessades poden exercir els drets d’accés, rectificació, sup
 
 - Presencialment: Dr. Trueta, 10, 08773, Mediona (Barcelona)
 
-- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7e131b1a1711101f3e1a171c1f501d1f0a)
+- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#79141c1d10161718391d101b18571a180d)
 
 Política de galetes o cookies
 
@@ -79,7 +79,7 @@ Vostè pot permetre, bloquejar o eliminar les cookies instal·lades en el seu eq
 
 Informació addicional sobre el tractament de dades personals
 
-Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme Ajuntament de Mediona, es pot posar en contacte per mitjans electrònics ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2f424a4b4640414e6f4b464d4e014c4e5b)), o en format paper, ja sigui presencialment o per correu postal a l’adreça següent: Dr. Trueta, 10, 08773, Mediona (Barcelona)
+Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme Ajuntament de Mediona, es pot posar en contacte per mitjans electrònics ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3c5159585553525d7c58555e5d125f5d48)), o en format paper, ja sigui presencialment o per correu postal a l’adreça següent: Dr. Trueta, 10, 08773, Mediona (Barcelona)
 
 Presentació de reclamacions
 
