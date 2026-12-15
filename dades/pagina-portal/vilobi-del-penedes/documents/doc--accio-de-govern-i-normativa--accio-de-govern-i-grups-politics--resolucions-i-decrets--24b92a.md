@@ -1,0 +1,124 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--24b92a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08304"
+titol: "DECRET 154_2026"
+url: "https://seu-e.cat/documents/3608911/20752631/DECRET+154_2026/bcbf441a-c331-4ba2-b183-4a06bff8e4b6"
+pdf: "https://seu-e.cat/documents/3608911/20752631/DECRET+154_2026/bcbf441a-c331-4ba2-b183-4a06bff8e4b6"
+pagines: 2
+paraules: 891
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT IDENTIFICADORS
+
+7
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): DEC ALC 7
+—2026/1 54 CONCESSIÓ TARGETA APARCAMENT PERSONES AMB DISCAPACITAT - N u m - 2026/1 54
+MCSS 28092026
+ALTRES DADES Cant Ò tatsi i ESTAT SIGNAT
+ocument ha estat signat per :
+Codi per a validació: 90J8Y-VV1810-FGGC4 1.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 30/09/2026 13:03 02/10/2026 09:52
+Data d'emissió: 3 de Novembre de 2026 a les 9:52:04 2.- Secretari/a Interventor/a de l'Ajuntament de Vilobí del Penedès. Signat 02/10/2026 09:52 7
+Pàgina 1 de 2
+
+Ajuntament de
+Vilobí del Penedès
+Expedient: 444/2026
+Assumpte: Concessió de targeta d'aparcament per persones amb discapacitat
+
+DECRET D'ALCALDIA (vegeu capçalera/2026)
+ANTECEDENTS
+
+Primer. En data 6 d'agost va tenir entrada al Registre General d'aquest
+Ajuntament la sol-licitud presentada per MC.S.S, per la qual es demana l'expedició de la
+targeta d'aparcament per a persones amb discapacitat, amb número d'entrada 1754.
+
+Segon. En data 16 de setembre de 2026, la treballadora social municipal, L.T, va emetre
+informe social favorable, proposant l'atorgament de la targeta en la modalitat de titular
+no conductor, en constatar-se que el sol-licitant aporta tota la documentació requerida
+i compleix els requisits establerts al Decret 97/2002, de 5 de març, i altra normativa
+aplicable.
+
+FONAMENTS DE DRET
+
+e Llei 13/2014, de 30 d'octubre, d'accessibilitat.
+
+e Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de
+Catalunya.
+
+e Reial decret 1056/2014, de 12 de desembre, pel qual es regulen les condicions
+bàsiques d'emissió i ús de la targeta d'estacionament per a persones amb
+discapacitat.
+
+e Reial decret 888/2022, de 18 d'octubre, pel qual s'estableix el procediment per al
+reconeixement, declaració i qualificació del grau de discapacitat.
+
+e Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les
+Administracions Públiques.
+
+vilobipenedes
+
+Vists els antecedents i la normativa aplicable, aquesta Alcaldia, en virtut de l'article
+21.1.q) de la Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local,
+
+RESOL
+
+Primer. Concedir a MC.S.S la targeta d'aparcament per a persones amb discapacitat, en
+la modalitat de titular conductor, d'acord amb el que estableixen la normativa vigent i
+l'informe tècnic emès.
+
+Segon. Notificar la present resolució a la persona interessada, informant-la que la
+targeta és personal i intransferible, i que únicament pot ser utilitzada quan el vehicle
+transporti a la persona titular, d'acord amb les condicions establertes a l'article 172 del
+Decret 209/2023.
+
+Tercer. inscriure la targeta concedida al registre municipal corresponent, i comunicar
+
+la seva emissió al departament competent de la Generalitat, d'acord amb el que
+estableix l'article 173.4 del Codi d'accessibilitat de Catalunya.
+
+Plaça de la Vila, 1 : 08735 : Vilobí del Penedès : Barcelona : T 93 897 89 80 - F 93 897 83 11 : vilobiEdiba.cat - vvvvvv.vilobi.cat
+
+Aquesta és una còpia impresa del document electrònic (Ref.: 42187797 90J8Y-VV1810-FGGC4 1E6E91F2E3CBF19E225B4492DC031D9BE6EB1171) generada amb l'aplicació informàtica Firmadoc. El documento està SIGNAT. Mitjançant el codi de verificació
+
+pot comprovar la validesa de la signatura electrònica dels documents signats en l'adreça vveb: https://accede.diba.cat/verificador.jsp2codigo entidad:
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2026/154** 
+
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2026/154_CONCESSIÓ TARGETA APARCAMENT PERSONES AMB DISCAPACITAT - MCSS_28092026** 
+
+**SIGNAT** 02/10/2026 09:52 
+
+ALTRES DADES 
+
+Codi per a validació: **90J8Y-W1810-FGGC4** Data d'emissió: **3 de Novembre de 2026 a les 9:52:04 Pàgina 2 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 30/09/2026 13:03 
+
+2.- Secretari/a Interventor/a de l'Ajuntament de Vilobí del Penedès. Signat 02/10/2026 09:52 
+
+ESTAT 
+
+**Quart** . Declarar el règim de recursos aplicable: Contra la present Resolució, que posa fi a la via administrativa, pot interposar alternativament o recurs de reposició potestatiu, en el termini d'un mes a comptar des de l'endemà de la recepció de la present notificació, davant l'òrgan que ha dictat l'acte notificat, de conformitat amb els articles 123 i 124 de la Llei 39/2015, de Procediment Administratiu Comú de les Administracions Públiques; o bé interposar directament recurs contenciós administratiu, davant el Jutjat contenciós administratiu de Barcelona, en eltermini de dos mesos, a comptar des de l'endemà de la recepció de la present notifició, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció contenciosa administrativa. Si s'optés per interposar el recurs de reposició potestatiu no podrà interposar recurs contenciós administratiu fins que aquell sigui resolt expressament o s'hagi produït la seva desestimació per silenci. Tot això sense perjudici que pugui interposar Vostè qualsevol altre recurs que pogués estimar més convenient al seu dret. 
+
+Ho mana i signa l’Alcaldessa, Ester Vallès Pelay, del que, com a Secretària interventora, dono fe a Vilobí del Penedès, a la data de la signatura electrònica, 
+
+L’Alcaldessa, En dono fe Ester Vallès Pelay La Secretària interventora, Mª Mercedes Gobartt Vázquez 
+
+**(** **_signat electrònicament_ )**
+
