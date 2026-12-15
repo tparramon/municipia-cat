@@ -25,7 +25,7 @@ Fax. 972 240 870
 
 TAXI VILAMALLA (servei 24 hores)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#89fde8f1e0ffe0e5e8e4e8e5e5e8c9e1e6fde4e8e0e5a7eae6e4)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a2d6c3dacbd4cbcec3cfc3cecec3e2cacdd6cfc3cbce8cc1cdcf)
 
 Tel. 629.66.18.12
 
