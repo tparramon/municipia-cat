@@ -19,7 +19,7 @@ Adreça postal: Avinguda de Burgos s/n, 08214, Badia del Vallès
 
 Telèfon: 93 718 22 16 - Mòbil: 673 373 850
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9bebe9fef6e8fadbf9fafff2fafffef7edfaf7f7fee8b5f5feef)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#205052454d534160424144494144454c56414c4c45530e4e4554)
 
 Contacte:
 
