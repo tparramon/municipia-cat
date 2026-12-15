@@ -60,8 +60,8 @@ Versions anterior aprovades per: - Decret d’Alcaldia de 25/05/2018.
 |  |  |
 | --- | --- |
 | Nom responsable | Ajuntament de Fornells de la Selva |
-| Dades de contacte | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f899928d968c99959d968cb89e978a969d94948b9c9d94998b9d948e99d69b998c). |
-| Dades contacte del Delegat de Protecció de Dades | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, a/e [dpd@fornellsdelaselva.cat](https://seu-e.cat/cdn-cgi/l/email-protection#6d091d092d0b021f030801011e0908010c1e08011b0c430e0c19). |
+| Dades de contacte | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81e0ebf4eff5e0ece4eff5c1e7eef3efe4ededf2e5e4ede0f2e4edf7e0afe2e0f5). |
+| Dades contacte del Delegat de Protecció de Dades | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, a/e [dpd@fornellsdelaselva.cat](https://seu-e.cat/cdn-cgi/l/email-protection#7216021632141d001c171e1e0116171e1301171e04135c111306). |
 
 TRACTAMENTS en qualitat de RESPONSABLE
 
@@ -545,5 +545,5 @@ S’enumeren seguidament les dades personals agrupades per categories (enumeraci
 |  |  |
 | --- | --- |
 | Nom responsable | Ajuntament de Fornells de la Selva |
-| Dades de contacte | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, . [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f899928d968c99959d968cb89e978a969d94948b9c9d94998b9d948e99d69b998c) |
-| Dades contacte del Delegat de Protecció de Dades | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, a/e . [dpd@fornellsdelaselva.cat](https://seu-e.cat/cdn-cgi/l/email-protection#6d091d092d0b021f030801011e0908010c1e08011b0c430e0c19) |
+| Dades de contacte | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, . [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81e0ebf4eff5e0ece4eff5c1e7eef3efe4ededf2e5e4ede0f2e4edf7e0afe2e0f5) |
+| Dades contacte del Delegat de Protecció de Dades | Carrer Antoni Gaudí, 45, 17458 – Fornells de la Selva. Tel. 972 47 61 63, a/e . [dpd@fornellsdelaselva.cat](https://seu-e.cat/cdn-cgi/l/email-protection#7216021632141d001c171e1e0116171e1301171e04135c111306) |
