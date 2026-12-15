@@ -1,0 +1,36 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43178"
+titol: "Convocatòries de personal"
+url: "https://seu-e.cat/ca/web/vinyolsielsarcs/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+data: "2026-12-15"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 664
+extraccio: "html"
+motor: "6"
+---
+- [Descarrega CONVOCATORIA PROMOCIO INTERNA](https://seu-e.cat/documents/2353464/6163613/CONVOCATORIA+PROMOCIO+INTERNA/82ad7354-8470-4901-8634-9a8f6f49bdfc)
+
+| Denominació | Número de places | Data d'inici | Data de fi | Expedient | Documents | Sistema de selecció | Tipus de personal | Grup de titulació | Altres requisits | Matèries | Estat | Data de les proves | Lloc de les proves | Dades de les publicacions | Més informació |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acta proposta de nomenament administratiu de gestió 01 08 | 1 | 30-01-2023 |  |  | [ACTA PROPOSTA 01_08](https://seu-e.cat/documents/2353464/9232348/ACTA+PROPOSTA+01_08/746cb082-bb03-4420-b264-11a1bc9fb770) |  |  |  |  |  |  |  |  |  |  |
+| Rectificació d'assignació DNI de la llista d'admesos de la convocatòria del procés selectiu per concurs oposició lliure, d'una plaça d'arquitecte/a |  | 28-04-2022 |  |  | [rectificació DNI](https://seu-e.cat/documents/2353464/7227693/rectificaci%C3%B3+DNI/c9d805f9-11fb-40a8-ab2f-f13034e94c83) |  |  |  |  |  |  |  |  |  |  |
+| Error material convocatòria plaça arquitecte/a tècnic/a |  | 20-10-2021 |  |  | [edicte error mat bases A2](https://seu-e.cat/documents/2353464/7227693/edicte+error+mat+bases+A2/ee4143a3-7c46-486a-ba5d-c66da610b9b1) |  |  |  |  |  |  |  |  |  |  |
+| Bases convocatòria plaça funcionari de carrera | 1 | 28-09-2021 |  | Arquitecte/a tènic/a | [edicte bases convoc A2](https://seu-e.cat/documents/2353464/7227693/edicte+bases+convoc+A2/6dde19bd-c622-4a79-bd99-5e72d664f543) | Concurs - oposició torn lliure | Funcionari | A2 |  |  |  |  |  |  |  |
+| borsa de treball d'auxiliar administratiu | 1 |  |  |  |  | concurs oposició | funcionarial |  |  |  |  |  |  |  | [anunci_convocatoria+bases](https://seu-e.cat/documents/2353464/8319519/Edicte_convocatoria%2Bbases_aux_admin_funcionarial/4e2d3144-5150-4181-b701-38e17df980e0) [edicte admesos i exclosos](https://seu-e.cat/documents/2353464/8316916/Adm_exc_borsa_aux_FUNCIONARI/c464430b-93f4-492e-b5b9-61a7e7731b14) |
+| Borsa de treball auxiliars administratius | 1 |  |  |  |  | CONCURS MERITS | LABORAL |  |  |  | Tancat |  |  |  | [Llista definitiva per ordre de puntuació](https://seu-e.cat/documents/2353464/8316916/EDICTE+RESULTATS+BORSA+DE+TREBALL+AUX+LABORAL.pdf/d8bb056f-4e56-4e11-87af-1839f4b4f72e) [LLISTA D'ADMESOS I EXCLOSOS](https://seu-e.cat/documents/2353464/8316916/Adm_exc_borsa_aux_LABORAL/9b38f92d-3a54-4c94-a606-0971002be95c) [CONVOCATORIA+BASES_BORSA_TREBALL_AUX_ADMIN_CONCURS DE MERITS](https://seu-e.cat/documents/2353464/8319519/CONVOCATORIA%2BBASES_BORSA_TREBALL_AUX_ADMIN_CONCURS_MERITS/422ce5c8-dde6-4765-8cda-52f8b7ed09e1) |
+| BORSA_TREBALL_LLAR_INFANTS_ABRIL_2018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [Llistat provisional d'admesos i exclosos](https://www.seu-e.cat/documents/2353464/8316916/EDICTE_ADM_EXCL_BORSA_LLARINF.pdf/8680c6bc-e0ab-4f03-b5e4-4df721cec2ae) [anunci_convocatòria_borsa_treball_bases_directora_auxiliars_llar_infants](https://seu-e.cat/documents/2353464/8317106/CONVOCATORIA%2BBASES_/0a45e831-dd97-4ca2-9aff-3358c1b52265) |
+| PLAÇA AUX. ADMIN INTERINA LABORAL TEMPORAL | 1 |  |  |  | [Convocatoria_bases_plaça_auxiliar_interina_C2_laboral_temporal](https://seu-e.cat/documents/2353464/8316916/Convocatoria_bases_pla%C3%A7a_auxiliar_interina_C2_laboral_temporal/e2ee55cc-a74b-45f1-8b68-d80a49a43dc4) | VALORACIO DE MÈRITS | LABORAL TEMPORAL |  |  |  |  |  |  |  | [Relació d'aprovats i proposta de nomenament](https://www.seu-e.cat/documents/2353464/8319519/Edicte+resultats+proc%C3%A8s/91789105-1026-46c2-ac8a-be3995054929) [Llistat admesos exclosos](https://seu-e.cat/documents/2353464/8316916/EDICTE_ADMESOS_EXLOSOS.pdf/46d51a4f-b7b7-4148-bca2-ebf18f24694c) |
+| anunci d'aprovats de la plaça aux. adm. laboral interina | 1 |  |  |  | [anunci aprovats a la paça laboral temporal d'aux adm. interi](https://seu-e.cat/documents/2353464/7890178/anunci+aprovats+a+la+pa%C3%A7a+laboral+temporal+d%27aux+adm.+interi/dbb87091-af2d-4407-83fc-8d79ae69777e) |  |  |  |  |  |  |  |  |  |  |
+| Borsa de treball de peó per la brigada municipal_2 | 1 |  |  |  | [ANUNCI_PEO_BRIGADA_2](https://seu-e.cat/documents/2353464/7890178/ANUNCI_PEO_BRIGADA_2/3d99faba-3e17-4da6-8e14-9de604e0262e) [BASES_PEO_BORSA_BRIGADA_2](https://seu-e.cat/documents/2353464/6815603/BASES_PEO_BORSA_BRIGADA_2/382019cf-d7e6-4922-a4d5-a97b89e3f9b3) [ANUNCI_ADMESOS_EXCLOSOS_BORSA_BRIGADA](https://seu-e.cat/documents/2353464/7890178/ANUNCI_ADMESOS_EXCLOSOS_BORSA_BRIGADA/915db90f-c6e2-438d-b9a4-830a1f39bd75) |  |  |  |  |  |  |  |  |  |  |
+| ANUNCI_ADMESOS_TRIBUNAL_PROVES | 1 | 22-02-2018 |  | Plaça auxiliar administratiu laboral interina | [ADMESOS, TRIBUNAL, PROVES](https://seu-e.cat/documents/2353464/7890178/ADMESOS%2C+TRIBUNAL%2C+PROVES/ba1a0045-d799-40ad-9d34-5449fc5cf4d5) | concurs oposició |  |  |  |  |  | 19-03-2018 |  |  |  |
+| convocatoria de personal per a proveir una plaça d’auxiliar administratiu en règim laboral interí | 1 |  |  |  |  | concurs oposicio | personal laboral interí |  |  |  |  |  |  |  | [Llistat d'admesos, data proves i tribunal](https://seu-e.cat/documents/2353464/7890178/ADMESOS%2C+TRIBUNAL%2C+PROVES/ba1a0045-d799-40ad-9d34-5449fc5cf4d5) [anunci d'aprovats](https://seu-e.cat/documents/2353464/7890178/anunci+aprovats+a+la+pa%C3%A7a+laboral+temporal+d%27aux+adm.+interi/dbb87091-af2d-4407-83fc-8d79ae69777e) |
+| BASES BORSA DE TREBALL BRIGADA. ANY 2018 |  | 07-12-2017 | 05-12-2017 | BORSA BRIGADA 2018 | [bases_borsa_treball_brigada_2018](https://seu-e.cat/documents/2353464/7227693/bases_borsa_treball_brigada_2018/05fce4b8-ab4c-4909-82c1-becd5af8866f) |  |  |  |  |  |  |  |  |  |  |
+| Resolució d'admesos i exclosos a la convocatòria de personal tècnic A2 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bases de convocatòria de personal tècnic grau mig | 1 | 30-08-2017 | 05-12-2017 |  | [bases de convocatòria](https://seu-e.cat/documents/2353464/7227693/bases+de+convocat%C3%B2ria/ec76ea28-626b-4e02-b1d7-9b5acc43cd91) |  |  |  |  |  |  |  |  |  | [Edicte de conclusió](https://seu-e.cat/documents/2353464/8316916/EDCITE+CONCLUSI%C3%93+BORSA+T%C3%88CNIC+GRAU+MIG.pdf/28b70251-550b-4936-98b4-c77cbc02227e) |
+| PROMOCIO INTERNA C2 AUXILIAR | 1 |  |  |  | [CONVOCATORIA C2 AUXILIAR](https://seu-e.cat/documents/2353464/6163613/CONVOCATORIA+C2+AUXILIAR/2b3a406b-965c-46ae-af4b-02163d529477) | CONCURS OPOSICIÓ | FUNCIONARI | C2 |  |  |  |  |  |  |  |
+| CONVOCATORIA DE PROVISIO DE PLACES GRUP C1 | 2 |  |  |  | [CONVOCATORIA PROMOCIO INTERNA](https://seu-e.cat/documents/2353464/6163613/CONVOCATORIA+PROMOCIO+INTERNA/82ad7354-8470-4901-8634-9a8f6f49bdfc) | CONCURS OPOSICIO | FUNCIONARI I LABORAL | C1 |  |  |  |  |  |  |  |
