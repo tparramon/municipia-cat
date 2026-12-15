@@ -1,0 +1,51 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8cbd0a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43088"
+titol: "PL-OD-05-2016-05-30.pdf"
+url: "https://seu-e.cat/documents/588317/5781853/PL-OD-05-2016-05-30.pdf/735c31bf-6e78-4251-8d4e-3e9d8f075e99"
+data: "2016-05-30"
+pdf: "https://seu-e.cat/documents/588317/5781853/PL-OD-05-2016-05-30.pdf/735c31bf-6e78-4251-8d4e-3e9d8f075e99"
+pagines: 1
+paraules: 298
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Tel. 977 826 010 –  Fax 977 826 502 ajuntament@montbriodelcamp.cat Pl. de la Vila, 1 43340 – MONTBRIÓ DEL CAMP 
+
+
+AJUNTAMENT DE MONTBRIÓ DEL CAMP 
+
+# **<u>CONVOCATÒRIA DE PLE Sessió núm. 05/2016</u>** 
+
+Convocatòria de la **SESSIÓ PLENÀRIA EXTRAORDINÀRIA** que tindrà lloc el pròxim **DILLUNS DIA 30 DE MAIG DE 2016** , **a les 20:00 hores** a l'Ajuntament, amb el següent **ORDRE DEL DIA:** 
+
+PRIMER: CELEBRACIÓ DEL SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LES MESES ELECTORALS DEL MUNICIPI DE MONTBRIÓ DEL CAMP. ELECCIONS CORTS GENERALS JUNY 2016. 
+
+SEGON: APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ CELEBRADA, AMB CARÀCTER ORDINARI, EL DIA 2 DE MAIG DE 2016. 
+
+TERCER: APROVACIÓ, SI ESCAU, DE L’EXPEDIENT DE RECONEIXEMENTS DE CRÈDITS EXERCICI 2015. 
+
+QUART: APROVACIÓ, SI ESCAU, DE L’EXPEDIENT 1/2016 DE DISTRIBUCIÓ DEL SUPERÀVIT DE 2015. 
+
+CINQUÈ: APROVACIÓ INICIAL, SI ESCAU, DE LA MODIFICACIÓ DEL POUM DE MONTBRIÓ DEL CAMP PER A LA SUPRESIÓ D’UN PAS DE VIANANTS EN PL. BAIXA PREVIST EN SÒL URBÀ CONSOLIDAT. 
+
+<mark>SISÈ: APROVACIÓ, SI ESCAU, DE LES BASES ESPECÍFIQUES REGULADORES DE LA CONCESSIÓ DE SUBVENCIONS PER ACTIVITATS DUTES A TERME PER ASSOCIACIONS I ENTITATS DE MONTBRIÓ DEL CAMP.</mark> 
+
+SETÈ: RATIFICACIÓ DE L’ACORD ADOPTAT PER LA JUNTA DE GOVERN LOCAL EN LA SEVA SESSIÓ DE DATA 19 DE MAIG DE 2016 D’ADHESIÓ DE L’AJUNTAMENT DE MONTBRIÓ DEL CAMP AL PLA DE POLÍTIQUES DE DONES DEL CONSELL COMARCAL DEL BAIX CAMP PER AL PERIODE 2016-2019. 
+
+VUITÈ: DACIÓ EN COMPTE DELS DECRETS D’ALCALDIA DEL NÚM. 51/2016 AL 59/2016. 
+
+Montbrió del Camp, 25 de maig de 2016 
+
+L'alcalde 
+
+
+Firmado digitalmente por CPISR-1 C Vicenç Ferré i Puig Fecha: 2016.05.25 10:24:18 +02'00' 
+
+Vicenç Ferré Puig
+
