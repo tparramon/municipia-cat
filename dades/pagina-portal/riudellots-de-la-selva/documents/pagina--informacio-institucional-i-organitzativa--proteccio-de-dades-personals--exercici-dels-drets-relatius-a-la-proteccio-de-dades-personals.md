@@ -13,8 +13,8 @@ paraules: 106
 extraccio: "html"
 motor: "6"
 ---
-Per a l'exercici dels drets que acabem d’enumerar poden adreçar una sol·licitud a l’Ajuntament de Riudellots de la Selva a l’adreça postal (Pl. Ajuntament, 1 de Riudellots de la Selva-17457) o a l'adreça electrònica [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#90f1fae5fee4f1fdf5fee4d0e2f9e5f4f5fcfcffe4e3bef3f1e4).
+Per a l'exercici dels drets que acabem d’enumerar poden adreçar una sol·licitud a l’Ajuntament de Riudellots de la Selva a l’adreça postal (Pl. Ajuntament, 1 de Riudellots de la Selva-17457) o a l'adreça electrònica [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4e2f243b203a2f232b203a0e3c273b2a2b2222213a3d602d2f3a).
 
 Si no s’ha obtingut resposta satisfactòria en l’exercici dels drets és possible presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades, per mitjà dels formularis o altres canals accessibles des de la seva web ( [www.apd.cat](https://apdcat.gencat.cat/ca/inici)).
 
-En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#95f1e5f1d5e7fce0f1f0f9f9fae1e6bbf6f4e1)
+En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1a7e6a7e5a68736f7e7f7676756e6934797b6e)
