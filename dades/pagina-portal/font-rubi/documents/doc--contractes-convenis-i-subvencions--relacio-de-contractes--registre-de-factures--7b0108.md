@@ -1,0 +1,342 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--7b0108"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08085"
+titol: "Relació núm. 17"
+url: "https://seu-e.cat/documents/1630551/9553681/Relaci%C3%B3+de+factures+num.+17-2019+-+R.A.+24-10-2019.pdf/f0ed4939-788d-439c-8173-1f2c194242d8"
+data: "2019-10-24"
+pdf: "https://seu-e.cat/documents/1630551/9553681/Relaci%C3%B3+de+factures+num.+17-2019+-+R.A.+24-10-2019.pdf/f0ed4939-788d-439c-8173-1f2c194242d8"
+pagines: 11
+paraules: 4011
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1169|B62105333|CANYISSOS VALLES,<br>S.L.|A/23148|Registrada|2019|171<br>21009||63,21||||63,21|
+|08/10/2019|FRA. 07-10-19<br>FUSTA ECO -<br>MINA|, TRAVESSA DE<br>PARC FONT DE LA|07/10/2019||||||||||
+|F/2019/1170<br>08/10/2019|B63617930<br>FRA. 04-10-19<br>PINTURA A L<br>POLIESPORT<br>TENNIS.|JOAN GRIMAU<br>CONSTRUCCIONS,<br>S.L.<br>, TREBALLS DE<br>A PISTA<br>IVA I A LES PISTES DE|T19 125<br>04/10/2019|Registrada|2019|342<br>21007|AD:220190004984|14.520,00||||14.520,00|
+|F/2019/1171|B80925977|TELEVIDA SERVICIOS<br>SOCIOSANITARIOS,<br>SL|FC-032692|Registrada|2019|231<br>22605|AD:220190000302|211,66||||211,66|
+|08/10/2019|FRA. 30-09-19<br>TELEASSIST<br>TELEVIDA -Q<br>2019|..<br>,  SERVEIS DE<br>ENCIA DOMICILIARIA<br>UOTES SETEMBRE|30/09/2019||||||||||
+|F/2019/1172|B08908519|GRAFIQUES DEL<br>FOIX, S.L.|2019//191162|Registrada|2019|920<br>22001|AD:220190001392|270,40||||270,40|
+|09/10/2019|FRA. 30-09-19<br>REVISTA MU<br>CALAIXERA N|, IMPRESSIÓ DE LA<br>NICIPAL - LA<br>ÚM. 4|30/09/2019||||||||||
+|F/2019/1173<br>09/10/2019|Q0801175A<br>FRA. 03-10-19<br>JOANA DELG|CONSORCI<br>ADMINISTRACIÓ<br>OBERTA DE<br>CATALUNYA<br>, TARGETA T-CAT -<br>ADO LUNA|A 23859<br>03/10/2019|Registrada|2019|920<br>46701||29,89||||29,89|
+|F/2019/1175<br>10/10/2019|B62412614<br>FRA. 01-10-19<br>ALTRES PER<br>LA XARXA M<br>SETEMBRE 2|INSTAL·LACIONS<br>JARAMILLO, S.L.<br>, REPARACIONS I<br>AL MANTENIMENT DE<br>UNICIPAL D'AIGÜES -<br>019|0Q 190070<br>01/10/2019|Registrada|2019|161<br>21011||960,00|201,60|||1.161,60|
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1176<br>10/10/2019|P0800008E<br>FRA. 10-10-19<br>L'AIGUA DE L<br>- CONTROL P<br>FÍSICO-QUÍM|MANCOMUNITAT<br>PENEDES-GARRAF<br>, ANALÍTIQUES DE<br>A PISCINA MUNICIPAL<br>ERIÒDIC<br>IC (6 ANALÍTIQUES)|2019/1953<br>10/10/2019|Registrada|2019|337<br>22114|AD:220190005191|240,00||||240,00|
+|F/2019/1177<br>11/10/2019|B59360982<br>FRA. 10-10-19<br>VESTUARI PE<br>(JOSEP Mª B|HELIEXPORT, S.L.<br>, SABATES I<br>R A LA BRIGADA<br>AGES O FERNANDO)|42214<br>10/10/2019|Registrada|2019|920<br>22104||169,22||||169,22|
+|F/2019/1178<br>13/10/2019|A81948077<br>FRA. 07-10-19<br>ELÈCTRICA D<br>MANEL (DEL|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL POU DE CAN<br>05-09-19 AL 01-10-19)|0850 PLR901N0376899<br>07/10/2019|Registrada|2019|161<br>22100|RC:22019000094|704,53|147,95|||852,48|
+|F/2019/1179<br>13/10/2019|A81948077<br>FRA. 04-10-19<br>PÚBLIC DE C<br>31-08-19 AL 0|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>AN CASTELLVÍ (DEL<br>1-10-19)|1019 PLR901N0373552<br>04/10/2019|Registrada|2019|165<br>22100|RC:22019000095|477,07||||477,07|
+|F/2019/1180<br>13/10/2019|A81948077<br>FRA. 07-10-19<br>ELÈCTRICA D<br>ESPORTIVA /<br>(DEL 19-09-19|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E LA ZONA<br>CAMP DE FUTBOL<br>AL 30-09-19)|1076 PLR901N0375522<br>07/10/2019|Registrada|2019|342<br>22100||155,28||||155,28|
+|F/2019/1181<br>13/10/2019|A81948077<br>FRA. 09-10-19<br>PÚBLIC DE G<br>FONT-RUBÍ (<br>30-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>UARDIOLA DE<br>DEL 17-09-19 AL|1080 PLR901N0386600<br>09/10/2019|Registrada|2019|165<br>22100|RC:22019000095|313,89||||313,89|
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1182<br>13/10/2019|A81948077<br>FRA. 23-09-19<br>PÚBLIC DE G<br>FONT-RUBÍ (<br>17-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>UARDIOLA DE<br>DEL 31-08-19 AL|1076 PLR901N0350804<br>23/09/2019|Registrada|2019|165<br>22100|RC:22019000095|376,70||||376,70|
+|F/2019/1183<br>13/10/2019|A81948077<br>FRA. 23-09-19<br>ELÈCTRICA D<br>ESPORTIVA -<br>(DEL 31-08-19|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E LA ZONA<br>CAMP DE FUTBOL<br>AL 19-09-19)|1061 PLR901N0351283<br>23/09/2019|Registrada|2019|342<br>22100||256,92||||256,92|
+|F/2019/1184<br>13/10/2019|A81948077<br>FRA. 30-09-19<br>ELÈCTRICA D<br>ELS PINELLS<br>21-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E LA LLAR D'INFANTS<br>(DEL 17-07-19 AL|0551 PLR901N0360650<br>30/09/2019|Registrada|2019|326<br>22100|RC:22019000098|307,15||||307,15|
+|F/2019/1185<br>13/10/2019|A81948077<br>FRA. 16-09-19<br>PÚBLIC DEL<br>08-07-19 AL 1|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI SABANELL (DEL<br>0-09-19)|0291 PNR901N0257844<br>16/09/2019|Registrada|2019|165<br>22100|RC:22019000095|8,26||||8,26|
+|F/2019/1186<br>13/10/2019|A81948077<br>FRA. 24-09-19<br>ELÈCTRICA D<br>RECREATIU (<br>22-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL CENTRE<br>DEL 18-07-19 AL|0201 PNR901N0265468<br>24/09/2019|Registrada|2019|330<br>22100|RC:22019000099|116,01||||116,01|
+|F/2019/1187<br>13/10/2019|A81948077<br>FRA. 03-10-19<br>ELÈCTRICA D<br>FONT-RÚBIA<br>30-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESCOLA<br>(DEL 31-08-19 AL|0549 PNR901N0274699<br>03/10/2019|Registrada|2019|323<br>22100|RC:22019000097|961,70||||961,70|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1188<br>13/10/2019|A81948077<br>FRA. 03-10-19<br>PÚBLIC DEL<br>31-07-19 AL 0|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI GRABUAC (DEL<br>1-10-19)|0437 PNR901N0277478<br>03/10/2019|Registrada|2019|165<br>22100|RC:22019000095|74,61||||74,61|
+|F/2019/1189<br>13/10/2019|A81948077<br>FRA. 07-10-19<br>PÚBLIC DEL<br>(DEL 31-08-19|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI FONT-RUBÍ<br>A L'1-10-19)|0534 PNR901N0282266<br>07/10/2019|Registrada|2019|165<br>22100|RC:22019000095|78,94||||78,94|
+|F/2019/1190<br>13/10/2019|A81948077<br>FRA. 08-10-19<br>PÚBLIC DE C<br>31-08-19 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>AN ROVIRETA (DEL<br>0-09-19)|0521 PNR901N0284687<br>08/10/2019|Registrada|2019|165<br>22100|RC:22019000095|369,80||||369,80|
+|F/2019/1191<br>13/10/2019|A81948077<br>FRA. 07-10-19<br>PÚBLIC DEL<br>31-07-19 A L'1|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI SABANELL (DEL<br>-10-2019)|0437 PNR901N0283735<br>07/10/2019|Registrada|2019|165<br>22100|RC:22019000095|36,99||||36,99|
+|F/2019/1192<br>13/10/2019|A81948077<br>FRA. 11-10-19<br>ELÈCTRICA D<br>BOMBEIG DE<br>(DE L'11-08-1|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESTACIÓ DE<br>L SERRAL DE DALT<br>9 AL 09-10-19)|0306 PNR901N0294106<br>11/10/2019|Registrada|2019|161<br>22100|RC:22019000094|175,05|36,76|||211,81|
+|F/2019/1193<br>13/10/2019|A81948077<br>FRA. 23-09-19<br>ELÈCTRICA D<br>MUNICIPAL (<br>19-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL MAGATZEM<br>DEL 05-09-19 AL|0348 PLR901N0351338<br>23/09/2019|Registrada|2019|920<br>22100|RC:22019000102|92,27||||92,27|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1194<br>13/10/2019|A81948077<br>FRA. 04-10-19<br>ELÈCTRICA D<br>MUNICIPAL (<br>30-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>EL MAGATZEM<br>DEL 19-09-19 AL|0352 PLR901N0370707<br>04/10/2019|Registrada|2019|920<br>22100|RC:22019000102|89,71||||89,71|
+|F/2019/1195<br>13/10/2019|A81948077<br>FRA. 17-10-19<br>ELÈCTRICA D<br>METEOROLO<br>MONTJUIC (D<br>10-09-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENERGIA<br>E L'ESTACIÓ<br>GICA DEL BARRI<br>EL 09-07-19 AL|0285 PNR901N0256556<br>13/09/2019|Registrada|2019|170<br>22100|RC:22019000096|36,99||||36,99|
+|F/2019/1196<br>13/10/2019|A81948077<br>FRA. 08-10-19<br>PÚBLIC DEL<br>31-07-19 AL 3|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>BARRI L'ALZINAR (DEL<br>0-09-19)|0418 PNR901N0289383<br>08/10/2019|Registrada|2019|165<br>22100|RC:22019000095|112,54||||112,54|
+|F/2019/1197<br>13/10/2019|A81948077<br>FRA. 07-10-19<br>PÚBLIC DE L<br>RESPALL (DE<br>02-10-19)|ENDESA ENERGIA,<br>S.A.U.<br>, ENLLUMENAT<br>ES CASETES D'EN<br>L 03-09-19 AL|0515 PNR901N0282850<br>07/10/2019|Registrada|2019|165<br>22100|RC:22019000095|243,15||||243,15|
+|F/2019/1198<br>13/10/2019|77319416V<br>FRA. 01-10-19<br>MATENIMENT<br>MUNICIPAL|CASTELLA<br>ROMAGOSA, DAVID<br>, TREBALLS DE<br>A LA PISCINA|19006026<br>01/10/2019|Registrada|2019|337<br>21202|AD:220190004698|612,07||||612,07|
+|F/2019/1199<br>14/10/2019|B65026775<br>FRA. 03-10-19<br>SERVEI DE J<br>SETEMBRE 2|ESPORT I LLEURE DE<br>L'ALT PENEDÈS<br>, DINAMITZACIÓ DEL<br>OVENTUT 36 HORES<br>019|479-19<br>03/10/2019|Registrada|2019|337<br>22799|AD:220190000245|666,36||||666,36|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1200<br>15/10/2019|B59528844<br>FRA. 14-10-19<br>MANTENIME<br>DE PREVENC<br>FORESTALS|SAMACAR SERVEIS<br>AGRÍCOLES I<br>MANTENIMENT DE<br>CAMINS, S.L.<br>, ACTUACIONS DE<br>NT - PLA MUNICIPAL<br>IÓ D'INCENDIS<br>(ACORD JGL 17-09-19)|Emit- 44<br>14/10/2019|Registrada|2019|136<br>21012|AD:220190004703|8.437,00||||8.437,00|
+|F/2019/1201<br>15/10/2019|A08730202<br>FRA. 15-10-19<br>RENOVACIÓ<br>D'AIGUA DEL<br>BOIS - 1A I ÚL|TECNICAS DEL<br>HORMIGON ARMADO,<br>S.A.<br>, OBRA DE<br>DE DISTRIBUCIÓ<br>TRAN SERRA DELS<br>TIMA CERTIFICACIÓ|2019//232<br>15/10/2019|Registrada|2019<br>2018 / 2 /|161<br>63904<br>AIGUA / 1 / 1|AD:220190003816|28.365,87|5.956,83|||34.322,70|
+|F/2019/1202<br>15/10/2019|B66656919<br>FRA. 15-10-19<br>PINTURA A L<br>POLIESPORT<br>VESTIDORS I<br>LES VALLES|LLOPART PINTURA I<br>DECORACIÓ, S.L.<br>, TREBALLS DE<br>A PISTA<br>IVA (VALLES, PARET<br>ALTRES) I REPARAR|1 60<br>15/10/2019|Registrada|2019|342<br>21007|AD:220190004998|2.935,46||||2.935,46|
+|F/2019/1203|B62105333|CANYISSOS VALLES,<br>S.L.|A/23157|Registrada|2019|171<br>21009||21,16||||21,16|
+|15/10/2019|FRA. 09-10-19<br>REPARAR LA<br>CAN CASTEL|, MATERIAL PER<br>TANCA DEL PARC DE<br>LVÍ|09/10/2019||||||||||
+|F/2019/1204<br>15/10/2019|77319416V<br>FRA. 14-10-19<br>PALETA A LA<br>POLIESPORT<br>ESQUERDES<br>BAIXANTS D'|CASTELLA<br>ROMAGOSA, DAVID<br>, TREBALLS DE<br>PISTA<br>IVA (REPARAR<br>, TEULADA, RAJOLES I<br>AGUA.|19006029<br>14/10/2019|Registrada|2019|342<br>21007|AD:220190004999|1.580,15||||1.580,15|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1205|NOU SUMAPE, S.A.<br>A63508964|77885|Registrada|2019|920<br>62503|AD:220190004994|428,00||||428,00|
+|15/10/2019|FRA. 10-10-19, NEVERA INDESIT<br>(CUINA) - EDIFICI DE<br>L'AJUNTAMENT|10/10/2019||||||||||
+|F/2019/1206<br>16/10/2019|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>A43058387<br>FRA. 27-09-19, PRODUCTES DE<br>NETEJA PER A L'AJUNTAMENT|FB19146704<br>27/09/2019|Registrada|2019|920<br>22110||69,09||||69,09|
+|F/2019/1207<br>16/10/2019|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>A43058387<br>FRA. 20-09-19, PRODUCTES<br>HIGÈNICS I DE NETEJA PER A LA<br>LLAR D'INFANTS|FB19143084<br>20/09/2019|Registrada|2019|920<br>22110||211,97||||211,97|
+|F/2019/1208<br>16/10/2019|BUNZL DISTRIBUTION<br>SPAIN, S.A<br>A43058387<br>FRA. 17-09-19, PRODUCTES<br>HIGÈNICS I DE NETEJA PER A<br>L'ESCOLA FONT-RÚBIA|FB19141192<br>17/09/2019|Registrada|2019|323<br>22110||600,14||||600,14|
+|F/2019/1210|TECNYLAB, C.B.<br>E97585970|Rect-Emit- 17|Registrada|2019|161<br>22116|AD:220190004991|564,00|118,44|||682,44|
+|17/10/2019|FRA. 15-10-19, MEDIDOR DE CLOR<br>LLIURE I MATERIAL PER A FER LES<br>ANALÍTIQUES A L'AIGUA POTABLE<br>DEL MUNICIPI|15/10/2019||||||||||
+|F/2019/1211|VIVERS TORRENTS,<br>S.L.<br>B64056419|FA19 749|Registrada|2019|342<br>21007||97,30||||97,30|
+|17/10/2019|FRA. 03-09-19, PLANTES PER A<br>COL.LOCAR A LES JARDINERES DE<br>LA PISTA POLIESPORTIVA|03/09/2019||||||||||
+|F/2019/1215|HIDRO TARRACO, S.A.<br>A43025618|FR 927978|Registrada|2019|161<br>22116||220,80|46,37|||267,17|
+|18/10/2019|FRA. 15-10-19, MATERIAL DIVERS<br>PER A LA REPARACIÓ DE LES<br>AVARIES DE LA XARXA MUNICIPAL<br>D'AIGÜES|15/10/2019||||||||||
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1216|77306528D|TALLERS OLIVELLA -<br>JORDI OLIVELLA|Emit- 2|Registrada|2019|161<br>21402|AD:220190005190|794,22|222,53|||1.282,18|
+|||CIVILL|||2019|161<br>21405|AD:220190005190|265,43|||||
+|21/10/2019|FRA. 20-10-19<br>VEHICLES DE<br>D'AIGÜES - O<br>RETRO-EXCA|, REPARACIONS ALS<br>L SERVEI MUNICIPAL<br>PEL COMBO I<br>VADORA|20/10/2019||||||||||
+|F/2019/1217|77306528D|TALLERS OLIVELLA -<br>JORDI OLIVELLA|Emit- 1|Registrada|2019|454<br>21401|AD:220190005192|690,64||||2.906,41|
+|||CIVILL|||2019|163<br>21403|AD:220190005192|155,77|||||
+||||||2019|920<br>21400|AD:220190005192|2.060,00|||||
+|21/10/2019|FRA. 20-10-19<br>VEHICLES M<br>KANGO, NISS<br>TRACTOR I M<br>ESCOMBRAD|, REPARACIONS ALS<br>UNICIPALS - RENAULT<br>AN NAVARA,<br>ÀQUINA<br>ORA.|20/10/2019||||||||||
+|F/2019/1223<br>21/10/2019|A82018474<br>FRA. 19-10-19<br>PER CONTRO<br>D'AIGUA POT<br>897 90 33|TELEFONICA DE<br>ESPAÑA, S.A.<br>, LÍNIA DE TELÈFON<br>LAR ELS DIPÒSITS<br>ABLE DEL MUNICIPI 93|TA6BC0077888<br>19/10/2019|Registrada|2019|920<br>22200|RC:22019000119|33,49|7,03|||40,52|
+|F/2019/1228|B61794871|DILART, S.L.|20190100000127|Registrada|2019|1531<br>21003|AD:220190005195|2.419,38||||2.419,38|
+|22/10/2019|FRA. 21-10-19<br>TURÍSTICA -<br>DEL PROJEC<br>SENYALITZA|, SENYALITZACIÓ<br>DESPESES EXTRES<br>TE DE<br>CIÓ.|21/10/2019||||||||||
+|F/2019/1230|B08542482|FERRET<br>CASULLERAS, S.L.|A1195828|Registrada|2019|161<br>22116||24,99|5,25|||30,24|
+|22/10/2019|FRA. 22-10-19<br>CLAUS PER E<br>XARXA MUNI|, EINES I CÒPIES DE<br>L MATENIMENT DE LA<br>CIPAL D'AIGÜES|22/10/2019||||||||||
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+## **Número relació:** 
+
+**F/2019/17** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Or**<br>**Projecte**|**g. Prog.**<br>**Econ.**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/1232<br>22/10/2019|FORNELL<br>CONSULTORS, S.L.P.<br>B60487360<br>FRA. 22-10-19, SUPORT A<br>INTERVENCIÓ EN LA ELABORACIÓ<br>DELS EXPEDIENTS DEL<br>PRESSUPOST 2019/2020 I EL<br>COMPTE ANUAL EX.2018|FACT F-194042<br>22/10/2019|Registrada|2019|920<br>22604|AD:220190005197|1.488,30||||1.488,30|
+|F/2019/1236|LLUCH MOLINARI,<br>PERE<br>77289129K|Emit- 19008|Registrada|2019|454<br>21002|AD:220190005193|459,80||||459,80|
+|23/10/2019|FRA. 23-10-19, ARRANJAMENT DEL<br>CAMÍ DE CAL GUARDA A MAS ROIG|23/10/2019||||||||||
+|F/2019/1240|ENDESA ENERGIA,<br>S.A.U.<br>A81948077|0106 PNR901N0304198|Registrada|2019|920<br>22100|RC:22019000102|42,39||||42,39|
+|23/10/2019|FRA. 22-10-19, ENERGIA<br>ELÈCTRICA DE L'EDIFICI DE L'AV.<br>CATALUNYA, 24 (DEL 20-08-19 AL<br>19-10-19)|22/10/2019||||||||||
+|||||**Tot**|**als . . . . . . . .**||74.695,72|6.742,76|||81.438,48|
+
+
+FONT-RUBI , 24 d´Octubre de 2019
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|
+|2019|136|21012|ARRANJAMENT DE CAMINS PER PREVENCIO D'INCENDIS FORESTALS|1|8.437,00|
+|2019|1531|21003|MANTENIMENT ARBRAT, NETEJA VIARIA I SENYALITZACIO|1|2.419,38|
+|2019|161|21011|MANTENIMENT XARXA D'AIGUA POTABLE|1|960,00|
+|2019|161|21402|MANTENIMENT RETRO-EXCAVADORA|1|794,22|
+|2019|161|21405|MANTENIMENT VEHICLE SERVEI MUNICIPAL AIGUA||265,43|
+|2019|161|22100|ENERGIA ELECTRICA BOMBES POUS D'AIGUA|2|879,58|
+|2019|161|22116|MATERIAL DIVERS PER LA XARXA D'AIGUA POTABLE|3|809,79|
+|2019|161|63904|RENOVACIO XARXES AIGUA ANTIGUES DE FONT-RUBI|1|28.365,87|
+|2019|163|21403|MANTENIMENT MAQUINA ESCOMBRADORA DE CARRERS|1|155,77|
+|2019|165|22100|ENERGIA ELECTRICA ENLLUMENAT PUBLIC|10|2.091,95|
+|2019|170|22100|ENERGIA ELECTRICA ESTACIO METEOROLOGICA|1|36,99|
+|2019|171|21009|MANTENIMENT DE PLACES, PARCS I JARDINS|2|84,37|
+|2019|231|22605|PROJECTE DE SERVEIS SOCIALS, CASAL D'AVIS I TELEASSISTENCIA|1|211,66|
+|2019|323|22100|ENERGIA ELECTRICA ESCOLES|1|961,70|
+|2019|323|22110|PRODUCTES DE NETEJA I SANEJAMENT ESCOLES|1|600,14|
+|2019|326|22100|ENERGIA ELECTRICA LLAR D'INFANTS|1|307,15|
+|2019|330|22100|ENERGIA ELECTRICA CENTRE RECREATIU|1|116,01|
+|2019|337|21202|MANTENIMENT PISCINES I VESTIDORS|1|612,07|
+|2019|337|22114|PRODUCTES MANTENIMENT PISCINES MUNICIPALS|1|240,00|
+|2019|337|22799|PRESTACIO DE SERVEIS EN L'AMBIT DE JOVENTUT|1|666,36|
+|2019|342|21007|MANTENIMENT D'INSTAL.LACIONS ESCOLARS I ESPORTIVES|4|19.132,91|
+|2019|342|22100|ENERGIA ELECTRICA ZONA ESPORTIVA|2|412,20|
+|2019|454|21002|ARRANJAMENT DE CAMINS VEïNALS|1|459,80|
+|2019|454|21401|MANTENIMENT TRACTOR MUNICIPAL|1|690,64|
+|2019|920|21400|MANTENIMENT VEHICLES MUNICIPALS||2.060,00|
+|2019|920|22001|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS|1|270,40|
+|2019|920|22100|ENERGIA ELECTRICA AJUNTAMENT I MAGATZEM MUNICIPAL|3|224,37|
+|2019|920|22104|VESTUARI PERSONAL|1|169,22|
+|2019|920|22110|PRODUCTES DE NETEJA I SANEJAMENT AJUNTAMENT I ALTRES EDIFICI|2|281,06|
+|2019|920|22200|SERVEI DE TELECOMUNICACIONS AJUNTAMENT|1|33,49|
+|2019|920|22604|DESPESES JURIDIQUES I GESTORIA|1|1.488,30|
+|2019|920|46701|CONSORDI ADMINISTRACIO OBERTA DE CATALUNYA|1|29,89|
+|2019|920|62503|INVERSIONS ADM GENERAL, MOBILIARI I ESTRIS|1|428,00|
+
+<!-- pàgina 11 -->
+
+**Ajuntament de Font-Rubí** 
+
+**24/10/2019** 
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ DE FACTURES NÚM. 17/2019 - R.A. 24-10-2019 
+
+FONT-RUBI , 24 d´Octubre de 2019
+
