@@ -1,0 +1,149 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--84e6d3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08304"
+titol: "DECRET 5_2024"
+url: "https://seu-e.cat/documents/3608911/18099909/DECRET+5_2024/063ee5ac-191e-4fd7-9b25-da5c33f141e6"
+pdf: "https://seu-e.cat/documents/3608911/18099909/DECRET+5_2024/063ee5ac-191e-4fd7-9b25-da5c33f141e6"
+pagines: 2
+paraules: 610
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2024/5** 
+
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2024/5_RETRIBUCIONS ASSITENCIES GENER _30012024** 
+
+**SIGNAT** 30/01/2024 19:57 
+
+ALTRES DADES 
+
+Codi per a validació: **Y3TUO-KAWZQ-NPC9X** Data d'emissió: **13 de Setembre de 2024 a les 13:28:22 Pàgina 1 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Secretari/a Interventor/a de l'Ajuntament de Vilobí del Penedès. Signat 30/01/2024 09:58 
+
+2.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 30/01/2024 19:57 
+
+ESTAT 
+
+# **DECRET D’ALCALDIA NÚM. (veieu capçalera)/2024** 
+
+Vist l’acord del Ple de l’ajuntament de Vilobí del Penedès, en sessió ordinària de data 5 de juliol de 2023, pel qual es va aprovar l’establiment de retribucions per les assistències dels càrrecs electes a les sessions dels òrgans col·legiats de govern municipal. 
+
+Vist que cal retribuir als càrrecs electes per l’assistència efectiva als òrgans col·legiats de qui formen part en el mes de gener de 2024 de conformitat amb el següent detall: 
+
+**MES:** GENER 2024 
+
+## <u>Assistències a Plens:</u> 
+
+|Data|Import|
+|---|---|
+|**8 de gener**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Pérez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|Josep Maria Flores Travesa|100,00|
+|Jordi Baradad Baldomà|100,00|
+|Francesc Xavier Edo Vargas|100,00|
+|Elena Colet Gonzalo|100,00|
+|Sergi Muela Roig|100,00|
+|MªRoser Bernet Escofet|100,00|
+|**TOTAL**|**900,00€**|
+
+
+## <u>Assistències Juntes de govern local:</u> 
+
+|Data|Import|
+|---|---|
+|**8 de gener**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|Jordi Baradad Baldomà|100,00|
+|**TOTAL**|**400,00€**|
+|Data|Import|
+|**18 de setembre**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix|100,00|
+|Jordi Baradad Baldomà|100,00|
+|**TOTAL**|**400,00€**|
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2024/5** 
+
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2024/5_RETRIBUCIONS ASSITENCIES GENER _30012024** 
+
+**SIGNAT** 30/01/2024 19:57 
+
+ALTRES DADES 
+
+Codi per a validació: **Y3TUO-KAWZQ-NPC9X** Data d'emissió: **13 de Setembre de 2024 a les 13:28:22 Pàgina 2 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Secretari/a Interventor/a de l'Ajuntament de Vilobí del Penedès. Signat 30/01/2024 09:58 
+
+2.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 30/01/2024 19:57 
+
+ESTAT 
+
+|Assistències a Comissions de coordi|nació del govern:|
+|---|---|
+|Data|Import|
+|**8 de gener**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|David Macario Chib|100,00|
+|Jordi Baradad Baldomà|100,00|
+|**15 de gener**||
+|<br>Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|David Macario Chib|100,00|
+|Jordi Baradad Baldomà|100,00|
+|**22 de gener**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|David Macario Chib|100,00|
+|Jordi Baradad Baldomà|100,00|
+|**29 de gener**||
+|Ester Vallès Pelay|100,00|
+|Montserrat Perez Bages|100,00|
+|Sara Miralpeix Petit|100,00|
+|David Macario Chib|100,00|
+|Jordi Baradad Baldomà|100,00|
+|TOTAL|**2.000,00€**|
+
+
+Per tot això, 
+
+## **RESOLC:** 
+
+**Únic.-** Aprovar i ordenar el pagament de les següents quantitats a satisfer relatives a assistències a òrgans de govern del mes de gener de 2024, segons els quadres establerts a la part dispositiva d’aquesta resolució i a favor dels tercers que es relacionen 
+
+Ho mana i signa l’Alcaldessa, Ester Vallès Pelay, del que, com a Secretari interventor, dono fe. 
+
+L’Alcaldessa En dono fe Ester Vallès Pelay El Secretari interventor Benjamín Vázquez Cerdá **(** **_document signat electrònicament_ )**
+
