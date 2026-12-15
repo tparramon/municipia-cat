@@ -1,0 +1,86 @@
+---
+id: "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--549d07"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+municipi: "17189"
+titol: "Indicadors financers i patrimonials de l'exercici 2020"
+url: "https://seu-e.cat/documents/2923246/11381809/indicadors+financers+2020.pdf/6a620347-9869-4d27-b1c0-2a7a183ba1bd"
+data: "2020"
+pdf: "https://seu-e.cat/documents/2923246/11381809/indicadors+financers+2020.pdf/6a620347-9869-4d27-b1c0-2a7a183ba1bd"
+pagines: 2
+paraules: 472
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 10/02/2022 Pàg. 1 
+
+**AJUNTAMENT DE LA CELLERA DE TER** 
+
+Pàg. 
+
+# **INDICADORS FINANCERS, PATRIMONIALS I PRESSUPOSTARIS.** 
+
+# 1. INDICADORS FINANCERS I PATRIMONIALS 
+
+|A) LIQUIDITAT IMMEDIATA|||EXERCICI<br>2020|
+|---|---|---|---|
+|**FONS LÍQUIDS (1)**|**PASSIU COR**|**RENT (2)**|**LIQUIDITAT IMMEDIATA (1/2)**|
+|997.405,47|108.067|,10|9,23|
+|B) LIQUIDITAT A CURT TERMINI||||
+|**DRETS PENDENTS DE COBRAME**|**NT (2)**<br>**FONS LÍQUIDS (1)**|**PASSIU CORRENT (3)**|**LIQUIDITAT A CURT TERMINI**|
+|645.721,79|997.405,47|108.067,10|15,20|
+|C) LIQUIDITAT GENERAL||||
+|**ACTIU CORRENT (1)**|**PASSIU CORR**|**ENT (2)**|**LIQUIDITAT GENERAL (1/2)**|
+|1.323.955,83|108.067,|10|12,25|
+|D) ENDEUTAMENT PER HABITANT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**NOMBRE D´HABITANTS (3)**|**ENDEUTAMENT PER HABITANT**<br>**((1+2)/3)**|
+|108.067,10|0,00|1946|55,53|
+|E) ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**PATRIMONI NET (3)**|**ENDEUTAMENT ((1+2)/(1+2+3))**|
+|108.067,10|0,00|8.487.745,87|0,01|
+|F) RELACIÓ D´ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CO**|**RRENT (2)**|**RELACIÓ D´ENDEUTAMENT (1/2)**|
+|108.067,10|0,00||0,00|
+|G) CASH-FLOW||||
+|**PASSIU NO CORRENT (1)**|**FLUXOS NETS DE GESTIÓ (2)**|**PASSIU CORRENT (3)**|**CASH-FLOW ((1/2) + (3/2))**|
+|0,00|533.497,09|108.067,10|0,20|
+|H) PERÍODE MITJÀ DE PAGAMENT A C<br>|REDITORS COMERCIALS<br>|||
+|**SUMATORI DE NOMBRE DE DIES**<br>**PAGAMENT X IMPORT DE PAG**|**PERÍODE DE**<br>**AMENT (1)**<br>**SUMATORI d**|**e IMPORT DE PAGAMENT (2)**|**PERÍODE MITJÀ DE PAGAMENT A**<br>**CREDITORS COMERCIALS (1/2)**|
+|7.122.529,17||1.201.490,92|5,93|
+|I) PERÍODE MITJÀ DE COBRAMENT||||
+|**SUMATORI DE NOMBRE DE DIES**<br>**COBRAMENT X IMPORT DE COB**|**PERÍODE DE**<br>**RAMENT (1)**<br>**SUMATORI I**|**MPORT DE COBRAMENT (2)**|**PERÍODE MITJÀ DE COBRAMENT (1/2)**|
+|143.753.301,48||1.098.279,35|130,89|
+
+<!-- pàgina 2 -->
+
+Data obtenció 10/02/2022 Pàg. 2 
+
+**AJUNTAMENT DE LA CELLERA DE TER** 
+
+Pàg. 
+
+J) RÀTIOS DEL COMPTE DEL RESULTAT ECONÒMIC PATRIMONIAL 
+
+## 1) ESTRUCTURA DELS INGRESSOS 
+
+|**INGRESSOS DE GESTIÓ**<br>**ORDINÀRIA (1)**|**INGRESSOS TRIBUTARIS I**<br>**URBANÍSTICS / (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS REBUDES /**<br>**(1)**|**VENDES I PRESTACIÓ DE**<br>**SERVEIS / (1)**|**RESTA D´INGRESSOS DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|2.001.020,48|0,58|0,37|0,02|0,03|
+
+
+## 2) ESTRUCTURA DE LES DESPESES 
+
+|**DESPESES DE GESTIÓ**<br>**ORDINÀRIA (1)**|**DESPESES DE PERSONAL**<br>**/ (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS**<br>**CONCEDIDES / (1)**|**APROVISIONAMENTS /**<br>**(1)**|**RESTA DESPESES DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|2.010.681,84|0,32|0,06|0,00|0,62|
+
+
+## 3) COBERTURA DE LES DESPESES CORRENTS 
+
+|**DESPESES DE GESTIÓ ORDINÀRIA (1)**|**INGRESSOS DE GESTIÓ ORDINÀRIA (2)**|**COBERTURA DE LES DESPESES CORRENTS (1/2)**|
+|---|---|---|
+|2.010.681,84|2.001.020,48|1,00|
+
