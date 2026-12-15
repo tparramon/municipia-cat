@@ -1,0 +1,51 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--537449"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17019"
+titol: "2021-03 27-01-2021"
+url: "https://www.seu-e.cat/documents/27723/13263658/2021-03+27-01-2021/14ef67a9-9176-429b-8cae-18e3af9e9b27"
+data: "2021-01-27"
+pdf: "https://www.seu-e.cat/documents/27723/13263658/2021-03+27-01-2021/14ef67a9-9176-429b-8cae-18e3af9e9b27"
+pagines: 1
+paraules: 304
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|Punt|Descripció|Resultat|Acord|
+|---|---|---|---|
+|1.0.0|APROVACIÓ DE L'ACTA ANTERIOR|||
+|2.0.0|ÀMBIT HISENDA|||
+|2.0.1|FRACCIONAMENT DEUTE PENDENT LLUM BAR PISCINA 2019|Aprovat|Acord|
+|3.0.0|SUBVENCIONS|||
+|3.0.1|SOL SUBVENCIONS 2020|Aprovat|Acord|
+|4.0.0|URBANISME|||
+|4.0.1|RETORN AVALS OBRES PETROGARROTXA SL|Aprovat|Acord|
+|4.0.2|RETORN AVALS LLICÈNCIA OBRA 1233/2019 CAMÍ CAN SURÓS 10|Aprovat|Acord|
+|4.0.3|PRIMERA OCUPACIÓ TALLAFERRO 16|Aprovat|Acord|
+|4.0.4|ANUL·LACIÓ LLICÈNCIA D'OBRA A13/2016 PARE PUJIULA 10|Aprovat|Acord|
+|4.0.5|PRORROGA LLICÈNCIA OBRA A508/15 COMTE TALLAFERRO 8|Aprovat|Acord|
+|5.0.0|MOBILITAT - VEHICLES|||
+|5.0.1|SANCIO VEHICLE xxx|Aprovat|Acord|
+|5.0.2|SANCIO VEHICLE xxx|Aprovat|Acord|
+|5.0.3|RESOLUCIO RECLAMACIO SANCIO IMPOSADA EL 3-11-2019|Aprovat|Acord|
+|5.0.4|RETIRADA SANCIO xxx JUSTIFICADA X INGRES HOSPITAL|Aprovat|Acord|
+|6.0.0|ESCOMBRARIES - MEDI AMBIENT|||
+|6.0.1|BONIFICACIÓ TAXA ESCOMBRARIES ESPINAU 1|Aprovat|Acord|
+|6.0.2|BONIFICACIÓ TAXA ESCOMBRARIES PONT VELL 11|Aprovat|Acord|
+|6.0.3|RECURS CLAU DEIXALLERIA xxx|Aprovat|Acord|
+|7.0.0|DOMINI PÚBLIC|||
+|7.0.1|DEMANANT RESERVAR DIFERENTS ESPAIS I DIES PER ORGANITZAR DIVERSES ACTIVITATS|Aprovat|Acord|
+|7.0.2|RESERVAR ESPAIS PER ORGANITZAR DIFERENTS CELEBRACIONS|Aprovat|Acord|
+|7.0.3|DEMANANT RESERVAR CAL TRONC PER MOSTRA DANSA CLASSICA I JAZZ|Aprovat|Acord|
+||DEMANANT LLICENCIA PUBLICITAT DINAMICA ORAL DURANT ELS MESOS MARÇ ABRIL I MAIG 2020 VOLEN FER|||
+|7.0.4|ACTIVITATS DE DIALEG DIRECTE AMB LA CIUTADANIA|Aprovat|Acord|
+|7.0.5|DEMANANT POSAR PARADA PIROTÈCNICA A BESALÚ|Aprovat|Acord|
+|8.0.0|DONAR COMPTE|||
+|9.0.0|DONAR COMPTE PER JGL 27/01/2020|Donar compte|Acord|
+|10.0.0|PUNTS URGENTS|||
+|11.0.0|PRECS I PREGUNTES|||
+

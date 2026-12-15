@@ -1,0 +1,34 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+municipi: "25013"
+titol: "Informació històrica sobre el municipi"
+url: "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2017-10-13"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 1011
+extraccio: "html"
+motor: "6"
+---
+# Història
+
+#### La Història del nostre poble
+
+Origen del Topònim: De l’àrab: al-kharràz, el molí. Els dies de la conquesta del Segrià, Alfarràs era una petita caserna amb un molí fariner vora la sèquia que baixava del congost de Pinyana. No gaire lluny hi havia l’Almúnia d’Andaní. Ambdós llocs, com Almenar i Alguaire, foren conquerits el 1147.
+
+[moli ](http://i0.wp.com/ajuntamentalfarras.cat/wp-content/uploads/2014/04/moli.jpg)
+
+Un document del 1215 diu que la conquesta fou duta a terme pel comte Ermengol VI d’Urgell, procedent d’Albesa i d’Algerri. Alfarràs i Andaní reberen una carta de poblament; aquest procedí de la Noguera, de la Baixa Ribagorça i del Pallars. Per un conveni entre el consolat de Lleida i la corona, els cònsols fan constar que Ramon Berenguer IV havia atorgat un privilegi als homes d’Alfarràs i d’Andaní sobre la possessió de la sèquia de Pinyana al pas pels seus termes, dret que també havia estat concedit als pobladors d’Almenar. Jaume I, que signa el conveni, confirma també la carta de poblament (1147). Els veïns d’Alfarràs i Andaní s’entengueren bé amb la ciutat de Lleida pel que fa a la conservació de la dita sèquia al pas pels seus termes. Pel mateix conveni del 1216 ambdós pobles reconeixien l’autoritat i el domini de Lleida.
+
+Malgrat que la carta de poblament atorgada per Ramon Berenguer IV concedia franqueses als dits llocs i la promesa que no serien alienats, i que la carta fou ratificada per Alfons el Cast, Pere el Catòlic i els seus successors, el 1297 Jaume II concedí a Sibil·la d’Urgell, abadessa de Sant Hilari de Lleida, diverses honors en el terme d’Alfarràs i, posteriorment, la senyoria de l’indret. Tanmateix, el rei, el 1317, quan Alfarràs i Andaní eren súbdits de l’abadessa Geralda de Cervelló, els atorgà una salvaguarda especial. També el mer i mixt imperi continua pertanyent al sobirà, car el 1346 Pere el Cerimoniós concedí de no separar mai de la corona la jurisdicció dels dits llocs, que aleshores intentava d’usurpar el comte Ramon Berenguer d’Empúries, magnat vinculat aleshores a l’abadia de Sant Hilari. Vers el 1367 l’abadessa de Sant Hilari, Sibil·la de Peralta, sostenia un plet amb els homes d’Almenar a causa dels regatges de la sèquia de Pinyana al seu pas per Alfarràs i Andaní; el cavall de la discòrdia era la partida de Sant Fadruc, a la divisòria d’ambdós termes. L’abadessa Anna de Mur (1390-99), per causa de les epidèmies de pesta que delmaren els pobles, demanà protecció a la ciutat de Lleida. El rei Joan I el 1388 ja els havia eximits del pagament del delme eclesiàstic que li devien. El 1394 la dita abadessa posa sota la protecció de la Paeria de Lleida els molins i el terme d’Alfarràs. el 1404 la susdita Paeria hagué d’advertir els veïns d’Alfarràs, que no volien reconèixer les ordenacions de la ciutat. Aleshores, Andaní, amb el molí, la rectoria i dos focs, era de la família Lledós, sembla que per permuta amb les monges de Sant Hilari; l’església del dit lloc pertanyia a Sant Pere d’Àger.
+
+[canal_antic ](http://i0.wp.com/ajuntamentalfarras.cat/wp-content/uploads/2014/04/canal_antic.jpg)
+
+Així, doncs, Alfarràs es convertí per poc temps en un poble del veïnatge de Lleida, ja que al juny del 1400 la Paeria vengué el lloc al qui fou paer en cap, Bernat de Boixadors, per 50000 sous. Consta que en temps del seu fill Miquel de Boixadors, vers el 1456, el molí d’Alfarràs fou engrandit i adquirí l’aspecte monumental que encara conserva. També a instàncies seves, el 1436, s’eixamplà l’estellador d’Andaní i, el 1445, es construí la mina de Pinyana, que fecilita l’eixamplament dels recs del Segrià. El 1441 Miquel de Boixadors era també senyor d’Andaní. Ja és sabut que, quan Joan II trenca la concòrdia de Vilafranca en envair Catalunya, ho féu partint d’Alfarràs, pel juny del 1462, invasió que precedí una guerra civil de llarga durada. Miquel de Boixadors, que era senyor d’Alfarràs, fou un dels prohoms de Lleida que el 4 de desembre de 1460 visita el monarca per demanar-li la llibertat del seu primogènit, el príncep de Viana, Carles d’Aragó, que havia estat detingut quatre dies abans. Quan el rei sortí de la ciutat, Boixadors també forma part de la comissió que el visita a Fraga per insistir-hi de nou. Mentre dura la guerra contra Joan II, en la qual participa, fou la seva muller, Elionor, qui tingué cura de la senyoria d’Alfarràs.
+
+[pont_vell ](http://i1.wp.com/ajuntamentalfarras.cat/wp-content/uploads/2014/04/pont_vell.jpg)
+
+Antigament, la rivalitat amb el poble veí d’Almenar era corrent. El 1487 els Paers de Lleida hagueren d’intervenir en la desavinença de Pere de Carcassona, senyor d’Almenar, amb Tomàs de Boixadors, senyor d’Alfarràs i d’Andaní. La lluita entre ambdues cases esdevingué tan cruenta i llarga que el 1518 fins i tot hagué d’intervenir-hi el mateix rei. Bé que tenien parentiu amb els Desvalls, els Boixadors continuaren en la baronia d’Alfarràs fins al segle XVIII i aleshores passà als Desvalls. Pere de Ribes-Vallgornera i de Boixadors aconseguí de Felip V, el 1702, el títol de marqués d’Alfarràs. A la segona meitat del segle XVIII el noble barceloní Joan Antoni Desvalls i d’Ardena, sisè marqués de Llupià i quart del Poal, fou marqués consort d’Alfarràs pel seu matrimoni amb la publilla del darrer Ribes-Vallgornera. El susdit Desvalls, que féu construir a la seva heretat barcelonina el famós Laberint d’Horta, com a bon il·lustrat, introduí força millores a Alfarràs. Féu construir una bòbila, dos forns de calç, un molí d’oli i s’explotaren algunes guixeres; a partir del 1774 féu desarmar el Sas fins al terme d’Almenar i restaurar l’antiga església d’Alfarràs. El marqués d’Alfarràs, en esclatar la Guerra Gran (1793), fou comissionat per l’ajuntament de Barcelona per organitzar un cos de voluntaris i en la del Francès contribuí amb béns propis a la resistència. Fou diputat a les corts de Cadis. Durant aquesta darrera guerra, el 22 d’octubre de 1809, els sometents d’Àger, les Avellanes i Almenar, comandats per Manuel Blavia, es concentraren a Alfarràs per protegir el pont sobre la Noguera. Alfarràs fou de la senyoria dels Desvalls, marquesos d’Alfarràs, fins a l’extinció de les senyories. En endavant, si bé perderen la senyoria, conservaren el títol nobiliari fins a l’actualitat.

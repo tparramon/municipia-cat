@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bf3f88"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17019"
+titol: "1046-02 20 01 2020"
+url: "https://www.seu-e.cat/documents/27723/10936831/1046-02+20+01+2020/c207753f-33fb-4242-8c8d-8bc75f522926"
+data: "2020"
+pdf: "https://www.seu-e.cat/documents/27723/10936831/1046-02+20+01+2020/c207753f-33fb-4242-8c8d-8bc75f522926"
+pagines: 2
+paraules: 214
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **1046-02 20 01 2020** 
+
+|Punt|Descripció|Resultat|
+|---|---|---|
+|1.0.0|APROVACIÓ DE L'ACTA ANTERIOR||
+|2.0.0|ÀMBIT HISENDA||
+|2.0.1|APROVACIÓ PAGUES EXTRA NADAL 2019|Aprovat|
+|2.0.2|ÁDHESIÓ A L'ACORD MARC DEL SERVEI D'ASSEGURANCES DE RESPONSAVILIAT CIVIL I PATRIMONAL DE L'ACM|Aprovat|
+|3.0.0|URBANISME||
+|3.0.1|MODIFICACIÓ LLOB 1146/2019 PSG PARE PUJIULA 15 INSTAL·LACIÓ APARELL ELEVADOR|Aprovat|
+|3.0.2|LLICÈNCIA OBRA 1324/2019 CIRCUS ART FOUNDATION|Aprovat|
+|3.0.3|DESISTIMENT I NO EXIGÈNCIA ICIO EXP 950/2019|Aprovat|
+|3.0.4|LLICÈNCIA OBRA MAJOR X1521/2019 PLAÇA LLIBERTAT 6 REFORMA LOCAL|Aprovat|
+|4.0.0|COMERÇ- TURISME||
+|4.0.1|PROP_ACORD TAXA I LLICENCIA ACTIVITAT CAN CINTET 14012020|Aprovat|
+|4.0.2|DONAR DE BAIXA LLIC ACTIVITAT CARRER LLEIDA 4 A|Aprovat|
+|4.0.3|LLIC I TAXA ACTIVITAT HUT CARRER GANGANELL 46 03 02|Aprovat|
+|4.0.4|BAIXA LLIC ACTIVITAT BESALÚ TATTOO|Aprovat|
+|4.0.5|BAIXA LLICENCIA ACTIVITAT C/BANYOLES 4|Aprovat|
+|5.0.0|ESCOMBRARIES - MEDI AMBIENT||
+|5.0.1|CLAU DEIXALLERIA CARRETERA BEUDA 2|Aprovat|
+|6.0.0|DOMINI PÚBLIC||
+|6.0.1|PERMIS POSAR PARADA PIROTECNICA|Aprovat|
+|6.0.2|RESERVA A SANT JULIA PER ENTREGA PREMIS CONCURS TALLAFERRO|Aprovat|
+

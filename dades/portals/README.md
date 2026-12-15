@@ -74,6 +74,8 @@ el document.
 | `url` | si `enllac-manual`, `crawl-web` o `wayback` | Punt d'entrada: pàgina amb els enllaços, pàgina per on començar o instantània. En `dataset` és opcional (fitxa del dataset). |
 | `comprovat` | sí | Data de la comprovació, `AAAA-MM-DD`. |
 | `nota` | si `deduit`; recomanat sempre | Què s'ha vist i com es confirma. |
+| `profunditat` | no | Nivells de click que es poden recórrer des de `url` (0-3, per defecte 1). Només `crawl-web`. |
+| `diposits` | no | Prefixos de URL, dins d'una arengada o a l'arrel del fitxer, on el gestor desa tots els documents del web en un altre domini. Només `crawl-web`. |
 
 | Mètode | Quan |
 |---|---|
@@ -86,6 +88,31 @@ Una secció pot tenir més d'una arengada: una per als documents i una altra per
 al resum anual, per exemple. Si n'hi ha una de `wayback`, les altres són les
 principals. Si una secció barreja hosts, es parteix en arengades o es deixa el
 detall a `nota`.
+
+### Dipòsits en un altre domini
+
+Molts gestors municipals (Hooba, la plataforma de la Diputació de Barcelona…)
+no serveixen els PDFs des del domini del web sinó des d'un altre:
+`https://docs.hoobaweb.com/<id-del-web>/…` o
+`https://<municipi>.webmunicipal.diba.cat/media/repository/…`. Com que són fora
+de la carpeta de la pàgina, el rastrejador no els pot donar per bons si no li ho
+diu el graf. Es declara amb `diposits`:
+
+```yaml
+diposits:                                  # val per a totes les arengades
+  - "https://docs.hoobaweb.com/2063/"
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/ordenances-i-reglaments/"
+    diposits:                              # o només per a aquesta arengada
+      - "https://docs.hoobaweb.com/2063/ordenances/"
+```
+
+El prefix ha de ser prou llarg perquè no es barregin municipis: els gestors que
+comparteixen domini hi posen un identificador de web (`/2063/`, `/2487/`).
 
 ## Seccions sense font
 

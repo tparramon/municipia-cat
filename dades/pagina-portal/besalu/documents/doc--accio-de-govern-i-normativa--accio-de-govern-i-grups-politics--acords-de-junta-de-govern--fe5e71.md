@@ -1,0 +1,47 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fe5e71"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17019"
+titol: "220530"
+url: "https://www.seu-e.cat/documents/27723/15334739/220530/b649ecf5-7f30-442e-9d79-bdcfd34a7037"
+pdf: "https://www.seu-e.cat/documents/27723/15334739/220530/b649ecf5-7f30-442e-9d79-bdcfd34a7037"
+pagines: 2
+paraules: 761
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT DEC 
+
+EXPEDIENT X2022000793 
+
+ÒRGAN 
+
+Codi Segur de Verificació: 714b2bfb-0f4d-4428-af28-52659c3644e0 Origen: Administració Identificador document original: ES_L01170195_2022_17230077 Data d'impressió: 23/01/2023 16:21:54 Pàgina 1 de 2 
+
+SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- LLUÍS GUINÓ SUBIRÓS (SIG) (Alcalde), 26/05/2022 14:45 2.- Ajuntament de Besalú. 2022DECR000142 26/05/2022 
+
+**Núm. de Decret i Data: 2022DECR000142 26/05/2022** 
+
+**DECRET D’ALCALDIA** De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre. **RESOLC: Primer** .- **CONVOCAR** Sessió Ordinària de Junta de Govern de l’Ajuntament, el proper dilluns dia 30 de maig de 2022, a les 14:00hores, a la Sala de Juntes per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta Alcaldia amb l'antelació necessària. **ORDRE DEL DIA:** 
+
+- 1.- APROVACIÓ DE L'ACTA ANTERIOR 2.- ÀMBIT HISENDA 2.1.- APROVACIÓ RELACIÓ DE PAGAMENT T/11/2022 2.2.- ACORD COMPENSACIÓ DEUTES AMB EL CONSELL COMARCAL DE LA GARROTXA 2.3.- X794/22 CANVI TITULARITAT NÍNXOLS 3-42A I 2-13F 2.4.- X768/2022 CONTRACTE MENOR ASFALTATGE 2.5.- X769/2022 CONTRACTE MENOR SERVEI TRANSPARÈNCIA 2.6.- X771/2022 CONTRACTE MENOR SERVEI SOCORRISTES PISCINA 2.7.- X772/2022 CONTRACTE MENOR SENYALITZACIÓ CARRERS 2.8.- X830/22  CONTRACTE MENOR BOSSES COMPOST.7L I 40L 2.9.- X833/22 CONTRACTE MENOR PLÀNOLS 2.10.- X117/22 APROVACIÓ BASES XARXA BARRIS 3.- SUBVENCIONS 4.- URBANISME 4.1.- X1564/21 LLICÈNCIA OBRA MAJOR INSTAL·LACIÓ ELÈCTRICA ESGLÉSIA SANT VICENÇ 4.2.- X310/22 LLICÈNCIA OBRA MAJOR POMPEU FABRA 5.- COMERÇ - TURISME 5.1.- X0005/22 CANVI TITULARITAT LLIC ACTIVITAT PL LLIBERTAT 5 5.2.- X0006/22 CANVI TITULARITAT LLIC ACTIVITAT CARRER CANÓ 4 5.3.- X335/22 ALTA HUT C GANGANELL 36 02 01 5.4.- X542/22 ALTA ACTIVITAT C PONT VELL 13B 5.5.- X547/22 ALTA ACTIVITAT C GANGANELL 36 01 01 5.6.- X589/22 CANVI NO SUBSTANCIAL LLIC ACTIVITAT CAL TRONC 6.- FIRES - MERCAT 6.1.- X338/21 BAIXA OFICI MERCAT SETMANAL FLORISTERIA 6.2.- X804/22 PARADA I MATERIAL PER MERCAT SETMANAL CAMPANYA CAP BESALÚ 7.- MOBILITAT - VEHICLES 7.1.- X1281-21  OVP I TALL C. GANGANELL I PARE PUJIULA 4 DIES PER ENDERROC 7.2.- X815/22  OVP TANQUES F. CAMBÓ I I TREURE PALS ENTRADA PAVELLOÓPER JORNADA SOLIDÀRIA 7.3.- X816/22  OVP TALL C, MAJOR PER JORNADA SOLIDÀRIA 25 MAIG 7.4.- X773/2022  OVP PARADA AVITUALLAMENT ZONA CA LA NÍDIA PER MARXA CICLISTA 7.5.- X767/2022  OVP TALL C. FONT I PLACETA MOLÍ PER PODA JARDÍ CIRCUSLAND 7.6.- X239/2022  OVP 4 DIES MÀQUINA ELEVADORA PER PINTAR FAÇANA PSG PARE PUJIULA 23 7.7.- X700/22  PETICIÓ MATERIAL I ACTUACIONS RESPECTE ACTE CENTENARI CEB 28 MAIG 7.8.- X698/2022  PAS TRANSPYR PER BESALÚ EL DISSABTE 18 DE JUNY 7.9.- X754/2022  AUTORITZACIÓ MÚSICS CARRER 7.10.- X755/2022  AUTORITZACIÓ MÚSICS CARRER. 8.- ESCOMBRARIES - MEDI AMBIENT 8.1.- X731/22 CESSIÓ COMPOSTADOR PER HORT 9.- DOMINI PÚBLIC 9.1.- X190/22 RESERVAR ST. JULIÀ PER AUDICIONS D'INSTRUMENTS 9.2.- X791/22 ENTREGA DIPLOMES VOLUNTARIAT 4RT ESO 9.3.- X792/22 RESERVA ESPAI PER PREMIS CONCURS TALLAFERRO 9.4.- X813/22 CLASSES TIMBALERS A SANT JULIÀ 9.5.- X823/22 MATERIAL FI DE CURS AFA IE 9.6.- X835/22 ACCÉS A LA PISCINA MUNICIPAL AMB DOS GRUPS ASS EL TALLER
+
+<!-- pàgina 2 -->
+
+ÒRGAN 
+
+DOCUMENT DEC Codi Segur de Verificació: 714b2bfb-0f4d-4428-af28-52659c3644e0 Origen: Administració Identificador document original: ES_L01170195_2022_17230077 Data d'impressió: 23/01/2023 16:21:54 Pàgina 2 de 2 
+
+EXPEDIENT X2022000793 
+
+SECRETARIA GENERAL I INTERVENCIÓ SIGNATURES 1.- LLUÍS GUINÓ SUBIRÓS (SIG) (Alcalde), 26/05/2022 14:45 2.- Ajuntament de Besalú. 2022DECR000142 26/05/2022 
+
+
+10.- PERSONAL 10.1.- X0011/22 DONAR COMPTE PERSONAL 11.- DONAR COMPTE 11.1.- X0012/22 DONAR COMPTE REGISTRES D’ENTRADA 12.- PUNTS URGENTS 13.- PRECS I PREGUNTES 
+
+**Segon** .- **NOTIFICAR** la present resolució als regidors membres de la Junta de Govern de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. Signat electrònicament,
+

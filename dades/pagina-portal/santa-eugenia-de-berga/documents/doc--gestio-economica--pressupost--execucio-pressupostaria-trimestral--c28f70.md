@@ -1,0 +1,48 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c28f70"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08246"
+titol: "Any 2024 - 4Trimestre"
+url: "https://seu-e.cat/documents/1040639/8088529/Any+2024+-+4Trimestre/386ee083-16f6-41f5-bf2d-21fead559781"
+data: "2024"
+pdf: "https://seu-e.cat/documents/1040639/8088529/Any+2024+-+4Trimestre/386ee083-16f6-41f5-bf2d-21fead559781"
+pagines: 1
+paraules: 486
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+LS'Obv 29 85'99/'606 08'cyc'9S 8€'600/995 SL'J0Z'LZS ve eloUQ.2jiQ
+i DO'PbLZ2 Se '6CB'9L48'Z EZ'pSL 85'E80'9Z5'Z GE 'ELD'EDO'Z SZ'9LS'LLL'E E6'8SL'v94 9E'LSbelvZ sesedsap (8303 Puins
+8£'90L'L 8€'90V L :'8E'SOL'L 00'009'Z 0D'000'Z SUSONVNIA SNULOV 8
+97 OL'80L 9v'OLv'804 9v'OLV'80L 00'000'0Z1 00'000'OZ1 IVLIdVO 30 S3ON3U31SNYUL Z
+0'664'S EE'890'LZ€ EL'890'LZ£ ES'298'9/£ L0'ECS'8SL C8'bpe L8b S2'8LZ'LLe 'S1VAH SNOISUJANI 9
+9€'0L 00'000'07- 9€'OL0'0P SOLSIAAXdIAI SORHLO A VIONJONILNOJ 30 OONO4 El
+SL'EL9'8SE GL'EL9'85€ SV'EL9'8S€ LE'909'L2p L9'62C 2 v9'9LE 6Ly 'SLN3HSUOS SAONAUASSNYUL Ed
+00'000'L ES'OZL €9'OZL'L 00'000'£ 00'000'L 00'000'L 'SAHY3ONVNIA S3S3dS30 €
+08'Pb6'Lc 08'Z60'y56 09'££ OS'9ZL'pS6 04'2€0'9/6 LE'66L'EL0'L 0L'P00'6PL L2'86L'v26 'SIBAHSS I SNAH NA SLN3UHOD SIS AdS3a 4
+EL BG 184 EL'8ZS'L84 EL 'BZS'L8Z VE'LLG L08 vE '089'Sp 06'965'86/ IVNOSYUd 1Q S3S3dS 1a I
+Bed sesedsap sapntauooer — JOLdVo
+8p juspued spinbjy Bed ep "Bsjuíey.— sjezyeel 'Beg SUOIEBIGO SiL0) SPSID — SUODEDIPONT SIEIDIUI SUPSIS, STO.LIdY9 S13Q QIOVNIMONAQ QIEDNISSEII
+vc0c SAS3dS10 13a ISOdnSSAyd
+— S'vev'96 EG S69'S80'E — E0'46€'98 96'Z60'CpL'E — 08'088'08L'E 62 9L9'LLL'E E6'8SL'p9L 9€ LSvelp'c SOSS8,BUI (EJ0) BUunS
+98'8S9'v0€ 98'SSS'r0€ "SISDULUH Soy 8
+LG'LLS'8S4 L6'LZG'8S4 L6'LZ8'854 GV'18L'28v e0'848'8Z€ 60'60Z'p9L 'leudeo 8p soluerejsvesr La
+1G0'S62'LLL C0'S6Z'LLL CO'S6Z ZLL 00'005 86 00'005'86 'SeiuoLIed sosse Bu, S
+el'9pv'LZ IC0'ZP6'E00'L C8'89L'8€ VB'SLL'ZbO'L SL'E8£'SZ0'L CS'10€ 686 pO'S26'0€L 8y c82'828 'SU8109 eDUS10JSUeu j, Ld
+86'Ly6'Zy 6€'966'96€ 8S'ES8'pl1 48'GV8'LLy L8'806'6€4 16/1596 p4V L6'LSG'PLy 'sossauGui senje 1 somgnd sna,d 'sexey €
+Ly 188'95 02'9c8 L9'ElC LS dv 18€'9S 00'000'85 00'000'68 'S8SDBUIPUI SOSOdUU Z
+9y'96/ 0€ CV 86P ZSL ev'8v6'1 SS'Opp'pGZ 85'v6Z'E89L CB'ELS'Z08 C8'ELS'Z08 'S9POSHUp SOJSOduuy h
+"Uq00 epinbi sossalBu, p Sezuess SaAjUyap SiE191U1 TOLISVO
+3 —Spjuepusg QioBjdeoey SUOIoNIOAS a SOSsS8.6U/ s38u sjaua SUOISIADJ 4 SUCIOLSIIPOLA SUOISIA9DJd STOLIdV9 S 134 OlOVNIMONAC QILDMISSeIS
+'peg VCOGICLILE V SNI4 VCOZILIL 10 S1Q 019091X1.€ ILV1S1 veoc SOSSAYONI.Q ISOdNSS3A4Ud
+
+v
+
+8 SCOC/E0/LL 019U9340 Bjeg
+
+e5198 9p e1U96N3 BjUeS 9p JuoLugjuniy
+
