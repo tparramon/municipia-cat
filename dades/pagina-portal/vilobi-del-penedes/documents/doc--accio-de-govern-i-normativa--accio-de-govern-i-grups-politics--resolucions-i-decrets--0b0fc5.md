@@ -1,0 +1,110 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0b0fc5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08304"
+titol: "DECRET 16_2026"
+url: "https://seu-e.cat/documents/3608911/20752631/DECRET+16_2026/6c8bae59-4099-4de1-ae07-ccd2039b23b4"
+pdf: "https://seu-e.cat/documents/3608911/20752631/DECRET+16_2026/6c8bae59-4099-4de1-ae07-ccd2039b23b4"
+pagines: 2
+paraules: 788
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2026/16_CONCESSIO TARGETA APARCAMENT PERSONA AMB DISCAPACITAT APB_09022026** 
+
+Núm.: **2026/16** 
+
+**SIGNAT** 10/02/2026 12:00 
+
+ALTRES DADES 
+
+Codi per a validació: **ELX6F-3QSYK-WA5PN** Data d'emissió: **19 de Febrer de 2026 a les 14:00:22 Pàgina 1 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 10/02/2026 12:00 
+
+ESTAT 
+
+
+Ajuntament de Vilobí del Penedès Plaça de la Vila, 1 08735 · Vilobí del Penedès (Barcelona) T 938 978 980 · F 938 978 311 vilobi@vilobi.cat · www.vilobi.cat 
+
+**Expedient:** 65/2026 
+
+**Assumpte:** Concessió de targeta d’aparcament per persones amb discapacitat 
+
+# **DECRET D’ALCALDIA (vegeu capçalera/2026)** 
+
+# **ANTECEDENTS** 
+
+**Primer.** En data 4 de febrer va tenir entrada al Registre General d’aquest Ajuntament la sol·licitud presentada per A.P.B, per la qual es demana l’expedició de la targeta d’aparcament per a persones amb discapacitat, amb número d’entrada 198 
+
+**Segon.** En data 9 de febrer de 2026, la treballadora social municipal, L.T, va emetre informe social favorable, proposant l’atorgament de la targeta en la modalitat de titular no conductor, en constatar-se que el sol·licitant aporta tota la documentació requerida i compleix els requisits establerts al Decret 97/2002, de 5 de març, i altra normativa aplicable. 
+
+# **FONAMENTS DE DRET** 
+
+ Llei 13/2014, de 30 d’octubre, d’accessibilitat. 
+
+- Decret 209/2023, de 28 de novembre, pel qual s’aprova el Codi d’accessibilitat de 
+
+- Catalunya. 
+
+ Reial decret 1056/2014, de 12 de desembre, pel qual es regulen les condicions bàsiques d’emissió i ús de la targeta d’estacionament per a persones amb discapacitat. 
+
+ Reial decret 888/2022, de 18 d’octubre, pel qual s’estableix el procediment per al reconeixement, declaració i qualificació del grau de discapacitat.  Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+Vists els antecedents i la normativa aplicable, aquesta Alcaldia, en virtut de l’article 21.1.q) de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, 
+
+# **RESOL** 
+
+**Primer.** Concedir a A.P.B la targeta d’aparcament per a persones amb discapacitat, en la modalitat de titular conductor, d’acord amb el que estableixen la normativa vigent i l’informe tècnic emès.
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS Núm.: **2026/16** 
+
+**DOCUMENT** 
+
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2026/16_CONCESSIO TARGETA APARCAMENT PERSONA AMB DISCAPACITAT APB_09022026** 
+
+**SIGNAT** 10/02/2026 12:00 
+
+ALTRES DADES 
+
+Codi per a validació: **ELX6F-3QSYK-WA5PN** Data d'emissió: **19 de Febrer de 2026 a les 14:00:22 Pàgina 2 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde/ssa de l'Ajuntament de Vilobí del Penedès. Signat 10/02/2026 12:00 
+
+ESTAT 
+
+
+Plaça de la Vila, 1 · 08735 · Vilobí del Penedès (Barcelona) · T 938 978 980 · F 938 978 311 · vilobi@vilobi.cat · www.vilobi.cat 
+
+**Segon.** Notificar la present resolució a la persona interessada, informant-la que la targeta és personal i intransferible, i que únicament pot ser utilitzada quan el vehicle transporti a la persona titular, d’acord amb les condicions establertes a l’article 172 del Decret 209/2023. 
+
+**Tercer** . Inscriure la targeta concedida al registre municipal corresponent, i comunicar la seva emissió al departament competent de la Generalitat, d’acord amb el que estableix l’article 173.4 del Codi d’accessibilitat de Catalunya. 
+
+**Quart** . Declarar el règim de recursos aplicable: 
+
+Contra la present Resolució, que posa fi a la via administrativa, pot interposar alternativament o recurs de reposició potestatiu, en el termini d'un mes a comptar des de l'endemà de la recepció de la present notificació, davant l'òrgan que ha dictat l'acte notificat, de conformitat amb els articles 123 i 124 de la Llei 39/2015, de Procediment Administratiu Comú de les Administracions Públiques; o bé interposar directament recurs contenciós administratiu, davant el Jutjat contenciós administratiu de Barcelona, en eltermini de dos mesos, a comptar des de l'endemà de la recepció de la present notifició, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció contenciosa administrativa. Si s'optés per interposar el recurs de reposició potestatiu no podrà interposar recurs contenciós administratiu fins que aquell sigui resolt expressament o s'hagi produït la seva desestimació per silenci. Tot això sense perjudici que pugui interposar Vostè qualsevol altre recurs que pogués estimar més convenient al seu dret. 
+
+Ho mana i signa l’alcaldessa, a Vilobí del Penedès, a la data de la signatura electrònica. 
+
+L’alcaldessa, 
+
+Ester Vallès Pelay 
+
+**(signat electrònicament)**
+

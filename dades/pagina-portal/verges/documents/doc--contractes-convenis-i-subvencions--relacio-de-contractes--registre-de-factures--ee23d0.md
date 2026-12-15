@@ -1,0 +1,336 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ee23d0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "17211"
+titol: "2020-12-17"
+url: "https://www.seu-e.cat/documents/2279800/11397303/20211217_Llistat+factures.docx/833af16c-68d9-453b-95ba-65a6da19a270"
+data: "2020-12-17"
+pdf: "https://www.seu-e.cat/documents/2279800/11397303/20211217_Llistat+factures.docx/833af16c-68d9-453b-95ba-65a6da19a270"
+pagines: 1
+paraules: 2721
+extraccio: "docx"
+motor: "6"
+---
+Miquel Coma Tarrés, secretari interventor acumulat de l’Ajuntament de Verges;
+
+CERTIFICO:
+
+Que en la sessió ordinària de la Junta de Govern Local de l’Ajuntament de Verges, del dia 17 de desembre de 2020, es va prendre entre altres l’acord següent que pres l’esborrany de l’acta diu:
+
+2. DESPESES. APROVACIÓ
+
+2.1 APROVACIÓ
+
+Atesa la proposta de relació de factures a aprovar formulada per les diferents regidories de l’Ajuntament de Verges.
+
+Vistos els informes de la secretaria-intervenció.
+
+Atès allò que disposen els articles 184 i 185 del RDL 2/2004, de 5 de març, pel que s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals; 26, 58, i 60 del RD. 500/90, de 20 d’abril, pel qual es desenvolupa el Capítol Primer del Títol Sisè d’aquesta Llei la Disposició Addicional 2a del RDL 3/2011 de 14 de Novembre, pel qual s’aprova el Text refós de la llei de contractes del sector públic,
+
+La Junta de Govern Local acorda per unanimitat:
+
+Primer.- Aprovar les factures que es relacionen a continuació:
+
+| Data registre | Proveïdor | Import | Id Factura | Ref. Factura | Apl. pressupostària | Document |
+
+| --- | --- | --- | --- | --- | --- | --- |
+
+| | | | Descripció | | | |
+
+| 02/12/2020 | ISABEL CAMPOY BATALLA ( BESTINFOC) | 70,92 | 20000952 | Fra. 2903 | 20.01.92000.22111 SUBMINISTRAMENTS BRIGADA | 20001376/1/1/1 |
+
+| | | | ISABEL CAMPOY BATALLA ( BESTINFOC).- material brigada | | | |
+
+| 17/12/2020 | FEDAMOVI, SL | 484,00 | 20001015 | Fra. A/148 | 20.01.34202.21200 CONSERVACIO CAMP DE FUTBOL | 20001366/1/1/1 |
+
+| | | | FEDAMOVI, SL.- Treballs manteniment camp de futbol novembre 2020 | | | |
+
+| 16/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 814,00 | 20001016 | Fra. 2020/SIM/91 | 20.01.15310.22700 TRAMUNTANA. TREBALLS NETEJA I JARDINERIA | 20001323/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Neteja i manteniment de zones acordades. Desembre 2020 | | | |
+
+| 16/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 57,20 | 20001017 | Fra. 20148213 | 20.01.33401.22100 ENERGIA ELECTRICA. SALA DE LECTURA | 20001363/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. PADRO 1 2N A DEL 09/11/20 AL 09/12/20 | | | |
+
+| 15/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 22.989,49 | 20001018 | Fra. 000 | 20.01.16210.22700 RECOLLIDA DE RESIDUS | 20001336/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Servei Porta a porta 3r trimestre 2020 | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 34,50 | 20000948 | Fra. 6486 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001327/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Treball bomba clor | | | |
+
+| 02/12/2020 | ETRA BONAL, SA | 778,76 | 20000949 | Fra. 20-01562 | 20.01.92000.21300 CONSERVACIÓ MÀQUINES I INSTRUMENTS | 20001368/1/1/1 |
+
+| | | | ETRA BONAL, SA.- Reparació semàfors carretera Girona - carrer Progrés | | | |
+
+| 27/11/2020 | CORREUS | 5,62 | 20000996 | Fra. TI200815564 | 20.01.92000.22201 COMUNICACIONS POSTALS | 20001382/1/1/1 |
+
+| | | | CORREUS.- Carta Certificada Nacional | | | |
+
+| 02/12/2020 | SERVIMAT INICIATIVES, SL | 68,51 | 20000951 | Fra. 38015 | 20.01.92000.22111 SUBMINISTRAMENTS BRIGADA | 20001375/1/1/1 |
+
+| | | | SERVIMAT INICIATIVES, SL.- material brigada | | | |
+
+| 17/12/2020 | INSTAL.LACIONS VERGES, SL | 1.528,03 | 20001012 | Fra. 6507 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001332/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Treballs de paleteria crta. les olives. Fuita aigua | | | |
+
+| 03/12/2020 | GRUES FONT GARATGE, S.L. | 60,50 | 20000953 | Fra. 20201315/G | 20.01.33800.22609 FESTES POPULARS | 20001364/1/1/1 |
+
+| | | | GRUES FONT GARATGE, S.L..- servei grua festa major | | | |
+
+| 04/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 814,00 | 20000954 | Fra. 2020/SIM/86 | 20.01.15310.22700 TRAMUNTANA. TREBALLS NETEJA I JARDINERIA | 20001322/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- neteja i manteniment zones acordades. novembre 2020 | | | |
+
+| 10/12/2020 | ENGINYERIA BTF 2016 SL | 7.502,00 | 20000955 | Fra. 155/2020 | 20.01.92000.22706 ESTUDIS I TREBALLS TÈCNICS | 20001383/1/1/1 |
+
+| | | | ENGINYERIA BTF 2016 SL.- Redacció projecte obres millora acústia pavelló | | | |
+
+| 10/12/2020 | JOAQUIM CEBRIÀ LLISTOSELLA | 305,32 | 20000956 | Fra. 95 | 20.01.16500.21000 CONSERVACIÓ ENLLUMENAT PÚBLIC | 20001339/1/1/1 |
+
+| | | | JOAQUIM CEBRIÀ LLISTOSELLA.- Substitució diferencial maniobra Plaça Major | | | |
+
+| 12/12/2020 | INSTAL.LACIONS VERGES, SL | 212,37 | 20000957 | Fra. 6487 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001356/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Canviar pulsador i comprovar wc escola | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 199,26 | 20000958 | Fra. 6488 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001328/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Fuita c. Font, treball comptador | | | |
+
+| 02/12/2020 | SIS GRUP GIRONA 1993 SL | 21,14 | 20000950 | Fra. 20106159 | 20.01.32302.21200 LLAR INFANTS. MANTENIMENT EDIFICI | 20001352/1/1/1 |
+
+| | | | SIS GRUP GIRONA 1993 SL.- material llar d'infants | | | |
+
+| 16/12/2020 | PEDRO CARVALHO | 149,33 | 20001005 | Fra. 00000667 | 20.01.92000.22103 COMBUSTIBLE | 20001374/1/1/1 |
+
+| | | | PEDRO CARVALHO.- Combustible novembre 2020 | | | |
+
+| 26/11/2020 | COREMOSA GIRONA,S.A. | 79,13 | 20000997 | Fra. FC20110032 | 20.01.92000.22799 CONTRACTE PRESTACIÓ DE SERVEIS | 20001384/1/1/1 |
+
+| | | | COREMOSA GIRONA,S.A..- Còpies novembre 2020 | | | |
+
+| 07/12/2020 | LLAGOSNET GIRONA SL | 244,47 | 20000998 | Fra. 1/8631 | 20.01.32301.22110 PRODUCTES DE NETEJA | 20001351/1/1/1 |
+
+| | | | LLAGOSNET GIRONA SL.- Material neteja ajuntament | | | |
+
+| 07/12/2020 | LLAGOSNET GIRONA SL | 47,86 | 20000999 | Fra. 1/8632 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001361/1/1/1 |
+
+| | | | LLAGOSNET GIRONA SL.- material neteja IE Francesc Cambó (mòduls) | | | |
+
+| 03/12/2020 | AMAZON EU SARL | 8,09 | 20001000 | Fra. 000310001 | 20.01.32301.21200 CONSERVACIÓ INSTITUT ESCOLA | 20001349/1/1/1 |
+
+| | | | AMAZON EU SARL.- Tancament automàtic pestillo | | | |
+
+| 02/12/2020 | ORIÓ EDUSERVEIS SL | 6.467,51 | 20001001 | Fra. 2020296 | 20.01.32302.22706 SERVEI LLAR INFANTS. GESTIÓ | 20001355/1/1/1 |
+
+| | | | ORIÓ EDUSERVEIS SL.- Mensualitat docència i gestió llar d'infants novembre 2020 | | | |
+
+| 07/12/2020 | LLAGOSNET GIRONA SL | 156,08 | 20001002 | Fra. 1/8633 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001362/1/1/1 |
+
+| | | | LLAGOSNET GIRONA SL.- material neteja escola IE Francesc Cambo | | | |
+
+| 16/12/2020 | TRESPEUS ASS. CULTURAL PER LA CUINA TRADICIÓ - FRE | 531,70 | 20001014 | Fra. TRES422020 | 20.01.33804.22699 CATERING GENT GRAN | 20001365/1/1/1 |
+
+| | | | TRESPEUS ASS. CULTURAL PER LA CUINA TRADICIÓ - FRE.- Servei de dinars del 25 de novembre al 15 de desembre | | | |
+
+| 16/12/2020 | PEDRO CARVALHO | 92,66 | 20001004 | Fra. 00000610 | 20.01.92000.22103 COMBUSTIBLE | 20001373/1/1/1 |
+
+| | | | PEDRO CARVALHO.- Combustible octubre 2020 | | | |
+
+| 17/12/2020 | INSTAL.LACIONS VERGES, SL | 344,12 | 20001013 | Fra. 6508 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001333/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Treballs paleteria a arreglar escomesa C.Orient, 9 | | | |
+
+| 15/12/2020 | GARATGE JOSEP BELLAPART, SL | 261,52 | 20001006 | Fra. 435 | 20.01.92000.21400 CONSERVACIÓ DE VEHICLES | 20001369/1/1/1 |
+
+| | | | GARATGE JOSEP BELLAPART, SL.- Rodes furgoneta i sacs de sepiolite | | | |
+
+| 15/12/2020 | PERE MIR OLIVER | 1.500,00 | 20001007 | Fra, 40/2201207 | 20.01.16300.62400 COMPRA VEHICLE BRIGADA | 20001337/1/1/1 |
+
+| | | | PERE MIR OLIVER.- Fiat doblo 9976 CKV | | | |
+
+| 15/12/2020 | PERE MIR OLIVER | 258,94 | 20001008 | Fra, 40/2201208 | 20.01.92000.21400 CONSERVACIÓ DE VEHICLES | 20001370/1/1/1 |
+
+| | | | PERE MIR OLIVER.- Localitzador i montar-lo | | | |
+
+| 15/12/2020 | ESTEVEZ SARROTE, JOSEP M. | 1.001,88 | 20001009 | Fra. 178-20 | 20.01.15321.21000 CONSERVACIÓ VIES PÚBLIQUES | 20001326/1/1/1 |
+
+| | | | ESTEVEZ SARROTE, JOSEP M.- CANVIAR TRAVESSES PLAÇA | | | |
+
+| 15/12/2020 | ESTEVEZ SARROTE, JOSEP M. | 2.786,63 | 20001010 | Fra. 177-20 | 20.01.17100.22799 MANTENIMENT ARBRAT | 20001346/1/1/1 |
+
+| | | | ESTEVEZ SARROTE, JOSEP M..- Poda Arbrat | | | |
+
+| | INSTAL.LACIONS VERGES, SL | 199,26 | | | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001331/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- treball comptador | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 13,92 | 20000961 | Fra. 6491 | 20.01.32302.21200 LLAR INFANTS. MANTENIMENT EDIFICI | 20001353/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- treball problemes fluorescents Llar d'infants | | | |
+
+| 07/12/2020 | MONTFRED VILABLAREIX SL | 689,70 | 20001003 | Fra. 0014 | 20.01.31100.22700 CONTRACTACIÓ SERVEIS SALUT PÚBLICA | 20001347/1/1/1 |
+
+| | | | MONTFRED VILABLAREIX SL.- Diagnosi sobre la comunitat de quiròpters i assessorament instal·lació caixes refugi | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 299,63 | 20000987 | Fra. 20147319 | 20.01.92000.22100 ENERGIA ELÈCTRICA EDIFICI CORPORACIO | 20001372/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- La Placeta, 1. Ajuntament. Del 31/10/20 al 30/11/20 | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 37,97 | 20000959 | Fra. 6489 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001329/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Treball aigua institut | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 51,42 | 20000980 | Fra. 20147520 | 20.01.16101.22100 ENERGIA ELÈCTRICA. SERVEI AIGUA | 20001334/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- crta. Jafre - estació clor mota. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 27,70 | 20000981 | Fra. 20147524 | 20.01.15320.22100 ENERGIA ELÈCTRICA SEMÀFOR | 20001325/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- Camí fondo. Semàfor. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 1.291,90 | 20000982 | Fra. 20147322 | 20.01.16101.22100 ENERGIA ELÈCTRICA. SERVEI AIGUA | 20001335/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Valls - captació d'aigua. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 694,77 | 20000983 | Fra. 20147329 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001358/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- Camí de Marenyà. Mòduls Institut. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 194,73 | 20000984 | Fra. 20148055 | 20.01.16500.22100 ENERGIA ELÈCTRICA. ENLLUMENAT PÚBLIC | 20001342/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Tramuntana, 2. Del 02/11/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 25,59 | 20000978 | Fra. 20147498 | 20.01.15320.22100 ENERGIA ELÈCTRICA SEMÀFOR | 20001324/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- Trncada - cantonada semàfor. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 677,41 | 20000986 | Fra. 20147335 | 20.01.16500.22100 ENERGIA ELÈCTRICA. ENLLUMENAT PÚBLIC | 20001344/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Padró - enllumenat públic. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 200,24 | 20000977 | Fra. 20147325 | 20.01.32301.22100 ENERGIA ELÈCTRICA - OFICINA DE TURISME | 20001350/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- La Placeta 2. Can Punton. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 235,54 | 20000988 | Fra. 20147324 | 20.01.34202.22100 ENERGIA ELECTRICA. CAMP DE FUTBOL | 20001367/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Prorgrés - camp de futbol. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 113,44 | 20000989 | Fra. 20147349 | 20.01.16500.22100 ENERGIA ELÈCTRICA. ENLLUMENAT PÚBLIC | 20001345/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Canigó, 3 - prolongació dels Valls. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 67,47 | 20000990 | Fra. 20147472 | 20.01.32302.22100 LLAR INFANTS. ENERGIA ELÈCTRICA | 20001354/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Padro, 1r A. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 25,29 | 20000991 | Fra. 20147471 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001359/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- c. Padró, 1 2n B. Del 31/10/20 al 30/11/20 | | | |
+
+| 13/12/2020 | GIRONA FIBRA SL | 11,75 | 20000992 | Fra. 017387 | 20.01.92000.22200 COMUNICACIONS TELEFÒNIQUES | 20001380/1/1/1 |
+
+| | | | GIRONA FIBRA SL.- Quota telefon 621223662 octubre 2020 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 566,26 | 20000993 | Fra. 20147323 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001360/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Padro, bxs escola. Del 31/10/20 al 30/11/20 | | | |
+
+| 10/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 456,00 | 20000994 | Fra. 000 | 20.01.94300.46507 CONSELL COMARCAL. ALTERACIONS CADASTRALS | 20001390/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Serveis de liquidació i notificació d'alteració IBIU octubre-desembre 2020 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 21,19 | 20000985 | Fra. 20147470 | 20.01.16500.22100 ENERGIA ELÈCTRICA. ENLLUMENAT PÚBLIC | 20001343/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Baix Empordà, s/n. Escorxador. Del 31/10/20 al 30/11/20 | | | |
+
+| 03/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 100,01 | 20000969 | Fra. 2020/TUR/62 | 20.01.94300.46509 CONSELL COMARCAL. APORTACIO CTT | 20001391/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Pla de qualitat turística 2020 | | | |
+
+| 10/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 540,00 | 20000995 | Fra. 000 | 20.01.94300.46504 CONSELL COMARCAL. SERVEIS INFORMÀTICS | 20001388/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Serveis extres informatics juny-novembre 2020 | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 1.232,69 | 20000962 | Fra. 6492 | 20.01.16101.21000 CONSERVACIÓ XARXA AIGUA | 20001330/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- fuita urbanitzacio padro | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 139,15 | 20000963 | Fra. 6494 | 20.01.32303.22103 SUBMINISTRAMENTS INSTITUT ESCOLA | 20001357/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Treball posta en marxa calefacció | | | |
+
+| 02/12/2020 | CREU ROJA | 214,19 | 20000964 | Fra. 2020-1-5-N | 20.01.31200.22300 CREU ROJA. TRANSPORT ADAPTAT | 20001348/1/1/1 |
+
+| | | | CREU ROJA.- Conveni transport adaptat de Verges a l'Hospital de Palamós novembre 2020 | | | |
+
+| 27/11/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 1.070,10 | 20000965 | Fra. 000 | 20.01.94300.48010 CCBE. CONVENI CONTRIBUCIO DEUTE TRAMUNTANA | 20001392/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- 50% Conveni col·laobració gestió i manteniment Centre Tramuntana | | | |
+
+| 02/12/2020 | CORREUS | 62,90 | 20000966 | Fra. FRO20202664560 | 20.01.92000.22201 COMUNICACIONS POSTALS | 20001381/1/1/1 |
+
+| | | | CORREUS.- comunicacions postals novembre 2020 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 11,45 | 20000979 | Fra. 20147500 | 20.01.16400.22100 ENERGIA ELÈCTRICA CEMENTIRI | 20001338/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Padró - zona cementiri. Del 31/10/20 al 30/11/20 | | | |
+
+| 02/12/2020 | COMERCIAL PAPERERA I MATERIALS D'OFICINA, SL | 208,64 | 20000968 | Fra. 15449 | 20.01.92000.22000 MATERIAL D'OFICINA | 20001371/1/1/1 |
+
+| | | | COMERCIAL PAPERERA I MATERIALS D'OFICINA, SL.- Material arxiu | | | |
+
+| 13/12/2020 | INSTAL.LACIONS VERGES, SL | 193,62 | 20000960 | Fra. 6490 | 20.01.16500.21000 CONSERVACIÓ ENLLUMENAT PÚBLIC | 20001340/1/1/1 |
+
+| | | | INSTAL.LACIONS VERGES, SL.- Desmuntar i muntar fanals | | | |
+
+| 04/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 150,00 | 20000970 | Fra. 000 | 20.01.94300.46505 CONSELL COMARCAL. PORTAL TRANSPARÈNCIA | 20001389/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Servei d'assistència i assessorament transparència desembre 2020 | | | |
+
+| 04/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 240,00 | 20000971 | Fra. 000 | 20.01.94300.46500 CONSELL COMARCAL. SERVEI DE RECAPTACIÓ | 20001385/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Serveis de tramitació i notificació IIVTNU octubre-novembre 2020 | | | |
+
+| 04/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 48,00 | 20000972 | Fra. 000 | 20.01.94300.46500 CONSELL COMARCAL. SERVEI DE RECAPTACIÓ | 20001386/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- Serveis de liquidaciío i notificació d'alta IBIU octubre-novembre 2020 | | | |
+
+| 04/12/2020 | CONSELL COMARCAL DEL BAIX EMPORDA | 2.646,43 | 20000973 | Fra. 000 | 20.01.94300.46503 CONSELL COMARCAL. ASSISTÈNCIA ECONÒMICA-FINANCERA | 20001387/1/1/1 |
+
+| | | | CONSELL COMARCAL DEL BAIX EMPORDA.- SErveis assistència econòmica-financera quart trimestre 2020 | | | |
+
+| 10/12/2020 | XFERA MOVILES SAU | 16,90 | 20000974 | Fra. MM206261083 | 20.01.92000.22200 COMUNICACIONS TELEFÒNIQUES | 20001378/1/1/1 |
+
+| | | | XFERA MOVILES SAU.- Tarifa novembre 2020 | | | |
+
+| 10/12/2020 | VODAFONE SERVICIOS SLU | 224,08 | 20000975 | Fra. 4770117 | 20.01.92000.22200 COMUNICACIONS TELEFÒNIQUES | 20001379/1/1/1 |
+
+| | | | VODAFONE SERVICIOS SLU.- Quota telefonia novembre 2020 | | | |
+
+| 10/12/2020 | ELECTRA AVELLANA COMERCIAL SL | 504,16 | 20000976 | Fra. 20147320 | 20.01.16500.22100 ENERGIA ELÈCTRICA. ENLLUMENAT PÚBLIC | 20001341/1/1/1 |
+
+| | | | ELECTRA AVELLANA COMERCIAL SL.- C. Girona - camí del Puig. Del 31/10/20 al 30/11/20 | | | |
+
+| 02/12/2020 | GIRONA FIBRA SL | 11,75 | 20000967 | Fra. 015438 | 20.01.92000.22200 COMUNICACIONS TELEFÒNIQUES | 20001377/1/1/1 |
+
+| | | | GIRONA FIBRA SL.- mobil 621223662 setembre 2020 | | | |
+
+Segon.- Ordenar el pagament a mesura que ho permetin les disponibilitats econòmiques de Tresoreria.
+
+Tercer.- Autoritzar al departament d’Intervenció les operacions comptables corresponents.
+
+I per què consti als efectes oportuns, signo la present certificació a Verges a la data que figura a la signatura electrònica
+
+Vist-i-plau
+
+L’alcalde,El secretari,
+
+Ignasi Sabater PochMiquel Coma Tarrés

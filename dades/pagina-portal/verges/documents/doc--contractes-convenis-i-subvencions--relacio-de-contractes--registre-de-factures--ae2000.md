@@ -1,0 +1,164 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ae2000"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "17211"
+titol: "2020-05-28"
+url: "https://www.seu-e.cat/documents/2279800/11397303/2020-05-28.pdf/5af32c7e-d971-4025-82a5-b34d9ed21d89"
+data: "2020-05-28"
+pdf: "https://www.seu-e.cat/documents/2279800/11397303/2020-05-28.pdf/5af32c7e-d971-4025-82a5-b34d9ed21d89"
+pagines: 5
+paraules: 3808
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Miquel Coma Tarrés, secretari interventor acumulat de l’Ajuntament de Verges; 
+
+# **CERTIFICO:** 
+
+Que en la sessió ordinària de la Junta de Govern Local de l’Ajuntament de Verges, del dia 28 de maig de 2020, es va prendre entre altres l’acord següent que pres l’esborrany de l’acta diu: 
+
+# **2. DESPESES. APROVACIÓ** 
+
+# **2.1 APROVACIÓ** 
+
+Atesa la proposta de relació de factures a aprovar formulada per les diferents regidories de l’Ajuntament de Verges. 
+
+Vistos els informes de la secretaria-intervenció. 
+
+Atès allò que disposen els articles 184 i 185 del RDL 2/2004, de 5 de març, pel que s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals; 26, 58, i 60 del RD. 500/90, de 20 d’abril, pel qual es desenvolupa el Capítol Primer del Títol Sisè d’aquesta Llei  la Disposició Addicional 2a del RDL 3/2011 de 14 de Novembre, pel qual s’aprova el Text refós de la llei de contractes del sector públic, 
+
+# **La Junta de Govern Local acorda per unanimitat:** 
+
+**Primer.-** Aprovar les factures que es relacionen a continuació: 
+
+|**Data**<br>**registre**|**Proveïdor**|**Import**|**Id Factura**<br>**Des**|**Ref. Factura**<br>**cripció**|**Apl. pressupostària**|**Document**|
+|---|---|---|---|---|---|---|
+|06/05/2020|FRANCESC AHUMADA<br>RALITA|943,80|**20000397**<br>FRANCESC AH<br>Mascar|Fra. 200241<br>UMADA RALITA.-<br>etes FFP2|**20.01.92000.22699**<br>DESPESES DIVERSES|20000560/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|132,33|**20000365**<br>ELECTRA AVEL<br>SL.- C. Progrés -<br>08/04/20|**Fra. 20117616**<br>LANA COMERCIAL<br>camp de futbol. Del<br> al03/05/20|**20.01.34202.22100**<br>ENERGIA ELECTRICA. CAMP DE<br>FUTBOL|20000528/0/0/0|
+|07/05/2020|CIAL SIS MONTGRÍ, SL|98,02|**20000388**<br>CIAL SIS MON<br>br|**Fra. 20100767**<br>TGRÍ, SL.- materia<br>igada|**20.01.92000.22111**<br>SUBMINISTRAMENTS BRIGADA|20000542/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|232,43|**20000389**<br>ELECTRA AVEL<br>SL.- C. Padró, bxs<br>al3|**Fra. 20117620**<br>LANA COMERCIAL<br>escola. Del 31/03/20<br>0/04/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000520/0/0/0|
+|05/05/2020|ASCENSORS SERRA SA|289,69|**20000390**<br>ASCENSORS S<br>manteniment|**Fra. C202006446**<br>ERRA SA.- Servei<br>2n trimestre 2020|**20.01.92000.22799**<br>CONTRACTE PRESTACIÓ DE<br>SERVEIS|20000565/0/0/0|
+|18/05/2020|RUBAU BOSCH, JOSEP|726,00|**20000391**<br>RUBAU BOSCH,<br>2|**Fra. 18**<br>JOSEP.- lloguer maig<br>020|**20.01.92000.20200**<br>LLOGUER NAU|20000531/0/0/0|
+|18/05/2020|RUBAU BOSCH, JOSEP|726,00|**20000392**<br>RUBAU BOSCH,<br>2|**Fra. 14**<br>JOSEP.- lloguer abril<br>020|**20.01.92000.20200**<br>LLOGUER NAU|20000532/0/0/0|
+|07/05/2020|MEDIA MARKT ONLINE<br>SAU|238,00|**20000393**<br>MEDIA MARKT O|**Fra. 61900258**<br>NLINE SAU.- telefons|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000551/0/0/0|
+|25/05/2020|FIDEL TORRENT MARSAL|484,00|**20000394**<br>FIDEL TORRE<br>empordà|**Fra. 1295**<br>NT MARSAL.- USB<br>canta Llach|**20.01.33401.22602**<br>PROMOCIÓ ECONÒMICA I<br>TURISME. DESPESESDIVERSES|20000523/0/0/0|
+|04/05/2020|CORREUS|5,95|**20000386**<br>CORREUS.-corre|**Fra.**<br>**FRO20201045659**<br>spondència abril 2020|**20.01.92000.22201**<br>COMUNICACIONS POSTALS|20000555/0/0/0|
+|13/05/2020|JOAQUIM CEBRIÀ<br>LLISTOSELLA|190,12|**20000396**<br>JOAQUIM CEBR<br>averia diferencia|**Fra. 27**<br>IÀ LLISTOSELLA.-<br>ls camí vell bellcaire|**20.01.16500.21000**<br>CONSERVACIÓ ENLLUMENAT<br>PÚBLIC|20000496/0/0/0|
+|04/05/2020|COREMOSA GIRONA,S.A.|43,37|**20000385**<br>COREMOSA GIR<br>abr|**Fra. FC20040054**<br>ONA,S.A..- fotocopies<br>il 2020|**20.01.92000.22799**<br>CONTRACTE PRESTACIÓ DE<br>SERVEIS|20000564/0/0/0|
+|06/05/2020|AMAZON EU SARL|19,90|**20000398**<br>AMAZON EU S|**Fra. 000**<br>ARL.- fundes mobil|**20.01.92000.22699**<br>DESPESESDIVERSES|20000561/0/0/0|
+
+
+La Placeta de l’1 d’Octubre, 1 - 17142 Verges tel. 972 78 00 07 - fax 972 78 04 46 - a/e: ajuntament@verges.cat 
+
+NIF: P1722500D
+
+<!-- pàgina 2 -->
+
+|**Data**<br>**registre**|**Proveïdor**|**Import**|**Id Factura**<br>**Ref. Factura**<br>**Descripció**<br><br>|**Apl. pressupostària**|**Document**|
+|---|---|---|---|---|---|
+|22/05/2020|CONSELL COMARCAL<br>DEL BAIX EMPORDA|150,00|**20000320**<br>**Fra. 000**<br>CONSELL COMARCAL DEL BAIX<br>EMPORDA.- Servei assistència<br>assessorament transparènciamaig2020<br><br>|**20.01.94300.46505**<br>CONSELL COMARCAL. PORTAL<br>TRANSPARÈNCIA|20000566/0/0/0|
+|25/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|16,24|**20000321**<br>**Fra. 20119976**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró, 1 3r B. Del 16/04/20 al<br>14/05/20|**20.01.92000.22100**<br>ENERGIA ELÈCTRICA EDIFICI<br>CORPORACIO|20000535/0/0/0|
+|25/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|42,12|**20000322**<br>**Fra. 20120314**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Deixalleria. Del 18/04/20 al 18/05/20<br><br>|**20.01.16211.22700**<br>DEIXALLERIA MUNICIPAL|20000492/0/0/0|
+|25/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|20,46|**20000323**<br>**Fra. 20119975**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró, 1 1r B. Del 16/04/20 al<br>14/05/20|**20.01.33401.22100**<br>ENERGIA ELECTRICA. SALA DE<br>LECTURA|20000521/0/0/0|
+|25/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|323,09|**20000324**<br>**Fra. 20119910**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Urb. padró - enllumenat públic. Del<br>16/04/20 al 19/05/20|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000497/0/0/0|
+|25/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|208,64|**20000325**<br>**Fra. 20119918**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Trencada - poliesportiu. Del<br>16/04/20 al 14/05/20<br>|**20.01.34201.22100**<br>ENERGIA ELECTRICA.<br>POLIESPORTIU|20000525/0/0/0|
+|26/05/2020|ENDESA ENERGIA XXI,<br>SLU|29,51|**20000326**<br>**Fra.**<br>**SPR001N019358**<br>**3**<br>ENDESA ENERGIA XXI, SLU.- C.<br>Padró,1 3r A. Del 16/04/20 al 17/05/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000512/0/0/0|
+|13/05/2020|JOAQUIM CEBRIÀ<br>LLISTOSELLA|163,65|**20000395**<br>**Fra. 28**<br>JOAQUIM CEBRIÀ LLISTOSELLA.-<br>Reaparació enllumenat públic sector<br>Padró|**20.01.16500.21000**<br>CONSERVACIÓ ENLLUMENAT<br>PÚBLIC|20000495/0/0/0|
+|05/05/2020|ENDESA ENERGIA XXI,<br>SLU|2,86|**20000376**<br>**Fra.**<br>**SPR001N015072**<br>**9**<br>ENDESA ENERGIA XXI, SLU.- C.<br>Padró, 1 Esc. Escola C. Del 14/03/20 al<br>16/04/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000519/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|91,74|**20000366**<br>**Fra. 20117679**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Canigó, 3 - prolongació dels<br>valls. Del 01/04/20 al 30/04/20<br><br>|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000500/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|25,29|**20000367**<br>**Fra. 20117770**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró, 1 2n B. Del 31/03/20 al<br>30/04/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000517/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|70,43|**20000368**<br>**Fra. 20117621**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- La Placeta, 2. Can PUnton. Del<br>08/04/20 al30/04/20|**20.01.32301.22100**<br>ENERGIA ELÈCTRICA - OFICINA<br>DE TURISME|20000507/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|15,21|**20000369**<br>**Fra. 20117771**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró, 1 1r A. Del 01/04/20 al<br>30/04/20|**20.01.32302.22100**<br>LLAR INFANTS. ENERGIA<br>ELÈCTRICA|20000510/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|18,84|**20000370**<br>**Fra. 20117769**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Baix Empordà - escorxador. Del<br>31/03/20 al 30/04/20|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000501/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|58,12|**20000371**<br>**Fra. 20118251**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Tramuntana, 2. Del 08/04/20 al<br>30/04/20|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000502/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|1.209,20|**20000372**<br>**Fra. R20118296**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Valls - captació d'aigua. Del<br>29/02/20 al31/03/20|**20.01.16101.22100**<br>ENERGIA ELÈCTRICA. SERVEI<br>AIGUA|20000491/0/0/0|
+|08/05/2020|XTRA TELECOM SAU|91,51|**20000373**<br>**Fra. A/1928545**<br>XTRA TELECOM SAU.- Quota telefonia<br>febrer 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000544/0/0/0|
+|09/03/2020|STEIN GIRONA, SL|22,75|**20000387**<br>**Fra. 9595**<br>STEIN GIRONA, SL.- Etiquetes<br>|**20.01.92000.22000**<br>MATERIAL D'OFICINA|20000534/0/0/0|
+|05/05/2020|ENDESA ENERGIA XXI,<br>SLU|41,06|**20000375**<br>**Fra.**<br>**SPR001N015094**<br>**6**<br>ENDESA ENERGIA XXI, SLU.- C.<br>Padró,13r A. Del 14/03/20 al 16/04/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000518/0/0/0|
+|07/05/2020|PEDRO CARVALHO|111,03|**20000329**<br>**Fra. 000000186**<br>PEDRO CARVALHO.- combustible març<br>2020|**20.01.92000.22103**<br>COMBUSTIBLE|20000538/0/0/0|
+|19/05/2020|TELEFONICA DE<br>ESPAÑA, SA|84,40|**20000377**<br>**Fra.**<br>**TA6ED0119535**<br>TELEFONICA DE ESPAÑA, SA.- Quota<br>telefonia 972191722abril 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000545/0/0/0|
+|19/05/2020|TELEFONICA DE<br>ESPAÑA, SA|69,39|**20000378**<br>**Fra.**<br>**TA6ED0119534**<br>TELEFONICA DE ESPAÑA, SA.- Quota<br>telefon 972780298 abril 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000546/0/0/0|
+
+<!-- pàgina 3 -->
+
+|**Data**<br>**registre**|**Proveïdor**|**Import**|**Id Factura**<br>**Ref. Factura**<br>**Descripció**|**Apl. pressupostària**|**Document**|
+|---|---|---|---|---|---|
+|19/05/2020|TELEFONICA DE<br>ESPAÑA, SA|74,40|**20000379**<br>**Fra.**<br>**TA6ED0119533**<br>TELEFONICA DE ESPAÑA, SA.- Quota<br>telefon972780974abril 2020<br>|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000547/0/0/0|
+|19/05/2020|TELEFONICA DE<br>ESPAÑA, SA|74,40|**20000380**<br>**Fra.**<br>**TA6ED0119532**<br>TELEFONICA DE ESPAÑA, SA.- Quota<br>telefon972780446 abril 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000548/0/0/0|
+|19/05/2020|TELEFONICA DE<br>ESPAÑA, SA|69,39|**20000381**<br>**Fra.**<br>**TA6ED0119531**<br>TELEFONICA DE ESPAÑA, SA.- Quota<br>telefon 972780044 abril 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000549/0/0/0|
+|07/05/2020|COREMOSA GIRONA,S.A.|70,18|**20000382**<br>**Fra. FT20050122**<br>COREMOSA GIRONA,S.A..- lloguer<br>fotocopiadora maig2020|**20.01.92000.22799**<br>CONTRACTE PRESTACIÓ DE<br>SERVEIS|20000563/0/0/0|
+|07/05/2020|CORREUS|88,60|**20000383**<br>**Fra. TI200641540**<br>CORREUS.- carta certificada nacional<br><br>|**20.01.92000.22201**<br>COMUNICACIONS POSTALS<br>|20000554/0/0/0|
+|05/05/2020|XTRA TELECOM SAU|91,55|**20000384**<br>**Fra. A/1942759**<br>XTRA TELECOM SAU.- Quota telefonia<br>abril 2020|**20.01.92000.22200**<br>COMUNICACIONS<br>TELEFÒNIQUES|20000550/0/0/0|
+|15/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|31,93|**20000374**<br>**Fra. 20119771**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró, 1 2n A. Del 11/04/20 al<br>11/05/20|**20.01.33401.22100**<br>ENERGIA ELECTRICA. SALA DE<br>LECTURA|20000522/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|26,38|**20000362**<br>**Fra. 20117800**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Trencada - cantonada semàfor. Del<br>31/03/20 al30/04/20|**20.01.15320.22100**<br>ENERGIA ELÈCTRICA SEMÀFOR|20000486/0/0/0|
+|13/05/2020|JOSEP PONT S.L.|592,90|**20000352**<br>**Fra. 414/20**<br>JOSEP PONT S.L..- control de<br>formigues a la llar infants|**20.01.31100.22700**<br>CONTRACTACIÓ SERVEIS<br>SALUT PÚBLICA|20000503/0/0/0|
+|12/05/2020|GAS NATURAL REDES<br>GLP|182,06|**20000353**<br>**Fra. P000265830**<br>GAS NATURAL REDES GLP.- Consum<br>gas propà. Dcuina escola del 29/02/20 al<br>06/05/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000515/0/0/0|
+|12/05/2020|GAS NATURAL REDES<br>GLP|152,97|**20000354**<br>**Fra.**<br>**P0000266010**<br>GAS NATURAL REDES GLP.- Gas<br>natural camp de futbol. Del 29/02/20 al<br>06/05/20|**20.01.34202.21200**<br>CONSERVACIO CAMP DE<br>FUTBOL|20000527/0/0/0|
+|12/05/2020|GAS NATURAL REDES<br>GLP|67,52|**20000355**<br>**Fra.**<br>**P0000266323**<br>GAS NATURAL REDES GLP.- consum<br>gas propa llar infants. Del 29/02/20 al<br>06/05/20|**20.01.32302.22102**<br>LLAR INFANTS. GAS|20000511/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|1.126,71|**20000356**<br>**Fra. 20118297**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Valls - captació d'aigua. Del<br>31/03/20 al30/04/20|**20.01.16101.22100**<br>ENERGIA ELÈCTRICA. SERVEI<br>AIGUA|20000489/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|221,47|**20000357**<br>**Fra. 20117615**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- La Placeta, 1. Ajuntament. Del<br>31/03/20 al 30/04/20|**20.01.92000.22100**<br>ENERGIA ELÈCTRICA EDIFICI<br>CORPORACIO|20000536/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|438,30|**20000358**<br>**Fra. 20117619**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- camí de marenyà - moduls institut.<br>Del 08/04/20 al 30/04/20<br><br>|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000516/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|29,09|**20000359**<br>**Fra. 20117818**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Camí fondo. Semàfor. Del 31/03/20<br>al30/04/20|**20.01.15320.22100**<br>ENERGIA ELÈCTRICA SEMÀFOR|20000485/0/0/0|
+|26/05/2020|ENDESA ENERGIA XXI,<br>SLU|2,67|**20000327**<br>**Fra.**<br>**SPR001N019334**<br>**8**<br>ENDESA ENERGIA XXI, SLU.- C.<br>Padró, 1 esc. escola. Del 16/04/20 al<br>17/05/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000513/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|44,66|**20000361**<br>**Fra. 20117814**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Crta. Jafre - estació clor aigua. Del<br>31/03/20 al 30/04/20|**20.01.16101.22100**<br>ENERGIA ELÈCTRICA. SERVEI<br>AIGUA|20000490/0/0/0|
+|18/05/2020|DARNACULLETA<br>LLORENS, JAUME|125,47|**20000349**<br>**Fra. 20074**<br>DARNACULLETA LLORENS, JAUME.-<br>repararpal trencat de la deixalleria|**20.01.16211.22700**<br>DEIXALLERIA MUNICIPAL|20000493/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|489,82|**20000363**<br>**Fra. 20117648**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró - enllumenat públic. Del<br>01/04/20 al30/04/20|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000498/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|395,31|**20000364**<br>**Fra. 20117617**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Girona - camí del Puig.<br>Enllumenat public. Del 31/03/20 al<br>30/04/20|**20.01.16500.22100**<br>ENERGIA ELÈCTRICA.<br>ENLLUMENAT PÚBLIC|20000499/0/0/0|
+|15/05/2020<br>25/05/2020|EXCAVACIONS J.<br>PERAFERRER S.L.|1.139,82<br>839,52|**20000399**<br>**Fra. 2010367**<br>EXCAVACIONS J. PERAFERRER S.L..-<br>reparació de camins<br>**20000400**<br>**Fra. TRES092020**|**20.01.15310.21000**<br>CONSERVACIÓ CAMINS I REGS<br>**20.01.31200.22606**|20000483/0/0/0<br>20000505/0/0/0|
+
+<!-- pàgina 4 -->
+
+|**Data**<br>**registre**|**Proveïdor**|**Import**|**Id Factura**<br>**Ref. Factura**<br>**Descripció**|**Apl. pressupostària**|**Document**|
+|---|---|---|---|---|---|
+||TRESPEUS ASS.<br>CULTURAL PER LA<br>CUINA TRADICIÓ- FRE||TRESPEUS ASS. CULTURAL PER LA<br>CUINA TRADICIÓ - FRE.- Serveis de<br>menjars del 27/04al 24/05|PROGRAMA ATENCIÓ A LES<br>PERSONES||
+|28/05/2020|CORREUS|185,46|**20000401**<br>**Fra. TI200658938**<br>CORREUS.- Carta certificada nacional<br><br>|**20.01.92000.22201**<br>COMUNICACIONS POSTALS<br>|20000556/0/0/0|
+|25/05/2020|LAURA MASSÓ<br>FERRERONS|1.440,00|**20000402**<br>**Fra. 1**<br>LAURA MASSÓ FERRERONS.-<br>activitats marçi abril<br><br>|**20.01.31200.22606**<br>PROGRAMA ATENCIÓ A LES<br>PERSONES|20000506/0/0/0|
+|23/05/2020|SERVIMAT INICIATIVES,<br>SL|112,42|**20000403**<br>**Fra. 35719**<br>SERVIMAT INICIATIVES, SL.- Material<br>brigada|**20.01.92000.22111**<br>SUBMINISTRAMENTS BRIGADA|20000543/0/0/0|
+|26/05/2020|CONSTRUCCIONS<br>SADURNÍ PERAFERRER<br>S.L.|1.790,80|**20000404**<br>**Fra. A-20039**<br>CONSTRUCCIONS SADURNÍ<br>PERAFERRER S.L..- reformar gual<br>carrer Girona - aparcament|**20.01.15321.21000**<br>CONSERVACIÓ VIES<br>PÚBLIQUES|20000488/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|11,45|**20000360**<br>**Fra. 20117801**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- C. Padró - zona cementiri. Del<br>31/03/20 al 30/04/20|**20.01.16400.22100**<br>ENERGIA ELÈCTRICA<br>CEMENTIRI|20000494/0/0/0|
+|07/05/2020|ENGINYERIA I DISSENY<br>D'IMATGE CORPORATIVA<br>SL|338,80|**20000339**<br>**Fra. 160566**<br>ENGINYERIA I DISSENY D'IMATGE<br>CORPORATIVA SL.- patnalla protectora<br>Covid, sobretaula|**20.01.92000.22699**<br>DESPESES DIVERSES|20000557/0/0/0|
+|26/05/2020|CONSTRUCCIONS<br>SADURNÍ PERAFERRER<br>S.L.|272,86|**20000405**<br>**Fra. A-20035**<br>CONSTRUCCIONS SADURNÍ<br>PERAFERRER S.L..- transport Celrà<br>contenidor|**20.01.92000.22699**<br>DESPESES DIVERSES|20000562/0/0/0|
+|07/05/2020|PEDRO CARVALHO|134,85|**20000330**<br>**Fra. 000000124**<br>PEDRO CARVALHO.- combustible<br>febrer 2020|**20.01.92000.22103**<br>COMBUSTIBLE|20000539/0/0/0|
+|04/05/2020|SERVIMAT INICIATIVES,<br>SL|127,58|**20000331**<br>**Fra. 35465**<br>SERVIMAT INICIATIVES, SL.- material<br>brigades<br>**22**<br>**F F2/12**|**20.01.92000.22111**<br>SUBMINISTRAMENTS BRIGADA|20000540/0/0/0|
+|05/05/2020|ALABAU COLOMER,<br>ALBERT|42,35|**000033**<br>**ra. 00**<br>ALABAU COLOMER, ALBERT.- Adovar<br>soroll del generador, desmontar i<br>comprovar rodaments i connexions<br>elèctriques|**20.01.92000.21300**<br>CONSERVACIÓ MÀQUINES I<br>INSTRUMENTS|20000533/0/0/0|
+|04/05/2020|TRANSPORTS I<br>ECOSERVEIS GELI SL|319,00|**20000333**<br>**Fra. 202000055**<br>TRANSPORTS I ECOSERVEIS GELI<br>SL.- neteja viaria abril 2020<br><br>|**20.01.15321.21000**<br>CONSERVACIÓ VIES<br>PÚBLIQUES|20000487/0/0/0|
+|11/05/2020|CONSELL COMARCAL<br>DEL BAIX EMPORDA|814,00|**20000334**<br>**Fra. 2020/SIM/21**<br>CONSELL COMARCAL DEL BAIX<br>EMPORDA.- Neteja i manteniment de<br>zones acordades abril 2020|**20.01.15310.22700**<br>TRAMUNTANA. TREBALLS<br>NETEJA I JARDINERIA|20000484/0/0/0|
+|15/05/2020|AGRIJARDIN DARO SL|37,67|**20000335**<br>**Fra. 20230163**<br>AGRIJARDIN DARO SL.- material<br>brigades|**20.01.92000.22111**<br>SUBMINISTRAMENTS BRIGADA|20000541/0/0/0|
+|22/05/2020|ALICIA LÓPEZ (SUMA<br>EXPRESS<br>SUPERMERCAT)|4,98|**20000336**<br>**Fra. 239256**<br>ALICIA LÓPEZ (SUMA EXPRESS<br>SUPERMERCAT).- material neteja|**20.01.32301.22110**<br>PRODUCTES DE NETEJA|20000508/0/0/0|
+|07/05/2020|RIBES & CASALS, SA|110,00|**20000351**<br>**Fra. 1/131970**<br>LLAGOSNET GIRONA SL.- roba<br>mascaretes|**20.01.92000.22699**<br>DESPESES DIVERSES|20000559/0/0/0|
+|12/05/2020|ELECTRA AVELLANA<br>COMERCIAL SL|204,39|**20000338**<br>**Fra. 20115727**<br>ELECTRA AVELLANA COMERCIAL<br>SL.- Camí marenyà - mòduls institut. De<br>31/03/20 al 08/04/20|**20.01.32303.22103**<br>SUBMINISTRAMENTS INSTITUT<br>ESCOLA|20000514/0/0/0|
+|07/05/2020|LLAGOSNET GIRONA SL|1.082,95|**20000350**<br>**Fra. 1/2155**<br>LLAGOSNET GIRONA SL.- materia<br>neteja|**20.01.92000.22699**<br>DESPESES DIVERSES|20000558/0/0/0|
+|21/05/2020|CORREUS|123,64|**20000340**<br>**Fra. TI200653195**<br>CORREUS.- carta certificada nacional<br><br>|**20.01.92000.22201**<br>COMUNICACIONSPOSTALS|20000552/0/0/0|
+|12/05/2020|GAS NATURAL REDES<br>GLP|1.045,73|**20000342**<br>**Fra. P00266273**<br>GAS NATURAL REDES GLP.- consum<br>gas propa pavelló del 29/02/20 al<br>06/05/20|**20.01.34201.21200**<br>CONSERVACIO POLIESPORTIU I<br>PISTA|20000524/0/0/0|
+|13/05/2020|FEDAMOVI, SL|544,50|**20000343**<br>**Fra. A/41**<br>FEDAMOVI, SL.- manteniment camp de<br>futbol abril 2020|**20.01.34202.21200**<br>CONSERVACIO CAMP DE<br>FUTBOL|20000526/0/0/0|
+|01/05/2020|CREU ROJA|150,00|**20000344**<br>**Fra. 2020-04-2-N**<br>CREU ROJA.- conveni transport adaptat<br>de Verges a l'Hospital de Palamós abril<br>2020|**20.01.31200.22300**<br>CREU ROJA. TRANSPORT<br>ADAPTAT|20000504/0/0/0|
+|27/05/2020|ROCA PUIGDEMONT,<br>NURIA|41,63|**20000345**<br>**Fra. 000**<br>ROCA PUIGDEMONT, NURIA.-<br>Despeses desplaçament 1r timestre<br>2020|**20.01.91200.23000**<br>INDEMNITZACIONS ÒRGANS DE<br>GOVERN|20000529/0/0/0|
+|27/05/2020|SABATER POCH, IGNASI|25,76|**20000346**<br>**Fra. 000**<br>SABATER POCH, IGNASI.- Despeses<br>desplaçament 1r timestre 2020|**20.01.91200.23000**<br>INDEMNITZACIONS ÒRGANS DE<br>GOVERN|20000530/0/0/0|
+|20/05/2020|CORREUS<br>ENGINYERIA BTF 2016 SL|28,10|**20000347**<br>**Fra. TI200652057**<br>CORREUS.- Carta certificada nacional<br>**20000348**<br>**Fra. 50/2020**|**20.01.92000.22201**<br>COMUNICACIONSPOSTALS|20000553/0/0/0|
+
+<!-- pàgina 5 -->
+
+|**Data**<br>**registre**|**Proveïdor**|**Import**|**Id Factura**<br>**Desc**|**Ref. Factura**<br>**ripció**|**Apl. pressupostària**|**Document**|
+|---|---|---|---|---|---|---|
+|07/05/2020||867,57|ENGINYERIA BT<br>tècnic muni|F 2016 SL.- minuta<br>cipal abri 2020|**20.01.15000.22706**<br>SERVEIS ARQUITECTURA,<br>URBANISME I OBRES|20000482/0/0/0|
+|07/05/2020|PEDRO CARVALHO|7,75|**20000328**<br>PEDRO CARVALH<br>2|**Fra. 000000223**<br>O.- combustible abril<br>020|**20.01.92000.22103**<br>COMBUSTIBLE|20000537/0/0/0|
+||ALICIA LÓPEZ (SUMA<br>||**20000337**|**Fra. 100000089**|**20013230122110**||
+|22/05/2020|EXPRESS<br>SUPERMERCAT)|17,67|ALICIA LÓPEZ<br>SUPERMERCA|(SUMA EXPRESS<br>T).- Material neteja|**...**<br>PRODUCTES DE NETEJA|20000509/0/0/0|
+
+
+**Segon** .- Ordenar el pagament a mesura que ho permetin les disponibilitats econòmiques de Tresoreria. 
+
+**Tercer** .- Autoritzar al departament d’Intervenció les operacions comptables corresponents. 
+
+I per què consti als efectes oportuns, signo la present certificació a Verges a la data que figura a la signatura electrònica 
+
+Vist-i-plau L’alcalde 
+
+El secretari, 
+
+Ignasi Sabater Poch Miquel Coma Tarrés
+
