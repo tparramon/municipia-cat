@@ -1,0 +1,24 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats"
+municipi: "17132"
+titol: "Contractes programats"
+url: "https://seu-e.cat/ca/web/peralada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats"
+data: "2025-11-27"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 189
+extraccio: "html"
+motor: "6"
+---
+La Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern (LTAIPBG) estableix un règim de publicitat activa respecte de l’activitat contractual de les administracions catalanes. Aquesta obligació de publicitat també l’han de realitzar els ens locals de Catalunya.
+
+La LTAIPBG concreta l’obligació de fer pública la informació relativa als contractes. L’article 13.1.c) especifica que aquesta informació també inclou les contractacions programades, és a dir, aquelles contractacions que l’ens local tingui previst dur a terme.
+
+La Llei 9/2017, de 8 de novembre, de contractes del sector públic (LCSP) determina que les entitats del sector públic han de programar l’activitat de contractació que desenvolupin en un exercici pressupostari o períodes plurianuals i donar a conèixer el seu pla de contractació de forma anticipada (art. 28 i 134).
+
+D’acord amb l’article 43.1 del Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d’accés a la informació pública (DTDAIP), la publicació de la informació sobre activitat contractual programada es fa efectiva mitjançant el perfil de contractant allotjat a la Plataforma de serveis de contractació pública de Catalunya.
+
+[Plataforma de Serveis de Contractació Pública](https://contractaciopublica.cat/ca/perfils-contractant/detall/2941881?categoria=0)
