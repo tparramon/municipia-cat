@@ -24,7 +24,7 @@ Les persones interessades poden exercir els drets d’accés, rectificació, sup
 
 - Presencialment: Pl. Llibertat, 1, 17850, Besalú (Girona)
 
-- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aacbc0dfc4decbc7cfc4deeac8cfd9cbc6df84c9cbde)
+- Mitjans electrònics: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#11707b647f65707c747f6551737462707d643f727065)
 
 Política de galetes o cookies
 
@@ -84,7 +84,7 @@ Vostè pot permetre, bloquejar o eliminar les cookies instal·lades en el seu eq
 
 Informació addicional sobre el tractament de dades personals
 
-Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme Ajuntament de Besalú, es pot posar en contacte per mitjans electrònics ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c8a9a2bda6bca9a5ada6bc88aaadbba9a4bde6aba9bc)), o en format paper, ja sigui presencialment o per correu postal a l’adreça següent: Pl. Llibertat, 1, 17850, Besalú (Girona)
+Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme Ajuntament de Besalú, es pot posar en contacte per mitjans electrònics ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4c2d263922382d212922380c2e293f2d2039622f2d38)), o en format paper, ja sigui presencialment o per correu postal a l’adreça següent: Pl. Llibertat, 1, 17850, Besalú (Girona)
 
 Presentació de reclamacions
 

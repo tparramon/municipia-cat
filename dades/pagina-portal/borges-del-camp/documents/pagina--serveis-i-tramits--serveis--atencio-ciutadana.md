@@ -33,4 +33,4 @@ Horari: dilluns a divendres de 09.00h a 14.00h. i dilluns de 17.00 a 20.00 h.
 
 - Atenció telefònica a través del telèfon: 977 817 000
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f5e554a514b5e525a514b7f535a4c5d504d585a4c5b5a535c5e524f115c5e4b)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d9b8b3acb7adb8b4bcb7ad99b5bcaabbb6abbebcaabdbcb5bab8b4a9f7bab8ad)

@@ -1,0 +1,6857 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1263a8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "17147"
+titol: "Ordenançes Fiscals 2019"
+url: "https://seu-e.cat/documents/4735754/7053817/Ordenan%C3%A7es+Fiscals+2019/187a777a-fd82-4778-b6b4-1ae1a1237391"
+data: "2019"
+pdf: "https://seu-e.cat/documents/4735754/7053817/Ordenan%C3%A7es+Fiscals+2019/187a777a-fd82-4778-b6b4-1ae1a1237391"
+pagines: 166
+paraules: 72914
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1 
+
+
+AJUNTAMENT DE  RIPOLL ORDENANCES FISCALS 
+
+2019
+
+<!-- pàgina 2 -->
+
+**Í   N   D   E   X** 
+
+|**N. ORD**|**TÍTOL**|**PÀG.**|
+|---|---|---|
+||**ORDENANCES GENERALS**||
+|ORD. 01|ORD. FISCAL GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC<br>MUNICIPAL|2-39|
+||*ANNEX  CLASSIFICACIÓ CATEGORIES CARRERS (pàg. 35-39)||
+||**PREUS PÚBLICS**||
+|ORD.02|REGLAMENTACIÓ GENERAL DELS PREUS PÚBLICS MUNICIPALS<br>*ANNEX  PREUS PÚBLICS (pàg. 43-52)|40-53|
+||**CONTRIBUCIONS ESPECIALS**||
+|ORD.03|ORDENANÇA GENERAL DE CONTRIBUCIONS ESPECIALS|54-61|
+||**IMPOSTOS**||
+|ORD. 04|IMPOST SOBRE BÉNS IMMOBLES|62-65|
+|ORD. 05|IMPOST SOBRE L’INCREMENT DEL VALOR DELS TERRENYS DE NATURALESA URBANA|66-73|
+|ORD. 06|IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES|74-78|
+|ORD. 07|IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA|79-84|
+|ORD. 08|IMPOST SOBRE ACTIVITATS ECONÒMIQUES|85-88|
+||**TAXES**||
+|ORD. 09|TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS|89-93|
+|ORD. 10|TAXA PER LLICÈNCIES O LA COMPROVACIÓ D’ACTIVITATS COMUNICADES EN MATÈRIA D’URBANISME|94-97|
+|ORD. 11|TAXA PER LA PRESTACIÓ DE SERVEIS DE PREVENCIO I CONTROL AMBIENTAL DE LES ACTIVITATS I<br>INSTAL·LACIONS, DELS ESPECTACLES PÚBLICS I ACTIVITATS RECREATIVES I DE LES ACTIVITATS<br>INNÒCUES.|98-105|
+|ORD. 12|TAXA DEL CEMENTIRI MUNICIPAL|106-110|
+|ORD. 13|TAXA PER RECOLLIDA D’ESCOMBRARIES I TRACTAMENT DE RESIDUS|111-115|
+|ORD. 14|TAXA PER RETIRADA DE VEHICLES ABANDONATS, ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT<br>A LA VIA PÚBLICA|116-117|
+|ORD. 15|TAXA PER LA UTILITZACIÓ DE L’ESCUT DEL MUNICIPI|118-119|
+|ORD. 16|TAXA PEL SERVEI ESPECIAL DE  CONDUCCIÓ  DE  TRANSPORTS,  ALTRES ACTUACIONS DE LA POLICIA<br>I/O BRIGADA QUE ES REQUEREIXI|120-121|
+|ORD. 17|TAXA PER A LA REALITZACIÓDE PROVESPER A L’OBTENCIÓDE PERMISOSDECONDUIR|122-123|
+|ORD. 18|TAXA TINENÇA DE GOSSOS|124-125|
+|ORD. 19|ORDENACIÓ GENERAL DE LA TAXA PER LA UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DEL<br>DOMINI PÚBLIC LOCAL|126-134|
+|ORD. 20|TAXA PER LA UTILITZACIÓ PRIVATIVA O L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A<br>FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS QUE RESULTIN D’INTERÈS<br>GENERAL O AFECTIN A LA GENERALITAT O UNA PART IMPORTANT DEL VEÏNAT.|135-143|
+|ORD. 21|TAXA SOBRE EL TEATRE MUNICIPAL|144-146|
+|ORD. 22|TAXA PER LA PRESTACIÓ DELS SERVEIS D’INSPECCIÓ I CONTROL SANITARI DELS ESTABLIMENTS<br>DESTINATS A LA PRODUCCIÓ, EMMAGATZEMATGE I COMERCIALITZACIÓ DE CARN FRESCA I ELS SEUS<br>DERIVATS.|147-148|
+|ORD. 23|TAXA REGULADORA DEL SERVEI DE CLAVEGUERAM|149-151|
+||**ATORGAMENT DE SUBVENCIONS**||
+|ORD. 24|ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS PER EL FOMENT D’ACTIVITATS ECONÒMIQUES|152-154|
+|ORD. 25|ORDENANÇA PER A L’ATORGAMENT  DE SUBVENCIONS EN EL MARC DEL PLA DE DINAMITZACIÓ<br>COMERCIAL DE RIPOLL|155-157|
+|ORD. 26|ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS ALS JOVES EMPRENEDORS|158-159|
+|ORD. 27|ORDENANÇA MUNICIPAL PER A L’ATORGAMENT DE SUBVENCIONS PER LA REHABILITACIÓ I<br>TRACTAMENT D’EDIFICIS|160-163|
+|ORD. 28|ORDENANÇA MUNICIPAL PER A L’ATORGAMENT DE SUBVENCIONS PER AJUT A LES DESPESES DE<br>TRANSPORT DELS USUARIS DEL CENTRE DE DIA DE LA FUNDACIÓ GUIFRÉ|164-165|
+
+
+1
+
+<!-- pàgina 3 -->
+
+**O R D E N A N Ç A  N U M. 1** 
+
+## **ORDENANÇA FISCAL GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPAL** 
+
+## **<u>CAPÍTOL I. PRINCIPIS GENERALS</u>** 
+
+## **ARTICLE 1. NATURALESA DE L’ORDENANÇA** 
+
+1. La present Ordenança Fiscal General conté les normes comunes, que són considerades part integrant de les Ordenances Fiscals específiques, reguladores de cada tribut o recursos de dret públic en tot el que no estigui expressament regulat, i sense perjudici de l’aplicació supletòria de les normes que recull la Llei 7/1985, de 2 d’abril. 
+
+2. El seu fonament legal és el previst en l’article 4, i 106.2 de la Llei 7/85, de 2 d’abril, article 8 del Decret Legislatiu 2/2003, Text Refós de la Llei Municipal i de Règim Local de Catalunya, i article 12 del Reial Decret 2/2004, Text Refós de la Llei Reguladora d’Hisendes Locals i la Disposició Addicional quarta apartat 3 del text refós de la llei 58/2003 de 17 de desembre, Llei General Tributaria. 
+
+## **ARTICLE 2. NATURALESA  I  FONAMENT  DE  LES  ORDENANCES FISCALS ESPECÍFIQUES** 
+
+1. Tot tribut municipal o preu públic serà establert i regulat mitjançant una Ordenança Fiscal específica, que tindrà per fonament legal i per normativa supletòria en virtut del previst en l’esmentat article 5 e) les següents normes: 
+
+a) La Llei Reguladora de les Bases de Règim Local 7/85, de 2 d’abril de 1.985, i el RD Legislatiu 2/2004, de 5 de març, del text refós de la Llei reguladora de les hisendes locals, i disposicions que les desenvolupen. 
+
+b) El text refós La Llei 58/2003, de 17 de desembre, General Tributària, de la qual són supletòries la Llei 47/2003, General Pressupostària i el Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora d’hisendes locals. 
+
+c) El Decret Legislatiu 2/2003, de 28 d’abril, del Text refós de la Llei Municipal i de Règim Local de Catalunya, en el marc de l’anterior legislació bàsica i conforme a ella. 
+
+d) La Llei 8/1989, de 13 d’abril, reguladora de les Taxes i Preus públics i la Llei 25/1998, de 13 de juliol, de modificació de Règim Legal de les taxes estatals i locals, i de reordenació de les prestacions patrimonials de caràcter públic. 
+
+2. Completen el marc del dret supletori de la present Ordenança les normes reglamentàries de desenvolupament escaients, en especial: 
+
+Reial Decret 939/2005, de 29 de juliol, pel qual s’aprova el Reglament General de Recaptació 
+
+Reial Decret 1065/2007, de 27 de juliol, pel qual s’aprova el Reglament General de les actuacions i els procediments de gestió i inspecció tributària i de desenvolupament de les normes comunes dels procediments d’aplicació dels tributs. 
+
+## **ARTICLE 3. ÀMBIT D’APLICACIÓ** 
+
+1. Les Ordenances s’aplicaran a la gestió dels ingressos de dret públic, de titularitat de l’ajuntament o els seus organismes públics, i en el terme municipal, conforme als principis de residència efectiva i de territorialitat. 
+
+2. Excepte que l’Ordenança específica  prevegi una altra cosa, les Ordenances Fiscals entraran en vigor a partir de la publicació del text íntegre en el Butlletí Oficial de la Província. 
+
+2
+
+<!-- pàgina 4 -->
+
+3. Per decret d’alcaldia es podran dictar disposicions de desplegament, interpretatives de les ordenances reguladores de cada ingrés. 
+
+## **ARTICLE 4. BENEFICIS FISCALS** 
+
+1. Les exempcions, bonificacions i reduccions s’interpretaran en sentit restrictiu. 
+
+2. Quan en les respectives Ordenances es declari a algú amb dret a exempció o bonificació, aquest benefici no s’entén a les persones que, sigui quina sigui la seva relació amb l'exempt, tinguin personalitat pròpia i independent i no tinguin reconeguda per llei exempció o bonificació. 
+
+3. No obstant els apartats anteriors totes les iniciatives econòmiques i/o empresarials portades a terme en execució del programa comarcal inclòs a la iniciativa Leader Plus a l’àmbit del municipi de Ripoll, gestionat pel Consorci Ripollès Desenvolupament, gaudiran dels beneficis fiscals previstos en les corresponents ordenances fiscals generals i/o específiques de l’Ajuntament, la seva gestió estarà d’acord amb el que està previst en el conveni establert entre les dues entitats. 
+
+4. No podran tenir accés a beneficis fiscals, aquells habitatges que estiguin inclosos i catalogats en el “Cens de simbologia franquista” i recollits a la pàgina web del Memorial Democràtic 
+
+La quantitat global màxima serà la fixada en el Pressupost Municipal per cada exercici. 
+
+## **<u>CAPÍTOL II. OBLIGATS TRIBUTARIS</u>** 
+
+## **ARTICLE 5. SUBJECTES OBLIGATS AL PAGAMENT** 
+
+1. Les persones físiques o jurídiques i les Entitats a les que la normativa tributària imposa el compliment d’obligacions tributàries, en qualitat de, entre d’altres: 
+
+a) Subjecte passiu, sigui com a contribuent o  substitut. 
+
+b) Responsable, sigui subsidiari o solidari, com a successor en la titularitat de béns afectes per la Llei al pagament del deute tributari. 
+
+2. Els obligats davant de l'Administració municipal per deutes tributaris respondran del seu pagament d’aquests amb tots els seus béns presents i futurs, a excepció de les limitacions establertes per la Llei. 
+
+3. Els obligats per un deute tributari tindran responsabilitat solidària, a excepció de precepte exprés en contra de la Llei. 
+
+## **ARTICLE 6. OBLIGACIONS DEL SUBJECTE PASSIU** 
+
+El subjecte passiu és obligat a: 
+
+1r. Pagar el deute tributari. 
+
+2n. Formular tantes obligacions, declaracions i comunicacions com s'exigeixin per cada tribut. 
+
+3r. Tenir a disposició de l'Administració municipal els llibres de comptabilitat, de registre i altres documents que hagi de dur i conservar el subjecte passiu d’acord amb la Llei, segons estableixi en cada cas l’ordenança corresponent. 
+
+4t. Facilitar la pràctica d’inspeccions i comprovacions. 
+
+5è. Proporcionar a l’Administració municipal les dades, els informes, els antecedents i els justificants que tinguin relació amb el fet imposable. 
+
+3
+
+<!-- pàgina 5 -->
+
+## **ARTICLE 7. RESPONSABLES SUBSIDIARIS** 
+
+1. Seran responsables subsidiaris, ultra els determinats en la Llei, els propietaris, arrendataris o sotsarrendataris cedents dels locals on es celebrin espectacles públics per les obligacions tributàries dels seus empresaris. 
+
+2. En els casos de responsabilitat subsidiària serà inexcusable la declaració prèvia d’insolvència del subjecte passiu, mitjançant acte administratiu de derivació de responsabilitat, sense perjudici de les mesures cautelars que abans d’aquesta declaració pugui adoptar l’Alcaldia d’acord amb les prevencions reglamentàries establertes. 
+
+3. Si la declaració de responsabilitat subsidiària es derivés únicament de la fal·làcia del contribuent o del compliment de l’esdeveniment, determinant de l’exigibilitat de l’obligació subsidiària a ell no imputable, es requerirà al responsable subsidiari perquè en el termini de quinze dies satisfaci l’import del descobert, sense interessos legals de demora, recàrrecs ni despeses produïdes en el procediment executiu, que li serà totalment exigit en el cas que no verifiqui el pagament en el termini establert. 
+
+4. En el cas que la declaració de responsabilitat subsidiària la produís l’incompliment degut al responsable de les obligacions que per qualsevol concepte li imposi l'Ordenança de l’exacció, es notificarà a l’interessat la declaració de responsabilitat subsidiària i se’l requerirà perquè en el termini de vuit dies satisfaci l’ingrés del descobert, l'interès de demora, els recàrrecs i les despeses, amb l’advertiment que si no ho acompleix, li serà exigit per via d'apressament. 
+
+## **ARTICLE 8. RESPONSABLES SOLIDARIS** 
+
+1. Ultra els casos previstos en la Llei, l’aval implicarà sempre obligació solidària. 
+
+2. La solidaritat en el pagament d’una obligació tributària autoritza l’Administració per exercir íntegrament la seva acció contra qualsevol de les persones obligades. 
+
+3. La solidaritat arriba tant a la quota com a la resta dels conceptes que integren el deute tributari i, si s'escau, a les dependents del procediment d'apressament. 
+
+4. El deutor solidari només podrà utilitzar les exempcions que es derivin de la naturalesa de l'obligació i les que siguin personals. De les que personalment corresponguin a d'altres, només podrà servir-se'n en la part del deute de què aquests fossin responsables. 
+
+## **ARTICLE 9. SUCCESSORS DEL DEUTE TRIBUTARI** 
+
+1. Els adquirents de béns afectes al deute tributari i els successors en l’exercici d’explotacions o activitats econòmiques respondran d’aquests, sense perjudici d’allò que disposa el núm. 2 de l’article 7è d’aquesta Ordenança, per derivació legal de l’acció tributària. 
+
+2. Quan els subjectes passius incursos en multa morin abans que fos liquidada la sanció mitjançant acte administratiu ferm, els seus hereus o successors quedaran exonerats de l’esmentada responsabilitat sense perjudici de la sanció que se’ls pugui imposar, per la seva pròpia responsabilitat, quan no presentin els documents necessaris per a la liquidació o no satisfacin el pagament dintre dels quinze dies següents al requeriment que, amb tal objecte, els adreci l’Administració. 
+
+3. La responsabilitat de l’adquirent per actes intervius no eximeix el transmissor de l’obligació de pagament. 
+
+## **ARTICLE 10. REPRESENTANTS** 
+
+1. Els obligats tributaris amb capacitat d’obrar podran actuar per mitjà de representant, que podrà ésser un assessor fiscal, amb el que s’entendran les successives actuacions administratives, excepte que es faci manifestació expressa en contrari. 
+
+2. Per interposar recursos o reclamacions, desistir d’ells, en qualsevol de les seves instàncies i renunciar a drets en nom d’un subjecte passiu, haurà d’acreditar-se la representació amb 
+
+4
+
+<!-- pàgina 6 -->
+
+qualsevol mitjà vàlid en dret, que deixi constància fidedigna o mitjançant declaració en compareixença personal de l’interessat davant l’òrgan administratiu competent. Per als actes de tràmit es presumirà concedida la representació. 
+
+3. La falta o insuficiència del poder no impedirà que es tingui per realitzat l’acte de què es tracti, sempre que s’acompanyi aquell o es corregeixi el defecte dins el termini de quinze dies. 
+
+## **ARTICLE 11. DOMICILI FISCAL** 
+
+1. El domicili fiscal és el lloc de localització de l’obligat tributari en les seves relacions amb l’Administració. 
+
+2. Els obligats tributaris han de declarar el seu domicili tributari. A tots els efectes s’estimarà subsistent l’últim domicili consignat per aquells, en qualsevol document de naturalesa tributària, mentre que no donin coneixement d’altre domicili a l’Ajuntament o aquest no ho rectifiqui mitjançant la comprovació pertinent. 
+
+3. Per als empadronats en el municipi el seu domicili serà el que figura en el Padró. Els obligats tributaris que visquin fora del municipi hauran de declarar un domicili per notificacions en el terme municipal, i, si no ho han fet, s’entén que és vàlida la notificació feta a qualsevol dels seus establiments, finques, o lloc on s’hagi produït el fet imposable. 
+
+## **ARTICLE 12. RESIDÈNCIA** 
+
+1. Els subjectes passius que resideixin a l’estranger durant més de sis mesos de cada any natural vindran obligats a designar un representant amb domicili en el municipi. 
+
+2. Les persones jurídiques residents a l’estranger que desenvolupin activitats en el municipi tindran el seu domicili fiscal en el lloc en que radiqui l’efectiva gestió administrativa i la direcció dels seus negocis. 
+
+## **<u>CAPÍTOL III. PROCEDIMENT</u>** 
+
+## **ARTICLE 13. ASPECTES GENERALS** 
+
+1. La tramitació d’expedients estarà guiada per criteris de racionalitat i eficàcia, i es procurarà també simplificar els tràmits que hagi de realitzar el ciutadà i facilitar-li l'accés a la informació administrativa. 
+
+2. L’Alcalde podrà delegar l’exercici de competències i la signatura de resolucions administratives, llevat els supòsits en què legalment s’hagi prohibit la delegació. 
+
+3. S’impulsarà l’aplicació de tècniques i mitjans electrònics, informàtics i telemàtics per a la tramitació d’expedients administratius, per tal de millorar l’eficiència de les comunicacions dels ciutadans amb l’Ajuntament. 
+
+## **ARTICLE 14. COMUNICACIONS INFORMATIVES I CONSULTES TRIBUTÀRIES** 
+
+1. El servei de Rendes i Exaccions de l’Ajuntament informarà els contribuents que ho sol·licitin dels criteris administratius existents per a l’aplicació de la normativa tributària. 
+
+2. Les sol·licituds formulades verbalment, es respondran d’igual forma. En els casos en que la sol·licitud es formulés per escrit, es procurarà que el contribuent expressi amb claredat els antecedents i circumstàncies del cas, així com els dubtes que li susciti la normativa tributària aplicable. 
+
+3. Les consultes tributàries escrites que es formulin abans de la finalització del termini establert per a la presentació de declaracions, autoliquidacions o el compliment d’altres obligacions tributàries, s’hauran de contestar en el termini de sis mesos des de la presentació. 
+
+4. La contestació a les consultes tributàries escrites tindrà efectes vinculants per a l’Ajuntament. Els criteris expressats en l’esmentada contestació s’aplicaran al consultant i a altres obligats 
+
+5
+
+<!-- pàgina 7 -->
+
+tributaris, sempre que existeixi identitat entre els fets i circumstàncies reals i aquelles objecte de consulta. 
+
+5. Si la sol·licitud d’informació es refereix a una matèria reglamentada a les Ordenances, o en circulars internes municipals, o bé es tracta d’una qüestió la resposta de la qual es dedueix indubtablement de la normativa vigent, el Servei receptor de la consulta podrà formular la resposta. En altre cas, es respondrà des de la Secretaria de l’Ajuntament. 
+
+6. Per a garantir la confidencialitat de la informació, es requerirà del contribuent la seva deguda identificació mitjançant presentació del NIF quan es tracta de compareixença personal. 
+
+7. Si s’actua per mitjà de representant, aquest haurà d’acreditar la seva condició de tal, en els termes previstos a l’article 46 de la Llei General Tributària. En tot cas, es presumirà concedida la representació quan es tracti d’actes de mer tràmit. 
+
+## **ARTICLE 15. ACCÉS A ARXIUS** 
+
+1. Els ciutadans tenen dret a accedir als registres i als documents que formin part d’expedients, en els termes establerts a la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú, al text refós de la Llei 58/2003 General Tributària, i a la del Parlament de Catalunya, 10/2001, de 13 de juliol, d’Arxius i Documents. 
+
+2. Perquè sigui autoritzada la consulta caldrà que es formuli petició individualitzada especificant els documents que es desitja consultar. 
+
+La consulta haurà de ser sol·licitada per l’interessat i no podrà afectar la intimitat de terceres persones. Quan el compliment d’aquests requisits resulti dubtós per als responsables dels Serveis, caldrà que la Secretaria informi (per escrit o verbalment) sobre la procedència de la consulta i valori que aquests documents no contenen dades referents a la intimitat de persones diferents del consultant. 
+
+3. Per la utilització de documents de propietat municipal per tercers es podrà exigir la corresponent taxa, de conformitat amb el que preveu la Llei 10/2001, del Parlament de Catalunya, i en els termes que, si s’escau, prevegi l’Ordenança fiscal. 
+
+## **ARTICLE 16. DRET A L’OBTENCIÓ DE CÒPIA DELS DOCUMENTS QUE OBREN A L’EXPEDIENT** 
+
+1. Les peticions de còpies hauran de realitzar-se pel contribuent o el seu representant, per escrit. 
+
+2. L’obtenció de còpies facilitades per l’Ajuntament requerirà el pagament previ de la taxa establerta per expedició i reproducció de documents, si és el cas. 
+
+3. Quan les necessitats del servei ho permetin, es complimentarà la petició del contribuent en el mateix dia. Si es tracta d’un número elevat de còpies, o quan altre fet impedeixi complir el termini anterior, s’informarà al sol·licitant de la data en què podrà recollir les còpies sol·licitades. En circumstàncies especials, aquest termini no excedirà de 10 dies naturals. 
+
+El moment per a sol·licitar còpies és el termini durant el qual s’ha concedit tràmit d’audiència o, en defecte d’aquest, en el d’al·legacions posterior a la proposta de resolució. 
+
+4. Per diligència incorporada en l’expedient, es farà constar el número dels folis dels quals s’ha expedit còpia i la seva recepció pel contribuent. 
+
+5. Els contribuents no tindran dret a obtenir còpia d’aquells documents que figurant a l’expedient afectin a interessos de tercers, o a la intimitat d’altres persones. La resolució que denegui la sol·licitud de còpia de documents obrants a l’expedient deurà motivar-se. Quan es susciti qualsevol dubte en relació amb els anteriors extrems, es consultarà a la Secretaria. 
+
+6
+
+<!-- pàgina 8 -->
+
+## **ARTICLE 17. IDENTIFICACIÓ DELS RESPONSABLES DE LA TRAMITACIÓ DELS PROCEDIMENTS** 
+
+Les sol·licituds dels contribuents relatives a la identificació dels responsables de la tramitació o resolució dels procediments, es dirigiran a l’Alcaldia. 
+
+## **ARTICLE 18. AL·LEGACIONS I TRÀMIT D’AUDIÈNCIA A L’INTERESSAT** 
+
+1. Quan els contribuents formulin al·legacions i presentin documents abans del tràmit d’audiència, es tindrà en compte uns i altres al redactar la corresponent proposta de resolució, fent expressa menció de les circumstàncies de la seva aportació en els antecedents d’aquesta. 
+
+2. En els procediments d’inspecció, es donarà audiència a l’interessat en els terminis previstos en la Llei General Tributària i en el Reglament General de la Inspecció dels Tributs. En el procediment de gestió, es donarà tràmit d’audiència quan, per a l’adopció de la resolució administrativa, es tingui en compte fets o dades diferents dels aportats per altres administracions o per l’interessat. 
+
+3. Especialment, podrà prescindir-ne del tràmit d’audiència quan es tracti de rectificar errors aritmètics deduïts dels fets i documents presentats pel contribuent, així com en el supòsit de liquidació dels recàrrecs dels articles 27 i 28 de la Llei General Tributària. 
+
+En les resolucions dictades en aquells procediments en els que no hagi resultat necessari tràmit d’audiència, es farà constar el motiu legal de la no realització. Amb caràcter general, el termini d’audiència serà de 10 dies. 
+
+## **ARTICLE 19. REGISTRES** 
+
+1. Podran presentar-se pels interessats escrits adreçats a l’Ajuntament per qualsevol dels medis següents: 
+
+a) En el Registre General Municipal 
+
+b) En qualsevol registre de les Administracions estatal o autonòmica, i també de la local si, en aquest cas, s’hagués subscrit l’oportú conveni 
+
+c) En les oficines de Correus 
+
+d) En les representacions diplomàtiques i oficines consulars d’Espanya en l’estranger 
+
+2. Quan, per aplicació de les Ordenances Fiscals, s’hagués de satisfer alguna taxa amb motiu de la presentació de sol·licituds i escrits adreçats a l’Administració, la quota corresponent es podrà fer efectiva en les oficines municipals, en el moment de presentació d’aquells. 
+
+3. A l'efecte del còmput de terminis per a dictar resolució s’entendrà data de presentació del corresponent escrit la data de recepció en el registre municipal. Registrat un document, se li anotarà la data en què s’inscriu i el número d’ordre que li hagi correspost. 
+
+L'encarregat del registre, una vegada efectuada la inscripció, procedirà a distribuir els documents entre els departaments o òrgans competents per a la seva oportuna tramitació. Amb referència als assentaments en els llibres del registre, podran expedir-se certificacions autoritzades pel Secretari. 
+
+4. Quan l’Ajuntament creï el Registre Informàtic, els documents rebuts per via telemàtica s’hi registraran sempre que compleixin els requisits establerts en la corresponent resolució administrativa. 
+
+5. Els escrits d’al·legacions, recursos, o altre contingut administratiu, que es presentin a les oficines del Consorci de Recaptació Cerdanya-Ripollès, relatius a ingressos quina gestió s’hagi delegat en aquest Organisme, podran remetre’s des del Registre receptor a l’Ajuntament mitjançant imatge escanejada i degudament compulsada la integritat del document. Concorrent les condicions de validesa del document electrònic per produir els mateixos efectes que el document manuscrit, no caldrà remetre els documents originals en suport paper. 
+
+7
+
+<!-- pàgina 9 -->
+
+## **ARTICLE 20. CÒMPUT DE TERMINIS** 
+
+1. Sempre que no s’expressi una altra cosa, quan els terminis s’assenyalin per dies, s’entén que són hàbils, i s’exclouen del còmput els dissabtes, els diumenges i els declarats festius. Quan els terminis es fixin per dies naturals, es farà constar a les notificacions. 
+
+2. Si el termini es fixa en mesos o anys, aquests es computaran a partir del dia següent a aquell en què tingui lloc la notificació o publicació de l’acte, o des del dia següent a aquell en què es produeixi l’estimació o desestimació per silenci administratiu. Si en el mes de venciment no hagués dia equivalent a aquell en què comença el còmput, s’entendrà que el termini finalitza l’últim dia del mes. 
+
+3. Quan l’últim dia del termini sigui inhàbil, s’entendrà prorrogat al primer dia hàbil següent. 
+
+4. Els terminis expressats en dies es comptaran a partir del dia següent a aquell en què tingui lloc la notificació o publicació de l'acte, o des del dia següent a aquell en què es produeixi l’estimació o desestimació per silenci administratiu. 
+
+5. Els terminis per a resoldre es computaran a partir del dia de la data en què la sol·licitud hagi tingut entrada en el Registre Municipal. 
+
+6. Excepcionalment, d'ofici o a petició dels interessats, es podrà concedir una ampliació de terminis que no excedeixi de la meitat d’aquests. 
+
+## **ARTICLE 21. TRAMITACIÓ D'EXPEDIENTS** 
+
+1. Dels escrits que es presentin a les oficines municipals, els interessats podran exigir el corresponent rebut; s’admetrà com a tal una còpia en què figuri la data de presentació. 
+
+2. Si les sol·licituds no reuneixen tots els requisits exigits per la normativa vigent, es requerirà l'interessat perquè en un termini de deu dies esmeni les anomalies, i se li indicarà que, si no ho fa, se'l tindrà per desistit de la seva petició. 
+
+3. Quan es requereixi a un interessat l’aportació de la documentació necessària per a la continuïtat del procediment iniciat a instància de part, transcorreguts més de tres mesos sense que s’hagi produït el compliment del requeriment de l’administració, es produirà la caducitat del procediment, de la qual cosa s’advertirà l'interessat. 
+
+4. Els tràmits no essencials per a la continuïtat del procediment que s’han de complimentar per part dels interessats, hauran de realitzar-se en el termini de 10 dies a partir de la notificació del corresponent acte. 
+
+5. Als interessats que no compleixin el que disposa l’apartat anterior, se’ls podrà declarar decaiguts en el seu dret al tràmit corresponent continuant amb el procediment; d’altra banda s’admetrà l’actuació de l’interessat i produirà els seus efectes legals, si es produeix abans o dins del dia que es notifiqui la resolució en la que es tingui per transcorregut el termini. 
+
+6. La terminació convencional del procediment haurà de ser autoritzada pel Ple. 
+
+7. En la tramitació dels expedients administratius que dugui a terme El Consorci Servei de Recaptació Cerdanya-Ripollès, per delegació de l’Ajuntament s’utilitzarà preferentment els mitjans electrònics, sens perjudici del dret dels ciutadans a utilitzar altres mitjans i a ésser-hi atesos. 
+
+## **ARTICLE 22. OBLIGACIÓ DE RESOLDRE** 
+
+1. L’Ajuntament està obligat a resoldre totes les qüestions que es plantegin en els procediments tributaris, així com a notificar dita resolució expressa. S’exceptua aquest deure de resoldre expressament en els casos següents: 
+
+- En els procediments relatius a l’exercici de deures que només han de ser objecte de comunicació per l’obligat tributari. 
+
+8
+
+<!-- pàgina 10 -->
+
+- Quan es produeixi la caducitat, la pèrdua sobrevinguda de l’objecte del procediment, la renúncia o el desistiment dels interessats. 
+
+El termini màxim de duració dels procediments serà de 6 mesos, excepte que la normativa aplicable fixi un termini diferent. 
+
+2. Se senyalen en concret els següents terminis, d’interès particular: 
+
+a) El recurs de reposició, previ al contenciós administratiu, es resoldrà en el termini d’un mes. Quan no hagi recaigut resolució en termini, s’entendrà desestimada la sol·licitud. b) La concessió de beneficis fiscals en els tributs locals es resoldrà en el termini màxim de sis mesos. Si en aquest termini no ha recaigut resolució, s’entendrà desestimada la sol·licitud. 
+
+3. En els procediments iniciats a sol·licitud de l’interessat, el venciment del termini màxim fixat per a la seva resolució sense haver-se dictat i notificat acord exprés, legitima l’interessat per entendre estimada o desestimada la sol·licitud per silenci administratiu, segons procedeixi i sense perjudici de la resolució que l’Administració ha de dictar. 
+
+4. Els terminis a què fan referència els apartats anteriors, tindran únicament els efectes expressats en aquest article, i pel que fa a les previsions establertes a l’article 26.4 de la Llei General Tributària, s’estarà al que es disposa a l’article 21 d’aquesta ordenança. 
+
+## **<u>CAPÍTOL IV. GESTIÓ</u>** 
+
+## **ARTICLE 23. EL FET IMPOSABLE** 
+
+El fet imposable és el pressupost fixat per la llei per configurar cada tribut, la realització del qual origina el naixement de l’obligació tributària principal. 
+
+La llei pot completar la delimitació del fet imposable mitjançant la menció dels supòsits de no subjecció. 
+
+Constituirà el fet imposable, algun dels següents supòsits: 
+
+## 1. En les taxes 
+
+A) La utilització privativa o l’aprofitament del domini públic municipal. 
+
+B) La prestació de  serveis públics o la realització d’activitats administratives en règim de dret públic de competència local, que es refereixi afecti o beneficiï, al subjecte passiu de forma particular, quan es produeixi qualsevol de les següents circumstàncies: 
+
+- Que no siguin de sol·licitud o recepció voluntària per als administrats. A aquest efecte no es considerarà voluntària la sol·licitud o la recepció per part dels administrats: 
+
+   - Quan vingui imposada per disposicions legals o reglamentaries. 
+
+   - • Quan els béns, serveis o activitats requerits siguin imprescindibles per a la vida privada o social del sol·licitant. 
+
+- Que no es prestin o realitzin pel sector privat, estigui o no establerta la seva reserva a favor del sector públic d’acord a la normativa vigent. 
+
+S’entendrà que l’activitat administrativa o servei, afecta o es refereix al subjecte passiu, quan hagi estat motivat directa o indirectament pel mateix, per raó /que les seves actuacions o bé omissions obliguin a les Entitats locals a realitzar d’ofici activitats o a prestar serveis per raons de seguretat, salubritat, d’abastament de la població del d’ordre urbanístic  o qualsevol altre. 
+
+2. En les contribucions especials: 
+
+9
+
+<!-- pàgina 11 -->
+
+L’obtenció per al subjecte passiu d’un benefici o d’un augment de valor dels seus béns com a conseqüència de la realització d’obres públiques o de l’establiment o ampliació de serveis públics, de caràcter local, per les Entitats respectives. 
+
+3. En els impostos: 
+
+L’específic que expressament prevegi cada Ordenança Fiscal, o la norma en què es fonamenta. 
+
+4. En els preus públics: 
+
+Les contraprestacions pecuniàries que es satisfacin per: 
+
+La prestació de serveis o la realització d’activitats de la competència municipal, sempre que no concorrin cap de les circumstàncies especificades en la lletra B) de l’apartat 1 anterior. 
+
+## **ARTICLE 24. NAIXEMENT DE L’OBLIGACIÓ DE CONTRIBUIR** 
+
+En el moment de la realització del fet imposable naixerà el dret de l'Ajuntament a liquidar i/o l’obligació tributària. 
+
+Quan el fet imposable es perllongui més enllà del primer període determinat en les bases i tarifes, l’obligació de contribuir renaixerà a cada inici del període següent. 
+
+## **ARTICLE 25. DETERMINACIÓ DE LES BASES IMPOSABLES** 
+
+1. L’Ordenança Fiscal reguladora de cada exacció establirà els mitjans i mètodes per determinar la base imposable dintre dels següents règims: 
+
+- a) Estimació directa. 
+
+- b) Estimació objectiva. 
+
+c) Estimació indirecta (de caràcter subsidiari respecte als altres mètodes, i aplicable quan es produeixi alguna de les circumstàncies de l’article 53 de la llei General Tributària). 
+
+2. En l’ordenança pròpia de cada exacció s’establirà els mitjans i els mètodes per determinar la base de gravamen dintre dels règims d’estimació directa i objectiva. 
+
+3. Les bases són determinades mitjançant unitats de mesura o d’objecte. Les fraccions d’aquestes es computaran elevades a la unitat. 
+
+4. Si les bases són referides a la via pública s’entendran referides a les dimensions del sòl o de la projecció sobre aquest. 
+
+## **ARTICLE 26. TARIFES** 
+
+1. Les tarifes de les diverses exaccions podran dividir-se en epígrafs, conceptes i classes. Quan la seva complexitat ho exigeixi es desdoblaran en subclasses per a la seva millor fixació i claredat. 
+
+2. Les tarifes referides a vies públiques seran aplicades d’acord amb la classificació que es faci per categories o grups als efectes d’aplicació i cobrament de les exaccions municipals. 
+
+3. La classificació de les vies públiques correspon a la Junta de Govern Local o a l'Alcalde – President. 
+
+## **ARTICLE 27. DEUTE TRIBUTARI** 
+
+1. El deute tributari estarà constituït especialment per la quota o quantitat a ingressar que resulta de l’obligació tributària, que anirà a càrrec de l’obligat tributari. 
+
+10
+
+<!-- pàgina 12 -->
+
+2. Formaran també part, si s’escau, del deute tributari: 
+
+a) L’interès de demora. 
+
+b) Els recàrrecs per declaració extemporània. 
+
+- c) Els recàrrecs del període executiu. 
+
+d) Els recàrrecs exigibles legalment sobre les bases o quotes. 
+
+3. Les sancions tributàries, que es poden imposar d’acord amb el text refós de la Llei 58/2003 General Tributària, no formarà part del deute tributari, tot i que en la seva recaptació s’aplicarà la mateixa Llei General Tributària. 
+
+## **ARTICLE 28. LIQUIDACIONS TRIBUTARIES** 
+
+1. La liquidació tributària és l’acte resolutori mitjançant el qual l’òrgan competent de l’administració, realitza les operacions de quantificació necessàries i determina l’import del deute tributari. 
+
+2. Les liquidacions, tant d’ingrés directe com de rebuts, seran practicades per l’oficina de Rendes i Exaccions i aprovades per l’Alcaldia o Òrgan en qui delegui. 
+
+3. En els casos d’autoliquidació, aquesta anirà a càrrec del contribuent, sense perjudici de l’assistència tècnica que pugui facilitar el personal de l’Ajuntament, i serà simultània a l'ingrés. 
+
+4. En tot document liquidatori s’expressarà l’Ordenança Fiscal aplicada, la tarifa, l’epígraf i el concepte de què es tracti i els elements integrants de la liquidació. 
+
+5. L’Alcaldia disposarà les taxes en les quals s’ha d’aplicar el dipòsit previ. 
+
+Sempre que es demani un servei a instància de part, s’aplicarà el dipòsit previ de la taxa corresponent, requisit sense el qual no prosperarà cap petició. 
+
+## **ARTICLE 29. DECLARACIONS** 
+
+1. L’Administració Municipal pot fer aportar declaracions i dades, sempre que siguin necessàries per la liquidació d’un tribut o per la seva comprovació. 
+
+2. Les altes presentades pels interessats, o descobertes per la inspecció municipal, tindran efecte des de la data en què neixi l’obligació de contribuir, i seran incorporades al padró del període següent, independentment de la liquidació dels períodes intermedis. 
+
+3. Les baixes hauran de  ser formulades pels subjectes passius, seran comprovades per la inspecció, i, si aquesta dóna el seu informe favorable, tindran efectes a partir del període següent al que foren presentades. 
+
+4. En les autoliquidacions per l’Impost sobre l’Increment del Valor dels Terrenys i en l'Impost sobre Construccions, Instal·lacions i Obres, es sol·licitarà amb caràcter general l’últim rebut de la Contribució Territorial Urbana, o el que legalment el substitueixi. 
+
+## **ARTICLE 30. PADRONS, MATRICULES I REGISTRES** 
+
+1. Seran objecte de padrons els tributs en què, per la seva naturalesa, es produeixi continuïtat del fet imposable. 
+
+2. Contingut: Hauran de contenir, ultra les dades específiques que cada un d’ells requereix segons les característiques de l’exacció: 
+
+a) Nom, cognoms i domicili del subjecte passiu. 
+
+b) Objecte de l’exacció. 
+
+c) Base imposable. 
+
+11
+
+<!-- pàgina 13 -->
+
+d) Tipus de gravamen. e) Quota assignada. f) Deute tributari. 
+
+3. Pels rebuts de cobrament periòdic es confeccionaran anualment els padrons corresponents i es sotmetran a l’aprovació de l’Alcalde, o de la Junta de Govern Local si ho té delegat. 
+
+En l’acord d’aprovació es fixarà l’inici dels terminis de pagament en període voluntari. En cap cas serà inferior a dos mesos. 
+
+4. Una vegada aprovat el padró s’exposarà al públic per al seu examen i les reclamacions per part dels interessats. 
+
+5. Es podrà presentar, davant l’Alcaldia o la Junta de Govern Local, recurs de reposició previ al contenciós administratiu, en el termini d’un mes a comptar des de la seva publicació al Butlletí Oficial de la Província. 
+
+6. L’exposició al públic dels padrons, amb els requisits legals, tindrà tots els efectes propis de la notificació. 
+
+## **ARTICLE 31. AUTOLIQUIDACIONS** 
+
+1. El sistema d’autoliquidació s’aplicarà quan el dret de la Hisenda Local es manifesta com a conseqüència d’una declaració obligatòria del subjecte passiu indicadora de l’existència d’un supòsit de fet que determina l’obligació de contribuir. 
+
+Simultàniament a la declaració que incorporarà els elements de la relació tributària imprescindibles per a practicar la liquidació, s’efectuarà l’ingrés corresponent que tindrà el caràcter de liquidació provisional, subjecta a comprovació. 
+
+L’Alcaldia disposarà els tributs en els quals s’hagi d’exigir l’autoliquidació. 
+
+2. L’autoliquidació serà obligatòria en l’Impost Municipal sobre l’Increment del Valor dels Terrenys, en l’Impost  sobre Construccions, Instal·lacions i Obres,  en l’Impost sobre Vehicles de Tracció Mecànica, Taxa sobre llicències d’obertura d’establiments, Taxa per expedició de documents administratius, i en la Taxa d’ocupació de la via pública amb taules i cadires. Hauran d’efectuar-se les dites autoliquidacions en els terminis establerts en les Ordenances Fiscals específiques de cada tribut. 
+
+3. Les autoliquidacions efectuades fora de l’esmentat termini comportaran l’aplicació dels següents  recàrrecs de declaració extemporània: 
+
+- Si la presentació de l’autoliquidació o declaració s’efectua dins els 3, 6 o 12 mesos següents a l’acabament del termini per la presentació i ingrés, serà del 5, 10 o 15% respectivament. 
+
+- Si la presentació de l’autoliquidació o declaració s’efectua transcorreguts 12 mesos el recàrrec serà del 20%, més els interessos de demora pel període des del dia següent als 12 mesos fins a la data de l’autoliquidació o declaració. 
+
+4. Als efectes de presentació d’autoliquidació, s’utilitzarà obligatòriament el model facilitat per l’Administració al qual s’acompanyaran els documents necessaris per la liquidació del tribut. 
+
+## **ARTICLE 32. DIPÒSIT PREVI** 
+
+1. D’acord amb el que disposa l’article 26 del RD Legislatiu 2/2004, de 5 de març, l’Alcalde podrà exigir el dipòsit previ per a totes les taxes establertes ja sigui per la prestació d’un servei o l’exercici d’una activitat, a excepció que en l’Ordenança pròpia de cada taxa s’assenyali expressament el contrari, el mateix criteri s’estableix, segons el que disposa l’article 46 del RD Legislatiu 2/2004, per als Preus Públics per la prestació dels serveis o realització d’activitats o per la utilització privativa o aprofitament especial. 
+
+12
+
+<!-- pàgina 14 -->
+
+2. L’interessat a sol·licitar el servei, l’autorització o la llicència de què es tracti es dirigirà a l’oficina de Tresoreria on s’efectuarà el càlcul de l’import del dipòsit previ que en aplicació de l’Ordenança respectiva correspongui, i procedirà a la liquidació i el pagament de la quantitat resultant, que tindrà el caràcter de pagament a compte i serà requisit indispensable per tramitar la sol·licitud. 
+
+Les oficines no acceptaran a tràmit cap petició si no va acompanyada del justificant d’haver realitzat el dipòsit previ, i es requerirà els interessats perquè, en el termini de deu dies, efectuïn el dipòsit previ corresponent, amb l’advertiment que, transcorregut aquest termini sense efectuar-lo, les peticions es consideraran no presentades i seran arxivades. 
+
+3. En el document cobrador que facilitarà l’administració, s’expressarà l’Ordenança Fiscal aplicada, la tarifa, l’epígraf i el concepte de què es tracti i els elements integrants de la liquidació. A aquests efectes l’interessat haurà de facilitar totes aquelles dades materials o jurídiques necessàries per a procedir al càlcul i determinació de la quota que en cada cas resulti d’aplicar la taxa respectiva; tot això, sense perjudici de  la comprovació per part de l’administració de tot document liquidador. Se’n lliurarà una còpia a l’interessat, degudament autenticada, com a justificant de pagament i una altra s’adjuntarà a la sol·licitud i formarà part de l’expedient. 
+
+4. L’oficina competent tramitarà la sol·licitud i proposarà la liquidació definitiva de la taxa i determinarà, si s’escau: 
+
+a) La procedència d’una liquidació complementària, que es tramitarà com a ingrés directe. 
+
+b) La procedència de devolució per ingrés indegut. 
+
+- c) La correcció de la liquidació objecte del dipòsit previ. 
+
+5. L’Òrgan competent  resoldrà simultàniament l’acord de concessió o denegació de la petició, l’autorització o la llicència i la liquidació definitiva que correspongui. El mateix acte resoldrà la devolució de la quantitat objecte del dipòsit previ que resulti indegut. 
+
+6. La renúncia de l’interessat, presentada formalment, i/o la desestimació per part de la Corporació, acreditarà el 100 % de la taxa per administració de documents, conseqüentment, es retornarà d’ofici la part del deute tributari sobrant, satisfeta prèviament. 
+
+## **<u>CAPÍTOL V. NOTIFICACIONS ADMINISTRATIVES</u>** 
+
+## **ARTICLE 33. NOTIFICACIÓ DE LES LIQUIDACIONS DE VENCIMENT SINGULAR** 
+
+1. En els supòsits de liquidacions de taxes per prestació de serveis, o per autorització per a utilitzar privativament o aprofitar especialment el domini públic, sempre que sigui possible es notificarà personalment a l’obligat tributari. 
+
+2. Per a notificar altres liquidacions diferents a les previstes a l’apartat 1) s’expedirà un document de notificació que contindrà els requisits normatius. 
+
+3. La notificació es practicarà per qualsevol mitjà que permeti tenir constància de la recepció, així com de la data, la identitat del receptor i el contingut de l’acte notificat. 
+
+4. La pràctica de notificacions s’ajustarà al que estableixen la Llei General Tributària, la normativa de desenvolupament; supletòriament, la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú; la Llei 26/2010, de règim jurídic i procediment de les administracions públiques de Catalunya. 
+
+6. Es procurarà que un des dos intents es realitzi en horari de tarda. De resultar infructuosos els dos intents de lliurament personal, es podrà dipositar a la bústia de l’interessat l’avís perquè passi a recollir la notificació per les dependències de l’agent notificador. 
+
+13
+
+<!-- pàgina 15 -->
+
+Complementàriament, cas de no haver-se recollit la notificació, es podrà dipositar el document a la bústia del domicili de l’interessat. 
+
+7. Quan la notificació no ha estat rebuda personalment es citarà a l’interessat o el seu representant amb l’objecte de dur a terme la notificació per compareixença, mitjançant anuncis que es publicaran, per una sola vegada per cadascú dels interessats, al Butlletí oficial de la província. En la publicació constarà la relació de notificacions pendents, amb indicació del subjecte passiu, obligat tributari o representant, procediment que les motiva, òrgan responsable de la seva tramitació, i lloc i termini on s’ha de comparèixer per ser notificat. En tot cas la compareixença es produirà en el termini de quinze dies naturals, a comptar des del següent al de la publicació de l’anunci al BOP. Quan transcorregut el termini indicat no s’hagués comparegut, la notificació s’entendrà produïda a tots els efectes legals des del dia següent al del venciment del termini per comparèixer. 
+
+8. Quan es tracti de notificacions relatives a ingressos la gestió dels quals ha estat delegada en el Consorci de Recaptació Cerdanya-Ripollès, s’hi practicaran segons allò previst a la seva Ordenança General de Gestió, Inspecció i Recaptació dels Ingressos de Dret Públic. 
+
+## **<u>CAPÍTOL VI. CONCESSIÓ DE BENEFICIS FISCALS</u>** 
+
+## **ARTICLE 34. SOL·LICITUD** 
+
+1. La concessió o denegació de beneficis fiscals es competència de l’Alcalde. 
+
+2. Quan els beneficis fiscals es refereixin a tributs la gestió dels quals ha estat delegada en el Consorci de Recaptació Cerdanya-Ripollès, correspondrà a l’òrgan competent del mateix resoldre sobre la seva concessió. 
+
+3. Excepte previsió legal expressa en contra, la concessió de beneficis fiscals té caràcter pregat, per la qual cosa hauran de ser sol·licitats. 
+
+4. Amb caràcter general, la sol·licitud de beneficis fiscals no tindrà caràcter retroactiu, per la qual cosa començaran a tenir efecte des del moment en què per primera vegada tingui lloc el meritament del tribut amb posterioritat a la data de sol·licitud del benefici fiscal. En tot cas, el benefici s’aplicarà a totes les liquidacions afectades que no hagin adquirit fermesa al moment de la concessió, sempre que els requisits del benefici fiscal concorrin en la data d’acreditament del tribut. 
+
+5. L’acord de concessió o denegació dels beneficis fiscals de caràcter pregat s’adoptarà en el termini de sis mesos comptats des de la data d’aquella sol·licitud. Si no es dicta resolució en aquest termini, la sol·licitud formulada s’entendrà desestimada. 
+
+## **<u>CAPÍTOL VII. PROCEDIMENT DE REVISIÓ</u>** 
+
+## **ARTICLE 35. RECURSOS ADMINISTRATIUS** 
+
+1. Contra els actes d’aplicació i efectivitat dels ingressos de dret públic municipals, només podrà interposar-se recurs de reposició davant l’òrgan que dictà l’acte administratiu que es reclama. 
+
+2. El recurs de reposició s’entendrà desestimat si no ha estat resolt en el termini d’un mes comptat des de la data d’interposició. 
+
+3. Als efectes de la no exigència d’interessos de demora a que fa referència l’article 26.4 de la Llei General Tributària, s’entendrà que l’Ajuntament ha incomplert el termini màxim de resolució del recurs de reposició quan hagi transcorregut el termini d’un any des de la seva interposició, sense que hagi recaigut resolució expressa. Aquest termini s’estableix a l’empara de la Disposició addicional quarta, apartat 3 de la Llei General Tributària, i en paritat amb el que preveu dita Llei per a la resolució de les reclamacions econòmico-administratives. 
+
+4. Contra la denegació del recurs de reposició pot interposar-se recurs contenciós administratiu en els terminis següents: 
+
+14
+
+<!-- pàgina 16 -->
+
+a) Si la resolució ha estat expressa, en el termini de dos mesos comptats des del dia següent a la notificació de l’acord resolutori del recurs de reposició. 
+
+b) Si no hi hagués resolució expressa, en el termini de sis mesos comptats des del dia següent a aquell en què hagi d’entendre’s desestimat el recurs de reposició. 
+
+5. El termini per a interposar recurs contenciós administratiu contra l’aprovació o la modificació de les Ordenances Fiscals serà de dos mesos comptats des del dia següent a la data de publicació de la seva aprovació definitiva. 
+
+## **ARTICLE 36. REVISIÓ D’OFICI** 
+
+1. El Ple de l’Ajuntament podrà declarar, previ dictamen favorable de la Comissió Jurídica Assessora de la Generalitat de Catalunya, la nul·litat dels actes de gestió i recaptació dels ingressos de dret públic en els quals concorrin motius de nul·litat de ple dret, en els termes establerts a l’article 217 de la Llei General Tributària. 
+
+2. El procediment de nul·litat a què es refereix l’apartat anterior podrà iniciar-se: 
+
+a) Per acord de l’òrgan que dictà l’acte. 
+
+b) A instància de l’interessat. 
+
+En el procediment s’haurà de concedir audiència a aquells a favor dels quals va reconèixer drets l’acte que es pretén anul·lar. 
+
+## **ARTICLE 37. DECLARACIÓ DE LESIVITAT** 
+
+1. En altres casos, diferents del previst a l’article anterior i dels que es refereix l’article 220 de la Llei General Tributària, l’Ajuntament només podrà anul·lar els seus actes declaratius de drets si els declara lesius per a l’interès públic. 
+
+2. La declaració de lesivitat correspon al Ple de l’Ajuntament. 
+
+3. En el termini de dos mesos des del dia següent a la declaració de lesivitat, s’haurà d’interposar el corresponent recurs contenciós administratiu. 
+
+## **ARTICLE 38. REVOCACIÓ D'ACTES** 
+
+1. L'Ajuntament podrà revocar els seus actes en benefici dels interessats quan s’estimi que infringeixen manifestament la llei, quan circumstàncies sobrevingudes que afectin una situació jurídica particular posin de manifest la improcedència de l’acte dictat, o quan en la tramitació del procediment s’hagi produït indefensió als interessats. 
+
+El procediment de revocació s’iniciarà exclusivament d’ofici, sens perjudici que els interessats puguin promoure la seva iniciació per l’Ajuntament, mitjançant un escrit que dirigiran a l’òrgan que va dictar l’acte. 
+
+2. Es rectificaran en qualsevol moment, d’ofici o a instància de l'interessat, els errors materials, de fet i els aritmètics, sempre que no hagin transcorregut quatre anys des que es va dictar l’acte objecte de rectificació. 
+
+Tramitat l’expedient en què es justifiqui la necessitat de procedir a la rectificació, el servei competent formularà proposta d’acord rectificatori que haurà de ser aprovada pel mateix òrgan que va dictar l'acte objecte de rectificació. 
+
+## **<u>CAPÍTOL VIII. SUSPENSIÓ DEL PROCEDIMENT</u>** 
+
+## **ARTICLE 39. SUSPENSIÓ PER INTERPOSICIÓ DE RECURSOS** 
+
+1. La interposició de recursos administratius no requereix el pagament previ de la quantitat exigida; això no obstant, la interposició del recurs no aturarà l’acció administrativa per a la cobrança llevat que l'interessat sol·liciti la suspensió del procediment, supòsit en què serà 
+
+15
+
+<!-- pàgina 17 -->
+
+indispensable aportar una garantia que cobreixi el total del deute, els interessos de demora que generi la suspensió i els recàrrecs que resultin procedents en el moment en què es sol·licita la suspensió. 
+
+2. No obstant el que es disposa al punt anterior, l’òrgan competent per resoldre el recurs podrà suspendre, d’ofici o a sol·licitud del recurrent, l’execució de l’acte recorregut quan concorri alguna de les circumstàncies següents: 
+
+a) Que l’execució pugui causar perjudicis d’impossible o difícil reparació b) Que la impugnació es fonamenti en una causa de nul·litat de ple dret. 
+
+3. Quan hagi estat resolt el recurs de reposició interposat en període voluntari en sentit desestimatori es notificarà a l'interessat concedint-li termini per pagar en període voluntari, en els termes següents: 
+
+- Si la resolució es notifica en la primera quinzena del mes, el deute es podrà satisfer fins el dia 20 del mes posterior, o l'immediat hàbil posterior. 
+
+- Si la resolució es notifica entre els dies 16 i últim de cada mes, el deute es podrà satisfer fins el dia 5 del segon mes posterior, o l'immediat hàbil posterior. 
+
+4. Quan de la resolució del recurs, es derivi l’obligació de modificar la liquidació, el deute resultant podrà ser satisfet en els mateixos terminis establerts en el punt anterior. 
+
+5. Quan l'Ajuntament conegui de la desestimació d’un recurs contenciós administratiu contra una liquidació que es troba en període de pagament voluntari, haurà de notificar el deute resultant comprensiu del principal més els interessos de demora acreditats en el període de suspensió i concedir període per efectuar el pagament, determinat segons el previst al punt 3. 
+
+Quan el deute suspès es trobés en via de constrenyiment, abans de continuar les actuacions executives contra el patrimoni del deutor, se li requerirà el pagament del deute suspès més els interessos de demora acreditats durant els temps de la suspensió. 
+
+6. Quan l’execució de l’acte hagués estat suspesa, un cop conclosa la via administrativa, els òrgans de recaptació no iniciaran o, en el seu cas, reprendran les actuacions del procediment de constrenyiment mentre no finalitzi el termini per interposar el recurs contenciós administratiu, sempre que la vigència i eficàcia de la caució aportada es mantingui fins llavors. Si durant aquest termini l'interessat comuniqués a aquest òrgan la interposició del recurs amb petició de suspensió i oferiment de caució per garantir el pagament del deute, es mantindrà la paralització del procediment en tant conservi la seva vigència i eficàcia la garantia aportada en via administrativa. El procediment es reprendrà o suspendrà a resultes de la decisió que adopti l’òrgan judicial. 
+
+7. Es podrà concedir la suspensió parcial quan la impugnació afecti només a elements tributaris clarament individualitzats, la incidència dels quals en la determinació del deute tributari resulti quantificable. 
+
+En aquest cas, l’import de la garantia només haurà de cobrir el deute suspès. 
+
+## **ARTICLE 40. ALTRES SUPÒSITS DE SUSPENSIÓ** 
+
+1. Dins del procediment recaptatori, es poden originar altres supòsits de suspensió quan s’hagi sol·licitat ajornament dels deutes, o s’hagi interposat terceria de domini. 
+
+2. Caldrà paralitzar el procediment quan l'interessat ho sol·liciti si demostra l’existència d’alguna de les circumstàncies següents: 
+
+a) Que ha existit error material, aritmètic o de fet en la determinació del deute. b) Que el deute ha estat ingressat, condonat, compensat, suspès o ajornat. 
+
+3. Fins que la liquidació del deute tributari executat sigui ferma en via administrativa i judicial, no es podrà procedir a l’alienació dels béns i drets embargats en el curs del procediment de constrenyiment, llevat que es tractés de supòsits de força major, béns peribles, béns en els que 
+
+16
+
+<!-- pàgina 18 -->
+
+existeixi un risc de pèrdua imminent de valor o quan el contribuent sol·liciti de forma expressa la seva alienació. 
+
+4. Quan la recaptació dels ingressos municipals hagi estat delegada en el Consorci Servei de Recaptació Cerdanya-Ripollès la suspensió i si s’escau paralització del procediment, correspondrà a l’esmentada entitat. 
+
+## **ARTICLE 41. GARANTIES** 
+
+1. La garantia a dipositar per obtenir la suspensió del procediment serà la suma del deute tributari acreditat en la data de la suspensió més els interessos de demora que puguin originarse durant el període de suspensió i els recàrrecs que procedeixin en el moment en què es sol·licita la suspensió. 
+
+2. Les garanties necessàries per tal d’obtenir la suspensió automàtica, seran exclusivament les següents: 
+
+a) Diner efectiu o valors públics, els quals podran dipositar-se en la Caixa General de Dipòsits, en la Tresoreria Municipal o en la Tresoreria del Consorci de Servei de Recaptació CerdanyaRipollès. 
+
+b) Aval o fiança de caràcter solidari prestat per entitat de crèdit o societat de garantia recíproca o certificat d’assegurança de caució. 
+
+c) Per a deutes inferiors a 600,- euros, fiança personal i solidària prestada per dos contribuents de la localitat de reconeguda solvència. 
+
+d) Altres mitjans que es considerin suficients, quan es provi les dificultats per aportar la garantia en qualsevol de les formes ressenyades. La suficiència de la garantia en aquest cas haurà de ser valorada per la Intervenció. 
+
+3. En casos molt qualificats i excepcionals, podrà acordar-se per l’Alcaldia, a instància de part, la suspensió del procediment, sense prestació de cap garantia, quan el recurrent al·legui i justifiqui la impossibilitat de prestar-la. 
+
+4. Respecte a les garanties que hauran de prestar-se en els supòsits d’ajornaments i fraccionaments de pagament, serà d’aplicació el que preveu l’article 66 d’aquesta Ordenança. 
+
+## **<u>CAPÍTOL IX. DEVOLUCIÓ D’INGRESSOS INDEGUTS</u>** 
+
+## **ARTICLE 42. INICIACIÓ DE L’EXPEDIENT** 
+
+1. Amb caràcter general, el procediment s’iniciarà a instància de l'interessat, qui haurà de fonamentar el seu dret i aportar el comprovant d’haver satisfet el deute. 
+
+2. Si la recaptació del recurs origen de la devolució que es sol·licita ha estat delegada en  el Consorci de Servei de Recaptació Cerdanya-Ripollès, la sol·licitud es formularà per escrit o personalment a qualsevol de les oficines de l’entitat. 
+
+3. Podrà acordar-se d'ofici la devolució en els supòsits següents: 
+
+a) Quan després de haver-se satisfet una liquidació tributària, aquesta sigui anul·lada. b) Quan es verifiqui la duplicitat del pagament. 
+
+4. Quan es tracti de pagaments duplicats, la devolució es podrà realitzar a les oficines del Consorci de Servei de Recaptació Cerdanya-Ripollès en el mateix moment en què hi comparegui l'interessat si aporta els documents originals acreditatius del pagament. 
+
+Tanmateix, no caldrà l’aportació dels comprovants de pagament quan els funcionaris que han de tramitar l’expedient puguin consultar telemàticament l’efectivitat del pagament. 
+
+## **ARTICLE 43. QUANTIA DE LA DEVOLUCIÓ** 
+
+1. Quan es dicti acte administratiu d’anul·lació, total o parcial, d’una liquidació que havia estat ingressada, es reconeixerà d’ofici el dret de l’interessat a percebre interessos de demora. 
+
+17
+
+<!-- pàgina 19 -->
+
+La base de càlcul serà l’import ingressat indegudament; conseqüentment, en supòsits d’anul·lació parcial de la liquidació, els interessos de demora s’acreditaran en raó a la part de liquidació anul·lada. 
+
+2. El còmput del període de demora en tot cas comprendrà el temps transcorregut des del dia en què es va fer l’ingrés fins la data en què es fa la proposta de pagament. 
+
+3. El pagament efectiu haurà de produir-se en el termini de tres mesos des de la data de la proposta de pagament, que coincidirà amb la data de la resolució que acordi la devolució. 
+
+Respecte als tipus d’interès, s’aplicarà el vigent al llarg del període segons el que preveu l’Article 26.6 de la Llei general tributària. Consegüentment, si s’hagués modificat caldrà periodificar i aplicar a cada any o fracció el tipus d’interès de demora fixat per a l’exercici per la Llei de pressupostos de l’Estat. 
+
+4. Quan es declari indegut l’ingrés pel concepte de recàrrec de constrenyiment bé perquè s’ha anul·lat la liquidació de la quota o bé perquè no resultava procedent exigir el recàrrec, es tornarà el recàrrec i es liquidaran interessos de demora sobre aqueixa quantia. 
+
+## **ARTICLE 44. REINTEGRAMENT DEL COST DE LES GARANTIES** 
+
+1. Els expedients de reintegrament del cost de les garanties dipositades per suspendre un procediment mentre resta pendent de resolució un recurs, en via administrativa o judicial, s’iniciaran a instància de l’interessat. 
+
+2. Les dades necessàries que haurà de facilitar el contribuent perquè puguin resoldre’s adequadament aquestes sol·licituds, així com per efectuar, en el seu cas, el reintegrament que correspongui, seran les següents: 
+
+a) Nom i cognoms o denominació social, si es tracta de persona jurídica, número d’identificació fiscal, i domicili de l’interessat. 
+
+b) Resolució, administrativa o judicial, per la qual es declara improcedent total o parcialment l’acte administratiu impugnat l’execució del qual es va suspendre, així com testimoni o certificació acreditativa de la fermesa d’aquella. 
+
+c) Cost de les garanties el reintegrament de les quals es sol·licita, adjuntant com documents acreditatius en el supòsit d’avals atorgats per entitats de dipòsit o societats de garantia recíproca, certificació de l’entitat avalista de les comissions efectivament percebudes per formalització i manteniment de l’aval. 
+
+d) Declaració expressa del mitjà escollit pel qual hagi d’efectuar-se el reintegrament, podent optar per: 
+
+- Transferència bancària, indicant el número de codi de compte i les dades identificatives de l’Entitat de crèdit o bancària. 
+
+- Xec nominatiu. 
+
+- Compensació en els termes previstos en el Reglament General de Recaptació. 
+
+3. Si l’escrit d’iniciació no reunís les dades expressades o no adjuntés la documentació precisa, es requerirà l’interessat per a la seva subsanació en un termini de deu dies. 
+
+4. Els pagaments realitzats pel Consorci de Servei de Recaptació Cerdanya-Ripollès pels conceptes de devolució d’ingressos indeguts i d’indemnització per costos d’avals es faran per compte d’aquest Ajuntament quan es refereixin als ingressos de titularitat municipal. El seu import degudament justificat, serà aplicat en el primer comunicat comptable que es trameti amb posterioritat a la materialització del pagament. 
+
+## **ARTICLE 45. BAIXES JUSTIFICADES** 
+
+1. Si a conseqüència de les operacions de gestió, o per resolució de recursos, procedís l’anul·lació per qualsevol causa dels valors carregats als recaptadors, les oficines gestores trametran els expedients oportuns per procedir a la baixa dels valors. 
+
+18
+
+<!-- pàgina 20 -->
+
+2. El Departament de Rendes i Exaccions, quan hagi rebut la còpia dels expedients tramitats per les Oficines Gestores, cursarà la relació de baixes rebudes a la Tresoreria a l’objecte que aquesta complementi la factura de data escaient, procedeixi a la inutilització dels valors i posteriorment ho trameti a les Oficines gestores per a la seva justificació en els  expedients - corresponents. 
+
+3. Si el recaptador constata l’existència de rebuts improcedents a les llistes cobratòries, perquè corresponguin a expedients d’insolvència ja tramitats o per altres motius, ho farà avinent a la Tresoreria dintre del període  voluntari de cobrament per tal de promoure la baixa, prèviament a l'expedient oportú en què es justifiqui la improcedència. 
+
+## **ARTICLE 46. DELEGACIÓ DE LA GESTIÓ TRIBUTARIA** 
+
+1. D’acord amb el que disposa l’article 7 del RD Legislatiu 2/2004, l’Ajuntament en Ple podrà delegar en la Comunitat Autònoma o en altres Entitats Locals, en què estigui integrada, les facultats de gestió, liquidació, inspecció i recaptació tributàries regulades en la present Ordenança Fiscal. 
+
+## **<u>CAPÍTOL X. INSPECCIÓ TRIBUTARIA</u>** 
+
+## **ARTICLE 47. INSPECCIÓ MUNICIPAL** 
+
+Constitueixen la inspecció tributària d’aquest ajuntament els òrgans de l’Administració Municipal, o d’altre ens supramunicipal al qual s’hagi delegat aquesta facultat, que tenen encomanada la funció de comprovar la situació tributària dels distints subjectes passius i altres obligats tributaris amb la finalitat de verificar el compliment exacte de les seves obligacions i deures vers la Hisenda Pública municipal, procedint, si s’escau, a la regularització corresponent. 
+
+## **ARTICLE 48.  FUNCIONS DE LA INSPECCIÓ** 
+
+La inspecció tributària consisteix en l’exercici de les funcions administratives dirigides a: 
+
+- a) La investigació dels fets imposables pel descobriment dels que ignori l'Administració municipal. 
+
+- b) La integració definitiva de les bases tributàries, mitjançant l’anàlisi i avaluació d’aquestes en els seus distints règims de determinació o estimació, i la comprovació de les declaracions o de les declaracions-liquidacions, per a determinar la seva veracitat i la correcta aplicació de les normes, establint l’import dels deutes tributaris corresponents. 
+
+- c) Comprovar l’exactitud dels deutes tributaris ingressats en virtut de declaracions – documents d’ingrés. 
+
+- d) Practicar les liquidacions tributàries que resultin de les actuacions de comprovació i investigació. 
+
+- e) Realitzar per pròpia iniciativa o a sol·licitud dels altres Òrgans de l'Administració municipal, aquelles actuacions inquisitives o d’informació que s’hagin  d’efectuar prop dels particulars o d’altres organismes que directament o indirectament condueixin a l’aplicació dels tributs. 
+
+- f) La informació als subjectes passius i altres obligats tributaris sobre les normes  fiscals vigents en aquest municipi i de l’abast dels drets i obligacions que se’n deriven. 
+
+- g) Les altres funcions que, d’acord  amb el que estableix la legislació aplicable, se li encomanin. 
+
+19
+
+<!-- pàgina 21 -->
+
+## **ARTICLE 49. CLASSES D’ACTUACIONS** 
+
+Les actuacions inspectores podran ésser: 
+
+a) De comprovació i investigació 
+
+- b) D’obtenció d’informació amb transcendència tributària 
+
+- c) De valoració 
+
+- d) D’informe i assessorament 
+
+## **ARTICLE 50. TIPUS D’INFRACCIONS I SANCIONS TRIBUTÀRIES** 
+
+S’estarà al que disposen els articles 183 i 185 del text refós de la Llei 58/2003. 
+
+## **ARTICLE 51. QUANTIFICACIÓ DE LES INFRACCIONS TRIBUTÀRIES** 
+
+Els criteris de graduació de les infraccions tributàries seran els detallats a l’article 187 del text refós de la Llei 58/2003, General Tributària. 
+
+La reducció a aplicar a les sancions serà la detallada a l’article 188 del text refós de la Llei 58/2003, General Tributària. 
+
+## **ARTICLE 52. LIQUIDACIONS TRIBUTÀRIES DERIVADES DE LES ACTES D’INSPECCIÓ** 
+
+1. Correspondrà a l’Òrgan municipal competent dictar els actes administratius de liquidació tributària que procedeixin com a conseqüència de les actuacions de la inspecció. 
+
+2. Els recursos de reposició que procedeixin, es presentaran davant l’Òrgan que ha dictat l’acte, de conformitat amb el que disposa l’article 14.2 del RD Legislatiu 2/2004, de 5 de març, del Text Refós de la llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 53. ACTES I DOCUMENTS** 
+
+L'Ajuntament o l'ens supramunicipal delegat establirà els models d’actes i altres  documents necessaris per a la inspecció tributària municipal. 
+
+## **ARTICLE 54. PLANS D’INSPECCIÓ** 
+
+1. L'Ajuntament, dins l’àmbit de les seves competències, o, i s’escau, l’ens supramunicipal delegat, podrà planificar la inspecció tributària d’aquest municipi, sens perjudici de les fórmules de col·laboració que, de conformitat amb la normativa vigent, puguin  establir-se amb l’Administració  de  l'Estat, de  la  Generalitat  o d’altres   Administracions Tributàries. 
+
+2. Correspondrà a  l’Òrgan competent en matèria de gestió tributària l’aprovació dels  plans municipals d’inspecció i d’altres fórmules de col·laboració que puguin establir-se. 
+
+## **ARTICLE 55. REMISSIÓ NORMATIVA** 
+
+Les funcions, facultats, actuacions, procediments i documentació de la inspecció tributària municipal, s’ajustarà al que estableix la  Llei General Tributària, el Reglament General de la Inspecció de Tributs i les altres normes que  resultin d’aplicació, dins l’àmbit de les seves competències. 
+
+## **<u>CAPÍTOL XI. RECAPTACIÓ</u>** 
+
+## **Secció 1a. NORMES GENERALS** 
+
+## **ARTICLE 56. DISPOSICIÓ GENERAL** 
+
+1. La gestió recaptatòria consisteix en l’exercici de  la funció administrativa encaminada  a la realització dels crèdits tributaris i altres de dret públic a favor de l'Ajuntament i dels seus Organismes Autònoms. 
+
+20
+
+<!-- pàgina 22 -->
+
+2. Tota liquidació reglamentàriament notificada al subjecte passiu constitueix l’obligació de satisfer el deute tributari. 
+
+## **ARTICLE 57. REGIM LEGAL I REMISSIÓ NORMATIVA** 
+
+1. La recaptació municipal es regirà : 
+
+   - **a)** Per la Llei General Tributària i altres lleis de l’Estat reguladores de  la matèria,  així com per les  disposicions dictades pel seu desenvolupament. 
+
+   - **b)** Per les normes que regulen cada tribut i altres ingressos de dret públic. **c)** Pel present Capítol d’aquesta Ordenança General. 
+
+2. En defecte  de disposició expressa, regirà el  Reglament General de Recaptació. 
+
+## **ARTICLE 58. PERÍODES DE RECAPTACIÓ** 
+
+1. La recaptació es realitzarà en: 
+
+   - a) Període voluntari. b) Període executiu. 
+
+2. En període voluntari, els obligats al pagament  faran efectius els seus deutes dins el terminis assenyalats en l’article 62 del text refós de la Llei 58/2003 Llei General Tributària. 
+
+3. En període executiu, mitjançant el pagament o compliment espontani de l’obligat tributari, o en el seu defecte, per mitjà del procediment administratiu de constrenyiment. 
+
+## **ARTICLE 59. ATRIBUCIONS** 
+
+1. La facultat recaptatòria, tant  en període voluntari  com en  executiu, s’atribueix als Òrgans competents de l'Administració municipal, sens perjudici de les delegacions que l’Ajuntament pugui efectuar al Consell  Comarcal o a la Diputació provincial o a un altre ens supramunicipal. 
+
+2. Correspon a l’Alcalde o Tinent d'Alcalde en qui delegui, la superior direcció de la recaptació municipal. 
+
+3. Correspon a  la Tresoreria municipal  la prefectura  dels serveis recaptatoris, en els termes establerts en  l’article 5è., apartat 3,  del  Reial  Decret  1174/1987,  de  18  de setembre. 
+
+4. Cas de delegació de la facultat recaptatòria en un  altre ens supramunicipal, les competències  abans esmentades s’atribuirien exclusivament al Òrgans corresponents del ens delegat, dins els límits i amb els termes de la delegació. 
+
+5. Prèvia sol·licitud del  President de  la Corporació,  les actuacions que hagin d’efectuar-se fora del territori del respectiu ens  local en  relació  a  la  recaptació, seran practicades pels Òrgans competents de la Generalitat, quan hagin de realitzar-se a Catalunya, i pels Òrgans competents de l’Estat quan hagin de realitzar-se fora de l’àmbit territorial de la Comunitat Autònoma. 
+
+6. El President  de la Corporació  podrà sol·licitar de  les autoritats governatives protecció i auxili quan ho consideri necessari, pel normal exercici de les facultats  recaptatòries. 
+
+## **Secció 2a. MITJANS DE PAGAMENT** 
+
+## **ARTICLE 60. FORMES DE PAGAMENT** 
+
+1. El pagament dels deutes tributaris i no tributaris s’haurà de realitzar en efectiu. 
+
+2. Excepcionalment, quan així  ho disposin les normes reguladores de l’exacció, es  pagaran mitjançant efecte timbrats que expedeixi la Corporació. 
+
+Només quan expressament es disposi per Llei podran admetre’s els pagaments en espècie, en els termes i condicions que es prevegin. 
+
+21
+
+<!-- pàgina 23 -->
+
+3. Els pagaments dels deutes tributaris que s’hagin de realitzar en efectiu, es faran en algun dels següents mitjans: 
+
+- a) Diners de curs legal. 
+
+- b) Xecs "CONFORMATS". 
+
+- c) Transferència entitats financeres. 
+
+- d) Autorització  de  càrrec en  compte  corrent  o llibreta d’estalvis,  mitjançant domiciliació bancària. 
+
+- e) Gir postal o telegràfic. 
+
+- f) Qualsevol altre mitjà de pagament legalment acceptat, utilitzant tècniques i mitjans electrònics, informàtics o telemàtics, i que autoritzi l’Alcaldia per Decret. 
+
+4. Llevat els diners de curs legal i els xecs, l’ús dels quals pot ser simultani, per satisfer un mateix deute no es poden emprar simultàniament diversos mitjans de pagament; elegit un dels admesos, l’import d’aquest ha de correspondre al total del deute. 
+
+## **ARTICLE 61. XECS** 
+
+1. Es podran utilitzar els xecs "CONFORMATS" per les Entitats Bancàries corresponents, com a mitjà de pagament dels deutes en les condicions establertes en el vigent Reglament General de Recaptació o normes complementàries i subsidiàries. 
+
+2. Els xecs hauran de ser nominatius i creuats a favor de l’ens recaptatori. 
+
+## **ARTICLE 62. TRANSFERÈNCIA ENTITATS FINANCERES** 
+
+Com a sistema regular d’ingrés a la Hisenda Municipal els contribuents podran utilitzar les transferències bancàries, la qual modalitat s’ajustarà a les següents condicions: 
+
+- a) En els casos de declaracions – liquidacions tributàries o no tributàries amb  ingrés immediat, o en les liquidacions degudament notificades al contribuent i per l’import total del deute. 
+
+- b) Els mandats de transferència hauran de realitzar-se mitjançant els Bancs, les Caixes d’Estalvis o els banquers que figurin degudament inscrits en el Registre corresponent, pel seu abonament al compte corrent que assenyali l’Administració recaptatòria. 
+
+- c) El mandat de transferència podrà referir-se a diversos conceptes impositius, però haurà d’expressar-se el concepte o conceptes concrets als quals l’ingrés correspongui. 
+
+- d) Simultàniament a l’ordre de transferència els contribuents enviaran al servei de recaptació municipal o de l’ens delegat, les declaracions que calguin o la còpia de la liquidació notificada, o la referència del rebut o  rebuts que correspongui, expressant-hi la data de la transferència, el seu  import, l’entitat bancària utilitzada per a l’operació, o s’adjuntarà fotocòpia del resguard justificatiu expedit per l’entitat financera mandatària. La tramesa de l’esmentada documentació es realitzarà per correu administratiu o en altres formes admeses per la Llei de Procediment Administratiu. 
+
+- e) Els ingressos realitzats per transferència bancària seran imputats, a tots els efectes, a partir de la data en que siguin abonats en el compte a que al·ludeix l’apartat  b); sempre que el contribuent s’hagi ajustat a les presents condicions i es verifiqui l’ordre de transferència dintre el termini voluntari de pagament. 
+
+- f) L’Administració municipal, una vegada rebut l’import de la transferència i la documentació a què es refereix l’apartat d), tornarà al contribuent la declaració amb la diligència de pagament o l’exemplar de la notificació amb el document acreditatiu del seu pagament, en el que s’hi farà constar que s’ha realitzat per transferència bancària. 
+
+- g) Quan un contribuent que hagi incorregut en demora ordeni una transferència pel principal del deute, no queda eximit del recàrrec, les sancions i els interessos en  què hagi pogut incórrer; l’import es considerarà a compte del total a ingressar i es continuarà el procediment executiu per la quantitat que resti pendent. 
+
+22
+
+<!-- pàgina 24 -->
+
+- h) L'import de les  transferències en què fos impossible identificar el concepte o conceptes tributaris, bé per omissió de les dades establertes o per error, bé per manca de tramesa dintre del termini de les corresponents declaracions o notificacions, serà tornat al contribuent o a l’entitat expedidora. 
+
+- i) Les comissions bancàries i totes les altres despeses que ocasiona el servei de transferència, o les seves reexpedicions, aniran a càrrec dels respectius obligats tributaris. 
+
+## **ARTICLE 63. DOMICILIACIÓ BANCÀRIA** 
+
+1. Per a una millor gestió recaptatòria i alhora un millor servei als contribuents, aquests  podran domiciliar el pagament dels seus rebuts a través d’Entitats Bancàries. 
+
+2. Les domiciliacions bancàries hauran de reunir les següents condicions: 
+
+- Haurà de ser expressament autoritzada pel subjecte passiu i, si s’escau, per la persona que voluntàriament es faci càrrec del deute, quan no sigui la mateixa obligada al pagament. 
+
+- Els autoritzants hauran de tenir plena capacitat i competència per a subscriure la domiciliació bancària i l’òrgan recaptatori formularà el càrrec sens perjudici  de tercers. 
+
+- S’hauran de formalitzar en imprès establert per l’òrgan recaptador, en el qual constarà, com a  mínim, la identificació dels autoritzants, el número de compte corrent o llibreta d’estalvis i el banc o caixa d’estalvis contra el qual s’autoritza carregar el deute o deutes. 
+
+- La domiciliació bancària s’adreçarà a l’entitat financera autoritzada segons el punt anterior i a l’òrgan  recaptatori corresponent. 
+
+3. Llevat que es faci constar expressament el concepte i/o el període que s’autoritza, s’entendrà que la domiciliació és vàlida per a tots els deutes i en els successius  períodes, per temps indefinit. 
+
+4. La domiciliació podrà ser revocada pels autoritzants mitjançant escrit adreçat a l’òrgan recaptatori i a l’entitat bancària. 
+
+## **ARTICLE 64. GIR POSTAL** 
+
+1. Els pagaments en efectiu poden fer-se, així mateix, mitjançant gir postal o telegràfic. 
+
+2. Els contribuents, al mateix temps que fan la imposició del gir, han de trametre a l'Administració recaptatòria la documentació a què es refereix l’article 40 d) anterior. 
+
+3. Els pagaments efectuats per gir postal s’entendran a tots els efectes realitzats en la data en què el gir s’ha imposat. 
+
+## **Secció 3a. ELS JUSTIFICANTS DE PAGAMENT** 
+
+## **ARTICLE 65. JUSTIFICANTS DE PAGAMENT** 
+
+1. El qui pagui un deute municipal tindrà dret que se li lliuri un justificant del pagament realitzat. 
+
+2. Els tipus i els requisits que han de tenir els  justificants de pagaments seran els que determina el Reglament General de Recaptació vigent, sens perjudici que, l’Administració municipal, dins l’àmbit de les seves competències, pugui establir-ne d’altres. 
+
+## **Secció 4a. GARANTIES DEL PAGAMENT** 
+
+## **ARTICLE 66. GARANTIES DEL PAGAMENT** 
+
+23
+
+<!-- pàgina 25 -->
+
+1. Els crèdits en favor de  la Hisenda municipal estan garantits en la forma que es determina en la Llei Reguladora de les Hisendes Locals, la Llei General Pressupostària, la Llei General Tributària, el Reglament General de Recaptació i les altres normes aplicables. 
+
+## **Secció 5a. AJORNAMENTS I FRACCIONAMENTS DEL PAGAMENT** 
+
+## **ARTICLE 67. NORMES GENERALS DELS FRACCIONAMENTS I AJORNAMENTS** 
+
+1. L’Administració municipal podrà discrecionalment ajornar i/o fraccionar el pagament de deutes tributaris i no tributaris. 
+
+2. Les formes, les condicions i els procediments per atorgar els ajornaments i  fraccionaments seran les que estableix el Reglament General de Recaptació vigent i les altres normes que siguin d’aplicació. 
+
+3. En cas de delegació de les facultats de gestió i recaptació, la competència per atorgar ajornaments i fraccionaments de deutes a favor de la Corporació queda reservada a l'Ajuntament, llevat que en l’acord de delegació es disposi expressament una altra cosa. 
+
+4. No s’exigiran interessos de demora en els ajornaments i fraccionaments sol·licitats en període voluntari de deutes tributaris de venciment periòdic i notificació col·lectiva i resta de liquidacions,  per tal que es pugui fraccionar el mateix en un termini de 3 mesos sense interessos. El pagament total s’ha de realitzar en el termini de tres mesos consecutius, i en el mateix exercici que han meritat. En el cas de la delegació de la gestió dels tributs, serà l’organisme que ostenta la delegació el facultat per determinar els fraccionaments i ajornaments. 
+
+## **ARTICLE 68. COMPETÈNCIES** 
+
+Correspondrà a la Junta de govern local, atorgar els ajornaments i fraccionaments dels deutes tributaris municipals, tant els del mateix exercici econòmic, com la resta, sempre que el pla de disposició de fons de tresoreria ho permeti. 
+
+## **ARTICLE 69. GARANTIES** 
+
+1. El peticionari de l’ajornament o fraccionament d’un deute haurà de constituir garantia en la forma legalment establerta, tant a la Llei General tributària com al Reglament General de Recaptació. 
+
+2. En casos molt qualificats i excepcionals, podrà adoptar-se acord motivat d’ajornament o fraccionament de deutes, sense prestació de cap garantia, quan el sol·licitant alegi i justifiqui la impossibilitat de prestar-la, en els termes establerts a l’article 82 del text refós de la Llei 58/2003 General Tributària, i el Reglament General de Recaptació. 
+
+3. En el supòsit de sol·licitud d’ajornament i fraccionament, s’eximirà l’obligatorietat d’aportar garanties d’acord amb el establert al Real Decret 1065/2007 de 27 de juliol, del Reglament General de les actuacions i procediment de gestió i inspecció Tributaria i de desenvolupament de les normes comuns del procediment d’aplicació dels tributs, per deutes tributaris fins al límit de 6.000,00 € 
+
+## **Secció 6a. ALTRES FORMES D’EXTINCIÓ DELS DEUTES** 
+
+## **ARTICLE 70. COMPENSACIÓ** 
+
+En la forma legalment establerta, correspondrà a l’òrgan competent de l’Administració local autoritzar la compensació de deutes  a favor  de  la Corporació  que  es trobin en fase de recaptació, tant voluntària com executiva, amb els crèdits reconeguts a favor del deutor. 
+
+La compensació s’acordarà d’ofici o a instància de l’obligat tributari en els termes establerts als articles 71 al 73, de la Llei General Tributària. 
+
+24
+
+<!-- pàgina 26 -->
+
+## **ARTICLE 71. COMPENSACIÓ I EXTINCIÓ DE DEUTES DE LES ENTITATS DE DRET PÚBLIC MITJANÇANT DEDUCCIONS SOBRE TRANSFERÈNCIES.** 
+
+1. Els deutes a favor de l'Ajuntament, quan el deutor sigui un ens territorial, un organisme autònom, la Seguretat Social o una entitat de dret públic, l’activitat dels quals no es regeixi per l’ordenament privat, seran compensables d’ofici, una vegada transcorregut el termini d’ingrés en període voluntari. 
+
+2. Així mateix, els deutes vençuts, líquids i exigibles que l’Estat, les Comunitats Autònomes, entitats locals i demés entitats de dret públic tinguin amb l’Ajuntament podran extingir-se amb les deduccions sobre les quantitats que l’Administració de l’Estat, de les Comunitats Autònomes o dels Ens locals corresponents hagin de transferir a les referides entitats deutores. 
+
+3. Quan no sigui possible aplicar la compensació com a mitjà d’extinció dels deutes de les entitats públiques ressenyades anteriorment, en no tenir aquestes cap crèdit contra l'Ajuntament, cas que s’hagin delegat les funcions de recaptació en la Diputació de Barcelona, el tresorer municipal traslladarà a l’assessoria Jurídica de l'ORGT el conjunt de les seves actuacions. 
+
+4. L’assessoria Jurídica, després d’examinar la naturalesa del deute i del deutor i el desenvolupament de la tramitació de l’expedient, elaborarà la proposta d’actuació, que pot ser una de les següents: 
+
+a) Sol·licitar a l'Administració de l'Estat, a l'Administració autonòmica o la Local que, amb càrrec a les transferències que poguessin ordenar-se a favor de l'Ens deutor, s’apliqui la deducció de la quantitat equivalent a l’import del deute. 
+
+b) Sol·licitar la col·laboració de la Direcció General de Recaptació. 
+
+5. Acreditada la impossibilitat de la compensació de les obligacions pecuniàries per part dels Ens deutors dels Municipis, l’ORGT investigarà l’existència de béns patrimonials, a l’efecte d’ordenar la seva execució si resultés imprescindible per a la realització del crèdit municipal. 
+
+6. Les actuacions que, si escau, hagin de portar-se a terme seran aprovades pel Tresorer, i de la seva resolució s’efectuarà notificació formal a l’entitat deutora. 
+
+## **Secció 7a. RECAPTACIÓ EN PERÍODE VOLUNTARI** 
+
+## **ARTICLE 72. FORMES D’INGRÉS EN VOLUNTÀRIA.** 
+
+Les formes d’ingrés en període voluntari poden ser: 
+
+- a) Ingrés directe. 
+
+- b) Ingrés periòdic per rebut. 
+
+## **ARTICLE 73. INGRÉS DIRECTE.** 
+
+1. Són els deutes que es liquiden i es notifiquen de forma individualitzada; poden ser: 
+
+- a) Ingrés a compte per dipòsit previ. 
+
+- b) Per ingrés simultani a la declaració-liquidació. 
+
+- c) Per ingrés simultani a l’inici de la prestació d’un servei o a la realització d’una activitat. 
+
+- d) Qualsevol altra liquidació que es notifiqui de  forma individualitzada. 
+
+2. El dipòsit previ tindrà el caràcter de a compte de la liquidació practicada per l’oficina gestora. 
+
+3. Tanmateix, quan una agrupació de contribuents hagi sol·licitat de l’Ajuntament el règim de conveni, l’ingrés de les quotes previstes a les Ordenances municipals respectives seran a compte de la quota que es fixi en l’aprovació del conveni, i subsistirà l’obligació de presentar declaració, i, si s’escau, l’ingrés dintre dels terminis assenyalats. 
+
+4. El cobrament per ingrés simultani es farà quan així ho disposi expressament l’ordenança reguladora del tribut o  la reglamentació objecte del deute. 
+
+25
+
+<!-- pàgina 27 -->
+
+## **ARTICLE 74. TERMINIS PER INGRÉS DIRECTE** 
+
+Llevat que la Llei o l’Ordenança Fiscal o Reglamentació corresponent en disposi un  altre, el termini per l’ingrés directe en període voluntari de les liquidacions de deutes notificades individualment serà el següent: 
+
+- a. Les notificades entre els dies 1 i 15 de cada mes, des de la data de recepció de la notificació, fins al dia 20 del mes posterior o, si aquest és festiu, fins l’immediat hàbil posterior. 
+
+- b. Les notificades entre els dies 16 i últim de cada mes, des de la data de recepció de la notificació, fins al dia 5 del segon mes posterior o si aquest no fos hàbil fins l’immediat hàbil posterior. 
+
+## **ARTICLE 75. INGRÉS PERIÒDIC PER REBUT** 
+
+1. Els deutes que es meriten periòdicament es realitzaran per rebut, llevat que l’Ordenança Fiscal corresponent  disposi una altra cosa. 
+
+2. Anualment es formarà un padró fiscal o matrícula de conformitat amb el que preveu l’article 20 de la present Ordenança. 
+
+3. Es publicaran els edictes corresponents en el BOP i s’exposaran en el tauler d’anuncis de l’Ajuntament i, si s’escau, en l’ens supramunicipal delegat, que tindran eles efectes de notificació col·lectiva. Tanmateix, podran divulgar-se pels mitjans de comunicació  que es considerin mes adients. 
+
+4. L’edicte de notificació col·lectiva haurà de contenir, almenys: 
+
+- El termini d’ingrés 
+
+- Les modalitats d’ingrés admeses. 
+
+- El lloc, els dies i les hores en què es pot efectuar el pagament. 
+
+- L’advertiment que, transcorregut el termini d’ingrés fixat, els rebuts seran   exigits pel procediment de constrenyiment i meritaran els recàrrecs i interessos de demora i, si s’escau, les costes que produeixin. 
+
+5. En tot cas, la notificació col·lectiva, sempre podrà ser substituïda per notificacions individuals. 
+
+## **ARTICLE 76. TERMINIS INGRÉS PERIÒDIC PER REBUT** 
+
+1. Correspon a l’Alcaldia o al Consorci Servei de Recaptació Cerdanya Ripollès, fixarà anualment el calendari del contribuent en el qual es determinaran tots els terminis d’ingrés periòdic per rebut. 
+
+2. En defecte de l’anterior resolució, regiran els següents terminis: 
+
+- a) Primer període de cobrament: 
+
+Del 16 de març al 15 de maig o immediat hàbil posterior. 
+
+S’inclouran totes les exaccions periòdiques tributàries i no tributàries, llevat les que s’esmenten en el següent període. 
+
+b) Segon període de cobrament: 
+
+Del 16 de setembre al 15 de novembre o immediat hàbil posterior. 
+
+## **ARTICLE 77. CONSEQÜÈNCIES DEL NO PAGAMENT EN PERÍODE VOLUNTARI** 
+
+Una vegada finalitzat el període voluntari, els deutes pendents passaran al període executiu, que s’inicia al dia següent del termini establert pel període voluntari. 
+
+26
+
+<!-- pàgina 28 -->
+
+Els recàrrecs del període executiu són de tres tipus: 
+
+- El recàrrec executiu, serà del 5% i s’aplicarà a la totalitat del deute no ingressat en període voluntari, abans de la notificació de la providència de constrenyiment. 
+
+- El recàrrec de constrenyiment reduït, serà del 10% i s’aplicarà quan s’ingressi la totalitat del deute no ingressat en període voluntari i es pagui el recàrrec abans d’acabar els terminis següents: 
+
+- Quan la notificació de la providència de constrenyiment, es realitzi entre els dies 1 i 15 del mes, des de la data de recepció de la notificació fins el dia 20 del mateix mes, o si aquest no fos hàbil, fins l’immediat hàbil següent. 
+
+- Quan la notificació de la providència de constrenyiment, es realitzi entre els dies 16 i últim de cada mes, des de la data de recepció de la notificació, fins el dia 5 del mes següent, o si aquest no fos hàbil, fins l’immediat hàbil següent. 
+
+El recàrrec de constrenyiment ordinari, serà del 20% i serà aplicable, quan no es compleixin les circumstàncies dels dos apartats precedents. 
+
+El recàrrec de constrenyiment ordinari és compatible amb els interessos de demora, calculats des del dia següent a la data en què hagi finalitzat el període de pagament en voluntari. Mentre que amb els recàrrecs executius i de constrenyiment reduït no s’exigiran interessos de demora. 
+
+## **ARTICLE 78. DEVOLUCIÓ DE REBUTS** 
+
+Les comissions bancàries i totes les altres despeses que ocasiona el servei de transferència o les seves expedicions posteriors aniran a càrrec dels respectius contribuents. S’aplicarà un mínim de 7,00 €. 
+
+## **Secció 8a. RECAPTACIÓ EN VIA DE CONSTRENYIMENT** 
+
+## **ARTICLE 79. FACULTAT D’UTILITZAR LA VIA DE CONSTRENYIMENT** 
+
+L'Administració municipal o, si  s’escau, l’Administració supramunicipal delegada, tindrà plena capacitat per utilitzar la via administrativa de constrenyiment per a la recaptació executiva dels deutes de dret públic a favor dels ens locals, ostentarà les prerrogatives   establertes legalment per la Hisenda de l’Estat i actuarà de conformitat amb els procediments administratius corresponents. 
+
+## **ARTICLE 80. TÍTOLS PER L’EXECUCIÓ** 
+
+1. Tindran el caràcter de títols acreditatius del crèdit, als efectes de despatxar l’execució   per la via administrativa de constrenyiment: 
+
+- a. Les certificacions de descobert individuals o col·lectives, pels deutes d’ingrés directe vençuts i pendents de cobrament. 
+
+- b. Les certificacions de descobert col·lectives o relacions certificades de deutors, pels deutes d’ingrés periòdic per rebut, que hagin quedat pendents de cobrament una vegada finalitzat el període voluntari. 
+
+2. Els esmentats títols contindran les dades que determina el Reglament General de Recaptació i tindran la mateixa força executiva que la sentència judicial per a procedir  contra els béns i drets dels deutors/obligats tributaris. 
+
+## **ARTICLE 81. EXPEDICIÓ DELS TÍTOLS** 
+
+1. Finalitzat el termini d’ingrés en període voluntari, s’expediran els títols a què es refereix l’article anterior, en els quals s’inclouran tots els deutes a favor de la Hisenda municipal que hagin quedat pendents de cobrament. 
+
+27
+
+<!-- pàgina 29 -->
+
+2. Correspon a la Intervenció municipal l’expedició de les certificacions de descobert dels deutes d’ingrés directe pendents. 
+
+3. Correspon a la Recaptació municipal o, a la supramunicipal delegada, expedir les certificacions de descobert o relacions certificades de deutors dels deutes d’ingrés periòdic per rebut pendents 
+
+## **ARTICLE 82. PROVIDÈNCIA DE CONSTRENYIMENT** 
+
+1.  La providència de constrenyiment inicia l’execució contra el patrimoni del deutor en virtut dels títols a que es refereixen els articles anteriors. 
+
+2. L’òrgan competent per a dictar-la és la Tresoreria de l’ens que hagi assumit les facultats de recaptació. 
+
+3. La providència de constrenyiment es notificarà als interessats, d'acord amb el que  estableix el Reglament General de Recaptació o les normes que el substitueixin o el complementin. 
+
+4. En la providència de constrenyiment s’haurà d’advertir de les conseqüències de la falta de pagament i consegüent embarg dels seus béns. 
+
+## **ARTICLE 83. TERMINIS INGRÉS EN CONSTRENYIMENT** 
+
+1. El termini d’ingrés dels deutes resultants de les liquidacions sotmeses a la via de constrenyiment seran els següents: 
+
+- Les notificades entre els dies 1 i 15 de cada mes, des de la data de la recepció de la notificació, fins al dia 20 del mateix mes o, si aquest és festiu, fins l’immediat hàbil posterior. 
+
+- Les notificades entre els dies 16 i últim de cada mes, des de la data de la recepció de la notificació, fins al dia 5 del mes següent, o immediat hàbil posterior. 
+
+## **ARTICLE 84. CÀLCUL DE RECÀRREC, INTERESSOS I COSTOS** 
+
+El recàrrec de constrenyiment, els interessos de demora i els costos que es derivin del procediment de constrenyiment es calcularan de conformitat amb el que disposen les normes que siguin d’aplicació, i, junt amb l’import del principal, formaran part del deute. 
+
+## **ARTICLE 85. PROVIDÈNCIA D’EMBARGAMENT** 
+
+Transcorregut el termini assenyalat en els articles 54 i 59, sense haver-se efectuat l’ingrés requerit, el Recaptador municipal, o de l’ens supramunicipal delegat, dictarà providència, ordenant l’embargament de  béns i drets en quantitat suficient, al seu judici, per a cobrir l’import del principal del deute i el recàrrec, els interessos i els costos que amb posterioritat a l’acte administratiu primitiu s’hagin  causat o es causin. 
+
+## **ARTICLE 86. EMBARGAMENT DE BÉNS** 
+
+1.- Per a l’execució de l’embargament de béns i drets del deutors es seguirà l’ordre que estableix la Llei General Tributària, el Reglament General de Recaptació o, si s’escau les normes que el substitueixin o complementin. 
+
+2.- L’embarg de béns i drets de l’obligat tributari haurà de cobrir en quantia suficient per: 
+
+- L’import del deute no ingressat. 
+
+- Els interessos meritats o que es meritaran fins l’ingrés a la Hisenda Pública. 
+
+- Els recàrrecs pel període executiu. 
+
+- Els costos del procediment de constrenyiment. 
+
+28
+
+<!-- pàgina 30 -->
+
+3.-A l’efecte de respectar el principi de proporcionalitat entre l’import del deute i els medis utilitzats per al seu cobrament, quan sigui necessari procedir a l’execució forçosa dels béns i drets del deutor, per deutes inferiors a 300,51€ solament s’ordenaran les actuacions d’embargament següents: 
+
+a) Deutes d’import inferior a 30,05 € 
+
+Embargament de diner efectiu o de fons dipositats en comptes oberts en entitats de crèdit. 
+
+b) Deutes d’import comprès entre 30,05 € i 300,51 €. 
+
+- a) Embargament de diner efectiu o en comptes oberts en entitats de crèdit. b) Crèdits, valors i drets realitzables a l’acte, o a curt termini (menys de sis mesos). c) Sous, salaris i pensions. 
+
+4.-A l’efecte de determinar l’import a què es refereix l’apartat anterior, es computaran tots els deutes d’un contribuent que resten pendents de pagament i sempre que s’hagués dictat providència d’embargament. 
+
+5.- Quan el resultat de les actuacions d’embargament referents a l’apartat 2, sigui negatiu, es formularà proposta de declaració de crèdit incobrable. 
+
+6.-Quan l’import total del deute d’un contribuent sigui superior a 300,51 €, es podrà ordenar l’embargament dels béns i drets previstos en l’article 169 de la Llei General Tributària, preservant l’ordre establert en l’esmentat precepte. 
+
+7.-No obstant, el previst en el punt 5 quan s’hagués d’embargar un bé quin valor fos molt superior a l’import del deute, es consultarà al Tresorer i s’actuarà tenint en compte les seves indicacions. 
+
+## **ARTICLE 87. ALIENACIÓ DELS BÉNS EMBARGATS** 
+
+1. Es seguirà el que disposa la Llei General tributària, el Reglament General de  Recaptació vigent o les normes complementàries o substitutòries que s’estableixin. 
+
+2. Correspon al Tresorer de l’ens, que té assumides les facultats de recaptació, autoritzar la subhasta, concurs o adjudicació directa dels béns embargats, segons s’estableixi reglamentàriament. 
+
+## **ARTICLE 88. AIXECAMENT DE L’EMBARGAMENT DE BÉNS** 
+
+1. Qualsevol moment abans de l’adjudicació dels béns  els deutors podran alliberar els béns embargats  pagant  la totalitat del deute, que inclourà el principal, el recàrrec, els interessos i els costos meritats fins al moment i els del procediment posterior. 
+
+2. Tanmateix, cobert l’import total del deute amb  el producte de l’adjudicació de béns efectuada, si s’escau, s’aixecarà l’embargament dels altres béns no alienats i es procedirà a posar a disposició  del  deutor el  saldo  que resulti al seu favor. 
+
+## **Secció 9a. CRÈDITS INCOBRABLES** 
+
+## **ARTICLE 89.  SITUACIÓ D’INSOLVÈNCIA** 
+
+1. Són crèdits incobrables aquells que no poden fer-se efectius en el procediment de la gestió de recaptació per resultar fallits els obligats al pagament, i altres responsables si n’hi hagués, o per haver-se realitzat, amb resultat negatiu, les actuacions previstes en aquesta mena d’expedients. 
+
+2. Quan s’hagin declarat fallits els obligats al pagament i responsables, es declararan provisionalment extingits els deutes, en tant no es rehabilitin dins el termini de prescripció. 
+
+El deute quedarà definitivament extingit si no s’hagués rehabilitat en aquell termini. 
+
+29
+
+<!-- pàgina 31 -->
+
+3. Si el Cap de recaptació conegués de la solvència sobrevinguda del deutor, proposarà la rehabilitació del crèdit al Tresorer. Una vegada aprovada es registrarà informàticament. 
+
+4. Declarat fallit un deutor, els crèdits contra el mateix de venciment posterior seran donats de baixa per referència a dita declaració, si no existissin altres obligats o responsables. 
+
+5. A efectes de declaració de crèdits incobrables, el Cap de la Unitat de Recaptació documentarà degudament els expedients, formulant proposta que, amb la conformitat del Tresorer, es sotmetrà a fiscalització de la Intervenció i aprovació de la Junta de govern local. En base a criteris d’economia i eficàcia en la gestió de recaptació. Es detalla a continuació la documentació a incorporar en les expedients per a la declaració de crèdit incobrable, en funció de la quantia dels mateixos. 
+
+## **ARTICLE 90. CRITERIS A APLICAR EN LA FORMULACIÓ DE PROPOSTES DE DECLARACIÓ DE CRÈDITS INCOBRABLES** 
+
+1. Amb la finalitat de conjugar el  respecte al principi de  la legalitat del procediment amb el d’eficàcia administrativa, s’estableixen  els requisits  i condicions que hauran de verificar-se amb caràcter previ a la proposta de declaració de crèdits incobrables. 
+
+2. La documentació justificativa serà diferent en funció dels imports i característiques del deute, distingint-se els següents supòsits. 
+
+2.1. Expedients per deutes acumulats fins el 31 de desembre de l’exercici anterior,  d’import inferior a 30,05 Euros, sense que el deutor ho sigui per altres conceptes liquidats amb posterioritat a 1 de gener de l’exercici vigent. 
+
+Es formularà proposta en qualsevol del següents casos : 
+
+- Intentada la notificació en tots els domicilis  que figuren en els valors i en el domicili que consta en el Padró d’habitants resulti el deutor desconegut. 
+
+- Intentada la notificació en els domicilis senyalats  en l’apartat a) en distintes ocasions resulti absent, sempre que no es disposi del  NIF 
+
+- Disposant del NIF del  deutor se ha intentat la notificació en la forma i amb el resultat senyalat en  l’apartat b) i també s’ha intentat l’embargament de fons en distintes entitats bancàries amb resultat negatiu. 
+
+2.2. Expedients per deutes acumulats el  31 de desembre de l’exercici anterior, d’import inferior a 30,05 Euros corresponents a un deutor que deu altres conceptes liquidats després del 1 de gener de l’exercici vigent. 
+
+Donat que la notificació de deutes i d’actuacions es referirà tant als valors liquidats abans de 31 de desembre de l’exercici anterior, com als posteriors, el Tresorer valorarà la conveniència d’estendre la proposta als valors liquidats després del 1 de gener de l’exercici vigent. 
+
+2.3. Expedient per deutes acumulats fins el 31 de desembre de l’exercici anterior, d’import comprés entre 30,05 Euros i 60,11 Euros, sense que el deutor ho sigui per altres conceptes liquidats amb posterioritat a 1 de gener de l’exercici vigent. 
+
+Es formularan  propostes en qualsevol dels següents supòsits: 
+
+S’ha intentat la notificació en les adreces assenyalades  en el punt 2.1: amb el resultat de desconegut o d’absent en varis repartiments. 
+
+S’ha publicat en el BOP No es disposa de NIF No s’ha satisfet el deute ni s’ha conegut cap altre element. 
+
+30
+
+<!-- pàgina 32 -->
+
+S’ha intentat la notificació per tots els medis i amb el resultat assenyalats en l’apartat a) anterior. 
+
+Disposant de NIF del deutor, s’ha intentat l’embargament de fons en diferents entitats bancàries amb el resultat  negatiu. 
+
+S’ha practicat notificació rebuda pel deutor. 
+
+L’embargament de fons en diferents entitats és negatiu. L’embargament de sous no és possible. 
+
+2.4. Expedients per deutes acumulats fins 31 de desembre de l’exercici anterior, d’import comprès entre 30,05 Euros i 60,11 Euros, corresponents a un deutor que deu altres conceptes liquidats després del dia 1 de gener de l’exercici vigent. 
+
+És d’aplicació l’assenyalat en el punt 2.2, havent-se de considerar que en el supòsit de disposar de NIF serà precís investigar també l’existència de béns immobles inscrits en el Registre de la Propietat a nom del subjecte passiu. 
+
+En funció del resultat d’aquesta última gestió i segons les característiques del deute posterior a 01.01.2011, el Tresorer valorarà l’abast de la proposta. 
+
+2.5. Expedient per deutes acumulats fins 31 de desembre de l’exercici anterior, d’import comprès entre 60,11 Euros i 300,051 Euros, sense que el deutor ho sigui per altres conceptes liquidats amb posterioritat a 1 de gener de l’exercici vigent. 
+
+Es formularà proposta quan es donin totes les condicions de qualsevol dels següents supòsits: a) S’ha intentat la notificació en els domicilis assenyalats en el punt 2.1.a) amb el resultat de desconegut o absent en varis repartiments, 
+
+S’ha publicat en el BOP No es disposa de NIF No s’ha satisfet el deute ni s’ha conegut cap altre  nou element No figura com a subjecte passiu en el padró d’IBI ni de l’IAE 
+
+b) S’ha intentat la notificació per tots el medis i amb el resultat assenyalat en l’apartat a) anterior, 
+
+Disposant de NIF del deutor, se ha intentat l’embargament de fondos en distintes entitats bancàries amb resultat negatiu. 
+
+S’ha intentat l’embargament de salaris amb resultat negatiu. 
+
+S’ha practicat notificació vàlida, 
+
+L’embargament de fons en distintes entitats és negatiu. L’embargament de salaris no és possible. 
+
+No existeixen béns inscrits en el Registre de la Propietat a nom del deutor. 
+
+S’ha practicat notificació vàlida, 
+
+L’embargament de fons en distintes entitats és negatiu. 
+
+L’embargament de salaris no és possible . 
+
+Existint béns inscrits en el Registre de la Propietat a nom del deutor, el Tresorer s’oposa a l’embargament de l’immoble per considerar desproporcionada aquesta actuació en relació a l’import del deute. 
+
+2.6. Expedients per deutes acumulats fins 31 de desembre de l’exercici anterior, d’import comprès entre 60,00 Euros i 300,00 Euros, corresponents a un deutor que deu altres conceptes liquidats després de  1 de gener de l’exercici vigent. 
+
+El Tresorer valorà l’abast de la proposta pel que fa a extendre-la a conceptes liquidats després del dia 1 de gener de l’exercici vigent. 
+
+31
+
+<!-- pàgina 33 -->
+
+2.7. Expedients per deutes acumulats fins al 31 de desembre de l’exercici anterior superiors a 300,51 Euros. 
+
+Es formularà proposta en quan es donin totes les condicions de qualsevol dels següents supòsits: 
+
+S’ha intentat la notificació en els domicilis assenyalats en el punt 2.1.a) amb el resultat de desconegut o absents en varis repartiments. 
+
+S’ha publicat en el BOP. No es disposa de NIF. No s’ha satisfet el deute ni s’ha conegut cap altre element. No figura com a subjecte passi en el padró de l’IBI ni de l’IAE. 
+
+- S’ha intentat la notificació per tots els medis i amb el resultat assenyalat en l’apartat a) anterior. 
+
+Disposant de N.I.F. del deutor, s’ha intentat l’embargament de fons en diferents entitats bancàries amb resultat negatiu. 
+
+S’ha intentat l’embargament de sous amb resultat negatiu. 
+
+No existeixen béns inscrits en el Registre de la Propietat a nom del deutor. 
+
+S’ha practicat notificació vàlida. 
+
+L’embargament de fons en diferents entitats es negatiu. 
+
+L’embargament de sous no és possible. 
+
+No existeixen béns inscrits en el Registre de la Propietat a nom del deutor. S’ha investigat en el Registre Mercantil amb resultat negatiu. 
+
+3. En la tramitació d’expedients de crèdits incobrables per multes de circulació, es podran simplificar els requeriments, considerant els paràmetres d’import del deute i reincidència de les infraccions. 
+
+A aquests efectes, i a proposta del regidor responsable de circulació, per resolució de l’alcaldia es dictaran normes complementàries a les contingudes en aquesta ordenança. 
+
+## **Secció 10a. FINALITZACIÓ DE L’EXPEDIENT DE CONSTRENYIMENT** 
+
+## **ARTICLE 91. FINALITZACIÓ DE L’EXPEDIENT** 
+
+1. Quan en el procediment esmentat en via de constrenyiment resultin saldats els dèbits perseguits en el seu import total i els costos, es declararà finalitzat i restarà ultimat l’expedient. 
+
+2. Quan l’import obtingut sigui insuficient s’aplicarà el que disposa el Reglament General de Recaptació. 
+
+3. Quan es declarin els dèbits total o parcialment incobrables, un cop declarats fallits, tots els obligats al pagament. 
+
+4. En el cas de declaració de crèdit incobrable, el procediment de constrenyiment es reprendrà, dins el termini de prescripció, quan es tingui coneixement de la solvència d’algun obligat al pagament. 
+
+## **DISPOSICIÓ ADDICIONAL** 
+
+1.- De conformitat amb el que disposen els articles 7 del RD legislatiu 2/2004 de 5 de març text refós de la Llei Reguladora de les Hisendes Locals i article 46 de la Llei d’Organització Comarcal de Catalunya, l’Ajuntament podrà delegar en la Comarca llurs facultats tributàries de gestió, inspecció, recaptació i revisió, sens perjudici de les delegacions i altres fórmules de col·laboració que pot també establir amb d’altres administracions públiques. 
+
+32
+
+<!-- pàgina 34 -->
+
+2. Correspon al Ple adoptar l’acord de delegació, que haurà de fixar l’abast i contingut d’aquesta. 
+
+3. Acceptada la delegació per part de l’ens supramunicipal delegat es farà pública, mitjançant edictes que es publicaran en el BOP i en el DOGC, per a general coneixement. 
+
+4. Per l’exercici de les facultats delegades haurà d’ajustar-se als procediments, tràmits i mesures en general jurídiques o tècniques relatives a la gestió tributària que estableix el Text Refós de la Llei Reguladora de les Hisendes Locals i supletòriament la Llei General Tributària, l’Ordenança General de Gestió, Inspecció i Recaptació de l’ens delegat i supletòriament la present Ordenança, a més de les normes reglamentàries que siguin d’aplicació. 
+
+5. A l’actualitat l’ajuntament ha pres els  següents acords de delegació: 
+
+- a) L’acord de Ple de data 27/11/2009 va aprovar delegar al Consell Comarcal del Ripollès les facultats de gestió , liquidació i recaptació dels tributs municipals i altres ingressos de dret públic local següents, pel període inicial de 6 anys a comptar des de el dia 1 de gener de 2010. 
+
+1. <u>GESTIÓ I LIQUIDACIÓ I RECAPTACIÓ EN VOLUNTÀRIA I EXECUTIVA:</u> 
+
+- IBI URBANA 
+
+- IBI RÚSTEGA 
+
+- IAE 
+
+2. <u>RECAPTACIÓ EN VOLUNTÀRIA I EXECUTIVA:</u> 
+
+- IVTM 
+
+- Escombraries domiciliàries i Industrials 
+
+- Cementiri 
+
+- Guals 
+
+3. <u>RECAPTACIÓ EN EXECUTIVA:</u> 
+
+- Impost sobre Increment del Valor dels Terrenys de Naturalesa Urbana 
+
+- Ocupació via Pública 
+
+- Taxis 
+
+- Contribucions especials 
+
+- Multes 
+
+- Mercat Setmanal 
+
+- Serveis geriàtrics 
+
+- Infraccions urbanístiques 
+
+- Quotes urbanístiques 
+
+- b) L’acord de Ple de data 29/06/2010 va aprovar la gestió, liquidació i recaptació de Multes, en les mateixes condicions que l’apartat anterior. 
+
+- c) El ple de data de 27/10/2015 acorda delegar la gestió, liquidació i recaptació en voluntària i executiva de l’impost sobre l’increment del valor dels terrenys de naturalesa urbana. 
+
+- d) El ple de l’Ajuntament de Ripoll de data 29 de maig de 2018 va aprovar el conveni de delegació de competències de gestió, liquidació i recaptació de tributs locals i altres ingressos de dret públic per un termini de 4 anys. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança entrarà en vigència el dia 10 de juny de 2011 i continuarà vigent mentre no s’aprovi la seva modificació o derogació. 
+
+33
+
+<!-- pàgina 35 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+34
+
+<!-- pàgina 36 -->
+
+## **A N N E X    O R D E N A N Ç A   F I S C A L    G E N E R A L** 
+
+## **RELACIÓ CARRERS DE LA VILA** 
+
+|**DENOMINACIÓ**|**CATEGORIA**|
+|---|---|
+|ABAT ARNULF PL.|<br>1|
+|ABAT OLIBA PL.|<br>1|
+|AJUNTAMENT PL.|<br>1|
+|ARQUET C.|<br>1|
+|ASES C.|1|
+|BARCELONA CTRA. (fins Cal Deu)|1|
+|BARCELONA CTRA. (De Cal Deu fins Colònia|2|
+|Santa Maria)|1|
+|BERENGUER EL VELL C.|1|
+|BISBE MORGADES C.|1|
+|CARREROT D’EN CAMPROBI C.|1|
+|CLAVE PL.|1|
+|CONCEPCIO DUCLOUX C.|1|
+|DAMA C.|1|
+|DAMA PL.|1|
+|D’ENGORDANS C.|1|
+|DOCTOR CURTO Ptge..|1|
+|DOCTOR RAGUER C. (fins cr. Nord)|1|
+|DONYA ESTASIA C.|1|
+|ESCORXADOR C.|1|
+|ESPANYA PL.|1|
+|ESTACIO C.|1|
+|FARINERA C.|1|
+|FIGUERES C.|1|
+|FONT C.|1|
+|FORN C.|1|
+|FRUITA C.|1|
+|GIRONA C.|1|
+|GRAN PL.|1|
+|HONORAT VILAMANYA AV.|1|
+|INDUSTRIA C.|1|
+|JOSEP M. FUSTER C.|1|
+|LAMBERT MATA C.|1|
+|LA FARGA CATALANA PS.|1|
+|LLEIDA C.|1|
+|LLUPIONS C.|1|
+|MACIA BONAPLATA C.|1|
+|MARGARIDA DILIGEON C.|1|
+|MERCADERS C.|1|
+|MESTRE GUICH PS.|1|
+|MONESTIR C.|1|
+|MONTGRONY C.|1|
+
+
+35
+
+<!-- pàgina 37 -->
+
+|MOSSEN J. VERDAGUER C. (fins cr. Nord)<br>NOU C.|1<br>1|
+|---|---|
+|NOVA PL.|1|
+|NURIA C.|1|
+|OLOT CTRA. (fins Cr. Girona)<br>|1<br>|
+|PARE COLI C.<br>|1<br>|
+|PATI C.<br>|1<br>|
+|PEIXATERIA C.|1|
+|PELLICER JM. C.|1|
+|PERDUT C.|1|
+|PIRINEUS C.|1|
+|POMPEU FABRA PL.|1|
+|PONT D'OLOT C.|1|
+|PRAT C.|1|
+|PRESIDENT TARRADELLES PL.|1|
+|PROGRES C. (fins Cr. Girona)|1|
+|RAGULL PS.|1|
+|REMEI C.|1|
+|RIBES CTRA.(fins encreuament Cr. Berenguer)|1|
+|SANTA MAGDALENA C.|1|
+|SANTA MARIA C.<br>|1<br>|
+|SANT BARTOMEU C.|1|
+|SANT EUDALD PL.|1|
+|SANT J. DE CALASSANÇ C.|1|
+|SANT JAUME C.|1|
+|SANT JOAN PS.|1|
+|SANT JOSEP C.|1|
+|SANT PERE C.|1|
+|TAGA Ptge.|1|
+|TALLAFERRO C.|1|
+|TARRAGONA C.|1|
+|TER C.|1|
+|TOMAS RAGUER PL.|1|
+|TRINITAT C.|1|
+|VELL C.|1|
+|VILA DE PRADES PL.|1|
+|VINYES C.|1|
+|AMOROSET Ptge.|2|
+|BAC DE MEL C.|2|
+|BALANDRAU C.|2|
+|BARCELONA CTRA. (Cal Deu/final)|2|
+|BELLMUNT C.|2|
+|BERGADA C.|2|
+|BESORA C.|2|
+|BOIXADOS I MESTRE PL.|2|
+|BRUCS C.|2|
+|CADI C.|2|
+|CAMPDEVANOL C.|2|
+
+
+36
+
+<!-- pàgina 38 -->
+
+|CAMPRODON AV.|2|
+|---|---|
+|CANARONS C.|2|
+|CANIGO C.|2|
+|CASELLES B AV|2|
+|CASELLES URB.|2|
+|CATALUNYA PL.|2|
+|CATLLAR C.|2|
+|CELESTI SADURNI I DEOP C.|2|
+|CERDANYA C.|2|
+|CIUTAT JARDI C.|2|
+|COLONIA AGAFALLOPS.|2|
+|COLONIA CASALS|2|
+|COLONIA CENTRAL AGAFALLOPS|2|
+|COLONIA NOGUERA BL. CARRETERA|2|
+|COLONIA NOGUERA BL. FRESER|2|
+|COLONIA NOGUERA C.|2|
+|COLONIA NORD AGAFALLOPS|2|
+|COLONIA ROCAFIGUERA|2|
+|COLONIA STA. MARIA|2|
+|COLONIA SUD AGAFALLOPS|2|
+|COLONIA SURRIBES|2|
+|COMTAT D'AUSONA PL.|2|
+|COMTAT D'URGELL C.|2|
+|COMTAT DE BESALU C.|2|
+|COMTAT DE CERDANYA PL.|2|
+|COMTE GUIFRE AV.|2|
+|COSTABONA C.|2|
+|CTRA. SANT JOAN (Estamariu/final)|2|
+|DEL CONFLENT C.|2|
+|DOCTOR RAGUER C. (cr. Nord/cr. Estamariu)|2|
+|ELIES ROGENT I AMAT PS.|2|
+|ESTAMARIU C.|2|
+|ESTANY C.|2|
+|EUDALD PRADELL C.|2|
+|EUROPA PL.|2|
+|FARGAIRES C.|2|
+|FILADORS C.|2|
+|FONTALBA C.|2|
+|FRESER C.|2|
+|GARROTXA C.|2|
+|GENERALITAT PL.|2|
+|ENGORDANS URB.|2|
+|GRAL. FONTSANTA C.|2|
+|HORTALANS C.|2|
+|JORDANA PS.|2|
+|LA GRANJA URB.|2|
+|LA TORRE URB.|2|
+|LLAGONET C.|2|
+
+
+37
+
+<!-- pàgina 39 -->
+
+|LLUÇANES C.|2|
+|---|---|
+|MARTINETS C.|2|
+|MILANY C.|2|
+|MN. J. VERDAGUER C. (Cr .Nord/final)|2|
+|MOLINERS C.|2|
+|MONTSENY C.|2|
+|MONTSERRAT C.<br>|2<br>|
+|NORD C.|2|
+|OLOT CTRA. (Cr. Girona/Can Quinze)|2|
+|OLOT CTRA. (Can Quinze/Vista Alegre)|2|
+|PALMEROLA C.|2|
+|PELLAIRES C.|2|
+|PALLARS SOBIRA C.|2|
+|PARDINES C.|2|
+|PLA DE GINEBRET C.|2|
+|PLANOLES C.|2|
+|PONT DEL RAVAL C.|2|
+|PONT DELS PINTORS C.|2|
+|PRESIDENT LLUIS COMPANYS PS.|2|
+|PRESIDENT MACIA PS.|2|
+|PROGRES C. (Cr. Girona/final)|2|
+|PUIGBO C.|2|
+|PUIGMAL C.|2|
+|QUERALBS C.|2|
+|RAMON CASANOVA I DANES PS.|2|
+|RAMON JORDANA C.|2|
+|RAVAL DE BARCELONA C.|2|
+|RAVAL DE L'HOSPITAL C.|2|
+|RAVAL DE SANT PERE C.|2|
+|REIAL CM.|2|
+|RIBES CTRA. (Cr. Berenguer/variant N-152)|2|
+|RIBES CTRA. (Variant N-152/final)|2|
+|RIPOLLES AV.|2|
+|ROC D'OLZINELLES I MIQUEL C.|2|
+|ROSER C.|2|
+|SANT AMAND C.|2|
+|SANT ANTONI C.|2|
+|SANT FRANCESC C.|2|
+|SANT JOAN CTRA. (fins Estamariu)|2|
+|SANT M. ROQUETA C.|2|
+|SANT M. ROQUETA PL.|2|
+|SANT QUINTI BR.|2|
+|SANT ROC C.|2|
+|SANTA MARIA GR.|2|
+|SEQUIA MOLINAR PG..|2|
+|SERRALLONGA Ptge..|2|
+|TAGA C.|2|
+|TORNALLS C.|2|
+
+
+38
+
+<!-- pàgina 40 -->
+
+|VAL D'ARAN C.|2|
+|---|---|
+|VALLESPIR C.|2|
+|VALLFOGONA C.|2|
+|VELL DE RIBES CM.|2|
+|VINT-I-SET DE MAIG C.|2|
+|VISTA ALEGRE|2|
+|VISTA ALEGRE (Urb. La Granja)|2|
+|VISTA ALEGRE Ptge.|2|
+|ZONA INDUSTRIAL LA PREPARACIO TEXTIL|3|
+|ZONES INDUSTRIALS PREVISTES EN EL PGOU|3|
+|(excepte LA BARRICONA)|4|
+|ZONES INDUSTRIAL CAL BOTEY|5|
+|DALI SALVADOR C.|3|
+|MIRO JOAN C.|3|
+|MONET CLAUDE C.|3|
+|PICASSO PABLO RUIZ C.|3|
+|RUBENS PEDRO PABLO C.|3|
+|SOROLLA JOAQUIN C.|3|
+|SANT JOAN CTRA. MAS D'EN BOSCH|3|
+
+
+39
+
+<!-- pàgina 41 -->
+
+**O R D E N A N Ç A   N U M.  2** 
+
+## **REGLAMENTACIÓ GENERAL DELS PREUS PÚBLICS MUNICIPALS** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+Aquesta Ordenança s’estableix d’acord amb el que disposa l’article 117 en relació amb l’article 41, ambdós del Real Decret Legislatiu 2/2004 de 5 de març, pel qual es va aprovar el text refós de la Llei d’Hisendes Locals.. 
+
+La seva normativa aplicable està desenvolupada al Capítol VI del Títol I de l’esmentada Llei, redacció actual, des de l’entrada en vigor de la Llei 25/1998 de 13 de juliol de modificació del Règim Legal de les Taxes Estatals i Local i de reordenació de les prestacions patrimonials de caràcter públic. 
+
+## **ARTICLE 2. CONCEPTE** 
+
+Tenen la consideració de Preus Públics les contraprestacions pecuniàries que satisfan per: 
+
+- La prestació de serveis o la realització d’activitats de competència de l’Entitat Local, sempre que no hi concorri cap de les següents circumstàncies: 
+
+a) Que no siguin de sol·licitud o, recepció voluntària per als administrats. A aquests efectes, no es considera voluntària la sol·licitud o la recepció per part dels administrats: 
+
+- Quan estigui imposada/ incorporada per disposicions legals o reglamentàries. 
+
+- Quan els béns, els serveis o les activitats requerides siguin imprescindibles per a la vida privada o social dels sol·licitant. 
+
+b) Que no els presti o els efectuï el sector privat, tant si s’ha establert com si no la reserva a favor del sector públic d’acord amb la normativa vigent. 
+
+## **ARTICLE 3. NO SUBJECCIÓ I EXEMPCIONS** 
+
+1  No estaran  subjectes a l’àmbit de la present  Ordenança  els serveis següents: 
+
+- a) Abastament d’aigües en fonts públiques. b) Enllumenat de les vies públiques. c) Vigilància pública en general. d) Protecció civil. e) Neteja de la via pública. f) Ensenyament en els nivells d’educació preescolar i educació general bàsica 
+
+## **ARTICLE 4. NAIXEMENT DE L’OBLIGACIÓ** 
+
+L’obligació de pagar el preu públic naixerà  quan s’iniciï la prestació del servei o la realització de l’activitat. 
+
+## **ARTICLE 5. OBLIGATS AL PAGAMENT** 
+
+Estan obligats al pagament dels preus públics les persones o Entitats que es beneficiïn dels serveis o de les activitats per les quals s’hagin de satisfer els preus, encara que no hagin demanat la corresponent concessió, llicència o autorització. 
+
+## **ARTICLE 6. QUANTIA I OBLIGACIÓ DE PAGAMENT** 
+
+1. L’import dels preus públics haurà de cobrir com a mínim el cost del servei prestat o de l’activitat efectuada. 
+
+40
+
+<!-- pàgina 42 -->
+
+2. Quan hi hagi raons socials, benèfiques, culturals o d’interès públic que així ho aconsellin, l’entitat pot fixar preus públics per sota del límit, previst a l’apartat anterior. 
+
+En aquests casos s’han de consignar en els pressupostos de l’Entitat les dotacions oportunes per a la cobertura de la diferència si n’hi ha. 
+
+## **ARTICLE 7. NORMES DE GESTIÓ LIQUIDACIÓ I COBRAMENT** 
+
+- Les Entitats Locals poden exigir els Preus Públics en règim d’autoliquidació. 
+
+- L’obligació de pagar el preu públic neix, des que s’inicia la prestació del servei o la realització de l’activitat. 
+
+- L’ajuntament podrà exigir el dipòsit previ de l’import total o parcial. Per la qual cosa se’n faculta a l’Alcalde  o be el President de l’entitat a la seva exigibilitat. 
+
+- Quan per causes no imputables a l’obligat a pagar el preu, el servei, o l’activitat no es presti o s’exerceixi, procedirà la devolució de l’import corresponent. 
+
+- Per al pagament del Preu Públic, l’ajuntament podrà establir períodes de venciment, mitjançant el reglament del mateix servei o per acords de caràcter general. 
+
+- Quan es tracti de prestacions de serveis de tracte successiu, el venciment serà el del dia fixat per a cada període de temps segons la mateixa periodificació establerta de tarifes. 
+
+- Els deutes per preus públics es podran exigir pel procediment administratiu de constrenyiment. 
+
+- L’Administració Municipal pot suspendre, salvat que existeixin normes específiques que ho prohibeixin, la prestació del servei quan, els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
+
+## **ARTICLE 8. COMPETÈNCIES EN L’ESTABLIMENT I FIXACIÓ DELS PREUS PÚBLICS** 
+
+1. El Ple determinarà els conceptes del Preus Públics que siguin d’aplicació en aquest terme Municipal, mitjançant els corresponents Annexes a aquesta ordenança. 
+
+2. S’atribueix la competència per fixar i modificar els preus establerts pel Ple, amb excepció dels que no cobreixin el seu cost (segons s’estableix a l’article 47 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals) a: 
+
+   - a) als O.O.A.A. Municipals “Patronat Municipal de Serveis Personals” respecte dels serveis o activitats dels quals en tenen la competència atribuïda. 
+
+   - b) A la Junta de govern local, la resta de casos 
+
+3. El Ple podrà delegar la fixació i modificació dels preus públics en els termes establerts a l’article 7 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, respecte d’altres Entitats supramunicipals a les que hagi estat prèviament atribuït el servei. 
+
+4. La modificació dels preus públics tindrà com a única condició de publicitat la notificació als contribuents afectats. 
+
+## **ARTICLE 9. ESTUDIS ECONÒMICS** 
+
+En tot l’expedient d’ordenació i/o modificació dels preus públics hi haurà de figurar una memòria econòmico-financera corresponent en que justifiqui la quantia, el grau de cobertura financera dels costos corresponents. 
+
+41
+
+<!-- pàgina 43 -->
+
+## **ARTICLE 10.  INCIDÈNCIA EN L’IMPOST SOBRE EL VALOR AFEGIT ( I.V.A.)** 
+
+En la determinació de les quanties dels preus públics no s’inclourà l’impost sobre el valor afegit, que necessàriament s’haurà de repercutir quan procedeixi. 
+
+## **ARTICLE 11. VIGÈNCIA DELS PREUS PÚBLICS** 
+
+Els preus públics establerts pel Ple seran vigents a partir de la data en què s’acordi la fixació o modificació de la seva quantia, llevat que en l’acord expressament, es determini una altra data. 
+
+## **ARTICLE 12. REMISSIÓ NORMATIVA** 
+
+En tot allò no previst en aquesta ordenança, estarà al que al respecte determinin la Llei Reguladora de les Hisendes Locals, la Llei de Taxes i Preus Públics i demés disposicions concordants. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta reglamentació entrarà en vigor, l’endemà de la seva publicació íntegra al B.O.P. i continuarà vigent mentre no s’aprovi la seva modificació o derogació. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat** 
+
+42
+
+<!-- pàgina 44 -->
+
+## ANNEX 1. PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS SOCIALS I CULTURALS DEPENDENTS DE L’AJUNTAMENT DE RIPOLL. 
+
+|**A) CUR**|**SOS D**|**E TÈCNIQUES ARTISTIQUES I OFICIS ARTESANALS:**||
+|---|---|---|---|
+||Cursos|de tècniques artístiques|21,65 €|
+||Cursos|Talla de fusta|18,50 €|
+||Curs d|e Boter i Cuireter|25,70 €|
+||Curs d|e Maquetista|25,70 €|
+||<br>Curs d|<br>e Tècniques artístiques per infants|15,50 €|
+|**B) USO**|**S DE L**|**OCALS:**||
+|_1.- SAL_|_A ABAT_|_SENJUST:_||
+|a)|Ús per<br>ànim d|entitats culturals, esportives, socials o de lleure de Ripoll, sense<br>e lucre|Gratuït|
+|b)|Altres:|||
+||•|Per acte màxim 3 hores. Sense calefacció|21,75 €|
+||•|Per acte màxim 3 hores. Amb calefacció|26,25 €|
+||•|Per exposició . 1 dia.|23,50 €|
+||•|Per exposició . 1 setmana.|117,30 €|
+||•|Per exposició . 2 setmanes.|187,90 €|
+|_2 .- CE_|_NTRE E_|_UDALD GRAELLS_<br>_:_||
+|1.|Ús con<br>lleure d|tinuat despatxos per entitats culturals, esportives, socials o de<br>e Ripoll, sense ànim de lucre.|Gratuït|
+|2.|Despat|x de reunions:||
+||•|Us per entitats culturals, esportives, socials de lleure de Ripoll,<br>sense ànim de lucre|Gratuït|
+||•|Us per Altres entitats:||
+|||Preu per reunió. Màxim 3 hores|4,05 €|
+|3.|Ús Sal|a d’Actes (preu funció; fins a 3 hores)||
+||•|Entitats Ripolleses sense ànim de lucre|Gratuït|
+||•|Particulars, empreses i entitats de fora de  Ripoll||
+|||-<br>Activitats fins a 3 hores|43,35 €|
+|||-<br>Activitats tot el dia|130,05 €|
+|A|ctes am|b cobrament d’entrada:|10% entrada|
+||||Mínim 158,75 €|
+|E|xposici|ons:||
+||<br>•|<br>Per exposició 1 setmana|118,20 €|
+||•|<br>Per exposició 2 setmanes|189,70 €|
+|NOTES|:|||
+
+
+1) L’usuari abonarà, en el seu cas, els costos de qualsevol desperfecte ocasionat per motius directament relacionats amb la utilització del local. 
+
+2) El preu de les utilitzacions inclou la permanència d’un responsable de la sala i també el consum de llum i neteja. 
+
+- 3) Pel que fa als usos per les entitats sense ànim de lucre tot i que, el lloguer és sense càrrec caldrà abonar les despeses derivades de la utilització, és a dir, personal, calefacció, o altres, en 
+
+43
+
+<!-- pàgina 45 -->
+
+cas d’actes amb cobrament d’entrada 
+
+|4) Pel<br>consta|que fa als usos de locals per entitats de Ripoll, sense ànim de luc<br>r en la publicitat dels actes la col·laboració municipal.|re, caldrà que es faci|
+|---|---|---|
+|5) El p<br>les obr|reu públic de la sala Abat Senjust per exposicions podrà canviar-se p<br>es exposades a l’ajuntament.|er la donació d’una de|
+|_3 .- MU_|_SEU ETNOGRÀFIC, FARGA I SCRIPTÓRIUM_||
+|1.|Sala d’actes|150€/dia|
+|2.|Sala d’exposicions||
+||•<br>Per dia|50€/dia|
+||•<br>Per setmana|150€/set|
+||•<br>Per cada setmana addicional|50€/set|
+|**Entrad**|**a normal**|4,00 €|
+|**Entrad**|**a reduïda**|3,00 €|
+|•|Jubilats||
+|•|Carnet Jove||
+|•|Carnet d’estudiant||
+|•|Joves de 9 a 18 anys||
+|•|Grups a partir de 15 persones||
+|•|Docents||
+|**Ripoll**|**esos (empadronats a Ripoll)**|1,50 €|
+|**Escola**|**rs del Ripollès**|1,00 €|
+|**Agènc**|**ies de Viatges**|2,50 €|
+|**Entrad**|**a gratuïta**||
+|•|Menors de 9 anys||
+|•|<br>Membres de l’ICOM||
+|•|Membres de la associació Museòlegs||
+|•|Amics del Museu||
+|•|Escolars de Ripoll||
+|•|Últim diumenge de mes||
+|•|Habitants de Ripoll que acompanyin a persones foranies.||
+|**Entrad**|**a familiar**(pares amb fills fins a 18 anys)|10,00 €|
+|**Entrad**|**a grups entitats locals**|1,50€/ pax|
+|**Amics**|**del Museu**||
+|•|Carnet Individual (tarifa anual)|18,00 €|
+|•|Carnet Familiar (tarifa anual)|25,00 €|
+|•|<br>Jubilats (tarifa anual)|12,00 €|
+
+
+44
+
+<!-- pàgina 46 -->
+
+## **<u>Visites Escolars mínim 20 alumnes</u>** 
+
+||**Visita**<br>**lliure**<br>**Museu**|**Visita**<br>**guiada**<br>**Museu.**<br>**Inclou**<br>**entrada**|**Visita**<br>**guiada**<br>**Museu +**<br>**taller.**<br>**Inclou**<br>**entrada**|**Visita Guiada**<br>**Museu +**<br>**Farga o**<br>**Scriptorium.**<br>**Inclou**<br>**entrada**|**Visita Guiada**<br>**Museu +**<br>**Farga +**<br>**Scriptorium.**<br>**Inclou**<br>**entrada**|**Visita Guiada**<br>**+ taller**<br>**Scriptorium o**<br>**Farga. Inclou**<br>**entrada**|
+|---|---|---|---|---|---|---|
+|**Escolars**|3,00 €/<br>alumne|60,00 €<br>grup|90,00 €<br>grup|90,00 € grup|120,00 € grup|42,00 € grup|
+|**Escolars**<br>**Ripollès**|1,00 € /<br>alumne|40% de<br>descompte<br>36,00 €|40% de<br>descompte<br>54,00 €|40% de<br>descompte<br>54,00 €|40% de<br>descompte<br>72,00 €|40% de<br>descompte<br>25,00 €|
+|**Escolars**<br>**de Ripoll**|gratuïta|50% de<br>descompte<br>30,00 €|50% de<br>descompte<br>45,00 €|50% de<br>descompte<br>45,00 €|50% de<br>descompte<br>60,00 €|50% de<br>descompte<br>21,00 €|
+|**Visita**<br>**amb**<br>**idiomes**||70,00 €<br>grup<br>Ripollesos<br>i Ripoll<br>aplicar el<br>mateix<br>descompte<br>.|100,00 €<br>grup<br>Ripollesos i<br>Ripoll<br>aplicar el<br>mateix<br>descompte.|100,00 € grup<br>Ripollesos i<br>Ripoll aplicar<br>el mateix<br>descompte.|130,00 € grup<br>Ripollesos i<br>Ripoll aplicar<br>el mateix<br>descompte.|52,00 € grup<br>Ripollesos i<br>Ripoll aplicar el<br>mateix<br>descompte.|
+
+
+## **<u>Visites concertades grups amb visita guiada. Grups mínim 15 pacs.</u>** 
+
+||**Visita**<br>**lliure**<br>**Museu**|**Visita**<br>**guiada**<br>**Museu**|**Visita**<br>**guiada**<br>**Idioma**|**Visita Guiada**<br>**Scriptorium.**<br>**Inclou**<br>**entrada**|**Visita Guiada**<br>**Museu + farga**<br>**+ Scriptorium**|**Visita Guiada +**<br>**taller**<br>**Scriptorium o**<br>**Farga**|
+|---|---|---|---|---|---|---|
+|**Particulars**|3,00 €<br>pac.|20 €<br>grup|30,00 €<br>grup|42,00 € grup|Entrada museu<br>+ 100,00 € grup|Entrada museu<br>+ 60,00 € grup|
+|**Agències**|2,50 €<br>pac|20,00 €<br>grup|30,00 €<br>grup|37,50 € grup|Entrada museu<br>+ 100,00 € grup|Entrada museu<br>+ 60,00 €|
+|**- de 15 pacs**|3,00 €<br>pac.|20,00 €<br>grup|30,00 €<br>grup|30,00 € grup|Entrada museu<br>+ 80,00 € grup|Entrada museu<br>+ 50,00 € grup|
+
+
+## **<u>Activitats especials, programades</u>** 
+
+|**Activitats infantils**|**Museu (V.LL) +**|**Museu (V.LL) +**|**Museu Guiada +**|
+|---|---|---|---|
+||**Scriptorium o Farga**|**Scriptorium + Farga**|**Scriptorium + Farga**|
+|1,00 € pac|5,00 €  pac|7,50 € pac|9,50 € pac|
+
+
+## **Cambra Anòxia** 
+
+- Objectes de fusta 
+
+|o|Museu i institucions culturals (per cambra sencera)|1.020,00 €|
+|---|---|---|
+|o|Privats (per cambra sencera)|1.224,00 €|
+|o|Preus per peces:||
+||45 x 30 x 45 cm.|24,00 €|
+||60 x 45 x 60 cm|36,00 €|
+
+
+45
+
+<!-- pàgina 47 -->
+
+|90 x 60 x 60 cm|54,00 €|
+|---|---|
+|120 x 90 x 60 cm|72,00 €|
+|100 x 100 x 70 cm|120,00 €|
+|130 x 130 x 70 cm|180,00 €|
+|150 x 150 x 70 cm|216,00 €|
+|200 x 170 x 90 cm|240,00 €|
+
+
+Si l’objecte és inferior o superior a aquestes dimensions preus a convenir segons el tipus de peça. 
+
+|•<br>Object|es de teixit||
+|---|---|---|
+|o<br>o|Per cada objecte<br>Museu i institucions culturals (per cambra sencera)|22,00 €<br>360,00 €|
+|o|Privats (per cambra sencera)|430,00 €|
+|•<br>Object|es de paper||
+|o|Museu i institucions culturals (per cambra sencera)|360,00 €|
+|o|Privats (per cambra sencera)|430,00 €|
+|o|Llibres de petit format<br>|18,00 €|
+|o|Àlbums, arxivadors i llibres|22,00 €|
+|•<br>Object|es de cuir.  Preu a convenir segons tipus de peça||
+|o|Museu i institucions culturals (per cambra sencera)|360,00 €|
+|o|Privats (per cambra sencera)|430,00 €|
+
+
+Museus, arxius, biblioteques i institucions públiques se’ls hi aplicarà un 20 % de descompte respecte els preus establerts. 
+
+El museu Etnogràfic no posarà en funcionament la cambra d’anòxia fins que no estigui plena al 75% de la seva capacitat, a no ser que es cobreixi el costa total de la cambra, l’import del qual <u>serà l’establert per l’ús de la cambra sencera.</u> 
+
+## **Sala de Temporals** 
+
+o Persones o institucions sense ànim de lucre gratuït o Persones o institucions amb ànim de lucre (preu mensual  que pot 200,00 € ser fraccionable per setmanes) 
+
+Les persones o institucions interessades en exposar-hi es faran càrrec del muntatge i desmuntatge i de les despeses que pugui generar, així com de les despeses de difusió i promoció al marge de les que pugui fer el propi museu 
+
+El museu podrà establir convenis de col·laboració amb entitats a fi de promocionar l’equipament, establint els preus acordats els preus acordants entre les parts que hauran de ser aprovats per la Junta de Govern i que no podran ser inferiors al 50% dels preus fixats en aquestes ordenances. 
+
+El Museu podrà realitzar campanyes especifiques de promoció aplicant preus especials. 
+
+4.- ESGLÉSIA DE SANT PERE 
+
+Ús de l’equipament 300 €/dia 
+
+## NOTES 
+
+1) L’usuari abonarà, en el seu cas, els costos de qualsevol desperfecte ocasionat per motius directament relacionats amb la utilització del local 
+
+2) El preu de les utilitzacions inclou el consum de llum i neteja ordinària. En cas d’un esdeveniment que requereixi una neteja específica anirà a càrrec de l’usuari 
+
+3) D’acord amb l'interès social i/o econòmic de l’acte, l’Ajuntament podrà establir convenis de col·laboració entre parts que regulin les condicions de l’ús de l’equipament. 
+
+46
+
+<!-- pàgina 48 -->
+
+## _<u>5 .- TERRA DE COMTES I ABATS</u>_ 
+
+|**Visites guiades:**||
+|---|---|
+|•<br>Museu de Ripoll:  Grups escolars màxim per grup 30 alumnes.<br>•<br>Farga palau: Grups escolars. màxim per grup 30 alumnes.|2,00 €/pax<br>1,50 €/pax|
+|•<br>Scriptorium.: Grups escolars. (inclou taller) màxim per grup 30 alumnes.<br>•<br>Farga i Museu: Grups escolars màxim per grup 30 alumnes.<br>No inclou material didàctic|1,50 €/pax<br>3,50 €/pax|
+|Nota: Els preus aplicats al centre d’interpretació del monestir de Ripoll seran el|s establerts pel|
+|Consorci Ripollès Desenvolupament que te delegada la gestió de l’equipament||
+|_6 .- LOCALS D’ASSAIG_||
+|Ús de la sala per cada persona. Preu mensual.|7,20 €|
+
+
+## **C) APROFITAMENT DE MATERIALS I EQUIPA MENTS:** 
+
+|_1._|_PLAFO_|_NS PER EXPOSICIONS:_<br>||
+|---|---|---|---|
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)<br>|Gratuït<br>|
+||•|Altres (per unitat i dia)|0,85 €|
+|_2._|_TARIM_|_ES MODULARS  1 x 1 i TAULES:_<br>||
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)<br>|Gratuït<br>|
+||•|Altres (per unitat i dia)|1,10 €|
+|_3._|_TANQ_|_UES_||
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)<br>|Gratuït<br>|
+||•|Altres (per unitat i dia)|0,75 €|
+|_4._|_FOCU_|_S_||
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)|Gratuït|
+||•|Altres (per unitat i dia)|0,80 €|
+|_5._|_PROJ_|_ECTORS I EQUIPES DE VÍDEO:_||
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)<br>||
+|||-<br>Projector|Gratuït|
+|||-<br>Equip de vídeo ( monitor TV i magnetoscopi)|Gratuït|
+||•|Altres (per unitat i dia)<br>||
+|||-<br>Projector|26,30 €|
+|||-<br>Equip de vídeo ( monitor TV i magnetoscopi)|26,30 €|
+|||-<br>Equip complert|42,00 €|
+|_6._|_CADIR_|_ES PLEGABLES DE FUSTA:_||
+||•|Entitats de Ripoll sense ànim de lucre (per unitat i dia)|Gratuït|
+||•|Altres (per unitat i dia)|0,45 €|
+|**D) TEM**|**PS LLI**|**URE**||
+
+
+Ús antigues escoles de Sant Bernabé per grups fins a 20 persones: 50,00 € Per dia i persona, a partir de 20 persones: 2,50 € • Fiança 100,00 € • Servei de neteja. Preu per hora 23,80 € NOTA: Les activitats de l’AAVV de Sant Bernabé estaran exempts dels presents preus 
+
+47
+
+<!-- pàgina 49 -->
+
+## **E) ACTIVITATS PER A JOVES** 
+
+|**Activitats d’estiu:**||
+|---|---|
+|•<br>Taller i activitats fins a 6 hores de durada. Preu per persona|4,00 €|
+|•<br>Sortides lúdiques. Preu per persona/dia|15,00 €|
+|**Casal de Joves:**||
+|•<br>Tallers fins a 6 hores de durada. Preu per persona|4,00 €|
+|•<br>Tallers fins a 10 hores de durada|17,00 €|
+|•<br>Tallers de 10 a 20 hores de durada|25,00 €|
+|•<br>Sortides lúdiques. Preu per persona/dia|15,00 €|
+
+
+NOTA: caldrà afegir el preu del transport si s’escau i en el cas d’entrades específiques el cost de la mateixa 
+
+## **F)  DINAMITZACIÓ TURÍSTICA:** 
+
+|1.- TREN T|URÍSTIC:|
+|---|---|
+||•<br>Adults                                                                                                                3,00€|
+||•<br>Infants de 5 a 12 anys                                                                                      2,00€<br>•<br>Infants de menys de 5 anys                                                                            Gratuït|
+||•<br>Grups de més de 10 persones                                                                   2,00€/pax|
+||•<br>Tren més visita al conjunt monàstic|
+||-<br>Adults                                                                                                   7,00€|
+||-<br>Infants de 5 a 12 anys                                                                          3,90€|
+
+
+2.- Altres activitats lúdiques ofertades per l’Ajuntament de Ripoll es regularan per conveni amb el <u>prestador del servei i amb l’aprovació de la Junta de Govern Local</u> 
+
+48
+
+<!-- pàgina 50 -->
+
+## ANNEX 2. PREUS PÚBLICS PER A LA UTILITZACIÓ I SERVEIS DE LES INSTAL·LACIONS ESPORTIVES MUNICIPALS DE RIPOLL. 
+
+|**PISCINA MUNICIPAL**<br>|**Import en €**<br>|
+|---|---|
+|Abonament anual:|Empadronat<br>sa Ripoll|
+|•<br>Individual|189,60 €<br>152,50 €<br> <br>|
+|•<br>Familiar|359,10 €<br>290,00 €|
+|Re-inscripció serà igual a l’import de 3 mesos de quota|<br>|
+|<br>Quota estiu:||
+|•<br>Individual (preu/mes)<br>|36,20 €<br>29,00 €<br> <br>|
+|•<br>Familiar (preu/mes)|68,90 €<br>55,60 €|
+|<br>Entrada puntual:|<br>|
+|•<br>Fins 14 anys,  pensionistes, jubilats majors de 60 anys i carnet jove|5,20 €<br>4,00 €|
+|•<br>Majors 14 anys<br>|9,00 €<br>7,00 €<br><br>|
+|•<br>Menors 4 anys|gratuït<br>gratuït|
+|•<br>Usuaris Fundació Guifré|Fins 90% descompte|
+|Nota: Als usuaris empadronats a Ripoll se’ls hi aplica una bonificació directa||
+|<br>sobre els preus generals (preus que es recullen en la columna per Ripoll)||
+|Entrada puntual grups (Escoles, grups de lleure, prèvia sol·licitud i amb més||
+|<br>de 15 usuaris)||
+|•<br>Entitats de Ripoll|Fins 60% descompte|
+|•<br>Fundació Map i centres especials|Fins 60% descompte|
+|•<br>Entitats de fora de Ripoll|Fins 30% descompte|
+|Cursets de Natació Escolar||
+|•<br>Cursos de 28 sessions  Ripollès|120,35 €|
+|•<br>Mig curs escoles del Ripollès|66,70 €|
+|<br>•<br>Cursos de 28 sessions .altres|127,00 €|
+|•<br>Mig curs  altres comarques|70,65 €|
+|<br>Cursos de Natació per adults. Iniciació (20 sessions)|130,60 €|
+|<br>Perfeccionament natació adults (2 sessions per setmana durant un|<br>124,90 €|
+|trimestre)||
+|Perfeccionament natació adults (1 sessió per setmana durant un trimestre)|66,75 €|
+|Escola Natació i Extraescolars||
+|•<br>2 sessions per setmana alumnes no empadronats a Ripoll|180,75 €|
+|<br>•<br>1 sessió per setmana alumnes no empadronats a Ripoll|109,80 €|
+|•<br>2 sessions per setmana alumnes empadronats a Ripoll|144,50 €|
+|<br>•<br>1 ió  t l dt  Rill|8770 €|
+|sess per semana aumnes emparonas a po|,|
+|Classe particular natació (1/2 h.)|21,30 €|
+|Atenció terapèutica personalitzada (1/2 h.)|21,30 €|
+|<br>Matronatació||
+|**•**<br>Assessorament|Entrada puntual|
+|**•**<br>Per sessió|8,35 €|
+|Aquagym (1 dia setmana, per trimestre)|78,50 €|
+|Aquasalus (1 dia setmana, per trimestre)102,40|102,40 €|
+|Aquasalus  visita personalitzada|27,60 €|
+|Aquafit (1 dia setmana, per trimestre)|78,50 €|
+|<br>Aiguajoc (infants P3 P4 P5, 30 min/setmana, preu trimestre)|35,90 €|
+|<br>Aquapower (1 dia setmana, per trimestre)|78,50 €|
+|Programa de P-2 (4 sessions durant el mes de juny)||
+|<br>**•**<br>Escoles de Ripoll|Gratuït|
+|<br>**•**<br>Escoles de fora de Ripoll|25,15 €|
+|Lloguer carril preu hora|710 €|
+|,<br>Taquilles|,<br>Moneda retornable|
+|**ACTIVITATS DIRIGIDES**||
+|<br>**ADULTS**||
+|Aeròbic, gimnàstica de manteniment (2 h setmana, per mes)|27,15 €|
+|<br>Ioga (2h 30’setmanals, per mes)|45,25 €|
+|Perfeccionament ioga||
+|•<br>2 classe al mes|15,05 €|
+
+
+49
+
+<!-- pàgina 51 -->
+
+|•<br>1 classe al mes<br>Gimnàstica de salut (2h setmana, per mes)|8,85 €<br>27,15 €|
+|---|---|
+|<br>Dansa clàssica (1 h setmana preu mes)|<br>1890 €|
+|,<br>Dansa clàssica (2 h setmana, preu mes)|,<br>34,75 €|
+|GAP (30 min setmana, preu trimestral)|37,55 €|
+|PAFES (3h setmana, preu mes)|21,75 €|
+|Cursos Estiu (1h setmana, preu mes)|26,00 €|
+|**NENS I JOVES**||
+|Escola de Gimnàstica esportiva (2h/setmana, preu curs)|221,40 €|
+|Tecnificació Escola de Gimnàstica (1h/setmana, preu curs)<br>Escoles esportives|83,70 €|
+|•<br>1 hora per setmana, preu curs|107,90 €|
+|•<br>2 hores per setmana, preu curs<br>|215,40 €|
+|**GENT GRAN**||
+|**(jubilats i/o pensionistes majors de 65 anys)**||
+|<br>Gimnàstica (2h setmana, preu mes)|7,70 €|
+|Ioga (1,15 h setmana, preu mes)|9,90 €|
+|Iniciació natació (curs 20h)|68,40 €|
+|Perfeccionament natació (1h setmana, per trimestre)|34,20 €|
+|Aiguadolça (1h setmana, per trimestre)<br>**ACTIVITATS D’ESTIU**|34,20 €|
+|<br>Casal esportiu. Preu 4 setmanes|208,65 €|
+|•<br>1 setmana sense sortida|53,10 €|
+|•<br>1 setmana amb sortida|71,95 €|
+|Esplai d’Estiu Preu 4 setmanes|16780 €|
+|.<br>•<br>1 setmana sense sortida|,<br>44,30 €|
+|•<br>1 setmana amb sortida|<br>55,35 €|
+|Activitats complementaries, preu segons cost de l’activitat||
+|**CASALS PUNTUALS**||
+|**(Setmana Santa, NadalR)**||
+|<br>Matins de 9 a 13h. Preu setmanal|55,30 €|
+|**POLIESPORTIU**||
+|Esport recreatiu:||
+|<br>b)<br>Lloguer de 1/3 de la pista del pavelló de l’Avellaneda (preu hora)|15,05 €|
+|c)<br>Reserva fins 9 hores (preu hora)|28,50 €|
+|<br>d)<br>Reserva de 10 a 19 hores (preu hora)|<br>27,10 €|
+|<br>e)<br>Reserva més de 20 hores (preu hora)|23,40 €|
+|Utilització dels clubs esportius federats de Ripoll|Gratuït|
+|<br>Esport Escolar<br>|Gratuït|
+|Lloguer poliesportiu:  Mostra esportiva (màx. 5 hores)||
+|<br>•<br>Fins el|10% taquilla|
+|<br>•<br>Mínim|<br>68,45 €|
+|Lloguer poliesportiu:  Activitat no esportiva (màx. 5 hores)||
+|•<br>Fins el|10% taquilla|
+|<br>•<br>Mínim|<br>207,50 €|
+|Enllumenat||
+|•<br>Total (preu hora)|7,40 €|
+|•<br>Parcial (preu hora)|5,70 €|
+|•<br>Kw|080 €|
+|<br>Calefacció:|,|
+|•<br>Primera hora|57,00 €|
+|•<br>Següents|<br>38,15 €|
+|**ESCENARI I GIMNÀS**||
+|Taules tennis taula (preu hora)|405 €|
+|<br>Rocòdrom (només federats)|,|
+|<br>a)<br>Socis Club Excursionista Ripoll. Preu anual|12,50 €|
+|b)<br>Altres (preu hora)|3,80 €|
+|c)<br>Abonament anual|3590 €|
+|<br>d)<br>Socis altres clubs, preu anual.|,<br>24,00 €|
+
+
+50
+
+<!-- pàgina 52 -->
+
+|Llo|guer d’espais gimnàs o equivalent|13,25 €|
+|---|---|---|
+|e)|Per grups de menys de 5 usuaris|Reducció del 30%|
+|f)|Per grups de 5 a 10 usuaris|Reducció del 20%|
+|**PIS**|**TA DEL PLA DE SANT PERE**||
+|Esp|ort recreatiu (grups, entitats, empreses) per hora  Inclou ús vestidor|10,35 €|
+|Clu|bs esportius federats de Ripoll|Gratuït|
+|Esp|ort Escolar|Gratuït|
+|Llo|guer mostra esportiva.  Durada màxima 5 h.||
+|a)|Fins el|10% taquilla|
+|b)|Mínim|38,70 €|
+|Llo|guer per activitat no esportiva.  Durada màxima 5 h.||
+|c)|Fins el|10% taquilla|
+|d)|Mínim|71,20 €|
+|Enl|lumenat (preu hora)|6,90 €|
+|**CA**|**MP D’ESPORTS DE GESPA ARTIFICIAL**||
+|SE|NSE IL·LUMINACIÓ (preu hora)||
+|•|Camp sencer|131,15 €|
+|•|Camp sencer (reserva superior a 20h/any)|104,85 €|
+|•|Mig camp|73,20 €|
+|•|Mig camp (reserva superior a 20h/any)|58,15 €|
+|•|Competició federats, equips locals|Gratuït|
+|•|Activitats esportives escolars|Gratuït|
+|AM|B IL·LUMINACIÓ (preu hora)||
+|•|Camp sencer|150,00 €|
+|•|Camp sencer (reserva superior a 20h/any)|119,15 €|
+|•|Mig camp|86,65 €|
+|•|Mig camp (reserva superior a 20h/any)|72,50 €|
+|•|Competició federats, equips locals|Gratuït|
+|•|Activitats esportives escolars|Gratuït|
+|Ús|pista circuit d’atletisme|Gratuït|
+|||Excepte us enllumenat públic|
+
+
+Nota: En cas de competicions puntuals, trobades, campusd organitzades per entitats locals i fora de la competició regular les entitats hauran de satisfer el preu fixat per cada equipament 
+
+Fins 40% descompte 
+
+|**CE**|**NTRE DE TECNIFICACIÓ ESPORTIVA. CTE.**|||
+|---|---|---|---|
+|**RE**|**SIDÈNCIA**|ALUMNES|ALTRES<br>USUARIS|
+|Est|ades a la residència|||
+|•|Estada mensual|200,00 €|230,00 €|
+|a)|Estada setmanal|66,00 €|80,00 €|
+|b)|Estada diària|25,00 €|35,00 €|
+|c)|Estada mensual amb mitja pensió|350,00 €|375,00 €|
+|•|Estada mensual amb pensió complerta|400,00 €|425,00 €|
+|•|Estada mensual amb pensió complerta alumnes tecnificació mixtes|260,00 €||
+||becats|||
+|•|Estada mensual amb pensió complerta alumnes tecnificació  mixtes no|400,00 €||
+||becats|||
+|Altr|es serveis|||
+|•|Servei de dinar|9,00 €|9,00 €|
+|•|Servei de sopar|9,00 €|9,00 €|
+
+
+51
+
+<!-- pàgina 53 -->
+
+|Serveis complementaris||
+|---|---|
+|<br>•<br>Alumnes de tecnificació becats per mes|120,00 €|
+
+
+Nota: En Estades de Tecnificació per grups durant els períodes no lectius, es regularitzarà amb el corresponent conveni que haurà de ser aprovat en Junta de Govern Local en funció de les necessitats i demandes del club, i seran com a mínim els preus establerts. 
+
+|ÚS IN|STAL·LACIONS ANNEX CTE||
+|---|---|---|
+|Gimnà|s i zona d’aigües:||
+|•|Matrícula|50,00 €|
+|•|Quota mensual|35,75 €|
+|•|Entrada/dia|10,25 €|
+|•|Invitació (acompanyat per un soci. Limitades 8 entrades/any)|6,15 €|
+|•|Equips esportius: entrada conjunta/ per persona|6,15 €|
+|Quota|estació Running|6,15 €|
+|Utilitza|ció zona trial entrenament (3 hores/per dia)|10,25 €|
+
+
+## **BONIFICACIONS:** 
+
+- En cas d’establir-se convenis amb altres entitats o institucions per a la promoció de l’esport que repercuteixin directament en abaratir el cost d’alguna de les activitats objecte de les presents tarifes, aquest es podrà traslladar als usuaris com a bonificació. 
+
+- L’Ajuntament de Ripoll podrà establir convenis amb els ajuntaments veïns per l’ús de la piscina, repercutint aquests imports en el preu dels usuaris del municipi en qüestió, fins al preu bonificat per els veïns de Ripoll. 
+
+- L’Ajuntament de Ripoll podrà establir convenis amb fundacions i centres especials per a la promoció de l’esport per als seus usuaris. 
+
+- Al preu públic per l’ús de les instal·lacions esportives per activitats concretes esportives o no, hi caldrà afegir en cada cas les despeses generades per dit ús, és a dir: neteja, enllumenat, personal, calefacció, així mateix aniran a càrrec del sol·licitant els desperfectes que es puguin produir en el transcurs de la utilització. 
+
+- Pel que fa al lloguer exclusiu de les diverses instal·lacions esportives per activitats vàries el % de taquilla es concretarà tenint en compte principalment 
+
+   - L’interès de l’acte per a la població 
+
+   - L’abast de la participació municipal en l’activitat 
+
+   - Els objectius i activitats de l’entitat o empresa organitzadora. 
+
+- S’aplicarà un 20% descompte socis abonats piscina a les activitats dirigides, excepte als cursos de natació escolar i extraescolar i a les adreçades a gent gran on els descomptes estan aplicats al preu de l’activitat. 
+
+- S’aplicarà un 10% descompte als jubilats i pensionistes majors de 65 anys, empadronats a Ripoll en totes les activitats dirigides, excepte les adreçades a gent gran on els descomptes estan aplicats al preu de l’activitat. Aquesta bonificació és acumulativa a la dels descomptes com a socis abonats a la piscina. 
+
+- En les activitats d’estiu i altres activitats dirigides (Casals i esplai) s’aplicarà un 10% descompte en el cas de dos o més germans que assisteixin a la mateixa activitat.  Cal estar empadronats a Ripoll. 
+
+- S’aplicarà un 10% de descompte a les famílies nombroses i a les famílies monoparentals empadronades a Ripoll en totes les activitats dirigides. 
+
+52
+
+<!-- pàgina 54 -->
+
+- En el cas de no estar al corrent del pagament d’alguna activitat no es permetrà la inscripció a cap més activitat, fins que s’aboni la quantitat pendent. 
+
+- En el cas de realitzar dues o més activitats dirigides en el mateix curs, s’aplicarà un 15% de descompte en la segona i un 30% de bonificació en la tercera activitat. 
+
+## **Per a l’ús instal·lacions annex CTE (gimnàs i zona d’aigües), s’aplicaran els següents descomptes:** 
+
+- Alumnes de la Fundació Eduard Soler: 50% descompte en el preu de matrícula i 30% descompte sobre la quota mensual i l’entrada/dia. 
+
+- Esportistes federats dels clubs i/o entitats esportives de Ripoll: 50% descompte en el preu de matrícula i 20% descompte sobre la quota mensual i l’entrada/dia. En el cas d’esportistes de Ripoll que estiguin federats i que la modalitat esportiva no tingui club a Ripoll també es podran acollir a aquest descompte. 
+
+- Socis clubs i/o entitats esportives de Ripoll: 50% descompte en el preu de matrícula i 10% descompte sobre la quota mensual i l’entrada/dia. 
+
+- Socis piscina municipal: 50% descompte en el preu de matrícula i 10% descompte sobre la quota mensual i l’entrada/dia. 
+
+- Personal dels cossos de policia i bombers: 50% de descompte en el preu de matrícula i 10% de descompte sobre la quota mensual i l’entrada/dia. 
+
+- Membres d’una mateixa família fins a 25 anys: matrícula gratuïta i 10% descompte sobre la quota mensual i l’entrada/dia. 
+
+- Campanyes de promoció i/o convenis entitats esportives ús conjunt instal·lacions: es podran aplicar preus de descompte fins al 50% 
+
+- En cas d’usuaris que no utilitzin les instal·lacions mes de dos mesos a l’any, no hauran de satisfer la matrícula i tindran una quota fixa de 35,00 € mensuals, sense la possibilitat d’acollir-se a cap descompte. 
+
+Els descomptes en el preu de matrícula només s’aplicaran la primera vegada. Els descomptes no son acumulables i s’aplicarà el més beneficiós per l’interessat. 
+
+Per a l’aplicació dels descomptes fixats en l’apartat de personal de cossos de policia i bombers serà requisit imprescindible la signatura del conveni de col·laboració entre l’Ajuntament i el cos corresponent. Aquests descomptes també seran d’aplicació a la policia local de Ripoll. 
+
+L’Ajuntament podrà establir convenis amb les entitats i clubs esportius de Ripoll per a la utilització conjunta dels equips de les instal·lacions, definint programes específics i calendaris d’ús. 
+
+53
+
+<!-- pàgina 55 -->
+
+## **O R D E N A N Ç A  N U M. 3** 
+
+## **GENERAL DE CONTRIBUCIONS ESPECIALS** 
+
+## **<u>CAPITOL I  FONAMENT LEGAL.</u>** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+La present Ordenança  Fiscal s’estableix  a l’empara  d’allò que disposa l’article 106 en relació a l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local i els articles 6.1 i 8.1.a) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; els articles 15 a 19, i 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals 
+
+El seu objecte és desenvolupar i fixar el règim jurídic aplicables a les Contribucions Especials en aquest municipi, previst en els articles 28 a 37 ambdós inclosos del Text Refós de la Llei  la Llei Reguladora de les Hisendes Locals. 
+
+El seu  objecte és  desenvolupar i   fixar el  règim  jurídic general aplicable a les  Contribucions Especials, en  aquest municipi, previst en els articles 28 al 37 ambdós  inclosos, en la Llei Reguladora de les Hisendes Locals. 
+
+## **<u>CAPÍTOL II - FET IMPOSABLE</u>** 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. El fet   imposable de les  Contribucions especials  estarà constituït per  l’obtenció per part del subjecte passiu  d’un benefici o d’un augment de valor dels seus  béns  com  a conseqüència de la   realització d’obres  públiques  o  de l’establiment o l’ampliació de  serveis públics de caràcter municipals per aquest Ajuntament. 
+
+2. Les Contribucions especials es fonamentaran en la   simple realització de les  obres o en l’establiment o   l’ampliació dels serveis a què es refereix l’apartat anterior i la   seva exacció serà independent  del fet que  unes i altres   siguin utilitzades efectivament pels subjectes passius. 
+
+## **ARTICLE 3. CONSIDERACIÓ D’OBRES I SERVEIS** 
+
+1. Als efectes d’allò que disposa l’article precedent, tindran la consideració d’obres i serveis municipals  els següents: 
+
+- a) Els que dintre l’àmbit de la  seva competència realitzi o estableixi l’ajuntament  per atendre  els   fins que  li  són atribuïts. S’exclouen les seves obres realitzades a  títol de propietari dels seus béns patrimonials. 
+
+- b) Els que realitzi  o estableixi  l’ajuntament per haver-li estat atribuïts o delegats per altres Entitats Públiques,  i també aquells que la titularitat dels  quals, conforme a  la Llei, hagués assumit. 
+
+- c) Els que es realitzin o estableixin per part d’altres Entitats Públiques o pels concessionaris  d’aquestes, amb aportacions econòmiques d’aquest Ajuntament. 
+
+2. Les obres  i serveis a  què es refereix  la lletra a) de l’apartat anterior conservaran el seu caràcter de municipals, encara que siguin realitzats o establerts per: 
+
+- a) Organismes Autònoms municipals o Societats Mercantils, quan l’únic titular del seu capital social sigui aquest Ajuntament. 
+
+- b) Concessionaris amb aportacions d’aquest Ajuntament. 
+
+54
+
+<!-- pàgina 56 -->
+
+## c) Associacions de contribuents. 
+
+3. Les  Contribucions especials  municipals són  tributs  de caràcter finalista i  el producte de  la seva recaptació  es destinarà, íntegrament, a sufragar les despeses de l’obra  o  de l’establiment o  l’ampliació dels servei  per raó de les quals haguessin estat establertes i exigides. 
+
+## **ARTICLE 4. OBRES I SERVEIS DETERMINATS DEL FET IMPOSABLE** 
+
+L’ajuntament podrà, potestativament, acordar la imposició i l’ordenació de les Contribucions especials, sempre que es donin les circumstàncies conformadores del fet imposable establertes a l’article 2n. de  la present Ordenança,  entre d’altres i a títol merament orientatiu i no limitatiu: 
+
+- a) Per  l’obertura  de   carrers  i  places   i  la  primera pavimentació de les calçades. b) Per la primera  instal·lació, renovació  i substitució de xarxes de distribució  d’aigua, de xarxes  de clavegueram  i desguàs d’aigües residuals. 
+
+- c) Per l’establiment i substitució  de l’enllumenat públic i per la  instal·lació de xarxes de distribució d’energia elèctrica. 
+
+- d) Per l’eixamplament i noves alineacions dels carrers i les places ja obertes i pavimentades, i també la modificació  de les rasants. 
+
+- e) Per la  substitució de  calçades, voreres,  absorbidors i boques de rec de les vies públiques urbanes. 
+
+- f) Per l’establiment  i  l’ampliació dels  serveis d’extinció d’incendis. g) Per la construcció d’embassaments,  canals i altres obres per al regatge de finques. h) Per a la realització d’obres de captació, embassament, dipòsit, conducció i depuració d’aigües per a l’abastament. 
+
+- i) Per  la  construcció   d’estacions  depuradores  d’aigües residuals i col·lectors generals. j) Per la plantació d’arbrat en carrers i places, i també per la construcció i l’ampliació de parcs  i jardins que  siguin d’interès per un determinat barri, zona o sector. 
+
+- k) Per desmuntar, aplanar i construir murs de contenció. 
+
+- l) Per la realització d’obres de dessecació i sanejament i de defensa de terrenys contra avingudes i inundacions, i  també la regulació i desviació de cursos d’aigües. 
+
+- m) Per la construcció de galeries subterrànies per a l’allotjament de xarxes i canonades de distribució  d’aigua, gas i electricitat,  i també perquè  siguin utilitzades  per xarxes de serveis de comunicació i informació. 
+
+- n) Per  a  la  realització  o  establiment  o  ampliació  de qualsevol altres obres o serveis municipals. 
+
+## **<u>CAPÍTOL III - EXEMPCIONS I BONIFICACIONS</u>** 
+
+## **ARTICLE 5. EXEMPCIONS I BONIFICACIONS** 
+
+1. No es reconeixeran en matèria de Contribucions especials altres beneficis fiscals que els que vinguin establerts per disposicions amb caire de  Llei posterior a la 39/88 o  per Tractats o Convenis Internacionals. 
+
+2. Els qui, en els casos  a què es refereix l’apartat anterior, es considerin  amb dret  a un benefici fiscal  ho faran constar així davant l’ajuntament, amb menció  expressa del precepte en què considerin emparat el seu dret. 
+
+3. Quan es reconeguin beneficis fiscals en les Contribucions especials, les quotes  que haguessin pogut correspondre als beneficiaris o, en el seu cas, l'import de les bonificacions, no podran ser objecte de distribució entre la resta dels subjectes passius. 
+
+## **<u>CAPÍTOL IV. SUBJECTES PASSIUS</u>** 
+
+## **ARTICLE 6.  CONSIDERACIÓ DE SUBJECTES PASSIUS** 
+
+1. Tindran  la  consideració de  subjectes  passius  de  les Contribucions especials les persones físiques i jurídiques i també les entitats a què es refereix l’article 33 de la Llei General 
+
+55
+
+<!-- pàgina 57 -->
+
+Tributària, especialment beneficiades per la realització de les obres o per l’establiment o l’ampliació dels serveis municipals  que originen l’obligació de contribuir. 
+
+2. Als  efectes d’allò que disposa l’apartat anterior es consideraran persones especialment beneficiades: a) En les Contribucions especials per realització d’obres o establiments o ampliació  de serveis  que  afectin  a  béns immobles, els seus propietaris. 
+
+   - b) En les Contribucions especials  per realització d’obres o establiment o ampliació de serveis a conseqüència d’explotacions empresarials, les persones o Entitats titulars d’aquestes. 
+
+   - c) En  les  Contribucions   especials  per  l’establiment  o ampliació dels  serveis d’extinció d’incendis, a  més  dels propietaris dels béns afectats, les companyies d’assegurances que desenvolupin la seva activitat en aquesta branca, al terme municipal. 
+
+   - d) En les Contribucions especials per a construcció de galeries subterrànies, les Empreses subministradores que hagin d’utilitzar-les. 
+
+## **ARTICLE 7.  CONTRIBUENTS** 
+
+1. Sense  perjudici,  en el  seu  cas,  d’allò  que  disposa l’apartat 3 de  l’article 12  de la present Ordenança,  les Contribucions  especials  recauran  directament  sobre   les persones naturals o jurídiques que apareguin al Registre  de la Propietat,  com a  propietàries o posseïdores dels  béns immobles, o en el  Registre Mercantil o  en la Matrícula  de l'Impost sobre Activitats Econòmiques, com a titulars de les explotacions o negocis afectats per les obres o serveis,  en la data d’acabament de les obres  o en la de començament de la prestació del servei. 
+
+2. En  els  casos de  règim  de  propietat  horitzontal,  la representació  de la  Comunitat de Propietaris facilitarà  a l’administració Municipal el nom dels copropietaris i el seu coeficient de participació en la Comunitat, a fi de procedir a la liquidació i notificació de les quotes individuals. En cas que no es faci  així, s’entendrà com  a acceptat el  que liquidi i notifiqui una única quota, de la distribució de la qual se n’ocuparà la pròpia Comunitat. 
+
+## **<u>CAPÍTOL V. BASE IMPOSABLE</u>** 
+
+## **ARTICLE 8.  BASE IMPOSABLE** 
+
+1. La base imposable de les Contribucions especials  està constituïda, com  a  màxim, pel  90 per 100  del  cost  que l’ajuntament suporti per la realització de  les obres o  per l’establiment  o ampliació dels serveis. 
+
+2. El referit cost estarà integrat pels següents conceptes: 
+
+- a) El cost  real  dels treballs  pericials,  de  redacció de projectes i de direcció d’obres, plans i programes  tècnics. 
+
+- b) L'import  de  les  obres  a  realitzar  o  dels treballs d’establiment o ampliació dels serveis. 
+
+- c) El   valor   dels   terrenys   que   haguessin   d’ocupar permanentment les obres o serveis, excepte que es tracti  de béns d’ús públic, de terrenys   cedits   gratuïta   i obligatòriament al Municipi, o el  d’immobles cedits en  els termes establerts a l'art.77 de la Llei de Patrimoni de l'Estat. 
+
+- d) Les  indemnitzacions  procedents  per  l’enderrocament de construccions, destrucció de plantacions, obres o instal·lacions,  i  també  les  que  s’hagin  d’abonar   als arrendataris dels  béns que  hagin de ser enderrocats o ocupats. 
+
+- e) L’interès del capital invertit en les obres o serveis quan l’ajuntament hagi d’acudir al crèdit per a finançar la porció no coberta per contribucions especials o la cobertura per aquestes en cas de fraccionament general de les mateixes. 
+
+56
+
+<!-- pàgina 58 -->
+
+3. El cost total pressupostat de les obres o serveis  tindrà  caràcter de simple previsió. Si el cost fos major o menor que el previst, es prendrà el cost real a efectes del  càlcul de les quotes definitives corresponents. 
+
+4. Quan es tracti d’obres o serveis a  què es refereix l’article 3.1.c. de la present Ordenança, o de les realitzades per concessionaris amb aportacions de l’ajuntament a què es refereix l’apartat 2.b. del mateix article, la base imposable de les Contribucions especials es determinarà en funció de l'import d’aquestes aportacions, sense perjudici de les que puguin imposar  altres Administracions Públiques  per  raó de  la mateixa  obra  o servei. En tot cas, es respectarà el límit del 90 per 100  a què es refereix l’apartat primer d’aquest article. 
+
+5. Als efectes de determinar  la base imposable,  s’entendrà per cost suportat per l’ajuntament la quantitat resultant de restar a la xifra del cost total l'import de les subvencions o auxilis que s’obtinguin  de l'Estat  o Generalitat  o  de qualsevol altra persona  o  Entitat  pública  o privada. S’exceptua el cas que la persona o  Entitat aportant de  la subvenció o auxili  tingui la condició de subjecte  passiu, cas en  el qual  es procedirà de conformitat  amb allò  que s’indica a l’apartat  2 de  l’article 10 de la present Ordenança. 
+
+## **ARTICLE 9.  DETERMINACIÓ DE LA BASE IMPOSABLE** 
+
+La Corporació determinarà en l’acord d’ordenació concret  el percentatge del cost de l’obra o servei a repartir entre els afectats, que constituirà en cada cas, la base imposable  de la Contribució Especial de què es tracti, sempre amb el límit màxim del 90% a què es refereix l’article anterior. Aquest percentatge serà fixat per l’ajuntament, i ponderarà la importància relativa de l'interès públic i dels interessos dels particulars que concorrin en l’obra o servei de què es tracti. 
+
+## **<u>CAPÍTOL VI. QUOTA TRIBUTARIA</u>** 
+
+## **ARTICLE 10.  BASES DE REPARTIMENT** 
+
+1. La base imposable de  les  Contribucions  especials  es repartirà entre els subjectes passius, i es tindrà en compte la classe i la naturalesa de les obres i serveis, amb subjecció a les següents regles: 
+
+- a) Amb caràcter general s’aplicaran conjuntament o separada, com a mòduls de repartiment, els metres lineals de façana dels immobles, la seva superfície, el seu volum edificable i el  valor cadastral a efectes de l'Impost sobre Béns Immobles. 
+
+- b) Si es  tracta de  l’establiment o l’ampliació del servei d’extinció d’incendis, podran ser distribuïdes entre les Entitats o Societats que cobreixin el risc per béns  situats en aquest municipi, proporcionalment a l'import de les primes recaptades l’any immediatament anterior. Si la  quota exigible a cada subjecte passiu fos superior al 5% de l'import  de  les seves primes  recaptades, l’excés es traslladarà als exercicis successius fins la seva total amortització. 
+
+- c) En el cas de les obres a què es refereix l’article 4.m) de la present Ordenança, l’import total de les  Contribucions Especials  serà distribuït entre les  companyies o  empreses que hagin d’utilitzar-les en raó a  l’espai  reservat  a cadascuna o en proporció a la seva secció total, encara que no les usin immediatament. 
+
+2. En cas que la persona o entitat que tingui la condició de subjecte passiu de les Contribucions Especials atorgui  una subvenció o auxili econòmic per a la realització  de  les obres o l’establiment o l’ampliació dels serveis municipals, l'import de tal subvenció o auxili es destinarà, primerament, a compensar la seva quota  i l’excés, si n’hi ha, s’aplicarà a reduir,  a prorrata, la  quota de la  resta dels subjectes passius. 
+
+## **ARTICLE 11.  ALTRES BASES DE REPARTIMENT** 
+
+1. A tota mena d’obres, quan la diferència de cost per unitat en els diversos trams o  seccions de l’obra o servei no correspongui anàloga diferència en el grau d’utilitat o benefici pels interessats, totes les parts del pla corresponent seran considerades en conjunt als efectes del 
+
+57
+
+<!-- pàgina 59 -->
+
+repartiment, i en la seva conseqüència, per a la determinació de les quotes individuals no s’atendrà solament al cost especial del tram o secció que immediatament afecti cada contribuent. 
+
+2. En el cas que l'import total de les contribucions especials es repartís tenint en compte els metres lineals de façana dels immobles, s’entendrà per finques amb façana a la via pública no només les edificades en coincidència amb l’alienació exterior de l’illa, sinó també les construïdes en  blocs  aïllats, sigui quina  sigui  la  seva  situació respecte de la via pública que delimiti aquella illa i sigui objecte de l’obra; en conseqüència, la longitud de la façana s’amidarà, en  tals casos, per la del solar de la finca, independentment de les circumstàncies de l’edificació, els patis oberts, les zones de jardí o els espais lliures. 
+
+3. Quan dues façanes es trobin en un xamfrà o s’uneixin en corba, es considerarà als efectes de l’amidament de la longitud de la façana la meitat de la longitud del xamfrà o la meitat del desenvolupament de la corba, que se sumaran a les longituds de les façanes immediates. 
+
+## **<u>CAPÍTOL VII. MERITACIÓ</u>** 
+
+## **ARTICLE 12.  MERITACIÓ** 
+
+1. Les Contribucions especials es meritaran en el moment  en què les obres s’hagin executat o el servei hagi començat a prestar-se. Si les obres fossin fraccionables, la meritació es produirà per cada un dels subjectes passius des que s’hagin fet les corresponents a cada tram o fracció de  l’obra. 
+
+2. Sense perjudici d’allò que disposa l’apartat anterior, un cop aprovat l’acord concret d’imposició i ordenació, l’ajuntament podrà exigir per endavant el pagament de les Contribucions especials en funció de l'import del cost previst per l’any següent. No podrà exigir-se la  bestreta d’una nova anualitat si no han estat fetes les obres per a les quals es va exigir la corresponent bestreta. 
+
+3. El moment de la meritació de les contribucions especials es tindrà en compte als efectes de determinar la persona obligada al pagament de conformitat amb allò que disposa l’article 6 de la present Ordenança, encara que en l’acord concret d’ordenació figuri com a subjecte passiu qui ho sigui amb referència a la data de la seva aprovació i que el mateix subjecte hagués pagat les quotes, de conformitat amb allò que disposa l’apartat 2 del present article. 
+
+Quan la persona que figuri com a subjecte passiu en l’acord concret d’ordenació i li hagi estat notificat  així, transmeti els drets sobre els béns o les explotacions que motiven la imposició en el  període  comprès  entre  l’aprovació de l'esmentat acord i el del naixement de la meritació, estarà obligada a donar compte a l’administració  municipal de la transmissió efectuada, dins del termini d’un  mes des de  la data d’aquesta, i, si no ho fes, aquesta Administració podrà dirigir l’acció per al cobrament contra qui figurava com a subjecte passiu en tal expedient. 
+
+4. Un cop finalitzada la realització total o parcial de  les obres, o iniciada la prestació del servei, es procedirà a assenyalar els subjectes passius, la base i les quotes individualitzades definitives, i s’efectuaran les liquidacions que procedeixin i es compensaran com a entrega a compte els pagaments anticipats que s’haguessin efectuat. Aquest assenyalament definitiu serà realitzat pels òrgans competents de l’ajuntament, i s’ajustaran a les normes de l’acord concret d’ordenació del tribut per l’obra o servei de què es tracti. 
+
+5. Si els pagaments anticipats haguessin estat efectuats per persones que no tenen la condició de subjectes passius en la data de la meritació del tribut o bé excedissin de la quota individual definitiva que els correspongui, l’ajuntament practicarà d’ofici la pertinent devolució. 
+
+## **<u>CAPÍTOL VIII. FRACCIONAMENTS I AJORNAMENTS.</u>** 
+
+## **ARTICLE 13.  FRACCIONAMENT I AJORNAMENT DE LES QUOTES** 
+
+1. Un cop determinada la quota a satisfer, l’ajuntament podrà concedir, a sol·licitud del contribuent, el fraccionament o ajornament per un termini màxim de cinc anys, havent de garantir-se el pagament del deute tributari, que inclourà l'import de l'interès de demora de les 
+
+58
+
+<!-- pàgina 60 -->
+
+quantitats ajornades, mitjançant hipoteca, renda, aval bancari o una altra garantia suficient a satisfacció de la Corporació. 
+
+2. La concessió del fraccionament o l’ajornament implicarà la conformitat del sol·licitant amb l'import total del deute tributari que li correspongui. 
+
+3. La falta de pagament donarà lloc a la pèrdua del benefici de fraccionament, amb expedició de certificació de descobert per la part  pendent del pagament, els recàrrecs i els interessos corresponents. 
+
+4. En qualsevol moment el contribuent podrà renunciar als beneficis d’ajornament o fraccionament, mitjançant ingrés de la quota o de la part del mateix pendent de pagament i també dels interessos  vençuts, i es cancel·larà la garantia constituïda. 
+
+## **<u>CAPÍTOL IX. IMPOSICIÓ I ORDENACIÓ.</u>** 
+
+## **ARTICLE 14.  IMPOSICIÓ** 
+
+L’exacció de les Contribucions Especials necessitarà la prèvia adopció per l’ajuntament de l’acord  d’imposició en cada cas concret. 
+
+## **ARTICLE 15.  ORDENACIÓ** 
+
+1. L’acord relatiu a la realització d’una obra o a l’establiment o l’ampliació d’un servei que s’hagi de costejar mitjançant Contribucions Especials no podrà executar-se fins que s’hagi aprovat l’ordenació concreta d’aquestes. 
+
+2. L’acord d’ordenació o Ordenança reguladora serà d’inexcusable adopció i contindrà la determinació del cost previ de les obres i serveis, de la quantitat a repartir entre els beneficiaris i dels  criteris de repartiment. 
+
+L’acord d’ordenació concret o Ordenança reguladora es remetrà en la resta de qüestions a la present Ordenança de Contribucions Especials. 
+
+3. Un cop adoptat l’acord concret d’ordenació de contribucions especials i determinades les quotes a satisfer, aquestes seran notificades individualment a cada subjecte passiu si aquest o el seu domicili fossin coneguts, i sinó, per edictes. Els interessats podran formular recurs de reposició davant l’ajuntament, que podrà versar  sobre   la procedència de les Contribucions especials, el percentatge del cost que hagin de satisfer les persones especialment beneficiades o les quotes assignades. 
+
+## **ARTICLE 16.  COL·LABORACIÓ AMB ALTRES ENTITATS LOCALS** 
+
+1. Quan l’ajuntament col·labori amb altres Entitats locals en la realització o l’establiment o l’ampliació de serveis i sempre que s’imposin contribucions Especials, s’observaran les següents regles: 
+
+- g) Cada Entitat conservarà les seves competències respectives en ordre als acords d’imposició i ordenació concrets. 
+
+- h) Si  alguna de les Entitats realitzés les obres o establís o ampliés  els serveis amb la col·laboració econòmica de l’altra, correspondrà a la primera la gestió i recaptació de la Contribució especial, sense perjudici d’allò que disposa la lletra  a)  anterior. 
+
+2.  En  el supòsit  que l’acord concret d’ordenació no fos aprovat per una  d’aquestes Entitats, quedarà sense efecte l’actuació comú, i adoptarà separadament cadascuna d’elles les decisions que procedeixin. 
+
+59
+
+<!-- pàgina 61 -->
+
+## **ARTICLE 17.  DELEGACIÓ D’ATRIBUCIONS** 
+
+En el cas de delegació de l’execució d’obres o establiment o ampliació de serveis que s’hagin de finançar mitjançant contribucions especials, les facultats d’imposició i ordenació podran correspondre a l'ens delegat, en els termes de la pròpia delegació, sens perjudici de què preveu l’article 132 de la Llei Reguladora de les Hisendes Locals. 
+
+## **<u>CAPÍTOL X .COL·LABORACIÓ CIUTADANA</u>** 
+
+## **ARTICLE 18.  COL·LABORACIÓ PER INICIATIVA CIUTADANA** 
+
+1. Els propietaris o els titulars afectats podran constituir-se en Associació administrativa de contribuents i promoure la realització d’obres o l’establiment o l’ampliació de serveis, comprometent-se a sufragar la  part que correspongui aportar a l’ajuntament, a més de la que els hi pertoqui, quan la situació financera municipal no permeti destinar-hi recursos. 
+
+## **ARTICLE 19. COL·LABORACIÓ EN INICIATIVA MUNICIPAL** 
+
+1. Els propietaris o titulars afectats per la realització de les obres o l’establiment o l’ampliació de serveis promoguts per l’ajuntament podran constituir-se en Associacions administratives de contribuents en el període d'exposició al públic de l’acord d’ordenació de les Contribucions especials. 
+
+2. Per a la constitució de les Associacions administratives de contribuents a què es refereix l’article anterior, l’acord s’haurà de prendre per la majoria absoluta dels afectats, sempre que representin, almenys, els dos terços de les quotes que s’hagin de satisfer. 
+
+## **<u>CAPÍTOL XI - RECAPTACIÓ I INSPECCIÓ</u>** 
+
+## **ARTICLE 20.  RECAPTACIÓ** 
+
+Per a  la recaptació  de les Contribucions  Especials es procedirà segons el que estableix pels ingressos directes l’Ordenança General de Gestió, Inspecció i Recaptació. 
+
+## **ARTICLE 21.  INFRACCIONS I SANCIONS** 
+
+1. En tot allò relatiu a infraccions tributàries i a la seva qualificació, i també les sancions  que hi corresponguin  en cada cas, s’aplicaran les normes contingudes a l'Ordenança General de Gestió, Inspecció i Recaptació. 
+
+2. La imposició de sancions no suspendrà, en cap cas, la liquidació i el cobrament de les quotes liquidades no prescrites. 
+
+## **<u>CAPÍTOL XII - REMISSIÓ NORMATIVA</u>** 
+
+## **ARTICLE 22.  REMISSIÓ NORMATIVA** 
+
+En tot allò que no estigui especialment previst en aquesta Ordenança s’aplicarà l'Ordenança General  de Gestió, Inspecció i Recaptació, la Llei General Tributària i disposicions que les desenvolupin i complementin. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança entrarà en vigència prèvia publicació del seu text íntegre en el B.O.P. el dia 1 de  gener de 1990 i continuarà vigent mentre no s’aprovi la seva modificació o derogació. 
+
+60
+
+<!-- pàgina 62 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+**El regidor delegat** 
+
+61
+
+<!-- pàgina 63 -->
+
+**O R D E N A N Ç A  N U M. 4** 
+
+## **IMPOST SOBRE BENS IMMOBLES.** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+La present Ordenança  Fiscal s’estableix a l’empara d’allò que disposa l’article 106 en relació a l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local i els articles 6.1 i 8.1.a) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; els articles 15 a 19, i 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+El seu objecte és desenvolupar i fixar les especialitats de règim jurídic aplicables a aquest municipi, a l'Impost sobre Béns Immobles, previst en els articles 60 a 77 del Text Refós de la Llei la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. El fet imposable de l’impost sobre béns immobles està constituït per la titularitat dels següents drets sobre els béns immobles rústics i urbans i sobre els immobles de característiques especials: 
+
+- a) d’una concessió administrativa sobre els propis immobles o sobre els serveis públics a que es trobin afectes, 
+
+- b) d’un dret real de superfície. c) d’un dret real d’usdefruit . 
+
+- d) del dret de propietat. 
+
+2. La realització d’un fet imposable dels apartats anteriors pels seu ordre dels apartats anteriors pel seu ordre determinarà la no subjecció de l’immoble a les restants. 
+
+3. La consideració de béns immobles rústics, de béns immobles urbans i de béns immobles de característiques especials està definida a les normes reguladores del cadastre. 
+
+## **ARTICLE 3. NO SUBJECCIÓ** 
+
+No estaran subjecte a aquest impost els béns immobles detallats a l’apartat 5è de l’article 61 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 4. SUBJECTES PASSIUS** 
+
+1 Son subjectes passius, a títol de contribuent, les persones naturals i jurídiques i les entitats a que es refereix l’article 33 de la Llei 58/2003, de 17 de desembre, General Tributària, que ostentin la titularitat del dret, que en cada cas sigui constitutiu del fet imposable d’aquest impost. 
+
+En el supòsit de concurrència de varis concessionaris sobre un mateix immoble de característiques especials, serà substitut del contribuent el que hagi de satisfer el cànon mes gran. 
+
+2. El disposat a l’apartat anterior serà d’aplicació sense perjudici de la facultat del subjecte passiu de repercutir la càrrega tributària suportada conforme a les normes de dret comú. Els Ajuntaments repercutiran la totalitat de la quota líquida de l’impost als que, no reunint la condició de subjectes passius del mateix, facin ús mitjançant contraprestació dels seus béns demanials o patrimonials. 
+
+62
+
+<!-- pàgina 64 -->
+
+Així mateix el substitut del contribuent podrà repercutir sobre els demés concessionaris la part de la quota líquida que els correspongui en proporció als cànons que hagin de satisfer cadascun d’ells. 
+
+3. En els supòsits de canvi, per qualsevol causa, de la titularitat dels drets que constitueixen el fet imposable d’aquest impost, els béns immobles objecte d’aquest dret quedaran afectats al pagament de la totalitat de la quota tributària en els termes previstos a l’article 41 de la Llei 230/63, General Tributària. A aquests efectes els notaris sol·licitaran informació i advertiran als compareixents, sobre els deutes pendents per l’impost sobre béns immobles associats a l’immoble que es transmet. 
+
+4. Respondran solidàriament de la quota d’aquest impost, i en proporció a les seves respectives participacions els copartícips o cotitulars de les entitats a que es refereix l’article 33 de la Llei 230/63, General Tributària si figuren inscrits com a tal al cadastre immobiliari. De no figurar inscrits, la responsabilitat s’exigirà per parts iguals en tot cas. 
+
+## **ARTICLE 5. EXEMPCIONS, REDUCCIONS I BONIFICACIONS** 
+
+1. Estaran exempts els béns immobles detallats a l’article 62.1 del R.D. Legislatiu, de 5 de març, núm. 2/2004 Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+2. Estaran exempts, prèvia sol·licitud, els béns immobles detallats a l’article 62.2 del R.D. Legislatiu, de 5 de març, núm. 2/2004 Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+3. Estaran exempts els béns de naturalesa urbana i quota líquida inferior a 6,20 euros. 
+
+4. Estaran exempts els béns de naturalesa rústica, en el cas que per a cada subjecte passiu la seva quota líquida, corresponent a la totalitat de béns rústics posseïts en el municipi, sigui inferior a 8,25 euros. 
+
+## **ARTICLE 6. BASE IMPOSABLE** 
+
+La base imposable de l’impost estarà constituïda per el valor cadastral dels béns immobles, que es determinarà notificarà i serà susceptible d’impugnació conforme al disposat a les normes reguladores del cadastre Immobiliari (Llei 48/2002). 
+
+## **ARTICLE 7. BASE LIQUIDABLE** 
+
+La base liquidable serà el resultat de practicar a la base imposable les reduccions a que es refereixen els articles del 67 al 70 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 8. QUOTES** 
+
+1. Els tipus de gravamen general aplicables a aquest Municipi, seran els següents: 
+
+- a) Quan es tracti de béns immobles de naturalesa rústica el: 0,65%. 
+
+- b) Quan es tracti de béns immobles de naturalesa urbana el: 1,03% c) Quan es tracti de béns immobles de característiques especials el: 0,96%. 
+
+2. La quota íntegra serà el resultat d’aplicar a la base liquidable el tipus de gravamen definit en l’apartat anterior. 
+
+3. La quota líquida s’obtindrà de la minoració de la quota íntegra, per l’import de les bonificacions previstes legalment. 
+
+4. S’estableix un recàrrec del 50% sobre la quota líquida dels béns immobles urbans d’ús residencial, desocupats amb caràcter permanent, que s’aplicarà d’acord amb el que disposa el paràgraf tercer de l’apartat 4 de l’article 73 de la Llei Reguladora de les Hisendes Locals. Aquest recàrrec que s’exigirà als subjectes passius del tribut, i al qual resultaran aplicables, en el no previst en aquest paràgraf les disposicions reguladores del mateix, es meritarà el 31 de desembre i es liquidarà anualment per l’ajuntament un cop constatada la desocupació de 
+
+63
+
+<!-- pàgina 65 -->
+
+l’immoble, juntament amb l’acte administratiu pel qual aquesta es declari. Les condicions per les quals es considerarà desocupat un immoble amb caràcter permanent, s’han de desenvolupar reglamentàriament, i seran les que s’aplicaran per l’ajuntament a l’hora de liquidar el recàrrec indicat. 
+
+## **ARTICLE 9. BONIFICACIONS** 
+
+Es concediran les següents bonificacions: 
+
+1. Es concedirà una bonificació del 90% de la quota íntegra de l’impost, prèvia sol·licitud dels interessats i abans de l’inici de les obres corresponents, els immobles que constitueixin l’objecte de l’activitat de les empreses d’urbanització, construcció i promoció immobiliària, tant d’obra nova com de rehabilitació equiparable a aquesta, i no figurin entre els béns del seu immobilitzat. 
+
+2. Es concedirà una bonificació del 50% de la quota íntegra als béns immobles VPO, i/o equiparats segons normativa de les CCAA, prèvia sol·licitud dels interessats abans de l’atorgament de la qualificació definitiva i pel període de tres anys des de la data d’atorgament de la qualificació definitiva. 
+
+3. Es concedirà una bonificació del 95% a la quota íntegra els béns rústics de les cooperatives agràries i de l'explotació comunitària de la terra, en els termes establerts en la Llei 20/1990, de 19 de desembre, de Règim Fiscal de les Cooperatives. 
+
+4. Es concedirà una bonificació als subjectes passius, que d’acord amb la normativa vigent ostentin la condició de titulars de família nombrosa o família monoparental en la data de meritament de l‘impost, consistent en el 10% en la quota íntegra, sempre i quan l’immoble tingui un valor cadastral inferior a 52.530 euros, i constitueixi l’habitatge habitual de la família, i de tots els seus membres. 
+
+S’entén per a habitatge habitual aquell que figura com a domicili del subjecte passiu i de tots els membres de la unitat familiar en el padró municipal d’habitants. 
+
+Aquest percentatge inicial del 10% s’incrementarà en un 5% per a cada membre addicional a la condició de família nombrosa, segons els criteris establerts per la Generalitat de Catalunya. 
+
+Aquesta bonificació és de caràcter pregat, i té una vigència anual, i serà compatible amb d’altres beneficis fiscals. 
+
+## **NOTES COMUNS ALS BENEFICIS FISCALS** 
+
+Tots els beneficis fiscals actualment reconeguts, prèvia petició de l’interessat, es mantindran sense necessitat d’efectuar una nova petició. 
+
+Els beneficis fiscals els quals el seu suport legal desaparegui, es mantindran fins a la fi del període reconegut amb la normativa anterior. 
+
+## **ARTICLE 10. MERITAMENT I PERÍODE IMPOSITIU** 
+
+1. L’impost es merita el primer dia del període impositiu. 
+
+2. El període impositiu coincideix amb l’any natural. 
+
+3. Les variacions d’ordre físic, econòmic o jurídic, que es produeixen en els béns immobles inclosa la modificació de titularitat, tenen efectivitat a partir de l’any següent a aquell en què es produeixen els efectes cadastrals. 
+
+## **ARTICLE 11. LIQUIDACIÓ, RECAPTACIÓ I INSPECCIÓ** 
+
+1. Correspon  a  l’ajuntament, sens  perjudici de les delegacions que expressament  pugui efectuar  al  Consell Comarcal o a  la Diputació provincial, la liquidació i la recaptació de l'impost. 
+
+2. La  liquidació comprèn la determinació dels deutes tributaris i l’emissió dels documents de cobrament. 
+
+64
+
+<!-- pàgina 66 -->
+
+3. L’acte licitatori serà aprovat per l’òrgan competent i la notificació als contribuents es portarà a terme de  forma col·lectiva, mitjançant  edictes  publicats en  el  Butlletí Oficial de  la  Província  i  en  el  tauler d’edictes  de l’ajuntament i , en el seu cas, de l'ens delegat. 
+
+4. Sens perjudici de les delegacions que pugui efectuar, correspon a l’ajuntament la recaptació voluntària i executiva de l'impost. 
+
+5. Correspon  a l’ajuntament  la resolució  dels expedients d’ingressos indeguts. 
+
+6. La resolució dels recursos que s’interposin contra els actes esmentats en els apartats precedents d’aquest article, així com l’assistència i la informació al contribuent referida a aquestes matèries, correspon a l’ajuntament o a l'ens supramunicipal en qui les hagi delegat. 
+
+7. Sens perjudici de les fórmules de col·laboració que s’estableixen, la inspecció d’aquest impost es portarà a terme pels òrgans competents de l’administració de l'Estat. 
+
+## **ARTICLE 12. INFRACCIONS I SANCIONS** 
+
+Es procedirà segons el que preveu la Llei General Tributària, les normes que   regeixen, complementen i desenvolupen el  present impost i  l'Ordenança  General  de Gestió, Recaptació i Inspecció Tributària. 
+
+## **ARTICLE 13. REMISSIÓ NORMATIVA** 
+
+En tot allò que no estigui  especialment previst en  aquesta Ordenança s’aplicaran les normes que regulen el present impost, l'Ordenança General de Gestió, Recaptació i Inspecció Tributària, la Llei General Tributària i disposicions que les desenvolupin i complementin. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+65
+
+<!-- pàgina 67 -->
+
+**O R D E N A N Ç A  N U M. 5** 
+
+## **IMPOST SOBRE L'INCREMENT DEL VALOR DELS TERRENYS DE NATURALESA URBANA.** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+La present Ordenança Fiscal s’estableix a l’empara d’allò que disposa l’article 106 en relació a l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local i els articles 6.1 i 8.1.a) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; els articles 15 a 19, i 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+El seu objecte és desenvolupar i fixar les especialitats de règim jurídic aplicables a aquest municipi, a l'impost sobre l'increment del valors dels terrenys de naturalesa urbana, previst en els articles 104 a 110 del Text Refós de la Llei  la Llei Reguladora de les Hisendes Locals. 
+
+A l’empara de l’article 106 en relació als 4.b) i 5.E.C) de la Llei 7/1985 de 2 d’abril, Reguladora de les Bases de Règim Local i els articles 6.1 i 8.1.a) de la Llei 8/1987 de 15 d’abril, Municipal i de Règim Local de Catalunya, seguint el que disposen els articles 15 al 19 i d’acord amb els articles 105 a  111 de la Llei 39/1988 de 29 de desembre, Reguladora de les Hisendes Locals, es regula l’aplicació de l'impost sobre l'increment del valors dels terrenys de naturalesa urbana. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. Constitueix el fet imposable de l'impost l'increment del valor dels terrenys de naturalesa urbana que es manifesti com a conseqüència de la transmissió de la propietat del mateixos per a qualsevol títol o sobre els que es constitueixi o transmeti qualsevol dret real de gaudi limitatiu del domini. 
+
+2. El títol a què fa referència l’apartat anterior podrà consistir, entre altres, en: 
+
+- a) Negoci jurídic "mortis causa". 
+
+- b) Declaració formal d’hereus " Ab intestato" 
+
+- c) Negoci jurídic " inter vius ", tant  amb caràcter onerós com gratuït. 
+
+- d) Alienació en subhasta pública. 
+
+- e) Expropiació forçosa. 
+
+3. Tindran la consideració de terrenys de naturalesa urbana aquells que la tinguin a efectes de l'Impost sobre Béns Immobles. 
+
+## **ARTICLE 3. NO SUBJECCIÓ** 
+
+No estarà subjecte a aquest impost l’increment de valor que experimentin els terrenys que tinguin la consideració de rústecs als efectes de l’impost sobre béns immobles. En conseqüència amb això, està subjecte l’increment de valor que experimentin els terrenys que hagin de tenir la consideració d’urbans als efectes de l’impost sobre béns immobles amb independència que estiguin o no contemplats com a tal al cadastre o padró del mateix. 
+
+## **ARTICLE 4. SUBJECTE PASSIU** 
+
+Tindran la consideració de subjectes passius de l'impost: 
+
+En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudi limitatius del domini: 
+
+- a) A títol lucratiu, l’adquirent del terreny o  la persona a  favor  de  la  que  es  constitueixi o  transmeti el corresponent dret real. 
+
+- b) A títol onerós, el transmetent del terreny o la persona  que constitueixi o transmeti el corresponent dret real. 
+
+66
+
+<!-- pàgina 68 -->
+
+En el supòsit de la lletra b) anterior tindrà la consideració de substitut del contribuent, l’adquirent del terreny o persona a favor de la qual es constitueixi o transmeti el corresponent dret real, quan el contribuent sigui una persona física no resident a Espanya. 
+
+## **ARTICLE 5. EXEMPCIONS OBJECTIVES** 
+
+Estan exempts de l'impost els increments de valor que per llei es manifestin com a conseqüència dels següents actes: 
+
+- a) Les aportacions de béns i drets realitzats pel cònjuges a la societat conjugal, les adjudicacions que, com a pagament de les aportacions, es facin als cònjuges i les transmissions que es facin als cònjuges com a pagaments dels seus havers comuns. 
+
+- b) La constitució i transmissió de qualsevol dret de servitud. 
+
+- c) Les transmissions de béns immobles entre cònjuges o a favor dels fills, com a conseqüència del compliment de sentències en els supòsits de viduïtat, separació o divorci matrimonial. 
+
+- d) Les transmissions de béns que es trobin dins del perímetre delimitat com a Conjunt històrico-artístic, o hagin estat declarats individualment d’interès cultural, segons el que s’estableix en la Llei 16/1985, de 25 de juny, del Patrimoni Històric Espanyol quan els propietaris acreditin que han realitzat al seu càrrec obres de conservació, millora, o rehabilitació en dits immobles. A aquests efectes els subjectes passius hauran de sol·licitar-ne la seva exempció. 
+
+- e) Estaran exempts d’aquest impost els increment de valor que es manifestin com a conseqüència de les transmissions realitzades per persones físiques amb ocasió de la dació en pagament de l’habitatge habitual del deutor hipotecari o garant del mateix, per a la cancel·lació de deutes garantits amb hipoteca que recaigui sobre el mateix, contrets amb entitats de crèdit o qualsevol altra entitat que, de manera professional, realitzi l’activitat de concessió de préstecs o crèdits hipotecaris. 
+
+Així mateix, estan exempts d’aquest impost els increment de valor que es manifestin com a conseqüència de les transmissions de l’habitatge habitual en que concorrin els requisits anteriors, realitzades en procediment d’execució hipotecària notarial o judicial. 
+
+No serà d’aplicació aquesta exempció quan el deutor o garant transmetent o qualsevol altre membre de la seva unitat familiar disposi, en el moment de poder evitar la transmissió de  l’habitatge, d’altres béns o drets en quantia suficient per a satisfer la totalitat del deute hipotecari. Es presumirà el compliment d’aquest requisit. No obstant, si amb posterioritat es comprova el contrari, es procedirà  a practicar la liquidació tributària corresponent. 
+
+A aquests efectes es considera habitatge habitual la residència o hagi figurat empadronat el contribuent de forma ininterrompuda durant, al menys, els dos anys anteriors a la transmissió o des del moment de l’adquisició si dit termini fos inferior als dos anys. 
+
+Respecte al concepte d’unitat familiar s’estarà a allò que es disposa a la Llei 35/2006, de 28 de novembre, de l’Impost sobre la renda de les persones físiques i de modificació parcial de les lleis dels Impostos sobre Societats, sobre la Renda de no Residents i sobre el Patrimoni. A aquests efectes, s’equipara el matrimoni amb la parella de fet legalment inscrita. 
+
+## **ARTICLE 6. EXEMPCIONS SUBJECTIVES** 
+
+Estan exempts de l'impost els increments de valor quan l’obligació de satisfer-lo recaigui en les següents persones o Ens: 
+
+67
+
+<!-- pàgina 69 -->
+
+- a) L'Estat, la Generalitat de Catalunya, i les ens locals a la que pertanyi el municipi, així com els seus respectius Organismes  Autònoms de caràcter administratiu. 
+
+- b) El Municipi de la imposició i demés ens locals integrades o en  què s’integri el Municipi i els seus respectius Organismes Autònoms de caràcter administratiu. 
+
+- c) Les  institucions que tinguin la qualificació de benèfiques o benefico-docents. 
+
+- d) Les entitats gestores de la Seguretat Social, i les Mutualitats de Previsió Social regulades per la Llei 30/1995, de 8 de novembre, d’Ordenació i Supervisió d’Assegurances Privades. 
+
+- e) Les persones o entitats a favor de les  que  s’hagi reconegut  l’exempció per Tractats o  Convenis Internacionals. 
+
+- f) Els titulars de concessions administratives revertibles respecte als terrenys afectes a les mateixes. 
+
+- g) La Creu Roja Espanyola. 
+
+## **ARTICLE 7. BASE IMPOSABLE** 
+
+1.- La base imposable de l'impost està constituïda per l'increment real del valor dels terrenys de naturalesa urbana que es manifesti en el moment de la meritació i que s’hagi produït en un període màxim de vint anys. 
+
+2.- Per a determinar l'import de l'increment s’aplicarà sobre el valor del terreny en el moment de la meritació, el percentatge que li correspongui en funció del número d’anys en els que s’hagués generat l'esmentat increment. 
+
+Sobre l'increment de valor resultant del càlcul no es practicarà cap disminució ni per contribucions especials, ni per a millores permanents, ni per a correccions monetàries, ni per cap altre concepte. 
+
+3.- El percentatge esmentat serà aquell que resulti de multiplicar el número d’anys pel percentatge anual següent: 
+
+- a) Pels increments de valor generats en un període de temps comprés entre un i cinc anys, el 3,40%. 
+
+- b) Pels increments de valor generats en un període de temps fins a 10 anys, el 2,79 %. 
+
+- c) Pels increments de valor generats en un període de temps fins a 15 anys, el 2'70 %. 
+
+- d) Pels increments de valor generats en un període de temps fins a 20 anys, el 2'60 %. 
+
+Aquest import que resulti no podrà ser superior a l'increment real del valor experimentat pel terreny de que es tracti. 
+
+## **ARTICLE 8. PERÍODE DE GENERACIÓ DE L'INCREMENT DE VALOR** 
+
+A efectes de determinar el període de temps en què es generi l'increment de valor es tindrà en consideració únicament els anys sencers transcorreguts entre la data de l'anterior adquisició del terreny, o de la constitució o transmissió anterior d’un dret real de gaudi limitatiu de domini, i la producció del fet imposable d’impost, sense considerar les fraccions d’any. 
+
+En cap cas el període de generació de l'impost podrà ser inferior a un any. 
+
+## **ARTICLE 9. VALOR DEL TERRENY EN EL MOMENT DE LA MERITACIÓ** 
+
+1.-  En la transmissió de la propietat del terreny, per qualsevol títol o negoci jurídic, es considerarà com a valor del terreny aquell que tingui fixat a efectes de l'impost sobre Béns Immobles. 
+
+68
+
+<!-- pàgina 70 -->
+
+En aquells supòsits de terrenys que en el moment de la meritació no tinguin fixat el corresponent valor a efectes de l'impost sobre Béns Immobles, s’utilitzaran per la determinació del valor les declaracions o documents presentats o dades consignades en llibres i registres comprovats administrativament. 
+
+2.-  En la constitució o transmissió de drets reals de gaudi limitatius del domini, per qualsevol títol, el valor del terreny, en el moment de la meritació es calcularà: 
+
+- Determinant la part de valor que el dret representa en el conjunt del bé immoble de què es tracti. Per això, s’aplicaran les normes de valoració establertes a efectes de l'Impost de Transmissions Patrimonials i Actes Jurídics Documentats. 
+
+- Aplicant la proporció resultant al valor assignat al terreny  en el moment del meritament, fixat a efectes de l'Impost sobre Béns Immobles. 
+
+- En els següents supòsits les normes de valoració esmentades seran: 
+
+   - a) El  valor  de la constitució d’un usdefruit temporal s’entendrà proporcional al valor del bé immoble a raó del 2 per 100 per cada període d’un any, sense que pugui sobrepassar del 70 per 100. 
+
+   - b) El valor de la constitució d’un usdefruit vitalici s’estimarà que és igual al 70 per 100 del valor del bé immoble quan l'usufructuari tingui menys de 20 anys. L'esmentat percentatge disminuirà a raó de 1 per 100 per cada any en què augmenti l’edat del usufructuari. 
+
+   - c) El valor d’usdefruit constituït a favor d’una persona jurídica per un termini indefinit o superior a trenta anys serà el 100 per 100 del valor del bé immoble al considerar-se com a  una transmissió de la plena propietat del terreny subjecte a condició resolutòria. 
+
+   - d) El valor en la transmissió d’un dret d’usdefruit ja existent serà aquell que resulti d’aplicar les normes a), b) o c) sobre el valor del bé immoble en el moment de la transmissió. 
+
+   - e) El valor de la transmissió del dret de nua propietat serà igual a la diferència en el valor del bé immoble i el valor de la constitució de l'usdefruit calculat segons les normes anteriors. 
+
+   - f) El valor dels drets d’ús i habitació serà el que resulti d’aplicar el 75 per 100 del valor del bé immoble sobre el que es constitueixin les normes corresponents a la valoració els usdefruits temporals o vitalicis. 
+
+   - g) El valor de la constitució o transmissió de qualsevol altre dret real de gaudi limitatiu de domini diferent dels anomenats en els apartats a), b), c), d) i f) d’aquest apartat i del següent d’aquest article es considerarà que és: 
+
+El capital, preu o valor pactat al constituir-lo si fos igual o superior del que resulti de la capitalització en l'interès bàsic del Banc d'Espanya de la seva renda o pensió anual i en supòsit de ser inferior, serà aquest últim. 
+
+3.- El valor del dret a elevar una o més plantes sobre un edifici o terreny, o el de realitzar la construcció sota el seu sòl, sense suposar l’existència d’un dret real de  superfície es calcularà aplicant sobre la part dels valors dels bens immobles que representi, el mòdul de proporcionalitat fixat en l’escriptura de transmissió o, si no n’hi ha, el que resulti d’establir la proporció entre la superfície o volum de les plantes per construir en volada o en el subsòl, i la superfície total o el volum edificat quan s’hagin construït. 
+
+4.- El valor del terreny en els supòsits d’expropiació forçosa serà el que aquest representi en el justipreu, sense que es tingui en consideració el valor del terreny a efectes de l'Impost sobre Béns Immobles. 
+
+69
+
+<!-- pàgina 71 -->
+
+## **ARTICLE 10. QUOTA TRIBUTÀRIA** 
+
+La quota de l'impost serà la resultant d’aplicar a la base imposable el tipus del **25,00%.** 
+
+## **ARTICLE 11. BONIFICACIONS** 
+
+1. Gaudiran d’una bonificació de fins el 99 per 100 de les quotes que es meritin en les transmissions realitzades amb motiu de les operacions de fusió o escissió d’empreses a què fa referència la Llei 76/1980 de 26 de desembre, si així ho acorda l’ajuntament en cada supòsit concret. La concessió del percentatge de bonificació de la quota serà en tot cas, atorgada per acord de l’òrgan municipal competent. 
+
+Si els béns, la transmissió dels quals, donà lloc a la bonificació fossin alienats dintre els cinc anys següents a la data de la fusió o escissió, l'import de la bonificació haurà de ser retornat a l’ajuntament, sense perjudici del pagament de l'impost que resulti de l'esmentada alienació. 
+
+Aquesta nova obligació recaurà en la persona o entitat que va adquirir els béns a conseqüència de l’operació de fusió o escissió, és a dir, el transmetent. 
+
+2. Gaudiran de una bonificació en la quota de l’impost en les transmissions lucratives per causa de mort, a favor dels descendents de primer grau i adoptats, els cònjuges i els ascendents i adoptats sempre i quan el bé o dret transmès hagués constituït l’habitatge habitual del transmetent, en els 2 anys anteriors a la seva defunció i constitueixi l’habitatge habitual de l’hereu durant 5 anys posteriors a la data de defunció, d’acord amb el quadre següent: 
+
+|Valor cadastral del sòl de l’immoble|Percentatge de bonificació|
+|---|---|
+|fins a 15.000,00€|60%|
+|De 15.001,00 a 30.000,00€|40%|
+|De 30.001,00 a 60.000,00€|20%|
+
+
+El valor del sòl és el de la totalitat de la finca. 
+
+3. Gaudiran d’una bonificació del 30% de la quota de l’impost en les transmissions lucratives per causa de mort, a favor dels descendents de primer grau i adoptats, els cònjuges i els ascendents i adoptats quan compleixin conjuntament les següents condicions: 
+
+- a) El valor del terreny o dret real, el valor del qual sigui inferior 15.000,00 € a la data de meritament de la transmissió. 
+
+- b) El bé o dret transmès constitueixi, o faci referència a l’habitatge habitual del transmetent, en els 2 anys anteriors a la seva defunció i la finca objecte de transmissió no pot ser venuda en els 5 anys posteriors a la defunció. 
+
+## **ARTICLE 12. MERITAMENT DE L'IMPOST** 
+
+1.- L'impost es merita: 
+
+   - a) Quan es transmet la propietat del terreny ja sigui a títol onerós o gratuït, "inter vius" o per causa de mort, a la data de transmissió. 
+
+   - b) Quan es constitueixi o transmeti qualsevol dret real de gaudi limitatiu de domini, a la data en que es produeixi l'esmentada constitució o transmissió. 
+
+- 2.- A tal efecte es considerarà com a data de la transmissió o constitució: 
+
+   - a) En els actes o contractes "inter vius", la de l’atorgament del domini públic i, quan es tracti de documents privats, la de la seva incorporació o inscripció en un Registre Públic o la del seu lliurament a un funcionari públic per raó del seu ofici. 
+
+   - b) En les transmissions per causa de mort, la de la defunció del causant. 
+
+70
+
+<!-- pàgina 72 -->
+
+3.- En els actes o contractes que existeixi alguna condició serà qualificada, d’acord amb les normes del Codi Civil. 
+
+En aquests supòsits: 
+
+- a) Si la condició fos suspensiva, no es liquidarà l'impost fins que s’acompleixi. 
+
+- b) Si la condició fos resolutòria s’exigirà l'impost sense perjudici de què quan la condició s’acompleixi, es procedeixi a la seva devolució. 
+
+## **ARTICLE 13. DRET DE DEVOLUCIÓ** 
+
+1.-  Quan es declari o reconegui judicial o administrativament, per resolució ferma, haver tingut lloc la nul·litat, rescissió o resolució de l’acte o contracte determinant de la transmissió del terreny o de la constitució o transmissió del dret real de gaudi sobre el terreny, el contribuent tindrà dret a la devolució de l'impost satisfet, sempre i quan aquest acte o contracte no li hagi produït efectes lucratius i reclami la devolució en el termini de cinc anys, complerts des que la resolució va quedar ferma. S’entén que existeix efecte lucratiu quan no es justifica que els interessats han de realitzar les recíproques devolucions a què  es refereix l’article 1295 del Codi Civil. Tot i que l’acte o contracte no hagi produït efectes lucratius, si la rescissió o resolució es declarés per incompliment de les obligacions del subjecte passiu de l'impost, no hi haurà cap mena de devolució. 
+
+2 .- Si el contracte queda sense efecte de comú acord de les parts contractants, no procedirà la devolució de l'impost satisfet i es considerarà com un acte nou, subjecte a tributació. Aquest comú acord s’estimarà efectiu en l’avinença en acte de conciliació i el simple desistiment a la demanda. 
+
+## **ARTICLE 14. OBLIGACIONS DELS SUBJECTES PASSIUS** 
+
+1.-  Els subjectes passius estaran obligats a presentar a l’ajuntament una declaració segons el model oficial que contindrà els elements de la relació tributària imprescindibles per practicar la liquidació que procedeixi. 
+
+2 .- L'esmentada declaració haurà de ser presentada en els següents terminis a comptar des de la data que es produeixi la meritació de l'impost: 
+
+- a) Quan es tracti d'actes "inter vius", el termini serà de trenta dies. 
+
+- b) Quan es tracti d'actes per causa de mort, el termini serà de sis mesos prorrogables fins a un any sempre que ho sol·liciti el subjecte passiu. 
+
+3.-  A l'esmentada declaració s’acompanyarà el document en què hi constin els actes o contractes que originin la imposició. 
+
+## **ARTICLE 15. OBLIGACIONS DELS ALTRES INTERESSATS** 
+
+Estaran igualment obligats a comunicar a l’ajuntament la realització del fet imposable en els mateixos terminis que els subjectes passius: 
+
+- a) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudi limitatius del domini a títol lucratiu, sempre que es produeixin per negoci jurídic "inter vius", serà el donant o la persona que constitueixi o transmeti el dret real. 
+
+- b) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudi limitatius del domini, a títol onerós, serà l’adquirent o la persona a favor de qui es constitueixi o transmeti el dret real. 
+
+71
+
+<!-- pàgina 73 -->
+
+## **ARTICLE 16. REGIM D’AUTOLIQUIDACIÓ DE L'IMPOST** 
+
+1.- Els subjectes passius hauran d'autoliquidar per sí mateixos l'impost d’acord amb el model establert per l’ajuntament. 
+
+2.- Cada declaració-liquidació contindrà les quotes resultants que hauran d'ingressar-se en la Tresoreria municipal en els terminis establerts a l’article 15. 
+
+3.- L’autoliquidació efectuada pel subjecte passiu tindrà la consideració de liquidació provisional, a compte, sotmesa a la corresponent comprovació de què s’ha efectuat mitjançant l’aplicació correcta de les normes reguladores de l'impost. Aquesta liquidació esdevindrà definitiva d’acord amb el que està establert legalment. 
+
+4.- No s’exigirà l’impost en règim d’autoliquidació que en el moment del meritament no tingui fixat valor cadastral. 
+
+## **ARTICLE 17. OBLIGACIONS DELS NOTARIS** 
+
+Els notaris estaran obligats a trametre a l’ajuntament, durant la primera quinzena de cada trimestre, la relació o un índex comprensiu de tots els documents autoritzats per ells durant el trimestre anterior, en el que es continguin els fets, actes o negocis jurídics que posin de manifest la realització del fet imposable de l'impost, exceptuant els actes d’última voluntat. Així mateix estaran obligats a trametre, en el mateix termini, la relació dels documents privats comprensius dels esmentats fets, actes o negocis jurídics que els hi siguin presentats per a coneixement o legitimació de firmes. El que disposa aquest article s’entén sense perjudici del deure general de col·laboració establert en la Llei General Tributària. 
+
+## **ARTICLE 18. DEURE GENERAL DE COL·LABORACIÓ** 
+
+Les Administracions Tributaries de l'Estat, de la Generalitat i d’altres Ens locals, tenen el deure de col·laborar en la gestió, inspecció i recaptació d’aquest impost, d’acord amb el que estableix l’article 8 de la Llei 39/1988 de 29 de desembre. A tal efecte l’administració Tributària competent per a la liquidació dels Impostos de Transmissions Patrimonials i Actes Jurídics Documentats, Successions i Donacions, facilitaran periòdicament la informació necessària de tots el actes que posin de manifest la realització del fet imposable en el terme municipal. 
+
+## **ARTICLE 19. INSPECCIÓ I RECAPTACIÓ** 
+
+La inspecció i la recaptació de l'impost es realitzarà d’acord amb el que preveu la Llei General Tributària i en les altres Lleis reguladores, així com en les disposicions dictades pel seu desenvolupament i en l'Ordenança General de Gestió, Inspecció i Recaptació. 
+
+## **ARTICLE 20. INFRACCIONS I SANCIONS** 
+
+Tot el que faci referència a la qualificació de les infraccions tributàries així com a la determinació de les sancions que els hi corresponguin en cada supòsit, s’aplicarà el règim regulat en la Llei General Tributària i en les disposicions que la complementen i la desenvolupen. 
+
+## **DISPOSICIÓ ADDICIONAL** 
+
+En cas que per part del subjecte passiu s’acrediti una pèrdua de valor en la transmissió del bé no s’aplicarà aquest impost. 
+
+Serà requisit imprescindible presentar: 
+
+- a. Escriptura de compra-venda d’adquisició del bé. 
+
+- b. Escriptura de compra-venda de venda del bé. 
+
+- c. Declaració de renda justificativa d’haver declarat la pèrdua de valor. 
+
+Els documents dels apartats a i b aturaran el procediment de liquidació d’aquest impost. 
+
+72
+
+<!-- pàgina 74 -->
+
+L’expedient quedarà complet en el moment de presentació (davant de l’organisme encarregat de la tramitació del impost ) de la declaració de Renda justificativa. 
+
+El termini per a la presentació d’aquest document serà d’un mes després d’haver-se presentat aquest document a Hisenda. 
+
+## **DISPOSICIÓ FINAL** 
+
+La present Ordenança Fiscal entrarà en vigor el dia de la seva publicació en el Butlletí Oficial de la Província i començarà a regir a partir del dia 1 de gener de 2006 i seguirà vigent fins a la seva modificació o derogació expressa. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+73
+
+<!-- pàgina 75 -->
+
+**O R D E N A N Ç A  N U M. 6** 
+
+## **IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS  I  OBRES** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+La present Ordenança Fiscal s’estableix a l’empara d’allò que disposa l’article 106 en relació a l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local i els articles 6.1 i 8.1.a) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; els articles 15 a 19, i 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+El seu objecte és desenvolupar i fixar les especialitats de règim jurídic aplicables a aquest municipi, a l’Impost sobre construccions, instal·lacions i obres, previst en els articles 100 a 103 del Text Refós de la Llei  la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de l’impost, l’execució dins d’aquest terme municipal, de qualsevol construcció, instal·lació o obra. Neix el fet imposable amb l’inici de les obres, construccions o instal·lacions o obres per a la que s’exigeixi obtenció de la corresponent llicència d’obres o urbanística, s’hagi obtingut o no dita llicència, o per la que s’exigeixi presentació de la declaració responsable o comunicació prèvia, sempre que l’expedició de la llicencia o l’activitat de control correspongui a l’ajuntament de la imposició. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius d’aquest impost les persones físiques; les jurídiques i els ens als que es refereix l’article 33 de la Llei General tributària següents: 
+
+1.  A títol de contribuent: 
+
+- a) Els propietaris dels immobles sobre els que es realitzin les construccions, instal·lacions o obres, sempre que siguin també titulars o propietaris de les obres. 
+
+- b) Els titulars o propietaris de les construccions, instal·lacions o obres quan no siguin propietaris de l’immoble sobre el que es realitzen. 
+
+2.  A títol de substitut del contribuent: Els que els que fessin la comunicació prèvia o la declaració responsable, o facin les construccions, les instal·lacions o les obres sense haver fet la tramitació legal corresponent, sempre que no siguin els contribuents. 
+
+## **ARTICLE 4.  EXEMPCIONS, REDUCCIONS I BONIFICACIONS** 
+
+1. Per l’aplicació del present impost no es concediran altres beneficis fiscals que els expressament previstos en les normes amb rang de llei, posteriors a la Llei Reguladora de les Hisendes Locals, o derivats de l’aplicació de Tractats Internacionals. 
+
+2. En concret estaran exempts del pagament de l’impost, la realització de qualsevol construcció, instal·lació o obra, de la que en sigui titular l’Estat, les Comunitats Autònomes o altres Entitats Locals, que tot  i estar subjectes a l’impost , es destini directament  a carreteres, ferrocarrils, ports, aeroports, obres hidràuliques, sanejament de poblacions i de les seves aigües residuals, encara que la seva gestió la portin a terme organismes autònoms, tant si es tracta d’obres d’inversió nova com de conservació. 
+
+3. Es bonificarà la quota de l’impost en els següents casos: 
+
+74
+
+<!-- pàgina 76 -->
+
+- a) Per a noves i/o ampliacions i trasllats, d’empreses industrials i/o comercials, d’acord amb les ordenances específiques recollides en l’annex. 
+
+- b) Fins el 90% en els següents fet imposables: 
+
+   - Tancament de solars 
+
+   - Substitució d’instal·lacions d’energia tradicional per energies alternatives. 
+
+   - 1ª instal·lació d’energies alternatives (només aquest import del pressupost total de l’obra nova) 
+
+   - Supressió de barreres arquitectòniques. 
+
+   - La instal·lació d’ascensors en edificis del municipi que segons la normativa vigent sobre edificació actualment estarien obligats a la seva instal·lació. 
+
+   - 
+
+- c) Fins el 95% de la quota als fets imposables d’aquest impost de les següents entitats: 
+
+   - Fundacions, associacions, i altres entitats sense finalitat lucrativa i amb interès social excepte als fets imposables derivats d’activitats econòmiques. 
+
+En qualsevol cas caldrà presentar per part de l’interessat: 
+
+- Sol·licitud de bonificació 
+
+- Projecte i pressupost de l’obra, construcció i/o instal·lació 
+
+- Autoliquidació /liquidació de l’impost 
+
+- Certificació d’intervenció i tresoreria d’estar al corrent de pagament dels tributs municipals 
+
+## **ARTICLE 5.  BASE IMPOSABLE** 
+
+En general està constituïda pel cost real i efectiu de la construcció, instal·lació i obra. A tal efecte es considerarà el cost d’execució material. 
+
+No formarà part, i per tant no s’inclourà, a la base imposable l’IVA, ni tampoc els honoraris professionals, ni el benefici industrial del contractista, ni qualsevol altre concepte que no integri, estrictament, el cost d’execució del material. 
+
+Als materials d’autoliquidació es procedirà com segueix: 
+
+1. En la determinació de la base imposable, en el cas d’obres que requereixen de l’obtenció de la preceptiva llicència d’obres menors, tal com està establerta a l’ordenança municipal general per a la tramitació dels expedients urbanístics, pel seu càlcul es tindran en compte els últims mòduls aprovats per l’Ajuntament següents: 
+
+|M<sup>2</sup>|Modernització o reforma integral de zona humida: cuina, bany,<br>safareig|1.072 €/m<sup>2</sup>|
+|---|---|---|
+|M<sup>2</sup>|Modernització o reforma parcial de cuina, bany o safareig|480 €/m<sup>2</sup>|
+|M<sup>2</sup>|Obres acabats interiors sense modificar estructura ni distribució|578 €/m<sup>2</sup>|
+|M<sup>2</sup>|Obres interiors d’habitatge que afectin la distribució interior|720 €/m<sup>2</sup>|
+|M<sup>2</sup>|Substitució de paviment o revestiment vertical|50 €/m<sup>2</sup>|
+|M<sup>2</sup>|Substitució de fals sostre|40 €/m<sup>2</sup>|
+|M<sup>2</sup>|Enderrocs interiors de poca entitat sense afectació estructural|6 €/m<sup>2</sup>|
+|M<sup>2</sup>|Modificació instal·lacions interiors|85 €/m<sup>2</sup>|
+|M<sup>2</sup>|Substitució de tancaments exteriors|430 €/m<sup>2</sup>|
+|M<sup>2</sup>|Aïllament de parets, sostres o cobertes|12 €/m<sup>2</sup>|
+|M<sup>2</sup>|Capa de compressió en forjat existent per a repartiment de<br>càrregues|15 €/m<sup>2</sup>|
+|M<sup>2</sup>|Neteja i retirada d’estris d’interior d’edificis|7 €/m<sup>2</sup>|
+|M<sup>2</sup>|Rehabilitació façana en edificis fins a PB+1PP, sense modificar ni<br>estructura, ni composició|26 €/m<sup>2</sup>|
+|M<sup>2</sup>|Rehabilitació façana en edificis de PB+2PP o superior, sense<br>modificar ni estructura, ni composició|32 €/m<sup>2</sup>|
+|M<sup>2</sup>|Pintura façana en edificis fins a PB+1PP|10 €/m<sup>2</sup>|
+|M<sup>2</sup>|Pintura façana en edificis de PB+2PP o superior|16 €/m<sup>2</sup>|
+
+
+75
+
+<!-- pàgina 77 -->
+
+|M<sup>2</sup>|Reparació de coberta  sense afectació estructural|83 €/m<sup>2</sup>|
+|---|---|---|
+|M<sup>2</sup>|Reparacions ràfecs, cornises, balcons, tribunes|250 €/m<sup>2</sup>|
+|M|Col·locació o reparació canals i baixants|23 €/m|
+|Ut/m<sup>2</sup>|Instal·lació i/o reparació elements en coberta:<br>o<br>Xemeneies<br>o<br>Claraboies|128 €/ut<br>100 €/m<sup>2</sup>|
+|M<sup>2</sup>|Neteja de jardins o parcel·les en general sense modificació terreny<br>natural|11 €/m<sup>2</sup>|
+|M|Tancament de parcel·les:<br>o<br>Muret + reixat o arbustos<br>o<br>Reixat|296 €/m<br>170 €/m|
+|M<sup>2</sup>|Moviment de terres que modifiquin el terreny natural en menys d’ 1<br>m.|5 €/m<sup>2</sup>|
+|M<sup>3</sup>|Moviment de terres que modifiquin el terreny natural en més d’1 m.|3 €/m<sup>3</sup>|
+|Ut|Construcció, modificació o supressió de guals a la via pública|1.200 €/ut|
+|Ut|Escomeses i/o reparacions en xarxes de serveis existents|1.100 €/ut|
+|M<sup>2</sup>|Reposició de voreres o paviments de la via pública|30 €/m<sup>2</sup>|
+|M|Murs de contenció de terres inferiors a 1,5 m. alçada|90 €/m|
+
+
+NOTES: 
+
+1. Pels calçols en els apartats on es requereixi la superfície mínima de les estances, en el cas que aquestes no es defineixin convenientment en la comunicació o la sol·licitud, es prendran les següents: 
+
+- Sala-menjador: 10 m<sup>2</sup> (2,80x3,60) 
+
+- Habitació: 6m<sup>2</sup> (3x2) 
+
+- Cuina: 5m<sup>2</sup> (2x2,5) 
+
+- Bany: 4m<sup>2</sup> (2x2) 
+
+Pel que fa a les alçades o altres paràmetres no definits en el llistat adjunt s’aplicaran les estipulacions definides al decret d’Habitabilitat 141/2012. 
+
+2. Les obres no relacionades en el llistat anterior es valoraran segon pel pressupost que determini el projecte a la sol·licitud. 
+
+3. En els demés casos pels càlculs d’autoliquidació es tindran en compte els pressupostos dels projectes necessaris per a l’obtenció de les corresponents llicències. 
+
+## **ARTICLE 6.  BASE LIQUIDABLE** 
+
+La base liquidable serà el resultat d’aplicar els beneficis fiscals, si es dona el cas. 
+
+**La base liquidable provisional** : serà el pressupost objecte de la llicència, presentat per l’interessat sempre que estigui degudament visat pel Col·legi professional corresponent, o bé el calculat, en funció de l’establert a l’article 5è anterior. 
+
+**La base liquidable definitiva** : es determinarà una vegada s’acabin les obres o al termini de la llicència, tenint el compte el cost real i efectiu de les construccions, instal·lacions i obres, mitjançant declaració del tècnic director de l’obra o pel subjecte passiu, i comprovada administrativament, dintre del període de prescripció. 
+
+## **ARTICLE 7.  TIPUS DE GRAVAMEN** 
+
+El tipus de gravamen serà el **3,50%.** 
+
+## **ARTICLE 8.  QUOTA** 
+
+La quota de l’impost serà el resultat d’aplicar a la base liquidable el tipus de gravamen. 
+
+76
+
+<!-- pàgina 78 -->
+
+## **ARTICLE 9.  MERITAMENT** 
+
+L’impost es merita el dia en què comença la construcció, instal·lació o obra, encara que no s’hagi obtingut la corresponent llicència municipal. 
+
+## **ARTICLE 10.  PERÍODE  IMPOSITIU** 
+
+1. Es el d’execució de l’obra, o sigui el període que va des del començament fins l’acabament de les construccions, obres i instal·lacions que es realitzin, dates que s’han de comunicar a l’administració municipal. 
+
+2. Es considerarà com a data de finalització de les obres: 
+
+   - a) La data d’acabament de les obres que acrediti el subjecte passiu mitjançant la certificació de final d’obra. 
+
+   - b) La data de termini de la llicència urbanística o d’obres. 
+
+   - c) La data de sol·licitud de la llicència de primera utilització o d’utilització efectiva de la construcció, instal·lació o obra. 
+
+   - d) La data del desistiment de les obres, si és anterior a la fixada en la llicència municipal. 
+
+3. En el cas de desistiment de les obres es practicarà liquidació definitiva per part executada, en la forma prevista en el punt 3 de l’article següent. 
+
+4. En el cas de que es reprengui’n les obres  a les que s’havia desistit o deixat caducar la llicència municipal, s’haurà de procedir d’acord amb el que es preveu en l’apartat 2 de l’article següent, per la part de construccions, obres i instal·lacions que restin per executar, amb l’aplicació del cost actualitzat i el tipus de gravamen vigent en la nova data de meritació, que serà la de reinici de les obres. 
+
+## **ARTICLE 11.  RÈGIM DE DECLARACIÓ, AUTO-LIQUIDACIÓ I INGRÉS** 
+
+1. D’acord amb el que està establert a l’article 103.4, del text refós de la Llei Reguladora de les Hisendes Locals, aprovat pel R.D. Legislatiu 2/2004, de 5 de març, la quota d’aquest impost s’exigirà en règim d’autoliquidació, amb caràcter d’ingrés a compte, i segons model oficial. 
+
+2. Els subjectes passius practicaran l’esmentada autoliquidació d’aquest impost, en els termes establerts a l’article 5 d’aquesta ordenança i ingressaran la quota resultant, en el termini de cinc dies a comptar del següent a la notificació de la llicència o de la comunicació prèvia, o de l’inici de les obres si la llicència no hagués estat sol·licitada, concedida o denegada. 
+
+3. Quan sense haver-se sol·licitat, concedit o denegat la llicència preceptiva o  no haver-se efectuat la comunicació prèvia, s’iniciï la construcció, instal·lació o obra, l’Ajuntament practicarà una liquidació provisional a compte. 
+
+4. Un cop acabades les obres, l’Ajuntament, podrà efectuar les comprovacions que consideri oportunes amb la finalitat de determinar el cost real i efectiu de la construcció, instal·lació o obra. 
+
+## **ARTICLE 12.  INFRACCIONS I SANCIONS** 
+
+Es consideraran infraccions específiques d’aquest impost la no presentació de les declaracions liquidacions al començament i a l’acabament de les obres;  el que aquestes resultin incorrectes, i el no fer l’ingrés dintre el termini d’un mes d’haver començat les obres. 
+
+Es procedirà segons el que preveu la Llei General Tributària, i l’Ordenança General de Gestió, Recaptació i Inspecció Tributària. 
+
+77
+
+<!-- pàgina 79 -->
+
+## **ARTICLE 13.  REMISSIÓ NORMATIVA** 
+
+En tot allò que no estigui especialment previst en aquesta Ordenança s’aplicarà l’Ordenança General de Gestió, Recaptació i Inspecció Tributària, la Llei General Tributària i disposicions que els desenvolupin i complementin. 
+
+## **ARTICLE 14.  VIGÈNCIA.** 
+
+Aquesta Ordenança entrarà en vigència el dia 1 de gener de 2007 i continuarà vigent mentre no s’aprovi la seva modificació o derogació. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+78
+
+<!-- pàgina 80 -->
+
+**O R D E N A N Ç A  N U M. 7** 
+
+## **IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+La present Ordenança  Fiscal s’estableix a l’empara d’allò que disposa l’article 106 en relació a l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local i els articles 6.1 i 8.1.a) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; els articles 15 a 19, i 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals 
+
+El seu objecte és desenvolupar i fixar les especialitats de règim jurídic aplicables a aquest municipi, a l'Impost sobre vehicles de tracció mecànica, previst en els articles 92 a 99 del Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de l'impost en aquest Ajuntament, la titularitat de vehicles de tracció  mecànica aptes per a circular per les vies públiques, qualsevol  que sia la seva classe i categoria, que tinguin el domicili del seu permís de circulació en aquest terme municipal. 
+
+Es considerarà vehicle apte per a la circulació tots els que siguin matriculats en els registres públics corresponents i mentre no siguin donats de baixa dels mateixos. Als efectes d’aquest impost també es consideraran aptes els vehicles proveïts de permisos temporals i matrícula turística. 
+
+## **ARTICLE 3. SUBJECTES PASSIUS** 
+
+Són subjectes passius d’aquest impost les persones físiques; les jurídiques i els que es refereix l’article 33 de la Llei General Tributària, a nom dels quals consti el permís de circulació. 
+
+## **ARTICLE 4. EXEMPCIONS I BONIFICACIONS** 
+
+1) No estan subjectes a l'impost  els vehicles que  havent estat donats de baixa en els  registres per antiguitat del seu model, puguin ser autoritzats per a circular excepcionalment en exhibicions, certàmens o carreres limitades als d’aquesta naturalesa. 
+
+- 2). Estan exempts de l'impost: 
+
+Estaran exempts d’aquest impost tots els vehicles detallats a l’article 93.1 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+En el supòsit de l’exempció per a vehicles per a persones de mobilitat reduïda  contemplada a la lletra e.) de l’article abans esmentat, caldrà justificar a l’ajuntament aquest extrem per part de l’interessat, prèviament, mitjançant certificat de minusvalidesa emès per una autoritat competent i justificar el destí del vehicle. 
+
+- 3) L’ajuntament podrà aplicar les següents bonificacions: 
+
+   - a) Vehicles històrics. Fins el 100% de la quota per a vehicles amb catalogació oficial d’”històric”, que compleixin els requisits del Real Decret 1247/1995 del 4 de juliol, pel que s’aprova el Reglament de Vehicles Històrics, modificat pel DR 920/2017 del 23 d’octubre, Reglament d’Inspecció Tècnica de Vehicles. 
+
+   - b) Vehicles clàssics. Es consideraran vehicles clàssics, aquells que donades les seves característiques, siguin una referència de la història de l'automobilisme i ajuden a explicar una època concreta de la història. 
+
+79
+
+<!-- pàgina 81 -->
+
+S’inclouran dues categories de bonificació: 
+
+b.1) Fins el 100% de la quota en els vehicles que estiguin inclosos en el llistat de vehicles clàssics amb homologació de la FIA i que tinguin antiguitat de 30 anys. <u>https://www.rfeda.es/fichas-de-homologacion</u> 
+
+b.2) Fins el 50% en els vehicles de més de 30 anys no inclosos en el llistat de la FIA que tinguin acreditat interès de ser preservats per part d’una entitat, club o associació de motor legalment constituïda. 
+
+- c) Gaudiran d’una bonificació del 75% de la quota per a vehicles que compleixin alguna de les especificacions dels vehicles amb etiqueta ambiental ”ZERO EMISSIONS” de la DGT. 
+
+- d) Gaudiran d’una bonificació de fins al 50%  de la quota de l’impost  els vehicles bimodals, no endollables, impulsats per GLP, GNL o GNC o qualsevol que compleixi les especificacions de l’etiqueta ambiental “ECO” de la DGT, segons la taula següent: 
+
+## Turismes 
+
+- Bonificació 50% bimodals fins 11,99 cavalls fiscals 
+
+- Bonificació 30% bimodals fins 15.99 cavalls fiscals 
+
+- Bonificació 15% bimodals 19,99 cavalls fiscals 
+
+- Sense bonificació vehicles de més de 30 cavalls fiscals Motocicletes i ciclomotors híbrids 
+
+- Bonificació 50% bimodals fins 125 C.C. 
+
+- Bonificació 30% bimodals fins 125-250 C.C 
+
+- Bonificació 15% bimodals 250-500 C.C 
+
+- Sense bonificació més de 500 C.C 
+
+Per a la concessió de les bonificacions serà necessari la presentació d’una sol·licitud per part de la persona o entitat interessada, en la que haurà de constar: 
+
+- Nom i cognoms de l’interessat. Número d’identificació Fiscal (NIF), fotocòpia del DNI, i si s’escau, persona que el representi, com també l’adreça del lloc que s’assenyali als efectes de rebre notificacions. 
+
+- Petició concreta de la sol·licitud de la bonificació. 
+
+- Certificació del Servei de Recaptació, conforme s’està al corrent de les obligacions fiscals. 
+
+- Fotocòpia  compulsada de: 
+
+   - Permís de circulació del vehicle. 
+
+   - Fitxa tècnica del vehicle. 
+
+- Fotografies en color del vehicle en cas de sol·licitar la bonificació per vehicle històric. 
+
+   - 1 frontal. 
+
+   - o 1 lateral. 
+
+- En el cas de vehicles històrics serà document indispensable una certificació conforme el vehicle reuneix els requisits  necessaris per considerar-se d’interès històric. Aquesta certificació l’emetrà una Associació, Entitat o Club d’Històrics, legalment reconeguda. 
+
+- Lloc, data i signatura de la persona sol·licitant. 
+
+Per gaudir de la bonificació per a vehicle històric i/o clàssic caldrà que el mateix titular disposi d’un altre vehicle no bonificat. 
+
+80
+
+<!-- pàgina 82 -->
+
+## **ARTICLE 5. QUOTA TRIBUTÀRIA** 
+
+1.-  Les quotes del quadre de tarifes de l’impost fixat en l’article 95.1 del Reial Decret Legislatiu, de 5 de març, núm. 2/2004 Text Refós de la Llei Reguladora de les Hisendes Locals s’incrementaran per l’aplicació sobre les mateixes dels coeficients municipals. 
+
+Per aplicació del que s’ha previst en l’apartat anterior, el quadre de tarifes aplicable a aquest municipi serà el següent: 
+
+|**Potència i classe de vehicle**|**Import**|
+|---|---|
+|**A) Turismes:**||
+|De menys de 8 cavalls fiscals|23,00|
+|De 8 a 11,99 cavalls fiscals|65,80|
+|De  12 fins a 15,99 cavalls fiscals|143,80|
+|De  16  a 19,99 cavalls fiscals|179,20|
+|De 20 cavalls fiscals endavant<br>|224,00|
+|**B) Autobusos:**||
+|De  menys de 21 places|160,80|
+|De 21 a 50 places|232,00|
+|De més de 50 places|292,20|
+|**C) Camions:**||
+|De menys de 1.000 kgs. de càrrega útil|80,60|
+|De 1.000  a 2.999 kgs. de càrrega útil|160,80|
+|De 3.000 kgs fins a 9.999 kgs. de càrrega útil|232,00|
+|De més de 9.999 kgs. de càrrega útil|292,20|
+|**D) Tractors:**||
+|De menys de 16 cavalls fiscals|35,20|
+|De 16 a 25 cavalls fiscals|55,40|
+|De més de 25 cavalls fiscals|160,80|
+|**E) Remolcs i semiremolcs arrastrats per vehicles de tracció**<br>**mecànica:**<br>||
+|De menys de 1.000 kgs. de càrrega útil i més de 750 kgs de||
+|càrrega útil|35,20|
+|De 1.000 a 2.999 kgs. de càrrega útil|55,40|
+|De  més de 2.999 kgs. de càrrega útil|160,80|
+|**F) Altres vehicles:**||
+|<br>Ciclomotors|8,80|
+|Motocicletes de fins a 125 c.c.|8,80|
+|Motocicletes de més de 125 fins a 250 c.c.|15,00|
+|Motocicletes de més de 250 fins a 500 c.c.|30,20|
+|Motocicletes de més de 500 fins a 1.000 c.c.|60,20|
+|Motocicletes de més de 1.000 c.c.|121,00|
+
+
+2.- La tarifa que correspongui es prorratejarà per trimestres naturals en els casos de primera adquisició  o baixa del vehicle. 
+
+3.- El concepte de les diverses classes de vehicles i les regles per a l’aplicació de les tarifes serà el que es determini amb caràcter general per l’Administració de l’Estat. En el seu defecte hom estarà a allò que disposa el Codi de Circulació pel que fa als diferents tipus de vehicles i caldrà tenir en compte, a més, les regles següents: 
+
+- a) Els derivats de turismes i els vehicles mixtes adaptables (classificacions 30 i 31 – respectivament de l’Annex II del Reglament General de Vehicles) tributaran com a turismes, d’acord amb la seva potència fiscal, llevat dels casos següents: 
+
+81
+
+<!-- pàgina 83 -->
+
+- Si el vehicle estigués habilitat per al transport de més de 9 persones, inclòs el conductor, tributaran com a autobús. 
+
+   - Si el vehicle estigués autoritzat per transportar més de 525 kg. de càrrega útil, tributarà com a camió. (veure notes) 
+
+- b) A l’efecte d’aquest impost, els motocarros tindran la consideració de motocicletes i, per tant, tributaran per la capacitat de la seva cilindrada. 
+
+- c) En el cas de vehicles articles, tributaran simultàniament i per separat el que ocasioni la potència tractora i els remolcs i semiremolcs que arrossegui. 
+
+- d) Les màquines autopropulsades que pugin circular per les vies públiques sense ser transportades o arrossegades per un altre vehicle de tracció mecànica, tributaran per les tarifes corresponents als tractors. 
+
+- e) Pel que fa als ciclomotors, remolcs i semiremolcs que, d’acord amb la seva capacitat, no estiguin obligats a matriculació, es consideraran com a aptes per a la circulació des del moment que se n’hagi expedit la certificació corresponent per part de la delegació d’indústria o, en tot cas, quan estiguin realment en circulació. 
+
+- f) Els vehicles furgons i les furgonetes (classificacions 24, 25 i 26 de l’Annex II del Reglament General de Vehicles) tributaran com a camions, d’acord amb la seva càrrega útil. 
+
+- g) La càrrega útil del vehicle, a l’efecte de l’impost, és la diferència entre el pes màxim autoritzat (PMA) i la tara del vehicle, ambdós expressats en kg. 
+
+- h) La potència fiscal del vehicle expressada en cavalls fiscals s’establirà d’acord amb el que disposa l’article 11,20 del RGV, amb relació a allò que preveu l’Annex V del mateix text legal, segons el tipus de motor, i s’expressarà amb dues xifres decimals aproximades per defecte. 
+
+NOTES: 
+
+- 1) Les furgonetes mixtes s’inclouen dins dels vehicles mixtos adaptables. 2) A la fitxa tècnica, alguns tot terrenys estan classificats com a turisme i d’altres com a vehicle mixt adaptable (aquests es faran tributar com a turisme si tenen fins a 525 kg de càrrega útil; si en tenen més, tributarien com a camió). 
+
+## **ARTICLE 6. MERITAMENT** 
+
+L'impost es merita el primer dia del període impositiu, llevat el cas de primera adquisició dels vehicles que es merita el dia en que es produeixi l’adquisició. 
+
+## **ARTICLE 7. PERÍODE IMPOSITIU** 
+
+El període impositiu coincideix, amb caràcter general, amb l’any natural, llevat els casos de : 
+
+- a) Primera adquisició del vehicle: El període impositiu del primer exercici serà el dels trimestres naturals, comptats a partir del primer dia del trimestre natural de la data d’adquisició del vehicle. 
+
+- b) Baixa definitiva del vehicle: El període impositiu de l’exercici en què es produeixi la baixa definitiva del vehicle serà el dels trimestres naturals, comptats des del dia de meritació de l’impost fins l’últim dia del trimestre natural en què es produeixi la baixa. 
+
+- c) L’import de la quota de l’impost es procedirà al seu prorrateig en els mateixos trams del b) anterior en els supòsits de baixa temporal per sostracció o robatori del vehicle, des del moment en què es produeixi aquesta baixa temporal al Registre públic corresponent. 
+
+82
+
+<!-- pàgina 84 -->
+
+- d) L’import de la quota de l’impost es procedirà al seu prorrateig en els mateixos trams del b) i c) anteriors en el supòsit de possessió per venda a un professional, dedicat a la compra-venda de vehicles per a la posterior transmissió, a petició del seu titular. 
+
+## **ARTICLE 8. GESTIÓ TRIBUTÀRIA** 
+
+- 1) S’estableix el règim d’autoliquidació de l'impost en els casos de primer adquisició o baixa del vehicle. 
+
+En aquest casos els subjectes passius estaran obligats a presentar declaració-liquidació, segons el model establert per l’ajuntament, que contingui els elements tributaris imprescindibles per la liquidació de l'impost així com la identificació precisa del vehicle i a auto-liquidar l'impost abans de sol·licitar la matriculació, la certificació d’aptitud per a circular o la baixa definitiva d’un vehicle a la Prefectura provincial de Trànsit. 
+
+La Prefectura de Trànsit no tramitarà cap expedient d’alta o de baixa de vehicles si no s’acredita prèviament el pagament de l'impost mitjançant la corresponent autoliquidació. 
+
+L’autoliquidació tindrà el caràcter de provisional, subjecte a comprovació per part de l’administració municipal. 
+
+- 2) A excepció dels casos previstos a l’article anterior el pagament i la notificació de les quotes anuals es realitzarà dins de cada exercici mitjançant el sistema de padró, que estarà format per tots els vehicles d’aquest municipi subjectes a l’impost. 
+
+Les altes i baixes del padró o matrícula es produiran per la presentació de la declaracióliquidació de primera adquisició, per la declaració en el model d’imprès que determini l’ajuntament de  les transmissions o canvis de domicili en  el permís  de circulació del vehicle, per la presentació de la  declaració-liquidació de baixa. Tots aquest documents hauran de ser validats per la Prefectura de Trànsit que correspongui. 
+
+- 3) El pagament de l'impost s’acreditarà mitjançant rebut o carta de pagament degudament validada. 
+
+- 4) En el cas de baixa definitiva del  vehicle el  subjecte passiu podrà sol·licitar l’anul·lació del rebut corresponent a l’any en què es produeixi la baixa i, en si s’escau, la devolució de l’import pagat indegudament. Per sol·licitar la devolució a l’ajuntament per ingressos indeguts caldrà que acrediti la baixa efectiva del vehicle i l’autoliquidació de la quota prorratejada. 
+
+## **ARTICLE 9. INFRACCIONS I SANCIONS** 
+
+Es consideraran infraccions específiques d’aquest impost la no presentació de les declaracions-liquidacions o que aquestes resultin incorrectes. 
+
+Es procedirà segons el que preveu la Llei General Tributària, i l’Ordenança General de Gestió, Recaptació i Inspecció Tributària. 
+
+## **ARTICLE 10. REMISSIÓ NORMATIVA** 
+
+En tot allò que no estigui especialment previst en aquesta Ordenança s’aplicarà l'Ordenança General de Gestió, Recaptació i Inspecció Tributària, la Llei General Tributària i disposicions que les desenvolupin i complementin. 
+
+## **DISPOSICIÓ TRANSITÒRIA** 
+
+Les persones o ens que a la data de començament d’aplicació del present impost gaudeixin de qualsevol classe de benefici fiscal en l'Impost sobre Circulació de Vehicles, continuaran 
+
+83
+
+<!-- pàgina 85 -->
+
+gaudint-los en aquest, fins a la data d’extinció dels esmentats beneficis i, en el cas de que no tinguessin un termini, fins el 31 de desembre de 2012. 
+
+Tots els vehicles que  gaudeixin fins el 2012, de la bonificació prevista a l’ordenança fiscal del impost sobre vehicles de tracció mecànica, per tenir una antiguitat mínima de 25 anys, continuaran mantenint aquesta bonificació. 
+
+Continuarà sent requisit indispensable, que l’interessat sigui titular com a mínim d’un altre vehicle no inclòs en la categoria d’històric o antiguitat màxim de 25 anys. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+84
+
+<!-- pàgina 86 -->
+
+**O R D E N A N Ç A  N U M. 8** 
+
+## **IMPOST SOBRE ACTIVITATS ECONÒMIQUES** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+Atenent a l’article 106 en relació amb l'article 4.1.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local i els articles 6.1. i 8.1 a) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, amb el procediment previst en els articles 15 al 19 i d’acord amb els articles 78 al 91 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i de les normes que la desenvolupen, en especial al Reial Decret Legislatiu 1175/1990, de 28 de setembre, pel qual s’aproven les tarifes i la instrucció de l'impost sobre Activitats Econòmiques. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de l'impost, el simple exercici en el terme municipal d’activitats empresarials, professionals o artístiques, es realitzin o no en un determinat local, i tant si es troben com no especificades en les tarifes de l'impost. 
+
+El fet imposable es produeix amb independència de que: 
+
+- l’activitat es realitzi o no amb habitualitat. 
+
+- que  l’exercici de l’activitat persegueixi o no ànim de lucre. 
+
+- que l’exercici de l’activitat procuri o no benefici. 
+
+- que l’activitat es realitzi o no en un determinat local. 
+
+## **ARTICLE 3. NO SUBJECCIÓ** 
+
+No estan subjectes a l’impost les següents activitats: 
+
+- a) Alteració de béns integrants de l’actiu fixa de les empreses que figurin degudament inventariats a l’immobilitzat, amb més de dos anys d’antelació a la data de la transmissió. 
+
+- b) Venda de béns d’ús particular i privat del venedor, sempre que els hagi utilitzat durant almenys dos anys. 
+
+- c) Venda de productes rebuts en pagament de treballs personals o de serveis professionals. 
+
+- d) Exposició d’articles amb finalitat exclusiva de decoració dels establiments. 
+
+- e) La realització d’un sol acte o operació aïllada de venda al detall. 
+
+- f) La utilització de mitjans de transport propis i la reparació en tallers propis, sempre que no suposi la prestació de serveis a tercers. 
+
+85
+
+<!-- pàgina 87 -->
+
+## **ARTICLE 4. EXEMPCIONS I BONIFICACIONS** 
+
+## **A) EXEMPCIONS** : 
+
+Estaran exempts d’aquest impost els subjectes passius detallats a l’article 82 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals establertes en la normativa actualment vigent. Apartats del 2 al 4 de l’esmentat article. No obstant això estaran obligats a presentar declaració d’alta a la matricula del impost. 
+
+## **B) BONIFICACIONS:** 
+
+1. Sobre la quota íntegra de l’impost s’aplicaran aquelles bonificacions obligatòries establertes a l’apartat 1. De l’article 88 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+2. Sobre la quota íntegra es podran aplicar, prèvia sol·licitud i acreditació les següents bonificacions: 
+
+a) Una bonificació del 10% de la quota corresponent, per als que iniciïn l’exercici de qualsevol activitat activitat empresarial i tributin per quota municipal, durant els cinc anys d’activitat següents a la conclusió del segon període impositiu de l’exercici d’aquella.L’aplicació de la bonificació requereix que l’activitat econòmica no s’hagi exercit anteriorment sota altra titularitat. S’entén que l’activitat s’ha exercit anteriorment sota una altra titularitat, entre d’altres, en els casos de fusió, escissió, aportació de branques d’activitat o traspassos. El període d’aplicació de la bonificació, caduca transcorreguts cinc anys des de la finalització de l’exempció que preveu el paràgraf b) de l’apartat 1 de l’article 82 de la Llei 51/2002. 
+
+La bonificació s’aplicarà a la quota tributària, integrada per la quota de tarifa ponderada pel coeficient establert en l’article 87 i modificada, si és el cas, pel coeficient establert en l’article 88 d’esta Llei. En el cas que resultés aplicable la bonificació a què es refereix el paràgraf a) de l’apartat 1 anterior, la bonificació prevista en esta lletra s’aplicarà a la quota resultant d’aplicar la bonificació de l’esmentat paràgraf a) de l’apartat 1. 
+
+b) Una bonificació per creació d’ocupació de fins al 50 per 100 de la quota corresponent, per als subjectes passius que tributen per quota municipal i que hagin incrementat la mitjana de la seva plantilla de treballadors amb contracte indefinit durant el període impositiu immediat anterior al de l’aplicació de la bonificació, en relació amb el període anterior a aquell. 
+
+S’estableixen els següents percentatges de bonificació: 
+
+- 2 treballadors un 10% 
+
+- 3 treballadors un 20% 
+
+- 4 treballadors un 30% 
+
+- A partir de 5 treballadors un 40% 
+
+La bonificació s’aplicarà a la quota resultant d’aplicar, si és el cas, les bonificacions a què es refereixen l’apartat 1 d’aquest article i el paràgraf a) anterior. 
+
+c) Una bonificació de fins al 10 per 100 de la quota corresponent per als subjectes passius que tributen per quota municipal i que utilitzen o produeixin energia a partir d’instal·lacions per a l’aprofitament d’energies renovables o sistemes de cogeneració. A aquests efectes, es consideraran instal·lacions per a l’aprofitament de les energies renovables les previstes i definides com a tals en el Pla de Foment de les Energies Renovables. Es consideraran sistemes de cogeneració els equips i instal·lacions que permeten la producció conjunta d’electricitat i energia tèrmica útil. 
+
+La bonificació s’aplicarà a la quota resultant d’aplicar, si és el cas, les bonificacions a què es refereixen l’apartat 1 d’aquest article i els paràgrafs a) i b) anteriors. 
+
+3. Una bonificació de fins al 95% de la quota municipal corresponent als subjectes passius que tributin per la quota municipal i que desenvolupin activitats econòmiques que siguin declarades d’especial interès o utilitat municipal per concórrer circumstancies socials, culturals, històric artístiques o de foment del treball que justifiquin aquesta declaració. 
+
+86
+
+<!-- pàgina 88 -->
+
+## **ARTICLE 5. SUBJECTE PASSIUS** 
+
+Tindran la consideració de subjectes passius de l'impost, les persones físiques o jurídiques, així com les herències   jacents, comunitats de béns i altres entitats que, sense personalitat jurídica constitueixen una unitat econòmica o un patrimoni separat susceptible d’imposició, sempre que es realitzin en el territori qualsevol de les activitats que origina el  fet imposable. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. Sobre les quotes fixades en les tarifes del impost s’aplicarà en tot cas un coeficient de ponderació, determinat en funció de l’import net de la xifra de negocis del subjecte passiu i segons el quadre establert l’article 86 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+2. Sobre les quotes resultants de l’aplicació del coeficient esmentat en l’apartat anterior s’estableixen els següents coeficients de situació, per la ubicació del local on radiqui l’activitat, segons el següent escalat: 
+
+- a. Situats en carrers qualificats de 1ª categoria: 2,51 
+
+- b. Situats en carrers qualificats de 2ª categoria: 2,27 
+
+- c. Situats en carrers qualificats de 3ª categoria: 2,09 
+
+- d. Situats en carrers qualificats de 4ª categoria: 1,87 
+
+- e. Situats en carrers qualificats de 5ª categoria: 1,10 
+
+## **ARTICLE 7. PERÍODE DE L’IMPOSICIÓ** 
+
+El període de la imposició correspon amb l’any natural amb excepció de les declaracions d’alta que serà des de la data en que s’iniciï l’activitat fins l’últim dia de l’any natural. 
+
+## **ARTICLE 8. MERITAMENT DE L’IMPOST** 
+
+Si el període impositiu coincideix amb l’any natural l’impost es meritarà el primer de gener. Si el període impositiu no coincideix amb l’any natural, quan es tracti de l'inici d’una activitat, l’impost es meritarà el dia de l’inici, i la quota es calcularà proporcionalment al nombre de trimestres naturals que faltin per acabar l’exercici, inclòs aquell de l’inici de l’activitat. 
+
+En els supòsits de baixa de l’activitat per cessament, les quotes seran prorratejables per trimestres naturals, exclòs aquell en el que es produeixi el cessament. A aquest fi, els subjectes passius, podran sol·licitar la devolució de la part de la quota corresponent als trimestres naturals en els que no s’hagi exercit l’activitat. 
+
+## **ARTICLE 9. NORMES ESPECIFIQUES DE GESTIÓ** 
+
+Per la gestió, liquidació, recaptació, inspecció i resolució de reclamacions d’aquest Impost regirà el que està estipulat en l’article 88 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals i les delegacions en aquestes matèries que s’hagin pogut atorgar a la Corporació dins del marc legal. 
+
+## **ARTICLE 10.  REMISSIÓ NORMATIVA** 
+
+En tot allò que no estigui previst en aquesta Ordenança s’aplicarà la Llei de les Hisendes Locals; l'Ordenança General de Gestió, Recaptació i Inspecció; la Llei General Tributària i les normes i disposicions que les desenvolupin i complementin. 
+
+## **DISPOSICIÓ FINAL.** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+87
+
+<!-- pàgina 89 -->
+
+## **DILIGÈNCIA.** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+88
+
+<!-- pàgina 90 -->
+
+**O R D E N A N Ç A  N U M. 9** 
+
+## **TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS.** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+En ús de les facultats concedides pels articles 133.2 i 142 de la  Constitució i per l’article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local, i de conformitat amb el que es disposa en els articles  15  al 19 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes, aquest Ajuntament estableix la taxa per expedició de documents administratius, que es regirà per  aquesta  ordenança fiscal, les normes de la qual s’atenen al que disposa l’article 57 de l'esmentat text. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. Constitueix el fet imposable, l’activitat municipal desenvolupada amb motiu de la tramitació a instància de part o d’ofici de tota mena d’expedients. 
+
+2. A aquests efectes, s’entendrà tramitada a instància de part qualsevol documentació administrativa que  hagi estat motivada pel particular o afecti a benefici seu encara que ho hagi estat sol·licitada pel mateix interessat. 
+
+3. L’obligació de contribuir naixerà en el moment de la presentació de la sol·licitud que inicia l’expedient. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius contribuents les persones físiques i jurídiques i les entitats a què es refereix l’article 33 de la Llei  General Tributària que sol·licitin, provoquin o en l’interès de les quals redundi la tramitació del document o expedient de què es tracti. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques i jurídiques a què es refereixen els articles 38.1 i 39 de la Llei General Tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors i liquidadors de fallides,  concursos, societats i entitats en general, en els supòsits i amb l’abast que assenyala  l’article 40 de la Llei General Tributària. 
+
+## **ARTICLE 5. EXEMPCIONS SUBJECTIVES** 
+
+Gaudiran d’exempció aquells contribuents en què concorrin alguna de les següents circumstàncies: 
+
+- 1) Haver estat declarades pobres per precepte legal 
+
+- 2) Estar inscrites en el Padró de la Beneficència com a pobres de solemnitat. 
+
+- 3) Haver obtingut el benefici judicial de pobresa, pel que fa als expedients que han de fer efecte, precisament, en el procediment judicial  en el que hagin estat declarats pobres. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. La quota tributària es determinarà per una quantitat fixa que s’assenyalarà segons la naturalesa dels documents o expedients que s’han de tramitar, d’acord amb la tarifa que conté l’article següent. 
+
+2. La quota de tarifa correspon a la tramitació completa, en cada instància, del document o expedient de què es tracti, des que s’inicia fins a la seva resolució  final, inclosa la certificació i la notificació a l’interessat de l’acord recaigut. 
+
+89
+
+<!-- pàgina 91 -->
+
+3. Les quotes que en resulten de l’aplicació de les tarifes anteriors s’incrementaran en un 50 per cent quan els interessats sol·licitin amb caràcter d’urgència la tramitació dels expedients que motivin l’acreditament. 
+
+## **ARTICLE 7. TARIFA** 
+
+La tarifa a què es refereix l’article anterior s’estructura en els apartats següents: 
+
+|**CONCEPTE**<br>**GENERAL**|**Import**|
+|---|---|
+|A) Per recerca de documentació de qualsevol, tipus<br>interessada o provocada per l’administrat, per cada any<br>d’antiguitat, fins un màxim de 65,00 €|6,90 €|
+|B) Les legalitzacions de signatura de l’Alcaldia o de Secretaria<br>( inclou fotocòpia)|1,60 €|
+|•<br>Si les còpies a legalitzar  són presentades pel propi<br>interessat|1,05 €|
+|•<br>En el cas de legalitzacions de signatura, necessàries per<br>a un expedient de subvenció o ajut, instat per<br>l’Ajuntament.|exempt|
+|C) Per tramitació d’altres expedients sobre concessió de<br>llicències municipals|9,50 €|
+|D) Els contractes de concessions administratives municipals<br>garantides amb la signatura del secretari de l’ajuntament, per<br>no precisar ésser elevats a escriptura pública satisfaran els<br>següents drets:||
+|•<br>Fins a 320,95 €|23,85 €|
+|•<br>De 320,96 €  a 641,90 €|47,25 €|
+|<br>•<br>De 641,91 € en endavant, per miler o fracció de miler|0,30 €|
+|E) Certificats d’empadronament|1,00 €|
+|F) Certificacions expedides per  secretaria, intervenció i<br>tresoreria|9,50 €|
+|* certificacions de carència de béns, en cas de ser negatiu|1,00 €|
+|G) Expedició del títol de concessió funerària|9,50 €|
+|H) Expedició  duplicats de títol de concessió funerària amb<br>anunci|76,30 €|
+|I) Per concessió llicències auto-taxis i canvis de titularitat|103,60 €|
+|J) Informàtica:||
+|•<br>Preu fix per cada tipus de llistat|111,50 €|
+|•<br>Per cada línia d’impressora|0,05 €|
+|•<br>Preu hora de programació per llistats no normalitzats,<br>mínim una hora|35,00 €|
+|•<br>En els llistats d’etiquetes a més es cobrarà el preu de<br>cost de les matèries||
+|K) Documents biblioteca municipal:||
+|<br>•<br>Fotocòpies, DIN A-4|0,85 €|
+|<br>•<br>Impressora, per cada full<br>Connexió internet:|0,60 €|
+|•<br>Primers 15 minuts|Gratuït|
+|•<br>Cada hora|2,35 €|
+
+
+90
+
+<!-- pàgina 92 -->
+
+|L) Per fotocòpies simples<br>0,25 €|
+|---|
+|LL) Per fotocòpies dobles<br>0,30 €|
+|M) Drets d’exàmens|
+|Drets d’exàmens per als concursos i oposicions convocats per aquesta Corporació, excepte|
+|places de la Policia Local<br>GRUP A1<br>50,00 €|
+|GRUP A2<br>40,00  €|
+|GRUP C1<br>30,00 €|
+|GRUP C2<br>30,00 €|
+|GRUP Agrupacions Professionals<br>20,00 €|
+|Drets d’exàmens per als concursos i oposicions convocats per<br>a places de Policia local<br>50,00 €|
+|Bonificacions:|
+
+
+S’aplicarà una bonificació del 30% quan els ingressos siguin iguals o inferiors al 120%  del SMI 
+
+S’aplicarà una bonificació del 60% quan els ingressos siguin iguals o inferiors al 100%  del SMI 
+
+S’aplicarà una bonificació del 100% per a  persones que cobrin prestacions no contributives. 
+
+Aquests drets es faran efectius mitjançant dipòsit previ al moment de presentació de la sol·licitud de participació al concurs o oposició corresponent. Cas de no ser admès a les proves convocades l’interessat podrà reclamar la devolució del 50% dels drets satisfets. Gaudiran d’exempció de pagament de les taxes previstes en aquest epígraf  els subjectes passius que acreditin una discapacitat igual o superior al 33%. <u>Les bases específiques de cada convocatòria podran regular altres aspectes de la taxa.</u> 
+
+|||**PREU**|**PREU**|
+|---|---|---|---|
+|||**NORMAL**|**PROFESSIONAL**|
+|N) Per|fotocòpies de plànols  Pla General i cadastrals:|||
+|-|Tamany DIN- A4 ( en paper)|1,30 €|1,05 €|
+|-|Tamany DIN - A3 ( en paper)|2,30 €|1,95 €|
+|•<br>C|òpies de plànols en paper|||
+|-|Dimensions 0,50 x 0,50|3,40 €|3,10 €|
+|-|Dimensions 0,50 x 0,75|3,90 €|3,40 €|
+|-|Dimensions 0,50 x 1|4,80 €|4,10 €|
+|-|Dimensions 0,75 x 1|5,80 €|5,20 €|
+|-|Dimensions 1 x 1|7,40 €|5,80 €|
+|•<br>F|otocòpies de plànols P.G.O.U. i cadastrals|||
+|-|Tamany DIN A4|2,10 €|1,55 €|
+|-|Tamany DIN A3|3,15 €|2,60 €|
+|-|Treball delimitació finques|6,90 €|6,35 €|
+|-|CD amb cartografia||106,20 €|
+|-|CD amb altra informació||18,05 €|
+|**MATÈ**|**RIA DE MEDI AMBIENT**|||
+|O) Ob|ertura d’establiments:|||
+|1.|Expedients sotmesos al règim de comunicació||172,85 €|
+|2.|Expedients sotmesos a llicències ambientals<br>espectacles|/|244,85 €|
+|3.|Expedients sotmesos a autoritzacions ambientals||244,85 €|
+|4.|Expedients diferents a l’obertura||244,85 €|
+|5.|Expedients de control periòdic||244,85 €|
+|6.|Expedients de revisions||244,85 €|
+
+
+91
+
+<!-- pàgina 93 -->
+
+|7.<br>Certificats i/o Informes urbanístics de compatibilitat<br>8.<br>Llicencies urbanístiques de canvi ús|244,85 €<br>244,85 €|
+|---|---|
+|P) Tarifa per targeta de càrrega de vehicles elèctrics via<br>pública||
+|•<br>Preu targeta|3,00 €|
+|•<br>Preu de recàrrega|0,20 €/ crèdit|
+|Q) Horts municipals||
+|•<br>Import per ús anual|50,00 €|
+|•<br>Fiança|50,00 €|
+|**MATÈRIA D’HABITATGE**||
+|R) Taxa per  a la tramitació i inspecció de expedient de||
+|comunicació de primera ocupació:||
+|a) habitatges plurifamiliars|45,70 €|
+|per cada habitatge|45,70 €|
+|Per cada local comercial||
+|b) habitatges unifamiliars per cada unitat|72,30 €|
+|c) naus industrials|72,30 €|
+|S) Certificat adequació habitatge ( reagrupament familiar i<br>altres)|144,75 €|
+|T) Taxa expedició cèdula habitabilitat  de segona ocupació|15,00 €|
+|U) Certificat. Referència cadastral IBI|8,50 €|
+|V) Certificat numeració finca i/o nomenclatura carrer|8,50 €|
+|W) Certificat no contemplats en apartats anteriors en matèria<br>d’habitatges|20,00 €|
+|X) Taxa d’inspecció d’habitatges buits|45,70 €|
+|**MATÈRIA DE GOVERNACIÓ**||
+|Y) Les autoritzacions per tenir carrabines d’aire|2,10 €|
+|Z) Informes policia local|40,36 €|
+
+
+## **ARTICLE 8. BONIFICACIONS DE LA QUOTA** 
+
+No es concedirà cap bonificació dels imports de les quotes tributàries que s’assenyalen en la tarifa d’aquesta taxa. 
+
+## **ARTICLE 9. ACREDITAMENT** 
+
+1. La taxa s’acredita i neix l’obligació de contribuir quan es presenti la sol·licitud que iniciï la tramitació dels documents i expedients que estan sotmesos al tribut. 
+
+2. En els casos a què fa referència el número 2 de l’article 2n, l’acreditament es produeix quan s’esdevinguin les circumstàncies que proveeixin l’actuació municipal d’ofici o quan aquesta s’iniciï sense sol·licitud prèvia de l’interessat però que redundi en benefici seu. 
+
+## **ARTICLE 10. DECLARACIÓ I INGRÉS** 
+
+1. La taxa s’exigirà en règim d’autoliquidació. 
+
+2. Els escrits rebuts pels conductes a què fa referència l’article 66 de la Llei de Procediment Administratiu, que no arribin degudament reintegrats, s’admetran provisionalment però no es 
+
+92
+
+<!-- pàgina 94 -->
+
+podran cursar si no es repara la deficiència, per la qual cosa es requerirà l’interessat perquè, en el termini de deu dies, aboni les quotes corresponents amb l’advertiment que, passat aquest termini, si no ho ha fet es tindran els escrits per no presentats i la sol·licitud serà arxivada. 
+
+3. Les certificacions o documents que expedeixi l’administració municipal en virtut d’ofici de jutjats o tribunals per a tota mena de plets, no es lliuraran ni es remetran si prèviament no s’ha satisfet la quota tributària corresponent. 
+
+## **ARTICLE 11. INFRACCIONS I SANCIONS** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al  que disposa  l’article  77  i  següents  de  la  Llei General Tributària. 
+
+## **DISPOSICIÓ FINAL.** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat** 
+
+93
+
+<!-- pàgina 95 -->
+
+**O R D E N A N Ç A  N U M. 10** 
+
+## **TAXA PER LLICÈNCIES O LA COMPROVACIÓ D’ACTIVITATS COMUNICADES EN MATÈRIA D’URBANISME** 
+
+## **ARTICLE 1.  FONAMENT I NATURALESA** 
+
+A l’empara del previst als articles 15 a 20 del text refós de la Llei reguladora de les hisendes locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL) i de conformitat amb el que disposa l’article 187 del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s’aprovà el Text Refós de la Llei d’Urbanisme de Catalunya (TRLU), l’Ajuntament estableix la taxa per l’activitat administrativa originada per la concessió o denegació de llicències urbanístiques i per la comprovació d’activitats comunicades en matèria d’urbanisme. 
+
+## **ARTICLE 2.  FET IMPOSABLE** 
+
+El fet imposable de la taxa el constitueix l’activitat municipal, tècnica i administrativa i de comprovació necessària per determinar si procedeix concedir o denegar la llicència urbanística sol·licitada o si l’activitat comunicada realitzada, o que es pretengui realitzar, s’ajusta a les determinacions de la normativa urbanística, el planejament urbanístic i les ordenances municipals, conforme el que preveuen els articles 84, 84 bis i 84 ter de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del règim local i l’article 187 del TRLU. 
+
+## **ARTICLE 3.  SUBJECTES PASSIUS** 
+
+1. Són subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l’article 35.4 de la Llei General Tributària, que siguin propietaris o posseïdors o, si s’escau, arrendataris dels immobles en què es realitzin les construccions o instal·lacions, o s’executin les obres. 
+
+2. En tot cas tindran la condició de substituts del contribuent els constructors i els contractistes de les obres. 
+
+## **ARTICLE 4.  RESPONSABLES** 
+
+1. Són responsables tributaris les persones físiques i jurídiques determinades com a tals a la Llei General Tributària i a l’Ordenança General. 
+
+2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
+
+## **ARTICLE 5.  BASE IMPOSABLE** 
+
+1. Constitueix la base imposable de la taxa: 
+
+a) El cost real i efectiu de l’obra civil, quan siguin moviments de terra i les obres de desmuntatge o esplanació en qualsevol classe de sòl, l’obertura, la pavimentació i la modificació de camins rurals, les obres puntuals d’urbanització no incloses en un projecte d’urbanització, les obres de construcció de nova planta, i les d’ampliació, reforma, modificació d’estructures o rehabilitació d’edificis o construccions existents, la construcció o instal·lació de murs i tanques i l’autorització d’obres de manera provisional. 
+
+b) El cost real i efectiu de l’habitatge, local o instal·lació, quan es tracti de la primera utilització i ocupació i el canvi d’ús dels edificis i de les instal·lacions, l’autorització d’usos de manera provisional, la instal·lació de cases prefabricades i instal·lacions similars, siguin provisionals o permanents, la instal·lació d’hivernacles o instal·lacions similars, les instal·lacions que afectin al subsòl i la instal·lació de línies elèctriques, telefòniques o altres de similars i la col·locació d’antenes o dispositius de comunicacions de qualsevol tipus. 
+
+94
+
+<!-- pàgina 96 -->
+
+c) El valor que tinguin assignat els terrenys i les construccions a l’efecte de l'impost sobre béns immobles, quan es tracti de parcel·lacions urbanístiques, de demolició total o parcial de construccions o edificacions, la constitució d’un règim de propietat horitzontal o bé d’un complex immobiliari privat, o la seva modificació quan comporti un increment de nombre d’habitatges o establiments i també les operacions que tinguin per objecte constituir més elements susceptibles d’aprofitament independent dels que hagin fet constar en una declaració d’obra nova precedent. 
+
+d) La superfície dels cartells de propaganda col·locats de manera visible des de la via pública, la superfície afectada per la tala de masses arbòries, de vegetació arbustiva o d’arbres aïllats, en els supòsits en què ho exigeixi el planejament urbanístic, la superfície afectada per l’extracció d’àrids i l’explotació de pedreres i la superfície afectada per l’acumulació de residus i el dipòsit de materials que alterin les característiques del passatge. 
+
+2. Del cost que s’assenyala en la lletra a) del número anterior se n’exclou el que correspon a la maquinaria i a les instal·lacions industrials i mecàniques. 
+
+## **ARTICLE 6.  QUOTA TRIBUTÀRIA** 
+
+1. La quota tributària es determinarà per una quantitat fixa que s’assenyalarà segons la naturalesa dels documents o expedients que s’han de tramitar, d’acord amb les tarifes que es detallen a l’article següent. 
+
+Com a pressupost es tindrà en compte l’import major entre el pressupost presentat per l’interessat e els últims mòduls aprovats per l’Ajuntament. 
+
+## **_6.1 Llicències d’obres menors/ majors_** 
+
+|CONCEPTE|Import|
+|---|---|
+|Per expedició llicències urbanístiques, modificacions de projectes,<br>renovacions, pròrrogues i modificacions de titulars  i/o condicions||
+|de llicència:||
+|•<br>Obres menors|32,85 €|
+|•<br>Obres majors : 0,25% sobre pressupost<br>-<br>Mínim<br>-<br>Màxim|32,85 €<br>467,25 €|
+|•<br>Obertura de rases lligada a l’activitat de les cies||
+|subministradores: 0,25% sobre pressupost<br>-<br>Mínim|32,85 €|
+|-<br>Màxim|467,25 €|
+
+
+## **_6.2 Altres llicències o sol·licituds_** 
+
+|CONCEPTE|Import|
+|---|---|
+|Sol·licituds de declaració de ruïna de finques, presentades per<br>particulars i que requereixin treballs pericials dels tècnics<br>municipals|1.518,55 €|
+|Tramitació expedients d’expropiació sol·licitats per tercers|376,95 €|
+|Les sol·licituds que requereixin inspeccions, treballs, informes,<br>dictàmens, i certificacions pericials, realitzats pels Serveis Tècnics<br>Municipals tributaran:||
+|•<br>Informes simples|159,25 €|
+|•<br>Informe i dictamen|270,80 €|
+|•<br>Peritacions (informe, dictamen valoració)|376,95 €|
+|•<br>Certificats (informe inclòs)|376,95 €|
+|•<br>Certificacions de qualificació urbanística|80,15 €|
+|•<br>Certificacions urbanístiques a efectes notarials|80,15 €|
+|•<br>Altres certificacions urbanístiques|80,15 €|
+|•<br>Certificat urbanístic de divisió horitzontal|94,50 €|
+
+
+95
+
+<!-- pàgina 97 -->
+
+|•<br>Certificats negatius de disciplina urbanística|32,85 €|
+|---|---|
+|Llicències de parcel·lació|80,15 €|
+|Llicències per agrupar o segregar finques|94,50 €|
+|Sol·licituds de tramitacions de:||
+|•<br>Plans Parcials|632,35 €|
+|•<br>Reparcel·lació|429,00 €|
+|•<br>Projecte urbanització|429,00 €|
+|•<br>Plans especials|429,00 €|
+|•<br>Plans de millora urbana|320,70 €|
+|•<br>Pla parcial amb reparcel·lació|1.061,40 €|
+|•<br>Pla parcial amb reparcel·lació i P.U.|1.490,40 €|
+|Expedients obres subsidiàries|80,67 €|
+
+
+2. Quan la intervenció municipal es realitza mitjançant **comunicació prèvia i comprovació posterior** la quota tributària serà la que resulti d’aplicar la quota tributària obtinguda d’acord amb les regles contingudes en l’apartat anterior. 
+
+3. En cas que el sol·licitant hagi formulat desistiment abans de la finalització del procediment previst  per a la tramitació de la llicència , o de les activitats administratives de control, quan el règim d’intervenció sigui el de declaració responsable o el de comunicació prèvia, les quotes que s’hauran de liquidar seran el 100 per cent de les que s’assenyalen en els apartats anteriors, sempre que l’activitat municipal s’hagués iniciat efectivament. 
+
+## **ARTICLE 7.  BENEFICIS FISCALS** 
+
+1. No es concedirà cap exempció ni bonificació en l’exacció de la taxa. 
+
+## **ARTICLE 8.  ACREDITAMENT** 
+
+1. La taxa s’acreditarà quan s’iniciï la prestació del servei o realització de l’activitat municipal. 
+
+2. Tanmateix, en el moment de la sol·licitud o comunicació caldrà efectuar el dipòsit previ d’una quantia equivalent a l’import, conegut o estimat, de la taxa. 
+
+3. Quan les obres s’hagin iniciat o executat sense haver sol·licitat la llicència o comunicació prèvia corresponent, la taxa s’acreditarà quan s’iniciï efectivament l’activitat municipal conduent a determinar si l’obra en qüestió és autoritzable o no, independentment de l'inici de l’expedient administratiu que pugui instruir-se per a l’autorització d’aquestes obres o la seva demolició, en el cas que no fossin autoritzables. 
+
+4. Una vegada nascuda l’obligació de contribuir, no l’afectaran de cap manera la seva denegació, concessió condicionada a la modificació del projecte presentat, ni la renúncia o desistiment del sol·licitant després que se li ha concedit la llicència o s’hagi practicat la visita de comprovació en el cas de les activitats comunicades. 
+
+## **ARTICLE 9.  DECLARACIÓ** 
+
+1. Les persones interessades en l’obtenció d’una llicència d’obres o en realitzar una comunicació prèvia en matèria urbanística presentaran, prèviament, la instància corresponent en el Registre General i adjuntaran un certificat expedit per tècnic competent, que haurà d’estar obligatòriament visat pel col·legi oficial competent en els casos en què sigui preceptiu, on s’especifica de forma detallada naturalesa de l’obra, el lloc d’emplaçament, l’import estimat de l’obra, l’amidament i el destí de l’edifici. 
+
+2. Quan la llicència o comunicació prèvia de què es tracti sigui per a aquells actes en què no s’exigeixi la redacció d’un projecte subscrit per tècnic competent, hom adjuntarà a la sol·licitud un pressupost de les obres que s’han de realitzar, amb una descripció detallada de la superfície 
+
+96
+
+<!-- pàgina 98 -->
+
+afectada, del nombre de departaments, dels materials que s’han d’utilitzar i, en general, de les característiques de l’obra o acte les dades de les quals permetin comprovar el seu cost. 
+
+3. Si una vegada formulada la sol·licitud de llicència o la corresponent comunicació prèvia es modifiqués o ampliés el projecte, caldrà notificar-ho a l’administració municipal tot adjuntant el nou pressupost o el reformat i, si s’escau, plànols i memòries de la modificació o ampliació. 
+
+## **ARTICLE 10.  RÈGIM DE DECLARACIÓ I D’INGRÉS** 
+
+1. El dipòsit de la taxa, a què es refereix l’article 8.2 d’aquesta Ordenança s’haurà de constituir a la Tresoreria Municipal i acreditar-se en el moment de sol·licitar la llicència o de realitzar la comunicació prèvia. 
+
+2. Una vegada concloses les obres o les instal·lacions que constitueixen el fet imposable de la taxa, els serveis municipals podran comprovar el cost real i efectiu de les construccions o de l’activitat urbanística realitzada i, a la vista del resultat d’aquesta comprovació, es practicarà la liquidació que correspongui. 
+
+La liquidació es notificarà al contribuent, o al substitut del contribuent i s’haurà de satisfer en els períodes fixats a l’article 62.2 de la Llei General Tributària. 
+
+## **ARTICLE 11.  INFRACCIONS I SANCIONS** 
+
+Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
+
+Disposició Addicional.- Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
+
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+**El regidor delegat** 
+
+97
+
+<!-- pàgina 99 -->
+
+**O R D E N A N Ç A  N U M. 11** 
+
+## **TAXA PER LA PRESTACIÓ DE SERVEIS DE PREVENCIÓ I CONTROL AMBIENTAL DE LES ACTIVITATS I INSTAL·LACIONS, DELS ESPECTACLES PÚBLICS I ACTIVITATS RECREATIVES I DE LES ACTIVITATS INNÒCUES.** 
+
+## **ARTICLE 1.  FONAMENT I NATURALESA** 
+
+La present Ordenança s’estableix a l’empara de l’article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, i d’acord amb allò que disposen els articles 15 a 27 del R.D. Legislatiu 2/2004 de 5 de març pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i a l’empara del que disposa la Llei 20/2009, de 4 de desembre de prevenció i control ambiental de les activitats i de la Llei 4/2004, d’1 de juliol reguladora del procés d’adequació de les activitats amb incidència ambiental i dels seu reglament de desenvolupament aprovat pel Decret 50/2005, de 29 de març, de la Llei 11/2009, del 6 de juliol, de regulació administrativa dels espectacles públics i de les activitats recreatives,del Decret 112/2010, de 31 d’agost pel qual s’aprova el Reglament d’espectacles públics i activitats recreatives i a l’empara de la Llei 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d’incendis en establiments, activitats, infraestructures i edificis del Decret Llei 1/2009, de 22 de desembre, d’ordenació d’equipaments comercials. En base a aquesta normativa, l’Ajuntament estableix les taxes per a la tramitació municipal: de les autoritzacions ambientals, de les llicències ambientals i de les llicències d’espectacles i activitats recreatives, de les comunicacions prèvies dels annexos III i també de la comunicació prèvia de les activitats innòcues excloses d’aquesta Llei però emparades pel Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la llei municipals i de règim local de Catalunya, el Decret 179/1995, de 13 de juny pel qual s’aprova el reglament d’obres , activitats i serveis dels ens locals de Catalunya i les Ordenances municipals. Aquestes taxes s’han de regir per aquesta Ordenança fiscal, les normes de la qual s’atenen a allò que preveu l’article 58 del R.D Legislatiu 2/2004 de 5 de març pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de les taxes regulades en aquesta Ordenança la prestació per part de l’Ajuntament de: 
+
+- a) Els serveis i activitats tècniques i administratives de competència local establerts a la Llei 20/2009, per a la tramitació de les autoritzacions ambientals que concedeix la Generalitat de Catalunya, a què es troben sotmeses les activitats que es relacionen en l’annex I. 
+
+- b) Els serveis tècnics i administratius derivats de la sol·licitud de les llicències ambientals, de les que, inexcusablement, han d’estar proveïts els establiments o locals on es desenvolupin activitats de les incloses als annexos II  de la Llei 20/2009. 
+
+- c) Els serveis tècnics i administratius derivats de les sol·licituds de les llicències d’espectacles públics i activitats recreatives, de les activitats de l’annex IV de la Llei 20/2009 i de la Llei 11/2009 de regulació dels espectacles públics i de les activitats recreatives o normativa que les substitueixi 
+
+- d) Els serveis tècnics i administratius derivats de les comunicacions prèvies a que resten sotmeses les activitats de l’annex III de la Llei 20/2009 i de la Llei 11/2009, de regulació dels espectacles i les activitats recreatives i també les comunicacions d’activitats innòcues d’acord amb el Decret legislatiu 2/2003, el Decret 179/1995, i les Ordenances municipals. 
+
+- e) Els serveis tècnics i administratius que comportin els controls i revisions de les activitats compreses en els apartats anteriors. 
+
+- f) Els informes urbanístics previs de compatibilitat i llicències urbanístiques municipals de canvi d’ús. 
+
+- g) Els serveis tècnics i administratius derivats de l’adequació de les activitats existents, a la Llei 4/2004 i el Decret 50/2005. 
+
+- h) Tots els serveis que es derivin de la tramitació, a instància de part o bé d’ofici, per part de l’administració, dels expedients per: 
+
+   - 1) Legalització d’activitat ( obertura, trasllat i canvi substancial) 
+
+98
+
+<!-- pàgina 100 -->
+
+- 2) Adequació d’activitat. 3) Canvi de titularitat 4) Modificació i/o ampliació de l’activitat ( canvis no substancials) 5) Control periòdic. 6) Control inicial d’activitats 7) Actualització / Regularització de l’activitat efectuada per tal d’actualitzar la documentació existent o com a adaptació a alguna normativa de tipus general o específica, sense modificació essencial de l’activitat. 
+
+- 8) Segones i successives visites d’inspecció en motiu de denúncies de part. 
+
+## **ARTICLE 3. OBLIGACIÓ DE CONTRIBUIR** 
+
+1. L’ obligació de contribuir naixerà en el moment de formular-se la sol·licitud de l’autorització ambiental, la llicència o d’efectuar-se la comunicació prèvia, o cas, que aquella no es sol·liciti o la comunicació no s’efectuï, en el moment que es produeixi el requeriment de legalització de l’activitat al subjecte passiu. 
+
+2. El règim general és el d’autoliquidació. 
+
+3. Les sol·licituds de llicència o la comunicació prèvia s’hauran de formular abans de l’obertura i posada en funcionament dels establiments o instal·lacions de què es tracti. 
+
+4. L’obligació de contribuir, una vegada nascuda, no s’ha de veure afectada, de cap manera, per la denegació de la llicència sol·licitada, ni per la concessió d’aquesta condicionada a la modificació de les condicions de l’establiment, ni per la renúncia o desistiment del sol·licitant una vegada atorgada la llicència. 
+
+5. Quan en un local es realitzi més d’una activitat per titulars diferents caldrà tramitar de forma separada cada llicència o comunicació prèvia 
+
+## **ARTICLE 4.  SUBJECTE PASSIU I RESPONSABLES** 
+
+1. Són subjectes passius d’aquestes taxes, a títol de contribuent, les persones físiques i jurídiques i les entitats a què es refereix l’article 35.4 de la Llei general tributària, que sol·licitin o que resultin beneficiades o afectades per l’esmentada tramitació d’autorització ambiental, llicència ambiental o comunicació prèvia. 
+
+2. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques i jurídiques a què es refereixen els articles 38.1 i 39 de la Llei general tributària. 
+
+3. Seran responsables subsidiaris els administradors de les societats i els síndics, interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l’abast que assenyala l’article 40 de la Llei general tributària. 
+
+4. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos en la Llei General Tributària. 
+
+5. En el cas de les activitats sotmeses al règim de comunicació, els subjectes passius ho seran els titulars de l’activitat. 
+
+6. En el supòsit d’haver obert l’establiment sense la preceptiva llicència municipal, o sense haver efectuat la pertinent comunicació, es constitueix en subjecte passiu d’aquesta taxa la persona física o jurídica que desenvolupi l’activitat. 
+
+99
+
+<!-- pàgina 101 -->
+
+## **ARTICLE 5. EXEMPCIONS I BONIFICACIONS** 
+
+En tot cas s'estarà a allò que disposen els articles 24 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals i articles 7, 8 i 18 de la Llei 8/1989, de 13 d'abril, de Taxes i Preus Públics. 
+
+Específicament quedaran exempts d’ aquesta taxa: 
+
+## A) Exempcions: 
+
+## ***Supòsits generals** 
+
+- L’Estat, CCAA, Província i Municipi per a la realització de les funcions públiques que els són encomanades. 
+
+- L’església i altres associacions religioses en relació amb els locals destinats al culte, o activitats de tipus social, cultural, etc..., sense afany de guany. Però no quan el local es destini a una finalitat lucrativa. 
+
+- Les entitats benèfiques, culturals i totes aquelles que han estat constituïdes partint d'un fi no lucratiu, en relació amb els locals que utilitzen per a desenvolupar les activitats que els són pròpies. 
+
+## ***Supòsits en trasllats** 
+
+- Els trasllats motivats amb motiu d’ obres de reforma al local actual. L’exempció atenyerà també a la reobertura del local primitiu un cop acabades les obres. 
+
+- Els trasllats determinats per enfonsament, incendi i causes anàlogues. L’exempció atenyerà també a la reobertura del local primitiu un cop reparat o reconstruït. 
+
+- Els trasllats determinats per enderroc forçós, expropiació urbanística i, en general, tots aquells derivats del compliment de la normativa legal. 
+
+És condició comuna a aquestes tres últimes exempcions que tant al local objecte del trasllat com al local nou, objecte de reobertura, s’ hi desenvolupi la mateixa activitat que es portava a terme. 
+
+## ***Supòsits en traspassos** 
+
+- Els traspassos de persona física a qualsevol entitat de l’article 33 de la LGT i a la inversa (essent l’esmentada persona física un dels coparticipants en l’entitat). 
+
+- De persona física a persona jurídica i a la inversa (essent l’esmentada persona física un dels socis de la societat). 
+
+- Transformació social (per reducció o ampliació de capital). 
+
+- Fusió i absorció de societats. 
+
+- Canvi de denominació social. 
+
+## B) Bonificacions 
+
+Es bonificarà fins a un 30% la taxa per llicència d’activitat (obertura, trasllat...), quan s’incorpori estalvi energètic i/o utilització d’energies alternatives a l’activitat. Es gaudirà de la mateixa bonificació en el cas que l’establiment disposi d’un Pla de producció neta o d’ecoeficiència, és a dir d’un pla d’eficiència en l’ús dels recursos, el qual orienta la reducció progressiva del consum de matèries primeres no renovables i l’energia, el desenvolupament de procediments ecològicament i econòmicament eficients, la minimització de la contaminació de l’aigua, el sòl i l’aire, i l’optimització de la prevenció dels riscs. 
+
+Gaudiran d’una bonificació del 90% de les seves quotes, els trasllats d’establiments o locals des de zones on no correspongui la seva instal·lació, malgrat estigui permesa o tolerada, a 
+
+100
+
+<!-- pàgina 102 -->
+
+aquelles altres zones considerades per l’Administració Municipal, com a pròpiament adequades, sempre que es desenvolupi la mateixa activitat en el nou local. 
+
+Caldrà sol·licitud expressa a l’Ajuntament i es resoldrà l’expedient per Decret d’Alcaldia, previ informe tècnic de comprovació. 
+
+En el cas de trasllat d’una activitat d’un local a un altre en un període inferior a 2 anys des de la tramitació de la taxa d’obertura es bonificarà el 50% de la nova quota. Per gaudir d’aquesta bonificació ha de quedar acreditat que es tracta de la mateixa activitat i el mateix titular. 
+
+## **ARTICLE 6.  CADUCITAT DE LES LLICÈNCIES** 
+
+Es consideraran caducades les llicències i autoritzacions si després de concedides transcorren més de 3 mesos sense haver-se produït l’obertura del local, o si, després d’obert, es tanqués de nou per un període superior a sis mesos consecutius, llevat dels supòsits de trasllat apuntats a l’article 5è. 
+
+## **ARTICLE 7.  QUOTA TRIBUTÀRIA** 
+
+## 1.- TARIFES 
+
+La quantia de la taxa serà la resultant d’aplicar les següents tarifes: 
+
+**_1.-_** Quota tributària de les activitats subjectes al règim d’autorització ambiental corresponent a les activitats enumerades en l’annex I, de la Llei 20/2009 es determinarà segons la superfície de l’establiment aplicant les següents tarifes( incloses les activitats provisionals) **_._** 
+
+|**AUTO**|**RITZACIÓ AMBIENTAL**||
+|---|---|---|
+|A-I|( Annex I de la Llei 20/2009, es determinarà segons la superfície)||
+|**•**|Fins a 100 m2|316,05 €|
+|**•**|De101 m2a250m2|379,25 €|
+|**•**|De 251 m2 a  600  m2|758,50 €|
+|**•**|De 601 m2 a   1000 m2|1.517,05 €|
+|**•**|Més de 1000 m2||
+||i.<br>els primers 1000|1.517,05 €|
+||ii.<br>Per cada m2 d’excés|2,55  €|
+
+
+**2** .- Quota tributària de les activitats subjectes al règim de llicència  ambiental o llicència d’espectacles i activitats recreatives, corresponents a les activitats enumerades a l’annex II, i IV de la Llei 20/2009 es determinarà aplicant les següents tarifes (incloses les activitats provisionals), no inclou les visites de comprovació de prevenció i seguretat en matèria d’incendis ni certificats ambiental de comprovació de mesures acústiques. 
+
+|**LLICENCIA AMBIENTAL**|||
+|---|---|---|
+||**Superfície fins a 250 m2**|**Superfície superior a 250 m2**|
+|Annex II|987,25 €|1.184,75 €|
+|Establiments hotelers amb<br>més de 400 habitacions|5.0|54,95 €|
+|**LLICENCIA ESPECTACLES I**|**ACTIVITATS RECREATIVE**<br>|**S**<br>|
+||**Superfície fins a 250 m2**|**Superfície superior a 250**<br>**m2**|
+|Annex IV|||
+|Bars musicals|5.054,95 €|6.318,75 €|
+|Discoteques|5.054,95 €|6.318,75 €|
+|Sales de ball|5.054,95 €|6.318,75 €|
+|Resta activitats previstes<br>annex IV|5.054,95 €|6.318,75 €|
+
+
+101
+
+<!-- pàgina 103 -->
+
+LLICENCIA ESPECTACLES I ACTIVITATS RECREATIVES
+
+Establiments de restauració amb un aforament superior a 150 persones I 1.425,80 €
+
+3.- Quota tributària de les activitats subjectes al règim de comunicació llicència ambiental o
+llicència d'espectacles i activitats recreatives, corresponents a les activitats enumerades a
+l'annex III de la Llei 20/2009 es determinarà aplicant les seguents tarifes( incloses les activitats
+provisionals), no inclou les visites de comprovació de prevenció i seguretat en matèria
+d'incendis ni certificats ambiental de comprovació de mesures acústiques.
+
+COMUNICACIÓ PRÈVIA
+
+Superfície fins a 100 m2 /j Superfície superior a
+100 m2
+
+Annex III 789,85 € 947,/5 €
+Establiments hotelers amb igual o
+menys de 400 habitacions 1.899,20 €
+Apartament turístic, per apartament 296,10 €
+Establiments comercials superiors a
+400 m2
+
+e De 400 a 500 m2 1.699,50 €
+
+e Més de 500 m2 8.885,80 €
+
+COMUNICACIÓ PRÈVIA ESPECTACLES I ACTIVITATS RECREATIVES
+
+Activitats previstes article 124 Decret 112/2010, de 31 d'agost.
+S'inclouen entre d'altres, les activitats de restauració amb aforament inferior 1.184,/5 €
+a 150 persones( bars, restaurant bar, restaurant ....)
+
+4.- Quota tributària de les activitats subjectes al règim de comunicació corresponent a les
+activitats Innòcues.( incloses les activitats provisionals).
+
+fins a 50 m2.
+de 51 a 100 m2
+de 101 fins a 400 m2
+
+intensives
+extensives
+Altres activitats
+
+OVVO VV VO
+
+Establiments comercials inferiors a 400 m2
+
+Legalització d'activitats ramaderes
+
+296,10 €
+189,85 €
+947,/5 €
+
+222,00 €
+148,00 €
+296,10 €
+
+Quan es tracti de bancs, caixes, entitats asseguradores i altres entitats financeres amb la seu
+
+central fora de Ripoll el mínim serà:
+
+Quan el capital social de l'entitat no superi els 642.566,07€
+
+2.492,60 €
+
+Quan el capital social de l'entitat superi els 642.566,07€
+
+4.982,10 €
+
+2. SUPÒSITS DIFERENTS A L'OBERTURA.
+
+S'aplicarà a la quantitat resultant de l'apartat anterior el coeficient que correspongui, segons
+
+detall:
+
+e o Nova activitat 1
+
+e — Canvi activitat 1
+
+e — Trasllat 1
+
+e — Ampliació amb exercici de nova activitat ( es tributa per l'activitat ampliada) 1
+
+e — Traspassos i canvis de titularitat : 1
+a) Canvi de titularitat entre cònjuges, descendents, ascendents i entre 0,3
+germans
+
+102
+
+<!-- pàgina 104 -->
+
+|b)|Canvi de titularitat entre altres familiars|0,5|
+|---|---|---|
+|c)|Canvi de titularitat entre estranys|1|
+|d)|Canvi de titularitat de persona física a persona jurídica, o la inversa||
+|i entre|dues persones jurídiques, llevat del supòsit d’exempció|0,8|
+
+
+-Ampliació d’elements tributaris: 
+
+|•<br>Cas en què s’ hagi produït un increment menor del 100% de la superfície<br>o potència total instal·lada, considerant la totalitat de l’activitat|0,15|
+|---|---|
+|•<br>Cas en què s’ hagi produït un increment igual o superior al 100% de la<br>superfície o potència total  instal·lada, considerant la totalitat de l’activitat|0,50|
+|•<br>Actualització regularització de l’ activitat no inclosa a les ampliacions<br>anteriors, efectuada per tal d’ actualitzar la documentació existent o com a<br>adaptació a alguna normativa de tipus general o específica, sense<br>modificació essencial de l’activitat|0,2|
+|•<br>Canvi de titularitat entre cònjuges, descendents, ascendents i entre<br>germans|0,3|
+|•<br>Canvi de titularitat entre altres familiars|0,5|
+|•<br>Canvi de titularitat entre estranys|1|
+|•<br>Canvi de titularitat de persona física a persona jurídica, o la inversa i<br>entre dues persones jurídiques, llevat dels supòsits d’ exempció|0,8|
+
+
+## 3. ADEQUACIÓ I REVISIÓ DE LLICÈNCIES I PERMISOS AMBIENTALS: 
+
+## 3.1 Adequació 
+
+L’adequació de les activitats existents degudament legalitzades a la normativa vigent tributaran aplicant les següents tarifes: 
+
+- Activitats autoritzades per l’Ajuntament, compreses dins de l’àmbit d’aplicació de la Llei 4/2004 d’acord amb les classificacions de la Llei 20/2009, tributaran el 50% de les tarifes establertes en l’apartat 1. Aquest percentatge té com a finalitat la potenciació de les legalitzacions per part de les empreses. 
+
+3.2. Revisions i controls d’autoritzacions, llicències i permisos ambientals 
+
+Les revisions periòdiques o anticipades de les activitats subjectes al règim d’autorització ambiental tributaran un 25% de la tarifa fixada en l’apartat 1. 
+
+Les revisions periòdiques o anticipades de les activitats subjectes a llicències ambientals o llicències d’espectacles i activitats recreatives, tributaran el 50% de les tarifes aplicades en l’apartat 2. 
+
+Les revisions periòdiques o anticipades de les activitats subjectes al règim de permís ambiental i que d’acord amb la Llei 20/2009 es sotmetin a comunicació prèvia tributaran el 50% de les tarifes de l’apartat 3. 
+
+## 4. CONTROLS PERIÒDICS 
+
+Les tarifes a aplicar en el procediment de control periòdic tributaran de la següent forma: 
+
+El control mediambiental periòdic de les activitats subjectes al règim d’autorització ambiental tributaran un 25% de la tarifa fixada en l’apartat 1. 
+
+El control mediambiental periòdic de les activitats subjectes  a llicències ambientals o llicències d’espectacles i activitats recreatives, tributaran el 50% de les tarifes aplicades en l’apartat 2. 
+
+Els informes urbanístics previs de compatibilitat o les llicències urbanístiques de canvi d’us segons preveu l’apartat corresponent de taxa administració documents. 
+
+103
+
+<!-- pàgina 105 -->
+
+## 5. INFORME TÈCNIC DE PREVENCIÓ D’ INCENDIS EN L’ÀMBIT D’ACTIVITATS. 
+
+Informe sobre prevenció i seguretat en matèria d’incendis 
+
+250,00 € 
+
+6. PLANS DE AUTOPROTECCIÓ DE LES INSTAL·LACIONS, CENTRES, ESTABLIMENTS O DEPENDÈNCIES D’INTERÈS PER A LA PROTECCIÓ CIVIL. Decret 82/2010 de 29 de juny. 
+
+|Informe previ homologacions plans autoprotecció|250,00 €|
+|---|---|
+|Control i avaluació de la implantació dels plans d’autoprotecció|125,00 €|
+
+
+## **ARTICLE 8. GESTIÓ I RECAPTACIÓ** 
+
+La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. 
+
+En els supòsits diferents de l’anterior la taxa serà liquidada per l’Ajuntament, que la notificarà al subjecte passiu per al seu pagament. 
+
+El pagament de la llicència no suposarà mai per si mateixa la legalització de l’exercici de l’activitat, el qual estarà sempre subordinat al compliment de totes les condicions i requisits tècnics que l’Administració imposi. 
+
+La concessió de l’activitat no suposarà obtenir automàticament a llicència d’obres, per la qual s’haurà d’iniciar el tràmit corresponent. 
+
+No es tramitarà cap projecte ambiental sense el corresponent certificat vigent, d’aprofitament amb usos o llicència d’ús previ a la comunicació. 
+
+Les llicències d’activitat s’atorguen sense perjudici dels drets de tercers. 
+
+Amb caràcter previ a la concessió de l’autorització, llicència o comunicació, caldrà acreditar l’alta censal de l’activitat econòmica a l’Agència Tributària que quedarà incorporada a l’expedient. 
+
+Mentre no hi hagi acord municipal concedint la llicència els interessats podran desistir de la seva petició, per escrit, i en aquest cas el deute tributari quedarà reduït al 50% del que li correspondria si s’hagués concedit la llicència, permís o comunicació. 
+
+Si en el moment del desestiment no s’hagués iniciat la tramitació de l’expedient, no es meritarà cap quantitat. 
+
+Si el desestiment es produeix quan ja s’ha atorgat la llicència, no es procedirà a la devolució de la quantitat ingressada. 
+
+## **ARTICLE 9. INFRACCIONS I SANCIONS TRIBUTÀRIES** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al que disposen els articles 77 i següents de la Llei General Tributària. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+104
+
+<!-- pàgina 106 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+105
+
+<!-- pàgina 107 -->
+
+## **O R D E N A N Ç A  N U M. 12** 
+
+## **TAXA DE CEMENTIRI MUNICIPAL** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l'article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local,  i de conformitat amb el que es disposa en els articles 15 al 19 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes, aquest Ajuntament estableix la  taxa  de cementiri municipal,  que es  regirà  per aquesta Ordenança fiscal,  les normes de la qual s'atenen al que disposa l’article 57 de l'esmentat Text Refós 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa la prestació dels serveis del  cementiri  municipal,  com són: assignació d’espais per a enterraments; permisos de construcció de panteons o de sepultures; ocupació d’aquests panteons o sepultures; moviment de làpides; conservació dels espais destinats al descans dels difunts, i qualsevol altres que, de conformitat amb el que es preveu en el Reglament de Policia Sanitària  Mortuòria, siguin convenients o s’autoritzin a instància de part. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius contribuents els sol·licitants de la concessió de l’autorització o de la realització del servei i, si s’escau, els titulars de l’autorització concedida. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques o jurídiques a què es refereixen els articles 38.1 i 39 de la Llei General Tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general en els supòsits i amb l’abast que assenyala l’article 40 de la Llei General Tributària. 
+
+## **ARTICLE 5. EXEMPCIONS SUBJECTIVES** 
+
+Estaran exempts els serveis que es realitzin arran de: 
+
+- a) Els enterraments dels asilats procedents de la Beneficència, sempre que la conducció es verifiqui per compte dels establiments esmentats i sense cap pompa fúnebre pagada per la família dels finats. 
+
+- b) Els enterraments de cadàvers de pobres de solemnitat. 
+
+- c) Les inhumacions que ordeni l’autoritat judicial i que s’efectuïn en la fossa comuna. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+La quota tributària es determinarà per l’aplicació de la tarifa següent: 
+
+_EPÍGRAF I  - CONCESSIÓ DE NÍNXOLS A 50 ANYS._ 
+
+|**CONCEPTES**|**NÍNXOLS**<br>**VELLS**|**NÍNXOLS CONSTRUÏTS 2002**|
+|---|---|---|
+|Per un nínxol en 1r. pis|671,97 €|1.143,34 €|
+|Per un nínxol en 1r. Pis amb ossera|738,61 €|1.257,73 €|
+|Per un nínxol en 2n. pis|984,03 €|1.362,81 €|
+|Per un nínxol en 3r pis|984,03 €|1.315,83 €|
+|Per un nínxol en 4t. pis|822,95 €|1.143,34 €|
+|Per un nínxol en 5è pis|671,97 €|939,84 €|
+
+
+106
+
+<!-- pàgina 108 -->
+
+_EPÍGRAF II – CONCESSIÓ DE COLUMBARIS I COLUMBARIS CAPELLA (INCLOU LÀPIDA I GERRO) A 50 ANYS._ 
+
+|**CONCEPTES**|**COLUMBARIS**|**COLUMBARIS CAPELLA**|
+|---|---|---|
+|Per un nínxol en 1r. pis|362,27 €|652,17 €|
+|Per un nínxol en 2n. pis|437,73 €|652,17 €|
+|Per un nínxol en 3r pis|437,73 €|652,17 €|
+|Per un nínxol en 4t. pis|362,27 €|652,17 €|
+|Per un nínxol en 5è pis|317,17 €|652,17 €|
+
+
+_EPÍGRAF III - CONCESSIÓ DE TERRENYS_ 
+
+- Concessió de terrenys per l’edificació de panteons i similars : 38,20 € /m2. 
+
+_EPÍGRAF IV - ARRENDAMENT DE NÍNXOLS_ 
+
+- Per l’arrendament d’un nínxol durant tres anys: 125,20 € 
+
+_EPÍGRAF V – TRANSFERÈNCIES   DE CONCESSIONS_ 
+
+|**CONCEPTES**|**PANTEONS**<br>**I SIMILARS**|**NÍNXOLS**<br>**LUXE**|**NÍNXOLS**<br>**ORDINARIS**|**PARTERRES**|**COLUMBARIS**|
+|---|---|---|---|---|---|
+|Per successió<br>directa|86,70 €|42,03 €|17,20 €|21,93 €|17,20 €|
+|Successió col·lateral|142,65 €|90,36 €|35,04 €|35,04 €|35,04 €|
+|Altres casos|349,90 €|212,58 €|98,62 €|95,95 €|98,62 €|
+|Emissió de Títol|37,15€|37,15 €|37,15 €|37,15 €|37,15 €|
+
+
+_EPÍGRAF VI – DRETS D’ENTERRAMENTS DE CADÀVERS I TANCAMENT DE LA SEPULTURA_ 
+
+|**EDAT CADÀVERS**|**PANTEONS**|**NÍNXOLS**<br>**LUXE**|**NÍNXOLS**<br>**ORDINARIS**|**PARTERRES**|**COLUMBARIS**|
+|---|---|---|---|---|---|
+|Fetus|17,09 €|10,91 €|8,65 €|61,97 €|8,65 €|
+|Pàrvuls (fins 8 anys)|28,91 €|28,91 €|28,91 €|61,97 €|28,91 €|
+|Adults|117,17 €|114,33 €|61,27 €|61,97 €|62,62 €|
+
+
+- Servei efectuat dissabte tarda, diumenge o festius: 54,00 € 
+
+o Difunt de Fora de Ripoll: 100% de recàrrec. 
+
+_EPÍGRAF VII - OBERTURA I SEPULTURA PER TRASLLAT DE RESTES._ 
+
+||**Fora del cementiri**|**Dins del cementiri**|
+|---|---|---|
+|Panteons|245,85 €|148,03 €|
+|Nínxolsluxe|195,80 €|109,49 €|
+|Nínxols ordinaris|97,18 €|72,66 €|
+|Fossa comú|25,51€|14,99 €|
+|Parterres|148,03 €|97,18 €|
+|Columbaris|46,96 €|35,22 €|
+
+
+Quan els trasllats es facin dins del Cementiri entre sepultures de diferents classes es considerarà la tarifa de la més elevada. 
+
+107
+
+<!-- pàgina 109 -->
+
+## _EPÍGRAF VIII - NETEJA._ 
+
+|•|Per la neteja d’un panteó|90,36 €|
+|---|---|---|
+|•|Per la neteja parcial d’un panteó|63,05 €|
+|•|Per la neteja total d’una fossa o nínxol|35,90 €|
+|•|Per la neteja parcial d’una fossa o nínxol.|25,16 €|
+|•|Per la neteja de parterres|25,16 €|
+|•|Per la neteja de columbaris|17,43 €|
+
+
+La neteja de sepultura per concessió o arrendament  podrà  fer-se quan els propietaris, hereus, successors o persones que els representin ho creguin convenient, sempre que hagi transcorregut el temps necessari  exigit per les disposicions vigents per l’exhumació de restes amb l'oportuna llicència de l'Ajuntament. 
+
+La neteja total comprendrà l’extracció de les restes  per ésser traslladades a l’ossera particular o general existent en el mateix cementiri; i la parcial consistirà en l’extracció de fustes, robes, etc., per ésser cremades immediatament. 
+
+## _EPÍGRAF IX - CÀNON DE CONSERVACIÓ._ 
+
+|•|En panteons|138,54 €|
+|---|---|---|
+|•|Semi-panteó|138,54 €|
+|•|Terrenys no edificats destinats a panteó|59,55 €|
+|•|En nínxols de luxe (per cada nínxol ordinari de que es composi)|37,81 €|
+||i osseres||
+|•|En nínxols ordinaris i osseres|28,82 €|
+|•|En parterres|28,82 €|
+|•|Columbaris|11,33 €|
+
+
+## _EPÍGRAF X – RESCATS DE NÍNXOLS I COLUMBARIS_ 
+
+Per calcular el preu del rescat de nínxols i columbaris, s’aplicarà a partir del primer any en el cas de columbaris i del tercer any en la resta de nínxols, una depreciació del 2% anual a comptar de l’any de la concessió, sobre el preu establert en aquesta ordenança. L’import del rescat no podrà ser superior al valor que es va satisfer per l’interessat en el moment de la seva concessió. 
+
+## _EPÍGRAF XI – SERVEI D’INHUMACIÓ O EXHUMACIÓ DE SEPULTURA_ 
+
+- Gestió i eliminació de residus, per cada inhumació 42,58 € 
+
+- • Servei d’inhumació o exhumació de sepultura 223,73 € 
+
+## _EPÍGRAF XII – ORNAMENTACIÓ_ 
+
+Dins d’aquest epígraf s’inclou el permís d’ornamentació, la col·locació i la extracció de la làpida sempre que el servei es realitzi fora del procés d’enterrament. 
+
+|•|Permís d’ornamentació|31,25 €|
+|---|---|---|
+|•|Col·locació d’ornamentació|54,63 €|
+|•|Extracció d’ornamentació|54,63 €|
+
+
+Nota: En prestar-se aquest servei en règim de concessió administrativa, sobre les tarifes vigents s’hi aplicarà l’IVA corresponent. 
+
+108
+
+<!-- pàgina 110 -->
+
+## **BONIFICACIONS** 
+
+## 1. Exempcions: 
+
+Gaudiran d’exempció subjectiva aquells contribuents que hagin estat declarats pobres per precepte legal o que estiguin inscrits en el Padró de Beneficència com a pobres de solemnitat. 
+
+## 2. Bonificacions: 
+
+La Junta de Govern Local bonificarà en un 90% el rebut d’una sola taxa de conservació del cementiri municipal, a aquelles unitats familiars formades per persones majors de 65 anys, els ingressos de les quals siguin iguals i/o inferiors al 100% del SMI. S’aplicarà una bonificació del 50%, també d’una sola taxa, en el cas de que els ingressos siguin iguals o inferiors al 120% del SMI. 
+
+En els casos de persones aturades amb necessitats socials, derivats des de serveis socials, també podran gaudir de les bonificacions anteriors. 
+
+En tots els casos caldrà presentar declaració de rendes i declaració del patrimoni, i en el seu efecte certificat negatiu, expedit per la delegació d’hisenda, a efecte de còmput d’ingressos de la unitat familiar. 
+
+Les sol·licituds per a l’obtenció dels beneficis establerts en l’apartat anterior, hauran de formular-se pels interessats i tenir entrada en aquest Ajuntament, en el primer trimestre de cada exercici, sense que la bonificació que s’hagués pogut reconèixer pel pagament de la taxa en l’exercici anterior, eximeixi a l’interessat de l’obligació que s’estableix en aquest apartat. 
+
+## **ARTICLE 7** 
+
+S’entendrà per Panteó o similar a efectes d’aquesta Ordenança, aquella edificació feta sobre terreny cedit per l’Ajuntament en el Cementiri Municipal, que gaudeixi del següent requisit: 
+
+Que l’edificació sigui individual, estigui o no envoltada per gespa, tancada o qualsevol altre sistema. 
+
+S’entendrà per nínxol de luxe, aquella concessió referida a tota una renglera composta per (1,2,3,4,5, o més nínxols ordinaris). 
+
+S’entendrà per parterre aquell tros de terreny destinat o que pugui destinar-se per enterraments a terra. 
+
+## **ARTICLE 8** 
+
+Anyalment es formarà un Padró en el que hi figuraran els contribuent afectats i les quotes respectives que es liquidin per l’aplicació de l’ordenança present. El Padró serà exposat al públic per 30 dies, a efectes de reclamacions, previ anunci en el Butlletí Oficial de la Província i per pregons i edictes en la forma que s’acostumi en la localitat. 
+
+Passat el termini d’exposició al públic la Junta de Govern Local resoldrà sobre les reclamacions presentades, i aprovarà definitivament el Padró que servirà de base pels documents cobratoris corresponents. 
+
+Les altes de l’any es posaran com a apèndix en el Padró. 
+
+## **ARTICLE  9** 
+
+Les quotes per conservació assenyales en l’epígraf IX, s’exigiran d’una sola vegada en cada exercici econòmic en un sol rebut anyal de conformitat amb el vigent Reglament General de Recaptació. 
+
+109
+
+<!-- pàgina 111 -->
+
+## **ARTICLE 10** 
+
+Els contribuents que no satisfacin les seves quotes dins del període voluntari de cobrament quedaran subjectes a la via d'apressament, de conformitat al vigent Reglament General de Recaptació. 
+
+## **ARTICLE 11** 
+
+En les concessions, si durant més de vint anys comptats des de l’últim pagament de drets pel concepte de conservació, el titular o titulars de les concessions no haguessin satisfet els drets acreditats pel servei d’enterrament i cura dels nínxols o sepultures, l’ajuntament requerirà personalment als interessats si fossin coneguts, i en altre cas, per edicte en el Butlletí Oficial de la Província on s’hi expressarà el nom de l’últim titular de la concessió, la naturalesa d’aquesta (panteó, nínxol,etc.) i el número de la mateixa per a l’abonament dels drets pertinents. Passats els seixanta dies d’aquest requeriment es practicarà un nou avís de la mateixa forma, per altres trenta dies, amb la prevenció que si no es satisfan dintre d’aquest últim termini els drets corresponents, l’ajuntament quedarà autoritzat per disposar de la sepultura, previ trasllat de les restes en el lloc del Cementiri designat a l’efecte. 
+
+El pagament d’aquests drets el podrà fer qualsevol persona per compte dels interessats. 
+
+S’entendrà per caducada tota concessió o llicència temporal quan la renovació no es demani dintre dels tres mesos següents a la data de la seva rescissió; en aquest cas l’ajuntament queda facultat per al trasllat de les restes al lloc designat a tal efecte en el mateix Cementiri. 
+
+## **ARTICLE 12. INFRACCIONS I SANCIONS** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al  que  disposen els articles 77 i següents de la Llei  General Tributària. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+110
+
+<!-- pàgina 112 -->
+
+**O R D E N A N Ç A  N U M. 13** 
+
+## **TAXA PEL SERVEI DE RECOLLIDA D’ESCOMBRARIES I TRACTAMENT DE RESIDUS** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+1. En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l'article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local, i de conformitat amb el que es disposa en els articles 15 al 19 i 20.4.s) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals,  així com amb el que disposa el Decret Legislatiu 1/2009, de 21 de juliol, pel qual s'aprova el Text Refós de la Llei reguladora dels Residus, aquest Ajuntament estableix la taxa per recollida d’escombraries, que regirà per aquesta ordenança fiscal, les normes de la qual s’atenen al que disposa l’article 57 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+2. Serà objecte d’aquesta taxa: 
+
+- a) El servei municipal de recepció obligatòria de recollida i tractament d’escombraries i altres residus sòlids domiciliaris. 
+
+- b) El servei municipal complementari, de recepció voluntària, susceptible de ser prestat pel sector privat (autoritzat per la prestació del servei, en els termes previstos a la normativa vigent en matèria de residus), de recollida i tractament de residus empresarials. 
+
+## **ARTICLE 2. OBLIGACIÓ DE CONTRIBUIR** 
+
+Fet imposable: 
+
+Està constituït per a la utilització o possibilitat d’utilitzar el servei que constitueix l’objecte, d’aquesta ordenança. L’obligació de contribuir neix des que s’implanta el servei. 
+
+Subjecte passiu: 
+
+- a) En relació a la taxa de recollida i tractament de les escombraries domiciliàries i industrials: 
+
+Són subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l’article 33 de la Llei General Tributària que desenvolupin una activitat empresarial, professional o artística que utilitzin o puguin utilitzar el servei. 
+
+Els titulars d’activitats que generin residus empresarials i pretenguin desconnectar-se del servei, estaran obligats a acreditar davant de l’Ajuntament que tenen contractat amb un gestor autoritzat la recollida i tractament de residus que produeixi l’activitat corresponent. 
+
+Es requisit indispensable que aquest gestor, en la seva tasca, compleixi amb tots els requisits que imposa la normativa vigent. 
+
+L'acreditació s’haurà d’efectuar en el termini de 15 dies, a comptar des de l’entrada en vigor d’aquesta Ordenança, si ja s’estava portant a terme, o des de la data d’alta al cens tributari d’activitats econòmiques, si aquesta alta ha estat posterior a l’entrada en vigor d’aquesta Ordenança. 
+
+En cas que no es porti a terme l’esmentada acreditació en el termini indicat, l’Ajuntament considerarà que el titular de l’activitat generadora d’aquests residus empresarials, s’acull al sistema de recollida i tractament que té establert la corporació i per tant, tindrà la consideració de subjecte passiu de la taxa aquí regulada. 
+
+111
+
+<!-- pàgina 113 -->
+
+En els supòsits de desconnexió legalment efectuada, es satisfaran per la seva tipologia la quantitat que correspon a l’epígraf 7.1. 
+
+## **ARTICLE 3. ACREDITAMENT** 
+
+Meritament: 
+
+# **a) En relació a la taxa de recollida i tractament de les escombraries domiciliàries:** 
+
+La meritació esdevé el dia 1 de gener. Totes les altes, baixes i modificacions tindran efecte a partir de l’exercici següent. 
+
+# **b) En relació a la Taxa de recollida i tractament de residus de les escombraries industrials:** 
+
+b.1.) **Supòsits d’alta** : 
+
+b.1.1) _en cas de exercici d’activitat_ : En general, la meritació esdevé a efectes de l’alta al cens tributari d’activitats econòmiques i/o en la data de notificació de la data de la presentació de la documentació acreditativa de l’inici de l’Activitat. 
+
+En el cas de realització d’obres en l’inici de l’activitat, la meritació es produira en el moment d’aportar el certificat de final d’obra  o en la comunicació de la finalització de les mateixes. En qualsevol suposit diferent als anteriors la meritació es donarà en el moment que es comprovi que està oberta l’activitat 
+
+S’aplicarà prorrateig trimestral. 
+
+b.1.2) _en cas de local tancat fora de funcionament:_ 
+
+b.1.2.1) locals de nova construcció: s’aplicarà prorrateig trimestral a partir de la data de recepció de l’obra. 
+
+b.1.2.2) locals procedents de baixes d’activitats econòmiques: es prorratejarà trimestralment en funció del prorrateig aplicat a la baixa de l’activitat. 
+
+b.2.) **Supòsit d’activitats que consten en el cens d’activitats econòmiques** .: La meritació esdevé el dia 1 de gener de cada exercici. 
+
+b.3) **Supòsit de baixes:** En totes les baixes s’aplicarà prorrateig trimestral (a partir de la data de baixa en el cens d’activitats econòmiques) 
+
+b.4) **Supòsit de modificacions:** Totes les modificacions d’activitats sorgiran efecte a partir de l’exercici següent. 
+
+b.5) **Supòsit de trasllat d’una mateixa activitat** : La meritació per la taxa del nou local serà a partir de l’any següent. 
+
+En els casos previstos en  l’ apartat b.1), el pagament d’aquesta taxa s’efectuarà mitjançant autoliquidació. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques i jurídiques a què es refereixen els articles 38.1 i 39 de la Llei General Tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l’abast que assenyala l’article 40 de la Llei General Tributària. 
+
+## **ARTICLE 5. EXEMPCIONS I BONIFICACIONS** 
+
+## 1. Exempcions: 
+
+Gaudiran d’exempció subjectiva aquells contribuents que hagin estat declarats pobres per precepte legal o que estiguin inscrits en el Padró de Beneficència com a pobres de solemnitat. 
+
+112
+
+<!-- pàgina 114 -->
+
+Els propietaris d’habitatges que acreditin mitjançant un informe expedit per un tècnic competent en la matèria, que l’habitatge no reuneix les condicions mínimes d’habitabilitat, acompanyat del corresponent certificat d’empadronament negatiu de l’habitatge en qüestió. Es donarà de baixa en el padró de taxa per recollida d’escombraries a partir del **trimestre** següent a la presentació de la documentació requerida. 
+
+Circumstància que es mantindrà, mentre no variï aquest fet. 
+
+## 2. Bonificacions: 
+
+La Junta de Govern Local bonificarà en un 90% el rebut de taxa per recollida d’escombraries domiciliàries, a aquelles unitats familiars formades per persones majors de 65 anys, els ingressos de les quals siguin iguals i/o inferiors al 100% del SMI. S’aplicarà una bonificació del 50% en el cas de que els ingressos siguin iguals o inferiors al 120% del SMI. 
+
+En els cassos de persones aturades amb necessitats socials, i  a petició dels serveis socials, podran gaudir de la bonificació del 90% del rebut de la taxa d’escombraries. 
+
+En tots els casos caldrà presentar declaració de rendes i declaració del patrimoni, i en el seu efecte certificat negatiu, expedit per la delegació d’hisenda, a efecte de còmput d’ingressos de la unitat familiar 
+
+Les sol·licituds per a l’obtenció dels beneficis establerts en l’apartat anterior, hauran de formular-se pels interessats i tenir entrada en aquest Ajuntament, en el primer trimestre de cada exercici, sense que la bonificació que s’hagués pogut reconèixer pel pagament de la taxa en l’exercici anterior, eximeixi a l’interessat de l’obligació que s’estableix en aquest apartat, excepte en les persones derivades de Serveis Socials. 
+
+Podran gaudir de la taxa bonificada prevista en l’epígraf 6.2. Els habitatges que s’acullin i segueixin els criteris i normes de la campanya del BON COMPORTAMENT AMBIENTAL, previstos en l’ordenança que s’aprovarà a l’efecte. 
+
+S’estableix una bonificació de la taxa d’escombraries domiciliàries per ús de la deixalleria. La bonificació serà del 10% de la taxa de recollida d’escombraries domiciliàries segons les condicions que s’establiran amb les bases aprovades a l’efecte. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. L’exacció de les taxes i drets s’ajustaran a les següents  bases i tarifes: 
+
+||**DENOMINACIÓ DELS EPÍGRAFS**|**IMPORT**|
+|---|---|---|
+|**EPÍGR**|**AF 1. SERVEIS D’HOSTALERIA, RESTAURACIÓ I OCI**||
+|1.|Sala de Festes, discoteques,bars musicals i pubs|1.126,35 €|
+|2.|Hotels, Hostals, Residències, i pensions|1.126,35 €|
+|3.|Hotels, Hostals, Residències i pensions amb servei de restaurant|1.408,00 €|
+|4.|Apartament/habitatge turístic|187,00 €|
+|5.|Càmpings|4,50 €/plaça|
+|6.|Restaurants|1.126,35 €|
+|7.|Cafeteries, i Bars amb servei de menjars|844,80 €|
+|8.|Cafeteries i Bars sense servei de menjars|562,05 €|
+|**EPÍGR**|**AF 2. COMERÇ**||
+|**1.**|Comerços amb superfície de venda >500m²|2.482,15 €|
+|**2.**|Comerços amb superfície de venda de 100 m² a 500 m²|1.126,35 €|
+|**3.**|Comerços d’alimentació (carnisseries/peixateries, etc...) Amb<br>superfície de venda <100m²|562,05 €|
+|**4.**|Comerços amb superfície de venda entre 20 i 99 m²|375,05 €|
+|**5.**|Comerços no inclosos en els apartats anteriors|276,05 €|
+|**6.**|Comerços amb venda ambulant<br>**a)**<br>Setmanal||
+
+
+113
+
+<!-- pàgina 115 -->
+
+||-<br>parades d’articles l’alimentació de fruita i/o<br>verdura|15355 €|
+|---|---|---|
+||-<br>altres parades d’alimentació<br>-<br>parades d’articles no alimentaris<br>**b)**<br>Venda ambulant puntual|,<br>119,10 €<br>84,65 €<br>4,70 €|
+|Nota: E<br>màxim|n el supòsit en que un comerç ambulant tingui un local obert com a<br>3 dies/setmana, tributarà per cada local|276,05 €|
+|Nota: E<br>mercat<br>mercat/|n el supòsit de que un comerç ambulant tingui parada en els dos<br>s setmanals, únicament pagarà la taxa d’escombraries d’un sol<br>dia.||
+|Nota: S<br>aquest<br>en con|i el titular de la parada ambulant, és titular d’un local comercial, i<br>a parada es troba ubicada davant del seu establiment, no tributarà<br>cepte d’escombraries de venda ambulant.||
+|**7.**|Comerços amb exposició de venda a l’aire lliure<br>**a)**<br>Amb superfície de venda i exposició inferior o igual a 2000<br>m²<br>**b)**<br>Amb superfície de venda i exposició superior a 2000m²|562,05 €<br>1.126,35 €|
+|Nota: E<br>un 50%|n el cas que un comerç tingui un local annexa amb activitat diferenciad<br>de descompte en la taxa d’aquesta activitat annexa.|a s’aplicarà|
+|**EPÍGR**|**AF 3. INDÚSTRIES, TALLERS i EMPRESES DE SERVEIS**||
+|Indústri|es, tallers, empreses de serveis no inclosos en altres epígrafs:||
+|1.<br>|amb número de treballadors >100<br>|1.551,55 €<br>|
+|2.|amb número de treballadors de 50 a 100.|1.126,35 €|
+|3.|amb número de treballadors de 10 a 50.|<br>562,05 €|
+|4.|amb número de treballadors <de 10.|<br>375,05 €|
+|NOTA:|les activitat d’aquest epígraf que també disposin de superfície|S’aplicarà un|
+|d’expos|ició/venda.|augment del|
+|||50%|
+|NOTA:<br>cada a|En el cas de les Estacions de Servei amb annexes tributaran per<br>ctivitat que prestin d’acord amb l’epígraf corresponent.||
+|NOTA:<br>es fixa|Si es tracta d’una empresa on es realitza manipulació alimentaria,<br>un mínim de:|562,05 €|
+|**EPÍGR**|**AF 4. OFICINES I LOCALS PROFESSIONALS**||
+|1.|Oficines i locals professionals|375,05 €|
+|2.|<br>Despatxos professionals i activitats que s’exerceixen en el propi<br>habitatge, pel seu conjunt|389,50 €|
+|3.|Bancs, caixes, entitats financeres i asseguradores|634,95 €|
+|4.|<br>Vivers d’empreses|<br>562,05 €|
+|**EPÍGR**|**AF 5. CENTRES SANITARIS I ENSENYAMENT**||
+|1.|Centres hospitalaris|844,80 €|
+|2.|Centres mèdics multidisciplinaris|634,95 €|
+|3.|<br>Consultoris mèdics|<br>562,05 €|
+|4.|Centres de rehabilitació i anàlegs|389,50 €|
+|5|Centres veterinaris|63495 €|
+|.<br>6.|<br>Centres ensenyament i altres centres de naturalesa anàloga|,<br>562,95 €|
+
+
+114
+
+<!-- pàgina 116 -->
+
+## **EPÍGRAF 6. HABITATGES** 
+
+|1.|Habitatges particulars|139,15 €|
+|---|---|---|
+|2.|Habitatges amb Bon Comportament Ambiental|117,00 €|
+|3.|Habitatges destinats a turisme rural|187,00 €|
+|4.|Habitatges destinats a explotacions agràries i/o ramaderes|69,60 €|
+
+
+|**EPÍGR**|**AF 7. ALTRES**||
+|---|---|---|
+|1.|Locals contemplats en els epígrafs 1, 2, 3, 4 i 5 sense activitat<br>específica|139,15 €|
+|2.|Magatzems:||
+||2.1 En cas que el titular (llogater o propietari) del local, tributi per<br>una activitat principal.|exempt|
+||2.2 En cas que el titular (llogater o propietari) del local, no tributi<br>per una altra activitat principal.|139,15 €|
+
+
+## **ARTICLE  7. DECLARACIÓ I INGRÉS** 
+
+1. Dintre dels trenta dies hàbils següents a la data en què s’acrediti per primera vegada la taxa, els subjectes passius formalitzaran la seva inscripció en matrícula i presentaran, a aquest efecte, la declaració d’alta corresponent i ingressaran, simultàniament la quota. 
+
+2. Quan es conegui, d’ofici o per comunicació dels interessats, qualsevol variació de les dades que figuren a la matrícula, s’hi efectuaran les modificacions corresponents, que tindran efecte a partir del període de cobrament següent al de la data en què s’hagi realitzat la declaració. 
+
+3. El cobrament de les quotes s’efectuarà anyalment, mitjançant un rebut derivat de la matrícula, excepte en els casos de canvi d’epígraf en què l’acreditament serà semestral. 
+
+## **ARTICLE 8. INFRACCIONS I SANCIONS** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al que disposen els articles 77 i següents de la Llei General Tributària. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018.. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+**La interventora  accidental** 
+
+**El regidor delegat** 
+
+115
+
+<!-- pàgina 117 -->
+
+**O R D E N A N Ç A  N U M. 14** 
+
+## **TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT  O  ABUSIVAMENT  A  LA  VIA  PÚBLICA.** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+En ús de les facultats atorgades per l’article 106 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local, i de conformitat amb el que disposen els articles 15 a 19  del Reial Decret Legislatiu 2/2004, de 5 de març pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, aquest Ajuntament estableix la "Taxa per retirada  de vehicles abandonats o estacionats defectuosament o abusivament a la via pública", que es regeix per aquesta Ordenança fiscal, les normes de la qual s’ajusten al que preveu l’article 57 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix  el  fet  imposable d’aquesta taxa la  prestació  del servei de retirada de vehicles, els conductors o propietaris dels quals, havent estat advertits per mobilitzar-los, no corregeixin la deficiència que ha motivat la mesura i la permanència d’un vehicle abandonat o estacionat abusivament a la via pública. 
+
+## **ARTICLE 3. OBLIGACIÓ DE CONTRIBUIR** 
+
+L’obligació de contribuir neix per l’aplicació de l’article  292 del Codi de la Circulació i afecta qualsevol vehicle el conductor o propietari del qual,  havent estat advertit a mobilitzar-lo per l’agent de circulació, no corregeix la deficiència causant de l’advertència i la permanència d’un vehicle abandonat al carrer pel  fet de trobar-se estacionat a la via pública de manera que impedeixi la circulació, hi signifiqui un perill o la destorbi greument. 
+
+## **ARTICLE 4. SUBJECTE PASSIU** 
+
+En són subjectes passius els propietaris dels vehicles retirats, que estan obligats a pagar les tarifes que s’assenyalen, amb independència de la multa que correspongui, segons la infracció comesa. 
+
+## **ARTICLE 5. TARIFES** 
+
+Les tarifes que s’han d’aplicar són les següents: 
+
+||**Retirada i**<br>**trasllat de**<br>**vehicles**|**Dipòsit i custòdia**<br>**del vehicle (dia o**<br>**fracció)**|**Immobilització**<br>**vehicle**|
+|---|---|---|---|
+|Motocicletes, ciclomotors, vehicles<br>de tres rodes i altres vehicles de<br>característiques anàlogues|45,40 €|3,40 €|34,05 €|
+|Automòbils de turisme, camions i<br>similars fins a 3.500 kg PMA|107,75 €|11,30 €|45,35 €|
+|Tota mena de vehicles amb PMA<br>superior a 3.500 kg. PMA|442,20 €|15,85 €|226,80 €|
+
+
+En el supòsit que l’Ajuntament hagi requerit el servei de grua per a retirar un vehicle i aquesta no arribes a portar-se a termini, es satisfarà el 60% de l’import que per retirada i trasllat del vehicle es contempla en la present tarifa. 
+
+116
+
+<!-- pàgina 118 -->
+
+En el cas de desballestament de vehicles abandonats les tarifes de dipòsit i custodia del vehicle seran de 13,20 €/dia. 
+
+## **ARTICLE 6. NORMES DE GESTIÓ I RECAPTACIÓ** 
+
+El pagament de la taxa s’exigeix en el moment de la prestació del servei. L’import de la taxa  es fa efectiu a l’oficina corresponent contra el lliurament d’un comprovant que dóna l’Ajuntament o mitjançant un sistema automàtic. Els imports recaptats s’ingressen diàriament als comptes restringits oberts amb aquest objecte i es liquiden a la Tresoreria Municipal amb la periodicitat que determini l'Ajuntament. 
+
+## **ARTICLE 7. INFRACCIONS I SANCIONS** 
+
+Els funcionaris municipals encarregats del cobrament a les oficines corresponents són responsables de la defraudació que es pugui produir en l’expedició dels comprovants referits, amb la penalització conseqüent d’acord amb les disposicions legals vigents. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat** 
+
+117
+
+<!-- pàgina 119 -->
+
+**O R D E N A N Ç A  N U M. 15** 
+
+## **TAXA PER LA UTILITZACIÓ DE L’ESCUT DEL MUNICIPI** 
+
+## **ARTICLE 1.  FONAMENT I NATURALESA** 
+
+En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l’article 106 de la Llei 7/1985, de 2 d’abril, reguladora  de les Bases de Règim Local,  i de conformitat amb el que es disposa en els articles 15 al 19 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, aquest Ajuntament estableix  la  taxa per la utilització de l’escut del municipi, que es regirà per aquesta ordenança fiscal, les normes de la qual s’atenen al que disposa l’article 57 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa l’autorització per a utilitzar l’escut del municipi en plaques, marques, noms o usos comercials i industrials, capçaleres, logotips, etiquetes i d’altres distintius anàlegs, amb finalitats particulars i a instància dels interessats. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius contribuents les persones físiques i jurídiques i les entitats a què es refereix l’article 33 de la Llei General Tributària, titulars de l’autorització per a l’ús de l’escut del Municipi. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques i jurídiques a què es refereixen els articles 38.1 i 39 de la Llei General Tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l’abast que assenyala l’article 40 de la Llei General Tributària. 
+
+## **ARTICLE 5.  EXEMPCIONS** 
+
+Gaudiran d’exempció subjectiva aquests contribuents que siguin titulars d’empreses que explotin serveis públics municipalitzats amb caràcter de monopoli. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. Les quotes es liquidaran anualment per cada autorització, renovació o pròrroga i seran irreductibles. 
+
+2. La liquidació de quotes de la present exacció es regularà d’acord a la següent: 
+
+|||**TARIFA**<br>|**IMPORT/PLACA**|
+|---|---|---|---|
+|A.|Ús de|l’escut del municipi en:||
+||1.|Plaques d’entrada de vehicles en edificis<br>particulars o de reserva exclusiva d’aparcament|14,85 €|
+||2.|Plaques per obres majors|16,95 €|
+|B.|Altres|usos de l’escut|22,65 €|
+
+
+118
+
+<!-- pàgina 120 -->
+
+## **ARTICLE 7. ACREDITAMENT** 
+
+1. En els casos als quals es refereix la lletra A) del número 1 de l’article anterior, la taxa s’acreditarà i neix l’obligació de contribuir des que aquest Ajuntament autoritzi l’ús de l’escut del municipi. 
+
+2. La quota anual per la utilització de l’escut s’acreditarà inicialment el mateix dia a partir del qual s’entengui que està autoritzada i, posteriorment, el primer dia de cada any. 
+
+## **ARTICLE 8. DECLARACIÓ** 
+
+1. L’autorització per utilitzar l’escut del municipi s’atorgarà a instància de part i, una vegada concedida s’entendrà tàcitament i anualment prorrogada mentre el seu titular no hi renunciï expressament. 
+
+2. La concessió de l’autorització de l’ús de l’escut del municipi s’entendrà atorgada a la persona o l’entitat que l’hagi sol·licitada, per la qual cosa els qui els succeeixin hauran d’obtenir novament l’autorització i pagar les quotes corresponents per aquesta taxa. 
+
+## **ARTICLE 9. INGRÉS DE LA TAXA** 
+
+Quan s’aprovi la concessió o la successió de l’autorització el pagament de la quota s’efectuarà mitjançant prèvia liquidació per a ingrés directe. 
+
+## **ARTICLE 10.  INFRACCIONS I SANCIONS** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i a les sancions que els corresponguin en cada cas, hom s’ajustarà al que disposen els articles 77 i següents de la Llei General Tributària. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+**El regidor delegat** 
+
+119
+
+<!-- pàgina 121 -->
+
+**O R D E N A N Ç A  N U M. 16** 
+
+## **TAXA PEL SERVEI ESPECIAL CONDUCCIÓ DE TRANSPORTS, OBRES O ALTRES ACTUACIONS DE LA POLICIA I/O BRIGADA QUE ES REQUEREIXI.** 
+
+## **ARTICLE 1. DISPOSICIÓ GENERAL** 
+
+D’acord amb el que preveuen els articles 15 a 19, 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals s’estableix la taxa per serveis especial de conducció de transports, obres o altres actuacions de la policia i/o brigada que es requereixin. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa la conducció, vigilància i acompanyament de transports pesats, de grans transports, de caravanes, i d’altres que ho requereixin a través del nucli urbà i altres serveis que pugin prestar els funcionaris municipals de la policia i brigada, a instància dels interessats. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius, en concepte de contribuents, les persones físiques i jurídiques i les entitats a què es refereix l’article 33 de la Llei General Tributària, que siguin titulars de l’empresa dels serveis de transport i, si els vehicles no estan subjectes a una activitat empresarial, els seus propietaris, així com els sol·licitants de serveis. 
+
+Tindran la condició de subjecte passiu substituts del contribuent els conductors dels vehicles, i els propietaris i/o promotors de les obres que requereixin dels serveis contemplats en el fet imposable. 
+
+## **ARTICLE 4. QUOTA TRIBUTÀRIA** 
+
+La quota tributària es determinarà en funció del nombre d’efectius, tant personals, com materials, que s’utilitzin en la prestació del servei i en temps invertit. 
+
+A aquest efecte, s’aplicarà la tarifa següent: 
+
+- Per cada policia municipal 52,55 €/hora 
+
+- • Per cada operari de la brigada municipal d'obres 36,05 €/hora • Per utilització de vehicles o maquinària municipal 40,00 €/hora 
+
+En cas de els operaris de la brigada municipal d’obres prestin el servei fora de l’horari laboral el preu establert es multiplicarà per 1,50 i  en cas de dies festius ho farà per 1,75. 
+
+## **ARTICLE 5. MERITACIÓ** 
+
+La taxa es meritarà quan s’iniciï la prestació del servei i, a aquests efectes, s’entendrà que aquest inici es produeix amb la seva sol·licitud o, en cas que no es sol·liciti, en el moment en què els elements de transport entrin en el nucli urbà, en el cas del servei de conducció de transports. 
+
+## **ARTICLE 6. GESTIÓ I RECAPTACIÓ** 
+
+En el moment de presentar la sol·licitud, els subjectes passius hauran de formular, simultàniament, l’autoliquidació de la taxa i ingressar el seu import en les arques municipals. 
+
+120
+
+<!-- pàgina 122 -->
+
+## **ARTICLE 7. INFRACCIONS I SANCIONS** 
+
+En cas de motivació del servei sense haver-lo sol·licitat s’incorrerà, en infracció tributària i en conseqüència, a més de l’import de la quota tributària es satisfarà, en concepte de sanció: 
+
+- Vehicles de tarifa a) 216,50 € 
+
+- Vehicles de tarifa b),c) 433,00 € 
+
+En tot allò altre relatiu a infraccions i sancions s’estarà al que disposa la Llei General Tributària i les normes que la desenvolupen i complementen, especialment, l’ordenança fiscal general d’aquest Ajuntament. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat** 
+
+121
+
+<!-- pàgina 123 -->
+
+**O R D E N A N Ç A  N U M. 17** 
+
+## **TAXA PER A LA REALITZACIÓ DE PROVES  PER A L’OBTENCIÓ DE PERMISOS DE CONDUIR** 
+
+## **ARTICLE 1. DISPOSICIÓ GENERAL** 
+
+D’acord amb el que preveuen els articles 15 a 19, 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, s’estableix la taxa per a la realització de proves de destresa per a l’obtenció del permís de conduir. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa la utilització de les instal·lacions de la pista d’exàmens disponibles amb la finalitat de poder obtenir els permisos de conduir. 
+
+## **ARTICLE 3** . **SUBJECTE PASSIU** 
+
+- 1) Són subjectes passius, en concepte de contribuents, les persones físiques que utilitzin les instal·lacions d’exàmens (pistes i aula teòrica) amb la finalitat d’obtenir el permís de conduir corresponent. 
+
+- 2) Tindran la condició de subjecte passiu substitut del contribuent les autoescoles que gestionin les instal·lacions per a l’obtenció del permís de conduir. 
+
+## **ARTICLE 4. QUOTA TRIBUTÀRIA** . 
+
+- 1) La quota tributària es determinarà en funció del nombre de proves que es realitzin. 
+
+- 2) A aquest efecte, s’aplicarà la tarifa següent: 
+
+   - Per drets en les proves del permís de conduir tipus C/D/E, per cada accés a pista 15,10 € 
+
+   - • Per drets en les proves del permís de conduir tipus A1/A2/, per cada accés a pista 4,50 € 
+
+   - • Per ús de l’aula dedicada a la realització de proves les teòriques del permís de conduir 5,40 € 
+
+## **ARTICLE 5. MERITACIÓ** 
+
+La taxa es meritarà quan s’utilitzin les instal·lacions per a l’obtenció del permís de conduir. S’entendrà que aquest inici es produeix amb la sol·licitud dels interessats en la realització de les proves. 
+
+## **ARTICLE 6. GESTIÓ I RECAPTACIÓ** 
+
+Trimestralment, les autoescoles autoritzades per la utilització de les instal·lacions per a l’obtenció del permís de conduir autoliquidaran a l’ajuntament la taxa meritada en funció del nombre de proves pràctiques i teòriques que s’hagin efectuat en l’esmentat període. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+122
+
+<!-- pàgina 124 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+**El regidor delegat** 
+
+123
+
+<!-- pàgina 125 -->
+
+**O R D E N A N Ç A  N U M. 18** 
+
+## **TAXA TINENÇA DE GOSSOS** 
+
+## **ARTICLE 1. FONAMENT LEGAL** 
+
+En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l’article 106 de la Llei 7/1985, de 2 d’abril, reguladores de les Bases del Règim Local, i de conformitat amb el que es disposa en els articles 15 al 19 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, aquest Ajuntament estableix la taxa pels serveis de lluita sanitària contra la ràbia com a conseqüència de la tinença i circulació de gossos, les normes de la qual s’atenen al que disposa l’article 58 de l’esmentada Llei 39/1988. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+S’estableix aquest tribut per reglamentar la tinença i circulació de gossos en aquesta població, i a l’objecte de sufragar les despeses que s’originin pels serveis de lluita sanitària contra la ràbia i intervenció de l’ajuntament en aquests. 
+
+## **ARTICLE 3. SUBJECTES PASSIUS** 
+
+Estan obligats al pagament del tribut tots els propietaris dels gossos, que radiquin en el terme municipal d’aquest ajuntament, amb les exempcions de l’article següent. 
+
+## **ARTICLE 4. EXEMPCIONS, REDUCCIONS i BONIFICACIONS** 
+
+Els pobres de solemnitat, les persones majors de 65 anys que visquin soles, els cecs que posseeixin gossos que els donin algun servei útil, queden exempts d’aquest tribut, però restaran, no obstant això, obligats a la vacunació i registre dels animals, la qual cosa s’efectuarà gratuïtament. 
+
+Estaran exempts de pagament de la taxa de registre, els animals adoptats, d’acord amb les instruccions donades per la Direcció General del Medi Natural i Biodiversitat. 
+
+## **ARTICLE 5. QUOTA TRIBUTÀRIA** 
+
+|•<br>Drets de registre administració, i intervenció del servei|4,30 €|
+|---|---|
+|•<br>Drets de registre administració, i intervenció del servei|6,00 €|
+|per animals perillosos||
+|•<br>Drets de vacunació i medalla sanitària|12,35 €|
+
+
+## **ARTICLE 6. MERITAMENT** 
+
+Tots els propietaris de gossos estan obligats a formular la corresponent declaració dels que posseeixin, amb les dades necessàries per a la inscripció en el registre de gossos de la població de la qual es lliurarà el corresponent resguard que haurà d’ésser conservat i posat a la disposició dels agents de l’autoritat. 
+
+Qualsevol gos que radiqui en el terme municipal, no inscrit en el registre de gossos d’aquest municipi, serà considerat com a indocumentat i, per tant, s’aplicarà allò que disposen els articles 11è., i següents d’aquesta ordenança. 
+
+## **ARTICLE 7. PERÍODE IMPOSITIU** 
+
+Anualment es confeccionarà el padró o cens caní, el qual un cop exposat al públic pel termini i en la forma reglamentària, als efectes de reclamacions, servirà per procedir al cobrament de l’exacció. 
+
+124
+
+<!-- pàgina 126 -->
+
+El cobrament de les quotes que s’acrediten el dia ú de gener de cada any es produirà mitjançant el rebut derivat del padró corresponent. El termini d’ingrés de les quotes objecte de padró o matrícula serà el que s’estableix anualment al confeccionar el calendari del contribuent. 
+
+## **ARTICLE 8. CONFECCIÓ DEL CENS** 
+
+Del pagament del tribut i altres serveis compresos en la tarifa s’expedirà anualment una placa que portaran els animals penjant del collaret, la qual indicarà el número de la seva inscripció. 
+
+## **ARTICLE 9. GESTIÓ** 
+
+Es declara obligatòria la vacunació de tots els gossos radicats en el municipi. 
+
+## **ARTICLE 10. PERÍODE DE VACUNACIÓ** 
+
+El període de vacunació antiràbica obligatòria finalitzarà cada any el dia 15 de juny , i a partir d’aquesta data, tots els gossos no tractats es consideraran com a vagabunds, als efectes de llur captura i sacrifici; els gossos que en aquell moment tinguin menys de sis mesos d’edat seran vacunats a l’acomplir-los en qualsevol època de l’any. 
+
+## **ARTICLE 11. INFRACCIONS i SANCIONS** 
+
+- 1) La no inscripció dels gossos en el registre caní serà sancionada amb una multa no inferior al doble dels drets de registre, segons el grau de malícia, sense perjudici de l'exacció de la resta de drets corresponents. 
+
+- 2) Així mateix, l’alcaldia podrà sancionar amb una multa als propietaris de gossos que els tinguin abandonats i a les persones que els maltractin. 
+
+## **ARTICLE 12. INTERPRETACIÓ** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, s’estarà al que disposa l’Ordenança Fiscal General. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora  accidental** 
+
+## **El regidor delegat** 
+
+125
+
+<!-- pàgina 127 -->
+
+**O R D E N A N Ç A  N U M. 19** 
+
+## **TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL.** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+Segons allò previst en els articles 57 i 20.3 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, de conformitat amb el que disposen els articles 15 a 19 Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals d’aquest Ajuntament estableix la taxa per utilització privativa o l’aprofitament especial del domini públic local. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa per la utilització privativa o aprofitament especial del domini públic local,  qualsevol dels fets establerts a l’apartat 3 de l’article 20 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals i que estan recollits en les seves tarifes establertes en aquesta ordenança fiscal. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius de les taxes, en concepte de contribuents, les persones físiques i jurídiques, així com les entitats que es refereix l’article 33 de la Llei General Tributària, a favor dels quals s’atorguin les llicències per tal de gaudir de l’aprofitament especial, o els quals es beneficiïn del mateix, sense haver sol·licitat la llicència. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu totes les persones que siguin causants o col·laborin en la realització d’una infracció tributària. 
+
+2. Els copartíceps o cotitulars de les Entitats Jurídiques o Econòmiques a que es refereix l’article 33 de la Llei General Tributària respondran solidàriament en proporció a les seves respectives participacions de les obligacions tributàries d’aquestes Entitats. 
+
+3. Els administradors de persones jurídiques que no realitzin actes de la seva inconveniència pel compliment de les obligacions tributàries d’aquelles, respondran subsidiàriament dels deutes següents: 
+
+- a. Quan s’hagi comès una fracció Tributària Simple, de l’import de la sanció. 
+
+- b. Quan s’hagi comès una infracció Tributària Greu, de la totalitat del deute exigible. 
+
+- c. En els supòsits de finalització d’activitats de la societat, de l’import de les obligacions tributàries pendents a la data de finalització. 
+
+4. La responsabilitat s’exigirà en tot cas en els terminis i segons el procediment previst a la Llei General Tributària. 
+
+## **ARTICLE 5. BENEFICIS FISCALS** 
+
+1. L’Estat, les Comunitats Autònomes i les Entitats Locals no estaran obligades al pagament de la taxa quan sol·licitin la llicència per tal de gaudir dels aprofitaments especials, necessaris pels serveis públics de comunicacions que explotin directament i per altres usos que immediatament interessin a la seguretat ciutadana o a la defensa nacional. 
+
+2. No s’aplicaran bonificacions ni reduccions per la determinació de la quota. 
+
+126
+
+<!-- pàgina 128 -->
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. La quantia de les taxes regulades en aquestes ordenances seran les fixades a les tarifes contingudes a l’apartat 2. 
+
+2. Les tarifes de les taxes seran les següents: 
+
+- A) OCUPACIÓ DE LA VIA PÚBLICA PER LES ENTRADES DE  VEHICLES A TRAVES DE LES VORERES, ZONES PEATONALS I ALTRES TERRENYS DE DOMINI PÚBLIC, I LES RESERVES DE VIA PUBLICA PER A APARCAMENT, CARREGA I DESCARREGA DE MERCADERIES DE QUALSEVOL MENA. 
+
+||**C O N C E P T E**|**IMPORT**|
+|---|---|---|
+|1.|Per entrada de vehicles en solar destinat o no a aparcament, tan si<br>existeix com si no, el gual.|21,70 €|
+|2.|Per entrada de vehicles en local destinat a reparació de vehicles<br>degudament legalitzat.|43,35 €|
+|3.|Per entrada de vehicles en edificis particulars existeixi o no gual:<br>•<br>Per plaça de garatge s’utilitzi o no (*)|21,60 €|
+|4.|Per entrada de vehicles en local destinat a l’activitat de garatge o pu-<br>pil·latge, o entrada de vehicles en superfícies annexes a establi-<br>ments comercials amb accés controlat<br>•<br>Per plaça s’utilitzi o no|4,65 €|
+|4.|Per entrada de vehicles en els demes edificis tinguin o no gual, no<br>contemplats en els apartats anteriors|30,50 €|
+|5.|Reserva de via pública per parada:<br><br>||
+||a)<br>Per cada òmnibus o autobús<br>b)<br>Per cada taxi|18,85 €<br>23,15 €|
+|6.|Per cada entrada de vehicles en aparcaments privats no especificats<br>en els punts anteriors|51,50 €|
+|7.|Reserva de la via publica per carrega i descarrega de mercaderies<br>de qualsevol classe:||
+||a)<br>Fins a 2 hores diàries:|35,00 €|
+||b)<br>Fins a 4 hores diàries:|67,90 €|
+||c)<br>Més de 4 hores diàries:|139,25 €|
+|8.|Els propietaris d’aquells guals que facin més de 4 metres lineals<br>tributaran una quota suplementària de mes, per cada metre lineal<br>que sobrepassi els 4 metres|48,00 €|
+|(*) En r<br>blocs d|elació a la capacitat dels garatges  dels habitatges unifamiliars i dels<br>e pisos regiran els següents criteris:||
+|a.|En habitatges unifamiliars:<br>||
+||•<br>una plaça correspon a 30 m2||
+||<br>•<br>dues places corresponen a entre 30 m2 i 45 m2<br>•<br>tres places corresponen  a entre 45 m2 i 50 m2||
+|b.|En blocs de pisos:<br>||
+||•<br>15 m2 per aparcament||
+||•<br>10 m2 zona de pas||
+||<br>•<br>Total  25 m2 per plaça||
+
+
+- c. Naus industrials: • per cada 50 m2 es computarà 2 places de gual. 
+
+   - B) OCUPACIÓ DE LA VIA PÚBLICA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA 
+
+127
+
+<!-- pàgina 129 -->
+
+Les tarifes aplicades per aquest concepte es regiran per dos sistemes: 
+
+- 1.- Ocupacions de la via pública amb terrasses durant tot l’any natural 
+
+- 2.- Ocupacions de la via pública de forma temporal. 
+
+## **1.- Ocupacions de la via pública amb terrasses durant tot l’any natural.** 
+
+Per acollir-se a aquest sistema, la terrassa restarà oberta al públic i en funcionament, durant tot l’any, excepte el període de vacances i descans setmanal, que s’haurà de fer constar en la instància. 
+
+Els interessats hauran de presentar una sol·licitud segons model d’instància municipal durant el mes de novembre de l’any anterior i la liquidació de la taxa s’exigirà en règim d’autoliquidació, una vegada aprovats les taxes vigents per a l’any de la sol·licitud. 
+
+La taxa s’haurà de pagar en el termini i compte bancari que s’indiqui. En aquest cas es faran 3 autoliquidacions i els terminis de pagament seran: 
+
+   - Autoliquidació de l’1 al 15 de gener del primer pagament de la taxa fraccionada en tres parts. 
+
+   - Autoliquidació de l’1 al 15 de maig del segon pagament de la taxa. 
+
+- Autoliquidació de l’1 al 15 de setembre del tercer pagament de la taxa. 
+
+- Les ocupacions de la via pública amb terrasses durant tot l’any satisfaran  per metre quadrat de superfície ocupada un preu anual de **22,60 €/m**<sup>**2**</sup> **/any.** 
+
+## **2.- Ocupacions de la via pública de forma temporal** 
+
+Satisfaran per cada metre quadrat de superfície ocupada, per dia: 
+
+|a)|En temporada des de l’1 de maig al 30 de setembre, i Set-<br>mana Santa|0,15 €|
+|---|---|---|
+|b)|En temporada des de l’1 d’octubre al 30 d’abril (excepte<br>Setmana Santa)|0,05 €|
+|c)|Casetes i elements de venda a la via pública vinculats a es-<br>tabliments comercials, de restauració, bars... per m2 o frac-<br>ció/dia|0,20€|
+
+
+Caldrà tenir en compte: 
+
+1.- Les sol·licituds es faran prèviament a la instal·lació de les taules i cadires segons model normalitzat 
+
+2.- La taxa s’exigeix en règim d’autoliquidació. 
+
+En ambdós casos, en el supòsit de demora en la retirada de la terrassa, bé per compliment dels terminis sol·licitats o bé per indicacions municipals, el cost del treball de la retirada es facturarà als subjectes passius, en funció de les ordenances fiscals. 
+
+## **Disposició addicional transitòria** 
+
+Per la ocupació de via pública de terrasses amb superfície superior a 45m2 s’aplicarà un coeficient corrector sobre les taxes fixades d’un 20% 
+
+- C) TAXA PER RIELLS, PALS, CABLES, PERMÒDOLS, CAIXES D’AMARRAMENT, DE DISTRIBUCIÓ DE REGISTRE, BÀSCULES, APARELLS PER A LA VENDA AUTOMÀTICA I ALTRES ANÀLEGS QUE S’ESTABLEIXIN SOBRE LA VIA PÚBLICA, VOLIN SOBRE LA MATEIXA O OCUPIN EL SUBSÒL DE TERRENYS D’ÚS PÚBLIC. 
+
+128
+
+<!-- pàgina 130 -->
+
+||**C O N C E P T E**|**IMPORT**|
+|---|---|---|
+|1.|Per cada aparell d’aire condicionat|112,50 €|
+|2.|Per cada caixer automàtic|112,50 €|
+|3.|Per cada bàscula|18,45 €|
+|4.|Per cada aparell automàtic accionat per monedes (vending i altres)<br>•<br>Per ocupació de via pública ≤ 5 m<sup>2</sup><br>•<br>Per ocupació de via pública >5 m<sup>2</sup>|61,15 €<br>528,40 €|
+|En cas|de venda de productes naturals s’aplicarà un 20% de descompte sobre l’i|mport previst|
+|5.|Per cada aparell per a subministrament de gasolina o altre carburant<br>o combustible|1.531,20 €|
+|6.|Per cada element que voli sobre la via pública no especificat en els<br>apartats anteriors  (Banderoles, etc....) per dia.|0,14 €|
+
+
+* Les quotes que per aquesta taxa corresponguin a “TELEFÒNICA DE ESPAÑA SA”, estan compreses en la compensació en metàl·lic de periodicitat anual a que es refereix l’apartat 1 de l’article  4t. De la llei 15/1987, de 30 de juliol , segons la redacció establerta per la disposició addicional 8ena de la llei 39/1988, de 28 de desembre. 
+
+D) TAXA PER QUIOSCS, PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D’ÚS PÚBLIC I INDÚSTRIES DE CARRER I AMBULANTS I RODATGE CINEMATOGRÀFIC. 
+
+||**C O N C E P T E**|**IMPORT**|
+|---|---|---|
+|1.|Llocs de venda:||
+||•<br>Llocs en dia de mercat o fira, i en zones assenyalades<br>per l’ajuntament amb llicències trimestrals (per ml i dia)<br>acreditaran|1,24 €|
+||•<br>Llocs en dia de mercat o fira, i en zones assenyalades<br>per l’ajuntament amb autorització diària (per ml i dia)<br>acreditaran|2,05 €|
+|Quan e<br>descom|l paradista sigui productor de producte de la marca “Productes del Ripollès”<br>pte del 20 % dels preus establerts|tindrà un|
+
+
+Nota: En cas que el lloc de venda estigui en els 2 mercats setmanals hi haurà una bonificació del 50%  per al segon mercat, la bonificació s’aplicarà a la parada mes petita. 
+
+Nota: Per al mercat del dimecres s’estableix que: En el cas de parades davant de la botiga de propi titular, es tributarà el 50% del preu regulat en l’ordenança. 
+
+2. Quioscs: 507,82 € Satisfaran a l’any: * No obstant l’import serà fraccionable per mesos així mateix podrà subscriure’s conveni al respecte. 
+
+3. Altres aprofitaments de la via pública: 
+
+   - Circs: - 5% s/ recaptació amb un mínim del primer dia 249,25 € 
+
+   - - Per cada dia addicional un mínim de 83,00 € 
+
+   - • Auto-xocs: - Mínim 3 dies 517,65 € - Per cada dia addicional 155,20 € 
+
+129
+
+<!-- pàgina 131 -->
+
+||•|Aparells majors de moviment (martell, pop, dragó..) per<br>dia|182,20 €|
+|---|---|---|---|
+||•|Tómboles: per cada m2 o fracció i dia|2,05 €|
+||•|Qualsevol altre tipus de tracció mecànica, no<br>especificada. Per m2 o fracció i dia.|1,00 €|
+||•|Casetes de tir: per m2 o fracció i dia|1,35 €|
+||•|Casetes de venda de petards. Per dia|134,80 €|
+||•|Altres ocupacions de terrenys d’us públic no<br>especificades anteriorment, satisfaran mer m2 o fracció<br>dia|1,00 €|
+|Totes le<br>de:|s ocup|acions assenyalades satisfaran una quota mínima per dia|7,50 €|
+
+
+El regidor delegat dels serveis econòmics podrà subscriure un conveni, quan per circumstàncies especials es consideri oportú, pel que fa referència a l’apartat de “Circs” o altres activitats lucratives exercides en terrenys de domini públic. En cas de no subscriure a un conveni es practicarà la liquidació corresponent, d’acord amb els paràmetres assimilables que es considerin d’interès comú. 
+
+- E) TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB MATERIALS DE CONSTRUCCIÓ, RUNES, TANQUES, PUNTALS, BASTIDES I ALTRES INSTAL·LACIONS ANÀLOGUES. 
+
+||**C O N C E P T E**|**IMPORT**|
+|---|---|---|
+|1.|Tanques per m2. o fracció, per mes.|2,05 €|
+|2.|Bastida amb suport a la via pública per m2. o fracció de vol, per mes|2,85 €|
+|3.|Bastida sense suport mer m2. o fracció de vol, per mes.|2,05 €|
+|4.|Puntuals per cada un, per mes.|2,05 €|
+|5.|Altres ocupacions de via pública per m2. o fracció i mes.|6,15 €|
+|6.|Ocupacions de via pública en zona de parquímetres: per plaça,<br>ocupació i dia.|9,65 €|
+|7.|Ocupació de la via pública amb tall de trànsit total carrer 1ª cat. Per<br>hora.|11,00 €|
+|8.|Ocupació de la via pública amb tall de trànsit total carrer 2ª. Per hora.|8,00 €|
+|9.|Ocupació de la via pública amb tall de trànsit parcial carrer 1ª cat. Per<br>hora.|5,00 €|
+|10.|Ocupació de la via pública amb tall de trànsit parcial carrer 2ª cat. Per<br>hora.|3,00 €|
+|11.|Ocupació de la via pública en zona de vianants sense accés a trànsit<br>rodat. Per hora.|5,00 €|
+|12.|Ocupació de la via pública amb plataforma elevadora sense tall de<br>carrer (total o parcial). (si la plataforma no es retira es cobraran les<br>hores nocturnes amb un 50 % de dte) Per hora.|6,00 €|
+|13.|Ocupació de la via pública amb un contenidor de runa gran  Per mes.|60,00 €|
+
+
+130
+
+<!-- pàgina 132 -->
+
+|14. Ocupació de la via pública amb un contenidor de runa petit . Per mes.|30,00 €|
+|---|---|
+|15. Ocupació de la via pública amb un sac de runa. Per mes.|20,00 €|
+
+
+Les quotes seran fraccionables per setmanes 
+
+Aquestes tarifes s’incrementaran un 50% quan sobrepassin el termini fixat per la llicència d’obres o concessió administrativa corresponent. 
+
+Dels punts 7 al 15, tindran una reducció del 50% quan s’efectuï en hores nocturnes o en dies festius. 
+
+Nota: 
+
+1. Es bonificarà aquesta taxa en el cas de bonificació en l’impost sobre construccions, instal·lacions i obres, per supressió de barreres arquitectòniques. 
+
+2. Totes aquelles ocupacions de via pública amb materials de construcció, es liquidaran en base a l’apartat cinquè. 
+
+   - F) TAXA PER L’ESTACIONAMENT DE VEHICLES DE TRACCIÓ MECÀNICA EN LES VIES PÚBLIQUES MUNICIPALS ESPECIALMENT RESERVADES, SENYALITZADES I CONTROLADES MITJANÇANT APARELLS PARQUÍMETRES. 
+
+|**C O N C E P T E**|**IMPORT**|
+|---|---|
+|Mínim d’estacionament|0,10 €|
+|Estacionament d’un vehicle fins 30 minuts|0,40 €|
+|Estacionament d’un vehicle fins  60 minuts|1,15 €|
+|Estacionament d’un vehicle fins  90 minuts|1,70 €|
+|Estacionament d’un vehicle fins 120 minuts|2,30 €|
+|Estacionament d’un vehicle fins 150 minuts|3,10 €|
+|Estacionament d’un vehicle fins  180 minuts|3,95 €|
+|Estacionament d’un vehicle fins 210 minuts|5,05 €|
+|Estacionament d’un vehicle fins 240 minuts|6,75 €|
+|Per anul·lació de denúncia es satisfaran.|5,00 €|
+
+
+Les taxes d’estacionament seran les mateixes en la zona taronja que en la zona blava. 
+
+A la zona taronja, introduint la matrícula del vehicle s’obtindrà el tiquet amb una hora gratuïta afegida al temps seleccionat. Només es podrà gaudir d’aquesta hora gratuïta una sola vegada en el mateix dia. 
+
+A la zona blava el temps màxim d’estacionament serà de 120 minuts, excepte en el segon tram cr. Mn. Cinto Verdaguer (núm. 27- passera de la font viva). 
+
+A la zona taronja,  quan s’hagi seleccionat la tarifa especial amb una hora gratuïta, el temps <u>màxim d’estacionament serà de 180 minuts.</u> 
+
+   - G) TAXA  PER TRAMITACIÓ I PER A LA UTILITZACIÓ PRIVATIVA DE LA SALA DE SESSIONS  O D’ALTRES DEPENDÈNCIES DE L’AJUNTAMENT AMB MOTIU DE CASAMENT 
+
+   - Per cada hora o fracció en dia laborable 
+
+- 
+
+- Per cada hora o fracció en dissabte o  festiu 
+
+   - Per l’ornamentació floral (opcional) 
+
+- 
+
+97,70 € 125,00 € 97,70 € 
+
+- H) TAXA PER INSTAL·LACIÓ D’ANUNCIS A INSTAL·LACIONS DEL DOMINI PÚBLIC LOCAL 
+
+131
+
+<!-- pàgina 133 -->
+
+1. Publicitat amb pantalla led:  40€/setmana 
+
+2. Rètols publicitaris ubicats en els espais autoritzats per l’ajuntament preu m2/rètol: 30€/m2/any 
+
+En el cas dels rètols publicitaris ubicats en els espais autoritzats el termini de l’any es comptarà a partir de la signatura del conveni o la concessió de la corresponent llicència. 
+
+Quan per l’autorització de l’aprofitament especial o utilització privativa del domini públics s’utilitzin procediments de licitació pública, l’import de la taxa vindrà determinat pel valor econòmic de la proporció sobre la que recaigui la concessió, autorització o adjudicació. 
+
+## **ARTICLE 7. NORMES DE GESTIÓ** 
+
+1. Es podran establir convenis de col·laboració amb organitzacions representatives dels subjectes passius, amb Entitats que hagin de tributar per multiplicitat de fets imposables, amb finalitat de simplificar els procediments de declaració, liquidació o recaptació. 
+
+2. La taxa prevista en l’apartat c) de l’article anterior, haurà de satisfer-se per les empreses prestadores de serveis de subministrament que afectin a la generalitat del municipi tant si en són propietaris de la xarxa que materialment ocupa el subsòl, sòl o vol de les vies públiques municipals, com en el supòsit que utilitzin xarxes que pertanyen a un tercer (Retevisión, etc..) 
+
+3. Telefónica de España, SA, presentarà les seves declaracions ajustades al que preveu la vigent Llei 15/87. La declaració d’ingressos bruts comprendrà la facturació de Telefónica de España SA, i la de les seves filials. 
+
+## **ARTICLE 8. MERITAMENT** 
+
+1. La taxa es devengarà quan s’iniciï l’ús privatiu o l’aprofitament especial, moment que, a aquests efectes, s’entén que coincideixi amb el de la concessió de la llicència, si aquesta mateixa va ser sol·licitada. 
+
+2. Sens perjudici dels previst en el punt anterior, serà precís dipositar l’import de la taxa quan es presenti la sol·licitud d’autorització per tal de gaudir especialment el domini públic local en benefici particular. 
+
+3. Quan s’hagi produït l’ús privatiu o aprofitament especial sense sol·licitar llicència, el meritament de la taxa té lloc en el moment d’inici de l’esmentat aprofitament. 
+
+## **ARTICLE 9. PERÍODE IMPOSITIU** 
+
+1. En els casos que la utilització privativa o l’aprofitament especial, hagi de durar menys d’un any, el període coincidirà amb el termini determinat per la llicència municipal. 
+
+2. Quan la utilització privativa o aprofitament especial s’estengui a varis exercicis, el meritament de la taxa s’esdevindrà l’1 de gener de cada any, i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o finalització en la utilització privativa o aprofitament especial, en que s’aplica el que es preveu en els apartats següents. 
+
+3. En les taxes en que sigui possible el prorrateig de les tarifes anuals, aquest serà semestral. Quan s’iniciï l’ocupació en el primer semestre, s’abonarà en concepte de taxa corresponent a aquest exercici la quota íntegra. Si l’inici de l’ocupació s’esdevé en el 2n. semestre de l’exercici es liquidarà la meitat de la quota anual. 
+
+4. Si finalitza l’ocupació durant el primer semestre de l’exercici procedirà la devolució parcial de la quota (la meitat). Si la finalització s’esdevé en el segon semestre, no procedirà la devolució de cap quantitat. 
+
+5. Quan no s’autoritzés la utilització privativa o aprofitament especial, o no resultés possible per causes no imputables al subjecte passiu,  procedirà  la devolució de l’import satisfet. 
+
+132
+
+<!-- pàgina 134 -->
+
+## **ARTICLE 10. RÈGIM DE DECLARACIÓ D’INGRÉS** 
+
+1. La taxa s’exigirà en règim d’autoliquidació. 
+
+2. Quan s’hagin subscrit convenis amb representants dels interessats, segons el previst a l’article 7.1 d’aquesta Ordenança, les declaracions d’inici de l’aprofitament especial, o de les variacions dels elements tributaris, així com l’ingrés de la taxa es realitzaran segons lo convingut. 
+
+3. En supòsits diferents del previst a l’apartat 2, les  quantitats exigibles segons les tarifes es liquidaran per cada aprofitament sol·licitat o realitzat i seran irreduïbles pels períodes de temps assenyalats en els respectius epígrafs. 
+
+4. En els supòsits de concessions de nous aprofitaments, l’obligació de pagament neix en el moment de sol·licitar la corresponent llicència. A aquests efectes, junt amb la sol·licitud d’autorització per tal de gaudir de l’aprofitament especial, es presentarà degudament complimentat l’imprès d’autoliquidació de la taxa. 
+
+Alternativament, poden presentar-se al Servei Municipal de Tresoreria els elements de declaració amb l’objecte de que el funcionari municipal competent presti l’assistència necessària per tal de determinar el deute. En aquest supòsit s’expedirà  un abonaré a l’interessat, amb l’objecte de que pugui satisfer la quota en aquell moment, o en el termini de 10 dies, en els llocs de pagament indicats en el propi abonaré. 
+
+## **ARTICLE 11. NOTIFICACIÓ DE LES TAXES** 
+
+1. La notificació del deute tributari en supòsits d’aprofitaments singulars es realitzarà a l’interessat, en el moment en que es presenti l’autoliquidació, amb caràcter previ a la prestació del servei. 
+
+No obstant el previst en l’apartat anterior, si un cop verificada l’autoliquidació resultés incorrecta, es practicarà la liquidació complementària. 
+
+2. En els supòsits de taxes per aprofitaments especials continuats que tenen caràcter periòdic, es notificarà personalment al sol·licitant l’alta en el registre de contribuents. La taxa d’exercicis successius es notificarà col·lectivament, mitjançant l’exposició pública del padró en el tauler d’anuncis de l’ajuntament, pel període que es publicarà en el Butlletí Oficial de la Província. 
+
+3. A l’empara del que es preveu en la Disposició Transitòria 2ona. de la Llei 25/1998, les taxes de caràcter periòdic regulades en aquesta ordenança que són conseqüència de la transformació dels anteriors preus públics no estan subjectes al requisit de notificació individual, sempre que el subjecte passiu de la taxa coincideixi amb l’obligat al pagament del preu públic que substitueixi. 
+
+## **ARTICLE 12. INFRACCIONS I SANCIONS** 
+
+Les infraccions i sancions en matèria tributària es regiran segons el que es disposa en la Llei General Tributària, la seva normativa de desenvolupament. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+133
+
+<!-- pàgina 135 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+**El regidor delegat** 
+
+134
+
+<!-- pàgina 136 -->
+
+**O R D E N A N Ç A  N U M. 20** 
+
+## **TAXA PER LA UTILITZACIÓ PRIVATIVA O L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS QUE RESULTIN D’INTERÈS GENERAL.** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+A l’empara del previst als articles 57, 20 i 24.1 del text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març, es regula la taxa per utilització privativa o aprofitaments especials constituïts en el sòl, subsòl o volada de les vies públiques municipals, a favor d’empreses explotadores de serveis de subministraments que resultin d’interès general o afectin a la generalitat o a una part important del veïnat, que es regirà per la present Ordenança fiscal. 
+
+## **ARTICLE 2. FET IMPOSABLE I SUPÒSITS DE NO SUBJECCIÓ** 
+
+1. Constitueix el fet imposable de la taxa el gaudiment de la utilització privativa, o els aprofitaments especials constituïts en el sòl, subsòl o volada de les vies públiques municipals, a favor d’empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments que resultin d’interès general o afectin la generalitat o una part important del veïnat. 
+
+2. L’aprofitament especial del domini públic es produirà sempre que per a la prestació del servei de subministrament calgui utilitzar antenes, instal·lacions o xarxes que materialment ocupen el sòl, subsòl o volada de les vies públiques municipals, amb independència de qui sigui el titular de les xarxes. 
+
+3. En particular, es comprendran entre els serveis referits als apartats anteriors, els subministraments d’aigua, gas, electricitat i altres mitjans de comunicació que es prestin, total o parcialment, a través de xarxes i antenes que ocupen el domini públic municipal. 
+
+4. El pagament de la taxa regulada en aquesta Ordenança suposa l’exclusió expressa de l’exacció d’altres taxes derivades de la utilització privativa o l’aprofitament especial constituït en el sòl, subsòl o vol de les vies públiques municipals, necessàries per a la prestació dels serveis de subministraments d’interès general. 
+
+5. L’Empresa “Telefónica de España S.A.U”, a la qual va cedir Telefónica SA els diferents títols habilitants relatius a serveis de telecomunicacions bàsiques a Espanya, no haurà de satisfer la taxa perquè el seu import queda englobat en la compensació de l’1,9% dels seus ingressos bruts que satisfà a aquest Ajuntament. 
+
+Les restants empreses del “Grup  Telefònica” estan subjectes al pagament de la taxa regulada en aquesta ordenança. 
+
+6. No estaran subjectes a la taxa regulada per la present Ordenança les empreses o entitats que utilitzen el domini públic per a prestar els serveis de comunicacions electròniques, quan no siguin titulars de les instal·lacions. 
+
+## **ARTICLE 3. SUBJECTES PASSIUS** 
+
+1. Són subjectes passius les empreses o entitats explotadores de serveis de subministrament que resultin d’interès general o afectin a la generalitat o a una part important del veïnat tals com les de proveïment d’aigua, subministrament de gas, electricitat, i altres d’anàlogues independentment del seu caràcter públic o privat. 
+
+A aquests efectes, s’inclouen entre les empreses explotadores dels dits serveis les empreses distribuïdores i comercialitzadores dels mateixos. 
+
+135
+
+<!-- pàgina 137 -->
+
+També seran subjectes passius les empreses que exploten xarxes de comunicació electrònica mitjançant sistemes de fibra òptica, televisió per cable o qualsevol altre tècnica quan siguin titulars de les mateixes. 
+
+2. Als efectes de la taxa aquí regulada, tenen la consideració de subjectes passius les empreses o entitats explotadores de serveis a què es refereix l’apartat anterior que són titulars de les corresponents xarxes a través de les quals s’efectuïn els subministraments. 
+
+3. Les empreses titulars de les xarxes físiques, a les quals no els resulti aplicable el que es preveu als apartats anteriors, estan subjectes a la taxa per ocupacions del sòl, el subsòl i la volada de la via pública, regulada en l’Ordenança fiscal corresponent. 
+
+## **ARTICLE 4. SUCCESSORS I RESPONSABLES** 
+
+1. Les obligacions tributàries pendents de les societats i entitats amb personalitat jurídica dissoltes i liquidades es transmetran als socis, copartícips o cotitulars, que quedaran obligats solidàriament fins els límits següents: 
+
+- Quan no existeixi limitació de responsabilitat patrimonial, la quantia íntegra dels deutes pendents. 
+
+- Quan legalment s’hagi limitat la responsabilitat, el valor de la quota de liquidació que els correspongui. 
+
+Podran transmetre’s els deutes acreditats en la data d’extinció de la personalitat jurídica de la societat o entitat, encara que no estiguin liquidats. 
+
+2. Les obligacions tributàries pendents de les societats mercantils, en supòsits d’extinció o dissolució sense liquidació, es transmetran a les persones o entitats que succeeixin, o siguin beneficiàries de l’operació. 
+
+3. Les obligacions tributàries pendents de les fundacions, o entitats a què es refereix l’article 35.4 de la Llei General Tributària, en cas de dissolució de les mateixes, es transmetran als destinataris dels béns i drets de les fundacions, o als partícips o cotitulars de dites entitats. 
+
+4. Les sancions que procedeixin per les infraccions comeses per les societats i entitats a les quals es refereixen els apartats anteriors s’exigiran als successors d’aquelles, fins el límit del valor de la quota de liquidació que els correspongui. 
+
+5. Respondran solidàriament del deute tributari les persones següents o entitats: 
+
+- Les que siguin causants o col·laborin activament en la realització d’una infracció tributària. La seva responsabilitat s’estén a la sanció. 
+
+- Els partícips o cotitulars de les entitats a què es refereix l’article 35.4 de la Llei General Tributària, en proporció a les seves respectives participacions. 
+
+- Els que succeeixin per qualsevol concepte en la titularitat d’explotacions econòmiques, per les obligacions tributàries contretes per l’anterior titular i derivades del seu exercici. 
+
+S’exceptuen de responsabilitat les adquisicions efectuades en un procediment concursal. 
+
+6. Respondran subsidiàriament del deute tributari: 
+
+a) els administradors de fet o de dret de les persones jurídiques que no haguessin realitzat els actes necessaris de la seva incumbència per al compliment de les obligacions tributàries fins els límits següents: 
+
+- Quan s’ha comès infraccions tributàries respondran del deute tributari pendent i de les sancions. 
+
+- En supòsits de cessament de les activitats, per les obligacions tributàries meritades, que es trobin pendents en la data de cessament, sempre que no haguessin fet el necessari per al seu pagament o haguessin pres mesures causants de la manca de pagament. 
+
+136
+
+<!-- pàgina 138 -->
+
+b) Els integrants de l‘administració concursal i els liquidadors de societats i entitats que no haguessin realitzat les gestions necessàries per al compliment de les obligacions tributàries acreditades amb anterioritat. 
+
+7. La responsabilitat s’exigirà en tot cas en els termes i d’acord amb el procediment previst a la Llei general tributària. 
+
+## **ARTICLE 5. BASE IMPOSABLE I QUOTA TRIBUTÀRIA** 
+
+1. Quan el subjecte passiu sigui titular de la xarxa que ocupa el sòl, subsòl o volada de les vies públiques, mitjançant la qual es produeix el gaudiment de l’aprofitament especial del domini públic local, la base imposable està constituïda per la xifra d’ingressos bruts procedents de la facturació que obtinguin anualment en el terme municipal les empreses o entitats assenyalades en l’article 3 d’aquesta Ordenança. 
+
+2. Quan per al gaudiment de l’aprofitament especial a què es refereix l’apartat anterior, el subjecte passiu hagi utilitzat xarxes alienes, la base imposable de la taxa està constituïda per la xifra d’ingressos bruts obtinguts anualment en el terme municipal minorada en les quantitats que hagi d’abonar al propietari de la xarxa, per l’ús de la mateixa. 
+
+3. Als efectes dels apartats anteriors, tenen la consideració d’ingressos bruts procedents de la facturació aquells que, essent imputables a cada entitat, hagin estat obtinguts per la mateixa com a contraprestació pels serveis prestats en aquest terme municipal, en desenvolupament de l’activitat ordinària; només s’exclouran els ingressos originats per fets o activitats extraordinàries. 
+
+A títol enunciatiu, tenen la consideració d’ingressos bruts les facturacions pels conceptes següents: 
+
+- Subministraments o serveis d’interès general, propis de l’activitat de l’empresa que corresponen a consums dels abonats efectuats en el Municipi. 
+
+- Serveis prestats als consumidors necessaris per a la recepció del subministrament o servei d’interès general propi de l’objecte de l’empresa, incloent-hi els enllaços a la xarxa, posada en marxa, conservació, modificació, connexió, desconnexió i substitució dels comptadors o instal·lacions propietat de l’empresa. 
+
+- Lloguers, cànons, o drets d’interconnexió percebuts d’altres empreses subministradores de serveis que utilitzin la xarxa de l’entitat que té la condició de subjecte passiu. 
+
+- Lloguers que han de pagar els consumidors per l’ús dels comptadors, o altres mitjans emprats en la prestació del subministrament o servei. 
+
+- Altres ingressos que es facturin pels serveis resultants de l’activitat pròpia de les empreses subministradores. 
+
+4. No s’inclouran entre els ingressos bruts, a aquests efectes, els impostos indirectes que graven els serveis prestats ni les partides o quantitats cobrades per compte de tercers que no constitueixin un ingrés propi de l’entitat que és subjecte passiu de la taxa. Així mateix, no s’inclouran entre els ingressos bruts procedents de la facturació les quantitats percebudes per aquells serveis de subministrament que vagin a ser utilitzats en aquelles instal·lacions que es trobin inscrites en la secció 1.a o 2.a del Registre administratiu d’instal·lacions de producció d’energia elèctrica del Ministeri corresponent, com a matèria primera necessària per a la generació d’energia susceptible de tributació per aquest règim especial. 
+
+5. No tenen la consideració d’ingressos bruts procedents de la facturació els conceptes següents: 
+
+- Les subvencions públiques d’explotació o de capital que les empreses puguin rebre. 
+
+- o Les indemnitzacions exigides per danys i perjudicis, llevat que siguin compensació o contraprestació per quantitats no cobrades que calgui incloure en els ingressos bruts definits en l’apartat 3. 
+
+- Els ingressos financers, com ara interessos, dividends i qualssevol altres de naturalesa anàloga. 
+
+- Els treballs realitzats per l’empresa per al seu l’immobilitzat. 
+
+137
+
+<!-- pàgina 139 -->
+
+- Les quantitats procedents d’alienacions de béns i drets que formen part del seu patrimoni. 
+
+6. Les taxes regulades en aquesta Ordenança exigibles a les empreses o entitats assenyalades en l’article 3, són compatibles amb altres taxes establertes, o que pugui establir l’Ajuntament, per la prestació de serveis o realització d’activitats de competència local, de les quals les esmentades empreses hagin de ser subjectes passius. 
+
+7. La quantia de la taxa es determina aplicant l’1,5 per 100 a la base imposable definida en aquest article. 
+
+## **ARTICLE 6. PERÍODE IMPOSITIU I MERITAMENT DE LA TAXA** 
+
+1. El període impositiu coincideix amb l’any natural llevat dels supòsits d’inici o cessament en la utilització o aprofitament especial del domini públic local necessari per a la prestació del subministrament o servei, casos en què procedirà aplicar el prorrateig trimestral, conforme a les regles següents: 
+
+a) En els supòsits d’altes per inici d’activitat, es liquidarà la quota corresponent als trimestres que resten per finalitzar l’exercici, inclòs el trimestre en què té lloc l’alta. b) En cas de baixes per cessament d’activitat, es liquidarà la quota que correspondrà als trimestres transcorreguts des de l’inici de l’exercici, incloent-hi aquell en què s’origina el cessament. 
+
+2. L’obligació de pagament de la taxa regulada en aquesta Ordenança neix en els moments següents: 
+
+a) Quan es tracta de concessions o autoritzacions de nous aprofitaments, en el moment de sol·licitar la llicència corresponent. 
+
+b) Quan el gaudiment de l’aprofitament especial a què es refereix l’article 1 d’aquesta ordenança no requereix llicència o autorització, des del moment en què s’ha iniciat l’esmentat aprofitament. A aquest efecte, s’entén que ha començat l’aprofitament especial quan s’inicia la prestació de serveis als usuaris que ho sol·liciten. 
+
+3. Quan els aprofitaments especials del sòl, subsòl o vol de les vies públiques es perllonguen durant varis exercicis, la meritació de la taxa tindrà lloc l’1 de gener de cada any i el període voluntari impositiu comprendrà l’any natural. 
+
+## **ARTICLE 7. RÈGIM DE DECLARACIÓ I D’INGRÉS** 
+
+1. S’estableix el règim d’autoliquidació per a cada tipus de subministrament, que tindrà periodicitat trimestral i comprendrà la totalitat dels ingressos bruts facturats en el trimestre natural al que es refereixi. El cessament en la prestació de qualsevol subministrament o servei d’interès general, comporta l’obligació de fer constar aquesta circumstància a l’autoliquidació del trimestre corresponent així com la data de finalització. 
+
+2. S’haurà de presentar l’autoliquidació (model TA-1) i fer l’ingrés l’últim dia del mes següent o l’immediat hàbil posterior a cada trimestre natural. Es presentarà a l’Ajuntament una autoliquidació per a cada tipus de subministrament efectuat en el terme municipal, especificant el volum d’ingressos percebuts per cada un dels grups integrants de la base imposable, segons detall de l’article 5.3 d’aquesta Ordenança, i els drets d’accés e interconnexió a la xarxa de distribució referits en l’article 5.2 d’aquesta Ordenança. 
+
+La quantia total d’ingressos declarats pels subministraments a què es refereix l’apartat a) de l’esmentat article 5.3 no podrà ser inferior a la suma dels consums registrats en comptadors, o altres instruments de mesura, instal·lats en aquest Municipi. 
+
+3. Les empreses que utilitzin xarxes alienes hauran d’acreditar la quantitat satisfeta als titulars de les xarxes per tal de justificar la minoració d’ingressos a què es refereix l’article 5.2 de la present Ordenança. Aquesta acreditació s’acompanyarà de la identificació de l' empresa o 
+
+138
+
+<!-- pàgina 140 -->
+
+entitat propietària de la xarxa utilitzada així com el seu import, mitjançant el resum anual (model TA-10), durant el mes d’abril de l’exercici següent. 
+
+4. La presentació de les autoliquidacions després del termini fixat al punt 2 d’aquest article comportarà l’exigència dels recàrrecs d’extemporaneïtat, segons el que preveu l’article 27 de la Llei general tributària. 
+
+## **ARTICLE 8. GESTIÓ PER DELEGACIÓ** 
+
+1. Si la gestió, la inspecció i la recaptació del tribut han estat delegades total o parcialment en la Diputació de Girona, les normes contingudes als articles anteriors seran aplicables a les actuacions que ha de fer l’Administració delegada. 
+
+2. XALOC establirà els circuits administratius més adients per aconseguir la col·laboració de les organitzacions representatives dels subjectes passius amb el fi de simplificar el compliment de les obligacions formals i materials derivades d’aquelles, o els procediments de liquidació o recaptació. 
+
+3. Totes les actuacions de gestió, inspecció i recaptació que dugui a terme XALOC s’ajustaran al que preveu la normativa vigent i la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als Municipis de la província de Girona que han delegat les seves facultats en la Diputació. 
+
+4. No obstant l’anterior, en els casos en que la gestió hagi estat delegada en la Diputació de Girona, l’Ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per determinar els deutes tributaris o aprovar l’anul·lació, total o parcial, de les liquidacions respecte de la taxa aquí regulada, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals ho facin convenient. 
+
+## **ARTICLE 9.  INFRACCIONS I SANCIONS** 
+
+1. La manca d’ingrés del deute tributari que resulta de l’autoliquidació correcta de la taxa dins els terminis establerts en aquesta ordenança, constitueix infracció tributària tipificada a l’article 191 de la Llei general tributària, que es qualificarà i sancionarà segons disposa l’esmentat article. 
+
+2. La resta d’infraccions tributàries que es puguin cometre en els procediments de gestió, inspecció i recaptació d’aquesta taxa es tipificaran i sancionaran d’acord amb el que es preveu a la Llei general tributària i a l’Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals. 
+
+3. La manca de presentació de forma completa i correcta de les declaracions i documents necessaris perquè es pugui practicar la liquidació d’aquesta taxa constitueix una infracció tributària tipificada a l’article 192 de la Llei general tributaria, que es qualificarà i sancionarà segons disposa l’esmentat article. 
+
+Disposició addicional primera. –  Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
+
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+**Disposició addicional primera.** –Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
+
+139
+
+<!-- pàgina 141 -->
+
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+**La interventora accidental** 
+
+**El regidor delegat** 
+
+**Annexos:** 
+
+**Annex 1** 
+
+140
+
+<!-- pàgina 142 -->
+
+TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS D'INTERÉS GENERAL TASA POR APROVECHAMIENTO ESPECIAL DEL DOMINIO PÚBLICO LOCAL, A FAVOR DE EMPRESAS EXPLOTADORAS DE SERVICIOS DE INTERÉS GENERAL **Declaració - document d'ingrés Model TA-1 Declaración - documento de ingreso Modelo TA-1** 
+
+**Exercici: Ejercicio: Període: Municipio Período:** En cas d'alta o baixa, indicar la data:  // En caso de alta o baja, indicar la fecha Alta Baixa / Baja 
+
+## **<u>DADES DEL CONTRIBUENT</u>** 
+
+**<u>DADES DEL CONTRIBUENT</u>** **<mark>/ DATOS DEL CONTRIBUYENTE</mark> Denominació Social**<sup>**/ Denominación Social**</sup> _Espai reservat per l'etiqueta identificativa_ **NIF** _Espacio reservado para la etiqueta identificativa_ **Domicili Fiscal / Domicilio Fiscal** 
+
+**<u>AUTOLIQUIDACIÓ</u>** **<mark>/</mark> AUTOLI** **<mark>Q</mark> UIDACIÓN TIPUS DE SUBMINISTRAMENT TIPO DE SUMINISTRO** 
+
+**FACTURACIÓ SUBMINISTRAMENTS segons art.6è FACTURACIÓN SUMINISTRO según art. 6º** 
+
+**Drets d'accés e interconnexió a la xarxa de distribució Derechos de acceso e interconexión a la red de distribución** 
+
+**Compensació B.I. negatives trimestres anteriors Compensación B.I. negativas trimestres anteriores** 
+
+**BASE IMPOSABLE BASE IMPONIBLE QUOTA TRIBUTÀRIA (resultat de multiplicar la base imposable per 1,5%)** 
+
+**CUOTA TRIBUTARIA (resultado de multiplicar la base imponible por 1** **<mark>,</mark> 5%** **<mark>)</mark>** 
+
+## **TERMINI, LLOC I FORMA DE PAGAMENT**<sup>**/ PLAZO, LUGAR Y FORMA DE PAGO**</sup> 
+
+El pagament d'aquest deute s'ha de fer efectiu mitjançant la presentació d'aquest document a qualsevol oficina de les següents entitats bancàries, fins l’últim dia del mes següent a l’immediat hàbil posterior a cada trimestre natural. **Transcorregut aquest termini sense efectuar l’ingrés s’iniciarà la recaptació en període executiu de conformitat amb l’article 161 de la Llei 57/2003, de 17 de desembre, General Tributària.** 
+
+El pago de esta deuda se debe realizar en efectivo mediante presentación de este documento en cualquier oficina de las siguientes entidades bancarias, hasta el último día del mes siguiente al inmediato hábil posterior a cada trimestre natural. **Transcurrido este plazo sin efectuar el ingreso se iniciará la recaudación en período ejecutivo de conformidad con el artículo 161 de la Ley 57/2003, de 17 de diciembre, General Tributaria.** La Caixa 
+
+Núm. de validació / Núm. de validación DATA DE PRESENTACIÓ NIF de validació<sup>/ NIF de validación</sup> Fecha de presentación 
+
+
+141
+
+<!-- pàgina 143 -->
+
+## **Annex 2** 
+
+
+<!-- Start of picture text -->
+TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC<br>LOCAL, A FAVOR D’EMPRESES EXPLOTADORES DE<br>SERVEIS D’INTERÈS GENERAL<br>Resum Anual  Model TA-10<br>Municipi  Exercici<br>DADES DEL CONTRIBUENT<br>Denominació social<br>Espai reservat per l’etiqueta identificativa<br>NIF<br>Domicili Fiscal<br><!-- End of picture text -->
+
+## **RESUM DE LES DADES INCLOSES EN LA DECLARACIÓ** 
+
+
+## **PERSONA I TELÈFON DE CONTACTE** 
+
+
+<!-- Start of picture text -->
+Cognoms i nom de la persona amb qui relacionar-se<br>Telèfon<br>Espai reservat per a l’ajuntament / Ens<br>Data:<br>delegat<br>Firma del declarant o representant:<br>Firmat:<br>Càrrec:<br><!-- End of picture text -->
+
+142
+
+<!-- pàgina 144 -->
+
+<!-- Start of picture text -->
+Taxa per aprofitament especial del domini públic local, a favor d’empreses<br>explotadores de serveis d’interès general<br>Model TA-10  Relació de perceptors<br>NIF declarant  Exercici  Municipi  Full n ú m.<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptor  Denominació social<br>Import total percepcions (“drets d'interconnexió”)<br>NIF perceptorNIF perceptor Denominació socialDenominació social<br>Import total percepcions (“drets d’interconnexió”)<br>Import total percepcio ns (“drets d'interconnexió”)<br><!-- End of picture text -->
+
+143
+
+<!-- pàgina 145 -->
+
+**O R D E N A N Ç A  N U M. 21** 
+
+## **TAXA SOBRE EL TEATRE MUNICIPAL** 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+Segons allò previst en els articles 57  i 20.3 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i de conformitat amb el que disposen els articles 15 a 19 Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals d’aquest Ajuntament estableix la taxa pels serveis al Teatre Municipal. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+Constitueix el fet imposable de la taxa, la prestació de serveis públics al Teatre Municipal  i que estan recollits en les seves tarifes establertes en aquesta ordenança fiscal. 
+
+## **ARTICLE 3. SUBJECTE PASSIU** 
+
+Són subjectes passius de les taxes, en concepte de contribuents, les persones físiques i jurídiques, així com les entitats que es refereix l’article 33 de la Llei General Tributària, que sol·licitin o resultin beneficiades o afectades, pels serveis que constitueixen el fet imposable de la taxa. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu totes les persones que siguin causants o col·laborin en la realització d’una infracció tributària. 
+
+2. Els copartíceps o cotitulars de les Entitats Jurídiques o Econòmiques a que es refereix l’article 33 de la Llei General Tributària respondran solidàriament en proporció a les seves respectives participacions de les obligacions tributàries d’aquestes Entitats. 
+
+3. Els administradors de persones jurídiques que no realitzin actes de la seva inconveniència pel compliment de les obligacions tributàries d’aquelles, respondran subsidiàriament dels deutes següents: 
+
+- a) Quan s’hagi comès una infracció Tributària Simple, de l’import de la sanció. 
+
+- b) Quan s’hagi comès una infracció Tributària Greu, de la totalitat del deute exigible. 
+
+- c) En els supòsits de finalització d’activitats de la societat, de l’import de les obligacions tributàries pendents a la data de finalització. 
+
+4.  La responsabilitat s’exigirà en tot cas en els terminis i segons el procediment previst a la Llei General Tributària. 
+
+## **ARTICLE 5. BENEFICIS FISCALS** 
+
+1. No s’aplicaran bonificacions ni reduccions per la determinació de la quota . 
+
+2. No obstant lo disposat en l’apartat anterior, en l’article 6 d’aquesta ordenança es contenen tarifes reduïdes en casos especials. 
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+1. La quantia de les taxes regulades en aquestes ordenances seran les fixades a les tarifes contingudes a l’apartat 2. 
+
+3. Les tarifes de les taxes seran les següents: 
+
+144
+
+<!-- pàgina 146 -->
+
+|**1.**|**Us tea**|**CONCEPTE**<br>**tre municipal en horaris de programació habitual de cinema**|**Import**|
+|---|---|---|---|
+|Preu fu|nció, fi|ns a 4 hores||
+|a)|Partic|ulars,  empreses i entitats de fora de Ripoll<br>||
+||•|Actes gratuïts<br>|206,90 €<br>|
+||•|Actes amb cobrament d’entrada.<br>|10% taquilla<br>|
+||•|Mínim|344,80 €|
+|b)|Entitat<br>de luc|s culturals, esportives, socials i de lleure de Ripoll, sense ànim<br>re|Gratuït|
+|**2.**|**Us tea**|**tre municipal en horaris sense programació de cinema**||
+|Preu fu|nció fin|s a 4 hores||
+|a)|Partic|ulars,  empreses i entitats de fora de Ripoll||
+||•|Actes gratuïts|103,50 €|
+||•|Actes amb cobrament d’entrada.|10% taquilla|
+||•|Mínim|<br>137,90 €|
+|b)|Entitat<br>de luc|s culturals, esportives, socials i de lleure de Ripoll, sense ànim<br>re|Gratuït|
+|**3.**|**Despe**|**ses generals d’utilització:**||
+|e)|Perso|nal (preu per funció fins 4 hores)||
+||•|Maquinista cinema|18,95 €|
+||•|Maquinista i/o tramoia teatre|18,95 €|
+||•|Taquiller|18,95 €|
+||•|Acomodador i/o porter|15,50 €|
+|f)|Calefa|cció (preu fins 4 hores)|37,25 €|
+|g)|Utilitza|ció equip de llum i so (preu hora)|36,05 €|
+|**4.**|**Assaj**|**os (fins a 2 hores)**||
+|Entitats|cultura|ls, esportives, socials i de lleure de Ripoll, sense ànim de lucre|Gratuït|
+|**5.**|**Teatre**|**i altres activitats (música, dansa...)**||
+||**•**|Per a catxets fins a 1.502,53 €|10,05 €|
+||**•**|Per a catxets de 1.502,53 € a 3.005,06 €|12,70 €|
+||**•**|Per a catxets de 3.005,06 € a 4.507,59 €|16,05 €|
+||**•**|Per a catxets de 4.507,59 € a 6.010,12 €|20,05 €|
+
+
+<u>A partir d’aquest import s’augmentarà l’entrada 1,00 € per cada 601,01 de catxet</u> 
+
+## **ARTICLE 7. MERITAMENT** 
+
+En els supòsits relatius, actes i fets singulars dels serveis, la taxa es meritarà quan s’iniciï la prestació del servei. En alguns casos es pot exigir el dipòsit previ quan es formuli la sol·licitud del servei, si és el cas. 
+
+145
+
+<!-- pàgina 147 -->
+
+## **ARTICLE 8. PERÍODE IMPOSITIU** 
+
+El període impositiu coincidirà amb la durada del servei. 
+
+## **ARTICLE 9. RÈGIM DE DECLARACIÓ D’INGRÉS** 
+
+La taxa s’exigirà mitjançant liquidació. 
+
+## **ARTICLE 10.  INFRACCIONS I SANCIONS** 
+
+Les infraccions i sancions en matèria tributària es regiran segons el que es disposa en la Llei General Tributària i la seva normativa de desenvolupament. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+**El regidor delegat** 
+
+146
+
+<!-- pàgina 148 -->
+
+**O R D E N A N Ç A  N U M. 22** 
+
+## **TAXA PER LA PRESTACIÓ DELS SERVEIS D’INSPECCIÓ I CONTROL SANITARI DELS ESTABLIMENTS DESTINATS A LA PRODUCCIÓ, EMMAGATZEMATGE I COMERCIALITZACIÓ DE CARN FRESCA I ELS SEUS DERIVATS** . 
+
+## **ARTICLE 1. FONAMENT I NATURALESA** 
+
+En ús de les facultats concedides per l’article 106 de la Llei 7/1985, de 2 d’abril, Reguladora de les bases del règim local i per l’article 42 de la Llei 14/1986, de 25 d’abril, General de Sanitat,  el Reial Decret 50/1993, de 15 de gener, pel qual es regula el control oficial dels productes alimentaris, el Reial Decret 1376/2003, de 7 de novembre, pel qual s’estableixen les condicions sanitàries de producció, emmagatzematge i comercialització de les carns fresques i els seus derivats en els establiments de comerç a la menuda, i a l’empara del previst als articles  57 i 20.4. l) i m) del  text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), de conformitat amb el que disposen els articles 15 a 19 d’aquest text legal, l’Ajuntament estableix la taxa per la prestació dels serveis d’inspecció i control sanitari dels establiments de comerç a la menuda destinats a la producció, emmagatzematge i comercialització de carn fresca i els seus derivats, que es regirà per la present Ordenança fiscal. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. Constitueix el fet imposable de la taxa l’activitat municipal, tant tècnica com administrativa, que tendeix a verificar i comprovar, mitjançant inspeccions i controls sanitaris, si els establiments de comerç a la menuda que es troben al terme municipal de Ripoll, destinats a la producció, emmagatzematge i comercialització de carn fresca i els seus derivats, compleixen i s’ajusten al marc normatiu vigent i, en especial a la Llei 14/1986, de 25 d’abril, General de Sanitat, el Reial Decret 50/1993, de 15 de gener, pel qual es regula el control oficial dels productes alimentaris, el Reial Decret 1376/2003, de 7 de novembre, pel qual s’estableixen les condicions sanitàries de producció, emmagatzematge i comercialització de les carns fresques i els seus derivats en els establiments de comerç a la menuda, i resta de normativa concordant. 
+
+2. Concretament, constitueix el fet imposable de la taxa la prestació dels serveis que s’especifiquen a les tarifes contingudes a l’article 6 d’aquesta ordenança. 
+
+## **ARTICLE 3. SUBJECTES PASSIUS** 
+
+1. Són subjectes passius contribuents les persones físiques i jurídiques i les entitats a què es refereix l’article 35.4 de la Llei General Tributària, titulars de l’establiment que fonamenti la inspecció i/o control sanitari municipal que constitueix el fet imposable de la taxa aquí regulada. 
+
+2. Els subjectes passius que resideixin a l’estranger durant més de sis mesos de cada any natural, estaran obligats a designar un representant amb domicili en territori espanyol i a comunicar la designació a l’ajuntament. 
+
+## **ARTICLE 4. RESPONSABLES** 
+
+1. Són responsables tributaris les persones físiques i jurídiques determinades com a tal a la Llei General Tributària i a l’Ordenança General. 
+
+2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
+
+## **ARTICLE 5. BENEFICIS FISCALS** 
+
+No es concedirà cap exempció ni bonificació en l’exacció de la taxa. 
+
+147
+
+<!-- pàgina 149 -->
+
+## **ARTICLE 6. QUOTA TRIBUTÀRIA** 
+
+La quantia de la taxa serà la resultant d’aplicar les següents tarifes: 
+
+- Per cada inspecció sanitària i establiment 100,00 € 
+
+- **•** Per cada control sanitari i establiment 80,00 € 
+
+## **ARTICLE 7. ACREDITAMENT** 
+
+1. La taxa s’acredita i neix l’obligació de contribuir quan s’iniciï l’activitat municipal que constitueix el fet imposable. A aquests efectes, s’entendrà iniciada  dita activitat en la data de presentació de la sol·licitud que iniciï el corresponent procediment, si el subjecte passiu la formula expressament. 
+
+2. Quan el procediment s’iniciï d’ofici o a instància de persona diferent al subjecte passiu, la taxa s’acreditarà en la data en què es dicti la resolució d’incoació del corresponent procediment. 
+
+## **ARTICLE 8. RÈGIM DE DECLARACIÓ I INGRÉS** 
+
+1. La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. A aquests efectes, quan es presenti la sol·licitud que iniciï l’actuació o l’expedient es complimentarà també degudament l’imprès d’autoliquidació. L’interessat haurà d’adjuntar a la sol·licitud l’acreditació d’haver efectuat el pagament de la taxa. 
+
+2. En els supòsits diferents de l’anterior, la taxa serà liquidada per l’administració, que la notificarà al subjecte passiu, per al seu pagament. 
+
+## **ARTICLE 9. INFRACCIONS I SANCIONS** 
+
+Pel que respecte a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
+
+Disposició Addicional. Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent,  amb motiu de la promulgació de normes posteriors 
+
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació estatal i autonòmica vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, amb el mateix sentit i abast, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+**La interventora accidental** 
+
+**El regidor delegat** 
+
+148
+
+<!-- pàgina 150 -->
+
+**O R D E N A N Ç A  N U M. 23** 
+
+## **TAXA REGULADORA DEL SERVEI DE CLAVEGUERAM** 
+
+## **ARTICLE 1. NATURALESA. OBJECTE I FONAMENT** 
+
+En ús de les facultats concedides pels articles 133.2 i 142 de la Constitució i per l’ article 106 de la llei 7/85 de 2 d’ abril, reguladora de les Bases de Règim Local, i de conformitat amb el que es disposa en els articles15 a 19 i 20-4-r del Real Decret Legislatiu 2/2004 de 5 de març pel que s’aprova el text refós de la Llei reguladora de les Hisendes Locals, aquest Ajuntament estableix la taxa per clavegueram, que es regirà per aquesta ordenança fiscal, les normes de la qual s’atenen al que disposa l’article 58 de l’ esmentat R.D. Legislatiu 2/2004, de 5 de març pel que aprova el text refós de la Llei Reguladora de les Hisendes Locals. 
+
+## **ARTICLE 2. FET IMPOSABLE** 
+
+1. Constitueix el fet imposable de la  taxa: 
+
+- L’activitat municipal, tècnica i administrativa, que tendeix a verificar si concorren les condicions necessàries per autoritzar la presa a la xarxa de clavegueres municipal. 
+
+- La prestació dels serveis d’evacuació d’excretes, d’aigües pluvials, negres i residuals mitjançant la xarxa de clavegueres municipal i el seu tractament per depurar-les. 
+
+2. No estaran subjectes a aquesta taxa les finques derruïdes, declarades ruïnoses o que tinguin la condició de solar o de terreny. 
+
+## **ARTICLE 3. OBLIGACIÓ DE CONTRIBUIR** 
+
+L’obligació de contribuir s’origina pel fet que la finca ( habitatge, local comercial, industrial, etc...) faci ús del servei. 
+
+## **ARTICLE 4.  SUBJECTE PASSIU** 
+
+1. Són subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l’article 35.4 de la Llei General Tributària següents: 
+
+- Quan es tracti de la concessió de llicència de presa a la xarxa, el propietari, l’usufructuari o el titular del domini útil de la finca. 
+
+- En el cas de prestació de serveis del número 1.b) de l’article anterior, els ocupants o usuaris de les finques del terme municipal beneficiàries d’aquests serveis, qualsevol que sigui el seu títol: propietaris, usufructuaris, habitants o arrendataris, fins i tot en precari. 
+
+2. En tot cas, tindrà la consideració de subjecte passiu substitut, de l’ocupant o usuari dels habitatges o locals, el propietari d’aquests immobles, que podran repercutir, si s’escau , les quotes que s’han satisfet sobre els beneficiaris respectius del servei. 
+
+3. Els obligats tributaris de les taxes de venciments periòdic que no resideixin a Espanya, hauran de designar un representant amb domicili en territori espanyol. L’esmentada designació haurà de comunicar-se a l’ajuntament abans del primer acreditament de la taxa posterior a l’alta en el registre de contribuents. 
+
+## **ARTICLE 5. RESPONSABLES** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu, les persones físiques i jurídiques a què es refereixen els article 41 i 42 de la Llei General Tributària. 
+
+149
+
+<!-- pàgina 151 -->
+
+2. Seran responsables subsidiaris  els que determina la Llei General Tributària als articles 41 i 43. 
+
+## **ARTICLE 6.  BASE IMPOSABLE** 
+
+Constituirà la base per a l’exacció de la taxa, el consum i utilització d’aigua. En el cas de subministrament d’aigua a la finca per part de l’empresa municipal la base estarà constituïda pels metres cúbics facturats. 
+
+En els altres casos, estarà constituïda en canvi pels metres cúbics abocats a la xarxa, d’acord amb les dades comunicades a l’Agència Catalana de l’Aigua. 
+
+## **ARTICLE 7.  ACREDITAMENT** 
+
+1. La taxa s’acredita i neix l’obligació de contribuir quan s’iniciï l’activitat municipal el seu fet imposables, i s’entendrà que aquesta s’inicia: 
+
+- a) En la data de presentació de la corresponent sol·licitud de la llicència de presa, si el subjecte passiu la formulà expressament. 
+
+- b) Des que té lloc la presa efectiva a la xarxa de clavegueres municipal. L’acreditament per aquesta modalitat de la taxa es produirà amb independència que s’hagi obtingut o no la llicència d’escomesa i sense perjudici de l’inici de l’expedient administratiu que es pugui instruir per a la seva autorització. 
+
+2. Els serveis d’evacuació d’excretes, d’aigües pluvials, negres o residuals i de llur depuració, són de caràcter obligatori per a totes les finques del municipi que tinguin façana als carrers, places o vies públiques on hi hagi clavegueram, sempre que la distància entre la xarxa i la finca no passi dels cent metres, i la taxa s’acreditarà fins i tot quan els interessats no efectuïn la presa a la xarxa. 
+
+3. Per a l’any d’implantació de la taxa aquesta acreditarà a partir de la seva entrada en vigor, i es prorratejarà en el rebut del trimestre corresponent. 
+
+4. Per als exercicis següents al de l’alta en el registre de contribuents, l’acreditament de la xarxa es produeix el dia primer de cada any. 
+
+## **ARTICLE 8. EXEMPCIONS I BONIFICACIONS** 
+
+1. En el supòsit de vivendes habitades per persones jubilades amb un baix nivell d’ingressos, així com en el cas de persones que sense ser jubilades necessitin de l’ajuda dels serveis socials de l’Ajuntament, es tindran en compte les següents bonificacions: 
+
+- Per ingressos familiars inferiors al 75% del salari mínim interprofessional s’aplicarà una bonificació del 100%. 
+
+- Per ingressos familiars entre el 75% i 100% del salari mínim interprofessional s’aplicarà una bonificació del 50% . 
+
+Aquesta bonificació s’aplicarà si el consum no supera els 30m3/trimestrals. 
+
+2. En el supòsit de famílies nombroses i famílies monoparentals s’estableix: 
+
+- una bonificació de 3m3 addicionals gratuïts,  per a cada membre addicional de la família nombrosa ( inclòs el membre a partir del qual s’obté la condició de família nombrosa), sempre que els ingressos anuals no superin 5,5 vegades el salari mínim interprofessional. 
+
+- Per a la resta de famílies nombroses i famílies monoparentals, la bonificació vindrà establerta en l’ampliació de 3 m3, addicionals inclosos dins del primer tram, per a cada membre addicional de la família nombrosa (inclòs el membre a partir del qual s’obté la condició de família nombrosa). 
+
+Per gaudir de les bonificacions esmentades es requisit indispensable que el sol·licitant, i per tant qui reuneix els requisits expressos, sigui el titular del rebut de l’aigua. 
+
+150
+
+<!-- pàgina 152 -->
+
+## **ARTICLE 9. QUOTA TRIBUTÀRIA** 
+
+La quota de la taxa serà de: 
+
+Conservació: 
+
+|**QUOTA DE SERVEI**|**0,74€/abonat /mes**|
+|---|---|
+|**Ús domèstic**|**€/m3**|
+|Fins  a 10 m3/unitat de consum/mes|0,0309|
+|A partir de  10 a 20 m3/unitat de consum/mes|0,0466|
+|Excés de 20 m3/unitat de consum/mes|0,0570|
+|**Ús industrial:**||
+|Lectura de comptador|0,0339|
+
+
+Drets de connexió: 32,68 euros per habitatge o local 
+
+## **ARTICLE 10. NORMES DE GESTIÓ** 
+
+La taxa es recaptarà, mitjançant l’empresa subministradora d’aigua i s’observaran les particularitats següents: 
+
+1. L’empresa subministradora liquidarà amb la mateixa periodicitat que es liquidi el rebut del subministrament i consum d’aigua. 
+
+2. La recaptació es realitzarà juntament amb la facturació del subministrament de l’ aigua. La quota de la taxa figurarà en concepte independent del consum d’aigua i altres preus relacionats amb aquest consum i podrà ser prorratejada. 
+
+## **ARTICLE 11. INFRACCIONS I SANCIONS** 
+
+En tot allò relatiu a la qualificació d’ infraccions tributàries i de les sancions que els corresponguin en cada cas, s’ estarà al que disposen els art. 181 i següents de la LGT i al que disposa l’ Ordenança Fiscal General de Gestió, Inspecció i Recaptació, d’aquesta corporació. 
+
+## **DISPOSICIÓ FINAL** 
+
+Aquesta Ordenança una vegada aprovada, tindrà efectes des de l’endemà de la seva publicació, un cop aprovada definitivament i continuarà en vigor fins que s’aprovi la seva derogació o la seva modificació. Mentre, regirà la vigent. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat** 
+
+151
+
+<!-- pàgina 153 -->
+
+## **O R D E N A N Ç A  N U M. 24** 
+
+## **ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS PER EL FOMENT D’ACTIVITATS ECONÒMIQUES.** 
+
+**ARTICLE 1.** L’objecte de la present ordenança és la regulació dels ajuts econòmics per a fomentar la promoció d’activitats econòmiques  en el terme municipal de Ripoll. 
+
+S’exclou d’aquesta ordenança les activitats comercials que es regulen per ordenança específica. 
+
+S’exclouen dins de les activitats econòmiques subvencionables els serveis, excepte en el cas que s’incloguin en la iniciativa Leader. 
+
+**ARTICLE 2.** Les ajudes municipals s’aplicaran a les següents actuacions: 
+
+- a) Nova implantació d’activitats empresarials. b) Ampliació d’activitats industrials existents. 
+
+- c) Iniciatives incloses en el programa Leader Plus a l’àmbit del municipi de Ripoll, gestionat pel Consorci Ripollès Desenvolupament 
+
+- d) Turisme rural 
+
+- e) Projecte REEMPRESA 
+
+**ARTICLE 3.** Per poder accedir a la subvenció s’hauran de reunir els requisits establerts a la present ordenança i acreditar prèviament estar al corrent d’obligacions fiscals amb l’Ajuntament de Ripoll. 
+
+**ARTICLE 4.** Les subvencions seran atorgades a càrrec de la partida del pressupost municipal destinada a tal efecte, (empreses privades, dinamització econòmica) la consignació de la qual serà la quantitat màxima a concedir durant l’exercici en curs. 
+
+**ARTICLE 5.** Es subvencionaran els següents impostos i taxes: 
+
+- a) 90% de l’impost de construccions (ICO) 
+
+- b) Taxa sobre llicència d’obertura d’establiments. 
+
+   - 100% noves indústries 
+
+   - 90% trasllats des del nucli urbà a polígons industrials i ampliacions 
+
+- c) En relació a l’impost de bens immobles (IBI), la subvenció es farà en la següent proporció: 
+
+|1r any<br>2n any|90%<br>75%|
+|---|---|
+|3r any|50%|
+|4t any|25%|
+
+
+- a) En relació a l’impost d’activitats econòmiques (IAE) 
+
+|1r any|50%|
+|---|---|
+|2on any|50%|
+|3r any|50%|
+|4t any|50%|
+
+
+**ARTICLE 6.** Les subvencions pels conceptes d’IBI i IAE es pagaran per anys vençuts. El període que es computarà serà l’any natural i complert. 
+
+152
+
+<!-- pàgina 154 -->
+
+**ARTICLE 7.** Per gaudir de la subvenció serà necessari complir amb els següents requisits: 
+
+- a) Empreses de nova creació han de donar ocupació almenys a 4 treballadors. En el cas d’empreses creades a partir de les capitalitzacions de l’atur o per formar part d’un projecte inclòs en programes ocupacionals, només caldrà la creació del lloc de treball de l’emprenedor. 
+
+- b) Si es tracta d’ampliació que hi hagi un increment de plantilla d’almenys 2 treballadors. 
+
+- c) En el cas de trasllat d’empreses des del nucli urbà a un polígon industrial, no serà necessari el requisit de crear nous llocs de treball, sempre que la plantilla de l’empresa sigui almenys de 4 treballadors. 
+
+**ARTICLE 8.** La documentació necessària per optar a la subvenció serà la següent: 
+
+- 1- Sol·licitud de subvenció, en imprès normalitzat. 
+
+- 2- Projecte de l’activitat 
+
+- 3- Memòria de l’empresa 
+
+- 4- Alta IAE 
+
+- 5- Relació de llocs de treball i còpia de TC2 
+
+- 6- En cas de projectes inclosos en la iniciativa Leader, informe del Consorci Ripollès Desenvolupament. 
+
+**ARTICLE 9.** Les subvencions corresponents a l’IBI i a l’IAE s’aplicaran en base a la superfície que s’utilitza per realitzar l’activitat industrial i/o empresarial. 
+
+En cas de trasllat les bonificacions s’aplicaran a la diferència entre les últimes quotes pagades abans del trasllat i les que corresponguin a la nova ubicació. 
+
+**ARTICLE 10.** Per gaudir de la subvenció és requisit que el negoci s’exerceixi per un període mínim de 4 anys. 
+
+En cas que es tanqui abans d’aquest termini, el titular estarà obligat a retornar la part proporcional de la subvenció del impost de construccions i la d’obertura. 
+
+ARTICLE 11. La subvenció serà atorgada a proposta de l’àrea de promoció econòmica per la Junta de Govern Local, previ informe favorable dels serveis tècnics i econòmics. 
+
+Serà necessari que anualment es sol·licitin les bonificacions d’IBI i IAE, amb la presentació del rebut corresponent, per procedir a tramitar la subvenció. 
+
+**ARTICLE 12.** Aquestes subvencions no són acumulables amb d’altres línies específiques fixades per la Corporació, encara que sí són compatibles amb qualsevol altra subvenció que l’empresari pugui rebre d’altres administracions. 
+
+## **DISPOSICIONS ADDICIONALS** : 
+
+**Disposició addicional primera** . Les subvencions concedides amb anterioritat a l’entrada en vigor d’aquesta ordenança es regiran per la normativa que es van concedir. 
+
+**Disposició addicional segona.** En el cas de traspassos d’activitats, el còmput total d’anualitats subvencionables, no podrà ser mai superior a quatre. 
+
+**Disposició addicional tercera.** Per a l’exercici 2018 i com a mesura extraordinària per fomentar la creació d’empreses i llocs de treball, es bonificarà el 100% de la taxa d’obertura d’establiments, sense tenir en compte el requisit de creació de 4 llocs de treball. 
+
+Per gaudir d’aquesta bonificació serà requisit imprescindible que es tracti d’una empresa nova i que el titular de l’empresa no hagi tingut cap activitat similar en els darrers 2 anys. 
+
+L’aplicació de la bonificació requereix que l’activitat econòmica no s’hagi exercit anteriorment sota altra titularitat. S’entén que l’activitat s’ha exercit anteriorment sota una altra titularitat, entre d’altres, en els casos de fusió, escissió, aportació de branques d’activitat o traspassos. 
+
+153
+
+<!-- pàgina 155 -->
+
+En el cas dels traspassos d’activitats, sempre que les dues parts certifiquin que no s’ha produït cap compensació econòmica pel mateix (s’exclouen les compensacions per la transmissió  de béns objectes de l’activitat econòmica)  En aquest cas caldrà aportar còpia del document de traspàs. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental El regidor delegat,** 
+
+154
+
+<!-- pàgina 156 -->
+
+## **O R D E N A N Ç A  N U M. 25** 
+
+## **ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS EN EL MARC DEL PLA DE DINAMITZACIÓ COMERCIAL DE RIPOLL.** 
+
+**ARTICLE 1.** L’objecte de la present ordenança és la regulació de les bases per a l’atorgament de subvencions dins del marc del pla de dinamització comercial de Ripoll. 
+
+**ARTICLE 2.** D’acord amb el Pla de dinamització comercial algunes de les accions que calen per fer de Ripoll una ciutat comercial coherent a les seves característiques són: 
+
+- Afavorir l’establiment de nova oferta 
+
+- Millorar la imatge de les botigues. 
+
+- Potenciar l’activació dels locals tancats del Barri Vell, d’acord amb el projecte per la dinamització comercial del centre de Ripoll a través de la recuperació dels locals buits com a “aparadors” al comerç de la vila. 
+
+- Projectes REEMPRESA 
+
+Per aquests motius les subvencions aniran destinades a fomentar l’obertura de nous establiments comercials, impulsant l’obertura dels locals tancats del barri vell,  i les millores als establiments. 
+
+No s’inclouran dins de les activitats comercials, l’obertura de bars, atès el important volum d’aquestes activitats en el conjunt de l’activitat comercial de Ripoll i amb la voluntat de que les subvencions es destinin a projectes que permetin la diversificació d’ofertes. 
+
+En el cas dels bars, es podran acollir a l’ordenança en els supòsits següents: 
+
+- quan realitzin millores substancials en la imatge de l’establiment 
+
+- quan s’ubiquen en un local tancat del Barri Vell, inclòs en la borsa de locals. 
+
+**ARTICLE 3.** Per poder accedir a la subvenció la superfície del local no podrà ser superior a 250m2. 
+
+En el cas de reforma de l’establiment serà necessari que representi una millora notable, d’acord amb un projecte elaborat per un tècnic en la matèria i amb el vist-i-plau dels serveis tècnics municipals 
+
+En el cas de locals tancats, per poder accedir a aquesta subvenció el local ha d’estar incorporat i degudament acceptat per l’ajuntament a la borsa de locals tancats i tenir determinat el preu de lloguer al conveni entre la propietat i l’ajuntament, amb els barems fixats per l’ajuntament. Els locals gestionats pels APIs poden incloure’ls a la borsa. 
+
+**ARTICLE 4.** Les subvencions seran atorgades a càrrec de la partida del pressupost municipal destinada a tal efecte, (empreses privades, dinamització econòmica)  la consignació de la qual serà la quantitat màxima a concedir en el present exercici. 
+
+**ARTICLE 5.** Es subvencionaran els següents impostos i taxes: 
+
+- a) 90% de l’impost de construccions (ICO) 
+
+- b) En relació a l’impost de bens immobles (IBI), la subvenció es farà en la següent proporció: 
+
+|1r any|90%|
+|---|---|
+|2n any|75%|
+|3r any|50%|
+|4t any|25%|
+
+
+Si l’activitat es realitza en un local en règim de lloguer, podran rebre la subvenció de l’IBI, prèvia presentació del rebut de lloguer repercutit. 
+
+c) En relació a l’impost d’activitats econòmiques (IAE) 
+
+155
+
+<!-- pàgina 157 -->
+
+|1r any|50%|
+|---|---|
+|2n any|50%|
+|3r any|50%|
+|4t any|50%|
+
+
+- d) Els locals tancats que estiguin a la borsa de locals tancats i fins que no siguin utilitzats, rebran una subvenció corresponent a l’import de la taxa de residus de local tancat, proporcional als mesos que estigui a disposició en la borsa de locals tancats, d’acord amb les condicions que estableix el projecte de local tancat,  aquesta subvenció és anual i cada any s’haurà de revisar la situació del local. 
+
+e) Quan una activitat s’ubiqui en un local tancat inclòs al projecte de dinamització comercial al barri vell, rebrà una subvenció del 100% de l’ICO. 
+
+**ARTICLE 6.** Les subvencions pels conceptes d’IBI i IAE es pagaran per anys vençuts. El període que es computarà serà l’any natural i complert. 
+
+**ARTICLE 7.** Per gaudir de la subvenció és requisit que el negoci s’exerceixi per un període mínim de 4 anys, i que el local estigui obert com a mínim 35 hores setmanals. 
+
+En cas que es tanqui abans d’aquest termini, el titular estarà obligat a retornar la part proporcional de la subvenció del impost de construccions. 
+
+**ARTICLE 8.** Aquestes subvencions no són acumulables amb d’altres línies específiques fixades per la Corporació, encara que si són compatibles amb qualsevol altra subvenció que l’empresari pugui rebre d’altres administracions. 
+
+**ARTICLE 9.** La documentació que caldrà presentar per accedir a la subvenció és la següent: 
+
+- a) Imprès de sol·licitud de subvenció b) Projecte d’activitat, o reforma. c) Alta de l’IAE d) Rebut de l’IBI o rebut de lloguer amb la repercussió de l’IBI. 
+
+Serà necessari que anualment es presentin els rebuts de IBI i IAE, per tramitar la subvenció. 
+
+## **DISPOSICIONS ADDICIONALS** : 
+
+**Disposició addicional primera** . Les subvencions concedides amb anterioritat a l’entrada en vigor d’aquesta ordenança es regiran per la normativa que es van concedir. 
+
+**Disposició addicional segona** . Per accedir a la subvenció l’interessat no haurà de tenir cap deute pendent amb l’Ajuntament de Ripoll. 
+
+**Disposició addicional tercera** . En el cas de traspassos d’activitats, el còmput total d’anualitats subvencionables, no podrà ser mai superior a quatre. 
+
+**Disposició addicional quarta.** Per a l’exercici 2018 i com a mesura extraordinària per fomentar la creació d’empreses i llocs de treball, es bonificarà el 100% de la taxa d’obertura d’establiments. 
+
+Per gaudir d’aquesta bonificació serà requisit imprescindible que es tracti d’una empresa nova i que el titular de l’empresa no hagi tingut cap activitat similar en els darrers 2 anys. 
+
+L’aplicació de la bonificació requereix que l’activitat econòmica no s’hagi exercit anteriorment sota altra titularitat. S’entén que l’activitat s’ha exercit anteriorment sota una altra titularitat, entre d’altres, en els casos de fusió, escissió, aportació de branques d’activitat o traspassos. 
+
+156
+
+<!-- pàgina 158 -->
+
+En el cas d’ubicar l’activitat en un local tancat, no serà susceptible d’acollir-se a aquestes subvencions si la seva implantació en un local tancat, implica un trasllat i el tancament d’un altre local. 
+
+En el cas dels traspassos d’activitats, sempre que les dues parts certifiquin que no s’ha produït cap compensació econòmica pel mateix (s’exclouen les compensacions per la transmissió  de béns objectes de l’activitat econòmica)  En aquest cas caldrà aportar còpia del document de traspàs. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+**La interventora accidental El regidor delegat** 
+
+157
+
+<!-- pàgina 159 -->
+
+**O R D E N A N Ç A  N U M. 26** 
+
+## **ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS ALS JOVES EMPRENEDORS.** 
+
+**ARTICLE 1.** L’objecte de la present ordenança és la regulació de les bases per a l’atorgament de subvencions a joves emprenedors que iniciïn i exerceixin una activitat empresarial i/o professional al nostre municipi. 
+
+**ARTICLE 2.** Tindran consideració de joves emprenedors, els joves fins a trenta-cinc anys. 
+
+**ARTICLE 3.** El local de negoci haurà d’estar obert un mínim de 35 hores setmanals. 
+
+**ARTICLE 4.** Les subvencions seran atorgades a càrrec de  la partida del pressupost municipal destinada a tal efecte, la consignació de la qual serà la quantitat màxima a concedir en el present exercici. 
+
+**ARTICLE 5.** Es subvencionaran els següents impostos i taxes: 
+
+- a) 90% de l’impost de construccions (ICO) 
+
+- b) 100% de la taxa d’obertura d’establiments 
+
+- c) En relació a l’impost de bens immobles (IBI), la subvenció es farà en la següent proporció: 
+
+||1 lloc de treball|2 llocs treball, a partir del quart any|
+|---|---|---|
+|1r any|90%|90%|
+|2n any|90%|90%|
+|3r any|75%|75%|
+|4t any|25%|50%|
+
+
+Si els joves realitzen l’activitat en règim de lloguer, podran rebre la subvenció de l’IBI, prèvia presentació del rebut de lloguer repercutit. 
+
+- d) En relació a l’impost d’activitats econòmiques (IAE) 
+
+|1r any|90%|
+|---|---|
+|2n any|90%|
+|3r any|75%|
+|4t any|50%|
+
+
+**ARTICLE 6.** Les subvencions pels conceptes d’IBI i IAE es pagaran per anys vençuts. El període que es computarà serà l’any natural i complert. 
+
+**ARTICLE 7.** Per gaudir de la subvenció és requisit que el negoci s’exerceixi per un període mínim de 4 anys. 
+
+En cas que es tanqui abans d’aquest termini, el jove estarà obligat a retornar la part proporcional de la subvenció del impost de construccions i taxa d’obertura que hagi cobrat. 
+
+**ARTICLE 8.** Aquestes subvencions no són acumulables amb d’altres línies específiques fixades per la Corporació, encara que si són compatibles amb qualsevol altra subvenció que l’empresari pugui rebre d’altres administracions. 
+
+**ARTICLE 9.** La documentació que caldrà presentar per accedir a la subvenció és la següent: 
+
+- a) Imprès de sol·licitud de subvenció 
+
+- b) Projecte d’activitat, o reforma. 
+
+- c) Alta de l’IAE 
+
+- d) Rebut de l’IBI o rebut de lloguer amb la repercussió de l’IBI. 
+
+- e) TC1/TC2 o alta autònoms. 
+
+158
+
+<!-- pàgina 160 -->
+
+Serà necessari que anualment es presentin els rebuts de IBI i IAE, per tramitar la subvenció, així com la justificació de la nova contractació a partir del quart any, si s’ha produït. 
+
+## **DISPOSICIONS ADDICIONALS:** 
+
+**Disposició addicional primera** . Les subvencions concedides amb anterioritat a l’entrada en vigor d’aquesta ordenança es regiran per la normativa que es van concedir. 
+
+**Disposició addicional segona** . Per accedir a la subvenció l’interessat no haurà de tenir cap deute pendent amb l’Ajuntament de Ripoll. 
+
+**Disposició addicional tercera** . En el cas de traspassos d’activitats, el còmput total d’anualitats subvencionables, no podrà ser mai superior a quatre. 
+
+**Disposició addicional quarta.** Per a l’exercici 2018 i com a mesura extraordinària per fomentar la creació d’empreses i llocs de treball, es bonificarà el 100% de la taxa d’obertura d’establiments. 
+
+Per gaudir d’aquesta bonificació serà requisit imprescindible que es tracti d’una empresa nova i que el titular de l’empresa no hagi tingut cap activitat similar en els darrers 2 anys. 
+
+L’aplicació de la bonificació requereix que l’activitat econòmica no s’hagi exercit anteriorment sota altra titularitat. S’entén que l’activitat s’ha exercit anteriorment sota una altra titularitat, entre d’altres, en els casos de fusió, escissió, aportació de branques d’activitat o traspassos. 
+
+S’inclouen en aquesta bonificació, en tot cas,  els traspassos d’activitats del programa REEMPRESA, així com els traspassos sempre que les dues parts certifiquin que no s’ha produït cap compensació econòmica pel mateix (s’exclouen les compensacions per la transmissió  de béns objectes de l’activitat econòmica) . En aquest cas caldrà aportar còpia del document de traspàs. 
+
+En el cas d’ubicar l’activitat en un local tancat, no serà susceptible d’acollir-se a aquestes subvencions si la seva implantació en un local tancat, implica un trasllat i el tancament d’un altre local. 
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental** 
+
+## **El regidor delegat,** 
+
+159
+
+<!-- pàgina 161 -->
+
+## **O R D E N A N Ç A  N U M. 27** 
+
+## **ORDENANÇA MUNICIPAL PER A L’ATORGAMENT DE SUBVENCIONS PER LA REHABILITACIÓ I TRACTAMENT D’EDIFICIS.** 
+
+## CAPÍTOL 1. PRELIMINAR 
+
+**ARTICLE 1.** L’objecte de la present ordenança és la regulació dels ajuts econòmics per a impulsar i fomentar la rehabilitació d’edificis en el barri vell i el tractament de façanes, adaptant-la als nous paràmetres i zonificacions previstos en el nou Pla d’Ordenació Urbana Municipal, aprovat definitivament en data 25/07/2008 ( DOGC nº  5181, de 25 de juliol de 2008) 
+
+**ARTICLE 2.** Les ajudes municipals s’aplicaran a les següents actuacions: 
+
+- a) Rehabilitació d’edificis inclosos en l’àrea de rehabilitació, del Barri Vell de Ripoll, d’acord amb l’àmbit de l’àrea urbana limitada en el programa de barris. 
+
+- b) Tractament i pintura de façanes i mitgeres. c) Normalització de rètols del barri vell segons normativa vigent. 
+
+En relació a l’apartat a) i atès que es van aprovar unes bases específiques per a l’atorgament de subvencions per a la rehabilitació d’immobles i millora de l’accessibilitat en el Barri Vell de Ripoll, s’estarà a lo regulat en la mateixa. 
+
+**ARTICLE 3.** Per poder accedir a la subvenció s’hauran de reunir els requisits establerts a la present ordenança i acreditar prèviament estar al corrent d’obligacions fiscals amb l’Ajuntament de Ripoll. 
+
+- CAPÍTOL 2. AJUTS ECONÒMICS PER TRACTAMENT I PINTURA DE FAÇANES I MITGERES 
+
+**ARTICLE 4.** Poden optar a aquestes subvencions tots els propietaris, comunitats de propietaris i llogaters d’habitatges, exceptuant els habitatges unifamiliars de la zona 8, Suburbana, i tots els edificis de la zona 9, Edificació aïllada. En cas que el tractament de façanes incorpori elements cal·ligràfics, es podran acollir tots els titulars d’immobles de Ripoll”. 
+
+**ARTICLE 5.-** Les condicions objectives per a obtenir la subvenció són les següents: 
+
+- L’immoble ha de tenir una antiguitat mínima de 10 anys des de la seva construcció. 
+
+- Pel tractament de la façana caldrà complir les següents condicions: 
+
+1. Caldrà que les mitgeres de totes les zones del POUM tinguin un tractament igual que la resta de façanes de l’edifici. Caldrà tractar i pintar totes les façanes de l’immoble. En el cas que no es tractin totes les façanes i per tal de poder accedir a la subvenció, no podrà quedar sense tractar cap paret mitgera que es visualitzi des del carrer principal on s’ha realitzat l’actuació. 
+
+2. Com a excepció, es consideraran els edificis situats a la zona 6 Nucli històric. En aquests casos, i en el supòsits que la mitgera sigui totalment de pedra vista, i no tingui zones amb altres materials, es podrà deixar sense tractar. 
+
+3. En cas de tractar-se d’edificis inclosos en el catàleg de bens protegits del POUM no seran  d’aplicació els apartats anteriors, i tant el tractament de les façanes com el de les mitgeres es regularà per les condicions que defineixi en cada cas el catàleg de béns protegits. 
+
+L’actuació inclourà tots els elements que estiguin fora d’ordenació ( també s’inclouen elements com antenes parabòliques, aparells aire condicionat.....) 
+
+160
+
+<!-- pàgina 162 -->
+
+**ARTICLE 6.** Per abonar la subvenció i tal com contempla l’article 3, els sol·licitants hauran d’estar al corrent al pagament de les obligacions tributàries, tant si es tracta d’un propietari de la finca, com si ho demana la comunitat de propietaris. 
+
+En cas de detectar-se deutes l’Ajuntament podrà: 
+
+- a) Paralitzar l’expedient de subvenció fins que s’aboni el deute. b) Si un membre de la comunitat de propietaris és deutor a l’Ajuntament, es disminuirà la quantitat de la subvenció total concedida a la comunitat, en el percentatge que en raó del coeficient de propietat horitzontal tingui aquest deutor. 
+
+**ARTICLE 7.** En la concessió de les subvencions es seguirà el següent ordre de prioritats: 
+
+- Els immobles que figurin en el catàleg de protecció arquitectònica del Pla General. 
+
+- Immobles situats en el barri vell i ravals en el Pla General 
+
+- Immobles situats en zones d’alineació de vial i eixample del Pla General. 
+
+**ARTICLE 8.** Les subvencions consistiran en l’import d’un percentatge sobre el mòdul fixat pels costos de tractament i pintura. 
+
+Mòdul de tractament/ pintura de façana i mitgera: **6 euros/ m2.** 
+
+Màxim per immoble de **1.550,00 euros** . 
+
+Per determinar el percentatge es tindrà en compte tant la tipologia com la ubicació de l’immoble, d’acord amb la classificació: 
+
+- _IMMOBLES CATALOGATS_ . Subvenció 60% mòdul 
+
+- _IMMOBLES QUE INCORPORIN ELEMENTS CAL·LIGRÀFICS._ Subvenció 60% mòdul 
+
+- (La proposta o determinació de l’immoble la fixarà l’Ajuntament de Ripoll, en funció del lloc on es trobi la finca, i participarà en la selecció de l’esmentat disseny) 
+
+- _CONJUNTS ARQUITECTONICS D’HABITATGES PLURIFAMILIARS, AMB MÉS DE 40 HABITATGES_ . Subvenció 50% mòdul 
+
+- (En cas de dubte sobre la interpretació d’un conjunt arquitectònic, els serveis tècnics seran els que determinin si la proposta constitueix o no el mateix). 
+
+- _IMMOBLES ZONA DEL BARRI VELL I RAVALS SEGONS PGOU_ . Subvenció 35% mòdul 
+
+- _IMMOBLES SITUATS ZONA ALIENACIÓ DE VIAL I EIXAMPLE PLA ORDENACIÓ._ Subvenció 20% mòdul 
+
+En cas que un immoble es trobi en dues alternatives, s’inclourà en la més favorable pel propietari. 
+
+**ARTICLE 9.** Altres ajuts per aquestes actuacions són: 
+
+- a) Un 100% de l’impost de construccions, instal·lacions i obres. En el supòsit que el tractament de l’immoble no sigui integral de totes les façanes, i estigui dins dels paràmetres autoritzats, la subvenció en concepte d’impost de construccions, només serà del 50% 
+
+- b) Un 100% del preu públic satisfet per l’ocupació de la via amb materials de construcció, runes, tanques, bastides i altres instal·lacions anàlogues. 
+
+161
+
+<!-- pàgina 163 -->
+
+**ARTICLE 10** . La documentació requerida per sol·licitar la subvenció serà: 
+
+- 1- Document de sol·licitud segons model normalitzat 
+
+- 2- Acompanyar una fotografia a color (13 x 18) de la façana o mitgera a tractar 
+
+- 3- En cas d’una comunitat de propietaris el títol constitutiu on s’especifiquin les quotes de participació, de cada un. I la relació actualitzada de propietaris, en cas d’haver-se produït alguna variació, amb l’acceptació de les bases signades per cada un dels propietaris de l’immoble. 
+
+El tècnic director, l’industrial operari, o empresa es posarà en contacte amb els serveis tècnics municipals per a establir els mètodes de tractament, color de pintura i altres extrems que es considerin precisos. 
+
+**ARTICLE 11.** La subvenció s’atorgarà prèvia presentació de la factura de l’actuació realitzada, acompanyada d’una fotografia de l’estat actual. 
+
+Els serveis tècnics realitzaran una visita prèvia d’inspecció. 
+
+## CAPÍTOL 3.  AJUTS PER LA NORMALITZACIÓ DE RÈTOLS DEL BARRI VELL SEGONS 
+
+## NORMATIVA VIGENT 
+
+**ARTICLE 12.** Per aconseguir una normalització dels rètols del barri vell es concedirà una subvenció del 10% del mòdul, que es fixa en 100 euros/m2, per a tots aquells canvis de rètols que s’adaptin a la normativa vigent. 
+
+**ARTICLE 13.** Per aquestes actuacions es subvencionarà el 100% de l’impost de construccions, instal·lacions i obres. 
+
+**ARTICLE 14.** El rètol i la seva instal·lació haurà de complir amb la normativa vigent i estar rotulat en català. 
+
+<mark>CAPÍTOL 4. ATORGAMENT DELS AJUTS</mark> 
+
+**ARTICLE 15.** Les subvencions seran atorgades a proposta del servei de Promoció econòmica per la Junta de Govern, previ informe favorable dels serveis tècnics i econòmics. **ARTICLE 16.** Aquestes subvencions no són acumulables amb d’altres línies específiques fixades per la Corporació, encara que sí són compatibles amb qualsevol altra subvenció que el/ls propietaris puguin rebre d’altres administracions. 
+
+**ARTICLE 17.** Les subvencions seran atorgades a càrrec de la partida 11210 431 48918 amb els imports anuals màxims que fixi el pressupost municipal. En cas que s’esgoti la partida les peticions s’inclouran en l’exercici següent, mentre estigui vigent l’ordenança. 
+
+**ARTICLE 18.** Els edificis que hagin obtingut una subvenció, per aquests conceptes, estaran obligats a respectar l’ordenança de civisme i convivència , i en especial, l’apartat regulat en el Títol IV,  secció 2a., d’instal·lació d’antenes parabòliques, aire condicionat i alarmes. 
+
+L’ incompliment d’aquesta normativa després de concedida la subvenció comportarà el retorn de la mateixa, més els interessos derivats, per la indeguda percepció d’aquesta, sense perjudici de la incoació del corresponent expedient sancionador. 
+
+**Disposició transitòria única** .- Les subvencions concedides amb anterioritat a l’entrada en vigor d’aquesta ordenança es regiran per la normativa que es van concedir. 
+
+162
+
+<!-- pàgina 164 -->
+
+## **DILIGÈNCIA** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+## **La interventora accidental El regidor delegat,** 
+
+163
+
+<!-- pàgina 165 -->
+
+**O R D E N A N Ç A  N U M. 28** 
+
+## **ORDENANÇA PER A L’ATORGAMENT DE SUBVENCIONS PER AJUT A LES DESPESES DE TRANSPORT DELS USUARIS DEL CENTRE DE DIA DE LA FUNDACIÓ GUIFRÉ** . 
+
+La Fundació Guifré es va crear per L’Ajuntament de Ripoll per atendre de forma integral les necessitats de la gent gran. 
+
+El Centre de Dia de la Fundació Guifré és un servei d’acolliment diürn de caràcter permanent o temporal i d’assistència integral a les activitats de la vida diària per a persones grans, que permet als usuaris romandre en els seus domicilis facilitant un entorn compensatori a la llar i proporcionat suport a les famílies en la cura de les persones grans. 
+
+Algunes de les persones usuàries del servei tenen moltes dificultats econòmiques per poder sufragar les despeses derivades del transport, i per aquest motiu L’Ajuntament vol crear una línia d’ajuts que permeti mitigar l'elevat cost que els hi representa, continuant amb les polítiques d’ajuts a les persones necessitades i de suport a la conciliació de la vida familiar. 
+
+## **ARTICLE 1. OBJECTE** 
+
+Són objecte d’aquestes bases la regulació dels criteris i el procediment per a la concessió, justificació i pagament de subvencions a les persones físiques usuaris del Centre de Dia de la Fundació Guifré que utilitzin el transport adaptat en els seus desplaçaments al centre. 
+
+## **ARTICLE 2. BENEFICIARIS** 
+
+Es podran acollir a aquests ajuts els usuaris del centre de dia de la Fundació Guifré que compleixin les condicions següents: 
+
+1.- Que estiguin empadronats a Ripoll al menys amb una antiguitat d’un any, i visquin a Ripoll. 
+
+2.- En relació als ingressos es tindrà en compte si es una persona sola o bé una unitat familiar. 
+
+En el cas de les persones soles podran acollir-se quan els ingressos anuals siguin inferiors al 120% del Salari Mínim Interprofessional 
+
+En el cas de unitat familiar quan la suma de tots els ingressos anuals no superin el 200% del Salari Mínim Interprofessional 
+
+3.- Que el transport es realitzi en el terme municipal de Ripoll 
+
+S’entén a efectes d’aquesta ordenança com a unitat familiar els matrimonis o parelles legalment constituïdes. 
+
+## **ARTICLE 3. IMPORT DE LES SUBVENCIONS** 
+
+a) Quan els ingressos anuals de la persona sigui igual o inferior al 100% el salari mínim interprofessional es concedirà una subvenció corresponent al 50% del cost del transport. 
+
+b) Quan els ingressos anuals de la persona sigui igual o inferior al 120% el salari mínim interprofessional es concedirà una subvenció corresponent al 25% del cost del transport. 
+
+c) Quan els ingressos de l'unitat familiar siguin iguals o inferiors al 200% del salari mínim interprofessional es concedirà una subvenció corresponent al 50% del cost del transport. 
+
+b) Quan els ingressos de l'unitat familiar siguin iguals o inferiors al 220% del salari mínim interprofessional es concedirà una subvenció del 25% del cost del transport 
+
+164
+
+<!-- pàgina 166 -->
+
+## **ARTICLE 4. SOL·LICITUDS** 
+
+Les sol·licituds es faran amb un impresos homologats facilitats pel personal del Centre de Dia de la Fundació Guifré 
+
+Tots els interessats/des que vulguin fer aquesta sol·licitud  han d’adjuntar a l’imprès  la següent documentació: 
+
+1.Certificat d’empadronament i convivència expedit per l’Ajuntament. 
+
+2.Fotocopia del DNI de la persona sol·licitant 
+
+4.Declaració de renda i patrimoni, i en el seu defecte certificat negatiu, expedit per la delegació d’hisenda, a efectes del còmput d’ingressos anuals 
+
+5. Informe del Centre de Dia referent a la seva condició d’usuari i de la utilització del servei de transport 
+
+Les sol·licituds juntament amb la documentació demanada s’ha de presentar al  Centre de Dia o a l’Ajuntament. En el moment de l’entrada en vigor de l’ordenança podran sol·licitar la subvenció tots els usuaris que compleixin amb els requisits establerts en les bases. 
+
+Pels nous usuaris podran fer la sol·licitud en el moment d’ingressar al centre de dia. 
+
+## **ARTICLE 5. RESOLUCIÓ** 
+
+Un cop presentades les sol·licituds s’avaluarà per L’Ajuntament de Ripoll i es  resoldrà la concessió dels ajuts mitjançant acord de la junta de govern local i serà comunicat a l'interessat, així com a la direcció del centre.. Així mateix s’exposarà al tauler d’anuncis de l’ajuntament 
+
+## **ARTICLE 6.  JUSTIFICACIÓ I COBRAMENT** 
+
+La Fundació Guifré aplicarà la subvenció en el rebut mensual de l’usuari, fent constar en el mateix el concepte i l'import corresponent. 
+
+Trimestralment L’Ajuntament liquidarà a la Fundació Guifré els imports corresponents a les subvencions concedides. 
+
+Les subvencions podran prorratejar-se en el cas que no es pagui per mes sencer. 
+
+## **ARTICLE 7.  SUPÒSITS DE REVERSIÓ** 
+
+La comprovació de falsedat en alguna de les dades o documents aportats seran causa de retirada immediata de l’ajut i la resolució de l’acte d’atorgament de la subvenció. 
+
+## **ARTICLE 8.  RÈGIM JURÍDIC** 
+
+En allò no previst en aquesta ordenança regirà La Llei General de Subvencions i la resta de disposicions legals aplicables en matèria de règim local pel que fa al procediment de concessió de subvencions. 
+
+## **DILIGÈNCIA.** 
+
+Aquesta Ordenança, en el seu text actual modificat, fou aprovada inicialment pel Ple de l'Ajuntament el dia 25 de setembre de 2018, exposada al públic mitjançant edicte que es va inserir en al Butlletí Oficial de la Província de Girona núm. 199, de data 15 d’octubre de 2018, al tauler d’anuncis d’aquest Ajuntament i al Diari de Girona del dia 4 d’octubre de 2018, una vegada resolts les diferents  al·legacions i propostes durant el termini d’exposició pública, ha quedat definitivament aprovada a 19 de desembre de 2018, mitjançant anunci publicat al Butlletí Oficial de la Província de Girona número 242 de 19 de desembre de 2018. 
+
+## **Ripoll, 31 de desembre de 2018** 
+
+**La interventora accidental El regidor delegat** 
+
+165
+
