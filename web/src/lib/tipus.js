@@ -10,6 +10,7 @@ export const NOMS_TIPUS = {
   'ordenances-fiscals': 'Ordenances fiscals',
   'planejament-urbanistic': 'Planejament urbanístic',
   'planejament-rpuc': 'Planejament urbanístic (RPUC)',
+  'pagina-sede': "Portal de la seu electrònica",
   'actes-de-ple': 'Actes de Ple',
   plens: 'Plens i sessions',
   'ordenances-reguladores': 'Ordenances reguladores i reglaments',
