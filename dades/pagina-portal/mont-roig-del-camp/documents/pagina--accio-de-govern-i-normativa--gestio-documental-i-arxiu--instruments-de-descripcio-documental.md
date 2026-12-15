@@ -45,10 +45,10 @@ El AMMC está ubicado en la tercera planta de la Casa de Cultura
 
 Telèfon 977 83 81 55
 
-A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#9afbe8e2f3efdaf7f5f4eeb7e8f5f3fdb4f9fbee)
+A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#aacbd8d2c3dfeac7c5c4de87d8c5c3cd84c9cbde)
 
 Per tal d’agilitar la consulta de documentació, es recomana contactar amb l’Arxiu prèviament, i concretar el dia i l’hora de visita tot detallant el tipus de documents que es volen consultar.
 
 ### Share on
 
-[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#cef1bdbbaca4abadbaf38fbcb6a7bbebfcfe83bba0a7ada7beafa2e8afa3bef5aca1aab7f3a6bababebdf4e1e1a3a1a0bae3bca1a7a9e0adafbae1a2afa4bba0baafa3aba0bae1afbaaba0ada7a1e3ada7bbbaafaaafa0afe1afbcb6a7bbe3a3bba0a7ada7beafa2e1)
+[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#e8d79b9d8a828d8b9cd5a99a90819dcddad8a59d86818b81988984ce898598d38a878c91d5809c9c989bd2c7c78587869cc59a87818fc68b899cc78489829d869c89858d869cc7899c8d868b8187c58b819d9c898c898689c7899a90819dc5859d86818b81988984c7)
