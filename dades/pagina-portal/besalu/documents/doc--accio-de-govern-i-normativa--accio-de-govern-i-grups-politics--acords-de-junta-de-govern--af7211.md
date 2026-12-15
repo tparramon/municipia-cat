@@ -1,0 +1,47 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--af7211"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17019"
+titol: "1046-010 28 05 2020"
+url: "https://www.seu-e.cat/documents/27723/10936831/1046-010+28+05+2020/3d1ace01-2fe3-4609-b642-57007cd8a615"
+data: "2020"
+pdf: "https://www.seu-e.cat/documents/27723/10936831/1046-010+28+05+2020/3d1ace01-2fe3-4609-b642-57007cd8a615"
+pagines: 2
+paraules: 219
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **1046-010 28 05 2020** 
+
+|Punt|Descripció|Resultat|
+|---|---|---|
+|1.0.0|APROVACIÓ DE L'ACTA ANTERIOR||
+|2.0.0|ÀMBIT HISENDA||
+|3.0.0|SUBVENCIONS||
+|3.0.1|URBANISME||
+|3.0.2|RETORN AVALS LLICÈNCIA OBRA GANGANELL 42 3ER|Aprovat|
+|3.0.3|X511 LOB INSTAL·LACIÓ PALS TELEFONIA C/ROCA PASTORA|Aprovat|
+|3.0.4|REQUERIMENT NETEJA EXTERIORS GANGANELL 13|Aprovat|
+|3.0.5|LLOB MAJOR X625/20 MARIÀ VAYREDA 13 CONSTRUCCIÓ PISCINA|Aprovat|
+|3.0.6|ACCÉS INFORME TÈCNIC EXP 807-20QUEIXA BARBACOA C/GIRONA 20|Aprovat|
+|4.0.0|FIRES - MERCAT||
+|4.0.1|MERCAT SETMANAL FORMATGES MONTBRU|Aprovat|
+|4.0.2|MERCAT SETMANAL MASQUESEROS|Aprovat|
+|4.0.3|MERCAT SETMANAL POLLASTRES A L'AST|Aprovat|
+|5.0.0|MOBILITAT - VEHICLES||
+|6.0.0|ESCOMBRARIES - MEDI AMBIENT||
+|7.0.0|DOMINI PÚBLIC||
+|7.0.1|DEMANANT RESERVAR ESPAIS DURANT L'ESTIU|Aprovat|
+|8.0.0|DEMANANT CANCEL·LAR LES RESERVESQUE JA TENIA DEMANADES|Aprovat|
+|9.0.0|DONAR COMPTE||
+|9.0.1|DONAR COMPTE JGL 28052020|Aprovat|
+|10.0.0|PUNTS URGENTS||
+|10.0.1|LLOB MAJOR 676/20 CONSTRUCCIÓ PISCINA PRESIDENT TERRADELLAS 1|Aprovat|
+|10.0.2|DENEGACIÓ DEVOLUCIÓ AVALS LLOB A07/18 CAMÍ CAN BATLLE 3|Aprovat|
+|10.0.3|CONTRACTACIÓ MENOR D'OBRA URGENT|Aprovat|
+|11.0.0|PRECS I PREGUNTES||
+
