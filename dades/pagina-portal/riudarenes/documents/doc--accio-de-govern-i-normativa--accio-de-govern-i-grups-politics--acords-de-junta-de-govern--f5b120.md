@@ -1,0 +1,246 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f5b120"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17148"
+titol: "Enllaç acta"
+url: "https://seu-e.cat/documents/2991893/20811154/Acta+JGL+3+de+juny+2026/a216569d-005f-46ff-bc16-35e938a32c4b"
+data: "2026"
+pdf: "https://seu-e.cat/documents/2991893/20811154/Acta+JGL+3+de+juny+2026/a216569d-005f-46ff-bc16-35e938a32c4b"
+pagines: 6
+paraules: 2340
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ DE LA JUNTA DE GOVERN LOCAL DEL DIA 3 DE JUNY DE 2026** 
+
+**Identificació de la sessió:** Núm. JGL2026000012 Caràcter: Sessió Ordinària Data: 3 de juny de 2026 18:00 h Hora de fi: 18:30 h Lloc: sala de juntes 
+
+**Hi assisteixen:** Josep Sole Turon, Alcalde Mireia Turon Masferrer, Tinent D'alcalde Primer Fco. Javier Rebollo Pizarro, Regidor Gloria Paradeda Bou, Regidora 
+
+Aida Rovira Balliu, Secretaria 
+
+**Amb veu i sense vot:** Ricard Serra Labrada, Regidor Bernadette Mompio de Trincheria, Regidora 
+
+# **Han Excusat la seva absència: -** 
+
+**No han Excusat la seva absència: -** 
+
+**Desenvolupament de la sessió.** 
+
+Una vegada comprovada per la secretaria 
+
+# **1.0.- Aprovació de l'esborrany de l'acta de la sessió ordinària de data 20 de maig de 2026** 
+
+# 20 de **2.0.- Aprovació, si s'escau, de la relació de factures del mes de maig (X2026000649)**
+
+<!-- pàgina 2 -->
+
+# **Títol:** 
+
+Aprovació, si s'escau, de la relació de factures del mes de maig (X2026000649) 
+
+# **Text:** 
+
+<mark>contractació establerts a la Llei 9/2017, de 8 de novembre, de contractes del sector Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, i</mark> 
+
+
+relacions comptables: 
+
+O/2026/55 O/2026/58 
+
+|**REGISTRE **|**DATA**|**IMPORT**|**NOM**|**TEXT**|||
+|---|---|---|---|---|---|---|
+|F/2026/593|28/04/2026|1.133,70|JUBILUS GERONTOLOGIA SL|ESPAI RESPIR ABRIL|231|2270606|
+|F/2026/594|28/04/2026|265,00|JUBILUS GERONTOLOGIA SL|TALLER DE MEMORIA ABRIL|231|2270606|
+|F/2026/612|04/05/2026|8.007,20|CORAL CLEANING SL|NETEJA EQUIPAMENTS MUNICIPALS ABRIL|920|2270007|
+|F/2026/648|14/05/2026|308,54|ASSESSORIA LABORAL IMMA POL|ASSESSORAMENT LABORAL|920|2270611|
+|F/2026/177|09/02/2026|5.761,00|CONSELL COMARCAL DE LA SELVA|REVOCACIO SUBVENCIO SOC|933|2269902|
+|F/2026/605|30/04/2026|712,83|CONSELL COMARCAL DE LA SELVA|SAD DEPENDENCIA MARÇ|231|4650001|
+|F/2026/620|07/05/2026|458,09|CONSELL COMARCAL DE LA SELVA|SAD SOCIAL MARÇ|231|4650001|
+|F/2026/639|12/05/2026|706,99|CONSELL COMARCAL DE LA SELVA|TRANSPORT ADAPTAT MARÇ|231|4650001|
+|F/2026/642|13/05/2026|8.791,31|CONSELL COMARCAL DE LA SELVA|TRACTAMENT REBUIG GENER|1623|2500000|
+|F/2026/646|14/05/2026|230,34|CONSELL COMARCAL DE LA SELVA|ADMINISTRATIU SERVEIS SOCIALS ABRIL|231|4650001|
+|F/2026/660|18/05/2026|36.580,27|CONSELL COMARCAL DE LA SELVA|RECOLLIDA ESCOMBRARIES GENER|1621|2270005|
+|F/2026/669|20/05/2026|8.401,86|CONSELL COMARCAL DE LA SELVA|TRACTAMENT REBUIG FREBRER|1623|2500000|
+|F/2026/673|21/05/2026|673,49|CONSELL COMARCAL DE LA SELVA|TRACTAMENT FRACCIO VEGETAL FEBRER|1623|2500000|
+|F/2026/677|22/05/2026|986,63|CONSELL COMARCAL DE LA SELVA|TREBALLADOR SOCIAL ABRIL|231|4650001|
+|F/2026/600|29/04/2026|217,80|EVENTS BRANCH SL|CLUB DE LECTURA INFANTIL|231|2260904|
+|F/2026/601|29/04/2026|242,00|EVENTS BRANCH SL|CLUB DE LECTURA ADULTS|3321|2260908|
+|F/2026/602|29/04/2026|246,40|CENTRE DE JARDINERIA SILS SA|PRUNUS PISCINA|340|2120005|
+|F/2026/603|30/04/2026|499,13|EI ADAD L'ENCANT SLU|SERVEI RECOLLIDA I TRACTAMENT ROBA|1621|2270004|
+|F/2026/607|30/04/2026|128,26|FESTALPAIS SL|SANT PONÇ  MOCADORS DE COLL|338|2260906|
+|F/2026/608|01/05/2026|443,36|CATALONIA AUDIOVISUAL MEDIA SL|SERVEIS AUDIVISUALS|920|2260201|
+|F/2026/609|02/05/2026|847,00|JUAREZ FERNANDEZ JOAQUIM|DOMASSOS SANT PONÇ|338|2260906|
+|F/2026/621|07/05/2026|229,90|CROUS EXPERTS SL|REPARAR TOBOGAN JOCS|171|2100003|
+|F/2026/623|07/05/2026|152,81|INFORMATICA LA SELVA S.L.|MATERIAL BIBLIOTECA|3321|2200006|
+|F/2026/628|10/05/2026|415,00|ASSOCIACIO PROJECTE LILITH|SANT PONÇ- PUNT MIX(PUNT LILA)|231|2260904|
+|F/2026/629|11/05/2026|2.904,00|ESPECTACLES GIRONA 2020 SL|SANT PONÇ-LLOGUER ESCENARI|338|2260905|
+|F/2026/633|11/05/2026|847,00|OORIGINAL MANAGEMENT SL|SANT PONÇ-DJ OFFICE|338|2260905|
+|F/2026/634|11/05/2026|5.687,00|OORIGINAL MANAGEMENT SL|SANT PONÇ- WASA CORPORATION|338|2260905|
+|F/2026/636|11/05/2026|236,50|ALBERT QUINTANA TARRES|SESSIO CONTES SANT PONÇ|231|2260904|
+|F/2026/637|12/05/2026|2.178,00|SEGEMA MANAGEMENT SL|SANT PONÇ-MIQUEL DEL ROIG|338|2260905|
+|F/2026/638|12/05/2026|696,96|GENERAL SERVICIOS MARESME SL|CONTROLODAR ACCES CONCERT|338|2260905|
+|F/2026/640|12/05/2026|2.059,59|PRODAISA S.A|ESCOMESA I COMPTADOR PIPI CAN|161|2270003|
+|F/2026/641|13/05/2026|583,70|COMERTEC 2014 SLU|FUSTES PER BANCS|171|2100003|
+|F/2026/647|14/05/2026|79,32|RANKING LA TIENDA DEL DEPORTE|PROTECTOR CIRCULAR|340|2120005|
+|F/2026/657|18/05/2026|459,80|CAPELLADES MIRET MANEL|ACTUACIO SANT PONÇ|338|2260906|
+|F/2026/658|18/05/2026|726,00|TRIAS CALL, MARIA ANGELA|ARRENDAMENT LOCAL MAIG|330|2020001|
+
+<!-- pàgina 3 -->
+
+|F/2026/659|18/05/2026|726,00|TRIAS CALL, MARIA ANGELA|ARRENDAMENT LOCAL JUNY|330|2020001|
+|---|---|---|---|---|---|---|
+|F/2026/664|18/05/2026|649,17|ABELIA I MEL EVENT DECO SLU|FLORS DIADA DE SANT PONÇ|338|2260906|
+|F/2026/599|29/04/2026|139,02|HERMES COMUNICACIONS SL|SUBSCRIPCIO I PUBLICITAT PUNT DIARI|920|2260200|
+|F/2026/672|20/05/2026|2.364,07|VALVI ALIMENTACIO I SERVEIS SLU|COMPRA ALIMENTS CARITAS|231|2210502|
+|F/2026/611|03/05/2026|1.175,79|ENDESA ENERGIA SAU|GAS LLAR INFANTS 18022026 A 21042026|321|2210304|
+|F/2026/613|04/05/2026|146,79|SISTEMAS DIGITALES CORPORATE|RENTING FOTOCOPIADORA|920|2030001|
+|F/2026/651|16/05/2026|6.735,58|FERRER OJEDA|ASSEGURANÇA RESPONSABILITAT CIVIL|920|2240001|
+|F/2026/653|18/05/2026|506,83|ENDESA ENERGIA SAU|AVDA MAS RECHS ESCOLA|165|2210003|
+|F/2026/654|18/05/2026|873,45|ENDESA ENERGIA SAU|ZONA ESPORTIVA|165|2210003|
+|F/2026/655|18/05/2026|359,89|ENDESA ENERGIA SAU|AVDA ARGIMONDAVANT 73|165|2210002|
+|F/2026/678|24/05/2026|744,48|ENDESA ENERGIA SAU|GAS ESCOLA 15042026 A 15052026|321|2210303|
+|F/2026/656|18/05/2026|101,64|ALO SYSTEMS SL|MANTENIMENT INFORMATIC|920|2160001|
+|F/2026/676|22/05/2026|940,90|ENRIC ROS S.A.|VALLES MOBILS D'OBRA|1533|2100004|
+|F/2026/662|18/05/2026|1.174,87|INDUSTRIAL GINES SAU|REPARAR BOMBA CAMP DE FUTBOL|||
+|F/2026/679|25/05/2026|9.655,80|ARIDS COSTABELLA FREIXA S.L.|CARRETERA ESPARRA CAN MAIDO|1531|2100001|
+|F/2026/579|24/04/2026|275,88|ELECTRONICA BF S.L.|PANTALLA PROJECTOR|3321|2200006|
+|F/2026/652|17/05/2026|3.216,18|PONS EXCAVACIONS|ARRENJAR CAMI DE CAN MICUS|1531|2100001|
+|F/2026/686|25/05/2026|673,27|CONSELL COMARCAL DE LA SELVA|EDUCADOR SOCIAL ABRIL|231|4650001|
+|F/2026/687|25/05/2026|2.124,45<br>**125.480,84**|CONSELL COMARCAL DE LA SELVA|TRACTAMENT FORM FEBRER|1623|2500000|
+
+
+<mark>Vista la relació de factures corresponent a pagaments menors i que consten a la relació comptable O/2026/59</mark> 
+
+|**REGISTRE **|**DATA**|**IMPORT**|**NOM**|**TEXT**||
+|---|---|---|---|---|---|
+|F/2026/592|28/04/2026|24,20|PNEUMATICS FARNERS S.L.|PUNXADA RODA|150<br>2140001|
+|F/2026/595|28/04/2026|190,12|VESTUARI I PROT. IND. ARNAL SL|ROBA BRIGADA|920<br>2210401|
+|F/2026/597|28/04/2026|24,24|QURION PREVENCION SLU|REVISIO MEDICA|920<br>2270603|
+|F/2026/598|28/04/2026|72,76|QURION PREVENCION SLU|REVISIO MEDICA|920<br>2270603|
+|F/2026/604|30/04/2026|971,01|ELECTROMECANICA AMAT SL|REPARACIO NSSAN NAVARA4058 JCH|150<br>2140001|
+|F/2026/610|02/05/2026|115,64|COMERCIAL ALEX 20-2002 SLU|PRODUCTES VARIS SANT PONÇ|338<br>2260906|
+|F/2026/614|05/05/2026|332,97|UNIDAD QUIMICA SL|PRODUCTES NETEJA|920<br>2211001|
+|F/2026/615|05/05/2026|265,00|UNIDAD QUIMICA SL|PRODUCTES NETEJA|920<br>2211001|
+|F/2026/616|05/05/2026|8,49|FIBRACAT SL|TARGETES SIM|920<br>2220001|
+|F/2026/619|06/05/2026|456,00|NIMBUS TELECOM SL|TELEFONS I WIFI AJUNTAMENT|920<br>2220001|
+|F/2026/625|08/05/2026|556,62|COMERCIAL BOICA SL|MATERIAL VARI BRIGADA|150<br>2129901|
+|F/2026/626|08/05/2026|58,14|CERAMIQUES ENRIC|MATERIAL VARI BRIGADA|150<br>2129901|
+|F/2026/627|08/05/2026|753,67|REYES CASA I JARDI SLU|REPARACIO MAQUINARIA|150<br>2140001|
+|F/2026/635|11/05/2026|125,66|ENRIC ROS S.A.|VARIS BRIGADA|150<br>2129901|
+|F/2026/644|14/05/2026|56,90|MANRESA TIO|MATERIAL VARI JARDINERIA|171<br>2100003|
+|F/2026/645|14/05/2026|362,87|MANRESA TIO|VARIS MARXA D'ARGIMON|338<br>2260905|
+|F/2026/649|14/05/2026|127,05|MUÑOZ RODRIGUEZ JOAN MANEL|REVESTIMENT EXTERIOR BLANC|150<br>2129901|
+|F/2026/665|18/05/2026|130,85|MAFONSA|VARIS PISCINA|340<br>2120005|
+|F/2026/667|19/05/2026|54,46|HIPER ESCOLA GIRONA S.L.|MATERIAL VARI|337<br>2260903|
+|F/2026/670|20/05/2026|36,17|CERAMIQUES ENRIC|VARILLES|150<br>2129901|
+|F/2026/671|20/05/2026|62,00|ASS.MESTRES ROSA SENSAT|SUBSCRIPCIO REVISTA INFANCIA|321<br>2200002|
+|F/2026/674|21/05/2026|25,74|COMERCIAL ALEX 20-2002 SLU|PATATES HOMENATGE A LA VELLESA|338<br>2260905|
+|F/2026/663|18/05/2026|68,27|INDUSTRIAL GINES SAU|GUARDAMOTOR|340<br>2120005|
+|F/2026/681|25/05/2026|400,75|GARRIGA PLA JOSEP MARIA|CAVA FESTES I ALTRES|338<br>2260905|
+|F/2026/682|25/05/2026|18,25|HISEP JUNLE SL|MATERIAL VARI BIBLIOTECA|3321<br>2200006|
+|F/2026/683|25/05/2026|46,20|HISEP JUNLE SL|MATERIAL VARI BIBLIOTECA|3321<br>2200006|
+|F/2026/684|25/05/2026|4,76|HISEP JUNLE SL|MATERIAL VARI BIBLIOTECA|3321<br>2200006|
+
+<!-- pàgina 4 -->
+
+|F/2026/685|25/05/2026|30,03|JAUME FERRER I FILLS SL|GEL SANT PONÇ|338|2260905|
+|---|---|---|---|---|---|---|
+|F/2026/666|19/05/2026|66,40|TELEFONICA|972194705|920|2220001|
+|F/2026/618|06/05/2026|30,16|CORREOS Y TELEGRAFOS,S.A.|CORRESPONDENCIA ABRIL|920|2220101|
+|F/2026/688|25/05/2026|260,31|TORT ROVIRA S.L.|PICA PICA HOMENATGE A LA VELLESA|338|2260905|
+|F/2026/689|25/05/2026|68,99|TOTTEX UNIFORMES SL|GUANTS GUARDIA MUNICIPAL|920|2210401|
+|F/2026/578|24/04/2026|173,70|ELECTRONICA BF S.L.|CABLE ALTAVEUS POLIVALENT|933|2120001|
+|F/2026/680|25/05/2026|104,00|SAEZ JIMENEZ DAVID|DINAR VEGETERIANS HOMENATGE|338|2260905|
+|F/2026/691|26/05/2026|202,21|INVERCO|GALETES HOMENATGE A LA VELLESA|338|2260905|
+|||**6.284,59**|||||
+
+
+<mark>Atès que totes elles han estat proposades i conformades pel responsable de cada una de les àrees, i intervinguda per la Hisenda Municipal.</mark> 
+
+<mark>26 de maig de 2026</mark> 
+
+Vist que hi ha prou consignació al pressupost municipal. 
+
+# **<u>Fonaments de dret</u>** 
+
+el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+<mark>capítol I del títol sisè de la Llei 39/1988, de 28 de desembre, reguladora de les</mark> Hisendes Locals, en matèria de pressupostos. 
+
+# **Resolució** 
+
+346 de 23 de juny de 2023, Junta de Govern Local adopta els següents **ACORDS** : 
+
+**PRIMER** .- APROVAR I ORDENAR el pagament de les factures abans esmentades exposats anteriorment. 
+
+**SEGON** .- INFORMAR a la Intervenció  i Tresoreria per tal que efectuïn els tràmits oportuns per procedir al pagament de les mateixes. 
+
+**TERCER** .- DONAR compte al Ple a la propera sessió ordinària que se celebri. 
+
+<mark>Resultat:  Aprovat per unanimitat</mark>
+
+<!-- pàgina 5 -->
+
+**3.0.- Aprovació, si s'escau, del contracte menor de subministrament de joc "rocòdrom" i la instal·lació d'un terra tou al centr cívic de Can Fornaca (X2026000743)** 
+
+# **Títol:** 
+
+Aprovació, si s'escau, del contracte menor de subministrament de joc "rocòdrom" i la instal·lació d'un terra tou al centr cívic de Can Fornaca (X2026000743) 
+
+# **Text:** 
+
+**Expedient:** X2026000743 
+
+**Assumpte:** Contracte menor subministrament instal·lació joc al centre cívic 
+
+27 de maig de 2026 pel qual es menor de subministraments per un joc . 
+
+Atès que 
+
+|**Nom del**<br>**proveïdor**|**NIF**|**Nº Pre**|**ssupost**<br>**Import (IVA**<br>**exclòs)**|**IVA**|**TOTAL**|
+|---|---|---|---|---|---|
+|**ENCHANCE**<br>**INDUSTRIES**|**B62713888**|**-**||||
+|Amb les següents<br>Durada del contracte|observacio|ns:||||
+|Condicions especials|||El servei es realitzarà<br>pressupost presentat.<br>responsable i la fitxa d|amb estricte s<br>El contractista<br>e creditor|ubjecció al<br>presentarà|
+|Altres aspectes desta|cables||Codi CPV:37535200-<br>infantils|9- Equipamen|ts de parcs|
+
+
+28 de maig de 2026. 
+
+Atès que es tracta exclòs). 
+
+número 2023DECR000346 de 23 de juny de 2023, la Junta de Govern Local adopta els següents **ACORDS** : 
+
+**PRIMER** .- ADJUDICAR el contracte menor de subministraments per un joc , al contractista ENCHANCE INDUSTRIES amb NIF B62713888
+
+<!-- pàgina 6 -->
+
+pressupost <u>presentat, per un import de 5.098,00</u> 1.070,58 orresponent al 6.168,58 
+
+**SEGON** .- APROVAR la despesa corresponent a l'adjudicació de la contractació del referit SUBMINISTRAMENT amb càrrec a l'aplicació 171 6250005 _PARCS I JARDINS - MOBILIARI_ del vigent Pressupost municipal. 
+
+**TERCER** .- INCORPORAR la factura corresponent un cop realitzat el servei, d'acord amb l'article 118 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, 
+
+**QUART** .- forma prevista a l'article 63.4 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, comprenent la informació a publicar el seu objecte, durada, l'import d'adjudicació, IVA inclòs, i la identitat de l'adjudicatari. 
+
+**CINQUÈ** .- NOTIFICAR el present acord al contractista adjudicatari, amb indicació dels recursos que siguin procedents. 
+
+**SISÈ.-** presenti la Declaració Responsable i la Fitxa de Creditor, adjunta en aquesta notificació. 
+
+**SETÈ** .- DONAR-NE COMPTE al Ple a la propera sessió que es celebri. 
+
+<mark>Resultat:  Aprovat per unanimitat</mark> 
+
+# **4.0.- Assumptes urgents** 
+
+# **5.0.- Precs i preguntes** 
+
+aixeca la sessió, de la qual com a secretari estenc aquesta acta. 
+
+Signat electrònicament,
+

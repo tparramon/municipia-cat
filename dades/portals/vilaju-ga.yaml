@@ -1,0 +1,164 @@
+# Graf de fonts de Vilajuïga (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "17223"
+nom: "Vilajuïga"
+comarca: "Alt Empordà"
+revisat: "2026-12-15"
+
+# El catàleg es manté: les 135 seccions del portal segueixen valent. El que
+# passava és que el portal de l'AOC només té text a 10 de les 135 pàgines (la
+# resta són navegació o un enllaç a la seu electrònica). Els documents són al
+# web municipal, a `informacio-municipal/`, i allà van les arengades.
+base: "cataleg"
+
+# Hooba serveix tots els PDFs des de docs.hoobaweb.com/<id-del-web>/.
+diposits:
+  - "https://docs.hoobaweb.com/2063/"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/vilajuiga"
+    nota: "Portal de transparència. 10 de 135 pàgines amb text propi; la resta no publiquen documents."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.vilajuiga.cat"
+    nota: "Web viva (HTTP 200). Els documents pengen de `informacio-municipal/<seccio>/`."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/ordenances-i-reglaments/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "La pàgina agrupa les ordenances i els reglaments municipals."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/informacio-economica/"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "Informació econòmica: pressupostos, liquidacions i comptes."
+
+  - seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/campanyes-de-publicitat/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/convenis/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/subvencions/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/subvencions-next-generation/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/sentencies-i-resolucions/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/recursos-humans-i-convocatories/"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "Recursos humans i convocatòries de personal."
+
+  - seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/acces-a-la-informacio-publica/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/calendari-del-contribuent/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/poum/"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+    nota: "Pla d'ordenació urbanística municipal."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/paesc/"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+    nota: "Pla d'acció per l'energia sostenible i el clima."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/processos-participatius/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/consultes-ciutadanes/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/informacio-municipal/reglament-de-participacio-ciutadana/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+notes: >
+  El portal de l'AOC existeix però és buit de contingut: 10 de 135 pàgines tenen
+  text i la resta només navegació o un enllaç a la seu electrònica. Per això el
+  municipi sortia com a «sense dades». El web municipal té una secció
+  `informacio-municipal` amb 19 pàgines, i és d'on han de sortir els documents.

@@ -1,0 +1,120 @@
+# Graf de fonts d'Olesa de Bonesvalls (Alt Penedès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08146"
+nom: "Olesa de Bonesvalls"
+comarca: "Alt Penedès"
+revisat: "2026-12-15"
+
+# El portal de l'AOC d'aquest municipi és una closca: la portada respon 200,
+# però cap de les 135 pàgines de secció existeix (HTTP 404 a totes), i per això
+# la ingesta el deixava com a «sense dades». Els documents són al web municipal,
+# sota `/ajuntament/`, i allà van les arengades. El catàleg es manté per si el
+# dia que publiquin al portal les seccions apareixen.
+base: "cataleg"
+
+# Els PDFs els serveix la plataforma de la Diputació, en un altre domini.
+diposits:
+  - "https://olesadebonesvalls.webmunicipal.diba.cat/media/repository/"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/olesadebonesvalls"
+    nota: "Portada 200, però les 135 pàgines de secció donen 404 (2026-12-15). Portal sense contingut."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.olesadebonesvalls.cat"
+    nota: "Web viva (HTTP 200). Els documents pengen de `/ajuntament/`, sobretot de `/ajuntament/informacio-oficial/`."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://olesadebonesvalls.eadministracio.cat"
+    nota: "Seu electrònica pròpia (eAdministracio). És JavaScript: no s'hi pot entrar a llegir documents."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "Pàgina de normativa municipal; les ordenances pengen d'aquí."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/tributs-municipals"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+    nota: "Tributs municipals: ordenances fiscals i calendaris."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/perfil-de-contractant"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/plans-campanyes-i-programes"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/urbanisme"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/pressupostos-i-plantilles"
+    profunditat: 2
+    confianca: "verificat"
+    comprovat: "2026-12-15"
+    nota: "Pressupostos i plantilles de personal."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/juntes-de-govern"
+    profunditat: 2
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/consistori/regidors"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-15"
+
+notes: >
+  Olesa té el portal de l'AOC creat però buit: la portada respon i les 135
+  seccions donen 404, així que `pagines` no en pot treure res i el municipi
+  quedava fora del còmput. Té web pròpia amb una bona secció
+  `/ajuntament/informacio-oficial/` i seu electrònica a eAdministracio (JS, no
+  llegible). També és al CIDO: https://cido.diba.cat/el-meu-municipi/08146/olesadebonesvalls
