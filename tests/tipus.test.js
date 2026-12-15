@@ -12,9 +12,12 @@ test('cada tipus de document del corpus té nom visible', () => {
   const tipus = readdirSync(carpeta, { withFileTypes: true })
     .filter((d) => d.isDirectory() && !d.name.startsWith('.'))
     .map((d) => d.name)
-    // `portals` es el graf de fonts i `pagina-portal`/`pagina-web` son les
-    // dues webs de l'ajuntament: cap dels tres no es un tipus de document.
-    .filter((nom) => !['portals', 'pagina-portal', 'pagina-web'].includes(nom))
+    // `portals` es el graf de fonts i `pagina-portal`/`pagina-web`/`pagina-sede`
+    // son els llocs on l'ajuntament publica (portal de l'AOC, web municipal i
+    // seu d'espublico): cap dels quatre no es un tipus de document.
+    .filter(
+      (nom) => !['portals', 'pagina-portal', 'pagina-web', 'pagina-sede'].includes(nom)
+    )
   const sense = tipus.filter((nom) => !NOMS_TIPUS[nom])
   assert.deepEqual(sense, [], 'tipus del corpus sense nom a NOMS_TIPUS')
 })
