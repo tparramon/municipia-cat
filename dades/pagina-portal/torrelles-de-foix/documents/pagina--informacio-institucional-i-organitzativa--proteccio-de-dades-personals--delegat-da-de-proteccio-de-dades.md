@@ -19,7 +19,7 @@ Aquestes són les dades de contacte
 
 Ajuntament de Torrelles de Foix
 
-- E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a1c3cecdc4d5cbc8e1c5c8c3c08fc2c0d5) / [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e68c9388979383908ba6828f8487c8858792)
+- E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f5979a9990819f9cb5919c9794db969481) / [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1bba4bfa0a4b4a7bc91b5b8b3b0ffb2b0a5)
 
 - pl. Lluís Companys
 
