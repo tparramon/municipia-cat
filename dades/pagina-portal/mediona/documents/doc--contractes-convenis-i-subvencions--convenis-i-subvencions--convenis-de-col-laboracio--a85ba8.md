@@ -1,0 +1,116 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a85ba8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08122"
+titol: "Conveni de col·laboració entre el CCAP i l'Ajuntament de Mediona en Matèria de Joventut any 2018"
+url: "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8"
+data: "2018"
+pdf: "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8"
+pagines: 14
+paraules: 1172
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 1 de 14 
+
+IDENTIFICADORS 9999-00001-2017 
+
+ESTAT SIGNAT 
+
+SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 2 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 2 de 14 
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES ESTAT 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 SIGNAT 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 3 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 3 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 4 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 4 de 14 
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES ESTAT 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 SIGNAT 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 5 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 5 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 6 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 6 de 14 
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES ESTAT 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 SIGNAT 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 7 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 7 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 8 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 8 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 9 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 9 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 10 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 10 de 14 
+
+IDENTIFICADORS 9999-00001-2017 
+
+SIGNATURES ESTAT 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 SIGNAT 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 11 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 11 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 12 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 12 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 13 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 13 de 14 
+
+IDENTIFICADORS 9999-00001-2017 
+
+
+SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
+<!-- pàgina 14 -->
+
+DOCUMENT CONTRACTE ALTRES DADES Codi per a la validació: 069cc329-901f-4468-a06e-e1bd9ab381d0 Data d'impressió: 08/01/2018 14:29:49 Pàgina 14 de 14 
+
+
+IDENTIFICADORS 9999-00001-2017 SIGNATURES 1.- CPISR-1 C Xavier Rodado Honorato, 20/11/2017 10:08 2.- CPISR-1 C LLUÍS VALLS COMAS, 20/11/2017 10:23 3.- CPISR-1 OLIVIA ORTIZ ORTEGA (Secretària), 21/12/2017 11:51 4.- CPISR-1 C SERVANDO CASAS  MATEO (Alcalde), 21/12/2017 13:49
+
