@@ -19,7 +19,7 @@ Adreça: C. Anna Mogas, 130, 08415 Bigues i Riells
 
 Telèfon: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e717f7d5e7c77796b7b6d776c777b72726d307d7f6a)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#caa5aba98aa8a3adbfafb9a3b8a3afa6a6b9e4a9abbe)
 
 Horari d'hivern: de dilluns a divendres de 9.00 h a 14.00 h i dijous de 16.00 h a 19.00 h
 
@@ -39,7 +39,7 @@ Adreça provisional: C. Anna Mogas, 130, 08415 Bigues i Riells
 
 Telèfon: 93 865 70 28
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d8b2a8f6bab1bfadbdabb1aab1bdb4b4ab98a0b1b2f6bfbdb6bbb9acf6bbb9ac)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8ce6fca2eee5ebf9e9ffe5fee5e9e0e0ffccf4e5e6a2ebe9e2efedf8a2efedf8)
 
 Horari: dimarts i dijous de 9.00 a 14.00 h
 
@@ -49,7 +49,7 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 87 09
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fd928f9a89d39f949a88988ebd99949f9cd39e9c89)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0dfc2d7c49ed2d9d7c5d5c3f0d4d9d2d19ed3d1c4)
 
 Horari: de dilluns a divendres de 9.00 h a 14.00 h*
 
@@ -61,7 +61,7 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b3dcd2d0f3d1dad4c6d6c0dac1dad6dfdfc09dd0d2c7)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#107f717350727977657563796279757c7c633e737164)
 
 Horari: de dilluns a divendres de 9.00 a 14.00 h i els dijous de 16 a 19 h
 
@@ -73,6 +73,6 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#254a444665474c425040564c574c404949560b464451)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7916181a391b101e0c1c0a100b101c15150a571a180d)
 
 Horari: de dilluns a divendres de 9.00 a 14.00 h i els dijous de 16.00 a 19.00 h
