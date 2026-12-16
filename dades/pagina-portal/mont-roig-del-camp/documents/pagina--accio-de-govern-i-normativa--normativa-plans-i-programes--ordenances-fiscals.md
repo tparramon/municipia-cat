@@ -91,6 +91,6 @@ Per qualsevol dubte o incidència amb l’activació:
 
 📲 WhatsApp al 603 592 138
 
-📩 Correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b495e5f4e524952495e585258575a497b5654554f164954525c15585a4f)
+📩 Correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#02706766776b706b7067616b616e6370426f6d6c762f706d6b652c616376)
 
 - [Descarrega Ordenances Fiscals 2026](https://seu-e.cat/documents/1189203/20831763/Ordenances+Fiscals+2026/31e88534-c71a-4802-9229-fa86d011f2f2)

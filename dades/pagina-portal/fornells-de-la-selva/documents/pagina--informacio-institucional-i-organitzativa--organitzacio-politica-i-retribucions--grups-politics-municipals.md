@@ -17,7 +17,7 @@ Junts per Fornells
 
 - [Facebook](https://www.facebook.com/juntsperfornells/)
 
-- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#58322d362c2b283d2a3e372a363d34342b183f35393134763b3735)
+- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#88e2fde6fcfbf8edfaeee7fae6ede4e4fbc8efe5e9e1e4a6ebe7e5)
 
 Independents per a Fornells - Alternativa Municipalista IPF - Amunt
 
@@ -25,7 +25,7 @@ Independents per a Fornells - Alternativa Municipalista IPF - Amunt
 
 - [Twitter](https://twitter.com/ipfornells?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Escreen-name%3Aipfornells%7Ctwcon%5Es2)
 
-- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e28b92848d908c878e8e91a2858f838b8ecc818d8f)
+- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f564f59504d515a53534c7f58525e5653115c5052)
 
 Esquerra Republicana de Catalunya
 
@@ -35,6 +35,6 @@ Esquerra Republicana de Catalunya
 
 - [Facebook](https://www.facebook.com/people/Esquerra-Fornells-de-la-Selva/100064137364925/)
 
-- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#eb8d8499858e878798ab8e989a9e8e99998ac5888a9f)
+- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ddbbb2afb3b8b1b1ae9db8aeaca8b8afafbcf3bebca9)
 
 [CONSULTA EN AQUEST ENLLAÇ LES MOCIONS PRESENTADES PELS DIFERENTS GRUPS](https://www.seu-e.cat/ca/web/fornellsdelaselva/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals)
