@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "25020"
 titol: "DECRET 2020-0108 [Resolució d&#039;Alcaldia]"
 url: "https://almatret.eadministracio.cat/preview-document/7503ccb4-2285-4214-a611-08e292446ba6"
-pdf: "https://almatret.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpU5VKduME0YyZiN1-SkOL0pDZt5c0Dl_MHuh1wsvIkB4zy1Pz8YQdd3a1SWks87zmxBcahb6P1Bdm4H3A-xDMxBeHvvRZIHy0xfnvwMjPk3M6zQLpggwaZfybJl7O1MVS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://almatret.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnZK3DuEXRFsRMJlsemIXJWGPs0xo0yljlso7vRwm6P_aqU_V-3aFVzuXIexf7LIG2xBcahb6P1Bdm4H3A-xDMzUVQaHlk6cpJOtIZ1-Yfzpv9ajS7Pi0MHbpjING5_a4IySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 3
 paraules: 885
 extraccio: "text-natiu"

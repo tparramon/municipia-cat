@@ -17,12 +17,12 @@
  "revisat": "2026-12-16",
  "resum": {
   "total": 11,
-  "amb_text": 10,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 70,
+  "errors": 0,
+  "pagines": 72,
   "ocr": 0
  },
  "documents": [
@@ -179,12 +179,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1701130"
   },
   {
-   "id": "OR-2011-d2edb0",
+   "id": "OR-2011-285d43",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-05-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110510/BOPL_20110510_034_036.pdf&63b8b7d3518abbb2a9ab7a509502b710064e50964867e0672e31da648f725d3b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110510/BOPL_20110510_034_036.pdf&62663dd38644c60fc073d65c34258dd47f6196d8f92393d0ae11b688ba93d3c4",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2011_05_20110510_BOPL_20110510_034_036.pdf",
-   "fitxer": "documents/OR-2011-d2edb0.md",
+   "fitxer": "documents/OR-2011-285d43.md",
    "pagines": 3,
    "paraules": 2655,
    "sha256": "a07f9024b9e82947",
@@ -198,12 +198,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/383040"
   },
   {
-   "id": "OR-2008-62610b",
+   "id": "OR-2008-388a13",
    "titol": "Ordenança reguladora de l'ús de l'aigua pública",
    "data": "2008-10-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/10/20081014/BOPL_20081014_051_051.pdf&306870c56c1c48e03c41597e405d5f1401f9cf4af9ddd60aa81a369357f174e0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/10/20081014/BOPL_20081014_051_051.pdf&a0f402a6445bad185f0de1eb556a079b28997d86bee5b0498649db5d20d3d6c4",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_10_20081014_BOPL_20081014_051_051.pdf",
-   "fitxer": "documents/OR-2008-62610b.md",
+   "fitxer": "documents/OR-2008-388a13.md",
    "pagines": 1,
    "paraules": 1040,
    "sha256": "b1a85271737cf946",
@@ -217,23 +217,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/315786"
   },
   {
-   "id": "OR-2007-5d5b19",
+   "id": "OR-2007-9dc944",
    "titol": "Pla de protecció civil — Aprovació inicial (BOPL 66)",
    "data": "2007-05-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/05/20070505/BOPL_20070505_046_047.pdf&01f3d2153e70c48e028350d003fa00cb6a94331960ad2ae882207e6df5110e88",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/05/20070505/BOPL_20070505_046_047.pdf&01f3d2153e70c48e028350d003fa00cb6a94331960ad2ae882207e6df5110e88 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/05/20070505/BOPL_20070505_046_047.pdf&dc3ad5d40215e3ca375dffdb1fd629c59ffd666b8aeb77c7d1d92f12141cd495",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_05_20070505_BOPL_20070505_046_047.pdf",
+   "fitxer": "documents/OR-2007-9dc944.md",
+   "pagines": 2,
+   "paraules": 1885,
+   "sha256": "674828c48052a940",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/255528"
   }
  ]
 }

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1578882/9347674/PLE+02042019.pdf/7ee36075-8732
 pagines: 1
 paraules: 309
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

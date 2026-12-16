@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25037",
+  "nom": "Avellanes i Santa Linya",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://avellanes.ddl.net",
+  "slug_portal": "lesavellanesisantalinya"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lesavellanesisantalinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 14,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-613df4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 6, taxa de recollida d'escombraries (BOPL 197)",
+   "data": "2024-10-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/197/202419708177.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/197/202419708177.pdf",
+   "fitxer": "documents/OF-2024-613df4.md",
+   "pagines": 1,
+   "paraules": 368,
+   "sha256": "b89ee9beb314a8dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18213335"
+  },
+  {
+   "id": "OF-2024-6aaeb3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació pressupostària — OF núm. 6, taxa de recollida d'escombraries (BOPL 229)",
+   "data": "2024-11-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/229/202422909762.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/229/202422909762.pdf",
+   "fitxer": "documents/OF-2024-6aaeb3.md",
+   "pagines": 4,
+   "paraules": 1598,
+   "sha256": "95437d3f7148e4a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18213335"
+  },
+  {
+   "id": "OF-2025-bbcf08",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 6, taxa per la recollida d'escombraries (BOPL 201)",
+   "data": "2025-10-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/201/202520108543.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/201/202520108543.pdf",
+   "fitxer": "documents/OF-2025-bbcf08.md",
+   "pagines": 1,
+   "paraules": 376,
+   "sha256": "94cbad4f986c6fa7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474277"
+  },
+  {
+   "id": "OF-2025-a50310",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 6, taxa per la recollida d'escombraries (BOPL 234)",
+   "data": "2025-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010112.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010112.pdf",
+   "fitxer": "documents/OF-2025-a50310.md",
+   "pagines": 8,
+   "paraules": 3650,
+   "sha256": "aa70cca26274abf7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474277"
+  }
+ ]
+}

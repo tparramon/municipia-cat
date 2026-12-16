@@ -14,25 +14,44 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 2,
-  "amb_text": 2,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 3,
+  "pagines": 4,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2023-8045f9",
+   "id": "CT-2023-7e7c72",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Comissió Especial de Comptes, règim de retribucions d'Alcaldia i del règim de sessions del Ple (BOPB 0)",
+   "data": "2023-06-30",
+   "url": "http://bop.diba.cat/anunci/3483878",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3483878",
+   "fitxer": "documents/CT-2023-7e7c72.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "5dec7f1a2c8aefab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15691655"
+  },
+  {
+   "id": "CT-2023-26f4fa",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2023-06-30",
-   "url": "https://cido.diba.cat/normativa_local/15691655",
+   "url": "http://bop.diba.cat/anunci/3483962",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3483962",
-   "fitxer": "documents/CT-2023-8045f9.md",
+   "fitxer": "documents/CT-2023-26f4fa.md",
    "pagines": 2,
    "paraules": 566,
    "sha256": "778a39068a7865ae",
@@ -42,15 +61,16 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15691655"
   },
   {
-   "id": "CT-2022-b6e580",
+   "id": "CT-2022-d72fed",
    "titol": "Cartipàs municipal per al mandat 2019-2023",
    "data": "2022-03-04",
-   "url": "https://cido.diba.cat/normativa_local/12995851",
+   "url": "http://bop.diba.cat/anunci/3198534",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3198534",
-   "fitxer": "documents/CT-2022-b6e580.md",
+   "fitxer": "documents/CT-2022-d72fed.md",
    "pagines": 1,
    "paraules": 118,
    "sha256": "afce04bd63f1daec",
@@ -60,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12995851"
   }
  ]
 }

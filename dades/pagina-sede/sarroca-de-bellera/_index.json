@@ -108,22 +108,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7fe121.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--717898",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25201",
-   "titol": "01_Planimetria_PD_Sarroca_de_Bellera",
-   "url": "https://sarrocadebellera.eadministracio.cat/preview-document/021f3882-b5e2-4992-a9e9-eb6190842c47",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://sarrocadebellera.eadministracio.cat/transparency/2c08d1db-43c8-47ff-82ce-c8697f2c3aa2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--64a8f2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -141,22 +125,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--64a8f2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8fcf17",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25201",
-   "titol": "03_Cartografia_vectorial_PD_Sarroca_de_Bellera",
-   "url": "https://sarrocadebellera.eadministracio.cat/preview-document/cdf57bd6-58db-4c6c-98dd-2d9bfd1f3f86",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://sarrocadebellera.eadministracio.cat/transparency/2c08d1db-43c8-47ff-82ce-c8697f2c3aa2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3a333",
@@ -727,6 +695,38 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a65587.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--717898",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25201",
+   "titol": "01_Planimetria_PD_Sarroca_de_Bellera",
+   "url": "https://sarrocadebellera.eadministracio.cat/preview-document/021f3882-b5e2-4992-a9e9-eb6190842c47",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://sarrocadebellera.eadministracio.cat/transparency/2c08d1db-43c8-47ff-82ce-c8697f2c3aa2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8fcf17",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25201",
+   "titol": "03_Cartografia_vectorial_PD_Sarroca_de_Bellera",
+   "url": "https://sarrocadebellera.eadministracio.cat/preview-document/cdf57bd6-58db-4c6c-98dd-2d9bfd1f3f86",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://sarrocadebellera.eadministracio.cat/transparency/2c08d1db-43c8-47ff-82ce-c8697f2c3aa2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 2

@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25183",
+  "nom": "Rialp",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://www.rialp.cat",
+  "slug_portal": "rialp"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/rialp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-763483",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-07-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/133/202513305901.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/133/202513305901.pdf",
+   "fitxer": "documents/CT-2025-763483.md",
+   "pagines": 1,
+   "paraules": 116,
+   "sha256": "c19194fd19bcfaae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15815363"
+  },
+  {
+   "id": "CT-2023-1b20cd",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic (BOPL 142)",
+   "data": "2023-07-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/142/202314206394.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/142/202314206394.pdf",
+   "fitxer": "documents/CT-2023-1b20cd.md",
+   "pagines": 3,
+   "paraules": 915,
+   "sha256": "accc8815f18c3400",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15815363"
+  },
+  {
+   "id": "CT-2020-20c998",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2020-01-27",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_17_612",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_17_612",
+   "fitxer": "documents/CT-2020-20c998.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "4499214563607d3f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9694482"
+  }
+ ]
+}

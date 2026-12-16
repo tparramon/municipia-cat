@@ -8,9 +8,9 @@ titol: "25_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/25_2014.pdf/4a9ac62e-14e5-4e2a-b8cb-382960a2bd45"
 pdf: "https://seu-e.cat/documents/1578882/8975540/25_2014.pdf/4a9ac62e-14e5-4e2a-b8cb-382960a2bd45"
 pagines: 4
-paraules: 1430
+paraules: 1422
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -79,8 +79,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 a) La restauració de la realitat física alterada i de l'ordre jurídic vulnerat,
 b) La imposició de sancions,
 c) La determinació dels danys i els perjudicis causats.
@@ -139,8 +137,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 audiència per un termini mínim de quinze dies a la persona interessada, algun dels
 requeriments previstos en les lletres a) i b) de l'apartat 3 de l'article 267 d'aquest

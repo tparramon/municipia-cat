@@ -8,9 +8,9 @@ titol: "ACTA 062018"
 url: "https://seu-e.cat/documents/1578882/9618776/ACTA+062018.pdf/c1ada801-c53c-4df5-ada9-65965c88eb77"
 pdf: "https://seu-e.cat/documents/1578882/9618776/ACTA+062018.pdf/c1ada801-c53c-4df5-ada9-65965c88eb77"
 pagines: 22
-paraules: 9068
+paraules: 8819
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 4.- Aprovació, si s'escau, del Conveni de col-laboració, de finançament i d'encàrrec
 de gestions entre el Consell Comarcal del Pallars Sobirà i els 15 Ajuntaments del
 Pallars Sobirà per a l'execució del Projecte "Ruta Turística de l'Electrificació del
@@ -118,7 +117,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats des de
 la darrera sessió plenària, la qual ha estat lliurada juntament amb la convocatòria
@@ -194,7 +192,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 133/2018 / 19/11/18 / Alta al Padró Municipal d'Habitants al nucli de Peramea.
 
 134/2018 l 20/11/18 ( Concessió de llicència urbanística per la pavimentació de 60 m2
@@ -268,7 +265,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 Conveni de col-laboració entre el Consell Comarcal del Pallars Sobirà i l'Ajuntament de Baix
 Pallars en matèria de serveis socials i altres programes relatius al benestar social i polítiques
 d'igualtat 2018.
@@ -322,7 +318,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 PACTES
 Primer. Objecte
@@ -381,7 +376,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Servei Teleassistència (Previsió dèficit 2018) 2.607,36 €
 77.973,76 €
 Total habitants Pallars Sobirà IDESCAT 2017 6947
@@ -436,7 +430,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 Quart. Comissió de seguiment
 
@@ -495,7 +488,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i
 serveis dels Ens Locals.
@@ -606,7 +598,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 D'altra part, el Sr. Llorenç Sànchez Abrié , alcalde de l'Ajuntament de Vall de Cardós, que actua en el
 nom i representació d'aquest Ajuntament.
@@ -744,7 +735,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-
 4.- Que d'acord amb el que estableix la lletra c) de l'article 25.1 del Decret legislatiu 4/2003, de 4 de
 novembre, pel qual s'aprova el Text refós de la Llei de l'organització comarcal de Catalunya,
 correspon a la comarca l'exercici de les competències que li deleguin o li encarreguin, entre altres,
@@ -795,7 +785,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Els Ajuntaments es comprometen a aportar abans de l'inici de les obres, un certificat d'acord de Ple
 d'aprovació del present conveni i del projecte executiu presentat, a més del permís d'obra per
 executar-lo en els terrenys de l'ajuntament. A més hauran d'aportar certificat i documents
@@ -844,7 +833,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 15 -->
-
 
 Aquest conveni tindrà vigència des de la seva signatura i fins a la finalització del projecte i el
 lliurament de les obres executades als ajuntaments titulars del camí i de la presa.
@@ -900,7 +888,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-
 Atès el que preveuen els articles 110 a 112 de la Llei 26/2010, del 3 d'agost, de règim
 jurídic i de procediment de les administracions públiques de Catalunya i l'article 309 del
 Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i
@@ -950,7 +937,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-
 Aplicació Descripció dereenie BAIXA l Cens
 Progr. j Econòmica
 011 310.00 Interessos préstec La Caixa 1.000,00 -800,00 200,00
@@ -992,7 +978,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 18 -->
-
 
 Atès l'informe de secretaria — intervenció, de data 17 de desembre de 2018, sobre la
 legislació aplicable i el procediment a seguir.
@@ -1045,7 +1030,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 19 -->
-
 
 La pressió d'aquesta fauna sobre la nostra activitat, ja sigui pels atacs creixents d'ossos,
 voltors i guineus, pels danys i pèrdues de collites en les nostres finques provocades per
@@ -1159,7 +1143,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 21 -->
-
 
 El Sr. Alcalde li respon que espera que el posin ven aviat perquè ja es va demanar al
 Consell Comarcal.

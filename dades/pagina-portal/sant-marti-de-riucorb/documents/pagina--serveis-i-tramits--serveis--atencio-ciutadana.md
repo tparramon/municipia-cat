@@ -25,4 +25,4 @@ Horari: dilluns a divendres de10:00 h a 13:00h.
 
 - Atenció telefònica a través del telèfon: 973 330 111
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#91f0fbe4ffe5f0fcf4ffe5d1e2f0ffe5fcf0e3e5f8e3f8e4f2fee3f3bff2f0e5)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#54353e213a203539313a201427353a20393526203d263d21373b26367a373520)
