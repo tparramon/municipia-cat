@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+NUMERO+7/8ba7d0fd-438e-4293-8cd
 pagines: 5
 paraules: 1713
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

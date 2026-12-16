@@ -8,12 +8,12 @@ titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 data: "2026-12-11"
 pagines: 1
-paraules: 5959
+paraules: 5975
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple | 13/2026 | 16-12-2026 | 20:00 H | Sala de Plens | Extraordinària | Aprovació, si s'escau, de la 2a.certificació d'obra i les factures de la "Renovació de dos trams i digitalització de la xarxa de distribució d’aigua potable en el municipi de la Floresta" Aprovació inicial, si s'escau, del pressupost per a l'exercici 2027 Aprovar, si s'escau, l'addenda del conveni EMPIC per a l'any 2027 Aprovar, si s'escau, l'adhesió a l'acord marc per a la compra de bosses compostables Aprovar, si s'escau, l'increment salarial dels treballadors laborals |  |
 | Ple | 12/2026 | 04-11-2026 | 20:00 H | Sala de Plens | Ordinària | Aprovació de les actes de les sessions anteriors Sorteig dels membres de la mesa electoral per les eleccions generals del proper 29 de novembre de 2026. Aprovació, si s'escau, de les certificacions d'obra i les factures de la "Renovació de dos trams i digitalització de la xarxa de distribució d’aigua potable en el municipi de la Floresta" Aprovació, si s'escau, de la moció per a l'impuls d'un pacte d'estat per la dependència i les cures Donar compte dels Decrets d'Alcaldia Precs i preguntes |  |
 | Ple | 11/2026 | 01-10-2026 | 20:00 H | Sala de Plens | Extraordinària | Aprovació, si escau, del Compte General 2025 Aprovació, si escau, de l'adjudicació de l'obra "Construcció d'un parc infantil i zona enjardinada" Aprovació, si escau, de l'adhesió al Mil·lenari de les Assemblees de Pau i Treva (1027–2027) Aprovació, si escau, de la delegació a la Diputació de Lleida de la via executiva de la taxa d'escombraries i de l'IVTM Aprovació, si escau, del Conveni Col·laboració entre l'Ajuntament de la Floresta i diferents associacions |  |

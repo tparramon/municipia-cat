@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/serveis-i-tra
 data: "2016-09-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 66
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els canals d'accés als serveis de l'Ajuntament de Tarrés són:
 
@@ -26,3 +26,7 @@ Horari: dimarts de 15:00h a 19:30h.
 dimecres de 08:00h a 14:30h.
 
 divendres de 15:30h a 20:00h.
+
+- Atenció telefònica a través del telèfon: 973 17 56 20.
+
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

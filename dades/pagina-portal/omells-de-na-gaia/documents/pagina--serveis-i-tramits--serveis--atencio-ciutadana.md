@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/se
 data: "2019-08-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 59
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els canals d'accés als serveis dels Omells de na Gaia són:
 
@@ -23,4 +23,4 @@ Els canals d'accés als serveis dels Omells de na Gaia són:
 
 - Atenció telefònica a través del telèfon: 973330235
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

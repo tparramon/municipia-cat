@@ -9,12 +9,12 @@ url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/in
 data: "2020-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 143
+paraules: 144
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals.
 
 Les funcions bàsiques del Delegat de Protecció de Dades són les descrites a l’article 39.1 del Reglament 2016/679 i principalment són: informar i assessorar de les seves obligacions al responsable o encarregat del tractament i als empleats que s’ocupen del tractament; supervisar el compliment del que disposa la normativa de protecció de dades i de les polítiques del responsable o encarregat en matèria de protecció de dades, inclosa l’assignació de responsabilitats, la conscienciació i la formació del personal que participa en les operacions de tractament i les autories corresponents; oferir l’assessorament que se li sol·licita sobre l’avaluació d’impacte relativa a la protecció de dades i supervisar-ne l’aplicació; cooperar amb l’autoritat de control; actuar com a punt de contacte de l’autoritat de control.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

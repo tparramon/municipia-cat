@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2324095/0/ANUNCI/9214f3eb-7444-4602-b841-5c33d
 pagines: 1
 paraules: 310
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

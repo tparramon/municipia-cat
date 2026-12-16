@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La normativa urbanística de l'Ajuntament de Cabó vé regulada per les Normes de Planejament Urbanístic. Municipis de l'Alt Pirienu aprovat definitvament pel Conseller de Territori i Sostenibilitat el 18/02/2015 i que han estat publicades al DOGC núm. 6855 de data 21/04/2015.
 

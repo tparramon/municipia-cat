@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+N%C3%9AMERO+8/b7a689e5-ac3d-4b8
 pagines: 6
 paraules: 1792
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

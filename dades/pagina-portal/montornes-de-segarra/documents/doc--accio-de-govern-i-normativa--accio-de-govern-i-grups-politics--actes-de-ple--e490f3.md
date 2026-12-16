@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/ACTA+2+2020/c92a8ea2-b299-4bb0-82b6-
 data: "2020-03-02"
 pdf: "https://seu-e.cat/documents/3210543/0/ACTA+2+2020/c92a8ea2-b299-4bb0-82b6-4c4840610f15"
 pagines: 8
-paraules: 2898
+paraules: 2810
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -73,8 +73,7 @@ GESTIÓ D’ENGINYERIA i ARQUITECTURA SL pels lots 1.1.1, 1.1.2, 1.1.3, i 1.1.4.
 
 SOLER ENERGY SERVICE pels lots 4.1, 4.2.1, 4.2.2, 4.2.3 i 4.2.4. 
 
-2. Que en data 27 de maig de 2019 es va procedir a la formalització dels pertinents contractes administratius de l'Acord marc, amb les empreses ESITEC ENERGIA SL, GESTIÓ D’ENGINYERIA i ARQUITECTURA SL, SONIGEO SERVICIOS ENERGÉTICOS SL, INGENIEROS EMETRES SLP, CITLED SLU, ENRIC MORAN, LA VOLA 1981 SA, MIATEC INNOVA SL, NOVATILU SL, ELECTRICITAT BOQUET SL, UTE ETRABONAL-ETRALUX SAU, CITELUM IBERICA SA, CM SALVI SL, SACOPA SAU, PROVEIMENTS D’AIGUA SA, MUNTATGES LLEIDA SA, ALUMBRADOS 
-
+2. Que en data 27 de maig de 2019 es va procedir a la formalització dels pertinents contractes administratius de l'Acord marc, amb les empreses ESITEC ENERGIA SL, GESTIÓ D’ENGINYERIA i ARQUITECTURA SL, SONIGEO SERVICIOS ENERGÉTICOS SL, INGENIEROS EMETRES SLP, CITLED SLU, ENRIC MORAN, LA VOLA 1981 SA, MIATEC INNOVA SL, NOVATILU SL, ELECTRICITAT BOQUET SL, UTE ETRABONAL-ETRALUX SAU, CITELUM IBERICA SA, CM SALVI SL, SACOPA SAU, PROVEIMENTS D’AIGUA SA, MUNTATGES LLEIDA SA, ALUMBRADOS
 
 <!-- pàgina 3 -->
 
@@ -187,8 +186,7 @@ L’alcalde proposa al ple l’adopció del següent acord:
 
 **Tercer** .- Nomenar responsable del contracte a Dionís Oña Martín. 
 
-**Quart** .- Notificar la resolució a l'adjudicatari en el termini de deu dies a partir de la data de la signatura de la Resolució. 
-
+**Quart** .- Notificar la resolució a l'adjudicatari en el termini de deu dies a partir de la data de la signatura de la Resolució.
 
 <!-- pàgina 6 -->
 
@@ -281,8 +279,7 @@ Es dona compte dels decrets d’alcaldia que seguidament es relacionen:
 |**6**|**10/02/2020**|**Concessió llicència obres per tancar porxada existent.**|
 
 
-L’acord s’aprova per unanimitat dels assistents 
-
+L’acord s’aprova per unanimitat dels assistents
 
 <!-- pàgina 8 -->
 
@@ -299,6 +296,5 @@ La regidora Laura Cortada pregunta sobre la situació en què es troba el concur
 
 Sense més punts a l’ordre del dia es dona per acabada la sessió. 
 
-L’alcalde Yasmina Masana Caston - DNI Vist i plau, 47691184V (AUT) DIONÍS OÑA Firmado Firmado digitalmente MARTÍN - digitalmente por DIONÍS OÑA DNI MARTÍN - DNI por Yasmina Masana Caston - DNI 40871569V 40871569V (SIG) Fecha: 2020.06.04 47691184V (AUT) (SIG) 13:46:20 +02'00' 
-
+L’alcalde Yasmina Masana Caston - DNI Vist i plau, 47691184V (AUT) DIONÍS OÑA Firmado Firmado digitalmente MARTÍN - digitalmente por DIONÍS OÑA DNI MARTÍN - DNI por Yasmina Masana Caston - DNI 40871569V 40871569V (SIG) Fecha: 2020.06.04 47691184V (AUT) (SIG) 13:46:20 +02'00'
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/ACTA+3+2020/97ae9881-f43a-47f1-9702-
 data: "2020-06-22"
 pdf: "https://seu-e.cat/documents/3210543/0/ACTA+3+2020/97ae9881-f43a-47f1-9702-e41b36816e8d"
 pagines: 10
-paraules: 3006
+paraules: 2874
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -122,8 +122,6 @@ Aquesta modificació es finança amb càrrec a baixes de crèdits d'altres aplic
 |||altres||||
 |||**TOTAL BAIXES**||2.143,64|2.356,36|
 
-
-
 <!-- pàgina 4 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
@@ -151,8 +149,7 @@ Aprovació de les memòries justificatives de la Subvenció Dinamització Territ
 
 Vist què s’ha publicat al DOGC el dia  30 de maig de 2019, DECRET 3/2002, de 24 de desembre, pel qual s’aproven les bases reguladores de les subvencions per a la dinamització territorial per als anys 2018 i 2019. 
 
-Vist l’ edicte de resolució definitiva d’atorgament de la subvenció “Pla de Dinamització 2018-2019” amb expedient PRE076/19/00202 i atès la necessitat d’aquest ajuntament d’adjudicar l’obra per complir amb els terminis establerts, convé aprovar les memòries d’obres per Decret d’alcaldia i que posteriorment aquest decret sigui ratificat pel ple de 
-
+Vist l’ edicte de resolució definitiva d’atorgament de la subvenció “Pla de Dinamització 2018-2019” amb expedient PRE076/19/00202 i atès la necessitat d’aquest ajuntament d’adjudicar l’obra per complir amb els terminis establerts, convé aprovar les memòries d’obres per Decret d’alcaldia i que posteriorment aquest decret sigui ratificat pel ple de
 
 <!-- pàgina 5 -->
 
@@ -202,9 +199,7 @@ Vist el conveni de col·laboració entre el Consell comarcal de la Segarra i l�
 
 Atès que en data 31 de març de 2020 el Consell Comarcal va notificar a l’Ajuntament l’actualització de l’Annex número 1 per a l’anualitat de 2020. 
 
-Atès que l’aportació màxima total prevista per al 2020 és: 
-
-
+Atès que l’aportació màxima total prevista per al 2020 és:
 
 <!-- pàgina 7 -->
 
@@ -268,8 +263,7 @@ _En ús de les atribucions que tinc conferides,_
 
 _RESOLC_ 
 
-_Primer.- Aprovar la pròrroga de l’addenda del conveni de cooperació interadministrativa, en matèria d’assistència tècnica en els termes previstos anteriorment._ 
-
+_Primer.- Aprovar la pròrroga de l’addenda del conveni de cooperació interadministrativa, en matèria d’assistència tècnica en els termes previstos anteriorment._
 
 <!-- pàgina 9 -->
 
@@ -308,8 +302,6 @@ Es dona compte dels decrets d’alcaldia que seguidament es relacionen:
 |**25**|**30/04/2020**|**Aprovació de factures mes d’abril**|
 |**26**|**20/05/2020**|**Modificació de crèdit per incorporació de romanents**|
 
-
-
 <!-- pàgina 10 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
@@ -345,6 +337,5 @@ La secretària
 
 L’alcalde Vist i plau 
 
-Yasmina Masana Caston - DNI DIONÍS Firmado 47691184V (AUT) digitalmente Firmado digitalmente por OÑA por DIONÍS OÑA Yasmina Masana Caston - DNI 47691184V (AUT) MARTÍN - MARTÍN - DNI 40871569V Fecha: 2020.06.22 15:43:27 +02'00' DNI (AUT) 40871569V Fecha: 2020.06.22 C. Església, 2 (AUT) 17:53:15 +02'00' 
-
+Yasmina Masana Caston - DNI DIONÍS Firmado 47691184V (AUT) digitalmente Firmado digitalmente por OÑA por DIONÍS OÑA Yasmina Masana Caston - DNI 47691184V (AUT) MARTÍN - MARTÍN - DNI 40871569V Fecha: 2020.06.22 15:43:27 +02'00' DNI (AUT) 40871569V Fecha: 2020.06.22 C. Església, 2 (AUT) 17:53:15 +02'00'
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2032792/21489413/Doc+I_DOCUMENT+MEM%C3%92RIA+w
 pagines: 84
 paraules: 43048
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

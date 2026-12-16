@@ -9,12 +9,16 @@ url: "https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia/informacio-in
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 111
+paraules: 150
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de La Quar funciona en règim de Consell Obert. El Consell Obert és una peculiaritat d’alguns municipis amb pocs habitants que es caracteritzen per la inexistència d’organització municipal com a tal, de manera que són tots els habitants que, reunits en assemblea veïnal deliberen i prenen les decisions que, en el règim ordinari, corresponen al ple de l’ajuntament.
 
 Funcionen en Consell Obert:
+
+- Els municipis que tradicionalment i voluntàriament comptin amb aquest singular règim de govern i administració.
+
+- Els altres en els quals per la seva localització geogràfica, la millor gestió dels interessos municipals o altres circumstàncies ho facin aconsellable.
 
 En el règim del Consell Obert, el govern i l’administració municipals corresponen a un/a alcalde/ssa i una assemblea veïnal de la qual formen part tots els electors. Ajusten el seu funcionament als usos, costums i tradicions locals i, si no, al que estableixen les lleis sobre règim local.

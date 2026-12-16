@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 244
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El terme municipal de la Floresta (5,69 km2) forma una franja allargada de nord a sud, al límit amb la plana d’Urgell. Es troba a 316 metres d’altitud, vora el torrent de la Femosa.
 

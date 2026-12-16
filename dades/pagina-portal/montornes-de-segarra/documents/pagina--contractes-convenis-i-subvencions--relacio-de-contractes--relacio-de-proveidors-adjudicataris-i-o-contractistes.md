@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/c
 data: "2017-03-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 128
+paraules: 125
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 35088984T JOAN GUTIERREZ MARQUEZ
 
@@ -64,5 +64,3 @@ P2500007E CONSELL COMARCAL DE LA SEGARRA
 Q0801031F AGÈNCIA CATALANA DE L'AIGUA
 
 W0013547E BNP PARIBAS LEASE GROUP, S.A.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/montornesdesegarra/indicadors-de-transparencia)

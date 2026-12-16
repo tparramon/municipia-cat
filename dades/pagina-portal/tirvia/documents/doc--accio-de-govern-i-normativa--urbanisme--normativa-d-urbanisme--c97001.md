@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2032792/21489413/Doc+II_DOCUMENT+NORMATIVA+web
 pagines: 30
 paraules: 7585
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

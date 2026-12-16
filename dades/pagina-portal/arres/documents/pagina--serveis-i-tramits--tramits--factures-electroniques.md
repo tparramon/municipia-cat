@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-03-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 85
+paraules: 64
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Facturació Electrònica
 
@@ -30,11 +30,3 @@ El format electrònic per a emetre factures electròniques a l'Administració é
 Més informació:
 
 - [CONSORCI ADMINISTRACIÓ OBERTA DE CATALUNYA (AOC) - eFACT](http://www.aoc.cat/Inici/SERVEIS/Relacions-amb-la-ciutadania/e.FACT-Empreses)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
-
-Dades que evaluen aspectes del l'Ajuntament d'Arres
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
-
-Les diverses formes de contactar amb l' Ajuntament d'Arres
