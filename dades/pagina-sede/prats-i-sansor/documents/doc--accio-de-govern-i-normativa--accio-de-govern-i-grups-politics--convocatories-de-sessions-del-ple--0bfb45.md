@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25175"
 titol: "Anunci de la convocatòria"
 url: "https://pratsisansor.eadministracio.cat/preview-document/f4eae005-a23a-465a-bfad-4caeff29c87e"
-pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnO12HJFxqRcbbjgg9fNwHFzavxtlR6E91sWTSAZeQFc6hVH1FrqIEJI9yRWHeFus2xBcahb6P1Bdm4H3A-xDMxqVZK0oM375Ln0hE9vxdHswJxnwNZL2OGNvd_Qq4wr5YLYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlZbci1cxQtqoKTRbGFv3cuFDDvACE_lcfThMJ7UcTXcZ-LMn2LpfabrQ-ngqPoLOmxBcahb6P1Bdm4H3A-xDMyXoFSuXCeFU0yRz26eUHD7-ajcYFa2CI1BtrjCndYObD-YbhZDo-RUMorqIrbo4lY.pdf"
 pagines: 2
 paraules: 223
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25175"
 titol: "ANUNCI APROVACIO DEFINITIUa"
 url: "https://pratsisansor.eadministracio.cat/preview-document/930403e0-fee8-48bd-af9c-6a96cd03f56a"
-pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqql2PINqiWPewdvUOlBCa-sorRD1hk4M4x3kyx7u9WQ6HM0iGlLQoEWRXCo3AiGkGxBcahb6P1Bdm4H3A-xDMxqVZK0oM375Ln0hE9vxdHswJxnwNZL2OGNvd_Qq4wr5YLYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtTZ2XFaUk24S-7KtVrqPaIgZq05AVJmgiPHmOuitUbygl5bGmv79JTBZ7oW7dAKoGxBcahb6P1Bdm4H3A-xDMyXoFSuXCeFU0yRz26eUHD7-ajcYFa2CI1BtrjCndYObD-YbhZDo-RUMorqIrbo4lY.pdf"
 pagines: 1
 paraules: 303
 extraccio: "text-natiu"
