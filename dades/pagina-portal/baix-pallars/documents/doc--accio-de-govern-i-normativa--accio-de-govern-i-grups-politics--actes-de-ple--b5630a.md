@@ -8,9 +8,9 @@ titol: "ACTA 022018"
 url: "https://seu-e.cat/documents/1578882/9618776/ACTA+022018.pdf/cb724d6a-e5e0-4d8b-bbe5-36efbdf9782a"
 pdf: "https://seu-e.cat/documents/1578882/9618776/ACTA+022018.pdf/cb724d6a-e5e0-4d8b-bbe5-36efbdf9782a"
 pagines: 20
-paraules: 7890
+paraules: 7675
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -59,7 +59,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -112,7 +111,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 La forma d'adjudicació del contracte d'obres de "Actuacions d'inversió al camí públic
 local d'accés al nucli de Peramea" serà el procediment obert, en el qual tot empresari
 interessat podrà presentar una proposició, quedant exclosa tota negociació dels termes
@@ -163,7 +161,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 4 -->
-
 
 Podran presentar proposicions les persones naturals o jurídiques, espanyoles o
 estrangeres, que tinguin plena capacitat d'obrar, no estiguin incurses en prohibicions per
@@ -216,7 +213,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 participar en el procediment i en els plecs del contracte o, en defecte d'això, a l'establert
 reglamentàriament.
@@ -385,7 +381,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 criteris d'adjudicació, i tramitació urgent anunciat en el Perfil de contractant, faig constar
 que conec el Plec que serveix de base al contracte i ho accepto íntegrament, prenent
 part de la licitació i comprometent-me a dur a terme l'objecte del contracte per l'import
@@ -436,7 +431,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 Conformen la Mesa de contractació els seguents membres:
 
@@ -498,7 +492,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-
 compliment dels requisits previs al fet que fa referència l'article 146.1 del Text Refós de
 la Llei de Contractes del Sector Públic, així com de trobar-se al corrent en el compliment
 de les seves obligacions tributàries i amb la Seguretat Social, de disposar efectivament
@@ -549,7 +542,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 vegada depurades les responsabilitats al fet que es refereix el citat article 100.
 Clàusula catorzena.- Adjudicació del contracte.
@@ -604,7 +596,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 A l'efecte del pagament, l'Administració expedirà mensualment, en els primers deu dies
 seguents al mes al que corresponguin, certificacions que comprenguin l'obra executada
@@ -716,7 +707,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Dins del termini de quinze dies anteriors al compliment del termini de garantia, el
 director facultatiu de l'obra, d'ofici o a instàncies del contractista, redactarà un informe
 sobre l'estat de les obres. Si aquest fos favorable, el contractista quedarà rellevat de
@@ -768,7 +758,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 15 -->
-
 
 Conforme a la Disposició Addicional Trentè Tercera del Text Refós de la Llei de
 Contractes del Sector Públic, el contractista tindrà obligació de presentar la factura que
@@ -874,7 +863,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 17 -->
-
 
 Tercer.- Aprovar el Plec de Clàusules Administratives Particulars que regirà el contracte
 d'obres de "Actuacions d'inversió al camí públic local d'accés al nucli de Peramea" per
