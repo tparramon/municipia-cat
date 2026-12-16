@@ -19,7 +19,7 @@ Adreça postal: Francesc Moragas, s/n
 
 Telèfon: 93 469 49 00
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#147b6673603a797b7a6073756054707d76753a777560)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8ce3feebf8a2e1e3e2f8ebedf8cce8e5eeeda2efedf8)
 
 Horari d'atenció: De 8:30 a 14h.
 
