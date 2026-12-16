@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Baix Pallars no disposa de cap resolució relativa a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs.
 

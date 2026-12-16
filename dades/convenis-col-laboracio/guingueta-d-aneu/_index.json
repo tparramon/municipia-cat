@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25903",
+  "nom": "Guingueta d'Àneu",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://guingueta.ddl.net",
+  "slug_portal": "laguinguetadaneu"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-984d80",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament de la Guingueta d'Àneu i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI)  relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 9 de juliol de 2021 (n. conveni: 34521C101) (CE Guingueta d'Àneu -Escart 1735).",
+   "data": "2025-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0078/2025_5_0078_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0078/2025_5_0078_0.pdf",
+   "fitxer": "documents/CVL-2025-984d80.md",
+   "pagines": 2,
+   "paraules": 669,
+   "sha256": "b6c739adecbb637e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-db7a91",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de la Guingueta d'Àneu i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Guingueta d'Àneu -Escart 1735).",
+   "data": "2021-07-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1472/2021_5_1472_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1472/2021_5_1472_0.pdf",
+   "fitxer": "documents/CVL-2021-db7a91.md",
+   "pagines": 7,
+   "paraules": 2746,
+   "sha256": "4c549d6f5832f00f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

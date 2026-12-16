@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+3+POUMPM/3310720e-7541-469
 pagines: 11
 paraules: 3444
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

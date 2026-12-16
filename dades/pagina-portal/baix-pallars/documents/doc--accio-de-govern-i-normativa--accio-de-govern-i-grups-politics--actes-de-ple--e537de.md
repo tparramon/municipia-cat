@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+07_2017+13112017.pdf/74bd
 data: "2017-11-13"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+07_2017+13112017.pdf/74bd426f-260e-432d-b067-53aa0434323d"
 pagines: 4
-paraules: 1488
+paraules: 1450
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -59,7 +59,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -166,7 +165,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 - El Sr. Javier Aguilar Villajos vindrà obligat a constituir una assegurança de
 responsabilitat civil pels danys i perjudicis que es puguin ocasionar a béns o persones

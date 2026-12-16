@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+04_2017+03082017.pdf/c54c
 data: "2017-08-03"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+04_2017+03082017.pdf/c54c0420-42c5-4227-ad65-40cee0bd9bfa"
 pagines: 12
-paraules: 4309
+paraules: 4178
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -61,7 +61,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 6.- Aprovació del Compte General de l'exercici 2016.
 7.- Informes d'Alcaldia.
@@ -385,7 +384,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 Segon.- Sotmetre aquest acord a informació pública mitjançant anunci al tauler
 d'anuncis de la Corporació, a l'e-tauler i al Butlletí Oficial de la Província de Lleida,
 durant el termini de trenta dies, a fi que els interessats puguin formular reclamacions,
@@ -500,7 +498,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 PATRIMONI NET I PASSIU:
 
 A) Patrimoni net 3.270.260,09 €
@@ -565,7 +562,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 9 -->
-
 
 Total ajustos -8.000,00 €
 Resultat pressupostari ajustat 73.821,48 €
@@ -689,7 +685,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 No havent cap altre assumpte a tractar, el Sr. Alcalde dóna per conclòs el Ple de la
 Corporació, sent les vint-i-una hores i cinquanta - cinc minuts, a Gerri de la Sal, 3
