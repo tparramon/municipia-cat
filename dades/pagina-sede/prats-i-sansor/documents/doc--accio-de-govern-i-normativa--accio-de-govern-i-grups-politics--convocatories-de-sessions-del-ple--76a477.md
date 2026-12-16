@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25175"
 titol: "DECRET 2021-0287 [Decret de la convocatòria]"
 url: "https://pratsisansor.eadministracio.cat/preview-document/d992518a-9f6f-457c-b1ae-3e6914b01343"
-pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvlqfzNxwIkgSewg9bMSN-pSYwhsVoLoJw30SuvDqYP1wKe6pZ7EYDH1kIhmzeRXuWxBcahb6P1Bdm4H3A-xDMxqVZK0oM375Ln0hE9vxdHswJxnwNZL2OGNvd_Qq4wr5YLYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://pratsisansor.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnnffPsNDk32Goi4uZemTzWMtIAffBLvLk4sXGnzcvZTHNmuHXegUmKAsvkxAkoYMmxBcahb6P1Bdm4H3A-xDMyXoFSuXCeFU0yRz26eUHD7-ajcYFa2CI1BtrjCndYObD-YbhZDo-RUMorqIrbo4lY.pdf"
 pagines: 34
 paraules: 16641
 extraccio: "text-natiu"
