@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25071"
 titol: "Ordenança nº 4 reguladora de l&#039;impost sobre construccions, instal·lacions i obres BOP nº236 09122024"
 url: "https://cava.eadministracio.cat/preview-document/b1127705-0a8c-4707-80fd-a37f1038644c"
-pdf: "https://cava.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgZ9dUhB5QNw8gaF9THttJlGYKxkIGrQN6YrMZ0sqy5Ap1vKvmt0dR_cxzt4P01CdWxBcahb6P1Bdm4H3A-xDMwTkXDfNke4e1W6RHjU-_zPiBj7RfakWuC_DL1aa9RoNHDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://cava.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnu7Y7eqbcjeSZgboQQiHlmvDpV1-prEiAln3s54v_dMagRm8RsZ081ZRxjMQ394j2xBcahb6P1Bdm4H3A-xDMwELmxYmBX2mJ0gx5Qr6gSw-ZJ_4tB3aim1rB8AHo6ZkS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 9
 paraules: 3807
 extraccio: "text-natiu"
