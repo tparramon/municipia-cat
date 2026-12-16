@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28109/0/Inventari+municipal/aec40311-7bda-4ee6
 pagines: 1
 paraules: 160
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

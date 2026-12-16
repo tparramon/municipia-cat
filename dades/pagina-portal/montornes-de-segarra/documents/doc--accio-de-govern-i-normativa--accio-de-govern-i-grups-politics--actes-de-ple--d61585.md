@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/Acta+ple+2-2021/c1105d3e-1e01-4991-9
 data: "2021-02-22"
 pdf: "https://seu-e.cat/documents/3210543/0/Acta+ple+2-2021/c1105d3e-1e01-4991-9924-bcb3e15b7d2b"
 pagines: 9
-paraules: 3157
+paraules: 3003
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -84,8 +84,6 @@ C. Església, 2 Tel. I fax 973 348046 25340 Montornès de Segarra http://montorn
 |5|25/01/2021|Estimació  instància L.C.C disconformitat fra|
 |6|26/01/2021|Aprovació contracte cessió en comodat pergamins Arxiu|
 
-
-
 <!-- pàgina 3 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
@@ -122,8 +120,7 @@ Montornès de Segarra, 9 de novembre de 2020
 
 L’Alcalde, 
 
-Dionís Oña Martín” 
-
+Dionís Oña Martín”
 
 <!-- pàgina 4 -->
 
@@ -196,8 +193,7 @@ Acord de l’ajuntament de Montornès de Segarra d’adhesió a l’acord marc d
 
 GIROCOPI, S.L – SISTEMES D’ORGANITZACIÓ, S.A. – UTE: 
 
-Lot: 1,2,3,4,5,6,7,8,9,10,11,12,17 i 19 
-
+Lot: 1,2,3,4,5,6,7,8,9,10,11,12,17 i 19
 
 <!-- pàgina 6 -->
 
@@ -224,8 +220,7 @@ Article 153 i 220 de la nova LCSP pel que fa a la formalització dels contractes
 
 Disposició addicional 3a. de la nova LSCP. 
 
-Plecs de clàusules administratives particulars i prescripcions tècniques que regeixen l’Acord marc de subministrament d’equips d’impressió i de multifunció en les modalitats de compra i arrendament, amb destinació a les entitats locals de Catalunya (Exp. 2017.02) aprovats per la Resolució de Presidència de 5 de març de 2018 i publicats al perfil de contractant de l’entitat. 
-
+Plecs de clàusules administratives particulars i prescripcions tècniques que regeixen l’Acord marc de subministrament d’equips d’impressió i de multifunció en les modalitats de compra i arrendament, amb destinació a les entitats locals de Catalunya (Exp. 2017.02) aprovats per la Resolució de Presidència de 5 de març de 2018 i publicats al perfil de contractant de l’entitat.
 
 <!-- pàgina 7 -->
 
@@ -258,8 +253,7 @@ Per tot això, d’acord als els antecedents abans esmentats i els fonaments de 
 
 **Quart.-** Notificar aquest acord a Control Group, com a empresa adjudicatària del contracte derivat de l’Acord marc de subministrament d’equips d’impressió i de multifunció direcció polígon industrial Casanova, C/ Montsant, 4 08272, Sant Fruitós de Bages (Barcelona) , així com a l’Associació Catalana de Municipis i Comarques - ACM (preferentment per e-notum al NIF G66436064 i el correu electrònic <u>centraldecompres@acm.cat o per correu al  carrer València núm. 231, 6a planta, 08007</u> Barcelona), tot donant-li els efectes de publicitat que siguin preceptius. 
 
-**Cinquè.-** Ratificar aquesta resolució en el proper ple ordinari que se celebri. 
-
+**Cinquè.-** Ratificar aquesta resolució en el proper ple ordinari que se celebri.
 
 <!-- pàgina 8 -->
 
@@ -300,8 +294,7 @@ La regidora Laura Cortada pregunta si hi ha alguna actuació del cementiri que e
 
 El Sr. Alcalde informa que estem en tràmits de reparar el retaule i estem a l’espera d’una resolució de la Diputació per saber si tenim una subvenció o no respecte a una actuació que hi ha previst fer. 
 
-El regidor Ferran Pardos explica, quant a la restauració del retaule, s’està treballant perquè ens indiquin quina és l’actuació que s’ha de fer exactament i paral·lelament, estem a l’espera que la Generalitat tregui a convocatòria un ajut que pugui subvencionar l’actuació, tot i que aquesta, normalment, és d’import reduït. També es parlarà amb la Diputació de Lleida  perquè subvencionin l’actuació en una part. 
-
+El regidor Ferran Pardos explica, quant a la restauració del retaule, s’està treballant perquè ens indiquin quina és l’actuació que s’ha de fer exactament i paral·lelament, estem a l’espera que la Generalitat tregui a convocatòria un ajut que pugui subvencionar l’actuació, tot i que aquesta, normalment, és d’import reduït. També es parlarà amb la Diputació de Lleida  perquè subvencionin l’actuació en una part.
 
 <!-- pàgina 9 -->
 
@@ -327,6 +320,5 @@ L’alcalde Vist i plau
 
 DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 40871569V 40871569V (AUT) Fecha: 2021.07.26 (AUT) 09:17:40 +02'00' 
 
-Dionís Oña Martín 
-
+Dionís Oña Martín
 

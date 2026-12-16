@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 106
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La gestió tributària dels següents impostos i taxes està està delegada a la Diputació de Lleida que la porta a terme a través de l'Organisme Autònom de Gestió i Recaptació de Tributs Locals (OAGRTL):
 

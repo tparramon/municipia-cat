@@ -8,13 +8,15 @@ titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/estamariu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
 data: "2017-01-30"
 pagines: 1
-paraules: 25
+paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| Professió actual: Electricista |  |
+Professió actual: Electricista
 
-| Professió actual: RRHH |  |
+Professió actual: RRHH
 
+|  |  |
+| --- | --- |
 | Professió actual: Professor escolar |  |
 | Professions anteriors: Periodista |  |

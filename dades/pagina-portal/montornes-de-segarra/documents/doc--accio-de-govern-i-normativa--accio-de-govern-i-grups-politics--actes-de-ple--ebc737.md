@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+NUMERO+5/2a08e722-ed61-4166-843
 pagines: 1
 paraules: 233
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

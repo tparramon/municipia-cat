@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+1+2020/5a36aeab-b14b-49ee-b3b5-
 pagines: 3
 paraules: 811
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

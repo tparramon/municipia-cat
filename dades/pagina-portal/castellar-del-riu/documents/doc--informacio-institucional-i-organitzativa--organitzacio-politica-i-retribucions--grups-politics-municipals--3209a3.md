@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/4947267/0/CARTIP%C3%80S+MUNICIPAL.pdf/fd9d73d8
 pagines: 4
 paraules: 1312
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

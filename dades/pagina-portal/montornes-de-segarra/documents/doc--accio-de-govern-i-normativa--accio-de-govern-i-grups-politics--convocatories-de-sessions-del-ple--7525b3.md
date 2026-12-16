@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/PLE+ORDINARI+22.06.20/295948dd-9ebe-
 pagines: 1
 paraules: 155
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

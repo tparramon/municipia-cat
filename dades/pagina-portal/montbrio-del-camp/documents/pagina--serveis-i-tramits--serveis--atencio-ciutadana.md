@@ -51,4 +51,4 @@ Telèfon: 977 826 010
 
 Fax: 977 826 502
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#224348574c56434f474c56624f4d4c5640504b4d46474e41434f520c414356)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#45242f302b312428202b3105282a2b3127372c2a212029262428356b262431)

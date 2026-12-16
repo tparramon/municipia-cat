@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2032792/0/Convocat%C3%B2ria+Ple+extraordinari+
 pagines: 1
 paraules: 97
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

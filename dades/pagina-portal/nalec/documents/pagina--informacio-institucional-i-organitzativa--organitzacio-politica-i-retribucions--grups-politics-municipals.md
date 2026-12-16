@@ -8,11 +8,11 @@ titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 data: "2018-12-03"
 pagines: 1
-paraules: 36
+paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Grup polític | Portaveu | Web | Indemnitzacions | Documents | Més informació | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | CiU |  |  |  |  |  |  |
 | ERC-AM |  |  |  |  |  |  |

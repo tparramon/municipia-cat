@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/ACTA+DE+CONSTITUCI%C3%93.pdf/6c605c9
 data: "2019-06-15"
 pdf: "https://seu-e.cat/documents/3210543/0/ACTA+DE+CONSTITUCI%C3%93.pdf/6c605c96-1a4d-49be-8aac-7dadfbcc0817"
 pagines: 4
-paraules: 2049
+paraules: 2043
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

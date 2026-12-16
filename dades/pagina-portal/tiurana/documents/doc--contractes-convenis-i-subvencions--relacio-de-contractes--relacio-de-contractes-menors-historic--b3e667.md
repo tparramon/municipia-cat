@@ -8,9 +8,9 @@ titol: "Contracte explotació local social"
 url: "https://seu-e.cat/documents/2324095/0/Contracte+explotaci%C3%B3+local+social/83458560-a622-43ef-ace9-bca6d6b57475"
 pdf: "https://seu-e.cat/documents/2324095/0/Contracte+explotaci%C3%B3+local+social/83458560-a622-43ef-ace9-bca6d6b57475"
 pagines: 14
-paraules: 4930
+paraules: 4890
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -68,6 +68,7 @@ Pàgina 1 de 11
 
 sl AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 Vist que en data 07 de juny de 2017, es va emetre Informe de Secretaria sobre la legislació
 aplicable i el procediment a seguir.
@@ -128,6 +129,7 @@ vvvvyv.tiurana.cat l ajuntamentOtiurana.cat Í turisme Etiurana.cat Pàgina 2 de
 
 sl AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 CLÀUSULES
 
@@ -182,6 +184,7 @@ vvvvyv.tiurana.cat l'ajuntamentetiurana.cat l turisme Otiurana.cat Pàgina 3 de 
 
 sr AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 ANNEXI
 
@@ -248,6 +251,7 @@ i
 
 sl AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 En tot cas, s'estableixen els seguents imports màxims als consumibles qualificats com a
 ESSENCIALS Il OBLIGATORIS per al servei:
@@ -305,6 +309,7 @@ Al HH do
 
 des AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 HORARI D'ESTIU (de l'1 de maig al 30 de setembre, ambdós inclosos):
 
@@ -362,6 +367,7 @@ myv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 5 de 11
 
 dE AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 4.3- El contractista estarà obligat a facilitar a l'Ajuntament un sistema àgil i fidedigne
 d'informació sobre la prestació del servei, així com els comptes d'ingressos i despeses i els
@@ -423,6 +429,7 @@ i
 
 Sr AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 SETENA.- DRETS DEL CONTRACTISTA
 
@@ -501,6 +508,7 @@ vyv.tiurana.cat l ajuntamentOtiurana.cat I turismeEtiurana.cat Pàgina 8 de 11
 
 des AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 d) No admetre els usuaris en el gaudiment del servei, quan aquells compleixin tots els
 requisits necessaris.
@@ -569,6 +577,7 @@ vvvvyv.tiurana.cat l ajuntamentetiurana.cat I turismeltiurana.cat Pàgina 10 de 
 
 si AJUNTAMENT
 
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 "Les multes que es puguin imposar per les infraccions que es regulen en aquest títol no
 impedeixen, si la infracció ocasiona danys i perjudicis a l'Ajuntament, que aquest pugui
@@ -631,6 +640,7 @@ vvvvvv.tiurana.cat l ajuntamentetiurana.cat I turisme Otiurana.cat Pàgina 9 de 
 <!-- pàgina 11 -->
 
 ss AJUNTAMENT
+TIURANA Núm. Expedient: 11/2017-CONTR
 
 L'extinció del contracte requereix el tràmit previ d'audiència del contractista. La notificació
 que a aquest efecte se li tramet ha de fixar les deficiències concretes advertides i ha de

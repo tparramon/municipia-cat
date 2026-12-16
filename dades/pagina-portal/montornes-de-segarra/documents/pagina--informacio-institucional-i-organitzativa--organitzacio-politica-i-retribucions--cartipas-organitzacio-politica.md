@@ -6,46 +6,14 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25143"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 77
+paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-REGIDORIES
-
-| MATÈRIES |
- | NOM REGIDOR |
-
-HISENDA PÚBLICA
-
-RRHH
-
-RELACIONS I REPRESENTACIÓ INSTITUCIONALS
-
-URBANISME
-
-|
- | DIONÍS OÑA MARTÍN |
-
-PROMOCIÓ ECONÒMICA
-
-ESPORTS I EDUCACIÓ
-
-CULTURA
-
-HABITATGE
-
-SERVEIS SOCIALS
-
-JOVENTUT
-
-|
- | MONTSERRAT SOTO BERENGUEL |
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/montornesdesegarra/indicadors-de-transparencia)
-
 | MATÈRIES | NOM REGIDOR |
+| --- | --- |
 | HISENDA PÚBLICA RRHH RELACIONS I REPRESENTACIÓ INSTITUCIONALS URBANISME | DIONÍS OÑA MARTÍN |
 | PROMOCIÓ ECONÒMICA ESPORTS I EDUCACIÓ CULTURA HABITATGE SERVEIS SOCIALS JOVENTUT | MONTSERRAT SOTO BERENGUEL |

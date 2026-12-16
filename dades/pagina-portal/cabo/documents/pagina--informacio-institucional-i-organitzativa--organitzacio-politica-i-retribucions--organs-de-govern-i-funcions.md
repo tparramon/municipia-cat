@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 155
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els òrgans de govern de l'Ajuntament de Cabó son:
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/Acta+ple+4-2021/bfc18556-bd19-4c4d-b
 data: "2021-06-07"
 pdf: "https://seu-e.cat/documents/3210543/0/Acta+ple+4-2021/bfc18556-bd19-4c4d-b1d3-bf87e57fc5b5"
 pagines: 36
-paraules: 13711
+paraules: 13007
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -87,8 +87,7 @@ Procediment de contractació: obert simplificat Tipus de Tramitació: ordinària
 
 Pressupost base de licitació IVA inclòs: 110.651,68€ 
 
-Durada de l'execució: 3 mesos Durada màxima: 3 mesos 
-
+Durada de l'execució: 3 mesos Durada màxima: 3 mesos
 
 <!-- pàgina 3 -->
 
@@ -122,8 +121,7 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 - L’ Alcalde que actuarà com a President de la mesa. 
 
-- Vocal Primer, Secretari de la Corporació. 
-
+- Vocal Primer, Secretari de la Corporació.
 
 <!-- pàgina 4 -->
 
@@ -145,8 +143,7 @@ Vist que el CECAT, d’acord amb el que preveu l’article 1.2 del Decret 246/19
 
 D’aquesta manera, i d’acord amb l’article 2 del Decret 246/1992, de 26 d’octubre, correspon al CECAT exercir les funcions, entre d’altres, de rebre i obtenir informació, analitzar, avaluar i determinar les conseqüències dels sinistres i els riscos significatius en temps real. Així mateix, li correspon tractar les informacions i dades provinents d’aspectes relacionats amb el risc, sinistres greus, estats de preemergència o qualsevol altre de caràcter similar. 
 
-Vist que el Departament d’Interior, en compliment de les competències que exerceix en matèria de seguretat i emergències, té la responsabilitat en la gestió de la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (en endavant, xarxa Rescat,  una xarxa de radiocomunicacions mòbils, creada mitjançant el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya, que dona servei de manera transversal a diferents col·lectius en l’àmbit de la seguretat i les 
-
+Vist que el Departament d’Interior, en compliment de les competències que exerceix en matèria de seguretat i emergències, té la responsabilitat en la gestió de la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (en endavant, xarxa Rescat,  una xarxa de radiocomunicacions mòbils, creada mitjançant el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya, que dona servei de manera transversal a diferents col·lectius en l’àmbit de la seguretat i les
 
 <!-- pàgina 5 -->
 
@@ -175,8 +172,7 @@ S’aprova per unanimitat dels assistents
 
 # **Antecedents.-** 
 
-**1.-** El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de data 1 d’octubre de 2020, i prèvia tramitació del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives particulars i prescripcions tècniques aprovats per Resolució de Presidència del CCDL de data 22 de juny de 2020 i publicats al perfil de contractant de l’entitat, la selecció de l’Acord marc de 
-
+**1.-** El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de data 1 d’octubre de 2020, i prèvia tramitació del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives particulars i prescripcions tècniques aprovats per Resolució de Presidència del CCDL de data 22 de juny de 2020 i publicats al perfil de contractant de l’entitat, la selecció de l’Acord marc de
 
 <!-- pàgina 6 -->
 
@@ -197,8 +193,7 @@ ENDESA ENERGIA, SAU: Lots 1, 2 i 3. NEXUS ENERGIA, SA: Lots 1, 2 i 3. GAS NATURA
 
 6. El nou contracte te una vigència d’un any, és a dir des de l’1 de juliol del 2021 al 30 de juny del 2022, podent-se prorrogar per tres períodes més d’un any cadascun. 
 
-7.  Vist que aquest Ajuntament està adherit a l’acord marc de l’ACM de subministrament elèctric i està interessat en la renovació del contracte. 
-
+7.  Vist que aquest Ajuntament està adherit a l’acord marc de l’ACM de subministrament elèctric i està interessat en la renovació del contracte.
 
 <!-- pàgina 7 -->
 
@@ -227,8 +222,7 @@ Per tot això, i d’acord als els antecedents abans esmentats i els fonaments d
 
 **Primer.-** Disposar l’adhesió de l’Ajuntament de Montornès de Segarra al contracte 2019.03-D1 de l’Acord marc de subministrament d’energia elèctrica amb destinació a les entitats locals de Catalunya (Exp. 2019.03), per una durada de dotze mesos, a partir de l'1 de juliol de 2021, període que es podrà prorrogar per tres períodes més de 12 mesos cadascun. 
 
-**Segon.-** Aprovar la contractació del subministrament d’energia elèctrica dels punts de subministrament (CUPS) de titularitat del l’Ajuntament de Montornès de Segarra ordenats per lot, que s’inclouen al contracte: 
-
+**Segon.-** Aprovar la contractació del subministrament d’energia elèctrica dels punts de subministrament (CUPS) de titularitat del l’Ajuntament de Montornès de Segarra ordenats per lot, que s’inclouen al contracte:
 
 <!-- pàgina 8 -->
 
@@ -259,8 +253,7 @@ Així mateix, s’envia com a documentació annexa el formulari de dades (docume
 
 Les condicions econòmiques especificades per lots i tarifes són en tot moment les publicades a la pàgina web de l’ACM que deriven de les actualitzacions previstes en els plecs dels preus resultants de les subhastes realitzades el 24 de novembre de 2020. 
 
-Els preus del contracte seran actualitzats, d’acord amb el què preveu la clàusula 24 del Plec de clàusules administratives particulars del procediment derivat (Exp.2019.03 D1). 
-
+Els preus del contracte seran actualitzats, d’acord amb el què preveu la clàusula 24 del Plec de clàusules administratives particulars del procediment derivat (Exp.2019.03 D1).
 
 <!-- pàgina 9 -->
 
@@ -293,8 +286,7 @@ Antecedents.-
 
 - 4.2 Al·legació presentada per LUIS PERIS MIRASOL en data 15/12/2020 amb número de registre E2020000608. 
 
-- 4.3 Al·legació presentada per Fernando Pardos Llaquet en data 21/12/2020 amb número de registre 624. 
-
+- 4.3 Al·legació presentada per Fernando Pardos Llaquet en data 21/12/2020 amb número de registre 624.
 
 <!-- pàgina 10 -->
 
@@ -343,8 +335,7 @@ Per tal d’esmenar aquestes deficiències, s’aporta la documentació sol·lic
 
 Data d’emissió de l’informe: 18/01/2021 
 
-S’informa favorablement, amb el compliment dels següents condicionants que cal incloure a la normativa: 
-
+S’informa favorablement, amb el compliment dels següents condicionants que cal incloure a la normativa:
 
 <!-- pàgina 11 -->
 
@@ -383,8 +374,7 @@ S’informa que l’àmbit del Pla no afecta a cap jaciment paleontològic o pun
 
 ‐ Prendre les mesures adequades durant i posteriorment a l’execució d’excavacions o talussos per evitar el desenvolupament d’inestabilitats. 
 
-‐ Evitar edificar a les vores d’escarpaments i talussos. Si la zona inclou talussos naturals o artificials l’estudi geotècnic ha d’incloure l’anàlisi d’estabilitat dels talussos, ja que es poden veure afectats per un desenvolupament progressiu d’inestabilitzacions locals en forma de moviments de massa o de despreniments. ‐ Evitar les fonamentacions sobre terraplens o rebliments antròpics preexistents. Usualment, no solen ser aptes per a fonamentar estructures, i es poden generar assentaments diferencials importants en ser sotmesos a càrregues. 
-
+‐ Evitar edificar a les vores d’escarpaments i talussos. Si la zona inclou talussos naturals o artificials l’estudi geotècnic ha d’incloure l’anàlisi d’estabilitat dels talussos, ja que es poden veure afectats per un desenvolupament progressiu d’inestabilitzacions locals en forma de moviments de massa o de despreniments. ‐ Evitar les fonamentacions sobre terraplens o rebliments antròpics preexistents. Usualment, no solen ser aptes per a fonamentar estructures, i es poden generar assentaments diferencials importants en ser sotmesos a càrregues.
 
 <!-- pàgina 12 -->
 
@@ -423,8 +413,7 @@ S’emet informe favorable, amb les següents prescripcions a incorporar en les 
 
 - _Incorporar un informe de sostenibilitat econòmica._ 
 
-- _Aportar un estudi d’impacte i integració paisatgística._ 
-
+- _Aportar un estudi d’impacte i integració paisatgística._
 
 <!-- pàgina 13 -->
 
@@ -485,8 +474,7 @@ alçada, patis interiors d’illa de Mas de Bondia clau 10a*, segons el text seg
 
 balcons de 0,20 m a les façanes del carrer del Portal. 
 
-- S’incorpora el plànol d’estructura de la propietat del sòl. 
-
+- S’incorpora el plànol d’estructura de la propietat del sòl.
 
 <!-- pàgina 14 -->
 
@@ -525,8 +513,7 @@ _Concretar si està permesa la instal·lació de plaques solars en algun lloc de
 
 _D’altra banda, ja es va sol·licitar a les primeres al·legacions l’actualització de l’habitatge (Cal Moliné, 18), d’acord amb la captura del cadastre que es va trametre. Ha estat rectificat respecte al perímetre però no respecte als volums secundaris. La casa no consta de 3 volums secundaris, sinó que son 2, ja que la terrassa (o coberta plana) no està dividida. Així mateix, a l’apartat de condicionants d’intervenció s’especifica que cal millorar els acabats de la façana del volum secundari i demanem concretar el que cal fer._ 
 
-Resposta: 
-
+Resposta:
 
 <!-- pàgina 15 -->
 
@@ -553,8 +540,7 @@ S’estima parcialment l’al·legació amb el termes indicats en la resposta ex
 
 # **3.2. Al·legació 2** 
 
-Data de recepció: 29/12/2020 
-
+Data de recepció: 29/12/2020
 
 <!-- pàgina 16 -->
 
@@ -579,8 +565,7 @@ POUMP segons el tipus d’ordenació. El punt de referència que el POUMP pren p
 
 b. En referència a l’opció de coberta plana o inclinada, cal recordar que es tracta d’edificacions catalogades com a BCIL i per tant amb obligació de conservació de les característiques arquitectòniques patrimonials de les edificacions. En aquest sentit no es prohibeixen 
 
-específicament les cobertes planes ni els terrats, sinó que preval la obligatorietat de mantenir l’actual configuració de cobertes inclinades de teula àrab. Es permet 
-
+específicament les cobertes planes ni els terrats, sinó que preval la obligatorietat de mantenir l’actual configuració de cobertes inclinades de teula àrab. Es permet
 
 <!-- pàgina 17 -->
 
@@ -619,8 +604,7 @@ _lleugeres que vagin a favor de donar a conèixer els valors patrimonials i pais
 
 _preexistents que garantissin la conservació d’aquestes construccions i l’adequació als usos establerts al pla com ara: donar a conèixer els valors patrimonials i paisatgístics de Mas de Bondia, o de la promoció del patrimoni natural i agroalimentari._ 
 
-- _S’hauria de garantir la possibilitat de reconstruir els murs existents dins també de la clau 17b, així com la creació de nous murs de pedra que garanteixin l’estabilitat i seguretat dels talussos del turó dins la clau 17b, i també d’aquesta_ 
-
+- _S’hauria de garantir la possibilitat de reconstruir els murs existents dins també de la clau 17b, així com la creació de nous murs de pedra que garanteixin l’estabilitat i seguretat dels talussos del turó dins la clau 17b, i també d’aquesta_
 
 <!-- pàgina 18 -->
 
@@ -647,8 +631,7 @@ En aquest cas en particular l’article 108. 4 i 5, determina que els usos preex
 
 D’acord amb aquesta condició i per tal de facilitar la comprensió de les determinacions normatives que li són d’aplicació, s’afegeix al punt 1 de l’article 23 del PEU el següent redactat: 
 
-_En el cas de construccions que hagin estat legalment implantades amb anterioritat a l’entrada en vigor del POUPM, es consideren en situació de volum disconforme i per tant, li són d’aplicació les determinacions de l’article 108 del TRLU, segons el qual es podran realitzar obres de consolidació, i rehabilitació i els canvi d’ús, sempre d’acord amb les condicions bàsiques del nou planejament._ b. En referència a la possibilitat de reconstruir els murs existents dins la clau 17b o la creació de nous murs de pedra per garantir l’estabilitat del talús, es consideren intervencions admeses ja que tenen per objectiu la millora de 
-
+_En el cas de construccions que hagin estat legalment implantades amb anterioritat a l’entrada en vigor del POUPM, es consideren en situació de volum disconforme i per tant, li són d’aplicació les determinacions de l’article 108 del TRLU, segons el qual es podran realitzar obres de consolidació, i rehabilitació i els canvi d’ús, sempre d’acord amb les condicions bàsiques del nou planejament._ b. En referència a la possibilitat de reconstruir els murs existents dins la clau 17b o la creació de nous murs de pedra per garantir l’estabilitat del talús, es consideren intervencions admeses ja que tenen per objectiu la millora de
 
 <!-- pàgina 19 -->
 
@@ -677,8 +660,7 @@ S’estima l’al·legació.
 
 Data de recepció: 21/12/2020 Registre entrada: 622 
 
-Exposa: 
-
+Exposa:
 
 <!-- pàgina 20 -->
 
@@ -721,8 +703,7 @@ S’estima l’al·legació.
 
 - I. La legislació aplicable ve recollida a l’article 52 del Decret 2/2003 de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de règim local de Catalunya, essent el quòrum legal necessari per a la seva aprovació el de la majoria simple, d’acord amb l’article 114 del mateix Decret Legislatiu. 
 
-- II. Article 85 del Text Refós de la Llei d’Urbanisme. 
-
+- II. Article 85 del Text Refós de la Llei d’Urbanisme.
 
 <!-- pàgina 21 -->
 
@@ -792,8 +773,7 @@ Considerant que amb data 31 de maig de 2021, s’ha emès Memòria de l'Alcalde 
 
 Considerant que s’ha emès informe de Secretaria sobre la Legislació aplicable i el procediment a seguir. 
 
-Vist l’informe d'Intervenció pel qual s’informa favorablement la proposta d'Alcaldia i, també s’ha elaborat Informe d'Intervenció sobre Avaluació de Regles Fiscals. 
-
+Vist l’informe d'Intervenció pel qual s’informa favorablement la proposta d'Alcaldia i, també s’ha elaborat Informe d'Intervenció sobre Avaluació de Regles Fiscals.
 
 <!-- pàgina 23 -->
 
@@ -831,8 +811,6 @@ Realitzada la tramitació legalment establerta, l’alcalde proposo al Ple l'ado
 |33600|227991|Restauració cartes Sr.<br>Balcells|0|2.153,80|2.153,80|
 |16501|63301|Actuacions emergència<br>enllumenat|0|7.727,65|7.727,65|
 |15321|64000|Direcció d'obra millora del<br>paviment de diversos vials|0|2.800,00|2.800,00|
-
-
 
 <!-- pàgina 24 -->
 
@@ -908,8 +886,6 @@ L’acord s’aprova per majoria simple.
 |14|08/03/2021|Autorització BBT Tàrrega|
 |15|10/03/2021|Aprovació factures mes de febrer|
 
-
-
 <!-- pàgina 26 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
@@ -943,8 +919,6 @@ L’acord s’aprova per majoria simple.
 |40|31/05/2021|Aprovació nòmines mes de maig|
 |41|01/06/2021|Aprovació inici expedient contractació mitjançant procediment<br>obert “Adequació i modernització dels serveis que donen a la<br>ciutadania i l’accessibilitat en l’edifici de l’Ajuntament de|
 
-
-
 <!-- pàgina 27 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
@@ -976,8 +950,7 @@ De conformitat amb l'article 191.3 del Text Refós de la Llei Reguladora de les 
 
 Vist el conveni de col·laboració entre el Consell Comarcal de la Segarra i els ajuntaments de la comarca per a la gestió i prestació dels serveis en matèria de polítiques de joventut per al 2021; 
 
-Vist que l’objecte del conveni és definir la cooperació interadministrativa entre el Consell Comarcal de la Segarra i l’Ajuntament de Montornès de Segarra per a la gestió i prestació dels serveis de joventut que s’estableixen en el contracte programa que el 
-
+Vist que l’objecte del conveni és definir la cooperació interadministrativa entre el Consell Comarcal de la Segarra i l’Ajuntament de Montornès de Segarra per a la gestió i prestació dels serveis de joventut que s’estableixen en el contracte programa que el
 
 <!-- pàgina 28 -->
 
@@ -1002,16 +975,14 @@ En ús de les atribucions que em confereix la vigent legislació
 
 Vist el conveni de col·laboració entre el Consell Comarcal de la Segarra i l’Ajuntament de Montornès Segarra en matèria de diversos serveis comarcals per l’anualitat 2021 
 
-Atès que en data 23 d’abril de 2021 el Consell Comarcal ha notificat a l’Ajuntament l’actualització de l’Annex número 1 per a l’anualitat de 2021. 
-
+Atès que en data 23 d’abril de 2021 el Consell Comarcal ha notificat a l’Ajuntament l’actualització de l’Annex número 1 per a l’anualitat de 2021.
 
 <!-- pàgina 29 -->
 
 **AJUNTAMENT DE MONTORNÈS DE SEGARRA** 
 
 
-Atès que l’aportació màxima total prevista per al 2021 és de 1652,88€: 
-
+Atès que l’aportació màxima total prevista per al 2021 és de 1652,88€:
 
 <!-- pàgina 30 -->
 
@@ -1028,8 +999,7 @@ En ús de les atribucions que tinc conferides,
 
 **Segon.-** Ratificar aquest decret al pròxim Ple que es convoqui. 
 
-**Tercer.-** Notificar l’esmentat acord al Consell Comarcal de la Segarra.” 
-
+**Tercer.-** Notificar l’esmentat acord al Consell Comarcal de la Segarra.”
 
 <!-- pàgina 31 -->
 
@@ -1058,8 +1028,7 @@ Vist la urgència de tramitar la sol·licitud de la subvenció degut als termini
 
 - Memòria amb nom REPARACIÓ DE MUR A L'ACCÉS DE MONTORNÈS DE SEGARRA” redactada per l’arquitecte tècnic CESC ROSELL i MIRET, amb data 29/01/2020 amb un pressupost de 51.658,05€ IVA INCLÒS. 
 
-- Memòria amb nom “REFORÇ ESPLANADA ACCÉS SUD AL MAS DE BONDIA” redactada per l’arquitecte tècnic CESC ROSELL i MIRET, amb data 29/01/2020amb un pressupost de 58.894,64€ IVA INCLÒS. 
-
+- Memòria amb nom “REFORÇ ESPLANADA ACCÉS SUD AL MAS DE BONDIA” redactada per l’arquitecte tècnic CESC ROSELL i MIRET, amb data 29/01/2020amb un pressupost de 58.894,64€ IVA INCLÒS.
 
 <!-- pàgina 32 -->
 
@@ -1135,8 +1104,7 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 **SEGON.** Justificar la celebració del contracte pels següents motius: 
 
-Es justifica la celebració del contracte pels motius de no disponibilitat de personal de l’ajuntament per a dur-ho a terme i per donar resposta a la necessitat de  realitzar una actuació a l’edifici de l’Ajuntament, realitzant una modernització del serveis a la 
-
+Es justifica la celebració del contracte pels motius de no disponibilitat de personal de l’ajuntament per a dur-ho a terme i per donar resposta a la necessitat de  realitzar una actuació a l’edifici de l’Ajuntament, realitzant una modernització del serveis a la
 
 <!-- pàgina 34 -->
 
@@ -1171,8 +1139,7 @@ L’alcalde fa esment que s’ha iniciat un expedient d’ordre d’execució pe
 
 La regidora Laura, informa que la part de mur que ha caigut és propietat privada. Comenta que anys enrere es va fer una ordenança que regulava que, tots aquells murs que fets amb pedra que queien, s’havien de reparar amb pedra i no amb cap altre material. També fa esment que la part de la jardinera està intacta. 
 
-L’alcalde informa que en el moment que hi ha una part mes delicada com la cantonera, implica que la part de la bassa caigui. El tema del material a utilitzar, comenta que hi ha un informe de l’arquitecte municipal que indica que ho pot fer o bé amb pedra o bé amb escullera. 
-
+L’alcalde informa que en el moment que hi ha una part mes delicada com la cantonera, implica que la part de la bassa caigui. El tema del material a utilitzar, comenta que hi ha un informe de l’arquitecte municipal que indica que ho pot fer o bé amb pedra o bé amb escullera.
 
 <!-- pàgina 35 -->
 
@@ -1207,8 +1174,7 @@ L’alcalde informa que ho comunicarà a l’agutzil i pren nota d’aquest assu
 
 La regidora Laura Cortada també comunica que el PROCICAT autoritza fer festes majors i pregunta si hi ha alguna objecció en celebrar la festa major. 
 
-L’alcalde comunica que efectivament estan autoritzades però amb unes condicions determinades. Informa que si es compleix la normativa del PROCICAT, no té cap 
-
+L’alcalde comunica que efectivament estan autoritzades però amb unes condicions determinades. Informa que si es compleix la normativa del PROCICAT, no té cap
 
 <!-- pàgina 36 -->
 
@@ -1241,6 +1207,5 @@ Sense més punts a l’ordre del dia es dona per acabada la sessió amb el vist 
 
 La secretària L’alcalde Vist i plau 
 
-Yasmina Fecha: Masana 2021.07. DIONÍS OÑA Firmado digitalmente Caston - DNI 47691184 12 14:03:07 MARTÍN - DNI 40871569V (AUT) por DIONÍS OÑA MARTÍN - DNI 40871569V (AUT) Fecha: 2021.06.07 13:21:41 +02'00' V (TCAT) +02'00' Dionís Oña Martín 
-
+Yasmina Fecha: Masana 2021.07. DIONÍS OÑA Firmado digitalmente Caston - DNI 47691184 12 14:03:07 MARTÍN - DNI 40871569V (AUT) por DIONÍS OÑA MARTÍN - DNI 40871569V (AUT) Fecha: 2021.06.07 13:21:41 +02'00' V (TCAT) +02'00' Dionís Oña Martín
 

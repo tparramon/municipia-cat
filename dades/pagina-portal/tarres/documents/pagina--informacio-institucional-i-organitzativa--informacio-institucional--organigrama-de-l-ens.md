@@ -9,35 +9,8 @@ url: "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/informacio-in
 data: "2016-10-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 52
+paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-RAMON ARBÓS PALAU
-
-MARIA TERESA ROYO MARTÍNEZ
-
-1a tinenta d'alcalde
-
-Àrea: Economia i Hisenda
-
-RAMON VALLVERDÚ ARBÓS
-
-Àrea: Obres i Urbanisme.
-
-ROSA MARIA ARBÓS PALAU
-
-Àrea: Assumpte Socials
-
-ANNA BARDINA MARTIN
-
-Àrea: Joventut, Festes i Esports..
-
-| |
- | |
-| |
- | |
-| |
- | |
-| |
- | |
+RAMON ARBÓS PALAU Alcalde President MARIA TERESA ROYO MARTÍNEZ 1a tinenta d'alcalde Àrea: Economia i Hisenda RAMON VALLVERDÚ ARBÓS Regidor Àrea: Obres i Urbanisme. ROSA MARIA ARBÓS PALAU Regidora Àrea: Assumpte Socials ANNA BARDINA MARTIN Regidora Àrea: Joventut, Festes i Esports..

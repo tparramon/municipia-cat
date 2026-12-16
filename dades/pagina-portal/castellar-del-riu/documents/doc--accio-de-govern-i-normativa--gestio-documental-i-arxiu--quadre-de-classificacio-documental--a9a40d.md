@@ -10,7 +10,7 @@ pdf: "https://xam.diba.cat/sites/xam.diba.cat/files/qc_castellar_del_riu_2.pdf"
 pagines: 5
 paraules: 1427
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
