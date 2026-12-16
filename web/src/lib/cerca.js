@@ -611,9 +611,10 @@ export function porcioDe(terme) {
 }
 
 // Les porcions molt grans (les de «co», «re», «pr»…) les parteix el generador
-// per la tercera o la quarta lletra. Aquí no cal saber quina llargada es va
-// fer servir: es prova de la més curta a la més llarga contra la llista de
-// `porcions` del manifest i es queda la primera que existeix.
+// per la tercera lletra, i per la quarta o la cinquena si encara no hi caben.
+// Aquí no cal saber quina llargada es va fer servir: es prova de la més curta a
+// la més llarga contra la llista de `porcions` del manifest i es queda la
+// primera que existeix.
 const conjuntsDePorcions = new WeakMap()
 
 function conjuntDePorcions(index) {
@@ -628,7 +629,7 @@ function conjuntDePorcions(index) {
 export function porcioGlobal(index, terme) {
   const conjunt = conjuntDePorcions(index)
   const net = normalitza(terme).replace(/[^a-z0-9]/g, '')
-  for (const llargada of [2, 3, 4]) {
+  for (const llargada of [2, 3, 4, 5, 6]) {
     const clau = net.slice(0, llargada).padEnd(llargada, '_')
     if (conjunt.has(clau)) return clau
   }

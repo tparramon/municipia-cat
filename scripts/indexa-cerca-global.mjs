@@ -173,11 +173,11 @@ await mkdir(SORTIDA, { recursive: true })
 // mateix que va tombar el desplegament del 16/12 pel manifest.
 //
 // Per això les porcions que passen de `TOPALL_PORCIO` es tornen a partir per la
-// tercera lletra, i si encara no hi caben, per la quarta. El client no ho ha de
-// saber: prova les claus de 2, 3 i 4 lletres contra la llista de `porcions` del
-// manifest i es queda la primera que hi és.
+// tercera lletra, i si encara no hi caben, per la quarta (i fins a la sisena).
+// El client no ho ha de saber: prova les claus de 2 a 6 lletres contra la llista
+// de `porcions` del manifest i es queda la primera que hi és.
 const TOPALL_PORCIO = 4 * 1024 * 1024
-const PROFUNDITAT_MAX = 4
+const PROFUNDITAT_MAX = 6
 
 const codificats = new Map()
 for (const terme of postings.keys()) codificats.set(terme, varints(postings.get(terme)))
