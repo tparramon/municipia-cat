@@ -33,6 +33,26 @@ const AVUI = new Date().toISOString().slice(0, 10)
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
 const fitxaDe = new Map(directori.municipis.map((m) => [m.ine, m]))
 
+// El portal de l'AOC respon al seu propi slug (`santjaumedellierca`), no al de la
+// carpeta (`sant-jaume-de-llierca`, que surt del nom). L'enllac `portal` del
+// cataleg ha de ser el bo o qui el llegeixi acaba en un 404.
+const PORTALS = new Map(
+  JSON.parse(await readFile(resolve(DADES, 'urls-municipis.json'), 'utf8')).municipis.map((m) => [
+    m.ine,
+    m,
+  ])
+)
+
+function portalDe(ine, slug) {
+  const mun = PORTALS.get(ine) ?? {}
+  const slugPortal = mun.portal_slug ?? mun.portal?.match(/\/web\/([^/?#]+)/)?.[1] ?? null
+  return (
+    mun.portal ??
+    mun.portal_propi ??
+    `https://seu-e.cat/ca/web/${slugPortal ?? slug}/govern-obert-i-transparencia`
+  )
+}
+
 // Un municipi pot tenir molts tipus de document. Els recollim tots sota el
 // seu INE, que es l'identificador estable (el slug pot canviar).
 const municipis = new Map()
@@ -64,7 +84,7 @@ for (const tipus of await readdir(DADES)) {
       comarca: index.municipi?.comarca ?? null,
       provincia: index.municipi?.provincia ?? null,
       web: index.municipi?.web ?? null,
-      portal: `https://seu-e.cat/ca/web/${slug}/govern-obert-i-transparencia`,
+      portal: portalDe(ine, slug),
       documents: [],
       origen: [],
     }
