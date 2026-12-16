@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1578882/0/Anunci+Ple+juliol+20016/a8c8ced5-776
 pagines: 1
 paraules: 242
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

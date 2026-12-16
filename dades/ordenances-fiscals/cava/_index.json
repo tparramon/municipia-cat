@@ -4,7 +4,8 @@
   "nom": "Cava",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://cava.ddl.net"
+  "web": "http://cava.ddl.net",
+  "slug_portal": "cava"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/cava/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2025
   ],
-  "pagines": 0
+  "pagines": 77,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-0dcd53",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 2 sobre taxes (1, 2, 4, 9 i 11) (BOPL 192)",
+   "data": "2024-10-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/192/202419207840.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/192/202419207840.pdf",
+   "fitxer": "documents/OF-2024-0dcd53.md",
+   "pagines": 38,
+   "paraules": 18066,
+   "sha256": "c7f7cdc7cdd70a47",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18169118"
+  },
+  {
+   "id": "OF-2024-8a25da",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 2 sobre taxes (1, 2, 4, 9 i 11) (BOPL 236)",
+   "data": "2024-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010037.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010037.pdf",
+   "fitxer": "documents/OF-2024-8a25da.md",
+   "pagines": 39,
+   "paraules": 18062,
+   "sha256": "718d027702b6a960",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 39,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18169118"
+  }
+ ]
 }
