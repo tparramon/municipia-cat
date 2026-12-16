@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "210525_CONVENI AJUNTAMENT - ELECTRIQUES_MATERIA DE DESPESA PEROSNAL 2021"
 url: "https://sudanell.eadministracio.cat/preview-document/343ac5df-edd8-4730-b45f-c93ec2529622"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpnYGrm2wcH39aoszAAfZ7hYicivzSXtVuKZzC2gh5YfgizweTv2i6l9XvjUTh-kqWxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuSMmKp2DmuVT1TKv__8C-13iulFkfPhZK-eRqHms7UeKmcYRb1mpp55vjfNfhEnsmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 839
 extraccio: "ocr"

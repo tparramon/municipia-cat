@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25155",
+  "nom": "Organyà",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.organya.cat",
+  "slug_portal": "organya"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/organya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2022-efba7d",
+   "titol": "Premis literaris Homilies d'Organyà. Premi Pirineu de Narració Literària 2022",
+   "data": "2022-02-24",
+   "url": "https://cido.diba.cat/subvencions/12962663",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12962663 (https://www.organya.cat/actualitat/copy_of_fira-del-llibre-del-pirineu/edicio-2022/bases-premis-homilies-organya-2022.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-3b6ce7",
+   "titol": "Premis literaris Homilies d'Organyà. Premi Narieda 2022",
+   "data": "2022-02-24",
+   "url": "https://cido.diba.cat/subvencions/12962769",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12962769 (https://www.organya.cat/actualitat/copy_of_fira-del-llibre-del-pirineu/edicio-2022/bases-premis-homilies-organya-2022.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-567783",
+   "titol": "Premis literaris Homilies d'Organyà. Premi Josep Grau i Colell de Poesia 2022",
+   "data": "2022-02-24",
+   "url": "https://cido.diba.cat/subvencions/12962691",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12962691 (https://www.organya.cat/actualitat/copy_of_fira-del-llibre-del-pirineu/edicio-2022/bases-premis-homilies-organya-2022.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

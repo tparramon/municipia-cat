@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "CONVENI MARXA TARDOR BAIX SET"
 url: "https://sudanell.eadministracio.cat/preview-document/3e0385b1-4d62-4590-8c06-74f231688214"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvU20MIufMR8qIPeuZCN1BKb5pEjNc6JUC35jADwyMyWOerikaN6tbO_lafvlCyYsWxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh1Jz4Fsx7C9CghE2W_HR_xgwwmg1hd_pkcXGEvxH-m82-OU5OJ0Nk6IYFlCC_GqdmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 8
 paraules: 3034
 extraccio: "ocr"

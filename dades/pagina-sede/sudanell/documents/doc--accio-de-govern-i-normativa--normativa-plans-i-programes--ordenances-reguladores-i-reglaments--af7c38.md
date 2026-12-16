@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25211"
 titol: "1_Anunci BOP Lleida_aprovació Ordenança Civisme i Convivència"
 url: "https://sudanell.eadministracio.cat/preview-document/4bb20148-a3c3-4444-9368-a129973c162f"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk-XoYiecThzVwhDCZksIL4TwJCHWavfKmnK6G0yrdjL9vCuXDNgb7N6fPCCE26Zk2xBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoAozxSrt9W_KA_IFBQP5E3p_G4oKTSazjbi5NEvnlPhOH0cbB1ur4ElwuP5MdG_cWxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 33
 paraules: 15301
 extraccio: "text-natiu"

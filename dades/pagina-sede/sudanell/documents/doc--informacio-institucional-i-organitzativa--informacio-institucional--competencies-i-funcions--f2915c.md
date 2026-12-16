@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0067 [Resolució d&#039;Alcaldia - CF SUDANELL G25336173]"
 url: "https://sudanell.eadministracio.cat/preview-document/000b123e-cd72-45e6-92e0-efc6e0e7fecf"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJklnbl-yHP8foKXwzf5Vo1wBWanQuDMUl8_0xIiEJFPLrN1dz1ZuKIwfUHvcIpuc7WxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjrLKP5FeLCw8akdLd133bdZT0Geu5li3KcykqYnSI2RMjR2-8OO9_0PyFPBmnJOCmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 541
 extraccio: "text-natiu"

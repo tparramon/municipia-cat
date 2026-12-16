@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0052 [20190430_Resolució_Resolució d&#039;Alcaldia - CF SUDANELL G25336173]"
 url: "https://sudanell.eadministracio.cat/preview-document/48f8df30-8b63-40eb-b560-9d3dd342cd2c"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhwFjUXrRd-N9YG0OFslCxdlxYwaiNSfZ8A79YHpuYpzPP6wT1xRx5VYn82ngdTdfWxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJji1jD1RXj2YmWtVIIl-14bQ0XGnXaNIsrlqKg5pYuf0P0IYU3qazKDRoDSyoveqyGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 524
 extraccio: "text-natiu"

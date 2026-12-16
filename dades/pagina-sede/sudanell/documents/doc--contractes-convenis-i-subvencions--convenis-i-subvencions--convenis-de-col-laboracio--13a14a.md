@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "Notificació ACM-CCDL acord marc"
 url: "https://sudanell.eadministracio.cat/preview-document/9307ce23-6049-40fd-a730-a03f0ac1a03f"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhgJZkUWQgvSjliA842KJeMBEpcq8NjAxyMI8f8PJlLrwJVrAmdUPV7zIlWQjJqWxGxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjA818bZWI8yjBdlYKEVrobnh9iU4hCJTvdlJCtI7jUsssD80KiKsAxQfBFTz_sOFGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 5
 paraules: 2051
 extraccio: "text-natiu"
