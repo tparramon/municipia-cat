@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25174",
+  "nom": "Portella",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://portella.ddl.net",
+  "slug_portal": "laportella"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/laportella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-eb744f",
+   "titol": "Conveni entre els ajuntaments de Soses, Torrefarrera, Aspa, la Portella, Torres de Segre, la Granja d'Escarp, Aitona, Artesa de Lleida, i Vilanova de la Barca i el Consell Comarcal del Segrià d'agrupació d'entitats per al Programa Treball i Formació Joves Extutelats i joves en situació d'alta vulnerabilitat 2025.",
+   "data": "2025-09-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1079/2025_11_1079_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1079/2025_11_1079_0.pdf",
+   "fitxer": "documents/CVL-2025-eb744f.md",
+   "pagines": 5,
+   "paraules": 2745,
+   "sha256": "b991a58611967aa2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-d6f4cc",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de la Portella, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a la Portella en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1163/2020_5_1163_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1163/2020_5_1163_0.pdf",
+   "fitxer": "documents/CVL-2020-d6f4cc.md",
+   "pagines": 8,
+   "paraules": 4253,
+   "sha256": "35d1589d1aac2c8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
