@@ -240,7 +240,10 @@ const sortida = {
     seccions_en_blanc: municipis.reduce((n, m) => n + m.pagina_buida, 0),
     documents_de_dades: 0, // es completa més avall amb per_tipus
     documents_de_pagina: 0,
-    portals_parats: municipis.filter((m) => m.pct_antigues !== null && m.pct_antigues >= 50).length,
+    // Mateix llindar que la franja «més de la meitat» de `manteniment.franges`
+    // (51-100): si aquí es comptés el 50% just, la frase i la gràfica de la
+    // pàgina de dades donarien dos números diferents per a la mateixa cosa.
+    portals_parats: municipis.filter((m) => m.pct_antigues !== null && m.pct_antigues >= 51).length,
     municipis_amb_manteniment: municipis.filter((m) => m.pct_antigues !== null).length,
   },
   municipis,
