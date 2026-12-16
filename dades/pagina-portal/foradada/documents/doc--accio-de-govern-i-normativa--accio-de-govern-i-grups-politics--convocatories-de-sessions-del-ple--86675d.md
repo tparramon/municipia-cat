@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/COMUNICACIO+VEINS.pdf/4fa8b42e-1c80-46
 pagines: 1
 paraules: 111
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

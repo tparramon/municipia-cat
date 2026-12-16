@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/DOGC+n%C3%BAm.+8829+de+10_01_2023/08
 pagines: 1
 paraules: 250
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

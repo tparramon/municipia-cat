@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CONVOCAT%C3%92RIA+EXTRAORDINARIA+fir
 pagines: 1
 paraules: 104
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

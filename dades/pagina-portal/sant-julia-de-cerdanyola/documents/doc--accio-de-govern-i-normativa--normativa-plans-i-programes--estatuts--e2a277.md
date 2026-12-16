@@ -8,10 +8,11 @@ titol: "Estatuts de l'Agrupació de Municipis de la Pobla de Lillet i Sant Juli�
 url: "http://bop.diba.cat/anunci/3551582"
 data: "2023-11-09"
 pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3551582"
+fitxa: "https://cido.diba.cat/normativa_local/8869805/estatuts-de-lagrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola-agrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola"
 pagines: 1
 paraules: 184
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

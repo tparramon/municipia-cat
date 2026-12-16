@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/11241295/Mem%C3%B2ria+compte+general+201
 pagines: 156
 paraules: 29353
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

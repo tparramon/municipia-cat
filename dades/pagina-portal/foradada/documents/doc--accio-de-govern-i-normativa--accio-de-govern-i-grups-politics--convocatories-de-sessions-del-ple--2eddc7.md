@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/17069198/ple+ordinari+22+octubre/b1bef22
 pagines: 1
 paraules: 261
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

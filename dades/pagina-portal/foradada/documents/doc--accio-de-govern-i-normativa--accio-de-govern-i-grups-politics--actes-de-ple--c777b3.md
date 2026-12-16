@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/01.+20150129.pdf/b5013df5-cba1-4d0d-b4
 data: "2015-01-29"
 pdf: "https://seu-e.cat/documents/28399/0/01.+20150129.pdf/b5013df5-cba1-4d0d-b45d-faaa226201b8"
 pagines: 9
-paraules: 4401
+paraules: 4345
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -52,8 +52,6 @@ No obstant, per Secretaria Intervenció s’explica als regidors que des de l’
 
 <!-- pàgina 2 -->
 
-
-
 # **2. INFORMES D’ALCALDIA** 
 
 1.Es dóna compte al Ple dels decrets dictats per l’alcaldia, següents: 
@@ -85,8 +83,6 @@ Això porta a parlar de les finques comunals ocupades per particulars ja amb emp
 3. La senyora alcaldessa informa que el passat dijous dia 22 de gener, l’Ajuntament va
 
 <!-- pàgina 3 -->
-
-
 
 rebre el 1r PREMI EN ADMINISTRACIÓ ELECTRÒNICA. Es va entregar a Barcelona i és compartit amb Preixens, com a municipis de Catalunya amb menys de 500 habitants que tenen la web habilitada per a dur a terme tràmits administratius. 
 
@@ -130,8 +126,6 @@ _L’article 23 queda redactat de la següent manera:_
 
 <!-- pàgina 4 -->
 
-
-
 _“El Director general serà nomenat pel Consell d’Administració a proposta del President i tindrà la condició de personal laboral d’Alta Direcció”._ 
 
 # **_Article 25_** 
@@ -171,8 +165,6 @@ _29.1 El Consorci es sotmet al règim de comptabilitat pública establert a la n
 _29.2 El Consorci es sotmet als terminis d’aprovació de comptes, d’aprovació del pressupost, així com els requeriments d’informació comptable i financera, al calendari municipal, sense perjudici del compliment dels terminis previstos a la normativa d’aplicació._
 
 <!-- pàgina 5 -->
-
-
 
 _29.3 Les bases d'execució del pressupost regularan la gestió pressupostària pel que fa, entre d'altres, a les competències per a l'autorització o disposició de despeses, als dipòsits del fons i persones autoritzades per al seu moviment i a l'operatòria en pagaments. Tots els actes, documents i expedients de l’Administració del Consorci i de totes les entitats depenents d’aquest, amb independència de la seva naturalesa jurídica, de la que se’n derivin drets i obligacions de contingut econòmic estaran subjectes al control i la fiscalització interna per la Intervenció del Consorci en els termes establerts als articles 213 a 222 de Real Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la llei reguladora de les hisendes locals._ 
 
@@ -218,8 +210,6 @@ _L’article 33 queda redactat de la següent manera:_
 
 <!-- pàgina 6 -->
 
-
-
 _3. Per impossibilitat legal o material de complir les seves finalitats._ 
 
 _4. Per transformació del Consorci en una altra entitat per acord de la majoria absoluta dels seus membres._ 
@@ -252,8 +242,6 @@ Atès que l’acord d’aprovació de la modificació dels estatuts proposada s�
 
 <!-- pàgina 7 -->
 
-
-
 # **A C O R D S:** 
 
 **Primer.-** Aprovar la proposta de modificació dels Estatuts del Consorci local Localret, acordada per l’Assemblea General d’aquest Consorci en sessió plenària de 27 de novembre de 2014, en els termes exposats anteriorment. 
@@ -280,8 +268,6 @@ Tenint en compte que els serveis jurídics municipals van emetre un informe jur�
 
 <!-- pàgina 8 -->
 
-
-
 **PRIMER. Desestimar el recurs de reposició presentat per la Sra. T. C. C.** en data 29 de desembre de 2014 contra l’acord de ple de 20 de novembre de 2014 pels següents motius (donant resposta a cadascun dels fets i fonaments del recurs): 
 
 - Primer. El document 1 és un document extret de la seu del cadastre en què descriu el immoble de la parcel·la 9041 del polígon 6 com a “via de comunicació de domini públic”. És clar que la de descriure com a tal si, tal i com va dir la senyora C. en el seu escrit d’al·legacions de 3 d’octubre de 2014, l’anterior alcalde, l’Il·lm. Sr. A. M. T. va demanar al gerent territorial del cadastre, en data 7 de juliol de 2014 “anular la baixa del descompte 6/9041”. No obstant, com es ve reiterant en el procés: el cadastre no constitueix prova sobre la titularitat d’un bé. 
@@ -303,8 +289,6 @@ Els informes són preceptius i no vinculants. S’obtingué resposta de la Gener
 - Sisè. En relació amb aquest punt es reitera la postura passiva de l’ajuntament en quan a defensa del bé ja que tal i com es diu en el recurs, “les incidències han estat a instàncies privades”. L’Ajuntament considera que el problema de tot plegat és un problema entre veïns al què cap d’ambdues parts hi troba solució sinó que la solució passa per a què l’ajuntament accepti el camí com a municipal. Però les discrepàncies entre veïns cal solucionar-les a la via civil.
 
 <!-- pàgina 9 -->
-
-
 
 - Setè. No té sentit dir que “queda acreditada PLENAMENT la titularitat pública del camí ja que l’ajuntament en cap moment ha tingut cap prova d’això. 
 

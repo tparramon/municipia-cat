@@ -8,9 +8,9 @@ titol: "Codi de conducta Alts Càrrecs -Ajuntament de Bassella_OK"
 url: "https://seu-e.cat/documents/1704355/7217055/Codi+de+conducta+Alts+C%C3%A0rrecs+-Ajuntament+de+Bassella_OK/c208eb56-6ccc-48e9-8312-110ac26f1c35"
 pdf: "https://seu-e.cat/documents/1704355/7217055/Codi+de+conducta+Alts+C%C3%A0rrecs+-Ajuntament+de+Bassella_OK/c208eb56-6ccc-48e9-8312-110ac26f1c35"
 pagines: 7
-paraules: 1868
+paraules: 1850
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -21,7 +21,6 @@ AJUNTAMENT DE BASSELLA
 Maig 2017
 
 <!-- pàgina 2 -->
-
 
 ## **Índex** 
 
@@ -39,7 +38,6 @@ Maig 2017
 1/6
 
 <!-- pàgina 3 -->
-
 
 ## 1. Introducció 
 
@@ -77,7 +75,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 4 -->
 
-
 - **Integritat i exemplaritat** com a criteris essencials en l’exercici del seu càrrec i en benefici exclusiu dels interessos públics. 
 
 - **Igualtat de tracte** de totes les persones i la no-discriminació per raons de naixement, ètnia, gènere, opinió, diversitat funcional o qualsevol altra condició o circumstància personal o social. 
@@ -105,7 +102,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 3/6
 
 <!-- pàgina 5 -->
-
 
 - **Modernització i millora contínua:** impulsar la modernització i la millora de la gestió contínua de l’Administració local, de manera que s’orienti a satisfer les necessitats de la ciutadania i s’incrementi la qualitat dels serveis. 
 
@@ -135,7 +131,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 <!-- pàgina 6 -->
 
-
 - **No acceptar invitacions per a àpats ni per a esdeveniments** que no estiguin relacionats amb el seu paper institucional. En tot cas, es publicaran al portal de la transparència les assistències que realitzin en representació de l’entitat, amb especificació del dia i l’objecte de l’acte i l’entitat que lliura la invitació. 
 
 - Acceptar només el **pagament de viatges,** desplaçaments i allotjaments per part d’altres administracions públiques o d’entitats públiques dependents d’aquestes, universitats o entitats sense ànim de lucre, quan hagin d’assistir convidades oficialment **per raó del càrrec** a una activitat relacionada amb les seves responsabilitats. No han d’acceptar el pagament de viatges, desplaçaments ni allotjaments per part d’una empresa privada ni d’un particular. Excepcionalment, per acord del ple o de l’òrgan competent, es podrà autoritzar l’acceptació del pagament de viatges, desplaçaments o  allotjaments per part d’una empresa, entitat privada o un particular, en supòsits d’interès públic degudament justificats. Qualsevol invitació s’ha de fer pública, amb esment de l’entitat,  persona física o jurídica, el lloc i el motiu de la invitació. 
@@ -157,7 +152,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 5/6
 
 <!-- pàgina 7 -->
-
 
 ## 6. Mecanisme de control intern 
 

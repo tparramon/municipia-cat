@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/convocatoria+ple+ordinari+febrer+2017.
 pagines: 1
 paraules: 150
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

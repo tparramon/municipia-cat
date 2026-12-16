@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/HISTORIC+RELACIO+CONTRACTES+MENORS+201
 pagines: 2
 paraules: 225
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

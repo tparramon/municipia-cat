@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/ACTA+8++16.12.2020.pdf/76c56152-1cd0
 pagines: 3
 paraules: 927
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

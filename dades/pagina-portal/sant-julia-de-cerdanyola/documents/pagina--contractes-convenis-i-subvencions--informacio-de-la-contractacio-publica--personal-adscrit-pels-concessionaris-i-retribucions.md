@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparenci
 data: "2025-07-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 56
+paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment (20/07/25) aquest Ajuntament no té cap contracte subscrit amb cap adjudicatari en què es dugui a terme una activitat, un servei o una obra, amb caràcter permanent i que durant l’execució del contracte, impliqui que el seu personal treballi en l’establiment o les dependències públiques per portar a terme l’objecte del contracte.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santjuliadecerdanyola/indicadors-de-transparencia)

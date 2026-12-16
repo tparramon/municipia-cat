@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/02.+2017+0213.pdf/dea81f69-5dc9-440b-a
 data: "2017-02-13"
 pdf: "https://seu-e.cat/documents/28399/0/02.+2017+0213.pdf/dea81f69-5dc9-440b-aff9-4cc052c8d91d"
 pagines: 7
-paraules: 3893
+paraules: 3865
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,8 +64,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 009 de 30 de gener de 2017. Mitjançant el qual es resol aprovar les nòmines del</u> personal municipal per al mes de gener de 2017. 
 
 <u>DECRET NÚM. 010 de 30 de gener de 2017. Mitjançant el qual es resol concedir la llicència</u> urbanística  al Sr. X per canviar rajoles de la cambra de bany i col•locar plat de dutxa a la casa situada al carrer Major, 3 de Foradada, amb referència cadastral 5382903CG3385S0001RP. 
@@ -103,8 +101,6 @@ Aquest informe s’ha de trametre a l’òrgan competent del Ministeri d’Econo
 S’informa per trimestre natural:
 
 <!-- pàgina 3 -->
-
-
 
 Per aquest motiu, des d’alcaldia ES DONA COMPTE AL PLE en relació amb el 4T TRIMESTRE DE 2016: Que d’acord amb l’article 4.3. de la Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de desembre, per la qual s’estableixen mesures de lluita contra la morositat de les operacions comercial, en data 31 de desembre de 2016 hi ha 58,08€ pendents de pagar <u>que incompleixen els terminis de l’article 216.4 del Reial Decret Legislatiu 3/2011, de 14 de novembre, pel que s’aprova el</u> text refós de la Llei de Contractes del Sector Públic. Aquests imports es deuen a dues factures, una de fer còpies de claus i una altra de control de fitosanitaris. 
 
@@ -177,8 +173,6 @@ Es sotmet a la consideració del ple i s’aprova per unanimitat per CINC vots a
 ***** Abans de  finalitzar la sessió amb el punt precs i preguntes, l’alcaldessa exposa a la resta de regidors, la necessitat d’aprovar DOS punts per urgència.
 
 <!-- pàgina 5 -->
-
-
 
 D’acord amb l’article 82.3 del reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals, la senyora alcaldessa per raons d’urgència, demana incloure la votació d’aquests punts en l’ordre del dia. El ple ratifica la urgència i accepta la inclusió d’aquests punts. 
 
@@ -259,8 +253,6 @@ Per aquest motiu, PROPOSO AL PLE:
 Es sotmet a la consideració del ple i s’aprova per unanimitat per CINC vots a favor dels regidors presents en la sessió que es corresponen amb els CINC regidors que legalment formen la corporació.
 
 <!-- pàgina 7 -->
-
-
 
 ## **7. PRECS I PREGUNTES** 
 

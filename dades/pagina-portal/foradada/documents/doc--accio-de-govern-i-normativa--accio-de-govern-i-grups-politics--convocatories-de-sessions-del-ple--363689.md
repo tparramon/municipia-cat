@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/15300113/NOTIF+VEINS+PLE+ORD+23+GENER.pd
 pagines: 1
 paraules: 137
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

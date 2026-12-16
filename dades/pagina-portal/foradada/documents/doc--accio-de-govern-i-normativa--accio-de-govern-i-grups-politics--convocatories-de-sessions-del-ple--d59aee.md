@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/OFICI+CONVOC+PLE+EXTRAORD+VEINS+231120
 pagines: 1
 paraules: 104
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

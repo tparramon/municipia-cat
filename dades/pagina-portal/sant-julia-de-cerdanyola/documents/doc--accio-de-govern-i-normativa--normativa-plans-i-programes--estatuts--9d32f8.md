@@ -8,10 +8,11 @@ titol: "Estatuts de l'Agrupació de Municipis de la Pobla de Lillet i Sant Juli�
 url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019009167.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
 data: "2019-05-23"
 pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019009167.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+fitxa: "https://cido.diba.cat/normativa_local/8869805/estatuts-de-lagrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola-agrupacio-de-municipis-de-la-pobla-de-lillet-i-sant-julia-de-cerdanyola"
 pagines: 1
 paraules: 159
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

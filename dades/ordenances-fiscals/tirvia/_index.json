@@ -4,7 +4,8 @@
   "nom": "Tírvia",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://tirvia.ddl.net"
+  "web": "http://tirvia.ddl.net",
+  "slug_portal": "tirvia"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 17,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-44cda2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Sentència relativa a la Taxa per l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 165)",
+   "data": "2025-08-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/165/202516507141.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/165/202516507141.pdf",
+   "fitxer": "documents/OF-2025-44cda2.md",
+   "pagines": 1,
+   "paraules": 492,
+   "sha256": "21fab7a8cbe6033b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20010434"
+  },
+  {
+   "id": "OF-2025-683a4c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la utilització privativa o l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua, i hidrocarburs (BOPL 216)",
+   "data": "2025-11-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/216/202521609331.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/216/202521609331.pdf",
+   "fitxer": "documents/OF-2025-683a4c.md",
+   "pagines": 1,
+   "paraules": 136,
+   "sha256": "3232075c8632d213",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20610278"
+  },
+  {
+   "id": "OF-2025-b3363d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la utilització privativa o l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua, i hidrocarburs (BOPL 248)",
+   "data": "2025-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248011078.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248011078.pdf",
+   "fitxer": "documents/OF-2025-b3363d.md",
+   "pagines": 15,
+   "paraules": 5458,
+   "sha256": "5ff08a2d316286f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20610278"
+  }
+ ]
 }

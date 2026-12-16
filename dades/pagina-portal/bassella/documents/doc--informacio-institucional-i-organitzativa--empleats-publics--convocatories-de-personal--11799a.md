@@ -8,9 +8,9 @@ titol: "Decret 87-2021_aprovació llista definitiva d'admesos i exclosos, nomena
 url: "https://seu-e.cat/documents/1704355/0/Decret+87-2021_aprovaci%C3%B3+llista+definitiva+d%27admesos+i+exclosos%2C+nomenament+de+Tribunal+qualificador%2C+i+convocat%C3%B2ria+de+les+provesi/cfcaab4c-cc32-4ef5-92fc-ccc7ddb8c2ce"
 pdf: "https://seu-e.cat/documents/1704355/0/Decret+87-2021_aprovaci%C3%B3+llista+definitiva+d%27admesos+i+exclosos%2C+nomenament+de+Tribunal+qualificador%2C+i+convocat%C3%B2ria+de+les+provesi/cfcaab4c-cc32-4ef5-92fc-ccc7ddb8c2ce"
 pagines: 4
-paraules: 1287
+paraules: 1278
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -49,7 +49,6 @@ Al mateix temps, comunicar als aspirants que la seva identificació s’ha deter
 
 <!-- pàgina 2 -->
 
-
 **A. ASPIRANTS ADMESOS** , amb indicació de l’acreditació o no del nivell de català requerit: 
 
 |**Identificació persona**<br>**aspirant/a**|**Prova de català (A2)**|
@@ -83,7 +82,6 @@ En el cas que algun dels membres del Tribunal incorri en qualsevol de les circum
 Els/les aspirants podran promoure la recusació dels membres del Tribunal en qualsevol moment del procés selectiu, de conformitat amb el que disposa l'article 24 de la Llei abans citada.
 
 <!-- pàgina 3 -->
-
 
 **Tercer.-** Convocar als <u>membres de l’òrgan qualificador</u> i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la seva constitució: 
 
@@ -121,7 +119,6 @@ Lloc: Edifici de l’Ajuntament de Bassella, situat a la Plaça de l’Ajuntamen
 **Vuitè.-** Notificar aquesta resolució als membres del Tribunal, i procedir a la seva publicació a la web municipal de la corporació, i al tauler d’edictes de l'Ajuntament.
 
 <!-- pàgina 4 -->
-
 
 **Novè.-** D’acord amb allò regulat a l’article 45.1 b) de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques, la publicació d’aquesta resolució, substitueix la notificació individual a les persones interessades. 
 

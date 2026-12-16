@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/17069198/ple+extraordinari+16+abril/1df3
 pagines: 1
 paraules: 154
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

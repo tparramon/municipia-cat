@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/serveis-i-tram
 data: "2025-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els canals d'accés als serveis de l'Ajuntament de Maldà són:
 
@@ -20,3 +20,7 @@ Els canals d'accés als serveis de l'Ajuntament de Maldà són:
 - Atenció presencial a les oficines de l'Ajuntament: Pl. Homenatge a la Vellesa, 1, 25266, Maldà (Urgell)
 
 - Horari: de dilluns a divendres de 10:00 a 14:00 h
+
+- Atenció telefònica a través del telèfon: 973 330 045
+
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#7c2424243c242424521f1d08)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#442e312a302529212a300429252820256a272530)

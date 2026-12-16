@@ -8,9 +8,9 @@ titol: "Descripció de què podem trobar a cada sèrie documental"
 url: "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf"
 pdf: "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf"
 pagines: 55
-paraules: 19281
+paraules: 19097
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

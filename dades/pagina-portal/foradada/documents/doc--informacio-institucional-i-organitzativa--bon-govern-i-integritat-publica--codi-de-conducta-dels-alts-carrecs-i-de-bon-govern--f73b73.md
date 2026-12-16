@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/0/PUBLICACI%C3%93+BOP.pdf/328f1518-e53e-
 pagines: 2
 paraules: 739
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

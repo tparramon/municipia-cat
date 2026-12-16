@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/Convocatoria+PLE+num+2/b7ba48e4-6548
 pagines: 1
 paraules: 110
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

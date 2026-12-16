@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/06.+20151102.pdf/8ee047ad-a7a6-462b-8c
 data: "2015-11-02"
 pdf: "https://seu-e.cat/documents/28399/0/06.+20151102.pdf/8ee047ad-a7a6-462b-8c47-cba1eb820e2c"
 pagines: 10
-paraules: 4443
+paraules: 4387
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,8 +60,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 97 de 2 d’octubre de 2015. Mitjançant el qual es resol concedir a la societat</u> C.-C. S.L. la  llicència  sol·licitada, d’ACTIVITATS RECREATIVES amb emplaçament a carrer del Pi, 4 amb les dades amb una sèrie de condicionants fixats a l’informe ambiental. 
 
 <u>DECRET NÚM. 98 de 7 d’octubre de 2015. Mitjançant el qual es resol donar de baixa en el</u> Padró Municipal als senyors D. V. P., amb NIE Y01507074J i D. A. F., amb NIE Y00862395R _; n_ otificar la present resolució als interessats per tal que en el termini de deu dies de la recepció de l’escrit de notificació, al·leguin el què considerin convenient i comunicar-la en la informació que mensualment es remet a l'Institut Nacional d'Estadística, en compliment de l'article 65 del Reial decret 1690/1986, de 11 de juliol, pel qual s'aprova el Reglament de Població i demarcació territorial de les entitats locals. 
@@ -85,8 +83,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 <u>DECRET NÚM. 107 de 22 d’octubre de 2015.</u> Mitjançant el qual es resol autoritzat a  X  S.A, a ubicar els palots de les cebes conreades a la seva finca a la parcel·la 26 del polígon 502,
 
 <!-- pàgina 3 -->
-
-
 
 propietat de l’Ajuntament, tan sols mentre duri la recol·lecció de les cebes en la parcel.la 16 del polígon 502 i per un període màxim de 40 dies; denegar qualsevol altra autorització que superi el termini esmentat, supeditant-la sempre a la presentació d’una nova sol·licitud al registre municipal, especificant el motiu i termini de l’actuació; així com condicionar aquest permís a què es deixi la finca en les mateixes condicions en què s’ha trobat i no s’alteri el seu estat de conservació. 
 
@@ -115,8 +111,6 @@ No cedir l’ús de l’entarimat a persones o associacions alienes al nostre mu
 Es sotmet a votació i s’aprova per UNANIMITAT de QUATRE VOTS A FAVOR dels regidors presents en la sessió que representen els CINC que legalment formen la corporació.
 
 <!-- pàgina 4 -->
-
-
 
 # **4. APROVAR LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TAXA D’ESCOMBRARIES PER A L’ANUALITAT 2016 I SEGÜENTS.** 
 
@@ -191,8 +185,6 @@ El text de l’article que es modifica és el següent:
 
 <!-- pàgina 6 -->
 
-
-
 # <u>Article 6è. Quota tributària</u> 
 
 1. La quota tributària variarà en funció dels següents criteris: 
@@ -241,8 +233,6 @@ Considerant que el passat dia 26 d’octubre de 2015, es va emetre informe jurí
 
 <!-- pàgina 7 -->
 
-
-
 informe econòmic amb les conseqüències de la supressió de la taxa. 
 
 D’acord amb l’informe proposta de secretaria intervenció de conformitat amb el que disposa l'article 22.2.e) de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, 
@@ -274,8 +264,6 @@ Per tot això, PROPOSO AL PLE l’adopció dels següents:
 **Primer.** Aprovar provisionalment per a l’exercici 2016 i següents la modificació de l’ordenança fiscal reguladora de la Taxa per a la tramitació de llicències d’activitats ambientals.
 
 <!-- pàgina 8 -->
-
-
 
 El text de l’article que es modifica és el següent: 
 
@@ -317,8 +305,6 @@ SEGON. Exposar al públic l’anterior acord mitjançant un anunci que s’inser
 
 <!-- pàgina 9 -->
 
-
-
 qual els interessats podran examinar l’expedient i presentar les al·legacions que creguin oportunes.. 
 
 TERCER. En cas que no es presentessin al·legacions a l’expedient en el termini anteriorment indicat, l’Acord s’entendrà definitivament aprovat, sense necessitat d’Acord plenari, d’acord amb l’article 17.3 del Reial Decret Legislatiu 2/2004, del 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
@@ -350,8 +336,6 @@ _L’article 46.2 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del
 _En municipis de més de 20.000 habitants, una cada mes. En municipis amb població entre 5.001 i 20.000 habitants, una cada dos mesos. En municipis de menys de 5.000 habitants, una cada tres mesos._
 
 <!-- pàgina 10 -->
-
-
 
 _En el mateix sentit, l’article 98 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya._ 
 

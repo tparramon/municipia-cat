@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/04.+20160411.pdf/69c10d26-f04a-41c3-97
 data: "2016-04-11"
 pdf: "https://seu-e.cat/documents/28399/0/04.+20160411.pdf/69c10d26-f04a-41c3-9777-fd05da1d4ef0"
 pagines: 12
-paraules: 7039
+paraules: 6990
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -100,8 +100,6 @@ L’alcaldessa explica la necessitat de canviar de gestoria. Últimament hi ha h
 
 <!-- pàgina 3 -->
 
-
-
 <u>DECRET NÚM. 23 de 18 de març de 2016. Mitjançant el qual es resol incoar l’expedient per donar de</u> baixa del padró d’habitants del municipi, per inscripció indeguda, per incompliment del requisit de residència de l’art. 54 del Reglament de Població, les persones següents: 
 
 D. V. P..           NIE: Y01507074J D. A. F.          . NIE: Y00862395R 
@@ -184,8 +182,6 @@ Tercer.- Obrir el termini d’ informació pública per un termini de 30 dies pe
 
 <!-- pàgina 5 -->
 
-
-
 Quart.- Procedir a la inscripció en el Registre General de Protecció de Dades depenent de l’Autoritat Catalana de Protecció de Dades de resolució 
 
 Cinquè.- Els òrgans responsables de cada fitxer han d’ adoptar les mesures tècniques, de gestió i organització necessàries per tal de garantir la confidencialitat, seguretat i integritat de les dades, així com totes aquelles mesures necessàries destinades a fer efectiu els drets de les persones afectades reconeguts a la LOPD i a les normes que la despleguen. 
@@ -259,7 +255,6 @@ Cinquè.- Els òrgans responsables de cada fitxer han d’ adoptar les mesures t
 - _a) Finalitat:_ Gestió i control de nòmines i recursos humans i gestió de sancions o sancions disciplinàries.
 
 <!-- pàgina 6 -->
-
 
 - _b) Usos:_ Selecció de personal. Gestió de situacions administratives, elaboració de nòmines, gestió de permisos i llicències, control i organització del personal, avaluació de les accions que es porten a terme, contractació i selecció de personal. 
 
@@ -346,8 +341,6 @@ _i)Unitats o serveis on exercitar drets:_ Registre General de l’Ajuntament de 
 _j) Nivell de seguretat:_ Nivell mitjà.
 
 <!-- pàgina 7 -->
-
-
 
 ## **5. NOM DEL FITXER: EXPEDIENTS** 
 
@@ -487,7 +480,6 @@ Tenint en compte que la Llei 7/1985, de 2 d’abril, disposa al seu article 75.2
 
 <!-- pàgina 9 -->
 
-
 Tenint en compte l’article 2 del DECRET 69/2008, d’1 d’abril, de regulació d’un sistema de compensacions econòmiques a favor dels ajuntaments perquè abonin retribucions a determinats càrrecs electes locals, que desplega la norma continguda al número 75 de la Llei Reguladora de les Bases de Règim Local, ja esmentada, disposa que els ajuntaments que vulguin acollir-se a aquelles compensacions, han d’acordar l’abonament de les retribucions per l’exercici dels seus càrrecs conforme amb la dedicació acordada i disposar-ne l’alta en el règim general de la seguretat social, de les persones electes que percebin retribució, assumint el pagament de les quotes empresarials que corresponguin. Tot allò en el marc de la Llei 53/1984, de 26 de desembre, i 21/1987 de 21 de novembre, sobre incompatibilitats. 
 
 Tenint en compte que mitjançant la Resolució del Departament de Governació Administracions Públiques i Habitatge 738/2016, de 29 de març de 2016, s’obre la convocatòria per atorgar compensacions econòmiques a favor dels ajuntaments perquè abonin retribucions a determinats càrrecs electes locals per a l’exercici de 2016, 
@@ -523,8 +515,6 @@ El mateix dia es signà l'acta final on les parts manifesten la voluntat d’adh
 En la negociació d’aquest acord s'han respectat els drets de l’article 15 b) de la Llei 7/2007, de 12 d'abril, de l'Estatut bàsic de l'empleat públic i de l’article 4.1.c) del Real decret legislatiu 1/1995, de 24 de març, pel qual s'aprova el Text refós de la Llei de l'Estatut dels treballadors, i s’ha complert amb els
 
 <!-- pàgina 10 -->
-
-
 
 requisits previstos al Capítol IV de la Llei 7/2007, per la qual s’aprova l’Estatut bàsic de l’empleat públic (EBEP) i el Títol II del RDL 1/1995. 
 
@@ -585,8 +575,6 @@ Tenint en compte que el passat dia 8 d’abril va tenir entrada al registre muni
 Considerant que el mateix escrit informava de la ruta que es seguiria i que un dels municipis afectats seria el de Foradada,
 
 <!-- pàgina 12 -->
-
-
 
 Tenint en compte que el Consell Comarcal, a petició de X i segons el què disposa l’article 21 del Decret 166/98, de 8 de juliol, de regulació de l’accés motoritzat al medi natural, sol·licita l’autorització municipal per a realitzar aquesta activitat, 
 

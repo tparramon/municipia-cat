@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CONVOCAT%C3%92RIA+firmada.pdf/02c918
 pagines: 1
 paraules: 177
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

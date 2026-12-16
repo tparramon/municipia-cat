@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2032792/21489413/Doc+VI_ESTUDI+D%27INTEGRACI%C
 pagines: 53
 paraules: 13628
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/15300113/19+SETEMBRE/0d811446-db8f-4422-
 pagines: 1
 paraules: 166
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

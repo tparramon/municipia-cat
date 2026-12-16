@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/Ple+extraordinari++massosteres+6+de+
 pagines: 1
 paraules: 149
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

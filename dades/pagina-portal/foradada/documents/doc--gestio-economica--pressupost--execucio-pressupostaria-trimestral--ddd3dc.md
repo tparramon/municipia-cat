@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/11520814/Execuci%C3%B3+trimestral+4rt+tr
 pagines: 2
 paraules: 885
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

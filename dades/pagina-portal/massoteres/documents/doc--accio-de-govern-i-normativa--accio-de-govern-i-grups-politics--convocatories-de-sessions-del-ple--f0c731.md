@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/6336798/CONVOCAT%C3%92RIA+PLE+28.02.20
 pagines: 1
 paraules: 131
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

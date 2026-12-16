@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia/ser
 data: "2019-10-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els canals d'accés als serveis de Puigverd d’Agramunt són:
 
@@ -23,6 +23,4 @@ Els canals d'accés als serveis de Puigverd d’Agramunt són:
 
 - Atenció telefònica a través del telèfon: 973391068
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcddd6c9d2c8ddd1d9d2c8fcccc9d5dbcad9ced8dddbceddd1c9d2c892d8d8d092d2d9c8)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/puigverdagramunt/indicadors-de-transparencia)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#eb8a819e859f8a868e859fab9b9e828c9d8e998f8a8c998a869e859fc58f8f87c5858e9f)

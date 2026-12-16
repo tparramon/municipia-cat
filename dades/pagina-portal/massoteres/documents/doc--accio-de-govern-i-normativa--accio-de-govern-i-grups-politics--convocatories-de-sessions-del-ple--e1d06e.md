@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/Convocatoria20181127.pdf/affbe2a6-b6
 pagines: 1
 paraules: 160
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

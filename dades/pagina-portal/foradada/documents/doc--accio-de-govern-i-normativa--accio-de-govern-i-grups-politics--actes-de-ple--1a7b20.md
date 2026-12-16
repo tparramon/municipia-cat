@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/06.+20150514.pdf/d7d27ced-193a-43cb-ad
 data: "2015-05-14"
 pdf: "https://seu-e.cat/documents/28399/0/06.+20150514.pdf/d7d27ced-193a-43cb-adfc-5a2ee6964924"
 pagines: 7
-paraules: 3264
+paraules: 3222
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -56,8 +56,6 @@ Les actes de les dues sessions anteriors: la de l’ordinària de 9 d’abril de
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 32 de 7 d’abril de 2015. Mitjançant el qual es resol concedir al Sr. M. C. S.</u> permís per estacionar quatre vehicles antics a la placeta situada sota la plaça del Castell de Montsonís, els dies 8 al 12 d’abril de 2015, d’acord amb els horaris i dies sol·licitats: d _imecres 8:  tarda – nit;_ d _ijous 9:  No; divendres: nit; dissabte: nit; diumenge: sortida pel matí._ 
 
 <u>DECRET NÚM. 33 de 9 d’abril de 2015. Mitjançant el qual es resol aprovar la relació de</u> factures 126 a 130 de 2015. 
@@ -77,8 +75,6 @@ Les actes de les dues sessions anteriors: la de l’ordinària de 9 d’abril de
 <u>DECRET NÚM. 40 de 20 d’abril de 2015.</u> Mitjançant el qual es resol concedir la llicència urbanística, a la Sra. L. P. V. per  la construcció d’una bassa de purins i per la reforma interior d’una explotació ramadera, existent situada a la parcel.la 24 i 28 del polígon 3 del terme municipal de Foradada amb les condicions particulars i generals, que es relacionen tot seguit: la tanca de la bassa ha de ser de materials calats de filferro o similar, amb una alçària màxima de 2 metres. Pot tenir una part inferior d’obra opaca de 0,30 metres d’alçada. Si l’explotació porcina està situada dins de la trajectòria dels vents dominants en el sentit dels nuclis habitats propers de Rubió de Dalt i del Mig, caldrà prendre les mesures correctores adients per minimitzar l’impacte de les olors sobre el nucli urbà. Les condicions indicades a l’informe en matèria de distàncies de la Secció de Ramaderia i Sanitat Animal dels Serveis Territorials a
 
 <!-- pàgina 3 -->
-
-
 
 Lleida del Departament d’Agricultura, ramaderia, Pesca, Alimentació i Medi Natural de la Generalitat de Catalunya. Núm. Exp. RAM2014 214 de data 18/12/14. Les condicions que s’indiquin a l’informe d’activitat en règim de comunicació de la tècnica ambiental del Consell Comarcal de la Noguera. 
 
@@ -103,8 +99,6 @@ Lleida del Departament d’Agricultura, ramaderia, Pesca, Alimentació i Medi Na
 La senyora alcaldessa respon que com que ho organitza l’associació de veïns i aquests, així ho van decidir, per part de l’ajuntament no s’hi pot fer res.
 
 <!-- pàgina 4 -->
-
-
 
 3. La senyora alcaldessa informa que la barana del travesser del carrer Major estarà posada la setmana vinent perquè avui se li ha recordat al proveïdor encarregat de dur-la ja que fins a dia d’avui encara  no l’havia portat. 
 
@@ -131,8 +125,6 @@ El compte ha de posar de manifest la gestió realitzada en els aspectes econòmi
 Els estats i comptes anuals de l’exercici pressupostari 2014 s’han sotmès a l’informe de la Comissió Especial de Comptes, la qual n’ha emès un dictamen aprovador en data 9 d’abril de 2015. Exposat el compte general al públic en el número 71 del _Butlletí Oficial de la Província de Lleida_ , de data 15 d’abril de 2015, pel període reglamentari, no s’hi han formulat reclamacions, al·legacions ni observacions.
 
 <!-- pàgina 5 -->
-
-
 
 # **FONAMENTS DE DRET** 
 
@@ -176,8 +168,6 @@ Tenint en compte que l’Ajuntament de Foradada considera d’interès públic e
 
 <!-- pàgina 6 -->
 
-
-
 # _Social de Rubió_ , 
 
 Tenint en compte que cal subdividir la UA2 en dos sub-polígons de manera que sigui possible l’execució separada de la finca de propietat municipal, es proposa la signatura d’un conveni de gestió urbanística entre les tres parts implicades, 
@@ -213,8 +203,6 @@ Tenint en compte que la Llei 7/1985, de 2 d’abril, disposa al seu article 75.2
 L’article 2 del DECRET 69/2008, d’1 d’abril, de regulació d’un sistema de compensacions econòmiques a favor dels ajuntaments perquè abonin retribucions a determinats càrrecs electes locals, que desplega la norma continguda al número 75 de la Llei Reguladora de les
 
 <!-- pàgina 7 -->
-
-
 
 Bases de Règim Local, ja esmentada, disposa que els ajuntaments que vulguin acollir-se a aquelles compensacions, han d’acordar l’abonament de les retribucions per l’exercici dels seus càrrecs conforme amb la dedicació acordada i disposar-ne l’alta en el règim general de la seguretat social, de les persones electes que percebin retribució, assumint el pagament de les quotes empresarials que corresponguin. Tot allò en el marc de la Llei 53/1984, de 26 de desembre, i 21/1987 de 21 de novembre, sobre incompatibilitats. 
 
