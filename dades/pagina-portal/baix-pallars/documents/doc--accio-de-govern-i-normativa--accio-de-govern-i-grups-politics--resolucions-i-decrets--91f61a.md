@@ -8,9 +8,9 @@ titol: "119_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/119_2014.pdf/8dcdd9a3-ea87-4747-b28b-b5b78b37f565"
 pdf: "https://seu-e.cat/documents/1578882/8975540/119_2014.pdf/8dcdd9a3-ea87-4747-b28b-b5b78b37f565"
 pagines: 4
-paraules: 2226
+paraules: 2214
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -81,7 +81,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a fa dirección artiba referenciada.
 
 <!-- pàgina 2 -->
-
 
 L'article 197 del Decret Legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el Text refós
 de la Llei d'urbanisme, estableix:
@@ -157,7 +156,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 85.2 Quan no s'hagin practicat actuacions prèvies, les inspeccions i els informes a què fa
 referència l'apartat 1 s'han d'efectuar i emetre després que s'hagi iniciat el procediment, d'ofici
 o a sol-licitud d'una o diverses persones interessades. Aquestes inspeccions i informes es poden
@@ -231,7 +229,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicéndolo por escrito a la dirección artiba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Segons l'article 77,2 del RPLU són òrgans competents per incoar i resoldre el
 procediment corresponent a les ordres d'execució els que es determinin de

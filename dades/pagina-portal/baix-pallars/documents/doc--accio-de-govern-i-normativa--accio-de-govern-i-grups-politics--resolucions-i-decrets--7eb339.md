@@ -8,9 +8,9 @@ titol: "132015"
 url: "https://seu-e.cat/documents/1578882/8995714/132015.pdf/aeead642-4cfb-437a-8fac-504afb40db67"
 pdf: "https://seu-e.cat/documents/1578882/8995714/132015.pdf/aeead642-4cfb-437a-8fac-504afb40db67"
 pagines: 6
-paraules: 2744
+paraules: 2689
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -74,7 +74,6 @@ Los datos personales que nos ha proporcionado forman parte de nueslros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 — Alçada dels murs de pedra superiors a 90 cmts,
 
@@ -147,7 +146,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 L'ordre de suspensió s'ha de comunicar a les persones afectades perquè la compleixin
 immediatament i perquè, en el termini de quinze dies, puguin formular les atlegacions i
 presentar els documents i les justificacions que estimin pertinents. L'òrgan competent ha de
@@ -217,7 +215,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 L'article 116 del mateix Decret determina que:
 
 Article 116 Resolució d'iniciació
@@ -286,7 +283,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicAndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 — Certificat censal on consti que l'activitat agrícola — ramadera existeix i no
 s'ha donat de baixa des de la presentada anteriorment al 21-07-2010. De no
