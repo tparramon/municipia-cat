@@ -15,7 +15,7 @@ motor: "6"
 ---
 La Diputació de Girona, presta el servei de Delegat de Protecció de Dades de l'Ajuntament de Peralada..
 
-Per obtenir més inofmració sobre el tractament de dades personals queu porta a terme l'Ajuntament, o per a qualsevol incidència en aquesta matèria, es pot posar en contacte amb el Delegat de protecció de Dades a la següent adreça: [protecció[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#a8d8dac7dccdcbcbc16b1bcccdccc9cccddbe8cccccfc186cbc9dc88)
+Per obtenir més inofmració sobre el tractament de dades personals queu porta a terme l'Ajuntament, o per a qualsevol incidència en aquesta matèria, es pot posar en contacte amb el Delegat de protecció de Dades a la següent adreça: [protecció[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#3141435e4554525258f2825554555055544271555556581f52504511)
 
 Nom: Servei d’Assistència i Cooperació als Municipis
 
