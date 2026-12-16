@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "PRESSUPOST 2016"
 url: "https://oris.eadministracio.cat/preview-document/691c4507-1314-4801-b580-a3f1b8c5cd88"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkJ2KO09n-dk---UXY5K7-SKe9PY7IG3eEEcDgRk5fG0Ydjd1KrpUwj-BqxMeTxbsGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkkE19cR6RJXFqcDeGYYgt8EuFxusK7dRtqWOZqpRy4IEzCkexOVkG5tnOT5HZdqu2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 1
 paraules: 367
 extraccio: "text-natiu"

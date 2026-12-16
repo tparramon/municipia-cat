@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Iolanda Serrabassa Bou"
 url: "https://oris.eadministracio.cat/preview-document/9abe3d1d-9bc0-4ef5-aed0-c13ff9c645ce"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj7HZcLpmnzIryWbcgZvc7YFHg35AMpDN5TpTtLcUNkaPPQT8XfpUYLp6xLoS9xtRGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJssM_z3KycmL47Pijjc7I8VTkBt2uERbNjNtp_cHROmzY1kyGW56Dxw9J6AWu6kARmxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 4
 paraules: 363
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Marina Comas Oller"
 url: "https://oris.eadministracio.cat/preview-document/ceaca774-06f0-40d1-b43e-c1e27fb8a151"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu8dKtY1bggU-qk6DKUzufRbjQfhHlH12qB1CfT1r5yxKNMEqTJH5nDHH69X42LgOGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhSontAq3Satqh9FwziMaEyXwqjB-owm40GKeOryqhNxF_mekEC6Newh1M8f4GzW5GxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 336
 extraccio: "ocr"

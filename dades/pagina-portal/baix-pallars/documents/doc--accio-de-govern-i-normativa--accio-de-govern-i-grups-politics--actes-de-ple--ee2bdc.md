@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_0520162.pdf/cbde9b9d-21d9
 data: "2016-09-29"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_0520162.pdf/cbde9b9d-21d9-45da-9777-03f8c4cb8a17"
 pagines: 10
-paraules: 5027
+paraules: 4887
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -70,7 +70,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 pobresa energètica, és essencial per a la cohesió social del nostre país. El món local
 juga un paper clau en la resposta a les persones que es troben en situació
 d'emergència residencial i de pobresa energètica, així com també és essencial la
@@ -123,7 +122,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
 
 marxar de casa seva per motius religiosos, polítics, ètnics, o d'orientació sexual,
 entre d'altres. Amb la commemoració d'aquest dia, les Nacions Unides volien que
@@ -178,7 +176,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 Els vam veure travessar el sud-est d'Europa durant mesos passant per Turquia,
 Grècia, Macedònia, Sèrbia, Hongria, Àustria, Alemanya... Una situació que havia
 viscut la Mediterrània la primavera d'aquell any, esdevenint una veritable fossa
@@ -231,7 +228,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 frontereres. Si volem acabar amb el tràfic d'éssers humans i amb les morts a la
 Mediterrània, cal voluntat política garantint vies segures i legals: visats

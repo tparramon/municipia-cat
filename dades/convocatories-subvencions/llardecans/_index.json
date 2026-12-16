@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25125",
+  "nom": "Llardecans",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.llardecans.cat",
+  "slug_portal": "llardecans"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/llardecans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2021-d89f42",
+   "titol": "Ajuts econòmics per a la rehabilitació d'habitatges per a destinar a lloguer",
+   "data": "2021-12-01",
+   "url": "https://cido.diba.cat/subvencions/11610218",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=914704&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2021-d89f42.md",
+   "pagines": 1,
+   "paraules": 147,
+   "sha256": "6dc3874902cc09da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

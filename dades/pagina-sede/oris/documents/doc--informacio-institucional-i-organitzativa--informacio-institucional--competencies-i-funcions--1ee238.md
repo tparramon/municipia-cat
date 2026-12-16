@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS anex I Pere Crous Serra"
 url: "https://oris.eadministracio.cat/preview-document/96e9b7ef-d6f5-4332-8480-ed970c3eacee"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJplyMrRW6m_fGt7xOOS7KBWB9Y9l8RplDMzK297TS6_vaFn1JMtccLATmdCrMw3hgWxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvcX1l8tw_d7WxmPhiic_TyyRq9NOceGLSXs4U53RkzOo6qpQAgkg_VD_ycnTPTRj2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 430
 extraccio: "ocr"

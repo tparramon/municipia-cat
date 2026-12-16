@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "COMPTE GENERAL 2017"
 url: "https://oris.eadministracio.cat/preview-document/eafb6674-41aa-45aa-8981-59c83b7196aa"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlR84nu11wEZe7jP-XWQCzPCtFbT-YHwiR-cFUtB9IgHkyUTcZs6_gI_xDSqRAjGo2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgh3TdGPzSmOZ2KIe6QaIt_IcFYGWjwvxgs-dB4yIs95i6DM2l0HJ3017zyEUqRb3WxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 42
 paraules: 10724
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "DECRET 2019-0027 [Resolució d&#039;Alcaldia Liquidació pressupsot 2018]"
 url: "https://oris.eadministracio.cat/preview-document/2f328831-8bbb-4847-abaf-2eadf867092e"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl9-mbVgYnFL7HXE1cJh87XYkDtBOynPkymtj5e2ycbntBeBgyZT6SW13GUSIbR9U2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgsDBI63mKbXXU0GlWOOKK9W0H8jjlfOeF01w0d5DjYYchyrn7wzdUchLeckeN1we2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 4
 paraules: 854
 extraccio: "text-natiu"

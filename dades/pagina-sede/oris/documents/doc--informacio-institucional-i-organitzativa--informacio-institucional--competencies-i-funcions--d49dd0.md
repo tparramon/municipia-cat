@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Pere Crous"
 url: "https://oris.eadministracio.cat/preview-document/2f96dd3a-78cb-4843-ab4a-2660bd1a155d"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuOw4GK0v_I28ntvWpYRVXMEIFFRkBLarQgJSIAcCpEAJAqxorg33L8eL2Q2uYig92xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnNBVKI_qWxyPw974KPvMk-KFOqqpmjJmng69Vi0uYUhLheyftHFzBctqLJ4yWYn-2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 491
 extraccio: "text-natiu"

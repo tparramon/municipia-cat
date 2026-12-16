@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I ARNAU BASCO"
 url: "https://oris.eadministracio.cat/preview-document/aefff4a6-7fd7-4202-9436-7f3c8665076f"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnVlvLpiQxErZsIC6eEcg1_cTdfdnAugISAbDCVdi6daJ2fcfoO6J4T1reIU8CC55WxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhwB622Ax7fViv1LkfMPS6SrH8zeyQRR2Kle9v1wXsvN9orEBuMTw4-hHFYmVijYF2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 449
 extraccio: "text-natiu"

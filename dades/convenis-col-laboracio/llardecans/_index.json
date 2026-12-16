@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25125",
+  "nom": "Llardecans",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.llardecans.cat",
+  "slug_portal": "llardecans"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/llardecans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2020-9b6d01",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Llardecans, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Llardecans en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1162/2020_5_1162_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1162/2020_5_1162_0.pdf",
+   "fitxer": "documents/CVL-2020-9b6d01.md",
+   "pagines": 8,
+   "paraules": 4215,
+   "sha256": "18a9fc7b4086b925",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

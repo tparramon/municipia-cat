@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Iria Toneu Soler"
 url: "https://oris.eadministracio.cat/preview-document/9a2091a3-39c0-4cae-a6fc-a37f4d9346ca"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlb-XrV3jwJibxVGZGkMhqAF6Rs2GdhiCQHGRlZ0e6J7l9N93OXS36VhJibb0LBWwGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjE5oUt98tlpV-qigNlGpgWQ9N9NGjLLagWv2bJRNOusYB3Xo3zfaugrJ_aAvm0MGGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 329
 extraccio: "ocr"

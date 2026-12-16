@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "2023_36_ca_TMAS0001_TMAS0001_407D3E63-38F5-444B-B3C1-1568E4903E64.pdf"
 url: "https://oris.eadministracio.cat/preview-document/f50472d7-f503-4db2-b283-d0c9d597636a"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiAFU5xYk_yc-mrFCRwZzO3NihqcNjV7z1CM1jkKakX2m-P3qwh3oVyYkirSEWJrYGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr-1I3XeC2hJhol8Vw02uL1iG8Azzwg1lQGniPkpxu2_CHaSU3MnCQGxiGjjzMCE1WxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 36
 paraules: 12196
 extraccio: "text-natiu"

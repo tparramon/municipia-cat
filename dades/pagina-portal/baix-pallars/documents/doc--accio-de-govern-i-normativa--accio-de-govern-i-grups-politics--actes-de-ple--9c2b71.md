@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/032015.pdf/54db5738-f9cc-4636-
 data: "2015-04-21"
 pdf: "https://seu-e.cat/documents/1578882/6619088/032015.pdf/54db5738-f9cc-4636-b5a7-f151c8b6f9e8"
 pagines: 4
-paraules: 1012
+paraules: 1000
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,7 +60,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -116,7 +115,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Vist el Reial Decret 233/2015, de 30 de març, pel qual es convoquen eleccions
 locals i a les Assemblees de Ceuta i Melilla pel 24 de maig de 2015 (BOE núm. 77,
 de 31 de març de 2015), i d'acord amb l'article 26 de la Llei 5/1985, de 19 de juny,
@@ -164,7 +162,6 @@ tos datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Tercer.- Notificar als interessats la present designació, en el termini de tres dies,
 pel seu coneixement,

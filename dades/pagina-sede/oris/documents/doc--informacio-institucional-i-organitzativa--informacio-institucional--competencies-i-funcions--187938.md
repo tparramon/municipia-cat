@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Marina Comas"
 url: "https://oris.eadministracio.cat/preview-document/626a2a86-b3fd-4d34-bfba-e66b589fabf9"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm0a_KTYo7SX2IAbQWf1oRY5OW58I9niA5e9DYYqgeGzd41kkmsg1zcKsNsjy8g8D2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtVWR-0u1apn7xlQ_q74XqU2625m-eY32mG3IuefibAX8Vw_2umfO7ioA8hoejdpxGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 447
 extraccio: "text-natiu"

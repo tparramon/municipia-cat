@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "7- 2020-AI COMPTE GENERAL 2020"
 url: "https://oris.eadministracio.cat/preview-document/4eb7ddfd-cd0a-4682-b302-7b8bab4482fd"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnPpbUM6sn0niAeLKyANTGrZanELVNfKxuisemz8gLmHTOym1fqM_HleXw-QvpM_PmxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgXDw7yuMHr0OO6KLUOiX94Y-rDd-xtKxyMVaoVu-stmG__lhCp5UIrnlHWgX1idgWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 1
 paraules: 167
 extraccio: "text-natiu"
