@@ -41,7 +41,7 @@ Quines són les dades del DPD?
 
 Podeu posar-vos en contacte amb la nostra Delegada de Protecció de Dades a través dels següents mitjans:
 
-- Adreça de correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8defece9e4eca3ffeafde9cdefece9e4ece9e8e1fbece1e1e8fea3e3e8f9)
+- Adreça de correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bedcdfdad7df90ccd9cedafedcdfdad7dfdadbd2c8dfd2d2dbcd90d0dbca)
 
 - Correu postal, a l’atenció de la Delegada de Protecció de Dades, a l'adreça següent: Av. Burgos s/n, 08214, Badia del Vallès (Barcelona)
 
