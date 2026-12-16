@@ -29,7 +29,7 @@ A l’Ajuntament de Mont-roig del Camp disposem de dos oficines d’atenció ciu
 
 L’horari d’atenció ciutadana és de 9 a 14 hores, de dilluns a divendres.
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#533c3e3230133e3c3d277e213c3a347d303227)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcd3d1dddffcd1d3d2c891ced3d5db92dfddc8)
 
 WhatsApp (no trucades): 695 781993
 

@@ -17,7 +17,7 @@ Departament de Comunicació
 
 Tel. 93 560 39 11 ext. 5068 - 5072
 
-a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b5dcdbd3dac7d8d4d6dcdaf5d9d9d4d2dac6c1d49bd6d4c1)
+a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a6cfc8c0c9d4cbc7c5cfc9e6cacac7c1c9d5d2c788c5c7d2)
 
 Responsable tècnic: Carlos Gracia Álvarez ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection))
 

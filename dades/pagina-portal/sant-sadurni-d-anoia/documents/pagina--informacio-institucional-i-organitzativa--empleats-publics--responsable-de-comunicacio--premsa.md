@@ -25,4 +25,4 @@ Pl. de l'Ajuntament, 1
 
 Tel: [93 891 03 25](tel:%2093%20891%2003%2025)
 
-E-mail: [premsa@santsadurni.cat](https://seu-e.cat/cdn-cgi/l/email-protection#08787a6d657b69487b69667c7b696c7d7a6661266b697c) / [comunicacio@santsadurni.cat](https://seu-e.cat/cdn-cgi/l/email-protection#b8dbd7d5cdd6d1dbd9dbd1d7f8cbd9d6cccbd9dccdcad6d196dbd9cc)
+E-mail: [premsa@santsadurni.cat](https://seu-e.cat/cdn-cgi/l/email-protection#90e0e2f5fde3f1d0e3f1fee4e3f1f4e5e2fef9bef3f1e4) / [comunicacio@santsadurni.cat](https://seu-e.cat/cdn-cgi/l/email-protection#44272b29312a2d2725272d2b0437252a3037252031362a2d6a272530)
