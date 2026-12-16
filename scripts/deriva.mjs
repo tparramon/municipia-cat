@@ -27,9 +27,10 @@ const ONADES = [
   ],
   [
     { nom: 'cerca', fitxer: 'scripts/indexa-cerca.mjs' },
-    // El manifest amb tots els documents del corpus no hi cap a la mida per
-    // defecte del heap de Node.
-    { nom: 'cerca:global', fitxer: 'scripts/indexa-cerca-global.mjs', args: ['--max-old-space-size=8192'] },
+    // L'índex global va per porcions (vegeu el capçal del script): la memòria
+    // depèn de la pila de termes més gran, no del corpus. Amb 6 GB hi ha marge
+    // de sobres; abans, amb tot el corpus en un sol `Map`, 8 GB no hi cabien.
+    { nom: 'cerca:global', fitxer: 'scripts/indexa-cerca-global.mjs', args: ['--max-old-space-size=6144'] },
   ],
 ]
 
