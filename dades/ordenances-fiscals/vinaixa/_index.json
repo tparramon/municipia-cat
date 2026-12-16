@@ -1,0 +1,130 @@
+{
+ "municipi": {
+  "ine": "25255",
+  "nom": "Vinaixa",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.vinaixa.cat",
+  "slug_portal": "vinaixa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vinaixa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 10,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b26f9a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per recollida d'escombraries (BOPL 212)",
+   "data": "2024-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208757.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208757.pdf",
+   "fitxer": "documents/OF-2024-b26f9a.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "8ca9789321fa4434",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18646843"
+  },
+  {
+   "id": "OF-2024-2c3ab0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per recollida d'escombraries (BOPL 246)",
+   "data": "2024-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010573.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010573.pdf",
+   "fitxer": "documents/OF-2024-2c3ab0.md",
+   "pagines": 4,
+   "paraules": 1342,
+   "sha256": "e81879f27bf3e843",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18646843"
+  },
+  {
+   "id": "OF-2026-46c367",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la prestació de serveis a la piscina municipal (BOPL 37)",
+   "data": "2026-02-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/37/20263701305.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/37/20263701305.pdf",
+   "fitxer": "documents/OF-2026-46c367.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "04f8ba9e6c30ffd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139162"
+  },
+  {
+   "id": "OF-2026-fc19fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la prestació de serveis a la piscina municipal (BOPL 72)",
+   "data": "2026-04-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202761.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202761.pdf",
+   "fitxer": "documents/OF-2026-fc19fb.md",
+   "pagines": 3,
+   "paraules": 914,
+   "sha256": "07033a34fea44bf4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139162"
+  },
+  {
+   "id": "OF-2026-54c531",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per ús privatiu de locals i espais públics municipals (BOPL 100)",
+   "data": "2026-05-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/100/202610004278.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/100/202610004278.pdf",
+   "fitxer": "documents/OF-2026-54c531.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "cd0ebbac4c9b25f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139162"
+  }
+ ]
+}
