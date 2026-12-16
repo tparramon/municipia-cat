@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/CONVOCAT%C3%92RIA+PLE.pdf/f745029b-3
 pagines: 1
 paraules: 86
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

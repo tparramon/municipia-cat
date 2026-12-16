@@ -4,7 +4,8 @@
   "nom": "Meranges",
   "comarca": "Cerdanya",
   "provincia": "Girona",
-  "web": "https://meranges.cat"
+  "web": "https://meranges.cat",
+  "slug_portal": "meranges"
  },
  "font": {
   "datasets": [
@@ -13,35 +14,18 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/meranges/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 28,
   "amb_text": 28,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 65,
   "ocr": 0
  },
  "documents": [
-  {
-   "id": "AP-2021-d0aa37",
-   "titol": "Acta del Ple del 17 de juny de 2021",
-   "data": "2021-06-17",
-   "url": "https://media.seu-e.cat/acteca/1709980001/2021/116aa948-7efa-4000-a951-4c1c494fc9f5/ACTA17_06_21.docx",
-   "pdf": "https://media.seu-e.cat/acteca/1709980001/2021/116aa948-7efa-4000-a951-4c1c494fc9f5/ACTA17_06_21.docx",
-   "fitxer": "documents/AP-2021-d0aa37.md",
-   "pagines": null,
-   "paraules": 3012,
-   "sha256": "ffd594097db5d591",
-   "extraccio": "docx",
-   "estat": "extret",
-   "error": null,
-   "format": "docx",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
-  },
   {
    "id": "AP-2021-7c63ee",
    "titol": "Acta del Ple del 17 de juny de 2021",
@@ -58,7 +42,27 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-d0aa37",
+   "titol": "Acta del Ple del 17 de juny de 2021",
+   "data": "2021-06-17",
+   "url": "https://media.seu-e.cat/acteca/1709980001/2021/116aa948-7efa-4000-a951-4c1c494fc9f5/ACTA17_06_21.docx",
+   "pdf": "https://media.seu-e.cat/acteca/1709980001/2021/116aa948-7efa-4000-a951-4c1c494fc9f5/ACTA17_06_21.docx",
+   "fitxer": "documents/AP-2021-d0aa37.md",
+   "pagines": null,
+   "paraules": 3012,
+   "sha256": "ffd594097db5d591",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-43335e",
@@ -76,7 +80,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-698e34",
@@ -94,7 +99,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-5a4a6d",
@@ -112,7 +118,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-604f25",
@@ -130,7 +137,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-17857c",
@@ -148,7 +156,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-555ea8",
@@ -166,7 +175,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-1d24ac",
@@ -184,7 +194,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-0ffe8c",
@@ -202,7 +213,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-97f0fa",
@@ -220,7 +232,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-c742a2",
@@ -238,7 +251,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-b1240a",
@@ -256,7 +270,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-fc97f2",
@@ -274,7 +289,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-7bebc1",
@@ -292,7 +308,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-707410",
@@ -310,7 +327,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-a15576",
@@ -328,7 +346,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-4a9b33",
@@ -346,7 +365,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-5a6f1c",
@@ -364,7 +384,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-c2622b",
@@ -382,7 +403,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-4c9f48",
@@ -400,7 +422,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-1c2205",
@@ -418,7 +441,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-9d5407",
@@ -436,7 +460,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-9b92db",
@@ -454,7 +479,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-9abd17",
@@ -472,7 +498,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-7eb655",
@@ -490,7 +517,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-6a1790",
@@ -508,7 +536,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2010-dacb43",
@@ -526,7 +555,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2342767/0/04-2022/b08a26ea-fadf-410e-9424-46d2
 pagines: 17
 paraules: 4976
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santestevedelasarga/govern-obert-i-transparencia/
 data: "2018-11-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Casa Consistorial, Sant Esteve de la Sarga - 25632
 
@@ -19,8 +19,6 @@ Teléfono: 973 653377 Fax: 973 653378
 
 Horari: De dilluns a divendres de 8:00 h a 15:00 h
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ef8e859a819b8e828a819baf9c8e819b8a9c9b8a998ac18c8e9b)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#523338273c26333f373c261221333c263721263724377c313326)
 
 telf. 973 65 33 77
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedelasarga/indicadors-de-transparencia)

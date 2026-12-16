@@ -4,7 +4,8 @@
   "nom": "Nalec",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.nalec.cat"
+  "web": "http://www.nalec.cat",
+  "slug_portal": "nalec"
  },
  "font": {
   "datasets": [
@@ -13,15 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 5,
-  "amb_text": 4,
+  "amb_text": 5,
   "sense_document": 0,
-  "sense_text": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 30,
-  "ocr": 3
+  "ocr": 4
  },
  "documents": [
   {
@@ -30,16 +32,18 @@
    "data": "2024-11-07",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2567/2024_11_2567_0.pdf",
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2567/2024_11_2567_0.pdf",
+   "fitxer": "documents/CVL-2024-2b3ec6.md",
    "pagines": 5,
-   "paraules": 10,
+   "paraules": 1982,
    "sha256": "82f65dd37eb3d323",
-   "extraccio": "text-natiu",
-   "estat": "sense-text",
-   "error": "El document no te text llegible ni per OCR.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-ad05fc",
@@ -57,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-04de3e",
@@ -75,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-dbf463",
@@ -93,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2016-07d324",
@@ -111,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

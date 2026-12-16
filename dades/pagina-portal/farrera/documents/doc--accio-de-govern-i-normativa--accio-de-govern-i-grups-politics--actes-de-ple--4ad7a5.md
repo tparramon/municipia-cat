@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2342767/0/Acta+01-2022/df8006a8-0065-4504-92bc
 pagines: 13
 paraules: 4241
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

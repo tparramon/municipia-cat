@@ -4,7 +4,8 @@
   "nom": "Canejan",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://www.canejan.org"
+  "web": "http://www.canejan.org",
+  "slug_portal": "canejan"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 16,
   "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
   "ocr": 0
@@ -40,7 +42,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-ecfdd8",
@@ -58,7 +61,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-7513d8",
@@ -76,7 +80,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-64d4f2",
@@ -94,7 +99,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-2f5b6b",
@@ -112,7 +118,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-96d1e9",
@@ -130,7 +137,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-3945ed",
@@ -148,7 +156,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-a63915",
@@ -166,7 +175,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-3d6403",
@@ -184,7 +194,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-269471",
@@ -202,7 +213,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-f8c7a9",
@@ -220,7 +232,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-baeb0e",
@@ -238,7 +251,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-100589",
@@ -256,25 +270,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2015-42b943",
-   "titol": "Acta del Ple extraordinària del 9 de juny de 2015",
-   "data": "2015-06-09",
-   "url": "https://media.seu-e.cat/acteca/2506370005/2015/21963030-a02f-49eb-b9ae-08798b7f5c68/PN150609b.LES.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2506370005/2015/21963030-a02f-49eb-b9ae-08798b7f5c68/PN150609b.LES.doc",
-   "fitxer": "documents/AP-2015-42b943.md",
-   "pagines": null,
-   "paraules": 474,
-   "sha256": "1e579bd190f651d2",
-   "extraccio": "doc (textutil)",
-   "estat": "extret",
-   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "format": "doc",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-dc8ae8",
@@ -292,7 +289,27 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2015-42b943",
+   "titol": "Acta del Ple extraordinària del 9 de juny de 2015",
+   "data": "2015-06-09",
+   "url": "https://media.seu-e.cat/acteca/2506370005/2015/21963030-a02f-49eb-b9ae-08798b7f5c68/PN150609b.LES.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2506370005/2015/21963030-a02f-49eb-b9ae-08798b7f5c68/PN150609b.LES.doc",
+   "fitxer": "documents/AP-2015-42b943.md",
+   "pagines": null,
+   "paraules": 474,
+   "sha256": "1e579bd190f651d2",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-38ed6a",
@@ -310,7 +327,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
