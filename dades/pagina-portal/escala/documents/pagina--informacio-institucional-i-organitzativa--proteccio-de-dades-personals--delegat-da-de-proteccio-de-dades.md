@@ -13,4 +13,4 @@ paraules: 61
 extraccio: "html"
 motor: "6"
 ---
-Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme l’Ajuntament de l’Escala, es pot posar en contacte amb el Delegat de Protecció de Dades a l’adreça de correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cbafbbaf8ba7aeb8a8aaa7aae5a8aabf) o per correu postal a l’atenció del Delegat de Protecció de Dades a l’Ajuntament de l’Escala, Pintor Massanet, nº 34 - 17130 L’Escala (Girona).
+Si desitja conèixer més informació sobre els tractaments de dades personals que porta a terme l’Ajuntament de l’Escala, es pot posar en contacte amb el Delegat de Protecció de Dades a l’adreça de correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#88ecf8ecc8e4edfbebe9e4e9a6ebe9fc) o per correu postal a l’atenció del Delegat de Protecció de Dades a l’Ajuntament de l’Escala, Pintor Massanet, nº 34 - 17130 L’Escala (Girona).
