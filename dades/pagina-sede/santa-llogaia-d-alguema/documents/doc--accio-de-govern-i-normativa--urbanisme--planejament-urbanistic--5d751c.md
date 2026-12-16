@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PROJECTE D’URBANITZACIÓ DEL SECTOR P.A.U.1. Subsector 2 - DOC 2"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/fe0f16d1-f35f-4134-8774-86c6332a19d9"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo7Oxx-c5ILPSvjbwWv3zKBCYsgISqpRmbTnn0WPbPuonUJgx9_qJrf1tNqYRXzE4GxBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsk7MZaqF1HU5ZQ1xz6hH96FaHTzzQReigimaXfKq-TZLZrCZknL2Y2xDj43xdBaiWxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 232
 paraules: 86190
 extraccio: "mixt"

@@ -8,9 +8,9 @@ titol: "EDICTE"
 url: "https://seu-e.cat/documents/29328/0/EDICTE/c9d3ec08-ee34-4638-bcfd-8b3e885a34c3"
 pdf: "https://seu-e.cat/documents/29328/0/EDICTE/c9d3ec08-ee34-4638-bcfd-8b3e885a34c3"
 pagines: 7
-paraules: 3146
+paraules: 3086
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -63,9 +63,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 1. Àrea de Territori i Urbanisme 
@@ -151,9 +149,7 @@ Administració Local
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - recollida selectiva 
@@ -213,9 +209,7 @@ També es faculta al Sr. Alcalde per suspendre la celebració del Ple ordinari d
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 com a retrocedir o avançar la celebració de les sessions ordinàries del Ple Corporatiu, dins del mateix mes de celebració, quan el dia fixat sigui festiu, es trobi en període vacacional o existeixin altres causes justificades d’organització municipal. 
@@ -253,9 +247,7 @@ Per tot això exposat, el Ple, per majoria absoluta, adopta el següent acord:
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 a) L’exercici d’accions judicials i administratives i la defensa de la corporació en matèries de competència plenària. 
@@ -297,9 +289,7 @@ Per tot això exposat, el Ple, per unanimitat dels seus membres adopta el següe
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 retencions legalment establertes a compte de l’impost sobre la renda de les persones físiques i per quotes a la Seguretat Social. 
@@ -339,9 +329,7 @@ Un cop constituït el nou Ajuntament el 15 de juny del 2019, com a conseqüènci
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 d’acord amb el que disposa l’article 38.c) del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre. 

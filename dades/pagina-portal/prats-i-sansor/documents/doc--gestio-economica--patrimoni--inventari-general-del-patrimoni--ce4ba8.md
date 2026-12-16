@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/inventari+municipal/fb45c8eb-5dec-4802
 pagines: 10
 paraules: 2574
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

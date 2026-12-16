@@ -14,18 +14,98 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pratsisansor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 9,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-9f963e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa d'escombraries (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609152.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609152.pdf",
+   "fitxer": "documents/OF-2024-9f963e.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "acde457892fc53e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374702"
+  },
+  {
+   "id": "OF-2024-1cbcd8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPL 250)",
+   "data": "2024-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011036.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011036.pdf",
+   "fitxer": "documents/OF-2024-1cbcd8.md",
+   "pagines": 4,
+   "paraules": 1433,
+   "sha256": "2e5314092c7c4f74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374702"
+  },
+  {
+   "id": "OF-2026-27c9f1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, taxa de subministrament d'aigua potable (BOPL 53)",
+   "data": "2026-03-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/53/20265301941.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/53/20265301941.pdf",
+   "fitxer": "documents/OF-2026-27c9f1.md",
+   "pagines": 2,
+   "paraules": 504,
+   "sha256": "0a0848cd520ca989",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21270305"
+  },
+  {
+   "id": "OF-2026-71521f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa de subministrament d'aigua potable (BOPL 88)",
+   "data": "2026-05-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/88/20268803532.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/88/20268803532.pdf",
+   "fitxer": "documents/OF-2026-71521f.md",
+   "pagines": 2,
+   "paraules": 504,
+   "sha256": "4168d42462504100",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21270305"
+  }
+ ]
 }

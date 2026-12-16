@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11144954/DECRET+ALCALDIA/891d3bd8-8de8-4
 pagines: 2
 paraules: 744
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

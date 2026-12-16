@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 250
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat, trobareu el text complert de les ordenances fiscals vigents per a l'exercici de 2017.
 

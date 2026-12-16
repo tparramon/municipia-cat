@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglam
 data: "2009"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba"
 pagines: 6
-paraules: 2423
+paraules: 2308
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -71,8 +71,7 @@ Al tractar-se de situacions excepcionals en escenaris d’emergència per manca 
 
 Article 62. Obligacions de les entitats subministradores. 
 
-Les entitats subministradores restaran obligades a informar els usuaris pels mitjans de comunicació de major difusió tant audiovisuals i premsa escrita i tan clarament com sigui possible les restriccions, així com de la resta de mesures que caldrà implantar, d’acord amb les Instruccions que a l’efecte li seran donades per l’Ajuntament, en coordinació amb la resta d’Administracions. 
-
+Les entitats subministradores restaran obligades a informar els usuaris pels mitjans de comunicació de major difusió tant audiovisuals i premsa escrita i tan clarament com sigui possible les restriccions, així com de la resta de mesures que caldrà implantar, d’acord amb les Instruccions que a l’efecte li seran donades per l’Ajuntament, en coordinació amb la resta d’Administracions.
 
 <!-- pàgina 3 -->
 
@@ -116,8 +115,7 @@ j. Omplir piscines d'una superfície superior a 300 m3 k. El consum excessiu d'a
 
 l. L’obstaculització o desatenció dels requeriments que realitzi l’Ajuntament 
 
-m. La reincidència per haver comès en el termini d'un mes una actuació sancionada com a greu per resolució ferma 
-
+m. La reincidència per haver comès en el termini d'un mes una actuació sancionada com a greu per resolució ferma
 
 <!-- pàgina 4 -->
 
@@ -159,8 +157,7 @@ En qualsevol cas es considerarà circumstància atenuant l'adopció per part de 
 
 En cap cas la imposició d’una sanció no pot ésser més beneficiosa per al responsable que el compliment de les normes infringides d’acord amb el que estableix l’article 131.2 de la Llei 30/92, de 26 de novembre. 
 
-Article 66.- Denuncies. 
-
+Article 66.- Denuncies.
 
 <!-- pàgina 5 -->
 
@@ -192,8 +189,7 @@ El control i vigilància del compliment de les previsions d’aquesta norma es r
 
 Contra la resolució de l’Alcalde/President que posa fi a la via administrativa, es pot interposar recurs de reposició potestatiu davant l'òrgan que ha dictat la resolució en el termini d’un mes comptat des del dia següent a la recepció de la notificació, el qual es podrà entendre desestimant per resolució presumpta transcorreguts un mes des del al seva interposició sense que es dicti resolució. 
 
-Tanmateix i sense necessitat del recurs previ de reposició, en el termini de dos mesos comptats des del dia següent al de la recepció de la present notificació,es podrà 
-
+Tanmateix i sense necessitat del recurs previ de reposició, en el termini de dos mesos comptats des del dia següent al de la recepció de la present notificació,es podrà
 
 <!-- pàgina 6 -->
 
@@ -211,6 +207,5 @@ b) Quan es detectin actuacions qualificades com a infraccions molt greus, es pod
 
 c) les normes contemplades en els paràgrafs anteriors seran igualment aplicades als supòsits que, tot i complir els objectius d'estalvi establerts, el consum superi en un vinti-cinc per cent al consum estàndard per persona i mes que s'hagi determinat. 
 
-d) A l'objecte de poder realitzar un millor control i seguiment dels objectius d'estalvi en el consum regulat en aquest reglament, es podrà ordenar a les companyies subministradores la reducció dels períodes de lectura i facturació. 
-
+d) A l'objecte de poder realitzar un millor control i seguiment dels objectius d'estalvi en el consum regulat en aquest reglament, es podrà ordenar a les companyies subministradores la reducció dels períodes de lectura i facturació.
 

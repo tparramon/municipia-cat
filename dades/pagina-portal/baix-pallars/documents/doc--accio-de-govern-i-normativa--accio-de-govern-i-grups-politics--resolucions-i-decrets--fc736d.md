@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1578882/8975540/48_2014.pdf/b0f3bbb2-8973-4d67
 pagines: 1
 paraules: 321
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "Pla de Prevenció d&#039;Incendis"
 url: "https://godall.eadministracio.cat/preview-document/46f1346a-f639-4058-81b9-e6b029926a2e"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq-Labf4nDMwbp3lmEtXUO_ngjY0j1st01MYMgbUaKyPaJn8GEJbWjMbJsVbpa02sWxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt31Wp6f72cgy09XUZMygDody2hUr2oOjfonQnip_Fjo19q4JqbpHplsOYNM_DhKJWxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 99
 paraules: 26280
 extraccio: "text-natiu"

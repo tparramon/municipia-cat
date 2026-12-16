@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "00_Projecte Casa Abadia 2n pis"
 url: "https://godall.eadministracio.cat/preview-document/9ec501a9-6d07-4035-9f72-234521ca2e6a"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsVkQYheZqXL5Fb-RY4avQH2T2d-0ZtZa_FXdJDqi9iQVPLKlcmLpoFd0CbidB5IwGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm6QbDAHKaQsT6X-lNoNwZjRqY0KtRiV_4Xubcir8xFkQ8r1DB6e0TfiZF0vnyRMe2xBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 352
 paraules: 211229
 extraccio: "mixt"

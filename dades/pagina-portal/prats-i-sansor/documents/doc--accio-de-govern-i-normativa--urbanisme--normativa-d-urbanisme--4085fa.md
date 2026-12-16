@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11168517/INFORME+TECNIC/bcd3710f-1c9c-42
 pagines: 3
 paraules: 501
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -1,0 +1,107 @@
+{
+ "municipi": {
+  "ine": "08034",
+  "nom": "Calders",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "http://www.calders.cat",
+  "slug_portal": "calders"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://calders.eadministracio.cat/transparency/97b42c6e-48a2-4d61-a60e-2cb4bf41e056/",
+    "cami": "2. NORMATIVA / 2.3. ALTRES DISPOSICIONS"
+   },
+   {
+    "url": "https://calders.eadministracio.cat/transparency/7336ada0-a41f-404d-b093-a96107f3d78c/",
+    "cami": "1. INSTITUCIONAL / 1.7. PERSONAL / 1.7.2. OFERTA D'OCUPACIÓ PÚBLICA"
+   },
+   {
+    "url": "https://calders.eadministracio.cat/transparency/9ca773ae-251a-41ee-ad87-2f63c94c7373/",
+    "cami": "1. INSTITUCIONAL / 1.7. PERSONAL / 1.7.3. RESOLUCIONS D'AUTORITZACIÓ"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 3,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 3,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 1625,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 6
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--36adbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08034",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://calders.eadministracio.cat/preview-document/4fb8eeb5-9070-4ae4-aba2-8369e1cd9021",
+   "data": null,
+   "dins_de": "https://calders.eadministracio.cat/transparency/97b42c6e-48a2-4d61-a60e-2cb4bf41e056/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 273,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "727aad8a5a407650873645f2027fb61684e6804dac7eaa078e89de80cafd7af2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--36adbe.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--254bf4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08034",
+   "titol": "DECRET 2023-0163 [Decret llista definitiva admesos-exclosos concurs oposició - V.M.]",
+   "url": "https://calders.eadministracio.cat/preview-document/f6462560-7400-4cff-8582-83407363a8d5",
+   "data": null,
+   "dins_de": "https://calders.eadministracio.cat/transparency/7336ada0-a41f-404d-b093-a96107f3d78c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 522,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "87bd630a56a5bee412df8fdcceb6befbd27ad4139328fc1b6ccb5b2757406fd5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--254bf4.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f57320",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08034",
+   "titol": "DECRET 2026-0002 [Decret aprovació calendari laboral 2026 del personal adscrit al servei de l&#039;Ajuntament]",
+   "url": "https://calders.eadministracio.cat/preview-document/e84bf669-4b7d-483b-8628-ccf8559b2b46",
+   "data": null,
+   "dins_de": "https://calders.eadministracio.cat/transparency/9ca773ae-251a-41ee-ad87-2f63c94c7373/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 830,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "55f0a319756fdf480c1a170b6875db41ae7a223976946d4284ca8f4b1673769b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f57320.md"
+  }
+ ],
+ "pendents": 0
+}

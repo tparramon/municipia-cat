@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/funcions+del+municipi/45e07ca3-2722-4e
 pagines: 1
 paraules: 269
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

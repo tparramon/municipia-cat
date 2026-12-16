@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6833749/OF+12+-+Taxa+recollida+escombr
 pagines: 7
 paraules: 2363
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "01_Projecte millora xarxa aigua potable"
 url: "https://godall.eadministracio.cat/preview-document/cba68157-7ecf-4b18-a6a1-a9544022d966"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqARw-iIfTWcB3zOyiXJtg6QTxuHDWiWOtgWmKdBBaI5jPU7WQf2IffrguTjrhdVA2xBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJutcYczXk123PXVIFNwqG7NEkWSHTN_hyDKmqJC_Qg7BCiT9ZNRvzRKy6TL_53QI3WxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 335
 paraules: 127723
 extraccio: "text-natiu"

@@ -8,9 +8,9 @@ titol: "72_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/72_2014.pdf/a6b89040-e6c1-4d60-abea-d82d84d42f88"
 pdf: "https://seu-e.cat/documents/1578882/8975540/72_2014.pdf/a6b89040-e6c1-4d60-abea-d82d84d42f88"
 pagines: 4
-paraules: 1802
+paraules: 1790
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -79,7 +79,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 2 -->
-
 
 administratives necessàries per a aclarir els fets i, subsegientment, o bé directament, si no
 es requereix informació prèvia, a la incoació d'un expedient de protecció de la legalitat
@@ -154,7 +153,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 L'article 117 del mateix Decret determina que:
 
 Article 117. Mesures provisionals
@@ -215,7 +213,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicéndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Cinquè.- Notificar la present Resolució al Sr. GRES, propietari de la
 finca, i al Sr. é MMMERR, promotor de les obres, d'acord amb la Llei de

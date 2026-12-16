@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/12105249/20210805_Informe_Informe+de+Sec
 pagines: 7
 paraules: 2277
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

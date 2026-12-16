@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25062",
+  "nom": "Camarasa",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.camarasa.cat",
+  "slug_portal": "camarasa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/camarasa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-9b86bc",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Camarasa per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2022-04-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1483/2022_5_1483_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1483/2022_5_1483_0.pdf",
+   "fitxer": "documents/CVL-2022-9b86bc.md",
+   "pagines": 6,
+   "paraules": 2650,
+   "sha256": "89f1a82278974444",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-cd6615",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Camarasa i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Montero).",
+   "data": "2022-03-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0923/2022_5_0923_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0923/2022_5_0923_0.pdf",
+   "fitxer": "documents/CVL-2022-cd6615.md",
+   "pagines": 7,
+   "paraules": 2552,
+   "sha256": "240efe9d8592c0fb",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

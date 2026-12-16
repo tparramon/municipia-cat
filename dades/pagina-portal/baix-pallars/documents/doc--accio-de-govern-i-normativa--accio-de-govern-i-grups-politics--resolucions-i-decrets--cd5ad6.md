@@ -8,9 +8,9 @@ titol: "39_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/39_2014.pdf/b52ce020-be02-490e-8e34-d5573e22c946"
 pdf: "https://seu-e.cat/documents/1578882/8975540/39_2014.pdf/b52ce020-be02-490e-8e34-d5573e22c946"
 pagines: 4
-paraules: 1458
+paraules: 1450
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -78,8 +78,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 2.- La potestat de protecció de la legalitat urbanística és d'exercici preceptiu.
 L'exercici d'aquesta potestat dóna lloc a la instrucció i la resolució d'un procediment
 o de més d'un que tenen per objecte, conjuntament o separadament, l'adopció de
@@ -139,8 +137,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 de la finalització de les obres o actuacions, sens perjudici del que estableixen els
 articles 202 i 219.6 de la Llei d'urbanisme,

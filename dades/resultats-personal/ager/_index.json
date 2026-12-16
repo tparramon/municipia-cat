@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25002",
+  "nom": "Àger",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://ager.cat",
+  "slug_portal": "ager"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-6c8750",
+   "titol": "Borsa de treball de places d'Informador turístic",
+   "data": "2025-07-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/145/202514506361.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/145/202514506361.pdf",
+   "fitxer": "documents/RP-2025-6c8750.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "d41d5afabbb95ba0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19532168"
+  },
+  {
+   "id": "RP-2025-ff46fe",
+   "titol": "Borsa de treball de places d'Informador turístic — Bases específiques. Convocatòria (BOPL 101)",
+   "data": "2025-05-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/101/202510104311.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/101/202510104311.pdf",
+   "fitxer": "documents/RP-2025-ff46fe.md",
+   "pagines": 18,
+   "paraules": 5126,
+   "sha256": "984b9c34617f0bfd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19532168"
+  }
+ ]
+}

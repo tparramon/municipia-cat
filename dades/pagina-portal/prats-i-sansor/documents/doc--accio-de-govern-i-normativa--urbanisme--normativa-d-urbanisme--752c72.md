@@ -8,9 +8,9 @@ titol: "MODIFICACIO 7 PLA PARCIAL"
 url: "https://seu-e.cat/documents/29328/0/MODIFICACIO+7+PLA+PARCIAL/fe8b318c-8192-4ce1-9a30-268a403e355b"
 pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+7+PLA+PARCIAL/fe8b318c-8192-4ce1-9a30-268a403e355b"
 pagines: 8
-paraules: 3447
+paraules: 3416
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

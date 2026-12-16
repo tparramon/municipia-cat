@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43068"
 titol: "Relació de béns i drets"
 url: "https://godall.eadministracio.cat/preview-document/90bec09e-3176-4d21-b99f-3452100397e8"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlJcK45xh7ClQ8cG9hi_51EoVJpl2IvEbIJRhsBuNR-fEMM5WycA0mrmgMPdx0xotGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtFFHO0C3HYmhi0j0bIj0uGFKoONZ_l0_H9hnd8SOCYsn8geYeYZ48upKyzglXkh8mxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 368
 extraccio: "text-natiu"

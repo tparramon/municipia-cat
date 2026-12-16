@@ -8,9 +8,9 @@ titol: "ESTUDI IMPACTE"
 url: "https://seu-e.cat/documents/29328/11144954/ESTUDI+IMPACTE/90383205-6a1c-4c8f-8f5c-4a038e5529d9"
 pdf: "https://seu-e.cat/documents/29328/11144954/ESTUDI+IMPACTE/90383205-6a1c-4c8f-8f5c-4a038e5529d9"
 pagines: 35
-paraules: 9353
+paraules: 9146
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -74,8 +74,6 @@ març 2020
 |ANNEXES|
 |Annex fotogràfic.......................................................................................................36|
 
-
-
 <!-- pàgina 4 -->
 
 Illand MEQqUor I 48IAEX 892 LO80'UUNU 09
@@ -124,7 +122,6 @@ Actualment, aquesta explotació es troba situada a l’interior del poble de Tal
 
 <!-- pàgina 6 -->
 
-
 part dels animals de l’explotació es troben pasturant durant l’època hivernal sense disposar de cap allotjament a on poder‐se refugiar en cas que les condicions climatològiques siguin adverses. En les instal∙lacions existents solament s’hi estabulen els animals que es troben malalts i/o tenen necessitat d’estar tancats un petit període de temps, utilitzant les instal∙lacions únicament com a infermeria. 
 
 Així doncs, la construcció d’aquesta nau ramadera és del tot necessària, perquè durant els mesos d’hivern una part del bestiar d’aquesta explotació ramadera es pugui aixoplugar i arrecerar de les inclemències meteorològiques de la comarca. Durant la resta de l’any el bestiar es trobarà pasturant pels prats i pastures de la pròpia explotació, tan les situades al municipi de Prats i Sansor com les del municipi de Bellver de Cerdanya, o bé, per comunals del municipi de Bellver de Cerdanya. 
@@ -162,7 +159,6 @@ Les rases per a les riostres tindran una amplada de 40 cm i una fondària de 50 
 
 <!-- pàgina 7 -->
 
-
 1,3 x 1,3 x 1,0 m, mentre que les sabates d’aquests pilars tindran unes dimensions de 1,1 x 1,1 cm i una fondària de 100 cm. 
 
 Totes les rases i sabates seran omplertes amb 10 cm de gruix de formigó HM‐ 20/P/40/l, fet en obra per a neteja i nivellat del fons, mentre que la resta serà omplert amb formigó armat HA‐30/P/20/l+E. 
@@ -196,7 +192,6 @@ La coberta del magatzem tindrà un pendent del 20 % i estarà formada per una Pl
 7
 
 <!-- pàgina 8 -->
-
 
 negre amb nervis cada 24 a 28 cm, de gruix 0,6 mm i amb una inèrcia entre 12 i 13 cm<sup>4</sup> i un pes de 5,9 i 6,5 Kg/m<sup>2</sup> ,col∙locada amb fixacions mecàniques. Disposarà d'una capa de fibres de PES que li permetran absorbir la condensació l'aigua. 
 
@@ -233,7 +228,6 @@ El nucli habitat més proper és el de Sansor situat sobre els 350 metres en dir
 8
 
 <!-- pàgina 9 -->
-
 
 En el plànol de localització es pot observar la situació del nuclis anteriorment esmentats i dels accessos a la instal∙lació. 
 
@@ -275,7 +269,6 @@ En el nostre cas s’ha considerat fixa el límit en els 2.500 metres, aquesta d
 
 <!-- pàgina 10 -->
 
-
 En el plànol de visibilitat queda delimitada la conca visual de la instal∙lació amb els principals punts d’observació. 
 
 La conca visual delimitada pels punts visibles des de la instal∙lació comprèn una superfície de 284 ha d’un total de 1.964 ha, el que correspon a una mica més del 14% del territori estudiat. Aquesta superfície, degut a l’orografia, no presenta una continuïtat en el territori i es troba representada seguint dues franges, la primera direcció nord‐est i la segona direcció sud‐est respecte de la nau. 
@@ -312,7 +305,6 @@ A partir d’aquests perfils podem observar que la variació d’altitud entre l
 
 <!-- pàgina 11 -->
 
-
 directa amb els nuclis descrits, ja que tot i que n’hi ha que queden dins la conca visual, la vegetació arbòria n’impedeix la visibilitat. Tots aquests factors s’han tingut en compte alhora de realitzar les pertinents mesures correctores descrites en els punts 6 i 7 d’aquest estudi. 
 
 ### 4.3. Informació del planejament i dels espais reconeguts normativament 
@@ -343,7 +335,6 @@ Observant la figura anterior podem comprovar com la zona d’estudi es qualifica
 
 <!-- pàgina 12 -->
 
-
 protecció altament restrictiu de les possibilitats de transformacions que els poguessin afectar. Comprèn aquells espais que formen part d’àmbits de protecció establerts en la normativa sectorial i aquells que el Pla considera que cal preservar pel seu valor com a peces i connectors d’interès natural i agronatural o com a sòls <u>d’alt valor agrícola productiu i també per la seva funció específica en l’equilibri</u> mediambiental. 
 
 ### 4.3.2. Catàleg de paisatge i Cartes del paisatge 
@@ -359,11 +350,9 @@ Aquests catàlegs de paisatge són un nou instrument per protegir, gestionar i o
 L’article 10 de la Llei de protecció, gestió i ordenació del paisatge de Catalunya defineix els catàlegs de paisatge de Catalunya com “els documents de caràcter descriptiu i prospectiu que determinen la tipologia dels paisatges de Catalunya, n’identifiquen els valors i l’estat de conservació i proposen els objectius de qualitat que han de complir.” Són, per tant, una eina extremadament útil per a la implementació de polítiques de paisatge, especialment la integració d’objectius paisatgístics en les estratègies territorials, amb la convivència i participació activa de tots els agents socials que intervenen en el territori. Aquest últim aspecte és important perquè implica el conjunt de la societat catalana en la gestió i planificació del seu propi paisatge. 
 
 
-
 12
 
 <!-- pàgina 13 -->
-
 
 D’altra banda, tal com defineix la mateixa Llei 8/2005, les cartes del paisatge són els instruments de concertació d’estratègies entre els agents públics i els privats per a complir actuacions de protecció, gestió i ordenació dels paisatges que tinguin per objectiu mantenir‐ne els valors, tenint en compte el que estableixen els catàlegs del paisatge que incideixen en llur àmbit. 
 
@@ -388,7 +377,6 @@ El Pla de carreteres de Catalunya és l'instrument bàsic d'ordenació del siste
 13
 
 <!-- pàgina 14 -->
-
 
 juliol de 1996 pel govern de la Generalitat i publicat el 10 de juliol de 1996 en el DOGC (núm. 2228). 
 
@@ -422,11 +410,9 @@ Cal destacar que les Serres del Cadí‐Moixeró configuren el Parc Natural del 
 La informació urbanística de la zona on es durà a terme la construcció de la nau ramadera ve definida en la taula següent. 
 
 
-
 14
 
 <!-- pàgina 15 -->
-
 
 #### Classificació 
 
@@ -468,7 +454,6 @@ Segons “l’Institut Geològic de Catalunya” i a partir del “Mapa Geològi
 
 <!-- pàgina 16 -->
 
-
 La zona on es durà a terme la construcció de la nau, es troba a la plana de la Cerdanya la qual està formada per aqüífers en formació de graves, sorres i argiles, concretament es troba en una zona geològica formada pel substrat NMlg. Es tracta de sediments i roques sedimentàries del Neògen . Té el seu origen en l’edat del Miocé superior. 
 
 ### <u>Climatologia i Hidrologia</u> 
@@ -496,7 +481,6 @@ En el plànol de localització es poden observar els elements descrits anteriorm
 16
 
 <!-- pàgina 17 -->
-
 
 ### <u>Vegetació</u> 
 
@@ -537,7 +521,6 @@ Per a realitzar l’anàlisi formal de la imatge paisatgística s’han pres com
 17
 
 <!-- pàgina 18 -->
-
 
 ### _1. Isòvol_ 
 
@@ -581,7 +564,6 @@ En aquest apartat es realitzarà una avaluació del paisatge lligat a l’entorn
 
 <!-- pàgina 19 -->
 
-
 integració dels models amb la finalitat de conèixer la classificació visual de l’emplaçament per al desenvolupament de l’activitat. 
 
 Cal dir que el paisatge visual és un recurs del medi físic equiparable a la resta de recursos naturals. Per tant, els valors estètics han d’avaluar‐se en termes comparables  a la resta de recursos. 
@@ -616,7 +598,6 @@ Taula 5. Criteris d’ordenació i puntuació segons el BLM.
 19
 
 <!-- pàgina 20 -->
-
 
 La qualitat visual del paisatge es classifica dins la classe B segons el mètode utilitzat. 
 
@@ -660,7 +641,6 @@ La conca visual delimitada pels punts visibles des de la instal∙lació comprè
 
 <!-- pàgina 21 -->
 
-
 continuïtat en el territori i es troba representada seguint dues franges, la primera direcció nord‐est i la segona direcció sud‐est respecte de la nau. 
 
 Òbviament quan més gran és la conca visual, és a dir quan més visible és el punt, major fragilitat té. 
@@ -701,7 +681,6 @@ La fragilitat s’incrementa amb la proximitat a les vies de comunicació i als 
 
 <!-- pàgina 22 -->
 
-
 compreses entre els 650 i els 2.000 metres, existeix un tram d’uns 1.500 metres localitzat direcció nord a partir de la línia de visibilitat traçada cap a Isòvol direcció est el qual es troba inclòs dins la conca visual. 
 
 ∙ Accessibilitat visual des de carreteres i pobles 
@@ -721,11 +700,9 @@ A partir de la combinació dels models de qualitat i fragilitat definirem la cla
 En la taula 6 tenim descrites les diferents possibilitats de combinació dels models de qualitat i fragilitat. 
 
 
-
 22
 
 <!-- pàgina 23 -->
-
 
 |Fragilitat<br>|Baixa|Qualita<br>|t<br>|Alta|
 |---|---|---|---|---|
@@ -759,7 +736,6 @@ Com és inevitable hi haurà la introducció de nous elements en el paisatge, co
 23
 
 <!-- pàgina 24 -->
-
 
 Tenint en compte que es tracta d’un emplaçament dins una zona no urbanitzable, ja s’ha previst en el disseny del projecte, minimitzar al màxim els possibles impactes. 
 
@@ -796,11 +772,9 @@ A continuació es presenta en la taula 7 un resum de la valoració dels impactes
 Taula 7. Valoració dels impactes paisatgístics. 
 
 
-
 24
 
 <!-- pàgina 25 -->
-
 
 ### 6.5. Avaluació final dels impactes 
 
@@ -848,7 +822,6 @@ L’accés a l’explotació es realitzarà a través d’un camí de terra que 
 
 <!-- pàgina 26 -->
 
-
 El projecte que s’ha analitzat en el present estudi consisteix en la construcció d’una nau ramadera per a vaques alletants. 
 
 De l’anàlisi de visibilitat podem concloure que només existeix un nucli inclòs dins la conca visual a distàncies inferiors als 1000 metres que sigui visible, el nucli d’Isòvol, i que les barreres visuals existents ja n’impedeixen la visibilitat. 
@@ -866,7 +839,6 @@ Firmado digitalmente por XAVIER LLOMBART PUBILL XAVIER Nombre de reconocimiento 
 Xavier LLombart i Pubill Enginyer Agrònom Col∙legiat 1268 
 
 Age, març de 2020 
-
 
 
 26
@@ -935,7 +907,5 @@ v/9I
 **Foto 1.** Vista panoràmica orientacions oest, sud, i est. 
 
 
-**Foto 2.** Vista panoràmica orientacions est, nord i oest. 
-
-
+**Foto 2.** Vista panoràmica orientacions est, nord i oest.
 

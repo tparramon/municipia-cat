@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+18+Taxa+serveis+ce
 pagines: 3
 paraules: 1141
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

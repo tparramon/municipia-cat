@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "25039",
+  "nom": "Baix Pallars",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://baixpallars.ddl.net",
+  "slug_portal": "baixpallars"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 8,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-584733",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa de cementiris (BOPL 78)",
+   "data": "2024-04-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/78/20247803213.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/78/20247803213.pdf",
+   "fitxer": "documents/OF-2024-584733.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "46247f73637fd114",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17272563"
+  },
+  {
+   "id": "OF-2024-9ba16f",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa de cementiris (BOPL 112)",
+   "data": "2024-06-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/112/202411204798.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/112/202411204798.pdf",
+   "fitxer": "documents/OF-2024-9ba16f.md",
+   "pagines": 6,
+   "paraules": 1555,
+   "sha256": "8dc78953d1ef36a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17272563"
+  },
+  {
+   "id": "OF-2025-ff83a6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Preus públics per la utilització del espais de titularitat municipal (BOPL 24)",
+   "data": "2025-02-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/24/2025240816.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/24/2025240816.pdf",
+   "fitxer": "documents/OF-2025-ff83a6.md",
+   "pagines": 1,
+   "paraules": 237,
+   "sha256": "8e3326d364c607a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18866451"
+  }
+ ]
+}

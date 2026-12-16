@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11168517/PROPOSTA+RESOLUCIO/1877d465-83e
 pagines: 3
 paraules: 905
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

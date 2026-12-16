@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "43068",
+  "nom": "Godall",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "http://www.godall.org",
+  "slug_portal": "godall"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/godall/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 1,
+  "publicacions": 1,
+  "publicacions_text": 1,
+  "amb_text": 1
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-d57790",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, utilització dels punts de recàrrega de vehicles elèctrics (BOPT 0)",
+   "data": "2025-07-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348561",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348561",
+   "fitxer": "documents/OF-2025-d57790.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "59cd1af864eb9f51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19887566"
+  }
+ ]
+}

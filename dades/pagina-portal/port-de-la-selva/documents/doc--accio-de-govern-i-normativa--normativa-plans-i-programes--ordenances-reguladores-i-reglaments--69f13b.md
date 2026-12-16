@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESID
 data: "2011"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be"
 pagines: 6
-paraules: 2557
+paraules: 2465
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -85,8 +85,7 @@ El cost d’aquesta acreditació ha de ser assumit pel productor dels residus.
 
 5.5 Després d’acabada l’obra, el gestor emetrà el corresponent certificat referent a les quantitats i residus lliurats i l’entregarà al sol·licitant. Aquest certificat, juntament amb els comprovants justificatius del pagament del preu corresponent, s’han de presentat a l’Ajuntament en el termini màxim de 30 dies a comptar des del seu lliurament pel gestor. 
 
-L’incompliment d’aquesta obligació documental o la demora no justificada en la seva aportació a l’Ajuntament constitueix una infracció administrativa d’acord amb la 
-
+L’incompliment d’aquesta obligació documental o la demora no justificada en la seva aportació a l’Ajuntament constitueix una infracció administrativa d’acord amb la
 
 <!-- pàgina 3 -->
 
@@ -150,8 +149,7 @@ Constituirà infracció tota actuació que vulneri les prescripcions contingudes
 
 ### _Article 12è._ 
 
-Es consideraran infraccions de la present ordenança les previstes al Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el Text refós de la Llei reguladora dels residus, i seran sancionades d’acord amb el règim sancionador previst al mateix text legal. 
-
+Es consideraran infraccions de la present ordenança les previstes al Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el Text refós de la Llei reguladora dels residus, i seran sancionades d’acord amb el règim sancionador previst al mateix text legal.
 
 <!-- pàgina 5 -->
 
@@ -189,8 +187,7 @@ Si l’actuació realitzada per l’infractor suposa risc potencial per la salut
 
 ### _Article 17è._ 
 
-En el cas de vulneració de les disposicions de la present ordenança i amb independència de la imposició de les multes procedents, l’Administració Municipal, amb la finalitat de restaurar els espais malmesos amb motiu de les infraccions comeses, podrà adoptar les mesures següents: 
-
+En el cas de vulneració de les disposicions de la present ordenança i amb independència de la imposició de les multes procedents, l’Administració Municipal, amb la finalitat de restaurar els espais malmesos amb motiu de les infraccions comeses, podrà adoptar les mesures següents:
 
 <!-- pàgina 6 -->
 
@@ -214,6 +211,5 @@ En tot allò que no estigui previst en aquesta ordenança és d’aplicació, se
 
 ### DISPOSICIÓ TRANSITÒRIA 
 
-Els titulars de les activitats i/o obres productores de terres o runes iniciades amb anterioritat a l’entrada en vigor d’aquesta ordenança, pendents encara de la seva gestió, tot i no haver constituït les fiances corresponents, estan obligats a realitzar-la de manera adequada i podran ser requerits per l’Ajuntament, en qualsevol moment i per tal que així ho acreditin. 
-
+Els titulars de les activitats i/o obres productores de terres o runes iniciades amb anterioritat a l’entrada en vigor d’aquesta ordenança, pendents encara de la seva gestió, tot i no haver constituït les fiances corresponents, estan obligats a realitzar-la de manera adequada i podran ser requerits per l’Ajuntament, en qualsevol moment i per tal que així ho acreditin.
 

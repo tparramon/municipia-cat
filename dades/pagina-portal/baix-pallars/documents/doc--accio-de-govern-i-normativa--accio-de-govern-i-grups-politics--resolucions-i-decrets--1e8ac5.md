@@ -8,9 +8,9 @@ titol: "84_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/84_2014.pdf/e000d612-81df-464a-ab06-8c0cb4f2ec05"
 pdf: "https://seu-e.cat/documents/1578882/8975540/84_2014.pdf/e000d612-81df-464a-ab06-8c0cb4f2ec05"
 pagines: 4
-paraules: 2172
+paraules: 2164
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -75,7 +75,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a fa dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 2, En el supòsit a què fa referència l'apartat 1, les noves edificacions compreses en l'àmbit
 del sòl urbà no poden tenir més de tres plantes ni superar en alçada la mitjana de la de les
@@ -219,7 +218,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Primer.- Raycar la suspensió de les obres que es realitzen a la finca situada al
 carrer del Qmenmenenty, núm. $, del nucli de EE Éb consistents en la

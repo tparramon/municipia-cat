@@ -8,9 +8,9 @@ titol: "OF núm 9 Taxa atorgament llicències o compovació activitats en matèr
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4"
 pagines: 5
-paraules: 2135
+paraules: 2083
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -98,9 +98,7 @@ Quota tributària:
 
 1. La taxa s’acreditarà quan s’iniciï la prestació del servei o realització de l’activitat municipal. 
 
-2. Tanmateix, en el moment de la sol·licitud o comunicació caldrà efectuar el dipòsit previ d’una quantia equivalent a l’import, conegut o estimat, de la taxa. 
-
-
+2. Tanmateix, en el moment de la sol·licitud o comunicació caldrà efectuar el dipòsit previ d’una quantia equivalent a l’import, conegut o estimat, de la taxa.
 
 <!-- pàgina 4 -->
 
@@ -139,7 +137,5 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 Disposició Addicional.- Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
 
-Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
-
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 

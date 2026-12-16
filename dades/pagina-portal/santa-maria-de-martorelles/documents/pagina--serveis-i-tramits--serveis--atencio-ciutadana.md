@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08256"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/santamariademartorelles/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
-data: "2026-12-13"
+data: "2026-12-15"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 101
@@ -39,7 +39,7 @@ Tràmits i informació pública portal de transparència
 
 - Web municipal: [www.santamariademartorelles.cat](http://www.santamariademartorelles.cat)
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#80f3f4aeedaeede1f2f4eff2e5ecece5f3c0f3e1eef4e1ede1f2e9e1e4e5ede1f2f4eff2e5ecece5f3aee3e1f4)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4536316b286b282437312a3720292920360536242b31242824372c242120282437312a3720292920366b262431)
 
 - Xarxes socials
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/ORDENAN%C3%87A/fda5fa85-ded1-4ee4-8c13
 pagines: 17
 paraules: 7043
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

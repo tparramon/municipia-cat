@@ -6,13 +6,17 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/riberadurgellet/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
-data: "2026-12-09"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 4195
+paraules: 4201
 extraccio: "html"
 motor: "6"
 ---
+- [Decret 166/2026](https://seu-e.cat/documents/1282131/8771755/DEC+166+LLIC+OBRES+MARSELL+CAUP+16122026.pdf/1a9cd30b-da46-47a6-9e89-a1da3b5c31f2)
+
+- [Decret 165/2026](https://seu-e.cat/documents/1282131/8771755/DEC+165+APROVACIO+LLISTA+I+PROPOSTA+15122026.pdf/6da9de9d-0584-4dfc-afbd-453dd523b9c0)
+
 - [Decret 164/2026](https://seu-e.cat/documents/1282131/8771755/DEC+164+PAGAMENTS+DESEMBRE+07122026.pdf/ca115a92-99a7-4290-9612-ac97e543942a)
 
 - [Decret 163/2026 ](https://seu-e.cat/documents/1282131/8771755/DEC+163+DESESTIMAR+AL%C2%B7LEGACIONS+PUIT+04122026.pdf/e85ff78c-94b2-4cac-8948-bec3065daadc)

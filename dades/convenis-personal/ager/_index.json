@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25002",
+  "nom": "Àger",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://ager.cat",
+  "slug_portal": "ager"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-eefe75",
+   "titol": "Ajuntament d'Àger, personal laboral",
+   "data": "2025-11-04",
+   "url": "https://cido.diba.cat/convenis_collectius/20547097",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521008828.pdf",
+   "fitxer": "documents/CV-2025-eefe75.md",
+   "pagines": 21,
+   "paraules": 7167,
+   "sha256": "5150413d584c87f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

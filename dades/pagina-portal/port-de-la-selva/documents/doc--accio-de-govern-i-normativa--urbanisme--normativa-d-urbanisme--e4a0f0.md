@@ -8,9 +8,9 @@ titol: "Modificació Puntual nº12 - Sòl No Urbanitzable d3"
 url: "https://seu-e.cat/documents/2091992/6338931/Modificaci%C3%B3+Puntual+n%C2%BA12+-+S%C3%B2l+No+Urbanitzable+d3/ac933ee1-c413-4619-bbf4-39f7d96f6050"
 pdf: "https://seu-e.cat/documents/2091992/6338931/Modificaci%C3%B3+Puntual+n%C2%BA12+-+S%C3%B2l+No+Urbanitzable+d3/ac933ee1-c413-4619-bbf4-39f7d96f6050"
 pagines: 36
-paraules: 5655
+paraules: 4975
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -132,38 +132,31 @@ La Comissió Territorial d’Urbanisme, en sessió d’1 de juny de 2017, ha pre
 
 <!-- pàgina 7 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 8 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 9 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 10 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 11 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 12 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 13 -->
 
 **Lluís Gratacós i Soler Arquitecte** 
-
 
 
 Caldrà doncs ajustar la normativa de la present Modificació Puntual a l’acord de la Comissió Territorial d’Urbanisme i procedir a la seva verificació per l’òrgan que ha atorgat l’aprovació provisional (Ple Municipal). 
@@ -413,83 +406,67 @@ _DOCUMENTACIÓ ANNEXA_
 
 <!-- pàgina 21 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 22 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 23 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 24 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 25 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 26 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 27 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 28 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 29 -->
 
 <!-- Start of picture text -->
 Lluís Gratacós i Soler<br>Arquitecte<br><!-- End of picture text -->
 
-
 <!-- pàgina 30 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 31 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 32 -->
 
 <!-- Start of picture text -->
 Lluís Gratacós i Soler<br>Arquitecte<br><!-- End of picture text -->
 
-
 <!-- pàgina 33 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 34 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 35 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 
 <!-- pàgina 36 -->
 
-**Lluís Gratacós i Soler Arquitecte** 
-
+**Lluís Gratacós i Soler Arquitecte**
 

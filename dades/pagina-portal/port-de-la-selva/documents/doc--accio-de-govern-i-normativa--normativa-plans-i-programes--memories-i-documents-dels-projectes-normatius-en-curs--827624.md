@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei
 pagines: 18
 paraules: 9676
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

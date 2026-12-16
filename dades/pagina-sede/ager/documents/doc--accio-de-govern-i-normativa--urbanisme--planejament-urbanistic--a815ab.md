@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20260123_433-22-25 EIIP Adequció accés i aparcament de la Pertusa_signat"
 url: "https://ager.eadministracio.cat/preview-document/a5e6c3bd-18b2-492f-88e9-e755881291b5"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJijYtl2gmB6hYFyWniCCdKSHvDaq8ilDvpHLFRUDrCApcq-CZevUGMPpMZBstrmnTmxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpFDCrOyRYxUDrD1NHGvuKXeSuvis3gt513c9aLs2mBJGAFZTUnV4AsT19uXjosov2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 30
 paraules: 9156
 extraccio: "mixt"

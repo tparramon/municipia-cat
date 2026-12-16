@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/edicte+BOP/cdf41470-ff3d-486b-a342-e60
 pagines: 1
 paraules: 363
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

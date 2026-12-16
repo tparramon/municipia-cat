@@ -8,9 +8,9 @@ titol: "40_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/40_2014.pdf/e4268e4b-9483-416b-a318-b876ce9f93d3"
 pdf: "https://seu-e.cat/documents/1578882/8975540/40_2014.pdf/e4268e4b-9483-416b-a318-b876ce9f93d3"
 pagines: 4
-paraules: 1862
+paraules: 1850
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -74,7 +74,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicéndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 Fonaments de Dret:
 
@@ -147,7 +146,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Llei d'urbanisme i l'article 277 d'aquest Reglament, o l'execució subsidiària a càrrec de la
 persona interessada.
 
@@ -211,7 +209,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrilo a ta dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Així ho mano i signo.
 

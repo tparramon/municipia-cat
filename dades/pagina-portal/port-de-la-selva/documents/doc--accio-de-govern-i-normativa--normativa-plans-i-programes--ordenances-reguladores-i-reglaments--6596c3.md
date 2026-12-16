@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/5816614/2008+-+REGLAMENT+DEL+REGISTRE+
 pagines: 3
 paraules: 1062
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

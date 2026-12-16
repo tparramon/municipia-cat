@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11144954/INFORME+TECNIC/80c80b2d-8062-48
 pagines: 6
 paraules: 1951
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

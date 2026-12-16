@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/7205260/INFORME+AMBIENTAL/571ce8ce-a8d
 pagines: 40
 paraules: 15422
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

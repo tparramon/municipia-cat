@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DEL
 data: "2013"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DELS+MERCATS+SETMANALS+DEL+TERME+MUNICIPAL+DEL+PORT+DE+LA+SELVA.pdf/665c50ab-6dcf-4e8a-94b1-2970ca52d61e"
 pagines: 15
-paraules: 5700
+paraules: 5378
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -87,8 +87,7 @@ Els llocs de venda dels mercats es podran destinar a la venda dels productes seg
 
 11. Fusta. 
 
-12. Minerals, bijuteria, complements de vestir 13. Altres productes no alimentaris 
-
+12. Minerals, bijuteria, complements de vestir 13. Altres productes no alimentaris
 
 <!-- pàgina 3 -->
 
@@ -123,8 +122,7 @@ L’Ajuntament autoritzarà anualment l’exercici de la venda no sedentària un
 
 Les sol·licituds d’autorització es presentaran dins del termini acordat per l’ajuntament. Si no es presenten dins de termini, els titulars d’autoritzacions rebudes l’any anterior per a la venda no sedentària perdran tots els seus drets. 
 
-L’autorització de venda tindrà les següents dades: 
-
+L’autorització de venda tindrà les següents dades:
 
 <!-- pàgina 4 -->
 
@@ -162,8 +160,7 @@ La llista es renovarà anualment i no es tindran en compte les sol·licituds pre
 
 La llista d’espera tindrà caràcter públic i podrà ésser consultada per tothom. S’hi farà constar el nom i el cognoms de l’interessat, l’activitat que pretén exercir, els metres lineals de parada, la data de registre d’entrada de la seva instància a l’Ajuntament i el número d’ordre de presentació que li hagi correspost. 
 
-### Article 13.- Cobertura de vacants. 
-
+### Article 13.- Cobertura de vacants.
 
 <!-- pàgina 5 -->
 
@@ -198,8 +195,7 @@ No obstant si es tindrà en compte aquest fet, a l’hora de concedir-li nova ll
 
 ### <u>CAPÍTOL V - DELS COMERCIANTS</u> 
 
-Article 16.- Requisits per a l’exercici de la venda. 
-
+Article 16.- Requisits per a l’exercici de la venda.
 
 <!-- pàgina 6 -->
 
@@ -233,8 +229,7 @@ Per obtenir llicència de parada i mantenir-la en vigor s’hauran de reunir els
 
 - m) Dues fotografies actualitzades. 
 
-- n) A més del titular també hauran d’aportar (fotografies, DNI), els altres membres de la unitat familiar o personal assalariat, que l’hagi d’auxiliar o eventualment substituir, en aquest cas, el titular aportarà la fotocòpia del llibre de família o del contracte que acrediti aquests vincles. 
-
+- n) A més del titular també hauran d’aportar (fotografies, DNI), els altres membres de la unitat familiar o personal assalariat, que l’hagi d’auxiliar o eventualment substituir, en aquest cas, el titular aportarà la fotocòpia del llibre de família o del contracte que acrediti aquests vincles.
 
 <!-- pàgina 7 -->
 
@@ -270,8 +265,7 @@ Els assentadors municipals lliuraran les fitxes de 7 a 9 la temporada d’hivern
 
 A partir de les nou del matí, els llocs de venda que no hagin estat coberts pels titulars de les autoritzacions s’entendran lliures i a disposició dels marxants inclosos en el torn rotatiu. 
 
-Article 21.- Devolució de les fitxes. 
-
+Article 21.- Devolució de les fitxes.
 
 <!-- pàgina 8 -->
 
@@ -301,8 +295,7 @@ En aquests casos, l’exercici de l’activitat correspondrà obligatòriament: 
 
 ### <u>CAPÍTOL VII - CONDICIONS AMBIENTALS I TÈCNIQUES DEL MERCAT AMBULANT.</u> 
 
-### Article 25.- Instal·lació. 
-
+### Article 25.- Instal·lació.
 
 <!-- pàgina 9 -->
 
@@ -335,8 +328,7 @@ Article 29.- Prohibició de publicitat acústica.
 
 Es prohibeix als venedors produir tota classe de sorolls i emetre qualsevol tipus de propaganda mitjançant qualsevol tipus d’aparell amplificador o similar. 
 
-S’exceptuen els venedors de discs i cassetes, als que es permet la reproducció sonora dels productes que tinguin a la venda, sempre que el volum, a criteri del vigilant municipal encarregat, no sigui molest o excessiu. 
-
+S’exceptuen els venedors de discs i cassetes, als que es permet la reproducció sonora dels productes que tinguin a la venda, sempre que el volum, a criteri del vigilant municipal encarregat, no sigui molest o excessiu.
 
 <!-- pàgina 10 -->
 
@@ -374,8 +366,7 @@ Article 32.- No utilització del lloc de venda.
 
 El no exercici de l’activitat comercial autoritzada durant quatre mercats consecutius o set d’alterns sense justificació o autorització dins el període d’un semestre comportarà, la tramitació del corresponent expedient sancionador, en base al capítol X d’aquest reglament. 
 
-### <u>CAPÍTOL IX - NETEJA I HIGIENE.</u> 
-
+### <u>CAPÍTOL IX - NETEJA I HIGIENE.</u>
 
 <!-- pàgina 11 -->
 
@@ -409,8 +400,7 @@ A part de les establertes amb caràcter general, el Decret Legislatiu 1/93, de 9
 
    - a. La falta d’assistència al mercat en els termes previstos en aquest Reglament. 
 
-   - b. Els traspassos i cessions no autoritzats o qualsevol altre tipus de cessió o de transferència de l’explotació de la parada amb infracció de l’establert en el present Reglament. 
-
+   - b. Els traspassos i cessions no autoritzats o qualsevol altre tipus de cessió o de transferència de l’explotació de la parada amb infracció de l’establert en el present Reglament.
 
 <!-- pàgina 12 -->
 
@@ -464,8 +454,7 @@ A part de les establertes amb caràcter general, el Decret Legislatiu 1/93, de 9
 
    - b. L’exposició de mercaderies fora de l’espai específicament assignat. 
 
-   - c. L’incompliment o la vulneració de qualsevol d’aquest Reglament quan no siguin considerades faltes greus o molt greus d’acord amb els apartats precedents. 
-
+   - c. L’incompliment o la vulneració de qualsevol d’aquest Reglament quan no siguin considerades faltes greus o molt greus d’acord amb els apartats precedents.
 
 <!-- pàgina 13 -->
 
@@ -503,8 +492,7 @@ L’ajuntament pot procedir, com a mesura cautelar, en cas d’infracció, a la 
 
 Correspondrà als assentadors municipals: 
 
-1. El control i el registre dels titulars d’autoritzacions i del personal venedor. 
-
+1. El control i el registre dels titulars d’autoritzacions i del personal venedor.
 
 <!-- pàgina 14 -->
 
@@ -542,8 +530,7 @@ Els marxants, pagesos i altres venedors estaran representats davant l’Administ
 
 Les situacions personals existents fins a la data d’aprovació inicial d’aquest Reglament que estiguin en contradicció amb les seves determinacions es respectaran adpersonam però es declaren a extingir. 
 
-### <u>DISPOSICIÓ FINAL</u> 
-
+### <u>DISPOSICIÓ FINAL</u>
 
 <!-- pàgina 15 -->
 
@@ -556,6 +543,5 @@ B) L’òrgan competent de la Corporació a través del qual s’articularan les
 
 C) Aquest Reglament serà d'aplicació supletòria a qualsevol altre mercat ambulant que es celebri en el municipi. 
 
-D) L’entrada en vigor d’aquest Reglament deixarà sense efecte l'anterior normativa municipal reguladora del mercat. 
-
+D) L’entrada en vigor d’aquest Reglament deixarà sense efecte l'anterior normativa municipal reguladora del mercat.
 
