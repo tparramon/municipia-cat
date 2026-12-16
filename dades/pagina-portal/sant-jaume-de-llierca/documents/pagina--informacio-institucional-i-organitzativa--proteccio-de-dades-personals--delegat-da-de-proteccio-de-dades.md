@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/i
 data: "2022-08-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 168
+paraules: 251
 extraccio: "html"
 motor: "6"
 ---
@@ -27,7 +27,7 @@ Delegat de protecció de dades:
 
 - Unitat encarregada: Servei d'Assistència i Cooperació als Municipis
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1262607d667771717b7d76777673767761527676757b3c717366)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#79090b160d1c1a1a10161d1c1d181d1c0a391d1d1e10571a180d)
 
 - Telèfon: 972 18 52 05
 
@@ -52,3 +52,7 @@ Enllaços d'interès:
 - [Registre de les activitats de tractament de dades personals](https://www.seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals)
 
 - [Autoritat Catalana de Protecció de Dades (APDCAT) ](https://apdcat.gencat.cat/ca/inici/)
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

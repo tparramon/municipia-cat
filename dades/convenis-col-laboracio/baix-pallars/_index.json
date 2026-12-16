@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25039",
+  "nom": "Baix Pallars",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://baixpallars.ddl.net",
+  "slug_portal": "baixpallars"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-66180a",
+   "titol": "Conveni de col·laboració entre el Museu Nacional de la Ciència i la Tècnica de Catalunya (Agència Catalana del Patrimoni Cultural) i l'Ajuntament de Baix Pallars per a la gestió del Museu de Gerri de la Sal i la seva vinculació al sistema territorial del Museu Nacional de la Ciència i la Tècnica de Catalunya.",
+   "data": "2024-04-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1283/2024_5_1283_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1283/2024_5_1283_0.pdf",
+   "fitxer": "documents/CVL-2024-66180a.md",
+   "pagines": 3,
+   "paraules": 1875,
+   "sha256": "c6eaca7711725f24",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6ec75b",
+   "titol": "Primera Addenda de modificació del Conveni de col·laboració signat el 12 de novembre de 2021, entre el Departament de Cultura, l'Institut Català del Sòl (INCASOL) i l'Ajuntament de Baix Pallars per a les obres d'instal·lació d'un ascensor a l'Alfolí de la Sal, al terme municipal de Baix Pallars (Pallars Sobirà) en aplicació de l'1,5% cultural.",
+   "data": "2023-03-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1701/2023_5_1701_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1701/2023_5_1701_0.pdf",
+   "fitxer": "documents/CVL-2023-6ec75b.md",
+   "pagines": 5,
+   "paraules": 3222,
+   "sha256": "c1ec457cb0da3657",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-5e002f",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, l'Institut Català del Sòl (INCASOL) i l'Ajuntament de Baix Pallars per a les obres d'instal·lació d'un ascensor a l'Alfolí de la Sal de Gerri de la sal, al terme municipal de Baix Pallars (Pallars Sobirà), en aplicació de l'1,5% cultural.",
+   "data": "2021-11-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1821/2021_5_1821_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1821/2021_5_1821_0.pdf",
+   "fitxer": "documents/CVL-2021-5e002f.md",
+   "pagines": 7,
+   "paraules": 3730,
+   "sha256": "1ea04ca3a9ee4bb6",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-23b645",
+   "titol": "Conveni entre Coordinació Rural de Catalunya, l'Ajuntament de Talarn, l'Associació Geoparc Conca de Tremp-Montsec, els ajuntaments de Salàs de Pallars i de Baix Pallars i el Consell Comarcal del Pallars Jussà per a la col·laboració en el camp de treball 'Reading Life in the Rocks' (8a edició).",
+   "data": "2021-01-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0076/2021_11_0076_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0076/2021_11_0076_0.pdf",
+   "fitxer": "documents/CVL-2021-23b645.md",
+   "pagines": 3,
+   "paraules": 926,
+   "sha256": "075e2250565320de",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

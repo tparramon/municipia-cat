@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/g
 data: "2026-03-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 92
+paraules: 244
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,17 @@ Informació complementària
 - [Pressupost](https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost): informes sobre avaluació de l'objectiu d'estabilitat pressupostària.
 
 - [Liquidació del pressupost](https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost): informes sobre avaluació de l'objectiu d'estabilitat pressupostària.
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | No compleix | -452927.92 | Sí | 2025-03-31T00:00:00 |
+| 2023 | Necessitat de finançament | -354136.22 | Sí | 2024-03-21T00:00:00 |
+| 2022 | Necessitat de finançament | -133621.93 | Sí | 2023-04-18T00:00:00 |
+| 2021 | Necessitat de finançament | -203592.9 | Sí | 2022-04-12T00:00:00 |
+| 2020 | Capacitat de finançament | 334390.21 | Sí | 2021-04-22T00:00:00 |
+| 2019 | No compleix | -42824.17 | Sí | 2020-04-09T00:00:00 |
+| 2018 | Compleix | 486062.62 | Sí | 2019-04-30T00:00:00 |
+| 2017 | No compleix | -59223.82 | Sí | 2018-04-13T00:00:00 |
+| 2016 | Compleix | 245043.37 | Sí | 2017-05-05T00:00:00 |
+| 2015 | Compleix | 125110.99 | Sí | 2016-04-28T00:00:00 |
+| 2025 | Desconegut |  | No |  |

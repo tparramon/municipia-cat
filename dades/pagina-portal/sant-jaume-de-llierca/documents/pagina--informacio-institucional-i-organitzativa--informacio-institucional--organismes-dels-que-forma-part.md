@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/i
 data: "2026-11-17"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 682
+paraules: 744
 extraccio: "html"
 motor: "6"
 ---
@@ -70,3 +70,7 @@ Fundació Hospital d'Olot i Comarcal de la Garrotxa · [Informació](https://hos
 | --- | --- | --- | --- | --- |
 | Agrupació de Defensa Forestal del riu Fluvià | [Informació](https://sfadf.org/adf/riu-fluvie/) | Nomenament representants 2023-2027 | [Acord Ple 30-06-2023](https://seu-e.cat/documents/3145881/20537253/CertifAcordPle+30-06-2023.pdf/a9f3639f-b16d-41e3-bf08-1a22936b8ca0) | Representant Ajuntament |
 | Consell d'Iniciatives Locals per al Medi Ambient de les comarques de Girona (CILMA) | [Informació](https://www.cilma.cat/) | Nomenament representants 2023-2027 | [Acord Ple 30-06-2023](https://seu-e.cat/documents/3145881/20537253/CertifAcordPle+30-06-2023.pdf/a9f3639f-b16d-41e3-bf08-1a22936b8ca0) | Representant Plenari |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1716550006 | Ajuntament de Sant Jaume de Llierca |
