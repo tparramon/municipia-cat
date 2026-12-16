@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 231
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 l’ Alcalde, Sr. Josep Cunillera Boldú, un règim de dedicació parcial del 75%.
 
