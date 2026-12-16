@@ -25,7 +25,7 @@ Telèfon: 93 560 39 11
 
 Fax: 93 574 11 42
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#adc2ccceedc1c1cccac2ded9cc83ceccd9)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f09f9193b09c9c91979f838491de939184)
 
 Podeu demanar [cita prèvia](https://www.llagosta.cat/ajuntament-seu-electronica/10-serveis/oficines-datencio-a-la-ciutadania/cita-previa-oac/) (obligatòria per nous empadronaments i canvis de domicili d'empadronament. La resta de tràmits es poden fer sense cita prèvia, però si vol demanar cita per a altres tràmits, ho pot fer)
 
