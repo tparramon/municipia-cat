@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "ban consum responsable aigua"
 url: "https://borreda.eadministracio.cat/preview-document/4fad67fc-fdf7-4fc3-93c0-216b867d00ab"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgdZsdDohKMa2iolLk1H5wJ-Fx43SD-2swPpp_RTbTs1rU0vIhYMcETgg5HBJ7dqQWxBcahb6P1Bdm4H3A-xDMwQmIqk5d_Jppn1Hx9MePzJzFskddXTo3lI2Keu3Fkhcy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlM0KDsbtbuq_MPvzpouu-s5NiVYS8sMl-wv6TW0KOfLsSnqXvXFV7mZfRcX7M_PYmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
 pagines: 1
 paraules: 200
 extraccio: "text-natiu"
