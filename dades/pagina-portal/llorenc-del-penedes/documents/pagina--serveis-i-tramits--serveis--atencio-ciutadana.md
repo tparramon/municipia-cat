@@ -31,4 +31,4 @@ Plaça de la Vila, 1
 
 - Atenció telefònica a través del telèfon: 977 67 71 06
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2f4e45014343405d4a414c6f4e435b4e414a5b01405d48)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#99f8f3b7f5f5f6ebfcf7fad9f8f5edf8f7fcedb7f6ebfe)
