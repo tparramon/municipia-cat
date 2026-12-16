@@ -19,64 +19,64 @@ Alcaldia, Hisenda, Planificació estratègica.
 
 Lluís Guinó i Subirós
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#365a5a51435f585976545345575a4318555742)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e68a8a81938f8889a6848395878a93c8858792)
 
 Benestar i família, Salut, Turisme.
 
 Josefina Surina i Gelis
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f554c4a4d56515e7f5d5a4c5e534a115c5e4b)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#204a535552494e4160424553414c550e434154)
 
 Educació.
 
 Maria Mercè Balateu i Sarola
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#127f70737e7366776752707761737e673c717366)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3aea1a2afa2b7a6b683a1a6b0a2afb6eda0a2b7)
 
 Empresa i ocupació.
 
 Jordi Viñolas Crous
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e58f938c8b8a898496a5878096848990cb868491)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b514d525554575a487b595e485a574e15585a4f)
 
 Comerç, Joventut.
 
 Mònica Serra Causadias
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#365b455344445776545345575a4318555742)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#75180610070714351710061419005b161401)
 
 Urbanisme, Medi ambient.
 
 Albert Serra Figueras
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e7f6d7b6c6c7f5e7c7b6d7f726b307d7f6a)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7213011700001332101701131e075c111306)
 
 Oficina d’Atenció Ciutadana, Protecció civil.
 
 Ma Àngels Vergés Mas
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ed8c838a88819e9b889f8a889ead8f889e8c8198c38e8c99)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aecfc0c9cbc2ddd8cbdcc9cbddeecccbddcfc2db80cdcfda)
 
 Via Pública, Associació Defensa Forestal.
 
 Daniel Balés Juanola
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#096d68676770496b6c7a68657c276a687d)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3a7a2adadba83a1a6b0a2afb6eda0a2b7)
 
 Cultura.
 
 Anna Madroñal Maseras
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0b6a666a6f796465726a674b696e786a677e25686a7f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a9c8c4c8cddbc6c7d0c8c5e9cbccdac8c5dc87cac8dd)
 
 Obres i serveis, Barris.
 
 Miquel Portas Navarro
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c1acb1aeb3b5a0b281a3a4b2a0adb4efa2a0b5)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1479647b66607567547671677578613a777560)
 
 Esports.
 
 David Cortés i Grande
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6105020e1315041221030412000d144f020015)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1f7b7c706d6b7a6c5f7d7a6c7e736a317c7e6b)
