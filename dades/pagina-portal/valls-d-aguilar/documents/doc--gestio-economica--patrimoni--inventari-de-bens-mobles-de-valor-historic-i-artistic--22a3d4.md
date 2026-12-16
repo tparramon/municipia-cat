@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Sant+Lluc+de+Nyus/0725401f-928d-43a6
 pagines: 2
 paraules: 482
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

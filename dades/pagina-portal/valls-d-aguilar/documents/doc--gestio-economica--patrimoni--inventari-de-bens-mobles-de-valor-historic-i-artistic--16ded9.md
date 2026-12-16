@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Dolmen+de+Biscarb%C3%B3/a15d8e60-425
 pagines: 1
 paraules: 233
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

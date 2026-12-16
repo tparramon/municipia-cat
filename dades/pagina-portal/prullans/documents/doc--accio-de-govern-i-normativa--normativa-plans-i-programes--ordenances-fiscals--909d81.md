@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/22031541/Modificaci%C3%B3+ordenan%C3%A
 pagines: 11
 paraules: 3429
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

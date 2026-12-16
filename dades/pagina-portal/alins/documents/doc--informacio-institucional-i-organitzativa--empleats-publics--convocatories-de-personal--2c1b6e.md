@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/5769395/0/Acta/219cab2d-34a7-4834-9d62-42616dc
 pagines: 3
 paraules: 880
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

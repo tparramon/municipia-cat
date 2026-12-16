@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Noves/4c98e090-51bc-46
 pagines: 2
 paraules: 265
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Sant+Quiri/875e1344-4d14-45a2-90d1-3
 pagines: 2
 paraules: 369
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

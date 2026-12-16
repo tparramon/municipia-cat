@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/18196180/projecte+Ordenan%C3%A7a.pdf/0
 pagines: 3
 paraules: 1058
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

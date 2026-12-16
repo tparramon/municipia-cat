@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/modificacio+POUPM/c8709710-e552-47f7-b
 pagines: 4
 paraules: 1253
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

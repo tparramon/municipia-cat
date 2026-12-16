@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Pont+de+Miravall-Guils/92a48ded-4900
 pagines: 2
 paraules: 134
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

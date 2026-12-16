@@ -8,9 +8,9 @@ titol: "BASES I CONVOC"
 url: "https://seu-e.cat/documents/1619684/15862565/BASES+I+CONVOC/c83eb2d0-0641-4e28-a2ba-4a70c9acb5b2"
 pdf: "https://seu-e.cat/documents/1619684/15862565/BASES+I+CONVOC/c83eb2d0-0641-4e28-a2ba-4a70c9acb5b2"
 pagines: 18
-paraules: 9074
+paraules: 8904
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -61,9 +61,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - Permís de maternitat i les contingències que se’n derivin. 
@@ -143,9 +141,7 @@ d’altres) amb autonomia i d’acord amb la normativa general específica, aix�
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes en el seu àmbit de gestió 
@@ -173,9 +169,7 @@ En aquest sentit la persona interessada pot sol·licitar a l’Ajuntament la sus
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 indispensable per donar compliment al deure; matrimoni propi, si la celebració ha tingut lloc dins dels vint dies naturals anteriors a l’oferiment de la proposta de contractació o ha de tenir lloc dins dels vint dies naturals següents. 
@@ -223,9 +217,7 @@ Les previsions del paràgraf anterior seran d’aplicació, qualsevol que sigui 
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 estiguin separades de dret i als/a les seus/seves descendents i als/a les del/de la seu/va cònjuge sempre que no estiguin separades de dret, siguin menors de vint-i-un anys o majors d’aquesta edat dependents. 
@@ -255,9 +247,7 @@ L’equivalència de les titulacions haurà de ser acreditada per la persona asp
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari obtenir la valoració d’apte/a per passar a la fase de concurs de mèrits. 
@@ -303,9 +293,7 @@ b. Si s’escau, còpia o fotocòpia del certificat acreditatiu dels coneixement
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - d. Model normalitzat de sol·licitud segons Annex 1, degudament omplert. 
@@ -337,9 +325,7 @@ Les sol·licituds que es presentin des de la publicació de la convocatòria a l
 
 <!-- pàgina 8 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Base 6a. Admissió de les persones aspirants 
@@ -377,9 +363,7 @@ La identitat dels membres del tribunal i els corresponents suplents es resoldrà
 
 <!-- pàgina 9 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 La designació nominal dels membres de la Comissió de valoració, que ha d’incloure la dels respectius suplents, correspon a l’Alcaldia de la corporació i s’ha de fer en la resolució per la qual s’aprova la llista de persones admeses i excloses. 
@@ -411,9 +395,7 @@ Llevat que la Comissió de valoració ho determini, en cap cas, ni tampoc per a 
 
 <!-- pàgina 10 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Fase de concurs: 
@@ -461,9 +443,7 @@ No es computen els serveis prestats simultàniament amb d’altres igualment al�
 
 <!-- pàgina 11 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 En cas que constin informes negatius emesos per l’òrgan competent de l’Ajuntament de La Guingueta d’Àneu, en cas, que el candidat hagi treballat anteriorment com a personal laboral del Consistori, es restarà fins a màxim d’1 punt (0,5 punts per cada informe negatiu). 
@@ -525,9 +505,7 @@ En aquesta entrevista, l’òrgan de selecció valorarà qüestions relacionades
 
 <!-- pàgina 12 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Els criteris per puntuar cadascun dels factors seran tant el desenvolupament de l’entrevista com la valoració curricular aportada per les persones aspirants, tenint en compte la naturalesa del lloc de treball al qual s’aspira. 
@@ -563,9 +541,7 @@ La puntuació final de les persones aspirants que formaran part de la borsa s’
 
 <!-- pàgina 13 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Les persones aspirants proposades presentaran les còpies o fotocòpies acreditatives de compliment de les condicions de capacitat i dels requisits exigits a la convocatòria, així com dels mèrits al·legats, en el termini de 3 dies hàbils, comptats a partir del moment en que l’Ens realitzi la crida per treballar, excepte que ja les haguessin aportat prèviament. 
@@ -597,9 +573,7 @@ Les persones contractades hauran de superar un període de prova d’1 mes o el 
 
 <!-- pàgina 14 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 En finalitzar el període de prova, l’Ens farà un informe d’avaluació de la persona aspirant sobre l’aplicació dels seus coneixements i les seves capacitats a les activitats realitzades, la qualitat i l’eficàcia en el desenvolupament de les diferents tasques i l’adaptació a l’entorn de treball. 
@@ -651,9 +625,7 @@ Contra els actes i resolucions de la Comissió de valoració, en tant que es tra
 
 <!-- pàgina 15 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 interposar recurs d’alçada davant l’alcaldia en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre 
@@ -697,9 +669,7 @@ SOL·LICITO: La meva participació en el procés selectiu, d’acord amb el que 
 
 <!-- pàgina 16 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 La Guingueta d’Àneu, ……. de …………. de 20…. no són cedides sense el vostre consentiment, excepte si ho autoritza una llei. Podeu exercir els drets d’accés, rectificació i cancel·lació de les vostres dades i a 
@@ -732,14 +702,11 @@ A.1) Per serveis prestats a l’Administració Pública
 |De ___-___-_____ a ___-___-_____|||
 
 
-
 69
 
 <!-- pàgina 17 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 A.2) Altres treballs realitzats en empreses privades 
@@ -776,14 +743,11 @@ B.2) Pels cursos de formació rebuts o impartits, en el marc de l’Acord de For
 |---|---|
 
 
-
 70
 
 <!-- pàgina 18 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 B.3) Altres mèrits a determinar per l’Ajuntament convocant en funció de les característiques i requeriment de la plaça cobrir. 

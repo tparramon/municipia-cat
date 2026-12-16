@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Cabana+del+Llu%C3%ADs/4939599b-871d-
 pagines: 2
 paraules: 370
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

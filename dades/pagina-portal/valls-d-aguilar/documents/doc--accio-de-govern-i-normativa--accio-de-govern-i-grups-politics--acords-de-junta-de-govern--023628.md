@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2773898/5590357/Acta+1-2015/272aa1a9-e9d4-4234
 pagines: 3
 paraules: 1306
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

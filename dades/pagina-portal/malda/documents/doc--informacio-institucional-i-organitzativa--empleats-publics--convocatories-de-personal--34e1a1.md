@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2997177/6936772/BASES+CONVOCAT%C3%92RIA++SOCOR
 pagines: 3
 paraules: 1099
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

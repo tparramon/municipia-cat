@@ -9,45 +9,12 @@ url: "https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia/inf
 data: "2016-03-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 157
+paraules: 83
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| Josep Antoni Cervós Costansa
-
-Alcalde |
- | |
-
-| Josep Albert Castellarnau Masa
-
-Tinent d’Alcalde, Urbanisme, Planificació i Obres |
- | |
-
-| Albert Castellarnau Senpau
-
-Regidoria Agricultura i Medi Ambient |
- | |
-
-| Jordi Bruna Garcia
-
-Regidoria Serveis, Manteniment i Cultura |
- | |
-
-| David Marzo Rambach
-
-Regidoria Cultura |
- | |
-
-| Remei Bernal Adame
-
-Regidoria Comerç, Turisme, Indústria, Festes i Joventut |
- | |
-
-| Cristina Mateu Roso
-
-Regidoria Sanitat i Serveis Socials |
- | |
-
+|  |  |
+| --- | --- |
 | Josep Antoni Cervós Costansa Alcalde |  |
 | Josep Albert Castellarnau Masa Tinent d’Alcalde, Urbanisme, Planificació i Obres |  |
 | Albert Castellarnau Senpau Regidoria Agricultura i Medi Ambient |  |

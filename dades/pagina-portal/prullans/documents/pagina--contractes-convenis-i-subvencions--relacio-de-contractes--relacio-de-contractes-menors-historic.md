@@ -8,12 +8,12 @@ titol: "Relació de contractes menors (històric)"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
 data: "2019-12-04"
 pagines: 1
-paraules: 696
+paraules: 712
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Objecte del contracte | NIF adjudicatari | Adjudicatari | Import adjudicat | Data adjudicació | Enllaç | Documents | Més informació |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Subscripció de bases de dades municipals ALCALDEALDIA | B25364894 | BUFETE GONZALO SLP | 5.161 | 02-11-2019 |  |  | -Accés il·limitat a les nostres bases de dades (jurisprudència, informes, models d'ordenances) especialitzada en tributs locals i el sector de l’energia - 50 consultes (resposta en 48h màxim) - Models d'acords / decrets genèrics, o concrets (sense límit) - Revisió de convenis i contractes administratius - Tramitació de reclamacions patrimonials administratives (a favor o en contra) - 44 Butlletins de publicació setmanal - 12 Expedients administratius (a mida) - 12 Dictàmens jurídics - Confecció d'ordenances o reglaments específics (límit 6) - Informació sobre concessions administratives |
 | Recollida deixalles i orgànica | B25465576 | SERTRANS GUERRERO, SL. | 986 |  |  |  |  |
 | Manteniment de les instal.lacions elèctriques del locals municipals | B25465576 | Electricitat Radio Jové, S.L. | 0 | 19-02-2019 |  |  | 0,00 € Revisions de conservació i manteniment de les instal.lacions elèctriques 21,00 € de les incidències detectades en les revisions fins un màxim de 3.000,00 € 10 € desplaçaments |

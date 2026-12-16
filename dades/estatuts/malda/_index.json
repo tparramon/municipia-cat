@@ -4,7 +4,8 @@
   "nom": "Maldà",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.malda.cat"
+  "web": "http://www.malda.cat",
+  "slug_portal": "malda"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,44 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 2,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "ET-2003-6ff813",
+   "id": "ET-2003-f2efbc",
    "titol": "Estatuts del Patronat de l'Habitatge Tutelat i Centre de Dia de Maldà",
    "data": "2003-08-16",
-   "url": "https://cido.diba.cat/normativa_local/74745",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/08/20030816/BOPL_20030816_017_017.pdf&225f7481ef250840ccaf16dc606626524c9ccf82543e8971f8a4663a60d2048e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_08_20030816_BOPL_20030816_017_017.pdf",
+   "fitxer": "documents/ET-2003-f2efbc.md",
+   "pagines": 1,
+   "paraules": 1123,
+   "sha256": "3559b5c0a59143ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/74745"
+  },
+  {
+   "id": "ET-2003-76ed52",
+   "titol": "Estatuts del Patronat de l'Habitatge Tutelat i Centre de Dia de Maldà — Aprovació inicial (DOGC 3943)",
+   "data": "2003-08-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030808/DOGC_20030808_063_063.pdf&1c328a886eaa35ec569df7cb4165619c78207f2d3544477a06435aad6c16902e",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_08_20030808_DOGC_20030808_063_063.pdf",
-   "fitxer": "documents/ET-2003-6ff813.md",
+   "fitxer": "documents/ET-2003-76ed52.md",
    "pagines": 1,
    "paraules": 1199,
    "sha256": "ad0a8430b0f0dee5",
@@ -40,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/74745"
   }
  ]
 }

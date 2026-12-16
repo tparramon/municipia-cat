@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/5769395/0/Nomenament/47b5a0ad-b663-4ff8-8447-5
 pagines: 1
 paraules: 249
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
