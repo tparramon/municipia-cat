@@ -16,7 +16,8 @@
 const HOSTS = ['seu-e.cat', 'eadministracio.cat', 'ajuntament.cat']
 
 // Aquest proxy només el fa servir la nostra ingesta: el navegador no hi passa
-// mai. Sense clau, qualsevol pot fer servir la nostra infraestructura per
+// mai, i per això no porta `Access-Control-Allow-Origin`: cap web de tercers no
+// l'ha de poder cridar des del navegador d'un visitant. Sense clau, qualsevol pot fer servir la nostra infraestructura per
 // martellejar els portals des de Cloudflare (i gastar-nos la quota). Amb
 // `CLAU_PROXY` definida a les variables del projecte, cal la capçalera
 // `x-municipia-clau` amb el mateix valor. Si la variable no hi és, el proxy
@@ -76,7 +77,6 @@ export async function onRequestGet({ request, env }) {
     headers: {
       'content-type': 'text/plain; charset=utf-8',
       'cache-control': 'public, max-age=600',
-      'access-control-allow-origin': '*',
       'x-content-type-options': 'nosniff',
       'x-municipia-origen': resposta.url,
     },
