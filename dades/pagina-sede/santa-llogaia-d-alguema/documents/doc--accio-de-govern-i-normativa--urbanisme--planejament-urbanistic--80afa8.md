@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "MEMÒRIA-sgnd - Segona aprovació Inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/0aa9868a-2b85-4d01-899e-d882a86575f3"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhSh2UqicFXSphhI1Gq2AkugnDsNVM8zAkHlT7OXnt1zSFyYvKROF4jAFfFRbNxie2xBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqp5mF-HjiCUNEpBfWLXcfNxVlpnKTCOW9bq5eRyJOTLyspU7rlNrenfdmfCqhOWSmxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 65
 paraules: 17547
 extraccio: "text-natiu"
