@@ -29,4 +29,4 @@ Horari:
 
 - Atenció telefònica a través del telèfon: 973 128 004
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a7ffffffe7ffffff89c4c6d3)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e4bcbcbca4bcbcbcca878590)

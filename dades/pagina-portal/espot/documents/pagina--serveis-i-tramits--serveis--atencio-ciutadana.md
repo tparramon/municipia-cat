@@ -19,7 +19,7 @@ Dilluns a divendres 10 h a 14 h
 
 Tel. 973 62 40 45
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b6d7dcc3d8c2d7dbd3d8c2f6d3c5c6d9c298d2d2da98d8d3c2)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f29398879c86939f979c86b29781829d86dc96969edc9c9786)
 
 Arquitecte municipal
 
@@ -27,4 +27,4 @@ Atenció al públic tercer dijous i divendres de cada mes.
 
 Tel. 973 62 40 45
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#93f2f9e6fde7f2fef6fde7d3f6e0e3fce7bdf7f7ffbdfdf6e7)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c4a5aeb1aab0a5a9a1aab084a1b7b4abb0eaa0a0a8eaaaa1b0)

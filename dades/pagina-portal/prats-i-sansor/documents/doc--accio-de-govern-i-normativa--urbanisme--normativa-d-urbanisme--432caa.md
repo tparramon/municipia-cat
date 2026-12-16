@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+2+P%C3%92UMPM/efa5dc4b-e2f
 pagines: 60
 paraules: 19543
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 466
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La normativa de referència pel que fa a competències i funcions dels ens locals està conformada principalment per:
 

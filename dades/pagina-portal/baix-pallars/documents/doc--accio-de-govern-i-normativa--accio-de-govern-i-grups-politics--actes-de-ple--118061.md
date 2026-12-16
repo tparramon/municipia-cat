@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+09_2017+20122017.pdf/0ebe
 data: "2017-12-20"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+09_2017+20122017.pdf/0ebea1bf-f300-49da-91c2-2adc93b723a5"
 pagines: 28
-paraules: 12135
+paraules: 12027
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -130,7 +130,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 de data 22 de novembre de 2017, ordenant la seva inscripció al Llibre d'Actes creat a
 
@@ -267,7 +266,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 ACTUEN
 
 El primer, en representació del Consell Comarcal del Pallars Sobirà, a l'empara de les
@@ -317,7 +315,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 Primer. Objecte
 
@@ -371,7 +368,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 Proposta:
 
@@ -449,7 +445,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 serveis o programes inclosos en el contracte programa i els posarà a disposició del
 personal del Consell comarcal, fent-se càrrec de les despeses pròpies del
 manteniment d'aquests.
@@ -503,7 +498,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 Sisè. Legislació i jurisdicció aplicable
 
 Les questions litigioses que puguin sorgir en la interpretació i el compliment del conveni
@@ -556,7 +550,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 Vist el Conveni de col-laboració entre l'Ajuntament de Baix Pallars i el Consell Comarcal
 del Pallars Sobirà per la gestió del servei de viabilitat hivernal de les carreteres de
@@ -613,7 +606,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 Primera.- L'Ajuntament s'adhereix al pla de viabilitat hivernal formulat pel Consell Comarcal
 del Pallars Sobirà 2017-2018, segons el document tècnic que el defineix, aprovat per la
@@ -733,7 +725,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-
 Vist que en data 25 d'octubre de 2017, mitjançant acord del Ple de l'Ajuntament es va
 aprovar l'expedient de contractació juntament amb els Plecs de Clàusules
 Administratives Particulars per a l'adjudicació del contracte d'obres consistents en
@@ -788,7 +779,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 14 -->
-
 
 Tercer.- Notificar, en els termes previstos a l'article 151.4 del Text Refós de la llei de
 Contractes del Sector Públic, l'adjudicació als licitadors que no han resultat adjudicataris
@@ -847,7 +837,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 Vist que el pressupost de l'actuació és de 35.484,82 euros, posat en relació amb els
 ingressos ordinaris del pressupost municipal del 2017, aprovat definitivament, determina
 la competència del Ple, d'acord amb el que disposa l'article 53.1.0) del Decret Legislatiu
@@ -902,7 +891,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 16 -->
-
 
 Segon.- Aprovar la despesa corresponent a l'adjudicació de l'execució de l'actuació amb
 càrrec a l'aplicació pressupostaria 2017.161.623.01 del vigent Pressupost municipal.
@@ -962,7 +950,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-
 f) L'objecte d'arrendament és l'edifici de fusta del Xiringuito i l'edifici de
 l'antic escorxador on si troben els lavabos i el magatzem.
 
@@ -1015,7 +1002,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 18 -->
-
 
 1. Poden presentar ofertes, per si mateixes o per mitjà de representants, les persones
 naturals i jurídiques, espanyoles o estrangeres, que tinguin plena capacitat per això.
@@ -1070,7 +1056,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 19 -->
-
 
 2. Les ofertes es podran presentar per correu en qualsevol dels llocs establerts a l'article
 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les
@@ -1366,7 +1351,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 24 -->
 
-
 Ll Que estic exempt/a del pagament de l'Impost d'Activitats Econòmiques per a
 l'exercici ........
 
@@ -1534,7 +1518,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 27 -->
 
-
 aas Sans Crèdits J Suplement (Crèdits
 Aplicació Descripció inicials / decrèdit /— finals
 Progr. J Econòmica
@@ -1581,7 +1564,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 28 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set membres
 que integren la Corporació, acorda:

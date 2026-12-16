@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "25039"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Técnic turisme: 1 persona a temps parcial
 

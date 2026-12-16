@@ -8,9 +8,9 @@ titol: "CODI CONDUCTA ALTS CÀRRECS"
 url: "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228"
 pdf: "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228"
 pagines: 11
-paraules: 2939
+paraules: 2577
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -77,8 +77,6 @@ Codi Validació: 7G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadminis
 
 <!-- pàgina 2 -->
 
-
-
 En el marc del conveni de la Xarxa de Governs Transparents de Catalunya (XGTC),
 integrada per la Generalitat de Catalunya, el Consorci Administració Oberta de
 Catalunya (Consorci AOC), les diputacions de Barcelona, Girona, Lleida i
@@ -110,13 +108,7 @@ Orís.
 
 Vist el model de codi de conducta dels alts càrrecs de l'Administració local,
 
-
-
-
-
 <!-- pàgina 3 -->
-
-
 
 Resolució
 
@@ -155,13 +147,7 @@ No o AR Go N
 
 Règim sancionador ..........o.o.oooooooooeoeoeaana nana iaia Laia Lali 5
 
-
-
-
-
 <!-- pàgina 4 -->
-
-
 
 8. Aprovació, vigència i revisió del codi ................................2uuna lia 5
 
@@ -193,13 +179,9 @@ condició d'alts càrrecs:
 -Els membres de la corporació, en la seva condició de representants electes.
 
 
-
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-
 <!-- pàgina 5 -->
-
-
 
 -Els titulars d'òrgans superiors i directius, segons la definició de la normativa en matèria
 de règim local.
@@ -229,13 +211,7 @@ actuació independent i no condicionada per conflicte d'interessos.
 
 -Responsabilitat i professionalitat en les seves actuacions.
 
-
-
-
-
 <!-- pàgina 6 -->
-
-
 
 Principis de bon govern
 
@@ -274,13 +250,9 @@ contínua de l'Administració local, de manera que s'orienti a satisfer les nece
 ciutadania i s'incrementi la qualitat dels serveis.
 
 
-
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-
 <!-- pàgina 7 -->
-
-
 
 - Desenvolupament d'una cultura ètica en l'organització de l'ens local, que incorpori el
 vessant ètic en el seu desplegament normatiu i competencial, així com en la prestació
@@ -312,12 +284,7 @@ codi han de seguir els principis seguents:
 Actuar amb independència i sense condicions per conflicte d'interessos públics i/o
 privats, amb objectivitat i imparcialitat, sense prejudicis ni favoritismes.
 
-
-
-
-
 <!-- pàgina 8 -->
-
 
 Abstenir-se de participar en els assumptes que tinguin un interès personal, directe o
 indirecte, i també d'utilitzar el seu càrrec i/o les prerrogatives institucionals per atorgar-se,
@@ -354,13 +321,9 @@ transparència, legalitat, publicitat, imparcialitat i objectivitat, incorporant
 sostenibilitat i igualtat de gènere.
 
 
-
 Codi Validació: 7 G2XRJNRY57QSAH2NY3G6DGEN / Verificació: https://oris.eadministracio.cat/
 
-
 <!-- pàgina 9 -->
-
-
 
 Publicar, en el portal de la transparència, les entrevistes, reunions o similars que
 mantinguin amb persones físiques o jurídiques que siguin considerades grups d'interès, d'
@@ -397,13 +360,7 @@ Resoldre dubtes referents a la interpretació i aplicació del codi.
 
 Formular recomanacions i propostes de millora.
 
-
-
-
-
 <!-- pàgina 10 -->
-
-
 
 Rebre queixes en relació amb la conducta ètica dels alts càrrecs i donar-los el tràmit que
 correspongui en cas d'incompliment del codi.
@@ -431,13 +388,7 @@ Proposo al Ple l'adopció l'acord seguent:
 
 Únic.- Ratificar el Decret d'Alcaldia núm. 2022/137 de 29 de juliol de 2022,
 
-
-
-
-
 <!-- pàgina 11 -->
-
-
 
 tal com més amunt es transcriu.
 
@@ -451,8 +402,6 @@ mateix òrgan que l'ha dictada, en el termini d'un mes a comptar des del dia hà
 de la seva notificació.
 
 DOCUMENT SIGNAT ELECTRÒNICAMENT
-
-
 
 
 Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 11 de 11

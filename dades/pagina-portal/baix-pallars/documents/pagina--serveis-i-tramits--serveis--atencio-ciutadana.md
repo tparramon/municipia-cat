@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Adreça: C/ Sant Sebastià, 1, 25590
 
@@ -19,7 +19,7 @@ Telèfon: 973 66 20 40
 
 Fax: 973 66 21 83
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9efff4ebf0eafff3fbf0eadefcfff7e6eefff2f2ffecedb0fafaf2b0f0fbea)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#620308170c16030f070c162200030b1a12030e0e0310114c06060e4c0c0716)
 
 Horari:
 

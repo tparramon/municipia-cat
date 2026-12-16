@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost/ingressos-classificacio-economic
 municipi: "25082"
 titol: "Ingressos: classificació econòmica"
 url: "https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica"
-data: "2026-11-06"
+data: "2026-12-15"
 font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 99

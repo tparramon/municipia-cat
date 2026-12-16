@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25039"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 136
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega ANUNCI BOP DEFINITIU MODIFICACIO ORDENANÇA IVTM 30112018.pdf](https://seu-e.cat/documents/1578882/9342252/ANUNCI+BOP+DEFINITIU+MODIFICACIO+ORDENAN%C3%87A+IVTM+30112018.pdf/5e23c20e-a0ab-4415-81b0-6a5113a99f69)
 
