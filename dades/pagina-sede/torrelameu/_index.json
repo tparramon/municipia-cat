@@ -1,0 +1,61 @@
+{
+ "municipi": {
+  "ine": "25231",
+  "nom": "Torrelameu",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.torrelameu.cat",
+  "slug_portal": "torrelameu"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://torrelameu.eadministracio.cat/transparency/",
+    "cami": ""
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 453,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c24297",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25231",
+   "titol": "Anunci aprovant la Llista provisional d&#039;admesos al Procés de selecció",
+   "url": "https://torrelameu.eadministracio.cat/preview-document/28729ca6-437c-4d80-a8c2-7182310fb4ca",
+   "data": null,
+   "dins_de": "https://torrelameu.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 453,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "07dedfd3f0aadb473d15a12251ef7ac54df96e3ebde3dba6c8aff6d3e1b743e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c24297.md"
+  }
+ ],
+ "pendents": 0
+}
