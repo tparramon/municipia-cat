@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/072015.pdf/e49700fa-6d37-4539-
 data: "2015-07-30"
 pdf: "https://seu-e.cat/documents/1578882/6619088/072015.pdf/e49700fa-6d37-4539-9c16-43e2a10b6706"
 pagines: 24
-paraules: 9916
+paraules: 9828
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -63,7 +63,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta direcciòn arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació de l'Addenda per l'any 2015 del Conveni de col-laboració entre el
 Consell Comarcal del Pallars Sobirà i l'Ajuntament de Baix Pallars en matèria de
@@ -130,7 +129,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Relació de Decrets d'Ajcaldia:
 
 . Decret 25/2015, de data 25 de març de 2015, - dm es dóna d'alta i s'inscriu al
@@ -192,7 +190,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 . Decret 36/2015, de data 15 d'abril de 2015, pel qual es dona per assabentat del
 canvi de titularitat de l'explotació ramadera de bestiar boví de carn en pai
 semiextensiu a nom de UE NENES c favor del S' ME
@@ -251,7 +248,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 . Decret 48/2015, de data 22 de maig de 2015, pel qual es sol-licita un ajut a la
 Diputació de Lleida per import de 5.893,66 € pel funcionament i administració dels
@@ -313,7 +309,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 . Decret 60/2015, de data 30 de juny de 2015, pel qual s'aproven els padrons
 fiscals de taxes per a l'exercici 2015.
 
@@ -372,7 +367,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Atesa l'Ordre EMO/168/2015, de 25 de maig, publicada al DOGC núm. 6888, de 9
 de juny de 2015, per la que s'estableix el calendari oficial de festes laborals a
 Catalunya per a l'any 2016.
@@ -430,7 +424,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 Atès que en data 26 de juny de 2014 es va sol-licitar a la Direcció General de
 Qualitat Ambiental l'assistència tècnica per elaborar el mapa de capacitat acústica
 del nostre municipi.
@@ -487,7 +480,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 9 -->
-
 
 Addenda per l'any 2015 al Conveni de col-laboració entre el Consell Comarcat del
 Pallars Sobirà i l'Ajuntament de Baix Pallars en matèria de serveis socials i altres
@@ -554,7 +546,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 10 -->
 
-
 RES CREUS BR ee S ee 4 o Aportació Ajuntaments -
 A Municipis le i Habitants 2044 Idescat es OR B ES
 Alins 286 as 2.287,38 € i
@@ -614,7 +605,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 i se sol-licità informe de Secretaria en relació amb el procediment i la legislació
 aplicable.
@@ -682,7 +672,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 (estalvi de costos, agilització i homogeneització de processos) i contribuint a l'impuis i a la
 difusió de l'ús de la factura electrònica a Catalunya.
 
@@ -749,7 +738,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 13 -->
-
 
 adherides són les seguents: CAIXAFACTURA, eFACTURA-Seres, PIMEFACTURA, TS-FACTURA,
 la plataforma d'EDICOM. Tanmateix, la llista actualitzada es podrà consultar al vveb:
@@ -819,7 +807,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 L'Ajuntament de Baix Pallars implantarà les mesures necessàries per tal de garantir
 l'acompliment de les disposicions legals en matèria de protecció de dades personals.
 
@@ -878,7 +865,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 15 -->
-
 
 Ú 2012/776 Millora del subministrament d'aigua 43.169,03/ De 0,00 38.852,13
 a Enseu )
@@ -939,7 +925,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-
 Atès que l'article 52.2.n) del Decret Legislatiu 2/2003, de 28 d'abril, estableix que
 correspon al Ple les contractacions quan el seu import superi el 1026 dels recursos
 ordinaris del pressupost.
@@ -997,7 +982,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 17 -->
-
 
 Setè.- Facultar al Sr. Alcalde o membre de la Corporació en qui delegui, per dur a
 terme totes les actuacions necessàries per a la tramitació i l'execució d'aquests
@@ -1079,7 +1063,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-
 - Romanent de crèdit a 31/12/2014.
 Pressupost definitiu 519.979,99 €
 Obligacions reconegudes netes 386.008,33 €
@@ -1139,7 +1122,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-
 NOVÈ.- APROVACIÓ DE LA MODIFICACIÓ DEL PRESSSUPOST 01/2015.
 
 Considerant que hi ha aplicacions pressuposataries que necessiten un increment de
@@ -1194,7 +1176,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicóndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 20 -->
-
 
 1 Impostos directes 70.000,00 1.409,81 71.409,81
 3 Taxes, preus públics i altres 72.123,82 2.100,00 74.223,82
@@ -1255,7 +1236,6 @@ Puegde ejercer sus derechos de acceso, rectificación, cancelación y oposición
 
 <!-- pàgina 21 -->
 
-
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 01/2015 del
 pressupost de l'exercici 2015, en la modalitat de nous i majors ingressos,
 transferències de crèdit i romanent de tesoreria afectat, per import total de
@@ -1311,7 +1291,6 @@ Los datos personales que nos ha proporcionado (orman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a fa dirección arriba referenciada.
 
 <!-- pàgina 22 -->
-
 
 ONZÈ.- INFORMES D'ALCALDIA.
 
@@ -1373,7 +1352,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a ia dirección arriba referenciada
 
 <!-- pàgina 23 -->
-
 
 La Secretària Vist-i-plau
 sl L'alcalde

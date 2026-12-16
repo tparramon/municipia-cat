@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/102015.pdf/800d89ca-c459-46a5-
 data: "2015-09-24"
 pdf: "https://seu-e.cat/documents/1578882/6619088/102015.pdf/800d89ca-c459-46a5-b95e-50e8f712e831"
 pagines: 8
-paraules: 3131
+paraules: 3107
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -63,7 +63,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 6.- Informes d'Alcaldia.
 47. Precs i preguntes.
@@ -121,7 +120,6 @@ Los datos personales que nos ha proporcionedo forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
 
 . Decret 70/2015, de data 23 de juliol de 2015, pel qual es dóna per assabentat
 
@@ -181,7 +179,6 @@ Los dalos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 . Decret 81/2015, de data 31 d'agost de 2015, pel qual es ratifica la suspensió de
 l'activitat que sobrepassa la legalemnt autoritzada de l'explotació ramadera de porcí
@@ -300,7 +297,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 "L'import que l'Ajuntament de Baix Pallars abonarà als propietaris de les finques
 que integren l'APC serà el resultant de dividir l'import de l'adjudicació per les ha.
 totals de l'APC (1.245 ha) i multiplicar el mateix per les ha. particulars (90 ha.) i
@@ -357,7 +353,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 De conformitat amb el que disposa l'article 177 del Reial Decret 2/2004, de 5 de
 març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i
