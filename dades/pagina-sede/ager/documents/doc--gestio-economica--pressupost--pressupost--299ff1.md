@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Acta arqueig"
 url: "https://ager.eadministracio.cat/preview-document/2bd6b1c1-fc39-41bf-a0f7-c513a922393b"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJraujAqNEjHCacRV8Y5SLm8shTYIJ427z9ejq405GZGPPk4lMo-tK-VWYEiDhhpROmxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtfkKbCntxRj-wZ2kPS-zI5nN9V3QeNPtU6kPgMJGWYiLRVW9C22W6H2amzHnWBpfmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 189
 extraccio: "text-natiu"

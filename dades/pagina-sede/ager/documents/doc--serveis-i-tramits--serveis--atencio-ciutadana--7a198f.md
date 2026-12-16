@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "Anunci aprovació inicial"
 url: "https://ager.eadministracio.cat/preview-document/026b30e8-b4cb-4b5c-bf4f-c4341097212f"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJicXJtCQqhobezEHXZkvFg3NJ-Be-j0stgOr2ehEvf8O2KUGBTiU5sxSqRn8gbelXGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhEHxJOdssHnob9BeFvcsXtbrIiyNzVDhdVXRBkwI-_mePK4QhGHB-m-i6FfaylMpmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 259
 extraccio: "text-natiu"

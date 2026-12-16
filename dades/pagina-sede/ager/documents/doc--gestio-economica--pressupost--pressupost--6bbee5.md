@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Compte General 2024"
 url: "https://ager.eadministracio.cat/preview-document/8154c199-7705-4177-8d6a-7c9ce969b3af"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkBhiqSLOg4QlashNvqa7Paccwkhqumn86m7AZrKqZzwLVh2A2FpQygEfDYXT2ammxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnR_zE5awo_IY-JxGJuKr-1jDuONx7-4lT7eoELs8QRw2V33iI8dKDxHSzHnFYgtMGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 143
 paraules: 30143
 extraccio: "mixt"

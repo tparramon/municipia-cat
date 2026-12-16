@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25002"
 titol: "Anunci de la convocatòria"
 url: "https://ager.eadministracio.cat/preview-document/cf7dda0c-88b8-4df9-af3a-6db016b4f6a0"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoE_Hd8oTdmUXjl0ECAhvbkuoQiOkS36zYWm6ZjOHVMAHedI-4D84C_BKnqCi6AYm2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm69ycXo8R09WiFzaiNHF-exXoUwijb5wqucWrFqnLwUjTHNMjmUgXDH8XQS8g-QJWxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 104
 extraccio: "text-natiu"
