@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classifi
 municipi: "08009"
 titol: "Despeses: classificació econòmica"
 url: "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica"
-data: "2026-11-05"
+data: "2026-12-16"
 font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 131

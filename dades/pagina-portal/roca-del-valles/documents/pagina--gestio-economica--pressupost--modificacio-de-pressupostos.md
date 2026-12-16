@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "08181"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-14"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1364

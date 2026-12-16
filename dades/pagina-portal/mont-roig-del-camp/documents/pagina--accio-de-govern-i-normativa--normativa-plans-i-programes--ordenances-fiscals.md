@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43092"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 725
@@ -91,6 +91,6 @@ Per qualsevol dubte o incidència amb l’activació:
 
 📲 WhatsApp al 603 592 138
 
-📩 Correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f98b9c9d8c908b908b9c9a909a95988bb99496978dd48b96909ed79a988d)
+📩 Correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b495e5f4e524952495e585258575a497b5654554f164954525c15585a4f)
 
 - [Descarrega Ordenances Fiscals 2026](https://seu-e.cat/documents/1189203/20831763/Ordenances+Fiscals+2026/31e88534-c71a-4802-9229-fa86d011f2f2)

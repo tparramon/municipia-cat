@@ -13,7 +13,7 @@ paraules: 111
 extraccio: "html"
 motor: "6"
 ---
-Tècnic: Emili Jané i Tor ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e685898b93888f8587858f89a6878c928994838a8a89c8858792))
+Tècnic: Emili Jané i Tor ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#88ebe7e5fde6e1ebe9ebe1e7c8e9e2fce7faede4e4e7a6ebe9fc))
 
 Aquest servei s’ocupa de la comunicació interna i externa de l’Ajuntament, de la relació amb els mitjans de comunicació, de l’organització i convocatòria de rodes de premsa, de la redacció i distribució de notes de premsa i informacions diverses relatives a l’Ajuntament, del seguiment dels plens municipals, de la gestió i actualització de la web municipal i de les xarxes socials corporatives, gestió del Bon Govern en relació a la transparència.
 
@@ -27,7 +27,7 @@ Telèfon
 
 e-mail
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#583b37352d36313b393b31371839322c372a3d343437763b392c)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bbd8d4d6ced5d2d8dad8d2d4fbdad1cfd4c9ded7d7d495d8dacf)
 
 Horari
 
