@@ -8,9 +8,9 @@ titol: "ACTA 032018"
 url: "https://seu-e.cat/documents/1578882/9618776/ACTA+032018.pdf/0e6847e7-4780-4143-8b44-8e9533a6bfd3"
 pdf: "https://seu-e.cat/documents/1578882/9618776/ACTA+032018.pdf/0e6847e7-4780-4143-8b44-8e9533a6bfd3"
 pagines: 24
-paraules: 11307
+paraules: 11007
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -56,7 +56,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació de l'adjudicació per procediment obert de l'actuació titulada
 "Actuacions d'inversió al camí públic local d'accés al nucli de Peramea".
@@ -113,7 +112,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats des de
 la darrera sessió plenària, la qual ha estat lliurada juntament amb la convocatòria
@@ -183,7 +181,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 21/2018 / 01/03/18 Il Alta al Padró municipal d'Habitants a Gerri de la Sal.
 
@@ -323,7 +320,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 Ates que encara no s'ha publicat la corresponent Ordre de festes laborables per a l'any
 2019 a Catalunya, avança la preparació de l'Ordre de Festes Locals per a l'any 2019 a
 Catalunya.
@@ -387,7 +383,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Vist que en data 21 de febrer de 2018, es va emetre Informe d'Intervenció sobre el
 percentatge que suposa la contractació en relació amb els recursos ordinaris del
 pressupost vigent.
@@ -436,7 +431,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc vots a favor dels
 regidors Srs. Albert Font Gasa, Ramon Ros Laguia, Eloi Calvo Ruiz, Jordi Canut Bartra i
@@ -601,7 +595,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-
 2) Pel que fa a l'adaptació de l'ordenança a la nova normativa reguladora de les
 hisendes locals i general tributaris es farà remissió expressa al text/model aprovat per la
 Diputació de Lleida i publicat al Butlletí Oficial de la Província de Lleida núm. 149, de
@@ -713,7 +706,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 13 -->
-
 
 4.- S'ha disposat, conforme l'article 13.1 del Reial decret 424/2017, de 28 d'abril, pel
 qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local, la
@@ -833,7 +825,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 l'article 166 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial
 decret legislatiu 2/2004, de 5 de març (TRLRHL), corresponent a l'últim pressupost
 aprovat, és de 454.240,18 €, variables de població i pressupost que fan que estigui
@@ -886,7 +877,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación Y oposición,
 
 <!-- pàgina 16 -->
 
-
 Aquest control financer posterior es durà a terme mitjançant la utilització de tècniques
 de mostreig o auditoria que han de ser objecte de valoració i desenvolupament per part
 de la Intervenció d'aquest Ajuntament.
@@ -938,7 +928,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 17 -->
-
 
 Com ja s'ha avançat, en els casos en què el Ple adopti el règim de fiscalització i
 intervenció limitada prèvia de requisits bàsics, l'Òrgan interventor es limitarà a
@@ -995,7 +984,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-
 formular les observacions complementàries que consideri convenients, sense que
 aquestes tinguin, en cap cas, efectes suspensius en la tramitació dels expedients.
 Respecte a aquestes observacions no és procedent el plantejament de discrepància".
@@ -1048,7 +1036,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 19 -->
-
 
 Cinquè.- De deixar sense efecte tot allò que reguli l'exercici del control intern a
 l'Ajuntament que contradigui la normativa vigent en matèria de control intern, a partir
@@ -1163,7 +1150,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 21 -->
 
-
 Els plans zonals poden incorporar actuacions de millorament de la xarxa local de
 carreteres en llurs àmbits territorials respectius. De manera justificada, poden adoptar
 característiques geomètriques i de secció transversal, tant per a la incorporació de vies a
@@ -1275,7 +1261,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 23 -->
 
-
 solvència, setmanes abans que el seu valor es reduís a O. Alan Greenspan, president
 llavors de la Reserva Federal i màxim guru de les finances mundials, va reconèixer
 "encara que era conscient que moltes d'aquestes pràctiques estaven tenint lloc, no tenia
@@ -1331,7 +1316,6 @@ Los datos personales que nos ha proporcionada forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 24 -->
-
 
 11.2.- El Sr. Alcalde informa als membres presents de la Corporació de l'escrit rebut per
 l'Associació Marques de Pastor, en data 25 de maig de 2018.
