@@ -4,7 +4,8 @@
   "nom": "Tírvia",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://tirvia.ddl.net"
+  "web": "http://tirvia.ddl.net",
+  "slug_portal": "tirvia"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,25 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 2,
-  "amb_text": 1,
-  "sense_document": 1,
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 3,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2024-dff911",
+   "id": "CT-2024-6fd08e",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2024-06-12",
-   "url": "https://cido.diba.cat/normativa_local/15725871",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/114/202411404853.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/114/202411404853.pdf",
-   "fitxer": "documents/CT-2024-dff911.md",
+   "fitxer": "documents/CT-2024-6fd08e.md",
    "pagines": 1,
    "paraules": 104,
    "sha256": "5d7b88ebf47d5ef8",
@@ -40,25 +42,46 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15725871"
   },
   {
-   "id": "CT-2019-b57475",
-   "titol": "Cartipàs municipal per al mandat 2019-2023",
-   "data": "2019-08-16",
-   "url": "https://cido.diba.cat/normativa_local/9146261",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "id": "CT-2023-b8a84e",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPL 130)",
+   "data": "2023-07-05",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5834",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5834",
+   "fitxer": "documents/CT-2023-b8a84e.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "f96aa5613adc6f9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15725871"
+  },
+  {
+   "id": "CT-2019-76ab29",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-08-16",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_158_5825",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_158_5825",
+   "fitxer": "documents/CT-2019-76ab29.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "076c8725e9f7d1d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9146261"
   }
  ]
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L' Ajuntament de Foradada disposa d'un bé patrimonial pel qual ingressa 1.631,40€ anuals en concepte de lloguer.
 

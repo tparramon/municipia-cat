@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1704355/0/BOP_116-17062021.pdf/4c7b104d-71a6-4
 data: "2021-06-17"
 pdf: "https://seu-e.cat/documents/1704355/0/BOP_116-17062021.pdf/4c7b104d-71a6-425e-b7aa-e5282b511217"
 pagines: 12
-paraules: 5616
+paraules: 5506
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,9 +62,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ● Realitzar els treballs propis de l’ofici de paleta, de forma específica realitzar funcions vinculades a la construcció, reparació i manteniment d’obres, vies públiques, edificis i equipaments municipals. 
@@ -108,9 +106,7 @@ Els estrangers a què es refereixen els apartats anteriors, així com els estran
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 b) Edat: Haver complert 16 anys i no excedir de l’edat de jubilació forçosa en la data que finalitzi el termini de presentació de sol·licituds. 
@@ -146,9 +142,7 @@ Els/Les aspirants que tinguin la condició legal de discapacitats, per ser admes
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 4.1. Les persones que desitgin prendre part en aquest procés selectiu, hauran de presentar la corresponent sol·licitud en el termini de 20 dies naturals a partir de l’endemà de la publicació en el DOGC. 
@@ -186,9 +180,7 @@ c) Fotocòpia del títol exigit per prendre part en la convocatòria, d’acord 
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 d) Annex 1 – Declaració responsable d’acord amb l’establert a la base condicions dels aspirants. 
@@ -252,9 +244,7 @@ Els certificats dels cursos que no especifiquin la duració en hores i els curso
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 4.8. Pel sol fet de concórrer al procés selectiu s’entén que els aspirants accepten íntegrament aquestes bases, llevat del cas que hagin exercit el seu dret a impugnar-les. 
@@ -295,14 +285,11 @@ Si no s’hi presenten esmenes, es considerarà elevada a definitiva la llista d
 |Vocals|Personal funcionari del Consell Comarcal de l’Alt Urgell, que farà les funcions a més<br>de secretari/ària.|
 
 
-
 22
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 La designació nominal dels membres del Tribunal, i la dels respectius suplents, es publicarà a la pàgina web municipal de l’Ajuntament de Bassella i al tauler d’edictes de la Corporació, juntament amb la llista provisional d’admesos i exclosos al procés selectiu. 
@@ -342,9 +329,7 @@ El procés selectiu serà pel sistema de concurs-oposició lliure, i constarà d
 
 <!-- pàgina 8 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ## a) Prova de coneixements de llengua catalana. 
@@ -387,9 +372,7 @@ La puntuació establerta en aquest apartat d’experiència s’entendrà referi
 
 <!-- pàgina 9 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 L’experiència s’acredita segons l’establert a l’apartat “experiència” de la base 4.6 que regula la documentació a presentar, juntament amb la sol·licitud, per prendre part en el procés selectiu. 
@@ -441,9 +424,7 @@ La qualificació definitiva de les persones aspirants no eliminades, serà la su
 
 <!-- pàgina 10 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 |Fase oposició||
@@ -492,9 +473,7 @@ e) Número de compte corrent.
 
 <!-- pàgina 11 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 En aquest cas, d’acord amb l’acta de l’òrgan de selecció, és pot procedir a nomenar l’aspirant següent segons ordre de puntuació, concedint-li, previ requeriment que li serà notificat individualment, un termini de 20 dies per presentar la documentació. 
@@ -536,14 +515,11 @@ Declaració responsable
 |Adreça:||
 
 
-
 27
 
 <!-- pàgina 12 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Telèfon: Adreça electrònica: Dades del procés de selecció 

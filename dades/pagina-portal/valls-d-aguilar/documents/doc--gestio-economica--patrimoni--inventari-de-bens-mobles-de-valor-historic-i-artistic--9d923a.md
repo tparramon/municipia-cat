@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Fossa+del+Moro+la+Gu%C3%A0rdia/7060a
 pagines: 1
 paraules: 202
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/13590636/Ple+ordinari+de+23+de+desembr
 pagines: 1
 paraules: 383
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

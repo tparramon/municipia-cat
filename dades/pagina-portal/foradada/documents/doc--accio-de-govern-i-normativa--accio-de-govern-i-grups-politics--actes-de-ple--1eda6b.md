@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/09.+20171009.pdf/0937e5f6-73d8-4256-bf
 pagines: 14
 paraules: 6065
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

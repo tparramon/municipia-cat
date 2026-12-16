@@ -1,0 +1,69 @@
+{
+ "municipi": {
+  "ine": "25031",
+  "nom": "Arres",
+  "comarca": "Aran",
+  "provincia": "Lleida",
+  "web": "http://arres.ddl.net",
+  "slug_portal": "arres"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "actes"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "sessions": 2,
+  "amb_documents": 2,
+  "documents": 2,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2019": 1,
+   "2015": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-15",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/2503130008/2019/7b29bdea-d499-45a9-878c-d2234104c0e4/acta%20constitucion.pdf",
+     "id": "AP-2019-ab79c8"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-06-13",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de juny de 2015",
+     "url": "https://media.seu-e.cat/acteca/2503130008/2015/21f32ad6-34c6-4a24-9169-0579de73edfb/ACTA%20CONST.AYUNTAMIENTO%20ARRES%202015.pdf",
+     "id": "AP-2015-d29777"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-06-13--ple"
+  }
+ ]
+}

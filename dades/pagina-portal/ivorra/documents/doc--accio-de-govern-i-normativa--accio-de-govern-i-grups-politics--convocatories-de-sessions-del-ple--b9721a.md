@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25114"
 titol: "Convocatòria de la sessió del Ple Extraordinària i urgent de l'Ajuntament d'Ivorra, 21 de maig de 2021."
 url: "https://seu-e.cat/documents/1355886/0/2.+CONVOCATORIA+PLE+21052021.pdf/6641801b-6630-4a5b-bf96-e8865924bceb"
-data: "2021-05-21"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1355886/0/2.+CONVOCATORIA+PLE+21052021.pdf/6641801b-6630-4a5b-bf96-e8865924bceb"
 pagines: 1
 paraules: 147
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

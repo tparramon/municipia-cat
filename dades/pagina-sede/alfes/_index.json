@@ -1,0 +1,61 @@
+{
+ "municipi": {
+  "ine": "25014",
+  "nom": "Alfés",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://www.alfes.cat",
+  "slug_portal": "alfes"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://alfes.eadministracio.cat/transparency/75502870-0f67-48fa-8393-fa61448ed7ec/",
+    "cami": "4. AJUDES"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 3569,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 16
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--45702f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "25014",
+   "titol": "PLA ESTRATÈGIC DE SUBVENCIONS 2026",
+   "url": "https://alfes.eadministracio.cat/preview-document/f6e5e41f-af58-4b75-9bac-65ce7b38f714",
+   "data": null,
+   "dins_de": "https://alfes.eadministracio.cat/transparency/75502870-0f67-48fa-8393-fa61448ed7ec/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3569,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ad331ce0d25a63ae5fd9b3df30fa36ebdad4bd511cfe17f2aea92ba21ad90558",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--45702f.md"
+  }
+ ],
+ "pendents": 0
+}

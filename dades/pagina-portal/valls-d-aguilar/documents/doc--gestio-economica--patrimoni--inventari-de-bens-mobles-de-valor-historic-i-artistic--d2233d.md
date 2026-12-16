@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Sant+Esteve+de+la+Gu%C3%A0rdia/cadfc
 pagines: 2
 paraules: 121
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Tarter+del+Sarri/a20e8eda-89d2-4863-
 pagines: 2
 paraules: 386
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

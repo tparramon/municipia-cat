@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/inf
 data: "2017-01-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 246
+paraules: 264
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 MARIA DOLORS VIDAL GUIU
 
@@ -61,17 +61,21 @@ Retribució assistències a Plens: 40,00 € bruts
 
 Retribució assistències a comissions, meses de contractació o organs col.legiats: 35,00 € bruts
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesvallsdaguilar/indicadors-de-transparencia)
-
+|  |  |
+| --- | --- |
 | Professió actual: Turisme Rural |  |
 | Professions anteriors: Professora |  |
 | Altres dades d’interès: |  |
 
+|  |  |
+| --- | --- |
 | Professió actual: Tècnic de laboratori |  |
 | Altres dades d’interès: Senderisme, Casa Major. |  |
 
-| Altres dades d’interès: |  |
+Altres dades d’interès:
 
+|  |  |
+| --- | --- |
 | Professió actual: Departament laboral |  |
 | Professions anteriors: Comptable |  |
 | Altres dades d’interès: |  |

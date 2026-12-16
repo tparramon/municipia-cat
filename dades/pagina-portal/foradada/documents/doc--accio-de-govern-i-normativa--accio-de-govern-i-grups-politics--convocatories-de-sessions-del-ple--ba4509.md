@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOC_+PLE+ORDINARI+JULIOL+2018/9a019
 pagines: 1
 paraules: 162
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

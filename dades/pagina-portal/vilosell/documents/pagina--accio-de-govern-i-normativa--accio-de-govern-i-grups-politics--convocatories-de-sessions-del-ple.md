@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-
 data: "2017-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1120
+paraules: 1136
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ### CONVOCATÒRIA DE REUNIÓ AL PLE DE L’AJUNTAMENT DEL VILOSELL
 
@@ -46,7 +46,7 @@ L’alcalde
 Jordi Nogué Estradé
 
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple Ajuntament | 4 | 15-06-2018 | 20:30 | El Vilosell | Extraordinària | CONVOCATÒRIA DE REUNIÓ AL PLE DE L’AJUNTAMENT DEL VILOSELL Em plau convocar-vos a la sessió ordinària del Ple que tindrà lloc a la sala d’actes de l’Ajuntament, el proper 15 de juny a les 20.30 hores, per a tractar els assumptes que figuren al ordre del dia següent: ORDRE DEL DIA 1. Aprovació, si s’escau, de la sol·licitud d’obertura d’un vial en terreny forestal 2. Aprovació, si s’escau, del nomenament de la secretària del Jutjat de Pau El Vilosell, 11 de juny de 2018 L’alcalde Jordi Nogué Estradé |  |
 | Ple | 3/2018 | 14-05-2018 | 13.00 | Sala de Plens de l'Ajuntament del Vilosell | Ordinària | CONVOCATÒRIA DE REUNIÓ AL PLE DE L’AJUNTAMENT DEL VILOSELL Em plau convocar-vos a la sessió ordinària del Ple que tindrà lloc a la sala d’actes de l’Ajuntament, el proper 14 de maig a les 13.00 hores, per a tractar els assumptes que figuren al ordre del dia següent: ORDRE DEL DIA Aprovació, si s’escau, de les actes anteriors Donar compte de l’aprovació de la liquidació del Pressupost de l’exercici 2017 Aprovació provisional, si s’escau, del DUPROCIM Modificació puntual de les NNSS de planejament urbanístic del Vilosell. Aprovació, si s’escau, del avantprojecte “Ponent Actiu. El Vilosell” Aprovació, calendari de festes locals del 2019 Aprovació, si s’escau, de l’inventari municipal a 31 de desembre de 2017 Aprovació, si s’escau, de diferents mocions Donar compte dels decrets d’alcaldia Precs i preguntes El Vilosell, 8 de maig de 2018 L’alcalde Jordi Nogué Estradé |  |
 | Ple | 6 | 24-11-2017 | 2/4 de 8 del vespre | Sala de Plens de l'Ajuntament | Ordinària | CONVOCATÒRIA DE REUNIÓ AL PLE DE L’AJUNTAMENT DEL VILOSELL Em plau convocar-vos a la sessió ordinària del Ple que tindrà lloc a la Sala d’actes de l’Ajuntament, el proper 24 de novembre a les 19.30 hores, per a tractar els assumptes que figuren al següent ordre del dia. ORDRE DEL DIA Aprovació, si s’escau, de l’acta de les sessió anterior Aprovació si s’escau, del pressupost de l’exercici de 2018, les bases d’execució, la plantilla orgànica i relació de llocs de treball. Aprovació, si s’escau, de la modificació de crèdit 1/2017 Assumptes d’urgència Donar compte dels decrets d’alcaldia Precs i preguntes El Vilosell, 20 de novembre de 2017 L’alcalde Jordi Nogué Estradé |  |

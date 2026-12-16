@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 55
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Laboratori de Periodisme i Comunicació per a la Ciutadania Plural de la Universitat Autònoma de Barcelona avalua anualment tots els ajuntaments de Catalunya en base a 52 indicadors adaptats a la Llei catalana de transparència.
 

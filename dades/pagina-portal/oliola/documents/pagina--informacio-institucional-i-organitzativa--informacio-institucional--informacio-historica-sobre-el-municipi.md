@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La baronia d'Oliola era una jurisdicció senyorial centrada en el castell d'Oliola que, al segle XII, pertanyia als Puigverd i, al segle XV, als Cardona-Anglesola, barons de Bellpuig. El 1496 fou venuda al primer duc de Cardona, que la va incorporar al seu patrimoni.

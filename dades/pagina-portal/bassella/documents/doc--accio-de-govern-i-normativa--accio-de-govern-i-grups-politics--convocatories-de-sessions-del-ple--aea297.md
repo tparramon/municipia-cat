@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Anunci+Ple/2dec0d30-b585-45b1-af52-b
 pagines: 1
 paraules: 337
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

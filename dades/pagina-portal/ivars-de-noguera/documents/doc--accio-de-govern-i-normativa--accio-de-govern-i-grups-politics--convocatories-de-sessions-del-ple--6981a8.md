@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/11692809/Ple+extraordinari+juny/97dc44
 pagines: 1
 paraules: 181
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

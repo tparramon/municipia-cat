@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/PLN-2024-2/095b1e0d-0b9f-4d74-9cc6-2
 pagines: 2
 paraules: 244
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

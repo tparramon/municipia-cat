@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Anunci_Ple_07042021SO/ad2d4869-1f58-
 pagines: 1
 paraules: 367
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

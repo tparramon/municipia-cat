@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/Convocatoria+12+de+juny/c9aab0e9-562
 pagines: 1
 paraules: 190
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

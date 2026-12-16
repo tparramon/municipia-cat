@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/15292305/convoc+ple+ordinari+15+mar%C3
 pagines: 1
 paraules: 208
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa/77971c93-7266-40
 pagines: 2
 paraules: 307
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

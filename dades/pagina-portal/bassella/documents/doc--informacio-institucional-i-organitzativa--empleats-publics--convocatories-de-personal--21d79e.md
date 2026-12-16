@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Decret+76-2021_aprovaci%C3%B3+llista
 pagines: 3
 paraules: 988
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

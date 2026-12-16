@@ -6,12 +6,12 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25112"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/ivarsdenoguera/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 60
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Modificació pressupostària 1 2020](https://seu-e.cat/documents/1506845/0/Modificaci%C3%B3+pressupost%C3%A0ria+1+2020/5bc0d5a3-989d-41d9-a312-8547c1c8867b)
 

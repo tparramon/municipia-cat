@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2997177/16543674/Ordenances+2024/59f9de8e-1bfd
 data: "2024"
 pdf: "https://seu-e.cat/documents/2997177/16543674/Ordenances+2024/59f9de8e-1bfd-41dc-a266-aa90fc9bdb48"
 pagines: 75
-paraules: 22423
+paraules: 20836
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -99,8 +99,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |Article 1. Fonament legal i objectiu. ......................................................................... 40|
 |Article  2. Fet imposable. ......................................................................................... 40|
 
-
-
 <!-- pàgina 3 -->
 
 **3** 
@@ -143,8 +141,6 @@ Plaça Homenatge a la Vellesa S/N - Codi Postal 25266 - Telèfon 973 33 00 45 �
 |Naixement de l’obligació ......................................................................................... 54|
 |Article 7. .............................................................................................................. 54|
 |Article 8. .............................................................................................................. 54|
-
-
 
 <!-- pàgina 4 -->
 
@@ -234,8 +230,6 @@ ajuntament@malda.cat
 |Article 19.............................................................................................................. 74|
 |Article 20.............................................................................................................. 74|
 
-
-
 <!-- pàgina 6 -->
 
 **6** 
@@ -246,8 +240,6 @@ ajuntament@malda.cat
 |Article 22.............................................................................................................. 74|
 |ANNEX A L’ORDENANÇA REGULADORA DE PREUS PÚBLICS ......................... 74|
 |**Disposició final**...................................................................................................... 75|
-
-
 
 <!-- pàgina 7 -->
 
@@ -276,8 +268,7 @@ Article 2. Subjectes passius
 
 1. Són subjectes passius d'aquest impost les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei general tributària a nom de les quals consti el vehicle en el permís de circulació. 
 
-2. Els subjectes passius estaran obligats a declarar un domicili fiscal. Quan un subjecte passiu canviï el seu domicili, estarà obligat a comunicar-ho a l’Administració encarregada de la gestió tributària, mitjançant declaració expressa a aquest efecte, 
-
+2. Els subjectes passius estaran obligats a declarar un domicili fiscal. Quan un subjecte passiu canviï el seu domicili, estarà obligat a comunicar-ho a l’Administració encarregada de la gestió tributària, mitjançant declaració expressa a aquest efecte,
 
 <!-- pàgina 8 -->
 
@@ -304,8 +295,7 @@ Es podran transmetre els deutes acreditats  en la data d’extinció de la perso
 
 3. Les obligacions tributàries pendents de les societats mercantils, en els supòsits d’extinció o dissolució sense liquidació, es transmetran a les persones o entitats que succeeixin , o siguin beneficiàries de l’operació. 
 
-4. Les obligacions tributàries pendents de les fundacions o entitats a què es refereix l’art. 35.4 de la Llei general tributària, en cas de dissolució d’aquestes, es transmetran als destinataris  dels béns i drets de les fundacions, o als partícips o cotitulars de les dites entitats. 
-
+4. Les obligacions tributàries pendents de les fundacions o entitats a què es refereix l’art. 35.4 de la Llei general tributària, en cas de dissolució d’aquestes, es transmetran als destinataris  dels béns i drets de les fundacions, o als partícips o cotitulars de les dites entitats.
 
 <!-- pàgina 9 -->
 
@@ -330,8 +320,7 @@ Es podran transmetre els deutes acreditats  en la data d’extinció de la perso
 
 Article 4. Exempcions i bonificacions 
 
-1. Estaran exempts d'aquest impost: 
-
+1. Estaran exempts d'aquest impost:
 
 <!-- pàgina 10 -->
 
@@ -357,8 +346,7 @@ A l’efecte de poder gaudir de l’exempció a que es refereix l’apartat ante
 
 1. Certificat de la minusvalidesa emesa per l’òrgan i l’administració competent. 
 
-2. Igualment s’haurà de justificar la destinació del vehicle, el seu ús exclusiu  i el no gaudiment d’altra exempció d’aquest tipus per cap altre vehicle. Aquesta justificació es realitzarà mitjançant manifestació signada pel titular del vehicle. La falsedat en aquesta manifestació constituirà infracció greu, d’acord amb l’establert a l’article 194 de la Llei 58/2003, General Tributària. 
-
+2. Igualment s’haurà de justificar la destinació del vehicle, el seu ús exclusiu  i el no gaudiment d’altra exempció d’aquest tipus per cap altre vehicle. Aquesta justificació es realitzarà mitjançant manifestació signada pel titular del vehicle. La falsedat en aquesta manifestació constituirà infracció greu, d’acord amb l’establert a l’article 194 de la Llei 58/2003, General Tributària.
 
 <!-- pàgina 11 -->
 
@@ -390,8 +378,7 @@ Els vehicles que tinguin una antiguitat mínima de 25 anys comptats a partir de 
 
 ### <u>Bonificació en funció de les característiques  del motor i la seva incidència en el medi</u> 
 
-<u>ambient.</u> 
-
+<u>ambient.</u>
 
 <!-- pàgina 12 -->
 
@@ -419,8 +406,7 @@ Article 5. Procediment de concessió de beneficis fiscals
 
 Article 6. Quota tributària 
 
-1. A les quotes del quadre de tarifes de l'impost fixat en l'article 95 de la Llei  reguladora de les hisendes locals, se’ls aplicarà un coeficient d’1,25. Aquest coeficient s’aplicarà fins i tot en el supòsit en què l’esmentat quadre sigui modificat per la Llei de pressupostos generals de l’Estat. 
-
+1. A les quotes del quadre de tarifes de l'impost fixat en l'article 95 de la Llei  reguladora de les hisendes locals, se’ls aplicarà un coeficient d’1,25. Aquest coeficient s’aplicarà fins i tot en el supòsit en què l’esmentat quadre sigui modificat per la Llei de pressupostos generals de l’Estat.
 
 <!-- pàgina 13 -->
 
@@ -447,8 +433,6 @@ Article 6. Quota tributària
 |**d) TRACTORS**|||||
 |- De menys de 16 cavalls fiscals|17,67|1,30|22,97||
 
-
-
 <!-- pàgina 14 -->
 
 |**POTÈNCIA I CLASSES DE VEHICLES**|**Tarifa   Llei**|**Coef.**|**Tarifa**||
@@ -472,8 +456,7 @@ Article 6. Quota tributària
 
 - Per aplicar la tarifa anterior cal atenir-se a allò que disposa el Reial Decret legislatiu 339/1990, de 2 de març, pel qual s’aprova el text articulat de la Llei sobre trànsit, circulació de vehicles de motor i seguretat viaria i disposicions complementàries, especialment el Reial Decret 2822/1998, de 23 de desembre, sobre el concepte de les diverses classes de vehicles. 
 
-- Cal establir la potència fiscal expressada en cavalls fiscals, d'acord amb allò que disposa l’Annex V del Reial decret 2822/98, de 23 de desembre, pel qual s’aprova el Reglament general de vehicles. 
-
+- Cal establir la potència fiscal expressada en cavalls fiscals, d'acord amb allò que disposa l’Annex V del Reial decret 2822/98, de 23 de desembre, pel qual s’aprova el Reglament general de vehicles.
 
 <!-- pàgina 15 -->
 
@@ -499,8 +482,7 @@ Article 6. Quota tributària
 
 - Les motocicletes elèctriques tenen la consideració, a l’efecte d’aquest impost, de motocicletes fins a 125 cc i podran gaudir de les bonificacions previstes en aquesta ordenança. 
 
-Article 7. Període impositiu i acreditació de l'impost 
-
+Article 7. Període impositiu i acreditació de l'impost
 
 <!-- pàgina 16 -->
 
@@ -524,8 +506,7 @@ Les baixes temporals per transmissió tindran una durada màxima d’un any.
 
 Si el vehicle s’adquireix en el mateix exercici en què fou entregat a la compravenda no cal que l’adquirent pagui l’impost corresponent a l’any d’adquisició. 
 
-Quan l’adquisició tingui lloc en un altre exercici, correspondrà a l’adquirent pagar la quota de l’impost segons el previst al punt 3 d’aquest article. 
-
+Quan l’adquisició tingui lloc en un altre exercici, correspondrà a l’adquirent pagar la quota de l’impost segons el previst al punt 3 d’aquest article.
 
 <!-- pàgina 17 -->
 
@@ -569,8 +550,7 @@ Article 10. Gestió per delegació
 
 2. En els supòsits de delegació de l’apartat anterior l'Organisme Autònom de Gestió i Recaptació de Tributs Locals rebrà la informació que, sobre modificacions de padró comunicarà Trànsit i actualitzarà el padró. 
 
-3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme s'ajustaran al que preveu la normativa vigent i a la seva Ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels 
-
+3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme s'ajustaran al que preveu la normativa vigent i a la seva Ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels
 
 <!-- pàgina 19 -->
 
@@ -594,14 +574,11 @@ Així mateix, la quantia i l’abast del benefici fiscal serà, per a cada exerc
 
 ### Disposició final 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 20 -->
 
-**20** 
-
-
+**20**
 
 <!-- pàgina 21 -->
 
@@ -625,8 +602,7 @@ b) Recollida, transport i tractament de les restes vegetals generades en solars 
 
 c) Recollida, transport i tractament dels residus generats en comerços i serveis, com a conseqüència d’activitats domèstiques i en locals sense activitat comercial o per a usos privats, tals com aparcament, traster o magatzem. 
 
-2. Es consideren també residus domèstics: els que es generen en les llars d’aparells elèctrics i electrònics; roba; piles; acumuladors; mobles i estris; els residus i runes 
-
+2. Es consideren també residus domèstics: els que es generen en les llars d’aparells elèctrics i electrònics; roba; piles; acumuladors; mobles i estris; els residus i runes
 
 <!-- pàgina 22 -->
 
@@ -656,8 +632,7 @@ Article 5è. Quota Tributària
 
 - Per cada vi venda : 85,80 € /any 
 
-- Per establiment: 90,20 €/ any 
-
+- Per establiment: 90,20 €/ any
 
 <!-- pàgina 23 -->
 
@@ -679,8 +654,7 @@ Article 7è. Règim de declaració i ingrés
 
 2. Quan es conegui, d'ofici o per comunicació dels interessats, qualsevol variació de les dades que figuren a la matrícula, s'hi efectuaran les modificacions corresponents, que tindran efecte a partir del període de cobrament següent al de la data en què s’hagi produït la variació. 
 
-El cobrament de les quotes s'efectuarà semestralment, en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos. 
-
+El cobrament de les quotes s'efectuarà semestralment, en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos.
 
 <!-- pàgina 24 -->
 
@@ -702,8 +676,7 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a le
 
 Disposició Addicional.- Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
 
-Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 
 <!-- pàgina 25 -->
 
@@ -714,7 +687,6 @@ El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provi
 
 <!-- Start of picture text -->
 25<br><!-- End of picture text -->
-
 
 <!-- pàgina 26 -->
 
@@ -778,8 +750,7 @@ Article 7. Meritació
 
 1. La taxa es merita i neix l’ obligació de contribuir quan s’ iniciï l’ activitat municipal que constitueix el seu fet imposable, i s’ entendrà que aquesta s’ inicia: 
 
-- a) En la data de presentació de la corresponent sol·licitud de la llicència de connexió, si el subjecte passiu la formula expressament. 
-
+- a) En la data de presentació de la corresponent sol·licitud de la llicència de connexió, si el subjecte passiu la formula expressament.
 
 <!-- pàgina 28 -->
 
@@ -813,8 +784,7 @@ dels Maldà el dia 6 de novembre de 2023. La mateixa ha quedat definitivament ap
 
 Contra el present acord, es podrà interposar recurs contenciós-administratiu, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos a comptar des de l'endemà a la publicació del present anunci, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciosa Administrativa. 
 
-**29** 
-
+**29**
 
 <!-- pàgina 30 -->
 
@@ -836,8 +806,7 @@ Article 3r.- Subjecte passiu
 
 2. Tenen la consideració de subjectes passius substituts del contribuent, els que realitzin les construccions, instal·lacions o obres: el promotor, el propietari o el constructor. 
 
-Article 4t.- Responsables 
-
+Article 4t.- Responsables
 
 <!-- pàgina 31 -->
 
@@ -864,8 +833,6 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 |**Tarifa primera. Ocupació de la via pública amb mercaderies o**<br>**materials de construcció**||
 |Ocupació o reserva especial de la via pública o terrenys d'ús públic<br>que facin els industrials amb materials o productes de la indústria o<br>comerç a què dediquen la seva activitat, inclosos els vagons o<br>vagonetes metàl·liques anomenats “containers”; amb runes,<br>materials de construcció (palets,...)etc||
 
-
-
 <!-- pàgina 32 -->
 
 |-Per m² o fracció a la setmana|10 €|
@@ -890,8 +857,7 @@ La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes 
 
 Article 7è.- Normes de gestió 
 
-1. Les quotes tributàries es liquidaran per cada aprofitament sol·licitat o realitzat i no es podran reduir pels períodes naturals de temps assenyalats en el epígrafs respectius. 
-
+1. Les quotes tributàries es liquidaran per cada aprofitament sol·licitat o realitzat i no es podran reduir pels períodes naturals de temps assenyalats en el epígrafs respectius.
 
 <!-- pàgina 33 -->
 
@@ -917,8 +883,7 @@ Article 10è.- Règim de declaració i d’ingrés
 
 1. Les persones o entitats interessades en la concessió d’aprofitaments regulats en aquesta ordenança hauran de sol·licitar prèviament la llicència corresponent, i formular una declaració on hi consti la superfície de l’aprofitament i el temps de duració. S’hi acompanyarà un plànol detallat de la superfície que es pretén ocupar i de la seva situació en el municipi. 
 
-2. La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. A aquests efectes, quan es presenti la sol·licitud que iniciï l’actuació o l’expedient es complimentarà també degudament l’imprès d’autoliquidació. L’interessat haurà d’adjuntar a la sol·licitud l’acreditació d’haver efectuat el pagament de la taxa. 
-
+2. La taxa s’exigirà en règim d’autoliquidació quan els procediments s’iniciïn a instància del subjecte passiu. A aquests efectes, quan es presenti la sol·licitud que iniciï l’actuació o l’expedient es complimentarà també degudament l’imprès d’autoliquidació. L’interessat haurà d’adjuntar a la sol·licitud l’acreditació d’haver efectuat el pagament de la taxa.
 
 <!-- pàgina 34 -->
 
@@ -932,8 +897,7 @@ Article 11è.- Infraccions i sancions
 
 Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 35 -->
 
@@ -967,8 +931,7 @@ Article 5è. Exempcions
 
 Estaran exempts del pagament de la taxa els següents serveis: 
 
-1. Els enterraments dels asilats procedents de beneficència, sempre que la 
-
+1. Els enterraments dels asilats procedents de beneficència, sempre que la
 
 <!-- pàgina 36 -->
 
@@ -1024,8 +987,7 @@ En tot allò relatiu a la qualificació d'infraccions tributàries i de les sanc
 
 Disposició Final 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 38 -->
 
@@ -1055,8 +1017,6 @@ Quota tributària del servei de residència assistida :
 |---|---|
 |Quota mensual per resident, mitja dependència  (Grau II)|1.500 €|
 |Quota mensual per resident, alta dependència    ( Grau III)|1.850€|
-
-
 
 <!-- pàgina 39 -->
 
@@ -1099,8 +1059,7 @@ Quota tributària del servei de bugaderia:
 
 3. Les tarifes contemplades a l’article 6 de l’ordenança , podran ser actualitzades d’acord amb l’ índex de preus al consum (IPC). Aquesta actualització es podrà fer sense haver de tramitar cap expedient de modificació de l’ordenança fiscal. 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 40 -->
 
@@ -1124,8 +1083,7 @@ La utilització dels serveis de piscines municipals, instal·lacions esportives 
 
 Article 4. Subjectes passius. 
 
-Són subjectes passius en concepte de contribuents, les persones físiques o jurídiques, així com les entitats a que es refereix l’Article 33 de la Llei General Tributària, que sol·liciten o resulten beneficiades pels serveis assenyalats en aquesta Ordenança. 
-
+Són subjectes passius en concepte de contribuents, les persones físiques o jurídiques, així com les entitats a que es refereix l’Article 33 de la Llei General Tributària, que sol·liciten o resulten beneficiades pels serveis assenyalats en aquesta Ordenança.
 
 <!-- pàgina 41 -->
 
@@ -1167,8 +1125,6 @@ Excepcionalment es poden fer abonaments per mesos i la taxa s’aplicaria propor
 |Família nombrosa o monoparental.|20,00 €/persones|
 |Cal presentar el carnet de família nombrosa o llibre de família||
 
-
-
 <!-- pàgina 42 -->
 
 Article 7. Meritació 
@@ -1197,8 +1153,7 @@ Cas de no poder prestar-se el servei per causa imputable a l’Ajuntament, es re
 
 Article 10. Infraccions i sancions. 
 
-Es considerarà infractors els que sense la corresponent autorització municipal i conseqüent pagament dels drets, portin a terme les utilitzacions o aprofitaments que 
-
+Es considerarà infractors els que sense la corresponent autorització municipal i conseqüent pagament dels drets, portin a terme les utilitzacions o aprofitaments que
 
 <!-- pàgina 43 -->
 
@@ -1213,8 +1168,7 @@ En tot el no previst en la present Ordenança s'estarà al que es disposa en el 
 
 **Disposició final** 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 44 -->
 
@@ -1234,8 +1188,7 @@ Art. 3. Subjectes passius
 
 1. Són subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei General Tributària, que siguin propietaris o posseïdors o, si s'escau, arrendataris dels immobles on es realitzin les construccions o instal·lacions, o s'executin les obres. 
 
-2. Pel que fa a la comunicació prèvia d’obres menors no subjectes a llicència urbanística, els subjectes passius seran els contribuents, persona física o jurídica que siguin propietaris o posseïdors o si s’escau arrendataris dels immobles on es realitzi el fet imposable. 
-
+2. Pel que fa a la comunicació prèvia d’obres menors no subjectes a llicència urbanística, els subjectes passius seran els contribuents, persona física o jurídica que siguin propietaris o posseïdors o si s’escau arrendataris dels immobles on es realitzi el fet imposable.
 
 <!-- pàgina 45 -->
 
@@ -1270,8 +1223,6 @@ A) Expedients referents a obres o llicències urbanístiques en general
 |Apartat|Concepte|Import|
 |A|Llicència d’obres que requereixen projecte tècnic|200,00 €|
 |B|Llicència d’obres que no requereixen projecte tècnic|60,00 €|
-
-
 
 <!-- pàgina 46 -->
 
@@ -1312,8 +1263,6 @@ Quadre de tarifes
 |Apartat|Concepte|Import|
 |A|Declaració de ruïna a instància de tercers de finques urbanes|400,00 €|
 
-
-
 <!-- pàgina 47 -->
 
 |B|Declaració de ruïna incoat d’ofici per part de l’Administració|300,00 €|
@@ -1347,8 +1296,7 @@ D) Expedients referents a la disciplina urbanística
 
 1. S’atorgarà una bonificació equivalent al 75 % de l’import de la taxa per a obres conservació, consolidació i restauració de façanes en edificis d’una antiguitat superior a deu anys, a tot el municipi. 
 
-2. S’atorgarà una bonificació equivalent al 95 % de l’import de la taxa per a obres d’adequació d’accés i supressió de barreres arquitectòniques. 
-
+2. S’atorgarà una bonificació equivalent al 95 % de l’import de la taxa per a obres d’adequació d’accés i supressió de barreres arquitectòniques.
 
 <!-- pàgina 48 -->
 
@@ -1374,8 +1322,7 @@ A aquests efectes, s’entendrà iniciada aquesta activitat en la data de presen
 
 2. El pressupost declarat en la sol·licitud per part de els persones interessades podrà ser revisat pels Serveis tècnics municipals i si s’escau, es modificarà d’ofici i es procedirà a la liquidació corresponent. 
 
-3. Totes les liquidacions que es practiquin es notificaran al subjecte passiu que substitueix el contribuent per al seu ingrés directe en les arques municipal utilitzant els mitjans de pagament i els terminis que assenyala el Reglament General de Recaptació. 
-
+3. Totes les liquidacions que es practiquin es notificaran al subjecte passiu que substitueix el contribuent per al seu ingrés directe en les arques municipal utilitzant els mitjans de pagament i els terminis que assenyala el Reglament General de Recaptació.
 
 <!-- pàgina 49 -->
 
@@ -1387,8 +1334,7 @@ Article 10. Infraccions i sancions.
 
 **49** 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents. 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Començarà a regir el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.
 
 <!-- pàgina 50 -->
 
@@ -1416,8 +1362,7 @@ Pressupost d’execució material
 |Ocupació de via públi|ca:            SI|NO|
 
 
-### **<u>El tipus d’actuacions que es poden acollir a aquesta comunicació estan regulades a l’article 187bis</u> - Actes subjectes a comunicació prèvia -  del Text Refós de la llei** **<u>d’urbanisme (TRLU)</u>** 
-
+### **<u>El tipus d’actuacions que es poden acollir a aquesta comunicació estan regulades a l’article 187bis</u> - Actes subjectes a comunicació prèvia -  del Text Refós de la llei** **<u>d’urbanisme (TRLU)</u>**
 
 <!-- pàgina 51 -->
 
@@ -1459,8 +1404,7 @@ Obres situades a l’interior d’habitatges i locals consistents en:
 
 - - Instal·lacions d’aigua, gas, electricitat, desguassos, etc. i les corresponents regates sempre que no afectin elements estructurals (parets de càrrega, pilars, forjats, ...) 
 
-- Instal·lació de persianes, reixes, portes i finestres sense modificar les obertures 
-
+- Instal·lació de persianes, reixes, portes i finestres sense modificar les obertures
 
 <!-- pàgina 52 -->
 
@@ -1490,8 +1434,7 @@ La secció de tràmits de l’ajuntament sol·licita als seus usuaris dades de c
 
 L’Ajuntament garanteix la confidencialitat del tractament de les dades de caràcter personal que es recullen, així com la implementació de les mesures, d’ordre tècnic i organitzatiu, que garanteixen la seguretat d’aquestes dades. 
 
-**<mark>Reglament (UE) 2016/679 del Parlament i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades</mark>** 
-
+**<mark>Reglament (UE) 2016/679 del Parlament i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades</mark>**
 
 <!-- pàgina 53 -->
 
@@ -1523,8 +1466,7 @@ B) Els que gaudeixen, utilitzen o aprofiten especialment el domini públic en be
 
 Article 4. 
 
-No estan obligades al pagament de preus públics les administracions públiques per als aprofitaments inherents als serveis públics de comunicacions que exploten directament i per a tots els que immediatament interessen la seguretat ciutadana. 
-
+No estan obligades al pagament de preus públics les administracions públiques per als aprofitaments inherents als serveis públics de comunicacions que exploten directament i per a tots els que immediatament interessen la seguretat ciutadana.
 
 <!-- pàgina 54 -->
 
@@ -1562,8 +1504,7 @@ Quan per causes no imputables a l’obligat al pagament del preu, el servei púb
 
 Per al pagament del preu públic, l’Ajuntament pot establir períodes de venciment mitjançant el reglament del mateix servei o per acords de caràcter general, si això s’ escau. 
 
-Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament. 
-
+Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament.
 
 <!-- pàgina 55 -->
 
@@ -1589,8 +1530,7 @@ En el cas que els usuaris no facilitin les dades esmentades o que impedeixin les
 
 Article 12. 
 
-L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
-
+L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats.
 
 <!-- pàgina 56 -->
 
@@ -1626,8 +1566,7 @@ Article 17.
 
 En els altres casos d’aprofitament especials, el preu ha de ser igual o superior a la seva valoració. 
 
-Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, es partirà de l’aplicació del tipus d’interès legal en el valor de mercat del terreny de domini públic que s’ocupi. Aquest valor no ha de ser necessàriament el que figuri en l’inventari municipal i pot ser el valor cadastral de la zona, el que s’ha pagat per expropiacions en 
-
+Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, es partirà de l’aplicació del tipus d’interès legal en el valor de mercat del terreny de domini públic que s’ocupi. Aquest valor no ha de ser necessàriament el que figuri en l’inventari municipal i pot ser el valor cadastral de la zona, el que s’ha pagat per expropiacions en
 
 <!-- pàgina 57 -->
 
@@ -1671,8 +1610,7 @@ f) Ensenyament en els nivells d’educació pre-escolar i educació general bàs
 
 ### <u>Disposició final</u> 
 
-El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre 
-
+El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre
 
 <!-- pàgina 58 -->
 
@@ -1681,7 +1619,6 @@ de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins
 
 <!-- Start of picture text -->
 58<br><!-- End of picture text -->
-
 
 <!-- pàgina 59 -->
 
@@ -1714,8 +1651,7 @@ ANNEX A L’ORDENANÇA REGULADORA DE PREUS PÚBLICS
 
 - Estar donat d’alta al padró d’habitants de Maldà 
 
-- Dipositar una fiança de 200,00 € 
-
+- Dipositar una fiança de 200,00 €
 
 <!-- pàgina 60 -->
 
@@ -1750,8 +1686,7 @@ En tots els casos, cal fer la petició mitjançant instància genèrica adreçad
 
 - c) El galliner no és un lloc accessible per a ser utilitzat, l’ús de la sala no inclou aquest espai. 
 
-- d) La pantalla del cinema no es pot retirar sense permís de l’Ajuntament de Maldà, el qual establirà les condicions per a fer-ho, en cas de sol·licitar-ho. 
-
+- d) La pantalla del cinema no es pot retirar sense permís de l’Ajuntament de Maldà, el qual establirà les condicions per a fer-ho, en cas de sol·licitar-ho.
 
 <!-- pàgina 61 -->
 
@@ -1759,14 +1694,11 @@ En tots els casos, cal fer la petició mitjançant instància genèrica adreçad
 
 - f) No es permet enganxar cap mena de cartell i/o qualsevol tipus d’objecte a les parets, a la pantalla o en qualsevol lloc del local, ni amb cinta adhesiva ni amb grapes. 
 
-**61** 
-
+**61**
 
 <!-- pàgina 62 -->
 
-**62** 
-
-
+**62**
 
 <!-- pàgina 63 -->
 
@@ -1792,8 +1724,7 @@ Constitueix el fet imposable de la taxa, l’aprofitament especial que té lloc 
 
 # Article 4. Responsables 
 
-1. Juntament amb el subjecte passiu, respondran solidàriament de les obligacions tributàries, les persones físiques o jurídiques a què es refereixen els article 38.1 i 39 de la Llei General Tributària. 
-
+1. Juntament amb el subjecte passiu, respondran solidàriament de les obligacions tributàries, les persones físiques o jurídiques a què es refereixen els article 38.1 i 39 de la Llei General Tributària.
 
 <!-- pàgina 64 -->
 
@@ -1829,8 +1760,7 @@ Les plaques de guals estaran a llocs visibles i les facilitarà l'Ajuntament.
 
 3. Quan s’ha produït l’aprofitament especial sense sol·licitar la llicència, la meritació de la taxa té lloc en el moment de l’inici de l’esmentat aprofitament. 
 
-4. Les utilitzacions ja autoritzades es meritaran l’1 de gener de cada any natural. 
-
+4. Les utilitzacions ja autoritzades es meritaran l’1 de gener de cada any natural.
 
 <!-- pàgina 65 -->
 
@@ -1862,8 +1792,7 @@ Article 9. Règim de declaracions i d’ingrés
 
 Article 10. Notificacions de les taxes 
 
-En el supòsit d'aprofitaments especials continuats, la taxa que té caràcter periòdic, es notificarà personalment al sol·licitant l'alta en el registre de contribuents o padró corresponent. 
-
+En el supòsit d'aprofitaments especials continuats, la taxa que té caràcter periòdic, es notificarà personalment al sol·licitant l'alta en el registre de contribuents o padró corresponent.
 
 <!-- pàgina 66 -->
 
@@ -1879,8 +1808,7 @@ Disposició Final
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el dia 6 de novembre de 2023 i que ha quedarà definitivament aprovada en data 21 de desembre de 2023, entrarà en vigor el dia 1 de gener de 2024 i regirà fins la seva modificació o derogació expressa. 
 
-Contra el present acord, es podrà interposar recurs contenciós-administratiu, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos a comptar des de l'endemà a la publicació del present anunci, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciosa Administrativa. 
-
+Contra el present acord, es podrà interposar recurs contenciós-administratiu, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos a comptar des de l'endemà a la publicació del present anunci, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciosa Administrativa.
 
 <!-- pàgina 67 -->
 
@@ -1908,8 +1836,7 @@ ORDENANÇA FISCAL NÚM. 20 ORDENANÇA REGULADORA DE LA TAXA PER PARADES, BARRAQU
 
 ### **<u>Article 5. Beneficis fiscals</u>** 
 
-<mark>No s'aplicarà bonificacions ni reduccions per a la determinació del deute.</mark> 
-
+<mark>No s'aplicarà bonificacions ni reduccions per a la determinació del deute.</mark>
 
 <!-- pàgina 68 -->
 
@@ -1941,8 +1868,7 @@ ORDENANÇA FISCAL NÚM. 20 ORDENANÇA REGULADORA DE LA TAXA PER PARADES, BARRAQU
 
 ### **<u>Article 8. Període impositiu</u>** 
 
-<mark>1. Quan l’ocupació de les vies públiques mitjançant els elements referits a l’article 1 hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la</mark> llicència municipal. 
-
+<mark>1. Quan l’ocupació de les vies públiques mitjançant els elements referits a l’article 1 hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la</mark> llicència municipal.
 
 <!-- pàgina 69 -->
 
@@ -1960,8 +1886,7 @@ ORDENANÇA FISCAL NÚM. 20 ORDENANÇA REGULADORA DE LA TAXA PER PARADES, BARRAQU
 
 ### **<u>Disposició final</u>** 
 
-<mark>El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.</mark> 
-
+<mark>El redactat actual d’aquesta modificació d’ordenança, va ser aprovat provisionalment pel Ple del dia 6 de novembre de 2023, i quedarà aprovat definitivament el 21 de desembre de 2023. Entrada en vigor el dia 1 de gener de 2024, i es mantindrà vigent fins la seva modificació o derogació expressa. En cas de modificació parcial, els articles no modificats, restaran vigents.</mark>
 
 <!-- pàgina 70 -->
 
@@ -1995,8 +1920,7 @@ Article 4.
 
 No estan obligades al pagament de preus públics les administracions públiques per als aprofitaments inherents als serveis públics de comunicacions que exploten directament i per a tots els que immediatament interessen la seguretat ciutadana. 
 
-Article 5. 
-
+Article 5.
 
 <!-- pàgina 71 -->
 
@@ -2032,8 +1956,7 @@ Article 9.
 
 Per al pagament del preu públic, l’Ajuntament pot establir períodes de venciment mitjançant el reglament del mateix servei o per acords de caràcter general, si això s’ escau. 
 
-Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament. 
-
+Si hom no ho hagués establert explícitament, en cas que es tracti de prestació de serveis de tracte successiu, el venciment serà l’últim dia del trimestre natural; en qualsevol altre supòsit, si el cobrament s’ha d’efectuar per ingrés directe, el venciment es produeix en el moment de la notificació, en altres casos, en el moment del requeriment del pagament.
 
 <!-- pàgina 72 -->
 
@@ -2059,8 +1982,7 @@ En el cas que els usuaris no facilitin les dades esmentades o que impedeixin les
 
 Article 12. 
 
-L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats. 
-
+L’administració municipal pot suspendre, salvat que existeixi normes especifiques que ho prohibeixin, la prestació del servei , la realització de l’ activitat o l’aprofitament especial quan els qui estan obligats al pagament incompleixin l’obligació d’aportar les declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions, o quan no satisfacin les quotes vençudes, sense perjudici d’exigir el pagament dels preus acreditats.
 
 <!-- pàgina 73 -->
 
@@ -2094,8 +2016,7 @@ En els altres casos d’aprofitament especials, el preu ha de ser igual o superi
 
 Salvat que en el corresponent estudi econòmic no es justifiqui una altra cosa, es partirà de l’aplicació del tipus d’interès legal en el valor de mercat del terreny de domini públic que s’ocupi. Aquest valor no ha de ser necessàriament el que figuri en l’inventari municipal i pot ser el valor cadastral de la zona, el que s’ha pagat per expropiacions en la mateixa zona, el que es deriva de peritatges de tècnics municipals o d’agents de la propietat immobiliària, etc., a elecció de l’administració municipal. 
 
-Article 18. 
-
+Article 18.
 
 <!-- pàgina 74 -->
 
@@ -2145,8 +2066,7 @@ ANNEX A L’ORDENANÇA REGULADORA DE PREUS PÚBLICS
 |Quota màxima<br>20,00€ per persona|
 
 
-**2. Preu públic per servei d’activitats (hipopresius, torneig pàdel, entre altres activitats que siguin organitzades per l’ajuntament)** 
-
+**2. Preu públic per servei d’activitats (hipopresius, torneig pàdel, entre altres activitats que siguin organitzades per l’ajuntament)**
 
 <!-- pàgina 75 -->
 
@@ -2170,6 +2090,5 @@ Josep Batlle Signat digitalment per Josep Batlle Martorell - DNI Martorell - DNI
 
 L’Alcalde, 
 
-Josep Batlle Martorell 
-
+Josep Batlle Martorell
 

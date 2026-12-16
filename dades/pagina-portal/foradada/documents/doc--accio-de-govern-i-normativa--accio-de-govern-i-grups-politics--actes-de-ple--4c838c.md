@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/04.+20150409.pdf/d71d8093-5e25-4382-b6
 data: "2015-04-09"
 pdf: "https://seu-e.cat/documents/28399/0/04.+20150409.pdf/d71d8093-5e25-4382-b675-bab2af831b33"
 pagines: 10
-paraules: 3934
+paraules: 3871
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -56,8 +56,6 @@ En relació a aquest punt, el senyor Naudi demana que en l’acta on es diu: _La
 
 <!-- pàgina 2 -->
 
-
-
 Introduïda aquesta especificació, **s’aprova per unanimitat.** 
 
 # **2. INFORMES D’ALCALDIA** 
@@ -86,8 +84,6 @@ Introduïda aquesta especificació, **s’aprova per unanimitat.**
 
 <!-- pàgina 3 -->
 
-
-
 cubs de flors. 
 
 A més a més, en relació amb l’aparcament de cotxes a Montsonís, s’informa que el senyor M. C. va demanar poder aparcar una sèrie de cotxes antics, a la porta que hi ha a sota del castell per a tenir-los més controlats i no haver de deixar-los a la placeta del cementiri. Des d’alcaldia se’l va autoritzar però els cotxes han estat aparcats al carrer Major i no a la porta de baix del castell, on s’havia autoritzat. 
@@ -115,8 +111,6 @@ Tenint en compte que el passat dia 27 de gener de 2015, la Generalitat de Catalu
 Considerant que en el procés de modificació dels Estatuts del Consorci, de conformitat amb l’article 26 d’aquests Estatuts, és necessari que el nostre ajuntament ratifiqui la modificació estatutària proposada, per tal que el Consell d’Administració del Consorci del
 
 <!-- pàgina 4 -->
-
-
 
 Transport Públic pugui aprovar definitivament els nous Estatuts, 
 
@@ -154,8 +148,6 @@ Es sotmet a votació i es ratifica aquesta aprovació amb el vot favorable de TR
 
 <!-- pàgina 5 -->
 
-
-
 # - Vots en contra: - 
 
 - Abstencions: - 
@@ -187,8 +179,6 @@ El dia 16 de març de 2015 es va emetre informe d’Intervenció relatiu a l’e
 2.3. L’article 6 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la Llei Orgànica 2/2012, determina l’obligació de remetre anualment abans del 15 de març de cada any, _els plans pressupostaris a mig termini_ en els quals s’enquadrarà l’elaboració dels seus Pressupostos anuals.
 
 <!-- pàgina 6 -->
-
-
 
 Per tot això, RESOLC: 
 
@@ -228,8 +218,6 @@ L’objecte d’aquest Conveni és el traspàs per part de la Diputació de Llei
 
 <!-- pàgina 7 -->
 
-
-
 l’Ajuntament de Foradada de la carretera LV-9137z, que té el seu origen al pk 0+390  marge esquerre de la carretera local LV-9137 i el seu final al pk 0+510 marges esquerre de la mateixa carretera local LV-9137, amb una longitud total de 250 ml 
 
 # **<u>Segon</u>** <u>:</u> **Obligacions a càrrec de la Diputació de  Lleida** . 
@@ -263,8 +251,6 @@ Aquesta Acta de traspàs es podrà signar entre les dues parts amb anterioritat 
 Amb la  signatura de l’Acta de cessió, l’Ajuntament de Foradada rebrà i la Diputació de Lleida considerarà lliurada la via objecte d’aquest Conveni que s’integrarà en el patrimoni municipal, essent de compte de l’Ajuntament de Foradada la seva conservació i manteniment.
 
 <!-- pàgina 8 -->
-
-
 
 Que amb la signatura de l’Acta de traspàs, la Diputació de Lleida resta exonerada de tota obligació envers la carretera objecte d’aquest Conveni  i la donarà de baixa del seu Catàleg oficial. 
 
@@ -300,8 +286,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de TRES membres presents 
 
 <!-- pàgina 9 -->
 
-
-
 Considerant que per Provisió de l’Alcaldia de 2 de març de 2015, s’incoà procediment per a proposar al Ple Municipal l’acord d’alteració de la qualificació jurídica _[desafectació]_ de 0,80 ha de la finca rústica situada a la parcel·la 1 del polígon 7 de Foradada, amb la qualificació jurídica de bé comunal, propietat de l’Ajuntament de Foradada, convertint-se en un bé de caràcter patrimonial ja que l’any 1993 es va concedir permís d’obres per a la construcció d’una explotació ramadera a la parcel·la 57 del polígon 7 (colindant a la parcel·la comunal). Per error una de les naus va ocupar part de la parcel·la 1, propietat de l’Ajuntament de Foradada. Actualment cal arreglar aquesta situació. 
 
 Considerant que el dia 5 de març es va emetre informe pels Serveis Tècnics Municipals en relació amb el bé objecte de desafectació. 
@@ -325,8 +309,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de TRES membres presents 
 - Vots en contra: -
 
 <!-- pàgina 10 -->
-
-
 
 - Abstencions: - 
 

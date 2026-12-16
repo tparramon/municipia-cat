@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1506845/15292305/Pla+estrat%C3%A8gic+de+subven
 data: "2023"
 pdf: "https://seu-e.cat/documents/1506845/15292305/Pla+estrat%C3%A8gic+de+subvencions+2023/337abf0d-dc45-4bc3-b9d6-b30a2096cfb7"
 pagines: 9
-paraules: 2455
+paraules: 2350
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -105,9 +105,7 @@ Per a què consti, als efectes oportuns a reserva dels termes que resultin de l�
 
 Ivars de Noguera, a la data de la signatura electrònica. 
 
-Vist i plau, 
-
-
+Vist i plau,
 
 <!-- pàgina 4 -->
 
@@ -129,9 +127,7 @@ Els eixos d’actuació són:
 
 Objectiu: Fomentar la realització d’activitats de qualitat en el temps lliure de la gent gran, cursos estimulació memòria, activitats que fomentin la salut, autonomia i benestar personal. 
 
-Efectes pretesos: Animar a la gent gran a participar de l’activitat diària que es realitza en el municipi, a la vegada que fomenta l’autonomia i benestar personal, i fomentar la cohesió amb la resta de la població del municipi. 
-
-
+Efectes pretesos: Animar a la gent gran a participar de l’activitat diària que es realitza en el municipi, a la vegada que fomenta l’autonomia i benestar personal, i fomentar la cohesió amb la resta de la població del municipi.
 
 <!-- pàgina 5 -->
 
@@ -166,8 +162,6 @@ A continuació s’analitzen aquestes aportacions d’acord amb els àmbits d’
 |Promoció música i cultura|500,00|21,74%|
 |Educció|400,00|17,39%|
 
-
-
 <!-- pàgina 6 -->
 
 |TOTAL SUBVENCIONS|2.300,00<br>100%|
@@ -180,15 +174,11 @@ Finalment, de l’anàlisi de l’informe d’avaluació del compliment de l’o
 
 L’Alcalde o  en la persona que delegui  efectuarà el control del compliment del present Pla durant el seu període de vigència. 
 
-Finalitzada la  vigència  del Pla, abans de l'elaboració  del  següent i  una vegada  a l'any com a mínim, l’alcalde o, en el qual  delegui, haurà  de presentar davant el  Ple una actualització dels plans  en una Memòria  en la  qual es contempli, almenys,  el grau  de compliment del Pla, l'eficàcia i  l'eficiència de l'atorgament de subvencions en la consecució dels objectius i  efectes pretesos i  conclusions, amb proposta de suggeriments per a l'elaboració del següent Pla Estratègic de Subvencions. 
-
-
+Finalitzada la  vigència  del Pla, abans de l'elaboració  del  següent i  una vegada  a l'any com a mínim, l’alcalde o, en el qual  delegui, haurà  de presentar davant el  Ple una actualització dels plans  en una Memòria  en la  qual es contempli, almenys,  el grau  de compliment del Pla, l'eficàcia i  l'eficiència de l'atorgament de subvencions en la consecució dels objectius i  efectes pretesos i  conclusions, amb proposta de suggeriments per a l'elaboració del següent Pla Estratègic de Subvencions.
 
 <!-- pàgina 7 -->
 
-# ANNEX 
-
-
+# ANNEX
 
 <!-- pàgina 8 -->
 

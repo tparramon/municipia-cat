@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/INFORME+AL+PLE+DE+LA+LIQUIDACI%C3%93
 pagines: 6
 paraules: 1537
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

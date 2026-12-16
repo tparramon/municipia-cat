@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/ACTA+8+06.10.2021.pdf/3008c4e4-9157-
 pagines: 2
 paraules: 624
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

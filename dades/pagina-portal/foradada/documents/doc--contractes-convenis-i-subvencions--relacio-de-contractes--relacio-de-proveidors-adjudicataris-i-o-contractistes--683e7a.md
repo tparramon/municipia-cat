@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/0/RELACI%C3%93+DE+PROVE%C3%8FDORS+I+ADJU
 pagines: 1
 paraules: 341
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -9,10 +9,10 @@ url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern
 data: "2026-12-01"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 29
+paraules: 39
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Resum | Data publicació | Enllaç | Documents | Més informació |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 |  |  |  |  | Aquest Ajuntament no té aprovat plecs de clàusules generals |

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/07.+20170612.pdf/4de88acb-a3a5-4c04-b8
 data: "2017-06-12"
 pdf: "https://seu-e.cat/documents/28399/0/07.+20170612.pdf/4de88acb-a3a5-4c04-b867-b048ffec5433"
 pagines: 5
-paraules: 2123
+paraules: 2109
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -72,8 +72,6 @@ Així com també que l’Ajuntament per la seva banda, es comprometi a assumir l
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 048 de 8 de maig de 2017. Mitjançant el qual es resol aprovar la relació de</u> factures 173 a 184 de 2017. 
 
 <u>DECRET NÚM. 049 de 8 de maig de 2017. Mitjançant el qual es resol:</u> 
@@ -107,8 +105,6 @@ CINQUÈ. Notificar la resolució a l'adjudicatari en el termini de deu dies a pa
 <u>DECRET NÚM. 056 de 5 de juny de 2017. Mitjançant el qual es resol convocar sessió</u> ordinària de ple per al dia 12 de juny de 2017.
 
 <!-- pàgina 3 -->
-
-
 
 ## **3. APROVAR LA CREACIÓ DE NOUS FITXERS DE PROTECCIÓ DE DADES.** 
 

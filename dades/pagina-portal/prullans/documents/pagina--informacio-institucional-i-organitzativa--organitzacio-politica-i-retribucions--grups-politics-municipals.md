@@ -8,10 +8,10 @@ titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 data: "2019-07-05"
 pagines: 1
-paraules: 30
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Grup polític | Portaveu | Web | Indemnitzacions | Documents | Més informació | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | JUNTSXPRULLANS | Albert Maurell Ribot |  |  |  |  |  |

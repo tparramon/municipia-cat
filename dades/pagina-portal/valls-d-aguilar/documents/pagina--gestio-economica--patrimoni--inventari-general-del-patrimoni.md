@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/ges
 data: "2016-08-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 174
+paraules: 171
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D'acord amb l'actualització de l'inventari aprovat per acord de ple de data 31 de març de 2016, els bens immobles del municipi de les Valls d'Aguilar són:
 
@@ -60,5 +60,3 @@ IMM 00020 Local social de Castellàs del Cantó
 IMM 00021 Cementiri d'Espaén
 
 IMM 00022 Cementiri de Castellàs
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesvallsdaguilar/indicadors-de-transparencia)

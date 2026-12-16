@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Segons la Disposició addicional segona de la Llei 9/2017 els Òrgans de contractació d'aquest ens són els següents, depenent de l'import del contracte:
 

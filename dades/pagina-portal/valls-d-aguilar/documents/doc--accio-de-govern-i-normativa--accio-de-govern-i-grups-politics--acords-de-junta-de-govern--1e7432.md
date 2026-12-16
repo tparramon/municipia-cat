@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2773898/5590357/Acta+1-2016/e3d515d5-b283-49cc
 pagines: 3
 paraules: 1017
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

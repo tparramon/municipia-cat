@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1704355/0/BOP+247+de+28122022/3c2d899c-4c52-44
 data: "2022-12-28"
 pdf: "https://seu-e.cat/documents/1704355/0/BOP+247+de+28122022/3c2d899c-4c52-44e1-a818-4cbb892f2f35"
 pagines: 21
-paraules: 9507
+paraules: 9307
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,9 +60,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - Habilitació: DA 6a/8a Llei 20/2021 
@@ -116,9 +114,7 @@ Per ser admeses i prendre part en el procés selectiu, les persones aspirants ha
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 a) Tenir la nacionalitat espanyola, sense perjudici d’allò disposat en l’article 57 del Reial Decret Legislatiu 5/2015 de l’EBEP pel que fa a l’accés dels nacionals d’altres estats. 
@@ -150,9 +146,7 @@ La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari 
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Restaran exemptes de la realització d’aquesta prova les persones aspirants que aportin amb la presentació de la sol·licitud algun dels següents documents: 
@@ -186,9 +180,7 @@ La documentació que s’ha d’adjuntar amb la sol·licitud és:
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - Còpia simple del certificat acreditatiu dels coneixements de llengua catalana i castellana, si escau, 
@@ -224,9 +216,7 @@ Base 4a. Termini de presentació de sol·licituds
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 El termini per presentar sol·licituds és de 20 dies hàbils a partir de l’endemà de la publicació de l’extracte de la convocatòria en el DOGC. 
@@ -262,9 +252,7 @@ Els Tribunals qualificadors han de tenir la següent composició:
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
  VOCAL 2: titular i suplent, amb titulació igual o superior a l’exigida per a l’ingrés en la plaça que es convoca. 
@@ -296,9 +284,7 @@ En relació amb les sessions que siguin totalment o parcialment a distància, el
 
 <!-- pàgina 8 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 la disponibilitat dels mitjans durant tota la sessió. Es consideren mitjans vàlids el correu electrònic, les audioconferències i les videoconferències. 
@@ -336,9 +322,7 @@ La durada màxima d’aquesta prova serà determinada pel Tribunal qualificador.
 
 <!-- pàgina 9 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Resten exemptes de la realització d’aquesta prova les persones aspirants que acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió del certificat de nivell requerit segons l’establert en aquestes bases i es consideraran com a aptes. 
@@ -384,9 +368,7 @@ El certificat de serveis prestats de la resta d’Administracions o ens del sect
 
 <!-- pàgina 10 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Als efectes del còmput dels mèrits professionals es computa un mes com a 30 dies naturals. No es tindran en compte les fraccions inferiors a un mes. 
@@ -416,14 +398,11 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 |Reglada (màxim 2<br>punts)|Batxillerat o FPGS: màxim 1 punt<br>Grau o similars: màxim 2 punts|
 
 
-
 117
 
 <!-- pàgina 11 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 -  Pels cursos de formació rebuts o impartits, en el marc de l'Acord de Formació per a l'ocupació o dels Plans per a la Formació Contínua del Personal de les administracions públiques (AFEDAP) o similars, els cursos rebuts o impartits de formació universitària de postgrau, que estiguin orientats a l'acompliment de funcions en l’escala o en la categoria professional a la qual es desitja accedir: 
@@ -463,9 +442,7 @@ El Tribunal podrà demanar a les persones interessades aclariments o, si s’esc
 
 <!-- pàgina 12 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Base 8a. Llista per puntuació total obtinguda i presentació de documents 
@@ -499,9 +476,7 @@ En aquest sentit, a més dels originals o còpies compulsades o autèntiques de 
 
 <!-- pàgina 13 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 desenvolupament de les funcions pròpies de la plaça en els termes previstos al Decret 66/1999, de 9 de març. 
@@ -533,9 +508,7 @@ La Presidència de la corporació, a petició pròpia o a proposta de la Presid�
 
 <!-- pàgina 14 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles, per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d'alçada davant de l'alcaldia/presidència, en el termini màxim d'un mes a comptar des de l'endemà a la data de la seva publicació. Abans de la constitució del Tribunal qualificador i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà al president. 
@@ -573,9 +546,7 @@ Correspon als aspirants l’obligació de facilitar i actualitzar en tot moment 
 
 <!-- pàgina 15 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 En el cas de no poder-hi contactar, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
@@ -613,9 +584,7 @@ Base 13a. Normativa d’aplicació
 
 <!-- pàgina 16 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 En tot allò no previst en aquestes bases s’ha d’aplicar la normativa següent: 
@@ -667,9 +636,7 @@ Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta 
 
 <!-- pàgina 17 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 recurs d’alçada davant la Presidència en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
@@ -717,9 +684,7 @@ DADES A EFECTES DE NOTIFICACIONS EN PAPER*:
 
 <!-- pàgina 18 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 DOMICILI: PROVINCIA: MUNICIPI: CODI POSTAL: 
@@ -758,14 +723,11 @@ Còpia simple dels documents justificatius dels mèrits al·legats guardant escr
 |dades: .............|.....................|.................|............|..........|....................|............|..........|.........|..........||
 
 
-
 125
 
 <!-- pàgina 19 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 |Responsable|El Responsable del tractament de les dades que ens faciliteu en aquest<br>formulari és l’Ajuntament de Bassella.|
@@ -787,14 +749,11 @@ MODEL DECLARACIÓ DE MÈRITS (ANNEX A LA INSTÀNCIA)
 |Àrea o unitat a la que està adscrita la plaça: ______________________________|
 
 
-
 126
 
 <!-- pàgina 20 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 EXPOSA: Que per a participar en el procés selectiu de la plaça dalt identificada, es formula en Annex a la instància relació de mèrits, i es procedeix a l’auto-baremació dels mateixos i a acompanyar de forma correlativa a com s’indica la documentació acreditativa dels mèrits al·legats en els termes establerts a les Bases reguladores del procés de selecció. 
@@ -823,14 +782,11 @@ TEMPS DE SERVEIS PRESTATS SEGONS EL BAREM INDICAT EN LES BASES (MÀXIM 35 PUNTS)
 |De<br>___-_|___-_<br>__-_____|__-____|_<br>a|||||
 
 
-
 127
 
 <!-- pàgina 21 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 De ___-___-_____ a ___-___-_____ 

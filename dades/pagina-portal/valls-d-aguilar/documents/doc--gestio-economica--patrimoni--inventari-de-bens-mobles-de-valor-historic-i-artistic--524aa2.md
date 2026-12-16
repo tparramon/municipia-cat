@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Cista+d%27Estiny%C3%A0/75abdcc1-f073
 pagines: 1
 paraules: 208
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

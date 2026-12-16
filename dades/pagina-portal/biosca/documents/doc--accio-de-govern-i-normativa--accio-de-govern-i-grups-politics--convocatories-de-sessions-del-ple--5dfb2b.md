@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b
 pagines: 1
 paraules: 388
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

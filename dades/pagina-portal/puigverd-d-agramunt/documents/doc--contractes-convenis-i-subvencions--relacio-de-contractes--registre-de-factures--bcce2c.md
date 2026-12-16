@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/4605674/0/FACTURES+2017/a108dead-c5e1-43e9-9c8
 pagines: 6
 paraules: 31445
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

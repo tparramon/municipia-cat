@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/11520814/Ple+ordinari+17+de+desembre+de+
 pagines: 1
 paraules: 186
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

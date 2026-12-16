@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1401562/0/Plec+de+cl%C3%A0usules/8313671f-f9e8
 pagines: 4
 paraules: 1883
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/03.+20160307.pdf/a330292d-c3b9-406a-bf
 data: "2016-03-07"
 pdf: "https://seu-e.cat/documents/28399/0/03.+20160307.pdf/a330292d-c3b9-406a-bf94-1c171dbbdc62"
 pagines: 4
-paraules: 1561
+paraules: 1547
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,8 +62,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 14 de 26 de febrer de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 55 a 66/2016. 
 
 <u>DECRET NÚM. 15 de 29 de febrer de 2016. Mitjançant el qual es resol aprovar la liquidació per a</u> l’anualitat 2015, amb les següents dades: 
@@ -111,8 +109,6 @@ Pressupost d’ingressos:
 Resultat pressupostari de l’exercici:
 
 <!-- pàgina 3 -->
-
-
 
 # **AJUNTAMENT DE** FORADADA 
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/01.+20150617+%28extra+organitzaci%C3%B
 data: "2015-06-17"
 pdf: "https://seu-e.cat/documents/28399/0/01.+20150617+%28extra+organitzaci%C3%B3%29.pdf/fcb9950e-dedf-483b-aa06-1fcf203d0bdd"
 pagines: 5
-paraules: 1929
+paraules: 1920
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -215,7 +215,6 @@ presents en la sessió que representen als cinc que formen legalment la corporac
 El passat 24 de maig de 2015 van tenir lloc les eleccions locals. El nou Ajuntament es va
 constituir en sessió pública el dia 13 de juny.
 
-
 <!-- pàgina 4 -->
 
 —
@@ -273,7 +272,6 @@ presents en la sessió que representen als cinc que formen legalment la corporac
 7. DESIGNACIÓ DE REPRESENTANTS EN ÒRGANS COL-LEGIATS
 
 La Sra. Alcaldessa, esposa el seguent: pel que fa als alcaldes pedanis, queden designats:
-
 
 <!-- pàgina 5 -->
 

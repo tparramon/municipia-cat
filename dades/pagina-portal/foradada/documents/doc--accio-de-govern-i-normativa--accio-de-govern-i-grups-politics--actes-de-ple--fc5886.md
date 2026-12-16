@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/ACTA+PLE+ORDINARI+JULIOL+2018/dc2e050f
 pagines: 6
 paraules: 2708
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

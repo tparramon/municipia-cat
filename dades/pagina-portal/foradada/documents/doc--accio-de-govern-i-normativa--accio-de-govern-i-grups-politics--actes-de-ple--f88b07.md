@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/12.+20161107.pdf/0b38f43f-aa52-47ff-a8
 data: "2016-11-07"
 pdf: "https://seu-e.cat/documents/28399/0/12.+20161107.pdf/0b38f43f-aa52-47ff-a849-69996c1f7043"
 pagines: 10
-paraules: 5448
+paraules: 5399
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,7 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-      - **a. AJUNTAMENT D’AGRAMUNT.** 
+- **a. AJUNTAMENT D’AGRAMUNT.** 
 
    - a. Es respectarà el pas d'entrada a les finques col•locant planxes per poder-hi accedir, si cal. 
 
@@ -162,8 +161,6 @@ Igualment, es comunica que el cost per hora del servei de SAT i del serveis tèc
 
 <!-- pàgina 4 -->
 
-
-
 3. S’informa que des del Consell Comarcal de la Noguera s’ha rebut un escrit a través del qual informen que hi ha interès en engegar el Consell Consultiu de la Gent Gran de la Noguera com a òrgan de consulta i participació per a potenciar i canalitzar aspectes relacionats amb la gent gran de la comarca. 
 
 Cal que el municipi nomeni alguna persona gran que el representi, per aquest motiu des d’alcaldia s’ha pensat en els senyors Jaume Morera Gabriel i Joan Roca Filella com a representants municipals. 
@@ -203,8 +200,6 @@ c) Donar infraestructura a totes aquelles persones que vulguin disposar de l’e
 A més a més, pel que fa al local de Rubió també tindran claus l’alcalde/essa pedani/ànea del nucli; la Sisca; el president/a de la Ponota.
 
 <!-- pàgina 5 -->
-
-
 
 4. Es modifica l’apartat dotzè de l’article 5, amb el següent text: Horari d’ús: serà de 12 a 21 hores a l’estiu i de 12 a 20 a l’hivern. No obstant, per l’Ajuntament es poden establir excepcions segons el tipus d’activitat. 
 
@@ -248,8 +243,6 @@ En virtut de la providència dictada per l’alcaldia el passat dia 26 d’octub
 
 <!-- pàgina 6 -->
 
-
-
 ## <u>ÚS ESPORTIU</u> 
 
 |1. Per a la celebració d’activitats esportives durant mig dia.|100,00€|
@@ -288,8 +281,6 @@ Es sotmet a votació i s’aprova per unanimitat per CINC vots a favor dels regi
 
 <!-- pàgina 7 -->
 
-
-
 ## **5. APROVAR LA MODIFICACIÓ DE L’ORDENANÇA FISCAL NÚM. 10, REGULADORA DE LA TAXA PER AL SUBMINISTRAMENT D’AIGUA.** 
 
 En virtut de: la providència dictada per l’alcaldia el passat dia 26 d’octubre de 2016; la memòria econòmica del cost dels serveis i activitats administratives presentada per l’empresa gestora del servei, així com pel que fa al text íntegre de la modificació de _l'Ordenança_ fiscal número 10 _reguladora de la Taxa per a la prestació del servei de subministrament d’aigua,_ i l'informe de Secretaria, conforme a l'article 54 del Reial decret Legislatiu 781/1986, de 18 d'abril, 
@@ -326,8 +317,6 @@ La quantia de la taxa serà la que resulti de l’aplicació de les tarifes seg�
 |3r bloc  excès de 20 m3/ trimestre|1,0415|€/m<sup>3</sup>|
 
 <!-- pàgina 8 -->
-
-
 
 **Segon.-** Donar a l'expedient la tramitació i publicitat preceptiva, mitjançant exposició del mateix en el tauler d'anuncis d'aquest Ajuntament i en el Butlletí Oficial de la Província, per termini de trenta dies hàbils, dins dels quals els interessats  podran examinar-ho i plantejar les reclamacions que estimin oportunes. 
 
@@ -368,8 +357,6 @@ i l'informe de Secretaria, conforme a l'article 54 del Reial decret Legislatiu 7
 - d) Fotocòpia autèntica del carnet de família nombrosa expedit pel Departament de Treball, Afers Socials i Famílies de la Generalitat de
 
 <!-- pàgina 9 -->
-
-
 
 Catalunya. 
 

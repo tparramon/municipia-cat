@@ -1,0 +1,22 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fde571"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43074"
+titol: "Noticia"
+url: "https://llorenc.cat/wp-content/uploads/2026/11/Noticia-1.docx"
+data: "2026-11-13"
+pdf: "https://llorenc.cat/wp-content/uploads/2026/11/Noticia-1.docx"
+pagines: 1
+paraules: 231
+extraccio: "docx"
+motor: "6"
+---
+L’Ajuntament de Llorenç del Penedès ha realitzat enguany analítiques per garantir la qualitat de l’aigua de la piscina municipal en período d’estiu, detecció de la legionel·la, servei de socorrisme per la piscina municipal, control de plagues i d’animals domèstics, financiats pel Pla ImpulsDipta de la Diputació de Tarragona
+
+S’han dut a terme durant el 2026 i han tingut un cost conjunt de 32.186,76 euros
+
+L’Ajuntament de Llorenç del Penedès ha encarregat aquest any 2026 analítiques de laboratori per al control de la qualitat de l’aigua de la piscina municipal. S’han dut a terme un cop cada mes en periode d’estiu, s’ha fet la detecció sobre la legionel·la, del servei de socorrisme en festa puntual durant d’estiu, el control de plagues i d’animals domèstics durant tot el 2026, han tingut un cost conjunt de 32.186,76 euros, que ha anat a càrrec de la Diputació de Tarragona (mitjançant el Pla ImpulsDipta) en el marc del suport continuat de la institució als ens locals en el camp de la salut pública.
+
+Aquestes actuacions tenen com a objectiu garantir la bona qualitat de l’aigua a la piscina municipal, la seguretat dels ciutadans dintre de les instal·lacions municipals i el control de plagues i animals domèstics al municipi, segons ha destacat l’alcaldessa Montserrat Ventosa Robles.

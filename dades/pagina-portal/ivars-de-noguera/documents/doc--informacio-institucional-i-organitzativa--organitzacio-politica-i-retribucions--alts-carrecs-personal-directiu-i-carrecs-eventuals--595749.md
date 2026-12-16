@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1506845/17125337/Modificaci%C3%B3+retribucions
 pagines: 1
 paraules: 343
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

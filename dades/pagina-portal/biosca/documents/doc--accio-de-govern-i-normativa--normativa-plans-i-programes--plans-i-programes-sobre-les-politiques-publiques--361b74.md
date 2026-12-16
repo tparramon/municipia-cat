@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3009626/0/PLJ2022-2025_Biosca.pdf/732d2321-10f
 pagines: 34
 paraules: 13396
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

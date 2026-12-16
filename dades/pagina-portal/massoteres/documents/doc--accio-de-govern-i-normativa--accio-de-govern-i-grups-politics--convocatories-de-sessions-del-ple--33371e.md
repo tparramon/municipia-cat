@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CV-PLE20190212/c53395ee-b16d-4174-87
 pagines: 1
 paraules: 332
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

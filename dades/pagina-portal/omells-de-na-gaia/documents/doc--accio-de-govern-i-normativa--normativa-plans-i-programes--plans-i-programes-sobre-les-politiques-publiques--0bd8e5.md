@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/906537/0/Primer+Pla+Igualtat+2020-2024/bcef897
 data: "2020"
 pdf: "https://seu-e.cat/documents/906537/0/Primer+Pla+Igualtat+2020-2024/bcef8977-0bf4-4e86-8621-bec9619b6f2f"
 pagines: 8
-paraules: 3887
+paraules: 3817
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,9 +62,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 L’article 110 del Tractat de Roma de 1957 establia que qualsevol país que volgués ser membre de la CEE havia de garantir la igualtat entre treballadores i treballadors, i l’aplicació del principi d’igualtat de retribució entre treballadors i treballadores per la mateixa feina. 
@@ -92,9 +90,7 @@ A Catalunya, des de l’Estatut d’Autonomia de 1979, s’han elaborat diverses
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 a eradicar la violència masclista i la recentment aprovada Llei 17/2015,de 21 de juliol, d’igualtat efectiva de dones i homes, la qual preveu en el seu article 15.2 que els ens locals que tinguin òrgans específics de representació del personal al seu servei han d’aprovar un pla d’igualtat de dones i homes, que ha d’estar definit en el conveni col·lectiu o en el pacte o acord de condicions de treball. 
@@ -142,9 +138,7 @@ Finalitzat les quatre fases anteriors i després d’executar les accions inclos
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ## 5. Diagnosi 
@@ -196,9 +190,7 @@ El període de vigència d’aquest Pla d’igualtat de l’Ajuntament dels Omel
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Així doncs, les mesures proposades s’hauran d’implementar en un període de 4 anys. Al final del període de vigència, l’ajuntament elaborarà un nou diagnòstic amb l’objectiu de decidir si el pla existents ha de ser prorrogat o es necessari que s’actualitzi les mesures i accions establertes o fins i tot realitzar un nou pla d’igualtat de l’ajuntament dels Omells de Na Gaia. 
@@ -237,14 +229,11 @@ La periodicitat en què es durà a terme el seguiment i avaluació del pla d’i
 |Indicadors|● Criteris i proves en el procés de selecció de personal.<br>● Actualment, consten en la plantilla de l’ajuntament, dues contractacions indefinides<br>(1 administrativa i 1 personal de neteja)<br>Després d’una anàlisi més acurada dels resultats, es comprova que fins l’any 2010, al<br>personal que encadenava successius contractes temporals se’l feia “indefinit no fix” i<br>que des d’aquell any, els nous contractes s’han fet d’interinitat, fins a cobertura de<br>plaça, la qual no s’ha pogut cobrir per les limitacions de les successives lleis de<br>pressupostos.<br>A l’administració pública, els contractes indefinits “no fixos” són contractes temporals<br>celebrats en frau de Llei, als quals aquesta sanciona amb la conversió del vincle<br>temporal en indefinit, però sense donar-los la categoria de fixos de plantilla, per no<br>haver superat els corresponents processos selectius.|
 
 
-
 77
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 |Propostes<br>d’acció|Executar processos d’estabilització de l’ocupació temporal.<br>El responsable en serà l’alcalde.|
@@ -276,14 +265,11 @@ La periodicitat en què es durà a terme el seguiment i avaluació del pla d’i
 ||● Analitzar si hi ha cap diferència per raó de sexes en les condicions físiques dels llocs|
 
 
-
 78
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ||de treball ,política de seguretat i salut laboral.|
@@ -313,14 +299,11 @@ La periodicitat en què es durà a terme el seguiment i avaluació del pla d’i
 |Periodització|Durant l’any 2023|
 
 
-
 79
 
 <!-- pàgina 8 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ## Llenguatge i comunicació 

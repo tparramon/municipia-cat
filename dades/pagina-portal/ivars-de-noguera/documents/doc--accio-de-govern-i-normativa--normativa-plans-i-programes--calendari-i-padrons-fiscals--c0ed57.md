@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/calendari+de+cobran%C3%A7a+20
 pagines: 1
 paraules: 401
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

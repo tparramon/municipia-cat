@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/5769395/0/Llistat+d%27Amessos+i+exclossos/f001
 pagines: 1
 paraules: 281
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12048646/Ple+extraordinari+9+setembre+
 pagines: 1
 paraules: 142
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

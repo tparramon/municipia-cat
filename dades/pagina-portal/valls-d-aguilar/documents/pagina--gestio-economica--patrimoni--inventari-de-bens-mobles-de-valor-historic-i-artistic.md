@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/ges
 data: "2016-08-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 219
+paraules: 216
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Església Santa](https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa/77971c93-7266-4018-b219-bb93ef33751e)
 
@@ -98,5 +98,3 @@ motor: "3"
 - [Descarrega Tarter del Sarri](https://seu-e.cat/documents/2773898/0/Tarter+del+Sarri/a20e8eda-89d2-4863-bc49-410b3d4e23f4)
 
 - [Descarrega Tarter del cap de la Serra](https://seu-e.cat/documents/2773898/0/Tarter+del+cap+de+la+Serra/d19d34d5-2796-4c2d-94dd-d5df7639b87b)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesvallsdaguilar/indicadors-de-transparencia)

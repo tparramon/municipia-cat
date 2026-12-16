@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25092",
+  "nom": "Floresta",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://floresta.cat",
+  "slug_portal": "lafloresta"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2026-66fad6",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública de la Generalitat de Catalunya i l'Ajuntament de la Floresta per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (RESCAT) per a la coordinació en matèria de protecció civil.",
+   "data": "2026-07-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0134/2026_5_0134_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0134/2026_5_0134_0.pdf",
+   "fitxer": "documents/CVL-2026-66fad6.md",
+   "pagines": 9,
+   "paraules": 4059,
+   "sha256": "00771323acfa5de8",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

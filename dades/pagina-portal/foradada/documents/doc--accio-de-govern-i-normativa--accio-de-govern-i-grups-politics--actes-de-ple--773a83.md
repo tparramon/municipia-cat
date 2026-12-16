@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/08.+20151214.pdf/c6d37133-fca6-4c52-82
 data: "2015-12-14"
 pdf: "https://seu-e.cat/documents/28399/0/08.+20151214.pdf/c6d37133-fca6-4c52-82f5-016837253552"
 pagines: 12
-paraules: 5237
+paraules: 5181
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,8 +64,6 @@ Les actes de les sessions anteriors: la de la sessió ordinària de 2 de novembr
 
 <!-- pàgina 2 -->
 
-
-
 procediment negociat sense publicitat. 
 
 **QUART.** Sol·licitar ofertes, almenys, a tres empreses per l’òrgan de contractació. 
@@ -93,8 +91,6 @@ procediment negociat sense publicitat.
 <u>DECRET NÚM. 124 de 30 de novembre de 2015. Mitjançant el qual es resol: classificar les</u> proposicions presentades pels candidats en la contractació de l’obra Sala polivalent a Rubió de Dalt i Rubió del Mig, tot atenent la proposta portada a terme per la Mesa de Contractació; Notificar i requerir a en P. P. B., licitador que ha presentat l’oferta econòmicament més avantatjosa, perquè, en el termini de deu dies presenti una sèrie de documentació; realitzats els tràmits anteriors, que la Secretaria emeti Informe-Proposta i ho comuniqui a l’alcaldia per resoldre al respecte
 
 <!-- pàgina 3 -->
-
-
 
 <u>DECRET NÚM. 125 de 4 de desembre de 2015. Mitjançant el qual es resol aprovar la relació de</u> factures 469 a 481. 
 
@@ -202,8 +198,6 @@ Per aquest motiu, com a alcaldessa del municipi de Foradada, proposo al ple l’
 
 <!-- pàgina 7 -->
 
-
-
 **<u>SEGON.-</u>** <u>Trametre aquest acord a la presidenta i als grups del Parlament de Catalunya, al</u> president de la Generalitat de Catalunya, a l’Associació de Municipis per la Independència (AMI) i a l’Associació Catalana de Municipis (ACM). 
 
 Es sotmet a votació i s’aprova per UNANIMITAT de QUATRE VOTS A FAVOR dels regidors presents en la sessió que representen els CINC que legalment formen la corporació. 
@@ -235,8 +229,6 @@ Per tant,
 1. Aprovar l’expedient de suplement de crèdit i crèdit extraordinari número 02/2015, per import de 105.311,56€, que cal finançar  mitjançant  romanent de tresoreria per a despeses generals i nous ingressos recaptats amb el següent detall:
 
 <!-- pàgina 8 -->
-
-
 
 **Despeses que cal finançar:** 
 
@@ -290,8 +282,6 @@ En data 11 de desembre de 2015, s’han elaborat per part de secretaria interven
 
 <!-- pàgina 9 -->
 
-
-
 jurídics i econòmics relatius als equilibris bàsics del pressupost i al compliment dels objectius que estableix la LOEPSF, així com sobre el procediment a seguir per a l'aprovació del pressupost. 
 
 ## **FONAMENTS DE DRET** 
@@ -329,8 +319,6 @@ Per tant,
 ## **S’ACORDA:**
 
 <!-- pàgina 10 -->
-
-
 
 1. Aprovar el pressupost general per a l’exercici 2016, el qual, resumit per capítols, és el següent: 
 
@@ -384,8 +372,6 @@ Es sotmet a votació i s’aprova per UNANIMITAT de QUATRE VOTS A FAVOR dels reg
 
 <!-- pàgina 11 -->
 
-
-
 ## **<u>PUNTS D’URGÈNCIA</u>** 
 
 Abans de  finalitzar la sessió amb el punt precs i preguntes, l’alcaldessa exposa a la resta de regidors, la necessitat d’aprovar DOS punts per urgència. 
@@ -415,8 +401,6 @@ Sotmeto a la consideració del ple, per a la seva aprovació:.
 - L’acceptació de la normativa PUOSC del quinquenni 2008-2012.
 
 <!-- pàgina 12 -->
-
-
 
 - L’acceptació de la subvenció PUOSC per import de 129.248,33€. 
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/0/Decret+de+contractaci%C3%B3/5a1b1da8
 pagines: 2
 paraules: 718
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

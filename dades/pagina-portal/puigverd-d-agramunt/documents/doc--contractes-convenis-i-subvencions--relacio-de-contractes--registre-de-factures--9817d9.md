@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/4605674/0/FACTURES+2018/51674226-43d8-4c23-85d
 pagines: 5
 paraules: 30413
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOCATORIA+PLE+EXTRA+I+URGENT.+COMUN
 pagines: 1
 paraules: 84
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

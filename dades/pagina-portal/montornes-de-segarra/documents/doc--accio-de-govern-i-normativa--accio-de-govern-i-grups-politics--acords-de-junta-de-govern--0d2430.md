@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ADHESI%C3%93+ESTABILITZACIO+PERSONAL
 pagines: 2
 paraules: 620
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

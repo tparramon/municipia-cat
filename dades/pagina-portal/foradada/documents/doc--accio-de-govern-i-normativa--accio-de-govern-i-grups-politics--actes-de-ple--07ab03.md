@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/05.+20150427+%28extra%29.pdf/ef7d370b-
 pagines: 1
 paraules: 353
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

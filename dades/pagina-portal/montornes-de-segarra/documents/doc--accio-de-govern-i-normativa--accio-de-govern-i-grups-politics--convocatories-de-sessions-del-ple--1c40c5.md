@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/CONVOCATORIA+5/e09b9a5f-8e87-49bb-b9
 pagines: 1
 paraules: 205
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

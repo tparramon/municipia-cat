@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-13"
+data: "2026-12-16"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 52
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ACTES 2021
 

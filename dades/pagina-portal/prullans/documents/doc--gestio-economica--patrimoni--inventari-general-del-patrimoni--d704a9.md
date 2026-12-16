@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2803490/13829560/Segon+tom.+Inventari+de+b%C3%
 pagines: 34
 paraules: 8755
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

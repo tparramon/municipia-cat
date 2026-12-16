@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 74
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Amb data 23 d’octubre de 2015, és van eliminar documents en suport paper mitjançant el sistema de trituració, dut a terme per l’empresa Destrupack S.L.
 

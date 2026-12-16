@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 145
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ACTA DE LA SESSIÓ EXTRAORDINÀRIA PER DETERMINAR L’ORGANITZACIÓ I EL FUNCIONAMENT DELS ORGANS DE GOVERN I ADMINISTRACIÓ
 

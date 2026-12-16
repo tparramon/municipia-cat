@@ -9,66 +9,20 @@ url: "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informac
 data: "2017-02-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 152
+paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+# PLANTILLA ORGÀNICA
+
 Escala d’habilitació estatal
 
 1 plaça de secretari-interventor. Grup A.2. Subescala secretaria-intervenció.
 
 Agrupació de Secretaries per sosteniment de lloc de treball en comú amb els Ajuntaments de Granyena de Segarra, Plans de Sió i Osó de Sió
 
+Personal laboral
+
 - 1 plaça d’auxiliar administratiu,
 
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
- | |
-| TOTAL CAPÍTOL |
- | 9.688,8 Euros |
- | |
- | |
-
-| TOTAL CAPÍTOL | 9.688,8 Euros |  |  |
+TOTAL CAPÍTOL · 9.688,8 Euros

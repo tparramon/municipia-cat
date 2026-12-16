@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1651663/0/Contractes/5348dd89-6376-48cd-828c-c
 pagines: 1
 paraules: 320
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

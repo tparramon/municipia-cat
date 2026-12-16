@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1506845/15292305/ple+extraord+19+desembre/b693
 pagines: 1
 paraules: 152
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

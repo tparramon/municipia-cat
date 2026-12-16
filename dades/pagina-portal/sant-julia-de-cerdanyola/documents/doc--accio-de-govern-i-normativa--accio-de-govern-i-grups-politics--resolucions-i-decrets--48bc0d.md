@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/4926176/0/DECRET+2023-0005+23-02-10+Resoluci%C
 pagines: 3
 paraules: 918
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

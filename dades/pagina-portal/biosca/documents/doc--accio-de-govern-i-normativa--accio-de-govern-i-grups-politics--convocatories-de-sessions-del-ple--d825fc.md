@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+202
 pagines: 1
 paraules: 159
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Sant+Mart%C3%AD+de+Ta%C3%BAs/d911b0d
 pagines: 2
 paraules: 112
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

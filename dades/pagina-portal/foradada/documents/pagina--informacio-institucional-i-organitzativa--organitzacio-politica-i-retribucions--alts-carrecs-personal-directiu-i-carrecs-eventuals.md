@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’equip de govern 2019-2023 de l’Ajuntament de Foradada està format per 5 càrrecs electes corresponents a Junts per Foradada.
 

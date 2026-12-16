@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CV-PLEEXTR20190429.pdf/aa1cbe35-bab1
 pagines: 1
 paraules: 146
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

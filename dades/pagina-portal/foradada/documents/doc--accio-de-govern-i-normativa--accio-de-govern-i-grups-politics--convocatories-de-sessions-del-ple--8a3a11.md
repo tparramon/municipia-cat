@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/PLE+EXTRAORD+FEBRER+2018/2387c4ae-7915
 pagines: 1
 paraules: 193
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

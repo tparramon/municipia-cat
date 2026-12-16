@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1401562/0/Anunci/de818860-0f43-4b03-a593-b3ecb
 pagines: 2
 paraules: 456
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

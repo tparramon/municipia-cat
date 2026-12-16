@@ -4,7 +4,8 @@
   "nom": "Foradada",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.foradada.cat"
+  "web": "http://www.foradada.cat",
+  "slug_portal": "foradada"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 18,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-490766",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, taxa per la recollida d'escombraries (BOPL 208)",
+   "data": "2024-10-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/208/202420808679.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/208/202420808679.pdf",
+   "fitxer": "documents/OF-2024-490766.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "d2ecb644cfa1048f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+  },
+  {
+   "id": "OF-2024-efc528",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, taxa per la recollida d'escombraries (BOPL 243)",
+   "data": "2024-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010403.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010403.pdf",
+   "fitxer": "documents/OF-2024-efc528.md",
+   "pagines": 4,
+   "paraules": 1342,
+   "sha256": "3b25fc9c168a5158",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+  },
+  {
+   "id": "OF-2025-0b3b63",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, taxa de les piscines municipals (BOPL 147)",
+   "data": "2025-08-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/147/202514706560.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/147/202514706560.pdf",
+   "fitxer": "documents/OF-2025-0b3b63.md",
+   "pagines": 1,
+   "paraules": 168,
+   "sha256": "9c8a0003d08c7809",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+  },
+  {
+   "id": "OF-2025-dbe08c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 16, taxa de les piscines municipals (BOPL 189)",
+   "data": "2025-10-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518908067.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518908067.pdf",
+   "fitxer": "documents/OF-2025-dbe08c.md",
+   "pagines": 2,
+   "paraules": 768,
+   "sha256": "d76c4f6c2e23b142",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+  },
+  {
+   "id": "OF-2025-9c7b92",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, taxes per la prestació del serveis de gestió de residus municipals (BOPL 207)",
+   "data": "2025-10-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/207/202520708823.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/207/202520708823.pdf",
+   "fitxer": "documents/OF-2025-9c7b92.md",
+   "pagines": 1,
+   "paraules": 171,
+   "sha256": "df7a1057e8e561bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525599"
+  },
+  {
+   "id": "OF-2025-247950",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, taxes per la prestació del serveis de gestió de residus municipals (BOPL 243)",
+   "data": "2025-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010578.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010578.pdf",
+   "fitxer": "documents/OF-2025-247950.md",
+   "pagines": 9,
+   "paraules": 3687,
+   "sha256": "a2dbdb01513a5e00",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525599"
+  }
+ ]
 }

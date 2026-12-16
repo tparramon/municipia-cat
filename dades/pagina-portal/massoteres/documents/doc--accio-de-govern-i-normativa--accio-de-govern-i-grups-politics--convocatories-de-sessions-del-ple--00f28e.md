@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CV-20171024.pdf/9c59b02f-55f0-4cc6-a
 pagines: 4
 paraules: 1015
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

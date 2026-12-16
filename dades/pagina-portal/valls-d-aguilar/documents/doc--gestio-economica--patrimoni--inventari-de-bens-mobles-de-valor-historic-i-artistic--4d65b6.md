@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Castellot+d%27Aus%C3%A0s/fe349acf-7e
 pagines: 1
 paraules: 220
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

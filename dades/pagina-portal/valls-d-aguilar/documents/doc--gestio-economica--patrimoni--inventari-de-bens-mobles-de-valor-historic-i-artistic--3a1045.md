@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Casa+pairal+Junyent/805eab0f-c498-41
 pagines: 1
 paraules: 59
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

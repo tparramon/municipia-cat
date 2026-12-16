@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+7/91b38eb8-5757-464
 data: "2019-09-17"
 pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+7/91b38eb8-5757-464c-b250-704b12e48a1f"
 pagines: 7
-paraules: 1934
+paraules: 1808
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -76,8 +76,7 @@ Vist l'informe de la Comissió Especial de Comptes, i de conformitat amb el que 
 
 PRIMER.- Aprovar el Compte General de l'Exercici de 2018, comprès pel Compte General del propi Ajuntament. 
 
-SEGON.- Remetre el Compte General aprovat juntament amb tota la documentació que la integra a la fiscalització del Tribunal de Comptes _(i òrgan autonòmic, la Sindicatura de Comptes de Catalunya),_ tal com s'estableix en l'article 212.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, i, en compliment dels mandats de la Llei Orgànica 
-
+SEGON.- Remetre el Compte General aprovat juntament amb tota la documentació que la integra a la fiscalització del Tribunal de Comptes _(i òrgan autonòmic, la Sindicatura de Comptes de Catalunya),_ tal com s'estableix en l'article 212.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, i, en compliment dels mandats de la Llei Orgànica
 
 <!-- pàgina 3 -->
 
@@ -113,8 +112,7 @@ Vist l'informe proposta de Secretaria de data 10 de setembre de 2019 en relació
 
 Realitzada la tramitació legalment establerta, es proposa al Ple l'adopció del següent 
 
-ACORD : 
-
+ACORD :
 
 <!-- pàgina 4 -->
 
@@ -140,8 +138,7 @@ De conformitat amb el que es disposa en els articles 177.2 del Text Refós de la
 
 L’Alcalde proposa al Ple el següent 
 
-ACORD: 
-
+ACORD:
 
 <!-- pàgina 5 -->
 
@@ -173,8 +170,7 @@ Altes en Aplicacions de Despeses
 
 ## FINANÇAMENT 
 
-Aquesta modificació del Pressupost Municipal no altera la quantia total d'aquest, s'imputa l'import total o parcial d'un crèdit a altres partides pressupostàries amb 
-
+Aquesta modificació del Pressupost Municipal no altera la quantia total d'aquest, s'imputa l'import total o parcial d'un crèdit a altres partides pressupostàries amb
 
 <!-- pàgina 6 -->
 
@@ -207,8 +203,7 @@ _Atès que aquest ajut és incompatible amb l’ajut de la Diputació de Llieda 
 
 _Atès les facultats que m’han estat conferides,_ 
 
-## **_RESOLC:_** 
-
+## **_RESOLC:_**
 
 <!-- pàgina 7 -->
 
@@ -250,6 +245,5 @@ Sense més punts a l’ordre del dia, es dona per finalitzada la sessió.
 
 VICENÇ ROIG VICENÇ ROIG SOLÉ - SOLÉ - DNI DNI 47104586B (AUT) 2020.01.21 12:53:53 47104586B (AUT) +01'00' 
 
-L’Alcalde, Vistiplau, Vicenç Roig Solé 
-
+L’Alcalde, Vistiplau, Vicenç Roig Solé
 

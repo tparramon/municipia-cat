@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/17069198/Ple+ordinari+11+abril/b6925b98-
 pagines: 1
 paraules: 177
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

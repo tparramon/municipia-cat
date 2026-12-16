@@ -1,0 +1,61 @@
+{
+ "municipi": {
+  "ine": "25055",
+  "nom": "Biosca",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://biosca.ddl.net",
+  "slug_portal": "biosca"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://biosca.eadministracio.cat/transparency/10d0d8e4-89c7-48ec-aada-f73e068f0e5d/",
+    "cami": "7. URBANISME, OBRES PÚBLIQUES I MEDI AMBIENT / 7.5. INDICADORS URBANISME"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 5467,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 13
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--19e629",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25055",
+   "titol": "Edicte exposició pública resolució",
+   "url": "https://biosca.eadministracio.cat/preview-document/948eed2d-ee8e-4057-8446-dd3a33065a35",
+   "data": null,
+   "dins_de": "https://biosca.eadministracio.cat/transparency/10d0d8e4-89c7-48ec-aada-f73e068f0e5d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5467,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "85da9b6d4b85b651c2e40c8f88317f770e8480c3237f891dbfba34dc1e6d1975",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--19e629.md"
+  }
+ ],
+ "pendents": 0
+}

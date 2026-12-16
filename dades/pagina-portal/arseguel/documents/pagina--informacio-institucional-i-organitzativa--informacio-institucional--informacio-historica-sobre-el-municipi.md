@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 210
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El nom d'Arsèguel, que apareix mencionat en l'acta de consagració de la catedral d'Urgell, és d'origen preromà.
 

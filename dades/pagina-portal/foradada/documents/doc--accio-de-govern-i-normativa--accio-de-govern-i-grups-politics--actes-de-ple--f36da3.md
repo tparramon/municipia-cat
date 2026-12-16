@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/11.+20161010.pdf/afdaddce-636d-4af3-b4
 data: "2016-10-10"
 pdf: "https://seu-e.cat/documents/28399/0/11.+20161010.pdf/afdaddce-636d-4af3-b408-d2518bd3698e"
 pagines: 5
-paraules: 2343
+paraules: 2315
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 82 de 12 de setembre de 2016. Mitjançant el qual es resol aprovar la relació</u> de factures 327 a 335 de 2016. 
 
 <u>DECRET NÚM. 83 de 16 de setembre de 2016.</u> Mitjançant el qual es resol aprovar la certificació d’obres número 2 i última de l’obra Sala Polivalent a Rubió de dalt i Rubió del Mig 2na fase per import de 71.092,09€. 
@@ -85,8 +83,6 @@ En relació amb alguna de les factures presentades la senyora alcaldessa comenta
 Es proposa que un cop s’hagi finalitzat l’expedient de reversió <u>es puguin arrendar però no vendre.</u>
 
 <!-- pàgina 3 -->
-
-
 
 # **3. APROVAR LA COMPRA VENDA DE 0,80 HECTÀREES DE LA PARCEL·LA 1 DEL POLÍGON 7 DE FORADADA A ANGELXAVIRAMADERS, SL.** 
 
@@ -115,8 +111,6 @@ Considerant que el dia 20 de setembre de 2016 es va rebre al registre municipal 
 Es sotmet a votació i s’aprova per unanimitat per CINC vots a favor dels regidors presents en la sessió que es corresponen amb els CINC regidors que legalment formen la corporació.
 
 <!-- pàgina 4 -->
-
-
 
 # **4. APROVAR EL DUPROCIM, DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL.** 
 
@@ -155,8 +149,6 @@ D’acord amb l’article 82.3 del reglament d’Organització, Funcionament i R
 Tenint en compte que en el número 102 del Butlletí Oficial de la Província de Lleida de 30 de maig de 2016 es varen publicar les bases específiques per a la concessió de subvencions als ajuntaments i EMD del territori de Lleida, amb la finalitat d’ajudar a finançar part de les
 
 <!-- pàgina 5 -->
-
-
 
 seves actuacions per a millorar la gestió de l’aigua d’ús públic, 
 

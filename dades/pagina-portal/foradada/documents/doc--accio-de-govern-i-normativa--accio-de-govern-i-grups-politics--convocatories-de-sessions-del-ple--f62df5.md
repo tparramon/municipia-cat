@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOCATORIA+PLE.+INF+VEINS.pdf/36a1f2
 pagines: 1
 paraules: 144
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

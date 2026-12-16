@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/Acta+ple+3-2021/7dbecedd-7810-42b4-8
 data: "2021-04-19"
 pdf: "https://seu-e.cat/documents/3210543/0/Acta+ple+3-2021/7dbecedd-7810-42b4-88ce-72d19b7de655"
 pagines: 4
-paraules: 1465
+paraules: 1399
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -73,8 +73,7 @@ Per tot l’exposat,  l’Alcalde proposa al Ple l’aprovació dels següents a
 
 # **ACORD** 
 
-**Primer. APROVAR I ACCEPTAR CEDIR EN COMODAT** a la Generalitat de Catalunya, el fons documental esmentat, per tal que sigui destinat a l'Arxiu Comarcal de la Segarra 
-
+**Primer. APROVAR I ACCEPTAR CEDIR EN COMODAT** a la Generalitat de Catalunya, el fons documental esmentat, per tal que sigui destinat a l'Arxiu Comarcal de la Segarra
 
 <!-- pàgina 3 -->
 
@@ -103,8 +102,7 @@ Examinada la documentació.
 
 Per tot l’exposat,  l’Alcalde proposa al Ple l’aprovació dels següents acords: 
 
-# **ACORD** 
-
+# **ACORD**
 
 <!-- pàgina 4 -->
 
@@ -131,6 +129,5 @@ L’alcalde Vist i plau
 
 DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 40871569V 40871569V (AUT) Fecha: 2021.04.26 (AUT) 10:25:59 +02'00' 
 
-Dionís Oña Martín 
-
+Dionís Oña Martín
 

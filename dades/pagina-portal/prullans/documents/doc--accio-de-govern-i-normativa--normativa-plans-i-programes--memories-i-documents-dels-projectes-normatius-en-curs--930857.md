@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/13573693/Projecte+modificaci%C3%B3+d%2
 pagines: 12
 paraules: 6517
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

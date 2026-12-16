@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Mare+de+Deu+de+la+Guia/c89f0021-58f0
 pagines: 2
 paraules: 271
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

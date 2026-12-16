@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+6/f8fb07d0-205e-437
 data: "2019-07-02"
 pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+6/f8fb07d0-205e-4377-8330-7bab2fedd550"
 pagines: 7
-paraules: 2524
+paraules: 2374
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -45,8 +45,6 @@ C. Call, 5 – 25217 MONTOLIU DE SEGARRA Tel/Fax: 973 53 12 62 Http:// montolius
 
 <!-- pàgina 2 -->
 
-
-
 **SEGON. APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 15 DE JUNY DE 2019.** 
 
 L’Alcalde demana si algun regidor o regidora té alguna esmena a fer a l’acta de la sessió anterior de data 15 de juny de 2019, que ha estat lliurada; atès que no se’n presenta cap, l’acta s’aprova per unanimitat dels assistents. 
@@ -67,8 +65,7 @@ La percepció d’aquestes retribucions, en règim de dedicació parcial, la per
 
 - <u>Segon.-</u> Establir, amb efectes del dia 15 de juny de 2019, data de constitució d'aquest Ajuntament, a favor dels membres de la Corporació que no exerceixin els seus càrrecs en règim de dedicació exclusiva o parcial, el règim d’indemnitzacions següent: 
 
-   - a) Per assistència a les sessions de Ple: 70 € 
-
+   - a) Per assistència a les sessions de Ple: 70 €
 
 <!-- pàgina 3 -->
 
@@ -109,8 +106,7 @@ La proposta s’aprova per unanimitat.
 
 ## **SISÈ. CREACIÓ I COMPOSICIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES.** 
 
-Un cop celebrades les Eleccions Locals convocades el passat dia 26 de maig de 2019 i constituït el nou Ajuntament, es fa necessari procedir, d'acord amb el que disposen 
-
+Un cop celebrades les Eleccions Locals convocades el passat dia 26 de maig de 2019 i constituït el nou Ajuntament, es fa necessari procedir, d'acord amb el que disposen
 
 <!-- pàgina 4 -->
 
@@ -155,12 +151,9 @@ La proposta s’aprova per unanimitat.
 
 En temps i forma s’ha rebut a la secretaria d’aquesta corporació, la sol·licitud per formar els següents grups municipals: 
 
-- Acord per Montoliu – AM – ERC 
-
+- Acord per Montoliu – AM – ERC
 
 <!-- pàgina 5 -->
-
-
 
 `o` Portaveu: Ana Flix Mampel `o` Suplent: Eva Bonet Baqué. `o` Regidors: Vicenç Roig Solé, Guillem Duch-Pérez Trujillo 
 
@@ -190,12 +183,9 @@ De no efectuar-se aquesta designació expressament, aquesta Alcaldia serà subst
 
 <u>Cinquè.-</u> Donar compte d’aquesta resolució al Ple de l’Ajuntament en la sessió extraordinària d’organització, Funcionament i Règim Jurídic de les Entitats Locals. 
 
-Així ho disposo i signo. Vicenç Roig Solé 
-
+Així ho disposo i signo. Vicenç Roig Solé
 
 <!-- pàgina 6 -->
-
-
 
 Alcalde Montoliu de Segarra, 25 de juny de 2019” 
 
@@ -225,11 +215,9 @@ Així ho mana i signa: L’Alclade, Vicenç Roig Solé A Montoliu de Segarra, a 
 
 D E C R E T    D E    L ’ A L C A L D I A NÚM. 27/2019 
 
-Vist que es considera convenient a efectes d’una millor gestió dels diversos serveis municipals de Montoliu de Segarra i del nucli agregat de Cabestany nomenar un veí que col·labori amb la gestió municipal; 
-
+Vist que es considera convenient a efectes d’una millor gestió dels diversos serveis municipals de Montoliu de Segarra i del nucli agregat de Cabestany nomenar un veí que col·labori amb la gestió municipal;
 
 <!-- pàgina 7 -->
-
 
 Vist el que disposa l’article 122 del Reglament d’organització i funcionament, en cada un dels nuclis del municipi, l’alcalde podrà nombrar un representant personal entre els veïns residents en els mateixos. La duració del càrrec estarà subjecte al mandat de l’Alcalde  que el va nombrar, qui podrà cessar-lo quan ho jutgi convenient. 
 
@@ -251,6 +239,5 @@ Sense més punts a l’ordre del dia, es dona per finalitzada la sessió.
 
 VICENÇ ROIG VICENÇ ROIG SOLÉ - DNI SOLÉ - DNI 47104586B (AUT) 47104586B 2020.01.21 (AUT) 12:55:59 +01'00' 
 
-L’Alcalde, Vistiplau, Vicenç Roig Solé 
-
+L’Alcalde, Vistiplau, Vicenç Roig Solé
 

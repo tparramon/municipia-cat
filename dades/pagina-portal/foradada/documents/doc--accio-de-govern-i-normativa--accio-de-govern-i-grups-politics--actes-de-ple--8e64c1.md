@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/00.+ACTA+PLE+CONSTITUCI%C3%93.pdf/c3f3
 data: "2015-06-13"
 pdf: "https://seu-e.cat/documents/28399/0/00.+ACTA+PLE+CONSTITUCI%C3%93.pdf/c3f3f582-b991-4c2a-9d48-4199e0371501"
 pagines: 4
-paraules: 2037
+paraules: 2025
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -77,7 +77,6 @@ administració
 
 <!-- pàgina 2 -->
 
-
 Per ordre del senyor President de la Mesa d'edat, després de declarar-se oberta la sessió, es
 procedeix per la senyora secretària a la lectura del nom i cognom de tots i cadascú dels Regidors
 electes que assisteixen a la sessió, i es comprova la seva credencial, acreditant-se per cada
@@ -136,7 +135,6 @@ consciència i honor complir fidelment les obligacions del càrrec de regidora d
 oberta
 
 <!-- pàgina 3 -->
-
 
 l'Ajuntament de Foradada, amb lleialtat al Rei, i respectar i fer respectar la Constitució i
 l'Estatut d'Autonomia de Catalunya2 HO PROMETO.
@@ -199,7 +197,6 @@ i premi 0 Li
 oberta
 
 <!-- pàgina 4 -->
-
 
 "I per expressió democràtica de la voluntat ciutadana, anuncio que resto a disposició del nou
 Parlament, del president i del Govern de la Generalitat de Catalunya que sorgeixin de les

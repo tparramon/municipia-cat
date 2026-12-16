@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Pont+de+Miravall/1b6f7a7b-7653-4995-
 pagines: 2
 paraules: 128
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

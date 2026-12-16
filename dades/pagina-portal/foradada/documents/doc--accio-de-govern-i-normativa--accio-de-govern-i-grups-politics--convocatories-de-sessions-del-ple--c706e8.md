@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOCATORIA.pdf/95d2f1cd-2ab6-456e-b5
 pagines: 1
 paraules: 103
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

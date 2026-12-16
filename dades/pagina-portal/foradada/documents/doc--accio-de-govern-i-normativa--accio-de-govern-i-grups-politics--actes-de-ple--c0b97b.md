@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/02.+20150702.pdf/1d6210f6-232b-4b64-84
 data: "2015-07-02"
 pdf: "https://seu-e.cat/documents/28399/0/02.+20150702.pdf/1d6210f6-232b-4b64-844d-29f8b94bf3d1"
 pagines: 4
-paraules: 1770
+paraules: 1749
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 |AplicacióPressupostària|Descripció|Euros|
 |---|---|---|
 |227.06|Estudis i treballs tècnics.|12.100,00€|
@@ -98,8 +96,6 @@ Així com també, comunicar aquest Decret al Tinent d’Alcalde afectat, fent-li
 
 <!-- pàgina 3 -->
 
-
-
 <u>DECRET NÚM. 60 de 15 de juny de 2015. Mitjançant el qual es resol convocar sessió</u> extraordinària de ple per al dia 17 de juny de 2015, a les 11 hores. 
 
 <u>DECRET NÚM. 61 de 15 de juny de 2015. Mitjançant el qual es resol aprovar la relació de</u> factures 217 a 221 del registre municipal de factures. 
@@ -131,8 +127,6 @@ Havent estat confeccionat el padró d’escombraries per a l’any 2015 amb un t
 3. Establir el termini de pagament en període voluntari a partir del dia 24 d’agost de 2015 fins el 30 d’octubre de 2015.
 
 <!-- pàgina 4 -->
-
-
 
 Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regidors presents en la sessió que són els CINC que legalment formen la corporació. 
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Pont+de+Castell%C3%A0s/bdeb80ef-ec74
 pagines: 2
 paraules: 125
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

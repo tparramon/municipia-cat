@@ -9,37 +9,12 @@ url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/in
 data: "2019-10-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 82
+paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Delfí Escoté Salla
-
-|
- | |
-
-Tinent d'Alcalde
-
-Xavier Salla Xuclà
-
-Pere Farrés Bori
-
-|
- | |
-
-Ramon Joan Piqué Civit
-
-|
- | |
-
-Ramon Balcells Saltó
-
-|
- | |
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)
-
 | Àrea | Reponsable | Correu-e |
+| --- | --- | --- |
 | Alcalde | Delfí Escoté Salla |  |
 | Tinent d'Alcalde | Xavier Salla Xuclà |  |
 | Regidor | Pere Farrés Bori |  |

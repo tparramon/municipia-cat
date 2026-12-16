@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2705452/0/CODI+CONDUCTA+I+BON+GOVERN/9d47d1b6-
 pagines: 2
 paraules: 728
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

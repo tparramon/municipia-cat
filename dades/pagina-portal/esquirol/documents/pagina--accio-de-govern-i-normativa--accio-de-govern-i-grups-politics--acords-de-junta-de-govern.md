@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08254"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/esquirol/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-19"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 435
+paraules: 443
 extraccio: "html"
 motor: "6"
 ---
@@ -118,3 +118,5 @@ motor: "6"
 - [Descarrega ACTA JGL 18 19 10 26](https://seu-e.cat/documents/3520113/21787618/ACTA+JGL+18+19+10+26/c1455428-90a0-45fd-b28e-18d4a60cd037)
 
 - [Descarrega ACTA JGL 19 02 11 26](https://seu-e.cat/documents/3520113/21787618/ACTA+JGL+19+02+11+26/95fe0968-361a-4b8b-84eb-0220f86a4bb1)
+
+- [Descarrega ACTA JGL 20 16 11 26](https://seu-e.cat/documents/3520113/21787618/ACTA+JGL+20+16+11+26/ac128bcf-2c5d-4eea-a255-d4567cba6816)

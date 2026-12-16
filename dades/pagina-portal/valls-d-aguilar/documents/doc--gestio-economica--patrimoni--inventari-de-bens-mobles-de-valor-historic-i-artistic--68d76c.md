@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Despoblat+de+Trag%C3%B3/5cfa92bc-c6b
 pagines: 1
 paraules: 279
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

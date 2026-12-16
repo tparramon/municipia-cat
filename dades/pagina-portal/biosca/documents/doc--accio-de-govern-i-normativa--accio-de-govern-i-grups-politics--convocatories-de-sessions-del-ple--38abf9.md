@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+P.E-urgent.pdf/42d
 pagines: 1
 paraules: 154
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

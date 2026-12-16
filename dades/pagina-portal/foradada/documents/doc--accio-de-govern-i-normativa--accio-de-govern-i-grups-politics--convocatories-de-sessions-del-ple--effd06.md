@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/INF+VEINS+CONVOC+PLE+ORDINARIA+FEBRER+
 pagines: 1
 paraules: 217
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

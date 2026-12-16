@@ -4,7 +4,8 @@
   "nom": "Oliola",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://oliola.cat"
+  "web": "http://oliola.cat",
+  "slug_portal": "oliola"
  },
  "font": {
   "datasets": [
@@ -13,14 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 101,
-  "amb_text": 96,
-  "sense_document": 5,
+  "amb_text": 101,
+  "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1074,
+  "pagines": 1171,
   "ocr": 38
  },
  "documents": [
@@ -40,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-4b9b62",
@@ -58,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-170f1a",
@@ -76,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-54d877",
@@ -94,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-5c884f",
@@ -112,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-dff7fb",
@@ -130,7 +137,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-73ee2b",
@@ -148,7 +156,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 34,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-32dbb5",
@@ -166,7 +175,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-af2db6",
@@ -184,7 +194,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-8a40b8",
@@ -202,7 +213,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-8b82e6",
@@ -220,7 +232,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-dc3b8a",
@@ -238,7 +251,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-99a666",
@@ -256,7 +270,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-bbd375",
@@ -274,7 +289,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 58,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-f53f33",
@@ -292,7 +308,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-ce6425",
@@ -310,25 +327,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2023-9777a3",
-   "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
-   "data": "2023-06-26",
-   "url": "https://media.seu-e.cat/acteca/2515000000/2023/b96822d6-76dc-4c0b-9623-c022433fdd6d/5.-%20ACTA%2026.06.23.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2515000000/2023/b96822d6-76dc-4c0b-9623-c022433fdd6d/5.-%20ACTA%2026.06.23.pdf",
-   "fitxer": "documents/AP-2023-9777a3.md",
-   "pagines": 1,
-   "paraules": 224,
-   "sha256": "352b7b28ebc79e6e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-9231e2",
@@ -346,7 +346,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-9777a3",
+   "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
+   "data": "2023-06-26",
+   "url": "https://media.seu-e.cat/acteca/2515000000/2023/b96822d6-76dc-4c0b-9623-c022433fdd6d/5.-%20ACTA%2026.06.23.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2023/b96822d6-76dc-4c0b-9623-c022433fdd6d/5.-%20ACTA%2026.06.23.pdf",
+   "fitxer": "documents/AP-2023-9777a3.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "352b7b28ebc79e6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-727fab",
@@ -364,7 +384,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-df1991",
@@ -382,7 +403,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-883803",
@@ -400,97 +422,103 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 24,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-15d55e",
    "titol": "Acta del Ple extraordinària del 29 de desembre de 2022",
    "data": "2022-12-29",
    "url": "https://media.seu-e.cat/acteca/2515000000/2022/67f94fcf-9dbe-4dd0-92b4-88d8c07abe64/5.-%20ACTA%2029.12.22",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2022/67f94fcf-9dbe-4dd0-92b4-88d8c07abe64/5.-%20ACTA%2029.12.22",
+   "fitxer": "documents/AP-2022-15d55e.md",
+   "pagines": 17,
+   "paraules": 6643,
+   "sha256": "87ffccb9d2b2fe18",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-17ccda",
    "titol": "Acta del Ple ordinària del 24 de novembre de 2022",
    "data": "2022-11-24",
    "url": "https://media.seu-e.cat/acteca/2515000000/2022/1a38c056-a23f-4c23-9084-aa773b5afb5e/4.-%20ACTA%2024.11.22",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2022/1a38c056-a23f-4c23-9084-aa773b5afb5e/4.-%20ACTA%2024.11.22",
+   "fitxer": "documents/AP-2022-17ccda.md",
+   "pagines": 15,
+   "paraules": 6112,
+   "sha256": "ef6a6fadb8826f9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-4d6130",
    "titol": "Acta del Ple ordinària del 29 de setembre de 2022",
    "data": "2022-09-29",
    "url": "https://media.seu-e.cat/acteca/2515000000/2022/9830806d-10fb-48ac-9b57-07f88b675c5b/3.-%20ACTA%2029.09.22",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2022/9830806d-10fb-48ac-9b57-07f88b675c5b/3.-%20ACTA%2029.09.22",
+   "fitxer": "documents/AP-2022-4d6130.md",
+   "pagines": 26,
+   "paraules": 11126,
+   "sha256": "b370fea4f0507d41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-a8e3b8",
    "titol": "Acta del Ple ordinària del 16 de juny de 2022",
    "data": "2022-06-16",
    "url": "https://media.seu-e.cat/acteca/2515000000/2022/ca2d452e-ae99-490a-a1cc-6773b6411690/2.-%20ACTA%2016.06.22",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2022/ca2d452e-ae99-490a-a1cc-6773b6411690/2.-%20ACTA%2016.06.22",
+   "fitxer": "documents/AP-2022-a8e3b8.md",
+   "pagines": 29,
+   "paraules": 12958,
+   "sha256": "260209db48acb721",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-1d6ab0",
    "titol": "Acta del Ple ordinària del 3 de març de 2022",
    "data": "2022-03-03",
    "url": "https://media.seu-e.cat/acteca/2515000000/2022/4d5a9c00-11a0-4588-9166-c166e0deb146/1.-%20ACTA%2003.03.22",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2022/4d5a9c00-11a0-4588-9166-c166e0deb146/1.-%20ACTA%2003.03.22",
+   "fitxer": "documents/AP-2022-1d6ab0.md",
+   "pagines": 10,
+   "paraules": 3910,
+   "sha256": "ef2f53ee6f8806aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-510fb9",
@@ -508,7 +536,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-3aef30",
@@ -526,7 +555,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-29f108",
@@ -544,7 +574,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-8523cd",
@@ -562,7 +593,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-6f549d",
@@ -580,7 +612,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 47,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-d6b1b9",
@@ -598,7 +631,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-3ea856",
@@ -616,7 +650,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-f8e2d0",
@@ -634,7 +669,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-067dab",
@@ -652,7 +688,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 29,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-2073d1",
@@ -670,7 +707,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-20dc90",
@@ -688,7 +726,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-7f4c61",
@@ -706,7 +745,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-970927",
@@ -724,7 +764,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-7fe829",
@@ -742,25 +783,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2019-bf95f4",
-   "titol": "Acta del Ple extraordinària del 12 de juliol de 2019",
-   "data": "2019-07-12",
-   "url": "https://media.seu-e.cat/acteca/2515000000/2019/e09a362c-f207-4d3f-ac64-322a1c6e58ef/5.-%20ACTA%2012.07.19%20autoorga.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2515000000/2019/e09a362c-f207-4d3f-ac64-322a1c6e58ef/5.-%20ACTA%2012.07.19%20autoorga.pdf",
-   "fitxer": "documents/AP-2019-bf95f4.md",
-   "pagines": 8,
-   "paraules": 3033,
-   "sha256": "f2c134523496fa86",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-bd8b9b",
@@ -778,7 +802,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-bf95f4",
+   "titol": "Acta del Ple extraordinària del 12 de juliol de 2019",
+   "data": "2019-07-12",
+   "url": "https://media.seu-e.cat/acteca/2515000000/2019/e09a362c-f207-4d3f-ac64-322a1c6e58ef/5.-%20ACTA%2012.07.19%20autoorga.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2019/e09a362c-f207-4d3f-ac64-322a1c6e58ef/5.-%20ACTA%2012.07.19%20autoorga.pdf",
+   "fitxer": "documents/AP-2019-bf95f4.md",
+   "pagines": 8,
+   "paraules": 3033,
+   "sha256": "f2c134523496fa86",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-6ddb56",
@@ -796,7 +840,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-55406b",
@@ -814,7 +859,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-3d6696",
@@ -832,7 +878,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-56f195",
@@ -850,7 +897,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 42,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2019-d4bdb9",
@@ -868,7 +916,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-3f2f17",
@@ -886,7 +935,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-ce7b80",
@@ -904,7 +954,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-0f3505",
@@ -922,7 +973,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 19,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-3ddf8e",
@@ -940,7 +992,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-03eaf6",
@@ -958,7 +1011,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 24,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-df4302",
@@ -976,7 +1030,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-76f3e4",
@@ -994,7 +1049,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-059f12",
@@ -1012,7 +1068,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-9b8c42",
@@ -1030,7 +1087,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 18,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-406740",
@@ -1048,7 +1106,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-9ea8b9",
@@ -1066,7 +1125,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-29bbec",
@@ -1084,7 +1144,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-ca9440",
@@ -1102,7 +1163,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-d9fbb9",
@@ -1120,7 +1182,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-e746a6",
@@ -1138,7 +1201,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-73d008",
@@ -1156,7 +1220,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-6ce0ed",
@@ -1174,7 +1239,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-7254e6",
@@ -1192,7 +1258,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-c67123",
@@ -1210,7 +1277,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-a127f5",
@@ -1228,7 +1296,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-b8739a",
@@ -1246,7 +1315,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-a2ffe0",
@@ -1264,7 +1334,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-04109c",
@@ -1282,7 +1353,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-852cb9",
@@ -1300,7 +1372,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-edc339",
@@ -1318,7 +1391,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-3d8d1d",
@@ -1336,25 +1410,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 22,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2013-15ea84",
-   "titol": "Acta del Ple ordinària del 19 de setembre de 2013",
-   "data": "2013-09-19",
-   "url": "https://media.seu-e.cat/acteca/2515000000/2013/c3de73a7-bf16-4a9c-97c9-19c9dc705037/5.ACTA%2019.09.13.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2515000000/2013/c3de73a7-bf16-4a9c-97c9-19c9dc705037/5.ACTA%2019.09.13.pdf",
-   "fitxer": "documents/AP-2013-15ea84.md",
-   "pagines": 10,
-   "paraules": 3568,
-   "sha256": "786f1f4b76b3fdd0",
-   "extraccio": "mixt",
-   "estat": "extret",
-   "error": "9 de 10 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-2ab0db",
@@ -1372,7 +1429,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2013-15ea84",
+   "titol": "Acta del Ple ordinària del 19 de setembre de 2013",
+   "data": "2013-09-19",
+   "url": "https://media.seu-e.cat/acteca/2515000000/2013/c3de73a7-bf16-4a9c-97c9-19c9dc705037/5.ACTA%2019.09.13.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2013/c3de73a7-bf16-4a9c-97c9-19c9dc705037/5.ACTA%2019.09.13.pdf",
+   "fitxer": "documents/AP-2013-15ea84.md",
+   "pagines": 10,
+   "paraules": 3568,
+   "sha256": "786f1f4b76b3fdd0",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "9 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-13f577",
@@ -1390,7 +1467,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-eec71a",
@@ -1408,25 +1486,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2013-3d8912",
-   "titol": "Acta del Ple ordinària del 18 de abril de 2013",
-   "data": "2013-04-18",
-   "url": "https://media.seu-e.cat/acteca/2515000000/2013/fae66324-66ad-481e-ae1a-8aa9f39cdd38/3.%20ACTA%2018.04.13.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2515000000/2013/fae66324-66ad-481e-ae1a-8aa9f39cdd38/3.%20ACTA%2018.04.13.pdf",
-   "fitxer": "documents/AP-2013-3d8912.md",
-   "pagines": 12,
-   "paraules": 4998,
-   "sha256": "759e9af0c5444138",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-aecfeb",
@@ -1444,7 +1505,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2013-3d8912",
+   "titol": "Acta del Ple ordinària del 18 de abril de 2013",
+   "data": "2013-04-18",
+   "url": "https://media.seu-e.cat/acteca/2515000000/2013/fae66324-66ad-481e-ae1a-8aa9f39cdd38/3.%20ACTA%2018.04.13.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515000000/2013/fae66324-66ad-481e-ae1a-8aa9f39cdd38/3.%20ACTA%2018.04.13.pdf",
+   "fitxer": "documents/AP-2013-3d8912.md",
+   "pagines": 12,
+   "paraules": 4998,
+   "sha256": "759e9af0c5444138",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-ad59c0",
@@ -1462,7 +1543,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-f8bbe7",
@@ -1480,7 +1562,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-8ea628",
@@ -1498,7 +1581,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-512387",
@@ -1516,7 +1600,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-563133",
@@ -1534,7 +1619,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-ed76fa",
@@ -1552,7 +1638,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-e7d625",
@@ -1570,7 +1657,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-b91a29",
@@ -1588,7 +1676,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-a9024c",
@@ -1606,7 +1695,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-e674f2",
@@ -1624,7 +1714,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-96eb45",
@@ -1642,7 +1733,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-9a5bc4",
@@ -1660,7 +1752,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 19,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-96eca0",
@@ -1678,7 +1771,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-5584da",
@@ -1696,7 +1790,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-2b8e3f",
@@ -1714,7 +1809,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-66404f",
@@ -1732,7 +1828,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-89678f",
@@ -1750,7 +1847,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-52832a",
@@ -1768,7 +1866,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-2ff417",
@@ -1786,7 +1885,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-17f63f",
@@ -1804,7 +1904,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2010-f73fb7",
@@ -1822,7 +1923,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2010-2d1bf0",
@@ -1840,7 +1942,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

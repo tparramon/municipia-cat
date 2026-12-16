@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Cabana+Tova/8524064d-05f1-4733-980c-
 pagines: 1
 paraules: 248
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

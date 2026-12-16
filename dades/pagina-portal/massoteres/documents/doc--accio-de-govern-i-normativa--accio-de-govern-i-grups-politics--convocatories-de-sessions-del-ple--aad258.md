@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CVPLE-20180213.pdf/0cbf543b-1301-425
 pagines: 1
 paraules: 133
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

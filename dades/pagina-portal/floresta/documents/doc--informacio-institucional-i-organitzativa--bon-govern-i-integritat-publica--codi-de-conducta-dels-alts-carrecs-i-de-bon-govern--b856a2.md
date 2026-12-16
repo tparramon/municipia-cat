@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28109/0/Codi+de+conducta+dels+c%C3%A0rrecs+ele
 pagines: 6
 paraules: 1918
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -8,9 +8,9 @@ titol: "ANUNCI CONVOC I BASES"
 url: "https://seu-e.cat/documents/1619684/15833890/ANUNCI+CONVOC+I+BASES/bc8021da-3ce4-4336-87c1-956893a6e15a"
 pdf: "https://seu-e.cat/documents/1619684/15833890/ANUNCI+CONVOC+I+BASES/bc8021da-3ce4-4336-87c1-956893a6e15a"
 pagines: 19
-paraules: 9183
+paraules: 9003
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -69,9 +69,7 @@ Administració Local
 
 <!-- pàgina 2 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 El personal contractat temporalment tindrà assignades les retribucions bàsiques i complementàries segons el grup de classificació. 
@@ -123,9 +121,7 @@ Les funcions del lloc de treball seran les corresponents al grup de classificaci
 
 <!-- pàgina 3 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 de riscos laborals. 
@@ -165,9 +161,7 @@ Si no es pot contactar amb la persona aspirant per cap dels mitjans esmentats en
 
 <!-- pàgina 4 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 compliment de la normativa corresponent de durada màxima de les relacions laborals temporals. A aquest efecte l’Ens emetrà, si escau, un informe sobre la idoneïtat de la prestació dels serveis i el manteniment de la persona a la borsa un cop finalitzada la contractació corresponent. Els informes negatius que s’emetin sobre la prestació del servei de les persones treballadores es trametran a la persona treballadora a fi i efecte d’al·legacions. Posteriorment l’Ens resoldrà sobre l’exclusió o no de la persona a la borsa. 
@@ -213,9 +207,7 @@ Base 3a. Requisits de les persones aspirants
 
 <!-- pàgina 5 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 3.1 Per ser admeses i prendre part en la convocatòria, les persones aspirants han de reunir, a la data d’acabament del termini de presentació de sol·licituds, els següents requisits generals: 
@@ -241,9 +233,7 @@ També estan exemptes de fer la prova de català les persones candidates que, en
 
 <!-- pàgina 6 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 El requisit dels coneixements de català es pot complir i s’ha d’acreditar, com a màxim, fins al moment d’inici de la prova dalt esmentada. 
@@ -287,9 +277,7 @@ Presentació al Registre General de l’Ens:
 
 <!-- pàgina 7 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 electrònica i completar el tràmit electrònic corresponent. 
@@ -325,9 +313,7 @@ Les persones amb discapacitat podran demanar en la sol·licitud de participació
 
 <!-- pàgina 8 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 sigui incompatible amb el contingut del lloc i el servei públic que s’ha de prestar en els termes de l’article 7 del Decret 66/1999. A tal fi hauran d’aportar el corresponent dictamen dels equips multi professional o òrgans tècnics competents en relaci amb la procedència de l’esmentada adaptaci i de la compatibilitatóó óó amb el desenvolupament de les funcions i tasques del lloc concret. 
@@ -361,9 +347,7 @@ Base 7a. Comissió de valoració
 
 <!-- pàgina 9 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 La Comissió de valoració serà col·legiada i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
@@ -403,9 +387,7 @@ Els membres de la Comissió de valoració es poden abstenir i les persones aspir
 
 <!-- pàgina 10 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 en el termini de 10 dies comptats a partir de l’endemà de la publicació a la seu electrònica de l’Ens de la resolució per la qual es nomenen els membres de la Comissió de valoració. 
@@ -447,9 +429,7 @@ L’experiència s’acredita mitjançant la presentació de la documentació se
 
 <!-- pàgina 11 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
  Presentació de fotocòpia compulsada del/s contracte/s de treball, fulls de nòmina, certificats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats. 
@@ -505,9 +485,7 @@ B.3) Altres mèrits a determinar per l’Ajuntament convocant en funció de les 
 
 <!-- pàgina 12 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 a la Formació Contínua del Personal de les administracions públiques (AFEDAP) o organismes oficials similars que es puguin acreditar: 1 punt 
@@ -551,9 +529,7 @@ Base 9a. Llista per puntuació total obtinguda i presentació de documents
 
 <!-- pàgina 13 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Un cop finalitzada la valoració del concurs de mèrits s’ha de fer pública la puntuació, per ordre de puntuació total obtinguda. 
@@ -587,9 +563,7 @@ Base 10a. Incidències
 
 <!-- pàgina 14 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 L’alcaldia de la corporació, a petició pròpia o a proposta de la presidència de la Comissió de valoració, pot demanar, als efectes procedents, en qualsevol moment l’acreditació dels requisits i mèrits quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants. 
@@ -633,9 +607,7 @@ Primera. En tot allò no previst en aquestes bases s’ha d’aplicar la normati
 
 <!-- pàgina 15 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 - Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
@@ -675,14 +647,11 @@ Sol·licitud d’admissió a la convocatòria per a la constitució d’una bors
 |(1):<br>Sí<br>No|efectes de<br>notificacions:|Municipi:<br>Província:|Codi Postal:|
 
 
-
 68
 
 <!-- pàgina 16 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 ## <mark>DOCUMENTACIÓ NECESSÀRIA</mark> 
@@ -730,9 +699,7 @@ Exposa: Que per a participar en el procés selectiu de la plaça dalt identifica
 
 <!-- pàgina 17 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Declaro que totes les dades consignades en aquest escrit són certes i acompanyo documentació acreditativa dels mèrits al·legats. 
@@ -788,9 +755,7 @@ B.1) Per la possessió de titulacions acadèmiques o professionals oficials de n
 
 <!-- pàgina 18 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 |PUNTUACIÓ|
@@ -831,14 +796,11 @@ Barem dels mèrits dalt indicats (a emplenar per l’Ens convocant).
 |PROFESSIONALS|ACADÈMICS O ALTRES MÈRITS|ENTREVISTA (OPCIONAL)|(SUMATORI TOTAL)|
 
 
-
 71
 
 <!-- pàgina 19 -->
 
-
 **Butlletí Oficial** de la Província de Lleida 
-
 
 
 Els successius anuncis d’aquesta convocatòria, quan procedeixin de conformitat amb les bases, es publicaran a la seu electrònica de l’Ajuntament ( https://www.seu-e.cat/ca/web/laguinguetadaneu ) i en el Tauler d’Anuncis per a major difusió. 

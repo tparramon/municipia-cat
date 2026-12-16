@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/PLE+7-2020/3c437bbe-6562-4ba9-82e7-5
 pagines: 1
 paraules: 123
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

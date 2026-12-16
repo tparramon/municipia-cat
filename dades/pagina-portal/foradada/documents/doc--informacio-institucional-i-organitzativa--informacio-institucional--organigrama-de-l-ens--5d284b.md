@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Organigrama+de+l%27ens/0784773e-7a16-4
 pagines: 1
 paraules: 55
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

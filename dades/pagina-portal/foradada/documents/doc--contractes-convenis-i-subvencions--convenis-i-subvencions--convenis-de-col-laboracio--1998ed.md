@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Conveni+delegaci%C3%B3+compet%C3%A8nci
 pagines: 1
 paraules: 213
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

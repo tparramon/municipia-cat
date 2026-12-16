@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/16972220/Ple+extraordinari+i+urgent+13
 pagines: 1
 paraules: 168
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

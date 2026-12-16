@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/11241295/Certificat+Ajuts+directes+conce
 pagines: 1
 paraules: 159
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
