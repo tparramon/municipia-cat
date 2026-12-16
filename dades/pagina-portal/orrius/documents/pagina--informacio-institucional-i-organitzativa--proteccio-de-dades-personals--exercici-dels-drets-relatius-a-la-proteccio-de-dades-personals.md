@@ -33,7 +33,7 @@ La persona interessada pot exercir els drets següents:
 
 #### Indicacions per a l’exercici d’aquests drets:
 
-- Es requereix complimentar una instància, per mitjà de la seu electrònica o presencialment a l’OAC de l’Ajuntament o per correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aecadeca80cfc4c1dcdcc7dbddeecac7cccf80cdcfda) i caldrà acreditar-ne la identitat de la persona interessada.
+- Es requereix complimentar una instància, per mitjà de la seu electrònica o presencialment a l’OAC de l’Ajuntament o per correu a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d190d19531c17120f0f14080e3d19141f1c531e1c09) i caldrà acreditar-ne la identitat de la persona interessada.
 
 - En els drets de rectificació, supressió o oposició, a l’efecte d’evitar canvis no desitjats que poguessin posar en perill algun dret de la mateixa persona interessada, cal indicar clarament la dada afectada.
 

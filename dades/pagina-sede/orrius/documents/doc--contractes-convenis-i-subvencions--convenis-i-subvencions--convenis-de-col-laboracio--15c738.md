@@ -1,0 +1,25 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--15c738"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08153"
+titol: "Informació execució convenis gener abril 2024"
+url: "https://orrius.eadministracio.cat/preview-document/4c0b1ce4-3d83-473c-8d21-caf7fff97c38"
+pdf: "https://orrius.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgHMBT0jpg97RH-1-rL6VSASrozvG0r8GSUnKx33FWtcSurM1plY5CeYbzuN0irCNWxBcahb6P1Bdm4H3A-xDMzPq8CuNujG75HJmaDWaC3_2Ho2jgpLSIYt6Jpf-i6ySamYzLuD2gzac4SLBpQIBcY.pdf"
+pagines: 1
+paraules: 755
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+||**Execució de Conven**|**is Ajuntament d'Òrrius gener-abril 2024.**||
+|---|---|---|---|
+|NÚMERO EXPEDIENT|DESCRIPCIÓ|DATA<br>INFORMACIÓ DE L'EXECUCIÓ|INFORMACIÓ DE MODIFICACIONS|
+|**372/2023**|**Conveni de col·laboració entre l'Ajuntament d'Òrrius i el Consell Comarcal del Maresme relatiu al Programa Temps de Cures**<br>**pel període 2024.**|18/01/2024<br>Per objecte recollir les condicions per la implementació de la prestació de serveis de cura per a nenes i nens dels 0 als 16 anys que realitzen<br>activitats de lleure fora del període escolar. Tenen aquesta condició les ludoteques, els casals de períodes de vacances, els serveis de cura<br>puntual en equipaments (fixos o itinerants) o a domicili, els espais d’acollida a les escoles (de matí, de migdia o de tarda), les colònies i els<br>campaments, o altres serveis anàlegs de lleure fora de l’horari escolar (o fora de l’etapa d’escolarització obligatòria), excloses les activitats<br>educatives extraescolars (reforç de matèries, anglès, matemàtiques...). Dels quals el Consell Comarcal n’ofereix; servei de canguratge fix en<br>equipaments municipals, servei de patis oberts, servei de canguratge a domicili, servei de cangur per activitats o itinerant Servei de<br>canguratge fix en equipaments municipals Un espai públic fix i permanent en els municipis amb un horari determinat per fomentar<br>l’educació en el lleure i perquè les famílies puguin deixar allà els seus fills i filles. Si cal, es pot valorar la possibilitat d’un servei de corda per<br>recollir als nens/nenes de l’escola i portar-les a l’equipament.|Sense modificacions a data de<br>l'el·laboració d'aquest document.|
+|**27/2024**|**Conveni de col·laboració entre l'Ajuntament d'Òrrius i Visualsonora SCCL pel projecte Casa de la Música a Òrrius 2024.**|25/01/2024<br>Per objecte regular l’execució d’activitats culturals al municipi d’Òrrius durant l’any 2024. Organització dels "Vermuts musicals" (1 sessió<br>mensual, 10 sessions en total) amb l'aportació dels artistes, l'equipament i la sonorització.<br>Les activitats a realitzar es decidiran de mutu acord i s’aprovarà PLA D’ACTIVITATS anual, en el marc de la Comissió de Seguiment.|Sense modificacions a data de<br>l'el·laboració d'aquest document.|
+|**80/2024**|**Conveni de Col·laboració entre l'Ajuntament d'Òrrius i el Consell Comarcal del Maresme relatiu al Programa "Escolta Jove" pel**<br>**període 2024-2027.**|08/03/2024<br>Per objecte recollir les condicions per la gestió i implementació del programa “Finançament de projectes Escolta Jove”, en el marc de la<br>convocatòria del Catàleg 2024 del Pla de concertació Xarxa de Governs Locals 2024 – 2027. Té com a objectius específics: Impactar en la<br>millora del benestar de les persones joves a través del treball de les competències socioemocionals i  Acompanyar les persones joves en el<br>desenvolupament del seu projecte de vida. Contractació d’un professional tècnic amb una jornada setmanal de 8 hores, dimecres i<br>divendres de 15 a 19h, al municipi d’Òrrius durant 7 mesos entre el període 1 de gener i 31 de desembre de 2024 (al mes d’agost no hi<br>haurà servei).|Sense modificacions a data de<br>l'el·laboració d'aquest document.|
+|**08/2024**|**Conveni de delegació parcial de competències de l'Ajuntament d'Òrrius a favor del Consell Comarcal del Maresme, per la**<br>**prestació del projecte “Campanya de reforç a la neteja d’espais i via pública fora del casc urbà” I “L’actualització de la seu**<br>**electrònica i transparència” dins el Programa Treball i Formació convocatòria per a l'any 2024.**|15/04/2024 <sup>Els projectes per objecte són: Llínia PANP "Campanya d’actualització de la seu electrònica i transparència" i Llínia MG25 "Campanya de</sup><br>reforç a la neteja d’espais i viapública fora del casc urbà".|Sense modificacions a data de<br>l'el·laboració d'aquest document.|
+|**125/2024**|**Conveni de col·laboració entre l'Ajuntament de Caldes d'Estrac i l'Ajuntament d'Òrrius per a donar suport d'arquitecte en**<br>**matèria d'urbanisme i obra pública.**|15/04/2024<br>Per objecte donar suport d’Arquitecte en matèria d’urbanisme i obra pública, a l’Ajuntament de Caldes d’Estrac, amb el personal<br>especialitzat que ja compte dins de la seva organització, per assessorar,fer els informes, redactar projectes tècnics, entre d’altres tasques<br>atribuïdes aquesta especialitat.|Sense modificacions a data de<br>l'el·laboració d'aquest document.|
+

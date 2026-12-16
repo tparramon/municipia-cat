@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "43068",
+  "nom": "Godall",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "http://www.godall.org",
+  "slug_portal": "godall"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/godall/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 26,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-fbafb6",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública de la Generalitat de Catalunya i l'Ajuntament de Godall per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (RESCAT) per a la coordinació en matèria de protecció civil.",
+   "data": "2025-12-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0928/2025_5_0928_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0928/2025_5_0928_0.pdf",
+   "fitxer": "documents/CVL-2025-fbafb6.md",
+   "pagines": 8,
+   "paraules": 3949,
+   "sha256": "cef95f29e300c685",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-430c44",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Godall.",
+   "data": "2021-10-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4403/2021_11_4403_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4403/2021_11_4403_0.pdf",
+   "fitxer": "documents/CVL-2021-430c44.md",
+   "pagines": 11,
+   "paraules": 4515,
+   "sha256": "8f3f50b0268f1cc6",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-5ffd9b",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Godall i la Societat de Caçadors Sant Salvador, de Godall, per a la vigilància en zones rurals del municipi.",
+   "data": "2020-09-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1267/2020_11_1267_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1267/2020_11_1267_0.pdf",
+   "fitxer": "documents/CVL-2020-5ffd9b.md",
+   "pagines": 2,
+   "paraules": 578,
+   "sha256": "d21dbd3e36614aa3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-310d69",
+   "titol": "Conveni entre BASE-Gestió d'Ingressos i l'Ajuntament de Godall per a la implantació de caixers automàtics",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2868/2018_11_2868_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2868/2018_11_2868_0.pdf",
+   "fitxer": "documents/CVL-2018-310d69.md",
+   "pagines": 5,
+   "paraules": 1496,
+   "sha256": "0d7c898b409b228d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

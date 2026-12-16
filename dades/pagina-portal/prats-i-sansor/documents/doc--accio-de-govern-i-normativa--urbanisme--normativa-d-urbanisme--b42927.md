@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/10970361/INFORME+TECNIC/9a3e380a-215e-4b
 pagines: 3
 paraules: 508
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

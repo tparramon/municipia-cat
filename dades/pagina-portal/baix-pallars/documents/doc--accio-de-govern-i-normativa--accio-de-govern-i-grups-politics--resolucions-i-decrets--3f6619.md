@@ -8,9 +8,9 @@ titol: "97_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/97_2014.pdf/0cc37119-1c8a-4588-8573-dd8e781ef3ed"
 pdf: "https://seu-e.cat/documents/1578882/8975540/97_2014.pdf/0cc37119-1c8a-4588-8573-dd8e781ef3ed"
 pagines: 4
-paraules: 1900
+paraules: 1892
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -77,7 +77,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 i.- Totes les accions o les omissions que presumptament comportin vulneració de les
 determinacions contingudes en aquesta Llei, en el planejament urbanístic o en tes
@@ -151,7 +150,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 b) Suspendre provisionalment les obres que estiguin en curs d'execució.
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/10970361/EDICTE+APROVACIO+DEFINITIVA/b07
 pagines: 1
 paraules: 291
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

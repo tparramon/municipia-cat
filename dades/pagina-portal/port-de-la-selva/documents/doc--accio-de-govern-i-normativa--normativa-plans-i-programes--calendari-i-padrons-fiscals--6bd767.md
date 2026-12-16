@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/5814860/Calendari+fiscal+per+exercici+
 pagines: 1
 paraules: 253
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

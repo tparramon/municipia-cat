@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6887320/Pla+de+Millora+Urbana+Pla%C3%A
 pagines: 28
 paraules: 7186
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

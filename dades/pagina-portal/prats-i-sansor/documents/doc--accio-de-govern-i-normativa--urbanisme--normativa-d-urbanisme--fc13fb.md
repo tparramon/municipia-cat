@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11779814/document+resum/b7c91056-1c71-4b
 pagines: 3
 paraules: 1096
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -8,9 +8,9 @@ titol: "DAE_PEUcampingPortVall-signat"
 url: "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5"
 pdf: "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5"
 pagines: 90
-paraules: 24180
+paraules: 22437
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -139,8 +139,7 @@ _i) Las medidas previstas para prevenir, reducir y, en la medida de lo posible, 
 
 _j) Una descripción de las medidas previstas para el seguimiento ambiental del plan._ 
 
-L'objecte del Document Ambiental Estratègic (DAE) és l'avaluació ambiental de les alternatives plantejades en el document d'avanç del Pla Especial, i la tria de l'alternativa ambientalment més sostenible, avançant un seguit de mesures preventives i correctores que facilitaran la seva inserció en el territori. 
-
+L'objecte del Document Ambiental Estratègic (DAE) és l'avaluació ambiental de les alternatives plantejades en el document d'avanç del Pla Especial, i la tria de l'alternativa ambientalment més sostenible, avançant un seguit de mesures preventives i correctores que facilitaran la seva inserció en el territori.
 
 <!-- pàgina 4 -->
 
@@ -174,8 +173,7 @@ Aquest informe s‟ajusta segons:
 
 - Directiva 2003/35/CE, del Parlamento Europeo y del Consejo de 26-05-2003, que establece medidas para la participación del público en la elaboración de determinados planes y programas relacionados con el medio ambiente y por la que se modifican, en lo que se refiere a la participación del público y el acceso a la justicia, las Directivas 85/337/CEE y 96/61/CE. 
 
-- Directiva 2001/42/CE, del Parlamento Europeo y del Consejo de 27-06-2001, relativa a la evaluación de los efectos de determinados planes y programas en el medio ambiente. 
-
+- Directiva 2001/42/CE, del Parlamento Europeo y del Consejo de 27-06-2001, relativa a la evaluación de los efectos de determinados planes y programas en el medio ambiente.
 
 <!-- pàgina 5 -->
 
@@ -192,8 +190,7 @@ En data 4 de novembre de 2003 s‟aprova per la Comissió d‟Urbanisme de Giron
 La Comissió Territorial d‟Urbanisme de Girona el 29 de setembre de 2004, va donar conformitat al text refós del Pla d‟Ordenació urbanística municipal tramés per l‟Ajuntament de Port de la Selva, en compliment de l‟acord d‟aprovació definitiva de data 4 de novembre de 2003, pel que fa a les determinacions referents al nucli de la Vall de la Santa Creu. Es va publicar al DOGC el 2 de novembre de 2004. 
 
 
-Figura 3. Extracte del mapa de règim del sòl del POUM de El Port de la Selva. 
-
+Figura 3. Extracte del mapa de règim del sòl del POUM de El Port de la Selva.
 
 <!-- pàgina 6 -->
 
@@ -206,8 +203,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 L'àmbit territorial s'emmarca en el sòl no urbanitzable, en concret a la zona de prtoecció agrícola, clau d2, Subzona d‟assentaments turístics temporals, clau d.2.1. La normativa urbanística es descriu en l'article 125. 
 
 
-Extractes dels plànols del POUM de El Port de la Selva. 
-
+Extractes dels plànols del POUM de El Port de la Selva.
 
 <!-- pàgina 7 -->
 
@@ -245,8 +241,7 @@ El PTG defineix espais de protecció segons els seus valors culturals, segons el
 
 - Vetllar pel caràcter compacte i continu dels creixements. 
 
-- Fer de la mobilitat un dret i no una obligació. 
-
+- Fer de la mobilitat un dret i no una obligació.
 
 <!-- pàgina 8 -->
 
@@ -263,8 +258,7 @@ La finca sobre la que es proposa la instal·lació està en _sòl de protecció 
 
 Figura 3. Espais oberts. Estratègies d‟assentaments. Alt Empordà (plànol O6)  PTPCG 
 
-L'article 2.7 de la normativa accepta els càmpings com a equipaments d'interès públic en SNU a l'empara dels apartats 4a i 6d de l'article 47 del TRLU (Decret 1/2010). 
-
+L'article 2.7 de la normativa accepta els càmpings com a equipaments d'interès públic en SNU a l'empara dels apartats 4a i 6d de l'article 47 del TRLU (Decret 1/2010).
 
 <!-- pàgina 9 -->
 
@@ -275,8 +269,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 7 
 
 
-Figura 4. Llegenda de l‟estructura del sistema d‟espais oberts. PTPCG 
-
+Figura 4. Llegenda de l‟estructura del sistema d‟espais oberts. PTPCG
 
 <!-- pàgina 10 -->
 
@@ -295,8 +288,7 @@ El sòl no urbanitzable costaner 1 (C1) són sòls caracteritzats pel seu valor 
 El PDUSC admet les activitats o equipaments d‟interès públic que necessàriament s‟hagin d‟emplaçar en el medi rural previstos a l‟article 47.4 del TRLUC i es demostri que no és posible una ubicació alternativa en altres sòls no urbanitzables de menor nivell de protecció. 
 
 
-Figura 2. Classificació del sòl atenent al PDUSC. 
-
+Figura 2. Classificació del sòl atenent al PDUSC.
 
 <!-- pàgina 11 -->
 
@@ -320,8 +312,7 @@ Actualment el càmping Port de la Vall té una superfície de 33.642,23m², <u>s
 
 Aquest document té com a principal objectiu, l‟estudi de tres alternatives de zonificació que compleixin i respectin els criteris i objectius que es fixen pel desenvolupament del futur Pla Especial Urbanístic. 
 
-L‟anàlisi de les conseqüències socioambientals d‟una proposta urbanística o d‟implantació de l‟activitat d‟acampada en el sòl no urbanitzable es fonamenta principalment en la contraposició dels efectes que es deriven de la minimització en relació a l‟ocupació del sòl i de la implantació d‟una nova ordenació proposadaintegrant-se en l‟espai natural i paisatgístic del seu entorn. A tal efecte els següents criteris són els de les directrius del planejament urbanístic de sostenibilitat i sensibilitat ambiental de preservació dels valors paisatgístics i agrícola, i de manteniment d‟identitat del territori. 
-
+L‟anàlisi de les conseqüències socioambientals d‟una proposta urbanística o d‟implantació de l‟activitat d‟acampada en el sòl no urbanitzable es fonamenta principalment en la contraposició dels efectes que es deriven de la minimització en relació a l‟ocupació del sòl i de la implantació d‟una nova ordenació proposadaintegrant-se en l‟espai natural i paisatgístic del seu entorn. A tal efecte els següents criteris són els de les directrius del planejament urbanístic de sostenibilitat i sensibilitat ambiental de preservació dels valors paisatgístics i agrícola, i de manteniment d‟identitat del territori.
 
 <!-- pàgina 12 -->
 
@@ -355,8 +346,7 @@ La proposta de l‟Avanç del Pla Especial té en compte i parteix d‟una insta
 
 El Pla Especial Urbanístic, tindrà cura i regularà els conceptes generals de l‟actuació urbanística, com es el principi de la utilització racional del territori. 
 
-Les alternatives de zonificació busquen la reordenació dels usos del sòl existents al càmping, principalment la zona d‟equipaments, peça important a l‟hora de distribuir les diferents zones en l‟àmbit, millorant la seva unificació per exemple, <u>intentar concentrar-los al nord de l‟àmbit, per tal que protegeixin les unitats d‟acampada de la Tramuntana, apropar-se a la zona de recepció, per tal de donar una continuïtat d‟aquesta peça, eliminar les barreres visuals a la façana marítima des de l‟interior del càmping, i a la mateixa vegada allunyar-los del front marítim</u> 
-
+Les alternatives de zonificació busquen la reordenació dels usos del sòl existents al càmping, principalment la zona d‟equipaments, peça important a l‟hora de distribuir les diferents zones en l‟àmbit, millorant la seva unificació per exemple, <u>intentar concentrar-los al nord de l‟àmbit, per tal que protegeixin les unitats d‟acampada de la Tramuntana, apropar-se a la zona de recepció, per tal de donar una continuïtat d‟aquesta peça, eliminar les barreres visuals a la façana marítima des de l‟interior del càmping, i a la mateixa vegada allunyar-los del front marítim</u>
 
 <!-- pàgina 13 -->
 
@@ -394,8 +384,6 @@ Atenent al resultat de l'anàlisi d'alternatives es planteja el següent quadre 
 |ViarideVianantsPrivats (VVP)|387,68|
 |**Superfície àmbit total**|**33.642,23**|
 
-
-
 <!-- pàgina 14 -->
 
 Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental estratégica simplificada del Pla **Maig** especial del càmping Port de la Vall a El Port de la Selva **2017** 
@@ -414,8 +402,7 @@ Les carenes més altes fan de límit amb els termes veïns. Al SE la frontera am
 
 L‟àmbit d‟estudi s'emplaça al pk 2 de la carretera GI-612, de El Port de la Selva a Llançà, amb que limita per l'extrem SW, i per tant des d'on deriva l'accés al càmping. 
 
-Limita al S amb la riera de la Vall, al N amb un camí  i a llevant amb el camí de ronda que voreja la platja. 
-
+Limita al S amb la riera de la Vall, al N amb un camí  i a llevant amb el camí de ronda que voreja la platja.
 
 <!-- pàgina 15 -->
 
@@ -431,8 +418,7 @@ Figura 4. Emmarcament geogràfic del PEU. ICC 1:50.000
 La finca que s‟emmarca en el Pla Especial Urbanístic té una superfície de 33.642,23m². 
 
 
-Figura 6. Situació geogràfica del sector 2. 
-
+Figura 6. Situació geogràfica del sector 2.
 
 <!-- pàgina 16 -->
 
@@ -464,8 +450,7 @@ La humitat relativa mitjana és de 65.8%. En general és prou alta i només baix
 
 La velocitat mitjana del vent és de 8.6 m/s amb una clara dominància dels vents del N (Tramuntana). Aquesta arriba a prendre velocitats superiors als 150 km/h durant la primavera i la tardor, fet que bioclimàticament fa que tingui una màxima importància, a més d‟afavorir la propagació d‟incendis i dificultar-ne l‟extinció. 
 
-L‟Empordà es caracteritza per l‟elevada freqüència de vents fluixos: un 65 % es troba amb força 0 a 3 de l‟escala de Beaufort, i només el 35 % són vents moderats i forts. 
-
+L‟Empordà es caracteritza per l‟elevada freqüència de vents fluixos: un 65 % es troba amb força 0 a 3 de l‟escala de Beaufort, i només el 35 % són vents moderats i forts.
 
 <!-- pàgina 17 -->
 
@@ -489,8 +474,7 @@ Segons el mapa geològic 1:25.000 del full de Llançà, l‟àmbit d‟estudi es
 
 **Qpr** Graves i sorres amb proporcions variables de llims i argila. El seu gruix és d'ordre mètric. Poden correlacionar-se amb els dipòsits al.luvials actuals i recents (QIIa i Qsa). Lateralment enllacen amb les platges (Qps). Corresponen a diposits de plana al.luvial de riera. Són d'edat holocena i revesteixen tot l'àmbit d'estudi. 
 
-**MRac.** Esquists biotítics amb porfiroblasts d‟andalusita i cordierita, amfibolites, marbres, roques calcosilicatades, quarsites i gneis. Metamorfisme regional hercinià, zona de l'andalusitacordierita. Es troben per sota dels materials quaternaris anteriors i només afloren en el sector més elevat, a continuació d'on hi ha el punt verd. 
-
+**MRac.** Esquists biotítics amb porfiroblasts d‟andalusita i cordierita, amfibolites, marbres, roques calcosilicatades, quarsites i gneis. Metamorfisme regional hercinià, zona de l'andalusitacordierita. Es troben per sota dels materials quaternaris anteriors i només afloren en el sector més elevat, a continuació d'on hi ha el punt verd.
 
 <!-- pàgina 18 -->
 
@@ -499,8 +483,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 16 
 
 
-Mapa geològic de Catalunya 1:25.000 (full de Llançà 221-1-2). 
-
+Mapa geològic de Catalunya 1:25.000 (full de Llançà 221-1-2).
 
 <!-- pàgina 19 -->
 
@@ -523,8 +506,7 @@ La geomorfología planera es deu a que es tracta de la plana al.luvial de la rie
 En data de 26 de novembre de 2010 es va aprovar definitivament el Catàleg del paisatge de les comarques gironines. Segons aquest document, l‟àmbit d‟estudi s‟emplaça en la Unitat “ **Cap de Creus** ”. 
 
 
-Figura 5. Unitats del Paisatge. Catàleg de Paisatge de les comarques gironines 
-
+Figura 5. Unitats del Paisatge. Catàleg de Paisatge de les comarques gironines
 
 <!-- pàgina 20 -->
 
@@ -562,8 +544,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 
 ## <u>Valors en el paisatge:</u> 
 
-La importància dels **valors naturals i ecològics** del Cap de Creus queda recollida en les diferents figures de protecció existents al Parc Natural del Cap de Creus En total la superfície protegida abasta 15.043 hectàrees i suposa el 79% de la superfície total de la unitat Cap de Creus. La totalitat del Parc Natural del Cap de Creus, més algun afegit, forma part de la xarxa Natura 2000, ja sigui pel fet de ser un Lloc d‟Importància Comunitària (LIC) o una Zona d‟Especial Protecció per a les Aus (ZEPA), vista la presència de fins a 18 hàbitats, 4 espècies de mamífers o amfibis i 11 d‟aus. 
-
+La importància dels **valors naturals i ecològics** del Cap de Creus queda recollida en les diferents figures de protecció existents al Parc Natural del Cap de Creus En total la superfície protegida abasta 15.043 hectàrees i suposa el 79% de la superfície total de la unitat Cap de Creus. La totalitat del Parc Natural del Cap de Creus, més algun afegit, forma part de la xarxa Natura 2000, ja sigui pel fet de ser un Lloc d‟Importància Comunitària (LIC) o una Zona d‟Especial Protecció per a les Aus (ZEPA), vista la presència de fins a 18 hàbitats, 4 espècies de mamífers o amfibis i 11 d‟aus.
 
 <!-- pàgina 21 -->
 
@@ -585,8 +566,7 @@ Els **valors històrics** del paisatge del Cap de Creus es posen de manifest en 
 
 La presència d‟alguns castells resten avui com a testimonis de la importància geoestratègica del Cap de Creus. Les necessitats defensives de la badia de Roses o la proximitat a la frontera provocaren el bastiment d‟alguns castells. El castell de Sant Salvador, que apareix citat ja l‟any 904, es troba entre els municipis de la Selva de Mar, Palausaverdera i el Port de la Selva. Actualment es troba en un estat de conservació molt deficient. 
 
-Una menció especial es mereix el <u>monestir de Sant Pere de Rodes, situat dins el terme</u> municipal del Port de la Selva, al peu del turó de Sant Salvador. En un punt estratègic des d‟on <u>es gaudeix d‟una bona panoràmica de la badia del Port de la Selva. L‟edifici més notable del</u> conjunt arquitectònic és la basílica, que data del segle XI i constitueix una de les millors mostres del romànic català de l‟època. 
-
+Una menció especial es mereix el <u>monestir de Sant Pere de Rodes, situat dins el terme</u> municipal del Port de la Selva, al peu del turó de Sant Salvador. En un punt estratègic des d‟on <u>es gaudeix d‟una bona panoràmica de la badia del Port de la Selva. L‟edifici més notable del</u> conjunt arquitectònic és la basílica, que data del segle XI i constitueix una de les millors mostres del romànic català de l‟època.
 
 <!-- pàgina 22 -->
 
@@ -600,8 +580,7 @@ També cal destacar el conjunt de <u>carreteres que segueixen el trajecte de cor
 
 Els **valors productius** del paisatge del Cap de Creus <u>es concentren actualment en les activitats relacionades amb el sector turístic. La promoció turística que, des de les diferents</u> administracions es fa del Cap de Creus, té molt en compte la qualitat del paisatge. En aquest sentit hi ha un consens generalitzat entre la societat sobre la importancia del paisatge i la seva preservació per al manteniment de la principal font de recursos econòmics pels habitants de l‟àrea. Algunes activitats econòmiques s‟han servit de la bona qualitat del paisatge en la promoció de les seves empreses. 
 
-En quant als **valors socials** relacionats amb l‟esbarjo i la interacció de la població amb el paisatge únic del Cap de Creus, i deixant de banda el turisme estacional, destaquen <u>els senders de gran recorregut que s‟originen i creuen la unitat, el GR-92 que ressegueix tota la</u> costa catalana, i el GR-11 que enllaça el cap de Creus amb el mar Cantàbric travessant tot el Pirineu. 
-
+En quant als **valors socials** relacionats amb l‟esbarjo i la interacció de la població amb el paisatge únic del Cap de Creus, i deixant de banda el turisme estacional, destaquen <u>els senders de gran recorregut que s‟originen i creuen la unitat, el GR-92 que ressegueix tota la</u> costa catalana, i el GR-11 que enllaça el cap de Creus amb el mar Cantàbric travessant tot el Pirineu.
 
 <!-- pàgina 23 -->
 
@@ -616,8 +595,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 Figura 6. Extracte del mapa 6.1. Valors estètics. Unitat Cap de Creus.<br><!-- End of picture text -->
 
 
-Com es pot veure en el mapa de sobre, l‟àmbit d‟estudi contempla l'obertura de la riera de la Vall com una vall litoral de la costa de tramuntana amb l'element del bosc de ribera, i l'estructura geomorfologica del litoral de Cap de Creus. 
-
+Com es pot veure en el mapa de sobre, l‟àmbit d‟estudi contempla l'obertura de la riera de la Vall com una vall litoral de la costa de tramuntana amb l'element del bosc de ribera, i l'estructura geomorfologica del litoral de Cap de Creus.
 
 <!-- pàgina 24 -->
 
@@ -640,8 +618,7 @@ Conformada per pinedes secundàries de pi blanc amb sotabosc arbustiu pobre que 
 La zona en qüestió se situa limítrof amb la trama urbana per ponent, en concret amb la urbanització la Sorra II el cementiri, la zona industrial de el Port de la Selva i la carretera GI613, de Roses a El Port de la Selva, i el club de tennis La Sorra al S. 
 
 
-Figura 7. Orotofotmapa de l‟àmbit d‟estudi amb les diferents subunitats paisatgistiques. 
-
+Figura 7. Orotofotmapa de l‟àmbit d‟estudi amb les diferents subunitats paisatgistiques.
 
 <!-- pàgina 25 -->
 
@@ -664,8 +641,7 @@ Dins de l'entorn municipal trobem una gran diversitat de paisatges on es combine
 Dins del Parc Natural del Cap de Creus es poden realitzar diferents itineraris pedestres, entre els quals hi ha el que surt i arriba a El Port de la Selva, passant per Sant Pere de Rodes. Per a fer aquest itinerari, es passa pel tram de camí que fa de límit N amb el càmping. 
 
 
-Itineari pedestre nº 1 
-
+Itineari pedestre nº 1
 
 <!-- pàgina 26 -->
 
@@ -695,8 +671,7 @@ Quant als punts d‟observació, són molt reduïts degut a la manca d‟accessi
 
 - Punt d'observació nº 3 (PO-3). Cota 465m i 2.400m de distància del càmping 
 
-- Punt d'observació nº 4 (PO-4). Cota 485m i 2.500m de distància del càmping 
-
+- Punt d'observació nº 4 (PO-4). Cota 485m i 2.500m de distància del càmping
 
 <!-- pàgina 27 -->
 
@@ -724,8 +699,7 @@ El paisatge vegetal del municipi reflecteix la incidència que sobre la vegetaci
 
 No s'ha de deixar de banda que un dels factors més importants que han modelat el paisatge del municipi ha estat des de fa segles, l'home. Avantpassats que van eliminar la coberta vegetal existent per substituir-la per terrasses, bancals, i parets de pedra seca pel cultiu de la vinya. 
 
-Les **bosquines xeròfiles** , formacions especialment adaptades a les condicions de sequera, dominen el paisatge. Varien segons les característiques edàfiques, del substrat i microclimàtiques i segons les possibilitats d‟evolucionar cap a estadis més madurs. Les més comunes són les brolles silícoles ( _Cisto-Sarothamnetum_ ), bé en forma de timonedes i estepars, bé com màquies i brugueres. 
-
+Les **bosquines xeròfiles** , formacions especialment adaptades a les condicions de sequera, dominen el paisatge. Varien segons les característiques edàfiques, del substrat i microclimàtiques i segons les possibilitats d‟evolucionar cap a estadis més madurs. Les més comunes són les brolles silícoles ( _Cisto-Sarothamnetum_ ), bé en forma de timonedes i estepars, bé com màquies i brugueres.
 
 <!-- pàgina 28 -->
 
@@ -751,8 +725,7 @@ Tot sovint aquestes comunitats alternen amb canyissars ( _Arundo donax_ ), joncs
 
 L‟àmbit d‟estudi es troba sencerament antropitzat per la presència de les instal.lacions del càmping fa uns quants decennis. La única vegetació natural és la que s'arrenglera amb la riera de la Vall; consisteix en una vegetació de ribera molt empobrida amb alguns elements autòctons com el lledoner ( _Celtis autralis_ ), alguns tanys d'olivera borda ( _Olea europaea sylvestris_ ), que simultanegen amb el canyar ( _Arundo donax_ ), i altres espècies invasores com la mèlia ( _Melia azederach_ ). 
 
-A l'interior de les instal.lacions trobem alguns peus de pi pinyer (Pinus pinea) a l'entrada, mentre que la resta està monopolitzat per la morera (Morus alba), invasores com la mèlia, l'eucalipte, i alguna planta d'atzavara, bàlsam i figuera de moro. 
-
+A l'interior de les instal.lacions trobem alguns peus de pi pinyer (Pinus pinea) a l'entrada, mentre que la resta està monopolitzat per la morera (Morus alba), invasores com la mèlia, l'eucalipte, i alguna planta d'atzavara, bàlsam i figuera de moro.
 
 <!-- pàgina 29 -->
 
@@ -771,8 +744,7 @@ Segons el mapa d‟habitats de Catalunya, no destaquen comunitats d'interès.
 
 Actualment hi ha 198 hàbitats d'interès comunitari definits a la Unió Europea, relacionats a l'annex I de la Directiva 97/62/CE. Poden ser **no prioritaris** , o bé **prioritaris** . Els HIC prioritaris (61 del total de 198) són els HIC la conservació dels quals suposa una especial responsabilitat per a la UE. 
 
-A Catalunya han estat identificats **94 hàbitats d'interès comunitari, dels quals 22 són prioritaris.** 
-
+A Catalunya han estat identificats **94 hàbitats d'interès comunitari, dels quals 22 són prioritaris.**
 
 <!-- pàgina 30 -->
 
@@ -795,8 +767,7 @@ Els diferents elements de la fauna, en la majoria de casos, es troben estretamen
 
 Totes les espècies de **rèptils** són pròpies del bioma mediterrani. Hi són comuns el dragó comú ( _Tarentola mauritanica_ ), sargantaner comú ( _Psammodromus algirus_ ), sargantana ibèrica ( _Podarcis hispanica_ ) i llangardaix comú ( _Lacertida lepida_ ). També poblen diferents ambients del terme les serps verda, d‟escala, i d‟aigua i la colobra de collar. 
 
-La mida de les **poblacions ornítiques** es correlaciona amb la superfície dels diferents ambients als que s‟associen: brolles, formacions forestals, ambients rocosos litorals i 
-
+La mida de les **poblacions ornítiques** es correlaciona amb la superfície dels diferents ambients als que s‟associen: brolles, formacions forestals, ambients rocosos litorals i
 
 <!-- pàgina 31 -->
 
@@ -814,8 +785,7 @@ Les petites illes forestals contribueixen a la diversitat de l‟ornitofauna amb
 
 En els **mamífers** destaca el talp ( _Talpa europaea),_ la mussaranya comuna _(Crocidura russula),_ la mussaranya nana _(Suncus etruscus)_ **;** entre els lagomorfs s‟hi troben el conill _(Oryctolagus cuniculus)_ i la llebre _(Lepus europaeus)_ ; de rossegadors en són exemples el ratolí de bosc _(Apodemus sylvaticus)_ , la rata negra _(Rattus rattus)_ , la rata comuna _(Rattus norvengicus)_ , el ratolí domèstic _(Mus domesticus)_ , el ratolí mediterrani _(Mus spretus)_ , el talpó roig _(Clethrionomys glareolus)_ , el talpó comú _(Microtus duodecimcostatus)_ i el talpó muntanyenc _(Microtus agrestis)_ . 
 
-La guineu _(Vulpes vulpes),_ el senglar _(Sus scrofa),_ el gat mesquer _(Genetta genetta),_ el toixó _(Meles meles),_ la fagina _(Martes foina),_ el turó _(Mustela putorius),_ i la mostela _(Mustela nivalis)._ 
-
+La guineu _(Vulpes vulpes),_ el senglar _(Sus scrofa),_ el gat mesquer _(Genetta genetta),_ el toixó _(Meles meles),_ la fagina _(Martes foina),_ el turó _(Mustela putorius),_ i la mostela _(Mustela nivalis)._
 
 <!-- pàgina 32 -->
 
@@ -842,8 +812,7 @@ Segons el PTPCG l‟àmbit d‟estudi es troba pròxim al connectors ecològic t
 L'àmbit d'estudi queda fora dels espais d'interès connector, que aqui coincideixen amb els límits del Parc natural de Cap de Creus. 
 
 
-Figura 19. Mapa 05. Estructura del sistema d‟espais oberts. Àmbits d‟especial valor connector. (PTPCG). 
-
+Figura 19. Mapa 05. Estructura del sistema d‟espais oberts. Àmbits d‟especial valor connector. (PTPCG).
 
 <!-- pàgina 33 -->
 
@@ -851,8 +820,7 @@ Figura 19. Mapa 05. Estructura del sistema d‟espais oberts. Àmbits d‟especi
 
 Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental estratégica simplificada del Pla especial del càmping Port de la Vall a El Port de la Selva 
 
-31 
-
+31
 
 <!-- pàgina 34 -->
 
@@ -869,8 +837,7 @@ El terme municipal del Port de la Selva, és un municipi amb una elevada riquesa
 Tot i això, l‟àmbit d‟estudi queda fora del PEIN del Paarc Natural de Cap de Creus, i fora de l‟espai ES5120007 de la Xarxa Natura 2000, sota el nom de Cap de Creus. Es considera Lloc d‟Interès Comunitari (LIC) i ZEPA (Zona d‟Especial Protecció per a les Aus). 
 
 
-Figura 13. Cartografia dels espais PEIN i Xarxa Natura 2000 de l‟àmbit d‟estudi. Font: DMAH. 
-
+Figura 13. Cartografia dels espais PEIN i Xarxa Natura 2000 de l‟àmbit d‟estudi. Font: DMAH.
 
 <!-- pàgina 35 -->
 
@@ -896,8 +863,7 @@ A la zona de la desembocadura de la riera es troba situada una estació de bomba
 
 Amb una simple inspecció de la zona es pot constatar la greu obstrucció que per al desguàs correcte de la riera representa la construcció esmentada. 
 
-La conclusió de l‟estudi d‟inundabilitat es la proposta de construcció d‟un mur de defensa que garanteix un nivell de seguretat raonable en front les avingudes extraordinàries de la riera de la Vall. 
-
+La conclusió de l‟estudi d‟inundabilitat es la proposta de construcció d‟un mur de defensa que garanteix un nivell de seguretat raonable en front les avingudes extraordinàries de la riera de la Vall.
 
 <!-- pàgina 36 -->
 
@@ -911,8 +877,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'Avaluació ambiental 
 Extracte del plànol “Estat actual, abast i calats de l‟avinguda T100” de l‟estudi d‟inundabilitat. 
 
 
-Extracte del plànol “Estat actual, Perillositat avinguda T500” de l‟estudi d‟inundabilitat. 
-
+Extracte del plànol “Estat actual, Perillositat avinguda T500” de l‟estudi d‟inundabilitat.
 
 <!-- pàgina 37 -->
 
@@ -938,8 +903,7 @@ L‟activitat agrícola i ramadera, i els incendis forestals han estat i estan �
 
 A l‟àmbit del Parc del Cap de Creus, només en el que són zones de pastures utilitzades pels pastors locals i transhumants, existeix un total de 2.176 ha cremades en els darrers 20 anys. 
 
-El Decret 64/1995, de 7 de març, de mesures per a la prevenció del risc d‟incendi forestal, el municipi de Port de la Selva té un alt risc d‟incendi forestal. 
-
+El Decret 64/1995, de 7 de març, de mesures per a la prevenció del risc d‟incendi forestal, el municipi de Port de la Selva té un alt risc d‟incendi forestal.
 
 <!-- pàgina 38 -->
 
@@ -954,8 +918,7 @@ Figura 15. Mapa de perill bàsic d‟incendi forestal (DMAH).
 
 ## **1.3.3. Risc geològic.** 
 
-No existeix risc geològic en l‟àmbit del pla atès que es tracta d'una superfície molt planera amb subsòl a base de materials al.luvials homogenis que no produiran caigudes de blocs, esllavissaments, ni esfondraments. 
-
+No existeix risc geològic en l‟àmbit del pla atès que es tracta d'una superfície molt planera amb subsòl a base de materials al.luvials homogenis que no produiran caigudes de blocs, esllavissaments, ni esfondraments.
 
 <!-- pàgina 39 -->
 
@@ -1003,8 +966,7 @@ L‟estructura poblacional de Port de la Selva presenta una població principalm
 
 ## **1.4.1.2.- Densitat de població.** 
 
-Atenent a les darreres dades sobre població (994 habitants al 2016) i a la superfície municipal (41,6 km2), a Port de la Selva li correspon una densitat de població de 23,9 habitants per km2. 
-
+Atenent a les darreres dades sobre població (994 habitants al 2016) i a la superfície municipal (41,6 km2), a Port de la Selva li correspon una densitat de població de 23,9 habitants per km2.
 
 <!-- pàgina 40 -->
 
@@ -1064,8 +1026,7 @@ S‟entén com a entitat singular de població, qualsevol àrea del municipi hab
 
 - Urb. Santa Isabel 
 
-- Urb. Perafita 
-
+- Urb. Perafita
 
 <!-- pàgina 41 -->
 
@@ -1103,8 +1064,7 @@ Tot seguit exposem com es reparteixen els treballadors per grans sectors:
 
 * Font: Idescat 
 
-D‟aquestes dades extraiem que domina el sector serveis, seguit de la construcció, indústria i finalment tenim l‟agricultura. 
-
+D‟aquestes dades extraiem que domina el sector serveis, seguit de la construcció, indústria i finalment tenim l‟agricultura.
 
 <!-- pàgina 42 -->
 
@@ -1154,8 +1114,7 @@ Tot seguit anem a desglossar els principals sectors d‟activitat empresarial:
 
 *Distribució d‟empreses i professionals per grans sectors d‟activitat (Idescat). 
 
-Del quadre es desprèn que el sector amb major nombre d‟empreses és el de serveis, seguit pel comerç de detall, pel de construcció i per últim tenim els professionals i artistes i el sector industrial. 
-
+Del quadre es desprèn que el sector amb major nombre d‟empreses és el de serveis, seguit pel comerç de detall, pel de construcció i per últim tenim els professionals i artistes i el sector industrial.
 
 <!-- pàgina 43 -->
 
@@ -1203,8 +1162,7 @@ El càmping està obert des del 17 de març al 16 d'octubre, això és, 210 dies
 
 Les aigües residuals s'aboquen a la xarxa de clavegueram, i d'aqui a l'EDAR de El Port de la Selva-Selva de Mar, on el tractament és de tipus biològic, amb una capacitat de 2.625 m3 per a 10.500 hàbit. equivalents. Les aigües resultants s‟aboquen al rec de Rúbies i d‟aquí a l‟emissari submarí. Es tracten les aigües dels termes de Port de la Selva i Selva de Mar. 
 
-De la fitxa tècnica es desprèn que l‟EDAR funciona al 30% la major part de l'any, amb una punta del 50% per setmana santa, i un màxim del 90% durant el mes d'agost. Segons el Consorci de la Costa Brava, l'EDAR ha tractat un volum total de 196.233m3 durant l'any 2016. Atenent, que el cabal subministrat d‟aigua potable a les instal.lacions del càmping és de 6.290 m3, això representa 3,2% del total que arriba a l‟EDAR, la qual cosa indica que aquest equipament respon davant aquest cabal amb suficiència. 
-
+De la fitxa tècnica es desprèn que l‟EDAR funciona al 30% la major part de l'any, amb una punta del 50% per setmana santa, i un màxim del 90% durant el mes d'agost. Segons el Consorci de la Costa Brava, l'EDAR ha tractat un volum total de 196.233m3 durant l'any 2016. Atenent, que el cabal subministrat d‟aigua potable a les instal.lacions del càmping és de 6.290 m3, això representa 3,2% del total que arriba a l‟EDAR, la qual cosa indica que aquest equipament respon davant aquest cabal amb suficiència.
 
 <!-- pàgina 44 -->
 
@@ -1234,8 +1192,7 @@ L‟accés al càmping es fa a través de la carretera GI-612 de El Port de la S
 
 A l‟interior del càmping la mobilitat queda reduïda a un carrer principal pavimentat que tavessa 
 
-el càmping d'E a W, i una xarxa secundària ortogonal a aquella; tota acaba unint-se al camí paral.lel al camí de ronda. 
-
+el càmping d'E a W, i una xarxa secundària ortogonal a aquella; tota acaba unint-se al camí paral.lel al camí de ronda.
 
 <!-- pàgina 45 -->
 
@@ -1259,8 +1216,7 @@ El consum bàsic és elèctric, tot i que al restaurant fan servir gas butà; i 
 
 La taxa de generació de residus municipals per habitant a El Port de la Selva se situa a l‟entorn dels 4,25 kg/hab/dia (any 2015), molt per sobre la mitjana catalana (1,5kg/hab/dia), 
 
-La recollida selectiva municipal se situa a l‟entorn del 29%, mentre que la fracció resta ha anat disminuint fins assolir el 71%. 
-
+La recollida selectiva municipal se situa a l‟entorn del 29%, mentre que la fracció resta ha anat disminuint fins assolir el 71%.
 
 <!-- pàgina 46 -->
 
@@ -1301,8 +1257,7 @@ El gestor de les recollides és l'empresa FCC per al rebuig, i Sersall per a la 
 
 Les dades de selectiva s'han obtingut directament des de l'empresa de recollida, el 65% de la selectiva es recull als mesos de juliol i agost. No es disposen de dades de FCC sobre la recollida de rebuig a la instal.lació. 
 
-Atenent que cada contenidor de rebuig recull uns 60kg, que es disposa de 6 contenidors i que a l'estiu la recollida és diària, tindrem una generació total de 10.800 kg durant el mes d'agost, que sumats als 2.500 kg de selectiva fan un total de 13.300 kg de residus en el mes punta. Amb aquests càlculs aproximats podrem extreure una ràtio màxima de 0,47 kg/dia.resident, amb una quota del 19% de selectiva. 
-
+Atenent que cada contenidor de rebuig recull uns 60kg, que es disposa de 6 contenidors i que a l'estiu la recollida és diària, tindrem una generació total de 10.800 kg durant el mes d'agost, que sumats als 2.500 kg de selectiva fan un total de 13.300 kg de residus en el mes punta. Amb aquests càlculs aproximats podrem extreure una ràtio màxima de 0,47 kg/dia.resident, amb una quota del 19% de selectiva.
 
 <!-- pàgina 47 -->
 
@@ -1350,8 +1305,7 @@ Malgrat només s‟hagin trobat feixes de pedra seca, se n‟anomenen els següe
 
 - <u>Monestir de St Pere de Rodes. S‟hi arriba per la GIP-6041, o bé pel camí de Port</u> de la Selva. És l‟element arqueològic per excel·lència i el més visitat. Es troba en fase de restauració. 
 
-- <u>Forn de l‟Argilera. GIV-6121(Port de la Selva). Funcional</u> 
-
+- <u>Forn de l‟Argilera. GIV-6121(Port de la Selva). Funcional</u>
 
 <!-- pàgina 48 -->
 
@@ -1375,8 +1329,7 @@ La normativa sectorial és: la Llei 22/83, de 21 de novembre, de protecció de l
 
 Al municipi no hi ha cap industria inclosa en el Catàleg d‟Activitats Potencialment Contaminants de l‟Atmosfera (CAPCA). 
 
-La principal font emissora de compostos gasosos a l‟atmosfera pot ser degut al sector de transport, tant de caràcter urbà com interurbà, aguditzada a l‟estiu atès el fort caràcter estacional de la població. 
-
+La principal font emissora de compostos gasosos a l‟atmosfera pot ser degut al sector de transport, tant de caràcter urbà com interurbà, aguditzada a l‟estiu atès el fort caràcter estacional de la població.
 
 <!-- pàgina 49 -->
 
@@ -1405,8 +1358,7 @@ Pel que fa les dades del Departament de Medi Ambient i Habitatge es proposa la s
 
 - El nucli urbà del Port de la Selva i els seus nuclis associats es consideren com a zona B (Lar < 65 dBA) de sensibilitat acústica moderada. 
 
-- No hi ha cap zona dins del terme classificada com a zona de sensibilitat baixa C (Lar < 70 dBA). 
-
+- No hi ha cap zona dins del terme classificada com a zona de sensibilitat baixa C (Lar < 70 dBA).
 
 <!-- pàgina 50 -->
 
@@ -1429,8 +1381,7 @@ Atenent a l‟article 5 de la Llei 6/2001, de 31 de maig, d‟ordenació ambient
 
 - Zona E3. Protecció moderada. El sòl urbà i urbanitzable (Groc). 
 
-- Zona E4. Protecció menor. Trams de vials urbans principals, zones industrials i activitats comercials en ús intensiu. 
-
+- Zona E4. Protecció menor. Trams de vials urbans principals, zones industrials i activitats comercials en ús intensiu.
 
 <!-- pàgina 51 -->
 
@@ -1443,8 +1394,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 Figura 15. Mapa de protecció contra la contaminació lluminosa. Font: DMAiH. 
 
-Tal i com es pot veure en el mapa, l‟àmbit del PEU, se situa a la zona de protecció lluminosa alta (E2). 
-
+Tal i com es pot veure en el mapa, l‟àmbit del PEU, se situa a la zona de protecció lluminosa alta (E2).
 
 <!-- pàgina 52 -->
 
@@ -1466,8 +1416,7 @@ D‟altra banda, és important notar que quan es parla de gasos amb efecte d‟h
 
 ## **1.8.2. Càlcul generació CO2.** 
 
-A través de “La _Guia pràctica per al càlcul d’emissions de gasos amb efecte d’hivernacle_ (GEH), març 2014, hem arribat a quantificar les emissions de GEH pel que fa al consum elèctric, tèrmic en el cas de l‟habitatge, i el relacionat amb la generació dels residus, i finalment, una estimació de la producción de CO2 per mobilitat. 
-
+A través de “La _Guia pràctica per al càlcul d’emissions de gasos amb efecte d’hivernacle_ (GEH), març 2014, hem arribat a quantificar les emissions de GEH pel que fa al consum elèctric, tèrmic en el cas de l‟habitatge, i el relacionat amb la generació dels residus, i finalment, una estimació de la producción de CO2 per mobilitat.
 
 <!-- pàgina 53 -->
 
@@ -1507,8 +1456,7 @@ Amb tot, la instal.lació genera un total de **34 tones CO2/any** .
 
 Tenint en compte que cada hectàrea de superfície vegetal (boscos i conreus de llenyoses) absorbeix 5 tones/any de CO2, caldran **7 ha de bosc** per a fixar els gasos emesos actualment. 
 
-Coneixent que el municipi disposa de més de 4.000 ha de bosc, U <u>totes les emissions generades per la nova proposta seran fixades amb escreix</u> U . 
-
+Coneixent que el municipi disposa de més de 4.000 ha de bosc, U <u>totes les emissions generades per la nova proposta seran fixades amb escreix</u> U .
 
 <!-- pàgina 54 -->
 
@@ -1548,8 +1496,7 @@ Aquesta alternativa respon a l'estat actual de les instal.lacions, avui dia func
 
 - La resta de l'àmbit estarà destinat a unitats d'acampada. 
 
-- En l'opció sense mur de defensa (alternativa P0) es delimita al S una zona de jardins privats per a prohibir la implantació d'unitats d'acampada. 
-
+- En l'opció sense mur de defensa (alternativa P0) es delimita al S una zona de jardins privats per a prohibir la implantació d'unitats d'acampada.
 
 <!-- pàgina 55 -->
 
@@ -1562,7 +1509,6 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 <!-- Start of picture text -->
 P0*<br>P1*<br>P2*<br><!-- End of picture text -->
-
 
 <!-- pàgina 56 -->
 
@@ -1609,8 +1555,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 |**Unitats d'Acampada Totals**|**306**|**332 **|**320**|**359**|**331 **|**368**|
 
 
-Quadre resum de les superfícies de totes les alternatives. 
-
+Quadre resum de les superfícies de totes les alternatives.
 
 <!-- pàgina 57 -->
 
@@ -1656,8 +1601,7 @@ Tot seguit desgranem les incidències de cadascuna de les tres alternatives per 
 
 - **Paisatge** . La bossa principal d'equipaments privats travessa el sector pel centre i obstrueix encara més les visuals de la façana marítima des de la meitat de ponent. A més, ofereix visuals destacades des dels punts d'observació definits. 
 
-- **Medi atmosfèric** . Implementació de mesures per a l'estalvi energètic. 
-
+- **Medi atmosfèric** . Implementació de mesures per a l'estalvi energètic.
 
 <!-- pàgina 58 -->
 
@@ -1703,8 +1647,6 @@ La valoració s‟ha fet atenent a uns valors que s‟han atribuït a les següe
 |Riscosnaturals|2|1,5|1|
 |**TOTAL**|**16,5**|**13,5**|**11**|
 
-
-
 <!-- pàgina 59 -->
 
 Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental estratégica simplificada del Pla **Maig** especial del càmping Port de la Vall a El Port de la Selva **2017** 
@@ -1727,8 +1669,7 @@ Com es desprèn del quadre resum anterior destaca com alternativa més viable i 
 
 - **Medi atmosfèric** . S'implementaran sistemes d'estalvi energètic per a reduir el consum d'energia. La unificació i continuïtat en un sol espai dels equipaments privats, afavorirà una major optimització i menor desplegament de les infraestructures. La disposició dels equipaments privats posaran les unitats d'acampada a recer de tramuntana. 
 
-- **Riscos naturals** . El risc d'inundabilitat queda anul.lat en desplaçar-se la bossa d'equipaments al N de la finca, sempre comptant amb la construcció del mur de defensa al límit S de la finca. 
-
+- **Riscos naturals** . El risc d'inundabilitat queda anul.lat en desplaçar-se la bossa d'equipaments al N de la finca, sempre comptant amb la construcció del mur de defensa al límit S de la finca.
 
 <!-- pàgina 60 -->
 
@@ -1752,8 +1693,7 @@ Tot seguit es plantegen els principals objectius i criteris ambientals adoptats 
 
 5. <u>Deixar els equipaments privats fora de la línia de servitud de protecció de la ZMT amb</u> l'objecte de poder tirar endavant amb les noves construccions. 
 
-6. <u>Increment del nombre de parcel.les de 306 actuals a 368 amb la nova distribució dels</u> equipaments privats i la construcció del mur de defensa hidràulica. 
-
+6. <u>Increment del nombre de parcel.les de 306 actuals a 368 amb la nova distribució dels</u> equipaments privats i la construcció del mur de defensa hidràulica.
 
 <!-- pàgina 61 -->
 
@@ -1779,8 +1719,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 1. U <u>Preservació de la integritat de la vegetació que entapissa els terrenys del càmping</u> U , tot i que majoritàriament es tracta de plantes introduïdes per fer ombra. 
 
-2. <u>Assolir un grau de millora ecològica de l'equipament</u> introduint U criteris de biodiversitat amb la plantació d‟arbres i arbusts autòctons diversos, resistents a l‟estrés hídric, el vent, la salinitat i la insolació. 
-
+2. <u>Assolir un grau de millora ecològica de l'equipament</u> introduint U criteris de biodiversitat amb la plantació d‟arbres i arbusts autòctons diversos, resistents a l‟estrés hídric, el vent, la salinitat i la insolació.
 
 <!-- pàgina 62 -->
 
@@ -1812,8 +1751,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 ## _2.5.1. Eficiència energètica de les edificacions._ 
 
-1. U <u>Adaptació al Decret 21/2006</u> U , de 14 de febrer, pel qual es regula l‟adaptació de criteris ambientals i d‟ecoeficiència en els edificis: solucions constructives en façanes, cobertes i finestres; aprofitament de la llum natural, il.luminació de baix consum, foment d‟energies renovables. 
-
+1. U <u>Adaptació al Decret 21/2006</u> U , de 14 de febrer, pel qual es regula l‟adaptació de criteris ambientals i d‟ecoeficiència en els edificis: solucions constructives en façanes, cobertes i finestres; aprofitament de la llum natural, il.luminació de baix consum, foment d‟energies renovables.
 
 <!-- pàgina 63 -->
 
@@ -1843,8 +1781,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 2. U <u>La gestió dels residus s‟adaptarà al Decret Legislatiu 1/2009</u> U , de 21 de juliol, pel qual s‟aprova el Text refós de la Llei 15/2003, de 13 de juny, reguladora dels residus. 
 
-3. <u>Elaboració d'un pla d'enderroc, separació i reaprofitament dels residus derivats dels</u> actuals equipaments privats, per al disseny dels previstos. 
-
+3. <u>Elaboració d'un pla d'enderroc, separació i reaprofitament dels residus derivats dels</u> actuals equipaments privats, per al disseny dels previstos.
 
 <!-- pàgina 64 -->
 
@@ -1868,8 +1805,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 7. Millora de la integració paisatgística amb la introducció d'espècies autòctones. 
 
-8. Assolir el certificat de qualitat ambiental ISO 14001. 
-
+8. Assolir el certificat de qualitat ambiental ISO 14001.
 
 <!-- pàgina 65 -->
 
@@ -1905,8 +1841,7 @@ Es proposen com a mesures pel foment en l‟estalvi d‟aigua:
 
 1. U <u>Reguladors de pressió de l‟aigua</u> U a cada comptador individual d‟entrada d‟aigua dels edificis i construccions, de manera que es garanteixi una sortida d‟aigua potable a una pressió màxima de 2,5 kg/cm2 tot l‟any. 
 
-2. U <u>Airejadors per a aixetes i dutxes</u> U , com a sistemes economitzadors d‟aigua i/o reductors de cabal, de manera que amb la pressió anterior es doni un cabal màxim de 8 l/mn per 
-
+2. U <u>Airejadors per a aixetes i dutxes</u> U , com a sistemes economitzadors d‟aigua i/o reductors de cabal, de manera que amb la pressió anterior es doni un cabal màxim de 8 l/mn per
 
 <!-- pàgina 66 -->
 
@@ -1948,8 +1883,7 @@ Impacte final: **compatible** .
 
 Instal.lació de vàters quimics per a buidar els dipòsits de les caravanes. 
 
-Impacte final: **compatible.** 
-
+Impacte final: **compatible.**
 
 <!-- pàgina 67 -->
 
@@ -1984,8 +1918,7 @@ _Plantació de moreres._
 
 _Impacte 2._ 
 
-A l'interior del bosc de ribera de la riera de la Vall, en el sector W i al costat de la caseta de serveis de la recepció, s'han inventariat plantes invasores com: canya, bàlsam, atzavara i figuera de moro. Qualificació de l‟impacte: U <u>compatible-moderat.</u> 
-
+A l'interior del bosc de ribera de la riera de la Vall, en el sector W i al costat de la caseta de serveis de la recepció, s'han inventariat plantes invasores com: canya, bàlsam, atzavara i figuera de moro. Qualificació de l‟impacte: U <u>compatible-moderat.</u>
 
 <!-- pàgina 68 -->
 
@@ -2011,8 +1944,7 @@ Impacte final: **compatible.**
 
 Quedarà prohibida la introducció de les plantes exòtiques i/o naturalitzadores que es llisten tot seguit: 
 
-UArbres <mark>acàcia</mark> ( _Robinia pseudoacacia)_ <mark>ailant</mark> ( _Ailanthus altissima)_ freixe americà _(Fraxinus pennsylvanica)_ freixe de flor ( _Fraxinus ornus_ ) Acàcia de tres punxes ( _Gleditsia tracanthos)_ <mark>mimosa</mark> ( _Acacia dealbata)_ morera del paper ( _Broussonetia papyrifera)_ negundo _(Acer negundo)_ <mark>troana</mark> _(Ligustrum lucidum)_ 
-
+UArbres <mark>acàcia</mark> ( _Robinia pseudoacacia)_ <mark>ailant</mark> ( _Ailanthus altissima)_ freixe americà _(Fraxinus pennsylvanica)_ freixe de flor ( _Fraxinus ornus_ ) Acàcia de tres punxes ( _Gleditsia tracanthos)_ <mark>mimosa</mark> ( _Acacia dealbata)_ morera del paper ( _Broussonetia papyrifera)_ negundo _(Acer negundo)_ <mark>troana</mark> _(Ligustrum lucidum)_
 
 <!-- pàgina 69 -->
 
@@ -2032,8 +1964,7 @@ aloe maculat _(Aloe maculata_ ) <mark>atzavares</mark> o figuerasses ( _Agave sp
 
 UGramínies per a hidrosembra i gespes _Eragrostis curvula Paspalum saurae_ “Kikuyu” o gram gruixut _Pennisetum clandestinum_ UAltres espècies (ornamentals, etc.) acant ( _Acanthus mollis) Arcthoteca calendula_ bambú o canya americana _Phyllostachys, Bambusa,_ <mark>canya</mark> ( _Arundo donax) Erigeron karvinskianus gasània (Gazania sp.)_ herba de la Pampa ( _Cortaderia selloana) nyàmera Helianthus tuberosus_ raïm de moro _Phytolacca americana Senecio angulatus_ UPlantes que haurien de comportar la seva retirada immediata d’un terreny atesa la seva demostrada capacitat invasora / de <u>dispersió</u> 
 
-_Aster pilosus Aster squamatus Datura stramonium Oxalis pes-caprae_ Tabac de jardí _Nicotiana glauca_ Seneci del Cap _Senecio inaequidens Solanum chrysotrichum_ 
-
+_Aster pilosus Aster squamatus Datura stramonium Oxalis pes-caprae_ Tabac de jardí _Nicotiana glauca_ Seneci del Cap _Senecio inaequidens Solanum chrysotrichum_
 
 <!-- pàgina 70 -->
 
@@ -2064,8 +1995,7 @@ Perspectiva on es veu l'efecte de barrera de les edificacions centrals.
 
 La redistribució de la bossa d'equipaments privats al sector N, a continuació de la recepció, suposarà un impacte positiu en el sentit que s'obriran les visuals de la façana marítima des de l'altre extrem del càmping. 
 
-Impacte final: **compatible** . 
-
+Impacte final: **compatible** .
 
 <!-- pàgina 71 -->
 
@@ -2091,8 +2021,7 @@ Visual de les edificacions des de llevant
 
 S'establiran els paràmetres edificatoris que regularan altures màximes, tipologies constructives, materials a utilitzar (pedra seca en substitució d'aplacats de pedra forana) i tonalitats a emprar (tons ocres i terrosos front els blancs i blaus actuals) amb l'objecte d'integrar al màxim les edificacions. 
 
-Impacte final: **compatible** . 
-
+Impacte final: **compatible** .
 
 <!-- pàgina 72 -->
 
@@ -2131,8 +2060,7 @@ _Mesura 1._
 
 Substitució per d'altres elements amb formes i colors acords amb l'entorn. 
 
-Impacte final: **compatible** . 
-
+Impacte final: **compatible** .
 
 <!-- pàgina 73 -->
 
@@ -2160,8 +2088,7 @@ Tal i com es desprén de l'estudi d'impacte i integració paisatgística (EIIP) 
 
 Les visuals des de la carretera GI-612 seran mitigades amb la plantació del talús del límit oest de l‟àmbit (punt 11 de l'EIIP), així com la millora del límit sud en contacte amb la riera (punt 5 de l'EIIP). 
 
-## Impacte final: **compatible-moderat** . 
-
+## Impacte final: **compatible-moderat** .
 
 <!-- pàgina 74 -->
 
@@ -2197,8 +2124,7 @@ Adaptació al Decret 21/2006, d‟adaptació de criteris ambientals i d‟ecoefi
 
 - El càmping portarà un registre trimestral del consum d‟energia per a avaluar les millores i consums anòmals. 
 
-- Foment de les energies renovables tot aprofitant el sostre dels edificis principals per a instal.lar plaques fotovoltaiques; a partir de les quals es pot escalfar l‟aigua de la piscina en temporada baixa i la dels sanitaris en temporada alta. 
-
+- Foment de les energies renovables tot aprofitant el sostre dels edificis principals per a instal.lar plaques fotovoltaiques; a partir de les quals es pot escalfar l‟aigua de la piscina en temporada baixa i la dels sanitaris en temporada alta.
 
 <!-- pàgina 75 -->
 
@@ -2225,8 +2151,7 @@ Qualificació de l‟impacte: moderat.
 
 ## _Mesura 1._ 
 
-S'introduirà un enllumenat públic eficaç i que causi la mínima contaminació lumínica. El disseny de les lluminàries serà de projecció horitzontal i les làmpades de VSAP. Adaptació al Decret 82/2005, de 3 de maig, que aprova el Reglament de desenvolupament de la Llei 6/2001, de 31 de maig, d‟ordenació ambiental de l‟enllumenat per a la protecció del medi nocturn, així com al RD 1890/2008, pel que s‟aprova el reglament d‟eficiència energètica en instal.lacions d‟enllumentat exterior. En les zones exteriors la instal.lació es farà amb pàmpols que tindran un flux a l‟hemisferi superior inferior a l‟1%. Qualificació final: **compatible** . 
-
+S'introduirà un enllumenat públic eficaç i que causi la mínima contaminació lumínica. El disseny de les lluminàries serà de projecció horitzontal i les làmpades de VSAP. Adaptació al Decret 82/2005, de 3 de maig, que aprova el Reglament de desenvolupament de la Llei 6/2001, de 31 de maig, d‟ordenació ambiental de l‟enllumenat per a la protecció del medi nocturn, així com al RD 1890/2008, pel que s‟aprova el reglament d‟eficiència energètica en instal.lacions d‟enllumentat exterior. En les zones exteriors la instal.lació es farà amb pàmpols que tindran un flux a l‟hemisferi superior inferior a l‟1%. Qualificació final: **compatible** .
 
 <!-- pàgina 76 -->
 
@@ -2261,8 +2186,7 @@ Qualificació final: **compatible** .
 
 ## _Mesura 2._ 
 
-En el sector NW, i en paral.lel amb la carretera GI-612, es localitza el punt verd de la instal.lació on s'acumulen la major part de contenidors grans de rebuig i selectiva. És l'indret on les empreses de recollida fan les buidades. Qualificació final: **compatible** . 
-
+En el sector NW, i en paral.lel amb la carretera GI-612, es localitza el punt verd de la instal.lació on s'acumulen la major part de contenidors grans de rebuig i selectiva. És l'indret on les empreses de recollida fan les buidades. Qualificació final: **compatible** .
 
 <!-- pàgina 77 -->
 
@@ -2300,8 +2224,7 @@ L‟Autor de l‟estudi
 
 ## Miquel Fort i Costa 
 
-Geòleg i Consultor ambiental, col.legiat nº 1.685 
-
+Geòleg i Consultor ambiental, col.legiat nº 1.685
 
 <!-- pàgina 78 -->
 
@@ -2311,8 +2234,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 ## **ANNEXES** 
 
-## **5.1. Reportatge fotogràfic** 
-
+## **5.1. Reportatge fotogràfic**
 
 <!-- pàgina 79 -->
 
@@ -2327,8 +2249,7 @@ Foto 1. Entrada al càmping des de la ctra de Port de la Selva a llançà.
 
 Foto 2. Camì perimetral que fa de límit N. 
 
-Foto 3. Àrea de gestió integral de residus. 
-
+Foto 3. Àrea de gestió integral de residus.
 
 <!-- pàgina 80 -->
 
@@ -2343,8 +2264,7 @@ Foto 4. Límit S confontant amb la riera de la Vall. Barbacoa amb sistema d'exti
 
 Foto 5. Font tipus amb aixeta reguladora. 
 
-Foto 6. Aparcament costat de recepció amb murets integrats construïts amb pedra seca. 
-
+Foto 6. Aparcament costat de recepció amb murets integrats construïts amb pedra seca.
 
 <!-- pàgina 81 -->
 
@@ -2357,8 +2277,7 @@ Foto 8. Aspecte de les parcel.les de muntanya amb torres d'aigua i llum.
 
 Foto 9. Edificació de serveis i taller al sector S. 
 
-41 
-
+41
 
 <!-- pàgina 82 -->
 
@@ -2373,8 +2292,7 @@ Foto 10. Espai de rentadors amb aixetes dosificadores.
 
 Foto 11. Parc infantil al costat de l'àrea de serveis. 
 
-Foto 12. Edificació de restaurant-bar amb façana amb pedra del lloc. 
-
+Foto 12. Edificació de restaurant-bar amb façana amb pedra del lloc.
 
 <!-- pàgina 83 -->
 
@@ -2392,7 +2310,6 @@ Foto  14.  Bungalous  amb<br>tonalitats  i  elements<br>constructius integradors
 <!-- Start of picture text -->
 Foto 15. Bungalous situats a<br>l'extrem NE.<br><!-- End of picture text -->
 
-
 <!-- pàgina 84 -->
 
 **Maig 2017** 
@@ -2406,8 +2323,7 @@ Foto 16. Carrer pavimentat a l'extrem E limitant amb el camí de ronda.
 
 Foto 17. Extrem SE amb la passera que travessa la riera de la Vall. 
 
-Foto 18. Parcel.les de mar. 
-
+Foto 18. Parcel.les de mar.
 
 <!-- pàgina 85 -->
 
@@ -2417,8 +2333,7 @@ Document Ambiental Estratègic per a l'inici del tràmit d'avaluació ambiental 
 
 ## **6. PLÀNOLS** 
 
-Mapa 1. Usos del sòl Mapa 2. Reportatge fotogràfic. Mapa 3. Perspectives Mapa 4. Conques visuals Mapa 5. Anàlisi d'alternatives. 
-
+Mapa 1. Usos del sòl Mapa 2. Reportatge fotogràfic. Mapa 3. Perspectives Mapa 4. Conques visuals Mapa 5. Anàlisi d'alternatives.
 
 <!-- pàgina 86 -->
 

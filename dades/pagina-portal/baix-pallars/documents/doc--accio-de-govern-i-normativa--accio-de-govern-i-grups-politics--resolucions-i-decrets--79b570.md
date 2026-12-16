@@ -8,9 +8,9 @@ titol: "212015"
 url: "https://seu-e.cat/documents/1578882/8995714/212015.pdf/1b11c620-e1c1-418f-b017-ff8609e96420"
 pdf: "https://seu-e.cat/documents/1578882/8995714/212015.pdf/1b11c620-e1c1-418f-b017-ff8609e96420"
 pagines: 6
-paraules: 2483
+paraules: 2467
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -79,7 +79,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectiticación, cancelación y oposición, comunicàndalo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Segons l'article 68 de la Llei 3/2012 (Modificació de l'article 206 del text refós de la
 Llei d'Urbanisme) i articles de la subsecció segona del Decret 64/2014, de 13 de
@@ -151,7 +150,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 a terme, o efectui la comunicació requerida o, si s'escau, ajusti les obres o les actuacions al
 contingut del títol administratiu atorgat o de la comunicació prèvia efectuada, llevat que
 aquests actes siguin manifestament it-legalitzables.
@@ -222,7 +220,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 En tot cas, s'ha d'advertir de les mesures de restauració de la realitat física alterada i l'ordre
 jurídic vulnerat que es podrien adoptar en el cas que l'acte no sigui jegalitzable o no es
 legalitzi de conformitat amb el requeriment efectuat o que calgui efectuar.
@@ -285,7 +282,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndalo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 obres executades i la reposició dels terrenys al seu estat inicial, a càrrec de la
 persona interessada i s'impediran definitivament els usos a què podrien donar lloc.

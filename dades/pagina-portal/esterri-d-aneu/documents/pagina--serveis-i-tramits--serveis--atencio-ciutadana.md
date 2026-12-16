@@ -23,6 +23,6 @@ Horari: dilluns a divendres (no festius) de 10:00 a 14:00 h.
 
 - Atenció telefònica de 8-14 h.: [+34 973 626 005](tel:+34973626005)
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3a2a9b6adb7a2aea6adb783a6b0b7a6b1b1aaa2ada6b6eda0a2b7)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6e0f041b001a0f030b001a2e0b1d1a0b1c1c070f000b1b400d0f1a)
 
 - Accés electrònic a través d'Internet: [https://www.seu-e.cat/web/esterrianeu](https://www.seu-e.cat/web/esterrianeu)

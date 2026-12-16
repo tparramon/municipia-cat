@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43068"
 titol: "Ordenança contra la contaminació odorífera"
 url: "https://godall.eadministracio.cat/preview-document/312bc15f-74da-4470-8d23-e27e043a4ccd"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrMpFNd1Ov528b0EZG3U-ruBT60qXP6hbCaayh-C1o_PS9M51zzuNrg5nTujKyGzMmxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrpblDF5WrphYXQqdGR52-PVzjLOHRrNY2a9bT4EUdrIKZf3e-l4DWzhkG72kcMr5mxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 21
 paraules: 8237
 extraccio: "text-natiu"

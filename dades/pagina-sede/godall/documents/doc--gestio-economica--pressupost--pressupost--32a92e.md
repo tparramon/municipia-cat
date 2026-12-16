@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43068"
 titol: "Informe 09/2025 Sindicatura Comptes"
 url: "https://godall.eadministracio.cat/preview-document/f4ac64a3-1048-46c7-b8df-f7b691e42ce6"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj3JYG3gC662ysPbsu8A1pyzcFmNz60jrylE6AVLcdN8Lz3-4970TnOx5ngHDq_UsGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj-1n9H88A3aYQJL940oazz6gq8-RN1Pu2BCvpw9vOIzDv1B-zAiHNDEIOnfeViDyWxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 144
 paraules: 44353
 extraccio: "text-natiu"

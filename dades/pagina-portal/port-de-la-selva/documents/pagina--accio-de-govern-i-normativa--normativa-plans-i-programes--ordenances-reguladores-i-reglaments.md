@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elportdelaselva/govern-obert-i-transparencia/acci
 data: "2017-04-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 190
+paraules: 196
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat, trobareu el text complert de les ordenances reguladores i reglaments, aprovats per l'ajuntament i que són vigents.
 
@@ -36,5 +36,5 @@ En aquest apartat, trobareu el text complert de les ordenances reguladores i reg
 - [Descarrega 1994 - Reglament del Servei d'Abastament i aigua potable](https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%27Abastament+i+aigua+potable/199383e0-e3b6-404f-b213-be444865f5ba)
 
 | Resum | Data publicació | Enllaç |
-|---|---|---|
+| --- | --- | --- |
 | Reglament del Servei d'Abastament d'Aigua Potable | 21-06-1994 |  |

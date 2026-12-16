@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/29328/0/cartipas+2023/fd24e83e-5d4f-4cb3-a1c0-
 pagines: 9
 paraules: 3333
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

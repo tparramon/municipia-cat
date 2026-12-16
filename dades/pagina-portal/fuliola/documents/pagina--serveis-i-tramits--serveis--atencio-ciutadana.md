@@ -25,4 +25,4 @@ Els canals d'accés als serveis de l'Ajuntament de la Fuliola són:
 
 - Atenció telefònica a través del telèfon: 973 570 013
 
-- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#c29a9a9a829a9a9aeca1a3b6)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2849425d465c49454d465c684e5d4441474449064b495c)
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#3d6565657d656565135e5c49)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7f1e150a110b1e121a110b3f190a131610131e511c1e0b)

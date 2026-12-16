@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/10970361/ACORD+APROVACIO+DEFINITIVA/2d1f
 pagines: 2
 paraules: 575
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

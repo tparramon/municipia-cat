@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/competencies+del+municipi/8907668e-c44
 pagines: 8
 paraules: 2653
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

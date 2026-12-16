@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/10970361/DOCUMENT+RESUM/3e2efa43-f3bb-44
 pagines: 3
 paraules: 1021
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

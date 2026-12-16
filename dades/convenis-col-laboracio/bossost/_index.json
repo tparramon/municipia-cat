@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25059",
+  "nom": "Bossòst",
+  "comarca": "Aran",
+  "provincia": "Lleida",
+  "web": "http://www.bossost.es",
+  "slug_portal": "bossost"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/bossost/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-d958d1",
+   "titol": "Convèni entre eth Conselh Generau d'Aran e es ajuntaments d'Aran qu'an Plan locau de joenessa entà implementar eth Projècte Tecnica compartida de Joenessa deth Conselh Generau d'Aran, exercici 2022-2023.",
+   "data": "2022-03-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2355/2022_11_2355_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2355/2022_11_2355_0.pdf",
+   "fitxer": "documents/CVL-2022-d958d1.md",
+   "pagines": 6,
+   "paraules": 1374,
+   "sha256": "28a4fa4ac68a72b6",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-79f116",
+   "titol": "Convèni entre eth Conselh Generau d'Aran e es ajuntaments d'Aran qu'an Plan locau de joenessa entà implementar eth Projècte Tecnic compartit de joenessa deth Conselh Generau d'Aran - Exercici 2020-2021.",
+   "data": "2020-12-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2409/2020_11_2409_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2409/2020_11_2409_0.pdf",
+   "fitxer": "documents/CVL-2020-79f116.md",
+   "pagines": 5,
+   "paraules": 1691,
+   "sha256": "a124688371972254",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-a6fac2",
+   "titol": "Conveni entre els ajuntaments d'Arres, Bausen, Es Bòrdes, Bossòst, Canejan, Les, Naut Aran, Vielha e Mijaran e Vilamòs per la prestació conjunta del Servei de Taxi en l'àmbit territorial d'aquests municipis.",
+   "data": "2018-01-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0236/2018_11_0236_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0236/2018_11_0236_0.pdf",
+   "fitxer": "documents/CVL-2018-a6fac2.md",
+   "pagines": 4,
+   "paraules": 1127,
+   "sha256": "c9e327539db77aa0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -21,7 +21,7 @@ Telèfon: 973 580460
 
 Fax: 973 580460
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#99f8f3ecf7edf8f4fcf7edd9fbf8ebfbfcf7eab7fdfdf5b7f7fced)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#56373c233822373b33382216343724343338257832323a78383322)
 
 Horari:
 

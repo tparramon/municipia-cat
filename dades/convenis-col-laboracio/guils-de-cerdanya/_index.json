@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17082",
+  "nom": "Guils de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.guils.cat",
+  "slug_portal": "guilsdecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/guilsdecerdanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-2ff2ac",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament de Guils de Cerdanya.",
+   "data": "2021-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3475/2021_11_3475_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3475/2021_11_3475_0.pdf",
+   "fitxer": "documents/CVL-2021-2ff2ac.md",
+   "pagines": 9,
+   "paraules": 3773,
+   "sha256": "3129f1aff59aa12c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

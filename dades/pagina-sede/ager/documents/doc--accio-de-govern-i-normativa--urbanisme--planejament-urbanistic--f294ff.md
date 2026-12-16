@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20260312_DOC_ANNEX2_SGEU0001_SGEU0001_8DD3B797-D05D-4A4A-AFC6-11A70200A635"
 url: "https://ager.eadministracio.cat/preview-document/1fd3473f-b8bf-4975-9cad-79b7acb25ef0"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkNqFJ1djjn5q3IUjovX6WjnibzJ_mQZ6nRhxYHjQEPMBYqklCj7qh1lVwLwvBpMkGxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJndRzJZuqXchYQgdn4LpYmnpFB5vuefAW0Kex4yzmJg3i_Hll0nWxDGNuTuXJ3ROrGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 11
 paraules: 5825
 extraccio: "text-natiu"

@@ -25,4 +25,4 @@ Pl. de la Vila, 1 - 25331 Tornabous (L'Urgell)
 
 - Atenció telefònica a través del telèfon: 973 570 233
 
-- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#b7efefeff7efefef99d4d6c3)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cdaca7b8a3b9aca0a8a3b98db9a2bfa3acafa2b8bee3aeacb9)
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#247c7c7c647c7c7c0a474550)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8cede6f9e2f8ede1e9e2f8ccf8e3fee2edeee3f9ffa2efedf8)

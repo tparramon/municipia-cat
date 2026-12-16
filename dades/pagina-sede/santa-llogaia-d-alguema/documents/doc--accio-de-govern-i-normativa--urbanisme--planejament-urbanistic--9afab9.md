@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "20201109_fProyecto Actividad E.S. Santa Llogaia d&#039;Alguema (2)"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/a5f05aa6-3315-4b02-8945-8b28d991d8d4"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg3B9U_jbJHauB6c9xWEwFHYQb6RKC78xYHPGw_YV8TreeUGi59VStI4UfspczrL7mxBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvKhatQDBx-cVWJePFE3dnxr8wtPsz5ONN_JxxOS_i3OeZ5p97AvdTyIUFXbdwu6ymxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 141
 paraules: 30652
 extraccio: "mixt"

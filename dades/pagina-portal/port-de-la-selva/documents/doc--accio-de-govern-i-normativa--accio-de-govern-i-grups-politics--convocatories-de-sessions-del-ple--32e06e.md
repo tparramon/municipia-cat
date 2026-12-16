@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad
 pagines: 1
 paraules: 172
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

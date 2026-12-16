@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25138",
+  "nom": "Montgai",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.montgai.cat",
+  "slug_portal": "montgai"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/montgai/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 23,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-e89cf0",
+   "titol": "Protocol general d'actuació entre el Departament de la Presidència de la Generalitat de Catalunya i l'Ajuntament de Montgai per al finançament de les obres de rehabilitació i millora de Cal Cassó del centre de dinamització i de foment de l'ocupació.",
+   "data": "2025-11-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0626/2025_5_0626_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0626/2025_5_0626_0.pdf",
+   "fitxer": "documents/CVL-2025-e89cf0.md",
+   "pagines": 7,
+   "paraules": 2909,
+   "sha256": "60c11078d708e8a2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-e4e895",
+   "titol": "Conveni de col·laboració 'Programa Treball, Talent i Tecnologia'.",
+   "data": "2022-06-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2803/2022_11_2803_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2803/2022_11_2803_0.pdf",
+   "fitxer": "documents/CVL-2022-e4e895.md",
+   "pagines": 9,
+   "paraules": 3002,
+   "sha256": "d262d41d17ba5851",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-491019",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Montgai i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Montgai-Butsènit).",
+   "data": "2021-07-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1476/2021_5_1476_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1476/2021_5_1476_0.pdf",
+   "fitxer": "documents/CVL-2021-491019.md",
+   "pagines": 7,
+   "paraules": 2570,
+   "sha256": "d265153362821dff",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

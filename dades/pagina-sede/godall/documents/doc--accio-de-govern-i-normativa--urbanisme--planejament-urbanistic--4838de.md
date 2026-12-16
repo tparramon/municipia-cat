@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "Projecte nou pou aigua potable"
 url: "https://godall.eadministracio.cat/preview-document/de1a3204-84ac-4e83-90eb-4fe7df83471c"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnLkPDUJxOpysYBys7aO9X3QxA5IQNAbwRMsv0EftzkXn93So9O4brzdqGXIWTF_8GxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnY5oGPssTHK_OCsZUhgb59pibwoxBGT-1QjVAU692VVDHgs4v1VTLIpbvLU-VlJRGxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 525
 paraules: 332845
 extraccio: "mixt"

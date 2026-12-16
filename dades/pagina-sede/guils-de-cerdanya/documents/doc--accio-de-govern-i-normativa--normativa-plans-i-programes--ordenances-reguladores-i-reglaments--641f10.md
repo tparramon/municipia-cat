@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "2024_08_14 Actualització PDA Guils de Cerdanya_s20240820"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/be26e3c4-4c5d-45ee-86f2-99e1f4069177"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm0_xwONOpSB1bJomx7ZD7rlSnfgQcz7E41Py6wcKFDMtG2mpvinlsRyFNcf8nvzc2xBcahb6P1Bdm4H3A-xDMz75Q7i05a3J9isEm7sRUP213O5XkSEPju9ZHBurqFrbDlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj8ycziDgaT7fmuUuD7BGedsQqIvjphwKHYuuGJgQeWEnm211SOWcxjELCaUxpsa32xBcahb6P1Bdm4H3A-xDMzsu8Y0EGkZX8qpYqQEm8RCcMoP0GPJImnPe5bq1Cskxi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 288
 paraules: 155846
 extraccio: "mixt"

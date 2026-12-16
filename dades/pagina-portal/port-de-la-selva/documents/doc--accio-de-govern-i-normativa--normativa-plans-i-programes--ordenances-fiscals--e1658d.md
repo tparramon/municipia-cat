@@ -8,9 +8,9 @@ titol: "OF núm 2 IAE"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+2+IAE.pdf/7f1a4a79-af68-4058-9350-742ceb025632"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+2+IAE.pdf/7f1a4a79-af68-4058-9350-742ceb025632"
 pagines: 10
-paraules: 4435
+paraules: 4251
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -80,8 +80,7 @@ A) L’Estat, les Comunitats Autònomes i les Entitats Locals, així com els Org
 
 B) Els subjectes passius que iniciïn l’exercici de la seva activitat en territori espanyol, durant els dos primers períodes impositius d’aquest impost en què es dugui a terme l’activitat. 
 
-Als efectes, es considerarà que es produeix aquest inici quan es tracti de entitats de nova creació o quan, havent estat creades amb anterioritat, hagin romàs inactives des de la seva constitució. Tanmateix, no es considerarà que s’ha produït l'inici quan, 
-
+Als efectes, es considerarà que es produeix aquest inici quan es tracti de entitats de nova creació o quan, havent estat creades amb anterioritat, hagin romàs inactives des de la seva constitució. Tanmateix, no es considerarà que s’ha produït l'inici quan,
 
 <!-- pàgina 3 -->
 
@@ -109,8 +108,7 @@ A efectes de l’aplicació de l’exempció prevista en aquesta lletra, es tind
 
 2a) L’import net del volum de negoci serà, en el cas dels subjectes passius de l’Impost sobre societats o dels contribuents per l’Impost sobre la renda de no residents, el del període impositiu respecte del qual hagués finalitzat el termini de presentació de declaracions per aquests tributs l’any anterior al de l’acreditament de l’Impost sobre activitats econòmiques. En el cas de les societats civils i les entitats a què es refereix l’article 35.4 de la Llei general tributària, l’import net del volum de negoci serà el que correspongui al penúltim any anterior al de l’acreditament d’aquest impost. Si el dit període impositiu hagués tingut una durada inferior a l’any natural, l’import net del volum de negoci s’elevarà a l’any. 
 
-3a) Per al càlcul de l’import del volum de negoci es tindrà en compte el conjunt de les activitats econòmiques exercides pel subjecte passiu. 
-
+3a) Per al càlcul de l’import del volum de negoci es tindrà en compte el conjunt de les activitats econòmiques exercides pel subjecte passiu.
 
 <!-- pàgina 4 -->
 
@@ -136,8 +134,7 @@ D) Les entitats gestores de la Seguretat Social i les Mutualitats de Previsió S
 
 E) Els organismes públics d’investigació i els establiments d’ensenyament en tots els seus graus costejats íntegrament amb fons de l’Estat, de les Comunitats Autònomes, o de les Entitats Locals, o per fundacions declarades benèfiques o d’utilitat pública, i els establiments d’ensenyament en tots els seus graus que, mancant d’ànim de lucre, estiguin en règim de concert educatiu, inclòs si faciliten als seus alumnes llibres o articles d’escriptori o els presten els serveis de mitja pensió o internat, i encara que, per excepció, venguin al mateix establiment els productes dels tallers dedicats al dit ensenyament, sempre que l’import d’aquesta venda, sense utilitat per a cap particular o tercera persona, es destini, exclusivament, a l’adquisició de matèries primes o al sosteniment de l’establiment. 
 
-F) Les associacions i fundacions de disminuïts físics, psíquics i sensorials, sense ànim de lucre, per les activitats de caràcter pedagògic, científic, assistencials i d’ocupació 
-
+F) Les associacions i fundacions de disminuïts físics, psíquics i sensorials, sense ànim de lucre, per les activitats de caràcter pedagògic, científic, assistencials i d’ocupació
 
 <!-- pàgina 5 -->
 
@@ -168,8 +165,7 @@ f) Les federacions i associacions de les entitats sense finalitats lucratives a 
 
 3. Els beneficis regulats en les lletres E) i F) de l'apartat 1 anterior tindran caràcter pregat i es concediran, quan procedeixi, a instància de part. 
 
-4. La aplicació de l’exempció de la lletra I) de l’apartat 1 anterior estarà condicionada a que l’entitat comuniqui a l’ajuntament que s’ha acollit al règim fiscal especial i al compliment dels requisits establerts en la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge. 
-
+4. La aplicació de l’exempció de la lletra I) de l’apartat 1 anterior estarà condicionada a que l’entitat comuniqui a l’ajuntament que s’ha acollit al règim fiscal especial i al compliment dels requisits establerts en la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge.
 
 <!-- pàgina 6 -->
 
@@ -191,8 +187,7 @@ f) Les federacions i associacions de les entitats sense finalitats lucratives a 
 
 ## **Article 6è. Procediment de concessió de beneficis fiscals** 
 
-1. Les sol·licituds per al reconeixement dels beneficis fiscals regulats als articles 4t i 5è d’aquesta ordenança amb caràcter pregat, quan no tinguin regulat un termini específic de presentació, s'han de presentar, juntament amb la declaració d'alta per l’impost, a l'entitat que dugui a terme la gestió censal, i hauran d'anar acompanyades de la documentació acreditativa. No obstant això, els beneficis sol·licitats abans que la liquidació corresponent adquireixi fermesa tindran efectes des de l'inici del període impositiu a què es refereix la sol·licitud, sempre que en la data d’acreditament del tribut haguessin concorregut els requisits legalment exigibles per al seu gaudiment. 
-
+1. Les sol·licituds per al reconeixement dels beneficis fiscals regulats als articles 4t i 5è d’aquesta ordenança amb caràcter pregat, quan no tinguin regulat un termini específic de presentació, s'han de presentar, juntament amb la declaració d'alta per l’impost, a l'entitat que dugui a terme la gestió censal, i hauran d'anar acompanyades de la documentació acreditativa. No obstant això, els beneficis sol·licitats abans que la liquidació corresponent adquireixi fermesa tindran efectes des de l'inici del període impositiu a què es refereix la sol·licitud, sempre que en la data d’acreditament del tribut haguessin concorregut els requisits legalment exigibles per al seu gaudiment.
 
 <!-- pàgina 7 -->
 
@@ -226,8 +221,7 @@ Quan al moment de practicar la liquidació es desconegui l’import net del volu
 
 ## **Article 9è. Coeficients de situació** 
 
-1. Als efectes del que preveu l'article 87 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, les vies 
-
+1. Als efectes del que preveu l'article 87 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, les vies
 
 <!-- pàgina 8 -->
 
@@ -266,8 +260,7 @@ CATEGORIA FISCAL DE LES VIES PÚBLIQUES
 
 1. El període impositiu coincideix amb l'any natural, excepte quan es tracta de declaracions d'alta per inici d'una activitat; en aquest cas comprendrà des de la data de començament de l'activitat fins el final de l'any natural. 
 
-2. L'impost s'acredita el primer dia del període impositiu i les quotes són irreductibles, excepte quan, en els casos de declaració d'alta per inici d'activitat, el dia de començament no coincideixi amb l'any natural, supòsit en el qual les quotes es calcularan proporcionalment al nombre de trimestres naturals que resten per finalitzar l'any, inclòs el de començament de l'exercici de l'activitat. 
-
+2. L'impost s'acredita el primer dia del període impositiu i les quotes són irreductibles, excepte quan, en els casos de declaració d'alta per inici d'activitat, el dia de començament no coincideixi amb l'any natural, supòsit en el qual les quotes es calcularan proporcionalment al nombre de trimestres naturals que resten per finalitzar l'any, inclòs el de començament de l'exercici de l'activitat.
 
 <!-- pàgina 9 -->
 
@@ -312,6 +305,5 @@ Els beneficis fiscals concedits a l’empara d’aquesta ordenança i que es pug
 
 ## **Disposició addicional segona** 
 
-Les modificacions produïdes per Llei de Pressupostos Generals de l'Estat o altra norma de rang legal que afectin a qualsevol element d'aquest Impost, seran d'aplicació automàtica dins de l'àmbit d'aquesta ordenança. 
-
+Les modificacions produïdes per Llei de Pressupostos Generals de l'Estat o altra norma de rang legal que afectin a qualsevol element d'aquest Impost, seran d'aplicació automàtica dins de l'àmbit d'aquesta ordenança.
 

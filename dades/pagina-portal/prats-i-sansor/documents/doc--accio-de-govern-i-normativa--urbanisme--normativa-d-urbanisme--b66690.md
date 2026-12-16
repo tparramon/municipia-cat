@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/10970361/RESOLUCIO+APROVACI%C3%93/718f15
 pagines: 2
 paraules: 458
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

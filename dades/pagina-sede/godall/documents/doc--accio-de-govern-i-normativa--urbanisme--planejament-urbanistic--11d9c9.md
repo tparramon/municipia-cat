@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "01_Projecte habitatge públic Casa Abadia"
 url: "https://godall.eadministracio.cat/preview-document/c32855ed-8aeb-4fec-8a30-47a025df16f5"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuW7wft36HkZt8NHsqv0-Hf3l6JMaWie_MHmgkFvOz2-ZM78jeA1o5netIWNDLvqBmxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoSxMIYrYl00NYrGakd1vZTjWQOMveUP8jZV6LA4a6hQpBEpXzk-RxcHDAzHTPl0G2xBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 779
 paraules: 438884
 extraccio: "mixt"

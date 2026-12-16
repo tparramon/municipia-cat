@@ -25,4 +25,4 @@ Av. Catalunya, 4 - 25334 Castellserà
 
 - Atenció telefònica a través del telèfon: 973 610 005
 
-- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#431b1b1b031b1b1b6d202237)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#84e5eef1eaf0e5e9e1eaf0c4e7e5f7f0e1e8e8f7e1f6e5aae7e5f0)
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#abf3f3f3ebf3f3f385c8cadf)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1879726d766c79757d766c587b796b6c7d74746b7d6a79367b796c)

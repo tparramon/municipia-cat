@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "00_Projecte aigua potable SECTOR 1"
 url: "https://godall.eadministracio.cat/preview-document/9a3eb542-efac-4dd6-aca4-71aab38dc02d"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJukCu5mYjRGX_vL5d8TlbUNVpmuRHlde6fTs2-9i-SlV35quUV-Si_UywwrCgEamk2xBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtWy2A7poUV5zYT87hqnV0WfvFJwQkZW1dZ_42PyRFavhXjaO6ozqFqw2tEdmZUOfWxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 337
 paraules: 128683
 extraccio: "text-natiu"

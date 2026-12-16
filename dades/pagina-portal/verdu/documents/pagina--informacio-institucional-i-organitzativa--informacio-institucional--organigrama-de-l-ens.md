@@ -21,7 +21,7 @@ Regidories
 
 | Àrea | Reponsable | Correu-e |
 | --- | --- | --- |
-| Alcalde, Regidora de Governació, Recursos Humans, Urbanisme, Economia, Salut i Turisme | Georgina Procter Pane | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7f1e131c1e131b1a3f091a0d1b0a511c1e0b) |
+| Alcalde, Regidora de Governació, Recursos Humans, Urbanisme, Economia, Salut i Turisme | Georgina Procter Pane | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b8d9d4dbd9d4dcddf8ceddcadccd96dbd9cc) |
 | Primera tinenta d’alcalde, Regidora de Esports, Festes i Benestar Social. | Gemma Grustan Vidal | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidor de Noves Tecnologies i transició energètica | Sergi Verdaguer Cos | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidora Educació, Igualtat i Joventut | Mariona Sanfeliu Pont | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
@@ -31,7 +31,7 @@ Regidories
 
 | Àrea | Reponsable | Correu-e |
 | --- | --- | --- |
-| Alcalde, Regidora de Governació, Recursos Humans, Urbanisme, Economia, Salut i Turisme | Georgina Procter Pane | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7f1e131c1e131b1a3f091a0d1b0a511c1e0b) |
+| Alcalde, Regidora de Governació, Recursos Humans, Urbanisme, Economia, Salut i Turisme | Georgina Procter Pane | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b8d9d4dbd9d4dcddf8ceddcadccd96dbd9cc) |
 | Primera tinenta d’alcalde, Regidora de Esports, Festes i Benestar Social. | Gemma Grustan Vidal | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidor de Noves Tecnologies i transició energètica | Sergi Verdaguer Cos | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidora Educació, Igualtat i Joventut | Mariona Sanfeliu Pont | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |

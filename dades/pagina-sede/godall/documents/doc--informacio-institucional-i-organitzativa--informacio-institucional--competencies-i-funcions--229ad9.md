@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43068"
 titol: "DECRET 2023-0077 [Resolució PR/2023/77 - Actuació genèrica]"
 url: "https://godall.eadministracio.cat/preview-document/f2bf9c73-aa73-4010-a9e8-265066f89c72"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiKQJXrV3FcVv7faXFEwH3rMTQnR95Rr05qzb2c0ArfLmIsmI2wozDd3j4QyjDhKNGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqnFW-Amnowi-xhDSBoN37xvTmYwWzvj3HkDoku_fr-lycnH5QpwAr5bwcnEI7KsbGxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 943
 extraccio: "text-natiu"

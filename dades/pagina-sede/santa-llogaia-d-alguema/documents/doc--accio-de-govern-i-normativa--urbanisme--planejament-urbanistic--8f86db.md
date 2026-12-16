@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "1725p_Projecte-signat"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/684b8ed0-a0e3-4c63-bc73-c76447414132"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnZjdCRQ9XD392hQQ7swo-2r2EgKKwTElaVaAXrjk6AHN-oWifoOaztJBtTJ8SaEKmxBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuTyGcTlSd-6alIU3RFMefxmR4_sZ9Zy9G7Nwe6bu8SpStAtN30IFo_yEBot3w51l2xBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 43
 paraules: 13253
 extraccio: "mixt"

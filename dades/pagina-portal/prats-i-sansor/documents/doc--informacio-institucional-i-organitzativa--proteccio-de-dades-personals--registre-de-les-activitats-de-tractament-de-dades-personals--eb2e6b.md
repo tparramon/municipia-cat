@@ -8,9 +8,9 @@ titol: "aprovacio registre activitats"
 url: "https://seu-e.cat/documents/29328/0/aprovacio+registre+activitats/3fb7973e-b9cc-4912-aab6-01d56685e329"
 pdf: "https://seu-e.cat/documents/29328/0/aprovacio+registre+activitats/3fb7973e-b9cc-4912-aab6-01d56685e329"
 pagines: 17
-paraules: 2593
+paraules: 2583
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
