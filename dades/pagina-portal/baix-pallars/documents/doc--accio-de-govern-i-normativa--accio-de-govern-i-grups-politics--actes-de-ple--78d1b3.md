@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_4_2014.pdf/9b9523bd-19c6-
 data: "2014-06-26"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_4_2014.pdf/9b9523bd-19c6-4476-8927-6b57baf7ff69"
 pagines: 12
-paraules: 4716
+paraules: 4676
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -63,7 +63,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -184,7 +183,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 El Consell Comarcal es compromet a dur a terme les anteriors actuacions amb
 mitjans propis i/o contractant serveis externs, al seu exclusiu càrrec.
 
@@ -299,7 +297,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 SEGON.- APROVACIÓ INICIAL DE L'ORDENANÇA REGULADORA DE
 L'ACAMPADA LLIURE A L'ENTORN DE L'ESTANY DE MONTCORTES.
 
@@ -357,7 +354,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 Article 2, Delimitació del concepte d'acampada lliure,
 
@@ -422,7 +418,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 2.- De caràcter greu: l'exercici de l'acampada lliure en llocs prohibits, quan no
 constitueixi infracció molt greu però s'hagi posat en perill el medi natural o la
@@ -489,7 +484,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:
 
@@ -547,7 +541,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-
 Vist l'escrit presentat per la Sra. Marta Avizanda Martínez i el Sr. Josep Piqué
 Palacín, en data 18 de juny de 2014, que consta a l'expedient, en el qual
 manifesten l'acceptació de la proposta inicial ofertada per Marta Avizanda, retirant
@@ -603,7 +596,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 11 -->
-
 
 La Secretària Vi
 

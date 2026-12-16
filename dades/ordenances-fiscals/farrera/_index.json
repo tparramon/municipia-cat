@@ -4,7 +4,8 @@
   "nom": "Farrera",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "https://www.ajuntamentfarrera.cat"
+  "web": "https://www.ajuntamentfarrera.cat",
+  "slug_portal": "farrera"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 6,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-d3e136",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Preus públics (BOPL 107)",
+   "data": "2024-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/107/202410704623.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/107/202410704623.pdf",
+   "fitxer": "documents/OF-2024-d3e136.md",
+   "pagines": 1,
+   "paraules": 240,
+   "sha256": "7998a111359bae79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17534149"
+  },
+  {
+   "id": "OF-2024-951742",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preus públics (BOPL 117)",
+   "data": "2024-06-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/117/202411704996.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/117/202411704996.pdf",
+   "fitxer": "documents/OF-2024-951742.md",
+   "pagines": 5,
+   "paraules": 1324,
+   "sha256": "960d82dafe1cf6ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17534149"
+  }
+ ]
 }

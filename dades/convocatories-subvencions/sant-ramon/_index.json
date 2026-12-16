@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25194",
+  "nom": "Sant Ramon",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://santramon.ddl.net",
+  "slug_portal": "santramon"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santramon/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-2e4645",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2025-12-24",
+   "url": "https://cido.diba.cat/subvencions/14590755",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010804.pdf",
+   "fitxer": "documents/CS-2025-2e4645.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "f1702386589d3098",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

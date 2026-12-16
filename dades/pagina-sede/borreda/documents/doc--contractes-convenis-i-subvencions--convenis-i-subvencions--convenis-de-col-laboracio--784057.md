@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "conveni signat"
 url: "https://borreda.eadministracio.cat/preview-document/61af4bf3-85cd-4a88-97d5-c5b51fef6c46"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJopf_D0DKJ0KrGVkMDQc59ICiIStgyUAo9H9Fxymw3uQlVO0FpAnpymz2TsGzzs5jmxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt-WR5f1MFSFDEL1va2HXP0qIiwHy9uMXrEywsB6kOKr2B5mzJfUyjTeGaAFFue0smxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 676
 extraccio: "ocr"

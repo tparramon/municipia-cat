@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "liquidació pressupost - compliment objectius estabilitat..."
 url: "https://oris.eadministracio.cat/preview-document/8b34f1b8-e4a2-492f-9750-1cc57cf544bc"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsgw1o0_RjnA2sWfA4HGXNoqeU3w-ly8BlK5YZRvlZkjYNOyiZ1n-DAxaRPNZOFZZWxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp5p29aeHRrRJVuoZWp3EwLtOIMzskdqfsLBQeK4TxndLVnIHoeG2oHUhu6E6Fr0ZWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 4
 paraules: 920
 extraccio: "ocr"

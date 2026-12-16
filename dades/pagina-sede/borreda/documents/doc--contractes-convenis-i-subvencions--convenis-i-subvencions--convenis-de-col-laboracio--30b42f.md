@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "20190325_CONVENI modificat"
 url: "https://borreda.eadministracio.cat/preview-document/1a8a56b2-47ba-4a2d-af38-64f8b04519f0"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl34HpcSjV3QH7XJI3an5lUHNGqOpeK9scrJAXpz4vBt3lEUP64_ZE-JT9HjQrkwemxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg65K0z4CkGwPVv_NHIRfPCtJ834eJPwcQMSTPjkAXbYAUUbGA7NrSro492oFmbYkGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 664
 extraccio: "text-natiu"

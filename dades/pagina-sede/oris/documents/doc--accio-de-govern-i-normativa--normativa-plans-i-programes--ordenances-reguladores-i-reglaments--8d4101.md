@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08150"
 titol: "DUPROCIM_ORIS_REVISIO_PUBLICA"
 url: "https://oris.eadministracio.cat/preview-document/bcbb1c18-9339-42ca-afdb-899e8f286fd5"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrH1_7DzxhUeHqt6j70qFQozjsFAtJetNypqGRNmMc05xXtXRrX2ZvsRPPkAteKKjGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJouL686YANeqLnBMN9lcngY9UBkQPNR45AeBAnLX4nuPmTUMcQDFYA6wQV2SlBmgDWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 96
 paraules: 29242
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS anex I Arnau Basco Cirera"
 url: "https://oris.eadministracio.cat/preview-document/e3d04fa5-76bb-457b-a92b-5a343f9a7889"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlednmS4va9M_Qci2AbCWecxamFMatOv0UeQSXxxUPvLt9rkDY7rbbaEg-L2oK70Y2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvqZUTpumQSzLE6ORElj3OTZxg6aMssbMmRauqDPLdP6oSMtbRDkBBiWDmeerElklGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 373
 extraccio: "ocr"

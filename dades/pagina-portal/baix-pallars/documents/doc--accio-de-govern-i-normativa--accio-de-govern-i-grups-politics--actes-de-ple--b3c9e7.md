@@ -8,9 +8,9 @@ titol: "ACTA 012018"
 url: "https://seu-e.cat/documents/1578882/9618776/ACTA+012018.pdf/17dd025f-f28b-44de-9d95-669a539cd4fa"
 pdf: "https://seu-e.cat/documents/1578882/9618776/ACTA+012018.pdf/17dd025f-f28b-44de-9d95-669a539cd4fa"
 pagines: 6
-paraules: 2134
+paraules: 2114
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,7 +64,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -123,7 +122,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 01/2018 /( 09/01/18 l Aprovació del Padró fiscal de la taxa pel servei de
 manteniment i conservació de les xarxes d'abastament
 d'aigua potable del 2on semestre del 2017 per import de
@@ -179,7 +177,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 Segon.- Aprovar inicialment el Pressupost General d'aquest Ajuntament per l'exercici
 
 econòmic 2018, el qual resumit per capítols és el seguent:
@@ -229,7 +226,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Secretaria Intervenció 1 0 24 l Parcial Ú
 

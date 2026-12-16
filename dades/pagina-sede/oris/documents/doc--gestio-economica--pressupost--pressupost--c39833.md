@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "PRESSUPOST 2019"
 url: "https://oris.eadministracio.cat/preview-document/e0b45403-8f06-4ce7-b7eb-a8933b5438a0"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqc7gKpWwh_vW0LJj7XWJ4niUrZOhEwYVzCH5GBsgWKMUIGYZpGH4wMAMhTtOKL1_GxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlwlwYhKbRP3NKRWXdnTkm_dsHY2RnJD3jUrv9V48Men0leEWXblYoXZ9zeLjwYwt2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 360
 extraccio: "text-natiu"

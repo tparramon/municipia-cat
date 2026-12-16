@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Jaume Toneu Toneu"
 url: "https://oris.eadministracio.cat/preview-document/6a9ed5d0-6e4e-4b0c-a0c3-68103a627ba3"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuj9dqyLC1G_YsvnTsYTF-ws4nY3_0OtCI43EGHq9qAJjqDSQIvdNrGIE_0WknylZGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjBN5JG00RiunF2B7J4bbj2DGoxcKixvsof-c9dLYrosVFBbO6vbIXvaTLVtTKSHWGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 350
 extraccio: "ocr"

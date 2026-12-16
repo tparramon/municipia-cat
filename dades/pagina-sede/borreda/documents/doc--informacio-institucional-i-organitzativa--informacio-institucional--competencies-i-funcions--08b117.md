@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "MEMORIA VALORADA CAMI DE ROTGERS."
 url: "https://borreda.eadministracio.cat/preview-document/bc78bd41-7079-4a73-b536-cf0b5d012e08"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtxfsBEYA-qETBwGmmdDRL8Vf6yvZjrXMlP9uokTiCPRJ0jZGlK8UZbXaGjnK4ESUWxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv7TREIxZWN7PMOtMEQEE78bzk262mzYT4TTN6kmUPrl7ZlQf1FTU-m_jck5Z9chcGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 52
 paraules: 15463
 extraccio: "mixt"

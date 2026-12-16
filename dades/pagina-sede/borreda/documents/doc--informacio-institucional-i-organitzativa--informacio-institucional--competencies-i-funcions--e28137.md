@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "ANUNCI BOP"
 url: "https://borreda.eadministracio.cat/preview-document/4f02be5d-047c-4a03-80a2-2b23a3503769"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmoecSpcwiliVPpOyzpaT74kRZl4cC8w4-R6uYuoEtJWB18d8-eThqEZGvpSS-XcZ2xBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrGw5NBMIHBLMvfrQoquq3sWoCo_DCqezKtmj4sgnfwXZdwXD2I_a82oQnnemj-vRmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 338
 extraccio: "text-natiu"

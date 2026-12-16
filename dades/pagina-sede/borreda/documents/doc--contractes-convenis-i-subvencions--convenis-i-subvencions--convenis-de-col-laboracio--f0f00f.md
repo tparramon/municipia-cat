@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "CONVENI COHESIO 2019 BORREDA sigant-1"
 url: "https://borreda.eadministracio.cat/preview-document/db8ebb49-7d66-4387-96be-e47c836b52e1"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkMWyp18C_eqrGxSu_2umXk--F4g1OjR_hG4PE8RI_d3sboo0ZaE8qULXq9vmxTC5GxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtRbUw7PRnrJtsUJwPdeqj7GhYiz0X_gXdw_GO4t1Ec8puo-M6LrYaW6Og62pS26WmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 5
 paraules: 1698
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "2_12_FP_PONT_SORRA_BORREDA_A2"
 url: "https://borreda.eadministracio.cat/preview-document/f7c90027-12ae-43dd-82a2-faed0b41d4e8"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7EUftYgHsSdQPDKVfoGBtGMr-gOH4-j2S4yOKwsdTH9aa8ff4TeXPMJI5MGGF5yWxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkCJGHFQf14gkqMK6eaLQEe-H5I5aQ8LBHn9hxWkcoReMsh4Ra0YfJTKOVkoQz9WlGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 658
 extraccio: "text-natiu"

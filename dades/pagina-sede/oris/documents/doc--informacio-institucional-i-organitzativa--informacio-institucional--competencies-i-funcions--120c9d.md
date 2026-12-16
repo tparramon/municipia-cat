@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Iria Toneu Soler"
 url: "https://oris.eadministracio.cat/preview-document/c91ee05a-647d-47dd-baad-87c9db5864ae"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmITWIp3Kf6_TuTeD3SZxq0hkhXVlZFB_gRxGwPQECUY6WVxOY9kv65J-4XoO-COM2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqj68uS-63eiJBWqdn5Pyt2iyJzzSBpHuI6dNJsyWDuUXkXVC1cf5Z4baEDbhu52i2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 394
 extraccio: "ocr"

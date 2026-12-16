@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "Funcions i competències"
 url: "https://oris.eadministracio.cat/preview-document/42219c96-e326-4490-8b5e-c62a5e4314fd"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpBD_YsfcKQRBtrftnhPzjt9gG0GhZa9JIahaTJFCytR0unR_Pq8ciAT61wORPDT5mxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvlIiy5_cpHKEY3Dfq6XX2yzQStwVgdb361ph0ZRh0cWkhiB3rXL99E046vJ71Ps1GxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 1
 paraules: 114
 extraccio: "text-natiu"

@@ -21,7 +21,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | Alcalde-President |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#66070c130812070b030812260b090812090a0f130a0a030f02074802020a48080312) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fa9b908f948e9b979f948eba9795948e9596938f96969f939e9bd49e9e96d4949f8e) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | 15.316,23€ |
 | Dietes anuals (màxim) | nul |
@@ -30,7 +30,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | Tinent d'alcalde |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1b7a716e756f7a767e756f5b7674756f7477726e77777e727f7a357f7f7735757e6f) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#51303b243f25303c343f25113c3e3f253e3d38243d3d343835307f35353d7f3f3425) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -39,7 +39,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDORA |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7b1a110e150f1a161e150f3b1614150f1417120e17171e121f1a551f1f1755151e0f) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e889829d869c89858d869ca88587869c8784819d84848d818c89c68c8c84c6868d9c) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -48,7 +48,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1b0bba4bfa5b0bcb4bfa591bcbebfa5bebdb8a4bdbdb4b8b5b0ffb5b5bdffbfb4a5) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#335259465d47525e565d47735e5c5d475c5f5a465f5f565a57521d57575f1d5d5647) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -57,7 +57,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDORA |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3859524d564c59555d564c785557564c5754514d54545d515c59165c5c5416565d4c) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4d2c273823392c202823390d202223392221243821212824292c6329292163232839) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -66,7 +66,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#64050e110a100509010a1024090b0a100b080d110808010d00054a0000084a0a0110) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1879726d766c79757d766c587577766c7774716d74747d717c79367c7c7436767d6c) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -75,7 +75,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | Partit Popular |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#70111a051e04111d151e04301d1f1e041f1c19051c1c151914115e14141c5e1e1504) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#24454e514a504549414a5064494b4a504b484d514848414d40450a4040480a4a4150) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -87,7 +87,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | Alcalde-President |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#66070c130812070b030812260b090812090a0f130a0a030f02074802020a48080312) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fa9b908f948e9b979f948eba9795948e9596938f96969f939e9bd49e9e96d4949f8e) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | 15.316,23€ |
 | Dietes anuals (màxim) | nul |
@@ -96,7 +96,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | Tinent d'alcalde |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1b7a716e756f7a767e756f5b7674756f7477726e77777e727f7a357f7f7735757e6f) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#51303b243f25303c343f25113c3e3f253e3d38243d3d343835307f35353d7f3f3425) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -105,7 +105,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDORA |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7b1a110e150f1a161e150f3b1614150f1417120e17171e121f1a551f1f1755151e0f) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e889829d869c89858d869ca88587869c8784819d84848d818c89c68c8c84c6868d9c) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -114,7 +114,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1b0bba4bfa5b0bcb4bfa591bcbebfa5bebdb8a4bdbdb4b8b5b0ffb5b5bdffbfb4a5) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#335259465d47525e565d47735e5c5d475c5f5a465f5f565a57521d57575f1d5d5647) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -123,7 +123,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDORA |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3859524d564c59555d564c785557564c5754514d54545d515c59165c5c5416565d4c) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4d2c273823392c202823390d202223392221243821212824292c6329292163232839) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -132,7 +132,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | IxM (ERC) |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#64050e110a100509010a1024090b0a100b080d110808010d00054a0000084a0a0110) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1879726d766c79757d766c587577766c7774716d74747d717c79367c7c7436767d6c) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |
@@ -141,7 +141,7 @@ Per assitència al Ple de l'ajuntament de Montoliu de Lleida, a les bases dels p
 | Càrrec | REGIDOR |
 | Partit Polític | Partit Popular |
 | Membre de la Junta de Govern | NO |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#70111a051e04111d151e04301d1f1e041f1c19051c1c151914115e14141c5e1e1504) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#24454e514a504549414a5064494b4a504b484d514848414d40450a4040480a4a4150) |
 | Tipus | càrrec electe |
 | Retribució bruta anual | nul |
 | Dietes anuals (màxim) |  |

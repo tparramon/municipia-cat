@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "Certificat d&#039;acord"
 url: "https://oris.eadministracio.cat/preview-document/c20bdeb7-65e3-40e7-9b46-a7b99cd44cd1"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJstB6RFIuZB8YoOMRa6Uy374uERNDILwv0lZg40UBMoBYqL12PTQ6XMny1NQkNolEWxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtQ5ynjc9dKKi4EDbBbq9G9RptVP0r-Ebp1iUxoJQQYr1vwh341yv_h8EmtekNwXMWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 11
 paraules: 2501
 extraccio: "text-natiu"

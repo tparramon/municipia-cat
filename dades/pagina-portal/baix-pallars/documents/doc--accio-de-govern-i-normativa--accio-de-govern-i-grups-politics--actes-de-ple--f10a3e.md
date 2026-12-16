@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_6_2014.pdf/36f7c559-7351-
 data: "2014-09-25"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_6_2014.pdf/36f7c559-7351-4f18-9e94-3451ef0cb61d"
 pagines: 22
-paraules: 9842
+paraules: 9766
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -131,7 +131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats
 des de la darrera sessió plenària, la qual ha estat lliurada juntament amb la
 convocatòria d'aquesta sessió perquè els membres de la Corporació en tinguin
@@ -189,7 +188,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 en l'arrebossat de la paret del i refere la tanca deteriorada del mateix , del
 nucli de
@@ -254,7 +252,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancetación y aposición, 
 
 <!-- pàgina 5 -->
 
-
 TERCER.- APROVACIÓ DE LA RENÚNCIA DE LES ACTUACIONS INCLOSES EN
 EL PUOSC 20411 1 2012.
 
@@ -308,7 +305,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 de les anualitat 2011 i 2012 esmentades, es creu necessari acordar la renúncia a
 les mateixes destinant el 5090 de la subvenció inicialment atorgada al pagament de
@@ -370,7 +366,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Primer.- Aprovar la memòria del projecte de "Neteja dels pobles i desbrossada de
 camins al Terme Municipat de Baix Pallars".
 
@@ -429,7 +424,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 ACORDEN:
 
 Primer.- L'Ajuntament de Baix Pallars autoritza que els comunals de Buseu, Sarroca i Sant
@@ -486,7 +480,6 @@ Los datos personales que nos ha proporcionado formar parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 Tercer.- Notificar la present Resolució a la Sra. Anna Servent Grau i al Sr. Jordi
 Canut Bartra, pel seu coneixement i als efectes oportuns.
@@ -546,7 +539,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 — — Tipus de caça: caça major i menor,
 
@@ -614,7 +606,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-
 Vuitena.- Presentació d'ofertes i documentació administrativa.
 
 Les ofertes es presentaran a l'Ajuntament, C/ Sant Sebastià, n. 1, Gerri de la Sal, en horari
@@ -681,7 +672,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 SOBRE 4B9
 OFERTA ECONÒMICA
@@ -753,7 +743,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 13 -->
-
 
 Tretzena.- Garanties.
 
@@ -889,7 +878,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 la fegislació continguda en el Text refós de la Llei de contractes del sector públic, aprovat pel
 Reial decret legislatiu 3/2011, de 14 de novembre, i les seves disposicions de
 desenvolupament, per a resoldre els dubtes i llacunes que es puguin presentar:
@@ -949,7 +937,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 16 -->
-
 
 (Únicament caldrà emplenar tes caselles que correspongui amb una X)
 
@@ -1132,7 +1119,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-
 Enguany celebrem 5 anys de la primera consulta popular a Arenys de Munt, un fet
 que ens va fer adonar que aquesta via era possible, i que va evidenciar que hi havia
 molts catalans i catalanes que estàvem disposats a tirar endavant i a mobilitzar-nos
@@ -1191,7 +1177,6 @@ Les datos personales que nos he proporcionado forman parte de nuestros ficheros 
 Puede ejorcer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 20 -->
-
 
 consulta que hem demanat i que ens hem compromès a tirar endavant els
 ajuntaments catalans de forma reiterada.
@@ -1252,7 +1237,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a fa dirección arriba referenciada.
 
 <!-- pàgina 21 -->
-
 
 9.2.- El Sr. Jaume Montaner Capdevila, regidor del grup CIU, pregunta sobre la
 possibilitat de demanat un ajut Leader pel Llac de Montcortés,

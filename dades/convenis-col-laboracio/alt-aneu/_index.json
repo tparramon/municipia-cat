@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25024",
+  "nom": "Alt Àneu",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://www.altaneu.cat",
+  "slug_portal": "altaneu"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/altaneu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2020-022476",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Alt Àneu, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Alt Àneu en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1186/2020_5_1186_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1186/2020_5_1186_0.pdf",
+   "fitxer": "documents/CVL-2020-022476.md",
+   "pagines": 8,
+   "paraules": 4233,
+   "sha256": "6b44944a864bbeac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-b246ff",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament d'Alt Àneu per a la itinerància de l'exposició 'Festes del foc als Pirineus'.",
+   "data": "2018-05-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0200/2018_5_0200_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0200/2018_5_0200_0.pdf",
+   "fitxer": "documents/CVL-2018-b246ff.md",
+   "pagines": 3,
+   "paraules": 1204,
+   "sha256": "c009cface868d751",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "DECRET 2018-0028 [Resolució aprovació liquidació pressupost 2017]"
 url: "https://oris.eadministracio.cat/preview-document/4b88417c-134a-4439-83e2-8486f7620fa1"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo7DGMEPjozxUzyumUS4wtvlk_tUmiNYIPoS4d91h2Y65lAkzDxnClX2B1ExZ-CrEmxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm-VhICuCEGtZOiAG_YmWyqsTiLPwYKzPj_1OUOaFpIKQ1WcfWWeRK8c9qyCR97zRmxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 4
 paraules: 923
 extraccio: "text-natiu"

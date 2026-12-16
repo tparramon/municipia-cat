@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/ACTA+022015.pdf/268a8d64-9c96-
 data: "2015-03-27"
 pdf: "https://seu-e.cat/documents/1578882/6619088/ACTA+022015.pdf/268a8d64-9c96-464e-9431-c0ca7b26db81"
 pagines: 24
-paraules: 10643
+paraules: 10563
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -59,7 +59,6 @@ Los datos personales que nos Ha proporcionado formen parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicíndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 4.- Aprovació de Conveni entre el Museu de de la Ciència i de la Tècnica de
 Catalunya i l'Ajuntament de Baix Pallars.
@@ -125,7 +124,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 PRIMER.- APROVACIÓ, SI S'ESCAU, DE L'ACTA DE LA SESSIÓ ANTERIOR.
 
 Atès el que disposen l'article 110.3 del Decret Legislatiu 2/2003, de 28 d'abril, pel
@@ -182,7 +180,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 . Decret 13/2015, de data 18 de febrer de 2015, ae qual es ratifica la suspensió de
 les obres que es realitzen pel Sr. MAS i la finca BERERS, col
@@ -244,7 +241,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 D'una banda, el senyor Jaume Perarnau i Llorens, director del Museu de la Ciència i de la
 Tècnica de Catalunya.
@@ -315,7 +311,6 @@ Puede ejercer sus derechos de ecceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 6 -->
 
-
 . Decret 23/2015, de data 10 de març de 2015, pel qual s'aproven factures de
 despeses del mes de gener per import total de 20.321,56 € i del mes de febrer per
 import total de 3.078,26 €.
@@ -371,7 +366,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 A) Participar en les comissions i els grups de treball que estableixi el Sistema Territorial
 del Museu de la Ciència i de la Tècnica de Catalunya per tal d'organitzar el treball
@@ -442,7 +436,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 l'inici de la deliberació i presa de decisió pels membres de l'òrgan de govern del Museu de (a
 Ciència i de la Tècnica de Catalunya.
 
@@ -503,7 +496,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 Primer.- Adherir-se a l'Associació de Museus i Equipaments Patrimonials de l'Alt
 Pirineu i Aran i aprovar els seus Estatuts que figuren en els antecedents.
 
@@ -563,7 +555,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito 8 ia dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 ARTICLE 2, FET IMPOSABLE,
 
@@ -627,7 +618,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-
 5.4.- s'estabelix la seguent bonificació: Ruta Pirineus 2x1 i Fent País 2X1.
 ARTICLE 6. OBLIGACIÓ I FORMA DE PAGAMENT.
 
@@ -682,7 +672,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 dins dels qual els interessats podran examinar-lo i plantejar les reclamacions que
 estimin oportunes.
@@ -740,7 +729,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancefación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 13 -->
-
 
 Són subjectes passius de la taxa, en concepte de contribuents, les persones
 físiques o jurídiques que es beneficiin, utilitzin o aprofitin les sales de l'Alfoli de la
@@ -804,7 +792,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Article 8è. Responsabilitat d'us
 
 Quan per l'us, gaudiment o aprofitament de qualsevol de les sales de l'Alfoli de la
@@ -866,7 +853,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 15 -->
-
 
 El Ple de la Corporació, per majoria dels membres presents, cinc dels set membres
 que integren la Corporació, els regidors Srs. Josep M. Semino Laguia, Albert Font
@@ -985,7 +971,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-
 Vist que en data 18 de juliol de 2014 s'ens va comunicar la sentència dictada pel
 Tribunal Superior de Justicia de Catalunya, Sala de la Contenciós - Administratiu,
 Secció Cinquena, del Recurs d'apel-lació número 30/2011, de data 7 de juliol de
@@ -1049,7 +1034,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 18 -->
 
-
 Primer.- Donar compliment a la sentència dictada pel Tribunal Superior de Justicia
 de Catalunya, Sala de la Contenciós — Administratiu, Secció Cinquena, del Recurs
 d'apel-lació número 30/2011, de data 7 de juliol de 2014, interposat per
@@ -1112,7 +1096,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-
 Vist l'informe de valoració dels serveis tècnics municipal, de data 18 de març de
 2015, que consta a l'expedient.
 
@@ -1170,7 +1153,6 @@ Los datos personales que mos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 20 -->
-
 
 temps immemorial al poble d'Ancs, ara integrat al municipi de Baix Pallars, com a
 finques comunals o del comú de veins d'Ancs.
@@ -1241,7 +1223,6 @@ Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, 
 
 <!-- pàgina 21 -->
 
-
 Col-legi de Notaris de Catalunya, i l'escriptura de ratificació, de data 5 d'abril
 de 2011, davant del Sr. Vicente Daudi Arnal, Notari de l'Hl-lustre Col-legi de
 Notaris de Catalunya.
@@ -1300,7 +1281,6 @@ Los datos personales que nos ha proporcionado forman parte de nuesiros ficheros 
 Puede gjercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 22 -->
-
 
 Segon.- Demanar a la Societat de Caçadors de Gerri de la Sal que identifiqui i censi
 els animals a les oficines municipals, d'acord amb el que preveu el Decret

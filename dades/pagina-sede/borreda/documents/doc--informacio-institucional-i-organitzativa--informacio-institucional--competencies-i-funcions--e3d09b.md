@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "1_Memoria_FP_PontDeLaSorra_Borreda"
 url: "https://borreda.eadministracio.cat/preview-document/d5ea0a55-34c4-43c8-baa9-cf2d587e39d8"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvb568VfgQvRBAmOJRx1e4eDSHtd2hVzPZK0PuVIQP88mObYjAHow5GMg64IXssBxmxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn8SnZf7c3IftV0A4Y2jpHxt09Fd6ehvfXIkwijU5g92BQfoSH4ilqpUW7IzxS-tmmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 27
 paraules: 7372
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "LLISTAT ADMESOS I EXCLOSOS definitiu"
 url: "https://borreda.eadministracio.cat/preview-document/ed97bb0c-cf7b-4ca1-8f80-369530c91f26"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjcscLvHcx-hyNfAIhEUFySE2uyfPkHKJTGDBxkK5RfceJLG87cBhI7BXux1qBTMfGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnL4401Ux9_VpTrVGPye7-no-GfqJh-KK91yQHc_Ojn-gYBF1xEc6jdCa5aWnYZ6EWxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 292
 extraccio: "text-natiu"

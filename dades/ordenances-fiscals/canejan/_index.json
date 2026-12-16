@@ -4,7 +4,8 @@
   "nom": "Canejan",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://www.canejan.org"
+  "web": "http://www.canejan.org",
+  "slug_portal": "canejan"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-28ca51",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 73)",
+   "data": "2024-04-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/73/20247302998.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/73/20247302998.pdf",
+   "fitxer": "documents/OF-2024-28ca51.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "8ed17d124288eacb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17230806"
+  },
+  {
+   "id": "OF-2024-37c452",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre bens immobles (BOPL 212)",
+   "data": "2024-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208917.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208917.pdf",
+   "fitxer": "documents/OF-2024-37c452.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "bddda352528a1e24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349901"
+  },
+  {
+   "id": "OF-2024-c2f8f0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost sobre bens immobles (BOPL 250)",
+   "data": "2024-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011053.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011053.pdf",
+   "fitxer": "documents/OF-2024-c2f8f0.md",
+   "pagines": 1,
+   "paraules": 328,
+   "sha256": "e28841b1459dabce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349901"
+  }
+ ]
 }

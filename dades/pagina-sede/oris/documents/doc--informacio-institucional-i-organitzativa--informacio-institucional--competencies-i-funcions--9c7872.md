@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECRET 2019-0146 [Resolució Junta de Govern Local]"
 url: "https://oris.eadministracio.cat/preview-document/6f7fdde9-7410-4d19-9796-10fcbab176c6"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqZfpLlD5og4TqJSaTHP1tGDucKo8VSUzwNMFGE_wYfDN1FvUQhQuJIc4Fwd_8xstGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkU0GRfs0fslCjzlHbtOBOyqGQd5s8ioiBRuQBSyrBSm93WorZiOGdWIcUzPT7hU1WxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 1019
 extraccio: "text-natiu"

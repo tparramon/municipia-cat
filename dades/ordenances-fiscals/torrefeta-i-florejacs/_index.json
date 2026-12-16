@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25907",
+  "nom": "Torrefeta i Florejacs",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://torrefeta.ddl.net",
+  "slug_portal": "torrefetaiflorejacs"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torrefetaiflorejacs/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 6,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-4235bb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPL 205)",
+   "data": "2024-10-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/205/202420508430.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/205/202420508430.pdf",
+   "fitxer": "documents/OF-2024-4235bb.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "ba2c1d4b68077469",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288446"
+  },
+  {
+   "id": "OF-2024-a13065",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 244)",
+   "data": "2024-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010419.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010419.pdf",
+   "fitxer": "documents/OF-2024-a13065.md",
+   "pagines": 2,
+   "paraules": 484,
+   "sha256": "9bbc4ad65a43e446",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288446"
+  },
+  {
+   "id": "OF-2026-3be739",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa pel subministrament d'aigua (BOPL 37)",
+   "data": "2026-02-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/37/20263701303.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/37/20263701303.pdf",
+   "fitxer": "documents/OF-2026-3be739.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "a626bf946663c5b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139128"
+  },
+  {
+   "id": "OF-2026-1ee904",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa pel subministrament d'aigua (BOPL 92)",
+   "data": "2026-05-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/92/20269203791.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/92/20269203791.pdf",
+   "fitxer": "documents/OF-2026-1ee904.md",
+   "pagines": 2,
+   "paraules": 463,
+   "sha256": "f4ec0dddde0965d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139128"
+  }
+ ]
+}

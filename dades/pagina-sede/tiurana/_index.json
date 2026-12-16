@@ -1,0 +1,80 @@
+{
+ "municipi": {
+  "ine": "25222",
+  "nom": "Tiurana",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.tiurana.cat",
+  "slug_portal": "tiurana"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://tiurana.eadministracio.cat/transparency/4bfffe94-eea4-4931-8318-2806b98a6a81/",
+    "cami": "2. NORMATIVA / 2.3. ALTRES DISPOSICIONS"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 34706,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 111
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--41eb5e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25222",
+   "titol": "INSTRUCCIO SISTEMA INTERN ALERTES",
+   "url": "https://tiurana.eadministracio.cat/preview-document/dca93ce1-7325-40ff-93c9-7d2e000ac6c7",
+   "data": null,
+   "dins_de": "https://tiurana.eadministracio.cat/transparency/4bfffe94-eea4-4931-8318-2806b98a6a81/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5172,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "7fdcdad66799a684c630055831d4459f6ec2ec258134321b8bbaa033a0a4f3bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--41eb5e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d863e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25222",
+   "titol": "DUPROCIM Tiurana",
+   "url": "https://tiurana.eadministracio.cat/preview-document/26bf3b76-c2fd-4e70-8224-b9f5775012a2",
+   "data": null,
+   "dins_de": "https://tiurana.eadministracio.cat/transparency/4bfffe94-eea4-4931-8318-2806b98a6a81/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 29534,
+   "pagines": 100,
+   "extraccio": "text-natiu",
+   "sha256": "d4255915933c4fff9e64bf0ec925b28486a34891a0197871596584330e7e49cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d863e0.md"
+  }
+ ],
+ "pendents": 0
+}
