@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "00 PBE PISTA PADEL Signat"
 url: "https://borreda.eadministracio.cat/preview-document/9b2c1a1e-ceb1-4f74-8805-01dccd498b9f"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh4sj7_k-1cc0fMayN1r2R41uULknsEN0pynhY7YNI-fjrtXDAaLbPab4_CdnCFwYGxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr3XKqguGVQx0F7-x5FMmlPjQmnR_FBlshRhkXlFXgtqz_GWDMPRKv4DqgONzb7-YGxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 91
 paraules: 48309
 extraccio: "mixt"

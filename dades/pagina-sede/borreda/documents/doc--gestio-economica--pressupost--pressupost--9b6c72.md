@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08024"
 titol: "ANUNCI BOP COMPTE GENERAL"
 url: "https://borreda.eadministracio.cat/preview-document/6284a998-22d6-42b9-b168-550d8fd3a627"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq953MqfN-tkzFXAezfnrcSlw5loArvzfljC08GOZDS1Wpoobym98gKa9YoMpYASjmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJne1xBzVoNWd3NI2WrIdWQFNVuP5JRy5QKQhSL2_X0SwlIOlK3X8-ptfRjYXu_6z_GxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 127
 extraccio: "text-natiu"

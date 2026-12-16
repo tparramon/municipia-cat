@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "pla programa activitats 2024"
 url: "https://borreda.eadministracio.cat/preview-document/840f37b0-55fd-418a-98f8-8f79032cc0da"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv3MQZinVIU5DxU_ItEdiVBJB2BdwmI4BOGrywafsQDoMbcSZ5XuzG1AOTtdAfD66mxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiSWyPrLqZpDQdzQtKVcQ3FouSqrMF9JnLnW9fvmd_snFYqiEHAcBhhqhOwNsVAtD2xBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 26
 paraules: 8126
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "PASSATGE CAMP FUTBOL 2018"
 url: "https://borreda.eadministracio.cat/preview-document/99b7fd06-59ed-4fb3-b6ee-9ec0e93c66c1"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlXa6-Z4yuiHzZlCJIOV2UHH0FYvk6aAs3S0Xq-mzbOjpd21KRM1gAfSmQoDXby_s2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmBfH6jSM0Cveh_6ZWImHThqMXkDs2bKM0CumcUMbOvKPYKv_nAQbssai4uH4r6jt2xBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 132
 paraules: 72084
 extraccio: "mixt"

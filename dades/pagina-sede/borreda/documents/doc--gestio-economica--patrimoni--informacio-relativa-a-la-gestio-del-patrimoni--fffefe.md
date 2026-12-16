@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08024"
 titol: "gpalib-a"
 url: "https://borreda.eadministracio.cat/preview-document/bff8f45d-c1ba-40d8-90d1-30698597b674"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjd7ghHdF9rVPf34sFX4nrjpkXc2Is5INvhlU84qUGjt1GkgI3B1S47AFYR1bct74GxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmIOexwFuzvXe9j44Ze2lv3x3WKy7oQsorJUrOAEMB1ofYVtsBxTFbSAQ_90mltpH2xBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 25
 paraules: 8622
 extraccio: "text-natiu"

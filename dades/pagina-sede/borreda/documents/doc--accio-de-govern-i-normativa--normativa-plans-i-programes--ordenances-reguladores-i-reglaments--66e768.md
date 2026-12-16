@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "BAN MUNICIPAL - APARCAMENTS"
 url: "https://borreda.eadministracio.cat/preview-document/4ed5f39b-5b73-4a45-a7c1-4faa84e7be5e"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqc3htjJJtqhLlEbdVXCTW37RWf_r1KpRkNZYOZuYAMC7Loo_oOPlC9ZfCJI5NFxf2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh7hCo5S9C7w1BqNwoPm2Wm491iADHacyySjErjNGY25bbq8NhKKBmAiNj_p98j-3mxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 123
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "PROJECTE MAGATZEM MUNICIPAL Signat"
 url: "https://borreda.eadministracio.cat/preview-document/ad888bb3-a11d-45a7-9caf-ed767ddc5c76"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgwjqSYwNB-nRFlQ7f1kH-srAaqXi3OGhI_S-XThSL7owfvEVCJhD4N5OUzAvfhZbmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoMGoW-O9Pu7mv7vKaxQNJjnMuhZnv1uLidG4_1NOKGvVEppwp5UsznXjwfAEMsVuGxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 445
 paraules: 222665
 extraccio: "mixt"
