@@ -19,6 +19,10 @@ const props = defineProps({
   etiqueta: { type: String, default: null },
   // Noms llargs que han de poder ocupar dues línies (tipus de document).
   llargues: { type: Boolean, default: false },
+  // Si hi és, la fila no és un enllaç sinó un botó: serveix per filtrar la
+  // pàgina on és la barra (les comarques de la portada) sense inventar-se una
+  // URL per a cada fila.
+  clica: { type: Function, default: null },
 })
 
 const maxim = computed(() => {
@@ -43,6 +47,20 @@ function amplada(valor) {
         </span>
         <span class="barra-valor mono">{{ item.text ?? item.valor }}</span>
       </RouterLink>
+      <button
+        v-else-if="clica"
+        type="button"
+        class="barra-fila fes-clic"
+        :aria-pressed="item.actiu ?? undefined"
+        @click="clica(item)"
+      >
+        <span class="barra-posicio mono">{{ i + 1 }}</span>
+        <span class="barra-nom">{{ item.nom }}</span>
+        <span class="barra-pista" aria-hidden="true">
+          <span class="barra" :class="{ buida: item.buit }" :style="{ width: amplada(item.valor) }"></span>
+        </span>
+        <span class="barra-valor mono">{{ item.text ?? item.valor }}</span>
+      </button>
       <span v-else class="barra-fila">
         <span class="barra-posicio mono">{{ i + 1 }}</span>
         <span class="barra-nom">{{ item.nom }}</span>

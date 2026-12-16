@@ -2,10 +2,13 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
+import resums from '@/dades/resum.json'
 import { formataData, formataNombre } from '@/lib/dades.js'
 import { documentsDe } from '@/lib/ooff.js'
 import { nomTipus } from '@/lib/tipus.js'
 import { nivellCobertura } from '@/lib/cobertura.js'
+import { contextComarca } from '@/lib/comarques.js'
+import { desaVisitat } from '@/lib/memoria.js'
 import Barres from '@/components/Barres.vue'
 
 const props = defineProps({
@@ -22,6 +25,24 @@ onMounted(async () => {
 })
 
 const resum = computed(() => dades.value?.resum ?? null)
+
+// On és aquest municipi dins de la seva comarca: posició, mitjana i veïns. Surt
+// del mateix resum que la resta de la fitxa, sumat per comarca.
+const context = computed(() =>
+  municipi.value
+    ? contextComarca({
+        ine: props.ine,
+        comarca: municipi.value.comarca,
+        municipis: directori.municipis,
+        resums,
+      })
+    : null
+)
+
+// Els últims municipis oberts surten a la portada. Només es desa al navegador.
+onMounted(() => {
+  if (municipi.value) desaVisitat(municipi.value.ine, municipi.value.nom)
+})
 
 // Anys sencers des d'una data ISO. S'usa amb la data propia de l'ajuntament i
 // amb la del portal sencer, que no sempre son la mateixa.
@@ -57,13 +78,22 @@ const barresTipus = computed(() =>
 
 // Mateixa vara que a la portada: cap municipi té tracte especial.
 const nivell = computed(() => (resum.value ? nivellCobertura(resum.value) : null))
+// Una secció té text si té documents propis o si té documents del RPUC. El
+// planejament no compta per al nivell de cobertura del portal (el tenen tots els
+// municipis), però a la fitxa sí que és contingut que es pot obrir i llegir: si
+// no es mira `n`, la secció d'urbanisme de qualsevol municipi surt morta tot i
+// tenir-hi quaranta documents transcrits.
+function teText(seccio) {
+  return seccio.estat === 'amb-dades' || (seccio.n ?? 0) > 0
+}
+
 const families = computed(() =>
   (dades.value?.families ?? []).map((f) => {
     const seccions = f.blocs.flatMap((b) => b.seccions.map((s) => ({ ...s, bloc: b })))
     return {
       ...f,
       seccions,
-      ambDades: seccions.filter((s) => s.estat === 'amb-dades').length,
+      ambDades: seccions.filter(teText).length,
     }
   })
 )
@@ -87,6 +117,21 @@ async function copia() {
     }, 2000)
   } catch {
     copiat.value = false
+  }
+}
+
+// Compartir la fitxa: l'enllaç és la mateixa adreça, no cal cap servei.
+const enllacCopiat = ref(false)
+
+async function copiaEnllac() {
+  try {
+    await navigator.clipboard.writeText(window.location.href)
+    enllacCopiat.value = true
+    setTimeout(() => {
+      enllacCopiat.value = false
+    }, 2000)
+  } catch {
+    enllacCopiat.value = false
   }
 }
 </script>
@@ -150,6 +195,9 @@ async function copia() {
           >
             Cerca dins del text
           </RouterLink>
+          <button type="button" class="boto-pla" @click="copiaEnllac">
+            {{ enllacCopiat ? 'Enllaç copiat' : 'Comparteix aquesta fitxa' }}
+          </button>
         </div>
       </header>
 
@@ -212,6 +260,56 @@ async function copia() {
         </p>
       </section>
 
+      <section v-if="context && resum" class="context" aria-labelledby="context-titol">
+        <div class="context-cap">
+          <p class="etiqueta">La comarca</p>
+          <h2 id="context-titol" class="subtitular">{{ context.comarca }}</h2>
+          <p class="nota-dades">
+            Les mateixes xifres que a dalt, comparades amb els
+            {{ formataNombre(context.ambDocuments) }} municipis de la comarca
+            que tenen documents transcrits. No és un rànquing de mèrits: és per
+            saber si aquest portal és com els del costat o fa una altra cosa.
+          </p>
+        </div>
+
+        <dl class="context-xifres">
+          <div v-if="context.ambDocuments > 1">
+            <dt>Documents</dt>
+            <dd class="context-valor mono">{{ formataNombre(resum.documents) }}</dd>
+            <dd class="context-nota">
+              mitjana de la comarca: {{ formataNombre(context.mitjanaDocuments) }}
+            </dd>
+          </div>
+          <div v-if="nivell">
+            <dt>Cobertura</dt>
+            <dd class="context-valor mono">{{ nivell.cobertura }}%</dd>
+            <dd v-if="context.revisats > 1" class="context-nota">
+              mitjana: {{ context.mitjanaCobertura }}%
+            </dd>
+            <dd v-else class="context-nota">cap altre portal de la comarca revisat</dd>
+          </div>
+          <div v-if="context.posicio && context.ambDocuments > 2">
+            <dt>Posició</dt>
+            <dd class="context-valor mono">
+              {{ context.posicio }}<span class="de"> de {{ context.ambDocuments }}</span>
+            </dd>
+            <dd class="context-nota">municipis de la comarca amb documents</dd>
+          </div>
+        </dl>
+
+        <div v-if="context.veins.length" class="context-veins">
+          <p class="etiqueta">A la mateixa comarca, amb documents</p>
+          <ul>
+            <li v-for="vei in context.veins" :key="vei.ine">
+              <RouterLink :to="`/municipi/${vei.ine}`">
+                {{ vei.nom }}
+                <span class="mono">{{ formataNombre(vei.documents) }}</span>
+              </RouterLink>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <section v-if="perTipus.length" class="publica" aria-labelledby="publica-titol">
         <div class="publica-cap">
           <h2 id="publica-titol">Què hi ha publicat</h2>
@@ -260,7 +358,7 @@ async function copia() {
                   :key="seccio.id"
                   class="seccio"
                   :class="{
-                    'amb-dades': seccio.estat === 'amb-dades',
+                    'amb-dades': teText(seccio),
                     'amb-pagina': seccio.estat === 'amb-pagina',
                     'pagina-buida': seccio.estat === 'pagina-buida',
                     'sense-text': seccio.estat === 'sense-text',
@@ -535,10 +633,101 @@ async function copia() {
 }
 
 /* ---- Que hi ha publicat ---- */
-
 .publica {
   padding: 1.75rem 0 2rem;
   border-bottom: var(--vora);
+}
+
+/* ---- Context de comarca ---- */
+
+.context {
+  padding: 1.75rem 0 2rem;
+  border-bottom: var(--vora);
+}
+
+.context-cap {
+  margin-bottom: 1rem;
+}
+
+.context-cap h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.context-xifres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin: 0;
+}
+
+.context-xifres div {
+  min-width: 8rem;
+}
+
+.context-xifres dt {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+
+.context-xifres dd {
+  margin: 0.15rem 0 0;
+}
+
+.context-valor {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.context-valor .de {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.context-nota {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+
+.context-veins {
+  margin-top: 1.5rem;
+}
+
+.context-veins .etiqueta {
+  margin: 0 0 0.4rem;
+}
+
+.context-veins ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.context-veins a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.82rem;
+  text-decoration: none;
+  border: 1px solid var(--rule-strong);
+}
+
+.context-veins a:hover {
+  border-color: var(--accent);
+}
+
+.context-veins .mono {
+  font-size: 0.7rem;
+  color: var(--ink-faint);
 }
 
 .publica-cap {

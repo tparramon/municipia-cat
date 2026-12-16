@@ -142,7 +142,46 @@ const barresDocuments = computed(() =>
     to: `/municipi/${m.ine}`,
   }))
 )
-</script>
+
+// ---- De què va cada portal ----
+//
+// El tipus que cada ajuntament publica més, comptat per municipis. No és el
+// mateix que el repartiment de documents: un sol ajuntament amb 3.000 actes pot
+// dominar el total sense que els actes siguin el que més es publica al país.
+const barresDominants = computed(() =>
+  (estadistiques.tipus_dominant ?? []).slice(0, 6).map((t) => ({
+    nom: t.nom,
+    valor: t.municipis,
+    text: formataNombre(t.municipis),
+    nota: `${t.percentatge}% dels municipis amb algun document · ${formataDecimal(t.mitjana)} de mitjana`,
+  }))
+)
+
+// ---- Per habitant ----
+//
+// El que publica cada ajuntament en relació amb la seva població. És l'única
+// manera de comparar un poble de 200 habitants amb una ciutat: en absolut
+// sempre guanyen les ciutats.
+const barresPerHabitant = computed(() =>
+  (estadistiques.mes_per_habitant ?? []).slice(0, 10).map((m) => ({
+    nom: m.nom,
+    valor: m.documents_per_mil,
+    text: formataDecimal(m.documents_per_mil),
+    nota: `${formataNombre(m.documents)} documents per a ${formataNombre(m.poblacio)} habitants · ${m.comarca ?? '—'}`,
+    to: `/municipi/${m.ine}`,
+  }))
+)
+
+// ---- Quan es va tocar el portal ----
+//
+// Només compta la data de les seccions que manté l'ajuntament: les que alimenta
+// un dataset es refresquen totes soles i dirien que tothom està al dia.
+const activitat = computed(() =>
+  (estadistiques.manteniment?.per_any ?? []).slice(-12).map((a) => ({
+    etiqueta: a.any,
+    n: a.municipis,
+  }))
+)</script>
 
 <template>
   <div class="marc">
@@ -191,6 +230,37 @@ const barresDocuments = computed(() =>
       </p>
     </section>
 
+    <section v-if="barresDominants.length" class="bloc-dades" aria-labelledby="dominant-titol">
+      <h2 id="dominant-titol" class="subtitular">De què va cada portal</h2>
+      <p class="nota-dades">
+        El tipus de document que cada ajuntament publica més, comptat per
+        municipis. No és el mateix que la llista de dalt: un ajuntament amb tres
+        mil actes pot fer pujar el total sense que les actes siguin el que més
+        es publica al país.
+      </p>
+      <Barres :items="barresDominants" etiqueta="Tipus dominant de cada municipi" llargues />
+      <p class="peu-dades">
+        Els actes de ple dominen on el portal és ple de veritat: qui penja les
+        sessions també penja la resta. On domina el pressupost o una dada oberta,
+        el portal sol tenir les dades però gairebé cap document explicatiu.
+      </p>
+    </section>
+
+    <section v-if="barresPerHabitant.length" class="bloc-dades" aria-labelledby="habitant-titol">
+      <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
+      <p class="nota-dades">
+        Documents transcrits per cada mil habitants. En absolut sempre guanyen
+        les ciutats; per habitant es veu l'esforç de qui té menys gent i menys
+        pressupost.
+      </p>
+      <Barres :items="barresPerHabitant" etiqueta="Documents per mil habitants" llargues />
+      <p class="peu-dades">
+        No és cap mèrit en si mateix: un poble de cent habitants que penja cent
+        documents en té mil per mil. Serveix per trobar portals petits i
+        complets, que és on el corpus és més útil.
+      </p>
+    </section>
+
     <section v-if="manteniment" class="bloc-dades" aria-labelledby="manteniment-titol">
       <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
       <p class="nota-dades">
@@ -199,7 +269,11 @@ const barresDocuments = computed(() =>
         municipis amb contingut, els {{ formataNombre(manteniment.amb_data) }}
         que en declaren alguna.
       </p>
-      <Histograma :items="manteniment.franges" etiqueta="Municipis per proporció de seccions parades" />
+      <Histograma
+        :items="manteniment.franges"
+        etiqueta="Municipis per proporció de seccions parades"
+        destaca="primera"
+      />
       <p class="peu-dades">
         {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de la
         meitat de les seccions datades aturades. La data més recent del portal no
@@ -207,6 +281,25 @@ const barresDocuments = computed(() =>
         totes soles. Els altres {{ formataNombre(manteniment.sense_data) }}
         dels {{ formataNombre(manteniment.amb_contingut ?? ingerits) }} no
         declaren cap data: no se'n pot dir res.
+      </p>
+    </section>
+
+    <section v-if="activitat.length" class="bloc-dades" aria-labelledby="activitat-titol">
+      <h2 id="activitat-titol" class="subtitular">Quan van tocar el portal per última vegada</h2>
+      <p class="nota-dades">
+        Municipis segons l'any de la secció datada més recent que manté
+        l'ajuntament. Les seccions que alimenta un dataset oficial es refresquen
+        totes soles i no diuen res de qui les manté.
+      </p>
+      <Histograma
+        :items="activitat"
+        etiqueta="Municipis per any de la darrera actualització pròpia"
+        destaca="cap"
+      />
+      <p class="peu-dades">
+        {{ formataNombre(manteniment?.amb_data_propia ?? 0) }} municipis declaren
+        alguna data pròpia. La resta no en declaren cap: no vol dir que el portal
+        estigui aturat, vol dir que no ho podem saber.
       </p>
     </section>
 
