@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Ajuts+directes+anualitat+2019/929fbd
 pagines: 2
 paraules: 252
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

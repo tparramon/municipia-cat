@@ -11,7 +11,7 @@ pdf: "https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba
 pagines: 8
 paraules: 3210
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

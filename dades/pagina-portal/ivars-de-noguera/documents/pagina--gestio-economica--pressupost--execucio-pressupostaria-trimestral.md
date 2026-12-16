@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Execució trimestral 1r trimestre 2020](https://seu-e.cat/documents/1506845/0/Execuci%C3%B3+trimestral+1r+trimestre+2020/bdadb494-5fa9-4c3c-9c9d-1a22df1abcf6)
 

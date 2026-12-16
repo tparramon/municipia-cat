@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Relaci%C3%B3+contractes+menors+adjud
 pagines: 1
 paraules: 199
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -4,7 +4,8 @@
   "nom": "Torrebesses",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.torrebesses.cat"
+  "web": "http://www.torrebesses.cat",
+  "slug_portal": "torrebesses"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/torrebesses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,92 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 44,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-cd3687",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per a la prestació de serveis en el cementiri local, conducció de cadàvers i altres serveis fúnebres i OF núm. 10, taxa de gestió de residus (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421608995.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421608995.pdf",
+   "fitxer": "documents/OF-2024-cd3687.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "ff2776a8dd6d9c48",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374740"
+  },
+  {
+   "id": "OF-2024-35c598",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i la general de contribucions especials (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010749.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010749.pdf",
+   "fitxer": "documents/OF-2024-35c598.md",
+   "pagines": 41,
+   "paraules": 15124,
+   "sha256": "1e7b5e70021583c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 41,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374740"
+  },
+  {
+   "id": "OF-2025-8544bb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic, servei de rellotges d'assistència per la gent gran (BOPL 203)",
+   "data": "2025-10-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/203/202520308544.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/203/202520308544.pdf",
+   "fitxer": "documents/OF-2025-8544bb.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "47e96f39f06590f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490829"
+  },
+  {
+   "id": "OF-2026-15b268",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxa de de recollida d'escombraries (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409394.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409394.pdf",
+   "fitxer": "documents/OF-2026-15b268.md",
+   "pagines": 1,
+   "paraules": 298,
+   "sha256": "91eaab86ee1d747b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461472"
+  }
+ ]
 }

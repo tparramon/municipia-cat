@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/0/Inst_ncia_general.doc/316ff9cb-1e7b-
 pagines: 1
 paraules: 57
 extraccio: "doc (textutil)"
-motor: "3"
+motor: "6"
 ---
 IL·LM. SR. ALCALDE-PRESIDENT DE L’AJUNTAMENT DE PRULLANS
 

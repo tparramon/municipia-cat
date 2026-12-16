@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/11248973/PMP+4T+TRIM+2020/0bf0dace-ed9
 pagines: 1
 paraules: 27
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

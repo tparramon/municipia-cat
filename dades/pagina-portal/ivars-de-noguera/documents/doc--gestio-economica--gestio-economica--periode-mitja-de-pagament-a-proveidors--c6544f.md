@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Comunicaci%C3%B3_PMP+1R+TRIM+2019/1b
 pagines: 1
 paraules: 47
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

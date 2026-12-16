@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/11692809/NOTIF+PLE+ORDINARI+MAR%C3%87+
 pagines: 1
 paraules: 200
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
