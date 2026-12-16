@@ -17,7 +17,7 @@ PROTECCIÓ DE DADES
 
 Qui és el responsable del tractament de les dades?
 
-Ajuntament de Torroella de Montgrí, CIF P1721200B, Pl. de la Vila,1,CP 17257 Tel. 972 75 81 12 - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f79e999198b78398858598929b9b96da9284839685839e83d9949683) . Pot contactar amb el Delegat de protecció de dades (DPD) per mitjà del correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6400140024100b16160b01080805490117100516100d104a070510)
+Ajuntament de Torroella de Montgrí, CIF P1721200B, Pl. de la Vila,1,CP 17257 Tel. 972 75 81 12 - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e777078715e6a716c6c717b72727f337b6d6a7f6c6a776a307d7f6a) . Pot contactar amb el Delegat de protecció de dades (DPD) per mitjà del correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3d594d597d49524f4f525851515c10584e495c4f495449135e5c49)
 
 Amb quina finalitat tractem les dades personals?
 
@@ -41,6 +41,6 @@ Qualsevol persona té dret a obtenir confirmació sobre si l’Ajuntament està 
 
 Com es poden exercir els drets?
 
-Mitjançant un escrit adreçat a Ajuntament de Torroella de Montgrí, CIF P1721200B, Pl. de la Vila,1,CP 17257 Tel. 972 75 81 12 - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a514e554f5a565e554f7b485a554f5a584952484f52555a15585a4f)
+Mitjançant un escrit adreçat a Ajuntament de Torroella de Montgrí, CIF P1721200B, Pl. de la Vila,1,CP 17257 Tel. 972 75 81 12 - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#74151e011a001519111a003407151a001517061d07001d1a155a171500)
 
-Si considereu que els vostres drets no s’han atès adequadament, teniu dret a presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades: [http://apdcat.gencat.cat/ca/inici](http://apdcat.gencat.cat/ca/inici). Us recordem també que podeu contactar amb el Delegat de protecció de dades (DPD) per mitjà del correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6602160226150708120705140f15120f080748050712)
+Si considereu que els vostres drets no s’han atès adequadament, teniu dret a presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades: [http://apdcat.gencat.cat/ca/inici](http://apdcat.gencat.cat/ca/inici). Us recordem també que podeu contactar amb el Delegat de protecció de dades (DPD) per mitjà del correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9bffebffdbe8faf5effaf8e9f2e8eff2f5fab5f8faef)
