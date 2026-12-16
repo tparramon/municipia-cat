@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43175"
 titol: "43175_LML"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/42123252-c099-46e1-9d1f-a8ee24f5e3b7"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvDMxuF7JgdvhvK9ZjKk4Rf3MYe9VbuqLPl6t4-wHBReQpIc9t_j9F42bbASsFsJ1GxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkKnYdswd4qfjvtYL0QrLKvjl2b8U-HECtyqZ8_AyusWdGxm8Jcuq3xUv-5bS_zR3mxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 1
 paraules: 77
 extraccio: "text-natiu"

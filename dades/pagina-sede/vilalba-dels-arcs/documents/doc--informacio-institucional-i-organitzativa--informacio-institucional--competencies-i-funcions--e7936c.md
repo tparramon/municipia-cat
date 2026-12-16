@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43175"
 titol: "ANUNCI BOPT CVE 2026-11363 de 02.12"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/57b2b065-dbbf-4260-96e6-dde5884503b3"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqZWisXtYtswGzbb9IOnViX_Yo36pnARL_u-VhkUD5jJDQbXnGWdjrRBwvo8Zm7L82xBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm8_LIm9EWZtglyHyrS3Gjv3JqyZwxsPlHIAO6KYt9gi3A1EUioaq6MnuwdUSPPGvWxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 1
 paraules: 319
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43175"
 titol: "Certificat d&#039;acord Ple núm. 9 de 4.12 aprovació modificació jornada"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/d35c47dd-b387-478c-b321-d34b1e8ba98e"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjXAIkbqofjc2mHDq99X0yMK8NEXj1QaOntpwntX0MDBTBUC4m5J6M-I2pJa52l6R2xBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg0DoVMpJL9TraqETqzZPoFXRIGlwjX84qJeE6GphyPyWG2GidAO0ffDMXyLLzC6KWxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 347
 extraccio: "text-natiu"

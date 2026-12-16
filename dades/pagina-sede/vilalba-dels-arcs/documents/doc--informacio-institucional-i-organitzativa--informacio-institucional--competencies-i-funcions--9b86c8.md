@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43175"
 titol: "BOPT CVE 2024 - 10544 de 26-11-24 elecció jutgessa o jutge de pau suplent"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/9b222234-bbd6-46f5-99e7-6916819b0947"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr56yoimNeAgLL4cFZMxYq7VH3u2HkOtuAI5yRSWOyf8oKvW2hGv7BeHnI-ymxR_QGxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgNQOrVxKOQ71hq4XQYj0QrY8_cqq5RwPhaCz5wk184wBcPKwiG4o64E4LpdM8_oVWxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 1
 paraules: 158
 extraccio: "text-natiu"

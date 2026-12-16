@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "OBRES I USOS PROVISIONALS - APARCAMENTS - PETREM - MEMORIA"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/620384f3-e27f-41a2-810a-0547148d0e93"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvZqHPzB7c_nT2U2dA2EUvHOZXClJjiHiKcxKY3H9h3Iqh0hcKmp68ugd0NH_dl4cWxBcahb6P1Bdm4H3A-xDMzRTbWVe0SQYxKdMYXv-Ouei0MUyVjcKQjMoMt59gGnWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoWDI9l16lK6Ctgfq0sQIlTSwQh9KJWKtGVkHZEGSLcYNFR1oePiggQsXbDHeIvX02xBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 16
 paraules: 7187
 extraccio: "text-natiu"

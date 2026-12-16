@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17082"
 titol: "Anunci publicació BOP Aprovació definitiva Ordenances fiscals 2025"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/ee0f024d-721a-4450-9097-f18be9571c2f"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoLq_yQoqHJodh6W4f2zxAksqDLw40PIh_hkZtFR68BeFG5MDvcD6SS5M1uwni9yyGxBcahb6P1Bdm4H3A-xDMyKCVAEc9tzKSkcLNyqCR31l0SEKzADHaj5HoAeA_lVJzyNrX-KGTqRjFIlPmKZ0WM.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJviene2lwm7rmkYS8pkpNqZVaBMx49R57tOIsMJifzpu8wCMLuhQGlD_f4aSGT-2ImxBcahb6P1Bdm4H3A-xDMzsu8Y0EGkZX8qpYqQEm8RCcMoP0GPJImnPe5bq1Cskxi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 79
 paraules: 38895
 extraccio: "text-natiu"
