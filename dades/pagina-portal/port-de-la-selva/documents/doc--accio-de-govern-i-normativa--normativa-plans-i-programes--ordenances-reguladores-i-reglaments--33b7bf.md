@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADO
 data: "2014"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e"
 pagines: 4
-paraules: 1400
+paraules: 1331
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -90,8 +90,7 @@ Capítol segon.  Notes comunes
 
 Article 6.- Projectes d’obres 
 
-En els projectes de noves edificacions, s’haurà de preveure la ubicació dels aparells de climatització i altres instal·lacions assimilables, i també les seves canalitzacions (subministraments d’electricitat, líquid refrigerant, desguàs, etc.), de conformitat amb el que disposa aquesta ordenança. 
-
+En els projectes de noves edificacions, s’haurà de preveure la ubicació dels aparells de climatització i altres instal·lacions assimilables, i també les seves canalitzacions (subministraments d’electricitat, líquid refrigerant, desguàs, etc.), de conformitat amb el que disposa aquesta ordenança.
 
 <!-- pàgina 3 -->
 
@@ -133,8 +132,7 @@ Quan es realitza una instal·lació sense llicència o sense ajustar-se a les co
 
 En el cas que la instal·lació no s'adeqüi a aquesta ordenança, l’Alcalde requerirà les persones responsables perquè en el termini de 15 dies, procedeixin a la retirada de la instal·lació i a la reposició de l’immoble a l’estat anterior. 
 
-Transcorregut el termini expressat sense haver sol·licitat la llicència, sense haver-se ajustat la instal·lació a les condicions assenyalades, o sense haver retirat la instal·lació, 
-
+Transcorregut el termini expressat sense haver sol·licitat la llicència, sense haver-se ajustat la instal·lació a les condicions assenyalades, o sense haver retirat la instal·lació,
 
 <!-- pàgina 4 -->
 
@@ -164,6 +162,5 @@ Segona.- Dins del termini de 12 mesos, comptats de l’endemà de la publicació
 
 Tercera.- Amb independència d’aquest termini serà obligatori regularitzar la situació de l’aparell d’aire condicionat en aquest locals o establiments en els que es facin obres de reforma de: façana o interiors, modificacions de la instal•lació o canvi d'equips, en aquests casos el termini d’execució serà el de la llicència d'obres. 
 
-Quarta.- En el supòsit d’incompliment l’Alcaldia-Presidència disposarà el precinte de l’aparell. També podrà disposar la instrucció d'expedient sancionador per a imposició de les multes que procedeixen, les quals en els termes de l'article 107 de la Llei de Procediment Administratiu podran tenir el caràcter de coercitives. 
-
+Quarta.- En el supòsit d’incompliment l’Alcaldia-Presidència disposarà el precinte de l’aparell. També podrà disposar la instrucció d'expedient sancionador per a imposició de les multes que procedeixen, les quals en els termes de l'article 107 de la Llei de Procediment Administratiu podran tenir el caràcter de coercitives.
 

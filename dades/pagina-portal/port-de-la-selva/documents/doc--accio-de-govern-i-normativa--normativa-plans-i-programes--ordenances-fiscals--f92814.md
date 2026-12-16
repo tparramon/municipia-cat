@@ -8,9 +8,9 @@ titol: "OF núm 8 Taxa prestació serveis o realització activitats"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+8+Taxa+prestaci%C3%B3+serveis+o+realitzaci%C3%B3+activitats.pdf/b154016c-f687-44fc-a05a-9567c7a3e6af"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+8+Taxa+prestaci%C3%B3+serveis+o+realitzaci%C3%B3+activitats.pdf/b154016c-f687-44fc-a05a-9567c7a3e6af"
 pagines: 5
-paraules: 1537
+paraules: 1531
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -131,8 +131,7 @@ Quotes mensuals:
 |Esports d’adults per Voluntaris de Protecció Civil|10,00|
 
 
-- Per activitat a la Piscina de Roses, dissabtes tarda, i per trimestre: 100,00 EUR. C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
-
+- Per activitat a la Piscina de Roses, dissabtes tarda, i per trimestre: 100,00 EUR. C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 
 <!-- pàgina 4 -->
 
@@ -172,6 +171,5 @@ En tot allò relatiu a la qualificació d'infraccions tributàries i de les sanc
 
 corresponguin en cada cas, hom s'ajustarà al que disposa l'article 77 i següents de la Llei General Tributària. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
-
+C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

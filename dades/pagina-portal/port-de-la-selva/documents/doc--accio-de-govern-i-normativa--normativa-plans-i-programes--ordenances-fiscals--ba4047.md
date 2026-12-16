@@ -8,9 +8,9 @@ titol: "OF núm 15 Taxa ocupació terrenys taules i cadires"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800"
 pagines: 4
-paraules: 1237
+paraules: 1168
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -78,8 +78,7 @@ c) Els aprofitaments poden ser anuals, quan s’autoritzin per a tot l’any nat
 
 2. Sense perjudici del previst en el punt anterior, serà precís dipositar l’import de la taxa quan es presenti la sol·licitud d’autorització per a gaudir de l’aprofitament especial. 
 
-3. Quan s’ha produït el gaudiment de l’aprofitament especial sense sol·licitar llicència, l’acreditament de la taxa té lloc en el moment  de l’inici d’aquest aprofitament. 
-
+3. Quan s’ha produït el gaudiment de l’aprofitament especial sense sol·licitar llicència, l’acreditament de la taxa té lloc en el moment  de l’inici d’aquest aprofitament.
 
 <!-- pàgina 3 -->
 
@@ -108,13 +107,11 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 ## **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
 
-Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o 
-
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o
 
 <!-- pàgina 4 -->
 
 # AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
 
-substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
+substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 

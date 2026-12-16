@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+
 data: "2014"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+DE+CIRCULACI%C3%93.pdf/56df6965-9e12-4383-8539-bc0da259c191"
 pagines: 51
-paraules: 26267
+paraules: 25140
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -87,8 +87,7 @@ Els senyals verticals autoritzats s'han d'instal·lar seguint les següents pres
 
 2. La distància entre la vora exterior del senyal i el límit de la vorera ha de ser de 60 centímetres. 
 
-3. La vora inferior del senyal ha d'estar a una alçada de 2,20 metres sobre el nivell de la vorera. 
-
+3. La vora inferior del senyal ha d'estar a una alçada de 2,20 metres sobre el nivell de la vorera.
 
 <!-- pàgina 3 -->
 
@@ -118,8 +117,7 @@ Per raons de seguretat, d'ordre públic, d'emergència o per garantir la fluïde
 
 #### Capítol II: Obstacles 
 
-Article 9. Definició i llicències 
-
+Article 9. Definició i llicències
 
 <!-- pàgina 4 -->
 
@@ -161,8 +159,7 @@ Article 11. Normes de comportament
 
 2. Els vianants han de creuar les calçades pels passos senyalitzats i, si no n'hi ha, pels extrems de les illes, perpendicularment a la calçada, amb les precaucions necessàries, sense detenir-se ni entorpir el pas a altres usuaris. 
 
-3. Els vianants que utilitzin un pas de vianants, amb semàfor o sense, regulat per un agent de circulació han de complir les seves indicacions. 
-
+3. Els vianants que utilitzin un pas de vianants, amb semàfor o sense, regulat per un agent de circulació han de complir les seves indicacions.
 
 <!-- pàgina 5 -->
 
@@ -206,8 +203,7 @@ b) Mitjançant una línia longitudinal contínua groga a la calçada al costat d
 
 4. On s'obliga els altres conductors a fer maniobres no reglamentàries o perilloses. 
 
-5. A les cruïlles i interseccions, excepte en els xamfrans autoritzats, en els supòsits que no es dificulti la visibilitat ni obligui a fer maniobres brusques i reglamentàries. 
-
+5. A les cruïlles i interseccions, excepte en els xamfrans autoritzats, en els supòsits que no es dificulti la visibilitat ni obligui a fer maniobres brusques i reglamentàries.
 
 <!-- pàgina 6 -->
 
@@ -251,8 +247,7 @@ L'estacionament és la immobilització d'un vehicle que no es troba en situació
 
 Es prohibeix l'estacionament: 
 
-1. En els llocs on ho prohibeixi la senyalització: 
-
+1. En els llocs on ho prohibeixi la senyalització:
 
 <!-- pàgina 7 -->
 
@@ -306,8 +301,7 @@ Es prohibeix l'estacionament:
 
 23. En els carrers o vies sense voreres, sense mantenir una distància mínima d'un metre fins a la façana més propera, escala, paret de finca o zona de vianants. 
 
-24. A les zones que, eventualment, hagin de ser ocupades per a activitats autoritzades, o que hagin de ser objecte de reparació, senyalització o neteja. En aquests supòsits es comunicarà la prohibició a través dels mitjans de difusió oportuns, i a més es col·locaran senyals provisionals o altres sistemes de senyalització. Aquesta 
-
+24. A les zones que, eventualment, hagin de ser ocupades per a activitats autoritzades, o que hagin de ser objecte de reparació, senyalització o neteja. En aquests supòsits es comunicarà la prohibició a través dels mitjans de difusió oportuns, i a més es col·locaran senyals provisionals o altres sistemes de senyalització. Aquesta
 
 <!-- pàgina 8 -->
 
@@ -347,8 +341,7 @@ E ls estacionaments amb horari limitat es regeixen per les prescripcions següen
 
 2. La durada màxima de l’estacionament vindrà determinat en el corresponent comprovant. 
 
-Article 19. Infraccions en estacionaments amb horari limitat 
-
+Article 19. Infraccions en estacionaments amb horari limitat
 
 <!-- pàgina 9 -->
 
@@ -384,8 +377,7 @@ Article 22. Estacionament de motocicletes, ciclomotors, vehicles de tres rodes i
 
 3. Es prohibeix l'estacionament i la parada de motocicletes i ciclomotors, vehicles de tres rodes i quadricicles en les voreres, passeig, places, rambles, vorals i refugis centrals i altres espais destinats als vianants. 
 
-4. Es prohibeix lligar o encadenar amb qualsevol mitjà una bicicleta, motocicleta o ciclomotor a un element estructural, mobiliari urbà (excepte que no estigui 
-
+4. Es prohibeix lligar o encadenar amb qualsevol mitjà una bicicleta, motocicleta o ciclomotor a un element estructural, mobiliari urbà (excepte que no estigui
 
 <!-- pàgina 10 -->
 
@@ -415,8 +407,7 @@ L'Ajuntament pot retirar de les vies i traslladar-lo a un dipòsit de vehicles, 
 
 8. Quan es vulgui garantir la seguretat d'un vehicle o del contingut del seu interior. 
 
-9. Quan estigui lligat o encadenat a un element estructural, mobiliari urbà (excepte que no estigui destinat a l’estacionament de bicicletes), arbrat o qualsevol element d’una façana i excepte quan en tractar-se de bicicletes no hi hagin aparcaments per a elles a la via pública a una distància inferior a 250 metres (entre aparcaments) i sempre i quan no menyscabin en la funció o malmetin els elements als quals es lliguen o interfereixin en l’ús de la via pública. 
-
+9. Quan estigui lligat o encadenat a un element estructural, mobiliari urbà (excepte que no estigui destinat a l’estacionament de bicicletes), arbrat o qualsevol element d’una façana i excepte quan en tractar-se de bicicletes no hi hagin aparcaments per a elles a la via pública a una distància inferior a 250 metres (entre aparcaments) i sempre i quan no menyscabin en la funció o malmetin els elements als quals es lliguen o interfereixin en l’ús de la via pública.
 
 <!-- pàgina 11 -->
 
@@ -460,8 +451,7 @@ Es considera que un vehicle està en les circumstàncies determinades en l'apart
 
 17. Quan estigui estacionat a la calçada, fora dels llocs permesos. 
 
-18. Quan estigui estacionat en una zona de vianants fora de les hores permeses, llevat de casos expressament autoritzats. 
-
+18. Quan estigui estacionat en una zona de vianants fora de les hores permeses, llevat de casos expressament autoritzats.
 
 <!-- pàgina 12 -->
 
@@ -497,8 +487,7 @@ Els vehicles abandonats del supòsit recollit a l'apartat 1 i 2 de l'article ant
 
 En el tercer supòsit, el vehicle romandrà en dipòsit del Consell Comarcal de l’Alt Empordà i serà recuperable pel propietari previ pagament de la taxa corresponent durant període legal de tramitació de l’acte d’abandonament. 
 
-Als titulars dels vehicles abandonats descrits en els tres supòsits de l'article anterior, se'ls requerirà que en el termini màxim de 20 dies retirin el vehicles del dipòsit, amb l'advertiment que en cas contrari es tractaran com a residus sòlids urbans. 
-
+Als titulars dels vehicles abandonats descrits en els tres supòsits de l'article anterior, se'ls requerirà que en el termini màxim de 20 dies retirin el vehicles del dipòsit, amb l'advertiment que en cas contrari es tractaran com a residus sòlids urbans.
 
 <!-- pàgina 13 -->
 
@@ -521,8 +510,7 @@ Article 30. Immobilització de vehicles
 
 1. L'Ajuntament pot immobilitzar els vehicles que es trobin en els supòsits següents: 
 
-a) El vehicle no tingui autorització administrativa per circular, bé per no haver-la obtingut, perquè hagi estat objecte d'anul·lació o declarada la seva pèrdua de vigència, o s'incompleixin les condicions de l'autorització que habilita la seva circulació. b) El vehicle presenti deficiències que constitueixin un risc especialment greu per a la seguretat viària. 
-
+a) El vehicle no tingui autorització administrativa per circular, bé per no haver-la obtingut, perquè hagi estat objecte d'anul·lació o declarada la seva pèrdua de vigència, o s'incompleixin les condicions de l'autorització que habilita la seva circulació. b) El vehicle presenti deficiències que constitueixin un risc especialment greu per a la seguretat viària.
 
 <!-- pàgina 14 -->
 
@@ -558,8 +546,7 @@ p) Fins que s'aconsegueixi la identificació del conductor quan un vehicle no ti
 
 q) Quant estigui estacionat en zona blava mes de 48 hores sense tiquet. 
 
-2. La immobilització dels vehicles es practicarà en el carrer, si hi és permès l'estacionament i no representa cap risc per a la seguretat del propi vehicle, o la de les persones o béns. La immobilització del vehicle es produirà en el lloc assenyalat pels agents de l'autoritat. A aquests efectes, l'Agent podrà indicar al conductor del vehicle que continuï circulant fins al lloc designat. Quan no sigui possible la immobilització en el carrer, o quan es consideri que no es garanteix l'efectiva immobilització del vehicle a la via pública, es practicarà en el dipòsit 
-
+2. La immobilització dels vehicles es practicarà en el carrer, si hi és permès l'estacionament i no representa cap risc per a la seguretat del propi vehicle, o la de les persones o béns. La immobilització del vehicle es produirà en el lloc assenyalat pels agents de l'autoritat. A aquests efectes, l'Agent podrà indicar al conductor del vehicle que continuï circulant fins al lloc designat. Quan no sigui possible la immobilització en el carrer, o quan es consideri que no es garanteix l'efectiva immobilització del vehicle a la via pública, es practicarà en el dipòsit
 
 <!-- pàgina 15 -->
 
@@ -633,8 +620,7 @@ En aquesta Ordenança s'entenen com a mercaderies els productes o eines que són
 
 Article 37. Espais destinats a la càrrega i descàrrega 
 
-1. La càrrega i descàrrega de mercaderies s'ha de fer a l'interior dels locals comercials i industrials, sempre que reuneixin les condicions adequades. L'obertura de nous locals d'aquesta classe la superfície, finalitat i situació dels quals permeti presumir racionalment que s'hi hauran de fer habitualment o amb especial intensitat operacions de càrrega i descàrrega, se subordinarà al fet que els titulars reservin l'espai interior suficient per desenvolupar-hi aquestes operacions. 
-
+1. La càrrega i descàrrega de mercaderies s'ha de fer a l'interior dels locals comercials i industrials, sempre que reuneixin les condicions adequades. L'obertura de nous locals d'aquesta classe la superfície, finalitat i situació dels quals permeti presumir racionalment que s'hi hauran de fer habitualment o amb especial intensitat operacions de càrrega i descàrrega, se subordinarà al fet que els titulars reservin l'espai interior suficient per desenvolupar-hi aquestes operacions.
 
 <!-- pàgina 17 -->
 
@@ -662,8 +648,7 @@ Les operacions de càrrega i descàrrega s'han de realitzar amb les degudes prec
 
 #### Article 41. Horari 
 
-Llevat que es disposi de llicència municipal, no es permeten les operacions de càrrega i descàrrega de mercaderies els dies festius. Els dies laborables les operacions de càrrega i descàrrega s’hauran de desenvolupar entre les 7.00 hores del matí i les 11.00 hores del migdia. 
-
+Llevat que es disposi de llicència municipal, no es permeten les operacions de càrrega i descàrrega de mercaderies els dies festius. Els dies laborables les operacions de càrrega i descàrrega s’hauran de desenvolupar entre les 7.00 hores del matí i les 11.00 hores del migdia.
 
 <!-- pàgina 18 -->
 
@@ -691,8 +676,7 @@ Article 44. Velocitat dels vehicles
 
 5. No es pot entorpir la marxa normal d’un altre vehicle circulant, sense causa justificada, a una velocitat anormalment reduïda. A les vies en zona urbana el límit mínim de velocitat és la meitat de la velocitat genèrica o de l’específica, llevat casos de transports especials o quan les circumstàncies del trànsit impedeixin el manteniment d’una velocitat superior a la mínima sense risc per a la circulació. 
 
-Article 45. Element de moderació de la velocitat 
-
+Article 45. Element de moderació de la velocitat
 
 <!-- pàgina 19 -->
 
@@ -733,8 +717,7 @@ En tots els altres supòsits hi seran aplicables les normes generals sobre prior
 
 8. Es prohibeix la circulació en paral·lel de més de dues bicicletes o cicles. 
 
-9. La velocitat màxima que poden circular els cicles i les bicicletes és de 30 km/h excepte les limitacions establertes en el punt 7. 
-
+9. La velocitat màxima que poden circular els cicles i les bicicletes és de 30 km/h excepte les limitacions establertes en el punt 7.
 
 <!-- pàgina 20 -->
 
@@ -763,8 +746,7 @@ Capítol XI: Usos restringits a la via pública
 
 Article 51. Limitacions 
 
-1. A les zones reservades al trànsit de vianants i de vehicles, no es permeten els jocs, les diversions o les activitats que puguin representar un perill per als transeünts o, fins i tot, per als mateixos que els practiquin. 
-
+1. A les zones reservades al trànsit de vianants i de vehicles, no es permeten els jocs, les diversions o les activitats que puguin representar un perill per als transeünts o, fins i tot, per als mateixos que els practiquin.
 
 <!-- pàgina 21 -->
 
@@ -794,8 +776,7 @@ Es permet la circulació de vehicles de transport de matèries perilloses per a 
 
 Els vehicles pesants amb una MMA superior a 12 tones que tinguin la circulació autoritzada amb destinació o origen a punts determinats o a polígons industrials del terme municipal, hauran de seguir necessàriament els itineraris d'entrada i sortida i els horaris que es determinin per decret d'Alcaldia. 
 
-3. Es prohibeix la circulació de transport d’embarcacions de més de 7m. d’eslora llevat d’autorització municipal i es limitarà l’horari per transport d’embarcacions inferior, de les 8h a les 11h i de les 15h a les 17h. Els vehicles i remolcs utilitzats per aquest transport hauran de ser adients per cada cas a mes d’ajustar-se a la legalitat vigent. 
-
+3. Es prohibeix la circulació de transport d’embarcacions de més de 7m. d’eslora llevat d’autorització municipal i es limitarà l’horari per transport d’embarcacions inferior, de les 8h a les 11h i de les 15h a les 17h. Els vehicles i remolcs utilitzats per aquest transport hauran de ser adients per cada cas a mes d’ajustar-se a la legalitat vigent.
 
 <!-- pàgina 22 -->
 
@@ -826,8 +807,7 @@ Article 55. Quadre d'infraccions i sancions
 
 Constitueix infracció d'aquesta Ordenança, la comissió d'actes o omissions tipificats i especificats en l'annex 1 (Quadre d'infraccions i sancions). 
 
-Article 56. Sancions 
-
+Article 56. Sancions
 
 <!-- pàgina 23 -->
 
@@ -861,8 +841,7 @@ Les sancions per excés de velocitat són les que figuren a l’Annex IV del Rei
 
 a) Les infraccions que preveu l'article 65.5.c) i d) seran sancionades amb multa de 1.000 euros. En el supòsit de conducció amb taxes d'alcohol superiors a les que s'estableixin per reglament, aquesta sanció únicament s'imposarà al conductor que ja hagi estat sancionat en l'any immediatament anterior per excedir la taxa d'alcohol permesa, així com al que circuli amb una taxa que superi el doble de la permesa. 
 
-b) La multa per la infracció prevista en l'article 65.5.j) serà el doble de la prevista per la infracció originària que la va motivar, si és infracció lleu, i el triple, si és infracció greu o molt greu. 
-
+b) La multa per la infracció prevista en l'article 65.5.j) serà el doble de la prevista per la infracció originària que la va motivar, si és infracció lleu, i el triple, si és infracció greu o molt greu.
 
 <!-- pàgina 24 -->
 
@@ -888,8 +867,7 @@ La competència per sancionar les infraccions a què es refereix aquesta Ordenan
 
 Article 58. Normativa aplicable 
 
-No podrà imposar-se cap sanció de les previstes en aquesta Ordenança si no és en virtut del procediment instruït, de conformitat al que es disposa en el títol VI del Reial decret legislatiu 339/1990, de 2 de març, pel qual s'aprova el text articulat de la Llei 
-
+No podrà imposar-se cap sanció de les previstes en aquesta Ordenança si no és en virtut del procediment instruït, de conformitat al que es disposa en el títol VI del Reial decret legislatiu 339/1990, de 2 de març, pel qual s'aprova el text articulat de la Llei
 
 <!-- pàgina 25 -->
 
@@ -920,8 +898,6 @@ Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació en el Bu
 |3.5|Col·locar un anunci, placa, cartell, marca, publicitat o instal·lació en<br>general que per les seves característiques pugui distreure l'atenció<br>del<sup>conductor d'un vehicle, o enlluernar els usuaris de la viapública</sup>|MG|500,00|
 |5.7|Utilitzar senyals no homologats per indicar una reserva d'espai<br>temporal|L|100,00|
 |9.3.a|Col·locar un obstacle a la via pública que dificulti la circulació de<br>vianants o la de vehicles i/o la seva parada o estacionament|L|100,00|
-
-
 
 <!-- pàgina 26 -->
 
@@ -957,8 +933,6 @@ Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació en el Bu
 |15.3.b|Estacionar un vehicle on destorbi greument la circulació d'altres<br>vehicles, tallant totalment el trànsit de la via|G|200,00|
 |15.5|Estacionar un vehicle en doble fila, encara que no destorbi la<br>circulació|G|200,00|
 
-
-
 <!-- pàgina 27 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -988,8 +962,6 @@ Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació en el Bu
 |16.3|<br>Estacionar un vehicle en lloc prohibit, mitjançant senyalització<br>vertical, en un carrer d’estacionament amb alternança temporal|L|100,00|
 |18.1|<br>Estacionar un vehicle més de dues hores consecutives en el mateix<br>lloc d’un estacionament amb horari limitat|L|100,00|
 |19.1|Estacionar un vehicle en una zona d’estacionament amb horari limitat<br>i no tenir o no posar en un lloc visible el comprovant horari|L|100,00|
-
-
 
 <!-- pàgina 28 -->
 
@@ -1022,8 +994,6 @@ Aquesta Ordenança entrarà en vigor l’endemà de la seva publicació en el Bu
 |47.7|Circular en bicicleta o cicle per un parc o via amb preferència per als<br>vianants sense adequar la velocitat a la dels vianants o a una<br>velocictat superior als 10 km/h|L|100,00|
 |47.8|<br>Circular més de dues bicicletes o cicles en paral·lel.|G|200,00|
 
-
-
 <!-- pàgina 29 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1052,8 +1022,6 @@ APARTAT B: INFRACCIONS DE LA LLEI SOBRE TRÀNSIT, CIRCULACIÓ DE VEHICLES DE MOT
 |65.4.y|No instal·lar els dispositiu d’alertes al conductor en els garatges i<br>estacionaments en els terminis legalment previstos|G|200,00|
 |65.5.h|Conduir vehicles que tinguin instal·lats inhibidors de radars o<br>qualsevol altre mecanisme encaminat a interferir en el correcte<br>funcionament dels sistemes de vigilància de trànsit|MG|500,00|
 |65.5.m|Participar o col·laborar en la instal·lació o posada en marxa<br>d’elements que alterin el normal funcionament de l’ús del tacògraf o<br>del limitador de velocitat|MG|500,00|
-
-
 
 <!-- pàgina 30 -->
 
@@ -1090,8 +1058,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |6.1.a.|Tirar a la via o a la seva vora qualsevol objecte que pugui produir<br>incendis|G|200,00|
 |6.1.b.|Tirar a la via o a la seva vora qualsevol objecte que pugui posar en<br>perill la seguretat viària.|G|200,00|
 
-
-
 <!-- pàgina 31 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1119,8 +1085,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |11.1|<br>Fer, el conductor d'un transport col·lectiu de persones, actes que<br>el puguin distreure durant la marxa del vehicle.|L|100,00|
 |11.1|No vetllar, el conductor d'un transport col·lectiu de persones i/o<br>persona encarregada, per la seguretat dels viatgers durant la<br>marxa, o mentre pugin i baixin.|L|100,00|
 |11.1|<br>No efectuar una parada tan a la vora com sigui possible del costat|L|100,00|
-
-
 
 <!-- pàgina 32 -->
 
@@ -1150,8 +1114,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |14.1.b|Circular amb un vehicle amb una càrrega que pot comprometre<br>l’estabilitat del vehicle a causa del seu condicionament|G|200,00|
 |14.1.c|Circular, un vehicle, amb una càrrega que faci soroll o altres<br>molèsties que es puguin evitar|||
 
-
-
 <!-- pàgina 33 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1177,8 +1139,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 ||ALTRES OBLIGACIONS DEL CONDUCTOR|||
 |18.1|Conduir un vehicle sense mantenir la llibertat de moviments, el<br>camp de visió necessari o l'atenció permanent a la conducció.|L|100,00|
 |18.1|Conduir un vehicle sense mantenir la posició adequada o sense<br>fer-la mantenir als passatgers, per tal que no interfereixin la<br>conducció.|L|100,00|
-
-
 
 <!-- pàgina 34 -->
 
@@ -1221,8 +1181,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 ||INVESTIGACIÓ DE L’ALCOHOLÈMIA: PERSONES OBLIGADES|||
 |21|No sotmetre’s, el conductor d’un vehicle, a la prova reglamentària<br>de detecció d’alcohol mitjançant aire espirat|MG||
 
-
-
 <!-- pàgina 35 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1249,8 +1207,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |37.1|Circular sense autorització per una via contravenint l’ordenació<br>determinada per l’autoritat competent per raons de fluïdesa o<br>seguretat del trànsit|MG|500,00|
 |37.1|Circular sense autorització per una via contravenint l’ordenació<br>determinada per l’autoritat competent per raons de fluïdesa o<br>seguretat del trànsit.|G|200,00|
 |37.1|<br>Circular en sentit contrari a l’ordenat per l’autoritat competent per|MG|500,00|
-
-
 
 <!-- pàgina 36 -->
 
@@ -1281,8 +1237,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |46.1|Circular sense moderar la velocitat o no detenir el vehicle, quan les<br>circumstàncies ho exigeixen.|G|200,00|
 |46.1.a|Circular, un vehicle, sense moderar prou la velocitat quan hi hagi<br>vianants a la part de la via que s’està utilitzant o quan es pot<br>preveure racionalment que hi irrompran.|G|200,00|
 
-
-
 <!-- pàgina 37 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1311,8 +1265,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |54.1|Circular un vehicle darrera d’una altre sense deixar entre tots dos<br>un espai lliure que li permeti aturar-se, en cas de frenada brusca,<br>sense col·lisionar amb ell.<br>COMPETICIONS|G|200,00|
 |55.1|Portar a terme una prova esportiva sense autorització<br>administrativa|MG|500,00|
 |55.1|.<br>Portar a terme una marxa ciclista o un altre event sense|MG|500,00|
-
-
 
 <!-- pàgina 38 -->
 
@@ -1344,8 +1296,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |61.2|No retrocedir en un pont o en una obra de pas per deixar passar a<br>un altre vehicle que circula en sentit contrari i que gaudeix de<br>prioritat de pas senyalitzada, quan l’encreuament és impossible.|G|200,00|
 ||TRAMS DE GRAN PEDENTS|||
 |63.1|No respectar la preferència de pas del vehicle que circula en sentit<br>ascendent en un tram estret de gran pendent que fa impossible o|G|200,00|
-
-
 
 <!-- pàgina 39 -->
 
@@ -1379,8 +1329,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |70.1|<br>Circular en servei d'urgència, un conductor de vehicle no prioritari,<br>quan pot recórrer a un altre mitjà.|L|100,00|
 |70.1|No senyalitzar de forma reglamentària la circulació d’un vehicle no<br>prioritari en servei d’urgència.|L|100,00|
 
-
-
 <!-- pàgina 40 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1409,8 +1357,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |74.2|<br>Desplaçar-se lateralment per canviar de carril sense respectar la<br>prioritat del vehicle que circula pel carril que es pretén ocupar.<br>MANIOBRA DE CANVI DE DIRECCIÓ|G|<br>200,00|
 |75.1.a|No advertir la maniobra de canvi de direcció amb l’antelació<br>suficient.|G|200,00|
 |75.1.b|Fer un canvi de direcció sense col·locar el vehicle en el lloc<br>adequat|G|200,00|
-
-
 
 <!-- pàgina 41 -->
 
@@ -1443,8 +1389,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 ||AVANAMENT EN CALÇADES DE VARIS CARRILS|||
 |83.2|Avançar a un vehicle canviant de carril quan la densitat de|G|200,00|
 
-
-
 <!-- pàgina 42 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1472,8 +1416,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |85.4|Avançar posant en perill o destorbant a ciclistes que circulin en<br>sentit contrari|G|200,00|
 |85.5|Avançar, el conductor d'un vehicle de dues rodes, fora de poblat,<br>sense deixar un espai superior a 1,5 metres.<br>OBLIGACIONS DEL CONDUCTOR AVANÇAT|G|200,00|
 
-
-
 <!-- pàgina 43 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1500,8 +1442,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |94.1.d|Parar un vehicle en una intersecció, o a la vora, generant perill.|G|200,00|
 |94.1.f|<br>Parar el vehicle en un lloc que obliga als altres usuaris de la via<br>pública a fer maniobres antireglamentàries.|G|<br>200,00|
 |94.1.h|<br>Parar un vehicle en un carril o part de la via, reservats<br>exclusivament per a la circulació o el servei de transport públic<br>urbà|G|200,00|
-
-
 
 <!-- pàgina 44 -->
 
@@ -1531,8 +1471,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |102.1|No substituir els llums de carretera pels d'encreuament i enlluernar<br>els qui circulen en sentit contrari.|G|200,00|
 |102.2|<br>No substituir els llums de carretera pels d'encreuament quan es<br>circula darrere d'un altre vehicle i provocar l'enlluernament pel<br>mirall retrovisor<br>ENLLUMENAT DE LA PLACA DE MATRÍCULA|G|200,00|
 |103|No portar, un vehicle de motor, il·luminada la placa posterior de<br>matrícula entre el vespre i l'alba, o quan hi ha condicions<br>meteorològiques o ambientals que fan disminuir sensiblement la<br>visibilitat|G|200,00|
-
-
 
 <!-- pàgina 45 -->
 
@@ -1568,8 +1506,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |114.1|Obrir les portes del vehicle o baixar del vehicle amb perill per a<br>altres usuaris|L|100,00|
 |114.2|<br>Entrar i sortir del vehicle sense fer-ho per costat més pròxim al|L|100,00|
 
-
-
 <!-- pàgina 46 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1594,8 +1530,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |118.1|<br>No utilitzar un casc de protecció homologat o certificat, el<br>passatger d'una motocicleta o d'un ciclomotor de dues rodes<br>autoritzat per a dues persones, tricicle o quadricicle. (es<br>denunciarà al conductor)|G|200,00|
 |118.1|<br>No utilitzar adequadament el casc de protecció, el conductor d'una<br>motocicleta o d'un ciclomotor de dues rodes autoritzat per a dues<br>persones, tricicle o quadricicle.|G|200,00|
 |118.1|No utilitzar adequadament el casc de protecció, el passatger d'una<br>motocicleta o d'un ciclomotor de dues rodes autoritzat per a dues<br>persones, tricicle o quadricicle. (es denunciarà al conductor)|G|200,00|
-
-
 
 <!-- pàgina 47 -->
 
@@ -1628,8 +1562,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |130.5|<br>Remolcar un vehicle accidentat o avariat sense que el vehicle<br>remolcador estigui destinat específicament a aquesta finalitat<br>RESPONSABILITAT DE LA SENYALITZACIÓ EN LES VIES|L|100,00|
 |139.3|No comunicar a l’òrgan responsable de la gestió del trànsit la<br>realització d’obres a la via pública abans del seu inici|MG|500,00|
 |139.4|Incomplir les instruccions donades per a la realització d’obres que<br>afectin a la via pública respecte la senyalització, regulació, gestió i|MG|500,00|
-
-
 
 <!-- pàgina 48 -->
 
@@ -1666,8 +1598,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |152|Vehicles a motor que no sigui un semiremolc o un remolc d'un eix.<br>R112|||
 |152|Vehicles de tracció animal. R113|||
 |152|Cicles o bicicletes. R114|||
-
-
 
 <!-- pàgina 49 -->
 
@@ -1708,8 +1638,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |155|No respectar, el conductor d'un vehicle, un senyal d'intersecció de<br>sentit giratori obligatori. R402|G|200,00|
 |155|No respectar, el conductor d'un vehicle, un senyal d'úniques<br>direccions permeses, recte i gir a la dreta. R403.a|G|200,00|
 
-
-
 <!-- pàgina 50 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -1749,8 +1677,6 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |55.a|No portar a bord l’autorització específica de transport escolar<br>posseint-la|L|100,00|
 |54.a|Incomplir les parades fixades a l’autorització especial de|G|200,00|
 
-
-
 <!-- pàgina 51 -->
 
 ## AJUNTAMENT DEL PORT DE LA SELVA 
@@ -1761,6 +1687,4 @@ APARTAT C: INFRACCIONS DEL REGLAMENT GENERAL DE CIRCULACIÓ (RD 1428/2003 21 de 
 |---|---|---|---|
 |54.a|Incomplir els itineraris fixats a l’autorització especial de<br>transport escolar|G|200,00|
 |54.a|Incomplir altres condicions fixades a l’autorització especial de<br>transport especial de transport escolar|G|200,00|
-
-
 

@@ -8,9 +8,9 @@ titol: "OF núm 19 Taxa OVP materials construcció i altres"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+19+Taxa+OVP+materials+construcci%C3%B3+i+altres.pdf/eb00f690-94bf-4067-a63b-10458244cf14"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+19+Taxa+OVP+materials+construcci%C3%B3+i+altres.pdf/eb00f690-94bf-4067-a63b-10458244cf14"
 pagines: 4
-paraules: 1568
+paraules: 1499
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -83,8 +83,7 @@ a) Les quantitats que en resultin d’aplicar la tarifa segona tindran un recàr
 
 El període impositiu és el temps durant el qual s’ha efectuat el gaudiment de l’aprofitament especial. A efectes de la determinació de la taxa, es tindran en compte els mòduls establerts a l’article 6. 
 
-## **Article 9. Règim de declaració i d’ingrés** 
-
+## **Article 9. Règim de declaració i d’ingrés**
 
 <!-- pàgina 3 -->
 
@@ -110,8 +109,7 @@ El període impositiu és el temps durant el qual s’ha efectuat el gaudiment d
 
 3. Amb motiu de la liquidació provisional de l’Impost sobre Construccions, Instal·lacions i Obres per la sol·licitud de llicència d’obres, es liquidarà simultàniament aquesta taxa per ocupació de terrenys d’us públic, juntament amb l’expedició de la llicència per aquesta ocupació. 
 
-4. Si el sol·licitant de la llicència d’obres o urbanística no especifiqués cap ocupació de terrenys d’ús públic amb cap material, sempre a criteri dels Serveis Tècnics municipals i en funció de la naturalesa de l’obra, es liquidarà juntament amb l’ICIO i de forma provisional, la taxa per ocupació de terrenys d’ús públic amb materials de la construcció o tanques i bastides, o altres. 
-
+4. Si el sol·licitant de la llicència d’obres o urbanística no especifiqués cap ocupació de terrenys d’ús públic amb cap material, sempre a criteri dels Serveis Tècnics municipals i en funció de la naturalesa de l’obra, es liquidarà juntament amb l’ICIO i de forma provisional, la taxa per ocupació de terrenys d’ús públic amb materials de la construcció o tanques i bastides, o altres.
 
 <!-- pàgina 4 -->
 
@@ -131,6 +129,5 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 ## **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
 
-Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 

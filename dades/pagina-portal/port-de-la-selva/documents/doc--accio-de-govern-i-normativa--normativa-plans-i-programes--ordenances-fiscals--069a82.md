@@ -8,9 +8,9 @@ titol: "OF núm 4 Increment Valor terrenys de naturalesa urbana"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608"
 pagines: 13
-paraules: 6125
+paraules: 5849
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -70,8 +70,7 @@ C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413
 
 1. És subjecte passiu de l’impost a títol de contribuent: 
 
-   - a) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudiment limitatius del domini a títol lucratiu, la persona física o jurídica, o l’entitat a que es refereix l’article 35.4 de la Llei general tributària, que adquireixi el terreny o a favor de la qual es constitueixi o transmeti el dret real que es tracti. 
-
+   - a) En les transmissions de terrenys o en la constitució o transmissió de drets reals de gaudiment limitatius del domini a títol lucratiu, la persona física o jurídica, o l’entitat a que es refereix l’article 35.4 de la Llei general tributària, que adquireixi el terreny o a favor de la qual es constitueixi o transmeti el dret real que es tracti.
 
 <!-- pàgina 3 -->
 
@@ -101,8 +100,7 @@ Podran transmetre’s els deutes acreditats en la data d’extinció de la perso
 
 4. Les obligacions tributàries pendents de les fundacions, o entitats a què es refereix l’article 35.4 de la Llei general tributària, en cas de dissolució de les mateixes, es transmetran als destinataris dels béns i drets de les fundacions, o als partícips o cotitulars de dites entitats. 
 
-5. Les sancions que procedeixin per les infraccions comeses per les societats i entitats a les quals es refereixen els apartats 2, 3, 4 del present article s’exigiran als successors d’aquelles. 
-
+5. Les sancions que procedeixin per les infraccions comeses per les societats i entitats a les quals es refereixen els apartats 2, 3, 4 del present article s’exigiran als successors d’aquelles.
 
 <!-- pàgina 4 -->
 
@@ -137,8 +135,7 @@ a) Aquest Municipi, l’Estat, la Comunitat Autònoma  i altres Entitats locals 
 
 b) Les entitats definides a la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense fins lucratius i dels incentius fiscals al  mecenatge, sempre que compleixin els requisits establerts a l’esmentada Llei i al seu Reglament aprovat per Reial decret 1270/2003, de 10 d'octubre. 
 
-Per gaudir d'aquesta exempció les entitats esmentades hauran de comunicar a l'Ajuntament la seva opció pel règim fiscal previst al Títol II de la Llei 49/2002, mitjançant la corresponent declaració fiscal, abans de la finalització de l'any natural en què s'hagi produït el fet imposable d'aquest impost. 
-
+Per gaudir d'aquesta exempció les entitats esmentades hauran de comunicar a l'Ajuntament la seva opció pel règim fiscal previst al Títol II de la Llei 49/2002, mitjançant la corresponent declaració fiscal, abans de la finalització de l'any natural en què s'hagi produït el fet imposable d'aquest impost.
 
 <!-- pàgina 5 -->
 
@@ -164,8 +161,7 @@ Per tal que els béns urbans ubicats dins del perímetre delimitatiu dels conjun
 
 2. Es concedirà una bonificació del 75 per cent de la quota de l’Impost, en les transmissions de terrenys, i en la transmissió o constitució de drets reals de gaudiment limitatiu del domini que afectin a l'habitatge habitual del causant realitzades a títol lucratiu per causa de mort a favor dels seus descendents de primer grau i adoptats, els cònjuges i els seus ascendents de primer grau i adoptants. 
 
-A aquests efectes es considera habitatge habitual la residència on figuri empadronat el causant, **sempre i quan l’empadronament sigui ininterromput pel termini de sis mesos amb anterioritat a la defunció del causant** . No obstant, s'entendrà 
-
+A aquests efectes es considera habitatge habitual la residència on figuri empadronat el causant, **sempre i quan l’empadronament sigui ininterromput pel termini de sis mesos amb anterioritat a la defunció del causant** . No obstant, s'entendrà
 
 <!-- pàgina 6 -->
 
@@ -189,8 +185,7 @@ Els subjectes passius hauran de sol·licitar la bonificació a què es refereix 
 
 No obstant, quan el valor sigui conseqüència d’una Ponència de valors que no reflecteixi modificacions de planejament aprovades amb anterioritat, es podrà liquidar provisionalment aquest impost d’acord amb el mateix. En aquests casos, en la liquidació definitiva s’aplicarà el valor dels terrenys obtingut conforme als procediments de valoració col·lectiva  que s’instruïssin, referit al moment del meritament. Quan aquesta data no coincideixi amb la data d’efectivitat dels nous valors cadastrals, aquests es corregiran aplicant els coeficients d’actualització que corresponguin, establerts a l’efecte en les Lleis de Pressupostos Generals de l’Estat. 
 
-Quan el terreny, encara que sigui de naturalesa urbana en el moment del meritament de l’impost o integrat en un bé immoble de característiques especials, no tingui fixat valor cadastral en aquell moment, o, si en tingués, no concordi amb el de la finca realment transmesa, a conseqüència d’aquelles alteracions que per les seves característiques no es reflecteixin en el Cadastre o en el padró de l’Impost sobre béns immobles, conforme a les quals s’hagi d’assignar el valor cadastral, 
-
+Quan el terreny, encara que sigui de naturalesa urbana en el moment del meritament de l’impost o integrat en un bé immoble de característiques especials, no tingui fixat valor cadastral en aquell moment, o, si en tingués, no concordi amb el de la finca realment transmesa, a conseqüència d’aquelles alteracions que per les seves característiques no es reflecteixin en el Cadastre o en el padró de l’Impost sobre béns immobles, conforme a les quals s’hagi d’assignar el valor cadastral,
 
 <!-- pàgina 7 -->
 
@@ -221,8 +216,7 @@ El valor del dret de la nua propietat s'ha de fixar d'acord amb la diferència e
 
 Els drets reals no inclosos en apartats anteriors s'imputaran pel capital, preu o valor que les parts haguessin pactat al constituir-los, si fos igual o major que el que resulti de la capitalització a l'interès legal de la renda o pensió anual, o aquest si aquell fos menor. 
 
-5. En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el quadre de percentatges anuals, previst a l’article 8 d’aquesta Ordenança, s’aplicarà sobre la part del valor cadastral que representi, respecte a aquest valor, el mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulti d'establir la proporció corresponent entre la superfície o volum de les plantes per construir en el sòl o el subsòl i la totalitat de superfície o volum edificats un cop construïdes aquestes plantes. 
-
+5. En la constitució o transmissió del dret a elevar una o més plantes sobre un edifici o un terreny o del dret a construir sota el sòl, sense que això pressuposi l'existència d'un dret real de superfície, el quadre de percentatges anuals, previst a l’article 8 d’aquesta Ordenança, s’aplicarà sobre la part del valor cadastral que representi, respecte a aquest valor, el mòdul de proporcionalitat fixat en l'escriptura de transmissió o, si no n'hi ha, el que resulti d'establir la proporció corresponent entre la superfície o volum de les plantes per construir en el sòl o el subsòl i la totalitat de superfície o volum edificats un cop construïdes aquestes plantes.
 
 <!-- pàgina 8 -->
 
@@ -253,8 +247,7 @@ El valor cadastral reduït no podrà en cap cas ser inferior al valor cadastral 
 
 2. La quota serà el resultat d'aplicar a la base imposable el tipus de  23,30 per cent. 
 
-## **Article 9è. Període de generació i acreditament** 
-
+## **Article 9è. Període de generació i acreditament**
 
 <!-- pàgina 9 -->
 
@@ -283,8 +276,7 @@ AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ
 
 2. Si el contracte queda sense efecte per acord mutu de les parts contractants no s'escaurà la devolució de l'impost pagat i es considerarà com un acte nou sotmès a tributació. Com a tal mutu acord, s'estimarà l'avinença en acte de conciliació i l’assentiment a la demanda. 
 
-3. En els actes o els contractes en els quals hi hagi alguna condició, la seva qualificació es farà d'acord amb les prescripcions contingudes en el Codi civil. Si fos suspensiva, l'impost no es liquidarà fins que aquesta no es compleixi. Si la condició 
-
+3. En els actes o els contractes en els quals hi hagi alguna condició, la seva qualificació es farà d'acord amb les prescripcions contingudes en el Codi civil. Si fos suspensiva, l'impost no es liquidarà fins que aquesta no es compleixi. Si la condició
 
 <!-- pàgina 10 -->
 
@@ -312,8 +304,7 @@ fos resolutòria, l'impost s'exigirà, a reserva, quan la condició es compleixi
 
    - b) Quan es tracti d'actes per causa de mort, el termini serà de sis mesos, prorrogables fins a un any a sol·licitud del subjecte passiu. 
 
-8.  Independentment del que es disposa en l'apartat primer d'aquest article, també estan obligats a comunicar a l'Ajuntament la realització del fet imposable en els mateixos terminis que els subjectes passius: 
-
+8.  Independentment del que es disposa en l'apartat primer d'aquest article, també estan obligats a comunicar a l'Ajuntament la realització del fet imposable en els mateixos terminis que els subjectes passius:
 
 <!-- pàgina 11 -->
 
@@ -341,8 +332,7 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 
 1. Els òrgans gestors comprovaran que l'autoliquidació s'hagi efectuat mitjançant l'aplicació correcta de les normes d'aquesta Ordenança i, per tant, que els valors atribuïts i les bases i quotes obtingudes són les resultants d'aquestes normes. 
 
-2. Si l'Administració no considera conforme l'autoliquidació, practicarà liquidació rectificant els elements o dades aplicades incorrectament i els errors aritmètics, calcularà els interessos de demora i imposarà, si escau, les sancions que siguin procedents. També practicarà, de la mateixa manera, liquidació pels fets imposables continguts al document no declarats pel subjecte passiu. 
-
+2. Si l'Administració no considera conforme l'autoliquidació, practicarà liquidació rectificant els elements o dades aplicades incorrectament i els errors aritmètics, calcularà els interessos de demora i imposarà, si escau, les sancions que siguin procedents. També practicarà, de la mateixa manera, liquidació pels fets imposables continguts al document no declarats pel subjecte passiu.
 
 <!-- pàgina 12 -->
 
@@ -364,8 +354,7 @@ b) Presentació telemàtica d'autoliquidacions, declaracions, comunicacions i al
 
 3. La manca de presentació de forma completa i correcta de les declaracions i documents necessaris perquè es pugui practicar la liquidació d'aquest impost constitueix una infracció tributària tipificada a l'article 192 de la Llei general tributària, que es qualificarà i sancionarà segons disposa l'esmentat article. 
 
-4. La sanció mínima és del 50 per 100 de les quantitats que hagueren deixat d’ingressar-se. No obstant això, l’esmentada sanció es reduirà en un 30 per 100 quan el subjecte infractor manifesti la seva conformitat amb la proposta de regularització que se li formuli **.** 
-
+4. La sanció mínima és del 50 per 100 de les quantitats que hagueren deixat d’ingressar-se. No obstant això, l’esmentada sanció es reduirà en un 30 per 100 quan el subjecte infractor manifesti la seva conformitat amb la proposta de regularització que se li formuli **.**
 
 <!-- pàgina 13 -->
 
@@ -389,6 +378,5 @@ Qualsevol notificació que s'hagi intentat en el darrer domicili declarat pel co
 
 ## **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
 
-Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 

@@ -27,13 +27,13 @@ Identificació del responsable
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de Calders | Plaça Major, 1, 08275 Calders | 93 830 90 00 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#385b59545c5d4a4b785b59545c5d4a4b165b594c) |
+| Ajuntament de Calders | Plaça Major, 1, 08275 Calders | 93 830 90 00 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d1e1c1119180f0e3d1e1c1119180f0e531e1c09) |
 
 Identificació del delegat de protecció de dades (DPD)
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#96f2e6f2b8f7fcf5f7faf2f3e4e5d6f2fff4f7b8f5f7e2) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#432733276d222920222f2726313003272a21226d202237) |
 
 Relació de les activats de tractament en qualitat de responsable:
 
@@ -60,8 +60,8 @@ Relació de les activats de tractament en qualitat de responsable:
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de Calders | Plaça Major, 1, 08275 Calders | 93 830 90 00 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#385b59545c5d4a4b785b59545c5d4a4b165b594c) |
+| Ajuntament de Calders | Plaça Major, 1, 08275 Calders | 93 830 90 00 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d1e1c1119180f0e3d1e1c1119180f0e531e1c09) |
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#96f2e6f2b8f7fcf5f7faf2f3e4e5d6f2fff4f7b8f5f7e2) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#432733276d222920222f2726313003272a21226d202237) |

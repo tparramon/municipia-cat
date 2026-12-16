@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I
 data: "2013"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I+GESTI%C3%93+DEL+SERVEI+DE+DEIXALLERIA+DEL+PORT+DE+LA+SELVA.pdf/f371a633-243f-4228-8126-542f2b0f2a29"
 pagines: 18
-paraules: 6611
+paraules: 6266
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -77,8 +77,7 @@ Article 4. Usuaris de la deixalleria
 
 4.3.- Per a possibles usuaris d’altres municipis l’ús de la deixalleria estarà condicionat a la presentació de la corresponent autorització administrativa. 
 
-L’accés a la deixalleria i les operacions d’abocament de residus dins dels contenidors específics, i les maniobres dels vehicles es faran sota l’exclusiva responsabilitat dels usuaris, quedant totalment alliberat l’Ajuntament de Port de la Selva de qualsevol responsabilitat que pogués derivar d’una manipulació indeguda dels residus al ser traslladats i abocats pels usuaris, d’un error en la maniobra del conductor, etc. 
-
+L’accés a la deixalleria i les operacions d’abocament de residus dins dels contenidors específics, i les maniobres dels vehicles es faran sota l’exclusiva responsabilitat dels usuaris, quedant totalment alliberat l’Ajuntament de Port de la Selva de qualsevol responsabilitat que pogués derivar d’una manipulació indeguda dels residus al ser traslladats i abocats pels usuaris, d’un error en la maniobra del conductor, etc.
 
 <!-- pàgina 3 -->
 
@@ -160,8 +159,7 @@ Residus municipals especials:
 
 - Ampolles de cava. 
 
-- Barreja de vidre. 
-
+- Barreja de vidre.
 
 <!-- pàgina 4 -->
 
@@ -215,8 +213,7 @@ S’estableix també un límit màxim admissible, donada la capacitat de gestió
 
 Així mateix, l’Ajuntament atenent la capacitat d’emmagatzematge de la instal·lació, pot limitar les quantitats màximes admissibles per sota dels llindars establerts en aquest reglament. 
 
-A la taula 1 s’indica els residus admesos a la deixalleria (columna 1), gratuïtament en funció d’un límit establert per usuari i període de temps marcat (columna 2), i a partir d’aquest s’haurà d’abonar el corresponent preu públic segons el procediment establert a l’ordenança fiscal. 
-
+A la taula 1 s’indica els residus admesos a la deixalleria (columna 1), gratuïtament en funció d’un límit establert per usuari i període de temps marcat (columna 2), i a partir d’aquest s’haurà d’abonar el corresponent preu públic segons el procediment establert a l’ordenança fiscal.
 
 <!-- pàgina 5 -->
 
@@ -248,8 +245,6 @@ En el cas d’usuaris particulars se’ls pot oferir la possibilitat de lliurar 
 |Envasos i embalatges<br>que hagin contingut<br>residus especials|<br>Fins a 30 litres en volum<br>d’envàs/mes|400<br>litres/mes(volum<br>màxim per unitat : 100<br>litres)|
 |Electrodomèstics<br>línia<br>marró (televisors<br>i<br>monitors)|sense límit|sense límit|
 
-
-
 <!-- pàgina 6 -->
 
 # AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -280,8 +275,7 @@ En el cas d’usuaris particulars se’ls pot oferir la possibilitat de lliurar 
 
 #### Article 8. Sobre els residus d’aparells elèctrics i electrònics (RAEEs) 
 
-S’admetran els residus d’aparells elèctrics i electrònics, procedents tant de llars particulars com d’usos professionals. L’admissió d’aquesta tipologia de residus quan prové d’una activitat econòmica resta subjecte de les condicions diàries d’ompliment de la instal·lació, i per tant, l’Ajuntament es reserva el dret d’admissió dels usuaris professionals, quan per motiu de la capacitat d’emmagatzematge i gestió la instal·ació no pugui absorbir aquests residus. En cap cas s’admetran residus d’aparells elèctrics i 
-
+S’admetran els residus d’aparells elèctrics i electrònics, procedents tant de llars particulars com d’usos professionals. L’admissió d’aquesta tipologia de residus quan prové d’una activitat econòmica resta subjecte de les condicions diàries d’ompliment de la instal·lació, i per tant, l’Ajuntament es reserva el dret d’admissió dels usuaris professionals, quan per motiu de la capacitat d’emmagatzematge i gestió la instal·ació no pugui absorbir aquests residus. En cap cas s’admetran residus d’aparells elèctrics i
 
 <!-- pàgina 7 -->
 
@@ -308,8 +302,7 @@ En qualsevol cas, l’admissió de residus especials d’origen no domèstic est
 
 Article 11. Sobre De l’atenció i disposició de l’encarregat i l’autogestió de l’usuari. 
 
-En accedir a la deixalleria l’usuari s’haurà d’adreçar a l’encarregat de la deixalleria i identificar-se perquè l’encarregat pugui determinar si està donat d’alta d’acord amb l’article 4 i mostrar el tipus i les quantitats de residus aportats. 
-
+En accedir a la deixalleria l’usuari s’haurà d’adreçar a l’encarregat de la deixalleria i identificar-se perquè l’encarregat pugui determinar si està donat d’alta d’acord amb l’article 4 i mostrar el tipus i les quantitats de residus aportats.
 
 <!-- pàgina 8 -->
 
@@ -343,8 +336,7 @@ Els plàstics es classificaran segons les diferents tipologies i les corresponen
 
 Contenidor de plàstic dur: caixes de fruita, taules, cadires de jardí sense impureses, rètols, altres plàstics (polipropilè, PVC). 
 
-Contenidor d’envasos. Envasos lleugers (brics, llaunes, envasos de PVC, PET, PE…) 
-
+Contenidor d’envasos. Envasos lleugers (brics, llaunes, envasos de PVC, PET, PE…)
 
 <!-- pàgina 9 -->
 
@@ -382,8 +374,7 @@ Els pneumàtics es dipositaran en el lloc destinat a tal fi.
 
 Es dipositaran al contenidor de ferralla els materials en que predominin els components metàl·lics. 
 
-El personal del servei desballestarà els voluminosos per recuperar fraccions més valorades i emmagatzemarà de manera diferenciada els següents metalls: coure, plom, zinc, acer inoxidable, alumini i llautó. 
-
+El personal del servei desballestarà els voluminosos per recuperar fraccions més valorades i emmagatzemarà de manera diferenciada els següents metalls: coure, plom, zinc, acer inoxidable, alumini i llautó.
 
 <!-- pàgina 10 -->
 
@@ -421,8 +412,7 @@ Els fluorescents i làmpades que es trenquin han de ser dipositats al contenidor
 
 La manipulació de frigorífics i electrodomèstics amb CFC es farà prenent les mesures necessàries perquè no es trenqui el circuit de refrigeració, i es col·locaran sota cobert. 
 
-El dipòsit de les piles s’acumularan en un mateix contenidor les piles bastó i les piles botó, així com també les bateries seques de petit tamany i les bateries de telèfons mòbils. 
-
+El dipòsit de les piles s’acumularan en un mateix contenidor les piles bastó i les piles botó, així com també les bateries seques de petit tamany i les bateries de telèfons mòbils.
 
 <!-- pàgina 11 -->
 
@@ -460,8 +450,7 @@ Article 13. Deures dels usuaris
 
 - Al moment d’entrar cal dirigir-se sempre als treballadors del servei per tal que els donin les indicacions necessàries. 
 
-- Facilitar a l’encarregat de la deixalleria les dades personals, de veïnatge i l’origen del residu que aporta pel que fa als usuaris domèstics; i pel que fa als usuaris d’activitats econòmiques les dades de l’empresa d’on provenen els residus aportats. 
-
+- Facilitar a l’encarregat de la deixalleria les dades personals, de veïnatge i l’origen del residu que aporta pel que fa als usuaris domèstics; i pel que fa als usuaris d’activitats econòmiques les dades de l’empresa d’on provenen els residus aportats.
 
 <!-- pàgina 12 -->
 
@@ -555,8 +544,7 @@ El seguiment d’aquestes àrees és responsabilitat del personal de la deixalle
 
 - d) Es prendran totes les disposicions necessàries per a evitar tota mena d’accidents. 
 
-- e) Els materials i equips utilitzats per a la manipulació de contenidors compliran les prescripcions en matèria d’emissió sonora. 
-
+- e) Els materials i equips utilitzats per a la manipulació de contenidors compliran les prescripcions en matèria d’emissió sonora.
 
 <!-- pàgina 14 -->
 
@@ -648,8 +636,7 @@ Són criteris objectius :
 
 Son criteris subjectius: 
 
-- A) El grau de malícia del causant de la infracció 
-
+- A) El grau de malícia del causant de la infracció
 
 <!-- pàgina 16 -->
 
@@ -698,8 +685,7 @@ DADES PROFESSIONALS:
 
 ## **DEMANA** 
 
-Fer ús dels serveis de la deixalleria municipal, d’acord amb l’establert al Reglament d’ús i gestió de la Deixalleria i ordenances fiscals vigents. 
-
+Fer ús dels serveis de la deixalleria municipal, d’acord amb l’establert al Reglament d’ús i gestió de la Deixalleria i ordenances fiscals vigents.
 
 <!-- pàgina 17 -->
 
@@ -749,8 +735,6 @@ Tipus de residus que es preveu aportar:
 |Vidre pla<br>|m<sup>3</sup>/mes o Kg/mes<br>|
 |Vidre envàs|unitats/mes|
 
-
-
 <!-- pàgina 18 -->
 
 # AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -783,6 +767,5 @@ Que assumeix la responsabilitat civil i penal per riscos associats a la omissió
 
 I, perquè així consti, signa en data d’avui. 
 
-Signatura. Lloc i data: 
-
+Signatura. Lloc i data:
 
