@@ -4,7 +4,8 @@
   "nom": "Granyanella",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://granyanella.ddl.net"
+  "web": "http://granyanella.ddl.net",
+  "slug_portal": "granyanella"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,155 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 35,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-579a64",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 220)",
+   "data": "2024-11-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009404.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009404.pdf",
+   "fitxer": "documents/OF-2024-579a64.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "01842c0b6bbc217d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407427"
+  },
+  {
+   "id": "OF-2024-831b56",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Ordenança fiscal per la promoció de les instal·lacions d¿autoconsum amb energia solar fotovoltaica i energia geotèrmica (BOPL 237)",
+   "data": "2024-12-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/237/2024237010089.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/237/2024237010089.pdf",
+   "fitxer": "documents/OF-2024-831b56.md",
+   "pagines": 6,
+   "paraules": 2923,
+   "sha256": "54560cca755babcf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407427"
+  },
+  {
+   "id": "OF-2024-eb8aef",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010622.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010622.pdf",
+   "fitxer": "documents/OF-2024-eb8aef.md",
+   "pagines": 11,
+   "paraules": 6853,
+   "sha256": "11d00844cbb339b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407427"
+  },
+  {
+   "id": "OF-2025-52f56d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 190)",
+   "data": "2025-10-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/190/202519007991.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/190/202519007991.pdf",
+   "fitxer": "documents/OF-2025-52f56d.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "bb21e0a4ad20389d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381933"
+  },
+  {
+   "id": "OF-2025-20887a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa del servei de distribució d'aigua potable (BOPL 220)",
+   "data": "2025-11-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/220/202522009371.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/220/202522009371.pdf",
+   "fitxer": "documents/OF-2025-20887a.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "c4da8d1fac88211d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381933"
+  },
+  {
+   "id": "OF-2025-f4e52e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 230)",
+   "data": "2025-12-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/230/202523009786.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/230/202523009786.pdf",
+   "fitxer": "documents/OF-2025-f4e52e.md",
+   "pagines": 10,
+   "paraules": 6858,
+   "sha256": "912c9635d0e4900e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381933"
+  },
+  {
+   "id": "OF-2025-bc7d0e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa del servei de distribució d'aigua potable (BOPL 248)",
+   "data": "2025-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010883.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010883.pdf",
+   "fitxer": "documents/OF-2025-bc7d0e.md",
+   "pagines": 5,
+   "paraules": 2342,
+   "sha256": "b68708b1bec5cb7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381933"
+  }
+ ]
 }
