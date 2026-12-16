@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/gest
 data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1364
+paraules: 1384
 extraccio: "html"
 motor: "6"
 ---
@@ -89,6 +89,7 @@ Modificacions pressupostàries de l'exercici 2026
 | [27/2026](https://seu-e.cat/documents/4198878/21759305/27-2026.pdf/d827553e-ddd5-4226-871d-80aa73ad3f62) | [27-2026 Número 2427 de data 12/11/2026](https://seu-e.cat/documents/4198878/21759310/27-2026.pdf/62a5b786-2a49-4acf-8b3f-cdb31015c2b9) |
 |  | [28-2026 Número 2560 de data 25/11/2026](https://seu-e.cat/documents/4198878/21759310/28-2026.pdf/6c7d5bdd-d55a-4231-81a9-ff05edc116f3) |
 | [29/2026](https://seu-e.cat/documents/4198878/21759305/29-2026.pdf/03a31d3d-f8fc-42fa-894f-f41e4cfb28be) | [29-2026 Número 2545 de data 23/11/2026](https://seu-e.cat/documents/4198878/21759310/29-2026.pdf/360b9912-a6f5-4d0d-96e3-c6b567f2a443) |
+| [30/2026](https://seu-e.cat/documents/4198878/21759305/30-2026.pdf/25481779-f9c1-42dc-9b7e-7b994e7550e8) | [30-2026 Número 2682 de data 14/12/2026](https://seu-e.cat/documents/4198878/21759310/30-2026.pdf/a7c03172-03c7-4413-aceb-a5f120c9f07d) |
 
 Modificacions pressupostàries de l'exercici 2025
 
@@ -284,6 +285,7 @@ Modificacions Pressupostàries de l'exercici 2023
 | [27/2026](https://seu-e.cat/documents/4198878/21759305/27-2026.pdf/d827553e-ddd5-4226-871d-80aa73ad3f62) | [27-2026 Número 2427 de data 12/11/2026](https://seu-e.cat/documents/4198878/21759310/27-2026.pdf/62a5b786-2a49-4acf-8b3f-cdb31015c2b9) |
 |  | [28-2026 Número 2560 de data 25/11/2026](https://seu-e.cat/documents/4198878/21759310/28-2026.pdf/6c7d5bdd-d55a-4231-81a9-ff05edc116f3) |
 | [29/2026](https://seu-e.cat/documents/4198878/21759305/29-2026.pdf/03a31d3d-f8fc-42fa-894f-f41e4cfb28be) | [29-2026 Número 2545 de data 23/11/2026](https://seu-e.cat/documents/4198878/21759310/29-2026.pdf/360b9912-a6f5-4d0d-96e3-c6b567f2a443) |
+| [30/2026](https://seu-e.cat/documents/4198878/21759305/30-2026.pdf/25481779-f9c1-42dc-9b7e-7b994e7550e8) | [30-2026 Número 2682 de data 14/12/2026](https://seu-e.cat/documents/4198878/21759310/30-2026.pdf/a7c03172-03c7-4413-aceb-a5f120c9f07d) |
 
 | Modificació Pressupostària | Decret d'Aprovació |
 | --- | --- |

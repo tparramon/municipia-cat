@@ -23,4 +23,4 @@ Pl. Joc de la Pilota, 1
 
 17486 Castelló d’Empúries
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ccada6b9a2b8ada1a9a2b88cafadbfb8a9a0a0a3e2afadb8)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ec8d869982988d81898298ac8f8d9f9889808083c28f8d98)
