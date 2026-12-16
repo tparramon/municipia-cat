@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25043"
 titol: "examen repte teoric practic_publicació"
 url: "https://valldeboi.eadministracio.cat/preview-document/41e15074-c682-418e-8ce1-6feffd88d56e"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpqs_AO7XPnRoizqdstW-SuERK5LjP2wqdUHI5GRQd9bpFRhSzWtiy2Iz-mzX-JXx2xBcahb6P1Bdm4H3A-xDMxFWuOyW0BHjVllfbORxn_OOH9Iiqdwr4ylXjE22SKJ8S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrdxvCY7Wihzp0s848O1YvTHwhISR5enYo0IgvKRhMBihlzMZq5PY8L_maAy5o2BWWxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 3
 paraules: 301
 extraccio: "text-natiu"
