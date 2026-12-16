@@ -15,6 +15,18 @@
 
 const HOSTS = ['seu-e.cat', 'eadministracio.cat', 'ajuntament.cat']
 
+// Aquest proxy només el fa servir la nostra ingesta: el navegador no hi passa
+// mai, i per això no porta `Access-Control-Allow-Origin`: cap web de tercers no
+// l'ha de poder cridar des del navegador d'un visitant. Sense clau, qualsevol pot fer servir la nostra infraestructura per
+// martellejar els portals des de Cloudflare (i gastar-nos la quota). Amb
+// `CLAU_PROXY` definida a les variables del projecte, cal la capçalera
+// `x-municipia-clau` amb el mateix valor. Si la variable no hi és, el proxy
+// funciona com abans: així es pot girar la clau sense deixar la ingesta cega.
+function autoritzat(request, env) {
+  if (!env?.CLAU_PROXY) return true
+  return request.headers.get('x-municipia-clau') === env.CLAU_PROXY
+}
+
 const MAX_BYTES = 8 * 1024 * 1024
 
 function permes(url) {
@@ -28,7 +40,10 @@ function permes(url) {
   return HOSTS.some((host) => desti.hostname === host || desti.hostname.endsWith(`.${host}`))
 }
 
-export async function onRequestGet({ request }) {
+export async function onRequestGet({ request, env }) {
+  if (!autoritzat(request, env)) {
+    return new Response('Cal la clau de la ingesta', { status: 401 })
+  }
   const url = new URL(request.url).searchParams.get('url')
   if (!url) return new Response('Falta el paràmetre url', { status: 400 })
   if (!permes(url)) return new Response('Aquest origen no està permès', { status: 403 })
@@ -62,7 +77,6 @@ export async function onRequestGet({ request }) {
     headers: {
       'content-type': 'text/plain; charset=utf-8',
       'cache-control': 'public, max-age=600',
-      'access-control-allow-origin': '*',
       'x-content-type-options': 'nosniff',
       'x-municipia-origen': resposta.url,
     },
