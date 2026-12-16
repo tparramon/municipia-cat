@@ -15,4 +15,4 @@ motor: "6"
 ---
 En aquest espai podeu consultar els últims documents redactats pels grups polítics municipals, i que han aparegut en la revista municipal "El Cric", o bé que el mateix grup polític ha tramès a l'Ajuntament amb la voluntat d'aparèixer en aquesta pàgina.
 
-Nota: els grups polítics que desitgin veure publicats els seus escrits, i que no apareguin a la revista municipal, poden enviar un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fb9a918e958f9a969e958fbb89928e9f9e9797948f88d5989a8f), amb el contingut que es desitja publicar.
+Nota: els grups polítics que desitgin veure publicats els seus escrits, i que no apareguin a la revista municipal, poden enviar un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#05646f706b716468606b7145776c70616069696a71762b666471), amb el contingut que es desitja publicar.

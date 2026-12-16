@@ -67,6 +67,6 @@ Per a qualsevol consulta podeu contactar amb:
 
 Francesc Xavier López Cadena
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aeddc1cdc7cfc2c3cbcac7cfeedcc7dbcacbc2c2c1dadd80cdcfda)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0d7e626e646c61606869646c4d7f64786968616162797e236e6c79)
 
 652 572 125
