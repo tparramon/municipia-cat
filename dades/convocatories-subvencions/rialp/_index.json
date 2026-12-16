@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25183",
+  "nom": "Rialp",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://www.rialp.cat",
+  "slug_portal": "rialp"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/rialp/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 3,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-4f2be4",
+   "titol": "Adjudicació de l'habitatge de titularitat municipal en règim de lloguer en l'edifici de les antigues escoles de Roní",
+   "data": "2026-01-09",
+   "url": "https://cido.diba.cat/subvencions/20888579",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/5/20265032.pdf",
+   "fitxer": "documents/CS-2026-4f2be4.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "6e5e8d4f5a9fa253",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2023-dcc64a",
+   "titol": "2n Concurs de Microcontes",
+   "data": "2023-02-15",
+   "url": "https://cido.diba.cat/subvencions/14922607",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-8b5315",
+   "titol": "1r Concurs de Microcontes",
+   "data": "2022-03-15",
+   "url": "https://cido.diba.cat/subvencions/12903602",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2016-380c98",
+   "titol": "Subvencions de concurrència competitiva per al pagament del lloguer (MIFO 2016)",
+   "data": "2016-04-17",
+   "url": "https://cido.diba.cat/subvencions/6372665",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 7,
   "documents": 26,
-  "documents_text": 25,
+  "documents_text": 24,
   "sense_text": 128,
   "errors": 1,
   "paraules": 79723,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2023-06-02",
   "seccions_propies_amb_data": 4,
   "actualitzat_extern": "2026-12-15",
-  "pagines_pdf": 194
+  "pagines_pdf": 193
  },
  "documents": [
   {
@@ -2603,7 +2603,7 @@
    "url": "https://seu-e.cat/documents/1792726/0/organigrama/1c2e7cf6-fcc6-4355-b1be-7e6146edb412",
    "data": null,
    "pdf": "https://seu-e.cat/documents/1792726/0/organigrama/1c2e7cf6-fcc6-4355-b1be-7e6146edb412",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--251dea",
    "seccions": [
     "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
@@ -2613,8 +2613,8 @@
    "extraccio": "text-natiu",
    "sha256": "75d6056ce772dbca90538971783b8809942a3c1540237e79cd26edef59f66a60",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--b0ec02.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--251dea)."
   },
   {
    "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--6e347b",
@@ -2667,5 +2667,5 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica--2977fe.md"
   }
  ],
- "pendents": 1
+ "pendents": 2
 }

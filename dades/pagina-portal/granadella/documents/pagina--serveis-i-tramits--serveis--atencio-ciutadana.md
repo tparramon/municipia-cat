@@ -19,4 +19,4 @@ Adreça: Pl. Pla de la Vila, 33 C.P. 25177 LA GRANADELLA (LLEIDA)
 
 Telèfons: 973 133 017
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e980878f86a98e9b8887888d8c858588c78a889d)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#563f38303916312437383732333a3a3778353722)
