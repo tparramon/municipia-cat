@@ -17,7 +17,7 @@ A continuació trobareu els correus electrònics i les xarxes socials dels difer
 
 Partit dels Socialistes de Catalunya-Candidatura de Progrés
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b6d4d7d2dfd7d2d3dac0d7dadad3c5f6c5d9d5dfd7dadfc5c2d3c598d5d7c2)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#731112171a1217161f05121f1f160033001c101a121f1a000716005d101207)
 
 - Adreça postal: Avda. Burgos 26 (local).
 
@@ -29,7 +29,7 @@ Partit dels Socialistes de Catalunya-Candidatura de Progrés
 
 Totes Fem Badia
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#761f18101936021902130510131b1417121f1758151702)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#721b1c141d32061d06170114171f1013161b135c111306)
 
 - Web: [https://totesfembadia.cat](https://totesfembadia.cat/)
 
@@ -41,7 +41,7 @@ Totes Fem Badia
 
 VOX
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#caa8abaea3abaeafa6bcaba6a6afb98aa8abb8a9afa6a5a4abe4bca5b2afb9baaba4abe4afb9)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#177576737e7673727b61767b7b72645775766574727b7879763961786f726467767976397264)
 
 - Facebook: [https://www.facebook.com/VOXBadiadelValles](https://www.facebook.com/VOXBadiadelValles/?locale=es_LA)
 
@@ -51,7 +51,7 @@ VOX
 
 Partit Popular (PP)
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0e7e7e6c6f6a676f6a6b62786f62626b7d4e69636f6762206d6163)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ff8f8f9d9e9b969e9b9a93899e93939a8cbf98929e9693d19c9092)
 
 - Facebook: [https://www.facebook.com/PPBadia](https://www.facebook.com/PPBadia)
 
@@ -61,6 +61,6 @@ Partit Popular (PP)
 
 Esquerra Republicana-Acord municipal
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#35565446415c59595a4047755754515c545150594354595950461b5b5041)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6e0d0f1d1a070202011b1c2e0c0f0a070f0a0b02180f02020b1d40000b1a)
 
 Així mateix, també podeu trobar les opinions dels grups municipals a l'apartat "partits polítics" de la revista municipal [l'Informatiu](https://www.badiadelvalles.cat/seccio.php?id=32) així com conèixer les mocions que presenten al Ple municpal al al [Canal Plens ](http://badiadelvalles.seneca.tv/activity)de l'Ajuntament, on pots cercar tant per oradors com per paraules (posant "mocions" apareixeran tots els plens on s'han presentat mocions i el minut en què tenen lloc).
