@@ -1,12 +1,15 @@
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import directori from '@dades/municipis.json'
 import resums from '@/dades/resum.json'
 import estadistiques from '@/dades/estadistiques.json'
 import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
 import { nivellCobertura, NIVELLS } from '@/lib/cobertura.js'
+import { resumPerComarca } from '@/lib/comarques.js'
+import { visitats } from '@/lib/memoria.js'
 import Xifres from '@/components/Xifres.vue'
+import Barres from '@/components/Barres.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -240,6 +243,96 @@ function percentatgeDe(part, total) {
 }
 
 
+// ---- On començar ----
+//
+// Tres cerques que existeixen de debò al corpus i que ensenyen el que la gent no
+// sap que hi és: l'acta del ple, el pressupost i el pla d'igualtat. Són les
+// mateixes que proposa la pàgina de cerca, perquè no hi hagi dues llistes de
+// suggeriments que diguin coses diferents.
+const exemples = [
+  {
+    consulta: 'acta de ple',
+    titol: 'L’acta de l’últim ple',
+    text: 'Les sessions plenàries, amb els acords i els vots.',
+  },
+  {
+    consulta: 'pressupost',
+    titol: 'El pressupost municipal',
+    text: 'El que aprova cada ajuntament, any a any, en xifres.',
+  },
+  {
+    consulta: "pla d'igualtat",
+    titol: 'El pla d’igualtat',
+    text: 'Els documents que no surten a les notícies i sí als portals.',
+  },
+]
+
+// Un municipi a l'atzar, dels que ja tenen documents: és la manera més ràpida
+// de veure què és això sense haver de triar res.
+function atzar() {
+  const ambDocuments = directori.municipis.filter(
+    (m) => (resums[String(m.ine)]?.documents ?? 0) > 0
+  )
+  const llista = ambDocuments.length ? ambDocuments : directori.municipis
+  const triat = llista[Math.floor(Math.random() * llista.length)]
+  router.push(`/municipi/${triat.ine}`)
+}
+
+// ---- Torna-hi ----
+//
+// Els últims municipis oberts en aquest navegador. No hi ha compte: es desa al
+// dispositiu i prou. Si no n'hi ha cap, la secció no surt.
+const recents = ref([])
+
+onMounted(() => {
+  recents.value = visitats()
+    .map((visitat) => {
+      const municipi = directori.municipis.find((m) => m.ine === visitat.ine)
+      if (!municipi) return null
+      return {
+        ...municipi,
+        documents: resums[String(municipi.ine)]?.documents ?? 0,
+      }
+    })
+    .filter(Boolean)
+    .slice(0, 5)
+})
+
+// ---- Les comarques ----
+//
+// La mateixa dada de sempre, sumada per comarca. Serveix per respondre «on està
+// més ben cobert el portal?» i per entrar-hi: cada barra filtra el llistat de
+// sota.
+const comarques = computed(() => resumPerComarca(directori.municipis, resums))
+
+const barresComarques = computed(() =>
+  [...comarques.value]
+    .sort((a, b) => b.cobertura - a.cobertura || b.documents - a.documents)
+    .slice(0, 8)
+    .map((c) => ({
+      nom: c.comarca,
+      valor: c.cobertura,
+      text: `${c.cobertura}%`,
+      maxim: 100,
+      actiu: comarca.value === c.comarca,
+      nota: `${formataNombre(c.documents)} documents · ${c.revisats} de ${c.municipis} municipis amb contingut`,
+    }))
+)
+
+function triaComarca(item) {
+  comarca.value = comarca.value === item.nom ? '' : item.nom
+  document.getElementById('directori')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+// Els municipis que encara no tenen cap document: la xifra que diu quanta
+// feina queda, no quants se n'han fet.
+const senseDocuments = computed(() => {
+  const x = xifres.value
+  if (!x) return 0
+  return Math.max(0, (x.municipis ?? 0) - (x.amb_documents ?? 0))
+})
+
+
 function triaNivell(clau) {
   nivell.value = nivell.value === clau ? '' : clau
 }
@@ -268,8 +361,43 @@ function neteja() {
           Cerca dins del text de tots els portals
         </RouterLink>
         <RouterLink class="boto-pla" to="/dades">Com està el corpus</RouterLink>
+        <button type="button" class="boto-pla" @click="atzar">
+          Un municipi a l’atzar
+        </button>
+      </p>
+
+      <p v-if="senseDocuments" class="peu-portada mono">
+        {{ formataNombre(senseDocuments) }} municipis encara no tenen cap document
+        transcrit. La resta ja es pot llegir i cercar aquí.
       </p>
     </section>
+
+    <!-- Tres portes d'entrada: el que la gent busca de debò i no sap que hi és. -->
+    <section class="exemples" aria-labelledby="exemples-titol">
+      <h2 id="exemples-titol" class="sr-only">Què hi pots trobar</h2>
+      <ul class="exemples-llista">
+        <li v-for="exemple in exemples" :key="exemple.consulta">
+          <RouterLink class="exemple" :to="`/cerca?q=${encodeURIComponent(exemple.consulta)}`">
+            <span class="exemple-consulta mono">«{{ exemple.consulta }}»</span>
+            <span class="exemple-titol">{{ exemple.titol }}</span>
+            <span class="exemple-text">{{ exemple.text }}</span>
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="recents.length" class="recents" aria-labelledby="recents-titol">
+      <h2 id="recents-titol" class="etiqueta">Torna-hi</h2>
+      <ul class="recents-llista">
+        <li v-for="municipi in recents" :key="municipi.ine">
+          <RouterLink class="recents-enllac" :to="`/municipi/${municipi.ine}`">
+            {{ municipi.nom }}
+            <span class="recents-xifra mono">{{ formataNombre(municipi.documents) }}</span>
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+
 
     <!-- Rànquing de transparència: tots els municipis es mesuren igual -->
     <section class="nivells" aria-labelledby="nivells-titol">
@@ -302,7 +430,30 @@ function neteja() {
       </ul>
     </section>
 
-    <section class="directori" aria-labelledby="directori-titol">
+    <section class="comarques" aria-labelledby="comarques-titol">
+      <div class="comarques-cap">
+        <div>
+          <h2 id="comarques-titol" class="subtitular">Les comarques amb més cobertura</h2>
+          <p class="nota-dades">
+            Seccions del portal amb documents o text sobre el total de seccions
+            revisades de la comarca. Fes clic per veure només els seus municipis.
+          </p>
+        </div>
+      </div>
+      <Barres
+        :items="barresComarques"
+        etiqueta="Comarques per cobertura del portal"
+        :clica="triaComarca"
+        llargues
+      />
+      <p class="peu-dades">
+        Les {{ formataNombre(comarques.length) }} comarques es mesuren igual: la
+        xifra no és la mitjana de cada portal, sinó el total de la comarca. Un
+        poble on encara no hem entrat no compta com un portal buit.
+      </p>
+    </section>
+
+    <section id="directori" class="directori" aria-labelledby="directori-titol">
       <div class="directori-cap">
         <h2 id="directori-titol" class="subtitular">Tria un municipi</h2>
         <p class="nota-dades">
@@ -511,6 +662,110 @@ function neteja() {
   margin: 1.5rem 0 0;
 }
 
+/* La frase que diu quanta feina queda. És mono i petita: informa, no crida. */
+.peu-portada {
+  margin: 1.25rem 0 0;
+  max-width: 60ch;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+
+/* ---- Portes d'entrada ---- */
+
+.exemples {
+  margin: 2rem 0 0;
+}
+
+.exemples-llista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+.exemple {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  height: 100%;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.exemple:hover {
+  background: var(--paper-alt);
+  color: var(--ink);
+}
+
+.exemple-consulta {
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.exemple-titol {
+  font-family: var(--display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.exemple-text {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+/* ---- Torna-hi ---- */
+
+.recents {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin: 1.5rem 0 0;
+}
+
+.recents h2 {
+  margin: 0;
+}
+
+.recents-llista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recents-enllac {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.82rem;
+  text-decoration: none;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+.recents-enllac:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.recents-xifra {
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
 /* ---- Nivells de transparència ---- */
 
 .nivells {
@@ -606,6 +861,27 @@ function neteja() {
 }
 .nivell.sense-dades {
   border-bottom-color: var(--rule-strong);
+}
+
+/* ---- Comarques ---- */
+
+.comarques {
+  margin: 2.5rem 0 0;
+}
+
+.comarques-cap {
+  margin-bottom: 1rem;
+}
+
+.comarques :deep(.barres.llargues .barra-fila) {
+  grid-template-columns: 1.5rem minmax(0, 12rem) minmax(0, 1fr) 4rem;
+}
+
+@media (max-width: 640px) {
+  /* A 375 px el nom de la comarca no pot ocupar 16rem o la barra desapareix. */
+  .comarques :deep(.barres.llargues .barra-fila) {
+    grid-template-columns: 1.25rem minmax(0, 7.5rem) minmax(0, 1fr) 3rem;
+  }
 }
 
 /* ---- Directori ---- */

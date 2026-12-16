@@ -75,6 +75,26 @@ h3 {
   margin: 0;
 }
 
+/* Saltar al contingut: invisible fins que es navega amb el teclat. És el primer
+   element de la pàgina i estalvia recórrer la capçalera a cada visita. */
+.salta {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.salta:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  color: var(--paper);
+}
+
 .marc {
   max-width: var(--ample);
   margin: 0 auto;
@@ -300,6 +320,29 @@ a.barra-fila:focus-visible {
   color: var(--ink);
 }
 
+/* Una barra que filtra la pàgina on és: mateix aspecte que l'enllaç, però és un
+   botó perquè no canvia de pàgina. */
+button.barra-fila {
+  width: 100%;
+  margin: 0;
+  font: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
+  cursor: pointer;
+}
+
+button.barra-fila:hover,
+button.barra-fila:focus-visible {
+  background: var(--paper-alt);
+  color: var(--ink);
+}
+
+button.barra-fila[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--groc) 28%, var(--paper));
+}
+
 .barra-posicio {
   font-size: 0.7rem;
   color: var(--ink-faint);
@@ -399,8 +442,8 @@ a.barra-fila:hover .barra-nom {
     to top,
     transparent 0,
     transparent calc(25% - 1px),
-    color-mix(in srgb, var(--rule) 70%, transparent) calc(25% - 1px),
-    color-mix(in srgb, var(--rule) 70%, transparent) 25%
+    color-mix(in srgb, var(--rule-strong) 55%, transparent) calc(25% - 1px),
+    color-mix(in srgb, var(--rule-strong) 55%, transparent) 25%
   );
 }
 
@@ -410,9 +453,16 @@ a.barra-fila:hover .barra-nom {
   background: var(--ink);
 }
 
-.histograma li:last-child .histograma-barra {
+.histograma li.destacada .histograma-barra {
   background: var(--groc);
   box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.histograma li.destacada .histograma-xifra {
+  text-decoration: underline;
+  text-decoration-color: var(--groc);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
 }
 
 .histograma-etiqueta {

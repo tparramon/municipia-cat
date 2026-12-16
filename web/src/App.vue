@@ -8,6 +8,7 @@ const meta = directori.meta
 </script>
 
 <template>
+  <a class="salta" href="#contingut">Salta al contingut</a>
   <div class="franja" aria-hidden="true"></div>
   <header class="capcalera">
     <div class="marc">
@@ -32,7 +33,7 @@ const meta = directori.meta
     </div>
   </header>
 
-  <main>
+  <main id="contingut">
     <RouterView />
   </main>
 

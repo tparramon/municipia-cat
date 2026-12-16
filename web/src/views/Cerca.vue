@@ -43,6 +43,11 @@ const municipi = computed(() => municipis.value.find((m) => m.ine === ine.value)
 const hiHaConsulta = computed(() => consulta.value.trim().length > 1)
 const aTothom = computed(() => ine.value === '')
 const visibles = computed(() => resultats.value.slice(0, limit.value))
+// Quants municipis diferents hi ha darrere dels resultats: en una cerca a tot
+// el país, «42 documents» diu menys que «42 documents de 9 municipis».
+const municipisAmbResultats = computed(
+  () => new Set(resultats.value.map((d) => d.ine).filter(Boolean)).size
+)
 const ambFrase = computed(() => paraules.value.length > 1)
 const consultaEscrita = computed(() => consulta.value.trim())
 // Amb cometes, la persona demana l'expressió i prou; sense, si no hi és es
@@ -278,6 +283,9 @@ function enllacPagina(doc, fragment) {
         <template v-else> amb totes les paraules </template>
         <template v-if="aTothom"> a tot el corpus </template>
         <template v-else-if="municipi"> a {{ municipi.nom }} </template>
+        <template v-if="aTothom && municipisAmbResultats > 1">
+          · de {{ formataNombre(municipisAmbResultats) }} municipis
+        </template>
         <template v-if="resultats.length > visibles.length">
           · es mostren els {{ visibles.length }} primers
         </template>
