@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "CONVENI 2022-0001 [conveni Sudanell.PDF]"
 url: "https://sudanell.eadministracio.cat/preview-document/20ddf408-cd59-420c-b890-01d64f613910"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJshiubqqwd6wA_ITaaRmQJX7FHNQ9gObro_dvZQw8WywF8xY30B2eCLvGXnonBs2OGxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtiWb4bTpTo_PwJqUmIj_YB5L7XH2U8mswLWl1ua-9M6ZiHqV2LiSIhagSb6P7T6QGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 14
 paraules: 5287
 extraccio: "ocr"

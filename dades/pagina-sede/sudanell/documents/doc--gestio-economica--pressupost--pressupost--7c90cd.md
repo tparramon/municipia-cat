@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25211"
 titol: "EDICTE IAE EMPRESES"
 url: "https://sudanell.eadministracio.cat/preview-document/a4f69671-f3ee-479d-9ee8-3783cc82d5fb"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoEgckVpKxNclAFDGVRVlCrWeXBum_P3d5H1gSuqjLWluS4LnLgGuY180091_R59LWxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuqWMmN-h_xBWdo5NcMwpDLAGXVUXIezL0RHsugaTjK3krR7tjVCo2SHk64AC4pzOWxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 542
 extraccio: "mixt"

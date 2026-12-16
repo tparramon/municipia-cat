@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25211"
 titol: "DECRET 2023-0024 [DecretaprovacióPlaNormatiu]"
 url: "https://sudanell.eadministracio.cat/preview-document/05fe1d7a-9278-4497-ac56-99848e744ca8"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu44rsd5b7iSGffoQgML1_2g2Nb8oHvoduwEo5vUr_fEKwc8YPQ-KMJN_g-LauhVfmxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpydz9LXGAaBYW41c56SLb80b5l0EtmlHh2cfJcbPu7JkXa5iLeeAK0ARiljZ6-phmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 203
 extraccio: "text-natiu"

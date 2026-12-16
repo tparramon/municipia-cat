@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25211"
 titol: "Informe_2022_13_CG exercici 2020"
 url: "https://sudanell.eadministracio.cat/preview-document/0fb6e5a2-91f2-44a6-b497-38db5d5a87fb"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmhB4W56DFFcjA1oCD2NiSAcnY-uVOD6qSGC_-U5MWwEmRaeeTgcMsn5QszSMFus3WxBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhSjLA5Ek6Pele9B0VNAlzoxFy8spTFWgG5AJM2YpmJbcOfB-y5k9v1vXdh1kiFYLGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 182
 paraules: 79820
 extraccio: "text-natiu"

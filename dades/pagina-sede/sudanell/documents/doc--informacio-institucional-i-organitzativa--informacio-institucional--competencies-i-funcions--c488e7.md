@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "Anunci acord ple modificació cartiàs"
 url: "https://sudanell.eadministracio.cat/preview-document/f22207a8-6362-4854-ade6-88f847418ef6"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgwJ7smm5MlkaDkMrdJRhq_WfmmsklaJ8ANhnmc_-Glm6HqPSm4ZdirA_DFIvbsz_2xBcahb6P1Bdm4H3A-xDMyaHdYZc1gW6iXP1J4VXtKAmu7mFk5fac3Xcl3-wJQXD9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpZ6wu3Kr6lb_a08zPIdnSDYLOGvO1Qbui9TAb5TT6ZnBBq_-oadT4c0cdlcLiM9GWxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 1565
 extraccio: "text-natiu"
