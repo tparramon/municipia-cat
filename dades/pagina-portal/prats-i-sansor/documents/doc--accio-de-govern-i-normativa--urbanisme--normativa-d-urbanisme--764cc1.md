@@ -8,9 +8,9 @@ titol: "APROVACIO DEFINITIVA"
 url: "https://seu-e.cat/documents/29328/10970361/DOCUMENT+APROVACIO+DEFINITIVA/57383ddb-168d-4b6a-a461-7c2e638cce55"
 pdf: "https://seu-e.cat/documents/29328/10970361/DOCUMENT+APROVACIO+DEFINITIVA/57383ddb-168d-4b6a-a461-7c2e638cce55"
 pagines: 66
-paraules: 8806
+paraules: 7552
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -105,8 +105,6 @@ AC.06. ESTUDI D’ARQUITECTURA. Antoni Cañas Vega. Arquitecte
 
 <!-- pàgina 3 -->
 
-
-
 ## **<u>MEMORIA EXPOSITIVA I DESCRIPTIVA</u>** 
 
 ### **0. NOTA PREVIA** 
@@ -147,7 +145,6 @@ Antoni Cañas Vega. Arquitecte
 
 <!-- pàgina 4 -->
 
-
 PROPIETAT: 
 
 DARDI S.L. 
@@ -185,8 +182,6 @@ Del que se'n extreu que la proposta del Pla de Millora en resulten els següents
 
 <!-- pàgina 5 -->
 
-
-
 ### **3. OBJECTE DEL PLA DE MILLORA URBANA** 
 
 Aquest Pla de Millora neix de la necessitat de definició i regulació de les parcel·les 237 i 238 a la urbanització “El Pla” al municipi de Prats i Sansor, degut als canvis que ha sofert a causa del Planejament General, el Planejament Derivat i dels expedients de gestió urbanística aprovats al seu dia, en els quals s’ha anat definint diferents qualificacions i paràmetres urbanístics, modificant la seva superfície i edificabilitat, sense en cap cas superar els màxims definits en el Pla Parcial urbanístic inicial. 
@@ -215,7 +210,6 @@ El marc urbanístic vigent és el següent:
 4/53
 
 <!-- pàgina 6 -->
-
 
 PROPIETAT: 
 
@@ -261,8 +255,6 @@ En aquest document es modifiquen la seva qualificació urbanística, superfície
 
 <!-- pàgina 7 -->
 
-
-
 - El POUPM delimita un PAU anomenat “PAU-PARA-2” en l'àmbit del sector, amb objectius de completar la urbanització, cessions i conservació, i manté l’ordenació del Pla Parcial Urbanístic. 
 
 - Assenyalar que d’acord amb la disposició addicional d’aquest planejament general es manté la vigència del Pla Parcial urbanístic d’ordenació del sector “El Pla”. 
@@ -299,7 +291,6 @@ El pendent de les dues parcel·les és pràcticament inexistent, essent el terre
 6/53
 
 <!-- pàgina 8 -->
-
 
 PROPIETAT: 
 
@@ -342,8 +333,6 @@ L'accés a les dues parcel·les es produeix pel seu costat nord, a través d'una
 
 <!-- pàgina 9 -->
 
-
-
 Amb aquesta forma cal determinar les separacions de 5,00 metres a llindars de veïns i de 15,00 metres a vial, quedant així restringit el perímetre edificable en el costat més nord, afavorint la zona enjardinada en la façana sud. 
 
 La proposta del present Pla de Millora és intentar obtenir una volumetria que aglutini la edificabilitat permesa en un conjunt on s'aprofiti la façana principal amb orientació sud i connexió amb la zona enjardinada. 
@@ -368,8 +357,6 @@ La ocupació de la parcel·la 237 queda definida en 127,98 m2, la mateixa que la
 8/53
 
 <!-- pàgina 10 -->
-
-
 
 ## **9. SUPERFICIES** 
 
@@ -423,8 +410,6 @@ En la present proposta definim una edificabilitat total de 646.34 m2 quedant aix
 
 <!-- pàgina 11 -->
 
-
-
 |**PARÀMETRE**|**UNITATS**|
 |---|---|
 |Superfície d’aprofitament privat|2.347,00 m2<br>(1.173,50 m2 cada parcel·la)|
@@ -462,7 +447,6 @@ No s’alteren les dimensions del solar, ni dels vials, ni de les infraestructur
 
 <!-- pàgina 12 -->
 
-
 PROPIETAT: 
 
 DARDI S.L. 
@@ -482,7 +466,6 @@ Firmado digitalmente por ANTONIO CAÑAS VEGA Nombre de reconocimiento (DN): c=ES
 
 <!-- pàgina 13 -->
 
-
 PROPIETAT: 
 
 DARDI S.L. 
@@ -490,195 +473,101 @@ DARDI S.L.
 ## **12. RESOLUCIÓ ALCALDIA 19.02.2019 APROVACIÓ INICIAL PROJECTE DELIMITACIÓ PAU-PARA-3** 
 
 
-
 12/53
 
 <!-- pàgina 14 -->
-
-
-
-
 
 13/53
 
 <!-- pàgina 15 -->
 
-
-
-
-
 14/53
 
 <!-- pàgina 16 -->
-
-
-
-
 
 15/53
 
 <!-- pàgina 17 -->
 
-
-
-
-
 16/53
 
 <!-- pàgina 18 -->
-
-
-
-
 
 17/53
 
 <!-- pàgina 19 -->
 
-
-
-
-
 18/53
 
 <!-- pàgina 20 -->
-
-
-
-
 
 19/53
 
 <!-- pàgina 21 -->
 
-
-
-
-
 20/53
 
 <!-- pàgina 22 -->
-
-
-
-
 
 21/53
 
 <!-- pàgina 23 -->
 
-
-
-
-
 22/53
 
 <!-- pàgina 24 -->
-
-
-
-
 
 23/53
 
 <!-- pàgina 25 -->
 
-
-
-
-
 24/53
 
 <!-- pàgina 26 -->
-
-
-
-
 
 25/53
 
 <!-- pàgina 27 -->
 
-
-
-
-
 26/53
 
 <!-- pàgina 28 -->
-
-
-
-
 
 27/53
 
 <!-- pàgina 29 -->
 
-
-
-
-
 28/53
 
 <!-- pàgina 30 -->
-
-
-
-
 
 29/53
 
 <!-- pàgina 31 -->
 
-
-
-
-
 30/53
 
 <!-- pàgina 32 -->
-
-
-
-
 
 31/53
 
 <!-- pàgina 33 -->
 
-
-
-
-
 32/53
 
 <!-- pàgina 34 -->
-
-
-
-
 
 33/53
 
 <!-- pàgina 35 -->
 
-
-
-
-
 34/53
 
 <!-- pàgina 36 -->
 
-
-
-
-
 35/53
 
 <!-- pàgina 37 -->
-
 
 PROPIETAT: 
 
@@ -687,60 +576,33 @@ DARDI S.L.
 ## **12a. INFORME TÈCNIC DEPARTAMENT DE TERRITORI I SOSTENIBILITAT** 
 
 
-
 36/53
 
 <!-- pàgina 38 -->
-
-
-
-
 
 37/53
 
 <!-- pàgina 39 -->
 
-
-
-
-
 38/53
 
 <!-- pàgina 40 -->
-
-
-
-
 
 39/53
 
 <!-- pàgina 41 -->
 
-
-
-
-
 40/53
 
 <!-- pàgina 42 -->
-
-
-
-
 
 41/53
 
 <!-- pàgina 43 -->
 
-
-
-
-
 42/53
 
 <!-- pàgina 44 -->
-
-
 
 ## **13. DESCRIPCIÓ FOTOGRÀFICA** 
 
@@ -755,9 +617,6 @@ Parcel·la 237 i 238 des de dintre parcel·la 238
 
 <!-- pàgina 45 -->
 
-
-
-
 Parcel·la 237 i 238 des de dintre parcel·la 237 
 
 
@@ -766,8 +625,6 @@ Parcel·la 237 des de carrer Puig Peric AC.06. ESTUDI D’ARQUITECTURA. Antoni C
 44/53
 
 <!-- pàgina 46 -->
-
-
 
 ## **14. NORMES URBANISTIQUES** 
 
@@ -816,7 +673,6 @@ La finca objecte a estudi està qualificada pel P.O.U.P.M. de Cerdanya (Pla Orde
 
 <!-- pàgina 47 -->
 
-
 PROPIETAT: 
 
 DARDI S.L. 
@@ -864,8 +720,6 @@ NORMATIVA QUE INTERVÉ EN LA REGULACIÓ DEL PLA DE MILLORA URBANA
 
 <!-- pàgina 48 -->
 
-
-
 - Decret Legislatiu 1/2010 Text refós de la Llei d’urbanisme. (DOGC 5/8/2010) 
 
 - Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament d’urbanisme. (DOGC 24/7/2006) 
@@ -911,8 +765,6 @@ NORMATIVA QUE INTERVÉ EN LA REGULACIÓ DEL PLA DE MILLORA URBANA
 
 <!-- pàgina 49 -->
 
-
-
 ## **15. ANNEXES** 
 
 ### **15.1. NOTES REGISTRALS** 
@@ -924,43 +776,24 @@ NORMATIVA QUE INTERVÉ EN LA REGULACIÓ DEL PLA DE MILLORA URBANA
 
 <!-- pàgina 50 -->
 
-
-
-
-
 49/53
 
 <!-- pàgina 51 -->
-
-
-
-
 
 50/53
 
 <!-- pàgina 52 -->
 
-
-
 ### **15.1.2 NOTA REGISTRAL PARCEL.LA 238** 
-
 
 
 51/53
 
 <!-- pàgina 53 -->
 
-
-
-
-
 52/53
 
 <!-- pàgina 54 -->
-
-
-
-
 
 53/53
 

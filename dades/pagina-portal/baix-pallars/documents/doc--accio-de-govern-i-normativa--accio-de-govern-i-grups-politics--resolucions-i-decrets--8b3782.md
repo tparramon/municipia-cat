@@ -8,9 +8,9 @@ titol: "112015"
 url: "https://seu-e.cat/documents/1578882/8995714/112015.pdf/ad85dda5-8ce1-467d-bf2d-bfb93c1d7412"
 pdf: "https://seu-e.cat/documents/1578882/8995714/112015.pdf/ad85dda5-8ce1-467d-bf2d-bfb93c1d7412"
 pagines: 6
-paraules: 2219
+paraules: 2203
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -80,7 +80,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Fonaments de Dret:
 
@@ -154,7 +153,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 107.1 Els òrgans competents per incoar procediments de protecció de la legalitat urbanística
 vulnerada són:
 
@@ -225,7 +223,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 Primer.- Incoar l'expedient per a l'adopció de mesures de restauració de la realitat
 física alterada per la realització de treballs amb maquinaria pesada, consistents en
 moviment de terra i pedres, i roturació del terreny amb l'objectiu d'explanar i
@@ -288,7 +285,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 Així ho mano i signo.
 Gerri de la Sal, 10 de febrer de 2015,
