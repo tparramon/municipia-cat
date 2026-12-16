@@ -1,0 +1,61 @@
+{
+ "municipi": {
+  "ine": "25061",
+  "nom": "Cabó",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "http://cabo.ddl.net",
+  "slug_portal": "cabo"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://cabo.eadministracio.cat/transparency/",
+    "cami": ""
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 311,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8d9a30",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25061",
+   "titol": "DECRET 2024-0014 [Resolució PR/2024/15 - Actuació genèrica]",
+   "url": "https://cabo.eadministracio.cat/preview-document/e56a7c3f-2dbd-448f-ad02-e4f3bf9725fb",
+   "data": null,
+   "dins_de": "https://cabo.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 311,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "076f0ddbdba3e0f4bf7083b2e8d7407eb9c31bcc557216b06b918de40c38572c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8d9a30.md"
+  }
+ ],
+ "pendents": 0
+}

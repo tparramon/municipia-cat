@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2342767/0/02-2022/453a24a7-48c8-4b21-9cc7-afbe
 pagines: 7
 paraules: 2010
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

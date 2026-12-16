@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/CONVOCAT%C3%92RIA+DE+PLE.pdf/701de59
 pagines: 1
 paraules: 119
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

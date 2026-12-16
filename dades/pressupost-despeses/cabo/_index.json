@@ -4,7 +4,8 @@
   "nom": "Cabó",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://cabo.ddl.net"
+  "web": "http://cabo.ddl.net",
+  "slug_portal": "cabo"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost/despeses-per-programa",
   "portal": "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 109,
   "columnes": 9

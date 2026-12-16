@@ -4,7 +4,8 @@
   "nom": "Arsèguel",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://arseguel.ddl.net"
+  "web": "http://arseguel.ddl.net",
+  "slug_portal": "arseguel"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,44 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/arseguel/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 2,
-  "amb_text": 1,
-  "sense_document": 1,
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 4,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2023-672c0f",
+   "id": "CT-2023-bad3a0",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinència d'Alcaldia (BOPL 157)",
+   "data": "2023-08-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/157/202315707004.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/157/202315707004.pdf",
+   "fitxer": "documents/CT-2023-bad3a0.md",
+   "pagines": 1,
+   "paraules": 497,
+   "sha256": "3a78731026a87105",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15917242"
+  },
+  {
+   "id": "CT-2023-d4ae91",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2023-08-11",
-   "url": "https://cido.diba.cat/normativa_local/15917242",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/157/202315707005.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/157/202315707005.pdf",
-   "fitxer": "documents/CT-2023-672c0f.md",
+   "fitxer": "documents/CT-2023-d4ae91.md",
    "pagines": 1,
    "paraules": 416,
    "sha256": "be9d7d1ec3bf6b01",
@@ -40,25 +61,46 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15917242"
   },
   {
-   "id": "CT-2019-6e8893",
+   "id": "CT-2019-ada2d3",
    "titol": "Cartipàs municipal per al mandat 2019-2023",
    "data": "2019-08-08",
-   "url": "https://cido.diba.cat/normativa_local/9050976",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_153_5608",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_153_5608",
+   "fitxer": "documents/CT-2019-ada2d3.md",
+   "pagines": 1,
+   "paraules": 488,
+   "sha256": "7f29be0d011708c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9050976"
+  },
+  {
+   "id": "CT-2019-6873d4",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPL 13)",
+   "data": "2019-07-17",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_137_4893",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_137_4893",
+   "fitxer": "documents/CT-2019-6873d4.md",
+   "pagines": 1,
+   "paraules": 540,
+   "sha256": "fe2794bd7eb48dc3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9050976"
   }
  ]
 }

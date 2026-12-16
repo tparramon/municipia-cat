@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2342767/0/06-2022/ffe5be19-933a-48c3-8c99-2cbf
 pagines: 7
 paraules: 1690
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
