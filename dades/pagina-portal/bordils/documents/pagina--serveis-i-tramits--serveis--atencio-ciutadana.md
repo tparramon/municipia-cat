@@ -25,4 +25,4 @@ Horari: dilluns a divendres de 9:00 a 15:00h.i els dimecres de 16 a 18:00h
 
 - Atenció telefònica a través del telèfon: 972 49 00 03
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d2525253d252525531e1c09)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cd9595958d959595e3aeacb9)
