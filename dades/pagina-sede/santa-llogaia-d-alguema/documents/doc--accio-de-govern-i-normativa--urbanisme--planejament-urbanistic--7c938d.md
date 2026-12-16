@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "CONVENI SIGNAT - GERMANS CORTADA"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/3037a585-c989-448c-b406-a35c630be74e"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuYssNEdP_vZULqFeE-6g4vTj477DT8poj0-yQr0UiVrSppKYEh2mGWjTdtgPmWmj2xBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgKlRwY_YFZYH13nD0-Hbqcjie6kUwbv8N9jW5ax1ZryZ7OboYAHxjFeEy4X9jW0ZWxBcahb6P1Bdm4H3A-xDMzRTbWVe0SQYxKdMYXv-Ouei0MUyVjcKQjMoMt59gGnWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 842
 extraccio: "ocr"

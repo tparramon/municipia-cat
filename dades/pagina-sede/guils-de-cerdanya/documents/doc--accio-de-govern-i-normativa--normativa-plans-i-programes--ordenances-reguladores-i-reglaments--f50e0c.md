@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Projecte Reparce·lació PMU GUI 2 diligenciat"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/57d1e878-c9d4-4ef7-85f0-6113fd260961"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqJ7jsmTjp4HNML8a_HevU8QvNHW4NcCvI8enP7rNijmq6xNUZoQRkOn0SrY5LIAJ2xBcahb6P1Bdm4H3A-xDMz75Q7i05a3J9isEm7sRUP213O5XkSEPju9ZHBurqFrbDlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjWkJYDPCJHLCIBzH7jD2lNyblEekM1jQ7gvRwwXz7oo1jB8q1p7Ek1H0P3okrWhg2xBcahb6P1Bdm4H3A-xDMyKCVAEc9tzKSkcLNyqCR31l0SEKzADHaj5HoAeA_lVJzyNrX-KGTqRjFIlPmKZ0WM.pdf"
 pagines: 121
 paraules: 33564
 extraccio: "mixt"

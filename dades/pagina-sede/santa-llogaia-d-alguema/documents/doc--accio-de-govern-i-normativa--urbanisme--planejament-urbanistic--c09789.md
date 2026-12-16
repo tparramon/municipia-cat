@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PROJECTE DE REPARCEL·LACIO DEL PAU 8"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/3a5312f6-71a2-43ca-aed5-608453a00d28"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmFtR_6SuzTpruzWCxh39fDVokJlAACexIYQs3vqfGtO5jE9eeNbqRO6j8xuWwnMN2xBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi4QiS9IaPe3_rlCde_gdmjfEE7eRWgBW8VA7tNbOWfANihKNCgPSuWa8CeZruLnImxBcahb6P1Bdm4H3A-xDMzRTbWVe0SQYxKdMYXv-Ouei0MUyVjcKQjMoMt59gGnWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 21
 paraules: 3644
 extraccio: "mixt"

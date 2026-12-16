@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "PAESC complet Godall"
 url: "https://godall.eadministracio.cat/preview-document/82c99885-4d1b-44f9-9037-f0b79642299e"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn_HJgJ_61rvfDjprDkXqIeicCYocYqdNaGsccOA-uDCqWknQ_IOCQOKE1SCVKgWVGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0sYI7picsPQUfBXGene7xI1Tqi2SMAZG0lk7yRIqbYoDb87rfk3heJthx8_5d-LWxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 189
 paraules: 56247
 extraccio: "text-natiu"

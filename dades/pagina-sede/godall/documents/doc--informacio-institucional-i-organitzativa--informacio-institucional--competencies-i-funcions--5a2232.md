@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43068"
 titol: "Cartipàs 2023-2027"
 url: "https://godall.eadministracio.cat/preview-document/2a448a54-27ab-4338-a8cd-9ef9374206c1"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJltudAb3sGv_k-0G8BWUNl59c-rNdlC7l-IwwsuSfHaEEpbhODIvkJFRlPlq9QANCWxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlU3H9_1Wlgjw9679W-yEIhhccxtxvxOUWqiTvG_iW41kIWocYVwMqTJwx6fxYlwlGxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1413
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43068"
 titol: "01_Projecte fotovoltaica pou"
 url: "https://godall.eadministracio.cat/preview-document/ced131b9-745c-47d1-893a-fabc5676d59a"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlnv2KLkMPufAAUfz_5-xslatYOVGUFtpMi9vuwDSvPshSpd_6rRivhVK1b6X0zFX2xBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJncSJHDOvk63wI1NcORnjJSMfomluUjRxwuN0Fiw24MPOihATzccA0YSSoGDOjNtdmxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 193
 paraules: 60698
 extraccio: "mixt"

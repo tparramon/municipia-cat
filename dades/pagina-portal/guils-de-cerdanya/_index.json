@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 4,
   "documents": 18,
-  "documents_text": 17,
+  "documents_text": 18,
   "sense_text": 131,
-  "errors": 1,
-  "paraules": 8851,
+  "errors": 0,
+  "paraules": 9303,
   "actualitzat": "2022-01-25",
   "seccions_amb_data": 4,
   "seccions_antigues": 1,
   "actualitzat_propi": "2022-01-25",
   "seccions_propies_amb_data": 2,
   "actualitzat_extern": null,
-  "pagines_pdf": 35
+  "pagines_pdf": 37
  },
  "documents": [
   {
@@ -2487,11 +2487,15 @@
    "titol": "https://ssl4.ddgi.cat/bopV1/pdf/2019/149/201914906233",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/149/201914906233.pdf",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/149/201914906233.pdf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/149/201914906233.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/149/201914906233.pdf: <urlopen error [Errno 61] Connection refused>)"
+   "paraules": 452,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "851cef7c0f594bb618a6c0447c870b421ae2f143537ccc4b38570d2393ac85f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--0f9574.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--39031e",
@@ -2512,5 +2516,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--39031e.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

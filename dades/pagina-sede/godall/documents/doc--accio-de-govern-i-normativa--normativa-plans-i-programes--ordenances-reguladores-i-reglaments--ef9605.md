@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43068"
 titol: "Pla antifrau"
 url: "https://godall.eadministracio.cat/preview-document/47dbd0dd-6de5-475e-982d-09e3c9ec6ee4"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr06xBwyaRI8gJmeeWlG61esyASIuJ-behi5Cn5yrH_X45HxyO4JHTwo5tHKSuhKVGxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqKdjpoRT1QPevWfp5YpO5Cg0O9QYula7yZ87xHVdaccZFaKwAewB-q_g4kI42z_A2xBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 12
 paraules: 3615
 extraccio: "text-natiu"

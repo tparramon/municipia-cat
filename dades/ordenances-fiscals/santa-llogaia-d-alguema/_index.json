@@ -1,0 +1,71 @@
+{
+ "municipi": {
+  "ine": "17182",
+  "nom": "Santa Llogaia d'Àlguema",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.santallogaia.cat",
+  "slug_portal": "santallogaia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santallogaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2024
+  ],
+  "pagines": 3,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2024
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-725e14",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 220)",
+   "data": "2023-11-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009748.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009748.pdf",
+   "fitxer": "documents/OF-2023-725e14.md",
+   "pagines": 1,
+   "paraules": 276,
+   "sha256": "7f0a170af6aa5d4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16385086"
+  },
+  {
+   "id": "OF-2024-f72889",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 9)",
+   "data": "2024-01-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249096.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249096.pdf",
+   "fitxer": "documents/OF-2024-f72889.md",
+   "pagines": 2,
+   "paraules": 687,
+   "sha256": "00a992949e316f5e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16385086"
+  }
+ ]
+}

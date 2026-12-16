@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Reglament PARTICIPACIO GRUPS I REGIDORS"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/44cd782c-2f9d-4f2c-b687-ca806db1a25c"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgOCCB85d5X1-kRgw2laBVSpQkCHyeqo7WLNVI0rpmcnYDvDwOz0g3lpZYdKPLHvVGxBcahb6P1Bdm4H3A-xDMz75Q7i05a3J9isEm7sRUP213O5XkSEPju9ZHBurqFrbDlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi0ObO8zuLoLCVIWWsCPSHNVAjs_B2VBE9m8qIIakyu19KH3-XCYvDUQnsmIeuf542xBcahb6P1Bdm4H3A-xDMyKCVAEc9tzKSkcLNyqCR31l0SEKzADHaj5HoAeA_lVJzyNrX-KGTqRjFIlPmKZ0WM.pdf"
 pagines: 7
 paraules: 2211
 extraccio: "text-natiu"
