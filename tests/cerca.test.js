@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import test from 'node:test'
 import {
   cerca,
@@ -8,6 +8,7 @@ import {
   fragmentsAmbPagina,
   paraulesDe,
   porcioDe,
+  porcioGlobal,
   puntsDeText,
   variantsDe,
 } from '../web/src/lib/cerca.js'
@@ -71,10 +72,44 @@ const senseGlobal = { skip: !existsSync(GLOBAL) && 'executa `npm run cerca:globa
 
 test('l\'índex global cobreix tot el corpus', senseGlobal, () => {
   const manifest = JSON.parse(readFileSync(GLOBAL, 'utf8'))
-  assert.ok(manifest.docs.length > 1000, 'el manifest ha de portar tots els documents')
+  assert.ok(manifest.documents > 1000, 'el manifest ha de comptar tots els documents')
   assert.ok(manifest.porcions.length > 100, 'ha de tenir porcions per prefix')
-  for (const doc of manifest.docs.slice(0, 200)) {
-    assert.ok(doc.m && doc.i && doc.t, `document incomplet: ${JSON.stringify(doc)}`)
+  assert.ok(manifest.perBloc > 0, 'el manifest ha de dir de quants documents fa cada bloc')
+  assert.equal(
+    manifest.blocs,
+    Math.ceil(manifest.documents / manifest.perBloc),
+    'el nombre de blocs ha de quadrar amb els documents i el topall per bloc'
+  )
+  for (let i = 0; i < manifest.blocs; i += 1) {
+    const bloc = new URL(`tothom/docs-${i}.json`, TEXT)
+    assert.ok(existsSync(bloc), `falta el bloc ${i}`)
+    const dades = JSON.parse(readFileSync(bloc, 'utf8'))
+    assert.ok(dades.docs.length > 0 && dades.docs.length <= manifest.perBloc)
+    for (const entrada of dades.docs.slice(0, 50)) {
+      assert.equal(entrada.length, 5, `entrada incompleta: ${JSON.stringify(entrada)}`)
+      assert.ok(dades.ine[entrada[0]], 'cada document ha de resoldre un municipi')
+      assert.ok(entrada[1] && entrada[2], 'cada document ha de tenir id i títol')
+    }
+  }
+  // La suma de tots els blocs ha de ser el manifest sencer: si en falta un
+  // tros, la cerca global perdria documents sense dir-ho.
+  let suma = 0
+  for (let i = 0; i < manifest.blocs; i += 1) {
+    const dades = JSON.parse(readFileSync(new URL(`tothom/docs-${i}.json`, TEXT), 'utf8'))
+    suma += dades.docs.length
+  }
+  assert.equal(suma, manifest.documents)
+})
+
+test('cap fitxer publicat passa del topall de 25 MiB de Cloudflare Pages', senseGlobal, () => {
+  // Va tombar el desplegament sencer: `text/tothom/index.json` feia 25,6 MiB i
+  // wrangler va sortir amb «Pages only supports files up to 25 MiB in size».
+  // Es mira abans de desplegar, no amb el desplegament a mig fer.
+  const TOPALL = 25 * 1024 * 1024
+  const arrel = new URL('tothom/', TEXT)
+  for (const nom of readdirSync(arrel)) {
+    const { size } = statSync(new URL(nom, arrel))
+    assert.ok(size <= TOPALL, `${nom} fa ${(size / 1048576).toFixed(1)} MiB`)
   }
 })
 
@@ -89,6 +124,20 @@ test('porcioDe agrupa pels dos primers caràcters', () => {
   assert.equal(porcioDe('josep'), 'jo')
   assert.equal(porcioDe('Ordenança'), 'or')
   assert.equal(porcioDe('1'), '1_')
+})
+
+test('una porció partida per la tercera lletra es troba abans que la de dos', senseGlobal, () => {
+  const manifest = JSON.parse(readFileSync(GLOBAL, 'utf8'))
+  const partides = manifest.porcions.filter((p) => p.length === 3)
+  assert.ok(partides.length > 0, 'el corpus ha de tenir porcions partides')
+  for (const clau of partides.slice(0, 20)) {
+    const dades = JSON.parse(readFileSync(new URL(`tothom/${clau}.json`, TEXT), 'utf8'))
+    const terme = Object.keys(dades.termes)[0]
+    assert.equal(porcioGlobal(manifest, terme), clau, `«${terme}» ha de resoldre a ${clau}`)
+    // I la clau curta ja no ha d'existir: si hi fos, el client baixaria el
+    // fitxer gros i deixaria la meitat dels termes sense veure.
+    assert.ok(!manifest.porcions.includes(clau.slice(0, 2)))
+  }
 })
 
 test('el fragment porta la pàgina on surt la paraula', () => {
@@ -139,6 +188,10 @@ test('la cerca global troba documents de qualsevol municipi', senseGlobal, async
     assert.ok(resultats.resultats.length > 0, 'hauria de trobar documents')
     const primer = resultats.resultats[0]
     assert.ok(primer.ine && primer.id && primer.titol, 'el resultat ha de dir de quin municipi és')
+    // «pr» és una de les porcions que el generador parteix per la tercera
+    // lletra: si el client no ho sabés, no trobaria mai cap pressupost.
+    const pressupost = await cercaGlobal(manifest, 'pressupost')
+    assert.ok(pressupost.resultats.length > 0, 'les porcions partides també s\'han de trobar')
     assert.equal((await cercaGlobal(manifest, 'zzzqwxv')).resultats.length, 0)
   } finally {
     globalThis.fetch = original
