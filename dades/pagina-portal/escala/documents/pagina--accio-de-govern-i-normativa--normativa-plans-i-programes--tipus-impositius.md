@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositiu
 municipi: "17062"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
-data: "2026-11-06"
+data: "2026-12-16"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 316
