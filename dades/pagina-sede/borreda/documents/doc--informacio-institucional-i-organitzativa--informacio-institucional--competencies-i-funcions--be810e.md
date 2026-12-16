@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "DECRET 2023-0111 [Decret d&#039;Alcaldia_ Decret DELEGACIO AREES]"
 url: "https://borreda.eadministracio.cat/preview-document/02ea1440-a028-4334-bd34-13e27faa482f"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrCGq5H6e6NAa5jOrp89R76LVQnfi8ZvfpW7dd07a_JAQmdrrS7OBjPSX5jOer8AumxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr5pogSDL-WwzQJbHYwg0cYvGOTGOdIJTFAFg5ySJuHM389x6I_XGT43cuS-TKlGb2xBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 344
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08024"
 titol: "BASES CONVOCATORIA EXTRAORDINARIA - SOCORRISTES - URGENCIA"
 url: "https://borreda.eadministracio.cat/preview-document/4f867ee9-527e-464c-82a2-3dbfb0a958f8"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo5ms2mJ4UJ-x-tE5mPl8f5FmX8A-2O5Zg4kX_qzRetg8-Vt060gCveBwPcdPAxPZWxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj1udzx9-bSUv7sqIJSss7M7GImNQruaW9HG6bTmsc1wHpI_5I08Ilewffyru5CpeGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 7
 paraules: 2639
 extraccio: "text-natiu"

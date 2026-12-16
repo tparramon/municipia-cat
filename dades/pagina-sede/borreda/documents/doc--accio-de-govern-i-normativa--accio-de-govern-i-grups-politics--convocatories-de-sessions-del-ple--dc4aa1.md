@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08024"
 titol: "BASES CONVOCATORIA - PLA LOCAL OCUPACIO 2026"
 url: "https://borreda.eadministracio.cat/preview-document/6ec71930-edb5-473f-8653-2a2fb722438c"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvc7m6Ps1smMSy4hP5cj1vgXMv-vSOqNb5nqwHZx9YjCb70iohYfTGeDiQNdtA2KQmxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmrKWQMnXfmU_l11Uu93xvK3qtMjHTLYFKHgh1TjEFtv1nyB-wATjXEHUu3Uz69uQGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 9
 paraules: 3140
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08024"
 titol: "INSTRUCCIONS BEQUES ESPORTIVES - 2025 - SERVEIS SOCIALS"
 url: "https://borreda.eadministracio.cat/preview-document/db9d1fd8-9862-4115-8f6e-6f624ed80797"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlyW_2EOT0dhLFremBYQ0Hg_iVqrHBqeuwaITi187BPW17m61KDaqQXAe8n0NjYrLmxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpRwlOkAPK97JwBIIagJbjzhrC-jMQ1yLEzd-CInyWbvkct6ioqK0vxOR8oE1HUrbGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 375
 extraccio: "text-natiu"
