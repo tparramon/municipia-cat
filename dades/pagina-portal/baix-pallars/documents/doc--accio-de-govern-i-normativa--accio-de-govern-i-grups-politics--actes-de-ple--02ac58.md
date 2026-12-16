@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/132015.pdf/dacf8bc4-cba6-4c8f-
 data: "2015-12-23"
 pdf: "https://seu-e.cat/documents/1578882/6619088/132015.pdf/dacf8bc4-cba6-4c8f-ada9-085f84a0ab74"
 pagines: 14
-paraules: 5880
+paraules: 5836
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -70,7 +70,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición, comunicandolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 6.- Aprovació de la modificació de crèdits 03/2015,
 
@@ -134,7 +133,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 . Decret 83/2015, de data 22 de setembre de 2015, pel qual s'aproven les factures
 de despeses del mes d'agost, per import total de 6.726,83 euros.
 
@@ -190,7 +188,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 . Decret 96/2015, de data 12 de novembre de 2015, pel qual es dóna d'alta i
 s'inscriu al Padró municipal d'habitants dos persones al nucli de Bresca.
@@ -252,7 +249,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 i disposar l'obertura del procediment d'adjudicació, convocant simultàniament la
 seva licitació.
 
@@ -307,7 +303,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 6 -->
-
 
 Quart.- Notificar, en els termes que preveu l'article 151.4 del text refós de la Llei de
 contractes del sector públic, l'adjudicació als licitadors que no han resultat
@@ -429,7 +424,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 corresponents per a la proposta de les persones que han de desenvolupar els
 càrrecs de Jutge de Pau Titular i Substitut de Baix Pallars.
 
@@ -492,7 +486,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 Substitut d'aquest municipi a la Sala de Govern del Tribunal Superior de Justicia de
 Catalunya.
 
@@ -545,7 +538,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 10 -->
-
 
 que estableix que l'aprovació de les transferències de crèdit entre diferents grups
 de funcions correspon al Ple de la corporació i els articles 169 i seguents del mateix
@@ -656,7 +648,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 electric, Fra. 214905
 2007 0.920.22100 Subministrament Hidroflamicell, SL 29,08
 electric, Fra. 214901
@@ -708,7 +699,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-
 2009 10.920.22604 Ajut — festa — Major Guadalupe Nieto 300,00
 Bresca 2009 Martinez
 2009 0.920.227 Elaboració estudi de Isidro Pastor Batalla 939,60
@@ -759,7 +749,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndoio por escrito 8 la dirección arriba referenciada
 
 <!-- pàgina 14 -->
-
 
 Primer.- Aprovar inicialment la baixa dels drets pendents de cobrament dels
 exercicis 2009 i 2010, esmentats en els antecedents.

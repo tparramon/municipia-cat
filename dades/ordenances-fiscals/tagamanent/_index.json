@@ -4,7 +4,8 @@
   "nom": "Tagamanent",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.tagamanent.cat"
+  "web": "http://www.tagamanent.cat",
+  "slug_portal": "tagamanent"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,111 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 105,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-7d3650",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 15, taxa per la prestació del servei de gestió de residus i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692416",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692416",
+   "fitxer": "documents/OF-2024-7d3650.md",
+   "pagines": 1,
+   "paraules": 390,
+   "sha256": "9ebbdf65471a45fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350526"
+  },
+  {
+   "id": "OF-2024-dbfb14",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 15, taxa per la prestació del servei de gestió de residus i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3714128",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714128",
+   "fitxer": "documents/OF-2024-dbfb14.md",
+   "pagines": 49,
+   "paraules": 29425,
+   "sha256": "719c026b3764e83a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (49 pàgines). S'ha transcrit el que fa referència a Tagamanent (pàg. 1–49); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–49",
+   "pagines_text": 49,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350526"
+  },
+  {
+   "id": "OF-2025-323adc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-28",
+   "url": "http://bop.diba.cat/anunci/3843360",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3843360",
+   "fitxer": "documents/OF-2025-323adc.md",
+   "pagines": 1,
+   "paraules": 492,
+   "sha256": "9dbd37e6831cbd56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508216"
+  },
+  {
+   "id": "OF-2025-547396",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3878875",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878875",
+   "fitxer": "documents/OF-2025-547396.md",
+   "pagines": 53,
+   "paraules": 32389,
+   "sha256": "e59ae0696e5fccc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (53 pàgines). S'ha transcrit el que fa referència a Tagamanent (pàg. 1–53); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–53",
+   "pagines_text": 53,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508216"
+  },
+  {
+   "id": "OF-2026-5f6360",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4011363",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011363",
+   "fitxer": "documents/OF-2026-5f6360.md",
+   "pagines": 1,
+   "paraules": 438,
+   "sha256": "4a8db637f4800619",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444833"
+  }
+ ]
 }

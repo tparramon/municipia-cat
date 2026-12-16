@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25118",
+  "nom": "Juncosa",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://juncosa.cat",
+  "slug_portal": "juncosa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/juncosa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-8af53e",
+   "titol": "Acte d'adhesió de l'Ajuntament de Juncosa al Conveni de col·laboració, de 19 de desembre de 2024, entre el Consorci Localret i el Departament d'Empresa i Treball de la Generalitat de Catalunya.",
+   "data": "2025-10-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0763/2025_5_0763_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0763/2025_5_0763_0.pdf",
+   "fitxer": "documents/CVL-2025-8af53e.md",
+   "pagines": 2,
+   "paraules": 877,
+   "sha256": "f63eb6f02f263231",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2025-3f0604",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament de Juncosa i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 14 de juny de 2021 (n. conveni: 32521C101) (CE Juncosa 1806).",
+   "data": "2025-04-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0165/2025_5_0165_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0165/2025_5_0165_0.pdf",
+   "fitxer": "documents/CVL-2025-3f0604.md",
+   "pagines": 2,
+   "paraules": 733,
+   "sha256": "f8beaac14a1a4ae5",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6d36f7",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Juncosa per a la implantació del primer cicle de l'educació infantil a l'escola rural escola l'Espígol - ZER Garrigues Altes, 2500191.",
+   "data": "2023-03-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0743/2023_5_0743_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0743/2023_5_0743_0.pdf",
+   "fitxer": "documents/CVL-2023-6d36f7.md",
+   "pagines": 5,
+   "paraules": 2358,
+   "sha256": "ee050061027384e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-e17c77",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Juncosa i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions.",
+   "data": "2021-06-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1039/2021_5_1039_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1039/2021_5_1039_0.pdf",
+   "fitxer": "documents/CVL-2021-e17c77.md",
+   "pagines": 7,
+   "paraules": 2854,
+   "sha256": "45b8374dc94ab324",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

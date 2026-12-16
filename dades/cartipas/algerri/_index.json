@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25015",
+  "nom": "Algerri",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://algerri.ddl.net",
+  "slug_portal": "algerri"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/algerri/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2019-4b2b73",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-11-21",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_225_7945",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_225_7945",
+   "fitxer": "documents/CT-2019-4b2b73.md",
+   "pagines": 1,
+   "paraules": 424,
+   "sha256": "06336ba98d434bd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011864"
+  },
+  {
+   "id": "CT-2019-837d6b",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPL 13)",
+   "data": "2019-07-09",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_131_4670",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_131_4670",
+   "fitxer": "documents/CT-2019-837d6b.md",
+   "pagines": 1,
+   "paraules": 149,
+   "sha256": "814355644685f321",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011864"
+  },
+  {
+   "id": "CT-2019-8900d2",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Registre d'interessos (BOPL 11)",
+   "data": "2019-06-20",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_119_4298",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_119_4298",
+   "fitxer": "documents/CT-2019-8900d2.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "915c4068dd48975a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011864"
+  }
+ ]
+}

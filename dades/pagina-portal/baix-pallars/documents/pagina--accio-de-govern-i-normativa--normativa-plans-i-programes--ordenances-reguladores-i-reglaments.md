@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25039"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega ACAMPADA LLIURE A L'ENTORN DE L'ESTANY DE MONTCORTES.pdf](https://seu-e.cat/documents/1578882/9342252/ACAMPADA+LLIURE+A+L%27ENTORN+DE+L%27ESTANY+DE+MONTCORTES.pdf/92fd8b35-f615-44f2-8a80-54dcf5348962)
 

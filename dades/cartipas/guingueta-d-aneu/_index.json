@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25903",
+  "nom": "Guingueta d'Àneu",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://guingueta.ddl.net",
+  "slug_portal": "laguinguetadaneu"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2024-f8e409",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-04-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/66/20246602678.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/66/20246602678.pdf",
+   "fitxer": "documents/CT-2024-f8e409.md",
+   "pagines": 3,
+   "paraules": 1333,
+   "sha256": "c19618a1612000db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17170875"
+  },
+  {
+   "id": "CT-2019-82b801",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-06-28",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_124_4436",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_124_4436",
+   "fitxer": "documents/CT-2019-82b801.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "a58c1fc8d09859fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8994193"
+  },
+  {
+   "id": "CT-2015-c5dec1",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-06-30",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_123_5978",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_123_5978",
+   "fitxer": "documents/CT-2015-c5dec1.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "f0d47b00e160ac56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112912"
+  }
+ ]
+}

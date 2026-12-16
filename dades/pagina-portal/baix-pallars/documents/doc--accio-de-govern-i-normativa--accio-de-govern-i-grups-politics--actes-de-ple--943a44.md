@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/082015.pdf/460b2812-2068-4c6e-
 data: "2015-08-31"
 pdf: "https://seu-e.cat/documents/1578882/6619088/082015.pdf/460b2812-2068-4c6e-887f-39091a9bf14a"
 pagines: 4
-paraules: 687
+paraules: 679
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -55,8 +55,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandoto por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -111,8 +109,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 Suplent ler SES :
 Suplent 2on nn

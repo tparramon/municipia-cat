@@ -29,4 +29,4 @@ Plaça dels Arbres, 2
 
 - Atenció telefònica a través del telèfon: 973 17 57 22
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0c5454544c545454226f6d78)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7921212139212121571a180d)

@@ -1,0 +1,90 @@
+{
+ "municipi": {
+  "ine": "25903",
+  "nom": "Guingueta d'Àneu",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://guingueta.ddl.net",
+  "slug_portal": "laguinguetadaneu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2026
+  ],
+  "pagines": 6,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2026-f8de33",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per la utilització dels equipaments municipals (BOPL 109)",
+   "data": "2026-06-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/109/202610904634.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/109/202610904634.pdf",
+   "fitxer": "documents/OF-2026-f8de33.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "c21286d1718fa939",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+  },
+  {
+   "id": "OF-2026-3b2d71",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la utilització dels equipaments municipals (BOPL 138)",
+   "data": "2026-07-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/138/202613806148.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/138/202613806148.pdf",
+   "fitxer": "documents/OF-2026-3b2d71.md",
+   "pagines": 4,
+   "paraules": 1370,
+   "sha256": "2b162b0575941365",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+  },
+  {
+   "id": "OF-2026-2168f7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la utilització privativa o l'aprofitament especial del domini públic local per les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 141)",
+   "data": "2026-07-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/141/202614106312.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/141/202614106312.pdf",
+   "fitxer": "documents/OF-2026-2168f7.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "0e8165d0b0b1b51c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+  }
+ ]
+}

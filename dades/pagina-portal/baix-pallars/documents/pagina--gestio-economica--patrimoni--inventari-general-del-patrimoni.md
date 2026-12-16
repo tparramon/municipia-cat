@@ -8,12 +8,12 @@ titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
 data: "2016-04-21"
 pagines: 1
-paraules: 476
+paraules: 486
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Data | Descripció | Enllaç | Documents | Més informació |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 |  | Mont Costes, Bans, Coma de Forn, Ginestera i Boixadera |  |  |  |
 |  | Finca de Pentina a Gerri de la Sal |  |  |  |
 |  | Mont Estergados i Serrat del Cadenat |  |  |  |

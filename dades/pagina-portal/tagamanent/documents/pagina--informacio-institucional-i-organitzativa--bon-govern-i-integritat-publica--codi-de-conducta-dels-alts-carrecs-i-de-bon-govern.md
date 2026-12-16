@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 60
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En sessió de data 26 de setembre de 2024 s’aprova pel Ple de l'Ajuntament el Codi de conducta dels alts càrrecs de l’Ajuntament de Tagamanent, que concreta i desenvolupa els principis d'acutació establerts en la Llei 19/2014, del 29 de desembre, de transparència, i, si s'escau, determina les conseqüències d'incomplir-lo.
 

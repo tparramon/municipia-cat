@@ -4,7 +4,8 @@
   "nom": "Llavorsí",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.llavorsi.cat"
+  "web": "http://www.llavorsi.cat",
+  "slug_portal": "llavorsi"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,60 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2026
   ],
-  "pagines": 0
+  "pagines": 5,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2024,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-5935c8",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Taxa per la prestació de serveis en el viver d'empreses i espai coworking (BOPL 214)",
+   "data": "2024-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408885.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408885.pdf",
+   "fitxer": "documents/OF-2024-5935c8.md",
+   "pagines": 4,
+   "paraules": 1539,
+   "sha256": "0163ef53259c3b1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365539"
+  },
+  {
+   "id": "OF-2026-76e47c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Sentència de l'OF núm. 23, taxa per la utilització privativa del sòl i per l'aprofitament especial del vol dels terrenys comunals (BOPL 103)",
+   "data": "2026-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304286.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304286.pdf",
+   "fitxer": "documents/OF-2026-76e47c.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "6368fd69450e0102",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21684073"
+  }
+ ]
 }

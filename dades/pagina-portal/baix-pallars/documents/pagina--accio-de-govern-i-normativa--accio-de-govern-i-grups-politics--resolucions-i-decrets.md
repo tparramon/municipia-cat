@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 3261
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 01_2014.pdf](https://seu-e.cat/documents/1578882/8975540/01_2014.pdf/965fe6a8-638a-439f-999b-1c38ec22324a)
 
