@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "08024"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/borreda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-04"
+data: "2026-12-15"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
 paraules: 91

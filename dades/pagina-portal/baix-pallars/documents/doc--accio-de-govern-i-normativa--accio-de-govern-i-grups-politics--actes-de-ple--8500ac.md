@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_0520161.pdf/2c6633e8-3799
 data: "2016-09-29"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_0520161.pdf/2c6633e8-3799-4083-9dd6-9fb8a47fe98c"
 pagines: 10
-paraules: 4375
+paraules: 4261
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -342,7 +342,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 Vist que per Decret d'Alcaldia núm. 1102/2016, de data 26 de setembre de 2016,
 s'acorda delegar l'exercici de la competència per a la resolució de la concessió de la
 llicència urbanística en sòl no urbanitzable a nom del Sr. Agustí Font Capdevila per
@@ -457,7 +456,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 7 -->
-
 
 j) Autoritzar i presidir les subhastes.
 
@@ -581,7 +579,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 7) D'acord amb el punt 2 de l'article 173 del Reial Decret Legislatiu 2/2004, de 5 de
 març, pel qual s'aprova el Text refós de la Llei Reguladora de les Hisendes Locals, la
 Diputació de Lleida resta rellevada de la prestació de fiances per a respondre a la
@@ -639,7 +636,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 10 -->
-
 
 CINQUÈ.- APROVACIÓ DE LA SOL:LICITUD DE MODIFICACIÓ DEL PROJECTE
 DE "AMPLIACIÓN DE PLATAFORMA EN LA CARRETERA N-260 DEL P./C.

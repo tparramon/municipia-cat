@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba
 data: "2017-10-25"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba0717-dea0-461c-8b0d-07c86fbd9b29"
 pagines: 20
-paraules: 8593
+paraules: 8517
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -118,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 la violació del secret postal, les detencions de càrrecs públics, querelles i processos
 judicials contra el govern, la mesa del parlament i més de 700 alcaldes i alcaldesses, la
 brutal violència policial exercida contra població pacífica l'i d'octubre, l'empresonament
@@ -174,7 +173,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 persones per manifestar-se pacíficament, tenir idees diferents i donar veu al poble. Un
 fet que posa en greu risc els valors democràtics que crèiem que eren la base de la
 Constitució de 1978.
@@ -227,7 +225,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 TERCER.- APROVACIÓ DEL PLEC DE CLÀUSULES 0 ADMINISTRATIVES
 PARTICULARS I LICITACIÓ PER PROCEDIMENT OBERT DE L'ACTUACIÓ
@@ -282,7 +279,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 decret Legislatiu 3/2011, de 14 de novembre.
 
 Per a la valoració de les proposicions i la determinació de l'oferta econòmicament més
@@ -332,7 +328,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 1. La capacitat d'obrar de l'empresari s'acreditarà:
 
@@ -384,7 +379,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 3.2. En els contractes d'obres, la solvència tècnica de l'empresari haurà de ser
 acreditada pels mitjans seguents:
@@ -438,7 +432,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 proposta en unió temporal amb uns altres si ho ha fet individualment o figurés en més
 d'una unió temporal. La infracció d'aquestes normes donarà lloc a la no admissió de
@@ -494,7 +487,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 SEGON. Que compleix amb tots els requisits previs exigits per l'apartat primer de
 l'article 146 del Text Refós de la Llei de Contractes del Sector Públic per ser adjudicatari
@@ -555,7 +547,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 de euros i euros corresponents a l'Impost sobre el
 Valor Afegit.
@@ -692,7 +683,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-
 Clàusula onzena.- Obertura de proposicions.
 
 La Mesa de contractació es constituirà el tercer dia hàbil després de la finalització del
@@ -747,7 +737,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 14 -->
-
 
 b) Mitjançant aval, prestat en la forma i condicions que estableixin les normes de
 desenvolupament d'aquesta Llei, per algun dels bancs, caixes d'estalvis, cooperatives de
@@ -806,7 +795,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 - En la notificació i en el perfil de contractant s'indicarà el termini en què ha de procedir-
 se a la seva formalització.
 
@@ -861,7 +849,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 16 -->
-
 
 — El contractista està obligat a dedicar o adscriure a l'execució del contracte els mitjans
 personals o materials suficients per a això (article 64.2 del Text Refós de la Llei de
@@ -1033,7 +1020,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 19 -->
 
-
 — Quan el contractista, per causes imputables al mateix, hagués incomplit l'execució
 parcial de les prestacions definides en el contracte, l'Administració podrà optar,
 indistintament, per la seva resolució o per la imposició de les penalitats establertes
@@ -1088,7 +1074,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 20 -->
-
 
 que es disposa en l'article 21.1 del Text Refós de la Llei de Contractes del Sector Públic,
 aprovat pel Reial decret Legislatiu 3/2011, de 14 de novembre.

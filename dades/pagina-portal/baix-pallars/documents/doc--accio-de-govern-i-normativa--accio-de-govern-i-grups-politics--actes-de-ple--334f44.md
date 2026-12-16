@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/112015.pdf/346b61f6-0958-43e6-
 data: "2015-10-27"
 pdf: "https://seu-e.cat/documents/1578882/6619088/112015.pdf/346b61f6-0958-43e6-8ac1-cca25613e344"
 pagines: 34
-paraules: 16066
+paraules: 15674
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -679,7 +679,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 En cap cas podrà declarar-se deserta una licitació quan exigeixi alguna oferta o
 proposició que sigui admissible d'acord amb els criteris que figurin en el plec.
 
@@ -1112,7 +1111,6 @@ Puedae ejercer sus derechos de acceso, rectificación, cancelación y oposición
 
 <!-- pàgina 19 -->
 
-
 Segona.- Procediment de selecció i adjudicació.
 
 La forma d'adjudicació del contracte d'obres de "Millora del subministrament
@@ -1293,7 +1291,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 22 -->
-
 
 Les proposicions podran presentar-se, per correu, en qualsevol dels llocs establerts
 en l'article 38.4 de la Llei 30/1992, de 26 de novembre, de Règim Jurídic de les
@@ -1987,7 +1984,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejarcer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 33 -->
-
 
 Atès que aquest Ajuntament en sessió extraordinària núm. 06/2015, de data 2 de
 juliol de 2015, va designar, de conformitat amb l'article 2.f) del Reia Decret

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+05_2017+05102017.pdf/6077
 data: "2017-10-05"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+05_2017+05102017.pdf/6077f0b0-1b70-400f-a8c6-b705c6cae590"
 pagines: 18
-paraules: 7043
+paraules: 6849
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 4.- Aprovació de la sol-licitud d'ajut a la Diputació de Lleida dins del Pla d'arrendaments i
 subministraments 2017 19.
@@ -127,7 +126,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 En aquest punt el Sr. Alcalde proposa modificar l'ordre del dia de la convocatòria i passa
 al punt novè d'aprovació de mocions, amb l'aprovació de la resta de membres de la
 Corporació.
@@ -178,7 +176,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 Ens volien agenollats i ens han trobat drets, ens volien atemorits i ens han trobat
 valents, ens volien dividits i ens ha trobat units.
@@ -231,7 +228,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Primer.- Expressar el rebuig contundent als atemptats terroristes perpetrats a les
 ciutats de Barcelona i de Cambrils i reivindicats posteriorment per Estat Islàmic.
@@ -286,7 +282,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats des de
 la darrera sessió plenària, la qual ha estat lliurada juntament amb la convocatòria
@@ -430,7 +425,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 Vista la memòria titulada "Subministrament i instal-lació d'equips de cloració al Baix
 Pallars", redacta pels serveis tècnics municipals, en data setembre de 2017, amb un
 pressupost total de 35.484,82 euros (IVA inclòs).
@@ -483,7 +477,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 Vist que la Diputació de Lleida ha aprovat el Pla extraordinari de reforç municipal.
 
 Vist l'edicte de publicació de l'aprovació de les Bases reguladores del Pla extraordinari
@@ -534,7 +527,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 costos del subministrament elèctric de l'enllumenat públic dels nuclis del municipi de
 Baix Pallars amb un pressupost total de 62.210,73 euros (IVA inclòs).
@@ -588,7 +580,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 SETÈ.- APROVACIÓ INICIAL DE LA MODIFICACIÓ DE L'ORDENANÇA FISCAL
 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES.
@@ -702,7 +693,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 13 -->
 
-
 Pressupost de despeses: Crèdits extraordinaris i suplements de crèdit.
 
 Aplicació Descrioció Crèdits Ampliació Crèdits
@@ -761,7 +751,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 14 -->
-
 
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 03/2017 del
 pressupost de l'exercici 2017, en la modalitat de crèdits extraordinaris i suplements de

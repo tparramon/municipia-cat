@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+082017+22112017.pdf/cc488
 data: "2017-11-22"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+082017+22112017.pdf/cc488749-20e9-49f1-8e2e-171149fe537d"
 pagines: 4
-paraules: 792
+paraules: 784
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 ss
 
-Ajuntament de Baix Pallars
 
 El Sr. Alcalde pren la paraula i tot saludant als membres presents, a la Sala de Plens de
 la Corporació, dóna inici al Ple de la Corporació.
@@ -122,8 +121,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 Vocal 2on —ELOY CALVO RUIZ l U0034
 C. La Llau, núm. 7 - GERRI DE LA SAL Lamtaestee

@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "25039"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-04"
+data: "2026-12-15"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
 paraules: 309
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega CONVENI CCPS SERVEIS DE VIABILITAT HIVERNAL 11122017](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEIS+DE+VIABILITAT+HIVERNAL+11122017/d9201fc7-797f-41a8-9fcf-8488629f909f)
 

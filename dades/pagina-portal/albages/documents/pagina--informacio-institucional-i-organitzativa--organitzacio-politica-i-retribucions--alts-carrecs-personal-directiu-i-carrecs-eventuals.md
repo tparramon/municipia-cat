@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/informacio-i
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 99
+paraules: 88
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 a cap membre de la corporació el règim de dedicació exclusiva, ni tampoc parcial, i no percebre per tant cap retribució econòmica.
 
@@ -24,7 +24,3 @@ Cap membre de la corporació el règim de dedicació exclusiva, ni tampoc parcia
 Així mateix, pel que fa al règim de retribucions i indemnitzacions, a proposta de l’Alcaldia, S’ACORDA:
 
 Fixar el quilometratge a 0,30 €/km.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/albages/atencio-ciutadana)
-
-Les diverses formes de contactar amb el teu ajuntament

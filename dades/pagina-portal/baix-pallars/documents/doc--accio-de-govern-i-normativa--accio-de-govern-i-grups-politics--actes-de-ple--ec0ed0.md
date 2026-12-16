@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_032016.pdf/ebdb64b0-5bbd-
 data: "2016-05-31"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_032016.pdf/ebdb64b0-5bbd-4874-b266-89b6eeaae800"
 pagines: 10
-paraules: 3889
+paraules: 3734
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -67,7 +67,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació de la sol-licitud d'incorporació a la zona de caça controlada Sort-
 Soriguera-Rialp i Tornafort de la Forest "Muntanya de Peramea", propietat de la
@@ -180,7 +179,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 Durant el desenvolupament del punt de relació de Decrets d'Alcaldia s'incorpora la
 Sra. Teresa Doria Laguia, essent les 21:15 hores.
@@ -349,7 +347,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Vista la proposta de modificació dels límits de les Àrees Privades de Caça L-10.444 i
 L-10.602, redactada per Ivan Afonso, per la qual es proposa cedir 76,66 ha. a l'APC
 L-10.444, ampliant per sota la pista del Coll de Sant Quiri a Escós, des del Coll de
@@ -453,7 +450,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 9 -->
-
 
 Primer.- Procedir a realitzar el sorteig públic amb l'objecte de designar al President i
 Vocals de la Mesa Electoral per les eleccions a les Corts Generals del dia 26 de juny

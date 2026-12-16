@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_0520163.pdf/65383bcb-1cf9
 data: "2016-09-29"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_0520163.pdf/65383bcb-1cf9-4b66-b165-0a965d4aa437"
 pagines: 10
-paraules: 4669
+paraules: 4572
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -159,7 +159,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 L'article 81. En general és un article per al règim de llicència ambiental o superior i al
 final aquí serà règim de comunicació.
 
@@ -226,7 +225,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancetación y aposición,
 
 <!-- pàgina 4 -->
 
-
 L'article 101.S.a no existia abans del 2015 però en qualsevol cas es va demanar fer
 intervenir més parcel-les en la primera llicència. En l'actualitat aquelles parcel-les han
 estat agrupades en una finca discontinua.
@@ -288,7 +286,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede gjercer Sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Al'legació n'1.8.
 
@@ -356,7 +353,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 Exposen que: "No compleix amb el que es determina a la disposició transitòria primera e) i f) del Pla
 Territorial Parcidi de l'Alt Pirineu i Aran":
 
@@ -415,7 +411,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set
 membres que integren ta Corporació, acorda:
 
@@ -468,7 +463,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 8 -->
-
 
 a i al Sr. EN
 

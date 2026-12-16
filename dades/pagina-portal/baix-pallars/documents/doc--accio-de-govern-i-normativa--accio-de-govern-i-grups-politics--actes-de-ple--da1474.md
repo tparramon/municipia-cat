@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_062016.pdf/da75fb2c-4e43-
 data: "2016-11-24"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_062016.pdf/da75fb2c-4e43-4569-872d-fdaae0d621cb"
 pagines: 12
-paraules: 4150
+paraules: 3980
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -66,7 +66,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 a Enseu" — PUOSC 2012/776.
 5.- Aprovació de la modificació de crèdits núm. 01/2016.
 6.- Informes d'Alcaldia.
@@ -118,7 +117,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 105/2016
 
@@ -288,7 +286,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 4. Que per tal de fer extensius aquests criteris i condicions de col-laboració als
 ajuntaments que formen part de l'àmbit territorial d'actuació d'aquest consell
 comarcal, d'acord amb l'art. 87.2 de l'Estatut d'Autonomia de Catalunya, i amb
@@ -340,7 +337,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 6 -->
-
 
 qualsevol altra dada que l'ens local especifiqui, d'acord amb el que dicta la
 Llei 15/1999 de Protecció de dades de caràcter personal.
@@ -445,7 +441,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 Són causes de resolució d'aquest conveni:
 
 hu — La finalització del termini de vigència.
@@ -505,7 +500,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 públiques de Catalunya, i en el Portal de transparència, d'acord amb allò previst als
 articles 8.1.f) i 14 de la Llei 19/2014, del 29 de desembre, de transparència, accés
@@ -612,7 +606,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:

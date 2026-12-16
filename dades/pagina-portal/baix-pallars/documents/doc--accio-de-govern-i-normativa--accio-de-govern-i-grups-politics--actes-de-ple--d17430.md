@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_022016.pdf/9b2ed5ef-0222-
 data: "2016-03-31"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_022016.pdf/9b2ed5ef-0222-485f-8a9e-183d3bf32793"
 pagines: 8
-paraules: 3032
+paraules: 2911
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -119,7 +119,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 Es presenta als membres de la Corporació la relació de Decrets d'Alcaldia dictats
 des de la darrera sessió plenària, la qual ha estat lliurada juntament amb la
@@ -233,12 +232,10 @@ de personal pel desenvolupament turístic i cultural del
 municipi de Baix Pallars"
 
 
-
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 18/2016 16/02/16 Liquidació de la taxa per ocupació o aprofitament especial
 del sòl, subsòl i vol de la via pública per a empreses
@@ -346,7 +343,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 Segon.- Comunicar el present acord a la Generalitat de Catalunya als efectes de
 tramitar la corresponent baixa a l'inventari del Consorci de Gerri de la Sal.
 
@@ -397,7 +393,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 Atès que el dia 23 d'octubre de 2015 l'Ajuntament de la Seu d'Urgell, a proposta
 del Grup Municipal d'Esquerra Republicana de Catalunya en aquesta ciutat, va
@@ -450,7 +445,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 8 -->
-
 
 — Secretari: La Secretària de l'Ajuntament o funcionari en qui delegui.
 

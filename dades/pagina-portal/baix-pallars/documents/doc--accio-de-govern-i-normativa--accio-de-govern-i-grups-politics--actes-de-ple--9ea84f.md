@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+012017+26012017.pdf/e4e64
 data: "2017-01-26"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+012017+26012017.pdf/e4e6418c-66e6-40b0-aae8-5cadb5db822a"
 pagines: 32
-paraules: 14247
+paraules: 14123
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,7 +60,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 referenciada.
 
 <!-- pàgina 2 -->
-
 
 tasques a realitzar en la xarxa de camins municipals i per a la gestió del
 servei de viabilitat hivernal de les carreteres de titularitat municipal i dels
@@ -120,7 +119,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 referenciada.
 
 <!-- pàgina 3 -->
-
 
 PRIMER.- APROVACIÓ, SI S'ESCAU, DE L'ESBORRANY DE L'ACTA DE LA
 SESSIÓ ANTERIOR.
@@ -247,7 +245,6 @@ referenciada.
 
 <!-- pàgina 5 -->
 
-
 De l'altra part, el Sr. Josep M. Semino Laguia, alcalde de l'Ajuntament de Baix
 Pallars, d'ara endavant l'Ajuntament, que actua en el nom i representació
 d'aquest.
@@ -299,7 +296,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposiclón,
 referenciada.
 
 <!-- pàgina 6 -->
-
 
 Aquest conveni té per objecte establir la col-laboració i encàrrec de gestions entre
 l'Ajuntament i el Consell Comarcal del Pallars Sobirà, en relació a les tasques de
@@ -412,7 +408,6 @@ referenciada.
 
 <!-- pàgina 8 -->
 
-
 En cas de discrepància en l'aplicació o la interpretació d'aquest conveni, es pacta
 que les parts intentaran resoldre les seves diferències de mutu acord abans de
 sotmetre la questió a la decisió dels tribunals competents en l'ordre contenciós
@@ -468,7 +463,6 @@ referenciada.
 
 <!-- pàgina 9 -->
 
-
 Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de les
 administracions públiques de Catalunya, i en el Portal de transparència, d'acord
 amb allò previst als articles 8.1.f) i 14 de la Llei 19/2014, del 29 de desembre, de
@@ -521,7 +515,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 referenciada.
 
 <!-- pàgina 10 -->
-
 
 En data 9 de desembre de 2016, es va formalitzar, entre el CCDL i l'entitat
 mercantil adjudicatària ENDESA ENERGIA, SAU, el corresponent contracte de
@@ -578,7 +571,6 @@ referenciada.
 
 <!-- pàgina 11 -->
 
-
 Preus terme d'energia:
 
 Lot 1 Baixa Tensió (BT):
@@ -625,7 +617,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 referenciada.
 
 <!-- pàgina 12 -->
-
 
 Els preus del contracte seran actualitzats, d'acord amb el què preveu la clàusula 23 del
 Plec de clàusules administratives particulars del procediment derivat (Exp.2015.05 D1).
@@ -679,7 +670,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 13 -->
-
 
 2014.03) que resten integrats en l'expedient d'aquest contracte derivat com a
 documents contractuals.
@@ -736,7 +726,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Primer.- Plec de clàusules administratives particulars del procediment derivat de l'Acord
 marc del subministrament de gas natural amb destinació a les entitats locals de
 Catalunya, a licitar mitjançant subhasta electrònica, aprovat per la Comissió Executiva
@@ -791,7 +780,6 @@ Los datos personales que nos ha proporcionado farman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 15 -->
-
 
 Tercçer.- Notificar aquest acord a Endesa Energia SAU, com a empresa adjudicatària del
 contracte derivat de l'Acord marc de subministrament de gas natural (Avinguda
@@ -907,7 +895,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-
 A.1. OPERACIONS CORRENTS
 
 CAPÍTOL 1: Despeses de personal................4242uauuaianiananinenaamnsmninnn 103.149,98
@@ -959,7 +946,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 18 -->
-
 
 Cinquè.- Aprovar la massa salarial del personal laboral de l'ajuntament per l'anualitat
 2017 en terme d'homogeneitat amb la meritada en 2016 per aquest personal, que tant
@@ -1145,7 +1131,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 21 -->
 
-
 L'article 100 és genèric sobre els deures dels propietaris en SNU i parla d'acomplir les
 condicions que determini un pla especial o l'acord d'aprovació del projecte.
 
@@ -1206,7 +1191,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-
 En quant a l'Informe de Paisatge es remet a la resposta indicada al punt D. Per als punts
 normatius s'indica que a la revisió de projecte s'ha tingut en compte sempre tota la normativa
 urbanística d'aplicació tant des de els Serveis Tècnics que subscriuen com per la Comissió
@@ -1265,7 +1249,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 23 -->
-
 
 INFORME:
 
@@ -1327,7 +1310,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 24 -->
 
-
 Quart.- En relació al punt C) referent a les autoritzacions ambientals, llicències
 ambientals o llicències en règim de comunicació d'activitats autoritzades a la parcel-la MB
 del polígon (EB. cal dir que la present activitat comptava amb la corresponent llicència
@@ -1386,7 +1368,6 @@ Los datos personales que nos ha proporcianado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 25 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, cinc dels set membres
 que integren la Corporació, acorda:
@@ -1504,7 +1485,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 27 -->
 
-
 - Contribuir a la estabilitat de la població rural del terme municipal. Manteniment de
 professions especialitzades relacionades amb la gestió del bosc i creació de llocs nous
 de treball directes i indirectes.
@@ -1561,7 +1541,6 @@ Los datos personales que nos ha proporcionada forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposiclón, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 28 -->
-
 
 Quarta. Activitats en la gestió de les masses forestals
 Les actuacions a realitzar pel personal tècnic del DARP són les seguents:
@@ -1631,7 +1610,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 29 -->
 
-
 costos de extracció i transport si existeixen) al fons comú per a la realització de tasques de
 gestió i divulgació de les actuacions — forestals. A tal efecte s'ingressarà l'import
 corresponent al compte restringit de la Generalitat de Catalunya.
@@ -1694,7 +1672,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 30 -->
 
-
 Aquest conveni entra en vigor l'endemà de la seva signatura i per un període de tres anys
 prorrogable per acord d'ambdues parts. No obstant això, es resoldrà anticipadament quan
 concorri alguna de les causes segúents:
@@ -1754,7 +1731,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelaclón y oposición, comunicàndalo por escrito a la dirección ariba referenciada.
 
 <!-- pàgina 31 -->
-
 
 Primer.- Aprovar el Conveni de gestió entre el Departament d'Agricultura, Ramaderia,
 Pesca i Alimentació i l'Ajuntament de Baix Pallars per tal de realitzar la gestió forestal a
@@ -1818,7 +1794,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 32 -->
-
 
 Atès l'informe de secretaria — intervenció, de data 26 de gener de 2017, sobre la
 legislació aplicable i el procediment a seguir.
