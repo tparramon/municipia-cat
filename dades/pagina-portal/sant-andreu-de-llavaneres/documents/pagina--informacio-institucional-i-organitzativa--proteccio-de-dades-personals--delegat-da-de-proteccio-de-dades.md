@@ -17,7 +17,7 @@ El delegat de protecció de dades (DPD) és el garant del compliment de la norma
 
 Hi podeu contactar mitjançant:
 
-Correu electrònic: [dpd.ajllavaneres@diba.cat](https://seu-e.cat/cdn-cgi/l/email-protection#99fde9fdb7f8f3f5f5f8eff8f7fcebfcead9fdf0fbf8b7faf8ed)
+Correu electrònic: [dpd.ajllavaneres@diba.cat](https://seu-e.cat/cdn-cgi/l/email-protection#b0d4c0d49ed1dadcdcd1c6d1ded5c2d5c3f0d4d9d2d19ed3d1c4)
 
 Adreça de contacte: Servei d'Assistència Municipal i Suport Estratègic - DPD ENS LOCALS.
 
