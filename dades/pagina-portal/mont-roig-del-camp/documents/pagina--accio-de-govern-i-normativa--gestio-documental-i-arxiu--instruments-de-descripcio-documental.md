@@ -45,10 +45,10 @@ El AMMC está ubicado en la tercera planta de la Casa de Cultura
 
 Telèfon 977 83 81 55
 
-A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#aacbd8d2c3dfeac7c5c4de87d8c5c3cd84c9cbde)
+A/e [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#315043495844715c5e5f451c435e58561f525045)
 
 Per tal d’agilitar la consulta de documentació, es recomana contactar amb l’Arxiu prèviament, i concretar el dia i l’hora de visita tot detallant el tipus de documents que es volen consultar.
 
 ### Share on
 
-[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#e8d79b9d8a828d8b9cd5a99a90819dcddad8a59d86818b81988984ce898598d38a878c91d5809c9c989bd2c7c78587869cc59a87818fc68b899cc78489829d869c89858d869cc7899c8d868b8187c58b819d9c898c898689c7899a90819dc5859d86818b81988984c7)
+[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p[url]=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&p[images][0]=&p[title]=Arxiu%20Municipal)[Twitter](https://twitter.com/intent/tweet?text=Arxiu%20Municipal&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/&title=Arxiu%20Municipal)[Google +](https://plus.google.com/share?url=https://mont-roig.cat/lajuntament/atencio-ciutadana/arxiu-municipal/)[Email](https://seu-e.cat/cdn-cgi/l/email-protection#1c236f697e76797f68215d6e647569392e2c516972757f756c7d703a7d716c277e737865217468686c6f26333371737268316e73757b327f7d6833707d766972687d71797268337d6879727f7573317f7569687d787d727d337d6e64756931716972757f756c7d7033)
