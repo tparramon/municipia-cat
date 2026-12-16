@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "43175"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/vilalbadelsarcs/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-15"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 33

@@ -25,4 +25,4 @@ Horari: dilluns a divendres de 09:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 973330139
 
-- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#7921212139212121571a180d)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#82e3e8f7ecf6e3efe7ecf6c2e0e7eeebe3ece7f1ace1e3f6)
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#267e7e7e667e7e7e08454752)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f5949f809b819498909b81b59790999c949b9086db969481)

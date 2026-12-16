@@ -21,4 +21,4 @@ Casa Consistorial, Torrefeta i Florejacs - 25211
 
 Telèfon: 973520286 / 973520184
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b2d3d8c7dcc6d3dfd7dcc6f2c6ddc0c0d7d4d7c6d39cd6d6de9cdcd7c6)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1f7e756a716b7e727a716b5f6b706d6d7a797a6b7e317b7b7331717a6b)
