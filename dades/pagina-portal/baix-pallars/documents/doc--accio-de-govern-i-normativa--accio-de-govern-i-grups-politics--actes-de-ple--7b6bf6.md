@@ -8,9 +8,9 @@ titol: "ACTA 022019"
 url: "https://seu-e.cat/documents/1578882/9618870/ACTA+022019.pdf/f782b36a-4e63-42a8-9ff3-d1e9fb2af9cc"
 pdf: "https://seu-e.cat/documents/1578882/9618870/ACTA+022019.pdf/f782b36a-4e63-42a8-9ff3-d1e9fb2af9cc"
 pagines: 20
-paraules: 7751
+paraules: 7679
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -66,7 +66,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -177,7 +176,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 Les lletres d'aquesta equació corresponen als seguents conceptes: (Q) és la quantitat a pagar per
 l'Ajuntament signant d'aquest conveni al Consell Comarcal del Pallars Sobirà, (D) és la diferència
 entre el cost del Pla, i la quantitat finançada per altres administracions públiques, (S) és la suma dels
@@ -231,7 +229,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Quart.- Comunicar la present resolució al Consell Comarcal del Pallars Sobirà.
 
@@ -400,7 +397,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 L'Ajuntament de Baix Pallars té allotjada la seva plataforma de contractació al Perfil del
 Contractant, però encara no ha posat en marxa el servei "elicita" de la Plataforma de
 Serveis de Contractació Pública del Consorci d'Administració Oberta de Catalunya.
@@ -453,7 +449,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 Cada licitador no podrà presentar més d'una proposició sense perjudici de l'establert en
 els articles 142 i 143 de la Llei de Contractes del Sector Públic, 9/2017, de 8 de
@@ -508,7 +503,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-
 com prohibitives per a contractar amb l'Administració pública que s'assenyalen en
 l'article 71 de la LCSP 9/2017, de 8 de novembre.
 
@@ -562,7 +556,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 designin per l'òrgan de contractació entre el personal funcionari de carrera o personal
 laboral al servei de la Corporació, o membres electes d'aquesta, sense que el seu
@@ -620,7 +613,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 - Documentació justificativa de trobar-se al corrent en el compliment de les seves
 obligacions tributàries i amb la Seguretat Social.
@@ -735,7 +727,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Clàusula Quinzena.- Drets i Obligacions de l'adjudicatari i facultats de la
 Corporació.
 
@@ -790,7 +781,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 - Inspeccionar en qualsevol moment els béns objecte de concessió. Fiscalitzar la gestió
 del concessionari, si s'escau.
 
@@ -843,7 +833,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 16 -->
-
 
 211 f) de la LCSP les establertes com a obligacions essencials per l'òrgan de
 contractació.
@@ -1013,7 +1002,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 19 -->
-
 
 Contractant, faig constar que conec el Plec que serveix de base al contracte i ho accepto
 íntegrament, prenent part de la licitació i oferint per l'adjudicació la quantitat de

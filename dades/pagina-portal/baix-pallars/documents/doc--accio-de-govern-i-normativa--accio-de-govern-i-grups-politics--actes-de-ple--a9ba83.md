@@ -8,9 +8,9 @@ titol: "ACTA 012019"
 url: "https://seu-e.cat/documents/1578882/9618870/ACTA+012019.pdf/0f7e527d-dae8-467e-a09e-886701a37c22"
 pdf: "https://seu-e.cat/documents/1578882/9618870/ACTA+012019.pdf/0f7e527d-dae8-467e-a09e-886701a37c22"
 pagines: 6
-paraules: 2143
+paraules: 2123
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 Desenvolupament de la sessió:
 
 La Sra. Secretària comprova que existeix el quòrum necessari per la celebració de la
@@ -117,7 +116,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ja dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set membres
 que integren la Corporació, acorda:
@@ -200,7 +198,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 Tercer.- Aprovar inicialment la plantilla de personal, comprensiva de tots els llocs de
 treball.
 
@@ -249,7 +246,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Vuitè.- Remetre còpia de l'expedient d'aprovació del pressupost a l'Administració de
 l'Estat, així com al Departament de Governació i Relacions Institucionals de la
@@ -300,7 +296,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 QUART.- APROVACIÓ DE LES AL:-LEGACIONS A LA SOL-LICITUD DE PERMÍS
 D'INVESTIGACIÓ MINERA A "PERAMEA — BRETUI".

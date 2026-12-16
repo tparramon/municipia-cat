@@ -25,4 +25,4 @@ Plaça Catalunya,1
 
 - Atenció telefònica a través del telèfon: 973 565002
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d9b8b3acb7adb8b4bcb7ad99a9b6b8b5f7bdbdb5f7b7bcad)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#325358475c46535f575c4672425d535e1c56565e1c5c5746)
