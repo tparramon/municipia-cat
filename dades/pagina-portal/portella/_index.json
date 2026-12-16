@@ -14,21 +14,21 @@
  "revisat": "2026-12-16",
  "motor": "6",
  "resum": {
-  "total": 135,
+  "total": 137,
   "pagines": 135,
   "pagines_text": 4,
-  "documents": 0,
-  "documents_text": 0,
+  "documents": 2,
+  "documents_text": 1,
   "sense_text": 131,
-  "errors": 0,
-  "paraules": 588,
+  "errors": 1,
+  "paraules": 22136,
   "actualitzat": "2022-07-20",
   "seccions_amb_data": 4,
   "seccions_antigues": 3,
   "actualitzat_propi": "2016-06-10",
   "seccions_propies_amb_data": 2,
   "actualitzat_extern": null,
-  "pagines_pdf": 0
+  "pagines_pdf": 60
  },
  "documents": [
   {
@@ -2190,8 +2190,39 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--64c2c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25174",
+   "titol": "Aprovació inicial del Pla Especial Urbanístic de la Ronda Nord",
+   "url": "https://seu-e.cat/documents/1057777/0/Aprovaci%C3%B3+inicial+del+Pla+Especial+Urban%C3%ADstic+de+la+Ronda+Nord/36186cff-d941-4f41-a0b7-7667574095b2",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1057777/0/Aprovaci%C3%B3+inicial+del+Pla+Especial+Urban%C3%ADstic+de+la+Ronda+Nord/36186cff-d941-4f41-a0b7-7667574095b2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 21548,
+   "pagines": 60,
+   "extraccio": "text-natiu",
+   "sha256": "9d8e6917b0afae926233887e522c9ea1aa3e27e1faa6efcb9232c3d1a76a3b50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--64c2c9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--5b8e05",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "25174",
+   "titol": "Retribucions empleats",
+   "url": "https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717 (https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717: És un .doc antic i no hi ha cap convertidor instal·lat (antiword, catdoc o libreoffice))"
   }
  ],
- "pendents": 2,
- "en_curs": true
+ "pendents": 1
 }
