@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/7205260/INFORME+PREVI/7aaa2e2f-f949-46
 pagines: 3
 paraules: 1837
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
