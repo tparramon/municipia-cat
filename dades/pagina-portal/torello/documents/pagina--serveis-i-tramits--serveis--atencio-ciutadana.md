@@ -19,7 +19,7 @@ Canals d'atenció ciutadana
 
 - [Oficina Virtual d'Atenció al Ciutadà - Seu electrònica](https://www.seu-e.cat/web/torello)
 
-- [Correu electrònic](https://seu-e.cat/cdn-cgi/l/email-protection#7b0f14091e1717143b1a110f14091e17171455181a0f)
+- [Correu electrònic](https://seu-e.cat/cdn-cgi/l/email-protection#11657e63747d7d7e51707b657e63747d7d7e3f727065)
 
 - [Xarxes socials](https://torello.cat/transparencia/premsa-i-comunicacio/)
 
