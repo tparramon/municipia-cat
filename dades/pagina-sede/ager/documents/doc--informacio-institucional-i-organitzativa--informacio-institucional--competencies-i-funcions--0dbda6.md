@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci admesos i exclosos"
 url: "https://ager.eadministracio.cat/preview-document/9a09a68c-76ce-435b-8a3d-0d0fa5c3984d"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrTSMKV8CmkPRrEpUY6cdDlvdetxo4b71S6VrcCaEsfAJkpQwyBLNztpIVSA92ngOGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm8iSI_x53KDGu1Ueo6hqdSJcUGNmtTQ8ISaV3sSWvuNN8xZBPgMuteylCe_CQB2tGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 294
 extraccio: "text-natiu"

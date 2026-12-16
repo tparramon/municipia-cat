@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci aprovació definitiva DUPROCIM"
 url: "https://ager.eadministracio.cat/preview-document/d5f04df1-78a1-46ae-a2f6-64493f7c3f26"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkdBB2zaJpHhu6HEGfDK1fH3woI9x66EKRQwSN_euXj0klTFLWDvOKpSGOtpZ2w0f2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiOAlDcVMAezXMdjgH3B2WwDamwWYS_Ry0t2CGjxw-g7Hwoqd9-kqih9m6SeF2kiBGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 276
 extraccio: "text-natiu"

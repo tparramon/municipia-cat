@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci en el BOP"
 url: "https://ager.eadministracio.cat/preview-document/d44d9e26-0b2c-4a49-8049-324efacbaba6"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJreQ2bz4dCPumjty3QJBlW10rsSw2Nf0CW58Jn4iihEftfEWsxt3re5_q1MLwiXTnWxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjmLXhIPtB-AiJ3wMtT4VdWTfQdS0_0Y7TkEaLzZqVoRy6GOAKuLb5uGd1xA_HJju2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 791
 extraccio: "text-natiu"

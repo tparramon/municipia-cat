@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Dictamen Comissió especial de comptes 2024"
 url: "https://ager.eadministracio.cat/preview-document/9f0b6ed3-09ab-4455-bd2a-e9a9b3be2807"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuR9Y758WSTiyH0i41x48YYvHPQ_iRZz-_7TgLOEDrbyzKb9F1b8wuPH0PcpHSpon2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkxuDkY1KyjmBviNyYS5MKsrd1-un9mqW9VytX5JSfW2GU7zsuRRJ4M9bDmSeXpTymxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 736
 extraccio: "mixt"

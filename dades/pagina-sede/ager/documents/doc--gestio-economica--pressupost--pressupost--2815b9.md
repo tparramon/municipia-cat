@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Anunci_ANUNCI BOP DEFINITIU PRESSUPOST 2023"
 url: "https://ager.eadministracio.cat/preview-document/98c58b78-7266-4ae7-87e4-25ed1a14a7a7"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsxZmKU-QrsDBIKwq4Gl2AjhvoPThOp5e0l6PVCfkFyLmc349FFnRkDZBwH5JumIr2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqC4prNFPd1yoBWOhOb7oUkz2-QRH6MR0tmhVIhkjgnLZxRe5eWMv2WSZd23NO_c3WxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 610
 extraccio: "text-natiu"

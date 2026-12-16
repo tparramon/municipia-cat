@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "20260420_0216A03 PL_total_red"
 url: "https://ager.eadministracio.cat/preview-document/1cacb2c3-da2e-4fcf-abbb-c87d2328c6bf"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmxytFg9cPznxlxIjeBjgZx4wotZA-KSqx0jPHWRxWmioQz6R6TwLNfpz0ePW0pH1WxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7tfaFu6-alDj_ZJXn8SEQydSPSA7sgyqsc9D-NWzmb9-kngtTaA48EoCtGAufS-WxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 34
 paraules: 2701
 extraccio: "text-natiu"
