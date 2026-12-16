@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11779814/projecte+pla+millora+urbana/943
 pagines: 35
 paraules: 7056
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

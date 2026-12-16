@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PU_PAU1-1_AI_DOC1_març21 - MEMORIA I PLANOLS"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/c2867b76-2628-4802-bae0-3e98402344ba"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh257IJDvgxJ0MBk3YPy6euih7vnfMMaQjF8MsgaC6hCGZkYpjU7fj-THyiMuxsx52xBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoAj9HwW3zcbYVVlaB6--HImw10OX42_cLjk8FyA13UdGpncLWDFMHItSgcI8qxkMWxBcahb6P1Bdm4H3A-xDMzRTbWVe0SQYxKdMYXv-Ouei0MUyVjcKQjMoMt59gGnWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 295
 paraules: 118130
 extraccio: "mixt"

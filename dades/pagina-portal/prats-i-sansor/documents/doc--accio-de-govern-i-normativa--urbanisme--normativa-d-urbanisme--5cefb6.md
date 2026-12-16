@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11168517/DECRET+INICI/99e0d43a-3bfe-4092
 pagines: 2
 paraules: 480
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

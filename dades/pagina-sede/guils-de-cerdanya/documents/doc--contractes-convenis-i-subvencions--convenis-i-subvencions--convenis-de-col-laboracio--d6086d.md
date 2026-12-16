@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17082"
 titol: "CONVENI 2025-0001 [Conveni Ajuntament de Guils_Sernfran Cerdanya_11032025]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/c2687b77-1143-4ed4-872d-ab926dca335d"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0GsogNoVHxMgWyZa6eQy-R1i992vNs29ZIR8b9fcqdhOHkty3IeBkt99jVfArGvmxBcahb6P1Bdm4H3A-xDMz75Q7i05a3J9isEm7sRUP213O5XkSEPju9ZHBurqFrbDlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqWi-0xjMsXQ4VX7J3oorl814QAf3wKaotQGOHkAmUU-Iiq1ceFR34tDRqjooYWT52xBcahb6P1Bdm4H3A-xDMyKCVAEc9tzKSkcLNyqCR31l0SEKzADHaj5HoAeA_lVJzyNrX-KGTqRjFIlPmKZ0WM.pdf"
 pagines: 2
 paraules: 620
 extraccio: "text-natiu"

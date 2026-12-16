@@ -8,9 +8,9 @@ titol: "INFORME JURIDIC"
 url: "https://seu-e.cat/documents/29328/11168517/INFORME+JURIDIC/8db4a7f3-0f32-4b42-9830-912a185c3133"
 pdf: "https://seu-e.cat/documents/29328/11168517/INFORME+JURIDIC/8db4a7f3-0f32-4b42-9830-912a185c3133"
 pagines: 5
-paraules: 1680
+paraules: 1624
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -74,8 +74,7 @@ La solució adoptada per aquests municipis ha generat controvèrsia a nivell jud
 La recent STJUE de 22 de setembre de 2020, ass. C724/18 i ass. C727/18, avala l’exigència d’autorització prèvia per als HUTs (com a canvi d’ús segons la normativa francesa) si és per garantir una oferta suficient d’habitatges destinats a lloguer a llarg termini a preus assequibles. Ara bé, per a que aquest servei pugui estar sotmès a autorització prèvia cal complir una sèrie de requisits: el caràcter justificat d’aplicació del règim per raó imperiosa d’interès general, que persegueixi un objectiu que no es pugui assolir mitjançant una mesura menys restrictiva (criteri de proporcionalitat); i segon, que l’establiment dels criteris de concessió de les autoritzacions estiguin previstos a l’esmentada normativa. Aquesta sentència sembla que empara la possibilitat de limitar la implantació 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 3 -->
 
@@ -96,8 +95,7 @@ Quart.- Suspensió de llicències.
 L’article 73 del Text Refós de la Llei d’Urbanisme de Catalunya estableix que òrgans competents per a l'aprovació inicial de les figures del planejament urbanístic poden acordar, amb la finalitat d'estudiar-ne la formació o la reforma, de suspendre la tramitació de plans urbanístics derivats concrets i de projectes de gestió urbanística i d'urbanització, com també de suspendre l'atorgament de llicències de parcel·lació de terrenys, d'edificació, reforma, rehabilitació o 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 4 -->
 
@@ -128,8 +126,7 @@ El Secretari-Interventor.
 Prats i Sansor, a la data de la signatura 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 5 -->
 
@@ -139,6 +136,5 @@ Prats i Sansor, a la data de la signatura
 ## **Document Signat Electrònicament** 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
