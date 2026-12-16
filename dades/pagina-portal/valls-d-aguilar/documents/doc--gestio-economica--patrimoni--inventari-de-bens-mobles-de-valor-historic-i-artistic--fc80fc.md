@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Serrat+de+Sant+Crist%C3%B2fol/719761
 pagines: 1
 paraules: 161
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Els+Castells/1c9435b2-
 pagines: 2
 paraules: 342
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

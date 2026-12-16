@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/15582886/Convocat%C3%B2ria+Ple+extraor
 pagines: 1
 paraules: 158
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1619684/15862565/ANNEX+2+DECLARACIO+MERITS/0ac
 pagines: 1
 paraules: 448
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 ANNEX 2. MODEL DECLARACIÓ DE MÈRITS (ANNEX A LA SOL·LICITUD)
 

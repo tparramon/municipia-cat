@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Ta%C3%BAs/9c03c3a7-09b
 pagines: 2
 paraules: 156
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

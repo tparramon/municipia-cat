@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Ber%C3%A9n/116695f8-31
 pagines: 2
 paraules: 128
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Tarter+del+cap+de+la+Serra/d19d34d5-
 pagines: 1
 paraules: 229
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

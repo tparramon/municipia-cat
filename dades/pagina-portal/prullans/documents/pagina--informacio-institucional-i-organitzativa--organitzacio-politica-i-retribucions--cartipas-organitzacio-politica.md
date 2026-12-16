@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25179"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 193
+paraules: 198
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Constitució d’àrees municipals
 
@@ -30,5 +30,5 @@ L’alcalde estableix les àrees competencials, configurades com a delegacions e
 - Cultura i festes i joventut. Regidors delegats: Albert Maurell Ribot, Francisca Sarret Domingo i Maria Gemma Isern Pallarés
 
 | Resum | Data publicació | Enllaç | Documents | Més informació |
-|---|---|---|---|---|
-| Cartipàs 2023 | 20-08-2025 | https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf [https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf](https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf) | Acta sessió organitzativa 2023 [Acta sessió organitzativa 2023](https://seu-e.cat/documents/2803490/0/Acta+sessi%C3%B3+organitzativa+2023/37a30f3a-e748-4c64-aad9-719191204fe5) |  |
+| --- | --- | --- | --- | --- |
+| Cartipàs 2023 | 20-08-2025 | [https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf](https://media.seu-e.cat/acteca/2517900000/2023/6791f674-783c-4bc5-b8d3-3ba315bd0d7f/Acta%20sessi%f3%20d%27organitzaci%f3.pdf) | [Acta sessió organitzativa 2023](https://seu-e.cat/documents/2803490/0/Acta+sessi%C3%B3+organitzativa+2023/37a30f3a-e748-4c64-aad9-719191204fe5) |  |

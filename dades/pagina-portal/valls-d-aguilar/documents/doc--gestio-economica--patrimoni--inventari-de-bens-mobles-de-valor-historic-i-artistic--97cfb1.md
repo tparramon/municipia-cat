@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Santa+Maria+de+Castell%C3%A0s/382fdf
 pagines: 2
 paraules: 428
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

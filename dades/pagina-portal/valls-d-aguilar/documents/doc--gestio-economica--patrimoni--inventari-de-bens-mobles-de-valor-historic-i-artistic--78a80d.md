@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Cova+del+moro+solana+rei/94ed0bd9-5d
 pagines: 1
 paraules: 225
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

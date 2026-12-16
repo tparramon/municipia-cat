@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/15582886/Convocat%C3%B2ria+Ple+Ordinar
 pagines: 2
 paraules: 242
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/15582886/CONVOCATORIA+PLE+EXTRAORDINAR
 pagines: 1
 paraules: 183
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

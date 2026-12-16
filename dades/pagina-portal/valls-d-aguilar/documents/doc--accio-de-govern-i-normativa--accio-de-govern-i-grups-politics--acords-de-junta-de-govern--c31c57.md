@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2773898/5590357/Acta+1-2014/3f8b4184-240f-40aa
 pagines: 2
 paraules: 735
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

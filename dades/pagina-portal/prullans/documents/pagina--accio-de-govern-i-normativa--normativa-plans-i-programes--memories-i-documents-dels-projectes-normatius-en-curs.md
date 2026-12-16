@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/accio-de-go
 data: "2025-03-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 326
+paraules: 315
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ANUNCI D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE L’ORDENANÇA FISCAL REGULADORA DE L’IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA (IIVTNU)
 
@@ -28,6 +28,6 @@ L’alcalde,
 - [Descarrega Projecte modificació d'ordenança de l'impost sobre l'increment de terrenys de naturalesa urbans](https://seu-e.cat/documents/2803490/13573693/Projecte+modificaci%C3%B3+d%27ordenan%C3%A7a+de+l%27impost+sobre+l%27increment+de+terrenys+de+naturalesa+urbans/c3d706ea-0928-41e4-9189-1fcd99f3af8f)
 
 | Núm expedient | Títol projecte | Descripció | Documents | Prioritat |
-|---|---|---|---|---|
-| 2025-31 | Aprovació inicial de la Modificació de l’Ordenança fiscal núm. 4, reguladora de l’impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) |  | Projecte de la modificació de l'Ordenança fiscal reguladora de l’impost sobre l’increment de valor dels terrenys de naturalesa urbana [Projecte de la modificació de l'Ordenança fiscal reguladora de l’impost sobre l’increment de valor dels terrenys de naturalesa urbana](https://seu-e.cat/documents/2803490/13573693/Projecte+de+la+modificaci%C3%B3+de+l%27Ordenan%C3%A7a+fiscal+reguladora+de+l%E2%80%99impost+sobre+l%E2%80%99increment+de+valor+dels+terrenys+de+naturalesa+urbana/235b8837-587d-4b93-ab25-4bcad5eb896a) |  |
-| 115-2024 | Aprovació inicial del Projecte de la modificació de l'Ordenança fiscal reguladora de la taxa de prestació del servei de recollida d'escombraries | Aprovació inicial del Projecte de la modificació de l'Ordenança fiscal reguladora de la taxa de prestació del servei de recollida d'escombraries | projecte Ordenança.pdf [projecte Ordenança.pdf](https://seu-e.cat/documents/2803490/18196180/projecte+Ordenan%C3%A7a.pdf/00525ffa-f710-4fe2-b738-05a2a559fe4a) |  |
+| --- | --- | --- | --- | --- |
+| 2025-31 | Aprovació inicial de la Modificació de l’Ordenança fiscal núm. 4, reguladora de l’impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) |  | [Projecte de la modificació de l'Ordenança fiscal reguladora de l’impost sobre l’increment de valor dels terrenys de naturalesa urbana](https://seu-e.cat/documents/2803490/13573693/Projecte+de+la+modificaci%C3%B3+de+l%27Ordenan%C3%A7a+fiscal+reguladora+de+l%E2%80%99impost+sobre+l%E2%80%99increment+de+valor+dels+terrenys+de+naturalesa+urbana/235b8837-587d-4b93-ab25-4bcad5eb896a) |  |
+| 115-2024 | Aprovació inicial del Projecte de la modificació de l'Ordenança fiscal reguladora de la taxa de prestació del servei de recollida d'escombraries | Aprovació inicial del Projecte de la modificació de l'Ordenança fiscal reguladora de la taxa de prestació del servei de recollida d'escombraries | [projecte Ordenança.pdf](https://seu-e.cat/documents/2803490/18196180/projecte+Ordenan%C3%A7a.pdf/00525ffa-f710-4fe2-b738-05a2a559fe4a) |  |

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/19339711/Anunci_convocatoria_16072025/
 pagines: 2
 paraules: 264
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

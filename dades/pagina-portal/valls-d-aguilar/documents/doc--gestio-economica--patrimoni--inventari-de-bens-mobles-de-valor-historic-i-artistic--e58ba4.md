@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Sant/a0146eb5-5caf-47fb-9bf7-b65cd43
 pagines: 2
 paraules: 419
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

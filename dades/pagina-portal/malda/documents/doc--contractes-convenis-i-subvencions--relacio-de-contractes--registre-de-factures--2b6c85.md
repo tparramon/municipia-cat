@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2997177/0/FACTURES+2017/25f6882a-2451-4aab-9dd
 data: "2017"
 pdf: "https://seu-e.cat/documents/2997177/0/FACTURES+2017/25f6882a-2451-4aab-9dd9-3258085d6f8e"
 pagines: 92
-paraules: 60695
+paraules: 59646
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -34,7 +34,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -51,7 +50,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -64,7 +62,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 4 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -81,7 +78,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 5 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -118,7 +114,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -133,7 +128,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 8 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -166,7 +160,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -179,7 +172,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 11 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -196,7 +188,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 12 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -250,7 +241,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -263,7 +253,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 14 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -315,7 +304,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -328,7 +316,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 16 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -345,7 +332,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 17 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -399,7 +385,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -451,7 +436,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -464,7 +448,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 20 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -513,7 +496,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -526,7 +508,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 22 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -543,7 +524,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -556,7 +536,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 24 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -608,7 +587,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -621,7 +599,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 26 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -673,7 +650,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -723,7 +699,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -738,7 +713,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -751,7 +725,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 30 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -802,7 +775,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -815,7 +787,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 32 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -832,7 +803,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -845,7 +815,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 34 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -862,7 +831,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -875,7 +843,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 36 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -892,7 +859,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -905,7 +871,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 38 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -922,7 +887,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -935,7 +899,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 40 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -987,7 +950,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -1037,7 +999,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1050,7 +1011,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 43 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1102,7 +1062,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -1150,7 +1109,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 45 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1202,7 +1160,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1213,7 +1170,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1222,7 +1178,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 48 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1276,7 +1231,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1293,7 +1247,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1306,7 +1259,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 51 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1355,7 +1307,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 52 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1407,7 +1358,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1420,7 +1370,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 54 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1437,7 +1386,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1450,7 +1398,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 56 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1467,7 +1414,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1480,7 +1426,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 58 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1534,7 +1479,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -1584,7 +1528,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1593,7 +1536,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 61 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1610,7 +1552,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1623,7 +1564,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 63 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1640,7 +1580,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1649,7 +1588,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 65 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1664,7 +1602,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 66 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1716,7 +1653,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1725,7 +1661,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 68 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1740,7 +1675,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 69 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1759,7 +1693,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1774,7 +1707,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 71 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1828,7 +1760,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1843,7 +1774,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 73 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1862,7 +1792,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1875,7 +1804,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 75 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -1928,7 +1856,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1945,7 +1872,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -1956,7 +1882,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 78 
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2010,7 +1935,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -2023,7 +1947,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 80 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2075,7 +1998,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -2123,7 +2045,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 82 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2175,7 +2096,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -2223,7 +2143,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 84 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2275,7 +2194,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**||**Oper. ant.**|**N. Cadena**|
@@ -2325,7 +2243,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -2338,7 +2255,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 87 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2390,7 +2306,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 |**Núm. Fac.**<br>**Unitat de treball**<br>**Situació**<br>**Data Fac.**<br>**Núm. Reg.**<br>**Data Reg.**|**Responsable**|**N. Ass.**|**Descripció**<br>**Ind.**<br>**B.**<br>**Dat. Asse.**|**Oper. ant.**<br>**N. Cadena**|
@@ -2437,7 +2352,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -2450,7 +2364,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 90 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 
@@ -2467,7 +2380,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 # **AJUNTAMENT DE MALDA** 
 
 
-
 # **FACTURES PRESSUPOSTÀRIES** 
 
 
@@ -2480,7 +2392,6 @@ Núm. Reg. Data Reg. Núm. Fac. Data Fac. Situació Unitat de treball Responsabl
 <!-- pàgina 92 -->
 
 # **AJUNTAMENT DE MALDA** 
-
 
 
 # **FACTURES PRESSUPOSTÀRIES** 

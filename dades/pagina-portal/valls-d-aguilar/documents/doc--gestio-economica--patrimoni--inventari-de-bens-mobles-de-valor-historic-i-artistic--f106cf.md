@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Cabana+Plan+Fornesa/a04a26a3-737c-49
 pagines: 1
 paraules: 224
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

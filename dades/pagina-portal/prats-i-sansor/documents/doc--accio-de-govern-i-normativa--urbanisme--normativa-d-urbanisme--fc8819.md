@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/Modificacio+Text+Refos+Pla+Parcial+El+
 pagines: 22
 paraules: 7195
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

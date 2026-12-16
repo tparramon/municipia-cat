@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Casa+Pairal+Els+Castells/c7c5fdb2-0e
 pagines: 1
 paraules: 59
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

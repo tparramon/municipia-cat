@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 52
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La instància general és un formulari normalitzat per presentar qualsevol petició, tràmit o comunicat de forma genèrica. Es pot utilitzar sempre que el tràmit no tingui un altre model normalitzat específic.
 

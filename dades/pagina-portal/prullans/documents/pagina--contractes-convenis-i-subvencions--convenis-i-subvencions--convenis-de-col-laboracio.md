@@ -8,10 +8,12 @@ titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
 data: "2019-12-03"
 pagines: 1
-paraules: 346
+paraules: 412
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+|  |  |  |
+| --- | --- | --- |
 | Baixa tensió: | Tarifa/període | Preu €/MWh |
 | Sublot BT1 | 2.0A | 129,275 |
 | Sublot BT2 | 2.0DHAP1 | 153,682 |
@@ -29,6 +31,8 @@ motor: "3"
 | Sublot BT14 | 3.0AP2 | 100,212 |
 | Sublot BT15 | 3.0AP3 | 72,623 |
 
+|  |  |  |
+| --- | --- | --- |
 | Alta tensió: | Tarifa/període | Preu €/MWh |
 | Sublot AT1 | 3.1AP1 | 98,851 |
 | Sublot AT2 | 3.1AP2 | 91,014 |
@@ -40,7 +44,9 @@ motor: "3"
 | Sublot AT8 | 6.1AP5 | 74,936 |
 | Sublot AT9 | 6.1AP6 | 65,815 |
 
-| Baixa tensió | €/kW i any |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Baixa tensió | €/kW i any |  |  |
 | Tarifa | Període 1 | Període 2 | Període 3 |
 | 2.0 A | 38,043426 |  |  |
 | 2.0 DHA | 38,043426 |  |  |
@@ -50,7 +56,9 @@ motor: "3"
 | 2.1 DHS | 44,444710 |  |  |
 | 3.0 A | 40,728885 | 24,437330 | 16,291555 |
 
-| Alta tensió | €/kW i any |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Alta tensió | €/kW i any |  |  |  |  |  |
 | Tarifa | Període 1 | Període 2 | Període 3 | Període 4 | Període 5 | Període 6 |
 | 3.1 A | 59,173468 | 36,490689 | 8,367731 |  |  |  |
 | 6.1 A | 39,139427 | 19,586654 | 14,334178 | 14,334178 | 14,334178 | 6,540177 |

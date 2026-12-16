@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/inf
 data: "2016-07-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 528
+paraules: 525
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'esment documental més antic de Noves data de l'any 839, moment en que es parla d'un camí que anava a aquesta localitat.
 
@@ -34,5 +34,3 @@ L'antic terme de Castellàs, junt amb Biscarbó, també pertanyia al vescomtat d
 Per la seva part, Junyent i Mesons formaven part del vescomtat de Vilamur, i sota aquest adscripció passaren a formar part del patrimoni del Ducs de Cardona.
 
 Tots aquests antics termes esdevingueren al segle XIX els municipis de Noves de Segre, La Guàrdia d'Ares, Taús i Castellàs. Aquest darrer, segons la Ponència de la Divisió Territorial de l'any 1932, passaria a formar part de la comarca del Pallars Sovirà, a diferència dels altres tres que romandrien a l'Alt Urgell. Finalment arran de la política de fusions municipals promoguda pel govern central a partir de la dècada de 1960, els quatre antics municipis s'integrarien en una nova entitat municipal amb capitalitat a Noves de Segre, que seria coneguda amb el nom de les Valls d'Aguilar i que seria inclosa íntegrament a la comarca de l'Alt Urgell.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesvallsdaguilar/indicadors-de-transparencia)

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/inf
 data: "2016-08-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 368
+paraules: 365
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de les Valls d'Aguilar està format pels següents òrgans de govern:
 
@@ -36,5 +36,3 @@ c.- La declaració de lesivitat dels actes de l'ajuntament.
 d.- L'aprovació de projectes d'obres i serveis quan sigui competent per a la seva contractació o concessió, i quan no estiguin previstos als pressupostos.
 
 e.- Les demés que expressament li conferèixi les lleis.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesvallsdaguilar/indicadors-de-transparencia)

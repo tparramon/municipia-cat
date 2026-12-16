@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1619684/10239907/Ple+extraordinari+de+24+de+ju
 pagines: 1
 paraules: 218
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

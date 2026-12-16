@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Ar
 pagines: 36
 paraules: 18440
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
