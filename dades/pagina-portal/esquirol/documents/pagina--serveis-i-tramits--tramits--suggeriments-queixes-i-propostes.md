@@ -27,4 +27,4 @@ C/ nou, 1. 08511 L'Esquirol
 
 Obert de dilluns a divendres de 8 del matí a 2 del migdia. Dilluns i dijous de 4 de la tarda a 2/4 de 7 del vespre.
 
-Tel: 938568000 c/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cca0a9bfbdb9a5bea3a08ca8a5aeade2afadb8)
+Tel: 938568000 c/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#167a736567637f64797a56727f747738757762)
