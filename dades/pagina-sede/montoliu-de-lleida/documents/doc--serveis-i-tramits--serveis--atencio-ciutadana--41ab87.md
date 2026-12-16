@@ -1,0 +1,126 @@
+---
+id: "doc--serveis-i-tramits--serveis--atencio-ciutadana--41ab87"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "25142"
+titol: "20250127_Comunicació_LLISTA DEFINITIVA CANDIDATS A JURAT(1)"
+url: "https://montoliudelleida.eadministracio.cat/preview-document/85755557-5657-48dc-a317-afde580e3c45"
+pdf: "https://montoliudelleida.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk5j9W1HWk8C2PHc1fTJ_6L4nrEID9DILeWOXNX1Jtch3T00LlSU4L2qIPdjBZmn-mxBcahb6P1Bdm4H3A-xDMyDBatSBKI1zJyWrZWUuMq48f5k9oX3xRNyV_5yIg_3XF0OYAlU68RTn7kVAoA3ViU.pdf"
+pagines: 2
+paraules: 387
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+HASH: 49a2675e3268cd474b660fedc35ab4ef3
+
+Eduard Murgó Ballespi (1 de 1)
+Data Signatura: 27/01/2025
+
+alcalde president
+
+ds
+
+LISTA DEFINITIVA DE CANDIDATOS A JURADO
+LLISTA DEFINITIVA DE CANDIDATS A JURATS
+
+PERIODO DE VIGENCIA: HASTA EL 31 DE DICIEMBRE DE 2026
+PERIODE DE VIGENCIA: FINS AL 31 DE DESEMBRE DE 2026
+
+OFICINA DEL CENSO ELECTORAL
+PROVINCIA / PROVINCIA : LLEIDA MUNICIPIO / MUNICIPI : MONTOLIU DE LLEIDA
+
+HOJA / FULL : 2
+
+4... LA LISTA PRECEDENTE SE HA OBTENIDO A' PARTIR DE LA LISTA PROVISIONAL DE CANDIDATOS A JURADO UNA VEZ EFECTUADAS LAS
+BAJAS Y LAS RECTIFICACIONES PERTINENTES, SEGÚN LO QUE ESTABLECEN LOS ARTICULOS 14, 15 Y 16 DE LA LEY ORGÀNICA 5/1995,
+DEL TRIBUNAL, DEL JURADO .
+
+Q... LA LLISTA PRECEDENT S'HA OBTINGUT A PARTIR DE LA LLISTA PROVISIONAL DE CANDIDATS A JURATS 'UNA VEGADA EFECTUADES LES
+
+BAIXES LI LES RECTIFICACIONS PERTINENTS, SEGONS EL QUE ESTABLEIXEN ELS ART. 14, 15 I 16 DE LA LLEI ORGANICA 5/1995,
+DEL TRIBUNAL DEL JURAT.
+
+NÚMERO TOTAL DE CANDIDATOS: 2
+NOMBRE TOTAL DE CANDIDATS: 2
+
+LLEIDA A 12 DE DICIEMBRE DE 2024
+
+EL/LA DELEGADO/A PROVINCIAL DE LA OFICINA DEL CENSO ELECTORAL
+
+3
+ss)
+-
+El
+Ll
+—
+iu
+o
+Ll
+-—
+ui
+LE)
+—
+Lu
+a
+Dd
+£
+o
+ul
+o
+C FDO. : MONICA ARIAS ARIRS
+
+https://montoliudelleida.eadministracio.cat/
+lació: 5S83ECYJP6GN4AMNZIR2NV67Y ZIVTJMY
+https://montoliudelleida.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 1 de 2
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 1 de 2
+
+Codi Validació: 45HX5ZNCDN9QGDQGST TXANJLHE
+
+Verificaci
+Verificaci
+
+Es
+
+<!-- pàgina 2 -->
+
+LISTA DEFINITIVA DE CANDIDATOS A JURADO
+LLISTA DEFINITIVA DE CANDIDATS A JURATS
+
+PERIODO DE VIGENCIA: HASTA EL 31 DE DICIEMBRE DE 2026
+PERIODE 'DE VIGENCIA: FINS AL 31 DE DESEMBRE DE 2026
+OFICINA DEL CENSO ELECTORAL
+PROVINCIA / PROVINCIA : LLEIDA MUNICIPIO / MUNICIPI i MONTOLIU DE LLEIDA
+
+HOJA / FULL : 1
+
+CD OFICINA DEL CENSO ELECTORAL
+
+NUM.
+
+ORD. PRIMER APELLIDO SEGUNDO APELLIDO NOMBRE D.N.I.
+
+NUM.
+
+ORD. PRIMER COGNOM SEGON COGNOM NOM D.N.I.
+0211109 BOLDU ' BOBET AMADEO xx L 1481
+0211309 MONTAGUT BOBET SANTIAGO JOSE Dr 942841
+
+CERTIFICO QUE / CERTIFICO QUE...
+
+https://montoliudelleida.eadministracio.cat/
+lació: 5S83ECYJP6GN4AMNZIR2NV67Y ZIVTJMY
+https://montoliudelleida.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 2
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 2
+
+Codi Validació: 45HX5ZNCDN9QGDQGST TXANJLHE
+
+Verificaci
+Verificaci
+

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "PROJECTE C CREU"
 url: "https://borreda.eadministracio.cat/preview-document/0f4758a9-f821-427c-85d6-85352ece48a4"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi3YtLFfBL-SgvwmnnIDXmOBxoU8OzjO2UlhorYYpmjTA-hediaGH6TduQa5FLCM12xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtBP2vb97XRsNCNXc1eBB2c1SVQ-9jpP1RxauDpXYfpTw6N2_002qVc8nevL_C4zFmxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 177
 paraules: 75202
 extraccio: "mixt"

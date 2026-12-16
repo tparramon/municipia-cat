@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "PROJECTE EXECUTIU INSTAL.LACIÓ FOTOVOLTAICA CEIP I PISCINA MUNICIPAL"
 url: "https://borreda.eadministracio.cat/preview-document/8096dd2a-8221-43e8-8e92-42648f210650"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpAr5_y-ZHTPdG3eSAYeKNsrS4y24j9wA0g8p-yENH14ehhzKQLip9FovTG7Nph9jWxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoQwBavTsUNtIPp_XRsYkrvvNrbowswHAfa4RyKOSZM-pwD8RUkXTLqh4-NsFbiFgGxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 197
 paraules: 73994
 extraccio: "mixt"

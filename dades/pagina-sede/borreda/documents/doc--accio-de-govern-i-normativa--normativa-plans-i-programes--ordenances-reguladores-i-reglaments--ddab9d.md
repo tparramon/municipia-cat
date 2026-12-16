@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "BAN MUNICIPAL INICI OBRES"
 url: "https://borreda.eadministracio.cat/preview-document/54e91fa3-7c70-4dc7-b72b-562b03096981"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqXiUoMq5k34mHnfevSylX0rl7qZH-9eVURi5WMANdeKyfBxvD2TM52tW_-82ZAVlWxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiTWBi4AyALg4XajD4H2AXJx6tTyZnSfwqlfaYr42T4CJUJVeYAX8lsiQD5gFMql4GxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 171
 extraccio: "text-natiu"

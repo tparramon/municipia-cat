@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "2019-E-RC-154 Conveni col.laboracio ajuntament_BORREDA_ Oficina de supervisió de projectes.pdf"
 url: "https://borreda.eadministracio.cat/preview-document/43c99b19-ad83-46be-a783-22fb7c8a78e5"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpIADNyOg0AQi9S6wJBSAizpx-FlSTs40lfE9iVcJTdTU6ILk2rwqEFWRM_EB56ZvWxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgnUE3AWri-5Ea-7cy3WdwJ1D5ZYfz-Dg5RYTcv-vGEOvH8z7KzdUcRR0RjneXjPbGxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 2913
 extraccio: "text-natiu"

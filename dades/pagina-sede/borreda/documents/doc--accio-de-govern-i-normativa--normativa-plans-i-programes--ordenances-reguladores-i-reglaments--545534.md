@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "BAN MUNICIPAL"
 url: "https://borreda.eadministracio.cat/preview-document/0ffe9354-6aeb-4c7c-b99c-3fcf8b2bf8a5"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoZuRJAjVEe5G_-6y5GDRF-zdM1RUSax2rJOFIa_YCy-pO8ESGNfnzrtRhf6BAHwb2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJltHXRvEDvqPyER-_MAibXnBpna11-QiwBX2jT8ZtDotzO24RZfIWoKi8gmHBFk9kWxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 223
 extraccio: "text-natiu"
