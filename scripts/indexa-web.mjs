@@ -54,6 +54,32 @@ const ORDRE_TAULA = { 'dades-generals': 0, 'dades-administracio': 1 }
 // passada antiga o d'un index editat a ma.
 const MIN_PARAULES_PAGINA = 25
 
+// El portal de l'AOC no respon al slug de la carpeta (`sant-jaume-de-llierca`,
+// que surt del nom) sino al seu propi (`santjaumedellierca`). Els enllacos a la
+// font de cada seccio s'han de construir amb el slug del portal o donen 404:
+// la pagina existeix, pero en una altra URL. Mana `dades/urls-municipis.json`,
+// que es el mateix fitxer que llegeix la ingesta.
+const PORTALS = new Map(
+  JSON.parse(readFileSync(resolve(DADES, 'urls-municipis.json'), 'utf8')).municipis.map((m) => [
+    m.ine,
+    m,
+  ])
+)
+
+function portalDe(ine, slug) {
+  const mun = PORTALS.get(ine) ?? {}
+  const slugPortal = mun.portal_slug ?? mun.portal?.match(/\/web\/([^/?#]+)/)?.[1] ?? null
+  return {
+    slug: slugPortal,
+    // El portal propi (Barcelona, Terrassa, Puigcerda) no te res a veure amb el
+    // de l'AOC: quan hi es, es la seva URL i punt.
+    url:
+      mun.portal ??
+      mun.portal_propi ??
+      `https://seu-e.cat/ca/web/${slugPortal ?? slug}/govern-obert-i-transparencia`,
+  }
+}
+
 const frontmatter = (text) => {
   const bloc = text.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? ''
   const dades = {}
@@ -320,6 +346,14 @@ for (const [ine, dadesMunicipi] of municipis) {
   const destiMun = resolve(DESTI, dadesMunicipi.slug)
   await mkdir(resolve(destiMun, 'taules'), { recursive: true })
   mapa[ine] = dadesMunicipi.slug
+
+  // Els enllacos al portal (la portada i la font de cada seccio) es construeixen
+  // amb el slug del portal, no amb el de la carpeta.
+  const portal = portalDe(ine, dadesMunicipi.slug)
+  const enllac = (plantilla) =>
+    portal.slug
+      ? plantilla.replace('{slug}', portal.slug)
+      : (portal.url ?? plantilla.replace('{slug}', dadesMunicipi.slug))
 
   const perSeccio = new Map()
   for (const tipus of dadesMunicipi.tipus) {
@@ -641,7 +675,7 @@ for (const [ine, dadesMunicipi] of municipis) {
           id: seccio.id,
           slug: slugDe(seccio.id),
           nom: seccio.nom,
-          url: seccio.url.replace('{slug}', dadesMunicipi.slug),
+          url: enllac(seccio.url),
           estat,
           actualitzat,
           // Per que una pagina esta en blanc: el portal nomes te la frase de
@@ -667,7 +701,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       blocs.push({
         id: bloc.id,
         nom: bloc.nom,
-        url: bloc.url.replace('{slug}', dadesMunicipi.slug),
+        url: enllac(bloc.url),
         ambDades: seccions.filter((s) => s.estat === 'amb-dades').length,
         seccions,
       })
@@ -675,7 +709,7 @@ for (const [ine, dadesMunicipi] of municipis) {
     families.push({
       id: familia.id,
       nom: familia.nom,
-      url: familia.url.replace('{slug}', dadesMunicipi.slug),
+      url: enllac(familia.url),
       ambDades: blocs.reduce((n, b) => n + b.ambDades, 0),
       blocs,
     })
@@ -707,8 +741,9 @@ for (const [ine, dadesMunicipi] of municipis) {
     municipi: dadesMunicipi.municipi,
     revisat: dadesMunicipi.tipus.map((t) => t.revisat).filter(Boolean).sort().pop() ?? null,
     portal: {
-      url: `https://seu-e.cat/ca/web/${dadesMunicipi.slug}/govern-obert-i-transparencia`,
-      plataforma: 'seu-e',
+      url: portal.url,
+      slug: portal.slug,
+      plataforma: PORTALS.get(ine)?.portal_plataforma ?? 'seu-e',
       cataleg: cataleg.versio,
     },
     resum: {

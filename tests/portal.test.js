@@ -89,3 +89,27 @@ test('cap pagina curta no compta com a text', async () => {
   }
   assert.deepEqual(dolentes.slice(0, 5), [], `${dolentes.length} pagines curtes son extret`)
 })
+
+test('l enllac al portal surt del slug del portal, no del nom de la carpeta', () => {
+  // `sant-jaume-de-llierca` es el nom; el portal de l'AOC respon a
+  // `santjaumedellierca`. Si els dos no coincideixen i l'indexa-web no ho sap,
+  // l'enllac a la font de cada seccio dona 404.
+  const urls = JSON.parse(
+    readFileSync(new URL('../dades/urls-municipis.json', import.meta.url), 'utf8')
+  )
+  const desquadrats = []
+  const senseSlug = []
+  for (const m of urls.municipis) {
+    if (!m.portal) {
+      // Portal propi (Barcelona, Terrassa, Puigcerda): no hi ha slug de l'AOC.
+      continue
+    }
+    const slug = m.portal.match(/\/web\/([^/?#]+)/)?.[1] ?? null
+    if (!m.portal_slug) senseSlug.push(`${m.ine} ${m.nom}`)
+    else if (slug && slug !== m.portal_slug) {
+      desquadrats.push(`${m.ine} ${m.nom}: ${m.portal_slug} != ${slug}`)
+    }
+  }
+  assert.deepEqual(senseSlug.slice(0, 5), [], `${senseSlug.length} municipis amb portal sense slug`)
+  assert.deepEqual(desquadrats.slice(0, 5), [], `${desquadrats.length} slugs desquadrats`)
+})
