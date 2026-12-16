@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Jaume toneu"
 url: "https://oris.eadministracio.cat/preview-document/0e1a4a53-1d57-409c-bc96-721d600e862c"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvvTquqcvGuzUG0v0JolF3JA6feiYLLmzJBbGHnw1IZDbFa0yRJ3tTvIrHUhF6uLjmxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhPjDrbfuMPFlp5HKnGwJHTNCpNWPd8fTqcp7j30paT_55Ui-hmCT_wi6eRS7HiwtWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 464
 extraccio: "text-natiu"

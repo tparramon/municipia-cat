@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "DECRET 2020-0041 [Resolució d&#039;Alcaldia de la Liquidació del Pressupost 2019)"
 url: "https://oris.eadministracio.cat/preview-document/f82906d5-f2db-4983-ad0c-92611b9af5ff"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjZJJ2w1VWoH08-algl6GtrsRBfZ7_0DsBOqdOqZCQAtlO1n0rVJBQ2nWQ-KiJLQRmxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnL__YfO2VmBzXbbIAEKO6QlsX_HoWwbRrFrIjFYoi8XRYRfB1VwxarVk0vBabXTjGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 865
 extraccio: "text-natiu"

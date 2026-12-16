@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "DECRET 2021-0022 [Resolució d&#039;Alcaldia liquidació del pressupost 2020]"
 url: "https://oris.eadministracio.cat/preview-document/7d94fa73-cff1-4876-b2ab-dbfcc0546fa9"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpiHphfl1An3TRz52hnzaPATQUeanTjjnz-72VbUVxkb8afll0FUCNdN6FAeWRYa4mxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhUmjnVQrHYT9xj0TUjIew8L8MipuqIopYeOC7ZUjoE2ZAKD6ox5oE5-QAdZNPOqoWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 1
 paraules: 280
 extraccio: "text-natiu"

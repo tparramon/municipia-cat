@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "4.ESTAT D&#039;INGRESSOS I DESPESES PRESSUPOST 2020"
 url: "https://oris.eadministracio.cat/preview-document/277106d7-bff4-4372-be40-c69d74406a56"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkeEQi8vYLMdc7t9EN4Ym969v73mPDQuoLNss0kHUr_WTioZxDf3O80D4s2E3xYMR2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh6KRXsQN2-mZjIzEMHtZPEvoqU1Zp3GqZFrJU2u8BEtrWbWaCpLrTanqs75zN3JqWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 5
 paraules: 992
 extraccio: "text-natiu"

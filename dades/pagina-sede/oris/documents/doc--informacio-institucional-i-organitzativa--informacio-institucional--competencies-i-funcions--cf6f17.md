@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "Organigrama"
 url: "https://oris.eadministracio.cat/preview-document/1ae5d42d-2e21-4fe6-859a-29a03707998b"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtwzBYwSNQPpjKs-6Z9kwlzwQyBXukaDqoS4Pz_QiOj9DMwfhs6ydDGZZYAKVKIHmGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt5lySC6Gv9UTmpQBmTzxal4TKGblSxOkCtnIbESAbatuvzNwlxVu4ciY6g6yEsW-WxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 1
 paraules: 167
 extraccio: "text-natiu"

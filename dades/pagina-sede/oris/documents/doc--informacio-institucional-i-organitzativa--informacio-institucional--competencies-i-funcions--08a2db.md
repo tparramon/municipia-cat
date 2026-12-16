@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITATannex II Pere Crous Serra"
 url: "https://oris.eadministracio.cat/preview-document/36cf0921-3461-4b6a-8058-842dc118e295"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtU7WdLdHeGR41xdCY4_ghZAa6r_EEvl5zFO2PnozpcKD0ZVklR66TJWWbgFxxe2cGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhNZY9vW7cxc_4ImkmNWvqEsb959wyOgMWoN8zKI5hLpylLhAPHhAnydihOho2jgcWxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 364
 extraccio: "ocr"

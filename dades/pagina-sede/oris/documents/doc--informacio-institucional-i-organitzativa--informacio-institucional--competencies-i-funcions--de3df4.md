@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "2.PLANTILLA DE PERSONAL PRESSUPOST 2019"
 url: "https://oris.eadministracio.cat/preview-document/5bdaf54e-0d42-4df3-bebc-b562a044fcb8"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJipCizPLxdvNXJVro8ZDplrjetSVPvT_ZoP1FjETWyEEAPbIQslmngk88i69xft1h2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs_5O1ljE-By62uNHGHRR3FgnnfOcAEq442uP44ENETLebVMLO5ReKALn_VU693admxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 573
 extraccio: "text-natiu"

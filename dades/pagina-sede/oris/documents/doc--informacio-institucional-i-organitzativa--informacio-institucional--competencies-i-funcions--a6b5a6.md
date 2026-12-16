@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Iolanda Serrabassa Bou"
 url: "https://oris.eadministracio.cat/preview-document/47ea1f30-df8e-4635-8e57-07b1acd46344"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmWbYz0z2sQmX7TkS5-phud2vvDZ1HZ51g5-KYkK8yIVHV_lAC3-8BTJGyvKsGeDG2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlx_2NBFUa8KsJ4yBsjGVvavQHExO3KkG16kjPvT_hviti96LAxOEtHn46oLsQWb8mxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 387
 extraccio: "ocr"

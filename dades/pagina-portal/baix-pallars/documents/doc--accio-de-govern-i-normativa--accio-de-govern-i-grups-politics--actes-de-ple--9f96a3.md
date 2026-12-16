@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/062015.pdf/c3bca09d-a53a-4783-
 data: "2015-07-02"
 pdf: "https://seu-e.cat/documents/1578882/6619088/062015.pdf/c3bca09d-a53a-4783-a91f-88dd2f9af465"
 pagines: 8
-paraules: 3138
+paraules: 3019
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -59,7 +59,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -177,7 +176,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei
 Municipal i de Règim Local de Catalunya, la Comissió Especial de Comptes existeix
 a tots els municipis i li correspon l'estudi i l'informe dels comptes anuals de la
@@ -233,7 +231,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 - President: L'Alcalde o Regidor en qui delegui.
 - Vocals: Albert Font Gasa - M. Teresa Doria Laguia.
@@ -291,7 +288,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 - El Tresorer, Sr. Ramon Ros Laguia.
 - La Secretària Interventora, Sra. Núria Agulló Salvà.
@@ -352,7 +348,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Setè.- Comunicar aquesta Resolució als òrgans col-legiats corresponents pel seu
 coneixement i als efectes oportuns.
 
@@ -406,7 +401,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 8 -->
-
 
 La Secretària Vist-i-plau
 

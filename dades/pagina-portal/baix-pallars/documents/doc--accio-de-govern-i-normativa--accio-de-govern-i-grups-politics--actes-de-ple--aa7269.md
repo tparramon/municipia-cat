@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/052015.pdf/f1cee2ae-9346-49e1-
 data: "2015-06-13"
 pdf: "https://seu-e.cat/documents/1578882/6619088/052015.pdf/f1cee2ae-9346-49e1-bce0-285ddf5f6f91"
 pagines: 6
-paraules: 2029
+paraules: 1974
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -53,7 +53,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 ASSISTENTS
 REGIDORS I REGIDORES ELECTES CANDIDATURES
@@ -153,12 +152,12 @@ de Baix Pallars, amb lleialtat al Rei, i guardar i fer guardar la Constitució
 com a norma fonamental de l'Estat2,"
 
 C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal Tel. 973662040 Fax. 973662183
+ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 A continuació es procedeix per la senyora Secretària a nomenar cada un dels
 Regidors i Regidores, els quals, d'un en un, emeten el seu jurament o promesa de
@@ -222,7 +221,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 Realitzat l'escrutini, i havent obtingut el regidor senyor Josep M. Semino Laguia la
 majoria absoluta de vots en la primera votació, és proclamat Alcalde per la Mesa
 d'edat, el President de la qual li pregunta si accepta el càrrec d'Alcalde de
@@ -263,6 +261,7 @@ La Secretària
 
 ino Laguia
 
+ajuntamentQbaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.

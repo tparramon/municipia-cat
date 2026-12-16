@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Arnau Basco Cirera"
 url: "https://oris.eadministracio.cat/preview-document/5010cb6e-aa2e-4bfb-93a5-e62921f76df1"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkydn0fiE79ovJH3b3bIE8tjd6_-51p311Bvil3CDSpCYw5XOLO1sLq09YKdfZ-XjmxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkwWrEIoZOSAuasCU0T0Mds5QJoOd77btF2jdmg9Ywd4IxWlNeln0bIIg8wkPZmx0WxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 385
 extraccio: "ocr"

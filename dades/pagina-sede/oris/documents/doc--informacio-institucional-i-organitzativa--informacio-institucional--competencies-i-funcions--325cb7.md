@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Nuria Moreno Vallbona"
 url: "https://oris.eadministracio.cat/preview-document/e7db1efc-2141-4097-bffc-6e31e9e60940"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJivWwPA7UzMKZT0HLu7rui2Y1m9ud4YmecAr1cAVVrgQqN5CPG9RpN76gL2ZjCU-k2xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp6G0Pvxobl9j092TN9-19Qsoxt_Xt-8ia-KnjbiWg0tb6alAYe5YsysOP5c23px0mxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 412
 extraccio: "ocr"

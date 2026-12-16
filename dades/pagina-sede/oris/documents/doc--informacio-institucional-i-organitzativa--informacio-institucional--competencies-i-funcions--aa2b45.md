@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "Codi de conducta dels alts càrrecs dels ens locals"
 url: "https://oris.eadministracio.cat/preview-document/53ddc034-14ec-4f93-8a98-8391bda51c1e"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkJWYnvwsnsDNogfQt9mkHaTghtHj4aOMzWeqRBxNLOrRzAL-lzhjDLIqDotZGEe4WxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiRKw298jandqul79ud93LIBaKVt13-eKhmxySsWcOacKaDBvztioiVH2A9Z4gqDHGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 9
 paraules: 1804
 extraccio: "mixt"

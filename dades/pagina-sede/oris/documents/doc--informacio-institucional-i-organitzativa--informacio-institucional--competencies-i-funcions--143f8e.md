@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "Acta 7-2019"
 url: "https://oris.eadministracio.cat/preview-document/a5f7812f-f73b-4592-8d7a-3da01b4d1f26"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtsyWq5skz5minTes9rAWd8Mngp8kry86rx6gtyGHjnxd6TMDn9JPy4ojhoj2OZq02xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoNuLYDx19w5Rd8OiuNqmsP0tKjwbIC_smt0yxEkwSt4CFVQ_5pCGDQ-N-tLVaxKcGxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 9
 paraules: 2830
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Núria Moreno Vallbona"
 url: "https://oris.eadministracio.cat/preview-document/e64ef4d8-f9f7-4846-ba8c-add580f62704"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkTO5dnTSacRf8KGLkGqNOi6CFPykie3MgQ090yeNHtTFBopP1TQUqbaAwf6jDFP72xBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsGgYLgmM0tGubGIj_nhk8X5MgERopdc9uQsiga0vhF6qURiVLSdKUrqGZmEMHv4q2xBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 396
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08150"
 titol: "2.PLANTILLA DE PERSONAL PRESSUPOST 2021"
 url: "https://oris.eadministracio.cat/preview-document/55b07240-63e9-4b01-86e6-3e5d315b083e"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJixTy0w39XdPumqA2uOk82qFNNobdPQtQWSZBXzATJuQy9LKgkAin-mDT4kVgBPwNGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJshWvwlUXomkLSk1layTcMqAHYYXMESt5bRiiMuyNE0gO8S7UmSzuHWByhjEzWZJymxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 500
 extraccio: "text-natiu"
