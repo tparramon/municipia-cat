@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 45,
   "documents": 200,
-  "documents_text": 196,
+  "documents_text": 194,
   "sense_text": 90,
   "errors": 1,
   "paraules": 969913,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2026-12-09",
   "seccions_propies_amb_data": 38,
   "actualitzat_extern": "2026-12-15",
-  "pagines_pdf": 2096
+  "pagines_pdf": 2085
  },
  "documents": [
   {
@@ -5501,14 +5501,14 @@
    "url": "https://www.seu-e.cat/documents/4695309/16949910/INVENTARI+VEHICLES+OFICIALS.pdf/4115d7b9-87d1-4d58-ac1c-455c72a66a21",
    "data": null,
    "pdf": "https://www.seu-e.cat/documents/4695309/16949910/INVENTARI+VEHICLES+OFICIALS.pdf/4115d7b9-87d1-4d58-ac1c-455c72a66a21",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--2074bf",
    "paraules": 61,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "e0eb3cb083e3e39b4000eed370791a238ef0ffb101895c34a1f1ec34d26a1615",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--ec7a9c.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--gestio-economica--pressupost--pressupost--2074bf)."
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--c4d534",
@@ -5718,14 +5718,14 @@
    "url": "https://seu-e.cat/documents/4695309/17431996/Anunci+Bases+Reguladores+publicat+BOBP+28-3-25.pdf/e1496485-f32e-47c3-a0c4-87f9596b6db6",
    "data": null,
    "pdf": "https://seu-e.cat/documents/4695309/17431996/Anunci+Bases+Reguladores+publicat+BOBP+28-3-25.pdf/e1496485-f32e-47c3-a0c4-87f9596b6db6",
-   "dins_de": "pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana",
+   "dins_de": "doc--participacio--processos-participatius-en-tramit--49eb34",
    "paraules": 2932,
    "pagines": 10,
    "extraccio": "text-natiu",
    "sha256": "f6723415312ba8b9673abce12b75c9e64b4512777cc4540f326e9fed4e9146c3",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--caa6c4.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--participacio--processos-participatius-en-tramit--49eb34)."
   },
   {
    "id": "doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--d7444f",
@@ -5800,5 +5800,5 @@
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--incidencies-de-transit--02f357.md"
   }
  ],
- "pendents": 5
+ "pendents": 7
 }

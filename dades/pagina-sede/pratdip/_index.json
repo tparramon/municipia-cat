@@ -1274,38 +1274,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9e7369.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f0a22",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43118",
-   "titol": "Publicitat subvenció PLAIMPULSDIPTA-INVERSIONS (Adquisició de terreny)",
-   "url": "https://pratdip.eadministracio.cat/preview-document/91d91e68-f48c-46af-84b3-84ff03047a67",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://pratdip.eadministracio.cat/transparency/9c915194-e646-47ba-afd7-f18171e3ea61/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--402793",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43118",
-   "titol": "Sub. Restitució i consolidació d&#039;un tram del Camí Dòvia",
-   "url": "https://pratdip.eadministracio.cat/preview-document/f5301229-a320-4f69-b6f0-293cf5a444c0",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://pratdip.eadministracio.cat/transparency/9c915194-e646-47ba-afd7-f18171e3ea61/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--23eb1a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2050,6 +2018,38 @@
    "avisos": "28 de 147 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--57f0f6)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f0a22",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43118",
+   "titol": "Publicitat subvenció PLAIMPULSDIPTA-INVERSIONS (Adquisició de terreny)",
+   "url": "https://pratdip.eadministracio.cat/preview-document/91d91e68-f48c-46af-84b3-84ff03047a67",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://pratdip.eadministracio.cat/transparency/9c915194-e646-47ba-afd7-f18171e3ea61/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--402793",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43118",
+   "titol": "Sub. Restitució i consolidació d&#039;un tram del Camí Dòvia",
+   "url": "https://pratdip.eadministracio.cat/preview-document/f5301229-a320-4f69-b6f0-293cf5a444c0",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://pratdip.eadministracio.cat/transparency/9c915194-e646-47ba-afd7-f18171e3ea61/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 2
