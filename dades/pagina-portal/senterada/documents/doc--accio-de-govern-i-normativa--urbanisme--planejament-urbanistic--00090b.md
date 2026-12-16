@@ -8,9 +8,9 @@ titol: "SNTRD-MEMORIA"
 url: "https://seu-e.cat/documents/1915173/0/SNTRD-MEMORIA/d4c1f2e2-2dd6-4170-96a2-3f846c9ec7dc"
 pdf: "https://seu-e.cat/documents/1915173/0/SNTRD-MEMORIA/d4c1f2e2-2dd6-4170-96a2-3f846c9ec7dc"
 pagines: 31
-paraules: 2173
+paraules: 2053
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -38,8 +38,7 @@ Pàgina 1 de 31
 
 **ÍNDEX 01.- OBJECTE 02.- ANTECEDENTS 03.- MARC LEGAL 04.- RÈGIM URBANÍSTIC DEL SÒL 05.- SITUACIÓ ACTUAL 06.- JUSTIFICACIÓ 07.- ÀMBITS AFECTATS PER LA SUSPENSIÓ 08.- TERMINI DE LA SUSPENSIÓ** 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 3 -->
 
@@ -54,8 +53,7 @@ Aquest document te per objecte la suspensió potestativa de llicències i de tra
 
 Es redacta amb la finalitat de poder estudiar la nova redacció, i continuar la tramitació fins l’aprovació definitiva, del PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 4 -->
 
@@ -71,8 +69,7 @@ Es redacta amb la finalitat de poder estudiar la nova redacció, i continuar la 
 Acordà el veredicte del que adjunto còpia tot seguit: 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 5 -->
 
@@ -81,8 +78,7 @@ Acordà el veredicte del que adjunto còpia tot seguit:
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 6 -->
 
@@ -91,8 +87,7 @@ Acordà el veredicte del que adjunto còpia tot seguit:
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 7 -->
 
@@ -106,8 +101,7 @@ Acordà el veredicte del que adjunto còpia tot seguit:
 Adjunto còpia tot seguit de la publicació: 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 8 -->
 
@@ -121,8 +115,7 @@ Adjunto còpia tot seguit de la publicació:
 Adjunto còpia tot seguit de la notificació: 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 9 -->
 
@@ -134,8 +127,7 @@ Adjunto còpia tot seguit de la notificació:
 **02.04.-** En data 28 de desembre del 2015 l’AJUNTAMENT DE SENTERADA en sessió plenària acorda donar-se per assabentat de la sentència de nul.litat. 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 10 -->
 
@@ -146,8 +138,7 @@ Adjunto còpia tot seguit de la notificació:
 
 Aquesta sentència de nul.litat del PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA obliga a la redacció d’una nova figura de planejament, en aquest cas d’un nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA en el que es recullin i corregeixin les esmenes / observacions que han motivat la sentència de nul.litat 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 11 -->
 
@@ -168,8 +159,7 @@ Un cop adoptat l’acord de suspensió preceptiva es produeix automàticament la
 
 Les persones que, amb anterioritat a la publicació de l’acord de suspensió haguessin instat la tramitació dels procediments que restin suspesos com a conseqüència d’aquest acord, tenen dret a ser indemnitzats del cost oficial dels projectes i a la devolució, si s’escau, de les taxes municipals si, un cop aprovat definitivament el POUM es constata la incompatibilitat del projecte amb les determinacions del nou pla, i sempre que el projecte no fos manifestament contrari a la ordenació urbanística vigent en el moment de la seva presentació (art. 104.2 RLU) 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 12 -->
 
@@ -196,8 +186,7 @@ La qualificació del sòl, distingint entre sistemes i zones, considerant:
 
 La inclusió del sòl en un sector de planejament derivat o en un polígon d’actuació urbanística, àmbits de desenvolupament i de gestió integrada del Planejament General, d’acord amb els paràmetres corresponents de cessió de sòl públic i d’intensitats d’edificació segons usos definits. Les parcel·les incloses en un mateix sector o polígon, mentre que no es desenvolupin i s’executin, tenen el mateix règim urbanístic del sòl. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 13 -->
 
@@ -215,8 +204,7 @@ DELIMITACIÓ DE SÒL URBÀ
 Aprovada definitivament per la Comissió d’Urbanisme de Lleida en data 18 de març del 1992, segons plànol que acompanyo tot seguit: 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 14 -->
 
@@ -228,8 +216,7 @@ Aprovada definitivament per la Comissió d’Urbanisme de Lleida en data 18 de m
 I normativa que s’acompanya : 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 15 -->
 
@@ -238,8 +225,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 16 -->
 
@@ -248,8 +234,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 17 -->
 
@@ -258,8 +243,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 18 -->
 
@@ -268,8 +252,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 19 -->
 
@@ -278,8 +261,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 20 -->
 
@@ -288,8 +270,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 21 -->
 
@@ -298,8 +279,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 22 -->
 
@@ -308,8 +288,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 23 -->
 
@@ -318,8 +297,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 24 -->
 
@@ -328,8 +306,7 @@ I normativa que s’acompanya :
 **POUM** 
 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 25 -->
 
@@ -340,8 +317,7 @@ I normativa que s’acompanya :
 
 En aquesta DELIMITACIÓ DE SÒL URBÀ solament es contemplava el nucli de SENTERADA, tal i com es fa constar el l’article 1 de la normativa adjuntada, sense esmentar els altres 8 nuclis que son dins de l’àmbit municipal. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 26 -->
 
@@ -370,8 +346,7 @@ C.-
 
 La concreció del termini de suspensió. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 27 -->
 
@@ -410,8 +385,7 @@ Les obres d’enderroc que en resultin del corresponent expedient de ruïna, si 
 
 Les  obres  que s’hi autoritzin no comporten augment del valor ni en el cas d’expropiació ni en el cas de reparcel·lació. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 28 -->
 
@@ -454,8 +428,7 @@ Motivació
 
 Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 29 -->
 
@@ -509,8 +482,7 @@ Motivació
 
 Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 30 -->
 
@@ -532,8 +504,7 @@ Descripció Segons el plànol:  I.1.0
 
 Motivació Possibilitar la redacció del nou PLA D’ORDENACIÓ URBANÍSTIC MUNICIPAL DE SENTERADA. 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 
 <!-- pàgina 31 -->
 
@@ -549,6 +520,5 @@ Atenent el que determina l’article 74 del TRLUC, s’estableix com a termini d
 
 Jordi PUJAL LLADÓS Arquitecte març del 2016 
 
-**SUSPENSIÓ DE LLICÈNCIES** 
-
+**SUSPENSIÓ DE LLICÈNCIES**
 

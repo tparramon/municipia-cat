@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/3333066/0/Codi+de+conducta+alts+c%C3%A0rrecs+e
 pagines: 7
 paraules: 1799
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

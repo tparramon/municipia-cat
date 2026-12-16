@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28153/0/INVENTARI.pdf/e607b39c-eaa3-4bec-92a4-
 pagines: 10
 paraules: 1419
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
