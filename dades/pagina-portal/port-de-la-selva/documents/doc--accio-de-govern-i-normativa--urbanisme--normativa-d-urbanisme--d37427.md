@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/7625489/AVAN%C3%87+PEU+CAMPING+PORT+DE
 pagines: 151
 paraules: 61154
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
