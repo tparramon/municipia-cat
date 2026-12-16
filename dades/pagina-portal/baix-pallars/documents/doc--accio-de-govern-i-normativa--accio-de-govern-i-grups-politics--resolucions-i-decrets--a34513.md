@@ -8,9 +8,9 @@ titol: "109_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/109_2014.pdf/a2883594-b2da-4e05-b636-eab448396d22"
 pdf: "https://seu-e.cat/documents/1578882/8975540/109_2014.pdf/a2883594-b2da-4e05-b636-eab448396d22"
 pagines: 6
-paraules: 2479
+paraules: 2467
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -72,7 +72,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 - 1 còpia Estudi d'Impacte i Integració Paisatgística.
 - Còpia de la documentació lliurada en format PDF.
@@ -141,7 +140,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
 
 3.- Si els actes a què fa referència l'apartat i ja s'han executat o se n'ha ratificat l'ordre de
 suspensió, l'òrgan competent ha de requerir la persona interessada perquè, en el termini de
@@ -212,7 +210,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 En tot cas, s'ha d'advertir de les mesures de restauració de la realitat física alterada i l'ordre
 jurídic vulnerat que es podrien adoptar en el cas que l'acte no sigui legalitzable o no es

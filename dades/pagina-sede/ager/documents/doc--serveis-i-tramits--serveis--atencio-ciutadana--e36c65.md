@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "Anunci aprovació definitiva"
 url: "https://ager.eadministracio.cat/preview-document/3ed49736-22ce-438f-a3c3-3f00471770bd"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvSe8hKe7-4pDY7ZOTKLum_Ovbkcai6Ir_ggHTErpIiE-4NVWBb7zY06p--B5I05H2xBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqemXpoaHyQgVz2hzyZhEIibmb-6tHjqbLYIL8B8GoJBUIuCF3T_jkcN8S1B1bYFY2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 348
 extraccio: "text-natiu"

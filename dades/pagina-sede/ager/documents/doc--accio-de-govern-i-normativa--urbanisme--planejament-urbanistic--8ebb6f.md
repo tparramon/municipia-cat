@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20260123_433-22-25 PAE Adequció accés i aparcament de la PertusaNOV25_signat"
 url: "https://ager.eadministracio.cat/preview-document/d9a6803c-ddee-4e75-af13-6df5a80fdd7f"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtgCfLcmfSl5bfvnP_msUepg95oQWGWigvrUA0fcCNBPqQo1u52QyqbHAC6ABQlg8GxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJusY1O4PHT2t63Yx48nszmgwFRKkLZDIes45SX1C3Q4aLEifC7fn0V8DF81oTr8L-GxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 83
 paraules: 22250
 extraccio: "mixt"

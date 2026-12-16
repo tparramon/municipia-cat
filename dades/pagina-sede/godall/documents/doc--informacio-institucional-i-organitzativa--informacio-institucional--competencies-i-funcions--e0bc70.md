@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43068"
 titol: "ANNEX 4_ESTUDI OLORS"
 url: "https://godall.eadministracio.cat/preview-document/fb8f8431-3b0c-43ec-92e6-b62b37027b2b"
-pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgE2jJlk7dnRUHllw588IUPnnc6QynIYlUkx4LZR3qOyBb-2ubyEZbrqkwIi18Du6WxBcahb6P1Bdm4H3A-xDMxLH2J81prNvkEwCLmyuRArVnjqb6gytB4oO3yTu3uJBEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://godall.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrOTsUzSPmao9MvPJTyH_aTtw7NLjGKop0ObQ4ot3KKveweVsWrFkgO5PLJoVx-UgWxBcahb6P1Bdm4H3A-xDMyqtn12kAJxOh1FJchdCjogqN5oOpAgwPMZQmEOiO_ZwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 54
 paraules: 15198
 extraccio: "text-natiu"

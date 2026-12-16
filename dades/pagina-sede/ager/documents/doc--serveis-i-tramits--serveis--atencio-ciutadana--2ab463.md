@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "20260223_PROJECTE_CORÇS_19_02_2026"
 url: "https://ager.eadministracio.cat/preview-document/8b6afe3a-1399-44bd-b13f-eb820b6ca980"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhHJZsKNv_aCm3JsmIHiyQwidxs6VEzW8AlKRRnKhDsGTfALtuOSD1vUk2ytuyJuf2xBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjcbB7ku2iToPXa3twbNTI0UGpCY9L_t58yVeNVs3_vjffgqfxbMHDQkAhYXtrIGZmxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 292
 paraules: 86699
 extraccio: "mixt"
