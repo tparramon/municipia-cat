@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci consulta cens electoral"
 url: "https://ager.eadministracio.cat/preview-document/d5938b81-aa4c-4d2b-919b-c256c21a52a0"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJofdAogpCgv389NqC-yv_oqvZLQydz2AHTstSbntOxdufDGRNk_mmoh7999EDsXD8WxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh7zBCReESdI-Fql5W2cpHa7oMzPBct-7lGFdU6-dkdUInKVhmRHzwWG6LA-tliOt2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 353
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "Anunci aprovació definitiva"
 url: "https://ager.eadministracio.cat/preview-document/5b472a62-fd53-4256-81df-de21a5810647"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqEY-FXsf4igvpSOOiD9DjDrFoAOSWa749s1SE4HOtPJ3Jnq64zrYrcaP3kIybkzImxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnkFQy1FnIi0YlGKr1p0QkHnWx5uwEn9K3bTwvqUpywL0_WpVkO6QTkEP30nhpC6oGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 330
 extraccio: "text-natiu"

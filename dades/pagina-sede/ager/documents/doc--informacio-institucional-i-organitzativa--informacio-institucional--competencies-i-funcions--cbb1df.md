@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci constitució tribunal de selecció"
 url: "https://ager.eadministracio.cat/preview-document/5538f2fa-c2c0-437c-99f9-a578ef475df5"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrCdzaXVCE-Pjz4f_xIFe8HxJhKD_uLW7HjstF9JehzsIpAsn8hEZ7s8E1BwcNn4SWxBcahb6P1Bdm4H3A-xDMwnL7zpC8NRtfMcI6-kNtPMLuNapZFZIvLMOpYu0PU45y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmXSJIlDX9ESuMzPXBLrysGqJfMgGVyzXzD8l8V-2LX8APS54XHpG0OvZvu56w2nD2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 271
 extraccio: "text-natiu"

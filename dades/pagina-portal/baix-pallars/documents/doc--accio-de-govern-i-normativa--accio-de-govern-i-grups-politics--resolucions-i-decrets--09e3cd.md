@@ -8,9 +8,9 @@ titol: "89_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/89_2014.pdf/3b076f8b-2442-458b-8efa-3981daef1409"
 pdf: "https://seu-e.cat/documents/1578882/8975540/89_2014.pdf/3b076f8b-2442-458b-8efa-3981daef1409"
 pagines: 4
-paraules: 1379
+paraules: 1371
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -86,8 +86,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 83.1 El procediment per ordenar el compliment del deure legal de conservació i rehabilitació o
 l'enderrocament o la reparació d'un immoble en estat ruinós es pot iniciar d'ofici per acord o
 resolució de l'òrgan competent, per iniciativa pròpia o com a consequència d'una ordre
@@ -156,8 +154,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicandoto por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 de la notificació d'aquest decret, de conformitat amb l'article 87 del Decret 64/2014,
 de 13 de maig, pel qual s'aprova el Reglament sobre protecció de la legalitat

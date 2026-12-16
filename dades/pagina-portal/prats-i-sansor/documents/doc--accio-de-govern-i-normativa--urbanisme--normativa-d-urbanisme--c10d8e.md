@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11144954/ANNEX/d9f47c7d-1407-446c-a25f-a
 pagines: 13
 paraules: 3240
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

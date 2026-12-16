@@ -8,9 +8,9 @@ titol: "110_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/110_2014.pdf/1e60a25b-712a-481e-ad88-33f447dc25db"
 pdf: "https://seu-e.cat/documents/1578882/8975540/110_2014.pdf/1e60a25b-712a-481e-ad88-33f447dc25db"
 pagines: 4
-paraules: 1285
+paraules: 1277
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -79,8 +79,6 @@ Puede sjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 37.3 La persona titular d'una llicència urbanística per a l'execució d'obres ha de lliurar a
 l'administració atorgant una còpia de l'acta d'inici d'obres estesa per la direcció facultativa de
 les obres i, posteriorment, una còpia del certificat final d'obres expedit per aquesta mateixa
@@ -141,8 +139,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer Sus derechos de acceso, rectificación, cancefación y oposición, comunicAndolo por escrito a la dirección artiba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 Tercer.- Assabentar el sol-licitant que la present llicència s'atorga salvant els drets de
 propietat existents i sense perjudici dels de tercers, per fa qual cosa no pot ser
