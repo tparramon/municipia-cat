@@ -17,7 +17,7 @@ El delegat de protecció de dades (DPD) és el garant del compliment de la norma
 
 -
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b6d2c6d298d7dcd5d7c5c2d3dadad4dfc5d4d7daf6d2dfd4d798d5d7c2)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#543024307a353e37352720313838363d2736353814303d36357a373520)
 
 -
 
