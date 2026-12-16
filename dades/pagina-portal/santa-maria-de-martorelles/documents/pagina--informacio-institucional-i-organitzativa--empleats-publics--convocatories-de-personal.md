@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08256"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/santamariademartorelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-15"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 230
