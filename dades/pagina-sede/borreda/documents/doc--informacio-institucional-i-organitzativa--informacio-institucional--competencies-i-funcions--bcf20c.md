@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "MEMÒRIA VALORADA D’ENDERROC DEL PONT DEL MOLÍ DE LA FONT AL CAMÍ DE CAN CANAMÀS, A BORREDÀ"
 url: "https://borreda.eadministracio.cat/preview-document/f9023405-2e36-4d51-b203-f4bf0a65aec8"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkI7OdNTeXKtrOV8ufZi-zcvXurogXkOUAIrwwn8tkDE09Fu9k2F9HkZxqK2vpEJmxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoU2SJccW-dhsu4tj0klc8BA4nZt2fiaoyWUTD9UdxsIKboDCF1ZIxgh-894JBkCSWxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 74
 paraules: 18819
 extraccio: "mixt"

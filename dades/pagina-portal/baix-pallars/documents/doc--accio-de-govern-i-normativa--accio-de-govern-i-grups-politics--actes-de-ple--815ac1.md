@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_3_2014.pdf/cc2a3199-364a-
 data: "2014-06-11"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_3_2014.pdf/cc2a3199-364a-410a-83e7-ba4f8eff54cb"
 pagines: 8
-paraules: 2584
+paraules: 2560
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,7 +60,6 @@ Los dalos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -119,7 +118,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Segon.- Adherir-se al Punt general d'entrada de factures electròniques de
 l'Administració General de l'Estat d'acord amb el que preveu la Llei 25/2013, de 27
 de desembre, d'impuís de la factura electrònica i creació del registre comptable de
@@ -176,7 +174,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 - La Sra. Marta Font Capdevila, amb DNI núm. 41.085.748-C, Presidenta de
 l'Associació del Grup Cultural "Lo Vent de Port", en nom i representació de la
 mateixa, amb CIF número G-25214750, amb domicili a Era d'Ortega, s/n, de
@@ -231,7 +228,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Segona.- El cost de les actuacions ascendeix a la quantitat de 1,565,00 € que serà
 finançat de la seguent manera:
@@ -293,7 +289,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 Estat d'Ingressos
 
 Capítol Descripció Consignació Augment Consignació
@@ -346,7 +341,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificació, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 7 -->
-
 
 aprovat si durant el citat termini no s'haguessin presentat reclamacions, en cas
 contrari, el Ple disposarà d'un termini d'un mes per a resoldre-les.

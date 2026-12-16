@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_1_2014.pdf/952716f7-14ac-
 data: "2014-01-31"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_1_2014.pdf/952716f7-14ac-4cc2-9394-c1572fbfb01d"
 pagines: 26
-paraules: 11963
+paraules: 11871
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -72,7 +72,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 7. Aprovació inicial del pressupost de l'exercici 2014,
 8.- Aprovació de mocions.
 
@@ -131,7 +130,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ia dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
 
 . Decret 82/2013, de data 2 d'octubre de 2013, pel qual s'atorga llicència d'obres al
 Sr. i per repassar les goteres de la teulada i posar canalera a l
@@ -251,7 +249,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 . Decret 104/2013, de data 27 de novembre de 2013, pel qual s'aprova i es dóna
 conformitat a la relació de factures de despeses varies dels mesos de maig a
 novembre per import totala de 16.175,09 €.
@@ -312,7 +309,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 . Decret 115/2013, de data 33 de desembre de 2013, pel qual s'aprova l'expedient
 de modificació de crèdits 03/2013, amb la modalitat de transferència de crèdits
 entre aplicacions del mateix grup de funció,
@@ -370,7 +366,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Atès que la petició es formula per la majoria simple dels partícips en el Conveni de
 cessió d'ús de salins de Gerri de la Sal,
 
@@ -425,7 +420,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 Vist que en data 21 de novembre de 2013 es va requerir al licitador que va
 presentar la millor oferta perquè presentés la documentació justificativa de trobar-
@@ -484,7 +478,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposicióa, comunicéndolo por escrito a la dirección arriba referenciada,
 
 <!-- pàgina 9 -->
-
 
 la casa del metge, situada al Carrer Sant Sebastià, s/n, de Gerri de la Sal,
 prorrogat per tàcita reconducció, per haver-se liquidat totalment la compendació de
@@ -551,7 +544,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 10 -->
 
-
 Sens perjudici de la utilització d'altres mitjans de publicitat, aquest Ajuntament publicarà els
 anuncis que consideri necessaris en el Perfil del contractant, al qual tindrà accés segons les
 especificacions que es regulen en la pàgina iveb seguent: baixpallars.ddi.net.
@@ -616,7 +608,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, tectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 mitjançant tèlex, fax o telegrama en el mateix dia, consignant-se el número de l'expedient,
 títol complet de l'objecte del contracte i nom del licitador.
@@ -685,7 +676,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 Novena.- Criteris d'adjudicació.
 
 L'adjudicació recaurà en el licitador que, en el seu conjunt, faci la millor oferta, tenint en
@@ -750,7 +740,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicéndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 13 -->
-
 
 Tretzena.- Fiança.
 
@@ -826,7 +815,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 14 -->
 
-
 Dissetena.- Formalització del contracte.
 
 El contracte es formalitzarà en document administratiu, en què es transcriuran els drets i
@@ -892,7 +880,6 @@ Los datos personates que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 15 -->
-
 
 ANNEX II: Declaració persona jurídica,
 
@@ -1016,7 +1003,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 17 -->
 
-
 Vista la modificació del pressupost segúent:
 
 Estat d'Ingressos
@@ -1069,7 +1055,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer Sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 18 -->
-
 
 El Ple de la Corporació, per majoria dels membres presents, amb quatre vots a
 favor dels regidors Srs. Josep M. Semino Laguia, Albert Font Gasa, M, Teresa Doria
@@ -1128,7 +1113,6 @@ Los datos personales que nos ha proporcionada forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectilicación, cancelación y oposición, comunicàndolo por escrito a ta dirección artiba referenciada.
 
 <!-- pàgina 19 -->
-
 
 A.1. OPERACIONS CORRENTS
 
@@ -1319,7 +1303,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 22 -->
 
-
 8.3.- Moció en contra de la proposta del Ministerio de Justícia de supressió
 dels Jutjats capitals de comarca a la demarcació de Lleida.
 
@@ -1506,7 +1489,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrilo a la dirección arriba referenciada
 
 <!-- pàgina 25 -->
-
 
 Primer.- Quedar assabentat del contingut dels informes trimestrals de tresoreria i
 d'intervenció corresponents a l'exercici 2012, els quals figuren integrament i en el

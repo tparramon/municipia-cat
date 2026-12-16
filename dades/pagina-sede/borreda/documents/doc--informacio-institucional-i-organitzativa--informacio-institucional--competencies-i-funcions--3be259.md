@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "proposta 2 import fix"
 url: "https://borreda.eadministracio.cat/preview-document/840d4567-c967-4ad5-ba34-f74c622b9949"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmw-xbw6J2_9dvMwFeTCTA7m0tNbp4m2rwjvOsw0mo_8gpM8_zEzACS3Wq7k4DwvpGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl36f5nBkYaZOKA7VSaTAv1AMLJzvst7RsndcHxM32022kNSzZt3cM4v3Ioa0cdw5mxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 5
 paraules: 2037
 extraccio: "text-natiu"

@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25142",
+  "nom": "Montoliu de Lleida",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://montoliulleida.ddl.net",
+  "slug_portal": "montoliudelleida"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/montoliudelleida/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2016-cb85ae",
+   "titol": "Estatuts de Comercialitzadora Elèctrica de Montoliu de Lleida, SL",
+   "data": "2016-06-06",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_107_3938",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_107_3938",
+   "fitxer": "documents/ET-2016-cb85ae.md",
+   "pagines": 1,
+   "paraules": 404,
+   "sha256": "f858a947eb5a935e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6428318"
+  }
+ ]
+}

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_2_2014.pdf/f445c658-67cc-
 data: "2014-04-29"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_2_2014.pdf/f445c658-67cc-408b-96d5-36ffb0819040"
 pagines: 12
-paraules: 4998
+paraules: 4954
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -70,7 +70,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació inicial de la segregació de finques de l'APC L-10.351 — Baén.
 
@@ -132,7 +131,6 @@ Puede ejercer sus Gerechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 . Decret 02/2014, de data 7 de gener de 2014, pel qual s'atorga llicència d'obres al
 Sr, ia la Sra. "1 per la rehabilitació de
 coberta, forjat i façana de l'edifici entre mitgeres destinat a magatzem, al
@@ -191,7 +189,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 . Decret 13/2014, de data 6 de març de 2014, pel qual es concedeix llicència
 d'obres a la Sra. per la rehabilitació de coberta en habitatge
@@ -307,7 +304,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 QUART.- APROVACIÓ DE LA MODIFICACIÓ DE L'OBRA "CONSOLIDACIÓ
 D'UN VOLUM ROCOS A SELLUI" - PUOSC 2044/774.
 
@@ -367,7 +363,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 de l'APC L-10.351 (coto de Baén) que representen la separació del
 comunal de amb la resta de la forest, per tal de donar una unitat
 administrativa conjunta de gestió entre les diferents propietats particulars de la
@@ -423,7 +418,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposiciàn. comunicàndolo por escrito a ia dirección artiba referenciada.
 
 <!-- pàgina 8 -->
-
 
 Vist que el plec de clàusules administratives particulars ha esdevingut definitiu per
 no haver-se presentat cap reclamació durant el termini d'informació pública.
@@ -485,7 +479,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 de 390,00 € mensuals i l'avançament de 18 mensualitats, pel termini de cinc anys
 prorrogables, des de la data de signatura del contracte.
 
@@ -539,7 +532,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 10 -->
-
 
 Suplent ter ROSA GRASA GUILLEM
 ed U0129
@@ -596,7 +588,6 @@ Los datos personales que nos ha proporcionado lorman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 11 -->
-
 
 Catalunya, com a Òrgan que té atribuida la tutela financera de les corporacions
 locals de Catalunya.
@@ -659,7 +650,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 10.2.- El Sr. Jaume Montaner Capdevila, regidor del grup municipal CIU, pregunta
 al Sr. Alcalde sobre la reunió mantinguda al pobte de Montcortés.

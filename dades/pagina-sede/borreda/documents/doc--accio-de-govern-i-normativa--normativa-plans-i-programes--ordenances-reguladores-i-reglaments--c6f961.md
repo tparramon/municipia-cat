@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "PLA CAMINS 2025 MEMORIA VALORADA_"
 url: "https://borreda.eadministracio.cat/preview-document/4f153ea0-e80f-469a-866f-c7da04983e97"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvVq4jiVMIoaWpXme2xD5N9R0THkL_JjRIQ87QFliB7KVDsDDXS1G_iKixRbEmowHGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnKt4mfmazXkwF_a04Kx-UMN2F9Be6UdEwSZsQo5fWynD0PWQeQ6S9LVG8LONgupS2xBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 55
 paraules: 15653
 extraccio: "mixt"

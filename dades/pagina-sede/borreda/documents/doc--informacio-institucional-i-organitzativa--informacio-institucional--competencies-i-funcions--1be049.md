@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "LLISTAT APROVATS DEFINITIU"
 url: "https://borreda.eadministracio.cat/preview-document/a75cfab3-348e-41c7-9673-0457936b5d8f"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtP4JHfKxaUwypWaKG9li4gGDKja6Ij7nhYR1koUDU24cH10jZZgTorx45gItcP8iGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqVOzZda2XDP6Uj5vzWXC1YC933btXx6rN44_DTlyid0Wqkc6OwztT-j0_2S2ihLbGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 260
 extraccio: "text-natiu"

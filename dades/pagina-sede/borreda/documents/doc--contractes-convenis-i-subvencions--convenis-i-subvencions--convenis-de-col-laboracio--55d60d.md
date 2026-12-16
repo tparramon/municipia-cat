@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "conveni animals el refugi signat"
 url: "https://borreda.eadministracio.cat/preview-document/f42985f7-83e9-4f73-8461-1ad7e5dba731"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlu1hXmJTfj_JIrxF_IWmlxp5ToD9Qt7prWRhhwxdaOHVHYaHqoJ0CaiwaAiBqwclGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmpo7Eq9bWefkLU1-xVkwQp-L4FmUm1cHjU7SHbo6iOpE1kxTIrAep6A4TKUKe1kEmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 8
 paraules: 1909
 extraccio: "text-natiu"
