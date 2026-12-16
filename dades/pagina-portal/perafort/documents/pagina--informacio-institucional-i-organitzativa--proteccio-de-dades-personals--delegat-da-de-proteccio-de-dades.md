@@ -19,7 +19,7 @@ Per donar compliment a l’article 37.7 del RGPD i a l’article 31 de la Llei o
 
 Nom: Unitat de Protecció de dades i Transparència
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ccbfada1e2bcbea3b8a9afafa5a3a8ada8a9bf8ca8a5bcb8ade2afadb8)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#394a585417494b564d5c5a5a50565d585d5c4a795d50494d58175a584d)
 
 Telèfon: 977.29.66.99
 
