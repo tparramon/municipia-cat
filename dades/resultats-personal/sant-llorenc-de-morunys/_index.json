@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25193",
+  "nom": "Sant Llorenç de Morunys",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://santllorens.ddl.net",
+  "slug_portal": "santllorencdemorunys"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santllorencdemorunys/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 2,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2018-f7cc0a",
+   "titol": "2 places de Socorrista aquàtic per a les piscines municipals durant l'estiu 2018",
+   "data": "2018-06-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=160183&idens=2519300000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2018-66e74d",
+   "titol": "1 plaça de Taquiller per a les piscines municipals durant l'estiu del 2018",
+   "data": "2018-06-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=160184&idens=2519300000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2018-481e71",
+   "titol": "2 places de Socorrista aquàtic per a les piscines municipals durant l'estiu 2018 — Bases específiques. Convocatòria (BOPL 90)",
+   "data": "2018-05-10",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_90_3343",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_90_3343",
+   "fitxer": "documents/RP-2018-481e71.md",
+   "pagines": 6,
+   "paraules": 3222,
+   "sha256": "35e6f7c1c5e7fb07",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7798520"
+  },
+  {
+   "id": "RP-2018-4abe72",
+   "titol": "1 plaça de Taquiller per a les piscines municipals durant l'estiu del 2018 — Bases específiques. Convocatòria (BOPL 90)",
+   "data": "2018-05-10",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_90_3344",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_90_3344",
+   "fitxer": "documents/RP-2018-4abe72.md",
+   "pagines": 7,
+   "paraules": 3174,
+   "sha256": "7a67093f7ac969c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7798528"
+  }
+ ]
+}
