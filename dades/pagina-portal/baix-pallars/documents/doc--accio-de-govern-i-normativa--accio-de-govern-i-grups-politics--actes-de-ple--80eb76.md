@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_9_2014.pdf/9a1c3722-5086-
 data: "2014-12-17"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_9_2014.pdf/9a1c3722-5086-40b7-85b4-e660635a2cf1"
 pagines: 12
-paraules: 4622
+paraules: 4582
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 6.- Aprovació de la modificació del pressupost 04/2014.
 
@@ -192,7 +191,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 . Decret 1115/2014, de data 25 de novembre de 2014, pel qual es sol-icita al
 Consorci AOC la sol-licitud d'alta als Serveis de: e-Fact, Seu-e i e-Tauler.
 
@@ -311,7 +309,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 6 -->
 
-
 ra e— i
 
 Primer.- Aprovar el Projecte de "Restauració de la Torre Colomers de Peramea",
@@ -372,7 +369,6 @@ Los datos personeles que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrilo a la dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 2.- L'Entitat Municipal Descentralitzada de Sellui és titular de l'Àrea Privada de Caça
 L-10.512 amb una superfície de 821,54 Ha,, en les quals hi ha incloses el CUP 167
@@ -490,7 +486,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 SISÈ.- APROVACIÓ DE LA MODIFICACIÓ DEL PRESSUPOST 04/2014.
 
 Considerant que hi ha aplicacions pressuposataries que necessiten un increment de
@@ -545,7 +540,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 Primer.- Aprovar inicialment l'expedient de modificació de crèdits núm. 04/2014 del
 pressupost de l'exercici 2014, en la modalitat de transferències de crèdit, per
@@ -606,7 +600,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 nom i representació de la Sra. , per la qual
 es desestima el recurs contenciós — administratiu.

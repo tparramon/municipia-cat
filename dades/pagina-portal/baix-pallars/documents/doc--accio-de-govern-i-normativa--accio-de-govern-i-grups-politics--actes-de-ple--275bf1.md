@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_7_2014.pdf/2dc15594-cf85-
 data: "2014-11-03"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_7_2014.pdf/2dc15594-cf85-4b65-b8a2-5b071327c310"
 pagines: 12
-paraules: 6279
+paraules: 6239
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -55,7 +55,6 @@ Los datos personales que nos ha proporcionaco forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 Desenvolupament de la sessió:
 
@@ -173,7 +172,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 en relació a l'article 90.3 del Decret legislatiu 2/2003, de 28 d'abril, pel quat s'aprova el Text
 refós de la Llei Municipal i de règim local de Catalunya.
 
@@ -236,7 +234,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 L'Objecte del present Conveni és la regulació de la forma i abast de l'encàrrec de gestió de
 l'Ajuntament a la Diputació, en relació a la gestió i l'assistència tècnica necessària per aj
@@ -314,7 +311,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Pusde ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicéndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 seguretat de nivell bàsic detallades a la clàusula vuitena, i supeditant l'abast i ampliació de la
 seva aplicació a la naturalesa de les dades que es puguin arribar a incloure al llarg del
@@ -399,7 +395,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 pàgina vveb de l'Ajuntament pels ciutadans o interessats, o per qualsevol acte que inicií el
 procediment administratiu.
 
@@ -464,7 +459,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 4. Introduir totes aquelles dades relacionades amb la funcionalitat i finalitats dels
 entorns electrònics posats a disposició.
 
@@ -527,7 +521,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicandolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 1. Tractar les dades facilitades per l'Ajuntament conforme a les instruccions d'aquest i
 sota els paràmetres previstos al present conveni, restant prohibit el seu tractament amb
@@ -603,7 +596,6 @@ Los datos personales que mos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 bàsic previstes al Real Decret 1720/2007 de 21 de desembre mitjançant el qual s'aprova el
 Reglament que desenvolupa la Llei Orgànica 15/1999 de 13 de desembre, de Protecció de
@@ -681,7 +673,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-
 5. Limitació dels intents d'accés reiterat al sistema mitjançant noms d'usuari i
 contrasenya, detectant aquells accessos no autoritzats.
 6. Les dependencies on es custodien els equips tècnics de tractament de les dades i
@@ -742,7 +733,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición, comunicéndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 12 -->
-
 
 El Ple de la Corporació, per unanimitat dels membres presents, quatre dels set
 membres que integren la Corporació, acorda:

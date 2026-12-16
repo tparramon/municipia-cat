@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/012015.pdf/8e85e892-6078-493b-
 data: "2015-02-05"
 pdf: "https://seu-e.cat/documents/1578882/6619088/012015.pdf/8e85e892-6078-493b-8b25-d93d3fd823bb"
 pagines: 8
-paraules: 2626
+paraules: 2606
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -122,7 +122,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 Decret 122/2014, de ss 19 de desembre de 2014, pel qual es concedeix
 llicència d'obres al Sr. IO REGEENES per la realització del repicat de la part
 baixa de Es parets exteriors, nou arrebossat i pintat a MERS, Situada a la
@@ -176,7 +175,6 @@ Los datos personales que nos ha proporciortado forman parte de nuestros ficheros
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 TERCER.- APROVACIÓ DELS CONVENIS D'ASSISTÈNCIA SANITÀRIA DE
 COBERTURA PÚBLICA ENTRE L'AJUNTAMENT DE BAIX PALLARS I EL
@@ -235,7 +233,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 Atès que el pressupost conté la documentació i els annexos previstos al Reial
 Decret Legislaitu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei
 reguladora de les Hisendes Locals.
@@ -291,7 +288,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a fa dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 A.i1. OPERACIONS CORRENTS
 
@@ -350,7 +346,6 @@ Los dalos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 7 -->
-
 
 6.2.- El Sr, Eloi Calvo Ruiz, regidor, exposa que fa uns dies que es perd la senyai
 de radio i de televisió al nucli de Gerri de la Sal i no es sintonitza correctament el

@@ -19,8 +19,8 @@
   "pagines_text": 1,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 133,
-  "errors": 1,
+  "sense_text": 134,
+  "errors": 0,
   "paraules": 26,
   "actualitzat": "2015-11-26",
   "seccions_amb_data": 1,
@@ -2102,9 +2102,14 @@
    "url": "https://seu-e.cat/ca/web/santallogaia/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue",
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
-   "estat": "error",
+   "data": null,
+   "font_ens": null,
    "paraules": 0,
-   "motiu": "URLError: <urlopen error timed out>"
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25194",
+  "nom": "Sant Ramon",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://santramon.ddl.net",
+  "slug_portal": "santramon"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/santramon/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-f41881",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Sant Ramon, per a la implantació del primer cicle de l'educació infantil a l'escola rural Escola Mare de Déu de la Mercè, amb codi 25004073.",
+   "data": "2023-04-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0760/2023_5_0760_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0760/2023_5_0760_0.pdf",
+   "fitxer": "documents/CVL-2023-f41881.md",
+   "pagines": 5,
+   "paraules": 2233,
+   "sha256": "28cda808be24458f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-1a5395",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través de la seva Secretaria de Salut Pública i del Servei Català de la Salut, i l'Ajuntament de Sant Ramon, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a la ciutat de Sant Ramon en un context de control dels rebrots de la malaltia.",
+   "data": "2020-12-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1136/2020_5_1136_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1136/2020_5_1136_0.pdf",
+   "fitxer": "documents/CVL-2020-1a5395.md",
+   "pagines": 8,
+   "paraules": 4221,
+   "sha256": "d6015df236e54365",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
