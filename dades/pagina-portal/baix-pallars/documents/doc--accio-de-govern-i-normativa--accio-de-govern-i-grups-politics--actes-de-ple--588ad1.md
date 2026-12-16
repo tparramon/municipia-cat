@@ -8,9 +8,9 @@ titol: "ACTA 052018"
 url: "https://seu-e.cat/documents/1578882/9618776/ACTA+052018.pdf/6d42027d-83e3-44a7-a48b-619f8626482c"
 pdf: "https://seu-e.cat/documents/1578882/9618776/ACTA+052018.pdf/6d42027d-83e3-44a7-a48b-619f8626482c"
 pagines: 18
-paraules: 7642
+paraules: 7448
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,7 +62,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació, si s'escau, de l'adhesió de la destinació de turisme familiar de
 l'Agència Catalana de Turisme.
@@ -117,7 +116,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
 
 Aprovar la redacció de l'Acta 03/2018, de data 31 de maig de 2018, i de l'Acta 04/2018,
 de data 6 de juliol de 2018, ordenant la seva inscripció al Llibre d'Actes creat a l'efecte.
@@ -187,7 +185,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 4 -->
-
 
 euros.
 
@@ -324,7 +321,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición,
 
 <!-- pàgina 5 -->
 
-
 millores a l'abastament d'aigua al nucli urbà de Peramea" per
 import de 17.029,34 euros.
 
@@ -445,7 +441,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 ocupació de l'edifici situat al nucli de Baén.
 
@@ -577,7 +572,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 CONVENI ENTRE L'AJUNTAMENT DE BAIX PALLARS I LA PROTECTORA
 D'ANIMALS AMICS DELS ANIMALS DE LA NOGUERA.
 
@@ -681,7 +675,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 Quart.- Comunicar la present resolució a l'Associació Amics dels Animals de la Noguera.
 
 QUART.- APROVACIÓ INICIAL DEL PLA ESPECIAL URBANÍSTIC EN SÒL NO
@@ -733,7 +726,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 10 -->
-
 
 Segon.- Publicar l'edicte d'informació pública, pel termini d'un mes, a un diari, al Butlletí
 Oficial de la Província de Lleida i a la veb municipal (e tauler).
@@ -789,7 +781,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 11 -->
-
 
 3.- Mitjançant la Resolució de Presidència núm. 44/2018, de data 10 de juliol, va ser
 aprovat el plec de clàusules administratives particulars que havia de regir el contracte
@@ -898,7 +889,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 13 -->
-
 
 Quart.- Facultar al Sr. Alcalde per la tramitació del present acord.
 SETÈ.- APROVACIÓ DEL COMPTE GENERAL DE L'EXERCICI 2017.
@@ -1012,7 +1002,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 15 -->
 
-
 comptes l'examen, l'estudi i l'informe dels comptes anuals de la corporació. Afegeix que
 per a l'exercici adequat de les seves funcions, la comissió pot requerir, per mitjà de
 l'alcalde o alcaldessa, la documentació complementària que consideri necessària i la
@@ -1069,7 +1058,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 16 -->
 
-
 - Estat de fluxos d'efectiu: el qual presenta els cobraments i pagaments que hi ha hagut
 en l'exercici de manera que partint d'unes existències inicials de 349.286,66 euros i
 s'arriba a unes existències finals de 357.678,52 euros
@@ -1124,7 +1112,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 17 -->
-
 
 NOVÈ.- INFORMES DE PRESIDÈNCIA.
 9.1.- El Sr. Alcalde informa als membres presents del Ple de la Corporació de l'escrit de
