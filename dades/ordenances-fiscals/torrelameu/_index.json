@@ -1,0 +1,151 @@
+{
+ "municipi": {
+  "ine": "25231",
+  "nom": "Torrelameu",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.torrelameu.cat",
+  "slug_portal": "torrelameu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torrelameu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 18,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-c4f5f0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa d'escombraries (BOPL 212)",
+   "data": "2024-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208920.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/212/202421208920.pdf",
+   "fitxer": "documents/OF-2024-c4f5f0.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "fd5187fca0174981",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350549"
+  },
+  {
+   "id": "OF-2024-fcfa1b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa d'escombraries (BOPL 244)",
+   "data": "2024-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010520.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010520.pdf",
+   "fitxer": "documents/OF-2024-fcfa1b.md",
+   "pagines": 3,
+   "paraules": 1321,
+   "sha256": "907233bfbcc8bef9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350549"
+  },
+  {
+   "id": "OF-2025-f62072",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la gestió de residus municipals (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409190.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409190.pdf",
+   "fitxer": "documents/OF-2025-f62072.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "83b2f6e637697da7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20594095"
+  },
+  {
+   "id": "OF-2025-9bcaf9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per la gestió de residus municipals (BOPL 246)",
+   "data": "2025-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010921.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010921.pdf",
+   "fitxer": "documents/OF-2025-9bcaf9.md",
+   "pagines": 11,
+   "paraules": 3882,
+   "sha256": "34962a4bc41a63e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20594095"
+  },
+  {
+   "id": "OF-2026-7cbd15",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (ICIO) (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409387.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409387.pdf",
+   "fitxer": "documents/OF-2026-7cbd15.md",
+   "pagines": 1,
+   "paraules": 273,
+   "sha256": "d568100007f78212",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461501"
+  },
+  {
+   "id": "OF-2026-600dab",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 5, taxa per expedició de documents administratius (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409388.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409388.pdf",
+   "fitxer": "documents/OF-2026-600dab.md",
+   "pagines": 1,
+   "paraules": 269,
+   "sha256": "32c06f540dacc562",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461501"
+  }
+ ]
+}
