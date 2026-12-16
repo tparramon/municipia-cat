@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+1+POUMP/37a658be-5f42-4c10
 pagines: 27
 paraules: 8196
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

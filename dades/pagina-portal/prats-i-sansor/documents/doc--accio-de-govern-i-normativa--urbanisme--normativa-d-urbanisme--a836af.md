@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/normes+urbanistiques+POUPM/e537a7c0-f7
 pagines: 369
 paraules: 69520
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -57,6 +57,7 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 2 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 EQUIP REDACTOR DEL PLA.
@@ -94,6 +95,7 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 3 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Normes Urbanístiques.
@@ -192,7 +194,9 @@ Jo 07
 
 <!-- pàgina 4 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL ll. — GESTIÓ I EXECUCIÓ DEL PLANEJAMENT ...m.uenmmunama22ea2nanannnaneneeaornnsorees 21
 Art. 21. Gestió urbanística integrada i gestió urbanística aillada.............................2...... 21
@@ -237,6 +241,7 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 5 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Normes Urbanístiques.
@@ -360,7 +365,9 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 6 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 TÍTOL ll. REGULACIÓ DELS SISTEMES............2.2121222222h2èrèanananamameenenen 48
 CAPÍTOL I. DISPOSICIONS GENERALS ....94..9942uaaa9999anaarranmnriarananensananssiananenininanin 48
 Art. 75. Tipus de Sistemes .................e.a22au220aaanarananananmnanananaranmamaenmmnanmnenarenmninmininananara 48
@@ -402,6 +409,7 @@ Pla d'Ordenació Urbanística Plurimunicipal
 
 de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Art. 96. Règim general. eesmeoiniosyçmsnsnsstarmmimmsntnmsnns 59
 Art. 97. CONdI CIONS d'ÚS as meseerensesssmemenymsmamasmssnenyesymenmn 59
 Art. 98. Condicions d'ordenació i'edifiCaciÓ .omremreneeosensammnmmmtnss 50
@@ -453,7 +461,9 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 8 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 TÍTOL IV. PARÀMETRES RELATIUS A L'ORDENACIÓ..............4121222a0nòn2a 73
 CAPÍTOL I. SISTEMES D'ORDENACIÓ DE L'EDIFICACIÓ .......x.122222229222222222220022202202ò 73
@@ -499,6 +509,7 @@ Pla d'Ordenació Urbanística Plurimunicipal
 80/0
 de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Art. 149. DlamtarpiSemmmesmçmç"ésmnssnsssnestsmseessrasenueEneeasuEeNEEatestsmny et 100
 Art. 150. Planta sota COberta....................su22au200uuaanaramanananmmaamamananamaaentanananiaimnenmnareran 100
 Art. 151. CODEITA.........uuuuuvauuananananaammmanonanananananonananamanianinaninanimananantamartnetemmrrmenrrens 100
@@ -558,6 +569,7 @@ Pla d'Ordenació Urbanística Plurimunicipal
 
 de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 184. Alçades de les plantes de la unitat tipològica protegida ................................. 117
 Art. 185. Composició de façanes de la unitat tipològica protegida................................ 117
@@ -594,6 +606,7 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 11 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Normes Urbanístiques.
@@ -647,7 +660,9 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 12 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 SECCIÓ 12. — ZONA D'EQUIPAMENT PRIVAT........112222222222222uaaianènananananananananmenanaes 188
 Art. 217. Equipament privat, ClaU 72.......................44240222uòan222aèanaarararanananenananaranannanann 188
 SECCIÓ 13. — ZONA AMB DESENVOLUPAMENT HOTELER ........1..42222222h2hahahaaamnananan 189
@@ -688,6 +703,8 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 8012.
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 SECCIÓ 3. DESENVOLUPAMENT RESIDENCIAL UNIHABITATGE TIPOLOGIA CERETANA
 
@@ -741,7 +758,9 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 14 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 CAPÍTOL III. DISPOSICIONS EN MATÈRIA DE PAISATGE ..............1.2222222h2222202enenea 220
 Art. 246. DEfINICIÓ ...............2422222è2èèrvaaaaiamananananamaninennanmnenananiamnnmsannanina 220
 Art. 247. Intervencions de transformació territorial............................22222220222a22raaranaa nena 220
@@ -785,6 +804,7 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 15 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Normes Urbanístiques.
@@ -906,7 +926,9 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 16 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 SECCIÓ 4. PLANS ESPECIALS DELS REFUGIS DE MUNTANYA... .....444999922990a2222unna 288
 Art. 298. Tipus de sòls inclosos a l'àmbit del PEU ...imesaianonstéssmmmmasmimsssymrmsimsss 288
 Art. 299. Objectius dels PEU dels refugis de muntanya ....................22.22222222òa2òauuaae lana 288
@@ -951,6 +973,7 @@ Pla d'Ordenació Urbanística Plurimunicipal
 
 de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Art. 318. Risc dem vades a aus rere ssreuaseyttttetnetsse 305
 Art. 319. Risc d'Incendis ......................e2avaaunaaauunaaamanenanananananananansamnanananmnaneninaneniamaren 305
 Art. 320. Riscos geològics. Risc SÍSmMiC ..................2v2u2an2aauaanaranamananasammaenanansmmnanmnnerenaea 305
@@ -995,6 +1018,7 @@ Pla d'Ordenació Urbanística Plurimunicipal
 
 de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 TÍTOL X. PARÀMETRES RELATIUS A L'ÚS I ACTIVITAT ........................e 324
 CAPÍTOL I. CLASSIFICACIÓ 1 DEFINICIÓ DELS USOS mazmesonisonionsiomononsnsnmesss 324
@@ -1033,7 +1057,9 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 Jorf
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 TÍTOL XI. DISPOSICIONS ammesimmmyimtsssnstssen en 346
 DISPOSICIONS ADDICIONALS.............244422229òòò rra rara arran 346
 DISPOSICIÓ TRANSITÒRIA.........12122222222222a2nnanananaaamermemenemnmnnmmmnmmnmmae 350
@@ -1051,6 +1077,8 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 <!-- pàgina 20 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 1.
 
@@ -1100,6 +1128,8 @@ Jordi Romero i Imma Jansana, arquitectes associats 1
 
 <!-- pàgina 21 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 b) Carreteres
 
@@ -1168,9 +1198,11 @@ d'aigúes residuals.
 — Decret 93/1999, de 6 d'abril, sobre procediment de gestió de residus.
 — — Llei 11/2000, de 13 de novembre, de regulació de la incineració de residus.
 
+Jordi Romero i Imma Jansana, arquitectes associats 2
 
 <!-- pàgina 22 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -1242,10 +1274,13 @@ informació a subministrar en la compravenda i lloguer
 Reial Decret 556/1989, de 19 maig. Mesures mínimes sobre accessibilitat en els
 edificis
 
+Jordi Romero i Imma Jansana, arquitectes associats 3
 
 <!-- pàgina 23 -->
 
 Jo(3
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 — —Reial Decret 1093/1997, de 4 juliol. Aprova les normes complementàries al
 Reglament per la execució de la Llei Hipotecaria, sobre inscripció en el Registre de
@@ -1317,9 +1352,11 @@ d'autopistes en règim de concessió.
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 4
 
 <!-- pàgina 24 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -1390,9 +1427,11 @@ comunitària (LIC). DOGC núm. 4735-06/10/2006.
 Decret Legislatiu 3/2003 de 4 de novembre del Text refós de la legislació catalana
 en matèria d'aigúes, en relació als districtes de conca.
 
+Jordi Romero i Imma Jansana, arquitectes associats 5
 
 <!-- pàgina 25 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -1469,9 +1508,11 @@ So era d'Urbanisme
 
 RA h Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 6
 
 <!-- pàgina 26 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -1546,6 +1587,7 @@ Informe de sostenibilitat ambiental. Text Refós.
 
 Memòria ambiental.
 
+Jordi Romero i Imma Jansana, arquitectes associats 7
 
 <!-- pàgina 27 -->
 
@@ -1553,6 +1595,7 @@ Pla
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 4.
 
@@ -1626,6 +1669,7 @@ Direcció General d'Urbanisme
 Xarxa viària. Aparcament ries iensmesnmnnsmme clau XVa
 -Xarxa viària. VianantS...............u.ueveueuavaraiaiamaiiiinineneninini clau XVv
 
+Jordi Romero i Imma Jansana, arquitectes associats 8
 
 <!-- pàgina 28 -->
 
@@ -1720,6 +1764,8 @@ clau 23a-FON
 
 jodu
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 -Ordenació cerdana baixa intensitat Guils de Cerdanya .................
 
@@ -1842,6 +1888,8 @@ Jordi Romero i Imma Jansana, arquitectes associats
 
 3021
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 4. ZONES DEL SÒL NO URBANITZABLE:
 
@@ -1904,9 +1952,12 @@ Diari Oficial de la Generalitat de Catalunya.
 2. La seva vigència, com a disposició administrativa de caràcter general, serà indefinida, si bé
 sempre serà susceptible de suspensió, modificació i revisió.
 
+Jordi Romero i Imma Jansana, arquitectes associats 12
 
 <!-- pàgina 32 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 8.
 
@@ -1967,11 +2018,14 @@ consolidat amb un índex superior al 7096 o inferior al 309.
 — Les disfuncions entre les disposicions del POUPM i les necessitats reals de sòl per a crear
 habitatges o per establir activitats econòmiques.
 
+Jordi Romero i Imma Jansana, arquitectes associats 13
 
 <!-- pàgina 33 -->
 
 Jo 2
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 — Les disposicions urbanístiques de rang superior que així ho determinin.
 
@@ -1990,6 +2044,7 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 14
 
 <!-- pàgina 34 -->
 
@@ -1997,6 +2052,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 9.
 
@@ -2055,9 +2111,12 @@ desenvolupen a través de l'article 92 del Reglament que la desenvolupa.
 regulació hidrogràfica, ja sigui de forma unitària per a tots els municipis, o en àmbits delimitats per
 les conques de les rieres.
 
+Jordi Romero i Imma Jansana, arquitectes associats 15
 
 <!-- pàgina 35 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 12.
 
@@ -2127,6 +2186,7 @@ delimitació (PPUD) o, en el seu cas, la prèvia delimitació del sector mitjan�
 Programa d'actuació urbanística municipal segons el que disposa l'article 60.7 del DL 1/2010, o
 mitjançant la Modificació Puntual del POUPM.
 
+Jordi Romero i Imma Jansana, arquitectes associats 16
 
 <!-- pàgina 36 -->
 
@@ -2134,6 +2194,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 14.
 
@@ -2195,9 +2256,12 @@ corresponents PPU. Les previsions sobre ordenació de l'edificació, usos i elem
 dels sectors que continguin els PPU han de respondre als criteris derivats de les exigències del
 desenvolupament urbanístic sostenible.
 
+Jordi Romero i Imma Jansana, arquitectes associats 17
 
 <!-- pàgina 37 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 2. Els PPU han de contenir les determinacions i la documentació previstes en els articles 65 i 66 del
 DL 1/2010, i concordants del Reglament de la Llei d'urbanisme. A més, hauran d'incloure un
@@ -2260,6 +2324,7 @@ Art. 17. Plans especials urbanístics (PEU). Comissió d'Urbanisme de Catalunya
 1. A més dels Plans especials definits i previstos per aquest POUPM, podran desenvolupar-se plans
 especials per a qualsevol de les diferents finalitats previstes en l'article 67 del DL 1/2010 i en
 
+Jordi Romero i Imma Jansana, arquitectes associats 18
 
 <!-- pàgina 38 -->
 
@@ -2267,6 +2332,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 18.
 
@@ -2324,6 +2390,7 @@ simultània modificació d'aquest, excepció feta dels supòsits en els quals no
 principals, ni els aprofitaments i les càrregues urbanístiques, ni l'estructura fonamental del
 planejament urbanístic general.
 
+Jordi Romero i Imma Jansana, arquitectes associats 19
 
 <!-- pàgina 39 -->
 
@@ -2331,6 +2398,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 19.
 
@@ -2385,6 +2453,7 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 20
 
 <!-- pàgina 40 -->
 
@@ -2392,6 +2461,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL III. GESTIÓ Il EXECUCIÓ DEL PLANEJAMENT
 
@@ -2451,6 +2521,7 @@ compliment de les determinacions previstes per a cada Polígon, i sens perjudici
 més concretes que es puguin establir en la fitxa de cada polígon, el seguents deures per als
 propietaris:
 
+Jordi Romero i Imma Jansana, arquitectes associats 21
 
 <!-- pàgina 41 -->
 
@@ -2458,6 +2529,7 @@ Pla
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Jordi Romero i Imma Jansana, arquitectes associats
 
@@ -2536,6 +2608,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 23.
 
@@ -2601,6 +2674,8 @@ Jordi Romero i limma Jansana, arquitectes associats 23
 
 <!-- pàgina 43 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 26.
 
@@ -2684,6 +2759,7 @@ Pla d
 
 'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 29.
 
@@ -2745,6 +2821,7 @@ quedin incloses en un polígon d'actuació urbanística.
 2. En sòl urbà no consolidat, l'execució del planejament es porta a terme segons el procediment de
 l'article 119 del DL 1/2010.
 
+Jordi Romero i Imma Jansana, arquitectes associats 25
 
 <!-- pàgina 45 -->
 
@@ -2752,6 +2829,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 32.
 
@@ -2808,9 +2886,11 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 26
 
 <!-- pàgina 46 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -2882,11 +2962,14 @@ municipals.
 La reparació d'humitats en coberts i terrats, encara que no afecti a tota la seva
 totalitat.
 
+Jordi Romero i Imma Jansana, arquitectes associats 27
 
 <!-- pàgina 47 -->
 
 de27
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 3. Les ordenances municipals, en els termes establerts per la normativa de règim local i en funció
 de l'entitat de les obres o les actuacions a fer, poden substituir la necessitat d'obtenir la llicència
@@ -2958,6 +3041,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 preventiva, d'acord amb el que disposa el decret 78/2002, de març, del Reglament de protecció del
 patrimoni arqueològic i paleontològic.
@@ -3012,9 +3096,12 @@ b) Llicències d'ús del sòl i subsòl.
 — Llicència per a la instal-lació de grues, bastides i aparells elevadors per a la
 construcció.
 
+Jordi Romero i Imma Jansana, arquitectes associats 29
 
 <!-- pàgina 49 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 37.
 
@@ -3086,11 +3173,13 @@ a) Les de nova planta i les d'ampliació. Ú
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 30
 
 3030
 
 <!-- pàgina 50 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -3157,6 +3246,7 @@ Canvi o reparació d'elements estructurals
 
 Execució o modificació d'obertures que no afectin elements estructurals.
 
+Jordi Romero i Imma Jansana, arquitectes associats 31
 
 <!-- pàgina 51 -->
 
@@ -3164,6 +3254,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 38.
 
@@ -3233,9 +3324,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 32
 
 <!-- pàgina 52 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 40.
 
@@ -3299,6 +3393,7 @@ els serveis tècnics municipals informaran sobre aquests extrems.
 5. Mentre la garantia no estigui constituida i acreditada en el procediment municipal, no procedirà
 l'obtenció de la llicència.
 
+Jordi Romero i Imma Jansana, arquitectes associats 28
 
 <!-- pàgina 53 -->
 
@@ -3306,6 +3401,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 43.
 
@@ -3388,6 +3484,7 @@ Pla d
 
 'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art, 47.
 
@@ -3432,6 +3529,7 @@ determinacions fixades per la legislació urbanística i sectorial vigent en cad
 les específiques determinades per a cada cas en aquestes Normes, s'observaran, amb caràcter
 general, els requisits i procediments establerts als articles 47 a 51 del DL 1/2010.
 
+Jordi Romero i Imma Jansana, arquitectes associats 35
 
 <!-- pàgina 55 -->
 
@@ -3439,6 +3537,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 49.
 
@@ -3511,6 +3610,7 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 36
 
 <!-- pàgina 56 -->
 
@@ -3518,6 +3618,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 51.
 
@@ -3587,6 +3688,8 @@ Jordi Romero i Imma Jansana, arquitectes associats 3/
 
 303 /
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 54. Edificis i instal-lacions inclosos dins d'una àrea d'execució.
 
@@ -3612,9 +3715,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 38
 
 <!-- pàgina 58 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 SECCIÓ 3. PROTECCIÓ DE LA LEGALITAT URBANÍSTICA.
 
@@ -3642,6 +3748,7 @@ legislació urbanística vigent (article 219 del DL 1/2010).
 3. La imposició de sancions als responsables no exclou aquests de l'obligació d'indemnitzar els
 danys i perjudicis causats.
 
+Jordi Romero i Imma Jansana, arquitectes associats 39
 
 <!-- pàgina 59 -->
 
@@ -3649,6 +3756,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 57.
 
@@ -3731,6 +3839,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 60.
 
@@ -3792,6 +3901,7 @@ amb l'article 3 del DL 1/2010, i s'hauran de destinar a les finalitats de l'arti
 2. La promoció per part de l'Administració pública de programes especials d'habitatge definits en
 l'apartat 2 de l'article precedent, destinats a sectors específics de població (joves, gent gran i altres
 
+Jordi Romero i Imma Jansana, arquitectes associats 41
 
 <!-- pàgina 61 -->
 
@@ -3799,6 +3909,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 62.
 
@@ -3880,6 +3991,8 @@ Cormnissió d'Urbanisme de Catalunya
 
 <!-- pàgina 62 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 mitjançant un Pla Especial urbanístic, que a més de justificar els aspectes relacionats a l'apartat
 anterior, contindrà el programa d'habitatge i l'ordenació volumètrica.
@@ -3887,6 +4000,7 @@ anterior, contindrà el programa d'habitatge i l'ordenació volumètrica.
 3. L'ordenació i edificació del sòl destinat a sistema urbanístic d'habitatge dotacional públic es
 regula, com la resta de sistemes urbanístics, en el Títol III de les presents Normes Urbanístiques.
 
+Jordi Romero i Imma Jansana, arquitectes associats 43
 
 <!-- pàgina 63 -->
 
@@ -3894,7 +4008,9 @@ regula, com la resta de sistemes urbanístics, en el Títol III de les presents 
 
 )
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 TITOL ll. REGIM URBANISTIC DEL SOL
 CAPÍTOL I. FUNCIÓ I CONTINGUT DE LA PROPIETAT DEL SÒL
 
@@ -3928,9 +4044,12 @@ i Departament de Política Territorial
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 44
 
 <!-- pàgina 64 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL II. RÈGIM URBANÍSTIC DEL SÒL
 
@@ -3990,6 +4109,7 @@ regulat per l'índex de l'edificabilitat brut, les densitat dels usos principals
 els estàndards de les reserves mínimes de sistemes urbanístics, d'acord amb l'article 68.4
 del Reglament de la Llei d'Urbanisme.
 
+Jordi Romero i Imma Jansana, arquitectes associats 45
 
 <!-- pàgina 65 -->
 
@@ -3997,6 +4117,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 71.
 
@@ -4076,6 +4197,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 73.
 
@@ -4132,6 +4254,7 @@ locals en els sectors subjectes a un posterior planejament de desenvolupament, a
 la previsió, sens perjudici de la possibilitat de completar les dotacions segons la normativa que sigui
 d'aplicació.
 
+Jordi Romero i Imma Jansana, arquitectes associats 47
 
 <!-- pàgina 67 -->
 
@@ -4139,6 +4262,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 75.
 
@@ -4214,6 +4338,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 78.
 
@@ -4249,6 +4374,7 @@ urbanística vigent.
 2. El valor urbanístic que correspondrà als sistemes adscrits a un sector de sòl urbanitzable
 delimitat serà l'aprofitament urbanístic del sector acumulat en les zones edificables.
 
+Jordi Romero i Imma Jansana, arquitectes associats 49
 
 <!-- pàgina 69 -->
 
@@ -4260,6 +4386,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 80.
 
@@ -4303,9 +4430,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 50
 
 <!-- pàgina 70 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 SECCIÓ 2. SISTEMA DE XARXA VIÀRIA.
 Clau XV.
@@ -4371,6 +4501,8 @@ Romero i Imma Jansana, arquitectes associats 51
 
 <!-- pàgina 71 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 84.
 
@@ -4454,6 +4586,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 87.
 
@@ -4512,11 +4645,14 @@ En aquest sentit, la línia d'edificació s'haurà de situar a 25 metres de l'ar
 en tot el sòl que actualment no es urbà consolidat. En la zona compresa entre la línia d'edificació i
 la carretera es prohibeix qualsevol tipus d'obra de construcció, reconstrucció o ampliació, llevat de
 
+Jordi Romero i Imma Jansana, arquitectes associats 53
 
 <!-- pàgina 73 -->
 
 30Y2
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 les que siguin imprescindibles per a la conservació i manteniment de les edificacions existents.
 D'acord amb el que disposa l'article 14.2 del DL 2/2009 pel qual s'aprova el Text Refós de la Llei de
@@ -4581,6 +4717,7 @@ INE LA i Obres Públiques
 Direcció General d'Urbanisme
 
 , : . . Comissió d'Urbanisme de Catalunya
+Jordi Romero i Imma Jansana, arquitectes associats 54
 
 <!-- pàgina 74 -->
 
@@ -4588,6 +4725,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 88.
 
@@ -4649,9 +4787,12 @@ a l'article 24 de la Llei 25/1988 de Carreteres, com als sectors urbans propers 
 estatals, d'acord amb l'establert a l'article 88 del Reglament de Carreteres, per la seva incidència en
 la seguretat vial, com a les carreteres de titularitat autonòmica, i a la xarxa de camins rurals.
 
+Jordi Romero i Imma Jansana, arquitectes associats 55
 
 <!-- pàgina 75 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 91.
 
@@ -4711,9 +4852,12 @@ Departament de Política Territorial
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 56
 
 <!-- pàgina 76 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 SECCIÓ 4. SISTEMA AEROPORTUARI.
 Clau AP
@@ -4748,6 +4892,7 @@ grues de construcció i similars), que s'elevin a una alçada superior als 100 m
 sobre el nivell del mar, requerirà resolució favorable, conforme als articles 29 i 30 de l'esmentat
 Decreto.
 
+Jordi Romero i Imma Jansana, arquitectes associats 57
 
 <!-- pàgina 77 -->
 
@@ -4755,6 +4900,7 @@ Pla d
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 94.
 
@@ -4831,6 +4977,7 @@ Pla d
 
 'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 96.
 
@@ -4892,11 +5039,14 @@ s'ajustaran a les condicions paramètriques de la zona que els envolta o dominan
 3. L'edificació s'ajustarà a les necessitats funcionals dels diferents equipaments, al paisatge, a
 l'organització general del teixit urbà en què se situen i a les condicions ambientals del municipi. En
 
+Jordi Romero i Imma Jansana, arquitectes associats 59
 
 <!-- pàgina 79 -->
 
 30yy
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 sòl urbà les condicions de l'edificació seran les mateixes establertes per a la zona confrontant on se
 situa l'equipament. En el cas que l'equipament limiti amb dues zones diferents, s'adoptaran les
@@ -4923,9 +5073,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 60
 
 <!-- pàgina 80 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 SECCIÓ 2. SISTEMA DE SERVEIS TÈCNICS I MEDIAMBIENTALS
 Clau TA
@@ -4982,11 +5135,14 @@ Art. 103. Protecció de les línies elèctriques i del subministrament de gas.
 d'energia elèctrica oficialment establertes. Si cal modificar-les, caldrà atendre's al RD 1955/00, art
 153 o 154, en cas de manca d'acords particulars que són prevalents.
 
+Jordi Romero i Imma Jansana, arquitectes associats 61
 
 <!-- pàgina 81 -->
 
 JS VE
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 No es podrà edificar a sota ni a l'entorn de les línies aèries a distàncies inferiors a les
 reglamentàries, llevat que se'n prevegi el trasllat, d'acord amb la legislació vigent.
@@ -5056,6 +5212,8 @@ Jordi Romero i Imma Jansana, arquitectes associats Comesó d'Ubansmede Cata
 
 <!-- pàgina 82 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 7. Es redactarà un pla especial d'infraestructura elèctrica amb la finalitat de preveure i programar el
 soterrament d'aquelles línies elèctriques que afectin sòl urbà, urbanitzable o espais de qualitat
@@ -5107,11 +5265,14 @@ d'elaborar un Pla d'autoprotecció (PAU), que s'haurà d'incorporar al pla d'act
 solars industrials sense edificar han de complir les mateixes condicions que les de les zones de
 protecció.
 
+Jordi Romero i Imma Jansana, arquitectes associats 63
 
 <!-- pàgina 83 -->
 
 JoyJ
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL IV. SISTEMA URBANÍSTIC D'ESPAIS LLIURES.
 Clau VP
@@ -5174,9 +5335,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 64
 
 <!-- pàgina 84 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 109. Condicions d'ordenació i edificació.
 
@@ -5236,11 +5400,14 @@ climatologia del municipal, a les condicions edàfiques locals i a la resistènc
 10. El disseny de les zones verdes s'haurà de realitzar sempre tenint en compte els elements
 preexistents i la preservació d'aquells més interessants. És a dir, és la presència d'arbrat agrícola,
 
+Jordi Romero i Imma Jansana, arquitectes associats 65
 
 <!-- pàgina 85 -->
 
 2048
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 ornamental i forestal preexistent, o d'altres elements d'interès — cultura de la pedra seca, cultura de
 l'aigua... — els que determinaran el disseny final dels jardins, que haurà de ser conservador del
@@ -5271,6 +5438,7 @@ pai
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 66
 
 <!-- pàgina 86 -->
 
@@ -5278,6 +5446,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 110.
 
@@ -5340,9 +5509,12 @@ punt 5 del RD 9/2008. Qualsevol obra o actuació en la zona de policia de lleres
 ampliar per encabir zones de flux preferent o via d'intens desguàs) resta condicionada a l'establert
 al punt 5 del RD 9/2008 citat anteriorment.
 
+Jordi Romero i Imma Jansana, arquitectes associats 67
 
 <!-- pàgina 87 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 3. D'acord amb el punt 5 del RD 9/2008, en la zona de policia de 100 metres d'amplada mesurats
 horitzontalment a partir de la llera, resten sotmesos al disposat en el RDPH les seguents activitats i
@@ -5409,6 +5581,8 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 88 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 pel qual es modifica el TRLLA. En relació a les aigues residuals industrials, caldrà acomplir l'article
 260 del RD 606/2003.
@@ -5468,9 +5642,12 @@ En aquest sentit, per demostrar la compatibilitat del planejament amb el punt 5 
 zona de policia de lleres i amb l'article 6 i DT 1a i 2a del Reglament de la Llei d'Urbanisme, caldrà
 redactar els corresponents estudis d'inundabilitat de detall, seguint detalladament la "Guia
 
+Jordi Romero i Imma Jansana, arquitectes associats 69
 
 <!-- pàgina 89 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Tècnica-Recomanacions tècniques per als estudis d'inundabilitat d'àmbit local" (ACA, març 2003),
 amb pluges del METEOCAT. Els estudis hauran de ser en règim permanent gradualment variat
@@ -5524,9 +5701,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 70
 
 <!-- pàgina 90 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL VI. SISTEMA DE PROTECCIÓ.
 Clau SP
@@ -5546,9 +5726,12 @@ Art. 116. Condicions d'ordenació.
 No s'hi pot autoritzar cap edificació que no estigui directament relacionada amb el sistema que el
 defineix.
 
+Jordi Romero i Imma Jansana, arquitectes associats 71
 
 <!-- pàgina 91 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL VII. SISTEMA D'HABITATGES DOTACIONALS PÚBLICS.
 Clau HD
@@ -5602,9 +5785,12 @@ Comissió d'Urbanisme de Catalunya
 
 ——e aa a Ta as a AR RE
 
+Jordi Romero i Imma Jansana, arquitectes associats 72
 
 <!-- pàgina 92 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 TÍTOL IV. PARÀMETRES RELATIUS A L'ORDENACIÓ.
 
@@ -5645,11 +5831,14 @@ considerada com un tipus d'ordenació diferenciat, amb paràmetres propis. Es po
 breument com un conjunt d'habitatges compartint una única parcel-la en la qual destaquen
 com elements singulars l'edificació, l'espai comunitari que prové de l'era, i la tanca.
 
+Jordi Romero i Imma Jansana, arquitectes associats 73
 
 <!-- pàgina 93 -->
 
 3052
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 122. Aplicació de les disposicions per a la regulació dels tipus d'ordenació.
 
@@ -5682,9 +5871,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 74
 
 <!-- pàgina 94 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL ll. PARÀMETRES RELATIUS A LA FORMA DE L'ESPAI PÚBLIC
 
@@ -5737,11 +5929,14 @@ edificacions.
 És la que resulta de la real afectació a l'ús públic i ve grafiada en els plànols d'ordenació amb les
 seguents indicacions:
 
+Jordi Romero i Imma Jansana, arquitectes associats 75
 
 <!-- pàgina 95 -->
 
 Jo 53
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 a) Les alineacions del viari estaran constituides per rectes i/o corbes paralleles amb una
 distància de separació constant en qualsevol tram de vial entre dos de transversals. Es
@@ -5808,6 +6003,7 @@ Jordi Romero i Imma Jansana, arquitectes associats Comissió d'UrbanffMie de Cat
 
 <!-- pàgina 96 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -5850,7 +6046,9 @@ ma Jansana, arquitectes associats 77
 <!-- pàgina 97 -->
 
 fer
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 GO em bes gomenss, el punt d'aplicació es prendrà
 punt pl:
@@ -5895,6 +6093,8 @@ Jordi Romero i Imma Jansana, arquitectes associats Comissió d'Urbanisme 48 Cata
 
 <!-- pàgina 98 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 d) Edificis amb façana a dues o més vies que no facin cantonada o xamfrà:
 
@@ -5957,6 +6157,7 @@ vinculat a l'habitatge de la planta inferior en cas d'edificacions amb ús resid
 habitacions d'instal-lacions hoteleres, sense superar en cap cas l'edificabilitat neta resultant
 per a cada parcel:la.
 
+Jordi Romero i Imma Jansana, arquitectes associats 79
 
 <!-- pàgina 99 -->
 
@@ -5966,6 +6167,7 @@ S0JÍ
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 c) En cap cas no és permès que es formin paraments verticals per sobre de l'alçada
 reguladora per disposició de les cobertes, a excepció de les monteies necessàries per fer el
@@ -6042,6 +6244,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 129.
 
@@ -6107,11 +6310,14 @@ Cossos com els miradors, les tribunes i altres similars amb tots els costats def
 Cossos que tinguin tancat algun dels cantons laterals amb tancaments opacs, com són les galeries
 o els balcons tancats lateralment amb fusta a la manera tradicional ceretana.
 
+Jordi Romero i Imma Jansana, arquitectes associats 81
 
 <!-- pàgina 101 -->
 
 50j 6
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 4. Cossos sortints oberts:
 Cossos com els balcons i les terrasses.
@@ -6200,6 +6406,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 131.
 
@@ -6261,9 +6468,11 @@ vorera o del terreny i s'acabarà amb reixes, tela metàllica, piquets de fusta 
 preferentment, amb vegetació d'arbust viu. No s'admeten el acabats amb elements
 punxents, o que puguin provocar ferides a les persones o als animals.
 
+Jordi Romero i Imma Jansana, arquitectes associats 83
 
 <!-- pàgina 103 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -6356,6 +6565,8 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 104 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 2. A partir de l'alçada màxima de la tanca es continuarà, si cal per
 condicionants topogràfics, amb un talús amb vegetació de pendent màxima
@@ -6416,11 +6627,14 @@ continuarà amidant des de l'alineació assenyalada.
 mitgeres que queden al descobert, llevat que aquestes també s'haguessin reculat. En l'atorgament
 de tota llicència d'edificació s'entendrà inclòs aquest condicionament.
 
+Jordi Romero i Imma Jansana, arquitectes associats 85
 
 <!-- pàgina 105 -->
 
 XIX
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 6. Les rampes o escales d'accés en cap cas es poden tancar ni s'hi poden posar senyals O
 impediments per poder-hi accedir i han de passar a ser espais públics, encara que de conservació
@@ -6433,9 +6647,11 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 86
 
 <!-- pàgina 106 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -6509,6 +6725,8 @@ i Imma Jansana, arquitectes associats 87
 
 <!-- pàgina 107 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 3. Front mínim:
 
@@ -6589,6 +6807,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 137.
 
@@ -6653,11 +6872,14 @@ pot ser ocupat per la projecció horitzontal de l'edificació o pels soterranis.
 2. L'ocupació màxima de parcel-la queda establerta en les normes aplicables per a cada zona o
 categoria de sòl de desenvolupament.
 
+Jordi Romero i Imma Jansana, arquitectes associats 89
 
 <!-- pàgina 109 -->
 
 60
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 3. L'ocupació s'amidarà per la projecció ortogonal sobre un pla horitzontal de tot el volum de
 l'edificació, inclosos els cossos sortints i les plantes soterrànies en les zones o categories de sòl de
@@ -6731,6 +6953,8 @@ I Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 110 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 tanca vial
 era a espai comunitari. Unitat Tipològica Ceretana
 
@@ -6780,9 +7004,12 @@ Pel que fa als espais comunitaris dels nous sectors de sòl de desenvolupament, 
 construcció de piscines comunitàries respectant les especificacions entorn als llindars mínim
 respecte a les parcel:les veines i quedant integrades al paisatge.
 
+Jordi Romero i Imma Jansana, arquitectes associats 91
 
 <!-- pàgina 111 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Art. 142. Espai lliure de parcel:la.
 
 Art. 143.
@@ -6859,9 +7086,11 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 92
 
 <!-- pàgina 112 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -6920,9 +7149,12 @@ metres damunt la línia de pendent homogeni del terreny, i amb un màxim de 5,50
 d'amplada al front de la parcel:la, no suposant en cap cas més del 4029 de la longitud
 total de l'alineació. En tot cas, la resta del front de parcel-la haurà de mantenir la cota
 
+Jordi Romero i Imma Jansana, arquitectes associats 93
 
 <!-- pàgina 113 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 donada per la plataforma d'anivellament situada a 1,50 metres per sobre de la línia de
 pendent homogeni del terreny, segons es detalla al segúient esquema.
@@ -7058,6 +7290,8 @@ arquitectes associats 95
 <!-- pàgina 115 -->
 
 P63
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 pantalles vistes entre les plataformes no podran superar en cap cas l'alçada
 màxima de 3 metres.
@@ -7111,9 +7345,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 96
 
 <!-- pàgina 116 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL IV. — PARÀMETRES RELATIUS A L'EDIFICACIÓ.
 
@@ -7162,6 +7399,8 @@ Jordi Romero i Imma Jansana, arquitectes associats 9/
 
 <!-- pàgina 117 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Planta soterrani d'un edifici referida a la cota del terreny
 hi: alçada màxima entre nivell superior del forjat de planta baixa i cota del terreny.
 hi-1,20 metres
@@ -7219,6 +7458,8 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 118 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 11. Edificació tradicional ceretana:
 
@@ -7276,6 +7517,7 @@ a) Es defineix la planta baixa com aquella que té el paviment entre 0,60 metres
 a la resta de volums d'edificació, tindran el paviment entre 0,60 metres per sobre i 0,60
 metres per sota respecte del nivell de l'era o de l'espai comunitari.
 
+Jordi Romero i Imma Jansana, arquitectes associats 99
 
 <!-- pàgina 119 -->
 
@@ -7283,6 +7525,7 @@ Pla
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 4. De forma general, i sempre que no s'indiqui explícitament a la Normes específiques de cada
 zona o del planejament de desenvolupament s'aplicaran els paràmetres seguents:
@@ -7368,6 +7611,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 152.
 
@@ -7426,6 +7670,7 @@ lliure mínima de 2,70 metres.
 assolir les exigències entorn a l'habitabilitat dels habitatges o habitacions hoteleres sempre i quan
 no s'afectin façanes amb noves obertures.
 
+Jordi Romero i Imma Jansana, arquitectes associats 101
 
 <!-- pàgina 121 -->
 
@@ -7433,6 +7678,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 153.
 
@@ -7510,10 +7756,13 @@ Departament de Politica Territorial
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 02
 
 <!-- pàgina 122 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Alçada en plantes Superfície mínima (m2)
 — 1 planta............eeeeiiniiiiiiiiiiiiiiiiiirinineniinnaes 10
 2 DIBI ES eeisiimstoé€nyé€£ms,menystasnenesmmsmess 10
@@ -7572,6 +7821,7 @@ claraboia de cobriment tindrà com a mínim una superfície de 2/3 de la de la c
 2. En tot cas, seran d'obligat compliment les especificacions que reculli la normativa d'incendis del
 CTE.
 
+Jordi Romero i Imma Jansana, arquitectes associats 103
 
 <!-- pàgina 123 -->
 
@@ -7579,6 +7829,7 @@ l
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL V. PARÀMETRES RELATIUS A L'ESTÈTICA I ACABATS.
 
@@ -7646,9 +7897,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 104
 
 <!-- pàgina 124 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 160. Materials i acabats de façanes.
 
@@ -7710,11 +7964,14 @@ de la seva aprovació.
 realitzats amb fàbrica ceràmica en les edificacions principals, com ho puguin ser
 els brancals, ampits i altres, s'hauran de conservar i condicionar, i en cap cas
 
+Jordi Romero i Imma Jansana, arquitectes associats 105
 
 <!-- pàgina 125 -->
 
 2063
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 podran ser substituits per altres de nous tret que aquestes peces siguin restituides
 amb peces fetes amb pedra de la zona.
@@ -7788,6 +8045,7 @@ Pla
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 — — Els canalons, els entubats d'instal-lacions i altres elements que discorrin per el pla
 de façana de les edificacions hauran de ser metàllics i quedaran integrats
@@ -7852,6 +8110,7 @@ a) Quan s'hagi de situar un armari per comptadors d'electricitat, aigua o gas, a
 d'empotrar obligatòriament a la façana. Tanmateix es podran col-locar les instal-lacions de
 l'enllumenat públic, tal com faroles, etc.
 
+Jordi Romero i Imma Jansana, arquitectes associats 107
 
 <!-- pàgina 127 -->
 
@@ -7859,6 +8118,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 161.
 
@@ -7941,6 +8201,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 163.
 
@@ -8005,10 +8266,13 @@ de façana o de tanca. En quant a l'enllumenat públic i sempre que per l'amplad
 permeti un altra alternativa per a la seva ubicació, podrà anar situat a les parets de les façanes o de
 la tanca.
 
+Jordi Romero i Imma Jansana, arquitectes associats 109
 
 <!-- pàgina 129 -->
 
 3070
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 166. Rètols publicitaris i altres elements informatius.
 
@@ -8032,9 +8296,12 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 110
 
 <!-- pàgina 130 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 CAPÍTOL VI. PARÀMETRES RELATIUS A LA PROTECCIÓ DEL
 PATRIMONI EDIFICAT.
@@ -8092,10 +8359,12 @@ que romanen adherits a les tanques i que caldria conservar pel seu alt valor tes
 c) Plànols d'aixecament, plantes, alçats i seccions de les edificacions principals, tanques i
 edificacions secundàries o auxiliars de la unitat tipològica, mostrant en tot moment el seu
 
+Jordi Romero i Imma Jansana, arquitectes associats 111
 
 <!-- pàgina 131 -->
 
 Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya Jon
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 estat de conservació i possibles patologies dels murs i elements constructius. Escales
 1/100.
@@ -8158,6 +8427,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 171.
 
@@ -8222,6 +8492,7 @@ l'espai de l'era.
 f) No seran permeses les lluernes ni les finestres inserides al teulat tipus VELUX en les
 cobertes del edificis de la unitat tipològica protegida quan el seu ús principal sigui
 
+Jordi Romero i Imma Jansana, arquitectes associats 113
 
 <!-- pàgina 133 -->
 
@@ -8231,6 +8502,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 174.
 
@@ -8298,11 +8570,14 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 114
 
 3032
 
 <!-- pàgina 134 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 176. Ocupació i edificabilitat de la unitat tipològica protegida.
 
@@ -8357,9 +8632,12 @@ sempre i quan les seves dimensions no afectin les servituds de pas ni d'instal-l
 respectuosament amb el conjunt de la unitat tipològica. En cas que no es compleixin aquestes
 condicions quedarà prohibida la construcció de piscines a l'era de la unitat tipològica protegida.
 
+Jordi Romero i Imma Jansana, arquitectes associats 115
 
 <!-- pàgina 135 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Art. 178. Nombre de plantes de la unitat tipològica protegida.
 
 Art. 179.
@@ -8448,6 +8726,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 184.
 
@@ -8512,11 +8791,14 @@ colors llampants i s'haurà d'efectuar un estudi cromàtic per tal d'integrar al
 màxim l'edificació, i sempre tenint en compte els tradicionals sistemes
 d'arrebossat amb morter de cal de la comarca.
 
+Jordi Romero i Imma Jansana, arquitectes associats 117
 
 <!-- pàgina 137 -->
 
 303 Y
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 — Queda prohibida la reconstrucció de parets i murs a les edificacions amb sistemes
 moderns de fàbrica ceràmica revestida amb aplacat de pedra a qualsevol àmbit de
@@ -8585,6 +8867,7 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 138 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -8656,9 +8939,12 @@ En cas de substitució de trams de teulades a causa del seu mal estat, les noves
 del mateix tipus, mida i aspecte que les originals, i en cap cas es podrà canviar de forma total el
 tipus de material de coberta en cap de les edificacions de la unitat tipològica.
 
+Jordi Romero i Imma Jansana, arquitectes associats 119
 
 <!-- pàgina 139 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 D'acord amb els diferents tipus de teulada de la zona podrem trobar les seguents:
 — Teula ceràmica tradicional.
@@ -8731,9 +9017,12 @@ Només es permetrà la col-locació de rètols publicitaris a les tanques quan a
 exclusiva a l'activitat que es desenvolupi a l'interior de la unitat tipològica protegida, en tot cas
 vinculada quan l'activitat es vinculi a usos com l'hoteler, de restauració, i cultural.
 
+Jordi Romero i Imma Jansana, arquitectes associats 120
 
 <!-- pàgina 140 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Els rètols publicitaris nous hauran d'estar adossats a les tanques i pròxims a la portalada d'accés a
 l'era, o a les façanes que doni a vial de l'edificació principal de la unitat tipològica i hauran de tenir
@@ -8742,6 +9031,7 @@ unes mides i acabats del tot respectuosos amb l'entorn.
 Queda prohibida la collocació de rètols publicitaris tipus bandera, que sobresurtin
 perpendicularment del pla vertical de la tanca o edificació.
 
+Jordi Romero i Imma Jansana, arquitectes associats 121
 
 <!-- pàgina 141 -->
 
@@ -8864,6 +9154,7 @@ l'Ajuntament, de manera pròvia a l'edificació.
 
 <!-- pàgina 142 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -8945,10 +9236,12 @@ programa d'actuació municipal.
 administrativa en relació als aprofitaments d'aigues amb destinació a l'abastament municipal,
 sol-licitant les concessions d'aigúes de la CHE. Si no es comptés amb disponibilitat de recursos
 
+Jordi Romero i Imma Jansana, arquitectes associats 123
 
 <!-- pàgina 143 -->
 
 Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya 13
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 hídrics suficients per a l'abastament dels nous sectors, els Ajuntaments hauran de solHlicitar a la
 CHE les concessions d'aigúes o la modificació per ampliació de les ja existents.
@@ -9013,9 +9306,12 @@ Subzones:
 -Ordenació cerdana baixa intensitat. Fontanals de Cerdanya.......................... clau 23a-FON
 -Ordenació cerdana baixa intensitat. Guils de Cerdanya .................2e22222222e2eeea clau 23a-GUI
 
+Jordi Romero i Imma Jansana, arquitectes associats 124
 
 <!-- pàgina 144 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 -Zona d'edificació residencial aillada plurifamiliar:
 OIGU RGE REI EIE I II Easzetitanensanysmenysmonanaemenyntonençomynstes
@@ -9136,6 +9432,8 @@ clau 61c
 
 3033
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 Àrees de desenvolupament de PPU, ,mmsaimumnaasmsesmsems clau 61d
 Urbanització Tarteràa. DaS.......emesciarantentiómmeenmmnsysnm clau 61-d1
 OCI tZateneosanenmonnsenemmennn clau 61-d1-H
@@ -9182,6 +9480,7 @@ s'admetrà la seva reconstrucció total o parcial amb els mateixos paràmetres i
 aquest cas caldrà tramitar prèviament un projecte de ruina d'acord amb el que estableix l'article
 198 del DL 1/2010, acompanyant uns plànols del seu estat actual i un reportatge fotogràfic
 
+Jordi Romero i Imma Jansana, arquitectes associats 126
 
 <!-- pàgina 146 -->
 
@@ -9189,6 +9488,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 197.
 
@@ -9252,6 +9552,7 @@ aquestes justificacions:
 
 a) Producció prevista d'aigúes residuals, tant en quantitat (m3/dia, m3/any) com en qualitat.
 
+Jordi Romero i Imma Jansana, arquitectes associats 127
 
 <!-- pàgina 147 -->
 
@@ -9259,6 +9560,7 @@ Pla
 
 d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 b) Previsió d'evacuació de les aigúes residuals, amb expressió de cadascuna de les xarxes
 residuals i pluvials i dels col:lectors, indicant materials i diàmetres de les canonades i
@@ -9314,6 +9616,7 @@ Direcció General d'Urbanisme
 
 Comissió d'Urbanisme de Catalunya
 
+Jordi Romero i Imma Jansana, arquitectes associats 128
 
 <!-- pàgina 148 -->
 
@@ -9321,6 +9624,7 @@ Pla d'
 
 Ordenació Urbanística Plurimunicipal de La Cerdanya
 
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 Art. 198.
 
@@ -9373,10 +9677,13 @@ d) Ocupació màxima:
 — — L'ocupació total de l'amplada de parcel-la és obligatòria per a la primera crugia i a
 tota l'alçada.
 
+Jordi Romero i Imma Jansana, arquitectes associats 129
 
 <!-- pàgina 149 -->
 
 3080
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
+Normes Urbanístiques. Text refós segons acord de la CUC de data 18 de juny de 2010
 
 e) Nombre de plantes i alçada reguladora segons l'amplada del vial:
 
@@ -9444,6 +9751,7 @@ Comissió d'Urbanisme de Catalunya
 
 <!-- pàgina 150 -->
 
+Pla d'Ordenació Urbanística Plurimunicipal de La Cerdanya
 
 Normes Urbanístiques.
 
@@ -9494,4 +9802,5 @@ protecció contra la contaminació acústica.
 
 Oficines i serveis, administratiu, recreatiu, restauració, agrícola i pecuari.
 
+Jordi Romero i Imma Jansana, arquitectes associats 131
 
