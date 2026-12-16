@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Estudi de mercat i viabilitat del Pla Parcial SUD 5 - Segona Aprovació Inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/011ad17d-ea52-41ec-a714-94c63a044fb4"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmcr-8i0YwCKi4L0zI8Eveu5Anw2TmIUhR7gnaSYJJzHthxYVv5ah7Lg9JFRLnaF4mxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhIH6hmJmIaxl8WZm9HLAcziatIWV7XG7S5OgpVMhqLT1cDCPH3z61FOfGIxG3uvImxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 18
 paraules: 4203
 extraccio: "mixt"

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/6339352/2017+-+Aprovaci%C3%B3+provisio
 pagines: 113
 paraules: 37683
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
