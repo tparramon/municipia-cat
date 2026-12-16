@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/6339909/2015+-+Modificacio+puntual.pdf
 data: "2015"
 pdf: "https://seu-e.cat/documents/2091992/6339909/2015+-+Modificacio+puntual.pdf/4ba56ea5-ab25-479b-9e4a-5e688dad034b"
 pagines: 6
-paraules: 2017
+paraules: 1937
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
