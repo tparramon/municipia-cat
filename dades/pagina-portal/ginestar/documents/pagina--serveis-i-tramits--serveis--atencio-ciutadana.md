@@ -25,6 +25,6 @@ Horari: dilluns a divendres de 9:00h a 14:00h i dimarts i dijous de 16:30h a 19:
 
 - Atenció telefònica a través del telèfon:977409005
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4a2d23242f393e2b380a2d23242f393e2b3e64292b3e)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e6818f888395928794a6818f888395928792c8858792)
 
 - Codi DIR3: L01430672
