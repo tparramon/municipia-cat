@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17165"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 115
+paraules: 175
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,9 @@ motor: "6"
 | Textos consolidats ordenances fiscals 2022 | 22-12-2021 | [https://www.seu-e.cat/documents/3145881/12656039/Ordenances+Fiscals+2022+signades/07a71409-a9c4-482e-a6bf-519a621579fe](https://www.seu-e.cat/documents/3145881/12656039/Ordenances+Fiscals+2022+signades/07a71409-a9c4-482e-a6bf-519a621579fe) |
 | Textos consolidats ordenances fiscals 2021 | 31-12-2020 | [https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2021.pdf/df6fced2-08b1-478e-8f77-346ed5cb582e](https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2021.pdf/df6fced2-08b1-478e-8f77-346ed5cb582e) |
 | Textos consolidats ordenances fiscals 2020 | 31-12-2019 | [https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2020.pdf/7f4725b4-6ad2-462a-b265-aabb6084179a](https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2020.pdf/7f4725b4-6ad2-462a-b265-aabb6084179a) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22461370) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-07-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20584188) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18375525) | True |

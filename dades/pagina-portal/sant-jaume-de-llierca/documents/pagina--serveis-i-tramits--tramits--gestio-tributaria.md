@@ -63,7 +63,7 @@ Tràmits i gestions: veure [Tràmits i gestions en matèria de recaptació](http
 
 Lloc i formes de pagament: s’especifiquen en els corresponents anuncis d’aprovació dels padrons i de notificació col·lectiva.
 
-- Ajuntament: c. Àngela Brutau, 1 17854 Sant Jaume de Llierca / Telèfon 972 68 70 05 / e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#93f2f9e6fde7f2fef6fde7d3e0f2fde7f9f2e6fef6f7f6fffffaf6e1f0f2bdf0f2e7)
+- Ajuntament: c. Àngela Brutau, 1 17854 Sant Jaume de Llierca / Telèfon 972 68 70 05 / e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3958534c574d58545c574d794a58574d53584c545c5d5c5555505c4b5a58175a584d)
 
 ​
 

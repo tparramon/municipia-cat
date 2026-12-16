@@ -19,6 +19,6 @@ JORDI CARGOL I CROS
 
 Càrrec: Alcalde-President
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9af0f5e8fef3f9fbe8fdf5f6dae9fbf4eef0fbeff7fffefff6f6f3ffe8f9fbb4f9fbee)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c5afaab7a1aca6a4b7a2aaa985b6a4abb1afa4b0a8a0a1a0a9a9aca0b7a6a4eba6a4b1)
 
 Telèfon: 972 687 005

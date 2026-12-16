@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/i
 data: "2026-01-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 279
+paraules: 565
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,7 @@ motor: "6"
 | Previsió meteorològica | [Meteocat](https://www.meteo.cat/prediccio/municipal/171655) |
 | Informació complementària | [Dades de l'ens (Municat)](https://municat.gencat.cat/ca//Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1716550006) |
 |  | [Gran Enciclopèdia Catalana (Sant Jaume de Llierca)](https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-jaume-de-llierca) |
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Carrer Àngela Brutau, 1 | Sant Jaume de Llierca | 972-687005 | 972-687854 | P1717500A | Garrotxa | 8101920002 | Girona | 8001760009 | N | 2025 | 863 | 2 | 711 |  | Municipis | 17854 | dilluns a divendres de 9 h a 14 h i dijous de 17 h a 19:30 h | N | GX | 203 | H | Sant Jaume de Llierca | ajuntament@santjaumedellierca.cat | ajuntament@santjaumedellierca.cat | [enllaç](http://www.santjaumedellierca.cat) | Olot | Olot |  | Sant Jaume de Llierca | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1716550006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=467600.9123&lat=4673356.5038) | [enllaç](https://goo.gl/maps/9Ermqh6B6SjTSLmi8) |  | Benvolgut Alcalde President | 2026-03-26 | Ajuntament de Sant Jaume de Llierca | Ajuntament de Sant Jaume de Llierca | L01171655 |
