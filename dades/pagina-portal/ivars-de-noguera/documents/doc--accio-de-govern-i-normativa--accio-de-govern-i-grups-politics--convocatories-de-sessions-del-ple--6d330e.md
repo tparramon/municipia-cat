@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/15292305/ple+ordinari+juny/8b7e9cf0-99
 pagines: 1
 paraules: 288
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

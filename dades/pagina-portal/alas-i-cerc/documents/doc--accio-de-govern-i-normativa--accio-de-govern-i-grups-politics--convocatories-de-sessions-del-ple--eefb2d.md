@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2817964/0/convocat%C3%B2ria.pdf/d203e701-1bd2-
 pagines: 1
 paraules: 180
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

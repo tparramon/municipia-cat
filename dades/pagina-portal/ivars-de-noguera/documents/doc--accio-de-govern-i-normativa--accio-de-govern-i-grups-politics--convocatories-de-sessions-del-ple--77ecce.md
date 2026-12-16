@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/convocat%C3%B2ria+ple+extraor
 pagines: 1
 paraules: 192
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Ajuts+Directes+Atorgats+anualitat+20
 pagines: 1
 paraules: 170
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

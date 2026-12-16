@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1506845/11728273/REGISTRE+D%27ACTIVITATS+EN+QU
 pagines: 1
 paraules: 5631
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 REGISTRE D'ACTIVITATS EN QUALITAT DE RESPONSABLE DE TRACTAMENT
 

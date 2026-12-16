@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/16972220/Ple+ordinari+14+maig/e9fb3359
 pagines: 1
 paraules: 210
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

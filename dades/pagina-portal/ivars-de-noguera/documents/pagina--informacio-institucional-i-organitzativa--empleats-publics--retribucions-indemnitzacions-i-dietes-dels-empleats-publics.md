@@ -8,12 +8,12 @@ titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/ivarsdenoguera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 data: "2022-04-01"
 pagines: 1
-paraules: 101
+paraules: 117
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Any | Grup | Nivell | Descripció | Retribucions anuals | Indemnitzacions anuals | Dietes anuals | Prioritat |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | 2021 | AP |  | Personal neteja | 13904.32 |  |  |  |
 | 2021 | AP |  | Agutzil | 20670.11 |  |  |  |
 | 2021 | C2 |  | Administrativa | 20499.56 |  |  |  |

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/15292305/Ple+extraord+i+urgent+juliol/
 pagines: 1
 paraules: 196
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

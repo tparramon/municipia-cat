@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Els òrgans de govern i les seves funcions es regulen en la normativa de règim
 

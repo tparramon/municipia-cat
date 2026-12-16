@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/0/ESTRUCTURA+MUNICIPAL.pdf/4c8a7816-45
 pagines: 1
 paraules: 33
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/11692809/NOTIF+PLE+ORDINARI+MAIG+2021/
 pagines: 1
 paraules: 236
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

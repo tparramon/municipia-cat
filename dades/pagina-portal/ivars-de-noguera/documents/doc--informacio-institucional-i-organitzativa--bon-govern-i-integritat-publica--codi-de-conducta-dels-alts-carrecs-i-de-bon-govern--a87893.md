@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Codi+de+bona+conducta/01889713-5cad-
 pagines: 2
 paraules: 729
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/15292305/20230425_Comunicaci%C3%B3_OFI
 pagines: 1
 paraules: 123
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

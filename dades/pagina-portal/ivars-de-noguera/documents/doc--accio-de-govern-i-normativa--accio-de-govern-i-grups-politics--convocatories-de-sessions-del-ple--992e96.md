@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1506845/12048646/20211104_Comunicaci%C3%B3_OFI
 pagines: 1
 paraules: 116
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

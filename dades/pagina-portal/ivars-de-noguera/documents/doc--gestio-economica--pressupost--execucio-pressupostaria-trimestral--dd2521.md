@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Execuci%C3%B3+trimestral+2n+trimestr
 pagines: 2
 paraules: 712
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

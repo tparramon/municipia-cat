@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/PMP+1R+TRIMESTRE+2020/ea236766-4003-
 pagines: 1
 paraules: 44
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
