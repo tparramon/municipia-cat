@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "ban comunicacions de crema"
 url: "https://borreda.eadministracio.cat/preview-document/4e501300-81e2-4d71-acc5-ddde4990dae6"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoFm8hTHG0yvFiDziGdNuKu0p9WsnPbn1uI1kWYnL2efGvfSW7sugod__hTBCkg9GGxBcahb6P1Bdm4H3A-xDMwQmIqk5d_Jppn1Hx9MePzJzFskddXTo3lI2Keu3Fkhcy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvlUI94_5woYS2bl-10EUADdRrC8da-NI0Tp6oqx0n_-nSt19dSGr7S4nGLWgu6Y72xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
 pagines: 1
 paraules: 281
 extraccio: "text-natiu"
