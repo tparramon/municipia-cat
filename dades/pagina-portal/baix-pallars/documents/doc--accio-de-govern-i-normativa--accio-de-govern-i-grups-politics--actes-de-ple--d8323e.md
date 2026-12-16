@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/122015.pdf/b2eea484-f919-4455-
 data: "2015-11-24"
 pdf: "https://seu-e.cat/documents/1578882/6619088/122015.pdf/b2eea484-f919-4455-b4f6-599318001de9"
 pagines: 4
-paraules: 653
+paraules: 619
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -53,8 +53,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
-Ajuntament de Baix Pallars
 
 Desenvolupament de la sessió:
 
@@ -99,15 +97,12 @@ Suplent 2on
 
 Vocal 1er
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentebaixpallars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 Suplent ler
 
@@ -133,7 +128,6 @@ La Secretària
 
 CV. Aplle.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpaliars.ddl.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa. —

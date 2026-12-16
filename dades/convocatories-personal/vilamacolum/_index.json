@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17225",
+  "nom": "Vilamacolum",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilamacolum.cat",
+  "slug_portal": "vilamacolum"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vilamacolum/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2022-d7f4fe",
+   "titol": "1 plaça de Personal de neteja d'edificis",
+   "data": "2022-05-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404895.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404895.pdf",
+   "fitxer": "documents/CP-2022-d7f4fe.md",
+   "pagines": 1,
+   "paraules": 364,
+   "sha256": "f242a2bdd56893be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13564104"
+  },
+  {
+   "id": "CP-2022-2f9326",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930193&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930193&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-2f9326.md",
+   "pagines": 2,
+   "paraules": 432,
+   "sha256": "3cba3e1551ac79ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13564104"
+  }
+ ]
+}

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_042016.pdf/abb77835-2513-
 data: "2016-07-28"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_042016.pdf/abb77835-2513-467c-8296-c4da4ade0cce"
 pagines: 10
-paraules: 3395
+paraules: 3241
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,7 +64,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 6.- Informes d'Alcaldia.
 7.- Precs i preguntes.
@@ -234,7 +233,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 . Montcortes: 29 de setembre de 2017 (Sant Miquel)
 
@@ -409,7 +407,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 8 -->
 
-
 mutu acord de les parts consorciades, amb efectes del dia 31 de març de 2015, i
 s'aprova la liquidació.
 
@@ -458,7 +455,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 9 -->
-
 
 Vist que l'Ajuntament de Baix Pallars abona anualment a la Sra. Maria Guillem
 Malgrat la quantitat de cent cinquanta euros (150,00 euros).

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8938255/acta_012016.pdf/139f4671-36bf-
 data: "2016-01-28"
 pdf: "https://seu-e.cat/documents/1578882/8938255/acta_012016.pdf/139f4671-36bf-41de-86b4-0d960e350453"
 pagines: 8
-paraules: 2102
+paraules: 2014
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-
 5.- Informes d'Alcaldia.
 6.- Precs i preguntes.
 
@@ -118,7 +117,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 108/2015 — 27/11/15 Adjudicació de l'obra "Reparacions de paviment i
 proteccions al carrer Sant Sebastià de Gerri de la Sal"
 
@@ -165,7 +163,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 4 -->
-
 
 Segon.- Aprovar inicialment el Pressupost General d'aquest Ajuntament per
 l'exercici econòmic 2016, el qual resumit per capítols és el seguent:
@@ -220,7 +217,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 5 -->
-
 
 Tercer.- Aprovar inicialment la plantilla de personal, comprensiva de tots els llocs
 de treball.

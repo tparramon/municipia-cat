@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "17225",
+  "nom": "Vilamacolum",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilamacolum.cat",
+  "slug_portal": "vilamacolum"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/vilamacolum/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2024-652adf",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-02-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501200.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501200.pdf",
+   "fitxer": "documents/CT-2024-652adf.md",
+   "pagines": 1,
+   "paraules": 300,
+   "sha256": "0f1432c9bb0e8c13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877387"
+  },
+  {
+   "id": "CT-2023-1c66e3",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPG 145)",
+   "data": "2023-07-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506274.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506274.pdf",
+   "fitxer": "documents/CT-2023-1c66e3.md",
+   "pagines": 1,
+   "paraules": 111,
+   "sha256": "00e819eeb17971cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877387"
+  },
+  {
+   "id": "CT-2023-976acc",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 145)",
+   "data": "2023-07-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506276.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506276.pdf",
+   "fitxer": "documents/CT-2023-976acc.md",
+   "pagines": 2,
+   "paraules": 593,
+   "sha256": "477595c6602e49aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877387"
+  },
+  {
+   "id": "CT-2023-321fc4",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegació en les regidories (BOPG 145)",
+   "data": "2023-07-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506275.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/145/202314506275.pdf",
+   "fitxer": "documents/CT-2023-321fc4.md",
+   "pagines": 2,
+   "paraules": 844,
+   "sha256": "510754d22bf535d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877387"
+  }
+ ]
+}
