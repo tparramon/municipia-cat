@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/6619088/092015.pdf/8a9e4d11-4435-4706-
 data: "2015-08-31"
 pdf: "https://seu-e.cat/documents/1578882/6619088/092015.pdf/8a9e4d11-4435-4706-b62b-860f17b66af1"
 pagines: 4
-paraules: 1060
+paraules: 1026
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -61,8 +61,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 Desenvolupament de la sessió:
 
 La Sra. Secretària comprova que existeix el quòrum necessari per la celebració de
@@ -111,15 +109,12 @@ d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local
 Catalunya d'acord amb els articles 22.2.b) i 47.2.g) de la Llei 7/1985, de 2 d'abril,
 Reguladora de les Bases del Règim Local.
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 El Ple de la Corporació per unaminitat dels membres presents, quatre dels set
 membres que integren la Corporació, acorda:
@@ -159,7 +154,6 @@ P
 
 Semino Laguia
 
-C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
 ajuntamentQbaixpallars.ddi.net
 
 Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.

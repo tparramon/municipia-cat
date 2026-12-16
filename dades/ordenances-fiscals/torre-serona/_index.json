@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "25233",
+  "nom": "Torre-serona",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://torreserona.ddl.net",
+  "slug_portal": "torreserona"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torreserona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 22,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-ffb50e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenances fiscals sobre 2 impostos, sobre 3 taxes i 1 preus públics (BOPL 228)",
+   "data": "2024-11-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809655.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809655.pdf",
+   "fitxer": "documents/OF-2024-ffb50e.md",
+   "pagines": 18,
+   "paraules": 7891,
+   "sha256": "0f7e47397a7a73c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483490"
+  },
+  {
+   "id": "OF-2025-43efe5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preu públic de les piscines municipals (BOPL 224)",
+   "data": "2025-11-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/224/202522409665.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/224/202522409665.pdf",
+   "fitxer": "documents/OF-2025-43efe5.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "39587b5f147f40bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698601"
+  },
+  {
+   "id": "OF-2025-39bef8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic de les piscines municipals (BOPL 243)",
+   "data": "2025-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010455.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010455.pdf",
+   "fitxer": "documents/OF-2025-39bef8.md",
+   "pagines": 3,
+   "paraules": 704,
+   "sha256": "f1a6d6d6f1620977",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698601"
+  }
+ ]
+}
