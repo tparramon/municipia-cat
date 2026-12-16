@@ -9,12 +9,8 @@ url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/contractes-c
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de l'Albagés destina una partida de 2.500 euros per ajuts a les entitats i associacions del municipi, que distribueix sota el criteri del Ple
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/albages/atencio-ciutadana)
-
-Les diverses formes de contactar amb el teu ajuntament
