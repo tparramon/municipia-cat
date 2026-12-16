@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25134",
+  "nom": "Menàrguens",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.menarguens.cat",
+  "slug_portal": "menarguens"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/menarguens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 42,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-f7e3e2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes 1 sobre preus públics (BOPL 214)",
+   "data": "2024-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408877.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408877.pdf",
+   "fitxer": "documents/OF-2024-f7e3e2.md",
+   "pagines": 1,
+   "paraules": 237,
+   "sha256": "c5fde7ffab01d3f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18367018"
+  },
+  {
+   "id": "OF-2024-800012",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes 1 sobre preus públics (BOPL 250)",
+   "data": "2024-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011047.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250011047.pdf",
+   "fitxer": "documents/OF-2024-800012.md",
+   "pagines": 29,
+   "paraules": 9238,
+   "sha256": "0dc3638f0262fedb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18367018"
+  },
+  {
+   "id": "OF-2025-fda5e8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 212)",
+   "data": "2025-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521208931.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521208931.pdf",
+   "fitxer": "documents/OF-2025-fda5e8.md",
+   "pagines": 1,
+   "paraules": 180,
+   "sha256": "9408c84cfead3411",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584109"
+  },
+  {
+   "id": "OF-2025-40f41e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 237)",
+   "data": "2025-12-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/237/2025237010127.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/237/2025237010127.pdf",
+   "fitxer": "documents/OF-2025-40f41e.md",
+   "pagines": 11,
+   "paraules": 4091,
+   "sha256": "d4e0de1f0e31ca61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584109"
+  }
+ ]
+}

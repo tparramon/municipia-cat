@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25101",
+  "nom": "Granadella",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.lagranadella.cat",
+  "slug_portal": "lagranadella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lagranadella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 7,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-e523d3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 18, taxa per utilització privativa i aprofitament especial d¿equipaments i edificis municipals (BOPL 239)",
+   "data": "2023-12-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010453.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010453.pdf",
+   "fitxer": "documents/OF-2023-e523d3.md",
+   "pagines": 1,
+   "paraules": 242,
+   "sha256": "27e90e3186d9775d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16541130"
+  },
+  {
+   "id": "OF-2024-149e6b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 18, taxa per utilització privativa i aprofitament especial d¿equipaments i edificis municipals (BOPL 34)",
+   "data": "2024-02-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/34/20243401212.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/34/20243401212.pdf",
+   "fitxer": "documents/OF-2024-149e6b.md",
+   "pagines": 3,
+   "paraules": 845,
+   "sha256": "50bb4fca7ac07a5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16541130"
+  },
+  {
+   "id": "OF-2024-55395e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPL 201)",
+   "data": "2024-10-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/201/202420108360.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/201/202420108360.pdf",
+   "fitxer": "documents/OF-2024-55395e.md",
+   "pagines": 1,
+   "paraules": 220,
+   "sha256": "7275150d0d0f4858",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18247574"
+  },
+  {
+   "id": "OF-2024-9817fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPL 242)",
+   "data": "2024-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010316.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010316.pdf",
+   "fitxer": "documents/OF-2024-9817fc.md",
+   "pagines": 2,
+   "paraules": 534,
+   "sha256": "3f9dc4bd2785b4af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18247574"
+  }
+ ]
+}
