@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25082",
+  "nom": "Espot",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://espot.ddl.net",
+  "slug_portal": "espot"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-850944",
+   "titol": "Ordenança municipal reguladora de la concessió de subvencions",
+   "data": "2025-12-10",
+   "url": "https://cido.diba.cat/subvencions/20367572",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/188/202518807859.pdf",
+   "fitxer": "documents/CS-2025-850944.md",
+   "pagines": 1,
+   "paraules": 358,
+   "sha256": "ec21b75d988f2a41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2023-32bca2",
+   "titol": "Concurs II certamen de relat breu 'Escrita Espot' 2023",
+   "data": "2023-06-08",
+   "url": "https://cido.diba.cat/subvencions/14892042",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=952692&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2023-32bca2.md",
+   "pagines": 1,
+   "paraules": 164,
+   "sha256": "6be804771a2a8837",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-c3cd4e",
+   "titol": "Concurs I certamen de relat breu 'Escrita Espot' 2022",
+   "data": "2022-07-27",
+   "url": "https://cido.diba.cat/subvencions/12902404",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=920480&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2022-c3cd4e.md",
+   "pagines": 4,
+   "paraules": 1308,
+   "sha256": "8b0ac4ac5d81a11a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
