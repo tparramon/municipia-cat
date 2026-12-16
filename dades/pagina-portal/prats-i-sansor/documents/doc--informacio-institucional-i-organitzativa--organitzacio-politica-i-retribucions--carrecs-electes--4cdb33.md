@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/29328/0/retribucio+alcalde+2026/a70bf956-1364-
 pagines: 1
 paraules: 175
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

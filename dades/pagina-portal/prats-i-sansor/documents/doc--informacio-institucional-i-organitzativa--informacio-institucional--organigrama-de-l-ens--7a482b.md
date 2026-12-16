@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/SESSIO+CONSTITUCIO/a2626664-1b87-41de-
 pagines: 10
 paraules: 4128
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/29328/0/APROVACIO+DEFINITIVA+PLA+PARCIAL+44-20
 pagines: 19
 paraules: 4469
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
