@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/12105249/PLA+D%27ACTUACI%C3%93+ESPECIFIC
 pagines: 9
 paraules: 2738
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

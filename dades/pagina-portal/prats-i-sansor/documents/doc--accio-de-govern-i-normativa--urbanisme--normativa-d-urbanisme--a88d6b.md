@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+6+REFOSA+TEXT+PLA+PARCIAL/
 pagines: 49
 paraules: 18100
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25101",
+  "nom": "Granadella",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.lagranadella.cat",
+  "slug_portal": "lagranadella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lagranadella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-7de319",
+   "titol": "Ajutnament de la Granadella, empleats públics",
+   "data": "2025-03-14",
+   "url": "https://cido.diba.cat/convenis_collectius/19095784",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/51/20255102097.pdf",
+   "fitxer": "documents/CV-2025-7de319.md",
+   "pagines": 2,
+   "paraules": 826,
+   "sha256": "8306cefca5d41b95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

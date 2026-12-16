@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1578882/8975540/38_2014.pdf/0ee980bd-2e40-437e
 pagines: 2
 paraules: 403
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

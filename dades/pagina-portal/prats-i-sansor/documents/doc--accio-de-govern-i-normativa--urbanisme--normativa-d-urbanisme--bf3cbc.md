@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11779814/informe+tecnic+municipal/d3210b
 pagines: 2
 paraules: 510
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

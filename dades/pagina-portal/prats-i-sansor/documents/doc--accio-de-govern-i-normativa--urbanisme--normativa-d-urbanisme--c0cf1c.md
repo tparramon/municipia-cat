@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/11779814/aprovacio+inicial/cd545984-a69f
 pagines: 2
 paraules: 473
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
