@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+N%C3%9AMERO+9/4e6fb2f2-abcb-4d5
 pagines: 10
 paraules: 3890
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

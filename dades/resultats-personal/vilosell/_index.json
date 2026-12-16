@@ -14,11 +14,11 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 1,
+  "total": 3,
   "amb_text": 1,
-  "sense_document": 0,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
@@ -27,12 +27,12 @@
  },
  "documents": [
   {
-   "id": "RP-2024-569046",
+   "id": "RP-2024-aff2e2",
    "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals",
    "data": "2024-06-27",
-   "url": "https://cido.diba.cat/oposicions/17465270",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/124/202412405255.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/124/202412405255.pdf",
-   "fitxer": "documents/RP-2024-569046.md",
+   "fitxer": "documents/RP-2024-aff2e2.md",
    "pagines": 1,
    "paraules": 211,
    "sha256": "9e2fbaf5da7dca38",
@@ -42,7 +42,46 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17465270"
+  },
+  {
+   "id": "RP-2024-3aa78a",
+   "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Resolució de la convocatòria (TA 0)",
+   "data": "2024-06-26",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=505571&idens=2525370005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-0241b3",
+   "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "data": "2024-05-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498905&idens=2525370005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

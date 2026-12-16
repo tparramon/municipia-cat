@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/Comunicaci%C3%B3_PMP+2N+TRIM+2019/90
 pagines: 1
 paraules: 147
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

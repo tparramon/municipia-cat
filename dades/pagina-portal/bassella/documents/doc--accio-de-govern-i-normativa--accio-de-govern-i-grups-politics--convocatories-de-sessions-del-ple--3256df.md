@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANUNCI+13122023SO/45e4f367-e090-45cb
 pagines: 2
 paraules: 417
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

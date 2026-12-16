@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANUNCI+28072021SO/76c054d1-a8de-49d7
 pagines: 1
 paraules: 440
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

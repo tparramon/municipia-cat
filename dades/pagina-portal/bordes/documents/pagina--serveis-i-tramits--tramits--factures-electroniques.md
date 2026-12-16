@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/esbordes/govern-obert-i-transparencia/serveis-i-t
 data: "2016-01-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 86
+paraules: 74
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Facturació Electrònica
 
@@ -32,7 +32,3 @@ El format electrònic per a emetre factures electròniques a l'Administració é
 Més informació:
 
 - [CONSORCI ADMINISTRACIÓ OBERTA DE CATALUNYA (AOC) - eFACT](http://www.aoc.cat/Inici/SERVEIS/Relacions-amb-la-ciutadania/e.FACT-Empreses)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/esbordes/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
-
-Les diverses formes de contactar amb l' Ajuntament d'Es Bòrdes

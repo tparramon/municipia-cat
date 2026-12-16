@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/13006243/Ple+ordinari+de+26+de+setembre/
 pagines: 1
 paraules: 229
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

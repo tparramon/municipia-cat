@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Anunci+Ple+03072019SE-Bassella/e3ea1
 pagines: 1
 paraules: 267
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

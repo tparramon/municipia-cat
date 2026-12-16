@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/08.+20170704.pdf/92a603ac-72c2-4783-bb
 pagines: 4
 paraules: 1367
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

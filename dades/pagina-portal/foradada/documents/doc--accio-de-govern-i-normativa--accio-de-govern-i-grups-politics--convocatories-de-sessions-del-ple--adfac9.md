@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Ple+extraordinari+i+urgent.pdf/fe4368d
 pagines: 1
 paraules: 76
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

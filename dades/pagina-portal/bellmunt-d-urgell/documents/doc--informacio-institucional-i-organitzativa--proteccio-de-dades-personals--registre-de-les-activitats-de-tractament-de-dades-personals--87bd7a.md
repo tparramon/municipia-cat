@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2705452/0/Registre+d%27activitats+de+tractamen
 data: "2022"
 pdf: "https://seu-e.cat/documents/2705452/0/Registre+d%27activitats+de+tractament+de+l%27Ajuntament+de+Bellmunt+d%27Urgell+-+Abril+2022.pdf/d623f80d-1295-45c0-a900-f83a1a659762"
 pagines: 16
-paraules: 6187
+paraules: 5719
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -57,8 +57,7 @@ Ajuntament de Bellmunt d'Urgell. Carrer Major, 18. CP: 25336. Telèfon: 973 610 
 
 Bellmunt d’Urgell, 4 d’abril de 2022 
 
-L’alcaldessa 
-
+L’alcaldessa
 
 <!-- pàgina 3 -->
 
@@ -100,8 +99,6 @@ D’acord amb la normativa de règim local, l’Ajuntament proporciona serveis p
 |---|
 |dpd@bellmunt.ddl.net|
 
-
-
 <!-- pàgina 4 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -138,8 +135,6 @@ D’acord amb la normativa de règim local, l’Ajuntament proporciona serveis p
 |---|---|
 |Descripció|Control i gestió dels contactes i el correu electrònic, així com l'agenda|
 
-
-
 <!-- pàgina 5 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -175,8 +170,6 @@ D’acord amb la normativa de règim local, l’Ajuntament proporciona serveis p
 |Categories de dades<br>especials o penals|No n'hi ha|
 |Altres tipus de dades|Característiques<br>personals<br>(personalitat<br>o<br>comportament),<br>Característiques<br>personals,|
 
-
-
 <!-- pàgina 6 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -203,8 +196,6 @@ D’acord amb la normativa de règim local, l’Ajuntament proporciona serveis p
 |Transferències<br>internacionals|No n'hi ha|
 |**Mesures de seguretat**||
 |Descripció general de<br>les mesures tècniques<br>i organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir,<br>particularment: el control d'accés físic als equipaments on es processen les dades, el control dels<br>suports que poden contenir les dades personals, el control de l'emmagatzematge de les dades, el<br>control dels usuaris autoritzats a accedir a les dades i del tipus d'accés que tenen, el control de la<br>transmissió de les dades i el seu transport i el control de la disponibilitat i integritat de les dades.<br>**4. LLAR D'INFANTS**|
-
-
 
 <!-- pàgina 7 -->
 
@@ -322,8 +313,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Sistema de tractament|Parcialment automatitzat|
 |**Categories de dades**||
 
-
-
 <!-- pàgina 10 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -355,8 +344,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Transferències<br>internacionals|No n'hi ha|
 |**Mesures de seguretat**||
 |Descripció general de<br>les mesures tècniques<br>i organitzatives de<br>seguretat|Les mesures de seguretat tècniques i organitzatives implantades es dirigeixen a garantir,<br>particularment: el control d'accés físic als equipaments on es processen les dades, el control dels<br>suports que poden contenir les dades personals, el control de l'emmagatzematge de les dades, el<br>control dels usuaris autoritzats a accedir a les dades i del tipus d'accés que tenen, el control de la|
-
-
 
 <!-- pàgina 11 -->
 
@@ -392,8 +379,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Origen de les dades|El mateix interessat o el seu representant legal|
 |Categories<br>d’interessats|Altres col·lectius d’interessats:|
 
-
-
 <!-- pàgina 12 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -427,8 +412,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |**Categories de destinata**|,<br>**ris**|
 |Cessions|No n'hi ha|
 |Transferències|No n'hi ha|
-
-
 
 <!-- pàgina 13 -->
 
@@ -471,8 +454,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Finalitats|Padró d’habitants, Finalitats d’interès públic basades en la legislació vigent|
 |Legitimació|Per interès legítim d'organismes públics a l'exercici de les seves funcions (article 6.1.f GDPR)|
 
-
-
 <!-- pàgina 14 -->
 
 ### **Ajuntament de Bellmunt d'Urgell** 
@@ -507,8 +488,6 @@ transmissió de les dades i el seu transport i el control de la disponibilitat i
 |Altres tipus de dades|Característiques personals (personalitat o comportament), Circumstàncies socials, Econòmiques,<br>financeres i d’assegurança (si es tracta de bancs)|
 |**Categories de destinata**|**ris**|
 |Cessions|No n'hi ha|
-
-
 
 <!-- pàgina 15 -->
 
@@ -570,6 +549,5 @@ Email: ajuntament@bellmunt.ddl.net
 
 ### Bellmunt d’Urgell, 4 d’abril de 2022 
 
-### L’alcaldessa, 
-
+### L’alcaldessa,
 

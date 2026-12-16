@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Mitjançant Decret d'alcaldia de data 4 d'abril de 2022 s'ha aprovat el Registre d'activitats de tractament de l'Ajuntament de Bellmunt d'Urgell, que presenta el contingut i estructura següents:
 

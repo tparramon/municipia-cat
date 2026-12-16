@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/anunci+11032019SE/d28d6ebd-6fba-4624
 pagines: 1
 paraules: 319
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/anunci+10022021_canvi+hora/e611df42-
 pagines: 1
 paraules: 366
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

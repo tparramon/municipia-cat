@@ -1,0 +1,122 @@
+{
+ "municipi": {
+  "ine": "17058",
+  "nom": "Crespià",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.crespia.cat",
+  "slug_portal": "crespia"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://crespia.eadministracio.cat/transparency/93411ab7-393a-4b15-8edc-2efd0ffceaa5/",
+    "cami": "2. NORMATIVA"
+   },
+   {
+    "url": "https://crespia.eadministracio.cat/transparency/ed858db6-4e5d-417a-a0f0-9c3979a834ef/",
+    "cami": "1. INSTITUCIONAL / 1.1. ORGANIGRAMA I FUNCIONS"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 544,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17058",
+   "titol": "Crespià_Annex Rat",
+   "url": "https://crespia.eadministracio.cat/preview-document/e450d4df-afb4-4205-a23a-7a6aa62f9530",
+   "data": null,
+   "dins_de": "https://crespia.eadministracio.cat/transparency/93411ab7-393a-4b15-8edc-2efd0ffceaa5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d37b60caea8b49f06b9e38765c3859ccb0a1a15f396e7057fe80d796be6a7dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bab6fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17058",
+   "titol": "Crespià_Annex Rat",
+   "url": "https://crespia.eadministracio.cat/preview-document/c46b39b5-6cc5-460c-923e-c573dd128b62",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d37b60caea8b49f06b9e38765c3859ccb0a1a15f396e7057fe80d796be6a7dc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cee9ba",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17058",
+   "titol": "Crespià_Annex Rat",
+   "url": "https://crespia.eadministracio.cat/preview-document/ab924bc2-fa34-47f9-b396-fc5472d1faa0",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d37b60caea8b49f06b9e38765c3859ccb0a1a15f396e7057fe80d796be6a7dc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--490390",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17058",
+   "titol": "Crespià_Deisgnació DPD",
+   "url": "https://crespia.eadministracio.cat/preview-document/0deaaf79-4e3b-443e-9321-44e419da55ad",
+   "data": null,
+   "dins_de": "https://crespia.eadministracio.cat/transparency/ed858db6-4e5d-417a-a0f0-9c3979a834ef/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 94,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "137015bb560296d9f776e6170da2d2c43a0a3c6bf9eabf2f01e7b8cc12f2d9a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--490390.md"
+  }
+ ],
+ "pendents": 0
+}

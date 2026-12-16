@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/0/PLANTILLA+DE+PERSONAL.pdf/7f9377cf-c4e
 pagines: 1
 paraules: 49
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

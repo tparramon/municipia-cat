@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/08.+20160606.pdf/860376c5-cd1d-4cf4-8e
 data: "2016-06-06"
 pdf: "https://seu-e.cat/documents/28399/0/08.+20160606.pdf/860376c5-cd1d-4cf4-8eb7-83a81a026645"
 pagines: 5
-paraules: 2764
+paraules: 2750
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,8 +64,6 @@ D. V. P., NIE Y01507074J
 Així com trametre una còpia de l’expedient al Consell d’Empadronament per tal que aquest emeti un informe sobre la procedència o no de les baixes.
 
 <!-- pàgina 2 -->
-
-
 
 <u>DECRET NÚM. 49 de 13 de maig de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 156 a 170/2016. 
 
@@ -154,8 +152,6 @@ Sisè.- Donar coneixement dels acords al Parlament de Catalunya, al Govern de la
 Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regidors presents en la sessió que són els CINC que legalment formen la corporació.
 
 <!-- pàgina 5 -->
-
-
 
 ## **4. APROVAR LA MODIFICACIÓ NÚMERO 3 DE LES NORMES SUBSIDIÀRIES DE FORADADA.** 
 

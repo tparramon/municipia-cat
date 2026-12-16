@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Anunci+02052023SE/80649462-5d63-4b3e
 pagines: 1
 paraules: 175
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

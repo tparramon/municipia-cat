@@ -4,7 +4,8 @@
   "nom": "Granyanella",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://granyanella.ddl.net"
+  "web": "http://granyanella.ddl.net",
+  "slug_portal": "granyanella"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,25 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 2,
-  "amb_text": 2,
+  "total": 4,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 4,
+  "pagines": 10,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2023-2271d7",
+   "id": "CT-2023-26582b",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2023-08-08",
-   "url": "https://cido.diba.cat/normativa_local/15907206",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/154/202315406883.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/154/202315406883.pdf",
-   "fitxer": "documents/CT-2023-2271d7.md",
+   "fitxer": "documents/CT-2023-26582b.md",
    "pagines": 3,
    "paraules": 1153,
    "sha256": "c55a3467654cac60",
@@ -40,15 +42,16 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15907206"
   },
   {
-   "id": "CT-2021-ebfe3c",
-   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "id": "CT-2021-f2fefc",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en l'Alcaldia (BOPG 123)",
    "data": "2021-06-29",
-   "url": "https://cido.diba.cat/normativa_local/9168703",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/123/202112305634.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/123/202112305634.pdf",
-   "fitxer": "documents/CT-2021-ebfe3c.md",
+   "fitxer": "documents/CT-2021-f2fefc.md",
    "pagines": 1,
    "paraules": 191,
    "sha256": "840c62b04b4b6b6c",
@@ -58,7 +61,46 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9168703"
+  },
+  {
+   "id": "CT-2021-2a4482",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-06-29",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_123_5189",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_123_5189",
+   "fitxer": "documents/CT-2021-2a4482.md",
+   "pagines": 2,
+   "paraules": 593,
+   "sha256": "ecb34bb5d026bd26",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9168703"
+  },
+  {
+   "id": "CT-2019-5db46c",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic (BOPL 16)",
+   "data": "2019-09-02",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_169_6082",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_169_6082",
+   "fitxer": "documents/CT-2019-5db46c.md",
+   "pagines": 4,
+   "paraules": 2039,
+   "sha256": "8ffc01474c511010",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9168703"
   }
  ]
 }

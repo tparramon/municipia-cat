@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12048646/Modificaci%C3%B3+pressupost%C
 pagines: 1
 paraules: 322
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

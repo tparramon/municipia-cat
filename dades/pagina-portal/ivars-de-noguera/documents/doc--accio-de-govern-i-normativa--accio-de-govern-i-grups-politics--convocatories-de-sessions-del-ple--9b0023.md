@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/OFICI+CONVOCATORIA+PLE+ORDINA
 pagines: 1
 paraules: 252
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

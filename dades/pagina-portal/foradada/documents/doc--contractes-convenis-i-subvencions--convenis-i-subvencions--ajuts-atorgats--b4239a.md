@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/13006243/Certificat+ajuts+directes+i+sub
 pagines: 1
 paraules: 163
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

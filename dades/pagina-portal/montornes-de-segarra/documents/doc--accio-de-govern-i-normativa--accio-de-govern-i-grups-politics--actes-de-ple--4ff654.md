@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+11+2019/f1b9e7cb-c80b-4ce6-9f04
 pagines: 5
 paraules: 1346
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

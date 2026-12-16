@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/TIPUS+IMPOSITIUS+2018.pdf/79061297-f1b
 pagines: 8
 paraules: 2309
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

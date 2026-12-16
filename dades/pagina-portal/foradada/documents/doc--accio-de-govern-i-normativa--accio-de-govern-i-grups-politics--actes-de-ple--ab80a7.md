@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/05.+20160509.pdf/61a54b3c-3c88-416a-87
 data: "2016-05-09"
 pdf: "https://seu-e.cat/documents/28399/0/05.+20160509.pdf/61a54b3c-3c88-416a-8712-c09a87303085"
 pagines: 4
-paraules: 2020
+paraules: 2006
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 36 de 18 d’abril de 2016. Mitjançant el qual es resol aprovar la relació de factures 119</u> a 128/2016. 
 
 <u>DECRET NÚM. 37 de 12 d’abril de 2016. Mitjançant el qual es resol concedir al Sr. F. P. M.  la targeta</u> d’aparcament per a persones amb disminució amb la modalitat de titular no conductor del vehicle, amb un període de validesa: 18/04/2016 – 18/04/2018. 
@@ -100,8 +98,6 @@ El finançament d'aquestes incorporacions de Romanent de Crèdit es farà amb c�
 <u>DECRET NÚM. 44 de 29 d’abril de 2016. Mitjançant el qual es resol aprovar la certificació d’obres</u> número 1 de l’obra _Sala Polivalent a Rubió de dalt i Rubió del Mig 1a fase_ per import de 34.782,91€; així com aprovar la factura de X, SLU, per import de 34.782,91€.
 
 <!-- pàgina 3 -->
-
-
 
 <u>DECRET NÚM. 45 de 6 de maig de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 145 a 155/2016. 
 

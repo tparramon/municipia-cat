@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+2n+trimestre+
 pagines: 2
 paraules: 920
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/PLE+15102019SEU-BASSELLA/095bac74-95
 pagines: 1
 paraules: 256
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

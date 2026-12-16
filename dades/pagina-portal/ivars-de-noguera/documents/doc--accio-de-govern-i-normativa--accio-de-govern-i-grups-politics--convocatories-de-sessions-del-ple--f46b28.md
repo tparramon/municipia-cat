@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/Comunicaci%C3%B3_CONVOCATORIA
 pagines: 1
 paraules: 213
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

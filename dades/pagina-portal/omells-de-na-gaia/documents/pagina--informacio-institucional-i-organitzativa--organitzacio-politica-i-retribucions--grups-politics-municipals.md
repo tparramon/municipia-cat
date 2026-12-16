@@ -8,12 +8,10 @@ titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 data: "2018-12-03"
 pagines: 1
-paraules: 30
+paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)
-
 | Grup polític | Portaveu | Web | Indemnitzacions | Documents | Més informació | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | CIU |  |  |  |  |  |  |

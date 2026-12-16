@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/in
 data: "2018-12-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 216
+paraules: 213
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # ELS OMELLS DE NA GAIA
 
@@ -26,5 +26,3 @@ Els conreus són bàsicament de secà: oliveres, ametllers, vinyes i cereals. Co
 El paisatge és una barreja de bosc i terres cultivades. Els bancals de pedra salven els desnivells del terreny accidentat per aprofitar-ne la terra. Les roques donen una nota singular i hi són presents en tota la zona. Els arbres, les plantes i les flors donen un ampli ventall de tonalitats al paisatge segons l’època de l’any. Els boscos són de pins i alzines i en el sotabosc dominen els matolls i garrics.
 
 A la part baixa del poble hi trobem les instal·lacions lúdiques de la Societat Recreativa del poble: la piscina, el parc d’esbarjo, el cafè, la pista de ball i la pista poliesportiva.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)

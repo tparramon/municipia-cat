@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/INF+PMP+4T+TRIM+2021/78394902
 pagines: 1
 paraules: 27
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

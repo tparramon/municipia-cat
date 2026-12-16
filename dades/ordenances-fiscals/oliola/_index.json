@@ -4,7 +4,8 @@
   "nom": "Oliola",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://oliola.cat"
+  "web": "http://oliola.cat",
+  "slug_portal": "oliola"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2026
   ],
-  "pagines": 0
+  "pagines": 11,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-06d0d7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, taxa per la prestació del servei de gestió de residus municipals (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309170.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309170.pdf",
+   "fitxer": "documents/OF-2025-06d0d7.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "176f03c833367007",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20590005"
+  },
+  {
+   "id": "OF-2025-e9d1c5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa per la prestació del servei de gestió de residus municipals (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010767.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010767.pdf",
+   "fitxer": "documents/OF-2025-e9d1c5.md",
+   "pagines": 10,
+   "paraules": 3908,
+   "sha256": "b2c0a5c0910e050f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20590005"
+  }
+ ]
 }

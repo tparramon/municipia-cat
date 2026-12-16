@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/ACTA+NUMERO+1/31b11e0c-fb07-4fe0-beb
 pagines: 3
 paraules: 1037
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

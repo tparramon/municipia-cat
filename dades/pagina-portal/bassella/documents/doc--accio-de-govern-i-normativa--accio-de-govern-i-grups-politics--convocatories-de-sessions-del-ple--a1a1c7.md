@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/02102019SO-BASSELLA/e3cf8d18-f7f6-45
 pagines: 1
 paraules: 314
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

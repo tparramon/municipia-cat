@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/EQUIP+DE+GOVERN+2019-2023.pdf/6f87d7c4
 data: "2019"
 pdf: "https://seu-e.cat/documents/28399/0/EQUIP+DE+GOVERN+2019-2023.pdf/6f87d7c4-45c3-4ee7-ab21-156239753afb"
 pagines: 5
-paraules: 610
+paraules: 588
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,8 +60,7 @@ Títol tècnic superior en Indústria Agropecuària. Professió: Gerent en una d
 
 - **CONTACTE:** ajuntament@foradada.cat 
 
-- **RETRIBUCIONS:** 
-
+- **RETRIBUCIONS:**
 
 <!-- pàgina 4 -->
 
@@ -73,8 +72,7 @@ Regidor de l’Ajuntament des del maig de 2019. Nascut a Ponts l’ any 1945. Ca
 
 - **CONTACTE** : ajuntament@foradada.cat 
 
-- **RETRIBUCIONS:** 
-
+- **RETRIBUCIONS:**
 
 <!-- pàgina 5 -->
 

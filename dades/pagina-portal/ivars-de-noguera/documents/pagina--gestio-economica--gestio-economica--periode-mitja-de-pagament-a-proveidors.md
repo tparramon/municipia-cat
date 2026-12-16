@@ -11,7 +11,7 @@ font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Comunicació_PMP 1R TRIM 2019](https://seu-e.cat/documents/1506845/0/Comunicaci%C3%B3_PMP+1R+TRIM+2019/1b1c875c-0a0c-41b0-a044-9c0157a21bfc)
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/CONVOCATORIA+16.06.20/25f11ab4-fd9f-
 pagines: 1
 paraules: 148
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

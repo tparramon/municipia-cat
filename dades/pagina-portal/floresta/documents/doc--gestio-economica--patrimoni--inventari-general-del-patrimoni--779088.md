@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28109/0/Actualitzaci%C3%B3+inventari+a+31+12+2
 pagines: 3
 paraules: 506
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

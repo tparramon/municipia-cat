@@ -4,7 +4,8 @@
   "nom": "Prullans",
   "comarca": "Cerdanya",
   "provincia": "Lleida",
-  "web": "http://prullans.ddl.net"
+  "web": "http://prullans.ddl.net",
+  "slug_portal": "prullans"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 31,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-e44c0a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa de prestació del servei de recollida d'escombraries (BOPL 218)",
+   "data": "2024-11-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/218/202421809267.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/218/202421809267.pdf",
+   "fitxer": "documents/OF-2024-e44c0a.md",
+   "pagines": 1,
+   "paraules": 324,
+   "sha256": "30718b140232506a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+  },
+  {
+   "id": "OF-2024-343e3d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa de prestació del servei de recollida d'escombraries (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010523.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010523.pdf",
+   "fitxer": "documents/OF-2024-343e3d.md",
+   "pagines": 4,
+   "paraules": 1393,
+   "sha256": "3b1b17a68af6ed00",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+  },
+  {
+   "id": "OF-2025-82ed9c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPL 65)",
+   "data": "2025-04-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502607.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502607.pdf",
+   "fitxer": "documents/OF-2025-82ed9c.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "5e3b2c9b670136a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+  },
+  {
+   "id": "OF-2025-9707a4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPL 98)",
+   "data": "2025-05-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/98/20259804198.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/98/20259804198.pdf",
+   "fitxer": "documents/OF-2025-9707a4.md",
+   "pagines": 12,
+   "paraules": 6804,
+   "sha256": "52f0705728cdefc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+  },
+  {
+   "id": "OF-2026-d0208c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2018-01, taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 111)",
+   "data": "2026-06-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/111/202611104790.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/111/202611104790.pdf",
+   "fitxer": "documents/OF-2026-d0208c.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "465af002295152af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21750396"
+  },
+  {
+   "id": "OF-2026-d48676",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2018-01, taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 144)",
+   "data": "2026-07-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/144/202614406526.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/144/202614406526.pdf",
+   "fitxer": "documents/OF-2026-d48676.md",
+   "pagines": 12,
+   "paraules": 5491,
+   "sha256": "f1507e2d0d0f3615",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21750396"
+  }
+ ]
 }

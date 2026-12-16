@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CV-20181120/4ecb32db-83c6-403d-a3fa-
 pagines: 1
 paraules: 204
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

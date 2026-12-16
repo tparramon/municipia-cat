@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/3333066/0/ANUNCI+ADHESI%C3%93+CODI+CONDUCTA+DE
 pagines: 1
 paraules: 420
 extraccio: "doc (textutil)"
-motor: "3"
+motor: "6"
 ---
 ANUNCI DE L’ADHESIÓ AL MODEL DE CODI DE CONDUCTA DELS ALTS CÀRRECS DELS ENS LOCALS
 

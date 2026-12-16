@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1915173/0/I-3.8+LAREN/5430245b-b159-4139-8ddc-
 pagines: 1
 paraules: 20
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/13006243/Execuci%C3%B3+trimestral+3r+tri
 pagines: 2
 paraules: 882
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

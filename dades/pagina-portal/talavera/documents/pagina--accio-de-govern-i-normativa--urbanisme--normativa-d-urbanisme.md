@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Es pot accedir telemàticament al Registre de Planejament on.-line del Departament de Territori o bé consultar l'exemplar dipositat a les oficines de la Corporació.
 

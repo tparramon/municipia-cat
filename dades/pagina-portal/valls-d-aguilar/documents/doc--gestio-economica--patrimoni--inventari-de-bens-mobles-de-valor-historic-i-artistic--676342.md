@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Fals+dolmen+Conorbau/fb82ee30-773f-4
 pagines: 1
 paraules: 279
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

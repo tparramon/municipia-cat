@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Annex1-DECLARAC_RESP_PER-2021-01.doc
 pagines: 1
 paraules: 131
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 ANNEX 1 - DECLARACIÓ RESPONSABLE
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/Acta+ple+1-2021/de54cd1b-6ecf-4ec3-8
 pagines: 2
 paraules: 554
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

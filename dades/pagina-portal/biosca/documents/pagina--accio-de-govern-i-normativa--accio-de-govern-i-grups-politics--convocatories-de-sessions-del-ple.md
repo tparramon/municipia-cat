@@ -9,13 +9,17 @@ url: "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/accio-de-gove
 data: "2020-12-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 55
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2020
+
 [Convocatòria de la sessió ordinària del Ple de l'Ajuntament de Biosca - 20201228](https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d)
 
 [Convocatòria de la sessió extraordinària urgent de l'Ajuntament de Biosca - 20201127](https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+P.E-urgent.pdf/42d5524d-14f0-4ac7-a029-8011e2e081be)
+
+2019
 
 [Convocatòria de la sessió constitutiva de l'Auntament de Biosca - 20190615](https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b03a-6e8ab7679522)
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2803490/0/acta+escrutini.pdf/8370e015-c736-413
 pagines: 1
 paraules: 402
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

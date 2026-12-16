@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/29_05_2024-SO/28ef44a9-6597-4d9d-9b8
 pagines: 2
 paraules: 228
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

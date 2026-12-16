@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2803490/13829560/Primer+tom.+Inventari+de+b%C3
 pagines: 388
 paraules: 39640
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

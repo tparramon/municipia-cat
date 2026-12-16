@@ -8,9 +8,9 @@ titol: "Plec clausules"
 url: "https://seu-e.cat/documents/1393616/0/Plec+clausules/0e1bf3ef-903d-4550-ae4a-4ef27b46ae1f"
 pdf: "https://seu-e.cat/documents/1393616/0/Plec+clausules/0e1bf3ef-903d-4550-ae4a-4ef27b46ae1f"
 pagines: 16
-paraules: 7274
+paraules: 7169
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -81,7 +81,6 @@ mateixa manera que quan es gestiona directament el servei i, entre d'altres, la
 
 <!-- pàgina 2 -->
 
-
 ao ae, 17469 RIUMORS
 Tel. 972 53 42 10
 — Fax 972 53 42 72
@@ -143,8 +142,6 @@ de les modificacions que se li ordeni introduir al servei que incrementin les
 despeses o disminueixin la retribució.
 
 <!-- pàgina 3 -->
-
-
 
 Qe ae 17469 RIUMORS
 
@@ -208,7 +205,6 @@ h) L'incompliment de les obligacions essencials de l'empresari o de l'administra
 
 <!-- pàgina 4 -->
 
-
 ao ae, 17469 RIUMORS
 Tel. 972 53 42 10
 P Fax 972 53 42 72
@@ -262,8 +258,6 @@ l'Ajuntament ja que aquestes repercutiran al concessionari directament.
 setembre, mitjançant l'aplicació de l'IPC català.
 
 <!-- pàgina 5 -->
-
-
 
 ae qe 17469 RIUMORS
 
@@ -330,8 +324,6 @@ dies de l'any), hores extres i en la duració més amplia del període lectiu: F
 
 <!-- pàgina 6 -->
 
-
-
 a a 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -391,8 +383,6 @@ l'execució de les obres i instal-lacions al seu compte, com també dels comptes
 d'explotació i de la situació patrimonial en relació a la gestió del servei.
 
 <!-- pàgina 7 -->
-
-
 
 ae ge 17469 RIUMORS
 
@@ -463,8 +453,6 @@ cas, pel que estableix la legislació vigent.
 
 <!-- pàgina 8 -->
 
-
-
 pa qe 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -529,8 +517,6 @@ fins que aquelles causes desapareguin.
 enfront d'un incompliment contractual greu imputable al contractista.
 
 <!-- pàgina 9 -->
-
-
 
 Qe ge 17469 RIUMORS
 
@@ -597,7 +583,6 @@ d'indemnització.
 
 <!-- pàgina 10 -->
 
-
 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -661,8 +646,6 @@ capacitat.
 
 <!-- pàgina 11 -->
 
-
-
 ae ne 17469 RIUMORS
 m—— a
 
@@ -719,7 +702,6 @@ Llar d'infants.
 referida a la gestió d'una Llar d'infants.
 
 <!-- pàgina 12 -->
-
 
 17469 RIUMORS
 
@@ -790,7 +772,6 @@ Mercantil.
 
 <!-- pàgina 13 -->
 
-
 ae ae, 17469 RIUMORS
 Tel. 972 53 42 10
 Fax 972 53 42 72
@@ -855,8 +836,6 @@ corregeixin o esmenin els defectes o omissions davant la pròpia Mesa de
 
 <!-- pàgina 14 -->
 
-
-
 ae sa 17469 RIUMORS
 
 Tel. 972 53 42 10
@@ -915,7 +894,6 @@ presentar el document d'alta de l'impost relatiu a l'exercici corrent a l'epígr
 corresponent a l'objecte del contracte o el darrer rebut de l'impost, acompanyat
 
 <!-- pàgina 15 -->
-
 
 ae ae, 17469 RIUMORS
 Tel. 972 53 42 10
@@ -977,8 +955,6 @@ d'adjudicació.
 33.- Règim jurídic i jurisdicció competent.
 
 <!-- pàgina 16 -->
-
-
 
 a Qe 17469 RIUMORS
 

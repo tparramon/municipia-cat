@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/PLN_2024_1/ceabec1d-d167-412e-8c64-0
 pagines: 2
 paraules: 412
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

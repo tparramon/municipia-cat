@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOCATORIA+PLE+ORDINARI+MAR%C3%87+20
 pagines: 1
 paraules: 117
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

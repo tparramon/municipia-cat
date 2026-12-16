@@ -4,7 +4,8 @@
   "nom": "Alins",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://alins.ddl.net"
+  "web": "http://alins.ddl.net",
+  "slug_portal": "alins"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,77 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/alins/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-1c7341",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Impost de béns immobles (BOPL 214)",
+   "data": "2023-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/214/202321409167.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/214/202321409167.pdf",
+   "fitxer": "documents/OF-2023-1c7341.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "b206f37c570b09c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16323515"
+  },
+  {
+   "id": "OF-2023-01d5bd",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Impost de béns immobles (BOPL 247)",
+   "data": "2023-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010944.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010944.pdf",
+   "fitxer": "documents/OF-2023-01d5bd.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "651688b7f19b55cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16323515"
+  },
+  {
+   "id": "OF-2024-025c8e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxa de serveis de cementiri municipal (BOPL 14)",
+   "data": "2024-01-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/14/2024140325.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/14/2024140325.pdf",
+   "fitxer": "documents/OF-2024-025c8e.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "8ab7816ebc8d940e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16323515"
+  }
+ ]
 }

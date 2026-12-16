@@ -4,7 +4,8 @@
   "nom": "Estamariu",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://estamariu.ddl.net"
+  "web": "http://estamariu.ddl.net",
+  "slug_portal": "estamariu"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/estamariu/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 22,
   "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 203,
   "ocr": 0
@@ -40,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-fd5e1a",
@@ -58,25 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2022-a879bd",
-   "titol": "Acta del Ple extraordinària del 3 de novembre de 2022",
-   "data": "2022-11-03",
-   "url": "https://media.seu-e.cat/acteca/2508860009/2022/b8740c4d-3800-4d0f-a97b-d4dbaae4bd3b/22%2011%2003%20SE%205.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2508860009/2022/b8740c4d-3800-4d0f-a97b-d4dbaae4bd3b/22%2011%2003%20SE%205.pdf",
-   "fitxer": "documents/AP-2022-a879bd.md",
-   "pagines": 2,
-   "paraules": 924,
-   "sha256": "c9a3a4c0aa6acbaa",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-00d13f",
@@ -94,25 +80,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
-   "id": "AP-2022-a2a4a8",
-   "titol": "Acta del Ple ordinària del 12 de juliol de 2022",
-   "data": "2022-07-12",
-   "url": "https://media.seu-e.cat/acteca/2508860009/2022/37e96ce2-4dc8-45a1-88e4-18d276d7dd9e/22%2007%2012%20SO%204.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2508860009/2022/37e96ce2-4dc8-45a1-88e4-18d276d7dd9e/22%2007%2012%20SO%204.pdf",
-   "fitxer": "documents/AP-2022-a2a4a8.md",
-   "pagines": 14,
-   "paraules": 8110,
-   "sha256": "d5f707dea135b1e9",
+   "id": "AP-2022-a879bd",
+   "titol": "Acta del Ple extraordinària del 3 de novembre de 2022",
+   "data": "2022-11-03",
+   "url": "https://media.seu-e.cat/acteca/2508860009/2022/b8740c4d-3800-4d0f-a97b-d4dbaae4bd3b/22%2011%2003%20SE%205.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2508860009/2022/b8740c4d-3800-4d0f-a97b-d4dbaae4bd3b/22%2011%2003%20SE%205.pdf",
+   "fitxer": "documents/AP-2022-a879bd.md",
+   "pagines": 2,
+   "paraules": 924,
+   "sha256": "c9a3a4c0aa6acbaa",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 14,
-   "motor": "3"
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-7c87be",
@@ -130,7 +118,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-a2a4a8",
+   "titol": "Acta del Ple ordinària del 12 de juliol de 2022",
+   "data": "2022-07-12",
+   "url": "https://media.seu-e.cat/acteca/2508860009/2022/37e96ce2-4dc8-45a1-88e4-18d276d7dd9e/22%2007%2012%20SO%204.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2508860009/2022/37e96ce2-4dc8-45a1-88e4-18d276d7dd9e/22%2007%2012%20SO%204.pdf",
+   "fitxer": "documents/AP-2022-a2a4a8.md",
+   "pagines": 14,
+   "paraules": 8110,
+   "sha256": "d5f707dea135b1e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-81f05d",
@@ -148,7 +156,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-aa56a7",
@@ -166,7 +175,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-07f384",
@@ -184,7 +194,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 27,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-6bc404",
@@ -202,7 +213,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 27,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-a9fbe6",
@@ -220,7 +232,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-a88772",
@@ -238,7 +251,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-b80d8d",
@@ -256,7 +270,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-5baad3",
@@ -274,7 +289,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-dd9833",
@@ -292,7 +308,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-9173bc",
@@ -310,7 +327,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-7e501d",
@@ -328,7 +346,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-958d10",
@@ -346,7 +365,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-88dd2e",
@@ -364,7 +384,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-a6a754",
@@ -382,7 +403,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-5fb894",
@@ -400,7 +422,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2020-c56ec8",
@@ -418,7 +441,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/0/PMP+3R+TRIMESTRE+2020/23bf2947-bf4e-
 pagines: 1
 paraules: 28
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

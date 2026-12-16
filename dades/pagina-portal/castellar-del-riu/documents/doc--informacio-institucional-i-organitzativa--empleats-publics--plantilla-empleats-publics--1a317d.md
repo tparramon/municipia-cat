@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/4947267/0/PLANTILLA+2022+%28Pag.+20%29.pdf/598
 pagines: 77
 paraules: 34579
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

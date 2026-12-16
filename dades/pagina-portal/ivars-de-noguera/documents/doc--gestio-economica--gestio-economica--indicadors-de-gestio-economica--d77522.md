@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/11248973/Informe+anual+morositat+2020/
 pagines: 2
 paraules: 376
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

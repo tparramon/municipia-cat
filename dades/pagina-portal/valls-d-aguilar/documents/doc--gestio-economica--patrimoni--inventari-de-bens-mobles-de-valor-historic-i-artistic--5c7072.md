@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Castellot/4953a1ea-c8c4-49b9-a91d-5a
 pagines: 1
 paraules: 274
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

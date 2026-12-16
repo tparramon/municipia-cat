@@ -8,9 +8,9 @@ titol: "REGISTRE_D'ACTIVITATS_COM_A_RT_(PUBLIC)"
 url: "https://seu-e.cat/documents/28399/12103052/REGISTRE_D%27ACTIVITATS_COM_A_RT_%28PUBLIC%29/fb6ba7b3-a326-409b-af30-6d1929add9ff"
 pdf: "https://seu-e.cat/documents/28399/12103052/REGISTRE_D%27ACTIVITATS_COM_A_RT_%28PUBLIC%29/fb6ba7b3-a326-409b-af30-6d1929add9ff"
 pagines: 19
-paraules: 2701
+paraules: 2611
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -42,8 +42,6 @@ P. 1
 
 <!-- pàgina 2 -->
 
-
-
 ||**2. IMATGES**|
 |---|---|
 |Descripció|Gestió i control d'imatges|
@@ -61,12 +59,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 3 -->
-
-
 
 ||**3. PADRÓ MUNICIPAL**|
 |---|---|
@@ -85,12 +80,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 4 -->
-
-
 
 ||**4. REGISTRE D'ENTRADA I SORTIDA**|
 |---|---|
@@ -109,12 +101,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 5 -->
-
-
 
 ||**5. SOL·LICITUT DE DRETS D'HABEAS DATA**|
 |---|---|
@@ -133,12 +122,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 6 -->
-
-
 
 ||**6. RECURSOS HUMANS**|
 |---|---|
@@ -157,12 +143,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 7 -->
-
-
 
 ||**7. COMPTABILITAT**|
 |---|---|
@@ -181,12 +164,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 8 -->
-
-
 
 ||**8. TAXES I TRIBUTS**|
 |---|---|
@@ -205,12 +185,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 9 -->
-
-
 
 ||**9. DECLARACIÓ DELS MEMBRES ELECTES**|
 |---|---|
@@ -229,12 +206,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 10 -->
-
-
 
 ||**10. REGISTRE D'ANIMALS DE COMPANYIA**|
 |---|---|
@@ -253,12 +227,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 11 -->
-
-
 
 ||**11. REGISTRE DE PARELLES DE FET**|
 |---|---|
@@ -277,12 +248,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 12 -->
-
-
 
 ||**12. EXPEDIENTS**|
 |---|---|
@@ -301,12 +269,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 13 -->
-
-
 
 ||**13. CULTURA**|
 |---|---|
@@ -325,12 +290,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 14 -->
-
-
 
 ||**14. TRANSPARÈNCIA**|
 |---|---|
@@ -349,12 +311,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 15 -->
-
-
 
 ||**15. ARXIU**|
 |---|---|
@@ -373,12 +332,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 16 -->
-
-
 
 ||**16. URBANISME**|
 |---|---|
@@ -397,12 +353,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 17 -->
-
-
 
 ||**17. VIDEO VIGILÀNCIA**|
 |---|---|
@@ -421,12 +374,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 18 -->
-
-
 
 ||**18. XARXES SOCIALS I MÀRQUETING**|
 |---|---|
@@ -445,13 +395,9 @@ P. 1
 |Transferències<br>internacionals|No n'hi ha|
 
 
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 
 <!-- pàgina 19 -->
 
-
-
-**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida) 
-
+**AJUNTAMENT DE FORADADA** PLAÇA MAJOR, 1 - 25737 FORADADA (Lleida)
 

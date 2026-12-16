@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/02.+20150212.pdf/a73ca056-29be-4a29-94
 data: "2015-02-12"
 pdf: "https://seu-e.cat/documents/28399/0/02.+20150212.pdf/a73ca056-29be-4a29-9488-99ea70ac23c9"
 pagines: 9
-paraules: 4222
+paraules: 4166
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 4 de 20 de gener de 2015. Mitjançant el qual es resol atorgar a R. R. S.L.  el</u> termini d’un any i mig per a finalitzar les obres de rehabilitació d’un habitatge unifamiliar situat al carrer Tramuntana núm. 14 de Rubió de Dalt (Foradada).  El termini per a acabar les obres finalitzarà el dia 6/09/2016. 
 
 <u>DECRET NÚM. 5  de 22 de gener de 2015. Mitjançant el qual es resol justificar  la subvenció</u> per a la compensació econòmica dels càrrecs electes locals 2014, per import de 1.033,20€. 
@@ -83,8 +81,6 @@ S’adopta el compromís de mirar que cal fer al respecte i deixa a debat fins a
 3. La senyora alcaldessa, en relació amb Ràdio Foradada, informa que s’ha repassat l’expedient d’instal·lació de la ràdio i s’ha comprovat que no s’ha completat el protocol necessari per a operar a través de l’emissora i per tant, l’emissora no està legalitzada. S’informa que s’ha pensat en demanar pressupost a dos instal·ladors d’Artesa en relació als tràmits que caldria dur a terme per a legalitzar l’emissora. Segons com el millor fora deixar-ho
 
 <!-- pàgina 3 -->
-
-
 
 tot tal i com està sense donar de baixa l’emissora. 
 
@@ -117,8 +113,6 @@ Des d’alcaldia es proposa de donar un ajut de 800,00€.
 D’acord amb l’article 4.3 de la Llei 15/2010, de 5 de juliol,  de modificació de la Llei 3/2004, de 29 de desembre, de mesures contra la morositat en les operacions comercials; els tresorers, o en el seu defecte, els interventors de les Corporacions Locals han d’elaborar, amb caràcter
 
 <!-- pàgina 4 -->
-
-
 
 trimestral natural, un informe sobre el compliment dels terminis de pagament estipulats en la mateixa llei. 
 
@@ -156,8 +150,6 @@ Considerant que el dia 31 de desembre de 2014 es va publicar l'ORDRE AAM/387/201
 
 <!-- pàgina 5 -->
 
-
-
 _es dicten les normes per la seva presentació i els criteris de selecció d'estratègies de desenvolupament rural per a l'aplicació a Catalunya del desenvolupament local participatiu en el marc del Programa de desenvolupament rural de Catalunya 2014-2020,_ 
 
 Tenint en compte que el passat dia 26 de gener de 2015 es va dictar el decret d’alcaldia 8/2015 per a donar compliment als tràmits legals, 
@@ -190,8 +182,6 @@ En qualsevol cas, el mateix Reial Decret llei 20/2012 va disposar que la mencion
 
 <!-- pàgina 6 -->
 
-
-
 anual 1,5 vegades el salari mínim interprofessional establert en el Real Decret 1888/2011, de 30 de desembre. 
 
 En data 1 de gener de 2015 ha entrat en vigor _la Llei 36/2014, de 26 de desembre, de Pressupostos Generals de l’Estat per l’any 2015_ , que preveu a la seva Disposició Addicional 12a.U (de caràcter bàsic) que el personal al servei de l'Administració Pública pugui recuperar la mencionada paga extraordinària i addicional del mes de desembre de 2012. En concret, preveu <u>la possibilitat que cada Administració aboni al personal al seu servei l'equivalent a la part proporcional corresponent als primers 44 dies de la paga extraordinària, paga addicional de complement específic i pagues addicionals del mes de desembre de 2012, i la voluntat d'aquest</u> Ajuntament és procedir a la seva devolució, sempre que això sigui possible, i per a la nòmina del mes de febrer, atès que la mencionada recuperació per part de cada Administració Pública estarà condicionada al compliment dels criteris i procediments establerts en la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Estabilitat Financera. 
@@ -212,8 +202,6 @@ Per resolució de l’alcaldia número 11 de data 5 de febrer de 2015, es va res
 
 <!-- pàgina 7 -->
 
-
-
 de març, pel que s'aprova el text refós de la Llei reguladora de les Hisendes Locals, motiu pel qual compleix l'objectiu del deute públic. 
 
 - d) El darrer període mig de pagament a proveïdors informat és inferior a 30 dies. Es compleix de sobra la llei. 
@@ -233,8 +221,6 @@ Per altra banda, l'art. 14.1.a) de la Llei 35/2006, de 28 de novembre, de l'Impo
 Correspon a l'Alcaldessa, d'acord amb l'establert als art. 21.1.h) de la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local i 53.1.i) del Decret legislatiu 2/2003, de 28 d’abril pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya l'ordenació de la devolució de la paga extraordinària i addicional.
 
 <!-- pàgina 8 -->
-
-
 
 # Per tot això, 
 
@@ -267,8 +253,6 @@ Lluir el distintiu _Premi Administració Oberta 2014_ també en els fulls oficia
 Es proposa dos formats i s’accepta el del logo més gran a peu de pàgina.
 
 <!-- pàgina 9 -->
-
-
 
 Es sotmet a votació i s’aprova per unanimitat pels quatre membres presents en la sessió, dels cinc que legalment formen la corporació. 
 

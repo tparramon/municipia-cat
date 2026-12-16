@@ -10,32 +10,37 @@
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "sessions": 69,
-  "amb_documents": 10,
-  "documents": 10,
+  "sessions": 127,
+  "amb_documents": 68,
+  "documents": 76,
   "amb_ordre_del_dia": 60,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
-   "2026": 7,
-   "2025": 7,
-   "2024": 7,
-   "2023": 8,
-   "2022": 6,
+   "2026": 8,
+   "2025": 15,
+   "2024": 11,
+   "2023": 14,
+   "2022": 12,
    "2021": 7,
-   "2020": 4,
+   "2020": 8,
    "2019": 19,
-   "2018": 4
+   "2018": 4,
+   "2017": 1,
+   "2016": 4,
+   "2015": 4,
+   "2014": 6,
+   "2013": 3,
+   "2012": 3,
+   "2011": 6,
+   "2010": 2
   }
  },
- "avisos": [
-  "Enllaç",
-  "Més informació"
- ],
+ "avisos": [],
  "sessions": [
   {
    "organ": "PLE AJUNTAMENT",
@@ -164,6 +169,44 @@
    "id": "2026-03-17--ple-ajuntament--1-2026"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-03-17",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 17 de març de 2026",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2026/792b4dca-dd54-4159-b991-fb4cd77dd8cb/ACTA%20PLE%20MAR%c7%202026.pdf",
+     "id": "AP-2026-dd2493"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-03-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-12-16",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 16 de desembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/f10b4d4a-3721-4850-97b2-3136df7aaac9/ACTA%20PLE%20DESEMBRE%202025.pdf",
+     "id": "AP-2025-543552"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-12-16--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "7/2025",
    "data": "2025-10-14",
@@ -180,6 +223,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2025-10-14--ple-ajuntament--7-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-10-14",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 14 de octubre de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/06d9a4b4-51cc-42ba-b8b4-23c6e5ddd337/ACTA%20PLE%20OCTUBRE%202025.pdf",
+     "id": "AP-2025-403f3b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-10-14--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -200,6 +262,25 @@
    "id": "2025-08-12--ple-ajuntament--6-2025"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-08-12",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 12 de agost de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/d1227fc6-4933-4c23-b91f-480050ea7a01/ACTA%20PLE%20AGOST%202025.pdf",
+     "id": "AP-2025-1808c3"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-08-12--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "5/2025",
    "data": "2025-07-03",
@@ -216,6 +297,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2025-07-03--ple-ajuntament--5-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-07-03",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 3 de juliol de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/13c8a77e-da31-41f7-a9a2-b34073ac4660/ACTA%20PLE%20JULIOL%202025.pdf",
+     "id": "AP-2025-785612"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-07-03--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -236,6 +336,25 @@
    "id": "2025-06-03--ple-ajuntament--4-2025"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-06-03",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de juny de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/77293c76-97d6-43ab-8c01-93082abcf1bc/ACTA%20PLE%20EXTRAORDINARI%203%20JUNY%202025.pdf",
+     "id": "AP-2025-9c8262"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-06-03--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "3/2025",
    "data": "2025-04-29",
@@ -252,6 +371,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2025-04-29--ple-ajuntament--3-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-04-29",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 29 de abril de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/95110499-fbf3-425b-b6b5-046b47c0c060/ACTA%20PLE%20ORDINARI%2029%20ABRIL%202025.pdf",
+     "id": "AP-2025-2568fd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-04-29--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -272,6 +410,25 @@
    "id": "2025-04-01--ple-ajuntament--2-2025"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-04-01",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 1 de abril de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/9439a6ff-5fb3-49b3-91b7-4e213c8cc947/ACTA%20PLE%20EXTRAORDINARI%201%20ABRIL%202025.pdf",
+     "id": "AP-2025-8f92f0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-04-01--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "1/2025",
    "data": "2025-01-28",
@@ -288,6 +445,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2025-01-28--ple-ajuntament--1-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-01-28",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de gener de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2025/4aa27984-88a4-4b2d-918b-00bc7375d30d/ACTA%20PLE%20ORDINARI%2028%20GENER%202025.pdf",
+     "id": "AP-2025-ff7595"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-01-28--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -308,6 +484,25 @@
    "id": "2024-11-19--ple-ajuntament--7-2024"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-11-19",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 19 de novembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2024/5cd55b55-b417-48dc-a4b0-8c9364cf30b5/ACTA%20PLE%2019%20NOVEMBRE%202024%20EXT%20URGENT.pdf",
+     "id": "AP-2024-2bb503"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-11-19--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "6/2024",
    "data": "2024-10-29",
@@ -324,6 +519,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2024-10-29--ple-ajuntament--6-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-10-29",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 29 de octubre de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2024/caed11a5-e332-4b1f-8d46-082b471a4101/ACTA%20PLE%2029%20OCTUBRE%202024%20ORD.pdf",
+     "id": "AP-2024-d540fc"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-10-29--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -344,6 +558,30 @@
    "id": "2024-09-03--ple-ajuntament--5-2024"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-09-03",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 3 de setembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2024/48f00451-9709-408c-96c5-273e7a179fe8/ACTA%203%20SETEMBRE%202024%20EXT%20URGENT.pdf",
+     "id": "AP-2024-4ac828"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 3 de setembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2024/8617fad9-60f4-45b9-858f-4df07fee1ec5/ACTA%203%20SETEMBRE%202024%20EXT.pdf",
+     "id": "AP-2024-6b7a18"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-09-03--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "4/2024",
    "data": "2024-06-20",
@@ -360,6 +598,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2024-06-20--ple-ajuntament--4-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-06-20",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de juny de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2024/0558dd0b-eebc-40b9-97ab-2e610f05a3de/ACTA%20PLE%20ORDINARI%2020%20JUNY%202024.pdf",
+     "id": "AP-2024-bf2935"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-06-20--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -434,6 +691,25 @@
    "id": "2023-11-10--ple-ajuntament--7-2023"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-11-10",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 10 de novembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/98ebb10d-cf7a-4c65-bbbc-86ec585c721c/6%20Acta%2010.11.23.pdf",
+     "id": "AP-2023-519ea7"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-11-10--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "6/2023",
    "data": "2023-10-10",
@@ -450,6 +726,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2023-10-10--ple-ajuntament--6-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-10-10",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 10 de octubre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/dd684da4-090c-45ee-b750-394a9df40b64/5%20ACTA%20DEL%20PLE%2010.10.23.pdf",
+     "id": "AP-2023-553a91"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-10-10--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -470,6 +765,25 @@
    "id": "2023-09-12--ple-ajuntament--5-2023"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-09-12",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 12 de setembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/30980668-36a5-4259-9fe6-6e8add394229/4%20Acta_ACTA%20DEL%20PLE%2012.09.23.pdf",
+     "id": "AP-2023-8f769c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-09-12--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "4/2023",
    "data": "2023-06-27",
@@ -486,6 +800,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2023-06-27--ple-ajuntament--4-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-27",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/34bd3632-8616-4f29-8a9d-78e89ecbe5fc/3%20Acta%20Ple%20extraordinari%2027.06.2023.pdf",
+     "id": "AP-2023-08f9e2"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-27--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -513,7 +846,7 @@
    "hora": "13:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- Aprovació, si s’escau, de l’acta de la sessió anterior",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAprovació, si s’escau, de l’acta de la sessió anterior",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -542,6 +875,25 @@
    "id": "2023-05-02--ple-ajuntament--2-2023"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-05-02",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 2 de maig de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/ee365a98-5a8a-47f1-877d-0baeb04349b8/2%20Acta%20Ple%2002.05.23.pdf",
+     "id": "AP-2023-6f06dc"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-05-02--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "1/2023",
    "data": "2023-02-14",
@@ -558,6 +910,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2023-02-14--ple-ajuntament--1-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-02-14",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 14 de febrer de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2023/44067aea-c9bd-4988-8f04-6f8ccf6ca19c/1%20ACTA%20DEL%20PLE%2014.02.2023.pdf",
+     "id": "AP-2023-37a7cd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-02-14--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -578,6 +949,25 @@
    "id": "2022-12-13--ple-ajuntament--6-2022"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-12-13",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de desembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/0e25973f-08b6-4327-94c8-09e461253fac/ACTA%20DEL%20PLE%2013.12.22.pdf",
+     "id": "AP-2022-406fba"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-12-13--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "5/2022",
    "data": "2022-11-22",
@@ -596,6 +986,25 @@
    "id": "2022-11-22--ple-ajuntament--5-2022"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-11-22",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 22 de novembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/24994abd-cd39-4dbf-bce7-5ba0cabdd5de/ACTA%20DEL%20PLE%2022.11.22.pdf",
+     "id": "AP-2022-5e0450"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-11-22--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "4/2022",
    "data": "2022-10-11",
@@ -603,7 +1012,7 @@
    "hora": "12:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.- APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 19 DE JULIOL DE 2022.\nSEGON.- APROVACIÓ COMPTE GENERAL 2021.\nTERCER.- ACORD DEL PLE D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE CRÈDIT NÚM. 5/2022.\nQUART.- APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE MILLORA DELS ACCESSOS DE LA GUÀRDIA-LADA\nCINQUÈ. APROVACIÓ DEL PROJECTE DE REPAVIMENTACIÓ DEL TRAM DE MONTOLIU DE SEGARRA A MONTORNÉS DE SEGARRA.\nSISÈ.-DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ.- RATIFICAR DECRETS D’ALCALDIA\nVUITÈ.- APROVACIÓ, SI S’ESCAU, DELS ESTATUTS DELS MICROPOBLES DE CATALUNYA\nNOVÈ.- APROVACIÓ, SI S’ESCAU, DEL PLA LOCAL DE JOVENTUT 2022-2025\nDESÈ.- INFORME D’ALCALDIA\nONZÈ.- PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.-\nAPROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 19 DE JULIOL DE 2022.\nSEGON.-\nAPROVACIÓ COMPTE GENERAL 2021.\nTERCER.-\nACORD DEL PLE D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE CRÈDIT NÚM. 5/2022.\nQUART.-\nAPROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE MILLORA DELS ACCESSOS DE LA GUÀRDIA-LADA\nCINQUÈ\n. APROVACIÓ DEL PROJECTE DE REPAVIMENTACIÓ DEL TRAM DE MONTOLIU DE SEGARRA A MONTORNÉS DE SEGARRA.\nSISÈ.\n-DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ.-\nRATIFICAR DECRETS D’ALCALDIA\nVUITÈ.-\nAPROVACIÓ, SI S’ESCAU, DELS ESTATUTS DELS MICROPOBLES DE CATALUNYA\nNOVÈ.-\nAPROVACIÓ, SI S’ESCAU, DEL PLA LOCAL DE JOVENTUT 2022-2025\nDESÈ.-\nINFORME D’ALCALDIA\nONZÈ.-\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -614,6 +1023,25 @@
    "id": "2022-10-11--ple-ajuntament--4-2022"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-10-11",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 11 de octubre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/2dadd5db-6e13-4e45-8d83-da1376ba0526/20221111_ACTA%20DEL%20PLE%202022-0001%20[Acta%20Ple%20Ordinari%2012.10.22]%20(1).pdf",
+     "id": "AP-2022-ad8f8d"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-10-11--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "3/2022",
    "data": "2022-07-19",
@@ -621,7 +1049,7 @@
    "hora": "10:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. Aprovació de l’Acta de la sessió ordinària de data 12 d’abril de 2022.\nSEGON. Aprovar si s’escau de la nova memòria valorada de modificació de l’obra d’accessos Guardia Lada, del “Pla de Cooperació municipal d’Inversions”, al nucli de la Guardia Lada, municipi de Montoliu de Segarra.\nTERCER. Aprovar si s’escau, les festes locals. Establir els dies festius per l’any 2023 de Montoliu de Segarra, el dia 15 de setembre i el dia 29 d’agost, ambdós de 2023.\nQUART. Aprovar si s’escau la pròrroga del conveni elèctric de l’Ajuntament de Montoliu de Segarra d’adhesió al contracte 2019.03-D1 de l’Acord Marc de Subministrament d’energia elèctrica amb destinació a les Entitats Locals. Amb l’ACM. Associació Catalana de Municipis.\nCINQUÈ. Donar compte del decret de l’Aprovació de la Liquidació Pressupost 2021\nSISÈ. Donar compte Decrets d’Alcaldia.\nSETÈ. Ratificar els Decrets d’Alcaldia\nVUITÈ. Informes d’Alcaldia\nNOVÈ. Precs i preguntes.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAprovació de l’Acta de la sessió ordinària de data 12 d’abril de 2022.\nSEGON.\nAprovar si s’escau de la nova memòria valorada de modificació de l’obra d’accessos Guardia Lada, del “Pla de Cooperació municipal d’Inversions”, al nucli de la Guardia Lada, municipi de Montoliu de Segarra.\nTERCER.\nAprovar si s’escau,\nles festes locals. Establir els dies festius per l’any 2023 de Montoliu de Segarra, el dia 15 de setembre i el dia 29 d’agost, ambdós de 2023.\nQUART.\nAprovar si s’escau la pròrroga del conveni elèctric de l’Ajuntament de Montoliu de Segarra d’adhesió al contracte 2019.03-D1 de l’Acord Marc de Subministrament d’energia elèctrica amb destinació a les Entitats Locals. Amb l’ACM. Associació Catalana de Municipis.\nCINQUÈ.\nDonar compte del decret de l’Aprovació de la Liquidació Pressupost 2021\nSISÈ.\nDonar compte Decrets d’Alcaldia.\nSETÈ.\nRatificar els Decrets d’Alcaldia\nVUITÈ.\nInformes d’Alcaldia\nNOVÈ.\nPrecs i preguntes.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -630,6 +1058,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2022-07-19--ple-ajuntament--3-2022"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-07-19",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de juliol de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/bd9077d3-1ea3-43d7-aeea-fff79052e12a/Acta%20Ple%20%20Ordinari%2019.07.22.pdf",
+     "id": "AP-2022-a4bea6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-07-19--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -650,6 +1097,25 @@
    "id": "2022-04-12--ple-ajuntament--2-2022"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-04-12",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 12 de abril de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/e3ebf2c7-4881-429a-a48e-96f73feef89f/ACTA%202%20P.O%2012.04.2022.pdf",
+     "id": "AP-2022-799cfb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-04-12--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "01/2022",
    "data": "2022-03-01",
@@ -668,6 +1134,25 @@
    "id": "2022-03-01--ple-ajuntament--01-2022"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-03-01",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 1 de març de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2022/b4e6433d-f7aa-4431-818d-b0596ff53fb5/ACTA%201%20PE.%2001.03.2022.pdf",
+     "id": "AP-2022-1e12c0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-03-01--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "7/2021",
    "data": "2021-12-21",
@@ -675,7 +1160,7 @@
    "hora": "12:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINARIA DEL 5 D’OCTUBRE DE 2021\nSEGON. APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA MILLORA DE L'ACCESSIBILITAT I FUNCIONALITAT DE L'EDIFICI DE L'AJUNTAMENT DE MONTOLIU DE SEGARRA\nTERCER. ADJUDICACIÓ SI S’ESCAU, DEL L’OBRA “PLA PER AL FINANÇAMENT EN MATÈRIA DE SALUT, AL NUCLI De LA GUÀRDIA LADA. MUNICIPI DE MONTOLIU DE SEGARRA”.\nQUART. APROVAR, EL CONVENI PER LA CESSIÓ D’ÚS GRAUIT DE L’IMMOBLE MUNICIPAL “ESCOLA DE LA GUARDIA LADA” ENTRE L’AJUNTAMENT DE MONTOLIU DE SEGARRA I L’ASSOCIACIÓ DE PROPIETARIS DEL POBLE DE LA GUÀRDIA LADA.\nCINQUÈ. PROPOSTA D’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ AL CONTRACTE 2019.03-D1 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA (EXP. 2019.03).\nSISÈ. PROPOSTA DE MODIFICACIÓ DE L’ORDENANÇA FISCAL REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES\nSETÈ. APROVACIÓ DEL PRESSUPOST, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL I RELACIÓ DE LLOCS DE TREBALL DE L’EXERCICI 2022\nVUITÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nNOVÈ. RATIFCAR DECRETS D’ALCALDIA\nDESE. INFORME D’ALCALDIA\nONZÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINARIA DEL 5 D’OCTUBRE DE 2021\nSEGON.\nAPROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA MILLORA DE L'ACCESSIBILITAT I FUNCIONALITAT DE L'EDIFICI DE L'AJUNTAMENT DE MONTOLIU DE SEGARRA\nTERCER.\nADJUDICACIÓ SI S’ESCAU, DEL L’OBRA “PLA PER AL FINANÇAMENT EN MATÈRIA DE SALUT, AL NUCLI De LA GUÀRDIA LADA. MUNICIPI DE MONTOLIU DE SEGARRA”.\nQUART.\nAPROVAR, EL CONVENI PER LA CESSIÓ D’ÚS GRAUIT DE L’IMMOBLE MUNICIPAL “ESCOLA DE LA GUARDIA LADA” ENTRE L’AJUNTAMENT DE MONTOLIU DE SEGARRA I L’ASSOCIACIÓ DE PROPIETARIS DEL POBLE DE LA GUÀRDIA LADA.\nCINQUÈ.\nPROPOSTA D’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ AL CONTRACTE 2019.03-D1 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA (EXP. 2019.03).\nSISÈ.\nPROPOSTA DE MODIFICACIÓ DE L’ORDENANÇA FISCAL REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES\nSETÈ.\nAPROVACIÓ DEL PRESSUPOST, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL I RELACIÓ DE LLOCS DE TREBALL DE L’EXERCICI 2022\nVUITÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA\nNOVÈ.\nRATIFCAR DECRETS D’ALCALDIA\nDESE.\nINFORME D’ALCALDIA\nONZÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -693,7 +1178,7 @@
    "hora": "12:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINARIA DEL 18 DE MAIG DE 2021, L’ACTA DE LA SESSIÓ EXTRAORDINARIA DE 6 DE JULIOL DE 2021 I SESSIO EXTRAORDINARIA URGENT DE 9 D’AGOST DE 2021\nSEGON. ADJUDICAR L’OBRA PAVIMENTACIÓ D’UN TRAM DEL CARRER MAJOR DE MONTOLIU DE SEGARRA” PER IMPORT DE 32.471,61€ IVA INCLÒS\nTERCER. APROVACIÓ, SI S’ESCAU, EL PROJECTE “PROJECTE DE MILLORA DE L'ACCESSIBILITAT I FUNCIONALITAT A L’AJUNTAMENT DE MONTOLIU DE SEGARRA”\nQUART. PROPOSTA D’ACORD APROVACIÓ DEL COMPTE GENERAL 2020\nCINQUE.\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ. RATIFICAR ELS DECRETS D’ALCALDIA\nVUITÈ. INFORME D’ALCALDIA\nNOVÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINARIA DEL 18 DE MAIG DE 2021, L’ACTA DE LA SESSIÓ EXTRAORDINARIA DE 6 DE JULIOL DE 2021 I SESSIO EXTRAORDINARIA URGENT DE 9 D’AGOST DE 2021\nSEGON. ADJUDICAR L’OBRA\nPAVIMENTACIÓ D’UN TRAM DEL CARRER MAJOR DE MONTOLIU DE SEGARRA\n” PER IMPORT DE 32.471,61€ IVA INCLÒS\nTERCER.\nAPROVACIÓ, SI S’ESCAU, EL PROJECTE “PROJECTE DE MILLORA DE L'ACCESSIBILITAT I FUNCIONALITAT A L’AJUNTAMENT DE MONTOLIU DE SEGARRA”\nQUART. PROPOSTA D’ACORD APROVACIÓ DEL COMPTE GENERAL 2020\nCINQUE.\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ. RATIFICAR ELS DECRETS D’ALCALDIA\nVUITÈ. INFORME D’ALCALDIA\nNOVÈ. PRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -729,7 +1214,7 @@
    "hora": "12:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI S’ESCAU, DE L’ACTA DEL PLE ORDINARI DEL 19 DE GENER DE 2021, L’ACTA DEL PLE EXTRAORDINARI DE 16 DE FEBRER DE 2021 I L’ACTA DEL PLE EXTRAORDINARI DEL 20 D’ABRIL DE 2021.\nSEGON. APROVACIÓ, SI S’ESCAU, EL PROJECTE “URBANITZACIÓ CARRER DE LES FLORS I DE LA PLACETA DEL POU DE VILAGRASSETA” AMB UN PRESSUPOST DE 144.299,23€ IVA INCLÒS.\nTERCER. APROVAR, SI S’ESCAU, CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT D’INTERIOR DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT DE MONTOLIU DE SEGARRA PER A LA SEVA ADHESIÓ A LA XARXA DE RADIOCOMUNICACIONS D’EMERGÈNCIES I SEGURETAT DE CATALUNYA (RESCAT) PER A LA COORDINACIÓ EN MATÈRIA DE PROTECCIÓ CIVIL.\nQUART. RATIFICAR DECRETS D’ALCALDIA\nCINQUÈ. DONAR COMPTE DELS DECRETS\nSISÈ. INFORME D’ALCALDIA\nSETÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n. APROVACIÓ, SI S’ESCAU, DE L’ACTA DEL PLE ORDINARI DEL 19 DE GENER DE 2021, L’ACTA DEL PLE EXTRAORDINARI DE 16 DE FEBRER DE 2021 I L’ACTA DEL PLE EXTRAORDINARI DEL 20 D’ABRIL DE 2021.\nSEGON\n. APROVACIÓ, SI S’ESCAU, EL PROJECTE “URBANITZACIÓ CARRER DE LES FLORS I DE LA PLACETA DEL POU DE VILAGRASSETA” AMB UN PRESSUPOST DE 144.299,23€ IVA INCLÒS.\nTERCER\n. APROVAR, SI S’ESCAU, CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT D’INTERIOR DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT DE MONTOLIU DE SEGARRA PER A LA SEVA ADHESIÓ A LA XARXA DE RADIOCOMUNICACIONS D’EMERGÈNCIES I SEGURETAT DE CATALUNYA (RESCAT) PER A LA COORDINACIÓ EN MATÈRIA DE PROTECCIÓ CIVIL.\nQUART\n. RATIFICAR DECRETS D’ALCALDIA\nCINQUÈ\n. DONAR COMPTE DELS DECRETS\nSISÈ\n. INFORME D’ALCALDIA\nSETÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -801,7 +1286,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.- APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE 16 DE JUNY DE 2020.\nSEGON.- APROVACIÓ, SI ESCAU, DE L’ADHESIÓ AL PLA COMARCAL EN POLÍTIQUES D’IGUALTAT DE GÈNERE 2020-2020.\nTERCER. APROVACIÓ, SI S’ESCAU, DE LA MOCIÓ PER A LA SUFICIÈNCIA FINANCERA DELS ENS LOCALS.\nQUART. APROVACIÓ, SI S’ESCAU, DE LA CERTIFICACIÓ D’OBRES NÚM. 1 DE L’OBRA “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI MONTOLIU DE\nSEGARRA” PER UN IMPORT DE 41.523,03€ (IVA INCLÒS) DE DATA 28 DE SETEMBRE DE 2020.\nCINQUÈ. APROVACIÓ DEL COMPTE GENERAL DE L’EXERCICI 2019\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA.\nSETÈ. INFORME D’ALCALDIA.\nVUITÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.-\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE 16 DE JUNY DE 2020.\nSEGON.-\nAPROVACIÓ, SI ESCAU, DE L’ADHESIÓ AL PLA COMARCAL EN POLÍTIQUES D’IGUALTAT DE GÈNERE 2020-2020.\nTERCER.\nAPROVACIÓ, SI S’ESCAU, DE LA MOCIÓ PER A LA SUFICIÈNCIA FINANCERA DELS ENS LOCALS.\nQUART.\nAPROVACIÓ, SI S’ESCAU, DE LA CERTIFICACIÓ D’OBRES NÚM. 1 DE L’OBRA “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI MONTOLIU DE\nSEGARRA” PER UN IMPORT DE 41.523,03€ (IVA INCLÒS) DE DATA 28 DE SETEMBRE DE 2020.\nCINQUÈ\n. APROVACIÓ DEL COMPTE GENERAL DE L’EXERCICI 2019\nSISÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA.\nSETÈ.\nINFORME D’ALCALDIA.\nVUITÈ.\nPRECS I PREGUNTES.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -812,6 +1297,25 @@
    "id": "2020-10-13--ple-ajuntament--4-2020"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-10-13",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de octubre de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2020/943ea5b0-538c-4bb5-a7fb-af0176cdbefb/Acta4.2020.pdf",
+     "id": "AP-2020-db8163"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-10-13--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "3/2020",
    "data": "2020-06-16",
@@ -819,7 +1323,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.- APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 17 DE MARÇ DE 2020\nSEGON.- APROVACIÓ, SI ESCAU, DEL PLA ESTRATÈGIC PER AL DESENVOLUPAMENT LOCAL I L’OCUPACIÓ DE LA SEGARRA 2025\nTERCER. RATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nQUART. DONAR COMPTE DELS DECRETS D’ALCALDIA.\nCINQUÈ. INFORME D’ALCALDIA\nSISÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.-\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 17 DE MARÇ DE 2020\nSEGON.-\nAPROVACIÓ, SI ESCAU, DEL PLA ESTRATÈGIC PER AL DESENVOLUPAMENT LOCAL I L’OCUPACIÓ DE LA SEGARRA 2025\nTERCER.\nRATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nQUART.\nDONAR COMPTE DELS DECRETS D’ALCALDIA.\nCINQUÈ.\nINFORME D’ALCALDIA\nSISÈ.\nPRECS I PREGUNTES.",
    "documents": [
     {
      "titol": "CONVOCATORIA 16.06.20",
@@ -837,6 +1341,25 @@
    "id": "2020-06-16--ple-ajuntament--3-2020"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-06-16",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de juny de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2020/844e11bf-c05e-44a1-adb3-7849267766be/Acta3.2020.pdf",
+     "id": "AP-2020-2049e6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-06-16--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "2/2020",
    "data": "2020-03-17",
@@ -844,7 +1367,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 17 DE DESEMBRE DE 2019 I SESSIÓ EXTRAORDINÀRIA DE 18 DE FEBRER DE 2020.\nSEGON. ADJUDICAR, SI S’ESCAU, L’OBRA “CONSTRUCCIÓ DE PAVIMENT EN L’ACCÉS DE CABESTANY A LA CARRETERA L-243” .\nTERCER. ADJUDICAR, SI S’ESCAU, L’OBRA “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI DE MONTOLIU DE SEGARRA” .\nQUART. RATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nCINQUÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA.\nSISÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 17 DE DESEMBRE DE 2019 I SESSIÓ EXTRAORDINÀRIA DE 18 DE FEBRER DE 2020.\nSEGON.\nADJUDICAR, SI S’ESCAU, L’OBRA “CONSTRUCCIÓ DE PAVIMENT EN L’ACCÉS DE CABESTANY A LA CARRETERA L-243” .\nTERCER.\nADJUDICAR, SI S’ESCAU, L’OBRA “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI DE MONTOLIU DE SEGARRA” .\nQUART.\nRATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nCINQUÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA.\nSISÈ.\nPRECS I PREGUNTES.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -853,6 +1376,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2020-03-17--ple-ajuntament--2-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-03-17",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de març de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2020/6d76a505-c4f6-456c-9e67-e6293b95da2b/Acta%202.2020.pdf",
+     "id": "AP-2020-20fda5"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-03-17--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -873,6 +1415,25 @@
    "id": "2020-02-18--ple-ajuntament--1-2020"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-02-18",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 18 de febrer de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2020/90c37bcd-d206-4808-a3f3-068e64aaa798/Acta%201.2020.pdf",
+     "id": "AP-2020-5192ae"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-02-18--ple"
+  },
+  {
    "organ": "PLE AJUNTAMENT",
    "numero": "10/2019",
    "data": "2019-12-17",
@@ -880,7 +1441,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE LES ACTES DE LA SESSIÓ ORDINÀRIA DE 17 DE SETEMBRE DE 2019 I DE LES SESSIONS EXTRAORDINÀRIES DE 22 D’OCTUBRE I 19 DE NOVEMBRE DE 2019.\nSEGON. APROVACIÓ, SI ESCAU, DEL PLA DE DESPLEGAMENT PER TELEFÓNICA DE ESPAÑA D’UNA XARXA D’ACCÉS DE NOVA GENERACIÓ MITJANÇANT FIBRA ÒPTICA AL MUNICIPI DE MONTOLIU DE SEGARRA.\nTERCER. APROVACIÓ, SI ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ, MITJANÇANT PROCEDIMENT OBERT, PER L’OBRA DE REFORMA DE L’ENLLUMENAT PÚBLIC DE MONTOLIU DE SEGARRA, CONVOCANT LA SEVA LICITACIÓ.\nQUART. APROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ A L’ACORD MARC DEL SERVEI D’ASSEGURANCES DE DANYS A EDIFICACIONS I INSTAL·LACIONS (EXP. 2017.06), DE LA SEGONA PRÒRROGA DE L’ACORD MARC DEL SERVEI D’ASSEGURANCES (EXP. 2015.04).\nCINQUÈ. APROVACIÓ, SI ESCAU, DEL CONVENI ENTRE EL CONSELL COMARCAL DE LA SEGARRA I L’AJUNTAMENT DE MONTORNÈS DE SEGARRA PER LA PRESTACIÓ DE LES FUNCIONS DEL DELEGAT DE PROTECCIÓ DE DADES.\nSISÈ. APROVACIÓ, SI ESCAU, DEL PRESSUPOST 2020, BASES D’EXECUCIÓ, PLANTILLA DE PERSONAL I RELACIÓ DELS LLOCS DE TREBALL\nSETÈ. RATIFICAR, SI ESCAU, ELS DECRETS D’ALCALDIA\nVUITÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nNOVÈ. INFORME D’ALCALDIA\nDESÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ, SI ESCAU, DE LES ACTES DE LA SESSIÓ ORDINÀRIA DE 17 DE SETEMBRE DE 2019 I DE LES SESSIONS EXTRAORDINÀRIES DE 22 D’OCTUBRE I 19 DE NOVEMBRE DE 2019.\nSEGON.\nAPROVACIÓ, SI ESCAU, DEL PLA DE DESPLEGAMENT PER TELEFÓNICA DE ESPAÑA D’UNA XARXA D’ACCÉS DE NOVA GENERACIÓ MITJANÇANT FIBRA ÒPTICA AL MUNICIPI DE MONTOLIU DE SEGARRA.\nTERCER.\nAPROVACIÓ, SI ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ, MITJANÇANT PROCEDIMENT OBERT, PER L’OBRA DE REFORMA DE L’ENLLUMENAT PÚBLIC DE MONTOLIU DE SEGARRA, CONVOCANT LA SEVA LICITACIÓ.\nQUART.\nAPROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ A L’ACORD MARC DEL SERVEI D’ASSEGURANCES DE DANYS A EDIFICACIONS I INSTAL·LACIONS (EXP. 2017.06), DE LA SEGONA PRÒRROGA DE L’ACORD MARC DEL SERVEI D’ASSEGURANCES (EXP. 2015.04).\nCINQUÈ.\nAPROVACIÓ, SI ESCAU, DEL CONVENI ENTRE EL CONSELL COMARCAL DE LA SEGARRA I L’AJUNTAMENT DE MONTORNÈS DE SEGARRA PER LA PRESTACIÓ DE LES FUNCIONS DEL DELEGAT DE PROTECCIÓ DE DADES.\nSISÈ.\nAPROVACIÓ, SI ESCAU, DEL PRESSUPOST 2020, BASES D’EXECUCIÓ, PLANTILLA DE PERSONAL I RELACIÓ DELS LLOCS DE TREBALL\nSETÈ.\nRATIFICAR, SI ESCAU, ELS DECRETS D’ALCALDIA\nVUITÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA\nNOVÈ.\nINFORME D’ALCALDIA\nDESÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -925,7 +1486,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC. APROVACIÓ, SI ESCAU, DE L’INICI DE L’EXPEDIENT DE CONTRACTACIÓ DE LES OBRES DE “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI DE MONTOLIU DE SEGARRA”.",
+   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC.\nAPROVACIÓ, SI ESCAU, DE L’INICI DE L’EXPEDIENT DE CONTRACTACIÓ DE LES OBRES DE “REFORMA DE L’ENLLUMENAT PÚBLIC DEL MUNICIPI DE MONTOLIU DE SEGARRA”.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -949,7 +1510,7 @@
      "titol": "ACTA NÚMERO 8",
      "url": "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+8/eec54dab-ff3b-47d0-8647-d7c1849a6980",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21bcce",
-     "paraules": 5031
+     "paraules": 4800
     }
    ],
    "hora_fi": "10:18",
@@ -970,7 +1531,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. SORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS GENERALS DEL PRÒXIM 10 DE NOVEMBRE DE 2019.\nSEGON. APROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ AL CONTRACTE DERIVAT 2015.05-D02 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA ADJUDICAT PEL CONSORCI CATALÀ PEL DESENVOLUPAMENT LOCAL A L’EMPRESA ENDESA ENERGIA, SAU.\nTERCER. APROVACIÓ INICIAL, SI ESCAU, DE MODIFICACIÓ DE L’ORDENANÇA FISCAL DE L’IMPOST SOBRE DE BÉNS INMOBLES.\nQUART. APROVACIÓ INICIAL, SI ESCAU, DE MODIFICACIÓ DE L’ORDENANÇA FISCAL DE L’IMPOST DE VEHICLES DE TRACCIÓ MECÀNICA\nCINQUÈ. APROVACIÓ, SI ESCAU, DE LA MOCIÓ DE RESPOSTA A LA SENTÈNCIA DEL TRIBUNAL SUPREM I PER DEMANAR L’AMNISTIA PER A LES PERSONES PRESES POLÍTIQUES CATALANES I EN DEFENSA DEL DRET D’AUTODETERMINACIÓ.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nSORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS GENERALS DEL PRÒXIM 10 DE NOVEMBRE DE 2019.\nSEGON.\nAPROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTOLIU DE SEGARRA D’ADHESIÓ AL CONTRACTE DERIVAT 2015.05-D02 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA ADJUDICAT PEL CONSORCI CATALÀ PEL DESENVOLUPAMENT LOCAL A L’EMPRESA ENDESA ENERGIA, SAU.\nTERCER.\nAPROVACIÓ INICIAL, SI ESCAU, DE MODIFICACIÓ DE L’ORDENANÇA FISCAL DE L’IMPOST SOBRE DE BÉNS INMOBLES.\nQUART.\nAPROVACIÓ INICIAL, SI ESCAU, DE MODIFICACIÓ DE L’ORDENANÇA FISCAL DE L’IMPOST DE VEHICLES DE TRACCIÓ MECÀNICA\nCINQUÈ\n. APROVACIÓ, SI ESCAU, DE LA MOCIÓ DE RESPOSTA A LA SENTÈNCIA DEL TRIBUNAL SUPREM I PER DEMANAR L’AMNISTIA PER A LES PERSONES PRESES POLÍTIQUES CATALANES I EN DEFENSA DEL DRET D’AUTODETERMINACIÓ.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -994,7 +1555,7 @@
      "titol": "ACTA NÚMERO 7",
      "url": "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+7/91b38eb8-5757-464c-b250-704b12e48a1f",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd4677",
-     "paraules": 1934
+     "paraules": 1808
     }
    ],
    "hora_fi": "10:18",
@@ -1015,7 +1576,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 2 DE JULIOL DE 2019\nSEGON. APROVACIÓ, SI ESCAU, DEL COMPTE GENERAL DEL 2018\nTERCER. APROVACIÓ, SI ESCAU, DE LA RETENCIÓ DE CRÈDIT PRESSUPOSTARI\nQUART. APROVACIÓ, SI ESCAU, DE LA MODIFICACIÓ DE CRÈDIT 2/2019 DEL PRESSUPOST VIGENT\nCINQUÈ. RATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 2 DE JULIOL DE 2019\nSEGON.\nAPROVACIÓ, SI ESCAU, DEL COMPTE GENERAL DEL 2018\nTERCER.\nAPROVACIÓ, SI ESCAU, DE LA RETENCIÓ DE CRÈDIT PRESSUPOSTARI\nQUART.\nAPROVACIÓ, SI ESCAU, DE LA MODIFICACIÓ DE CRÈDIT 2/2019 DEL PRESSUPOST VIGENT\nCINQUÈ.\nRATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA\nSISÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1039,7 +1600,7 @@
      "titol": "ACTA NÚMERO 6",
      "url": "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+6/f8fb07d0-205e-4377-8330-7bab2fedd550",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--532146",
-     "paraules": 2524
+     "paraules": 2374
     }
    ],
    "hora_fi": "12:18",
@@ -1060,7 +1621,7 @@
    "hora": "11:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. PRESA DE POSESSIÓ DE LA REGIDORA EVA BONET BAQUÉ.\nSEGON. APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 15 DE JUNY DE 2019.\nTERCER. ESTABLIMENT DEL RÈGIM DE DEDICACIÓ DELS MEMBRES POLÍTICS DE LA CORPORACIÓ, I DEL SEU RÈGIM DE RETRIBUCIONS I INDEMNITZACIONS.\nQUART. APROVACIÓ, SI ESCAU, DELS DIES FESTIUS LOCALS PER L’ANY 2020 DE CADA NUCLI.\nCINQUÈ. ESTABLIR LA PERIODICITAT DE LES SESSIONS PLENÀRIES.\nSISÈ. CREACIÓ I COMPOSICIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES.\nSETÈ. DONAR COMPTE DE LA CONSTITUCIÓ DELS GRUPS POLÍTICS MUNICIPALS.\nVUITÈ. DONAR COMPTE DEL NOMENAMENT DEL TINENT D’ALCALDE\nNOVÈ. DONAR COMPTE DE LES DELEGACIONS ESPECÍFIQUES ALS REGIDORS DE LA CORPORACIÓ.\nDESÈ. DONAR COMPTE DEL NOMENAMENT DELS REPRESENTANTS DE L’ALCALDE EN NUCLIS AGREGATS, QUE NO CONSTITUEIXEN ENTITAT LOCAL.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nPRESA DE POSESSIÓ DE LA REGIDORA EVA BONET BAQUÉ.\nSEGON.\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DE 15 DE JUNY DE 2019.\nTERCER.\nESTABLIMENT DEL RÈGIM DE DEDICACIÓ DELS MEMBRES POLÍTICS DE LA CORPORACIÓ, I DEL SEU RÈGIM DE RETRIBUCIONS I INDEMNITZACIONS.\nQUART.\nAPROVACIÓ, SI ESCAU, DELS DIES FESTIUS LOCALS PER L’ANY 2020 DE CADA NUCLI.\nCINQUÈ.\nESTABLIR LA PERIODICITAT DE LES SESSIONS PLENÀRIES.\nSISÈ.\nCREACIÓ I COMPOSICIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES.\nSETÈ.\nDONAR COMPTE DE LA CONSTITUCIÓ DELS GRUPS POLÍTICS MUNICIPALS.\nVUITÈ.\nDONAR COMPTE DEL NOMENAMENT DEL TINENT D’ALCALDE\nNOVÈ.\nDONAR COMPTE DE LES DELEGACIONS ESPECÍFIQUES ALS REGIDORS DE LA CORPORACIÓ.\nDESÈ.\nDONAR COMPTE DEL NOMENAMENT DELS REPRESENTANTS DE L’ALCALDE EN NUCLIS AGREGATS, QUE NO CONSTITUEIXEN ENTITAT LOCAL.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1105,7 +1666,7 @@
    "hora": "11:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC. Constitució de la nova Corporació Municipal.\na) Constitució de la Mesa d’Edat, formada pels Regidors electes de major i menor edat presents a l’acte.\nb) Acreditació dels Regidors electes davant la Mesa d’edat, mitjançant la presentació de la Credencial expedida per la Junta Electoral de Zona i el Document Nacional d’Identitat. A més hauran d’aportar la declaració de béns i incompatibilitats.\nc) Formulació del jurament o promesa del càrrec, mitjançant la fórmula legalment prevista d’acatament a la Constitució, a l’efecte d’adquirir la plenitud de les seves funcions.\nd) Elecció de l’Alcalde de Montoliu de Segarra.\nEs prega que en cas de no poder assistir ho comuniqui a aquesta Alcaldia, a través de la seva Secretaria General indicant els motius que ho justifiquin",
+   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC.\nConstitució de la nova Corporació Municipal.\na) Constitució de la Mesa d’Edat, formada pels Regidors electes de major i menor edat presents a l’acte.\nb) Acreditació dels Regidors electes davant la Mesa d’edat, mitjançant la presentació de la Credencial expedida per la Junta Electoral de Zona i el Document Nacional d’Identitat. A més hauran d’aportar la declaració de béns i incompatibilitats.\nc) Formulació del jurament o promesa del càrrec, mitjançant la fórmula legalment prevista d’acatament a la Constitució, a l’efecte d’adquirir la plenitud de les seves funcions.\nd) Elecció de l’Alcalde de Montoliu de Segarra.\nEs prega que en cas de no poder assistir ho comuniqui a aquesta Alcaldia, a través de la seva Secretaria General indicant els motius que ho justifiquin",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1150,7 +1711,7 @@
    "hora": "11:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- APROVACIÓ, SI ESCAU, DE L’ACTA DEL PLE ORDINÀRI DE 14 DE MAIG DE 2019.",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAPROVACIÓ, SI ESCAU, DE L’ACTA DEL PLE ORDINÀRI DE 14 DE MAIG DE 2019.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1195,7 +1756,7 @@
    "hora": "11:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- APROVAR LES ACTES DE LES SESSIONS ANTERIORS, SI ESCAU.\n2.- DONAR COMPTE I/O RATIFICAR DECRETS D’ALCALDIA.\n3.- INFORME D’ALCALDIA\n4.- PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAPROVAR LES ACTES DE LES SESSIONS ANTERIORS, SI ESCAU.\n2.-\nDONAR COMPTE I/O RATIFICAR DECRETS D’ALCALDIA.\n3.-\nINFORME D’ALCALDIA\n4.-\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1240,7 +1801,7 @@
    "hora": "11:00",
    "lloc": "SALA DE PLENS DE L'AJUNTAMENT",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LA MESA ELECTORAL AMB MOTIU DE LES ELECCIONS MUNICIPALS QUE SE CELEBRARAN EL PROPER 26 DE MAIG DE 2019\n2.APROVACIÓ, SI S’ESCAU DEL CONVENI DE COL·LABORACIÓ AMB LA DIRECCIÓ GENERAL DE TRÀNSIT.\n3.- DONAR COMPTE I/O RATIFICAR DECRETS D’ALCALDIA.",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1\n.SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LA MESA ELECTORAL AMB MOTIU DE LES ELECCIONS MUNICIPALS QUE SE CELEBRARAN EL PROPER 26 DE MAIG DE 2019\n2\n.APROVACIÓ, SI S’ESCAU DEL CONVENI DE COL·LABORACIÓ AMB LA DIRECCIÓ GENERAL DE TRÀNSIT.\n3.-\nDONAR COMPTE I/O RATIFICAR DECRETS D’ALCALDIA.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1285,7 +1846,7 @@
    "hora": "13:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LA MESA ELECTORAL AMB MOTIU DE LES ELECCIONS CORTS GENERALS QUE SE CELEBRARAN EL PROPER 28 D’ABRIL DE 2019",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1\n.SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LA MESA ELECTORAL AMB MOTIU DE LES ELECCIONS CORTS GENERALS QUE SE CELEBRARAN EL PROPER 28 D’ABRIL DE 2019",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1303,7 +1864,7 @@
    "hora": "11:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "1.- Aprovació de l’acta de la sessió anterior.\n2.- Aprovació, si s’escau, de l’adjudicació del contracte d’obres “Pavimentació de l’accés nord de la Guàrdia-Lada” mitjançant procediment obert simplificat.\n3.- Aprovació, si s’escau, del model de control intern (Reial Decret 424/2017, de 28 d’abril, pel qual es regula el règim jurídic del control intern de les entitats del sector públic local)\n4.- Aprovació inicial, si s’escau, del pressupost per a l’exercici 2019.\n5.- Donar compte i/o ratificar Decrets d’alcaldia.\n6.- Informes d’alcaldia\nPrecs i preguntes",
+   "ordre_del_dia": "1.-\nAprovació de l’acta de la sessió anterior.\n2.-\nAprovació, si s’escau, de l’adjudicació del contracte d’obres “Pavimentació de l’accés nord de la Guàrdia-Lada” mitjançant procediment obert simplificat.\n3\n.- Aprovació, si s’escau, del model de control intern (Reial Decret 424/2017, de 28 d’abril, pel qual es regula el règim jurídic del control intern de les entitats del sector públic local)\n4.-\nAprovació inicial, si s’escau, del pressupost per a l’exercici 2019.\n5.-\nDonar compte i/o ratificar Decrets d’alcaldia.\n6\n.- Informes d’alcaldia\nPrecs i preguntes",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1321,7 +1882,7 @@
    "hora": "11:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- Aprovació de l’acta de la sessió anterior.\n2.- Aprovació, si s’escau, del compte general exercici 2017\n3.- Aprovació, si s’escau, de la modificació de crèdit núm. 3\n3.- Donar compte i/o ratificar Decrets d’alcaldia.\n4.- Informes d’alcaldia\n5.- Aprovació, si s’escau, del plec de clàusules de la licitació del concurs per a l’obra de Pavimentació de l’accés nord de la Guàrdia Lada.\n6.- Precs i preguntes",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAprovació de l’acta de la sessió anterior.\n2.-\nAprovació, si s’escau, del compte general exercici 2017\n3\n.- Aprovació, si s’escau, de la modificació de crèdit núm. 3\n3.-\nDonar compte i/o ratificar Decrets d’alcaldia.\n4\n.- Informes d’alcaldia\n5\n.- Aprovació, si s’escau, del plec de clàusules de la licitació del concurs per a l’obra de Pavimentació de l’accés nord de la Guàrdia Lada.\n6.-\nPrecs i preguntes",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1339,7 +1900,7 @@
    "hora": "11:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- Aprovació de l’acta de la sessió anterior.\n2.- Aprovació, si s’escau, l’adquisició d’una finca (parcel.la 232 polígon 04) anomenada Tros del Castell per a acondicionar la via principal d’entrada al poble de Montoliu de Segarra.\n3.- Aprovació, si s’escau, del carrerer digital del municipi de Montoliu de Segarra\n4.- Aprovació, si s’escau, d’adhesió al Conveni marc de col·laboració entre el Departament de Governació i Administracions Públiques, en nom de l’Administració de la Generalitat de Catalunya, el Consorci Localret, l’Ajuntament de Barcelona i el Consorci Administració Oberta Electrònica de Catalunya per a l’impuls i el desenvolupament de la interoperabilitat dels sistemes d’informació de les administracions catalanes.\n5.- Aprovació, si s’escau, del conveni de delegació de les competències de gestió de residus municipals entre l’Ajuntament de Montoliu de Segarra i el CC Segarra.\n6.- Aprovació, si s’escau, per deixar sense efecte l’acord de desafectació de part del local social de la Guàrdia-Lada de bé de domini públic a bé patrimonial.\n7.- Aprovar, si s’escau, el Codi de conducta dels alts càrrecs de l’Ajuntament de Montoliu de Segarra, d’cord amb l’article 55.3 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern.\n8.- Aprovar, si s’escau, el Pla econòmic Financer pels exercicis 2018-2019.\n9.- Donar compte i/o ratificar Decrets d’alcaldia.\n10.- Informes d’alcaldia\n11.- Precs i preguntes",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAprovació de l’acta de la sessió anterior.\n2.-\nAprovació, si s’escau, l’adquisició d’una finca (parcel.la 232 polígon 04) anomenada Tros del Castell per a acondicionar la via principal d’entrada al poble de Montoliu de Segarra.\n3.-\nAprovació, si s’escau, del carrerer digital del municipi de Montoliu de Segarra\n4.-\nAprovació, si s’escau, d’adhesió al Conveni marc de col·laboració entre el Departament de Governació i Administracions Públiques, en nom de l’Administració de la Generalitat de Catalunya, el Consorci Localret, l’Ajuntament de Barcelona i el Consorci Administració Oberta Electrònica de Catalunya per a l’impuls i el desenvolupament de la interoperabilitat dels sistemes d’informació de les administracions catalanes.\n5.-\nAprovació, si s’escau, del conveni de delegació de les competències de gestió de residus municipals entre l’Ajuntament de Montoliu de Segarra i el CC Segarra.\n6.-\nAprovació, si s’escau, per deixar sense efecte l’acord de desafectació de part del local social de la Guàrdia-Lada de bé de domini públic a bé patrimonial.\n7.-\nAprovar, si s’escau, el Codi de conducta dels alts càrrecs de l’Ajuntament de Montoliu de Segarra, d’cord amb l’article 55.3 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern.\n8.-\nAprovar, si s’escau, el Pla econòmic Financer pels exercicis 2018-2019.\n9.-\nDonar compte i/o ratificar Decrets d’alcaldia.\n10\n.- Informes d’alcaldia\n11.-\nPrecs i preguntes",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1357,7 +1918,7 @@
    "hora": "11:30",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA:\n1.- Aprovació de les actes de les tres sessions anteriors.\n2.- Aprovació, si s’escau, inicial de la desafectació de part del local social de la Guàrdia-Lada de bé de domini públic a bé patrimonial.\n3.- Aprovació, si s’escau, plecs de clàusules administratives particulars per l’arrendament mitjançant concurs de dos despatxos del local social de la Guàrdia-Lada.\n4.- Aprovació, si s’escau, del nomenament de la secretària del Jutjat de Pau de Montoliu de Segarra\n5.- Aprovació, si s’escau, del Pressupost de la corporació per a l’any 2018, les bases d’execució i la plantilla de personal.\n6.- Donar compte i/o ratificar Decrets d’alcaldia.\n7.- Informes d’alcaldia\n8.- Precs i preguntes",
+   "ordre_del_dia": "ORDRE DEL DIA:\n1.-\nAprovació de les actes de les tres sessions anteriors.\n2.-\nAprovació, si s’escau, inicial de la desafectació de part del local social de la Guàrdia-Lada de bé de domini públic a bé patrimonial.\n3.-\nAprovació, si s’escau, plecs de clàusules administratives particulars per l’arrendament mitjançant concurs de dos despatxos del local social de la Guàrdia-Lada.\n4.-\nAprovació, si s’escau, del nomenament de la secretària del Jutjat de Pau de Montoliu de Segarra\n5.-\nAprovació, si s’escau, del Pressupost de la corporació per a l’any 2018, les bases d’execució i la plantilla de personal.\n6.-\nDonar compte i/o ratificar Decrets d’alcaldia.\n7\n.- Informes d’alcaldia\n8.-\nPrecs i preguntes",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1366,6 +1927,592 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2018-01-23--ple-ajuntament--1-2018"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-01-24",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 24 de gener de 2017",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2017/9c15aaf4-bfc9-4fe5-b3a6-633b28d50646/acta%2024-1-17.pdf",
+     "id": "AP-2017-6dd6f9"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-01-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-10-04",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 4 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/8ed8b2b3-6f4d-48cb-aef5-09db9e118288/acta%204-10-16.pdf",
+     "id": "AP-2016-c0b611"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 4 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/1f3f21f1-6b54-4e91-aa69-2293cbdd2bb4/acta%204-10-16.pdf",
+     "id": "AP-2016-1370ef"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 4 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/f8099e73-246f-4167-b601-25de02350076/acta%204-10-16.pdf",
+     "id": "AP-2016-310385"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-10-04--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-07-19",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de juliol de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/f5627f28-f5a9-4d67-a278-59049109e7ad/ACTA%2019-7-16.pdf",
+     "id": "AP-2016-afd147"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-07-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-05-31",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 31 de maig de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/9b0e2aed-7497-489a-96cb-5cfcde77e0ac/Acta%20Ple%20(31.05.16).docx",
+     "id": "AP-2016-c32149"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-05-31--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-01-26",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 26 de gener de 2016",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2016/9f1d9027-8ff7-4c87-85fa-ad8c11cae065/Acta%20Ple%20(26.01.16).docx",
+     "id": "AP-2016-d26343"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-01-26--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-11-03",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 3 de novembre de 2015",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2015/9d3d2ec1-b237-4af6-a07f-df76d01cdd99/Acta%20Ple%20(3.11.15).docx",
+     "id": "AP-2015-c8c821"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-11-03--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-06-13",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de juny de 2015",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2015/3db32fbb-7e96-4698-b273-bb1ff6a05e96/Acta%20Ple%20Constituci%f3%20Aj.%20(13.06.15).pdf",
+     "id": "AP-2015-3a48a6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-06-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-05-05",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 5 de maig de 2015",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2015/0ea91cf3-a4b2-404e-a2f2-27b2d1428d60/Acta%20P.O%20(5.5.15).pdf",
+     "id": "AP-2015-0c6d21"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-05-05--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-01-27",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de gener de 2015",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2015/63298a0f-3ba3-44af-9d7f-97c6ddd4131e/Acta%20P.E%20(27.01.15).pdf",
+     "id": "AP-2015-0b1454"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 27 de gener de 2015",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2015/4f6ab6aa-f0d9-46d3-a0e7-bd733b0673bc/Acta%20P.E%20(27.01.15).pdf",
+     "id": "AP-2015-b3a284"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-01-27--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-12-16",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de desembre de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/81dc665c-161d-4546-a60f-e224123cc0ee/Acta%20P.O%2016.12.14.pdf",
+     "id": "AP-2014-061ea0"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 16 de desembre de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/c35b12a9-fdc0-4b11-a5a2-b40cf927f08b/Acta%20P.O%2016.12.14.pdf",
+     "id": "AP-2014-9da19c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-12-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-07-15",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de juliol de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/c8159186-1ad8-44e7-86a0-046897e49239/acta%20n%fam.%205.pdf",
+     "id": "AP-2014-c912e0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-07-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-06-10",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 10 de juny de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/8e81eb34-5975-4495-8453-d056d91a7454/acta%20n%fam.4.pdf",
+     "id": "AP-2014-eb3859"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-06-10--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-04-15",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de abril de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/293246b1-51f9-496f-920b-6e6e730eb988/Acta%20P.O%2015.04.14.docx",
+     "id": "AP-2014-869ebc"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-04-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-03-04",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 4 de març de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/86f332c3-76f8-4bb5-8874-59061de67c5c/Acta%20P.O%204.3.14.docx",
+     "id": "AP-2014-c6e4e8"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 4 de març de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/1ef10b50-dcdd-4324-a1ca-fb8c7197f1b5/Acta%20P.O%204.3.14.docx",
+     "id": "AP-2014-28482b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-03-04--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-02-04",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 4 de febrer de 2014",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2014/104e1bf3-6158-4ab1-9533-7405491f84a9/Acta%20P.O%204.2.14.docx",
+     "id": "AP-2014-90f507"
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-02-04--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-10-01",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 1 de octubre de 2013",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2013/9e08b4b5-cb2a-4838-aa6b-92458f4fdd20/Acta%20P.O.%201.10.13.docx",
+     "id": "AP-2013-1aca37"
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-10-01--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-05-07",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 7 de maig de 2013",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2013/75a87b0f-892b-44b3-9f51-3809458fffd8/acta%20%202.pdf",
+     "id": "AP-2013-b771c7"
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-05-07--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-01-29",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 29 de gener de 2013",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2013/8d90288a-772b-4f64-96fa-4251dd68a3cc/ACTA%2029-1-13.pdf",
+     "id": "AP-2013-48bb29"
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-01-29--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-11-06",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 6 de novembre de 2012",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2012/5e1c5879-9028-427e-9c31-7bdfdb52c392/acta%204-11.pdf",
+     "id": "AP-2012-b8578c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-11-06--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-06-12",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 12 de juny de 2012",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2012/46fb159d-fc6c-4cb6-b7bc-9c46592dd578/ACTA%202.pdf",
+     "id": "AP-2012-9d248c"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 12 de juny de 2012",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2012/0d66f7af-1fa0-4924-8b9b-938ae04a1328/ACTA%202.pdf",
+     "id": "AP-2012-dfa338"
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-06-12--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-03-27",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 27 de març de 2012",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2012/463fb219-221a-496a-b41e-451c3b2d3813/acta%20ple.pdf",
+     "id": "AP-2012-b8fab5"
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-03-27--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-12-20",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de desembre de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/d1fa266b-d261-41f9-b152-49417db2e528/acta%20sessi%f3%20ple.pdf",
+     "id": "AP-2011-cc3c8d"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-12-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-29",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 29 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/2e4ffbfc-b582-4259-9b35-ce4ba3ae8308/29.06.11.pdf",
+     "id": "AP-2011-c76ea6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-29--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-11",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/cd9eeb76-4a81-43ed-bbf8-528130b125fa/11.06.11.pdf",
+     "id": "AP-2011-1873f4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-08",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 8 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/276b78f2-3993-4c36-b56e-3308757af1a7/08.06.11.pdf",
+     "id": "AP-2011-ace18c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-08--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-05-13",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de maig de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/c1b5430a-a21d-4b7f-8758-ae38df628f31/13.05.11.pdf",
+     "id": "AP-2011-1dd9c6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-05-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-04-01",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 1 de abril de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/b8db1b04-7fa1-4980-9cab-2f908416718a/01.04.11.pdf",
+     "id": "AP-2011-71c9ff"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 1 de abril de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2011/051c5427-889c-4269-9091-c64fbeb5e311/Acta%201%20abril%202011.pdf",
+     "id": "AP-2011-becf2d"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-04-01--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2010-11-30",
+   "any": "2010",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de novembre de 2010",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2010/f6964710-c1d9-45c2-aa45-de27f4a0e972/20110402173304768.pdf",
+     "id": "AP-2010-6b3ae1"
+    }
+   ],
+   "origen": "actes",
+   "id": "2010-11-30--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2010-10-07",
+   "any": "2010",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 7 de octubre de 2010",
+     "url": "https://media.seu-e.cat/acteca/2514100000/2010/4b680fb2-39b5-4207-9ac8-f67f034c23ef/20101230183040926.pdf",
+     "id": "AP-2010-cfa3ad"
+    }
+   ],
+   "origen": "actes",
+   "id": "2010-10-07--ple"
   }
  ]
 }

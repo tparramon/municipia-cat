@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "25179"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 194
+paraules: 198
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 1.- PERSONAL FUNCIONARI
 
@@ -69,6 +69,8 @@ Grup: C1
 
 Requisits: Batxillerat / equivalent
 
+Jornada: Complerta
+
 Situació plaça: ocupada
 
 Lloc de treball: Administració general
@@ -80,6 +82,8 @@ Sistema de provisió: Indefinit
 Grup: C1
 
 Requisits:Graduat escolar/ ESO/ Formació professional/equivalent
+
+Jornada: Parcial
 
 Situació plaça: ocupada
 

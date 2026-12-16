@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12991958/INF+PMP+1R+TRIM+2021/6283fa4a
 pagines: 1
 paraules: 27
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

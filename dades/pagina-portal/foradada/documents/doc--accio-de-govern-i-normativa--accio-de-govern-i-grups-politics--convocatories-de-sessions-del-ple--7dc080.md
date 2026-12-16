@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CONVOC_CEC+2017/69f86417-5b18-4d8c-8ab
 pagines: 1
 paraules: 136
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

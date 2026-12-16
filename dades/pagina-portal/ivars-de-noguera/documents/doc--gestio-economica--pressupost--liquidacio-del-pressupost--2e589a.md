@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1506845/12048646/INFORME+AL+PLE+LIQUIDACIO+PRE
 pagines: 12
 paraules: 4006
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -8,12 +8,12 @@ titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 data: "2017-03-09"
 pagines: 1
-paraules: 707
+paraules: 723
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | PLE | 1/2017 | 16-03-2017 | 19:30 | Sala d'actes de l'Ajuntament | Ordinària | ORDRE DEL DIA. Aprovació de les actes de sessions anteriors Reconeixement de titularitat de camins públics a Ares Reconeixement de titularitat de camins públics al Pujal Reconeixement de titularitat de camins públics al Cap de la Vall Adhesió a l’acord marc subministrament elèctric – ACM Contractació assegurança RC- Acord marc ACM Aprovació de memòries valorades permisos ACA Barranc de l’Anglada Pont de Solé Gual El Vilar Adhesió al conveni per assistència jurídica del Consell Comarcal de l’Alt Urgell Aprovació de factures Donar compte del Decret d’Alcaldia Informes d’alcaldia Precs i preguntes |  |
 | PLE | 7/2016 | 15-12-2016 | 19:30 | Sala d'actes de l'Ajuntament | Ordinària | ORDRE DEL DIA. Aprovació de les actes de sessions anteriors Aprovació del pressupost per l’exercici 2017 i plantilla de personal Aprovació Conveni Serveis Socials amb el Consell Comarcal Aprovació padró d’aigua 2016 Revisió padró recollida escombraries Aprovació memòria valorada i sol·licitud de subvencions al Departament d’Agricultura Ajuts forestals sostenibles. Aprovació de factures Donar compte del Decret d’Alcaldia Informes d’alcaldia Precs i preguntes |  |
 | Ple 5/2016 | 5/2016 | 11-08-2016 | 20:00 | Casa consistorial | Extraordinària | ORDRE DEL DIA. Aprovació del Pla Local de Joventut : mancomunitat d’Organyà, Fígols i Alinyà i Cabó. Aprovació del Codi Ètic i principis de regla de conducta, acord GOV/85/2016 Sol·licitud de subvenció manteniment 2016-2017 PUOSC Ratificació del Decret de sol·licitud de pròrroga per execució de la subvenció d’ajuts forestals sostenibles. Acceptació de la cessió de camí de la Solana i canvi al cadastre. Aprovació certificació Tram camí Solana 1,47km i millora corba. Pla Local de Joventut Aprovació del compte General 2015 Adhesió al pla provincial per implantació del procediment electrònic simplificat Factures i pagaments Informes d’alcaldia. |  |

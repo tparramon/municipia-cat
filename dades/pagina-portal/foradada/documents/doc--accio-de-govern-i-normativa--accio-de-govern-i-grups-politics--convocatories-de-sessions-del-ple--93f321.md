@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/17069198/Ple+ordinari+28+de+febrer/294ea
 pagines: 1
 paraules: 193
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

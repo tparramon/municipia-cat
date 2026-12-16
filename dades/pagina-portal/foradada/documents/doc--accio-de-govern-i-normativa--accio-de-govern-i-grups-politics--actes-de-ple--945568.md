@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/20171123.+Extra.doc+SENSE+DADES.pdf/6b
 pagines: 1
 paraules: 353
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

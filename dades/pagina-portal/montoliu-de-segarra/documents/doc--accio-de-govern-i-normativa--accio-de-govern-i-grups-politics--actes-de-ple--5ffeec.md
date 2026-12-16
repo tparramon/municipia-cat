@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+9/b09d6a8d-5d9a-48c
 pagines: 3
 paraules: 684
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

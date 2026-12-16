@@ -14,16 +14,77 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 22,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-04b6d9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPL 213)",
+   "data": "2023-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/213/202321309250.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/213/202321309250.pdf",
+   "fitxer": "documents/OF-2023-04b6d9.md",
+   "pagines": 2,
+   "paraules": 434,
+   "sha256": "5a4e4f4aed5eaa54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16313602"
+  },
+  {
+   "id": "OF-2023-046f20",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPL 241)",
+   "data": "2023-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/241/2023241010551.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/241/2023241010551.pdf",
+   "fitxer": "documents/OF-2023-046f20.md",
+   "pagines": 10,
+   "paraules": 2673,
+   "sha256": "c929a94bbb534a63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16313602"
+  },
+  {
+   "id": "OF-2023-970ee0",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació (BOPL 246)",
+   "data": "2023-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/246/2023246010845.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/246/2023246010845.pdf",
+   "fitxer": "documents/OF-2023-970ee0.md",
+   "pagines": 10,
+   "paraules": 2675,
+   "sha256": "9ed85b7022c6b147",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16313602"
+  }
+ ]
 }

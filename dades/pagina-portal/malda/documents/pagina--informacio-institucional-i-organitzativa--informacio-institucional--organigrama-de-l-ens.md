@@ -9,64 +9,76 @@ url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/informacio-ins
 data: "2019-10-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 211
+paraules: 390
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Josep Batlle Martorell
+Àrea de Govern
 
-Tinent d'alcalde
+Regidories
 
-Jordi Herrero Franch
+| Àrea | Reponsable | Correu-e |
+| --- | --- | --- |
+| Alcalde | Josep Batlle Martorell | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Tinent d'alcalde | Jordi Herrero Franch | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidor | Jaume Torrent Piñol | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidora | Anna Salla Xuclà | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidor | Sebastià Mata Molinero | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
-Jaume Torrent Piñol
+Tècnica
 
-Anna Salla Xuclà
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Ester Armengol Rovira | Secretaria-Intervenció-Tresoreria | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
-Sebastià Mata Molinero
+Serveis Socials
 
-Ester Armengol Rovira
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Carme Vidal Consell Comarcal de l’Urgell | Assistent Social | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
-Secretaria-Intervenció-Tresoreria
+Urbanisme
 
-Carme Vidal
-
-Consell Comarcal de l’Urgell
-
-Assistent Social
-
-Jaume Torra Felip
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Jaume Torra Felip | Tècnic/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 Serveis Municipals
 
-Josep Capdevila Jové
-
-Agutzil
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Josep Capdevila Jové | Agutzil | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 Residència Geriàtrica
 
-Susana Sala Mateu
-
-Director/a
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Susana Sala Mateu | Director/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Àrea | Reponsable | Correu-e |
-| Alcalde | Josep Batlle Martorell | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Tinent d'alcalde | Jordi Herrero Franch | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Regidor | Jaume Torrent Piñol | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Regidora | Anna Salla Xuclà | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Regidor | Sebastià Mata Molinero | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Alcalde | Josep Batlle Martorell | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Tinent d'alcalde | Jordi Herrero Franch | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidor | Jaume Torrent Piñol | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidora | Anna Salla Xuclà | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Regidor | Sebastià Mata Molinero | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Ester Armengol Rovira | Secretaria-Intervenció-Tresoreria | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Ester Armengol Rovira | Secretaria-Intervenció-Tresoreria | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Carme Vidal Consell Comarcal de l’Urgell | Assistent Social | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Carme Vidal Consell Comarcal de l’Urgell | Assistent Social | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Jaume Torra Felip | Tècnic/a | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Jaume Torra Felip | Tècnic/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Josep Capdevila Jové | Agutzil | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Josep Capdevila Jové | Agutzil | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Susana Sala Mateu | Director/a | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Susana Sala Mateu | Director/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |

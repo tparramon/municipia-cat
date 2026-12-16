@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 57
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Pla d'Ordenació urbanistica Municipal - Suspensió de llicències
 

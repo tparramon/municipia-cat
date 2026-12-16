@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/03.+20150831+%28extra%29.pdf/8ccce875-
 pagines: 2
 paraules: 774
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Meg%C3%A0lit+plan+cabanell/e6111ef1-
 pagines: 1
 paraules: 267
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

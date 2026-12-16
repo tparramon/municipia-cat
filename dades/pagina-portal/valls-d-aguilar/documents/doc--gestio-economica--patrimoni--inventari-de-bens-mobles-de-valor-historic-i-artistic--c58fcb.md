@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2773898/0/Santa+Elena+de+Trejuvell/49ee83ed-ec
 pagines: 2
 paraules: 160
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

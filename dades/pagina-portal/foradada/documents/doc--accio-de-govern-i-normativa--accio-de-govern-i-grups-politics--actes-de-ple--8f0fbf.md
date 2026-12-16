@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/09.+20160704.pdf/52aced48-4903-4a8d-b9
 data: "2016-07-04"
 pdf: "https://seu-e.cat/documents/28399/0/09.+20160704.pdf/52aced48-4903-4a8d-b9f1-1a00cd8cb8ae"
 pagines: 4
-paraules: 1560
+paraules: 1539
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -60,8 +60,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 62 de 27 de juny de 2016. Mitjançant el qual es resol convocar la sessió</u> ordinària de ple de l’Ajuntament per al proper dia 4 de juliol de 2016 a les 19 hores. 
 
 2. S’informa al ple que el proper dia 16 de juliol s’inaugurarà el local del jovent de Foradada Lo Niu, per part de l’Il·lm. Sr. Joan Reñé, president de Diputació de Lleida. 
@@ -93,8 +91,6 @@ Tenint en compte que des del Departament de Treball, Afers socials i Famílies d
 **ES PROPOSA** fixar els següents dies festius:
 
 <!-- pàgina 3 -->
-
-
 
 |**NUCLI**|**FESTES LOCALS**|
 |---|---|
@@ -131,7 +127,6 @@ Es proposa al PLE:
 3. Fer pública aquesta iniciativa i estendre-la a tots els àmbits que siguin propis d’aquesta corporació.
 
 <!-- pàgina 4 -->
-
 
 4. Donar suport a les iniciatives de voluntariat promogudes per la CAL i encaminades a facilitar l’apropiació i l’ús del català oral entre persones i col·lectius, especialment entre la població nouvinguda. 
 

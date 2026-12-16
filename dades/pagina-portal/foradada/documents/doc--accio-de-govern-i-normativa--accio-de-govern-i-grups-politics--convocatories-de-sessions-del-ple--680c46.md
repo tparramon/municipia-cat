@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Convocat%C3%B2ria+ple+extraordinari+27
 pagines: 1
 paraules: 144
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

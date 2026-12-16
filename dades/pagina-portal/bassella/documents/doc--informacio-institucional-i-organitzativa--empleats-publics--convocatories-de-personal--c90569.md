@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/anunci_admesos_exclosos-llista+provi
 pagines: 3
 paraules: 1058
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

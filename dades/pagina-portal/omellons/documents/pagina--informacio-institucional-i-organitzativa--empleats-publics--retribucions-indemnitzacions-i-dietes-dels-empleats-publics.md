@@ -9,18 +9,24 @@ url: "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/informac
 data: "2016-11-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 PLAÇA AGUTZIL
+
+Jornada: Completa
 
 Sou brut anual (14 pagues): 8.404,48 euros
 
 PLAÇA SERVEI DE NETEJA
 
+Jornada: Parcial
+
 Sou brut anual (14 pagues): 4.572,82 euros
 
 PLAÇA AUXILIAR ADMINISTRATIU
+
+Jornada: Completa
 
 Sou brut anual (14 pagues): 18.267,76 euros

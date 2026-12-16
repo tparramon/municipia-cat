@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3210543/0/CONVOCATORIA+PLE+4-2020/5f6fa723-438
 pagines: 1
 paraules: 79
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

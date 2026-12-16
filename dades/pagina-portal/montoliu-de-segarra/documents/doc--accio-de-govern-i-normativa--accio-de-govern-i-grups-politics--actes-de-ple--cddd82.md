@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+5/e4d62404-b4f3-46c
 pagines: 3
 paraules: 987
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

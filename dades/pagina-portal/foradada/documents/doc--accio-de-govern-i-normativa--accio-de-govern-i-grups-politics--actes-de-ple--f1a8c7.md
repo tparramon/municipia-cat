@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/01.+20160118.pdf/d8038ba6-45f4-4f8e-ba
 pagines: 5
 paraules: 2235
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

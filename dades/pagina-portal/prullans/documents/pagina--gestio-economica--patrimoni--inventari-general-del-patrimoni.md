@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Inventari de béns de l'Ajuntament de Prullans 2022
 

@@ -10,7 +10,7 @@ pdf: "https://xam.diba.cat/sites/xam.diba.cat/files/qc_sant_julia_de_cerdanyola.
 pagines: 5
 paraules: 1350
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/3210543/0/Acta+ple+5-2021/075b22ff-4826-4467-b
 data: "2021-07-12"
 pdf: "https://seu-e.cat/documents/3210543/0/Acta+ple+5-2021/075b22ff-4826-4467-b946-d9eef3d79814"
 pagines: 5
-paraules: 1805
+paraules: 1739
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -119,8 +119,7 @@ No es preveuen lots degut a les característiques del contracte. Hi ha d’haver
 
 A la vista de les següents circumstàncies que justifiquen la utilització del procediment negociat sense publicitat: 
 
-L'article 168.a)1r de la LCSP estableix que els òrgans de contractació podran adjudicar contractes utilitzant el procediment negociat sense la prèvia publicació d'un anunci de licitació en els contractes d'obres, subministraments, serveis, concessió d'obres i 
-
+L'article 168.a)1r de la LCSP estableix que els òrgans de contractació podran adjudicar contractes utilitzant el procediment negociat sense la prèvia publicació d'un anunci de licitació en els contractes d'obres, subministraments, serveis, concessió d'obres i
 
 <!-- pàgina 4 -->
 
@@ -158,8 +157,7 @@ Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de c
 
 - Roma Infraestructues i Seveis SAU. CIF A25012386 Avinguda Doctor Garcia Teixido, 116. 25242 Miralcamp, <mark>Lleida</mark> 
 
-**SISÈ.** Publicar en el perfil de contractant tota la documentació integrant de l'expedient de contractació, en particular el plec de clàusules administratives particulars i el de prescripcions tècniques 
-
+**SISÈ.** Publicar en el perfil de contractant tota la documentació integrant de l'expedient de contractació, en particular el plec de clàusules administratives particulars i el de prescripcions tècniques
 
 <!-- pàgina 5 -->
 
@@ -193,6 +191,5 @@ L’alcalde Vist i plau
 
 DIONÍS OÑA Firmado digitalmente MARTÍN - DNI por DIONÍS OÑA MARTÍN - DNI 40871569V 40871569V (AUT) Fecha: 2021.07.12 (AUT) 09:30:42 +02'00' 
 
-Dionís Oña Martín 
-
+Dionís Oña Martín
 

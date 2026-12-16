@@ -8,9 +8,9 @@ titol: "Codi de conducta"
 url: "https://seu-e.cat/documents/2803490/0/Codi+de+conducta/55143be5-0ccf-4617-9a0d-9a921b2dc03b"
 pdf: "https://seu-e.cat/documents/2803490/0/Codi+de+conducta/55143be5-0ccf-4617-9a0d-9a921b2dc03b"
 pagines: 7
-paraules: 1774
+paraules: 1672
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -36,8 +36,6 @@ CARRER PUIG, 2 – 25727 PRULLANS – TEL. 973 510255 – FAX 973 510255 – E-M
 |5.|Normes de conducta dels alts càrrecs ................................................................... 3|
 |6.|Règim sancionador ................................................................................................ 5|
 |7.|Aprovació, vigència i revisió del codi ...................................................................... 5|
-
-
 
 <!-- pàgina 3 -->
 
@@ -71,8 +69,7 @@ El present codi és aplicable als **alts càrrecs de l’Ajuntament de Prullans*
 
 ### Principis ètics 
 
-Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actuar, en l’exercici de les seves funcions, d’acord amb els principis ètics següents: 
-
+Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actuar, en l’exercici de les seves funcions, d’acord amb els principis ètics següents:
 
 <!-- pàgina 4 -->
 
@@ -102,8 +99,7 @@ Principis de bon govern
 
 - **Agilitat, eficàcia i eficiència** : actuar amb proporcionalitat, garantint el bon ús dels béns públics, i respondre amb agilitat les necessitats de la ciutadania per mantenir i enfortir la confiança dipositada mitjançant el sufragi universal. 
 
-- **Col·laboració i coordinació interadministrativa** : establir mecanismes de coordinació entre les administracions, i cercar i implantar fórmules d’integració 
-
+- **Col·laboració i coordinació interadministrativa** : establir mecanismes de coordinació entre les administracions, i cercar i implantar fórmules d’integració
 
 <!-- pàgina 5 -->
 
@@ -133,8 +129,7 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 
 - **Abstenir-se de participar** en els assumptes que tinguin un interès personal, directe o indirecte, i també d’utilitzar el seu càrrec i/o les prerrogatives institucionals per atorgar-se, a si mateixes i/o a terceres persones, qualsevol tipus de benefici, ni dur a terme cap tipus d’activitat privada que, directament o indirectament, entri en col·lisió amb els interessos públics. 
 
-- **No acceptar regals,** donacions de particulars i d’entitats públiques o privades, 
-
+- **No acceptar regals,** donacions de particulars i d’entitats públiques o privades,
 
 <!-- pàgina 6 -->
 
@@ -154,8 +149,7 @@ Compromisos en relació amb la ciutadania
 
 - **Proporcionar tota la informació** derivada de les actuacions en l’exercici de les seves funcions i competències, mantenint únicament el secret o la reserva en els casos en què la Llei exigeixi la confidencialitat o en els que puguin resultar afectats drets o interessos de terceres persones, d’acord amb la normativa d’aplicació. 
 
-- **Mantenir la confidencialitat** i reserva respecte de la informació obtinguda per raó del càrrec, sens perjudici de les obligacions derivades de la normativa de transparència, i, en tot cas, sense obtenir cap avantatge propi ni aliè. 
-
+- **Mantenir la confidencialitat** i reserva respecte de la informació obtinguda per raó del càrrec, sens perjudici de les obligacions derivades de la normativa de transparència, i, en tot cas, sense obtenir cap avantatge propi ni aliè.
 
 <!-- pàgina 7 -->
 
@@ -171,6 +165,5 @@ El règim sancionador aplicable als alts càrrecs, en cas d’incompliment de le
 
 ## **7. Aprovació, vigència i revisió del codi** 
 
-Aquest codi s’ha aprovat per l’òrgan competent i es mantindrà vigent mentre no se n’aprovi expressament la seva modificació o derogació. 
-
+Aquest codi s’ha aprovat per l’òrgan competent i es mantindrà vigent mentre no se n’aprovi expressament la seva modificació o derogació.
 

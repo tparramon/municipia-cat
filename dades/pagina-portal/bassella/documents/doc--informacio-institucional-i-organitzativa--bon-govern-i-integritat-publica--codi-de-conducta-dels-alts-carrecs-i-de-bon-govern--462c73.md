@@ -8,9 +8,9 @@ titol: "Cert_acord_Ple_BASSELLA_aprov_CODI CONDUCTA ALTS CARRECS"
 url: "https://seu-e.cat/documents/1704355/0/Cert_acord_Ple_BASSELLA_aprov_CODI+CONDUCTA+ALTS+CARRECS.pdf/ae4bc6d4-8ff5-4b75-b6e1-c06aae1aa778"
 pdf: "https://seu-e.cat/documents/1704355/0/Cert_acord_Ple_BASSELLA_aprov_CODI+CONDUCTA+ALTS+CARRECS.pdf/ae4bc6d4-8ff5-4b75-b6e1-c06aae1aa778"
 pagines: 7
-paraules: 2508
+paraules: 2490
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -35,7 +35,6 @@ El model de codi de conducta esmentat s’ha tramès a tots els ens locals del p
 Atès que el codi de conducta elaborat per la Xarxa de Governs Transparents de Catalunya es considera un instrument idoni per regular el comportament ètic dels alts càrrecs d’aquest ens local, així com per complir amb el mandat contingut a la Llei 19/2014, de, 29 de desembre, de transparència, accés a la informació pública i bon govern.
 
 <!-- pàgina 2 -->
-
 
 Atès que es considera la creació d’una comissió de seguiment com la fórmula més adequada per vetllar pel compliment del Codi de conducta dels alts càrrecs de l’Ajuntament de Bassella. 
 
@@ -71,7 +70,6 @@ El present codi és aplicable als **alts càrrecs dels ens locals** . Als efecte
 
 <!-- pàgina 3 -->
 
-
 - Els membres de la corporació, en la seva condició de representants electes. 
 
 - Els titulars d’òrgans superiors i directius, segons la definició de la normativa en matèria de règim local. 
@@ -102,7 +100,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 4 -->
 
-
 - **Participació:** facilitar mecanismes de participació amb tots els sectors socials del municipi, i tenir en consideració les seves aportacions en l’adopció i la presa de decisions, així com en la introducció de mecanismes d’avaluació dels serveis i les polítiques públiques. 
 
 - **Qualitat:** assegurar la qualitat dels serveis que són competència de l’ens locals per garantir el compliment dels seus compromisos, tant pel que fa al procés com al resultat. 
@@ -127,7 +124,6 @@ Les persones subjectes a l’àmbit d’aplicació d’aquest codi han d’actua
 
 <!-- pàgina 5 -->
 
-
 **Compromisos en relació amb els conflictes d’interessos i grups d’interès** 
 
 Existeix **conflicte d’interessos** quan concorren interessos públics i privats de tal manera que poden afectar l’actuació independent, objectiva, imparcial i honesta en l’exercici de les funcions i en la presa de decisions públiques. 
@@ -147,7 +143,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 - Fer ús de **criteris objectius en la presa de decisions,** especialment en l’execució pressupostària, la concessió d’ajuts i subvencions, la contractació pública i la selecció de personal, i garantir que els processos es desenvolupen d’acord amb els
 
 <!-- pàgina 6 -->
-
 
 principis de transparència, legalitat, publicitat, imparcialitat i objectivitat, incorporanthi criteris de sostenibilitat i igualtat de gènere. 
 
@@ -178,7 +173,6 @@ Les **funcions** d’aquest mecanisme de control intern són:
 - Vetllar per **l’actualització** del codi i efectuar propostes de modificació del seu contingut.
 
 <!-- pàgina 7 -->
-
 
 - Promoure la **difusió** i el coneixement del codi. 
 

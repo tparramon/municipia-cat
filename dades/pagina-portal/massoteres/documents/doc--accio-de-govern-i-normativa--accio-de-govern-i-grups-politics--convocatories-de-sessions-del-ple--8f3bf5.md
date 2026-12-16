@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/CV20181002.pdf/753d3aa8-98b0-4248-a3
 pagines: 1
 paraules: 303
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

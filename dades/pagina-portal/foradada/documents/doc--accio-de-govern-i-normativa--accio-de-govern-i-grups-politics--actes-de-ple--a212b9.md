@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/04.+20170403.pdf/1a08dcf3-5d61-4b28-ae
 data: "2017-04-03"
 pdf: "https://seu-e.cat/documents/28399/0/04.+20170403.pdf/1a08dcf3-5d61-4b28-ae07-a61e700473f5"
 pagines: 14
-paraules: 7037
+paraules: 6981
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -171,7 +171,6 @@ Així com fixar les condicions particulars i generals, a què es subjecta l’es
 
 <!-- pàgina 4 -->
 
-
 |Retribucions:||
 |---|---|
 |Bàsiques|1.516,71€|
@@ -208,8 +207,6 @@ Per tot això, **PROPOSO AL PLE:**
 
 <!-- pàgina 5 -->
 
-
-
 1. Ratificar l’acord adoptat en sessió de ple de 16 de gener de 2017, de clausura de la ràdio municipal, RADIO FORADADA FM, 107.6. 
 
 2. Acordar la cancel·lació de la reserva de freqüència. 
@@ -244,8 +241,6 @@ La causa dels preus abusius de l’electricitat es deriven del sistema espanyol 
 
 <!-- pàgina 6 -->
 
-
-
 sistema hi ha tres actors: productors, distribuïdors i comercialitzadors, en mans de les grans corporacions esmentades, amb el suport secundari del transport a càrrec de Red Eléctrica Española. 
 
 A conseqüència d’aquests abusos per les pujades desmesurades que fan les companyies, la Fiscalia de la Sala Civil del Suprem està investigant _“el aumento de los precios de la luz en defensa de los intereses de los consumidores y en caso de apreciar irregularidades en la fijación de las tarifas, la fiscalía podría interponer una demanda contra las compañías eléctricas”._ 
@@ -273,8 +268,6 @@ No podem obviar que les causes de la pobresa energètica també van més enllà 
 El passat 19 de gener es va presentar un text de conveni entre la Generalitat i les companyies amb l'objectiu de concertar mesures de suport a unitats familiars en situació de pobresa energètica. Aquest
 
 <!-- pàgina 7 -->
-
-
 
 conveni ha estat consensuat entre la Generalitat, les Diputacions, l’AMB, la FMC i l’AMC. És el torn ara de la Generalitat, que haurà de signar amb les companyies aquest compromís que assumeixin el 50% de les despeses generades per aquest tipus de pobresa, percentatge que segurament és insuficient. L'objectiu és evitar els talls de subministrament i un repartiment del cost entre totes les parts implicades. 
 
@@ -307,8 +300,6 @@ Per tot l’exposat, i tenint en compte que el Ple de la Diputació de Lleida ho
 6. Enviar aquesta moció al Síndic de Greuges, a les Organitzacions de Consum de Catalunya, Ajuntaments, Sindicats i Companyies subministradores que operen a Lleida.
 
 <!-- pàgina 8 -->
-
-
 
 Es sotmet a votació i s’aprova per unanimitat de QUATRE VOTS A FAVOR dels regidors presents en la sessió, que representen als CINC que legalment formen la corporació. 
 
@@ -345,7 +336,6 @@ S’informa al ple que el passat dia 28 de febrer de 2017 es va dictar el decret
 1.5.1. Pressupost de despeses:
 
 <!-- pàgina 9 -->
-
 
 |**1. Exercici en curs:**||
 |---|---|
@@ -386,8 +376,6 @@ S’informa al ple que el passat dia 28 de febrer de 2017 es va dictar el decret
 |**DEUTORS PENDENT DECOBRAMENT:**|172644,28|
 
 <!-- pàgina 10 -->
-
-
 
 ## 1.5.3. Resultat pressupostari de l’exercici: 
 
@@ -517,8 +505,6 @@ En el quadre següent es detallen els càlculs realitzats a fi d'analitzar si la
 |%<br>Variació<br>de<br>la<br>despesa<br>computable (5-1/1)||98,81%|
 
 <!-- pàgina 13 -->
-
-
 
 ## 1.8. Anàlisi de l’objectiu de sostenibilitat 
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/02.+20160215.pdf/cb371677-1121-4299-97
 data: "2016-02-15"
 pdf: "https://seu-e.cat/documents/28399/0/02.+20160215.pdf/cb371677-1121-4299-976a-77e77cfcd31e"
 pagines: 5
-paraules: 2105
+paraules: 2084
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,8 +62,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 8 d’1 de febrer de 2016. Mitjançant el qual es resol aprovar la relació de factures</u> 32 a 35/2016. 
 
 <u>DECRET NÚM. 9 de 5 de febrer de 2016. Mitjançant el qual es resol aprovar la relació de</u> factures 36 a 45/2016. 
@@ -99,8 +97,6 @@ Tenint en compte que el primer pas i actuació imprescindible ho és la de segre
 Es sotmet a votació i s’aprova per UNANIMITAT de CINC VOTS A FAVOR dels regidors presents en la sessió que representen els CINC que legalment formen la corporació.
 
 <!-- pàgina 3 -->
-
-
 
 ## **4. APROVAR EL CODI DE CONDUCTA I BON GOVERN DELS CÀRRECS ELECTESE DE FORADADA.** 
 
@@ -197,7 +193,6 @@ Es manifesta la conformitat del ple.
 ## **6. PRECS I PREGUNTES**
 
 <!-- pàgina 5 -->
-
 
 No se’n formulen 
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/i
 data: "2017-03-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 405
+paraules: 402
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ### La història
 
@@ -22,5 +22,3 @@ El lloc és esmentat des del 1093 (Munte Turnes), i el 1181 Alfons I el Cast con
 El lloc continuava en els set llocs que els hospitalers tenien a la vegueria de Tàrrega al segle XVII, i així continuà fins a la fi de l’Antic Règim. El 1661, quan n'era castlà Joan de Llorac, senyor de Solivella, hom descriu el castell “que està a modo de fortalesa, en lo qual dins no hi ha sinó voltes axí desobre com desota y en aquell may se ha vist casa per habitació”. Una llarga i gran paret de pedra que hi ha dins el terme sembla que fou manada construir pel castlà en uns anys de misèria per donar feina, i ha donat nom a la partida dita la Carlana.
 
 [Informació, Enciclopèdia Catalana](http://www.enciclopedia.cat/EC-GEC-0043998.xml)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/montornesdesegarra/indicadors-de-transparencia)

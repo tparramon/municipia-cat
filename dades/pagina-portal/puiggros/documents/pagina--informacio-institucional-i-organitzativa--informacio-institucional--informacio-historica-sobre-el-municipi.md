@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 236
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Puiggròs és un poble situat al nord de la comarca de Les Garrigues, a la qual pertany, però el seu terme ja té per veïnes les terres del Pla d'Urgell, fins el propi terme en un percentatge molt elevat és regat per les aigües del Canal d'Urgell. Això fa que en el paisatge de Puiggròs el color que predomina sigui el verd.
 

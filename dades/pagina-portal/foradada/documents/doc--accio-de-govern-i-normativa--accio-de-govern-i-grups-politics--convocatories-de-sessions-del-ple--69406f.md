@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/13006243/Convocat%C3%B2ria+ple+ordinari+
 pagines: 1
 paraules: 168
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

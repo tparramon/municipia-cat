@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La plantilla i relació de llocs de treball es publica anualment amb el pressupost general de la Corporació. Darrera publicació al BOP 65 de 6/04/16.

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2817964/0/%28AL%29+Decret+01-2016.docx/5448d85
 pagines: 1
 paraules: 233
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 DECRET 1/2016
 

@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Ple de l'Ajuntament de la Floresta en la sessió de 22 de juny de 2019 va aprovar el codi de conducta dels alts càrrecs.
 
