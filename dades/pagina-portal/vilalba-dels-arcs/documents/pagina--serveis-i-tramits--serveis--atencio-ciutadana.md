@@ -25,4 +25,4 @@ Horari: dilluns a divendres de 9h-13:30h
 
 - Atenció telefònica a través del telèfon: 977438002
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2342490d554a4f424f414263424f57424d46570d4c5144)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2a4b40045c43464b46484b6a4b465e4b444f5e0445584d)
