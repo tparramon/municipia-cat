@@ -1310,3 +1310,42 @@ llegir sencera: es revisa pel resum de commits i pel fet que la CI i els tests
 passen. Si algun dia es vol fusionar automàticament quan la CI estigui verda,
 s'ha de treure l'aprovació obligatòria de la regla, i llavors `main` torna a
 acceptar canvis sense ulls humans.
+
+## 54. El manifest de la cerca global va partit en blocs
+
+**El problema.** `text/tothom/index.json` portava una entrada per document
+(`m`, `n`, `i`, `t`, `d`, `k`) perquè el navegador pogués traduir l'índex d'un
+resultat en un document sense cap altra baixada. Amb 170.458 documents el fitxer
+feia 26,9 MB. Cloudflare Pages no accepta cap fitxer de més de 25 MiB, i el
+desplegament del 16 de desembre va morir amb `Pages only supports files up to 25
+MiB in size` després de vuit minuts de regenerar derivats i construir el bundle:
+tota la feina de la CI llençada per un sol fitxer.
+
+No és un cas que s'hagués de resoldre posant el fitxer sota el topall un altre
+cop: la ingesta encara ha d'afegir municipis i la segona onada d'OCR encara ha
+d'afegir documents, així que el manifest havia de créixer.
+
+**Decisió.** El manifest (`index.json`) queda petit: generació, municipis,
+documents, porcions, `perBloc` i `blocs`. Els documents van a
+`tothom/docs-<n>.json`, de 10.000 en 10.000 i en el mateix ordre que abans, de
+manera que l'índex d'una porció continua apuntant al mateix document i el bloc
+d'un índex és `Math.floor(i / perBloc)`. El navegador baixa només els blocs on
+cauen els documents que han coincidit i els desa en memòria durant la sessió.
+
+Dins de cada bloc, el codi INE i el nom del municipi van una sola vegada en una
+taula i cada document hi apunta per posició. Eren 37 bytes repetits 170.000
+vegades: el manifest passa de 158 a 102 bytes per document, un 35% menys, i el
+bloc més gran fa 1,3 MiB.
+
+**Per què no s'ha fet servir res més.** Comprimir no serveix: el topall és del
+fitxer en disc, no del que viatja. Servir el manifest des d'una Pages Function
+tampoc: el Worker no té el corpus. Retallar títols o dates sí que reduiria el
+fitxer, però són el que fa que la cerca ordeni bé i el que es veu al resultat.
+
+**Cost de canviar-ho.** Una consulta molt comuna («pressupost») toca gairebé tots
+els blocs i acaba baixant el mateix volum que abans, repartit en divuit
+peticions paral·leles i cachejables; una de concreta en baixa un o dos. El
+generador i el client han de canviar alhora, i per això hi ha un test que
+comprova que la suma de tots els blocs és exactament `manifest.documents` i que
+cap fitxer de `tothom/` passa de 25 MiB. El desplegament també ho mira abans de
+publicar, per no tornar a cremar vuit minuts de CI per res.

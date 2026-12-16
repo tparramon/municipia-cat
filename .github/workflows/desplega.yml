@@ -81,18 +81,31 @@ jobs:
         if: steps.fresc.outputs.salta != 'si'
         run: npm run build
 
-      # Cloudflare Pages admet 20.000 fitxers per desplegament. El text dels
-      # documents no hi va (el serveix functions/text/ des del repositori), pero
-      # si que hi van un index.json i un cerca.json per municipi: amb 947
-      # municipis son uns 2.900 fitxers. Si algun dia se supera el topall, es
-      # millor saber-ho abans de desplegar.
-      - name: Comprova el nombre de fitxers
+      # Dues coses que Cloudflare Pages no admet i que fan caure el desplegament
+      # sencer al final, quan ja s'ha construït tot:
+      #
+      #   1. Més de 20.000 fitxers. El text dels documents no hi va (el serveix
+      #      functions/text/ des del repositori), però sí que hi van un
+      #      index.json i un cerca.json per municipi: amb 947 municipis són uns
+      #      2.900 fitxers.
+      #   2. Cap fitxer de més de 25 MiB. Aquí és on va caure el desplegament
+      #      del 16/12: `text/tothom/index.json` feia 25,6 MiB perquè portava una
+      #      entrada per document, i wrangler va sortir amb «Pages only supports
+      #      files up to 25 MiB in size» després de vuit minuts de feina. El
+      #      manifest ara va partit en blocs, però el guard es queda: val més
+      #      saber-ho aquí que no pas amb el desplegament a mig fer.
+      - name: Comprova els límits de Cloudflare Pages
         if: steps.fresc.outputs.salta != 'si'
         run: |
           n=$(find web/dist -type f | wc -l)
-          echo "Fitxers al desplegament: $n"
+          echo "Fitxers al desplegament: $n (topall 20.000)"
           if [ "$n" -gt 19000 ]; then
             echo "Massa fitxers per a Cloudflare Pages (topall 20.000)."
+            exit 1
+          fi
+          if [ -n "$(find web/dist -type f -size +25M -print -quit)" ]; then
+            echo "Cloudflare Pages no accepta cap fitxer de més de 25 MiB:"
+            find web/dist -type f -size +25M -exec ls -lh {} \;
             exit 1
           fi
 

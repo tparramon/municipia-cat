@@ -610,13 +610,39 @@ export function porcioDe(terme) {
   return normalitza(terme).replace(/[^a-z0-9]/g, '').slice(0, 2).padEnd(2, '_')
 }
 
+// Les porcions molt grans (les de «co», «re», «pr»…) les parteix el generador
+// per la tercera lletra, i per la quarta o la cinquena si encara no hi caben.
+// Aquí no cal saber quina llargada es va fer servir: es prova de la més curta a
+// la més llarga contra la llista de `porcions` del manifest i es queda la
+// primera que existeix.
+const conjuntsDePorcions = new WeakMap()
+
+function conjuntDePorcions(index) {
+  let conjunt = conjuntsDePorcions.get(index)
+  if (!conjunt) {
+    conjunt = new Set(index?.porcions ?? [])
+    conjuntsDePorcions.set(index, conjunt)
+  }
+  return conjunt
+}
+
+export function porcioGlobal(index, terme) {
+  const conjunt = conjuntDePorcions(index)
+  const net = normalitza(terme).replace(/[^a-z0-9]/g, '')
+  for (const llargada of [2, 3, 4, 5, 6]) {
+    const clau = net.slice(0, llargada).padEnd(llargada, '_')
+    if (conjunt.has(clau)) return clau
+  }
+  // Cap porció del manifest no hi encaixa: el terme no és a l'índex.
+  return porcioDe(terme)
+}
+
 // El manifest és gran (tots els documents del directori): només es baixa quan
 // algú busca a tot el corpus, no en entrar a la pàgina.
 export function carregaIndexGlobal() {
   if (!promesaGlobal) {
     promesaGlobal = fetch('/text/tothom/index.json')
       .then((r) => (r.ok ? r.json() : null))
-      .then((dades) => (dades ? { ...dades, docs: dades.docs ?? [] } : null))
       .catch(() => null)
       .then((dades) => {
         // Si la baixada ha fallat, no es desa el fracàs: la propera cerca ho
@@ -627,6 +653,54 @@ export function carregaIndexGlobal() {
       })
   }
   return promesaGlobal
+}
+
+// El manifest no porta els documents: amb 170.000 entrades feia 26,9 MB i
+// Cloudflare Pages no accepta cap fitxer de més de 25 MiB, així que el
+// desplegament va caure sencer. Ara van en blocs de `perBloc` i aquí només es
+// baixen els blocs on cauen els documents que han coincidit. Un índex global
+// «antic», amb tots els documents dins del manifest, encara es llegeix.
+const cacheBlocs = new Map()
+
+function carregaBloc(numero) {
+  if (cacheBlocs.has(numero)) return cacheBlocs.get(numero)
+  const promesa = fetch(`/text/tothom/docs-${numero}.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null)
+    .then((dades) => {
+      if (!dades) cacheBlocs.delete(numero)
+      return dades
+    })
+  cacheBlocs.set(numero, promesa)
+  return promesa
+}
+
+// Reconstrueix les entrades del manifest a partir dels blocs. Dins d'un bloc el
+// codi INE i el nom del municipi són una taula i cada document hi apunta per
+// posició; el que en surt té la mateixa forma que abans (`m`, `n`, `i`, `t`,
+// `d`, `k`), perquè la resta de la cerca no canviï.
+export async function docsDelIndexGlobal(index, indexos) {
+  const unics = [...new Set(indexos)]
+  const perBloc = index?.perBloc ?? 0
+  if (!perBloc) {
+    return unics.map((i) => index?.docs?.[i]).filter(Boolean)
+  }
+  const numeros = new Set(unics.map((i) => Math.floor(i / perBloc)))
+  const blocs = new Map()
+  await Promise.all(
+    [...numeros].map(async (numero) => {
+      blocs.set(numero, await carregaBloc(numero))
+    })
+  )
+  return unics
+    .map((i) => {
+      const bloc = blocs.get(Math.floor(i / perBloc))
+      const entrada = bloc?.docs?.[i % perBloc]
+      if (!entrada) return null
+      const [municipi, id, titol, data, classe] = entrada
+      return { m: bloc.ine[municipi], n: bloc.noms[municipi], i: id, t: titol, d: data, k: classe }
+    })
+    .filter(Boolean)
 }
 
 function carregaPorcio(prefix) {
@@ -652,8 +726,8 @@ function carregaPorcio(prefix) {
 // Els documents d'una paraula a l'índex global, amb les mateixes variants
 // morfològiques que la cerca dins d'un municipi. Baixa només la porció de la
 // paraula (i la de les variants, que comparteixen prefix).
-async function documentsDeParaulaGlobal(paraula) {
-  const porcio = await carregaPorcio(porcioDe(paraula))
+async function documentsDeParaulaGlobal(index, paraula) {
+  const porcio = await carregaPorcio(porcioGlobal(index, paraula))
   if (!porcio) return null
   return documentsDeParaula({ termes: porcio.termes }, paraula, porcio)
 }
@@ -674,13 +748,13 @@ function parellesDeConsultaGlobal(paraules) {
 
 // Els documents on surten totes les parelles, baixant només les porcions de la
 // primera paraula de cada parella.
-async function docsDeParellesGlobal(perParella) {
+async function docsDeParellesGlobal(perParella, index) {
   let interseccio = null
   for (const claus of perParella) {
     const perPrefix = new Map()
     for (const clau of claus) {
       const primera = clau.slice(0, clau.indexOf(PARELLA))
-      const prefix = porcioDe(primera)
+      const prefix = porcioGlobal(index, primera)
       const llista = perPrefix.get(prefix)
       if (llista) llista.push(clau)
       else perPrefix.set(prefix, [clau])
@@ -709,19 +783,16 @@ async function docsDeParellesGlobal(perParella) {
 
 // Els índexs del manifest global són números: es converteixen en documents, es
 // deduplica el mateix document penjat a diversos portals i s'ordena.
-function preparaGlobal(index, indexos, paraules, consulta) {
+async function preparaGlobal(index, indexos, paraules, consulta) {
   const frase = normalitza(consulta)
-  const docs = [...indexos]
-    .map((i) => index.docs[i])
-    .filter(Boolean)
-    .map((doc) => ({
-      ine: doc.m,
-      municipi: doc.n,
-      id: doc.i,
-      titol: doc.t,
-      data: doc.d,
-      classe: doc.k,
-    }))
+  const docs = (await docsDelIndexGlobal(index, indexos)).map((doc) => ({
+    ine: doc.m,
+    municipi: doc.n,
+    id: doc.i,
+    titol: doc.t,
+    data: doc.d,
+    classe: doc.k,
+  }))
 
   // El mateix document (un conveni, una ordenança supramunicipal) penja del
   // portal de diversos ajuntaments amb el mateix títol i la mateixa data. Es
@@ -780,10 +851,10 @@ export async function cercaGlobal(index, consulta) {
   // L'expressió sencera primer: és el que fa que «josep maria» trobi el nom i
   // no els 13.000 documents amb les dues paraules per separat.
   if (paraules.length > 1) {
-    const deFrase = await docsDeParellesGlobal(parellesDeConsultaGlobal(paraules))
+    const deFrase = await docsDeParellesGlobal(parellesDeConsultaGlobal(paraules), index)
     if (deFrase) {
       return {
-        resultats: preparaGlobal(index, deFrase, paraules, consulta),
+        resultats: await preparaGlobal(index, deFrase, paraules, consulta),
         paraules,
         absents: [],
         mode: 'frase',
@@ -799,7 +870,7 @@ export async function cercaGlobal(index, consulta) {
   const exactes = new Map()
 
   for (const paraula of paraules) {
-    const trobat = await documentsDeParaulaGlobal(paraula)
+    const trobat = await documentsDeParaulaGlobal(index, paraula)
     if (!trobat) {
       absents.push(paraula)
       continue
@@ -821,7 +892,7 @@ export async function cercaGlobal(index, consulta) {
   }
 
   return {
-    resultats: preparaGlobal(index, interseccio, paraules, consulta),
+    resultats: await preparaGlobal(index, interseccio, paraules, consulta),
     paraules,
     absents,
     mode: 'paraules',
