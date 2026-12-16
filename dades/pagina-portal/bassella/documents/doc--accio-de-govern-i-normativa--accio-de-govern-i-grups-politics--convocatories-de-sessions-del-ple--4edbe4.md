@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANUNCI+19042023SO/ffdcc773-ddd5-4155
 pagines: 2
 paraules: 420
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/Acord+ACM+estabilitzacio+personal/31
 pagines: 2
 paraules: 718
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

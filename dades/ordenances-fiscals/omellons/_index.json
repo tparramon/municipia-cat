@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,12 +22,111 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 7,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-df7ce2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPL 213)",
+   "data": "2024-11-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/213/202421308981.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/213/202421308981.pdf",
+   "fitxer": "documents/OF-2024-df7ce2.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "c1586b6a9c64abe3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358768"
+  },
+  {
+   "id": "OF-2024-514993",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010887.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010887.pdf",
+   "fitxer": "documents/OF-2024-514993.md",
+   "pagines": 2,
+   "paraules": 549,
+   "sha256": "f529f01e9f8c13a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358768"
+  },
+  {
+   "id": "OF-2025-0931e0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa d'escombraries (BOPL 215)",
+   "data": "2025-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/215/202521509282.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/215/202521509282.pdf",
+   "fitxer": "documents/OF-2025-0931e0.md",
+   "pagines": 1,
+   "paraules": 298,
+   "sha256": "2d583f4c30c47730",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20602609"
+  },
+  {
+   "id": "OF-2025-2173ad",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa d'escombraries (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010760.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010760.pdf",
+   "fitxer": "documents/OF-2025-2173ad.md",
+   "pagines": 2,
+   "paraules": 397,
+   "sha256": "337b1dd3e764e50a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20602609"
+  },
+  {
+   "id": "OF-2026-9a07b9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa de cementiri municipal i OF núm. 7, taxa per la recollida d'escombraries (BOPL 216)",
+   "data": "2026-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609541.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609541.pdf",
+   "fitxer": "documents/OF-2026-9a07b9.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "e467e00edc19c741",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22476731"
+  }
+ ]
 }

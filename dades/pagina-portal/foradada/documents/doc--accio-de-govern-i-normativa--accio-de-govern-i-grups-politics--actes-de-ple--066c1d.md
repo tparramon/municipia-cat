@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/PLE+EXTRAORDINARI+FEBRER+2018/7ea7e322
 pagines: 5
 paraules: 2512
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

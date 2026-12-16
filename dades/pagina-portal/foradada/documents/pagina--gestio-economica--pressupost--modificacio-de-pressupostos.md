@@ -6,12 +6,12 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25094"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Modificació pressupostària 01 2021](https://seu-e.cat/documents/28399/11520814/Modificaci%C3%B3+pressupost%C3%A0ria+01+2021/60a942a7-d02a-4dc9-892b-b685546ff914)
 

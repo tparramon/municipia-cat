@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/PLE+ORDINARI+FEBRER+2018/5f383b1d-4458
 data: "2018-02-12"
 pdf: "https://seu-e.cat/documents/28399/0/PLE+ORDINARI+FEBRER+2018/5f383b1d-4458-4237-bedd-1a23419fc4c1"
 pagines: 10
-paraules: 4922
+paraules: 4880
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -69,7 +69,6 @@ Bàsiques
 1.232,64€
 
 <!-- pàgina 2 -->
-
 
 |Complementàries|732,23€|
 |---|---|
@@ -196,8 +195,6 @@ El finançament es pot realitzar a càrrec del romanent líquid de tresoreria, a
 
 <!-- pàgina 5 -->
 
-
-
 Per tant, 
 
 ## **PROPOSO** al Ple l’adopció de l’acord següent: 
@@ -242,8 +239,6 @@ per a les quals la consignació és insuficient o inexistent en el pressupost or
 
 <!-- pàgina 6 -->
 
-
-
 2/ Crèdits extraordinaris: 
 
 |Partida|Nom<br>Proposta de consignació|
@@ -279,7 +274,6 @@ per a les quals la consignació és insuficient o inexistent en el pressupost or
 |641 00|Implantació<br>adm<br>electrònica|4.000,00€||4.000,00€|0,00€|
 
 <!-- pàgina 7 -->
-
 
 **Total finançament :** 
 
@@ -320,8 +314,6 @@ L’aplicació barroera de l’article 155 de la Constitució espanyola, una mes
 
 <!-- pàgina 8 -->
 
-
-
 seus responsables polítics, ha aplicat mesures d’intervenció extraordinàries per controlar les finances de la Generalitat i per dissoldre i liquidar organismes administratius, acomiadar personal  i facilitar l’espoli del  nostre  patrimoni cultural,  entre  d’altres. També a l’empara d’aquest article s’han convocat les eleccions al Parlament de Catalunya del passat 21 de desembre. 
 
 De forma simultània el Govern central va acordar donar ordres a la Fiscalia perquè instés l’acusació contra els representants del Consell Executiu, cosa que va comportar que membres del Govern català, començant pel seu President, haguessin de marxar obligats a l’exili i vuit consellers i conselleres van ser detinguts i empresonats desprès de ser interrogats a l’Audiència Nacional pels presumptes delictes de rebel·lió, sedició, malbaratament de cabals públics i desobediència. Sis consellers han estat un mes a la presó, i el vicepresident Oriol Junqueras i el conseller d’Interior Joaquim Forn encara hi són des de fa més de 79 dies. També s’ha acusat de greus delictes a sis membres de la Mesa del Parlament, i la mateixa Presidenta del Parlament va haver de passar una nit a la presó, i va sortir l’endemà després de dipositar una quantiosa fiança i s’han adoptat mesures cautelars contra els altres membres de la Mesa. Prèviament també es van empresonar de forma preventiva i sense fiança a Jordi Sánchez, president de l’Assemblea Nacional Catalana, i Jordi Cuixart, president d’Òmnium Cultural, i encara romanen a la presó des de fa més tres mesos, malgrat haver actuat sempre de forma cívica i pacífica. Igualment, es mantenen diverses actuacions judicials obertes contra altres alts càrrecs del Govern, i dirigents sobiranistes. 
@@ -353,8 +345,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de CINC membres    presen
 - Amb l’excusa de no poder assistir: -.”
 
 <!-- pàgina 9 -->
-
-
 
 ### **6. APROVAR EL SUPORT A L’ADF SANT MAMET PER A OPTAR A LA CREU DE SANT JORDI.** 
 

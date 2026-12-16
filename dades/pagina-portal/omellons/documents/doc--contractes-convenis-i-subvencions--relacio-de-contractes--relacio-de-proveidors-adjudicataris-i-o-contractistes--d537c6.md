@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1378189/0/Relaci%C3%B3+de+prove%C3%AFdors+2016
 pagines: 3
 paraules: 700
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

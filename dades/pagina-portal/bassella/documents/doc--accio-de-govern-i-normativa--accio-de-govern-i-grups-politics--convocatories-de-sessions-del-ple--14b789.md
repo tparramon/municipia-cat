@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/01082019SO/7c75d4d0-5ffb-42e9-a4fb-0
 pagines: 1
 paraules: 333
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

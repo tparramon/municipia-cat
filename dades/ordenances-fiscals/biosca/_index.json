@@ -4,7 +4,8 @@
   "nom": "Biosca",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://biosca.ddl.net"
+  "web": "http://biosca.ddl.net",
+  "slug_portal": "biosca"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2025
   ],
-  "pagines": 0
+  "pagines": 2,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-e145d2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre Construccions, Instal·lacions i Obres (ICIO) (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010825.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010825.pdf",
+   "fitxer": "documents/OF-2024-e145d2.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "33e6dc015b587331",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18656520"
+  },
+  {
+   "id": "OF-2025-924874",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost sobre Construccions, Instal·lacions i Obres (ICIO) (BOPL 33)",
+   "data": "2025-02-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301251.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301251.pdf",
+   "fitxer": "documents/OF-2025-924874.md",
+   "pagines": 1,
+   "paraules": 322,
+   "sha256": "5e413211c71135cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18656520"
+  }
+ ]
 }

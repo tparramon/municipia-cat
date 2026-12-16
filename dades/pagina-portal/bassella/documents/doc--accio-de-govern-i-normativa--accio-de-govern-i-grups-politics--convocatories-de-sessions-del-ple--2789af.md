@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/17022020SO/a7b49e65-b314-4a2d-a1e7-2
 pagines: 1
 paraules: 222
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

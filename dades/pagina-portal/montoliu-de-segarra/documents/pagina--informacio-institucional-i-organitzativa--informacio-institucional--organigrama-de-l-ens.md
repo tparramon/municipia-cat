@@ -8,13 +8,12 @@ titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/montoliudesegarra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 data: "2016-09-09"
 pagines: 1
-paraules: 61
+paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/montoliudesegarra/indicadors-de-transparencia)
-
 | MÀTERIES/REGIDORIES | NOM REGIDOR/A |
+| --- | --- |
 | ALCALDIA/PRESIDENCIA | Vicenç Roig Solé |
 | Promoció econòmica, hisenda i cultura | Eva Bonet Baqué |
 | Festes, esports i joventut | Ana Flix Mampel |

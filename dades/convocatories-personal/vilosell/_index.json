@@ -14,11 +14,11 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "total": 3,
+  "total": 5,
   "amb_text": 2,
-  "sense_document": 1,
+  "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
@@ -27,12 +27,12 @@
  },
  "documents": [
   {
-   "id": "CP-2026-5d975b",
+   "id": "CP-2026-4f274a",
    "titol": "2 places de Peó de manteniment de les piscines municipals 2026",
    "data": "2026-04-23",
-   "url": "https://cido.diba.cat/oposicions/21514725",
+   "url": "https://www.vilosell.cat/actualitat/noticies/bases-per-la-contractacio-durgencia-de-dos-peons-manteniment-piscines-municipals-del-vilosell-2026/bases.pdf",
    "pdf": "https://www.vilosell.cat/actualitat/noticies/bases-per-la-contractacio-durgencia-de-dos-peons-manteniment-piscines-municipals-del-vilosell-2026/bases.pdf",
-   "fitxer": "documents/CP-2026-5d975b.md",
+   "fitxer": "documents/CP-2026-4f274a.md",
    "pagines": 7,
    "paraules": 2760,
    "sha256": "06306d25b9b3059c",
@@ -42,13 +42,14 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21514725"
   },
   {
-   "id": "CP-2025-614fe9",
+   "id": "CP-2025-44b8cc",
    "titol": "2 places de Personal de manteniment i control d'accés a les piscines municipals durant l'estiu 2025",
    "data": "2025-05-12",
-   "url": "https://cido.diba.cat/oposicions/19427922",
+   "url": "http://tauler.seu-e.cat/detall?idEns=2525370005&idEdicte=564614",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -60,15 +61,16 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
-   "id": "CP-2024-569046",
+   "id": "CP-2024-aff2e2",
    "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals",
    "data": "2024-06-27",
-   "url": "https://cido.diba.cat/oposicions/17465270",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/124/202412405255.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/124/202412405255.pdf",
-   "fitxer": "documents/CP-2024-569046.md",
+   "fitxer": "documents/CP-2024-aff2e2.md",
    "pagines": 1,
    "paraules": 211,
    "sha256": "9e2fbaf5da7dca38",
@@ -78,7 +80,46 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17465270"
+  },
+  {
+   "id": "CP-2024-3aa78a",
+   "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Resolució de la convocatòria (TA 0)",
+   "data": "2024-06-26",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=505571&idens=2525370005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-0241b3",
+   "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "data": "2024-05-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498905&idens=2525370005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

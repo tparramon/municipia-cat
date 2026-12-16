@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25154",
+  "nom": "Omells de na Gaia",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.omellsdenagaia.cat",
+  "slug_portal": "elsomellsdenagaia"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-b6647c",
+   "titol": "Adjudicació d'un habitatge de protecció oficial en règim d'arrendament al municipi",
+   "data": "2025-07-21",
+   "url": "https://cido.diba.cat/subvencions/19843565",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/137/202513706057.pdf",
+   "fitxer": "documents/CS-2025-b6647c.md",
+   "pagines": 10,
+   "paraules": 3109,
+   "sha256": "25f11cba5cfa09ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2025-b86cfa",
+   "titol": "Adjudicació d'un habitatge de protecció oficial en règim d'arrendament",
+   "data": "2025-07-15",
+   "url": "https://cido.diba.cat/subvencions/19818281",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

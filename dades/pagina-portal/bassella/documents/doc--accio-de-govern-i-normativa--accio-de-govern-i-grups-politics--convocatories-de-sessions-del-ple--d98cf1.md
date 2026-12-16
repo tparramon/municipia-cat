@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Ple+22052019SO-Bassella/839b6587-b0a
 pagines: 2
 paraules: 614
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
