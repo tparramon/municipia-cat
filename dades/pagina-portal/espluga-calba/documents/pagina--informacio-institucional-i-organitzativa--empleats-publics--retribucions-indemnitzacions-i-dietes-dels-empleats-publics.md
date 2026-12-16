@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/esplugacalba/govern-obert-i-transparencia/informa
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 124
+paraules: 131
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Despeses meritades - Anualitat 2015
 
@@ -40,6 +40,8 @@ Sou brut anual (14 pagues): 9.280,86 €
 Seguretat Social: 589,26 €
 
 TOTAL COST: 9.870,12 €
+
+RETRIBUCIONS, INDEMNITZACIONS I DIETES DELS EMPLEATS PÚBLICS
 
 Despeses meritades - Anualitat 2015
 
