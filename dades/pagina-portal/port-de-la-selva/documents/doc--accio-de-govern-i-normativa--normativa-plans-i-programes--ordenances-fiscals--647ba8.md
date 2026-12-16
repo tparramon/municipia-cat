@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C
 data: "2017"
 pdf: "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121"
 pagines: 16
-paraules: 7326
+paraules: 7050
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -86,8 +86,7 @@ Tot això en concordança amb el que respecte a la classificació de béns immob
 
 9. - En cas que es realitzi un procediment de valoració col·lectiva general referit a immobles urbans, s’ha de determinar simultàniament un nou valor cadastral per a tots els immobles que tinguin una construcció en sòl de naturalesa rústica. 
 
-## Aquests valors, s’obtenen per la suma de dos components: 
-
+## Aquests valors, s’obtenen per la suma de dos components:
 
 <!-- pàgina 3 -->
 
@@ -117,8 +116,7 @@ a) Les carreteres, els camins, les altres vies terrestres i els béns del domini
 
 1. Són subjectes passius, a títol de contribuents, les persones físiques i jurídiques i també les herències jacents, comunitats de béns i altres entitats que, sense personalitat jurídica, constitueixin una unitat econòmica o un patrimoni separat, susceptible d’imposició, que siguin titulars d’un dret constitutiu del fet imposable de l’impost, en els termes previstos en l’apartat 1 de l’article 1 d’aquesta Ordenança. 
 
-En el cas de béns immobles de característiques especials, quan la condició de contribuent recaigui en un o en diversos concessionaris, cadascun d'ells ho serà per la seva quota, que es determinarà en raó a la part del valor cadastral que correspongui a la superfície concedida i a la construcció directament vinculada a cada concessió. Sense perjudici del deure dels concessionaris de formalitzar les declaracions a què es refereix l'article 10 d'aquesta Ordenança, l’ens o organisme públic al que es trobi afectat o adscrit l'immoble o aquell al càrrec del qual es trobi la seva administració i gestió, estarà obligat a subministrar anualment al Ministeri d'Economia i Hisenda la informació relativa a aquestes concessions en els termes i altres condicions que es determinin per ordre. 
-
+En el cas de béns immobles de característiques especials, quan la condició de contribuent recaigui en un o en diversos concessionaris, cadascun d'ells ho serà per la seva quota, que es determinarà en raó a la part del valor cadastral que correspongui a la superfície concedida i a la construcció directament vinculada a cada concessió. Sense perjudici del deure dels concessionaris de formalitzar les declaracions a què es refereix l'article 10 d'aquesta Ordenança, l’ens o organisme públic al que es trobi afectat o adscrit l'immoble o aquell al càrrec del qual es trobi la seva administració i gestió, estarà obligat a subministrar anualment al Ministeri d'Economia i Hisenda la informació relativa a aquestes concessions en els termes i altres condicions que es determinin per ordre.
 
 <!-- pàgina 4 -->
 
@@ -145,8 +143,7 @@ En cap cas es pot sol·licitar la divisió de la quota del tribut en els supòsi
 
 Una vegada acceptada per l’Administració la sol·licitud de divisió, les dades s’incorporaran en el padró de l’impost de l’exercici immediatament posterior i es mantindran en els successius mentre no se'n sol·liciti la modificació. 
 
-4. En els supòsits de separació matrimonial judicial, anul·lació o divorci, amb atribució de l’ús de l’habitatge a un dels cotitulars, es pot sol·licitar l’alteració de l’ordre dels subjectes passius per a fer constar, en primer lloc, qui és beneficiari de l’ús. En aquest cas s’exigeix l’acord exprés dels interessats 
-
+4. En els supòsits de separació matrimonial judicial, anul·lació o divorci, amb atribució de l’ús de l’habitatge a un dels cotitulars, es pot sol·licitar l’alteració de l’ordre dels subjectes passius per a fer constar, en primer lloc, qui és beneficiari de l’ús. En aquest cas s’exigeix l’acord exprés dels interessats
 
 <!-- pàgina 5 -->
 
@@ -180,8 +177,7 @@ Podran transmetre’s els deutes acreditats en la data d’extinció de la perso
 
 - a) Les que siguin causants o col·laborin activament en la realització d’una infracció tributària. La seva responsabilitat s’estén a la sanció. 
 
-- b) Els partícips o cotitulars de les entitats a què es refereix l’article 35.4 de la Llei General Tributària, en proporció a les seves respectives participacions. 
-
+- b) Els partícips o cotitulars de les entitats a què es refereix l’article 35.4 de la Llei General Tributària, en proporció a les seves respectives participacions.
 
 <!-- pàgina 6 -->
 
@@ -283,8 +279,7 @@ Aquests valors podran ser objecte de revisió, modificació o actualització en 
 
 4. L’Ajuntament determinarà la base liquidable quan la base imposable resulti de la tramitació dels procediments de declaració, comunicació, sol·licitud, esmena de discrepàncies i inspecció cadastral. En aquests casos, la base liquidable podrà notificarse conjuntament amb la liquidació tributària corresponent. 
 
-5. En els immobles el valor cadastral dels quals s’hagi incrementat com a conseqüència de procediments de valoració col·lectiva de caràcter general o de ponències especials, segons els casos, la reducció s’aplicarà durant nou anys a comptar des de l’entrada en vigor dels nous valors, segons es determina en els apartats següents, tenint en compte que, en el cas d’immobles rústics construïts, la reducció es practicarà únicament sobre el primer component de la base imposable, conforme s'ha definit a l'article 1.9, anterior. 
-
+5. En els immobles el valor cadastral dels quals s’hagi incrementat com a conseqüència de procediments de valoració col·lectiva de caràcter general o de ponències especials, segons els casos, la reducció s’aplicarà durant nou anys a comptar des de l’entrada en vigor dels nous valors, segons es determina en els apartats següents, tenint en compte que, en el cas d’immobles rústics construïts, la reducció es practicarà únicament sobre el primer component de la base imposable, conforme s'ha definit a l'article 1.9, anterior.
 
 <!-- pàgina 9 -->
 
@@ -308,8 +303,7 @@ El coeficient reductor tindrà el valor de 0,9 el primer any de la seva aplicaci
 
 - c) El component individual, en el cas de modificació de valors cadastrals produïts com a conseqüència dels procediments de valoració col·lectiva previstos en la normativa cadastral, exceptuats els de caràcter general, que tinguin lloc abans de finalitzar el termini de reducció, serà, en cada any, la diferència positiva entre el nou valor cadastral i el seu valor base. Aquesta diferència es dividirà per l’últim coeficient reductor aplicat. 
 
-El valor base abans esmentat serà la base liquidable de l’any anterior a l’entrada en vigor del nou valor, sempre que els immobles conservin la seva anterior classificació. En cas que els immobles es valorin com a béns de classe diferent de la que tenien, el valor base es calcularà d’acord amb allò que disposa el paràgraf b) anterior. 
-
+El valor base abans esmentat serà la base liquidable de l’any anterior a l’entrada en vigor del nou valor, sempre que els immobles conservin la seva anterior classificació. En cas que els immobles es valorin com a béns de classe diferent de la que tenien, el valor base es calcularà d’acord amb allò que disposa el paràgraf b) anterior.
 
 <!-- pàgina 10 -->
 
@@ -338,8 +332,7 @@ Aquest valor base serà el resultat de multiplicar el citat primer component del
 
 1. Normes de gestió relatives als beneficis fiscals de l’article 4: 
 
-1.1 Per a gaudir de les exempcions dels apartats 1.h), 1.i), 1.j), 1.k), es requerirà que el subjecte passiu les hagi sol·licitades abans que les respectives liquidacions adquireixin fermesa. En la sol·licitud s’haurà d’acreditar el compliment dels requisits exigibles per a l’aplicació de l’exempció. 
-
+1.1 Per a gaudir de les exempcions dels apartats 1.h), 1.i), 1.j), 1.k), es requerirà que el subjecte passiu les hagi sol·licitades abans que les respectives liquidacions adquireixin fermesa. En la sol·licitud s’haurà d’acreditar el compliment dels requisits exigibles per a l’aplicació de l’exempció.
 
 <!-- pàgina 11 -->
 
@@ -407,8 +400,7 @@ Si escau, es deduirà de la liquidació corresponent a aquest i als exercicis an
 
 - b) La modificació d’ús o destinació i els canvis de classe de conreu o aprofitament. 
 
-- c) La segregació, divisió, agregació i agrupació dels béns immobles. d) L’adquisició de la propietat per qualsevol títol, així com la seva consolidació. 
-
+- c) La segregació, divisió, agregació i agrupació dels béns immobles. d) L’adquisició de la propietat per qualsevol títol, així com la seva consolidació.
 
 <!-- pàgina 13 -->
 
@@ -440,8 +432,7 @@ Si escau, es deduirà de la liquidació corresponent a aquest i als exercicis an
 
 7. L’Ajuntament s’acull al règim de comunicació previst a l’article 14.b del RD Legislatiu 1/2004, de 5 de març, que refon la normativa del cadastre immobiliari i per tant, s’obligarà a posar en coneixement del Cadastre els fets, actes o negocis susceptibles de generar alta, baixa o modificació cadastral derivats d’actuacions per les que s’hagi atorgat la corresponent llicència o autorització municipal, en els termes i amb les condicions que es determinin per la Direcció general del cadastre a través de la normativa pertinent (RD 417/2006, de 7 d’abril). En conseqüència, els interessats quedaran exempts de l’obligació de presentar les corresponents declaracions quan així es disposi a la corresponent llicència o autorització, tal i com estableix l’article 76.2 del RD Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals. 
 
-## **Article 11 - Règim de liquidació** 
-
+## **Article 11 - Règim de liquidació**
 
 <!-- pàgina 14 -->
 
@@ -471,8 +462,7 @@ Les liquidacions de venciment singular han de ser satisfetes en els períodes fi
 
 ## **Article 13 - Impugnació dels actes de gestió de l’impost** 
 
-1. Els actes dictats per la Gerència Regional del Cadastre, objecte de notificació podran ser impugnats en via economicoadministrativa sense que la interposició de la 
-
+1. Els actes dictats per la Gerència Regional del Cadastre, objecte de notificació podran ser impugnats en via economicoadministrativa sense que la interposició de la
 
 <!-- pàgina 15 -->
 
@@ -498,8 +488,7 @@ No obstant, en casos excepcionals, l’Ajuntament pot acordar la suspensió del 
 
 ## **Disposició addicional - Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
 
-Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
-
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa.
 
 <!-- pàgina 16 -->
 
@@ -511,6 +500,5 @@ Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprod
 
 2. Els beneficis fiscals concedits a l’empara d’aquesta ordenança i que es puguin estendre a exercicis successius al del seu reconeixement, mantindran la seva vigència per a aquests exercicis futurs sempre i quan se'n prevegi la concessió a l’ordenança fiscal corresponent a l’any en qüestió i, en tot cas, es requerirà que el subjecte passiu reuneixi els requisits que per al seu gaudiment s’estableixi a dita ordenança que li resulti d’aplicació l’exercici objecte de tributació. 
 
-Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exercici objecte de tributació, els que determini l’ordenança fiscal reguladora del present impost, vigent per a l’exercici de què es tracti. 
-
+Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exercici objecte de tributació, els que determini l’ordenança fiscal reguladora del present impost, vigent per a l’exercici de què es tracti.
 

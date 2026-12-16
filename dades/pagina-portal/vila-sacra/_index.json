@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 8,
   "documents": 7,
-  "documents_text": 5,
+  "documents_text": 3,
   "sense_text": 127,
   "errors": 2,
   "paraules": 54060,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2016-05-04",
   "seccions_propies_amb_data": 2,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 140
+  "pagines_pdf": 117
  },
  "documents": [
   {
@@ -2282,14 +2282,14 @@
    "url": "https://seu-e.cat/documents/773393/0/estructura+organitzativa/702e80ae-9c1f-4a65-b7be-953cf0d08658",
    "data": null,
    "pdf": "https://seu-e.cat/documents/773393/0/estructura+organitzativa/702e80ae-9c1f-4a65-b7be-953cf0d08658",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--691ddb",
    "paraules": 69,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "10f723f5ddb2e32dd21f6d6de14be481843a89334d09aa9168cc944ce12ea873",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--f3df50.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--691ddb)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14",
@@ -2300,15 +2300,15 @@
    "url": "https://seu-e.cat/documents/773393/0/RAT+-+AJUNTAMENT/a463f850-1952-4adb-b421-9e3028e53d73",
    "data": null,
    "pdf": "https://seu-e.cat/documents/773393/0/RAT+-+AJUNTAMENT/a463f850-1952-4adb-b421-9e3028e53d73",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270",
    "paraules": 5363,
    "pagines": 22,
    "extraccio": "text-natiu",
    "sha256": "80684b5e3d6e740539d9ce1f0ae53bf27a3d132b51811f88202af9e3c2a4f2de",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270)."
   }
  ],
- "pendents": 2
+ "pendents": 4
 }

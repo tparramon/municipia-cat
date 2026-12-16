@@ -8,9 +8,9 @@ titol: "OF num 5 Construccions, instal·lacions i obres"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb"
 pagines: 8
-paraules: 4098
+paraules: 3937
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -96,8 +96,7 @@ La declaració d’especial interès o utilitat municipal correspondrà al Ple d
 
 2. Es concedirà una bonificació del 50 per cent de la quota de l’impost a favor de les construccions, instal·lacions i obres referents a les vivendes de protecció oficial. 
 
-3. Es concedirà una bonificació del 90 per cent de la quota de l’impost a favor de les construccions, instal·lacions i obres que afavoreixin les condicions d’accessibilitat i habitabilitat dels discapacitats. 
-
+3. Es concedirà una bonificació del 90 per cent de la quota de l’impost a favor de les construccions, instal·lacions i obres que afavoreixin les condicions d’accessibilitat i habitabilitat dels discapacitats.
 
 <!-- pàgina 3 -->
 
@@ -138,8 +137,7 @@ El tipus de gravamen serà del 2,93 per 100.
 
 1. S’estableix l’autoliquidació com a forma de gestió del pagament provisional a compte que cal fer amb motiu de la concessió de la llicència preceptiva o de la presentació de la declaració responsable o comunicació prèvia, o de l’inici de la construcció, instal·lació o obra quan no s’hagin realitzat els tràmits esmentats; conseqüentment, el subjecte passiu haurà de declarar la base del pagament a compte, determinar-ne l’import i ingressar-lo en els terminis fixats en aquest article. 
 
-2. El sol·licitant d’una llicència o la persona que presenti una declaració responsable o una comunicació prèvia per a realitzar les construccions, instal·lacions o obres que constitueixen el fet imposable de l’impost haurà de presentar en el moment de la sol·licitud o juntament amb la declaració responsable o la 
-
+2. El sol·licitant d’una llicència o la persona que presenti una declaració responsable o una comunicació prèvia per a realitzar les construccions, instal·lacions o obres que constitueixen el fet imposable de l’impost haurà de presentar en el moment de la sol·licitud o juntament amb la declaració responsable o la
 
 <!-- pàgina 4 -->
 
@@ -167,8 +165,7 @@ A aquests efectes, la data de finalització de les construccions, instal·lacion
 
 8. En base a la declaració a què es refereix l’apartat anterior o d’ofici, si escau, l’Ajuntament practicarà la liquidació corresponent. 
 
-En el cas que de la liquidació resultés un import a retornar, s’ordenarà la devolució en el termini previst a l’article 31 de la Llei general tributària. 
-
+En el cas que de la liquidació resultés un import a retornar, s’ordenarà la devolució en el termini previst a l’article 31 de la Llei general tributària.
 
 <!-- pàgina 5 -->
 
@@ -202,8 +199,7 @@ Si és cas que en una mateixa construcció, instal·lació o obra s’han projec
 
 La fórmula que s’ha d’aplicar per a calcular la base imposable, que s’assimila al pressupost de referència, és la suma dels resultats parcials de multiplicar els mòduls de referència per la superfície afectada per cadascun d’aquests mòduls. 
 
-A aquests efectes, cada mòdul de referència concret es calcula de la manera següent: 
-
+A aquests efectes, cada mòdul de referència concret es calcula de la manera següent:
 
 <!-- pàgina 6 -->
 
@@ -259,8 +255,6 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta.
 |- Ascensor|10,00|
 |- Hotels de 5 estrelles. Museus.Sales de|3,00|
 
-
-
 <!-- pàgina 7 -->
 
 # AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
@@ -275,8 +269,7 @@ El pressupost de referència dels enderrocs s’obtindrà de la fórmula següen
 
 Pr = V × Mb × Ct × Cu 
 
-Definicions: 
-
+Definicions:
 
 <!-- pàgina 8 -->
 
@@ -307,6 +300,4 @@ Pr: Pressupost de referència, que serà la suma de les valoracions parcials.
 |---|---|
 |- Altures demenys de10metres.|0,10|
 |- Altures demés de10metres.|0,15|
-
-
 

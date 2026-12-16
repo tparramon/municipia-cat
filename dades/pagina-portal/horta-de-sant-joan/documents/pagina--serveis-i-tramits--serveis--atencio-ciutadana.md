@@ -25,4 +25,4 @@ Plaça de l’Església, 3. 43596 - Horta de Sant Joan (Tarragona)
 
 - Atenció telefònica a través del telèfon: 977435005
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3c5d561254534e485d7c5d50485d52594812534e5b)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f5e551157504d4b5e7f5e534b5e515a4b11504d58)

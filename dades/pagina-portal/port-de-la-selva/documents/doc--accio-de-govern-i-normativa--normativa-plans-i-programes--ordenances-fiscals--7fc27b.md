@@ -8,9 +8,9 @@ titol: "OF núm 7 Taxa expedició documents administratius"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb"
 pagines: 5
-paraules: 1913
+paraules: 1907
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -114,8 +114,6 @@ No s’aplicaran bonificacions ni reduccions per a la determinació del deute.
 |2. Per còpia de documents inclosos en expedients d’antiguitat entre 2 i 5<br>anys, per cada 50 fulls o fracció|30,00|
 |C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413<br>ajuntament@elportdelaselva.cat – NIF P-1714900-F<br>3. Per còpia de documents inclosos en expedients d’antiguitat superior a 5||
 
-
-
 <!-- pàgina 4 -->
 
 |anys, per cada 50 fulls o fracció|60,00|
@@ -160,6 +158,5 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 
 Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
 
-C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F 
-
+C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – Fax 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
 

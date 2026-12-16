@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%
 pagines: 7
 paraules: 8713
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

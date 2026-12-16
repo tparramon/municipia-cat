@@ -8,9 +8,9 @@ titol: "OF núm 3 Vehicles tracció mecànica"
 url: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8"
 pdf: "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8"
 pagines: 8
-paraules: 3384
+paraules: 3246
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -80,8 +80,7 @@ S’exceptuen de responsabilitat les adquisicions efectuades en un procediment c
 
 - a) Quan s’ha comès infraccions tributàries respondran del deute tributari pendent i de les sanciones. 
 
-- b) En supòsits de cessament de les activitats, per les obligacions tributàries devengades, que es trobin pendents en la data de cessament, sempre que no haguessin fet el necessari per al seu pagament o haguessin pres mesures causants de la manca de pagament. 
-
+- b) En supòsits de cessament de les activitats, per les obligacions tributàries devengades, que es trobin pendents en la data de cessament, sempre que no haguessin fet el necessari per al seu pagament o haguessin pres mesures causants de la manca de pagament.
 
 <!-- pàgina 3 -->
 
@@ -113,8 +112,7 @@ La falsedat o inexactitud en la manifestació efectuada constituirà infracció 
 
 - h) Els autobusos, els microbusos i la resta de vehicles destinats o adscrits al servei de transport públic urbà, sempre que tinguin una capacitat superior a 9 places, inclosa la del conductor. 
 
-- i) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d’Inspecció Agrícola. 
-
+- i) Els tractors, remolcs i semiremolcs i maquinària proveïts de la Cartilla d’Inspecció Agrícola.
 
 <!-- pàgina 4 -->
 
@@ -146,8 +144,6 @@ Les exempcions sol·licitades amb posterioritat al meritament de l’impost, ref
 |De menys de vuit cavalls fiscals|23,32|
 |De 8 fins a 11,99 cavall fiscals|62,98|
 |De 12 fins a 15,99 cavalls fiscals|132,94|
-
-
 
 <!-- pàgina 5 -->
 
@@ -186,8 +182,7 @@ La potència fiscal expressada en cavalls fiscals és l’establerta d’acord a
 
 Llevat de determinació legal en contra, per a la determinació de les diverses classes de vehicles s’estarà al que es disposa en el Reglament general de vehicles. 
 
-## **Article 7è. Període impositiu i acreditament de l’impost** 
-
+## **Article 7è. Període impositiu i acreditament de l’impost**
 
 <!-- pàgina 6 -->
 
@@ -241,8 +236,7 @@ Les modificacions del padró es fonamentaran en les dades del Registre Públic d
 
 ## **Article 10è. Col·laboració social** 
 
-1. Els gestors administratius podran actuar com a col·laboradors socials de l’ajuntament, a l’empara del que preveu l’article 92 de la Llei general tributària. 
-
+1. Els gestors administratius podran actuar com a col·laboradors socials de l’ajuntament, a l’empara del que preveu l’article 92 de la Llei general tributària.
 
 <!-- pàgina 8 -->
 
@@ -264,6 +258,5 @@ Així mateix, la quantia i l’abast del benefici fiscal seran, per a cada exerc
 
 ## **Disposició addicional segona. Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
 
-Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o altra norma de rang legal que afectin a qualsevol element d’aquest impost seran d’aplicació automàtica dins l’àmbit d’aquesta Ordenança. 
-
+Les modificacions produïdes per Llei de Pressupostos Generals de l’Estat o altra norma de rang legal que afectin a qualsevol element d’aquest impost seran d’aplicació automàtica dins l’àmbit d’aquesta Ordenança.
 

@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17140"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/elportdelaselva/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 81
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'organització municipal s’estructura en vuit grans àrees de govern, on s’apleguen la totalitat de regidories, i respon a la voluntat d’optimitzar recursos i donar resposta a les necessitats de gestió municipal, d'una manera més transversal.
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPA
 data: "2011"
 pdf: "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPAL+SOBRE+LA+TINEN%C3%87A+D%27ANIMALS.pdf/4855f239-0b6d-4a8a-a2d6-723191859995"
 pagines: 10
-paraules: 4545
+paraules: 4338
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -105,8 +105,7 @@ d) S´haurà de presentar una pòlissa d´assegurança de responsabilitat civil 
 
 e) S´haurà de presentar una descripció del lloc on habitarà l´animal. 
 
-f) Certificació de capacitat física i aptitud psicològica d´acord amb el que disposa l´article 3 del Reial Decret 287/2002, de 22 de març 
-
+f) Certificació de capacitat física i aptitud psicològica d´acord amb el que disposa l´article 3 del Reial Decret 287/2002, de 22 de març
 
 <!-- pàgina 3 -->
 
@@ -145,8 +144,7 @@ La normativa reguladora de les sancions, la seva graduació, responsabilitat i i
 
 Qualsevol veterinari sigui privat o integrat a alguna Administració Pública, així com els consultors i clíniques veterinàries, hauran de dur a terme un arxiu, amb una fitxa clínica dels animals objecte de vacunació o de tractament obligatori que restarà a disposició de l´autoritat competent. 
 
-## **Article 15è** 
-
+## **Article 15è**
 
 <!-- pàgina 4 -->
 
@@ -185,8 +183,7 @@ d) Presentar a l´Ajuntament, o al lloc on aquest determini, la documentació sa
 
 e) Comunicar a l´Ajuntament amb caràcter immediat qualsevol incidència que es produeixi durant el període d´observació veterinària (mort de l´animal, robatori, pèrdua, desaparició, trasllat o altres anàloga). 
 
-f) Satisfer totes les despeses que comporti l´execució de les anteriors obligacions. 
-
+f) Satisfer totes les despeses que comporti l´execució de les anteriors obligacions.
 
 <!-- pàgina 5 -->
 
@@ -224,8 +221,7 @@ En cas de mort i desaparició d´un animal inscrit al Cens municipal, el seu pos
 
 ## **Article 26è** 
 
-Els canvis de domicili del propietari d´animals inscrits al Cens municipal hauran de ser notificats a l´Ajuntament en el termini de quinze dies des que es produeixin. 
-
+Els canvis de domicili del propietari d´animals inscrits al Cens municipal hauran de ser notificats a l´Ajuntament en el termini de quinze dies des que es produeixin.
 
 <!-- pàgina 6 -->
 
@@ -263,8 +259,7 @@ Els propietaris de gossos de vigilància adoptaran les mesures necessàries per 
 
 TÍTOL VI NORMES DE TRACTE DELS ANIMALS 
 
-## **Article 34è** 
-
+## **Article 34è**
 
 <!-- pàgina 7 -->
 
@@ -314,8 +309,7 @@ TÍTOL VII PRESÈNCIA D´ANIMALS ALS ESPAIS PÚBLICS I ALS ESTABLIMENTS
 
 ## **Article 38è** 
 
-1. Resta prohibida l´entrada o tinença d´animals domèstics a qualsevol local destinat a la fabricació, emmagatzematge, transport, manipulació o venda d´aliments. 
-
+1. Resta prohibida l´entrada o tinença d´animals domèstics a qualsevol local destinat a la fabricació, emmagatzematge, transport, manipulació o venda d´aliments.
 
 <!-- pàgina 8 -->
 
@@ -354,8 +348,7 @@ El propietari d´un animal recollit per l´Ajuntament serà responsable de totes
 
 TÍTOL IX INFRACCIONS I SANCIONS 
 
-## **Article 42è** 
-
+## **Article 42è**
 
 <!-- pàgina 9 -->
 
@@ -387,8 +380,7 @@ Article 14. No comunicar a l´Ajuntament qualsevol malaltia transmissible de l´
 
 Article 18. No disposar de o no exhibir la cartilla sanitària Màxim 30€ Article 19.a. No subministrar les dades de l´animal agressor Màxim 150€ Article 19.b. No comunicar els fets a l´Ajuntament Màxim 30€ 
 
-Article 19.c. No sotmetre l´animal agressor a observació veterinària Màxim 60€ Article 19.d. No presentar la documentació o el certificat veterinari Màxim 30€ Article 19.e. No comunicar incidències a l´Ajuntament Màxim 30€ 
-
+Article 19.c. No sotmetre l´animal agressor a observació veterinària Màxim 60€ Article 19.d. No presentar la documentació o el certificat veterinari Màxim 30€ Article 19.e. No comunicar incidències a l´Ajuntament Màxim 30€
 
 <!-- pàgina 10 -->
 
@@ -418,6 +410,5 @@ Article 37.3. Entrada, circulació o permanença de gossos i d´altres animals a
 
 Article 37.4. Entrada, circulació o permanença de gossos i d´altres animals a les platges fora de les hores i punts que l´Autoritat Local assenyali Màxim 120€ Article 37.6. Orinar l´animal la façana d´un immoble Màxim 120€ 
 
-Des les infraccions consistents en actuacions d´animals en seran responsables solidaris llurs propietaris i posseïdors. 
-
+Des les infraccions consistents en actuacions d´animals en seran responsables solidaris llurs propietaris i posseïdors.
 
