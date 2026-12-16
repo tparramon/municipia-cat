@@ -8,9 +8,9 @@ titol: "MODIFICACIO 8 CORRECCIO ERRADES"
 url: "https://seu-e.cat/documents/29328/0/MODIFICACIO+8+CORRECCIO+ERRADES/df7df1f2-84fc-42a4-a60b-8f2acf86b948"
 pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+8+CORRECCIO+ERRADES/df7df1f2-84fc-42a4-a60b-8f2acf86b948"
 pagines: 6
-paraules: 2715
+paraules: 2691
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

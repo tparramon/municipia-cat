@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/12105249/20210804_informe+incial+art.+47
 pagines: 2
 paraules: 527
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

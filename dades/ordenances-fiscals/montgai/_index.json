@@ -1,0 +1,132 @@
+{
+ "municipi": {
+  "ine": "25138",
+  "nom": "Montgai",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.montgai.cat",
+  "slug_portal": "montgai"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montgai/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 26,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b0edcf",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 4 sobre taxes (BOPL 211)",
+   "data": "2024-10-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108851.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108851.pdf",
+   "fitxer": "documents/OF-2024-b0edcf.md",
+   "pagines": 2,
+   "paraules": 463,
+   "sha256": "2363b795d3efebc8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347737"
+  },
+  {
+   "id": "OF-2024-621b8e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 4 sobre taxes (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010787.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010787.pdf",
+   "fitxer": "documents/OF-2024-621b8e.md",
+   "pagines": 10,
+   "paraules": 3020,
+   "sha256": "5c8a28dfbe7d53b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347737"
+  },
+  {
+   "id": "OF-2025-96c82f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, taxa per la prestació del servei de gestió de residus municipals (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409224.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409224.pdf",
+   "fitxer": "documents/OF-2025-96c82f.md",
+   "pagines": 1,
+   "paraules": 418,
+   "sha256": "6f6906304d7e6085",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592703"
+  },
+  {
+   "id": "OF-2025-5959a5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 5, taxa per la prestació del servei de gestió de residus municipals (BOPL 246)",
+   "data": "2025-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010873.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010873.pdf",
+   "fitxer": "documents/OF-2025-5959a5.md",
+   "pagines": 12,
+   "paraules": 4287,
+   "sha256": "04367e7e659e1e0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592703"
+  },
+  {
+   "id": "OF-2026-4b37f0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 213)",
+   "data": "2026-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/213/202621309361.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/213/202621309361.pdf",
+   "fitxer": "documents/OF-2026-4b37f0.md",
+   "pagines": 1,
+   "paraules": 404,
+   "sha256": "ee578b686ba71105",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453142"
+  }
+ ]
+}

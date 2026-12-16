@@ -8,9 +8,9 @@ titol: "informe secretaria"
 url: "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf"
 pdf: "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf"
 pagines: 9
-paraules: 3045
+paraules: 2933
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -67,8 +67,7 @@ a) Determinar operacions urbanístiques que comportin el desenvolupament del mod
 b) Establir la substitució integral o parcial de les infraestructures d'urbanització i la implantació de noves infraestructures, per raons d'obsolescència o d'insuficiència manifesta de les existents o per les exigències del desenvolupament econòmic i social. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 3 -->
 
@@ -93,8 +92,7 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 **VUITÈ.** Els Plans de Millora Urbana, contenen els documents següents: 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 4 -->
 
@@ -123,8 +121,7 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 Tingui's en compte que d'acord amb allò que s'ha fixat en la Disposició Addicional 8a punt 6.c) primer, de la Llei 16/2015, de 21 de juliol, de Simplificació de l'Activitat Administrativa de l'Administració de la Generalitat i dels governs locals de Catalunya i d'Impuls de l'Activitat Econòmica, no han de ser objecte d'avaluació ambiental estratègica, per la falta d'efectes significatius que produeixen sobre el medi ambient, o perquè els efectes ja han estat avaluats en el planejament urbanístic general, el planejament urbanístic derivat no inclòs a l'apartat tercer de la lletra a què es refereix solament a sòl urbà o que desenvolupa planejament urbanístic general avaluat ambientalment. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 5 -->
 
@@ -145,8 +142,7 @@ Quan de les determinacions del Pla de Millora Urbana es dedueixi una incidència
 a) Els plans de millora urbana que afecten el seu terme municipal i que són promoguts d'acord amb les determinacions d'un pla d'ordenació urbanística municipal o d'un programa d'actuació urbanística municipal. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 6 -->
 
@@ -173,8 +169,7 @@ I es tramitaran d'acord amb el que estableix amb caràcter general la llei, amb 
 a) Han de citar-se personalment al tràmit d'informació pública a les persones propietàries dels terrenys que siguin compresos, tret que el pla sigui formulat per la totalitat de les persones propietàries de la superfície afectada i aquest fet s'acrediti mitjançant un document públic en què es faci constar l'estructura de la propietat del sòl. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 7 -->
 
@@ -197,8 +192,7 @@ En el cas de què algun dels informes sectorials sigui discrepant, si són vincu
 **E.** Aprovat inicialment, tal com estableix l'article 85.4 de la Text Refós de la Llei d'urbanisme, aquest se sotmetrà a informació pública pel termini d'un mes. Els edictes de convocatòria de la informació pública han d'enviar-se en el termini de deu dies des de l'adopció de l'acord d'aprovació inicial. Així mateix, estarà a disposició a la seu electrònica d'aquest Ajuntament  i web municipal. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 8 -->
 
@@ -219,8 +213,7 @@ Si al llarg de la tramitació del pla s'introdueixen canvis substancials en el d
 Segons disposa l'article 85.1 del Text Refós de la Llei d'Urbanisme de Catalunya aprovat per Decret Legislatiu 1/2010, de 3 d'agost, l'aprovació inicial i l'aprovació provisional dels plans d'ordenació urbanística municipal i dels plans urbanístics derivats que afecten el territori d'un únic municipi correspon, sense perjudici del que estableix l'article 85.3 del Text Refós de la Llei d'Urbanisme, a l'ajuntament corresponent. En el cas dels plans urbanístics derivats que la competència d'aprovació definitiva correspongui a l'ajuntament, es pot adoptar directament l'acord d'aprovació definitiva, una vegada complert 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 9 -->
 
@@ -241,6 +234,5 @@ Prats i Sansor, a la data de la signatura
 ## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 

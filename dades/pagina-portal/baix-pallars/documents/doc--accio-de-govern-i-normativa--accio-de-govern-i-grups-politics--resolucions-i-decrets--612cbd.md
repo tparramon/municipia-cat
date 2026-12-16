@@ -8,9 +8,9 @@ titol: "47_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/47_2014.pdf/61a451c5-3d3c-41f1-9635-6d63cb36c210"
 pdf: "https://seu-e.cat/documents/1578882/8975540/47_2014.pdf/61a451c5-3d3c-41f1-9635-6d63cb36c210"
 pagines: 4
-paraules: 1127
+paraules: 1119
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -112,8 +112,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 TOTAL DE DEUTORS PENDENTS DE COBRAMENT......04444uai vara
 Resultat pressupostari de l'exercici:
 
@@ -193,8 +191,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificació, cancelación y aposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 L'article 93.2 del Reial Decret 500/1990 determina que, com a consequència de la
 liquidació del pressupost, s'hauran de determinar:

@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/12105249/20210805_Acord_Provisi%C3%B3+d%
 pagines: 2
 paraules: 523
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

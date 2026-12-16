@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25138",
+  "nom": "Montgai",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.montgai.cat",
+  "slug_portal": "montgai"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/montgai/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2017-6e6f0e",
+   "titol": "Ajuts per pintar les façanes i reparar les cobertes dels edificis inclosos dins l'àmbit delimitat pel Projecte d'intervenció integral del nucli antic de Montgai-Pla de Barris, per a l'any 2017",
+   "data": "2017-11-21",
+   "url": "https://cido.diba.cat/subvencions/7230184",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=796110&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2017-6e6f0e.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "698eaad0a8826f01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2016-aef9b7",
+   "titol": "Concurs de fotografia - Calendari 2018",
+   "data": "2016-12-01",
+   "url": "https://cido.diba.cat/subvencions/6704478",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6704478 (http://www.montgai.cat/images/ANUNCI-CONCURS-FOTOGRAFIES.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2015-e8e4f8",
+   "titol": "Subvencions per a activitats educatives de l'any 2014",
+   "data": "2015-03-06",
+   "url": "https://cido.diba.cat/subvencions/6005483",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015005629.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
+   "fitxer": "documents/CS-2015-e8e4f8.md",
+   "pagines": 1,
+   "paraules": 169,
+   "sha256": "ef36e8a1c182e821",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
