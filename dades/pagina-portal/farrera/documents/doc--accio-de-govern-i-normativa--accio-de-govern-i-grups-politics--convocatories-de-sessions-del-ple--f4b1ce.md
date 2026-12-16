@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2342767/0/Convocat%C3%B2ria+Ple+18+de+juny+202
 pagines: 1
 paraules: 104
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

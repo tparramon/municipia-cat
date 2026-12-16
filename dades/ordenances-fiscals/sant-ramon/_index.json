@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25194",
+  "nom": "Sant Ramon",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://santramon.ddl.net",
+  "slug_portal": "santramon"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santramon/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 9,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-c89020",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la concessió de nínxols en els cementiris municipals (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010931.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010931.pdf",
+   "fitxer": "documents/OF-2024-c89020.md",
+   "pagines": 1,
+   "paraules": 349,
+   "sha256": "326ec71d3988a8c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676060"
+  },
+  {
+   "id": "OF-2025-406dcf",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la concessió de nínxols en els cementiris municipals (BOPL 42)",
+   "data": "2025-03-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/42/20254201762.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/42/20254201762.pdf",
+   "fitxer": "documents/OF-2025-406dcf.md",
+   "pagines": 5,
+   "paraules": 1462,
+   "sha256": "78085cfcd1edf56d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676060"
+  },
+  {
+   "id": "OF-2025-c0e99f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa de subministrament d'aigua (BOPL 188)",
+   "data": "2025-10-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/188/202518808013.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/188/202518808013.pdf",
+   "fitxer": "documents/OF-2025-c0e99f.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "e179016b45a5bf41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367926"
+  },
+  {
+   "id": "OF-2025-dddf2d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa de subministrament d'aigua (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409191.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409191.pdf",
+   "fitxer": "documents/OF-2025-dddf2d.md",
+   "pagines": 2,
+   "paraules": 488,
+   "sha256": "968cf35a1071427a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367926"
+  }
+ ]
+}

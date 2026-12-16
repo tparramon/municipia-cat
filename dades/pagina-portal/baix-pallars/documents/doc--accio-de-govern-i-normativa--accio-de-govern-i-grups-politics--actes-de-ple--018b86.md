@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1578882/6619088/042015.pdf/f2956ffc-19e2-4cd5-
 pagines: 2
 paraules: 502
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

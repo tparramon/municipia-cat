@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ DE BÉNS annex I Núria Moreno"
 url: "https://oris.eadministracio.cat/preview-document/1000d5b6-04fe-4d2f-b96d-b568572d4a5a"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtFyQp86IK-NAai6QFp6XjHK2TTkMXM3mOQO1wCg602MOlPHT_zhvuujlHPzCQV2QGxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgn3x4UWMcNM72S2pjRPLKSKNUP25WQN1az8EYqVpUgA9I8yjVxgyiClKpZ89IoCtmxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 3
 paraules: 477
 extraccio: "text-natiu"

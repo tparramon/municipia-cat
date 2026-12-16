@@ -10,32 +10,32 @@
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules-del-portal"
+  "origen": "actes+taules"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
-  "sessions": 89,
-  "amb_documents": 25,
-  "documents": 25,
+  "sessions": 124,
+  "amb_documents": 60,
+  "documents": 61,
   "amb_ordre_del_dia": 70,
-  "sense_data": 0,
+  "sense_data": 1,
+  "data_no_plausible": 1,
   "anys": {
-   "2026": 4,
-   "2025": 8,
-   "2024": 5,
-   "2023": 9,
-   "2022": 8,
+   "sense-any": 1,
+   "2026": 5,
+   "2025": 14,
+   "2024": 10,
+   "2023": 18,
+   "2022": 12,
    "2021": 14,
-   "2020": 10,
-   "2019": 20,
+   "2020": 17,
+   "2019": 21,
    "2018": 6,
-   "2017": 5
+   "2017": 5,
+   "2011": 1
   }
  },
- "avisos": [
-  "Enllaç",
-  "Més informació"
- ],
+ "avisos": [],
  "sessions": [
   {
    "organ": "PLE AJUNTAMENT",
@@ -52,6 +52,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2026-11-02--ple-ajuntament--4-2026"
   },
   {
@@ -69,6 +70,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2026-07-06--ple-ajuntament--3-2026"
   },
   {
@@ -86,6 +88,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2026-06-01--ple-ajuntament--2-2026"
   },
   {
@@ -103,7 +106,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2026-02-09--ple-ajuntament--1-2026"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-02-09",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 9 de febrer de 2026",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2026/a9d15b12-8861-49bb-b057-a2fdb7dcb928/ACTA%20DEL%20PLE%202026-0001%20[Acta%20PO%2009.02.2026].pdf",
+     "id": "AP-2026-a8c9a9"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-02-09--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -120,7 +143,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-12-15--ple-ajuntament--7-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-12-15",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de desembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/02fc991b-f450-4587-8853-4edabe1bbe07/ACTA%20DEL%20PLE%202025-0007%20[Acta%20PE%2015.12.2025].pdf",
+     "id": "AP-2025-6bd2da"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-12-15--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -137,7 +180,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-11-03--ple-ajuntament--6-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-11-03",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 3 de novembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/35563fe6-d29b-45e0-8ae4-c72b5e7c125c/PLE%202025-0006%20[Acta%20PO%2003.11.2025].pdf",
+     "id": "AP-2025-4d9a20"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-11-03--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -154,7 +217,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-08-22--ple-ajuntament--5-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-08-22",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de agost de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/6d4376f1-f470-43f3-abd2-ffff36a18cca/ACTA%20DEL%20PLE%202025-0005%20[Acta%20PE%2022.08.2025].pdf",
+     "id": "AP-2025-d1d392"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-08-22--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -171,7 +254,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-07-21--ple-ajuntament--4-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-07-21",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de juliol de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/8b28d861-bf09-414f-8274-162aba9f6cdd/ACTA%20DEL%20PLE%202025-0004%20[Acta%20PO%2021.07.2025].pdf",
+     "id": "AP-2025-4c920e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-07-21--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -188,7 +291,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-05-19--ple-ajuntament--3-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-05-19",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de maig de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/184793bd-b0f5-4a3f-ae0d-4a3c64e8fbde/Acta_Esborrany%20d%27acta%20PE%2019.05.2025.pdf",
+     "id": "AP-2025-145698"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-05-19--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -205,7 +328,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-04-28--ple-ajuntament--2-2025"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-04-28",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de abril de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/e4eedb2e-ed47-43ae-92b5-24ad7fa14003/ACTA%20DEL%20PLE%202025-0002%20[Acta%20PO%2028.04.2025].pdf",
+     "id": "AP-2025-8c253b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-04-28--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -222,24 +365,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2025-02-10--ple-ajuntament--1-2025"
   },
   {
-   "organ": "PLE AJUNTAMENT",
-   "numero": "2/2024",
-   "data": "2025",
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-02-10",
    "any": "2025",
-   "hora": "09:00",
-   "lloc": "SALA DE PLENS",
+   "hora": null,
+   "lloc": null,
    "tipus": "ordinària",
-   "ordre_del_dia": "ASSUMPTES DE LA CONVOCATÒRIA\nA) PART RESOLUTIVA\nAprovació de les actes de les sessions anteriors\nAprovació del Pla Pressupostari a mig termini 2025-2027\nAprovació de les Festes Locals per al 2025\nAprovació memòria valorada Millores de la xarxa d'abastament d'aigua i clavegueram municipal\nAprovació i Memòria valorada ampliació i millores al Cementiri de Mas de Bondia\nB) ACTIVITAT DE CONTROL\nExpedient 19/2024. Donar Compte Informes Sindicatura de Comptes de Catalunya\nDecrets d'alcaldia\nC) PRECS I PREGUNTES",
-   "documents": [],
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "titol_seccio": "Convocatòries de sessions del Ple",
-   "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
-   "id": "2025--ple-ajuntament--2-2024"
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 10 de febrer de 2025",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2025/f61cd438-e12b-4668-94bc-0bc549785077/ACTA%20DEL%20PLE%202025-0001%20[Acta%20del%20P.O.%2010.02.2025].pdf",
+     "id": "AP-2025-7bc158"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-02-10--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -256,7 +402,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2024-10-07--ple-ajuntament--5-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-10-07",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 7 de octubre de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2024/ce761288-52a6-42b4-a99b-cdaa9baa9206/ACTA%20DEL%20PLE%202024-0005%20[PO%2007.10.2024].pdf",
+     "id": "AP-2024-f71daa"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-10-07--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -273,7 +439,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2024-07-08--ple-ajuntament--4-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-07-08",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 8 de juliol de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2024/5c96d663-7831-474d-9ef8-32a60f79f305/ACTA%20DEL%20PLE%202024-0004%20[PO%2008.07.24].pdf",
+     "id": "AP-2024-15161f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-07-08--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -290,7 +476,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2024-04-15--ple-ajuntament--3-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-04-15",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2024/d04dc4c7-ce94-4f4d-a9c6-9fd084c8eb44/ACTA%20DEL%20PLE%202024-0003%20[PE%2015.04.2024].pdf",
+     "id": "AP-2024-130316"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-04-15--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -307,7 +513,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2024-04-08--ple-ajuntament--2-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-04-08",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 8 de abril de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2024/2b911f7a-2f15-4c0d-8152-36eabceb8be1/ACTA%20DEL%20PLE%202024-0002%20[PO%2008.04.2024].pdf",
+     "id": "AP-2024-96ecd0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-04-08--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -324,7 +550,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2024-02-12--ple-ajuntament--1-2024"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-02-12",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 12 de febrer de 2024",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2024/098a9639-4e3b-4c1c-9852-f485447a5078/ACTA%20DEL%20PLE%202024-0001%20[PE%2012.02.2024].pdf",
+     "id": "AP-2024-98f1f5"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-02-12--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -341,7 +587,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-12-18--ple-ajuntament--9-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-12-18",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de desembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/55e6efc0-a561-4308-be6e-552e9bf655cd/ACTA%20DEL%20PLE%202023-0009%20[PO%2018.12.2023].pdf",
+     "id": "AP-2023-7d354c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-12-18--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -358,7 +624,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-11-27--ple-ajuntament--8-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-11-27",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de novembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/c93c52aa-9524-46db-b125-ec2013b9cb34/ACTA%20DEL%20PLE%202023-0008%20[PE%2027.11.2023]%20sense%20DNI.pdf",
+     "id": "AP-2023-ce637e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-11-27--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -375,7 +661,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-09-18--ple-ajuntament--7-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-09-18",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de setembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/41261204-abf1-4dc8-a9a9-df65037d1749/ACTA%20DEL%20PLE%202023-0007%20[PO%2018.09.2023]%20sense%20DNI.pdf",
+     "id": "AP-2023-6cf4df"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-09-18--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -392,7 +698,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-07-04--ple-ajuntament--6-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-07-04",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 4 de juliol de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/c70fd0dd-93a9-4d68-974d-3f6a7b59045a/ACTA%20DEL%20PLE%202023-0006%20[PE%20CARTIPAS%2004.07.23].pdf",
+     "id": "AP-2023-723ec0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-07-04--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -409,7 +735,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-06-26--ple-ajuntament--5-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-26",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/cad86a45-602c-48d6-919e-11725a45bfe7/ACTA%20DEL%20PLE%202023-0005%20Sense%20DNI.pdf",
+     "id": "AP-2023-42973e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-26--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -426,7 +772,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-06-17--ple-ajuntament--4-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-17",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/714ebc20-8e14-4c1c-93d5-477a66e95ed7/ACTA%20DEL%20PLE%202023-0004%20[Acta%20ple%20constituci%f3%2017.06.2023].pdf",
+     "id": "AP-2023-c0a8ff"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-17--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -443,7 +809,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-06-14--ple-ajuntament--3-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-14",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/363e7c2b-b20a-4c87-8f00-790103c59ef6/Acta_ACTA%20DEL%20PLE%202023-0003%20[PE%2014.06.23]sense%20DNI.pdf",
+     "id": "AP-2023-226484"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-14--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -460,7 +846,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-05-02--ple-ajuntament--2-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-05-02",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 2 de maig de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/bfda664c-b0bf-4eeb-987f-e6b951cba84f/ACTA%20DEL%20PLE%202023-0002%20[Acta%20numero%202_2023%20del%20PE%202.05.2023]%20sense%20DNI.pdf",
+     "id": "AP-2023-cd1f50"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-05-02--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -477,7 +883,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2023-03-20--ple-ajuntament--1-2023"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-03-20",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de març de 2023",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2023/13e343ef-8528-45e3-983d-77fff9da9f8b/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20P.O%2020.03.2023].pdf",
+     "id": "AP-2023-9a4cfd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-03-20--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -494,7 +920,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-12-19--ple-ajuntament--8-2022"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-12-19",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de desembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2022/318b5d6e-468f-4b14-b856-cc7477528c13/ACTA%20DEL%20PLE%202022-0007%20[ACTA%20P.E%2019.12.2022]%20(1).pdf",
+     "id": "AP-2022-07dd0f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-12-19--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -511,7 +957,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-11-18--ple-ajuntament--7-2022"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-11-18",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 18 de novembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2022/fc9e4e89-2619-45e1-89bc-b0dad51a1a62/ACTA%20DEL%20PLE%202022-0007%20[ACTA%20DEL%20PLE%202022-0007%20[ACTA%207%20P.E%2018.11.2022]%20ok].pdf",
+     "id": "AP-2022-ef2a6e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-11-18--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -528,7 +994,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-11-07--ple-ajuntament--6-2022"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-11-07",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 7 de novembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2022/a5c8ad3b-ffc0-4c7a-8b45-08356b2968e9/ACTA%20DEL%20PLE%202022-0006%20[ACTA%206%20P.E%207.11.2022%20ok].pdf",
+     "id": "AP-2022-ea6538"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-11-07--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -538,14 +1024,34 @@
    "hora": "12:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIO DE L’ACTA DEL PLE ORDINARI DEL 1 D’AGOST DE 2022\nSEGON. APROVACIÓ, SI S’ESCAU, DEL COMPTE GENERAL DE L’ANY 2022\nTERCER. APROVAR, SI S’ESCAU, LA CERTIFICACIÓ 1 I UNICA I CERTIFICACIÓ EXTRA DE L’OBRA RESTAURACIÓ DE MUR A L'ACCÉS DE MONTORNÈS DE SEGARRA PER IMPORT DE 50.578,00€ IVA INCLÒS I 1.063,84 € IVA INCLÒS RESPECTIVAMENT.\nQUART. APROVAR, SI S’ESCAU, LA CERTIFICACIÓ ÚNICA I FACTURA DE L’OBRA RESTAURACIÓ DE MUR A LA PLAÇA DE MAS DE BONDIA PER IMPORT DE 24.160,12 €\nCINQUE. APROVAR, SI S’ESCAU, DE LA CERTIFICACIÓ ÚNICA I FACTURA DE L’OBRA RESTAURACIÓ DE L’ESPLANADA DE L’ACCÉS SUD A MAS DE BONDIA PER IMORT DE 54.176,31 €\nSISE. APROVAR DEFINITIVAMENT LA RELACIÓ CONCRETA, INDIVIDUALITZADA I VALORADA DELS BÉNS A EXPROPIAR AMB MOTIU DE L’EXPEDIENT D’EXPROPIACIÓ FORÇOSA D’UNA PORCIÓ DE 2.408,39 METRES QUADRATS DE LA FINCA REGISTRAL NÚMERO 191 DE MONTORNÈS DE SEGARRA I EL CONVENI DE FIXACIÓ DEL PREU JUST DE MUTU ACORD.\nSETE. DONAR COMPTE DECRETS D’ALCALDIA\nVUITE. RATIFICAR DECRETS D’ALCALDIA\nNOVE. INFORME D’ALCALDIA\nDESE. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n. APROVACIO DE L’ACTA DEL PLE ORDINARI DEL 1 D’AGOST DE 2022\nSEGON\n. APROVACIÓ, SI S’ESCAU, DEL COMPTE GENERAL DE L’ANY 2022\nTERCER\n. APROVAR, SI S’ESCAU, LA CERTIFICACIÓ 1 I UNICA I CERTIFICACIÓ EXTRA DE L’OBRA RESTAURACIÓ DE MUR A L'ACCÉS DE MONTORNÈS DE SEGARRA PER IMPORT DE 50.578,00€ IVA INCLÒS I 1.063,84 € IVA INCLÒS RESPECTIVAMENT.\nQUART.\nAPROVAR, SI S’ESCAU, LA CERTIFICACIÓ ÚNICA I FACTURA DE L’OBRA RESTAURACIÓ DE MUR A LA PLAÇA DE MAS DE BONDIA PER IMPORT DE 24.160,12 €\nCINQUE\n. APROVAR, SI S’ESCAU, DE LA CERTIFICACIÓ ÚNICA I FACTURA DE L’OBRA RESTAURACIÓ DE L’ESPLANADA DE L’ACCÉS SUD A MAS DE BONDIA PER IMORT DE 54.176,31 €\nSISE\n. APROVAR DEFINITIVAMENT LA RELACIÓ CONCRETA, INDIVIDUALITZADA I VALORADA DELS BÉNS A EXPROPIAR AMB MOTIU DE L’EXPEDIENT D’EXPROPIACIÓ FORÇOSA D’UNA PORCIÓ DE 2.408,39 METRES QUADRATS DE LA FINCA REGISTRAL NÚMERO 191 DE MONTORNÈS DE SEGARRA I EL CONVENI DE FIXACIÓ DEL PREU JUST DE MUTU ACORD.\nSETE.\nDONAR COMPTE DECRETS D’ALCALDIA\nVUITE\n. RATIFICAR DECRETS D’ALCALDIA\nNOVE\n. INFORME D’ALCALDIA\nDESE.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-10-03--ple-ajuntament--5-2022"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-10-03",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 3 de octubre de 2022",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2022/0acd0b14-0c49-4b4e-8855-37864d204cae/ACTA%20DEL%20PLE%202022-0003%20[ACTA%20P.O%203.10.2022].pdf",
+     "id": "AP-2022-00b677"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-10-03--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -562,6 +1068,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-08-01--ple-ajuntament--4-2022"
   },
   {
@@ -579,6 +1086,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-07-01--ple-ajuntament--3-2022"
   },
   {
@@ -596,6 +1104,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-05-02--ple-ajuntament--2-2022"
   },
   {
@@ -606,13 +1115,14 @@
    "hora": "09:00",
    "lloc": "TELEMÀTIC",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. PRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 15 DE NOVEMBRE DE 2021 I PLE EXTRAORDINARI DE 20 DE DESEMBRE DE 2021.\nSEGON. ADJUDICACIÓ, SI S’ESCAU DE L’OBRA “RESTAURACIÓ DEL MUR A LA PLAÇA DE MAS DE BONDIA”\nTERCER. APROVACIO, SI S’ESCAU, DE LA FACTURA DE L’OBRA “REHABILITACIÓ DE L'ANTIC MAGATZEM MUNICIPAL DE MONTORNES” PER UN IMPORT DE 25.274,03€ IVA inclòs\nQUART. APROVACIO, SI S’ESCAU, DE LA FACTURA DE L’OBRA “PLA PEL FINANÇAMENT D’INVERSIONS EN MATÈRIA DE SALUT ALS NUCLIS DE MAS DE BONDIA I MONTORNÈS DE SEGARRA ” PER UN IMPORT DE 25.274,03€ IVA INCLÒS.\nCINQUE. APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA RESTAURACIÓ DE MUR A L'ACCÉS DE MONTORNÈS DE SEGARRA\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCLDIA\nSETÈ. RATIFICAR DECRETS D’ALCALDIA\nVUITÈ. INFORME D’ALCALDIA\nNOVÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. PRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 15 DE NOVEMBRE DE 2021 I PLE EXTRAORDINARI DE 20 DE DESEMBRE DE 2021.\nSEGON.\nADJUDICACIÓ, SI S’ESCAU DE L’OBRA “RESTAURACIÓ DEL MUR A LA PLAÇA DE MAS DE BONDIA”\nTERCER.\nAPROVACIO, SI S’ESCAU, DE LA FACTURA DE L’OBRA “REHABILITACIÓ DE L'ANTIC MAGATZEM MUNICIPAL DE MONTORNES” PER UN IMPORT DE 25.274,03€ IVA inclòs\nQUART.\nAPROVACIO, SI S’ESCAU, DE LA FACTURA DE L’OBRA “PLA PEL FINANÇAMENT D’INVERSIONS EN MATÈRIA DE SALUT ALS NUCLIS DE MAS DE BONDIA I MONTORNÈS DE SEGARRA ” PER UN IMPORT DE 25.274,03€ IVA INCLÒS.\nCINQUE. APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA RESTAURACIÓ DE MUR A L'ACCÉS DE MONTORNÈS DE SEGARRA\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCLDIA\nSETÈ.\nRATIFICAR DECRETS D’ALCALDIA\nVUITÈ. INFORME D’ALCALDIA\nNOVÈ. PRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2022-02-21--ple-ajuntament--1-2022"
   },
   {
@@ -623,13 +1133,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI S’ESCAU EL RETORN DE L’AVAL BANCARI DE CRÈDIT I CAUCIÓ PRESENTAT PER RIBALTA I FILLS SA EN CONCEPTE DE FIANÇA DEFINITIVA PER A LES OBRES “REFORMA DEL CARRER DE L'ESGLESIA DE MONTORNES DE SEGARRA”.\nSEGON. APROVAR, SI S’ESCAU, EL NOMENAMENT DEL JUTGE DE PAU SUBSTITUT.\nTERCER. APROVACIÓ DEL PRESSUPOST, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL 2022",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n. APROVACIÓ, SI S’ESCAU EL RETORN DE L’AVAL BANCARI DE CRÈDIT I CAUCIÓ PRESENTAT PER RIBALTA I FILLS SA EN CONCEPTE DE FIANÇA DEFINITIVA PER A LES OBRES “REFORMA DEL CARRER DE L'ESGLESIA DE MONTORNES DE SEGARRA”.\nSEGON\n. APROVAR, SI S’ESCAU, EL NOMENAMENT DEL JUTGE DE PAU SUBSTITUT.\nTERCER\n. APROVACIÓ DEL PRESSUPOST, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL 2022",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-12-20--ple-ajuntament--9-2021"
   },
   {
@@ -640,13 +1151,14 @@
    "hora": "09:00",
    "lloc": "TELEMÀTIC",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. PRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 2 D’AGOST DEL 2021 I DE LA SESSIÓ EXTRAORDINARIA DE 4 D’OCTUBRE DE 2021\nSEGON. ADJUDICACIÓ, SI S’ESCAU DE L’OBRA “REHABILITACIÓ DE L’ANTIC MAGATZEM MUNICIPAL DE MONTORNÈS DE SEGARRA”\nTERCER. ADJUDICACIÓ, SI S’ESCAU, DE L’OBRA DE LA MEMÒRIA AMB NOM “PLA PEL FINANÇAMENT D’INVERSIONS EN MATÈRIA DE SALUT ALS NUCLIS DE MAS DE BONDIA I MONTORNÈS DE SEGARRA. MUNICIPI DE MONTORNÉS DE SEGARRA”\nQUART. DONAR COMPTE DELS DECRETS D’ALCLDIA\nCINQUÈ. RATIFICAR DECRETS D’ALCALDIA\nSISÈ. INFORME D’ALCALDIA\nSETÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. PRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 2 D’AGOST DEL 2021 I DE LA SESSIÓ EXTRAORDINARIA DE 4 D’OCTUBRE DE 2021\nSEGON.\nADJUDICACIÓ, SI S’ESCAU DE L’OBRA “REHABILITACIÓ DE L’ANTIC MAGATZEM MUNICIPAL DE MONTORNÈS DE SEGARRA”\nTERCER.\nADJUDICACIÓ, SI S’ESCAU, DE L’OBRA DE LA MEMÒRIA AMB NOM “PLA PEL FINANÇAMENT D’INVERSIONS EN MATÈRIA DE SALUT ALS NUCLIS DE MAS DE BONDIA I MONTORNÈS DE SEGARRA. MUNICIPI DE MONTORNÉS DE SEGARRA”\nQUART.\nDONAR COMPTE DELS DECRETS D’ALCLDIA\nCINQUÈ.\nRATIFICAR DECRETS D’ALCALDIA\nSISÈ. INFORME D’ALCALDIA\nSETÈ. PRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-11-15--ple-ajuntament--8-2021"
   },
   {
@@ -664,6 +1176,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-10-04--ple-ajuntament--7-2021"
   },
   {
@@ -674,13 +1187,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINARIA DE 7 DE JUNY DE 2021 I L’ACTA DE LA SESSIÓ EXTRAORDINARIA DE DATA 12 DE JULIOL DE 2021.\nSEGON. APROVACIÓ, SI S’ESCAU, L’ESTABLIMENT DELS DIES FESTIUS PER L’ANY 2022\nTERCER. ADJUDICAR, SI S’ESCAU, EL PROJECTE D’OBRES “ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA” TRAMITAT MITJANÇANT PROCEDIMENT NEGOCIAT SENSE PUBLICITAT A L’EMPRESA A RIBALTA I FILLS SA.\nQUART. APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA MILLORA DEL FERM DE PAVIMENT DE DIVERSOS VIALS DE MAS DE BONDIA (CIRCUMVAL·LACIÓ SUD, PLAÇA DE LA BASSA I CARRER DE SANT BARTOMEU) i PLEC DE CLÀUSULES\nCINQUÈ. DONAR COMPTE DECRETS D’ALCALDIA\nSISÈ. RATIFICAR DECRETS D’ALCALDIA\nSETÈ. INFORME D’ALCALDIA\nVUITÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVAR, SI S’ESCAU, L’ACTA DE LA SESSIÓ ORDINARIA DE 7 DE JUNY DE 2021 I L’ACTA DE LA SESSIÓ EXTRAORDINARIA DE DATA 12 DE JULIOL DE 2021.\nSEGON. APROVACIÓ, SI S’ESCAU, L’ESTABLIMENT DELS DIES FESTIUS PER L’ANY 2022\nTERCER. ADJUDICAR, SI S’ESCAU, EL PROJECTE D’OBRES “ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA” TRAMITAT MITJANÇANT PROCEDIMENT NEGOCIAT SENSE PUBLICITAT A L’EMPRESA A RIBALTA I FILLS SA.\nQUART.\nAPROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA MILLORA DEL FERM DE PAVIMENT DE DIVERSOS VIALS DE MAS DE BONDIA (CIRCUMVAL·LACIÓ SUD, PLAÇA DE LA BASSA I CARRER DE SANT BARTOMEU) i PLEC DE CLÀUSULES\nCINQUÈ. DONAR COMPTE DECRETS D’ALCALDIA\nSISÈ. RATIFICAR DECRETS D’ALCALDIA\nSETÈ. INFORME D’ALCALDIA\nVUITÈ. PRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-08-02--ple-ajuntament--6-2021"
   },
   {
@@ -697,7 +1211,7 @@
      "titol": "Acta ple 5-2021",
      "url": "https://seu-e.cat/documents/3210543/0/Acta+ple+5-2021/075b22ff-4826-4467-b946-d9eef3d79814",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae8e50",
-     "paraules": 1805
+     "paraules": 1739
     }
    ],
    "hora_fi": "09:15",
@@ -707,6 +1221,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2021-07-12--ple--5-2021"
   },
   {
@@ -724,6 +1239,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-07-12--ple-ajuntament--5-2021"
   },
   {
@@ -740,7 +1256,7 @@
      "titol": "Acta ple 4-2021",
      "url": "https://seu-e.cat/documents/3210543/0/Acta+ple+4-2021/bfc18556-bd19-4c4d-b1d3-bf87e57fc5b5",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f0b1e5",
-     "paraules": 13711
+     "paraules": 13007
     }
    ],
    "hora_fi": "10:14",
@@ -750,6 +1266,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2021-06-07--ple--4-2021"
   },
   {
@@ -760,13 +1277,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ SI S’ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE 22 DE FEBRER DE 2021, DE LA SESSIÓ EXTRAORDINARIA DEL 19 D’ABRIL DE 2021.\nSEGON. APROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA L’ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA\nTERCER. APROVAR, SI S’ESCAU, CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT D’INTERIOR DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT DE MONTORNÈSDE SEGARRA PER A LA SEVA ADHESIÓ A LA XARXA DE RADIOCOMUNICACIONS D’EMERGÈNCIES I SEGURETAT DE CATALUNYA (RESCAT) PER A LA COORDINACIÓ EN MATÈRIA DE PROTECCIÓ CIVIL\nQUART. D’ADHESIÓ AL CONTRACTE 2019.03-D1 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA (EXP. 2019.03).\nCINQUÈ.- APROVACIÓ DEFINITIVA PLA DE MILLORA URBANA NUCLI CLOS DE MAS DE BONDIA\nSISÈ.- APROVAR LA INCLUSIÓ DELS HABITATGES DE PROPIETAT DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA, QUALIFICATS COM HABITATGE SOCIAL A LA BORSA D’HABITATGE DE CERVERA\nSETÈ. MODIFICACIÓ DE CRÈDIT NUM.2/2021 DEL PRESSUPSOT\nVUITÈ.DONAR COMPTE DECRETS D’ALCALDIA\nNOVE. RATIFICAR DECRETS D’ALCALDIA\nDESE. INFORME D’ALCALDIA\nONZÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n.\nAPROVACIÓ SI S’ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE 22 DE FEBRER DE 2021, DE LA SESSIÓ EXTRAORDINARIA DEL 19 D’ABRIL DE 2021.\nSEGON.\nAPROVACIÓ, SI S’ESCAU, DE L’EXPEDIENT DE CONTRACTACIÓ MITJANÇANT PROCEDIMENT OBERT SIMPLIFICAT DE L’OBRA L’ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA\nTERCER.\nAPROVAR, SI S’ESCAU, CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT D’INTERIOR DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT DE MONTORNÈSDE SEGARRA PER A LA SEVA ADHESIÓ A LA XARXA DE RADIOCOMUNICACIONS D’EMERGÈNCIES I SEGURETAT DE CATALUNYA (RESCAT) PER A LA COORDINACIÓ EN MATÈRIA DE PROTECCIÓ CIVIL\nQUART.\nD’ADHESIÓ AL CONTRACTE 2019.03-D1 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA (EXP. 2019.03).\nCINQUÈ.-\nAPROVACIÓ DEFINITIVA PLA DE MILLORA URBANA NUCLI CLOS DE MAS DE BONDIA\nSISÈ.-\nAPROVAR LA INCLUSIÓ DELS HABITATGES DE PROPIETAT DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA, QUALIFICATS COM HABITATGE SOCIAL A LA BORSA D’HABITATGE DE CERVERA\nSETÈ.\nMODIFICACIÓ DE CRÈDIT NUM.2/2021 DEL PRESSUPSOT\nVUITÈ\n.DONAR COMPTE DECRETS D’ALCALDIA\nNOVE.\nRATIFICAR DECRETS D’ALCALDIA\nDESE.\nINFORME D’ALCALDIA\nONZÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-06-07--ple-ajuntament--4-2021"
   },
   {
@@ -783,7 +1301,7 @@
      "titol": "Acta ple 3-2021",
      "url": "https://seu-e.cat/documents/3210543/0/Acta+ple+3-2021/7dbecedd-7810-42b4-88ce-72d19b7de655",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f3a150",
-     "paraules": 1465
+     "paraules": 1399
     }
    ],
    "hora_fi": "13:22",
@@ -793,6 +1311,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2021-04-19--ple--3-2021"
   },
   {
@@ -803,13 +1322,14 @@
    "hora": "13:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER I ÚNIC. APROVACIÓ SI S’ESCAU, DEL PROJECTE BÀSIC I EXECUTIU PER L’ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT AMB UN PRESSUPOST DE 110.651,68€ IVA INCLÒS.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER I ÚNIC\n. APROVACIÓ SI S’ESCAU, DEL PROJECTE BÀSIC I EXECUTIU PER L’ADEQUACIÓ I MODERNITZACIÓ DELS SERVEIS QUE DONEN A LA CIUTADANIA I L’ACCESSIBILITAT EN L’EDIFICI DE L’AJUNTAMENT\nAMB UN PRESSUPOST DE 110.651,68€ IVA INCLÒS.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-04-19--ple-ajuntament--3-2021"
   },
   {
@@ -826,7 +1346,7 @@
      "titol": "Acta ple 2-2021",
      "url": "https://seu-e.cat/documents/3210543/0/Acta+ple+2-2021/c1105d3e-1e01-4991-9924-bcb3e15b7d2b",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d61585",
-     "paraules": 3157
+     "paraules": 3003
     }
    ],
    "hora_fi": "10:05",
@@ -836,6 +1356,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2021-02-22--ple--2-2021"
   },
   {
@@ -846,13 +1367,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ SI S’ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL 3 D’AGOST DEL 2020, ACTA DE LA SESSIÓ ORDINÀRIA DE 5 D’OCTUBRE DE 2020, ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL 30 DE NOVEMBRE DE 2020 I ACTA PLE EXTRAORDINARI DE 21 DE DESEMBRE DE 2021.\nSEGON. DONAR COMPTE DECRETS D’ALCALDIA\nTERCER. RATIFICAR DECRETS D’ALCALDIA\nQUART. INFORME D’ALCALDIA\nCINQUÈ. PRECS I PREGUNTES",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n.\nAPROVACIÓ SI S’ESCAU, DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL 3 D’AGOST DEL 2020, ACTA DE LA SESSIÓ ORDINÀRIA DE 5 D’OCTUBRE DE 2020, ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL 30 DE NOVEMBRE DE 2020 I ACTA PLE EXTRAORDINARI DE 21 DE DESEMBRE DE 2021.\nSEGON.\nDONAR COMPTE DECRETS D’ALCALDIA\nTERCER.\nRATIFICAR DECRETS D’ALCALDIA\nQUART.\nINFORME D’ALCALDIA\nCINQUÈ.\nPRECS I PREGUNTES",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-02-22--ple-ajuntament--2-2021"
   },
   {
@@ -879,6 +1401,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2021-01-20--ple--1-2021"
   },
   {
@@ -889,13 +1412,14 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. SORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS AL PARLAMENT DE CATALUNYA DEL PROPER 14 DE FEBRER DE 2021.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n. SORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS AL PARLAMENT DE CATALUNYA DEL PROPER 14 DE FEBRER DE 2021.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2021-01-18--ple-ajuntament--1-2021"
   },
   {
@@ -906,7 +1430,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ DEL PRESSUPOST PER A L’EXERCICI 2021, LA PLANTILLA DE PERSONAL I LES BASES S’EXECUCIÓ\nSEGON. APROVACIÓ CERTIFICACIÓ ÚNICA “ACABAMENT DE L’ACCÉS OEST AL CASTELL DE MONTORNÈS DE SEGARRA” I SOL·LICITUD DE BESTRETA.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n.\nAPROVACIÓ DEL PRESSUPOST PER A L’EXERCICI 2021, LA PLANTILLA DE PERSONAL I LES BASES S’EXECUCIÓ\nSEGON.\nAPROVACIÓ CERTIFICACIÓ ÚNICA “ACABAMENT DE L’ACCÉS OEST AL CASTELL DE MONTORNÈS DE SEGARRA” I SOL·LICITUD DE BESTRETA.",
    "documents": [
     {
      "titol": "PLE 7-2020",
@@ -920,7 +1444,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-12-21--ple-ajuntament--7-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-12-21",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 21 de desembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/67b72fc0-4864-4510-848d-8f586c67f4d9/Acta%20P.E%2021.12.2020.pdf",
+     "id": "AP-2020-99372c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-12-21--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -930,14 +1474,34 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ INICIAL DEL PLA ESPECIAL URBANÍSTIC DEL NUCLI CLOS DE MAS DE BONDIA",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n.\nAPROVACIÓ INICIAL DEL PLA ESPECIAL URBANÍSTIC DEL NUCLI CLOS DE MAS DE BONDIA",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-11-30--ple-ajuntament--6-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-11-03",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de novembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/2e147949-95f0-45b0-91d1-ba8b1a58f894/ACTA%20P.E%203.11.2020.pdf",
+     "id": "AP-2020-c3c96e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-11-03--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -947,7 +1511,7 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.- APROVACIÓ DEL COMPTE GENERAL 2019.\nSEGON.-APROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 22 DE JUNY DE 2020 I SESSIÓ EXTRAORDINARIA DEL 3 D’AGOST DE 2020.\nTERCER.- APROVACIÓ, SI ESCAU, DE L’ADHESIÓ AL PLA COMARCAL EN POLÍTIQUES D’IGUALTAT DE GÈNERE 2020-2024\nQUART.- APROVACIÓ, SI ESCAU, DEL PLA ESTRATÈGIC PER AL DESENVOLUPAMENT LOCAL I L’OCUPACIÓ DE LA SEGARRA 2025\nCINQUÈ.- APROVAR INCIALMENT, DE LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TINENÇA D’ANIMALS\nSISÈ.- ADJUDICAR, SI S’ESCAU, L’OBRA “ACABAMENT DE L'ACCÉS OEST AL CASTELL DE MONTORNÈS DE SEGARRA” AMB RIBALTA I FILLS SA PER UN IMPORT DE 30.247,67€\nSETÈ. RATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nVUITE. DONAR COMPTE DELS DECRETS D’ALCALDIA.\nNOVÈ. INFORME D’ALCALDIA\nDESÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.-\nAPROVACIÓ DEL COMPTE GENERAL 2019.\nSEGON.-\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL 22 DE JUNY DE 2020 I SESSIÓ EXTRAORDINARIA DEL 3 D’AGOST DE 2020.\nTERCER.-\nAPROVACIÓ, SI ESCAU, DE L’ADHESIÓ AL PLA COMARCAL EN POLÍTIQUES D’IGUALTAT DE GÈNERE 2020-2024\nQUART.-\nAPROVACIÓ, SI ESCAU, DEL PLA ESTRATÈGIC PER AL DESENVOLUPAMENT LOCAL I L’OCUPACIÓ DE LA SEGARRA 2025\nCINQUÈ.-\nAPROVAR INCIALMENT, DE LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TINENÇA D’ANIMALS\nSISÈ.-\nADJUDICAR, SI S’ESCAU, L’OBRA “ACABAMENT DE L'ACCÉS OEST AL CASTELL DE MONTORNÈS DE SEGARRA” AMB RIBALTA I FILLS SA PER UN IMPORT DE 30.247,67€\nSETÈ.\nRATIFICACIÓ, SI ESCAU, DELS DECRETS D’ALCALDIA.\nVUITE.\nDONAR COMPTE DELS DECRETS D’ALCALDIA.\nNOVÈ.\nINFORME D’ALCALDIA\nDESÈ.\nPRECS I PREGUNTES.",
    "documents": [
     {
      "titol": "CONVOCATORIA 5",
@@ -961,7 +1525,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-10-05--ple-ajuntament--5-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-10-05",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 5 de octubre de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/1b2b30f6-370a-4149-bba6-4f4e8e756640/ACTA%205%20P.o%2005.10.2020.pdf",
+     "id": "AP-2020-5a08cf"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-10-05--ple"
   },
   {
    "organ": "PLE AJUNTAMENT",
@@ -971,7 +1555,7 @@
    "hora": "09:30",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE L’AVANÇ DEL PLA ESPECIAL URBANÍSTIC DEL NUCLI CLOS DE MAS DE BONDIA",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER\n.\nAPROVACIÓ, SI ESCAU, DE L’AVANÇ DEL PLA ESPECIAL URBANÍSTIC DEL NUCLI CLOS DE MAS DE BONDIA",
    "documents": [
     {
      "titol": "CONVOCATORIA PLE 4-2020",
@@ -985,7 +1569,32 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-08-03--ple-ajuntament--4-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-08-03",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de agost de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/ad140454-0ca0-4fae-88ad-08f819b46007/ACTA%204%20P.E%2003.08.2020.pdf",
+     "id": "AP-2020-31c343"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 3 de agost de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/8b37792a-f99d-4a93-b806-4c5b44f8c189/ACTA%204%20P.E%2003.08.2020.pdf",
+     "id": "AP-2020-273c7a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-08-03--ple"
   },
   {
    "organ": "Ple",
@@ -1001,7 +1610,7 @@
      "titol": "ACTA 3 2020",
      "url": "https://seu-e.cat/documents/3210543/0/ACTA+3+2020/97ae9881-f43a-47f1-9702-e41b36816e8d",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40714e",
-     "paraules": 3006
+     "paraules": 2874
     }
    ],
    "hora_fi": "09:45",
@@ -1011,6 +1620,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2020-06-22--ple--3-2020"
   },
   {
@@ -1035,7 +1645,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-06-22--ple-ajuntament--3-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-06-22",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 22 de juny de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/98f31064-cdde-4f9e-8942-6b00499c5f79/ACTA%203%20P.O%2022.06.2020.pdf",
+     "id": "AP-2020-a4b035"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-06-22--ple"
   },
   {
    "organ": "Ple",
@@ -1051,7 +1681,7 @@
      "titol": "ACTA 2 2020",
      "url": "https://seu-e.cat/documents/3210543/0/ACTA+2+2020/c92a8ea2-b299-4bb0-82b6-4c4840610f15",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e490f3",
-     "paraules": 2898
+     "paraules": 2810
     }
    ],
    "hora_fi": "09:20",
@@ -1061,6 +1691,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2020-03-02--ple--2-2020"
   },
   {
@@ -1078,7 +1709,27 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-03-02--ple-ajuntament--2-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-03-02",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 2 de març de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/fe301da3-9f0e-40d3-88c4-3a1b3472595e/Acta%202%20P.O%202.3.2020.pdf",
+     "id": "AP-2020-4484e0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-03-02--ple"
   },
   {
    "organ": "Ple",
@@ -1104,6 +1755,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2020-01-27--ple--1-2020"
   },
   {
@@ -1114,14 +1766,34 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC. APROVACIÓ INICIAL, SI ESCAU, DEL PRESSUPOST MUNICIPAL 2020, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL.",
+   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC.\nAPROVACIÓ INICIAL, SI ESCAU, DEL PRESSUPOST MUNICIPAL 2020, BASES D’EXECUCIÓ I PLANTILLA DE PERSONAL.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2020-01-27--ple-ajuntament--1-2020"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-01-27",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de gener de 2020",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2020/39009673-423b-45e5-a6dc-192ad950e99a/ACTA%201%20P.E%2027.01.2020.pdf",
+     "id": "AP-2020-8eef93"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-01-27--ple"
   },
   {
    "organ": "Ple",
@@ -1147,6 +1819,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-12-16--ple--11-2019"
   },
   {
@@ -1157,14 +1830,34 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "urgent",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE LES ACTES DE LA SESSIÓ ORDINÀRIA DE 16 SETEMBRE DE 2019 I DE LA SESSIÓ EXTRAORDINÀRIA DE 21 D’OCTUBRE DE 2019.\nSEGON. APROVACIÓ, SI ESCAU, DE LA CERTIFICACIÓ FINAL D’OBRA DE L’OBRA DE “REPARACIÓ DELS DESPERFECTES CAUSATS PELS AIGUATS DE L'ESTIU DE 2018 A MONTORNÈS DE SEGARRA”.\nTERCER. APROVACIÓ, SI ESCAU, DE LA CERTIFICACIÓ FINAL D’OBRA DE L’OBRA “MILLORES AL CEMENTIRI DE MONTORNÈS DE SEGARRA FASE 2B”.\nQUART. RATIFICAR, SI ESCAU, ELS DECRETS D’ALCALDIA 39/2019 I 43/2019.\nCINQUÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA.\nSISÈ. INFORME D’ALCALDIA.\nSETÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ, SI ESCAU, DE LES ACTES DE LA SESSIÓ ORDINÀRIA DE 16 SETEMBRE DE 2019 I DE LA SESSIÓ EXTRAORDINÀRIA DE 21 D’OCTUBRE DE 2019.\nSEGON.\nAPROVACIÓ, SI ESCAU, DE LA CERTIFICACIÓ FINAL D’OBRA DE L’OBRA DE “REPARACIÓ DELS DESPERFECTES CAUSATS PELS AIGUATS DE L'ESTIU DE 2018 A MONTORNÈS DE SEGARRA”.\nTERCER.\nAPROVACIÓ, SI ESCAU, DE LA CERTIFICACIÓ FINAL D’OBRA DE L’OBRA “MILLORES AL CEMENTIRI DE MONTORNÈS DE SEGARRA FASE 2B”.\nQUART.\nRATIFICAR, SI ESCAU, ELS DECRETS D’ALCALDIA 39/2019 I 43/2019.\nCINQUÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA.\nSISÈ.\nINFORME D’ALCALDIA.\nSETÈ.\nPRECS I PREGUNTES.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-12-16--ple-ajuntament--9-2019"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-12-16",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de desembre de 2019",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2019/20dae3ab-0f1a-46a0-874e-340c95bc5b9d/ACTA%2011%20%20P.O%2016.12.2019.pdf",
+     "id": "AP-2019-79957f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-12-16--ple"
   },
   {
    "organ": "Ple",
@@ -1190,6 +1883,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-10-21--ple--10-2019"
   },
   {
@@ -1200,13 +1894,14 @@
    "hora": "08:45",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. SORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS GENERALS DEL PROPER 10 DE NOVEMBRE DE 2019.\nSEGON. APROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA D’ADHESIÓ AL CONTRACTE DERIVAT 2015.05-D02 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA ADJUDICAT PEL CONSORCI CATALÀ PEL DESENVOLUPAMENT LOCAL A L’EMPRESA ENDESA ENERGIA, SAU.\nTERCER. APROVACIÓ, SI ESCAU, DE LA MEMÒRIA EXPLICATIVA DEL PROJECTE FEDER “RENOVACIÓ INSTAL·LACIONS ENLLUMENAT T.M. MONTORNÈS DE SEGARRA”.\nQUART. APROVACIÓ INICIAL, SI ESCAU, DE L’ORDENANÇA FISCAL REGULADORA DE LA TAXA PER A LA UTILITZACIÓ DELS LOCALS SOCIALS DEL MUNICIPI DE MONTORNÈS DE SEGARRA.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nSORTEIG DELS MEMBRES DE LA MESA PER LES ELECCIONS GENERALS DEL PROPER 10 DE NOVEMBRE DE 2019.\nSEGON.\nAPROVACIÓ, SI ESCAU, DE L’ACORD DE L’AJUNTAMENT DE MONTORNÈS DE SEGARRA D’ADHESIÓ AL CONTRACTE DERIVAT 2015.05-D02 DE L’ACORD MARC DE SUBMINISTRAMENT D’ENERGIA ELÈCTRICA AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA ADJUDICAT PEL CONSORCI CATALÀ PEL DESENVOLUPAMENT LOCAL A L’EMPRESA ENDESA ENERGIA, SAU.\nTERCER.\nAPROVACIÓ, SI ESCAU, DE LA MEMÒRIA EXPLICATIVA DEL PROJECTE FEDER “RENOVACIÓ INSTAL·LACIONS ENLLUMENAT T.M. MONTORNÈS DE SEGARRA”.\nQUART.\nAPROVACIÓ INICIAL, SI ESCAU, DE L’ORDENANÇA FISCAL REGULADORA DE LA TAXA PER A LA UTILITZACIÓ DELS LOCALS SOCIALS DEL MUNICIPI DE MONTORNÈS DE SEGARRA.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-10-21--ple-ajuntament--08-2019"
   },
   {
@@ -1233,6 +1928,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-09-16--ple--9-2019"
   },
   {
@@ -1243,13 +1939,14 @@
    "hora": "12:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER. APROVACIÓ, SI ESCAU, DE L’ACTA DE LES SESSIONS EXTRAORDINÀRIES ANTERIORS DE 1 DE JULIOL I DE 29 DE JULIOL DE 2019.\nSEGON. APROVACIÓ, SI ESCAU, DEL COMPTE GENERAL 2018.\nTERCER. APROVACIÓ, SI ESCAU, DEL CANVI DE CLASSIFICACIÓ DE GRUP I AMPLIACIÓ DE JORNADA DE LA PLAÇA D’AGUTZIL.\nQUART. APROVACIÓ, SI ESCAU, DE DECLARACIÓ DE CRÈDIT NO DISPONIBLE.\nCINQUÈ. RATIFICACIÓ DELS DECRETS D’ALCALDIA.\nSISÈ. DONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ. PRECS I PREGUNTES.",
+   "ordre_del_dia": "ORDRE DEL DIA\nPRIMER.\nAPROVACIÓ, SI ESCAU, DE L’ACTA DE LES SESSIONS EXTRAORDINÀRIES ANTERIORS DE 1 DE JULIOL I DE 29 DE JULIOL DE 2019.\nSEGON.\nAPROVACIÓ, SI ESCAU, DEL COMPTE GENERAL 2018.\nTERCER.\nAPROVACIÓ, SI ESCAU, DEL CANVI DE CLASSIFICACIÓ DE GRUP I AMPLIACIÓ DE JORNADA DE LA PLAÇA D’AGUTZIL.\nQUART.\nAPROVACIÓ, SI ESCAU, DE DECLARACIÓ DE CRÈDIT NO DISPONIBLE.\nCINQUÈ.\nRATIFICACIÓ DELS DECRETS D’ALCALDIA.\nSISÈ.\nDONAR COMPTE DELS DECRETS D’ALCALDIA\nSETÈ.\nPRECS I PREGUNTES.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-09-16--ple-ajuntament--7-2019"
   },
   {
@@ -1276,6 +1973,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-07-29--ple--8-2019"
   },
   {
@@ -1286,13 +1984,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC. APROVACIÓ, SI ESCAU, DE L’ADJUDICACIÓ DEL CONTRACTE DE “REDACCIÓ DEL PLA ESPECIAL URBANÍSTIC DEL CLOS DE MAS DE BONDIA”.",
+   "ordre_del_dia": "ORDRE DEL DIA\nÚNIC.\nAPROVACIÓ, SI ESCAU, DE L’ADJUDICACIÓ DEL CONTRACTE DE “REDACCIÓ DEL PLA ESPECIAL URBANÍSTIC DEL CLOS DE MAS DE BONDIA”.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-07-29--ple-ajuntament--6-2019"
   },
   {
@@ -1319,6 +2018,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-07-01--ple--7-2019"
   },
   {
@@ -1335,7 +2035,7 @@
      "titol": "ACTA DE CONSTITUCIÓ.pdf",
      "url": "https://seu-e.cat/documents/3210543/0/ACTA+DE+CONSTITUCI%C3%93.pdf/6c605c96-1a4d-49be-8aac-7dadfbcc0817",
      "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03ab4f",
-     "paraules": 2049
+     "paraules": 2043
     }
    ],
    "hora_fi": "10:15",
@@ -1345,6 +2045,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-06-15--ple--6-2019"
   },
   {
@@ -1371,6 +2072,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-05-27--ple--5-2019"
   },
   {
@@ -1388,6 +2090,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-05-27--ple-ajuntament--5-2019"
   },
   {
@@ -1414,6 +2117,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-05-13--ple--4-2019"
   },
   {
@@ -1431,6 +2135,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-05-13--ple-ajuntament--4-2019"
   },
   {
@@ -1457,6 +2162,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-04-29--ple--3-2019"
   },
   {
@@ -1474,6 +2180,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-04-29--ple-ajuntament--3-2019"
   },
   {
@@ -1500,6 +2207,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-04-01--ple--2-2019"
   },
   {
@@ -1517,6 +2225,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-04-01--ple-ajuntament--2-2019"
   },
   {
@@ -1543,6 +2252,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
+   "origen": "taules",
    "id": "2019-03-18--ple--1-2019"
   },
   {
@@ -1560,6 +2270,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2019-03-18--ple-ajuntament--1-2019"
   },
   {
@@ -1577,6 +2288,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-12-17--ple-ajuntament--6-2018"
   },
   {
@@ -1594,6 +2306,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-11-21--ple-ajuntament--5-2018"
   },
   {
@@ -1604,13 +2317,14 @@
    "hora": "09:00",
    "lloc": "SALA DE PLENS",
    "tipus": "extraordinària",
-   "ordre_del_dia": "ORDRE DEL DIA :\n1.- APROVACIÓ, SI S’ESCAU, DE L’ADJUDICACIÓ DE L’OBRA “MILLORES AL CEMENTIRI DE MONTORNÈS DE SEGARRA – FASE 2”.\n2.- APROVACIÓ, SI S’ESCAU, DE LA MODIFICACIÓ DE CRÈDIT NÚM. 1/2018",
+   "ordre_del_dia": "ORDRE DEL DIA :\n1.-\nAPROVACIÓ, SI S’ESCAU, DE L’ADJUDICACIÓ DE L’OBRA “MILLORES AL CEMENTIRI DE MONTORNÈS DE SEGARRA – FASE 2”.\n2.-\nAPROVACIÓ, SI S’ESCAU, DE LA MODIFICACIÓ DE CRÈDIT NÚM. 1/2018",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-10-08--ple-ajuntament--4-2018"
   },
   {
@@ -1628,6 +2342,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-09-29--ple-ajuntament--3-2018"
   },
   {
@@ -1645,6 +2360,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-05-28--ple-ajuntament--2-2018"
   },
   {
@@ -1662,6 +2378,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2018-01-22--ple-ajuntament--1-2018"
   },
   {
@@ -1686,6 +2403,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2017-11-23--ple--5-2017"
   },
   {
@@ -1703,6 +2421,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2017-10-24--ple--4-2017"
   },
   {
@@ -1727,6 +2446,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2017-10-02--ple--3-2017"
   },
   {
@@ -1744,6 +2464,7 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2017-05-22--ple--2-2017"
   },
   {
@@ -1761,7 +2482,47 @@
    "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
    "id": "2017-01-23--ple--01-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-01-17",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de gener de 2011",
+     "url": "https://media.seu-e.cat/acteca/2514310007/2011/a1159581-a62d-4576-ace0-edab3f842ed3/20001202203517997%20ACTA%2017-01-2011.pdf",
+     "id": "AP-2011-f5f0fa"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-01-17--ple"
+  },
+  {
+   "organ": "PLE AJUNTAMENT",
+   "numero": "2/2024",
+   "data": null,
+   "any": null,
+   "hora": "09:00",
+   "lloc": "SALA DE PLENS",
+   "tipus": "ordinària",
+   "ordre_del_dia": "ASSUMPTES DE LA CONVOCATÒRIA\nA) PART RESOLUTIVA\nAprovació de les actes de les sessions anteriors\nAprovació del Pla Pressupostari a mig termini 2025-2027\nAprovació de les Festes Locals per al 2025\nAprovació memòria valorada Millores de la xarxa d'abastament d'aigua i clavegueram municipal\nAprovació i Memòria valorada ampliació i millores al Cementiri de Mas de Bondia\nB) ACTIVITAT DE CONTROL\nExpedient 19/2024. Donar Compte Informes Sindicatura de Comptes de Catalunya\nDecrets d'alcaldia\nC) PRECS I PREGUNTES",
+   "documents": [],
+   "motiu": "La fila de la taula no porta cap data reconeixible.",
+   "data_text": "08-04-0024",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "titol_seccio": "Convocatòries de sessions del Ple",
+   "url": "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
+   "id": "sense-data--ple-ajuntament--2-2024"
   }
  ]
 }

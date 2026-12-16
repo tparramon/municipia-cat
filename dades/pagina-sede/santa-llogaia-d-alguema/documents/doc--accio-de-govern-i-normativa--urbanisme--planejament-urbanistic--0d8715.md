@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "BORRASSÀ PROJECTE ACTUACIÓ ESPECIFICA NOVA INFRAESTRUCTURA HIDRÀULICA"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/ecbcb6c8-ec21-471c-9762-0ec84ad56e50"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnlp2W-aELDcwLV9FKPXoAcxodbCCs86xsG0ra0EGcdH_8cut1O_Grzpwo4PKsmG6WxBcahb6P1Bdm4H3A-xDMyOEnJ-sqXlVjoDKVKknje-Mb0gUizus56XFWlVgwovym02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn-XYIvuePtpl6pvCseVvPGYZuld1JMncWFCi6AJtXiWmU1_lFfdHjpIQ0pML4rnTGxBcahb6P1Bdm4H3A-xDMw4EAQf-KrSAbNHD6qJpwbFKI76Pyqflh3O8UKB5k4Ks_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 97
 paraules: 21030
 extraccio: "text-natiu"

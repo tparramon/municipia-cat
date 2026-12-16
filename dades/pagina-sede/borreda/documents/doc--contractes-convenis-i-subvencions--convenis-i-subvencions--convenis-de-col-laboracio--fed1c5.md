@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "20190308_conveni ampa signat"
 url: "https://borreda.eadministracio.cat/preview-document/3f17ee39-b431-451d-9e26-1b1e43e12501"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnEyJgDjGUi4j4c3pIWCoR_bzvO9FjcbV-yQzuk6Np1aDaIg21C1wTHGKaHODsMsCGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsYpE4zCXQIDyBtNCHu7MzoWI3YUFFrq8xWW5bIOwMfdCRHTH40VcoeAYdTPBsVCCmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 726
 extraccio: "text-natiu"

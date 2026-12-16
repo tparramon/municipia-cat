@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08024"
 titol: "3_Pressupost_FP_PontDeLaSorra_Borreda"
 url: "https://borreda.eadministracio.cat/preview-document/0e20dd0e-03c9-41c2-8d06-fc45fc8c11bf"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgm6Rg_pye_HF_zkTvDcOWDOZVU8w_N5zZvRU1EtVbrOyHdVAIiwfvFwQXLrAZXyiWxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlmD1MiFaPPcp0_BNhK1_XYtXS-NsCGDKFqBbA8L8D0Otzr9O0EtAfetjHwPCc-cgmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 21
 paraules: 4574
 extraccio: "text-natiu"

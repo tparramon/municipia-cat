@@ -31,8 +31,8 @@ Tècnica
 
 | Nom | Funcions | Correu-e |
 | --- | --- | --- |
-| Roser Farré Peralta | Secretaria-intervenció accidental | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b7bca3b8a2b7bbb3b8a296b4b3babfb7b8b3a5f8b5b7a2) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#90e3f5f3e2f5e4f1e2f9f1d0f2f5fcf9f1fef5e3bef3f1e4) |
-| Roser Farré Peralta | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0d1dac5dec4d1ddd5dec4f0d2d5dcd9d1ded5c39ed3d1c4) |
+| Roser Farré Peralta | Secretaria-intervenció accidental | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9dfcf7e8f3e9fcf0f8f3e9ddfff8f1f4fcf3f8eeb3fefce9) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4f3c2a2c3d2a3b2e3d262e0f2d2a23262e212a3c612c2e3b) |
+| Roser Farré Peralta | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ed8c879883998c80888399ad8f8881848c83889ec38e8c99) |
 
 Serveis Socials
 
@@ -56,5 +56,5 @@ Serveis Municipals
 
 | Nom | Funcions | Correu-e |
 | --- | --- | --- |
-| Roser Farré Peralta | Secretaria-intervenció accidental | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b7bca3b8a2b7bbb3b8a296b4b3babfb7b8b3a5f8b5b7a2) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#90e3f5f3e2f5e4f1e2f9f1d0f2f5fcf9f1fef5e3bef3f1e4) |
-| Roser Farré Peralta | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0d1dac5dec4d1ddd5dec4f0d2d5dcd9d1ded5c39ed3d1c4) |
+| Roser Farré Peralta | Secretaria-intervenció accidental | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9dfcf7e8f3e9fcf0f8f3e9ddfff8f1f4fcf3f8eeb3fefce9) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4f3c2a2c3d2a3b2e3d262e0f2d2a23262e212a3c612c2e3b) |
+| Roser Farré Peralta | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ed8c879883998c80888399ad8f8881848c83889ec38e8c99) |

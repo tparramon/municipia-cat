@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/8937339/acta_5_2014.pdf/f6567fee-f70e-
 data: "2014-07-31"
 pdf: "https://seu-e.cat/documents/1578882/8937339/acta_5_2014.pdf/f6567fee-f70e-40de-896a-80e5b2f3a816"
 pagines: 14
-paraules: 5495
+paraules: 5447
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -64,7 +64,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicéndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 6.- Aprovació de la modificació del pressupost 02/2014,
 7.- Aprovació del Compte General de l'exercici 2013.
@@ -122,7 +121,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectiticación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
 
 . Decret 31/2014, de data 5 de maig de 2014, pel qual es sol-licita un ajut a la
 Direcció General del Medi Naturat i Biodiversitat per a la realització d'actuacions de
@@ -249,7 +247,6 @@ Puede gjercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 . Decret 57/2014, de data 17 de juny de 2014, pel qual es concedeix llicència
 d'obres al Sr. / per canviar rajoles d'una paret de la terrassa i
 substituir bastiment deteriorat i reparar velux, de l'edifici situat al c
@@ -309,7 +306,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancetación y oposición,
 
 <!-- pàgina 6 -->
 
-
 . Decret 68/2014, de data 3 de juliol de 2014, pel qual es retorna al Sr. j
 ta fiança de residus per import de 540,90 €.
 
@@ -367,7 +363,6 @@ Puede ejercer sus derechos de acceso, rectiticación, cancetación y oposición,
 
 <!-- pàgina 7 -->
 
-
 d'octubre, en el qual s'estableix que les dues festes locals seran fixades per Ordre
 del Conseller d'Empresa i Ocupació, a proposta dels municipis respectius.
 
@@ -423,7 +418,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cencelación y oposición, comunicàndoto por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 D'acord amb l'article 75 del Reial Decret 1690/1986, d'11 de juliol, pel qual
 s'aprova el Reglament de Població i Demarcació Territorial de les Entitats Locals, i
@@ -488,7 +482,6 @@ Puede ejercer sus derechos de acceso, reclificación, cancelación y oposición,
 
 <!-- pàgina 9 -->
 
-
 El Ple de la Corporació, per unanimitat dels membres presents, sis dels set
 membres que integren la Corporació, acorda:
 
@@ -544,7 +537,6 @@ Les datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicandolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 10 -->
-
 
 De conformitat amb el que disposa l'article 177.2 del Reial Decret 2/2004, de 5 de
 març, pel qual s'aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, i
@@ -613,7 +605,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Pueda ejercer sus derechos de acceso, rectificación, cancetación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada
 
 <!-- pàgina 11 -->
-
 
 Marge brut 97.216,56 €
 
@@ -687,7 +678,6 @@ Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 El Ple de la Corporació, per majoria dels membres presents, amb quatre vots a
 favor dels regidors Srs. Josep M. Semino Laguia, Albert Font Gasa, M. Teresa Doria
 Laguia i Eloi Calvo Ruiz, i dos abstencions dels regidors Jaume Montaner Capdevila i
@@ -745,7 +735,6 @@ Los dalos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndola por escrit a la dirección arriba referenciada.
 
 <!-- pàgina 13 -->
-
 
 La
 

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08150"
 titol: "DECLARACIÓ SOBRE CAUSES DE POSSIBLE INCOMPATIBILITAT annex II Marina Comas Oller"
 url: "https://oris.eadministracio.cat/preview-document/caf555d7-79d6-4485-acbc-003557f67d69"
-pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhWxwJkRXosNwKUzBJTqxnL338NkzUVfFfbON6gmY7zVxTZ1NiuJh7-d0f7WYnOknWxBcahb6P1Bdm4H3A-xDMyJ7oHlVRPJ_QmaCPHVsXQXAQrSlPrtgbVEeSZD7vP0dN4_rqOWHUy5jdzkU-haH4g.pdf"
+pdf: "https://oris.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmVwAZOHOpOy3VYbTyF8p9jpBBKpWv59hA9D0Rij_S824pUa-VzperE6PZZp0WRFpmxBcahb6P1Bdm4H3A-xDMyWhrt8gHHWcPYhbDHPGg58EsawLTBLnPOq_xslQA4LZuCU52Ziqoi0GVsnmwTBwa4.pdf"
 pagines: 2
 paraules: 355
 extraccio: "ocr"

@@ -1,0 +1,85 @@
+---
+id: "doc--serveis-i-tramits--serveis--atencio-ciutadana--638cd4"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "08299"
+titol: "boletin_0_2602960_0 - MARÇ 2026 - CAP - CONSULTORI MÈDIC"
+url: "https://vilada.eadministracio.cat/preview-document/05f6f4f3-15ff-4ffc-8bd5-8ea100277f7a"
+pdf: "https://vilada.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm7cgEVOIYUS5W5P3Q0JFHREwYQYu4yRcc93Fk-9vASsTtOVV5UMu30Box2YuPzlvWxBcahb6P1Bdm4H3A-xDMxkneR0xT9jtG6oI3EuaqJacmGrT70IAzjSEc4xdDTgYIySOwSGAX2fzTd2-aCZBl0.pdf"
+pagines: 2
+paraules: 651
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# *2602960* **<u>INFORME DE RESULTATS</u>** 
+
+**Núm. butlletí :** 37058 
+
+**Entitat :** Vilada. Aj **Núm. butlletí :** 37058 **Sol·licitant :** Servei de Salut Pública de la Diputació de Barcelona. Pg. de la **Ref. mostra : 2602960** Vall d'Hebron, 171 Ed. Serradell 2A. 08035 Barcelona **Adreça :** Pl. Vila, s/n **Rebuda :** 03/03/2026 **Població :** 08613  Vilada **Inici Anàlisi :** 03/03/2026 **Comarca:** Berguedà **Finalització Anàlisi :** 09/03/2026 **Dades de la mostra aportades pel client: * Tipus anàlisi :** Programat *** Mostra de :** Aigua de consum: aixeta de consumidor *** Punt mostreig :** 299-13005 - Consultori **Exp. SAP : * Presa mostra :** 03/03/2026 *** Tècnic camp :** Lorenzo Redondo (Personal extern al Laboratori) 
+
+**Ref. mostra : 2602960** 
+
+**Exp. SAP :** 2025/54334 
+
+**Desc. Mostra :** Líquid transparent 
+
+|Les determinacions realitzades en|Laboratori extern dis<br>|posen dels seu|<br>s assajos coberts per|<br><br>l'acreditació ENAC nº 121/LE1782.|
+|---|---|---|---|---|
+|**Paràmetre**<br>**Ac**|**Resultat**|**Incert.**|**VP RD3/2023**|**Norma - Procediment Intern**<br>**Com**|
+|**Anàlisi de control de xarxa interior:**|||||
+|**Dades presa de mostres aportades per**<br>**pers. extern al LMA:**|||||
+|Temperatura <in situ><br>*|23.0  °C|||Termometria|
+|Clor lliure residual <in situ><br>*|0.36  mg Cl2/L||0.2  --  1|Colorimetria|
+|Clor total <in situ><br>*|0.40  mg Cl2/L|||Colorimetria|
+|Clor combinat residual <in situ><br>*|0.04  mg Cl2/L||0.0  --  2.0|Colorimetria|
+|**Paràmetres  indicadors:**|||||
+|Conductivitat a 20ºC|494  µS/cm|±15|0  --  2500|P.I. PNT-MET-10|
+|pH|7.2  unitat de pH|±0.2|6.5  --  9.5|P.I. PNT-MET-12|
+|Terbolesa|<0.30  UNF||0.00  --  4.00|P.I. PNT-MET-14|
+|**paràmetres microbiològics:**|||||
+|Recompte_Escherichia coli_|0  NMP/100 ml||0  --  0|UNE-EN ISO 9308-2:2014|
+|Recompte microorganismes aerobis a 22º C|17  ufc/1 ml||0  --  100|UNE-EN ISO 6222:1999|
+|**Paràmetres químics:**|||||
+|Plom<br>*|<5.0  µg Pb/L||0  --  10|P.I. PNT-MET-100|
+|Clorur de vinil|< 0.1  µg/L||0.00  --  0.50|Laboratori extern|
+|Bisfenol a|< 0.10  µg/L||--  2.5|Laboratori extern|
+|**Característiques organolèptiques**|||||
+|Color<br>*|<5  mg/l Pt-Co||0  --  15|Fotometria Pt/Co|
+
+
+No es troben sota l'abast d'Acreditació del laboratori els assaigs identificats amb (*). 
+
+**Pàg.  1 / 2**
+
+<!-- pàgina 2 -->
+
+# *2602960* **<u>INFORME DE RESULTATS</u>** 
+
+**Entitat :** Vilada. Aj **Sol·licitant :** Servei de Salut Pública de la Diputació de Barcelona. Pg. de la Vall d'Hebron, 171 Ed. Serradell 2A. 08035 Barcelona 
+
+**Núm. butlletí :** 37058 
+
+## **Ref. mostra : 2602960** 
+
+### **Dades de la mostra aportades pel client:** 
+
+*** Mostra de :** Aigua de consum: aixeta de consumidor *** Tècnic camp :** Lorenzo Redondo (Personal extern al Laboratori) 
+
+Els resultats de l'anàlisi s'apliquen a la mostra analitzada tal i com es va rebre. El laboratori no es fa responsable de les dades de la mostra aportades pel client i no estan sota acreditació. Aquest informe no es pot reproduir parcialment sense l'autorització de la Diputació de Barcelona. En el cas de mostres preses pel client, el laboratori no es fa responsable del procediment de presa, ni de la informació aportada, transport de la mostra o envasos utilitzats, excepto quan els ha subministrat el laboratori. 
+
+Els límits indicats a la columna VP RD3/2023 s'expressen en les mateixes unitats indicades a la columna Resultat per a cada paràmetre. 
+
+La incertesa de les mesures d'assaig estan a disposició del client. La incertesa que s'indica a la columna "Incert." no és l'estimada sinó que expressa el % a aplicar, a excepció del pH, que s'expressa en upH. S'indica quan el resultat es troba dins el rang de treball acreditat. 
+
+BARCELONA 10  de març de  2026 
+
+Validat i emès per Signature Not Verified Digitally signed by Rosa Maria Martinez Jariod - DNI 38071105X (TCAT) Date: 2026.03.10 10:06:46 CET ROSA MARTINEZ (CAP DE SECCIÓ) 
+
+
+No es troben sota l'abast d'Acreditació del laboratori els assaigs identificats amb (*). 
+
+**Pàg.  2 / 2**
+

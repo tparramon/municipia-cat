@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "CONVENI 2019-0003 [CONVENI SIGNAT]"
 url: "https://borreda.eadministracio.cat/preview-document/676bfc84-4442-4e0f-9fe6-7aa039abc02c"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJphp-mE8tWufeWXFxjkKi5HBaDAvbkLPVL9bie88mBzdFVDYOF_4BY4hUD9wU-CB0WxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjnstNDzmTjYpHPGI3J0Z_NdTyriDEaB-n7abkhKCp9C8sUr9vuvA4A07O0p3TP8wGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 852
 extraccio: "ocr"

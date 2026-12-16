@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "CONVENI 2019-0001 [conveni boulembou]"
 url: "https://borreda.eadministracio.cat/preview-document/e80b46d1-3a72-4d46-a4a0-9318c76ffe84"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsu1zQmtwMxDMk4FDJ_JvGBVZeiNqg8zzE8iV8ny-sRftAzCs36q4ZPmyZgzfTFtsWxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgaXHuvHO9yIG2LrNekIiavTl6u-WuVDA1Yz58nDkwT72CG6G3cCM8MYbI2EWSzTtGxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 722
 extraccio: "text-natiu"

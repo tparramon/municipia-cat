@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08024"
 titol: "2026-08 MEMORIA VALORADA"
 url: "https://borreda.eadministracio.cat/preview-document/564fb9fd-4b76-45ce-b72b-43324c01a106"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtnm3b8BXPoTn4I0R0E6aHxVUAJmld2n7r4HkXDqZ424WLKqtGzT4XSsh81u_CFQQGxBcahb6P1Bdm4H3A-xDMxY9_bopy8MtwqjQqA6_ZvsM2blKfb9ZzIa0PmxTxENOoySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgzDZowmkVcJOSu78V6NchIKcG9884yKw8qv5b8mxjL1v1YNKFKSyiv6ozSNIps8MmxBcahb6P1Bdm4H3A-xDMytPRYXZFo_3cp8nWn4N521VqD95TmWjkJXtZYR2z2XFDlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 56
 paraules: 16405
 extraccio: "mixt"

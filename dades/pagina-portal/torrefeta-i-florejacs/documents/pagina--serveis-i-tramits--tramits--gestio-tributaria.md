@@ -21,6 +21,6 @@ Rambla Lluís Sampere 14
 
 Tel: 973 53 04 55
 
-E-mail r[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#245641474741565241564564404d54515045474d4b4848414d40450a474550)
+E-mail r[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9deff8fefef8efebf8effcddf9f4ede8e9fcfef4f2f1f1f8f4f9fcb3fefce9)
 
 Web pròpia: [http://www.oagrtl.cat](http://www.oagrtl.cat/?set_language=ca)
