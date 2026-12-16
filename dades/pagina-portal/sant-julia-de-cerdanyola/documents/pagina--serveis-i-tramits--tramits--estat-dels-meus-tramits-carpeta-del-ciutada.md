@@ -9,14 +9,14 @@ url: "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparenci
 data: "2025-03-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Des del següent enllaç podràs iniciar i fer seguiment dels teus tràmits personals amb lAjuntament de Sant Julià de Cerdanyola.
 
 [SEU ELECTRÒNICA - CARPETA CIUTADANA](https://santjuliadecerdanyola.eadministracio.cat/)
 
-[CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/890300000/inici)
+Si vols consultar i fer seguiment dels teus tràmits amb altres administracions pots accedir al servei El Meu Espai del Consorci AOC.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/santjuliadecerdanyola/indicadors-de-transparencia)
+[CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/890300000/inici)

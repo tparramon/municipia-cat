@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/05.+20170424.Extra.pdf/a5b44522-ae49-4
 data: "2017-04-24"
 pdf: "https://seu-e.cat/documents/28399/0/05.+20170424.Extra.pdf/a5b44522-ae49-46e8-ac01-8ae7c698a898"
 pagines: 4
-paraules: 1613
+paraules: 1605
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

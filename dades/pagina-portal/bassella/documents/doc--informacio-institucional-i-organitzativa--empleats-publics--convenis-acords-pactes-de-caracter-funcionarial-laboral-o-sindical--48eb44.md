@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Cert_aprov_acord_14122022_Bassella/2
 pagines: 2
 paraules: 620
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

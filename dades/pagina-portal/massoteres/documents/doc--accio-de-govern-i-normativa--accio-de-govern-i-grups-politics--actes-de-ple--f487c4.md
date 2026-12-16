@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/ACTA+2+20.01.2021.pdf/1b4a3dc4-00c9-
 pagines: 2
 paraules: 519
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/CALENDARI+2019.pdf/93a07e02-d6c7-4b28-
 pagines: 2
 paraules: 643
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

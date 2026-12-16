@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/DOGC+n%C3%BAm.+8443+de+data+25+de+ju
 pagines: 1
 paraules: 256
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

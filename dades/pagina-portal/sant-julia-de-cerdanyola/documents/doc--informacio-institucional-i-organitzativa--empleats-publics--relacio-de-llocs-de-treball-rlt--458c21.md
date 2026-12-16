@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/4926176/0/RLT.pdf/a53c1181-5f2c-43aa-adc1-714a
 pagines: 1
 paraules: 379
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

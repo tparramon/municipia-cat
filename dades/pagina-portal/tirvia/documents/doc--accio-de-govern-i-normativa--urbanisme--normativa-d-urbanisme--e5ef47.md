@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2032792/21489413/Doc+IX_DOCUMENT+COMPRENSIU+we
 pagines: 16
 paraules: 3346
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

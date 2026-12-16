@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/03.+20150312.pdf/0044a82d-fda3-4395-85
 data: "2015-03-12"
 pdf: "https://seu-e.cat/documents/28399/0/03.+20150312.pdf/0044a82d-fda3-4395-8553-01947336663c"
 pagines: 19
-paraules: 6353
+paraules: 6227
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -62,8 +62,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 
 <!-- pàgina 2 -->
 
-
-
 1.Es dóna compte al Ple dels decrets dictats per l’alcaldia, següents: 
 
 <u>DECRET NÚM. 96 de 22 de desembre de 2014. Mitjançant el qual es resol aprovar la</u> modificació de crèdit 03/2014 de incorporació de romanents. 
@@ -91,8 +89,6 @@ L’acta de la sessió anterior ha estat distribuïda entre els membres del ple 
 - Sotmetre el projecte d’obres a informació pública pel període de trenta dies mitjançant anunci en el Butlletí Oficial de la Província de Lleida i en el taulell d’anuncis de l’Ajuntament per a què es formulin les reclamacions que s’estimin convenients.
 
 <!-- pàgina 3 -->
-
-
 
 <u>DECRET NÚM. 18 de 27 de febrer de 2015. Mitjançant el qual es resol:</u> 
 
@@ -128,8 +124,6 @@ No hi ha cap inconvenient per part dels regidors. S’accepta la proposta.
 
 <!-- pàgina 4 -->
 
-
-
 ## **3.  APROVAR LA MODIFICACIÓ DE CRÈDIT 04/2014.** 
 
 ## **ANTECEDENTS** 
@@ -159,8 +153,6 @@ Per tant,
 ## **Despeses a finançar:**
 
 <!-- pàgina 5 -->
-
-
 
 ## 1/ Suplements de crèdit: 
 
@@ -203,8 +195,6 @@ Romanent líquid <u>de tresoreria no afectat i disponible: 5.413,63</u>
 
 <!-- pàgina 6 -->
 
-
-
 Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres presents en la sessió dels CINC que legalment la composen; amb el següent detall: 
 
 - Vots a favor: 4 
@@ -239,8 +229,6 @@ Tenint en compte que el dia **20 de febrer de 2015 va tenir entrada al registre 
 
 <!-- pàgina 7 -->
 
-
-
 ## vehicles, 
 
 D’acord amb les competències atorgades per la llei, 
@@ -274,8 +262,6 @@ D’acord amb les competències atorgades per la llei,
 3. Donar compte d’aquest decret al ple en la propera sessió que es celebri per tal que sigui ratificat”.
 
 <!-- pàgina 8 -->
-
-
 
 Es sotmeten a votació i es ratifiquen amb el vot favorable de QUATRE membres presents en la sessió dels CINC que legalment la composen; amb el següent detall: 
 
@@ -318,8 +304,6 @@ Tenint en compte que mitjançant Provisió d’Alcaldia de 22 de desembre de 201
 Tenint en compte que segons informe econòmic de secretària intervenció s’informava
 
 <!-- pàgina 9 -->
-
-
 
 <u>favorablement</u> la procedència de portar a terme la depuració de saldos dels comptes no pressupostaris, 
 
@@ -367,8 +351,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres present
 
 <!-- pàgina 10 -->
 
-
-
 **7. APROVAR EL CONVENI ENTRE L’AJUNTAMENT DE FORADADA I EL CONSELL COMARCAL DE LA NOGUERA EN MATÈRIA DE SERVEIS SOCIALS I ALTRES PROGRAMES RELATIUS AL BENESTAR SOCIAL I A POLÍTIQUES D’IGUALTAT.** 
 
 Tenint en compte que l’article 31 de la Llei 12/2007, d’11 d’octubre, de serveis socials, disposa que correspon als municipis crear i gestionar els serveis socials necessaris, tan propis com delegats, d’acord amb la cartera de serveis socials i el pla estratègic corresponent, i preveu a l’apartat 2 de l’article esmentat, que siguin les comarques les encarregades de suplir els municipis de menys de vint mil habitants en la titularitat de les competències pròpies dels serveis socials bàsics d’aquests municipis, 
@@ -390,8 +372,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres present
 - Vots a favor: 4
 
 <!-- pàgina 11 -->
-
-
 
 - Vots en contra: - 
 
@@ -431,8 +411,6 @@ Elaborada la liquidació del pressupost de l’exercici 2014 s’obté, a 31 de 
 ## **1.1.2. Pressupost d’ingressos:**
 
 <!-- pàgina 12 -->
-
-
 
 |**1. Exercici en curs:**||
 |---|---|
@@ -478,8 +456,6 @@ Exercici Comptable:
 ## **1.1.4. Romanent de tresoreria:**
 
 <!-- pàgina 13 -->
-
-
 
 # **AJUNTAMENT DE** FORADADA 
 
@@ -530,8 +506,6 @@ Exercici Comptable: 2014
 
 <!-- pàgina 14 -->
 
-
-
 ## **2.3. Compliment de la regla de la despesa** 
 
 |**Concepte**|**Liquidació**<br>**exercici 2013**|**Liquidació exercici**<br>**2014**|
@@ -557,8 +531,6 @@ Exercici Comptable: 2014
 |-Pagaments per transferències<br>(i altres operacions internes) a<br>altres ens que integren la<br>Corporació Local|0,00|0,00|
 
 <!-- pàgina 15 -->
-
-
 
 |**- Despesa finançada amb**<br>**fons finalistes procedents de**<br>**la Unió Europea o d'altres**<br>**Administracions públiques**|**62.343,56**|**61.989,88**|
 |---|---|---|
@@ -587,8 +559,6 @@ Exercici Comptable: 2014
 **2.4.1. Deute públic:**
 
 <!-- pàgina 16 -->
-
-
 
 ||**Nivellde deute viu**|**Import**|
 |---|---|---|
@@ -633,8 +603,6 @@ L’article 21 de la LOEPSF,  estableix que les entitats locals que no hagin ass
 
 <!-- pàgina 17 -->
 
-
-
 net, sempre amb el límit del volum d'endeutament si aquest fos inferior a l'import del superàvit a destinar a la reducció del deute,  tenint en compte la nova disposició addicional sexta de la LOEPSF, on es regulen les regles especials per aquesta distribució i destí del superàvit. 
 
 6. D’altra banda, l’art.15.3 de l’Ordre HAP/2105/2012, d’1 d’octubre, per la qual es desenvolupen les obligacions de subministrament d’informació previstes a la Llei Orgànica 2/2012, de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera, estableix que, abans del 31 de març de l’any següent a l’exercici en què es refereixen les liquidacions s’hauran de remetre els pressupostos liquidats  i els comptes anuals formulats  pels subjectes i entitats sotmesos al Pla General de Comptabilitat d’Empreses o a les seves adaptacions sectorials, amb els seus annexos i estats complementaris; les obligacions davant tercers, vençudes, líquides, exigibles no imputades a pressupost; la situació a 31 de desembre de l’exercici anterior del deute viu, inclosos els quadres d’amortització; la informació que permet relacionar el saldo resultant dels ingressos i despeses del Pressupost amb la capacitat o necessitat de finançament, calculada conforme a les normes del Sistema Europeu de Comptes i l’informe de la intervenció d’avaluació del compliment de l’objectiu d’estabilitat, de la regla de la despesa i del límit del deute. 
@@ -664,8 +632,6 @@ Es sotmet a votació i s’aprova amb el vot favorable de QUATRE membres present
 Vist que el camí de titularitat municipal, que va des de Montsonís fins a Artesa de Segre  té deficiències greus pel que fa al ferm i és necessària una actuació per a la seva reparació o conservació  extraordinària dels seus elements funcionals.
 
 <!-- pàgina 18 -->
-
-
 
 Vist que hi ha informe del tècnic municipal on es recomana l’actuació urgent per garantir la seguretat dels usuaris del camí municipal. 
 
@@ -704,8 +670,6 @@ PROPOSO AL PLE:
 <u>Primer:  Sol·licitar a la Diputació de Lleida ajuda per a la senyalització horitzontal en el</u> camí que va des de des de Rubió (Foradada) fins a Alòs de Balaguer.
 
 <!-- pàgina 19 -->
-
-
 
 <u>Segon: Sol·licitar a la Diputació de Lleida faci una valoració econòmica de l’actuació</u> demanada pel camí municipal. 
 

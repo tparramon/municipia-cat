@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/17069198/NOTIF+VEINS+PLE+ORD.pdf/34e1c86
 pagines: 1
 paraules: 152
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

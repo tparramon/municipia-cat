@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANNEX_DECLARAC_RESP_MERITS_PER-2021-
 pagines: 1
 paraules: 84
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 ANNEX - DECLARACIÓ RESPONSABLE DE MÈRITS AL·LEGATS QUE HAN DE SER VALORATS EN LA FASE DE CONCURS
 

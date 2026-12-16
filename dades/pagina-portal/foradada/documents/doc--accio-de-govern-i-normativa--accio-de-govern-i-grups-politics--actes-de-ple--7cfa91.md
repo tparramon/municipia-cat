@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/10.+20160905.pdf/dab7e00a-8c6a-46b5-a0
 data: "2016-09-05"
 pdf: "https://seu-e.cat/documents/28399/0/10.+20160905.pdf/dab7e00a-8c6a-46b5-a0a3-22a7d8f23644"
 pagines: 5
-paraules: 2135
+paraules: 2107
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 66 de 19 de juliol de 2016.</u> Mitjançant el qual es resol donar de baixa del padró d’habitants d’aquest municipi, per inscripció indeguda, les persones següents: 
 
 X.  NIE: Y01507074J 
@@ -94,8 +92,6 @@ El cost del programa és d’uns 72€ anuals aproximadament.
 
 <!-- pàgina 3 -->
 
-
-
 3.  La Sra. Alcaldessa informa els regidors de les obres que està fent al carrer St Urbà de Foradada, explica que el permís és de l’any 2009 i que encara no s’havia executat l’obra. Que els ho fa saber perquè els permís és anterior a aquesta legislatura i per tant ells, desconeixien aquest expedient de llicència d’obres. 
 
 # **3. APROVAR LA MOCIÓ PER A DECLARAR PERSONA NON GRATA AL MUNICIPI DE FORADADA LA FIGURA DE FELIP VI.** 
@@ -127,8 +123,6 @@ Es sotmet a votació però la moció no s’aprova, hi ha 2 vots a favor i 3 vot
 Tenint en compte que el dia 27 de novembre de 2002 la Comissió Territorial d’Urbanisme de Lleida va aprovar definitivament les Normes Subsidiàries de Planejament de Foradada,
 
 <!-- pàgina 4 -->
-
-
 
 Considerant que cal modificar diferents aspectes de la normativa urbanística municipal, 
 
@@ -163,8 +157,6 @@ Atès que s’han rebut els informes favorables per part de Secretaria, en relac
 **TERCER.** Facultar a l’alcaldessa per tal que subscrigui els documents que siguin necessaris en ordre a l’execució d’aquests acords.
 
 <!-- pàgina 5 -->
-
-
 
 Es sotmet a votació i s’aprova per UNANIMITAT dels CINC regidors presents en la sessió que representen als CINC que legalment formen la corporació. 
 

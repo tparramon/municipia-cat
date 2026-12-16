@@ -8,9 +8,9 @@ titol: "Anunci Convocatòria i Bases"
 url: "https://seu-e.cat/documents/1704355/0/Anunci+Convocat%C3%B2ria+i+Bases/92be3bc1-0f6f-4480-b3a5-188e2c2ca0e6"
 pdf: "https://seu-e.cat/documents/1704355/0/Anunci+Convocat%C3%B2ria+i+Bases/92be3bc1-0f6f-4480-b3a5-188e2c2ca0e6"
 pagines: 21
-paraules: 9156
+paraules: 9099
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -45,7 +45,6 @@ Les característiques de la plaça objecte d’estabilització d’aquesta convo
 - Titulació exigible: Graduat o graduada en Educació Secundària Obligatòria (ESO), o equivalent
 
 <!-- pàgina 2 -->
-
 
 - Habilitació: DA 6a/8a Llei 20/2021 
 
@@ -97,7 +96,6 @@ b) Posseir la capacitat funcional per al desenvolupament de les tasques i l’ex
 
 <!-- pàgina 3 -->
 
-
 c) Tenir complerts setze anys i no excedir, si escau, l’edat màxima de jubilació forçosa. 
 
 d) No haver estat separat/da mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l’accés al cos o escala de funcionari, o per exercir funcions similars a les que desenvolupaven en el cas del personal laboral, en què hagi estat separat/da o inhabilitat/da. En el cas de ser nacional d’un altre estat, no trobar-se inhabilitat/da o en situació equivalent ni haver estat sotmès/esa a sanció disciplinària o equivalent que impedeixi, en el seu estat i en els mateixos termes, l’accés a l’ocupació pública. 
@@ -117,7 +115,6 @@ Aquells aspirants que no acreditin el coneixement adequat, oral i escrit, de la 
 g)En el cas de persones aspirants que no tinguin la nacionalitat espanyola i no siguin originàries de països en què el castellà sigui llengua oficial, han d’acreditar un coneixement de nivell C1 de castellà. En cas que les persones aspirants no puguin acreditar documentalment la possessió d’un coneixement adequat del castellà, han de
 
 <!-- pàgina 4 -->
-
 
 superar, com a fase prèvia, una prova o l’exercici de coneixements orals i escrits de llengua castellana. 
 
@@ -144,7 +141,6 @@ Cal presentar una sol·licitud per a la plaça a la que es desitja participar en
 Les instàncies també es podran presentar en qualsevol de les formes admeses per l’article 16.4 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les Administracions Públiques. En cas de presentar-se a través d’una oficina d’assistència en matèria de registres d’una altra administració pública o a les oficines de correus, cal tenir en compte que la instància haurà de ser registrada amb el dia i hora en què s’ha fet la presentació. Per assegurar la gestió de les sol·licituds
 
 <!-- pàgina 5 -->
-
 
 presentades per aquesta via, cal avisar dins del termini de dos dies naturals posteriors a la presentació de la instància, enviant un correu electrònic a l’adreça <u>ajuntament@bassella.ddl.net</u> adjuntant la sol·licitud degudament registrada. 
 
@@ -176,7 +172,6 @@ La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini 
 
 <!-- pàgina 6 -->
 
-
 # presentació d’instàncies indicat en la Base 4a. 
 
 Les dades personals incloses en la sol·licitud de participació seran tractats únicament per a la gestió del procés selectiu, és a dir, per a la pràctica de les proves de selecció i les comunicacions que hagin de realitzar-se. Quan sigui necessari publicar un acte administratiu que contingui dades personals es publicarà de la forma que determina la disposició addicional setena de la Llei orgànica 3/2018, de 5 de setembre, de protecció de dades personals i garantia dels drets digitals. L’Ajuntament de Bassella serà el responsable del tractament d’aquestes dades. 
@@ -200,7 +195,6 @@ Es publicaran el nom i cognoms de les persones aspirants admeses i excloses i el
 # **<u>Base 6a. Tribunal qualificador</u>**
 
 <!-- pàgina 7 -->
-
 
 El Tribunal qualificador del procés selectiu serà col·legiat i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
 
@@ -230,7 +224,6 @@ D’acord amb el principi d’unitat d’acte en l’actuació dels òrgans col�
 
 <!-- pàgina 8 -->
 
-
 finalitzar-la. 
 
 Els membres del Tribunal qualificador es poden abstenir i les persones aspirants poden recusar-los si concorre algun dels motius de l’article 23 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, en el termini de 10 dies comptats a partir de l’endemà de la publicació a la seu electrònica de l’Ajuntament de Bassella de la resolució per la qual es nomenen els membres del Tribunal qualificador. 
@@ -254,7 +247,6 @@ El sistema de selecció serà per concurs de valoració de mèrits, amb la fase 
 Durant la realització de la fase prèvia - les proves de català/castellà – les persones
 
 <!-- pàgina 9 -->
-
 
 aspirants no podran fer ús de telèfons mòbils ni altres mitjans de comunicació amb tercers ni amb l’exterior, ni podran sortir del recinte on es duguin a terme. L’incompliment d’aquestes normes o bé les actituds de falta de respecte o consideració envers la resta de persones aspirants del procés selectiu o envers el propi Tribunal qualificador comportaran l’expulsió de la persona aspirant en qüestió de forma immediata del procés selectiu, la qual cosa es farà constar de forma expressa en l’acta emesa pel Tribunal qualificador. 
 
@@ -287,7 +279,6 @@ La qualificació de la prova serà APTE/A o NO APTE/A i caldrà obtenir la quali
 Resten exemptes de la realització d’aquesta prova les persones aspirants que
 
 <!-- pàgina 10 -->
-
 
 acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana del nivell requerit i es consideraran com a aptes. 
 
@@ -325,7 +316,6 @@ Per acreditar els treballs realitzat en l’empresa privada caldrà aportar com 
 
 <!-- pàgina 11 -->
 
-
 es tindran en compte aquells que tinguin relació directa amb les funcions del lloc de treball a proveir i la persona aspirant haurà de presentar l’informe de vida laboral, una declaració responsable dels treballs realitzats acompanyats de documentació acreditativa d’aquests. 
 
 # **a. Mèrits professionals: Serveis prestats (Puntuació màxima 35 punts):** 
@@ -360,7 +350,6 @@ Certificat de nivell de coneixements de llengua catalana 3 punt <u>superior a l�
 
 <!-- pàgina 12 -->
 
-
 convocatòria ~~ACTIC o equivalent 1 punt~~ 
 
 En el cas que no consti la durada del curs, es valorarà amb la mínima puntuació. 
@@ -389,7 +378,6 @@ En cas d’empat, en el resultat final de la valoració dels mèrits, se selecci
 
 <!-- pàgina 13 -->
 
-
 En cap cas, el tribunal podrà proposar el nomenament d’un nombre d’aspirants seleccionats superior al de les places convocades. 
 
 No obstant l’anterior, amb la finalitat d’assegurar la cobertura de les places, quan es produeixen renúncies de les persones aspirants seleccionades, abans del seu nomenament, l’òrgan convocant podrà requerir de l’òrgan de selecció, la relació complementària de les persones aspirants que segueixin a les proposades, per al seu possible nomenament com a laboral fix. 
@@ -414,7 +402,6 @@ _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, nú
 
 <!-- pàgina 14 -->
 
-
 Així mateix, la persona aspirant que no posseeixi la nacionalitat espanyola haurà de presentar declaració responsable de no estar sotmesa a sanció disciplinària o condemna penal que impossibiliti l’accés a la funció pública en el seu estat d’origen, segons el model que figura a continuació: 
 
 _“El senyor/La senyora (nom i cognoms), amb domicili a (població, carrer, número) i passaport núm. (número), declara responsablement, a efectes de ser nomenat/ada com a personal laboral fix de l’Ajuntament de Bassella , que no ha estat sotmès/a a sanció disciplinària o condemna penal que li impossibiliti a (l’estat d’origen) l’accés a la funció pública.”_ 
@@ -436,7 +423,6 @@ La Presidència de la corporació, a petició pròpia o a proposta de la Presid�
 Mentre estigui constituït, el Tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles, per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d'alçada davant de l'alcaldia/presidència, en el termini màxim d'un mes a comptar des de l'endemà a la data de la seva publicació. Abans de la
 
 <!-- pàgina 15 -->
-
 
 constitució del Tribunal qualificador i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà al president. 
 
@@ -470,7 +456,6 @@ Correspon als aspirants l’obligació de facilitar i actualitzar en tot moment 
 
 <!-- pàgina 16 -->
 
-
 En el cas de no poder-hi contactar, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
 
 Segon. Si la persona aspirant proposada no acceptés la proposta de contracte podrà ser contractada la persona que ocupi el lloc immediatament següent de la llista, i així successivament. 
@@ -496,7 +481,6 @@ Sisè. Si durant el contracte la persona presenta la renuncia voluntària, passa
 Setè. Quan la persona aspirant finalitzi el contracte mantindrà la seva posició a la borsa de treball.
 
 <!-- pàgina 17 -->
-
 
 Vuitè. En els casos en què en finalitzar, hi hagi un informe negatiu de la persona responsable del servei on hagi estat destinada, la persona aspirant deixarà de formar part de la borsa de treball. 
 
@@ -540,7 +524,6 @@ Contra els actes i resolucions del Tribunal qualificador, en tant que es tracta 
 
 <!-- pàgina 18 -->
 
-
 # **ANNEX 1_ MODEL INSTÀNCIA** 
 
 # **SOL·LICITUD D’ADMISSIÓ A LA CONVOCATÒRIA DE SELECCIÓ DE PERSONAL DE L’AJUNTAMENT DE BASSELLA** 
@@ -583,7 +566,6 @@ La notificació electrònica es practicarà mitjançant compareixença a la Seu 
 
 <!-- pàgina 19 -->
 
-
 # **EXPOSO** 
 
 Que vull participar en la convocatòria del procés de selecció de la plaça dalt indicada 
@@ -616,7 +598,6 @@ Altres requisits exigits a les Bases per a la plaça _(_ si n’hi ha _) .......
 # **MODEL DECLARACIÓ DE MÈRITS (ANNEX A LA INSTÀNCIA)**
 
 <!-- pàgina 20 -->
-
 
 # **DADES PERSONALS** 
 

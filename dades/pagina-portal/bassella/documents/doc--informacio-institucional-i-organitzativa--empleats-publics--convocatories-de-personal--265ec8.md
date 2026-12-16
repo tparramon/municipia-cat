@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Sol_licitud_proves+selectives_PER-20
 pagines: 1
 paraules: 340
 extraccio: "docx"
-motor: "3"
+motor: "6"
 ---
 Sol·licitud d’admissió a les proves selectives convocades per l’Ajuntament de Bassella. Expedient PER-2021-01
 

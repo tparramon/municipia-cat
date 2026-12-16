@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/ACTA+9+23.12.2020.pdf/bc353abf-eaad-
 pagines: 5
 paraules: 1097
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

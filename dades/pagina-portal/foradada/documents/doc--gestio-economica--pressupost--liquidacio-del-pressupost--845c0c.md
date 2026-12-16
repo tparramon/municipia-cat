@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/11241295/Liquidaci%C3%B3+2019/e759c8e3-7
 data: "2019"
 pdf: "https://seu-e.cat/documents/28399/11241295/Liquidaci%C3%B3+2019/e759c8e3-7c75-45cf-bf37-eb028dfa72d9"
 pagines: 8
-paraules: 2272
+paraules: 2260
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -89,8 +89,6 @@ AJUNTAMENT DE FORADADA
 1.4.3. Resultat pressupostari de l’exercici:
 
 <!-- pàgina 3 -->
-
-
 
 ## 1.4.4. Romanent de tresoreria: 
 
@@ -185,8 +183,6 @@ Aquest resultat el compararem amb l'obtingut en la liquidació del 2018 a la qua
 
 <!-- pàgina 6 -->
 
-
-
 ## 1.7. Anàlisi de l’objectiu de sostenibilitat 
 
 ## 2.8.1. Deute públic: 
@@ -221,8 +217,6 @@ El PMP del quart trimestre de 2019 informat al MINHAP ha estat de 34.42 dies.
 
 <!-- pàgina 7 -->
 
-
-
 - Els drets pendents de cobrament i les obligacions pendents de pagament el 31 de desembre. 
 
 - El resultat pressupostari de l’exercici. 
@@ -256,7 +250,6 @@ Per a què consti, als efectes oportuns a reserva dels termes que resultin de l�
 Foradada, a la data de la signatura electrònica.
 
 <!-- pàgina 8 -->
-
 
 -1-9I9A198/L190U9JLdSUL.)-1-14940-U19A06/0p0pe10)/49m/109'9-N958//: Sd4y
 L5o1pej e EpemoJduu09 J9s jod jejionue ne Lmos e7'91qn)90,P L 9P 'GL0Z/6£

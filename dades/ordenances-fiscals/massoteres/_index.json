@@ -4,7 +4,8 @@
   "nom": "Massoteres",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://massoteres.cat"
+  "web": "http://massoteres.cat",
+  "slug_portal": "massoteres"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-16",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 2,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-6091c7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per ocupacions del subsòl, el sòl i la volada de la via pública, en l¿àmbit de les empreses explotadores de serveis de subministraments (BOPL 81)",
+   "data": "2024-04-25",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/81/20248103371.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/81/20248103371.pdf",
+   "fitxer": "documents/OF-2024-6091c7.md",
+   "pagines": 1,
+   "paraules": 227,
+   "sha256": "87b556db11f8775f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17296210"
+  },
+  {
+   "id": "OF-2024-56deca",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa per ocupacions del subsòl, el sòl i la volada de la via pública, en l'àmbit de les empreses explotadores de serveis de subministraments (BOPL 119)",
+   "data": "2024-06-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/119/202411905100.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/119/202411905100.pdf",
+   "fitxer": "documents/OF-2024-56deca.md",
+   "pagines": 1,
+   "paraules": 423,
+   "sha256": "e8905811e0afe00a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17296210"
+  }
+ ]
 }

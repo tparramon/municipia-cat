@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/ACTA+4+26.05.2021.pdf/97f81258-b6fe-
 pagines: 29
 paraules: 10173
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

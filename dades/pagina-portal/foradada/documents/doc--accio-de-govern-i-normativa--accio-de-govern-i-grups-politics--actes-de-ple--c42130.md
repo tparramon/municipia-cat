@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/28399/0/13.+20161219.pdf/0366da74-abc1-4ef5-ad
 data: "2016-12-19"
 pdf: "https://seu-e.cat/documents/28399/0/13.+20161219.pdf/0366da74-abc1-4ef5-ad07-854ca671a3b5"
 pagines: 6
-paraules: 3759
+paraules: 3738
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -58,8 +58,6 @@ L’acta de la sessió anterior, ha estat distribuïda entre els membres del ple
 
 <!-- pàgina 2 -->
 
-
-
 <u>DECRET NÚM. 102 de 29 de novembre de 2016. Mitjançant el qual es resol aprovar la</u> relació de factures 420 a 428 de 2016. 
 
 <u>DECRET NÚM. 103 de 30 de novembre de 2016. Mitjançant el qual es resol sotmetre el</u> pressupost 2017 a informe de secretaria intervenció. 
@@ -93,8 +91,6 @@ Tenint en compte que l’Ajuntament de Foradada té romanent de tresoreria posit
 RESOLC:
 
 <!-- pàgina 3 -->
-
-
 
 Primer. Acordar l’amortització de 20.000,00€ del préstec esmentat per tal de reduir CAPITAL. 
 
@@ -271,7 +267,6 @@ I obeeix al següent desglòs:
 2. Vista la documentació que s’acompanya, aprovar el sostre de la despesa no financera per l’Ajuntament, per import de 319.524,00€ d’acord amb el següent detall:
 
 <!-- pàgina 6 -->
-
 
 ||**Despesa no**<br>**financera**|
 |---|---|

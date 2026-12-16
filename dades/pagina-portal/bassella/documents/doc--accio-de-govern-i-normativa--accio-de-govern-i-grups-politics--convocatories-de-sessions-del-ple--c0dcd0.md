@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ple+agost/0aeb5adc-5168-4587-8992-90
 pagines: 1
 paraules: 238
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

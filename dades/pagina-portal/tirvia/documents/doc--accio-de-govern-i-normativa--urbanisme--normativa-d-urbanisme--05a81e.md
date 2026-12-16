@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2032792/21489413/Doc+VIII_ANNEXOS+web/16af88f3
 pagines: 112
 paraules: 21412
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

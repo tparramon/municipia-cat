@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/3213997/0/Convocat%C3%B2ria+de+Ple+firmada.pdf
 pagines: 1
 paraules: 146
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

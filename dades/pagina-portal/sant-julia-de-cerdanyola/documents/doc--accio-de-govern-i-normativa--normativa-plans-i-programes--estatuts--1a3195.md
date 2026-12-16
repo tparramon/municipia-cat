@@ -12,7 +12,7 @@ fitxa: "https://cido.diba.cat/normativa_local/8869805/estatuts-de-lagrupacio-de-
 pagines: 3
 paraules: 1690
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

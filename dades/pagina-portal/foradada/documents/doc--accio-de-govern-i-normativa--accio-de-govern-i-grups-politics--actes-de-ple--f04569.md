@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/03.+20170306ExtraiUrgent.pdf/f290a667-
 pagines: 1
 paraules: 303
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

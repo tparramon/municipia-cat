@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/18523436/NOTIFVEINSPLEORD.pdf/4e392da6-3
 pagines: 1
 paraules: 267
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

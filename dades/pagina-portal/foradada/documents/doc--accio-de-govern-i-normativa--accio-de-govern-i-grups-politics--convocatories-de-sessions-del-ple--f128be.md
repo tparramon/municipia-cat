@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/28399/15300113/6+NOVEMBRE/58b3fd28-6b91-4f50-b
 pagines: 1
 paraules: 260
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

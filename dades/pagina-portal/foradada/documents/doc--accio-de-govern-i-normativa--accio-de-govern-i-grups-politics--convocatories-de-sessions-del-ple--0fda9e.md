@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/Convocatoria.pdf/7a4501c2-3c87-4725-bb
 pagines: 1
 paraules: 85
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
