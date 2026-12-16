@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+2/fd603663-1a8f-432
 pagines: 2
 paraules: 402
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/10.+20171023.+ExtraiUrgent.pdf/33bcd76
 pagines: 2
 paraules: 916
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

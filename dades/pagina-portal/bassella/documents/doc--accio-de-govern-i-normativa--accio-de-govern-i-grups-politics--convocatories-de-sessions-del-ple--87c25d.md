@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANUNCI+28092022SO/b1b25209-b689-45cb
 pagines: 1
 paraules: 523
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

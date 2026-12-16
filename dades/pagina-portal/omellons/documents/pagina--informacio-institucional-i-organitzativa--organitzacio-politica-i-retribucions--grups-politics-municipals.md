@@ -9,26 +9,15 @@ url: "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/informac
 data: "2016-11-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 101
+paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| Jordi Gaya Masana ExO - AM |
- | |
- | |
-| Esther Miró Freixes ExO - AM |
- | |
- | |
-| Jaume Salla Cabau ExO - AM |
- | |
- | |
-| Xavier Gaya Palau ExO - AM |
- | |
- | |
-| Miquel Angel Sans Herrera PP
-
+|  |  |  |
+| --- | --- | --- |
 | Jordi Gaya Masana ExO - AM |  |  |
 | Esther Miró Freixes ExO - AM |  |  |
 | Jaume Salla Cabau ExO - AM |  |  |
 | Xavier Gaya Palau ExO - AM |  |  |
-| Miquel Angel Sans Herrera PP |
+
+Miquel Angel Sans Herrera PP

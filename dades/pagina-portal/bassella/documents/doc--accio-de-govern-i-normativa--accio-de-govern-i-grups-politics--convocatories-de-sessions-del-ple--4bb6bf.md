@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Anunci+Ple+04022019/b924b527-025f-4c
 pagines: 1
 paraules: 277
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

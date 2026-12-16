@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/ANUNCI+19122019/badb080c-a6b9-4764-a
 pagines: 1
 paraules: 235
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

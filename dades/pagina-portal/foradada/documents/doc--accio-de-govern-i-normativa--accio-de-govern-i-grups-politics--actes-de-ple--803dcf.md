@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/28399/0/ACTA+PLE+ORDINARI+ABRIL+2018/7812b267-
 pagines: 15
 paraules: 6505
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

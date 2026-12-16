@@ -1,0 +1,81 @@
+{
+ "municipi": {
+  "ine": "08050",
+  "nom": "Castellar del Riu",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.castellardelriu.cat",
+  "slug_portal": "castellardelriu"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://castellardelriu.eadministracio.cat/transparency/",
+    "cami": ""
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 139445,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 558
+ },
+ "documents": [
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d8f446",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08050",
+   "titol": "EDICTE - APROVACIÓ DEFINITIVA COMPTE GENERAL 2022",
+   "url": "https://castellardelriu.eadministracio.cat/preview-document/c0728262-dcc9-4b6c-b6b0-42c6553e4abf",
+   "data": null,
+   "dins_de": "https://castellardelriu.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 138,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fa172c7a4fc5eabc72a47950706ce91ade0a2b3298b191d70f0a73058c79e5b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d8f446.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3414c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08050",
+   "titol": "PAE Queralt",
+   "url": "https://castellardelriu.eadministracio.cat/preview-document/e53d921d-1f93-4853-891a-89ae42d58928",
+   "data": null,
+   "dins_de": "https://castellardelriu.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 139307,
+   "pagines": 557,
+   "extraccio": "mixt",
+   "sha256": "2dfb5cb5640861537c3c318cdef79a5b6a8b96f4ca431e5d3295a181a738095b",
+   "format": "pdf",
+   "avisos": "17 de 557 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3414c.md"
+  }
+ ],
+ "pendents": 0
+}

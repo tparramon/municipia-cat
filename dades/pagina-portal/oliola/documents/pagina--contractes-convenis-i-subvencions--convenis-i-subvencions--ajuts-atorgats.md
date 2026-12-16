@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament d'Oliola destina una partida de 10.000 euros en el capítol 4 del seu pressupost anual, que es destina a l'organització de les Festes Majors dels seus nuclis agregats així com ajuts a entitats i associacions del municipi que es designen després de donar compte al ple municipal.

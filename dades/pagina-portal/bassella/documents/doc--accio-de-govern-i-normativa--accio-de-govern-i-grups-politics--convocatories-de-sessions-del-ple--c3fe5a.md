@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1704355/0/Ple+29072020SO/94ff92a7-49e6-42fa-9d
 pagines: 2
 paraules: 460
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

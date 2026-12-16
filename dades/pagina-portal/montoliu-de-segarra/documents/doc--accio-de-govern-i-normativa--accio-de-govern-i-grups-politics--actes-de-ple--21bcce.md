@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+8/eec54dab-ff3b-47d
 data: "2019-10-22"
 pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+8/eec54dab-ff3b-47d0-8647-d7c1849a6980"
 pagines: 12
-paraules: 5031
+paraules: 4800
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -82,8 +82,7 @@ DE
 
 **1.-** El Consorci Català pel desenvolupament Local (CCDL), per encàrrec de l’Associació Catalana de Municipis (ACM), va aprovar en la sessió de la seva Comissió Executiva de data 6 d’octubre de 2016, i prèvia tramitació del corresponent procediment administratiu a tal efecte de conformitat amb els plecs de clàusules administratives particulars i prescripcions tècniques aprovats en sessió de la Comissió Executiva de data 9 de juny de 2016 i publicats al perfil de contractant de l’entitat, adjudicar l’Acord marc pel subministrament d’energia elèctrica, amb destinació a les entitats locals de Catalunya (Expedient 2015.05), d’acord amb el següent detall d’empreses seleccionades per lots: 1) AURA ENERGIA, SL”: Lot AT, 2) “ENDESA ENERGIA, SAU”: Lots AT i BT, 3) “NEXUS ENERGIA, SA”: Lots AT i BT, 4) “GAS NATURAL FENOSA (Gas Natural Serveis SDG SA)”: Lots AT i BT, 5) “IBERDROLA CLIENTES, SAU”: Lots AT i BT i 6) “FACTOR ENERGIA, SA”: Lots AT i BT, procedint- se a la formalització efectiva dels citat Acord amb les empreses adjudicatàries, en data 27 d’octubre de 2016. 
 
-**2.-** Posteriorment i prèvia tramitació del corresponent procediment administratiu a tal efecte d’acord amb el plec de clàusules administratives particulars aprovat per Resolució de la Presidència del Consorci de data 27 d’octubre de 2016 i publicats al perfil de contactant de l’entitat, el CCDL va procedir a adjudicar, en virtut de l’acord adoptat en la sessió de la seva Comissió Executiva de data 10 de novembre de 2016, el contracte derivat (Exp. D01-2015.05) de l’Acord marc pel subministrament d’energia elèctrica, mitjançant subhasta electrònica, a l’empresa ENDESA ENERGIA, SAU d’acord amb el detall de tarifes per lots que es relaciona a la part resolutiva del present acord i a l’empara dels articles 25 i ss. del PCAP que va regir la licitació de l’Acord marc del que deriva referenciat a l’apartat anterior, i que preveu de conformitat amb els articles concordants aplicables del Text Refós de la Llei de Contractes del Sector Públic (TRLCSP), com una de les fórmules per a l’adjudicació dels corresponents contractes derivats de subministrament, la possibilitat de realitzar una subhasta electrònica entre els empreses seleccionades en l’Acord marc. 
-
+**2.-** Posteriorment i prèvia tramitació del corresponent procediment administratiu a tal efecte d’acord amb el plec de clàusules administratives particulars aprovat per Resolució de la Presidència del Consorci de data 27 d’octubre de 2016 i publicats al perfil de contactant de l’entitat, el CCDL va procedir a adjudicar, en virtut de l’acord adoptat en la sessió de la seva Comissió Executiva de data 10 de novembre de 2016, el contracte derivat (Exp. D01-2015.05) de l’Acord marc pel subministrament d’energia elèctrica, mitjançant subhasta electrònica, a l’empresa ENDESA ENERGIA, SAU d’acord amb el detall de tarifes per lots que es relaciona a la part resolutiva del present acord i a l’empara dels articles 25 i ss. del PCAP que va regir la licitació de l’Acord marc del que deriva referenciat a l’apartat anterior, i que preveu de conformitat amb els articles concordants aplicables del Text Refós de la Llei de Contractes del Sector Públic (TRLCSP), com una de les fórmules per a l’adjudicació dels corresponents contractes derivats de subministrament, la possibilitat de realitzar una subhasta electrònica entre els empreses seleccionades en l’Acord marc.
 
 <!-- pàgina 3 -->
 
@@ -102,8 +101,7 @@ AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida)
 
 En data 12 de febrer de 2019, l’empresa adjudicatària del contracte derivat D01, ENDESA ENERGÍA SAU, comunicà a l’ACM la seva intenció de no procedir a la tercera pròrroga del citat contracte. 
 
-En data 29 de març de 2019, i prèvia tramitació del procediment de la tercera pròrroga del contracte derivat de l’Acord marc pel subministrament elèctric amb destinació a les entitats locals de Catalunya (Exp. 2015.05.D01) adjudicat i subscrit amb l’empresa ENDESA ENERGÍA SAU, l’òrgan de contractació va acordar la finalització del procediment d’aprovació de la tercera pròrroga del contracte derivat, a l’haver manifestat l’adjudicatària del contracte la no acceptació de la pròrroga. 
-
+En data 29 de març de 2019, i prèvia tramitació del procediment de la tercera pròrroga del contracte derivat de l’Acord marc pel subministrament elèctric amb destinació a les entitats locals de Catalunya (Exp. 2015.05.D01) adjudicat i subscrit amb l’empresa ENDESA ENERGÍA SAU, l’òrgan de contractació va acordar la finalització del procediment d’aprovació de la tercera pròrroga del contracte derivat, a l’haver manifestat l’adjudicatària del contracte la no acceptació de la pròrroga.
 
 <!-- pàgina 4 -->
 
@@ -130,8 +128,7 @@ Quart.- Article 52 i ss. del Decret Legislatiu 2/2003, de 28 d’abril pel qual 
 
 Per tot això, i d’acord als els antecedents abans esmentats i els fonaments de dret assenyalats anteriorment, es proposa a al ple de la corporació, l’adopció dels següents, 
 
-# **ACORDS** 
-
+# **ACORDS**
 
 <!-- pàgina 5 -->
 
@@ -180,8 +177,6 @@ Preus terme d’energia:
 |Sublot AT7|6.1AP4|81,417|
 |Sublot AT8|6.1AP5|74,936|
 
-
-
 <!-- pàgina 6 -->
 
 AJUNTAMENT DE MONTOLIU DE SEGARRA (Lleida) 
@@ -224,8 +219,7 @@ Els preus del terme de potència són fixats per la regulació vigent. _Ordre IE
 
 **Tercer.-** Comunicar aquest acord a la Central de contractació de l’ACM (preferentment per e-notum al NIF G66436064 i el correu electrònic <u>centraldecompres@acm.cat o per correu postal al carrer</u> València núm. 231, 6a planta, 08007 Barcelona. 
 
-L’Acord s’aprova per unanimitat dels assistents. 
-
+L’Acord s’aprova per unanimitat dels assistents.
 
 <!-- pàgina 7 -->
 
@@ -265,8 +259,7 @@ Per gaudir d'aquesta bonificació caldrà reunir els següents requisits:
 
 -Les instal·lacions per a la producció de calor han d’incloure col·lectors que disposin de la corresponent homologació per l’Administració competent. 
 
-Amb la sol·licitud caldrà ajuntar la següent documentació: 
-
+Amb la sol·licitud caldrà ajuntar la següent documentació:
 
 <!-- pàgina 8 -->
 
@@ -297,8 +290,7 @@ Per resolució de l’Alcaldia de data 15/10/2019 es va acordar iniciar l’expe
 
 El Text refós de la Llei d’hisendes locals aprovat  per RDL 2/2004, de 5 de març estableix en els seus articles 15 a 19 el procediment per a l’aprovació i modificació de les ordenances fiscals reguladores dels tributs locals. 
 
-Els acords de modificació hauran de contenir la nova redacció dels preceptes afectats. 
-
+Els acords de modificació hauran de contenir la nova redacció dels preceptes afectats.
 
 <!-- pàgina 9 -->
 
@@ -331,8 +323,7 @@ b-Vehicles que utilitzen biogàs, gas natural comprimit, gas liquat, metà, meta
 
 c-Que es tracti de vehicles híbrids que utilitzin benzina , amb emissions fins 120 gr/km de C02” 
 
-Segon.  Els acords definitius en matèria de modificació d’ordenances fiscals per a l’exercici 2020 i següents es publicaran en el Butlletí Oficial de la Província sota els 
-
+Segon.  Els acords definitius en matèria de modificació d’ordenances fiscals per a l’exercici 2020 i següents es publicaran en el Butlletí Oficial de la Província sota els
 
 <!-- pàgina 10 -->
 
@@ -356,8 +347,7 @@ L’Acord s’aprova per unanimitat dels assistents.
 
 **CINQUÈ. APROVACIÓ, SI ESCAU, DE LA** **<mark>MOCIÓ DE RESPOSTA A LA SENTÈNCIA DEL TRIBUNAL SUPREM I PER DEMANAR L’AMNISTIA PER A LES PERSONES PRESES POLÍTIQUES CATALANES I EN DEFENSA DEL DRET D’AUTODETERMINACIÓ.</mark>** 
 
-Definitivament, la democràcia a l'Estat espanyol mostra símptomes inequívocs d’estar tocada de mort. Oriol Junqueras, Carme Forcadell, Jordi Sànchez, Jordi Cuixart, Jordi Turull, Raül Romeva, Josep Rull, Quim Forn i Dolors Bassa han estat condemnats amb penes de presó. I Meritxell Borràs, Carles Mundó i Santi Vila han estat condemnats per desobediència amb multes econòmiques i inhabilitació. Aquest ha estat un judici polític que mai s’hagués hagut de produir. Tornem a dir alt i clar que en democràcia votar no és cap delicte. Les idees no es jutgen. I és per això que reclamem la llibertat de totes les persones preses i exiliades polítiques, perquè no han comès cap delicte. 
-
+Definitivament, la democràcia a l'Estat espanyol mostra símptomes inequívocs d’estar tocada de mort. Oriol Junqueras, Carme Forcadell, Jordi Sànchez, Jordi Cuixart, Jordi Turull, Raül Romeva, Josep Rull, Quim Forn i Dolors Bassa han estat condemnats amb penes de presó. I Meritxell Borràs, Carles Mundó i Santi Vila han estat condemnats per desobediència amb multes econòmiques i inhabilitació. Aquest ha estat un judici polític que mai s’hagués hagut de produir. Tornem a dir alt i clar que en democràcia votar no és cap delicte. Les idees no es jutgen. I és per això que reclamem la llibertat de totes les persones preses i exiliades polítiques, perquè no han comès cap delicte.
 
 <!-- pàgina 11 -->
 
@@ -370,8 +360,7 @@ Vivim amb tristor i profunda indignació la sentència, que suposa una vulneraci
 
 **SEGON.** Reclamar la llibertat immediata de tots els presos i preses polítiques i exigir l’amnistia de tots ells i elles, i de tots els exiliats i exiliades, com a reconeixement de l’absència de cap delicte vinculat a la celebració del referèndum de l’1 d’octubre i a qualsevol altra acció política celebrada durant els dies previs i posteriors a aquesta data. 
 
-**TERCER.** Mostrar el compromís amb el dret a l’autodeterminació, dret polític fonamental recollit en tractats internacionals com la Carta de les Nacions Unides i el Pacte Internacional de Drets Civils i Polítics, signats també per l’Estat espanyol, i reivindicar-lo com a dret en virtut del qual resoldre el conflicte polític existent, per via democràtica i pacífica. 
-
+**TERCER.** Mostrar el compromís amb el dret a l’autodeterminació, dret polític fonamental recollit en tractats internacionals com la Carta de les Nacions Unides i el Pacte Internacional de Drets Civils i Polítics, signats també per l’Estat espanyol, i reivindicar-lo com a dret en virtut del qual resoldre el conflicte polític existent, per via democràtica i pacífica.
 
 <!-- pàgina 12 -->
 
@@ -400,6 +389,5 @@ Sense més punts a l’ordre del dia, es dona per finalitzada la sessió.
 
 VICENÇ ROIG VICENÇ ROIG SOLÉ - DNI SOLÉ - DNI 47104586B 47104586B (AUT) (AUT) 2020.01.21 12:58:55 +01'00' 
 
-L’Alcalde, Vistiplau, Vicenç Roig Solé 
-
+L’Alcalde, Vistiplau, Vicenç Roig Solé
 

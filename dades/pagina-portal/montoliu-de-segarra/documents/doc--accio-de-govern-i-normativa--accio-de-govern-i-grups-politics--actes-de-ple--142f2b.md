@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1665659/0/ACTA+N%C3%9AMERO+4/3bfca2e5-3a24-475
 pagines: 1
 paraules: 215
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -8,9 +8,9 @@ titol: "DOC III_DOCUMENTACIÓ GRÀFICA web"
 url: "https://seu-e.cat/documents/2032792/21489413/DOC+III_DOCUMENTACI%C3%93+GR%C3%80FICA+web/258260b4-d6fc-4739-94a4-0331c82c1df9"
 pdf: "https://seu-e.cat/documents/2032792/21489413/DOC+III_DOCUMENTACI%C3%93+GR%C3%80FICA+web/258260b4-d6fc-4739-94a4-0331c82c1df9"
 pagines: 38
-paraules: 5572
+paraules: 5428
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

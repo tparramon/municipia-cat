@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 914
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’any 948 el nét de Guifré el Pelós, Borrell II, comte d’Urgell, Barcelona, Girona i Osona, va ocupar Ponts i quan va donar, entre el 950 i el 993, el seu castell a Arnau Mir de Cervera perquè el defensés i seguís avançant cap a Artesa de Segre, apareix com a límit per l’oest amb la terra musulmana d’Spania una gran pedra foradada: Foradada.
 
