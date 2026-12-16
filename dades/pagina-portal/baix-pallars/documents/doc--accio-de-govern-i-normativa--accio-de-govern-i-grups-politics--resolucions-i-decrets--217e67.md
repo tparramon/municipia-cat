@@ -8,9 +8,9 @@ titol: "24_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/24_2014.pdf/e5dff87d-6dd2-4bdf-9958-08fc5ca4887e"
 pdf: "https://seu-e.cat/documents/1578882/8975540/24_2014.pdf/e5dff87d-6dd2-4bdf-9958-08fc5ca4887e"
 pagines: 6
-paraules: 2471
+paraules: 2459
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -142,7 +142,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 3 -->
 
-
 1252013 es va esvair al sol.licitar un aclariment d'interpretació sobre la normativa
 als serveis tècnics d'urbanisme de Lleida.
 
@@ -205,7 +204,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 4 -->
 
-
 -En el primer proyecto de obras menores, para la rehabilitación de cubierta, forjado
 y fachadas, consta el plano urbanístico de emplazamiento correcto, o sea con el
 retranqueo.
@@ -265,7 +263,6 @@ Los datos personales que mos ha proporcionado forman parte de nueslros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 5 -->
-
 
 Gerri de la Sal, a 2 d'abril de 2014,
 Carlos Labrada Ruiz.

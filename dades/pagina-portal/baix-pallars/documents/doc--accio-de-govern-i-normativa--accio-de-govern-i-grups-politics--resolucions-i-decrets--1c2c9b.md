@@ -8,9 +8,9 @@ titol: "22_2014"
 url: "https://seu-e.cat/documents/1578882/8975540/22_2014.pdf/964fc4e2-d907-4a0d-94d7-b1fa7deefff3"
 pdf: "https://seu-e.cat/documents/1578882/8975540/22_2014.pdf/964fc4e2-d907-4a0d-94d7-b1fa7deefff3"
 pagines: 4
-paraules: 1376
+paraules: 1368
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -81,8 +81,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 2 -->
 
-Ajuntament de Baix Pallars
-
 Atès que l'article 253 del Decret 305/2006, de 18 de juliol, pel qual s'aprova el
 Reglament de la Llei d'urbanisme disposa:
 
@@ -144,8 +142,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Pueda ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
 
 <!-- pàgina 3 -->
-
-Ajuntament de Baix Pallars
 
 Primer.- Ordenar a l'empresa Disseny i Construcció Rusifiol, SL que en el termini
 màxim de quinze dies, inicii les obres de neteja del solar i estabilització del mur de

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08024",
+  "nom": "Borredà",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.borreda.net",
+  "slug_portal": "borreda"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/borreda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2009-050785",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei 30/2007, de contractes del sector públic, aplicables als contractes de serveis i de subministraments, a altres contractes administratius, així com als contractes d'obres i ins",
+   "data": "2009-05-22",
+   "url": "https://cido.diba.cat/contractacio/2332627",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_05_20090520_BOPB_20090520_095_095.pdf",
+   "fitxer": "documents/PC-2009-050785.md",
+   "pagines": 1,
+   "paraules": 1070,
+   "sha256": "2233ac9e1edb1396",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2005-8e4789",
+   "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
+   "data": "2005-03-01",
+   "url": "https://cido.diba.cat/contractacio/2073432",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_05_19980509_BOPB_19980509_034_034.pdf",
+   "fitxer": "documents/PC-2005-8e4789.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "e1178788a9aaea82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Borredà.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
