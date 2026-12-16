@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 45,
   "documents": 200,
-  "documents_text": 194,
+  "documents_text": 193,
   "sense_text": 90,
   "errors": 1,
   "paraules": 969913,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2026-12-09",
   "seccions_propies_amb_data": 38,
   "actualitzat_extern": "2026-12-15",
-  "pagines_pdf": 2085
+  "pagines_pdf": 1937
  },
  "documents": [
   {
@@ -5538,14 +5538,14 @@
    "url": "https://seu-e.cat/documents/4695309/18515432/informe+anual+sobre+el+compte+general+de+les+corporacions+locals+2022.pdf/4012f673-8191-4295-8360-f5b036d5ca52",
    "data": "2022",
    "pdf": "https://seu-e.cat/documents/4695309/18515432/informe+anual+sobre+el+compte+general+de+les+corporacions+locals+2022.pdf/4012f673-8191-4295-8360-f5b036d5ca52",
-   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--56085c",
    "paraules": 43235,
    "pagines": 148,
    "extraccio": "text-natiu",
    "sha256": "1f3e0377c0ad747cd63c02b0a2d244df3c234797b0bcb3245ad67938a33e6f48",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--9a1073.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--gestio-economica--pressupost--pressupost--56085c)."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1dcc8a",
@@ -5800,5 +5800,5 @@
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--incidencies-de-transit--02f357.md"
   }
  ],
- "pendents": 7
+ "pendents": 8
 }
