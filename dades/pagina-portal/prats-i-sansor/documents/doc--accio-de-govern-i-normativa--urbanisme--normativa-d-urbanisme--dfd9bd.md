@@ -8,9 +8,9 @@ titol: "INFORME SECRETARIA"
 url: "https://seu-e.cat/documents/29328/10970361/INFORME+SECRETARIA/61f8eed1-7e61-434c-a1b4-8c4e214a0971"
 pdf: "https://seu-e.cat/documents/29328/10970361/INFORME+SECRETARIA/61f8eed1-7e61-434c-a1b4-8c4e214a0971"
 pagines: 8
-paraules: 2742
+paraules: 2644
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,8 +65,7 @@ b) Establir la substitució integral o parcial de les infraestructures d'urbanit
 **QUART.** Els plans de millora urbana que tinguin per objectiu la ordenació 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 3 -->
 
@@ -93,8 +92,7 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 - La memòria, i els estudis justificatius i complementaris. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 4 -->
 
@@ -121,8 +119,7 @@ Els plans de millora urbana han de concretar les reserves necessàries per als s
 _[Tingui's en compte que d'acord amb allò que s'ha fixat en la Disposició Addicional 8a punt 6.c) primer, de la Llei 16/2015, de 21 de juliol, de Simplificació de l'Activitat Administrativa de l'Administració de la Generalitat i dels governs locals de Catalunya i d'Impuls de l'Activitat Econòmica, no han de ser objecte d'avaluació ambiental estratègica, per la falta d'efectes significatius que produeixen sobre el medi ambient, o perquè els efectes ja han estat avaluats en el planejament urbanístic general, el planejament urbanístic derivat no inclòs a l'apartat tercer de la lletra a què es refereix solament a sòl urbà o que desenvolupa planejament urbanístic general avaluat ambientalment]._ 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 5 -->
 
@@ -145,8 +142,7 @@ a) Els plans de millora urbana que afecten el seu terme municipal i que són pro
 b) Els plans de millora urbana a què fa referència l'article 70.4, del Text refós de 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 6 -->
 
@@ -175,8 +171,7 @@ a) Han de citar-se personalment al tràmit d'informació pública a les persones
 b) Ha de notificar-se individualment a les persones propietàries dels terrenys l'aprovació definitiva del pla, si es produeix. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 7 -->
 
@@ -197,8 +192,7 @@ Presentat un projecte de Pla de Millora Urbana per iniciativa privada, han de ci
 **G.** Simultàniament al tràmit d'informació pública del Pla de Millora Urbana, se sol·licitaran informes als organismes afectats per raó de les seves competències sectorials, els quals hauran d'emetre aquest informe en el termini d'un mes, en no ser que la llei disposi un període més llarg. Per a la tramitació dels citats informes s'atendrà a la Legislació sectorial fixada en l'Annex Final. 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 
 <!-- pàgina 8 -->
 
@@ -219,6 +213,5 @@ Presentat un projecte de Pla de Millora Urbana per iniciativa privada, haurà de
 ## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
 
 
-**Ajuntament de Prats i Sansor** 
-
+**Ajuntament de Prats i Sansor**
 

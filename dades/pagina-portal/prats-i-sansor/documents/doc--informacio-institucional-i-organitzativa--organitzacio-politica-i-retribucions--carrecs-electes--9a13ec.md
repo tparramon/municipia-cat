@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/29328/0/assistencies+2025/94ef9746-212e-4ef4-a
 pagines: 1
 paraules: 195
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
