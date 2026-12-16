@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "Acta baremació borsa de treball signada"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/748a4795-3339-4f4e-b4b9-28f10f0952ac"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnf9g35oecSKcM6tpFCUbFB-p_xuQKqjkWtgZ7YGawno4ehWVD4c4aTQFher4deTvGxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh8FAbBeFcrUCpK7dPUbFFW8aCtwFKrRNdhNpybpBI3qXhjbLr9cvJlZ8yK5rwYBimxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 440
 extraccio: "text-natiu"

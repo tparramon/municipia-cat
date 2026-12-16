@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "DECRET 2026-0014 [Resolució PR/2026/29 - Decret (peu de recursos)]"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/4412e2de-b7f6-4029-bb83-ee7c17653653"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp4pqMDZaGZLsrpmkkU3KLwMIxUbra06xHMrKNUVng_awrmM7_eVOA16i0U_otd_WmxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpZnvX-FW7VE0t9KmVyD9h1d_dbOKJp21rcM0byT32HJTMss_w_1gA2NNwf7vL1eZ2xBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 614
 extraccio: "text-natiu"

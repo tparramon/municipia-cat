@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43175"
 titol: "Certificat d&#039;acord Ple núm. 9 de 4 de desembre 2024"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/b76f2e43-d3a0-43ae-b8ae-7d45e7d715e3"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJra8HyqzUXuuJKoF6XmxlAoK0xve3sDPa0pLHPOmiR9Rf5mq39vALLn1ZiUE7KyHvWxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhHxDqlwAOXJtlHC_nic-lP7lp4rayMMeHrwd0sYmQBXQzLLeMdFfjKyMYXw3eDdrGxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 458
 extraccio: "text-natiu"

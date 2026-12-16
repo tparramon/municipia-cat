@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43175"
 titol: "Anunci BOPT CVE 2026-10139 de 30-10-2026"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/87247d90-d5bf-4ebb-b3d4-0a1153fa3982"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtL6LnpTRZgrEZSRzienmSViILyNXFGtQnavUtiTArx4f2-LQLpBqbMSVVjul_-RhGxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlpfQUPMEMAGnUy4ps99XFwxAlCOi1Q73twzgnTlIoITOyPFarPyH_UkDzIWEKmjP2xBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 7
 paraules: 3177
 extraccio: "text-natiu"

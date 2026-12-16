@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "Anunci de la convocatòria"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/877c3386-9786-4060-85a8-9e125b5731d1"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpTPFtqIOSJ3xeKrJiY5p-z86242EPitNhnXbnxeG_zsp8CPmqNNtd3pnWQDYnCI-GxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjXbNiqg9XIFzLQIh2EfjGFpAtpxpy5M-rVQ_YcJ0QRkYDeOoH-f0gof9AtoUjN_0WxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 1
 paraules: 113
 extraccio: "text-natiu"

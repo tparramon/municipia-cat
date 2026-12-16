@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "DECRET 2025-0115 [Decret de la convocatòria]"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/c91cee59-28dc-4143-b068-f8f50ae2ddda"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJheGc25yKG0YLQ0QaqTmkFhHn2cpVrRMZ4AZD6fI_nMiET8CaxDoqu2nE3O0oBmWnGxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjYKI9Fy7NQ61jKBGBWhkvF-72tu3Q03PRuBWqaH35WTg4-sqNsYG_jI3MVqo50-92xBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 292
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "MEMÒRIA juny-2016 - primera aprovacio inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/f6fa3b3d-7a6c-4cdf-a876-363c2d1cee2a"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJogONCKbSyZIHpP4U5rL874iSh_fr8ujZkdGx067t3DBTAT8xSfB_h8r5ap0FHME62xBcahb6P1Bdm4H3A-xDMzRTbWVe0SQYxKdMYXv-Ouei0MUyVjcKQjMoMt59gGnWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjEo32hXYsZuy0oEgehTYqU1mhHOldz5PF-W1lxTQAcCEbPKN4JoAmiRdIgTvgmFkWxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 61
 paraules: 17457
 extraccio: "mixt"

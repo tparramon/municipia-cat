@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "DECRET 2026-0032 de 09.03.26 aprovació llista definitiva persones admeses"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/0a431d05-67f8-4ef1-a726-164ff6f9c300"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt6j4-MGbChCbjNatsxigiQs0TWdCYfWP6YLI9O5Mq2txrQnPnbr9AqRbGpGn59gkmxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhKUnr_nD-fCgvmNQmrhStKQsc3jEKgsXdIqwlIkYxKauRzRwWbleBKuOqOWxqpmnmxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 3
 paraules: 1073
 extraccio: "text-natiu"

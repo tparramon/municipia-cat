@@ -1,0 +1,42 @@
+---
+id: "doc--serveis-i-tramits--serveis--atencio-ciutadana--8cc374"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "08299"
+titol: "VILADA_20200817 - DATA ANÀLISIS - 17-08-2020"
+url: "https://vilada.eadministracio.cat/preview-document/0e50a07a-67ef-4c6f-8f3e-d4f59c7fd275"
+pdf: "https://vilada.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhqHEmm7gLlmP6oxxq2M98ObN6mMctdU3Cyq18Y39B5BtncsPQ51x78nLshTVFdhqGxBcahb6P1Bdm4H3A-xDMwM0EddjLHR2rY1HmwUz8jA50Ybhdxw48-BvGzfoQPwaWIsmMUZndcYekiVHAEwDFM.pdf"
+pagines: 1
+paraules: 408
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**ESTIU 2020** 
+
+
+# **Programa de vigilància i informació de la Qualitat de les aigües de bany / Programa de vigilancia de la Calidad de las a** **<mark>g</mark> uas de baño / Beach Status Surveillance and Information Pro** **<mark>g</mark> ramme of Bathin** **<mark>g</mark> Water Qualit** **<mark>y</mark>** 
+
+21/08/2020 12:00 
+
+Durant la temporada de bany, l'Agència Catalana de l'Aigua (ACA) realitza la gestió de la qualitat de les aigües de bany d'acord amb els criteris de la Directiva 2006/7/CE. / Durante la temporada de baño, la Agencia Catalana del Agua (ACA) realiza la gestión de la calidad de las aguas de bañoi de acuerdo con los criterios de la Directiva 2006/7/CE. / During the bathing season, the Catalan Water Agency (ACA) manages the bathing water quality in accordance with the criteria of Directive 2006/7 / EC. 
+
+|**VILADA**<br>Municipi / Municipio / Town:||**Període de control**|**/ Periodo de control / Control period 7 (17/08/20**|**20 a 30/08/2020)**|
+|---|---|---|---|---|
+||**Qualitat de les Aigüe**|**s de Bany / Calidad**|**de las Aguas de Baño / Bathing Water Quality**||
+||||**Resultats Microbiològics / Resultados**||
+||**Qualitat Període /**|**Data Anàlisis /**|**Microbiológicos / Results of Microbiological**||
+|**Zona de bany / Zona de baño / Bathing area**|**Calidad Periodo /**<br>**Period's Quality**|**Fecha Análisi /**<br>**Date Analysis**|**_EI_(ufc/100ml)**<br>**_E. coli_(ufc/100ml)**<br>**Analysis**|**TºC**|
+|**Emb. de la Baells**<br>Recreativa del Molí Cavaller|**()**||ND<br>ND|24,20<br>24,2|
+
+
+Els resultats dels controls analítics indiquen que les aigües de bany són aptes per al bany i compleixen els requisits de qualitat de la Directiva 2006/7/CE | Los resultados de los controles analíticos indican que las aguas son aptas para el baño y cumplen los requisitos de la Directiva 2006/7/CE | The results of the analytical tests show that the water is suitable for bathing and meets the requirements of the Directive 2006/7/EC. 
+
+
+<!-- Start of picture text -->
+Criteris Directiva 2006/7/CE / Criterios Directiva 2006/7/CE / Criteria Directive 2006/7/CE<br>Paràmetre / Excel·lent Bona Insuficient<br>Parámetro / Excelente Buena Insuficiente<br>Parameter Excellent Good Poor<br>Escherichia coli  ( E. coli ) ≤500 500-1000 >1000<br>Enterococs intestinals (EI) / Enterococos intestinales (EI) / Intestinal enterococci (EI) ≤200 200-400 >400<br><!-- End of picture text -->
+
+Unitats: ufc/100ml (unitats formadores de colònies) / Unidades: ufc/100ml (unidades formadoras de colonias) / Units: cfu/100ml (colony-forming unit per 100-millilitre sample)
+

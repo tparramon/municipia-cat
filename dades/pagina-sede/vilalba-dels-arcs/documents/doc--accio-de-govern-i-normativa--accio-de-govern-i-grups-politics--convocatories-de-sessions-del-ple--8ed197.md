@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "Anunci resultat de la baremaciósig"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/95733a8c-a675-48d1-b896-e2608f674799"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu13YBKwdeGkWyjo0JrWy8ZUtqAYdGkiwJ2z-SsspUm84e0B8UPVdtCG-MaMKx_etGxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqD5LGpo-x7ZjYAUPZEQW8JfyEKmG_oKZumvJXu8eKNRBKXp9olJn8b_U9PMOxZjwGxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 517
 extraccio: "text-natiu"

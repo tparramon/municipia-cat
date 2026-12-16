@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43175"
 titol: "Anunci BOPT CVE 2025-12262 de 2.01.26 borsa de treball"
 url: "https://vilalbadelsarcs.eadministracio.cat/preview-document/513eec79-9a89-4086-bd89-cf0786bc3213"
-pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsfNoqvNpOJ4W6f1OEugVeD5d-lkghvXjfF0JcOuILDCCPFNrx-_sIJSXGMeBeOBkmxBcahb6P1Bdm4H3A-xDMyrfa6RkLTWtCKS-W2Odgf1yY6us7dTZ2XF73ZIOfst4C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://vilalbadelsarcs.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo3Sf8soGlv1084zFMXfa-MN6WykU_JkuizYaq7MH_RAfZ7qR03IWG6x7KCdJl66cWxBcahb6P1Bdm4H3A-xDMwaOYpvXVXBGnbtJ7ZkWEwDoQ1iJ6C2mn3bPQ7o4RtgDIySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 16
 paraules: 8367
 extraccio: "text-natiu"
