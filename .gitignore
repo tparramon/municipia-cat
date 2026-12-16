@@ -52,3 +52,6 @@ scripts/recull-atura.sh
 scripts/fetch-municipis.mjs
 scripts/sincronitza-exercicis.mjs
 scripts/importa-recull.mjs
+
+# Marques del sistema de fitxers (Spotlight, sincronitzacio)
+.metadata_never_index
