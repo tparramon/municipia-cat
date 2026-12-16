@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25069",
+  "nom": "Castelló de Farfanya",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://castellofarfanya.ddl.net",
+  "slug_portal": "castellodefarfanya"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/castellodefarfanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-a8bdf3",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Castelló de Farfanya i la Comissió Central de Subministraments, en què s'estableixen les condicions de participació en el sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2025-12-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0658/2025_5_0658_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0658/2025_5_0658_0.pdf",
+   "fitxer": "documents/CVL-2025-a8bdf3.md",
+   "pagines": 3,
+   "paraules": 1277,
+   "sha256": "ead0fe70ae03c61a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-169eda",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament Castelló de Farfanya per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2024-01-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0890/2024_5_0890_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0890/2024_5_0890_0.pdf",
+   "fitxer": "documents/CVL-2024-169eda.md",
+   "pagines": 6,
+   "paraules": 2546,
+   "sha256": "15883ae475b80979",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

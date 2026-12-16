@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25902",
+  "nom": "Sant Martí de Riucorb",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.santmartiriucorb.cat",
+  "slug_portal": "santmartideriucorb"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santmartideriucorb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 14,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-f497ab",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (3 i 9) (BOPL 209)",
+   "data": "2024-10-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/209/202420908712.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/209/202420908712.pdf",
+   "fitxer": "documents/OF-2024-f497ab.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "5d8af55b4db234f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18329283"
+  },
+  {
+   "id": "OF-2024-50dfc0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes (3 i 9) (BOPL 246)",
+   "data": "2024-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010701.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010701.pdf",
+   "fitxer": "documents/OF-2024-50dfc0.md",
+   "pagines": 1,
+   "paraules": 341,
+   "sha256": "729c76dad2618939",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18329283"
+  },
+  {
+   "id": "OF-2025-509e05",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa de recollida d'escombraries (BOPL 210)",
+   "data": "2025-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521008999.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521008999.pdf",
+   "fitxer": "documents/OF-2025-509e05.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "30574a57b467a622",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567856"
+  },
+  {
+   "id": "OF-2025-50ba1d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa de recollida d'escombraries (BOPL 244)",
+   "data": "2025-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010636.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010636.pdf",
+   "fitxer": "documents/OF-2025-50ba1d.md",
+   "pagines": 11,
+   "paraules": 3976,
+   "sha256": "cb61ecaeb47e9b61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567856"
+  }
+ ]
+}

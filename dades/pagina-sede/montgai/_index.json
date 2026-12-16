@@ -1,0 +1,62 @@
+{
+ "municipi": {
+  "ine": "25138",
+  "nom": "Montgai",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.montgai.cat",
+  "slug_portal": "montgai"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://montgai.eadministracio.cat/transparency/718d951d-14db-42a0-be16-99e446a718f8/",
+    "cami": "1. INSTITUCIONAL / 1.5. FUNCIONAMENT ÒRGANS DE GOVERN / 1.5.1. PLE"
+   }
+  ]
+ },
+ "revisat": "2026-12-16",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 42822,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 84
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d91dd4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25138",
+   "titol": "ACTA DEL PLE 2017-0001 [1_ ACTA sessió ordinària 23 FEBRER 2017]",
+   "url": "https://montgai.eadministracio.cat/preview-document/5c884fc5-bec8-4e25-ab08-14dc77edef58",
+   "data": null,
+   "dins_de": "https://montgai.eadministracio.cat/transparency/718d951d-14db-42a0-be16-99e446a718f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 42822,
+   "pagines": 84,
+   "extraccio": "mixt",
+   "sha256": "bf5dd6e887f2d0b71dc8a5270e5d26021818a1cecb6d0bd14a4c14944437348c",
+   "format": "pdf",
+   "avisos": "1 de 84 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d91dd4.md"
+  }
+ ],
+ "pendents": 0
+}

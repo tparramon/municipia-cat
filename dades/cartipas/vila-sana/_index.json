@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25252",
+  "nom": "Vila-sana",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "http://vilasana.ddl.net",
+  "slug_portal": "vila-sana"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/vila-sana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2023-3cb72e",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Regidories (BOPL 146)",
+   "data": "2023-07-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606549.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606549.pdf",
+   "fitxer": "documents/CT-2023-3cb72e.md",
+   "pagines": 2,
+   "paraules": 401,
+   "sha256": "51451bad9b6c0c6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877430"
+  },
+  {
+   "id": "CT-2023-e293d0",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Alcaldia (BOPL 146)",
+   "data": "2023-07-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606548.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606548.pdf",
+   "fitxer": "documents/CT-2023-e293d0.md",
+   "pagines": 1,
+   "paraules": 114,
+   "sha256": "c1bacd3a28ac343b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877430"
+  },
+  {
+   "id": "CT-2023-31f787",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606550.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/146/202314606550.pdf",
+   "fitxer": "documents/CT-2023-31f787.md",
+   "pagines": 4,
+   "paraules": 1322,
+   "sha256": "697ba928bb81561c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15877430"
+  },
+  {
+   "id": "CT-2019-034e16",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-07-11",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_133_4750",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_133_4750",
+   "fitxer": "documents/CT-2019-034e16.md",
+   "pagines": 1,
+   "paraules": 285,
+   "sha256": "a30a7e55b47f880a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9032532"
+  }
+ ]
+}

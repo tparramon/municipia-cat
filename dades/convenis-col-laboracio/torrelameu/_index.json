@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25231",
+  "nom": "Torrelameu",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.torrelameu.cat",
+  "slug_portal": "torrelameu"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/torrelameu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-0bec05",
+   "titol": "Conveni de cessió en règim de comodat d'una obra propietat de l'Ajuntament de Torrelameu a l'Ajuntament de Lleida.",
+   "data": "2024-09-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3433/2024_11_3433_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3433/2024_11_3433_0.pdf",
+   "fitxer": "documents/CVL-2024-0bec05.md",
+   "pagines": 3,
+   "paraules": 1231,
+   "sha256": "c6deecc05d0faac5",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-40828e",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Torrelameu, per a la implantació del primer cicle de l'educació infantil a l'escola rural Escola Torrelameu-ZER Argelaga, 25009800.",
+   "data": "2023-03-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0777/2023_5_0777_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0777/2023_5_0777_0.pdf",
+   "fitxer": "documents/CVL-2023-40828e.md",
+   "pagines": 5,
+   "paraules": 2245,
+   "sha256": "37ee91eea8809002",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-9b6eef",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Torrelameu, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Torrelameu en un context de control dels rebrots de la malaltia.",
+   "data": "2021-05-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1708/2021_5_1708_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1708/2021_5_1708_0.pdf",
+   "fitxer": "documents/CVL-2021-9b6eef.md",
+   "pagines": 8,
+   "paraules": 4222,
+   "sha256": "619adec59890efb3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-e9784f",
+   "titol": "Conveni de col·laboració interadministrativa entre la Diputació de Lleida i l'Ajuntament de Torrelameu, per a la construcció d'una sala de vetlles municipal a Torrelameu.",
+   "data": "2018-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1255/2018_11_1255_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1255/2018_11_1255_0.pdf",
+   "fitxer": "documents/CVL-2018-e9784f.md",
+   "pagines": 4,
+   "paraules": 1381,
+   "sha256": "da4b2d88e59b5c36",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25255",
+  "nom": "Vinaixa",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.vinaixa.cat",
+  "slug_portal": "vinaixa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vinaixa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-810e88",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de Vinaixa per a la itinerància de l'exposició Tota pedra fa paret. La pedra seca a Catalunya.",
+   "data": "2024-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1317/2024_5_1317_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1317/2024_5_1317_0.pdf",
+   "fitxer": "documents/CVL-2024-810e88.md",
+   "pagines": 3,
+   "paraules": 1391,
+   "sha256": "a2d5b780501d43b9",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-9e0868",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Vinaixa, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Vinaixa en un context de control dels rebrots de la malaltia.",
+   "data": "2021-05-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1726/2021_5_1726_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1726/2021_5_1726_0.pdf",
+   "fitxer": "documents/CVL-2021-9e0868.md",
+   "pagines": 8,
+   "paraules": 4205,
+   "sha256": "1843cc9ba2bfde2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
