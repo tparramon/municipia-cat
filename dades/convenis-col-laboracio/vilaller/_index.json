@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25245",
+  "nom": "Vilaller",
+  "comarca": "Alta Ribagorça",
+  "provincia": "Lleida",
+  "web": "http://www.ajuntamentdevilaller.cat",
+  "slug_portal": "vilaller"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vilaller/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-751657",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Vilaller per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2023-04-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1613/2023_5_1613_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1613/2023_5_1613_0.pdf",
+   "fitxer": "documents/CVL-2023-751657.md",
+   "pagines": 6,
+   "paraules": 2494,
+   "sha256": "10354c88be845a9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-1e5bda",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vilaller, per a la implantació del primer cicle de l'educació infantil a l'escola rural Vidal i Abad, amb codi 25004981.",
+   "data": "2023-03-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0783/2023_5_0783_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0783/2023_5_0783_0.pdf",
+   "fitxer": "documents/CVL-2023-1e5bda.md",
+   "pagines": 5,
+   "paraules": 2245,
+   "sha256": "2b666ff81bca4319",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-d74d87",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Vilaller, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Vilaller en un context de control dels rebrots de la malaltia.",
+   "data": "2021-03-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1717/2021_5_1717_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1717/2021_5_1717_0.pdf",
+   "fitxer": "documents/CVL-2021-d74d87.md",
+   "pagines": 8,
+   "paraules": 4195,
+   "sha256": "bffda08f3c9b2252",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

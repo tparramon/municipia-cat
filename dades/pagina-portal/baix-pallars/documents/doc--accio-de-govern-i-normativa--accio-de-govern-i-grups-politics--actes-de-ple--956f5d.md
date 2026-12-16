@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/1578882/8937339/acta_8_2014.pdf/077e16d9-1d09-
 pagines: 3
 paraules: 1159
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
