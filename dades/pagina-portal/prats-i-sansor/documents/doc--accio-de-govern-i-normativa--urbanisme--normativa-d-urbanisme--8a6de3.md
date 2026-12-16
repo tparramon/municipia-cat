@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/29328/0/MODIFICACIO+4/20b6c496-38f6-4e6b-a2c5-
 pagines: 57
 paraules: 17597
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/3837
 data: "2017-06-01"
 pdf: "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/38378380-1a6f-4a43-85d4-2d263107e920"
 pagines: 16
-paraules: 6728
+paraules: 6516
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -65,7 +65,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 2 -->
-
 
 5.- Aprovació de l'adjudicació de l'aprofitament forestal de pastures del CUP 168
 OBAGA DE CASTELLASSOS.
@@ -264,7 +263,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 5 -->
 
-
 Catalunya de menys de 20.000 habitants (2015-2017), que s'annexa a l'expedient per a
 la seva aprovació.
 
@@ -315,7 +313,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 6 -->
-
 
 6. Ara bé, en el cas que aquí ens ocupa s'ha procedit a la negociació i fixació de les
 condicions comunes d'ocupació dels empleats públics de l'Ajuntament de Baix Pallars per
@@ -371,7 +368,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 7 -->
 
-
 Decret 1040/1981, de 22 de maig, sobre registre i dipòsit de convenis col-lectius de
 treball. Per tant, caldrà trametre a la Delegació territorial del Departament de Treball de
 la Generalitat de Catalunya el text de l'acord d'adhesió per a la seva posterior publicació
@@ -421,7 +417,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada.
 
 <!-- pàgina 8 -->
-
 
 Vista la Provisió d'Alcaldia, de data 30 de març de 2017, per la qual s'acorda iniciar el
 procediment de l'adjudicació de l'aprofitament forestal de la muntanya CUP 168, conegut
@@ -474,7 +469,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 9 -->
-
 
 Vist que, en data 11 de maig de 2017, la Sra. Montserrat Gallart Morera, que va
 presentar la segona millor oferta, va presentar escrit mitjançant el qual manifesta que
@@ -583,7 +577,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 11 -->
 
-
 Vist que, en data 11 d'abril de 2017, es va publicar anunci de licitació per termini de
 tretze dies naturals en el Butlletí Oficial de la Província de Lleida i en el Perfil de
 contractant de l'òrgan de contractació, a fi que els interessats presentessin les seves
@@ -638,7 +631,6 @@ Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición,
 
 <!-- pàgina 12 -->
 
-
 Terçer.- Adjudicar a la Sra. M. Pilar Hervas Garcia, l'aprofitament forestal de la
 muntanya CUP 121, conegut com "Estergados i Serrat Cadenat", per pastures, per
 import anual de 1.266,00 euros i per un termini de cinc anys, fins el 31 de desembre de
@@ -690,7 +682,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 13 -->
-
 
 Vist que, en data 28 d'abril de 2017, el Sr. Jordi Baró Mentuy va presentar escrit
 mitjançant el qual manifesta la renuncia de la seva oferta de l'adjudicació de
@@ -745,7 +736,6 @@ Los datos personales que nos ha proporcionado forman parte de nuestros ficheros 
 Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
 
 <!-- pàgina 14 -->
-
 
 Vist que l'actual parada del transport públic del nucli de Gerri de la Sal es troba en una
 zona de canvi de rasant que no ofereix un bon desembarcament i espera dels usuaris,
