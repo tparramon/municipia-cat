@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "43092"
 titol: "Plantilla d'empleats públics"
 url: "https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-data: "2026-12-14"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 69

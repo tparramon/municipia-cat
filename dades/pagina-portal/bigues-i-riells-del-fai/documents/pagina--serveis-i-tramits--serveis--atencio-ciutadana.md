@@ -19,7 +19,7 @@ Adreça: C. Anna Mogas, 130, 08415 Bigues i Riells
 
 Telèfon: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e717f7d5e7c77796b7b6d776c777b72726d307d7f6a)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1d727c7e5d7f747a68786e746f747871716e337e7c69)
 
 Horari d'hivern: de dilluns a divendres de 9.00 h a 14.00 h i dijous de 16.00 h a 19.00 h
 
@@ -39,7 +39,7 @@ Adreça provisional: C. Anna Mogas, 130, 08415 Bigues i Riells
 
 Telèfon: 93 865 70 28
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d8b2a8f6bab1bfadbdabb1aab1bdb4b4ab98a0b1b2f6bfbdb6bbb9acf6bbb9ac)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5b312b7539323c2e3e283229323e3737281b233231753c3e35383a2f75383a2f)
 
 Horari: dimarts i dijous de 9.00 a 14.00 h
 
@@ -49,7 +49,7 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 87 09
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fd928f9a89d39f949a88988ebd99949f9cd39e9c89)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ed829f8a99c38f848a98889ead89848f8cc38e8c99)
 
 Horari: de dilluns a divendres de 9.00 h a 14.00 h*
 
@@ -61,7 +61,7 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b3dcd2d0f3d1dad4c6d6c0dac1dad6dfdfc09dd0d2c7)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cba4aaa88ba9a2acbeaeb8a2b9a2aea7a7b8e5a8aabf)
 
 Horari: de dilluns a divendres de 9.00 a 14.00 h i els dijous de 16 a 19 h
 
@@ -73,6 +73,6 @@ Adreça: OAC Centre Cívic i Cultural el Rieral, 08415 Bigues i Riells
 
 Mòbil: 93 865 62 25
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#254a444665474c425040564c574c404949560b464451)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#711e101231131816041402180318141d1d025f121005)
 
 Horari: de dilluns a divendres de 9.00 a 14.00 h i els dijous de 16.00 a 19.00 h

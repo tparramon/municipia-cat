@@ -25,4 +25,4 @@ Les dades de contacte de l'Ajuntament d'Alguaire són:
 
 - P2501600G
 
-- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ed8c879883998c80888399ad8c818a988c849f88c38e8c99)
+- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b4d5dec1dac0d5d9d1dac0f4d5d8d3c1d5ddc6d19ad7d5c0)
