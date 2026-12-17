@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "Suspensiollicencia"
 url: "https://sudanell.eadministracio.cat/preview-document/63d0a3bc-59cb-4362-994c-ce91d6ae7719"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJolxQwh1XaBAFNemNSlifXmbjjrMM6zjgcCmQrs5EnfV6GBInMhBrqvhkq8Qy5lWAGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkXsYbQE2zJN2xVP_4vEEhnLfIsKoXgX3BDpIQgedHgbT7__R6hSMtpMaag-fV2xSmxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 66
 extraccio: "ocr"
