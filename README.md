@@ -233,7 +233,7 @@ npm run deploy
 ```
 
 Projecte de Cloudflare Pages: `municipia`, publicat a https://municipia.cat
-(el desplegament també respon a `municipia-14b.pages.dev`, que redirigeix al
+(el desplegament també respon a `municipia-cat.pages.dev`, que redirigeix al
 domini; vegeu `docs/domini.md`).
 
 ## Dades i privacitat

@@ -197,7 +197,7 @@ jobs:
           # `--branch main` és el que decideix l'entorn: sense, un llançament a mà
           # des d'una branca publica un *preview* i la producció es queda com
           # estava. Passava desaperçu perquè el workflow sortia verd.
-          npx --yes wrangler@4 pages deploy web/dist --project-name municipia --branch main
+          npx --yes wrangler@4 pages deploy web/dist --project-name municipia-cat --branch main
 
       # Cloudflare no esborra mai els desplegaments vells: cada push n'afegeix un
       # i al cap d'unes setmanes el projecte en té centenars (el 16/12 n'hi havia
@@ -214,4 +214,4 @@ jobs:
             echo "Sense CLOUDFLARE_API_TOKEN: no es netegen els desplegaments."
             exit 0
           fi
-          node scripts/neta-desplegaments.mjs --projecte municipia --conserva 1 --aplica
+          node scripts/neta-desplegaments.mjs --projecte municipia-cat --conserva 1 --aplica

@@ -13,7 +13,7 @@ cdmon (registrador)  →  NS a Cloudflare  →  Pages `municipia`  →  web/dist
 | Nameservers | cdmon → Cloudflare | els dos que assigna Cloudflare en afegir el lloc |
 | Lloc web | Cloudflare Pages | projecte `municipia`, branca de producció `main` |
 | Domini personalitzat | Pages → Custom domains | `municipia.cat` (i `www` com a redirecte) |
-| Subdomini del projecte | Pages | `municipia-14b.pages.dev`, que **redirigeix** al domini |
+| Subdomini del projecte | Pages | `municipia-cat.pages.dev`, que **redirigeix** al domini |
 
 ## Per què el DNS és a Cloudflare i no a cdmon
 
@@ -39,7 +39,7 @@ Perquè el domini i el lloc visquin al mateix lloc:
    es vol mantenir el correu del domini (vegeu més avall).
 4. **Afegir el domini al projecte de Pages.** Pages → `municipia` →
    *Custom domains* → `municipia.cat`. Cloudflare crea el `CNAME` a
-   `municipia-14b.pages.dev` i el certificat.
+   `municipia-cat.pages.dev` i el certificat.
 5. **`www` → vèrtex.** Afegir `www.municipia.cat` com a domini personalitzat i
    una regla de redirecte 301 cap a `municipia.cat`, o un *Bulk Redirect*.
    El `canonical` de `web/index.html` apunta al vèrtex.
@@ -67,6 +67,6 @@ registrador i taparia qualsevol subdomini nou.
 - `scripts/publica-text.mjs` genera `sitemap.xml`, `robots.txt` i `llms.txt` amb
   `SITE` (`https://municipia.cat`); per generar-los amb un altre domini,
   `SITE_URL=https://... npm run publica`.
-- `web/public/_redirects` fa que `municipia-14b.pages.dev` respongui 301 cap al
+- `web/public/_redirects` fa que `municipia-cat.pages.dev` respongui 301 cap al
   domini: dues adreces per al mateix contingut divideixen els enllaços i el
   `canonical` només pot apuntar a una.

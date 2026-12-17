@@ -13,7 +13,7 @@
     "cerca": "node scripts/indexa-cerca.mjs",
     "cerca:global": "node --max-old-space-size=6144 --expose-gc scripts/indexa-cerca-global.mjs",
     "comprova:cerca": "node --max-old-space-size=4096 scripts/comprova-cerca-global.mjs",
-    "deploy": "npm run deriva && npm run build && npx --yes wrangler@4 pages deploy web/dist --project-name municipia --branch main && npm run neteja:desplegaments",
+    "deploy": "npm run deriva && npm run build && npx --yes wrangler@4 pages deploy web/dist --project-name municipia-cat --branch main && npm run neteja:desplegaments",
     "deriva": "node scripts/deriva.mjs",
     "deriva:metriques": "node scripts/deriva.mjs --metriques",
     "deriva:rapid": "node --max-old-space-size=8192 scripts/deriva.mjs --rapid",
@@ -23,7 +23,7 @@
     "indexa": "node scripts/indexa-web.mjs",
     "mcp": "node mcp/server.js",
     "metriques": "node scripts/metriques.mjs",
-    "neteja:desplegaments": "node scripts/neta-desplegaments.mjs --projecte municipia",
+    "neteja:desplegaments": "node scripts/neta-desplegaments.mjs --projecte municipia-cat",
     "preview": "npm run preview -w web",
     "publica": "node scripts/publica-text.mjs",
     "test": "node --test tests/*.test.js && npm test -w mcp"
