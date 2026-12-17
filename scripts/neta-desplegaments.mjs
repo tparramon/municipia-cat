@@ -16,7 +16,11 @@
 //
 //   1. Els `--conserva` més nous de producció (per defecte, un).
 //   2. El que el projecte marca com a canònic: és el que serveix el domini.
-//   3. Els que tenen alias de domini: el mateix Cloudflare no els deixa tocar.
+//   3. Els que tenen un domini propi associat: el mateix Cloudflare no els deixa
+//      tocar. Els *preview* (`<hash>.municipia-14b.pages.dev`) també surten amb
+//      un alias, però és el seu subdomini de sempre, no un domini: aquests
+//      s'esborren amb `force`, que és el que Cloudflare demana per un
+//      desplegament amb àlies (error 8000035 si no s'hi passa).
 
 const API = 'https://api.cloudflare.com/client/v4'
 
@@ -81,7 +85,9 @@ const protegits = new Set(deProduccio.slice(0, conserva).map((d) => d.id))
 if (canonic) protegits.add(canonic)
 
 const esborrar = tots.filter((d) => !protegits.has(d.id))
-const ambAlias = (d) => (d.aliases?.length ?? 0) > 0
+// Un alias acaba en `.pages.dev` quan és el subdomini del desplegament. Si no
+// hi acaba, és un domini de debò i el desplegament no es toca.
+const ambDominiPropi = (d) => (d.aliases ?? []).some((alias) => !/\.pages\.dev$/i.test(alias))
 
 console.log(
   `${projecte}: ${tots.length} desplegaments, ${deProduccio.length} de producció. ` +
@@ -105,12 +111,15 @@ if (!aplica) {
 let fets = 0
 const fallats = []
 for (const d of esborrar) {
-  if (ambAlias(d)) {
+  if (ambDominiPropi(d)) {
     fallats.push(`${d.id.slice(0, 8)} (té domini associat)`)
     continue
   }
   try {
-    await crida(`/accounts/${compte}/pages/projects/${projecte}/deployments/${d.id}`, 'DELETE')
+    await crida(
+      `/accounts/${compte}/pages/projects/${projecte}/deployments/${d.id}?force=true`,
+      'DELETE'
+    )
     fets += 1
   } catch (error) {
     // Un desplegament que Cloudflare no deixa esborrar no ha de tombar la
