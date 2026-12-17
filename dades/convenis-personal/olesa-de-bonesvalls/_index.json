@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08146",
+  "nom": "Olesa de Bonesvalls",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "http://www.olesadebonesvalls.cat",
+  "slug_portal": "olesadebonesvalls"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2019-f780df",
+   "titol": "Ajuntament d'Olesa de Bonesvalls, empleats públics",
+   "data": "2019-09-03",
+   "url": "https://cido.diba.cat/convenis_collectius/9179496",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&09/062019000398.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/CV-2019-f780df.md",
+   "pagines": 50,
+   "paraules": 7362,
+   "sha256": "19c47d7df72ddfee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (50 pàgines). S'ha transcrit el que fa referència a Olesa de Bonesvalls (pàg. 1, 3–4, 7–9, 26–27, 32–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 3–4, 7–9, 26–27, 32–37",
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2012-136d67",
+   "titol": "Ajuntament d'Olesa de Bonesvalls, personal laboral",
+   "data": "2012-03-12",
+   "url": "https://cido.diba.cat/convenis_collectius/15442",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_03_20100308_BOPB_20100308_035_045.pdf",
+   "fitxer": "documents/CV-2012-136d67.md",
+   "pagines": 11,
+   "paraules": 15353,
+   "sha256": "f8e48e64f2583ae4",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

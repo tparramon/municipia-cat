@@ -1,0 +1,21647 @@
+---
+id: "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8907b6"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+municipi: "43103"
+titol: "INVENTARI DE BÉNS MUNICIPALS PERAFORT EN PDF"
+url: "https://perafort.eadministracio.cat/preview-document/5fa8341d-4875-438f-ad4f-aa6414adb806"
+pdf: "https://perafort.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpdH9jrnNXueZUKyziQ0zyTB7j1jh_d_V252hPA6DEIjIseSgLnW8LTfVnPKnlpSUmxBcahb6P1Bdm4H3A-xDMxWR6uJusWwvyVyHqHXFCZ0ieo3hGTQXXGhG1_PYe8KMx2sOiJZWnJbQwU5479MFC4.pdf"
+pagines: 580
+paraules: 77164
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>AJUNTAMENT DE</u> PERAFORT** 
+
+## **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+## <u>BÉNS IMMOBLES</u> 
+
+CLICAR EN CADA EPIGRAFE PARA ACCEDER 
+
+**CONSTRUCCIONS SOLARS RÚSTIQUES PARCS Y CARRERS CAMINS INFRAESTRUCTURES** 
+
+<u>VEHICLES</u> 
+
+## <u>BÉNS MOBLES</u> 
+
+**MOBILIARI MAQUINÀRIA I UTILLATGE EQUIPS PER A PROCÉS D’INGORMACIÓ ALTRES BÉNS MOBLES** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|**Inventario general**|||||
+|**Béns Immobles**|||||
+|**1.1. Solaresy parcel**|**as urbanas**<br>||||
+|1/000000023|SÒL EN  CARRER DE L'ALZINAR, PARC. 2<br>- 2703402CF5620S|Patrimonial||36.782,50|
+|1/000000025|SÒL EN  CAMÍ HORTES DE LES SOLAR<br>PP SECTOR 10 PARC.13, PERAFORT -<br>2706403CF5620N|Patrimonial||128.818,29|
+|1/000000026|SÒL EN TORRENTERA 1314  SAU 11, CN-<br>240,PERAFORT  - 2715108CF5621S|Patrimonial||12.134,03|
+|1/000000027|SÒL  EN  CAMÍ MAS BLANQUET 81 - PP<br>SECTOR 10 PARC 1, PERAFORT -<br>2803903CF5620S|Patrimonial||39.966,73|
+|1/000000028|SÒL EN  CAMÍ MAS BLANQUET 1 N2<br>SECTOR 10 PARC 8, PERAFORT -<br>3108101CF5630N|Patrimonial||50.458,43|
+|1/000000029|SÒL EN  CAMÍ MAS BLANQUET 5 N2 - PP<br>SECTOR 10 PARC 7, PERAFORT  -<br>3108102CF5630N|Patrimonial||49.509,74|
+|1/000000043|SÒL  EN CALLE NOU 78(B), PERAFORT -<br>3612807CF5631B|Patrimonial||16.416,95|
+|1/000000044|SÒL BASSA COMÚ (SOTA LA RIBA 1440)<br>EN PERAFORT  - 3614303CF5631S|Patrimonial||1.164,15|
+|1/000000046|SÒL  (Magatzem tractor) EN  CARRER<br>SOLANS 6, PERAFORT -<br>3815604CF5631F|Patrimonial||16.237,63|
+|1/000000048|SÒL EN PERAFORT EN ALSINELA 417 -<br>3818305CF5621N|Patrimonial||2.677,46|
+|1/000000050|SÒL EN  CARRER COLOM 16  -<br>4012301CF5641C|Patrimonial||6.253,50|
+|1/000000051|SÒL EN AVINGUDA CATALUNYA 20,<br>PERAFORT  - 4018203CF5631H|Patrimonial||36.010,47|
+|1/000000052|SÒL EN AVINGUDA CATALUNYA 7 (C),<br>PERAFORT  - 4118306CF5641G|Patrimonial||74.942,94|
+|1/000000053|SÒL EN AVINGUDA CATALUNYA 7 (D),<br>PERAFORT - 4118307CF5641G|Patrimonial||1.647,75|
+|1/000000054|SÒL CR PALLARESOS 7, PERAFORT<br>(INCASOL)- 4214003CF5641C|Patrimonial||17.895,89|
+|1/000000055|SÒL EN CR PALLARESOS 15 (INCASOL),<br>PERAFORT  - 4214007CF5641C|Patrimonial||28.471,01|
+|1/000000056|SÒL EN  CARRER MIG 2, PUIGDELFI -<br>2221101CF5622A|Patrimonial||15.326,72|
+|1/000000057|SÒL EN  CARRER MAJOR 18, PUIGDELFI<br>- 2221103CF5622A|Patrimonial||8.084,93|
+|1/000000058|SÒL EN  CARRER MIG 8, PUIGDELFI -<br>2221114CF5622A|Patrimonial||12.272,81|
+|1/000000060|SÒL DEL EXCORXADOR EN  CARRER<br>VENT,PUIGDELFI - 2221303CF5622A|Patrimonial||17.537,09|
+|1/000000061|SÒL EN  CARRER MOLI NOU 17, U.A. 9 -<br>PARC 3,PUIFDELFI - 2318502CF5621N|Patrimonial||6.631,36|
+|1/000000062|SÒL VELL PALLISSA, CL CASTELL 18,<br>PUIGDELFI - 2219202CF5621G|Patrimonial||4.250,34|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **1/16**
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000079|SÒL EN TORRENTERA 1314  SAU 11, CN-<br>240,PERAFORT  - 2715107CF5621S|Patrimonial||14.963,42|
+|1/000000085|PATI CARRER NOU, PARTIDA BASSOT  -<br>(IDUFIR): 43018000363440|Patrimonial||3.981,60|
+|1/000000086|TERRENY EN PARTIDA TORRENT<br>(IDUFIR)43018000371254|Patrimonial||2.370,00|
+|1/000000087|TERRENY EN TROS DE LA CASA -<br>(IDUFIR)43018000249140|Patrimonial||12.194,44|
+|1/000000129|SÒL DEL ESPAI, CULTURAL, MUNICIPAL,<br>ASSOCIACIÓ DONES de PUIGDELFI EN<br>CARRER NOU 28 - 2319314CF5621G|Patrimonial||50.642,55|
+|1/000000130|SÒL PISCINES I PISTES ESPORTIVES<br>(PUIGDELFI) EN LG PORTETES PALLAR<br>1227 - 2619406CF5621N|Patrimonial||53.536,49|
+|1/000000131|SÒL CASA CONSISTORIAL EN CARRER<br>NOU 11 PERAFORT - 3715609CF5631F -<br>3715610CF5631F|Patrimonial||7.234,30|
+|1/000000132|SÒL AJUNTAMENT VELL  EN  CARRER<br>NOU 7,PERAFORT - 3715611CF5631F|Patrimonial||39.203,95|
+|1/000000133|SÒL CASA DEL METGE (ESPAI JOVE) EN<br>CARRER NOU 51, PERAFORT -<br>3713416CF5631D|Patrimonial||19.099,37|
+|1/000000134|SÓL ESCOLA PUBLICA JOSEP VECIANA,<br>BIBLIOTECA  Y PISTES PADDEL EN  EN<br>AVINGUDA CATALUNYA, PERAFORT -<br>3914902CF5631S|Patrimonial||213.187,94|
+|1/000000135|SÒL ESCOLA BRESSOL, PISTES SKATE<br>Y MINI CAMP EN AVINGUDA CATALUNYA<br>13,PERAFORT - 4013401CF5641C|Patrimonial||140.763,89|
+|1/000000136|SÒL MAGATZEM EN CARRER JOAN<br>FUSTER 27 (B) , PERAFORT-<br>3919207CF5631H|Patrimonial||5.626,51|
+|1/000000137|SÒL PISCINES I CAMP DE FUTBOL  EN<br>AVINGUDA CATALUNYA, PERAFORT -<br>3913101CF5631S|Patrimonial||440.765,47|
+|1/000000138|SÒL CEMENTERI VELL  EN CARRER<br>NOU 92,PERAFORT - 3408302CF5630G|Patrimonial||33.181,45|
+|1/000000139|SÒL DIPÒSITS D'AIGUA EN  CARRER DR<br>VALLESPINOSA 2 (B), PERAFORT -<br>3817609CF5631F|Patrimonial||32.153,86|
+|1/000000140|SÒL CASAL MUNICIPAL Y CONSULTORI<br>MÈDIC DE PUIGDELFÍ  EN  CARRER NOU<br>37 - 2410104CF5621G|Patrimonial||5.289,03|
+|1/000000141|SÒL CONSULTORI MÈDIC  EN  CARRER<br>COMELLAR, PERAFORT -<br>3713415CF5631D|Patrimonial||2.203,84|
+|1/000000142|SÒL CASA DELS MESTRES  EN  CARRER<br>CODONY 12, PERAFORT -<br>3815608CF5631F|Patrimonial||1.488,16|
+|1/000000143|SÒL ESCOLES VELLES EN  CARRER<br>CODONY 1, PERAFORT -<br>3816804CF5631F|Patrimonial||6.520,64|
+|1/000000144|SÒL CASAL MUNICIPAL DE PERAFORT,<br>CARRER DE JOAN PALAU, 1 -<br>3816807CF5631F|Patrimonial||7.497,60|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **2/16**
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000145|SÒL DEPURADORA DE TORRENT  -<br>2715101CF5621S|Patrimonial||13.114,00|
+|||**Total: 1.1. Solares y p**|**arcelas urbanas**|**1.688.509,23**|
+|**1.2. Fincas rústicas**|**y otros bienes naturales**<br>||||
+|1/000000064|FINCA EN EL MOLI DE PUIGDELFI.  -<br>43105A00100073|Patrimonial||2,07|
+|1/000000065|FINCA  CEMENTERI DE PUIGDELFI.  -<br>43105A00100074|Patrimonial||10,35|
+|1/000000066|FINCA EN L'ARGILA.  - 43105A00500016|Patrimonial||310,48|
+|1/000000067|FINCA EN L'ARGILA.  - 43105A00500017|Patrimonial||2.676,75|
+|1/000000068|FINCA EN L' ARGILA.  - 43105A00500020|Patrimonial||76,08|
+|1/000000069|FINCA EN L' ARGILA.  - 43105A00500025|Patrimonial||13,28|
+|1/000000070|FINCA EN L' ARGILA.  - 43105A00500031|Patrimonial||134,45|
+|1/000000071|FINCA EN EL CAMP GRAN.  -<br>43105A00600005|Patrimonial||88,56|
+|1/000000072|FINCA EN EL CAMP GRAN.  -<br>43105A00600006|Patrimonial||97,51|
+|1/000000073|FINCA EN L'ARGILA.  - 43105A00600010|Patrimonial||35,60|
+|1/000000074|FINCA EN L'ARGILA.  - 43105A00600012|Patrimonial||8,40|
+|1/000000075|FINCA EN L' ARGILA.  - 43105A00600042|Patrimonial||66,48|
+|1/000000076|FINCA DEL NOU CEMENTERI.  -<br>43105A01400029|Patrimonial||2.666,65|
+|1/000000077|FINCA EN SOLANS - 43105A00500011|Patrimonial||1.012,93|
+|1/000000078|FINCA EN SOLANS - 43105A00500012|Patrimonial||698,70|
+||**Total: 1**|**.2. Fincas rústicas y otros b**|**ienes naturales**|**7.898,29**|
+|**1.3. Viales, parque**|**sy jardines**<br>||||
+|1/000000017|ZONA VERDA EN CARRER VENT 9,<br>PUIGDELFI  - 2121701CF5622A|Patrimonial||8.684,55|
+|1/000000018|ZONA VERDA  EN CARRER CASTELL 9<br>(I),PUIGDELFI - 2121710CF5622A|Patrimonial||540,22|
+|1/000000021|ZONA VERDA EN  CARRER PONC<br>MONTOLIU 16, U.A. 9 - PARCEL.LA 5 -<br>2318503CF5621N|Patrimonial||855,22|
+|1/000000022|ZONA VERDA EN  CARRER ABELLA 30,<br>U.A. 9 - PARC 4 - 2319602CF5621N|Patrimonial||815,85|
+|1/000000024|ZONA VERDA EN  CARRER DELS PINAR,<br>PARC.12,PERAFORT - 2706402CF5620N|Patrimonial||24.006,00|
+|1/000000035|TUMBAS ROMANAS VIL.LA ROMANA DE<br>LA BARQUERA - 3712105CF5631S|Patrimonial||0,00|
+|1/000000037|PARC JOCS INFANTIL  DE PUIGDELFI|Dominio Público, Uso<br>Público||0,00|
+|1/000000038|PARC GIMNÁSTICA PER SENIORS<br>PUIGDELFI|Dominio Público, Uso<br>Público||0,00|
+|1/000000042|PLAZA PAGESIA PERAFORT|Dominio Público, Uso<br>Público||21.941,30|
+|1/000000047|PLAZA EN  CARRER S PERE 17,<br>PERAFORT - 3816204CF5631F|Patrimonial||0,00|
+|1/000000049|PARC JOCS INFANTIL  EN AVINGUDA<br>CATALUNYA 505  - 3914901CF5631S|Dominio Público, Uso<br>Público||0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **3/16**
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000059|PLAZA L'ESGLESIA, PUIGDELFI -<br>2221115CF5622A|Patrimonial||0,00|
+|1/000000081|PARC DE LA SALUT - 43105A00600031|Dominio Público, Uso<br>Público||0,00|
+|1/000000084|PARC SKATE AMB CAMP FUTBOL<br>JUVENIL - 4013401CF5641C|Dominio Público, Uso<br>Público||11.196,00|
+|1/000000088|AVINGUDA CATALUNYA|Dominio Público, Uso<br>Público||226.475,00|
+|1/000000089|CAMI DE LES HORTES (P. Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000090|CAMI DELS PALLARESOS|Dominio Público, Uso<br>Público||0,00|
+|1/000000091|CAMI MAS BLANQUET (P. Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000092|CARRER  DE L'ALZINAR (P. Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000093|CARRER  DELS GARROFERS (P.<br>Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000094|CARRER ANGEL VALLS|Dominio Público, Uso<br>Público||0,00|
+|1/000000095|CARRER DE CAMPOT|Dominio Público, Uso<br>Público||0,00|
+|1/000000096|CARRER DE COLOM|Dominio Público, Uso<br>Público||0,00|
+|1/000000097|CARRER DE LA BARQUERA|Dominio Público, Uso<br>Público||0,00|
+|1/000000098|CARRER DE LES CREUS|Dominio Público, Uso<br>Público||0,00|
+|1/000000099|CARRER DE LES FRANQUESES|Dominio Público, Uso<br>Público||0,00|
+|1/000000100|CARRER DE MANENT|Dominio Público, Uso<br>Público||0,00|
+|1/000000101|CARRER DE SANT PERE|Dominio Público, Uso<br>Público||0,00|
+|1/000000102|CARRER DEL CASTELLOT|Dominio Público, Uso<br>Público||0,00|
+|1/000000103|CARRER DEL CODONY|Dominio Público, Uso<br>Público||0,00|
+|1/000000104|CARRER DEL COMELLAR|Dominio Público, Uso<br>Público||0,00|
+|1/000000105|CARRER DEL SOLANS|Dominio Público, Uso<br>Público||0,00|
+|1/000000106|CARRER DELS PINAR (P. Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000107|CARRER DOCTOR VALLESPINOSA|Dominio Público, Uso<br>Público||0,00|
+|1/000000108|CARRER JOAN FUSTER|Dominio Público, Uso<br>Público||0,00|
+|1/000000109|CARRER JOAN PALAU|Dominio Público, Uso<br>Público||0,00|
+|1/000000110|CARRER MAS BLANQUET|Dominio Público, Uso<br>Público||0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **4/16**
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000111|CARRER NOU|Dominio Público, Uso<br>Público||0,00|
+|1/000000112|CARRERS DELS COSTERS (P. Industrial)|Dominio Público, Uso<br>Público||0,00|
+|1/000000113|PLAÇA DE LA GENERALITAT|Dominio Público, Uso<br>Público||0,00|
+|1/000000114|PLAÇA L'ESGLESIA|Dominio Público, Uso<br>Público||0,00|
+|1/000000115|AVINGUDA DELS PAÏSOS CATALANS<br>(Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000116|CARRER CAMI DE VALLS (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000117|CARRER DE ABELLA (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000118|CARRER DE CRISTINA DOLS (Puigdelfí)|Dominio Público, Uso<br>Público||28.014,80|
+|1/000000119|CARRER DE MOSEN ELADI PARES<br>(Puigdelfí)|Dominio Público, Uso<br>Público||28.000,00|
+|1/000000120|CARRER DEL  MOLI NOU (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000121|CARRER DEL BALCO DEL RIU (Puigdelfí)|Dominio Público, Uso<br>Público||20.000,00|
+|1/000000122|CARRER DEL CASTELL (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000123|CARRER DEL MIG  (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000124|CARRER DEL VENT (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000125|CARRER MAJOR  (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000126|CARRER NOU  (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000127|CARRER PONS DE MONTOLIU  (Puigdelfí)|Dominio Público, Uso<br>Público||21.206,00|
+|1/000000128|PLAÇA DE L'ESGLESIA (Puigdelfí)|Dominio Público, Uso<br>Público||0,00|
+|1/000000158|CAMI DE LES COMES|Dominio Público, Uso<br>Público||0,00|
+|1/000000159|CAMI DE LES VINYES|Dominio Público, Uso<br>Público||0,00|
+|1/000000160|CAMI DE TARRAGONA A GARIDELLS|Dominio Público, Uso<br>Público||0,00|
+|1/000000161|CAMI DE TORRENT|Dominio Público, Uso<br>Público||0,00|
+|1/000000162|CAMI DELS MORTS|Dominio Público, Uso<br>Público||0,00|
+|1/000000163|CAMI FONDO|Dominio Público, Uso<br>Público||0,00|
+|1/000000164|CAMI MAS DE BLANQUET|Dominio Público, Uso<br>Público||0,00|
+|1/000000165|CAMI VELL DE VALLS A TARRAGONA|Dominio Público, Uso<br>Público||0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **5/16**
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000166|CAMI VELL DELS PALLARESAS|Dominio Público, Uso<br>Público||0,00|
+|1/000000167|VIAL MUNICIPAL PETROQUÍMICA|Dominio Público, Uso<br>Público||0,00|
+|**1.4. Construcciones**||**Total: 1.3. Viales, par**|**ques y jardines**|**391.734,94**|
+||ESPAI CULTURAL POLIVALENT de||||
+|1/000000001|<br>PUIGDELFI EN CARRER NOU 28 -<br>2319314CF5621G|Dominio Público, Servicio<br>Público||121.048,02|
+|1/000000002|PISCINES I PISTES ESPORTIVES<br>(PUIGDELFI) EN LG PORTETES PALLAR<br>1227 - 2619406CF5621N|Dominio Público, Servicio<br>Público||334.016,07|
+|1/000000003|CASA CONSISTORIAL EN CARRER NOU<br>11 PERAFORT - 3715609CF5631F -<br>3715610CF5631F|Dominio Público, Servicio<br>Público||525.580,00|
+|1/000000004|AJUNTAMENT VELL  EN  CARRER NOU 7,<br>PERAFORT - 3715611CF5631F|Dominio Público, Servicio<br>Público||95.644,80|
+|1/000000005|CASA DEL METGE (ESPAI JOVE) EN<br>CARRER NOU 51, PERAFORT -<br>3713416CF5631D|Dominio Público, Servicio<br>Público||90.528,00|
+|1/000000006|ESCOLA PUBLICA JOSEP VECIANA EN<br>EN AVINGUDA CATALUNYA, PERAFORT -<br>3914902CF5631S|Dominio Público, Servicio<br>Público||1.960.620,00|
+|1/000000007|ESCOLA BRESSOL MAR BRAVA EN<br>AVINGUDA CATALUNYA 13, PERAFORT -<br>4013401CF5641C|Dominio Público, Servicio<br>Público||1.260.340,00|
+|1/000000009|MAGATZEM EN CARRER JOAN FUSTER<br>27(B) ,PERAFORT- 3919207CF5631H|Patrimonial||29.120,00|
+|1/000000010|PISCINES I CAMP DE FUTBOL  EN<br>AVINGUDA CATALUNYA, PERAFORT -<br>3913101CF5631S|Dominio Público, Servicio<br>Público||357.170,03|
+|1/000000011|CEMENTERI VELL I NOU EN CARRER<br>NOU 92, PERAFORT - 3408302CF5630G -<br>43105A01400029|Dominio Público, Servicio<br>Público||359.933,00|
+|1/000000012|DIPÒSITS D'AIGUA EN  CARRER DR<br>VALLESPINOSA 2 (B), PERAFORT -<br>3817609CF5631F|Dominio Público, Servicio<br>Público||2.929,97|
+|1/000000013|CASAL MUNICIPAL Y CONSULTORI<br>MÈDIC DE PUIGDELFÍ  EN  CARRER NOU<br>37 - 2410104CF5621G|Dominio Público, Servicio<br>Público||483.626,73|
+|1/000000014|CONSULTORI MÈDIC  EN  CARRER<br>COMELLAR, PERAFORT -<br>3713415CF5631D|Dominio Público, Servicio<br>Público||122.825,78|
+|1/000000015|CASA DELS MESTRES  EN  CARRER<br>CODONY 12, PERAFORT -<br>3815608CF5631F|Dominio Público, Servicio<br>Público||130.380,00|
+|1/000000016|ESCOLES VELLES EN  CARRER<br>CODONY 1, PERAFORT -<br>3816804CF5631F|Dominio Público, Servicio<br>Público||67.305,00|
+|1/000000031|BIBLIOTECA MUNICIPAL  EN AVINGUDA<br>CATALUNYA, PERAFORT -<br>3914902CF5631S|Dominio Público, Servicio<br>Público||73.800,00|
+|1/000000032|ESPAI MUNICIPAL de PUIGDELFI EN<br>CARRER NOU 28 - 2319314CF5621G|Dominio Público, Servicio<br>Público||63.960,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **6/16**
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|1/000000033|ASSOCIACIÓ DONES de PUIGDELFI EN<br>CARRER NOU 32 - 2319314CF5621G|Dominio Público, Servicio<br>Público||51.168,00|
+|1/000000036|CASAL MUNICIPAL DE PERAFORT,<br>CARRER DE JOAN PALAU, 1 -<br>3816807CF5631F|Dominio Público, Servicio<br>Público||1.052.060,00|
+|1/000000039|CEMENTERI PUIGDELFI -<br>43105A00100074|Dominio Público, Servicio<br>Público||107.640,00|
+|1/000000040|EXCORXADOR, CARRER VENT,<br>PUIGDELFI - 2221303CF5622A|Dominio Público, Servicio<br>Público||17.026,00|
+|1/000000063|LOCAL EN CANTODADA C/COLÓN I<br>C/SOLANS|Dominio Público, Servicio<br>Público||0,00|
+|1/000000080|DEPURADORA DE TORRENT  -<br>2715101CF5621S|Dominio Público, Servicio<br>Público||118.420,00|
+|1/000000082|PISTES DE PADDEL  - 3914902CF5631S|Dominio Público, Servicio<br>Público||127.264,00|
+|1/000000083|PISTE DE SKATE  - 4013401CF5641C|Dominio Público, Servicio<br>Público||57.000,00|
+|**1.5. Infraestructura**|**s**|**Total: 1.4.**<br>|**Construcciones**|**7.609.405,40**|
+|1/000000146|ENLLUMENÀRIES PUIGDELFÍ|Dominio Público, Uso<br>Público||90.925,40|
+|1/000000147|ENLLUMENÀRIES PERAFORT|Dominio Público, Uso<br>Público||108.760,65|
+|1/000000148|OBRES PASSOS ELEVATS VIANNANTS<br>LAFARGE, FORMIGÓ PASSOS<br>VIANNANTS ELEVATS|Dominio Público, Uso<br>Público||22.019,10|
+|1/000000149|DESPESES RECONSTRUCCIÓ<br>RENTADORS PUIGDELFÍ  OPERACIONS<br>DIVERSES ANY|Dominio Público, Uso<br>Público||6.375,00|
+|1/000000150|CONSTRUCCIO DIPÒSIT CLAVEGUERAM<br>A PUIGDELFÍ|Dominio Público, Uso<br>Público||4.983,00|
+|1/000000151|TREBALLS OBRA PLAÇA ABADIA|Dominio Público, Uso<br>Público||24.174,20|
+|1/000000152|ARRANJ. VORERES CEMENTIRI|Dominio Público, Uso<br>Público||13.056,00|
+|1/000000153|DESPESES RECONSTRUCCIÓ<br>RENTADORS|Dominio Público, Uso<br>Público||6.177,00|
+|1/000000154|PAVIMENTACIO CAMI AVE TM<br>GARIDELLS/ANTIC CAMI RURAL VALLS|Dominio Público, Uso<br>Público||49.988,83|
+|1/000000155|PAVIMENTACIO CAMI FONT SANT<br>ISIDRE|Dominio Público, Uso<br>Público||12.080,00|
+|1/000000156|MILLORES DEPURADORES FITXA A5.3|Dominio Público, Uso<br>Público||32.320,10|
+|1/000000157|COL·LOCAR CANONADA XARXA P.I. AMB<br>L'AREA URBANA|Dominio Público, Uso<br>Público||12.326,73|
+|||**Total: 1.5. I**|**nfraestructuras**|**383.186,01**|
+|**1.7. Otros bienes i**|**nmuebles**||||
+|9/000000148|DESTRUCTORA DOCUMENTS<br>FELLOWES P-40|Patrimonial||0,00|
+|9/000000149|PLANARIO|Patrimonial||0,00|
+|9/000000161|CAIXA FORTA|Patrimonial||0,00|
+|||**Total: 1.7. Otros bi**|**enes inmuebles**|**0,00**|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **7/16**
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|||**Total: 1.**|**Béns Immobles**|**10.080.733,87**|
+|**Béns Mobles**|||||
+|**2.1. Vehículos**|||||
+|5/000000002|NISSAN VANETTE - MATRICULA 0451BBP|Dominio Público, Servicio<br>Público||0,00|
+|5/000000003|NISSAN TERRANO T-4778-AT|Dominio Público, Servicio<br>Público||10.141,00|
+|5/000000004|FORD TRANSIT - MATRICULA 9052FPN|Dominio Público, Servicio<br>Público||11.500,00|
+|5/000000005|TRACTOR MASSEY FERGUSON<br>MATRICULA: E-3474-BCB|Dominio Público, Servicio<br>Público||20.000,00|
+|5/000000006|REMOLC AGRIMECA - J-38257-VE|Dominio Público, Servicio<br>Público||1.915,00|
+|5/000000007|HONDA MTX-75 MATRICULA: T-6283-V|Dominio Público, Servicio<br>Público||300,00|
+|5/000000008|NISSAN NAVARA  MATRICULA:4846GGL|Dominio Público, Servicio<br>Público||0,00|
+|5/000000009|VESPA LX50 MATRICULA:8724BSG|Dominio Público, Servicio<br>Público||2.500,00|
+|5/000000010|RENAULT KANGOO MATRICULA:<br>9512BXH|Dominio Público, Servicio<br>Público||0,00|
+|5/000000011|NISSAN PRIMASTAR MATRICULA:<br>9364FYV|Dominio Público, Servicio<br>Público||0,00|
+|5/000000012|COMPRA REMOLC REYCAR, SL DGS-<br>25.15|Dominio Público, Servicio<br>Público||1.900,00|
+|5/000000013|REMOLC ESCENARI|Dominio Público, Servicio<br>Público||2.500,00|
+|||**Total**|**: 2.1. Vehículos**|**50.756,00**|
+|**2.3. Mobiliario**|||||
+|9/000000002|VITRINA MEDICAMENTS|Patrimonial|1|0,00|
+|9/000000003|CADIRES GRISES|Patrimonial|2|0,00|
+|9/000000004|TAULA ESCRIPTORI ENFERMERI|Patrimonial|1|0,00|
+|9/000000005|CARRO DE CURES|Patrimonial|1|0,00|
+|9/000000006|CAMILLA|Patrimonial|1|0,00|
+|9/000000009|CADIRES GRISES DE PLASTIC|Patrimonial|11|0,00|
+|9/000000010|CADIRES GRISES|Patrimonial|2|0,00|
+|9/000000011|TAULA MEDICO|Patrimonial|1|0,00|
+|9/000000012|CAMILLA|Patrimonial|1|0,00|
+|9/000000013|PRESTATGERIA BAIXA|Patrimonial|1|0,00|
+|9/000000014|CARRO DE CURES|Patrimonial|1|0,00|
+|9/000000015|ARMARI BAIX|Patrimonial|1|0,00|
+|9/000000016|BUTACA AMB RODES MEDIC|Patrimonial|1|0,00|
+|9/000000017|BUTACA AMB RODES ENFERMERI|Patrimonial|1|0,00|
+|9/000000018|SOFA 3 PLACES|Patrimonial|1|0,00|
+|9/000000022|SILLO|Patrimonial|2|0,00|
+|9/000000023|CADIRES BLAUS|Patrimonial|20|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **8/16**
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000024|TAULA BLANCA|Patrimonial|3|0,00|
+|9/000000025|SOFA GROC|Patrimonial|1|0,00|
+|9/000000027|PRESTATGERIES DE FUSTA|Patrimonial|1|0,00|
+|9/000000028|TAULA BLANCA LLARGA|Patrimonial|1|0,00|
+|9/000000030|CADIRES BLAUS|Patrimonial|26|0,00|
+|9/000000031|TAULA DE FUSTA|Patrimonial|1|0,00|
+|9/000000032|TAULERS I CAVALLETS|Patrimonial|2|0,00|
+|9/000000034|CADIRES BLAUS|Patrimonial|3|0,00|
+|9/000000035|TAULA DE FUSTA|Patrimonial|1|0,00|
+|9/000000037|PÈRGOLA AMB TENDAL DE FUSTA|Patrimonial|1|0,00|
+|9/000000038|CAMILLA NEGRA|Patrimonial|1|0,00|
+|9/000000039|CARRO DE CURES|Patrimonial|1|0,00|
+|9/000000040|BANCS DE FUSTA|Patrimonial|2|0,00|
+|9/000000043|PÈRGOLA LLARGA AMB TENDAL DE<br>FUSTA|Patrimonial|1|0,00|
+|9/000000046|CADIRES BLANQUES PLASTIC|Patrimonial|12|0,00|
+|9/000000047|PRESTATGERIES GRISES PETITES|Patrimonial|7|0,00|
+|9/000000048|TAULELL DE LLIBRES|Patrimonial|2|0,00|
+|9/000000049|TAULES RECTANGULARS DE FUSTA|Patrimonial|4|0,00|
+|9/000000050|CADIRES DE FUSTA|Patrimonial|22|0,00|
+|9/000000051|TAULA AMB ALA|Patrimonial|1|0,00|
+|9/000000053|CADIRE NEGRA|Patrimonial|1|0,00|
+|9/000000054|PRESTATGERIA AMB CAIXES|Patrimonial|1|0,00|
+|9/000000055|PRESTATGERIES GRISES ALTES|Patrimonial|7|0,00|
+|9/000000056|ARMARIS NEGRES|Patrimonial|2|0,00|
+|9/000000057|ARMARIS NEGRES DE FUSTA|Patrimonial|2|0,00|
+|9/000000058|PRESTATGES DE FUSTA|Patrimonial|2|0,00|
+|9/000000059|TAULA OVALADA GRAN|Patrimonial|1|0,00|
+|9/000000060|PRESTATGERIES BROWN PETITES|Patrimonial|4|0,00|
+|9/000000061|TAULA PLEGABLE GRIS|Patrimonial|1|0,00|
+|9/000000062|CADIRES DE PLÀSTIC BLANC|Patrimonial|5|0,00|
+|9/000000063|ARMARI GRIS METÀL·LIC|Patrimonial|1|0,00|
+|9/000000064|PRESTATGERIES BAIXES|Patrimonial|1|0,00|
+|9/000000065|TAULERS I CAVALLETS|Patrimonial|3|0,00|
+|9/000000066|CADIRES DE TELA GRIS|Patrimonial|7|0,00|
+|9/000000067|CADIRES NEGRES|Patrimonial|4|0,00|
+|9/000000068|MOBILIARI DE CUINA|Patrimonial|1|0,00|
+|9/000000069|ARMARI DE FUSTA|Patrimonial|1|0,00|
+|9/000000071|PENJADOR VERMELL|Patrimonial|1|0,00|
+|9/000000072|ESTANTERÍA VERMELLA|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **9/16**
+
+<!-- pàgina 11 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000073|CADIRES BLAUS|Patrimonial|5|0,00|
+|9/000000074|TAULER I CAVALLETS|Patrimonial|1|0,00|
+|9/000000075|TAULA QUADRADA DE VIDRE|Patrimonial|1|0,00|
+|9/000000076|SOFÀ TARONJA|Patrimonial|1|0,00|
+|9/000000077|SOFÀ BLAU|Patrimonial|1|0,00|
+|9/000000078|SOFÀ NEGRE I VERMELL|Patrimonial|1|0,00|
+|9/000000079|SILLON BLANC|Patrimonial|1|0,00|
+|9/000000082|BUTAQUES ENEA|Patrimonial|3|0,00|
+|9/000000083|CADIRES BLAUS|Patrimonial|32|0,00|
+|9/000000084|APARADOR DE TROFEUS|Patrimonial|1|0,00|
+|9/000000085|PRESTATGES METÀL·LICS|Patrimonial|27|0,00|
+|9/000000086|CADIRES BLAUS|Patrimonial|40|0,00|
+|9/000000087|CADIRES TARONGES|Patrimonial|5|0,00|
+|9/000000088|TAULES PLEGABLES GRISES|Patrimonial|5|0,00|
+|9/000000091|BANDERAS|Patrimonial|2|0,00|
+|9/000000092|CADIRES DE PLÀSTIC BLANC|Patrimonial|3|0,00|
+|9/000000093|CADIRES DE TELA VERMELLA|Patrimonial|2|0,00|
+|9/000000094|SILLON VERMELL AMB RODES|Patrimonial|1|0,00|
+|9/000000097|TAULA AMB ALA|Patrimonial|1|0,00|
+|9/000000098|PANTALLA DE METACRILAT|Patrimonial|1|0,00|
+|9/000000099|CADIRES DE FUSTA|Patrimonial|64|0,00|
+|9/000000100|ARMARI AMB PRESTATGE BLANC|Patrimonial|1|0,00|
+|9/000000101|TAULER I CAVALLETS|Patrimonial|3|0,00|
+|9/000000102|CADIRES GRISES|Patrimonial|20|0,00|
+|9/000000103|ARMARI DE FUSTA|Patrimonial|1|0,00|
+|9/000000104|MOBILIARI DE CUINA|Patrimonial|1|0,00|
+|9/000000105|CADIRES DE TELA VERMELLA|Patrimonial|8|0,00|
+|9/000000106|CAIXES METÀL·LIQUES|Patrimonial|1|0,00|
+|9/000000107|BANC METÀL·LIC|Patrimonial|1|0,00|
+|9/000000108|CAMILLA NEGRA|Patrimonial|1|0,00|
+|9/000000110|AIGÜERA D'ACER INOXIDABLE|Patrimonial|1|0,00|
+|9/000000113|CADIRES BLAVES|Patrimonial|120|0,00|
+|9/000000114|CADIRES METÀL·LIQUES NEGRES|Patrimonial|10|0,00|
+|9/000000115|CADIRES PLEGABLES DE FUSTA|Patrimonial|10|0,00|
+|9/000000116|ARMARI BAIX|Patrimonial|2|0,00|
+|9/000000117|CAMILLA|Patrimonial|2|0,00|
+|9/000000119|TAULA AMB ALA|Patrimonial|2|0,00|
+|9/000000120|CADIRES NEGRES|Patrimonial|2|0,00|
+|9/000000121|SILLON AMB RODES NEGRES|Patrimonial|2|0,00|
+|9/000000122|ARMARI BAIX|Patrimonial|2|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **10/16**
+
+<!-- pàgina 12 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000123|CAMILLA|Patrimonial|2|0,00|
+|9/000000125|CADIRES NEGRES|Patrimonial|2|0,00|
+|9/000000126|TAULA|Patrimonial|2|0,00|
+|9/000000127|SILLON AMB RODES NEGRES|Patrimonial|2|0,00|
+|9/000000130|TAULA RECTAGULAR FUSTA|Patrimonial|3|0,00|
+|9/000000131|CADIRES NEGRES|Patrimonial|10|0,00|
+|9/000000133|ARMARI ESTANTERIA|Patrimonial|3|0,00|
+|9/000000134|ARMARI METÀL·LIC|Patrimonial|3|0,00|
+|9/000000136|CADIRES DE TELA VERMELLA|Patrimonial|4|0,00|
+|9/000000137|ARMARI BLANC AMB VIDRE|Patrimonial|1|0,00|
+|9/000000138|TAULA BLANC|Patrimonial|1|0,00|
+|9/000000139|ARMARI BLANC AMB VIDRE|Patrimonial|2|0,00|
+|9/000000140|TAULELL BLANC|Patrimonial|1|0,00|
+|9/000000141|PRESTATGERIA  BLANC|Patrimonial|1|0,00|
+|9/000000142|CADIRE DE TELA VERMELLA|Patrimonial|1|0,00|
+|9/000000143|SILLO NEGRE AMB RODES|Patrimonial|1|0,00|
+|9/000000144|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000152|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000153|CADIRE DE TELA VERMELLA|Patrimonial|1|0,00|
+|9/000000154|ARMARI BLANC|Patrimonial|1|0,00|
+|9/000000155|PRESTATGERIA  BLANC|Patrimonial|1|0,00|
+|9/000000158|CADIRE DE TELA VERMELLA|Patrimonial|1|0,00|
+|9/000000159|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000162|PRESTATGERIA DE FUSTA|Patrimonial|1|0,00|
+|9/000000163|SILLO GRIS AMB RODES|Patrimonial|1|0,00|
+|9/000000164|SILLO NEGRE AMB RODES|Patrimonial|2|0,00|
+|9/000000166|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000167|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000169|SILLO NEGRE AMB RODES|Patrimonial|1|0,00|
+|9/000000170|ARMARI 7 PORTES|Patrimonial|1|0,00|
+|9/000000171|CADIRE DE TELA VERMELLA|Patrimonial|1|0,00|
+|9/000000172|ESCRIPTORI AMB CALAIXOS|Patrimonial|1|0,00|
+|9/000000174|PRESTATGERIA  BLANC|Patrimonial|1|0,00|
+|9/000000175|FOTOCOPIADORA KYOCERA TASKalfa|Patrimonial|1|0,00|
+|9/000000176|CADIRE DE TELA VERMELLA|Patrimonial|2|0,00|
+|9/000000177|TAULA DE FUSTA|Patrimonial|1|0,00|
+|9/000000178|TAULA DE PLENS|Patrimonial|1|0,00|
+|9/000000179|SILLO NEGRE AMB RODES|Patrimonial|9|0,00|
+|9/000000180|TAULETA DE EL TELÈFON|Patrimonial|1|0,00|
+|9/000000181|TAULA EN "T"|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **11/16**
+
+<!-- pàgina 13 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000182|SILLO NEGRE AMB RODES|Patrimonial|1|0,00|
+|9/000000183|ARMARI GRIS DE PERSIANA|Patrimonial|4|0,00|
+|9/000000185|ARMARI BAIX GRIS DE PERSIANA|Patrimonial|1|0,00|
+|9/000000189|ESCRIPTORI AMB CALAIXOS FUSTA|Patrimonial|1|0,00|
+|9/000000192|SILLO NEGRE AMB RODES|Patrimonial|9|0,00|
+|9/000000194|SILLO NEGRE AMB RODES|Patrimonial|2|0,00|
+|9/000000195|BANDERES|Patrimonial|2|0,00|
+|9/000000196|ESCRIPTORI AMB CALAIXOS FUSTA|Patrimonial|1|0,00|
+|9/000000197|ARMARI|Patrimonial|1|0,00|
+|9/000000198|SILLO NEGRE AMB RODES|Patrimonial|1|0,00|
+|9/000000200|TAULA QUADRADA|Patrimonial|1|0,00|
+|9/000000201|CADIRA VERD|Patrimonial|8|0,00|
+|9/000000202|ARMARI BAIX FUSTA|Patrimonial|1|0,00|
+|9/000000203|ARMARI ENCASTAT DE FUSTA|Patrimonial|6|0,00|
+|9/000000204|ARMARI ENCASTAT DE FUSTA|Patrimonial|6|0,00|
+|9/000000205|CADIRE DE TELA ROSA|Patrimonial|3|0,00|
+|9/000000206|ARMARI ENCASTAT DE FUSTA|Patrimonial|3|0,00|
+|9/000000207|SILLO NEGRE AMB RODES|Patrimonial|1|0,00|
+|9/000000208|ESCRIPTORI AMB CALAIXOS GRIS|Patrimonial|1|0,00|
+|9/000000210|ARMARI BAIX|Patrimonial|1|0,00|
+|9/000000211|ARMARI GRIS DE PERSIANA|Patrimonial|3|0,00|
+|9/000000214|CADIRES DE TELA ROSA|Patrimonial|30|0,00|
+|9/000000215|PRESTATGERIES MOVILES DE METALL|Patrimonial|8|0,00|
+|9/000000216|CADIRA ROUGE|Patrimonial|5|0,00|
+|9/000000217|BANDERES|Patrimonial|2|0,00|
+|9/000000218|TESTOS|Patrimonial|4|0,00|
+|9/000000219|CADIRA ROUGE|Patrimonial|2|0,00|
+|9/000000220|ESTACIÓ D'HIGIENE|Patrimonial|1|0,00|
+|9/000000221|ESCUT PER LES OFICINES DE<br>L'AJUNTAMENT DE MARIA BONET|Patrimonial|1|3.200,00|
+|9/000000266|CELOSIAS MADERA|Patrimonial|11|0,00|
+|9/000000267|ESTANTERIAS METÁLICAS Y MADERA|Patrimonial|19|0,00|
+|9/000000275|ESTANTERIAS METÁLICAS Y MADERA|Patrimonial|5|0,00|
+|9/000000276|LUCES DE NAVIDAD|Patrimonial|1|0,00|
+|9/000000277|TAULA PING PONG|Patrimonial|1|0,00|
+|9/000000278|ESCALERAS ALUMINIO|Patrimonial|1|0,00|
+|9/000000279|CADIRES DE PLASTIC BLANC|Patrimonial|300|0,00|
+|9/000000282|ARMARI DE PERSIANA|Patrimonial|1|0,00|
+|9/000000283|ESCRIPTORI|Patrimonial|1|0,00|
+|9/000000284|SILLON VERMELL AMB RODES|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **12/16**
+
+<!-- pàgina 14 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000297|MUEBLES DE COCINA CON FREGADERO<br>Y  Y ENCIMERA|Patrimonial|1|0,00|
+|9/000000299|TAULA RECTANGULAR AMB RODES|Patrimonial|1|0,00|
+|9/000000300|CADIRES BLAUS|Patrimonial|10|0,00|
+|9/000000303|TAULAS RODONAS|Patrimonial|3|0,00|
+|9/000000305|TAULAS VERDS|Patrimonial|2|0,00|
+|9/000000308|SILLON VERMELL AMB RODES|Patrimonial|8|0,00|
+|9/000000309|TAULA RECTANGULAR|Patrimonial|1|0,00|
+|9/000000312|MOBILIARI CLASE BALENES|Patrimonial|1|0,00|
+|9/000000313|MOBILIARI CLASE DOFINS|Patrimonial|1|0,00|
+|9/000000314|MOBILIARI CLASE PETXINES|Patrimonial|1|0,00|
+|9/000000315|MOBILIARI CLASE TAURONS|Patrimonial|1|0,00|
+|9/000000316|COCINA|Patrimonial|1|0,00|
+|9/000000317|DESPACHO DIRECTORA|Patrimonial|1|0,00|
+|9/000000318|SALA DE TRABAJO|Patrimonial|1|0,00|
+|||**Tota**|**l: 2.3. Mobiliario**|**3.200,00**|
+|**2.4. Maquinariay u**|**tillaje**||||
+|9/000000238|TALADRO DE COLUMNA|Patrimonial|1|0,00|
+|9/000000239|BANC DE TREBALL METALICO|Patrimonial|1|0,00|
+|9/000000240|BARREDORA|Patrimonial|1|0,00|
+|9/000000241|ESCALES D'ALUMINI|Patrimonial|4|0,00|
+|9/000000242|PLANCHA COMPACTADORA ZIPPER 163<br>cc|Patrimonial|1|0,00|
+|9/000000243|COMPRESSOR D'AIRE FIAC|Patrimonial|1|0,00|
+|9/000000244|LIJADORA MAKITA BO3700|Patrimonial|1|0,00|
+|9/000000245|CEPILLADORA MAKITA|Patrimonial|1|0,00|
+|9/000000246|TALADRO BOSCH GSR 6-45 TE|Patrimonial|1|0,00|
+|9/000000247|TALADRO DE BATERIA BLACK +<br>DECKER|Patrimonial|1|0,00|
+|9/000000248|CARGADOR DE BATERIAS MAKITA|Patrimonial|1|0,00|
+|9/000000249|CALADORA BOSCH PST 650 L|Patrimonial|1|0,00|
+|9/000000250|SOLDADORA|Patrimonial|1|0,00|
+|9/000000251|TALADRO BERNER BHD 2-26|Patrimonial|1|0,00|
+|9/000000252|PISTOLA DECAPADORA DEWALT D26411|Patrimonial|1|0,00|
+|9/000000253|LIJADORA ELÉCTRICA|Patrimonial|1|0,00|
+|9/000000254|SOPLADOR BATERIAS MAKINA|Patrimonial|1|0,00|
+|9/000000255|CARGADOR DE BATERIAS|Patrimonial|1|0,00|
+|9/000000256|GENERADOR ELECTRICIDAD|Patrimonial|1|0,00|
+|9/000000257|BATIDORA PARA MEZCLAS|Patrimonial|1|0,00|
+|9/000000258|BANC DE TREBALL|Patrimonial|1|0,00|
+|9/000000259|AFILADORA ZEPOL|Patrimonial|1|0,00|
+|9/000000260|AMOLADORA TITAN|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **13/16**
+
+<!-- pàgina 15 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000261|TALADRO PERCUTOR HITACHI|Patrimonial|1|0,00|
+|9/000000262|MARTILLO PERCUTOR HITACHI|Patrimonial|1|0,00|
+|9/000000263|CORTA BALDOSAS TS-60|Patrimonial|1|0,00|
+|9/000000264|MOLDES|Patrimonial|1|0,00|
+|9/000000265|SOPLADORA GASOLINA|Patrimonial|1|0,00|
+|9/000000268|SOLDADOR|Patrimonial|1|0,00|
+|9/000000269|CORTASETOS SOLO 646|Patrimonial|1|0,00|
+|9/000000270|CORTASETOS SOLO 646|Patrimonial|1|0,00|
+|9/000000271|MOTOSIERRA TELESCOPICA|Patrimonial|1|0,00|
+|9/000000272|DESBROZADORA HONDA|Patrimonial|2|0,00|
+|9/000000273|MOCHILAS SULFATADORAS|Patrimonial|6|0,00|
+|9/000000274|MAQUINA MARCA-VIALES|Patrimonial|2|0,00|
+|||**Total: 2.4. Maq**|**uinaria y utillaje**|**0,00**|
+|**2.5. Equiposparap**|**roceso de información**||||
+|9/000000095|ORDINADOR PC|Patrimonial|1|0,00|
+|9/000000145|ORDINADOR HP PRODESK|Patrimonial|1|2.383,20|
+|9/000000146|SAI SOCOMET|Patrimonial|1|0,00|
+|9/000000147|IMPRESSORA LASER KYOCERA FS-<br>C5150DN|Patrimonial|1|0,00|
+|9/000000150|PLOTTER HP DESINJET T520  A-1|Patrimonial|1|0,00|
+|9/000000151|SCANER EPSON A3|Patrimonial|1|0,00|
+|9/000000156|ORDINADOR HP|Patrimonial|1|0,00|
+|9/000000157|DISC DUR SEAGATE|Patrimonial|1|0,00|
+|9/000000160|ORDINADOR HP|Patrimonial|1|0,00|
+|9/000000165|ORDINADOR HP PRODESK|Patrimonial|1|2.383,20|
+|9/000000168|IMPRESSORA LASER HP|Patrimonial|1|0,00|
+|9/000000173|ORDINADOR HP PRODESK|Patrimonial|1|2.383,20|
+|9/000000190|ORDINADOR HP PRODESK|Patrimonial|1|2.383,20|
+|9/000000193|ORDINADOR HP PRODESK|Patrimonial|1|2.383,20|
+|9/000000199|ORDINADOR HP PORTATIL GRIS|Patrimonial|1|0,00|
+||**Tota**|**l: 2.5. Equipos para proceso**|**de información**|**11.916,00**|
+|**2.7. Otros bienes m**|**uebles**||||
+|9/000000001|NEVERA VACUNAS NEVIR|Patrimonial|1|0,00|
+|9/000000007|OTOSCOPI|Patrimonial|1|0,00|
+|9/000000008|TENSIOMETRO|Patrimonial|1|0,00|
+|9/000000019|TELEVISIÓ PLANA BOQO|Patrimonial|1|0,00|
+|9/000000020|PLAYSTATION 3|Patrimonial|1|0,00|
+|9/000000021|ALTAVEUS WORTER NEGRES|Patrimonial|1|0,00|
+|9/000000026|FUTBOLIN|Patrimonial|1|0,00|
+|9/000000029|MICROONES HKOENING|Patrimonial|1|0,00|
+|9/000000033|ENQUADERNADORA|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **14/16**
+
+<!-- pàgina 16 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000036|FOTOCOPIADORA BIZHUB C350|Patrimonial|1|0,00|
+|9/000000041|SECADORS DE MÀ|Patrimonial|2|0,00|
+|9/000000042|ASCENSOR AQUÀTIC HIDRÀULIC|Patrimonial|1|11.658,60|
+|9/000000044|PORTAPALETS|Patrimonial|1|0,00|
+|9/000000045|DEPURADORA PISCINA|Patrimonial|1|0,00|
+|9/000000052|IMPRESSORA HP DESINGJET BLAU|Patrimonial|1|0,00|
+|9/000000070|ESCALA D'ALUMINI|Patrimonial|1|0,00|
+|9/000000080|PLAYSTATION|Patrimonial|1|0,00|
+|9/000000081|TV SAMSUNG|Patrimonial|1|0,00|
+|9/000000089|PROJECTOR DE VÍDEO EPSON EB527|Patrimonial|1|0,00|
+|9/000000090|PANTALLA DE VÍDEO|Patrimonial|1|0,00|
+|9/000000096|IMPRESSORA HP DESINGJET BLAU|Patrimonial|1|0,00|
+|9/000000109|ARMARI D'ACER INOXIDABLE|Patrimonial|1|0,00|
+|9/000000111|NEVERA BEGUDES INFRICO|Patrimonial|1|0,00|
+|9/000000112|ASCENSOR AQUÀTIC HIDRÀULIC|Patrimonial|1|11.658,60|
+|9/000000118|PORTÀTIL AIRE CONDICIONAT|Patrimonial|1|0,00|
+|9/000000124|ELECTROCARDIOGRAFO|Patrimonial|1|0,00|
+|9/000000128|NEVERA CORBERO|Patrimonial|1|0,00|
+|9/000000129|BASCULA I TALLIMETRO|Patrimonial|1|0,00|
+|9/000000132|EQUIPS DE SO|Patrimonial|1|0,00|
+|9/000000135|APARELL DESFIBRIL.LADOR|Patrimonial|4|0,00|
+|9/000000184|DESTRUCTORA DE DOCUMENTS|Patrimonial|1|0,00|
+|9/000000186|PLASTIFICADORA A3 FELLOWES<br>SATURRI 3i|Patrimonial|1|0,00|
+|9/000000187|FAX BROTHER|Patrimonial|1|0,00|
+|9/000000188|SCANER HP ENVY 5540|Patrimonial|1|0,00|
+|9/000000191|INPRESORA D'ETIQUETES|Patrimonial|1|0,00|
+|9/000000209|IMPRESSORA LASER RICOH|Patrimonial|1|0,00|
+|9/000000212|NEVERA CROLLS|Patrimonial|1|0,00|
+|9/000000213|MICROONES PANASONIC|Patrimonial|1|0,00|
+|9/000000222|PILONA CARRER JOAN PALAU|Patrimonial|1|4.752,00|
+|9/000000223|CORTINES CASAL DE PUIGDELFI|Patrimonial|1|6.480,60|
+|9/000000224|PILONA CARRER ANGEL VALLS|Patrimonial|1|3.072,90|
+|9/000000225|PERGOLA BIOCLIMATICA CASAL<br>PERAFORT|Patrimonial|1|18.053,00|
+|9/000000226|CAMP FUTBOL  JUVENIL|Patrimonial|1|11.876,56|
+|9/000000227|MUR CONTENCIÓ-PAVIMENTACIO PISTA<br>SKATE|Patrimonial|1|17.261,80|
+|9/000000228|LONA REMOLC AJUNTAMENT|Patrimonial|1|1.295,90|
+|9/000000229|CARRO SULFATADORA|Patrimonial|1|0,00|
+|9/000000230|FORMIGONERA GROGA|Patrimonial|1|0,00|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **15/16**
+
+<!-- pàgina 17 -->
+
+**Ajuntament de Perafort** 
+
+### **Inventari estàtic bàsic per Classificació Patrimonial** 
+
+A Data: 29/10/2020 
+
+Import: euros 
+
+||**Actiu**|||**Valor Actual**|
+|---|---|---|---|---|
+|**Nombre**|**Denominació**|**Calificación Jurídica**|**Nombre Actius**||
+|9/000000231|BARBACOES|Patrimonial|9|0,00|
+|9/000000232|ESCENARI DESMUNTABLE|Patrimonial|1|0,00|
+|9/000000233|CARRO TAULES GRISES PLEGABLES|Patrimonial|1|0,00|
+|9/000000234|CARRO NEGRE|Patrimonial|1|0,00|
+|9/000000235|CARRETILLA ELEVADORA|Patrimonial|1|3.630,00|
+|9/000000236|CARRO GRIS|Patrimonial|1|0,00|
+|9/000000237|CADIRES DE FUSTA PLEGABLES|Patrimonial|25|0,00|
+|9/000000280|NEVERA|Patrimonial|1|0,00|
+|9/000000281|FOTOCOPIADORA RICOH ATICIO 3026|Patrimonial|1|0,00|
+|9/000000285|IMPRESSORA MULTIFUNCIÓN  HP ENVI<br>4520|Patrimonial|1|0,00|
+|9/000000286|PRESTATGERIES METALICAS|Patrimonial|10|0,00|
+|9/000000287|ALTAVEUS NEGROS PORTABLES|Patrimonial|2|0,00|
+|9/000000288|ALTAVEU ALT NEGRO|Patrimonial|1|0,00|
+|9/000000289|PANTALLA PORTATIL STAR SILVER|Patrimonial|1|0,00|
+|9/000000290|CAJA DE MEZCLAS LAX 602|Patrimonial|1|0,00|
+|9/000000291|CAJA DE MEZCLAS XENYX X1204 USB|Patrimonial|1|0,00|
+|9/000000292|CONTROL VOLUMEN|Patrimonial|1|0,00|
+|9/000000293|ALTAVEU MAKIE ACTIVE|Patrimonial|1|0,00|
+|9/000000294|JOC DE MICROFONOS|Patrimonial|1|0,00|
+|9/000000295|JOC DE MICROFONOS|Patrimonial|3|0,00|
+|9/000000296|CAFETERA|Patrimonial|1|0,00|
+|9/000000298|MICROONDAS DAEWO|Patrimonial|1|0,00|
+|9/000000301|TELEVISION RE|Patrimonial|1|0,00|
+|9/000000302|CARRO LIMPIEZA|Patrimonial|1|0,00|
+|9/000000304|CADIRA DE RODES|Patrimonial|2|0,00|
+|9/000000306|NEVERA TEKA|Patrimonial|2|0,00|
+|9/000000307|ARMARI CON PERSIANAS|Patrimonial|3|0,00|
+|9/000000310|MAQUINA PESAS|Patrimonial|1|0,00|
+|9/000000311|MANCUERNAS|Patrimonial|1|0,00|
+|||**Total: 2.7. Otros**|**bienes muebles**|**89.739,96**|
+|||**Total:**|**2. Béns Mobles**|**155.611,96**|
+|||**Total Inv**|**entario general:**|**10.236.345,83**|
+||||**TOTAL:**|**10.236.345,83**|
+
+
+Model: **ACTESCPBA** 
+
+Pàgina: **16/16**
+
+<!-- pàgina 18 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+## **CONSTRUCCIONS** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 19 -->
+
+#### **Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000001<br>ESPAI CULTURAL POLIVALENT de PUIGDELFI EN<br>Nombre:<br>CARRER NOU 28 - 2319314CF5621G<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:  SALA POLIVALENT<br>Superficie construida :  94,00<br>Plantas  1  Superficie por planta:   94,00<br>Fecha de construcción  31/12/2010<br>Catastro:<br>Referencia:  2319314CF5621G  Valor:  0,00 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2010<br>   Datos económicos:<br>Valor económico:  121.048,02 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 1  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 20 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000001</u> ESPAI CULTURAL POLIVALENT de PUIGDELFI EN** Nombre: **CARRER NOU 28 - 2319314CF5621G** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+En un dels espais es troba la sala polivalent de Puigdelfí, destinada a albergar exposicions, reunions, tallers, etc. Al seu costat, l’Espai Municipal, que alberga les oficines que l’Ajuntament de Perafort té a Puigdelfí. També posseeix una sala on es realitzen xerrades i tallers. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CATASTRO||Imagen|PLANO CULT.jpg||
+|FOTO||Imagen|2319314CF5621G.jpg||
+|FOTO AÉREA||Imagen|2319314CF5621G.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 21 -->
+
+#### **Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Altres  1/000000002<br>PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG<br>Nombre:<br>PORTETES PALLAR 1227 - 2619406CF5621N<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  1.486,00<br>Plantas  1  Superficie por planta:   1.486,00<br>Fecha de construcción  31/12/2000<br>Catastro:<br>Referencia:  2619406CF5621N  Valor:  388.828,95 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2000<br>   Datos económicos:<br>Valor económico:  334.016,07 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 3  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 22 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000002</u> PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG** Nombre: **PORTETES PALLAR 1227 - 2619406CF5621N** 
+
+##### **Dependencias:** 
+
+|**Dependencias**|
+|---|
+
+
+Ubicación general VESTUARI SALVAVIDES BAR MAGATZEM 
+
+##### **Observaciones:** 
+
+L’espai comprèn la piscina municipal de Puigdelfí, un servei de bar i la pista poliesportiva adjunta. Les instal·lacions de la piscina compten també amb vestuaris. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2619406CF5621N.jpg||
+|FOTO AEREA||Imagen|2619406CF5621N.jpg||
+|CATASTRO||Imagen|2619406CF5621NFE.<br>jpg||
+|FOTO PISCINES||Imagen|2020-07-15<br>11.24.05.jpg||
+
+
+**Movimientos:** 
+
+**Página:** 4  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 23 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000003</u> CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT -** Nombre: **3715609CF5631F - 3715610CF5631F** 
+
+**Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: Superficie construida : **519,00** Plantas **3** Superficie por planta: **185,00** Fecha de construcción **31/12/2000 Catastro:** Referencia: **3715609CF5631F** Valor: **388.828,95 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **1720** Finca: **1427** Libro: **30** Asiento: **1** Folio: **47** Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1980 Datos económicos:** Valor económico: **525.580,00 €** Rentas que produce 
+
+**Página:** 6  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 24 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000003</u>** 
+
+Nombre: 
+
+**CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general PLANTA 2 - SERV. TÉCNICOS PLANTA 1 - SALÓ DE PLENS PLANTA 1 - ADMINISTRACIÓN PLANTA 1 - ALCALDIA PLANTA 1 - JUTJAT PLANTA 1 - OFFICE PLANTA BAIXA - SALÓ DE PLENS PLANTA BAIXA - ARCHIVOS PLANTA BAIXA - HALL 
+
+##### **Observaciones:** 
+
+Es tracta de l’edifici que alberga les dependències de l’Ajuntament de Perafort; consta de té plantes; a la planta baixa hi ha un garatge, l’Arxiu municipal, el despatx de l’assistenta social i una sala amb material. Al primer pis trobem les oficines d’administració i la Sala de Plens, així com el despatx de la Secretària i de l’Alcalde; finalment, al tercer pis es troben els Serveis Tècnics. 
+
+Ocupa una superficie de cincuenta y siete metros cuadrados. Linda: al frente, calle de su situación; fondo, calle Nou, número nueve, del Ayuntamiento de Perafort; derecha calle Nou, número trece, de José Veciana Gras; izquierda, calle Nou, número nueve, del Ayuntam iento de Perafort. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3715609CF5631F.jpg||
+|FOTO AEREA<br>3715609CF5631F||Imagen|3715609CF5631F.jpg||
+
+
+**Página:** 7  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 25 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000004</u> AJUNTAMENT VELL  EN  CARRER NOU 7, PERAFORT -** Nombre: **3715611CF5631F Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Suficient** Descripción: Superficie construida : **243,00** Plantas **3** Superficie por planta: **95,00** Fecha de construcción **31/12/1980 Catastro:** Referencia: **3713416CF5631D** Valor: **20.104,59 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **400** Finca: **506** Libro: **13** Asiento: **13** Folio: **36** Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1980 Datos económicos:** Valor económico: **95.644,80 €** Rentas que produce 
+
+**Página:** 9  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 26 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000004</u>** 
+
+**AJUNTAMENT VELL  EN  CARRER NOU 7, PERAFORT -** Nombre: **3715611CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+Als baixos del mateix es troba la farmàcia. 
+
+Casa situada en el pueblo de Perafort, calle Nueva, hoy de José Antonio, número uno antiguo y siete moderno, sin que conste su extensión superficial·, compuesta de planta baja y dos pisos; lindante a la derecha saliendo con viuda de Juan Vidal, hoy Manuel Manent; a la izquierda con José Vidal, hoy José Solé Vives; a la espalda con viuda de José Vidal, hoy Manel Manent,  y al frente con la calle de su situación. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3715611CF5631F.jpg||
+|FOTO AÉRIA||Imagen|3715611CF5631F.jpg||
+|CADASTRE||Imagen|3715611CF5631FWR<br>.jpg||
+|NOTASIMPLE||Documento|AYTOVELL.pdf||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 27 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000005</u> CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51,** Nombre: **PERAFORT - 3713416CF5631D** 
+
+**Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Suficient** Descripción: Superficie construida : **230,00** Plantas **2** Superficie por planta: Fecha de construcción **31/12/1880 Catastro:** Referencia: **3713416CF5631D** Valor: **35.922,39 € Límites:** Frente: Fondo: Derecha: Izquierda: 
+
+**Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **636** Finca: **941** Libro: **22** Asiento: **1** Folio: **52** Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1990 Datos económicos:** Valor económico: **90.528,00 €** Rentas que produce 
+
+**Página:** 11  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 28 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000005</u>** 
+
+Nombre: 
+
+**CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general PLANTA BAJA (ESPAI JOVE) PLANTA 1 (AULA FUTBÓL) PLANTA 1 (ESCUDERIA COSTA DAURADA) 
+
+##### **Observaciones:** 
+
+L’edifici va ser construït l’any 1880, tot i que l’aspecte actual data del 1990. Actualment acull el Centre de Joventut, així com les oficines d’algunes entitats municipals com l’Associació Esportiva Perafortbike, el Futbol Club Perafort i l’Escuderia Costa Daurada 
+
+CASA compuesta de planta baja y un piso, destinada a Clínica rural y  vivienda del médico, sita en Perafort, calle José antonio, número 49. Linda: derecha, solar del Municipio; izquierda cubierto de José Veciana Gras y detrás, con tierras de José Vidal Sardina. Superficie ciento cincuenta y nueve metros treinta y siete decímetros cuadrados. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3713416CF5631D.jpg||
+|FOTO AÉRIA||Imagen|3713416CF5631D.jpg||
+|CADASTRE||Imagen|3713416CF5631DYO.<br>jpg||
+|NOTA SIMPLE||Documento|CASA MEDICO<br>simples OCR-2.pdf||
+
+
+**Movimientos:** 
+
+**Página:** 12  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 29 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000006</u> ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA** Nombre: **CATALUNYA, PERAFORT - 3914902CF5631S Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: Superficie construida : **4.104,00** Plantas **2** Superficie por planta: Fecha de construcción **31/12/2007 Catastro:** Referencia: **3914902CF5631S** Valor: **952.292,50 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2007 Datos económicos:** Valor económico: **1.960.620,00 €** Rentas que produce 
+
+**Página:** 14  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 30 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000006</u>** 
+
+Nombre: 
+
+**ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general AULA DE MUSICA <u>SALA DE MESTRES</u> 
+
+##### **Observaciones:** 
+
+L’escola Josep Veciana és un centre de titularitat pública que depèn del departament d’Educació. En l’actualitat hi ha 173 alumnes i 16 mestres a l’escola, amb una proporció aproximada de 17 alumnes per classe. tot i que en les classes de 4t, 5è i 6è són més nombroses. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3914902CF5631S.jpg||
+|FOTO AÉRIA||Imagen|3914902CF5631S.jpg||
+|CADASTRE||Imagen|3914902CF5631SIG.j<br>pg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 31 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000007<br>ESCOLA BRESSOL MAR BRAVA EN AVINGUDA<br>Nombre:<br>CATALUNYA 13, PERAFORT - 4013401CF5641C<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  1.537,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/2010<br>Catastro:<br>Referencia:  4013401CF5641C  Valor:  400.864,11 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2010<br>   Datos económicos:<br>Valor económico:  1.260.340,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 16  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 32 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000007</u>** 
+
+**ESCOLA BRESSOL MAR BRAVA EN AVINGUDA** Nombre: **CATALUNYA 13, PERAFORT - 4013401CF5641C** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** Ubicación general CLASE BALENES CLASE DOFINS CLASE PETXINES CLASE  TAURONS CLASE TORTUGUES COCINA DIRECCIÓ <u>SALA TRABAJO</u> 
+
+**Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|FOTO||Imagen|BRESSOL.JPG||
+|FOTO AERIA||Imagen|4013401CF5641C.jpg||
+|CADASTRE||Imagen|4013401CF5641CDR.<br>jpg||
+
+
+**Movimientos:** 
+
+**Página:** 17  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 33 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000009<br>MAGATZEM EN CARRER JOAN FUSTER 27 (B) ,<br>Nombre:<br>PERAFORT- 3919207CF5631H<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Patrimonial<br>Epígrafe<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  70,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/2006<br>Catastro:<br>Referencia:  3919207CF5631H  Valor:  7.420,30 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2006<br>   Datos económicos:<br>Valor económico:  29.120,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 19  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 34 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Tipo de activo: **Edifici** 
+
+Núm. Ficha: **<u>1/000000009</u>** 
+
+**MAGATZEM EN CARRER JOAN FUSTER 27 (B) , PERAFORT- 3919207CF5631H** 
+
+Nombre: 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04425.JPG||
+|FOTO AERIA||Imagen|3919207CF5631H.jpg||
+|CADASTRE||Imagen|3919207CF5631HRX.<br>jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 35 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000010</u> PISCINES I CAMP DE FUTBOL  EN AVINGUDA** Nombre: **CATALUNYA, PERAFORT - 3913101CF5631S Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: **El solar comprèn dues instal.lacions esportives municipals: la piscina de Perafort i el camp de futbol.** Superficie construida : **6.386,00** Plantas **1** Superficie por planta: Fecha de construcción **31/12/2006 Catastro:** Referencia: **3913101CF5631S** Valor: **188.659,04 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2006 Datos económicos:** Valor económico: **357.170,03 €** Rentas que produce 
+
+**Página:** 21  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 36 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000010</u>** 
+
+Nombre: 
+
+### **PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** 
+
+##### **Dependencias:** 
+
+|**Dependencias**|
+|---|
+
+
+|Ubicación general|
+|---|
+|VESTUARIOS|
+|MAGATZEM PL BAJA VESTUARI|
+|VESTUARIS CAMP FUTBOL|
+
+
+##### **Observaciones:** 
+
+El solar comprèn dues instal.lacions esportives municipals: la piscina de Perafort i el camp de futbol. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3913101CF5631S.jpg||
+|CADASTRE||Imagen|3913101CF5631SIG.j<br>pg||
+|FOTO CAMP<br>FUTBOL||Imagen|DSC04372.JPG||
+|F. AÉREA||Imagen|AEREA<br>PISCINAS.JPG||
+|FOTO<br>VESTUARIS<br>CAMP FUTBOL||Documento|DSC04373.JPG||
+
+
+**Página:** 22  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 37 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000011</u> CEMENTERI VELL I NOU EN CARRER NOU 92, PERAFORT** Nombre: **- 3408302CF5630G - 43105A01400029 Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: **Vell i Nou cementeri** Superficie construida : **1.284,00** Plantas **1** Superficie por planta: Fecha de construcción **31/12/1985 Catastro:** Referencia: **3408302CF5630G** Valor: **188.659,04 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **2320** Finca: **2558** Libro: **47** Asiento: **1** Folio: **77** Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1985** 
+
+**Datos económicos:** Valor económico: **359.933,00 €** Rentas que produce 
+
+**Página:** 24  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 38 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000011</u>** 
+
+Nombre: 
+
+**CEMENTERI VELL I NOU EN CARRER NOU 92, PERAFORT - 3408302CF5630G - 43105A01400029** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+Construcció que alberga el les dependències del cementiri municipal de Perafort. Part de la instal·lació  renovada i ampliada l’any 2013. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3408302CF5630G<br>CEMENTERIO.jpg||
+|FOTO AERIA||Imagen|3408302CF5630G.jpg||
+|CADASTRE||Imagen|3408302CF5630GOL.<br>jpg||
+|CADASTRE NOU<br>CEMENTERI||Imagen|43105A01400029NO<br>U CEMENTERI.jpg||
+|NOTA SIMPLE||Documento|CEMENTERI<br>PERAFORT.pdf||
+
+
+**Movimientos:** 
+
+**Página:** 25  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 39 -->
+
+**Ajuntament de Perafort** 
+
+|Clasificación<br>Tipo de activo|Patrimonial:<br>:|**1.4 Construcci**<br>**Edifici**|**ones**|Núm. Ficha:<br>**1/000000012**|
+|---|---|---|---|---|
+|Nombre:||**DIPÒSITS D'AI**<br>**(B), PERAFOR**|**GUA EN  CAR**<br>**T - 3817609CF**|**RER DR VALLESPINOSA 2**<br>**5631F**|
+|**Datos Descript**|**ivos:**<br>**Inmuebles**||Clasificación|Jurídica<br>**Dominio Público, Servicio**|
+|Epígrafe<br>Ref anterior:|||Estado:|**Público**<br>**Bé**|
+|Descripción:|**El solar com**<br>**i el camp de**|**prèn dues instal.l**<br>**futbol.**|**acions esportive**|**s municipals: la piscina de Perafort**|
+|Superficie con<br>Plantas|struida :|**96,00**<br>**1**|Superficie po|r planta:<br>**96,00**|
+|Fecha de cons|trucción|**31/12/2000**|||
+|**Catastro:**<br>Referencia:|**3817609C**|**F5631F**||Valor:<br>**1.547,63 €**|
+|**Límites:**<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:|||||
+|**Registro de la**|**Propiedad:**||||
+|Registro:|||||
+|Tomo:|||Finca:||
+|Libro:<br>Folio:|||Asiento:<br>Sección:||
+|**Adquisición:**|||||
+|Título:|**Adquisición**|**a título oneroso**||Fecha:<br>**31/12/2000**|
+|**Datos económ**|**icos:**||||
+|Valor económi|co:<br>**2.9**|**29,97 €**|Rentas que|produce|
+
+
+**Página:** 27  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 40 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Tipo de activo: **Edifici** 
+
+Núm. Ficha: **<u>1/000000012</u>** 
+
+**DIPÒSITS D'AIGUA EN  CARRER DR VALLESPINOSA 2** Nombre: **(B), PERAFORT - 3817609CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3817609CF5631F.jpg||
+|FOTO AERIA||Imagen|3817609CF5631F.jpg||
+|CADASTRE||Imagen|3817609CF5631FDR.<br>jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 41 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000013</u> CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ** Nombre: **EN  CARRER NOU 37 - 2410104CF5621G Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: Superficie construida : **581,00** Plantas **1** Superficie por planta: Fecha de construcción **31/12/1989 Catastro:** Referencia: **2410104CF5621G** Valor: **562.991,12 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1989 Datos económicos:** Valor económico: **483.626,73 €** Rentas que produce 
+
+**Página:** 29  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 42 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000013</u>** 
+
+Nombre: 
+
+**CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ EN  CARRER NOU 37 - 2410104CF5621G** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** Ubicación general PLANTA BAIX CONSULTORI MEDICO CONSULTORI INFERMERA BIBLIOTECA ANTIGA 
+
+##### **Observaciones:** 
+
+L’edifici alberga les instal·lacions del Casal de Puigdelfí; compta amb servei de bar i una sala de ball, amb escenari. En una de les dependències del casal també passa consulta de metge de forma setmanal. 
+
+SUBSTITUCIO COBERTA EN 2018: 67589.8 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imagen  2410104CF5621G.jpg<br>FOTO AERIA  Imagen  2410104CF5621G.jpg<br>CADASTRE  Imagen  2410104CF5621GQO<br>.jpg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 30  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 43 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000014<br>CONSULTORI MÈDIC  EN  CARRER COMELLAR,<br>Nombre:<br>PERAFORT - 3713415CF5631D<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  174,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/1956<br>Catastro:<br>Referencia:  3713415CF5631D  Valor:  142.981,80 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/1956<br>   Datos económicos:<br>Valor económico:  122.825,78 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 32  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 44 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000014</u>** 
+
+Nombre: 
+
+**CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general CONSULTORI ENFERMERI COSULTORI MEDICO <u>SALA DE ESPERA</u> 
+
+**Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|CONSULTORI.JPG||
+|FOTO AERIA||Imagen|3713415CF5631D.jpg||
+|CADASTRE||Imagen|3713415CF5631DBO.<br>jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 45 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000015<br>CASA DELS MESTRES  EN  CARRER CODONY 12,<br>Nombre:<br>PERAFORT - 3815608CF5631F<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  159,00<br>Plantas  2  Superficie por planta:   80,00<br>Fecha de construcción  31/12/1968<br>Catastro:<br>Referencia:  3815608CF5631F  Valor:  35.555,43 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/1968<br>   Datos económicos:<br>Valor económico:  130.380,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 34  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 46 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000015</u>** 
+
+**CASA DELS MESTRES  EN  CARRER CODONY 12,** Nombre: **PERAFORT - 3815608CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general PLANTA 1, GRUP ESCENIC PLANTA BAJA 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|FOTO||Imagen|3815608CF5631F.jpg||
+|FOTO AERIA||Imagen|3815608CF5631F.jpg||
+|CADASTRE||Imagen|3815608CF5631FJR.j<br>pg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 47 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000016<br>ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT -<br>Nombre:<br>3816804CF5631F<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  171,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/1970<br>Catastro:<br>Referencia:  3816804CF5631F  Valor:  46.564,46 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/1970<br>   Datos económicos:<br>Valor económico:  67.305,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 36  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 48 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000016</u>** 
+
+**ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT -** Nombre: **3816804CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+|Ubicación general|
+|---|
+|AULA RESTAURACIÓ DE MOBLES|
+|CUINA|
+
+
+##### **Observaciones:** 
+
+L’edifici consta de dues sales simètriques, separades per uns WC. A l’exterior es troba un pati obert. En el seu origen aquesta instal.lació albergava l’antiga escola bressol de Perafort. 
+
+|**Adjuntos:**|
+|---|
+
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|3816804CF5631F.jpg||
+|FOT AERIA||Imagen|3816804CF5631F.jpg||
+|CADASTRE||Imagen|3816804CF5631FJR.j<br>pg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 37  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 49 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000031</u> BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA,** Nombre: **PERAFORT - 3914902CF5631S Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: **Ubicada en Escola pública Josep Veciana** Superficie construida : **4.104,00** Plantas **2** Superficie por planta: Fecha de construcción **31/12/2007 Catastro:** Referencia: **3914902CF5631S** Valor: **952.292,50 € Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2007 Datos económicos:** Valor económico: **73.800,00 €** Rentas que produce 
+
+**Página:** 38  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 50 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000031</u>** 
+
+Nombre: 
+
+**BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+L’escola Josep Veciana és un centre de titularitat pública que depèn del departament d’Educació. En l’actualitat hi ha 173 alumnes i 16 mestres a l’escola, amb una proporció aproximada de 17 alumnes per classe. tot i que en les classes de 4t, 5è i 6è són més nombroses. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO FACAHDA||Imagen|DSC04375.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 39  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 51 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br>Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000032<br>ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 -<br>Nombre:<br>2319314CF5621G<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:  ESPAI MUNICIPAL<br>Superficie construida :  78,00<br>Plantas  1  Superficie por planta:   78,00<br>Fecha de construcción  31/12/2010<br>Catastro:<br>Referencia:  2319314CF5621G  Valor:  0,00 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2010<br>   Datos económicos:<br>Valor económico:  63.960,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 40  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 52 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000032</u>** 
+
+**ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 -** Nombre: **2319314CF5621G** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general <u>SALA DE JUNTES</u> 
+
+##### **Observaciones:** 
+
+l’Espai Municipal, que alberga les oficines que l’Ajuntament de Perafort té a Puigdelfí. També posseeix una sala on es realitzen xerrades i tallers. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO FACHADA||Imagen|SPAI  MUNICIPAL<br>AYTO PUIDELFI.JPG||
+|CATASTRO||Imagen|PLANO AYTO<br>PUIDELFI.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 41  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 53 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br>Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000033<br>ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 -<br>Nombre:<br>2319314CF5621G<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:  ASSOCIACIÓ DONES<br>Superficie construida :  78,00<br>Plantas  1  Superficie por planta:   78,00<br>Fecha de construcción  31/12/2010<br>Catastro:<br>Referencia:  2319314CF5621G  Valor:  63.938,19 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2010<br>   Datos económicos:<br>Valor económico:  51.168,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 42  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 54 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000033</u>** 
+
+Nombre: 
+
+**ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO FACHADA||Imagen|DSC04450.JPG||
+|PLANO||Imagen|PLANO DONAS.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 43  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 55 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000036<br>CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN<br>Nombre:<br>PALAU, 1 - 3816807CF5631F<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie construida :  1.283,00<br>Plantas  2  Superficie por planta:<br>Fecha de construcción  31/12/2008<br>Catastro:<br>Referencia:  Valor:   €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2008<br>   Datos económicos:<br>Valor económico:  1.052.060,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 44  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 56 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000036</u>** 
+
+**CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN** Nombre: **PALAU, 1 - 3816807CF5631F** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+Ubicación general SALA VIDEO <u>SALA ACTES</u> 
+
+##### **Observaciones:** 
+
+L’edifici alberga les instal.lacions del Casal Municipal de Perafort. S’hi troba una sala-bar, sala de ball, sala de TV pels socis i oficines al primer pis. Als baixos de l’edifici també s’hi troba l’oficina de Correos de Perafort. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|FotoFachada<br>CASAL.jpg||
+|CATASTRO||Imagen|3816807CF5631F_C<br>CASAL.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 45  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 57 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000039<br>Nombre:  CEMENTERI PUIGDELFI - 43105A00100074<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  345,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/1985<br>Catastro:<br>Referencia:  43105A00100074  Valor:  2.460,58 €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/1983<br>   Datos económicos:<br>Valor económico:  107.640,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 46  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 58 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000039</u>** Nombre: **CEMENTERI PUIGDELFI - 43105A00100074** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+Construcció que alberga el les dependències del cementiri municipal de Perafort. Part de la instal·lació  renovada i ampliada l’any 2013. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|CEMENTERI<br>PUIGDELFI.jpg||
+|CADASTRE||Imagen|43105A001000740<br>CEMENTERI<br>PUIGDELFI.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 47  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 59 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br>Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000040<br>EXCORXADOR, CARRER VENT, PUIGDELFI -<br>Nombre:<br>2221303CF5622A<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  28,00<br>Plantas  1  Superficie por planta:<br>Fecha de construcción  31/12/1970<br>Catastro:<br>Referencia:  2221303CF5622A  Valor:   €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/1970<br>   Datos económicos:<br>Valor económico:  17.026,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 48  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 60 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000040</u>** 
+
+**EXCORXADOR, CARRER VENT, PUIGDELFI -** Nombre: **2221303CF5622A** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+Construcció que alberga el les dependències del cementiri municipal de Perafort. Part de la instal·lació  renovada i ampliada l’any 2013. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|EXC.JPG||
+|CADASTRE||Imagen|2221303CF5622A000<br>1PKEscorxador.jpg||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 49  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 61 -->
+
+**Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Edifici  1/000000063<br>Nombre:  LOCAL EN CANTODADA C/COLÓN I C/SOLANS<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie construida :  250,00<br>Plantas  1  Superficie por planta:   250,00<br>Fecha de construcción  31/12/2008<br>Catastro:<br>Referencia:  Valor:   €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2007<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 50  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 62 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Edifici** **<u>1/000000063</u>** Nombre: **LOCAL EN CANTODADA C/COLÓN I C/SOLANS** 
+
+**Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+El local pertany a l’Ajuntament per una permuta amb Promociones Roma 77, SL, amb data 29 de març de 2007. Sentència definitiva el 29 d’abril de 2019 per ordre del Jutjat de Primera Instància núm. 3 de Tarragona. 
+
+|**Adjuntos:**|||
+|---|---|---|
+|**Descripción**|**Fecha**<br>**Tipo**<br>**Fic**|**hero**<br>**Imagen**|
+|**Movimientos:**|||
+|**Nº de versión**|**Fecha del**<br>**movimiento**<br>**Motivo**<br>**modificación**|**Descripción**|
+|1|<br>31/12/2019|Alta inicial de activos|
+
+
+**Página:** 51  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 63 -->
+
+#### **Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Altres  1/000000080<br>Nombre:  DEPURADORA DE TORRENT  - 2715101CF5621S<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie construida :  240,00<br>Plantas  1  Superficie por planta:   240,00<br>Fecha de construcción  31/12/2009<br>Catastro:<br>Referencia:  Valor:   €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2009<br>   Datos económicos:<br>Valor económico:  118.420,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 52  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 64 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000080</u>** Nombre: **DEPURADORA DE TORRENT  - 2715101CF5621S** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imagen|DEPURADORA DE<br>TORRENT.JPG||
+|FOTO FACHADA||Imagen|DSC04699.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 53  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 65 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000082</u>** Nombre: **PISTES DE PADDEL  - 3914902CF5631S Datos Descriptivos: Inmuebles** Clasificación Jurídica **Dominio Público, Servicio** Epígrafe **Público** Ref anterior: Estado: **Bé** Descripción: Superficie construida : **400,00** Plantas **1** Superficie por planta: **400,00** Fecha de construcción **31/12/2019 Catastro:** Referencia: Valor: **€ Límites:** Frente: Fondo: Derecha: Izquierda: **Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019 Datos económicos:** Valor económico: **127.264,00 €** Rentas que produce 
+
+**Página:** 54  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 66 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000082</u>** Nombre: **PISTES DE PADDEL  - 3914902CF5631S** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04701.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 55  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 67 -->
+
+**Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.4 Construcciones  Núm. Ficha:<br>Tipo de activo:  Altres  1/000000083<br>Nombre:  PISTE DE SKATE  - 4013401CF5641C<br>   Datos Descriptivos:<br>Inmuebles  Clasificación Jurídica Dominio Público, Servicio<br>Epígrafe  Público<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie construida :  600,00<br>Plantas  1  Superficie por planta:   600,00<br>Fecha de construcción  31/12/2015<br>Catastro:<br>Referencia:  4013401CF5641C  Valor:   €<br>   Límites:<br>Frente:<br>Fondo:<br>Derecha:<br>Izquierda:<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Adquisición a título oneroso Fecha:  31/12/2015<br>   Datos económicos:<br>Valor económico:  57.000,00 €  Rentas que produce<br><!-- End of picture text -->
+
+**Página:** 56  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 68 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.4 Construcciones** Núm. Ficha: Tipo de activo: **Altres** **<u>1/000000083</u>** Nombre: **PISTE DE SKATE  - 4013401CF5641C** 
+
+##### **Dependencias:** 
+
+**<mark>Dependencias</mark>** 
+
+<u>Ubicación general</u> 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04706.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 57  / 57 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 69 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **SOLARS** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 70 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars SÒL EN  CARRER DE L'ALZINAR, PARC. 2 -** Nombre: **2703402CF5620S** 
+
+Núm. Ficha: **<u>1/000000023</u>** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: **10% Aprofitament mig - PP SECTOR 10 PARCEL. 2** Superficie: **8.569,0000 Metres quadrats Catastro:** Referencia: **2703402CF5620S** Valor: 
+
+Valor: **19.428,70 €** 
+
+|**Registro de la**|**Propiedad:**||
+|---|---|---|
+|Registro:|**REGISTRE PROPIETAT TARRAGONA**||
+|Tomo:<br>Libro:|**2050**<br>**36**|Finca:<br>**1686**<br>Asiento:<br>**1**|
+|Folio:|**127**|Sección:|
+|**Adquisición:**|||
+|Título:|**Temps immemorial**|Fecha:|
+|**Datos económ**|**icos:**||
+|Valor económi|co:<br>**36.782,50€**|Rentas que produce|
+
+
+##### **Observaciones:** 
+
+FINCA ADJUDICADA DOS. PARCELA que se señala con el NUMERO 2: PORCION DE TERRENO sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del Sector 10, de forma rectangular y superficie ocho mil quinientos sesenta y cinco metros cuatro decimetros cuadrados. Calificado se suelo industrial. LINDA: al Este, por donde tiene su entranda, con calle A en proyecto; al Sur, con calle F en proyecto; al Oeste, con calle B en proyecto; y al Norte, con parcela resultante 4B. Tiene un coeficiente de participación 
+
+en la reparcelación de CUATRO ENTEROS SETENTA Y SIETE CENTESIMAS POR CIENTO. 
+
+|**Adjuntos:**|
+|---|
+
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2703402CF5620S.jpg||
+|CADASTRE||Imatge|2703402CF5620SBJ.j<br>pg||
+
+
+**Página:** 1  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 71 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000025</u> SÒL EN  CAMÍ HORTES DE LES SOLAR PP SECTOR 10** Nombre: **PARC.13, PERAFORT - 2706403CF5620N** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **31.193,0000 Metres quadrats Catastro:** Referencia: **2706403CF5620N** Valor: **66.060,66 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **2050** Finca: **1705** Libro: **36** Asiento: **1** Folio: **167** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **128.818,29€** Rentas que produce 
+
+##### **Observaciones:** 
+
+FINCA ADJUDICADA TRECE. PARCELA que se señala con el NUMERO 13: PORCION DE TERRENO sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del  Sector 10, destinada a zona verde derivada del Plan General, de forma irregular y superficie cuarenta y dos mil cuatrocientos  diecisiete metros trece decimetross cuadrados. LINDA: al Oeste, por donde tiene su entrada, y al Sur, con terrenos ubicados fuera del ámbito de planeamiento; al Norte, con finca resultante llB; y al Este, con terrenos destinados a zona verde procedentes del Plan Parcial. 
+
+|**Adjuntos:**<br>|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|FOTO AERIA||Imatge|2706403CF5620N.jpg||
+|CADASTRE||Document|2706403CF5620NZO.<br>jpg||
+|NOTA SIMPLE||Document|SUELO EN  CAMÍ<br>HORTES DE LES<br>SOLAR PP SECTOR<br>10 PARC.13,<br>PERAFORT -<br>2706403CF5620N.pdf||
+
+
+##### **Movimientos:** 
+
+**Página:** 3  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 72 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000026</u> SÒL EN TORRENTERA 1314  SAU 11, CN-240, PERAFORT** Nombre: **- 2715108CF5621S** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: **Porció terreny La Xacona** Superficie: **3.834,0000 Metres quadrats Catastro:** Referencia: **2715108CF5621S** Valor: **6.222,58 €** 
+
+##### **Registro de la Propiedad:** 
+
+
+<!-- Start of picture text -->
+Registro:  REGISTRE PROPIETAT TARRAGONA<br>Tomo:  1384  Finca:  923<br>Libro:  25  Asiento:  8<br>Folio:  161  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  12.134,03€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+situada en terme de Puigde1fí, agregat de Perafort, partida "Torrentera",coneguda com "La Chacona", identificada . como LG Torrentera 1312 i 1314. Cabuda: una hectárea, trenta-sis arees, setantaset centiarees. Confronta: al Nord, amb Andres Mula Hernández; al Sur, amb límit del sol de naturaleza urbana; al Est, amb torrent; ial'Oest, amb carretera de Tarragona a Lleida. Es fa constar que en l'expedient d'expropiació per a l'ocupació urgent de les finques afectades per les obres el Projecte: 1-T-272.M "Condicionament de la carretera N-240 de Tarragona a Sant ffiebastia. Tram: A-7-Valls",s'han afectat, de la finca descrita, set mil setze metres 1 cuadrats. Li correspon les referencies cadastrals números 2715109CF5621S0001QA i 715108CF5621S0001GA. 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  2715108CF5621SGA.<br>jpg<br>AÉREA  Imatge  2715108CF5621S.JP<br>G<br>NOTA SIMPLE  Document SUELO EN<br><!-- End of picture text -->
+
+**Página:** 5  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 73 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars** 
+
+Núm. Ficha: **<u>1/000000027</u>** 
+
+**SÒL  EN  CAMÍ MAS BLANQUET 81 - PP SECTOR 10 PARC** Nombre: **1, PERAFORT - 2803903CF5620S** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: **10% Aprofitament mig - PP SECTOR 10 PARCEL. 1** Superficie: **9.385,0000 Metres quadrats Catastro:** Referencia: **2803903CF5620S** Valor: 
+
+Valor: **21.110,63 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **2050** Finca: **1685** Libro: **36** Asiento: **1** Folio: **125** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **39.966,73€** Rentas que produce 
+
+##### **Observaciones:** 
+
+FINCA ADJUDICADA UNO. PARCELA que se señala con el NUMERO 1: PORCION DE TERRENO sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del Sector 10", de forma casi rectangular y superficie nueve mil trescientos ochenta y cinco metros noventa y nueve decímetros cuadrados. Calificado de suelo industrial.- LINDA: al Este,  por donde tiene su entranda, con el Camí de Mas Blanquet; al Sur, con calle F en 
+
+bproyecto; al Oeste, con calle A en proyecto; y al Norte, con parcela resultante 3B. Tiene un coeficiente de participación en la reparcelación de  CINCO ENTEROS VEINTITRES CENTESIMAS POR CIENTO. 
+
+|**Adjuntos:**|
+|---|
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  2803903CF5620S.jpg<br>CADASTRE  Imatge  2803903CF5620SKJ.j<br>pg<br>NOTA SIMPLE  Document SUELO  EN  CAMÍ<br><!-- End of picture text -->
+
+**Página:** 7  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 74 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars** 
+
+Núm. Ficha: **<u>1/000000028</u>** 
+
+**SÒL EN  CAMÍ MAS BLANQUET 1 N2 SECTOR 10 PARC 8,** Nombre: **PERAFORT - 3108101CF5630N** 
+
+##### **Datos Descriptivos:** 
+
+Clasificación **Patrimonial** Jurídica Estado: 
+
+Epígrafe **Immobles** 
+
+Ref anterior: Estado: Descripción: Superficie: **11.697,0000 Metres quadrats Catastro:** Referencia: **3108101CF5630N** Valor: **25.876,12 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **2050** Finca: **1694** Libro: **36** Asiento: **1** Folio: **143** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **50.458,43€** Rentas que produce 
+
+##### **Adquisición:** 
+
+##### **Datos económicos:** 
+
+##### **Observaciones:** 
+
+Troç de terra de ple domini per la donació de Rosa-Teresa Albert i Solé i Maria Montserrat Solé i Albert, practicada en virtut d’escriptura pública nº de protocol 3122, any protocol 2011, anmb data 14-122011, autoritzada a Tarragona, per Miguel Martinez Socias. 
+
+FINCA ADJUDICADA OCHO. PARCELA que se señala con el NUMERO 8: PORCION DE TERRENO 
+
+sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del Sector 10, destinada a zona verde derivada del Plan Parcial, de forma casi rectangular y superficie once mil seiscientos noventa y tres metros treinta y nueve decímetros cuadrados. LINDA: al Este, por donde tiene su entrada, con r el Cami de Mas Blanquet; al Sur, con terrenos destinados a servicios de interés publico y social; al Oeste, con calle iA en proyecto; y al Norte, con el Cami de les Hortes. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|3108101CF5630N.jpg||
+
+
+**Página:** 9  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 75 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Equipament** **<u>1/000000029</u> SÒL EN  CAMÍ MAS BLANQUET 5 N2 - PP SECTOR 10** Nombre: **PARC 7, PERAFORT  - 3108102CF5630N** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:  PP SECTOR 10 PARCEL. 7<br>Superficie:  11.461,0000 Metres quadrats<br>Catastro:<br>Referencia:  3108102CF5630N  Valor:  25.389,61 €<br>   Registro de la Propiedad:<br>Registro:  REGISTRE PROPIETAT TARRAGONA<br>Tomo:  2050  Finca:  1693<br>Libro:  36  Asiento:  1<br>Folio:  141  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  49.509,74€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+PARCELA que se señala con el NUMERO 7: PORCION DE TERRENO sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del Sector 10, destinadaa servicios de interés público y social, de forma casi rectangular y superficie once mil cuatrocientos sesenta . y tres metros sesenta y cinco decimetros cuadrados, destinada a servicios de interés público y social. LINDA: al Este, por donde tiene su entrada, con el Cami de Mas Blanquet; al Sur, con calle Den proyecto; al Oeste, con calle A en proyecto; y al Norte, con terrenos destinados a zona verde procedente del Plan Parcial. 
+
+|**Adjuntos:**|
+|---|
+
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|TODO AERIA||Imatge|3108102CF5630N.jpg||
+|CADASTRE<br>NOTA SIMPLE||Imatge<br>Document|3108102CF5630NWD<br>.jpg<br>SUELO EN  CAMÍ<br>MAS BLANQUET 5<br>N2 - PPSECTOR 10||
+
+
+**Página:** 11  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 76 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000043</u>** 
+
+Nombre: **SÒL  EN CALLE NOU 78(B), PERAFORT - 3612807CF5631B** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:  327,0000 Metres quadrats<br>Catastro:<br>Referencia:  3612807CF5631B  Valor:  8.418,95 €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  16.416,95€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  3612807CF5631BJF.j<br>pg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 13  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 77 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000044</u> SÒL BASSA COMÚ (SOTA LA RIBA 1440) EN PERAFORT** Nombre: **- 3614303CF5631S** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **424,0000 Metres quadrats Catastro:** Referencia: **3614303CF5631S** Valor: **597,27 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **1.164,15€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### PARC. ENCABALGAT 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  3614303CF5631SJG.j<br>pg<br>FOTO AERIA  Imatge  3614303CF5631S.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 14  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 78 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000046</u> SÒL  (Magatzem tractor) EN  CARRER SOLANS 6,** Nombre: **PERAFORT - 3815604CF5631F** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **201,0000 Metres quadrats Catastro:** Referencia: **3815604CF5631F** Valor: **8.326,99 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **16.237,63€** Rentas que produce 
+
+##### **Observaciones:** 
+
+Solar usat com pàrquing d’alguns vehicles de titularitat municipal, com són el tractor i el seu remolc. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|3815604CF5631F.jpg||
+|CADASTRE<br>FOTO||Imatge<br>Imatge|3815604CF5631FRR.<br>jpg<br>3815604CF5631F.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 15  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 79 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000048</u>** 
+
+Nombre: **SÒL EN PERAFORT EN ALSINELA 417 - 3818305CF5621N** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:  896,0000 Metres quadrats<br>Catastro:<br>Referencia:  3818305CF5621N  Valor:  1.373,06 €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  2.677,46€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  3818305CF5621NHE.<br>jpg<br>FOTO AERIA  Imatge  3818305CF5621N.jpg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 17  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 80 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000050</u>** 
+
+Nombre: **SÒL EN  CARRER COLOM 16  - 4012301CF5641C** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **242,0000 Metres quadrats Catastro:** Referencia: **3818305CF5621N** Valor: **3.206,92 €** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **6.253,50€** Rentas que produce 
+
+##### **Observaciones:** 
+
+Se ubica una estación de bombeo 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AERIA  Imatge  4012301CF5641C.jpg<br>FOTO  Imatge  4012301CF5641C.jpg<br>CADASTRE  Imatge  4012301CF5641CRR.<br>jpg<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+**Página:** 18  / 19 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 81 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000051</u> SÒL EN AVINGUDA CATALUNYA 20, PERAFORT  -** Nombre: **4018203CF5631H** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **1.024,0000 Metres quadrats Catastro:** Referencia: **4018203CF5631H** Valor: **18.466,91 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **36.010,47€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>foto aeria  Imatge  4018203CF5631H.jpg<br>CADASTRE  Imatge  4018203CF5631HWX<br>.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 1  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 82 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000052</u> SÒL EN AVINGUDA CATALUNYA 7 (C), PERAFORT  -** Nombre: **4118306CF5641G Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **2.900,0000 Metres quadrats Catastro:** Referencia: **4118306CF5641G** Valor: **38.432,28 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **74.942,94€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  4118306CF5641G.jpg<br>CADASTRE  Imatge  4118306CF5641GWJ<br>.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 2  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 83 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000053</u> SÒL EN AVINGUDA CATALUNYA 7 (D), PERAFORT -** Nombre: **4118307CF5641G** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **4.232,0000 Metres quadrats Catastro:** Referencia: **4118307CF5641G** Valor: **845,23 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **1.647,75€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  4118307CF5641G.jpg<br>CADASTRE  Imatge  4118307CF5641GAJ.j<br>pg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 3  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 84 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000054</u> SÒL CR PALLARESOS 7, PERAFORT (INCASOL) -** Nombre: **4214003CF5641C** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **2.491,0000 Metres quadrats Catastro:** Referencia: **4214003CF5641C** Valor: **9.177,38 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **17.895,89€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  4214003CF5641CRR.<br>jpg<br>FOTO AERIA  Imatge  4214003CF5641C<br>AERA.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 85 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000055</u> SÒL EN CR PALLARESOS 15 (INCASOL), PERAFORT  -** Nombre: **4214007CF5641C** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **3.963,0000 Metres quadrats Catastro:** Referencia: **4214007CF5641C** Valor: **14.600,52 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **28.471,01€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  4214007CF5641CJR.j<br>pg<br>FOTO AERIA  Document  4214007CF5641C<br>AEREA.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 5  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 86 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000056</u>** 
+
+Nombre: **SÒL EN  CARRER MIG 2, PUIGDELFI - 2221101CF5622A** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:  36,0000 Metres quadrats<br>Catastro:<br>Referencia:  2221101CF5622A  Valor:  7.859,86 €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  15.326,72€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  2221101CF5622A.jpg<br>CADASTRE  Imatge  2221101CF5622AUK.<br>jpg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 6  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 87 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars SÒL EN  CARRER MAJOR 18, PUIGDELFI -** Nombre: **2221103CF5622A** 
+
+Núm. Ficha: **<u>1/000000057</u>** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:  Escaleras<br>Superficie:  89,0000 Metres quadrats<br>Catastro:<br>Referencia:  2221103CF5622A  Valor:  4.146,12 €<br>   Registro de la Propiedad:<br>Registro:  REGISTRE PROPIETAT TARRAGONA<br>Tomo:  636  Finca:  939<br>Libro:  22  Asiento:  1<br>Folio:  50  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  8.084,93€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+Es correspon amb les escales que dónen a la plaça de l’Església. Ja no existeix CUBIERTO sito en Puigdelfi, municipio de Perafort, calle Mayor, número dieciocho, conocido por solar de Cal Boté -antes número 4 de policía-. Mide: ochenta y seis metros cuadrados aproximadamente. Linda: Izquierda entrando, herederos de Juan iguerola, antes Isidro Pons; derecha, Jose Magriña Vidal, antes Ramón Magriñá; fondo, Dolores Torrens Calbet, antes Joseé Pons Pons; y al frente, calle de su situación. Tiene el número de referencia catastral 2221103CF5622A0001WK 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2221103CF5622A.jpg||
+|FOTO||Imatge|2221103CF5622A.jpg||
+
+
+**Página:** 7  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 88 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000058</u>** Nombre: **SÒL EN  CARRER MIG 8, PUIGDELFI - 2221114CF5622A** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: **Escaleras** Superficie: **179,0000 Metres quadrats Catastro:** Referencia: **2221114CF5622A** Valor: **6.293,75 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **12.272,81€** Rentas que produce 
+
+**Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  2221114CF5622A.jpg<br>FOTO  Imatge  2221114CF5622A.jpg<br>CADASTRE  Imatge  2221114CF5622ATK.j<br>pg<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+**Página:** 9  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 89 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000060</u> SÒL DEL EXCORXADOR EN  CARRER VENT, PUIGDELFI -** Nombre: **2221303CF5622A** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **226,0000 Metres quadrats Catastro:** Referencia: **2221303CF5622A** Valor: **8.993,38 €** 
+
+##### **Registro de la Propiedad:** 
+
+|Registro:|**REGISTRE PROPIETAT TARR**|**AGONA**|
+|---|---|---|
+|Tomo:|**636**|Finca:<br>**939**|
+|Libro:|**22**|Asiento:<br>**1**|
+|Folio:|**50**|Sección:|
+|**Adquisición:**|||
+|Título:|**Temps immemorial**|Fecha:|
+|**Datos económ**|**icos:**||
+|Valor económi|co:<br>**17.537,09€**|Rentas que produce|
+
+
+##### **Observaciones:** 
+
+SOLAR cubierto con instalaciones propias para matadero sito en las afueras del barrio de Puigdelfí, agregado de Perafort. Linda, derecha con desagüe; izquierda y detrás con terrenos del municipio conocidos por "Corta de Puigdelfí". De superficie treinta metros cuadrados. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2221303CF5622A.jpg||
+|CADASTRE<br>FOTO||Imatge<br>Imatge|2221303CF5622APK.<br>jpg<br>2221303CF5622A.jpg||
+
+
+**Página:** 11  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 90 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000061</u> SÒL EN  CARRER MOLI NOU 17, U.A. 9 - PARC 3,** Nombre: **PUIFDELFI - 2318502CF5621N** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **275,0000 Metres quadrats Catastro:** Referencia: **2318502CF5621N** Valor: **3.400,70 €** 
+
+##### **Registro de la Propiedad:** 
+
+
+<!-- Start of picture text -->
+Registro:  REGISTRE PROPIETAT TARRAGONA<br>Tomo:  2166  Finca:  2254<br>Libro:  42  Asiento:  1<br>Folio:  55  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  6.631,36€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+TRES .- PORCION DE TERRENO , que constituye la PARCELA NUMERO TRES , integrada en la MANZANA identificada como "ILLA-2", en Puigdelfí , término municipal de Perafort. Corresponde al diez por ciento de aprovechamiento medio, objeto de cesión al Ayuntamiento de Perafort . De superficie DOSCIENTOS SETENTA Y   CINCO METROS CON DIECIOCHO DECIMETROS CUADRADOS. LINDA : Al Norte y Este, con parcela 2 de la parcelación; al Oeste, con parce la 5 de la parcelación; y al Sur , con Carrer Molí Nou . 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**<br>**Ima**|**gen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2318502CF5621N.jpg||
+|CADASTRE||Imatge|2318502CF5621NQE.<br>jpg||
+|NOTA SIMPLE||Document|SUELO EN  CARRER<br>MOLI NOU17, U.A.9||
+
+
+**Página:** 13  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 91 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000062</u> SÒL VELL PALLISSA, CL CASTELL 18, PUIGDELFI -** Nombre: **2219202CF5621G** 
+
+|**Datos Descript**|**ivos:**||||
+|---|---|---|---|---|
+|Epígrafe<br>Ref anterior:<br>Descripción:|**Immobles**|Clasificación<br>Jurídica<br>Estado:|**Patrimonial**||
+|Superficie:<br>**Catastro:**|**60,0000 Metres quadrats**||||
+|Referencia:|**2219202CF5621G**||Valor:|**2.179,66 €**|
+|**Registro de la**|**Propiedad:**||||
+|Registro:|||||
+|Tomo:||Finca:|||
+|Libro:||Asiento:|||
+|Folio:||Sección:|||
+|**Adquisición:**|||||
+|Título:|**Temps immemorial**||Fecha:||
+|**Datos económ**|**icos:**||||
+|Valor económi|co:<br>**4.250,34€**|Rentas que pr|oduce||
+
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CADASTRE||Imatge|2219202CF5621G000<br>1WO PALISSA.jpg||
+|FOTO<br>FOTO AERIA||Imatge<br>Imatge|PALISSA.jpg<br>2219202CF5621G.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 15  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 92 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000079</u> SÒL EN TORRENTERA 1314  SAU 11, CN-240, PERAFORT** Nombre: **- 2715107CF5621S** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: **Porció terreny La Xacona** Superficie: **4.728,0000 Metres quadrats Catastro:** Referencia: **2715107CF5621S** Valor: **7.673,55 €** 
+
+##### **Registro de la Propiedad:** 
+
+|Registro:|**REGISTRE PROPIETAT TARR**|**AGONA**||
+|---|---|---|---|
+|Tomo:|**1384**|Finca:<br>**923**||
+|Libro:|**25**|Asiento:<br>**8**||
+|Folio:|**161**|Sección:||
+|**Adquisición:**||||
+|Título:|**Temps immemorial**||Fecha:|
+|**Datos económ**|**icos:**|||
+|Valor económi|co:<br>**14.963,42€**|Rentas que pro|duce|
+
+
+##### **Observaciones:** 
+
+situada en terme de Puigde1fí, agregat de Perafort, partida "Torrentera",coneguda com "La Chacona", identificada . como LG Torrentera 1312 i 1314. Cabuda: una hectárea, trenta-sis arees, setantaset centiarees. Confronta: al Nord, amb Andres Mula Hernández; al Sur, amb límit del sol de naturaleza urbana; al Est, amb torrent; ial'Oest, amb carretera de Tarragona a Lleida. Es fa constar que en l'expedient d'expropiació per a l'ocupació urgent de les finques afectades per les obres el Projecte: 1-T-272.M "Condicionament de la carretera N-240 de Tarragona a Sant ffiebastia. Tram: A-7-Valls",s'han afectat, de la finca descrita, set mil setze metres 1 cuadrats. Li correspon les referencies cadastrals números 2715109CF5621S0001QA i 715108CF5621S0001GA. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CADASTRE||Imatge|2715107CF5621S<br>torrent.jpg||
+|FOTO AERIA||Imatge|2715107CF5621S<br>AEREA.jpg||
+|NOTASIMPLE||Document|SUELOEN||
+
+
+**Página:** 17  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 93 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000085</u> PATI CARRER NOU, PARTIDA BASSOT  -  (IDUFIR):** Nombre: **43018000363440** 
+
+Núm. Ficha: **<u>1/000000085</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **1.260,0000 Metres quadrats Catastro:** Referencia: Valor: **0,00 € Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **574** Finca: **813** Libro: **20** Asiento: **2** Folio: **120** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **3.981,60€** Rentas que produce 
+
+##### **Registro de la Propiedad:** 
+
+##### **Datos económicos:** 
+
+##### **Observaciones:** 
+
+US AGRARI. 
+
+PORCION DE TERRENO o patio para edificar, situada en el término de Perafort , partida Bassot, hoy calle Nueva , de extensión superficial cuarenta y cinco metros de ancho o fachada por veintiocho de fondo, o sea mil doscientos sesenta metros cuadrados aproximadamente. Linda : al Norte o izquierda entrando, al Sur derecha, y al Este espalda con restante terrenod e los vendedores; y a Poniente o frente, con la calle Nueva , antes camino de Tarragona. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**<br>**T**|**ipo**<br>**Fic**|**hero**<br>**Imagen**|
+|---|---|---|---|
+|**Movimientos: **||||
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 94 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000086</u> TERRENY EN PARTIDA TORRENT (IDUFIR)** Nombre: **43018000371254** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **750,0000 Metres quadrats Catastro:** Referencia: Valor: **0,00 €** 
+
+
+<!-- Start of picture text -->
+   Registro de la Propiedad:<br>Registro:  REGISTRE PROPIETAT TARRAGONA<br>Tomo:  823  Finca:  1044<br>Libro:  23  Asiento:  1<br>Folio:  1  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  2.370,00€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+PORCION   DE  TIERRA ,  sita en  término  de Perafort,  partida  Torrent , de superficie setecientos cincuenta metros cuadrados .Linda  al Norte ,con  Don  antonio  Pons  y Doñau; Dolores Vidal ;al Este ,con  e lBarranco de Garidells ; al Sur, con  la  carretera  de Perafort y  al Est e ,  con la  carretera de Tarragona  a  Valls . E-xiste  contenido un paso para el abastecimiento de agua a la población y un apeadero para coches de linea. 
+
+|**Adjuntos:**<br>|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|NOTA SIMPLE||Document|Porció terreny,<br>PARTIDA TORRENT<br>(IDUFIR)<br>43018000371254.pdf||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 95 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000087</u> TERRENY EN TROS DE LA CASA -  (IDUFIR)** Nombre: **43018000249140** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **3.859,0000 Metres quadrats Catastro:** Referencia: Valor: **0,00 €** 
+
+##### **Registro de la Propiedad:** 
+
+|Registro:|**REGISTRE PROPIETAT TARR**|**AGONA**|
+|---|---|---|
+|Tomo:|**1470**|Finca:<br>**1308**|
+|Libro:|**26**|Asiento:<br>**1**|
+|Folio:|**51**|Sección:|
+|**Adquisición:**|||
+|Título:|**Temps immemorial**|Fecha:|
+|**Datos económ**<br>Valor económi|**icos:**<br>co:<br>**12.194,44€**|Rentas que produce|
+
+
+##### **Datos económicos:** 
+
+##### **Observaciones:** 
+
+Terreny situat en el terme de Perafort , partida Tros de la Casa , o Camellas, de tres mil vui t cents cinquanta nou metres quadrats. Limita al Nord amb carretera de Pallaresos , al Sud, amb solar de la futura scola a construir per la generalitat i vial de pas l 'Ajuntament, a l 'Est amb  terreny de Ma Rosa Valls Sardina ia l 'Oest amb Avinguda de Catalunya . 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|NOTA SIMPLE||Document|Terreny partida Tros<br>de la casa (IDUFIR)<br>43018000249140.pdf||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 96 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars** 
+
+Núm. Ficha: **<u>1/000000129</u>** 
+
+**SÒL DEL ESPAI, CULTURAL, MUNICIPAL, ASSOCIACIÓ** Nombre: **DONES de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: **SÓL DEL ESPAI, CULTURAL, MUNICIPAL, ASSOCIACIÓ DONES** Superficie: **1.175,0000 Metres quadrats Catastro:** Referencia: **2319314CF5621G** Valor: **25.970,54 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **50.642,55€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CADASTRE||Imatge|2319314CF5621GPO<br>.jpg||
+|F. AEIRA||Document|2319314CF5621G.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 97 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000130</u> SÒL PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG** Nombre: **PORTETES PALLAR 1227 - 2619406CF5621N** 
+
+##### **Datos Descriptivos:** 
+
+|Epígrafe<br>Ref anterior:<br>Descripción:|**Immobles**|Clasificación<br>Jurídica<br>Estado:|**Patrimonial**<br>**Bé**||
+|---|---|---|---|---|
+|Superficie:<br>**Catastro:**|**5.637,0000 Metres quadrats**||||
+|Referencia:|**2619406CF5621N**||Valor:|**27.454,61 €**|
+|**Registro de la**|**Propiedad:**||||
+|Registro:|||||
+|Tomo:||Finca:|||
+|Libro:||Asiento:|||
+|Folio:||Sección:|||
+|**Adquisición:**|||||
+|Título:|**Temps immemorial**||Fecha:||
+|**Datos económ**|**icos:**||||
+|Valor económi|co:<br>**53.536,49€**|Rentas que p|roduce||
+
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AERIA  Imatge  2619406CF5621N.jpg<br>CADASTRE  Imatge  2619406CF5621NFE.<br>jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 23  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 98 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000131</u> SÒL CASA CONSISTORIAL EN CARRER NOU 11** Nombre: **PERAFORT - 3715609CF5631F - 3715610CF5631F** 
+
+Núm. Ficha: **<u>1/000000131</u>** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **90,0000 Metres quadrats Catastro:** Referencia: **3715609CF5631F** Valor: **3.709,90 €** 
+
+|**Registro de la**|**Propiedad:**||
+|---|---|---|
+|Registro:|**REGISTRE PROPIETAT TARRAGONA**||
+|Tomo:<br>Libro:|**1720**<br>**30**|Finca:<br>**1427**<br>Asiento:<br>**1**|
+|Folio:|**47**|Sección:|
+|**Adquisición:**|||
+|Título:|**Temps immemorial**|Fecha:|
+|**Datos económ**|**icos:**||
+|Valor económi|co:<br>**7.234,30€**|Rentas que produce|
+
+
+##### **Observaciones:** 
+
+Es tracta de l’edifici que alberga les dependències de l’Ajuntament de Perafort; consta de té plantes; a la planta baixa hi ha un garatge, l’Arxiu municipal, el despatx de l’assistenta social i una sala amb material. Al primer pis trobem les oficines d’administració i la Sala de Plens, així com el despatx de la Secretària i de l’Alcalde; finalment, al tercer pis es troben els Serveis Tècnics. 
+
+Ocupa una superficie de cincuenta y siete metros cuadrados. Linda: al frente, calle de su situación; fondo, calle Nou, número nueve, del Ayuntamiento de Perafort; derecha calle Nou, número trece, de José Veciana Gras; izquierda, calle Nou, número nueve, del Ayuntam iento de Perafort. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|F.AERIA||Imatge|3715609CF5631F.jpg||
+|CADASTRE<br>3715609CF5631F||Imatge|3715609CF5631FAR.<br>jpg||
+
+
+**Página:** 24  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 99 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000132</u> SÒL AJUNTAMENT VELL  EN  CARRER NOU 7,** Nombre: **PERAFORT - 3715611CF5631F** 
+
+|**Datos Descript**|**ivos:**|||
+|---|---|---|---|
+|Epígrafe<br>Ref anterior:<br>Descripción:|**Immobles**<br>Clasificación<br>Jurídica<br>Estado:|**Patrimonial**<br>**Suficient**||
+|Superficie:<br>**Catastro:**|**95,0000 Metres quadrats**|||
+|Referencia:|**3715611CF5631F**|Valor:|**20.104,59 €**|
+|**Registro de la**|**Propiedad:**|||
+|Registro:|**REGISTRE PROPIETAT TARRAGONA**|||
+|Tomo:|**400**<br>Finca:<br>**506**|||
+|Libro:|**13**<br>Asiento:<br>**13**|||
+|Folio:|**36**<br>Sección:|||
+|**Adquisición:**||||
+|Título:|**Temps immemorial**|Fecha:||
+|**Datos económ**|**icos:**|||
+|Valor económi|co:<br>**39.203,95€**<br>Rentas que pr|oduce||
+
+
+##### **Observaciones:** 
+
+Llindante a la derecha saliendo con viuda de Juan Vidal, hoy Manuel Manent; a la izquierda con José Vidal, hoy José Solé Vives; a la espalda con viuda de José Vidal, hoy Manel Manent,  y al frente con la calle de su situación. 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AERIA  Imatge  3715611CF5631F.jpg<br>CADASTRE  Imatge  3715611CF5631FWR<br>.jpg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 26  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 100 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000133</u> SÒL CASA DEL METGE (ESPAI JOVE) EN CARRER NOU** Nombre: **51, PERAFORT - 3713416CF5631D** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Suficient** Descripción: Superficie: **205,0000 Metres quadrats Catastro:** Referencia: **3713416CF5631D** Valor: **9.794,55 € Registro de la Propiedad:** Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **636** Finca: **941** Libro: **22** Asiento: **1** Folio: **52** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **19.099,37€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AERIA  Imatge  3713416CF5631D.jpg<br>CADASTRE  Imatge  3713416CF5631DYO.<br>jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 28  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 101 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars** 
+
+Núm. Ficha: **<u>1/000000134</u>** 
+
+**SÓL ESCOLA PUBLICA JOSEP VECIANA, BIBLIOTECA  Y PISTES PADDEL EN  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** 
+
+### Nombre: 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **6.190,0000 Metres quadrats Catastro:** Referencia: **3914902CF5631S** Valor: **109.327,15 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **213.187,94€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**<br>**Fic**|**hero**|**Im**|**agen**|
+|---|---|---|---|---|---|
+|F. AERIA||Imatge<br>3914902C|F5631S.jpg|||
+|CADASTRE<br>**ovimientos: **||Imatge<br>3914902C<br>pg|F5631SIG.j|||
+|**Nº de versión**|**Fecha**<br>**movimi**|**del**<br>**ento**<br>**Motivo**<br>**modificación**||**Descripció**|**n**|
+|1|<br>31/12/2|019|Alta inicial|de activos||
+
+
+##### **Movimientos:** 
+
+**Página:** 29  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 102 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000135</u>** 
+
+**SÒL ESCOLA BRESSOL, PISTES SKATE Y MINI CAMP EN** Nombre: **AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **5.447,0000 Metres quadrats Catastro:** Referencia: **4013401CF5641C** Valor: **72.186,61 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **140.763,89€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|F.AERIA||Imatge|4013401CF5641C.jpg||
+|CADASTRE||Imatge|4013401CF5641CDR.<br>jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 103 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000136</u> SÒL MAGATZEM EN CARRER JOAN FUSTER 27 (B) ,** Nombre: **PERAFORT- 3919207CF5631H** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie:  72,0000 Metres quadrats<br>Catastro:<br>Referencia:  3919207CF5631H  Valor:  2.885,39 €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  5.626,51€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AÉRIA  Imatge  3919207CF5631H.jpg<br>CADASTRE  Imatge  3919207CF5631HRX<br>(1).jpg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 31  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 104 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000137</u>** 
+
+**SÒL PISCINES I CAMP DE FUTBOL  EN AVINGUDA** Nombre: **CATALUNYA, PERAFORT - 3913101CF5631S** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: **El solar comprèn dues instal.lacions esportives municipals: la piscina de Perafort i el camp de futbol.** Superficie: **13.972,0000 Metres quadrats Catastro:** Referencia: **3913101CF5631S** Valor: **226.033,57 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **440.765,47€** Rentas que produce 
+
+##### **Datos económicos:** 
+
+##### **Observaciones:** 
+
+El solar comprèn dues instal.lacions esportives municipals: la piscina de Perafort i el camp de futbol. 
+
+##### **<u>Adjuntos:</u>** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CADASTRE||Imatge|3913101CF5631SIG.j<br>pg||
+|F.AERIA||Imatge|3913101CF5631S.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 105 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000138</u> SÒL CEMENTERI VELL  EN CARRER NOU 92, PERAFORT** Nombre: **- 3408302CF5630G** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: **Cementeri Vell** Superficie: **1.284,0000 Metres quadrats Catastro:** Referencia: **3408302CF5630G** Valor: **17.016,13 €** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: **REGISTRE PROPIETAT TARRAGONA** Tomo: **2320** Finca: **2558** Libro: **47** Asiento: **1** Folio: **77** Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **33.181,45€** Rentas que produce 
+
+##### **Datos económicos:** 
+
+##### **Observaciones:** 
+
+Solar que albergl les dependències del cementiri municipal de Perafort. 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AÉRIA  Imatge  3408302CF5630G.jpg<br>CADASTRE  Imatge  3408302CF5630GOL.<br>jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 33  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 106 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000139</u> SÒL DIPÒSITS D'AIGUA EN  CARRER DR VALLESPINOSA** Nombre: **2 (B), PERAFORT - 3817609CF5631F** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **409,0000 Metres quadrats Catastro:** Referencia: **3817609CF5631F** Valor: **16.489,16 € Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **32.153,86€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AERIA  Imatge  3817609CF5631F.jpg<br>CADASTRE  Imatge  3817609CF5631FDR.<br>jpg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 34  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 107 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Tipo de activo: **Solars** 
+
+Núm. Ficha: **<u>1/000000140</u>** 
+
+**SÒL CASAL MUNICIPAL Y CONSULTORI MÈDIC DE** Nombre: **PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie: **1.031,0000 Metres quadrats Catastro:** Referencia: **2410104CF5621G** Valor: **€** 
+
+|**Registro de la Propiedad:**|||
+|---|---|---|
+|Registro:<br>Tomo:<br>Libro:<br>Folio:|Finca:<br>Asiento:<br>Sección:||
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**||Fecha:|
+|**Datos económicos:**|||
+|Valor económico:<br>**5.289,03€**|Rentas que|produce|
+
+
+##### **Observaciones:** 
+
+Alberga les instal·lacions del Casal de Puigdelfí; compta amb servei de bar i una sala de ball, amb escenari. En una de les dependències del casal també passa consulta de metge de forma setmanal. 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AERIA  Imatge  2410104CF5621G.jpg<br>CADASTRE  Imatge  2410104CF5621GQO<br>.jpg<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 108 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000141</u> SÒL CONSULTORI MÈDIC  EN  CARRER COMELLAR,** Nombre: **PERAFORT - 3713415CF5631D** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie:  194,0000 Metres quadrats<br>Catastro:<br>Referencia:  3713415CF5631D  Valor:   €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  2.203,84€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AÉRIA  Imatge  3713415CF5631D.jpg<br>CADASTRE  Imatge  3713415CF5631DBO.<br>jpg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 36  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 109 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000142</u> SÒL CASA DELS MESTRES  EN  CARRER CODONY 12,** Nombre: **PERAFORT - 3815608CF5631F** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie:  131,0000 Metres quadrats<br>Catastro:<br>Referencia:  3815608CF5631F  Valor:   €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  1.488,16€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>F. AERIA  Imatge  3815608CF5631F.jpg<br>CADASTRE  Imatge  3815608CF5631FJR.j<br>pg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 37  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 110 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000143</u> SÒL ESCOLES VELLES EN  CARRER CODONY 1,** Nombre: **PERAFORT - 3816804CF5631F** 
+
+|**Datos Descript**|**ivos:**|||
+|---|---|---|---|
+|Epígrafe<br>Ref anterior:<br>Descripción:|**Immobles**|Clasificación<br>Jurídica<br>Estado:|**Patrimonial**<br>**Bé**|
+|Superficie:<br>**Catastro:**|**574,0000 Metres quadrats**|||
+|Referencia:|**3816804CF5631F**||Valor:<br>**€**|
+|**Registro de la**|**Propiedad:**|||
+|Registro:||||
+|Tomo:||Finca:||
+|Libro:||Asiento:||
+|Folio:||Sección:||
+|**Adquisición:**||||
+|Título:|**Temps immemorial**||Fecha:|
+|**Datos económ**|**icos:**|||
+|Valor económi|co:<br>**6.520,64€**|Rentas que p|roduce|
+
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AERIA  Imatge  3816804CF5631F.jpg<br>CADASTRE  Imatge  3816804CF5631FJR.j<br>pg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 38  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 111 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000144</u> SÒL CASAL MUNICIPAL DE PERAFORT, CARRER DE** Nombre: **JOAN PALAU, 1 - 3816807CF5631F** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Superficie: **660,0000 Metres quadrats Catastro:** Referencia: **3816807CF5631F** Valor: **€** 
+
+
+<!-- Start of picture text -->
+   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  7.497,60€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+L’edifici alberga les instal.lacions del Casal Municipal de Perafort. S’hi troba una sala-bar, sala de ball, sala de TV pels socis i oficines al primer pis. Als baixos de l’edifici també s’hi troba l’oficina de Correos de Perafort. 
+
+##### **<u>Adjuntos:</u>** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>CADASTRE  Imatge  3816807CF5631F_C<br>CASAL.jpg<br>F.AÉRIA  Imatge  AEREA CASAL<br>3816807CF5631F<br>.JPG<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 39  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 112 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.1 Solars i parcel·les urbanes** Núm. Ficha: Tipo de activo: **Solars** **<u>1/000000145</u>** 
+
+Nombre: **SÒL DEPURADORA DE TORRENT  - 2715101CF5621S** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Epígrafe  Immobles  Clasificación Patrimonial<br>Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:  4.150,0000 Metres quadrats<br>Catastro:<br>Referencia:  2715101CF5621S  Valor:   €<br>   Registro de la Propiedad:<br>Registro:<br>Tomo:  Finca:<br>Libro:  Asiento:<br>Folio:  Sección:<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  13.114,00€  Rentas que produce<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>F.AERIA  Imatge  DEPURADORA DE<br>TORRENT.JPG<br>CADASTRE  Imatge  2715101CF5621S000<br>1 DEPURADORA.jpg<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br>1  31/12/2019  Alta inicial de activos<br><!-- End of picture text -->
+
+**Página:** 41  / 41 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 113 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **RÚSTIQUES** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 114 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000064</u>** Nombre: **FINCA EN EL MOLI DE PUIGDELFI.  - 43105A00100073** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** 
+
+Clasificación **Patrimonial** Jurídica Estado: 
+
+Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **69,0000 Metres quadrats Catastro:** Referencia: **43105A00100073** 
+
+##### **Registro de la Propiedad:** 
+
+Registro: 
+
+Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **2,07€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**<br>**Tipo**<br>**Fichero**|**Imagen**|
+|---|---|---|
+|FOTO AERIA|Imatge<br>43105A00100073.jpg||
+|CADASTRE|Imatge<br>43105A00100073000<br>0IM-1.jpg||
+|**Movimientos: **|||
+|**Nº de versión**|**Fecha del**<br>**movimiento**<br>**Motivo**<br>**modificación**|**Descripción**|
+
+
+**Página:** 1  / 30 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 115 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000065</u>** Nombre: **FINCA  CEMENTERI DE PUIGDELFI.  - 43105A00100074** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **345,0000 Metres quadrats Catastro:** Referencia: **43105A00100074** 
+
+**Registro de la Propiedad:** Registro: 
+
+Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **10,35€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**<br>**Fichero**|**Imagen**|
+|---|---|---|---|
+|FOTO AERIA||Imatge<br>43105A00100074.jpg||
+|CADASTRE||Imatge<br>43105A001000740<br>CEMENTERI<br>PUIGDELFI.jpg||
+|**ovimientos: **<br>**Nº de versión**|**Fecha**<br>**movimi**|**del**<br>**ento**<br>**Motivo**<br>**modificación**|**Descripción**|
+
+
+##### **Movimientos:** 
+
+**Página:** 3  / 30 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 116 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000066</u>** Nombre: **FINCA EN L'ARGILA.  - 43105A00500016** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **3.881,0000 Metres quadrats Catastro:** Referencia: **43105A00500016 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **310,48€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**<br>**Fichero**|**Imagen**|
+|---|---|---|---|
+|FOTO AERIA||Imatge<br>43105A00500016.jpg||
+|CADASTRE<br>**ovimientos: **||Imatge<br>43105A00500016000<br>0II-1.jpg||
+|**Nº de versión**|**Fecha**<br>**movimi**|**del**<br>**ento**<br>**Motivo**<br>**modificación**|**Descripción**|
+
+
+##### **Movimientos:** 
+
+**Página:** 5  / 30 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 117 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000067</u>** Nombre: **FINCA EN L'ARGILA.  - 43105A00500017 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **24.876,0000 Metres quadrats Catastro:** Referencia: **43105A00500017** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **2.676,75€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  43105A00500017.jpg<br>CADASTRE  Imatge  43105A00500017000<br>0IJ-1.jpg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 7  / 30 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 118 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000068</u>** Nombre: **FINCA EN L' ARGILA.  - 43105A00500020 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **951,0000 Metres quadrats Catastro:** Referencia: **43105A00500020** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **76,08€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**<br>**Fichero**|**Imagen**|
+|---|---|---|---|
+|FOTO AERIA||Imatge<br>43105A00500020.jpg||
+|CADASTRE<br>**ovimientos: **||Imatge<br>43105A00500020000<br>0IJ-1.jpg||
+|**Nº de versión**|**Fecha**<br>**movimi**|**del**<br>**ento**<br>**Motivo**<br>**modificación**|**Descripción**|
+
+
+##### **Movimientos:** 
+
+**Página:** 9  / 30 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 119 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000069</u>** Nombre: **FINCA EN L' ARGILA.  - 43105A00500025 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **166,0000 Metres quadrats Catastro:** Referencia: **43105A00500025** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **13,28€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00500025.jpg||
+|CADASTRE||Imatge|43105A00500025000<br>0IH-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 11  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 120 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000070</u>** Nombre: **FINCA EN L' ARGILA.  - 43105A00500031** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **1.397,0000 Metres quadrats Catastro:** Referencia: **43105A00500031 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+|**Adquisición:**<br>Título:<br>**Temps immemorial**|Fecha:|
+|---|---|
+|**Datos económicos:**||
+|Valor económico:<br>**134,45€**|Rentas que produce|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00500031.jpg||
+|CADASTRE||Imatge|43105A00500031000<br>0IB-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 13  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 121 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000071</u>** Nombre: **FINCA EN EL CAMP GRAN.  - 43105A00600005** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **1.107,0000 Metres quadrats Catastro:** Referencia: **43105A00600005 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **88,56€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00600005.jpg||
+|CADASTRE||Imatge|43105A00600005000<br>0IB-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 15  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 122 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000072</u>** Nombre: **FINCA EN EL CAMP GRAN.  - 43105A00600006** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **2.786,0000 Metres quadrats Catastro:** Referencia: **43105A00600006** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **97,51€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00600006.jpg||
+|CADASTRE||Imatge|43105A00600006000<br>0IY-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 17  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 123 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000073</u>** Nombre: **FINCA EN L'ARGILA.  - 43105A00600010 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **445,0000 Metres quadrats Catastro:** Referencia: **43105A00600010 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **35,60€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00600010.jpg||
+|CADASTRE||Imatge|43105A00600010000<br>0IG-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 19  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 124 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000074</u>** Nombre: **FINCA EN L'ARGILA.  - 43105A00600012 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **105,0000 Metres quadrats Catastro:** Referencia: **43105A00600012 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **8,40€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA<br>CADASTRE||Imatge<br>Imatge|43105A00600012.jpg<br>43105A00600012000<br>0IP-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 21  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 125 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000075</u>** Nombre: **FINCA EN L' ARGILA.  - 43105A00600042** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **831,0000 Metres quadrats Catastro:** Referencia: **43105A00600042 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **66,48€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00600042.jpg||
+|CADASTRE||Imatge|43105A00600042000<br>0IG-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 23  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 126 -->
+
+**Ajuntament de Perafort** Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Algarrobo Sec** **<u>1/000000076</u>** Nombre: **FINCA DEL NOU CEMENTERI.  - 43105A01400029** 
+
+**Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **7.619,0000 Metres quadrats Catastro:** Referencia: **43105A01400029 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **2.666,65€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A01400029.jpg||
+|CADASTRE||Imatge|43105A01400029NO<br>U CEMENTERI.jpg||
+
+
+**Movimientos:** 
+
+**Página:** 25  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 127 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Muntis** **<u>1/000000077</u>** Nombre: **FINCA EN SOLANS - 43105A00500011 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **4.774,0000 Metres quadrats Catastro:** Referencia: **43105A00500011 Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **1.012,93€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00500011.jpg||
+|CADASTRE||Imatge|43105A00500011000<br>0IO-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 27  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 128 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial:<sup>**1.2 Finques rústiques i altres béns**</sup> Núm. Ficha: **naturals** Tipo de activo: **Secà** **<u>1/000000078</u>** Nombre: **FINCA EN SOLANS - 43105A00500012 Datos Descriptivos:** Epígrafe **Immobles** Clasificación **Patrimonial** Jurídica Ref anterior: Estado: Descripción: Declarado de interés cultural:<sup>**No**</sup> Participa en la encuesta de **No** infraestructura Superficie: **607,0000 Metres quadrats Catastro:** Referencia: **43105A00500012** 
+
+**Registro de la Propiedad:** Registro: Tomo: Finca: Libro: Asiento: Folio: Sección: 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **698,70€** Rentas que produce 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|43105A00500012.jpg||
+|CADASTRE||Imatge|43105A00500012000<br>0IK-1.jpg||
+
+
+##### **Movimientos:** 
+
+**Página:** 29  / 
+
+**A fecha: 19/10/2020** 
+
+30
+
+<!-- pàgina 129 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **PARCS Y CARRERS** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 130 -->
+
+#### **Ajuntament de Perafort** 
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  1/000000017<br>ZONA VERDA EN CARRER VENT 9, PUIGDELFI  -<br>Nombre:<br>2121701CF5622A<br>   Datos Descriptivos:<br>Immobles  Clasificación Patrimonial<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    5.514,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  2121701CF5622A  Valor:  11.940,66  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  2121701CF5622A.jpg<br>CADASTRE  Imatge  2121701CF5622AHK.<br>jpg<br><!-- End of picture text -->
+
+**Página:** 1  / 37 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 131 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  1/000000018<br>ZONA VERDA  EN CARRER CASTELL 9 (I), PUIGDELFI -<br>Nombre:<br>2121710CF5622A<br>   Datos Descriptivos:<br>Immobles  Clasificación Patrimonial<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    343,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  2121710CF5622A  Valor:  6.128,16  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERIA  Imatge  2121710CF5622A.jpg<br>CADASTRE  Imatge  2121710CF5622AQK.<br>jpg<br>Movimientos:<br>Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 3  / 37 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 132 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **<u>1/000000021</u>** 
+
+Nombre: 
+
+**ZONA VERDA EN  CARRER PONC MONTOLIU 16, U.A. 9 - PARCEL.LA 5 - 2318503CF5621N** 
+
+**Datos Descriptivos: Immobles** Clasificación **Patrimonial** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **543,0000 Metres quadrats** Longitud: **______________** Ancho: 
+
+|**Catastro:**<br>Referencia:<br>**2318503CF5621N**<br>Valor:|**1.198,93  €**|
+|---|---|
+|**Adquisición:**||
+|Título:<br>**Temps immemorial**<br>Fecha:||
+|**Datos económicos:**||
+|Valor económico:<br>**0,00 €**<br>Rentas que produce||
+|**Mobiliario Urbano:**||
+|**Clasificación **<br>**Descripción **<br>**Estado**|**Cantidad**|
+|**Observaciones:**||
+
+
+PORCION DE TERRENO, que constituye la PARCELA NUMERO CINCO, integrada en la MANZANA identificada como "ILLA-2", en Puigdelfí, término municipal de Perafort. está destinada a zona verde, objeto de ceslon al Ayuntamiento de Perafort. De superficie QUINIENTOS CUARENTA Y DOS METROS CUADRADOS. LINDA: Al Norte, con Carrer Pons de Montoliu; al Sur, con Carrer Molío Nou; al Oeste, con Carrer del Roser ; y al Este, con parcela 2 de la Parcelación . 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2318503CF5621N.jpg||
+|CADASTRE||Imatge|2318503CF5621NPE.<br>jpg||
+
+
+**Página:** 5  / 37 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 133 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **<u>1/000000022</u>** 
+
+**ZONA VERDA EN  CARRER ABELLA 30, U.A. 9 - PARC 4 -** Nombre: **2319602CF5621N** 
+
+**Datos Descriptivos: Immobles** Clasificación **Patrimonial** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **518,0000 Metres quadrats** Longitud: **______________** Ancho: 
+
+
+<!-- Start of picture text -->
+Catastro:<br>Referencia:  2319602CF5621N  Valor:  1.143,78  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+PORCION DE TERRENO, que constituye la PARCELA NUMERO CUATRO, integrada en la MANZANA identificada corno "ILLA-1", en Puigdelfí, término municipal de Perafort. está destinada a zona verde , objeto de cesión al Ayuntamiento de Perafort. De superficie QUINIENTOS DIECISIETE METROS CON CINCO DECIMETROS CUADRADOS. LINDA: Al Norte, con CarrerAbel la; al Sur, con Carrer Pons de Montoliu ; al Oeste , con Carrer del Roser; y al Este,con parcela 1 de la parcelación. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2319602CF5621N.jpg||
+|CADASTRE<br>NOTASIMPLE||Imatge<br>Document|2319602CF5621NPE.<br>jpg<br>ZONA VERDA EN||
+
+
+**Página:** 7  / 37 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 134 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **<u>1/000000024</u>** 
+
+Nombre: 
+
+**ZONA VERDA EN  CARRER DELS PINAR,  PARC.12, PERAFORT - 2706402CF5620N** 
+
+##### **Datos Descriptivos:** 
+
+Clasificación **Patrimonial** Jurídica Estado: 
+
+**Immobles** Clasificación Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **15.242,0000 Metres quadrats** Longitud: **______________** Ancho: 
+
+##### **Catastro:** 
+
+Referencia: **2706402CF5620N** Valor: **33.182,90  € Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+FINCA ADJUDICADA DOCE, PARCELA que se señala con el NUMERO 12: PORCION DE TERRENO 
+
+sita en el término de Perafort, en el ámbito del "Plan Parcial de Ordenación del Sector  10", destinada a zona verde derivada del Plan Parcial, de forma rectangular y superficie quince mil trescientos ochenta y ocho metros sesenta y siete decimetros cuadrados. LINDA: al Este, por donde tiene su entrada, con el calle B en proyecto; al Sur, con terrenos ubicados fuera del ámbito de planeamiento; al Oeste, conterrenos destinados a zona verde procedentes del Plan General; y al Norte, con finca resultante llB. 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2706402CF5620N.jpg||
+
+
+**Página:** 9  / 37 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 135 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  Parc  1/000000035<br>TUMBAS ROMANAS VIL.LA ROMANA DE LA BARQUERA -<br>Nombre:<br>3712105CF5631S<br>   Datos Descriptivos:<br>Immobles  Clasificación Patrimonial<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  3712105CF5631S  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04315.JPG<br>MAPA  Imatge  PLANO<br>TUMBAS.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+**Página:** 11  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 136 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Parc** **<u>1/000000037</u>** 
+
+Nombre: 
+
+**PARC JOCS INFANTIL  DE PUIGDELFI** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    240,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br><!-- End of picture text -->
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04427.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 137 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Parc** **<u>1/000000038</u>** Nombre: **PARC GIMNÁSTICA PER SENIORS PUIGDELFI** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________ Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+   Observaciones:<br><!-- End of picture text -->
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04449.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 138 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000042</u>** Nombre: **PLAZA PAGESIA PERAFORT** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:  PARCEL CADASTRE 3818915 -3818914- 3818913 - 3818912<br>Superficie:    ______________<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  21.941,30 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+   Observaciones:<br><!-- End of picture text -->
+
+DESSPESES EN 2016: 21.941,3 
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO AERI  Imatge  PLAZA<br>PAGESIA.JPG<br>FOTO  Imatge  PLAZA PAGESIA<br>FOTO.JPG<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Motivo<br>Fecha del<br>Nº de versión  modificación  Descripción<br>movimiento<br><!-- End of picture text -->
+
+**Página:** 15  / 
+
+**A fecha: 19/10/2020** 
+
+37
+
+<!-- pàgina 139 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  Vial Urbà  1/000000047<br>PLAZA EN  CARRER S PERE 17, PERAFORT -<br>Nombre:<br>3816204CF5631F<br>   Datos Descriptivos:<br>Immobles  Clasificación Patrimonial<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    106,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  3816204CF5631F  Valor:  10.904,76  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br><!-- End of picture text -->
+
+|**Observaciones:**<br>Plaça pública situ|ada davant del Casal Municipa|l de Perafort.||
+|---|---|---|---|
+|**Adjuntos:**||||
+|**Descripción**|**Fecha**<br>**Tipo**|**Fichero**|**Imagen**|
+|FOTO AERIA|Imatge|3816204CF5631F.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 140 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  1/000000049<br>PARC JOCS INFANTIL  EN AVINGUDA CATALUNYA 505  -<br>Nombre:<br>3914901CF5631S<br>   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:  Bé<br>Descripción:  Frente a colegio<br>Superficie:    1.959,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  3914901CF5631S  Valor:  31.321,87  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>AERIA  Imatge  3914901CF5631S.jpg<br>CADASTRE  Imatge  3914901CF5631SXG.<br>jpg<br><!-- End of picture text -->
+
+**Página:** 18  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 141 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **<u>1/000000059</u>** 
+
+Nombre: **PLAZA L'ESGLESIA, PUIGDELFI - 2221115CF5622A** 
+
+**Datos Descriptivos: Immobles** Clasificación **Patrimonial** Epígrafe Jurídica Ref anterior: Estado: Descripción: **Escaleras** Superficie: **194,0000 Metres quadrats** Longitud: **______________** Ancho: 
+
+
+<!-- Start of picture text -->
+Catastro:<br>Referencia:  2221115CF5622A  Valor:  11.093,92  €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+|**Adjuntos:**<br>**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO AERIA||Imatge|2221115CF5622A.jpg||
+|CADASTRE||Imatge|2221115CF5622AFK.j<br>pg||
+
+
+**Página:** 20  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 142 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Tipo de activo: 
+
+Núm. Ficha: **<u>1/000000081</u>** 
+
+|Nombre:|**PARC DE LA SAL**|**UT - 43105A**|**00600031**||
+|---|---|---|---|---|
+|**Datos Descript**<br>Epígrafe<br>Ref anterior:<br>|**ivos:**<br>**Immobles**<br>|Clasificación<br>Jurídica<br>Estado:<br>|**Domini Pú**<br>**Bé**|**blic, Ús Públic**|
+|Descripción:|**Parque at Camí de Mas Blanquet,**||||
+|Superficie:<br>Longitud:|**1.959,0000 Metres quadrats**<br>**______________**|Ancho:|||
+|**Catastro:**<br>Referencia:|**43105A00600031**||Valor:|**31.321,87  €**|
+|**Adquisición:**|||||
+|Título:|**Adquisició a títol onerós**||Fecha:|**31/12/2011**|
+|**Datos económ**|**icos:**||||
+|Valor económi|co:<br>**0,00 €**|Rentas que pr|oduce||
+|**Mobiliario Urb**|**ano:**||||
+|**Clasifica**|**ción **<br>**Descripción **||**Estado**|**Cantidad**|
+|**Observaciones**|**:**||||
+
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|CADASTRE<br>FOTO AÉRIA||Imatge<br>Imatge|43105A00600031<br>PARC D ELA<br>SALUT.jpg<br>PARC D ELA<br>SALUT.jpg||
+
+
+**Página:** 22  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 143 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  1/000000084<br>PARC SKATE AMB CAMP FUTBOL  JUVENIL -<br>Nombre:<br>4013401CF5641C<br>   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:  Bé<br>Descripción:<br>Superficie:    600,0000 Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  4013401CF5641C  Valor:  0,00  €<br>   Adquisición:<br>Título:  Adquisició a títol onerós Fecha:  31/12/2019<br>   Datos económicos:<br>Valor económico:  11.196,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 144 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000088</u>** Nombre: **AVINGUDA CATALUNYA** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **10.464,0000 Metres quadrats** Longitud: **654,0000** Ancho: **16,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Adquis**|**ició a títol onerós**<br>Fecha:|**31/12/2011**|
+|**Datos económicos:**|||
+|Valor económico:|**226.475,00 €**<br>Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+MUR CONTENCIÓ EN 2011: 226.475€ 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imatge|AVINGUDA<br>CATALUNYA<br>654_16-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 145 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000089</u>** 
+
+Nombre: 
+
+**CAMI DE LES HORTES (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **6.669,0000 Metres quadrats** Longitud: **513,0000** Ancho: **13,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CAMI DE LES<br>HORTES 513_13-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 146 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000090</u>** Nombre: **CAMI DELS PALLARESOS Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **981,0000 Metres quadrats** Longitud: **109,0000** Ancho: **9,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CAMI DELS<br>PALLARESOS<br>109_9-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 147 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000091</u>** 
+
+Nombre: 
+
+**CAMI MAS BLANQUET (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **8.300,0000 Metres quadrats** Longitud: **830,0000** Ancho: **10,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CAMI MAS<br>BLANQUET (P.<br>Industrial) 830_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 148 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000092</u>** 
+
+Nombre: 
+
+**CARRER  DE L'ALZINAR (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **10.686,0000 Metres quadrats** Longitud: **822,0000** Ancho: **13,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER  DE<br>L'ALZINAR (P.<br>Industrial) 822_13-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 149 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000093</u>** 
+
+Nombre: 
+
+**CARRER  DELS GARROFERS (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.393,0000 Metres quadrats** Longitud: **261,0000** Ancho: **13,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|CARRER  DELS<br>GARROFERS (P.<br>Industrial) 261_13-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 150 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000094</u>** Nombre: **CARRER ANGEL VALLS** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **742,0000 Metres quadrats** Longitud: **106,0000** Ancho: **7,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER ANGEL<br>VALLS 106_7-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 151 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000095</u>** Nombre: **CARRER DE CAMPOT Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **784,0000 Metres quadrats** Longitud: **112,0000** Ancho: **7,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE<br>CAMPOT 112_7-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 152 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000096</u>** Nombre: **CARRER DE COLOM Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.340,0000 Metres quadrats** Longitud: **334,0000** Ancho: **10,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE COLOM<br>344_10-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 153 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000097</u>** Nombre: **CARRER DE LA BARQUERA Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **490,0000 Metres quadrats** Longitud: **49,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE LA<br>BARQUERA 49_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 154 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000098</u>** Nombre: **CARRER DE LES CREUS** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.680,0000 Metres quadrats** Longitud: **168,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE LES<br>CREUS 168_10-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 155 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000099</u>** Nombre: **CARRER DE LES FRANQUESES** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.640,0000 Metres quadrats** Longitud: **164,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE LES<br>FRANQUESES<br>164_10-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 36  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 156 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000100</u>** Nombre: **CARRER DE MANENT** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **119,0000 Metres quadrats** Longitud: **147,0000** Ancho: **7,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE<br>MANENT 147_7-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 37  / 
+
+**A fecha: 19/10/2020** 37
+
+<!-- pàgina 157 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000101</u>** 
+
+Nombre: **CARRER DE SANT PERE** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **812,0000 Metres quadrats** Longitud: **116,0000** Ancho: **7,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE SANT<br>PERE 116_7-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 158 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000102</u>** 
+
+Nombre: **CARRER DEL CASTELLOT** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.134,0000 Metres quadrats** Longitud: **126,0000** Ancho: **9,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL<br>CASTELLOT 126_9-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 159 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000103</u>** 
+
+Nombre: **CARRER DEL CODONY** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **4.300,0000 Metres quadrats** Longitud: **430,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL<br>CODONY 403_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 160 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000104</u>** Nombre: **CARRER DEL COMELLAR Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.350,0000 Metres quadrats** Longitud: **150,0000** Ancho: **9,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL<br>COMELLAR 150_9-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 161 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000105</u>** Nombre: **CARRER DEL SOLANS Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **4.680,0000 Metres quadrats** Longitud: **468,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL<br>SOLANS 468_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 162 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000106</u>** 
+
+Nombre: 
+
+**CARRER DELS PINAR (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **13.120,0000 Metres quadrats** Longitud: **820,0000** Ancho: **16,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DELS<br>PINAR (P. Industrial)<br>820_16-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 163 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000107</u>** 
+
+Nombre: **CARRER DOCTOR VALLESPINOSA** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.690,0000 Metres quadrats** Longitud: **169,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DOCTOR<br>VALLESPINOSA<br>169_10-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 164 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000108</u>** 
+
+Nombre: **CARRER JOAN FUSTER** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.160,0000 Metres quadrats** Longitud: **316,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER JOAN<br>FUSTER 316_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 165 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000109</u>** Nombre: **CARRER JOAN PALAU** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.133,0000 Metres quadrats** Longitud: **103,0000** Ancho: **11,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER JOAN<br>PALAU 103_11-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 28 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 166 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000110</u>** 
+
+Nombre: **CARRER MAS BLANQUET** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **760,0000 Metres quadrats** Longitud: **76,0000** Ancho: **10,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER MAS<br>BLANQUET 76_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 167 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000111</u>** Nombre: **CARRER NOU Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.388,0000 Metres quadrats** Longitud: **484,0000** Ancho: **7,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER NOU<br>484_7.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 168 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000112</u>** 
+
+Nombre: 
+
+**CARRERS DELS COSTERS (P. Industrial)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.568,0000 Metres quadrats** Longitud: **223,0000** Ancho: **16,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRERS DELS<br>COSTERS (P.<br>Industrial) 223_16-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 169 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000113</u>** Nombre: **PLAÇA DE LA GENERALITAT** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________ Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+|**Adjuntos:**<br>**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|PLAÇA DE LA<br>GENERALITAT-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 170 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  Vial Urbà  1/000000114<br>Nombre:  PLAÇA L'ESGLESIA<br>   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________ Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO<br> **Movimientos:**||Imatge|PLAÇA L'ESGLESIA-<br>1.jpg||
+
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 171 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000115</u>** Nombre: **AVINGUDA DELS PAÏSOS CATALANS (Puigdelfí)** 
+
+**AVINGUDA DELS PAÏSOS CATALANS (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.140,0000 Metres quadrats** Longitud: **114,0000** Ancho: **10,0000** 
+
+**Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce 
+
+|**Mobiliario Urbano:**||||
+|---|---|---|---|
+|**Clasificación **|**Descripción **|**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|AVINGUDA DELS<br>PAÏSOS CATALANS<br>(Puigdelfí) 114_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 172 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000116</u>** Nombre: **CARRER CAMI DE VALLS (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **2.530,0000 Metres quadrats** Longitud: **230,0000** Ancho: **11,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER CAMI DE<br>VALLS (Puigdelfí)<br>230_11-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 173 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Clasificación Patrimonial:  1.3 Vials, parcs i jardins  Núm. Ficha:<br>Tipo de activo:  Vial Urbà  1/000000117<br>Nombre:  CARRER DE ABELLA (Puigdelfí)<br>   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    1.755,0000 Metres quadrats<br>Longitud:  195,0000  Ancho:   9,0000<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+   Observaciones:<br>Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br>Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 174 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000118</u>** Nombre: **CARRER DE CRISTINA DOLS (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **938,0000 Metres quadrats** Longitud: **134,0000** Ancho: **7,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Adquis**|**ició a títol onerós**<br>Fecha:|**31/12/2017**|
+|**Datos económicos:**|||
+|Valor económico:|**28.014,80 €**<br>Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DE<br>CRISTINA DOLS<br>(Puigdelfí) 134_7-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 175 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000119</u>** Nombre: **CARRER DE MOSEN ELADI PARES (Puigdelfí) Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.017,0000 Metres quadrats** Longitud: **113,0000** Ancho: **9,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Adquis**|**ició a títol onerós**<br>Fecha:|**31/12/2017**|
+|**Datos económicos:**|||
+|Valor económico:|**28.000,00 €**<br>Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+**Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|**Movimientos:**|||||
+
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 176 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000120</u>** 
+
+Nombre: 
+
+**CARRER DEL  MOLI NOU (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.422,0000 Metres quadrats** Longitud: **158,0000** Ancho: **9,0000** 
+
+**Catastro:** Referencia: Valor: **€** 
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL  MOLI<br>NOU (Puigdelfí)<br>158_9-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 177 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000121</u>** 
+
+Nombre: 
+
+**CARRER DEL BALCO DEL RIU (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.134,0000 Metres quadrats** Longitud: **162,0000** Ancho: **7,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Adquisició a títol onerós**|Fecha:|**31/12/2017**|
+|**Datos económicos:**|||
+|Valor económico:<br>**20.000,00 €**|Rentas que produce||
+
+
+|**Mobiliario Urbano:**||||
+|---|---|---|---|
+|**Clasificación **|**Descripción **|**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL<br>BALCO DEL RIU<br>(Puigdelfí) 162-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 178 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000122</u>** Nombre: **CARRER DEL CASTELL (Puigdelfí)** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________ Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imatge|CARRER DEL<br>CASTELL (Puigdelfí)-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 179 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000123</u>** Nombre: **CARRER DEL MIG  (Puigdelfí) Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **672,0000 Metres quadrats** Longitud: **112,0000** Ancho: **6,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL MIG<br>(Puigdelfí) 112_6-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 180 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000124</u>** Nombre: **CARRER DEL VENT (Puigdelfí) Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **672,0000 Metres quadrats** Longitud: **112,0000** Ancho: **6,0000 Catastro:** Referencia: Valor: **€ Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** Rentas que produce **Mobiliario Urbano:** **<u><mark>Clasificación</mark></u>** **<mark>Descripción Estado</mark>** **<u><mark>Cantidad</mark></u>** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER DEL VENT<br>(Puigdelfí) 112_6-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 181 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000125</u>** 
+
+Nombre: **CARRER MAJOR  (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.566,0000 Metres quadrats** Longitud: **261,0000** Ancho: **6,0000** 
+
+
+<!-- Start of picture text -->
+Catastro:<br>Referencia:  Valor:    €<br><!-- End of picture text -->
+
+|**Adquisición:**||||
+|---|---|---|---|
+|Título:<br>**Temps**|**immemorial**|Fecha:||
+|**Datos económicos:**||||
+|Valor económico:|**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**||||
+|**Clasificación **||**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER MAJOR<br>(Puigdelfí) 261_6-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 182 -->
+
+|**Ajuntament de Perafort**|
+|---|
+
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000126</u>** Nombre: **CARRER NOU  (Puigdelfí) Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **3.336,0000 Metres quadrats** Longitud: **278,0000** Ancho: **12,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Temps immemorial**|Fecha:||
+|**Datos económicos:**|||
+|Valor económico:<br>**0,00 €**|Rentas que produce||
+|**Mobiliario Urbano:**|||
+|**Clasificación **|**Descripción **<br>**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER NOU<br>(Puigdelfí) 278_12-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 183 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000127</u>** 
+
+Nombre: **CARRER PONS DE MONTOLIU  (Puigdelfí)** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: Descripción: Superficie: **1.790,0000 Metres quadrats** Longitud: **179,0000** Ancho: **10,0000** 
+
+|**Catastro:**<br>Referencia:|Valor:|**€**|
+|---|---|---|
+|**Adquisición:**|||
+|Título:<br>**Adquisició a títol onerós**|Fecha:|**31/12/2017**|
+|**Datos económicos:**|||
+|Valor económico:<br>**21.206,00 €**|Rentas que produce||
+
+
+|**Mobiliario Urbano:**||||
+|---|---|---|---|
+|**Clasificación **|**Descripción **|**Estado**|**Cantidad**|
+
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|CARRER PONS DE<br>MONTOLIU<br>(Puigdelfí) 179_10-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 184 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Vials, parcs i jardins** Núm. Ficha: Tipo de activo: **Vial Urbà** **<u>1/000000128</u>** Nombre: **PLAÇA DE L'ESGLESIA (Puigdelfí)** 
+
+
+<!-- Start of picture text -->
+   Datos Descriptivos:<br>Immobles  Clasificación Domini Públic, Ús Públic<br>Epígrafe  Jurídica<br>Ref anterior:  Estado:<br>Descripción:<br>Superficie:    ______________ Metres quadrats<br>Longitud:  ______________  Ancho:<br>Catastro:<br>Referencia:  Valor:    €<br>   Adquisición:<br>Título:  Temps immemorial  Fecha:<br>   Datos económicos:<br>Valor económico:  0,00 €  Rentas que produce<br>   Mobiliario Urbano:<br>Clasificación  Descripción  Estado Cantidad<br>   Observaciones:<br><!-- End of picture text -->
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imatge|PLAÇA DE<br>L'ESGLESIA<br>(Puigdelfí) -1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 
+
+**A fecha: 19/10/2020** 28
+
+<!-- pàgina 185 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **CAMINS** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 186 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000158</u>** 
+
+Nombre: **CAMI DE LES COMES** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI DE LES<br>COMES-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 187 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000159</u>** 
+
+Nombre: **CAMI DE LES VINYES** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI DE LES<br>VINYES-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 188 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000160</u>** 
+
+Nombre: **CAMI DE TARRAGONA A GARIDELLS** 
+
+**Datos Descriptivos:** 
+
+**Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|PLANO||Imagen|CAMI DE<br>TARRAGONA A<br>GARIDELLS-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 189 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000161</u>** 
+
+### Nombre: **CAMI DE TORRENT** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+|**Datos económicos:**|||||
+|---|---|---|---|---|
+|Valor económico:|**0,00 €**||||
+|**Observaciones:**|||||
+|**Adjuntos:**|||||
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI DE TORRENT-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 190 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000162</u>** 
+
+Nombre: **CAMI DELS MORTS** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI DELS MORTS-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 191 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000163</u>** 
+
+### Nombre: **CAMI FONDO** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI FONDO-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 192 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000164</u>** 
+
+Nombre: **CAMI MAS DE BLANQUET** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+**Datos económicos:** Valor económico: **0,00 € Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI MAS DE<br>BLANQUET-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 193 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000165</u>** 
+
+Nombre: **CAMI VELL DE VALLS A TARRAGONA** 
+
+**Datos Descriptivos:** 
+
+**Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI VELL DE<br>VALLS A<br>TARRAGONA-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 194 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000166</u>** 
+
+Nombre: **CAMI VELL DELS PALLARESAS** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|CAMI VELL DELS<br>PALLARESAS-1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 195 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.3 Viales, parques y jardines** Núm. Ficha: Tipo de activo: **Vial Rústic** **<u>1/000000167</u>** 
+
+Nombre: **VIAL MUNICIPAL PETROQUÍMICA** 
+
+**Datos Descriptivos: Inmuebles** Clasificación **Dominio Público, Uso Público** Epígrafe Jurídica Ref anterior: Estado: Descripción: 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|PLANO||Imagen|VIAL MUNICIPAL<br>PETROQUÍMICA-<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 5 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 196 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **INFRAESTRUCTURES** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 197 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000146</u>** Nombre: **ENLLUMENÀRIES PUIGDELFÍ Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2010 Datos económicos:** Valor económico: **90.925,40 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 198 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000147</u>** Nombre: **ENLLUMENÀRIES PERAFORT Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas 
+
+
+<!-- Start of picture text -->
+   Adquisición:<br>Título:  Adquisició a títol onerós Fecha:  31/12/2010<br>   Datos económicos:<br>Valor económico:  108.760,65 €  Rentas que produce<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha Tipo Fichero<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 199 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000148</u> OBRES PASSOS ELEVATS VIANNANTS LAFARGE,** Nombre: **FORMIGÓ PASSOS VIANNANTS ELEVATS** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas 
+
+**Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2010 Datos económicos:** Valor económico: **22.019,10 €** Rentas que produce **Observaciones:** 
+
+**Adjuntos:** 
+
+**<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+|**Movimientos:**|
+|---|
+
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 200 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000149</u> DESPESES RECONSTRUCCIÓ RENTADORS PUIGDELFÍ** Nombre: **OPERACIONS DIVERSES ANY** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: 
+
+Superficie construida : Participa en la encuesta de **No** infraestructura Plantas 
+
+**Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2010 Datos económicos:** Valor económico: **6.375,00 €** Rentas que produce **Observaciones: Adjuntos:** 
+
+**<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 201 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000150</u>** Nombre: **CONSTRUCCIO DIPÒSIT CLAVEGUERAM A PUIGDELFÍ Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas 
+
+Nombre: **CONSTRUCCIO DIPÒSIT CLAVEGUERAM A PUIGDELFÍ** 
+
+**Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2010 Datos económicos:** Valor económico: **4.983,00 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 202 -->
+
+**Ajuntament de Perafort** Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000151</u>** Nombre: **TREBALLS OBRA PLAÇA ABADIA Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2017 Datos económicos:** Valor económico: **24.174,20 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 203 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000152</u>** Nombre: **ARRANJ. VORERES CEMENTIRI Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2017 Datos económicos:** Valor económico: **13.056,00 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 204 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000153</u>** Nombre: **DESPESES RECONSTRUCCIÓ RENTADORS Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2018 Datos económicos:** Valor económico: **6.177,00 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 205 -->
+
+#### **Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000154</u> PAVIMENTACIO CAMI AVE TM GARIDELLS/ANTIC CAMI** Nombre: **RURAL VALLS** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2018 Datos económicos:** Valor económico: **49.988,83 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 12 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 206 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000155</u>** Nombre: **PAVIMENTACIO CAMI FONT SANT ISIDRE Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas 
+
+
+<!-- Start of picture text -->
+   Adquisición:<br>Título:  Adquisició a títol onerós Fecha:  31/12/2018<br>   Datos económicos:<br>Valor económico:  12.080,00 €  Rentas que produce<br>   Observaciones:<br>Adjuntos:<br>Descripción  Fecha Tipo Fichero<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 
+
+**A fecha: 19/10/2020** 
+
+12
+
+<!-- pàgina 207 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000156</u>** Nombre: **MILLORES DEPURADORES FITXA A5.3 Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2018 Datos económicos:** Valor económico: **32.320,10 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark>** 
+
+
+<!-- Start of picture text -->
+Movimientos:<br><!-- End of picture text -->
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 
+
+**A fecha: 19/10/2020** 
+
+12
+
+<!-- pàgina 208 -->
+
+<!-- Start of picture text -->
+Ajuntament de Perafort<br><!-- End of picture text -->
+
+Clasificación Patrimonial: **1.5 Infraestructures** Núm. Ficha: Tipo de activo: **Infraestructures** **<u>1/000000157</u> COL·LOCAR CANONADA XARXA P.I. AMB L'AREA** Nombre: **URBANA** 
+
+**Datos Descriptivos: Immobles** Clasificación **Domini Públic, Ús Públic** Epígrafe Jurídica Ref anterior: Estado: **Bé** Descripción: Superficie construida : Participa en la encuesta de **No** infraestructura Plantas **Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2019 Datos económicos:** Valor económico: **12.326,73 €** Rentas que produce **Observaciones: Adjuntos:** **<mark>Descripción Fecha Tipo Fichero</mark> Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 
+
+**A fecha: 19/10/2020** 
+
+12
+
+<!-- pàgina 209 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **VEHICLES** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 210 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000002</u>** Nombre: **NISSAN VANETTE - MATRICULA 0451BBP** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: Marca: **NISSAN** Modelo: **VANETTE** Matrícula: **0451BBP** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/10/2000 Datos económicos:** Valor económico: **0,00 € Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br><!-- End of picture text -->
+
+**Página:** 1  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 211 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000002</u>** 
+
+### **NISSAN VANETTE - MATRICULA 0451BBP** 
+
+Nombre: 
+
+
+<!-- Start of picture text -->
+FOTO  Imagen  DSC04569.JPG<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 212 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000003</u>** Nombre: **NISSAN TERRANO T-4778-AT Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: Marca: **NISSAN** Modelo: **TERRANO** Matrícula: **T-4778-AT** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/10/2016 Datos económicos:** Valor económico: **10.141,00 € Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 3  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 213 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000003</u>** 
+
+Nombre: **NISSAN TERRANO T-4778-AT** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 214 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** Nombre: **FORD TRANSIT - MATRICULA 9052FPN** 
+
+Núm. Ficha: **<u>5/000000004</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: Marca: **FORD** Modelo: **TRANSIT** Matrícula: **9052FPN** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/05/2007 Datos económicos:** Valor económico: **11.500,00 € Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Adjuntos:<br>Descripción  Fecha  Tipo  Fichero  Imagen<br><!-- End of picture text -->
+
+**Página:** 5  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 215 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+### **FORD TRANSIT - MATRICULA 9052FPN** 
+
+Nombre: 
+
+Núm. Ficha: **<u>5/000000004</u>** 
+
+
+<!-- Start of picture text -->
+FOTO  Imagen  DSC04646.JPG<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 216 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000005</u>** 
+
+Nombre: **TRACTOR MASSEY FERGUSON MATRICULA: E-3474-BCB** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: Marca: **MASSEY FERGUSON** Modelo: Matrícula: **E-3474-BCB** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/05/2011 Datos económicos:** Valor económico: **20.000,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+
+
+**Página:** 7  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 217 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000005</u>** 
+
+Nombre: **TRACTOR MASSEY FERGUSON MATRICULA: E-3474-BCB** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 218 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** Nombre: **REMOLC AGRIMECA - J-38257-VE** 
+
+Núm. Ficha: **<u>5/000000006</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: Marca: **AGRIMECA** Modelo: Matrícula: **J-38257-VE** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/05/2011 Datos económicos:** Valor económico: **1.915,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br><!-- End of picture text -->
+
+**Observaciones:** 
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 9  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 219 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000006</u>** 
+
+Nombre: **REMOLC AGRIMECA - J-38257-VE** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 220 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Motocicleta** Nombre: **HONDA MTX-75 MATRICULA: T-6283-V** 
+
+Núm. Ficha: **<u>5/000000007</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: Descripción: **BRIGADA MUNICIPAL** Tracción: **Mecànica** Marca: **HONDA** Modelo: **MTX-75** Matrícula: **T-6283-V** Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1988 Datos económicos:** Valor económico: **300,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 11  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 221 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Motocicleta** 
+
+### **HONDA MTX-75 MATRICULA: T-6283-V** 
+
+Nombre: 
+
+FOTO Imagen DSC04640.JPG 
+
+Núm. Ficha: **<u>5/000000007</u>** 
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 222 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000008</u>** 
+
+### **NISSAN NAVARA  MATRICULA:4846GGL** 
+
+Nombre: 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: **VIGILANT MUNICIPAL** Tracción: **Mecànica** Marca: **NISSAN** Modelo: **NAVARA** Matrícula: **4846GGL** Fecha **31/12/1988** matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/1988 Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 13  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 223 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000008</u>** 
+
+Nombre: **NISSAN NAVARA  MATRICULA:4846GGL** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 224 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Motocicleta** Nombre: **VESPA LX50 MATRICULA:8724BSG** 
+
+Núm. Ficha: **<u>5/000000009</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: **VIGILANT MUNICIPAL** Tracción: **Mecànica** Marca: **VESPA** Modelo: **LX50** Matrícula: **8724BSG** Fecha **01/12/2002** matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **01/12/2002 Datos económicos:** Valor económico: **2.500,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 15  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 225 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Motocicleta** 
+
+### **VESPA LX50 MATRICULA:8724BSG** 
+
+Nombre: 
+
+|FOTO|Imagen|DSC04641.JPG|
+|---|---|---|
+
+
+Núm. Ficha: **<u>5/000000009</u>** 
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 226 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** Nombre: 
+
+Núm. Ficha: **<u>5/000000010</u>** 
+
+### **RENAULT KANGOO MATRICULA: 9512BXH** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: **SEVEIS GENERALS** Tracción: **Mecànica** Marca: **RENAULT** Modelo: **KANGOO** Matrícula: **9512BXH** Fecha **31/07/2002** matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/07/2002 Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 17  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 227 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000010</u>** 
+
+### **RENAULT KANGOO MATRICULA: 9512BXH** 
+
+Nombre: 
+
+
+|FOTO|Imagen|DSC04575.JPG|
+|---|---|---|
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 228 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** Nombre: **NISSAN PRIMASTAR MATRICULA: 9364FYV** 
+
+Núm. Ficha: **<u>5/000000011</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: **SEVEIS GENERALS** Tracción: **Mecànica** Marca: **NISSAN** Modelo: **PRIMASTAR** Matrícula: **9364FYV** Fecha **31/12/2007** matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2007 Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 19  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 229 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000011</u>** 
+
+Nombre: **NISSAN PRIMASTAR MATRICULA: 9364FYV** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 230 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** Nombre: **COMPRA REMOLC REYCAR, SL DGS-25.15** 
+
+Núm. Ficha: **<u>5/000000012</u>** 
+
+**Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: **SEVEIS GENERALS** Tracción: Marca: **REYCAR,** Modelo: Matrícula: Fecha **31/12/2018** matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2018 Datos económicos:** Valor económico: **1.900,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+
+<!-- Start of picture text -->
+   Seguros:<br>Compañía  Fecha  Valor  Fecha  Prima<br>Cobertura  Nº. Póliza<br>Aseguradora contrato asegurado revisión  anual<br>   Suministros:<br>Fecha  Objeto<br>Compañía  Nº Contrato<br>contrato  suministro<br>   Observaciones:<br><!-- End of picture text -->
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Página:** 21  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 231 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000012</u>** 
+
+### **COMPRA REMOLC REYCAR, SL DGS-25.15** 
+
+Nombre: 
+
+
+<!-- Start of picture text -->
+FOTO  Imagen  DSC04572.JPG<br><!-- End of picture text -->
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 232 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Núm. Ficha: Tipo de activo: **Turisme** **<u>5/000000013</u>** Nombre: **REMOLC ESCENARI Datos Descriptivos:** Epígrafe **Vehículos** Clasificación **Dominio Público, Servicio Público** Jurídica Ref anterior: Estado: **Bé** Descripción: Tracción: Marca: Modelo: Matrícula: Fecha matriculación: Potencia **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2007 Datos económicos:** Valor económico: **2.500,00 € Referencia en Archivo de Documentos: Seguros: Compañía Fecha Valor Fecha Prima Cobertura Nº. Póliza Aseguradora** **<u>contrato asegurado</u> revisión** **<u>anual</u> Suministros: Fecha Objeto Compañía Nº Contrato contrato suministro Observaciones:** 
+
+|**Adjuntos:**|||||
+|---|---|---|---|---|
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+
+
+**Página:** 23  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 233 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.1 Vehículos** Tipo de activo: **Turisme** 
+
+Núm. Ficha: **<u>5/000000013</u>** 
+
+Nombre: **REMOLC ESCENARI** 
+
+FOTO Imagen DSC04570.JPG 
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 24 
+
+**A fecha:** 19/10/2020
+
+<!-- pàgina 234 -->
+
+#### **Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G 1/000000001** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000086|CADIRES BLAUS|40|0,00|
+|9/000000087|CADIRES TARONGES|5|0,00|
+|9/000000088|TAULES PLEGABLES GRISES|5|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000089|PROJECTOR DE VÍDEO EPSON EB527|1|0,00|
+|9/000000090|PANTALLA DE VÍDEO|1|0,00|
+||Total: 1.- Ubicación general|52|0,00|
+|**Activo Inmu**<br>**1/00000000**<br>**TOTAL**|**ESPAI CULTURAL POLIVALENT de PUIGDELFI EN**<br>**CARRER NOU 28 - 2319314CF5621G**<br>**eble:**<br>**1**|**52**|**0,00**|
+
+
+**ACTUBIPRO** 
+
+Pàgina: **1/28** 
+
+Model:
+
+<!-- pàgina 235 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N 1/000000002** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000112|ASCENSOR AQUÀTIC HIDRÀULIC|1|11.658,60|
+||Total: 1.- Ubicación general|1|11.658,60|
+|**2.- VESTUARI SAL**|**VAVIDES**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000106|CAIXES METÀL·LIQUES|1|0,00|
+|9/000000107|BANC METÀL·LIC|1|0,00|
+|9/000000108|CAMILLA NEGRA|1|0,00|
+||Total: 2.- VESTUARI SALVAVIDES|3|0,00|
+|**3.- BAR**||||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000110|AIGÜERA D'ACER INOXIDABLE|1|0,00|
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000109|ARMARI D'ACER INOXIDABLE|1|0,00|
+|9/000000111|NEVERA BEGUDES INFRICO|1|0,00|
+||Total: 3.- BAR|3|0,00|
+|**4.- MAGATZEM**||||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000113|CADIRES BLAVES|120|0,00|
+||Total: 4.- MAGATZEM|120|0,00|
+|**Activo Inmu**<br>**1/00000000**<br>**TOTAL**|**PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG**<br>**PORTETES PALLAR 1227 - 2619406CF5621N**<br>**eble:**<br>**2**|**127**|**11.658,60**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **2/28**
+
+<!-- pàgina 236 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F 1/000000003** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000176|CADIRE DE TELA VERMELLA|2|0,00|
+|9/000000203|ARMARI ENCASTAT DE FUSTA|6|0,00|
+|9/000000204|ARMARI ENCASTAT DE FUSTA|6|0,00|
+||Total: 1.- Ubicación general|14|0,00|
+|**10.- PLANTA BAIX**|**A - HALL**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario|||
+|9/000000218|TESTOS|4|0,00|
+|9/000000219|CADIRA ROUGE|2|0,00|
+|9/000000220|ESTACIÓ D'HIGIENE|1|0,00|
+|9/000000221|ESCUT PER LES OFICINES DE L'AJUNTAMENT DE MARIA BONET|1|3.200,00|
+||Total: 10.- PLANTA BAIXA - HALL|8|3.200,00|
+|**2.- PLANTA 2 - SER**|**V. TÉCNICOS**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000136|CADIRES DE TELA VERMELLA|4|0,00|
+|9/000000137|ARMARI BLANC AMB VIDRE|1|0,00|
+|9/000000138|TAULA BLANC|1|0,00|
+|9/000000139|ARMARI BLANC AMB VIDRE|2|0,00|
+|9/000000140|TAULELL BLANC|1|0,00|
+|9/000000141|PRESTATGERIA  BLANC|1|0,00|
+|9/000000142|CADIRE DE TELA VERMELLA|1|0,00|
+|9/000000143|SILLO NEGRE AMB RODES|1|0,00|
+|9/000000144|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000152|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000153|CADIRE DE TELA VERMELLA|1|0,00|
+|9/000000154|ARMARI BLANC|1|0,00|
+|9/000000155|PRESTATGERIA  BLANC|1|0,00|
+|9/000000158|CADIRE DE TELA VERMELLA|1|0,00|
+|9/000000159|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000162|PRESTATGERIA DE FUSTA|1|0,00|
+|9/000000163|SILLO GRIS AMB RODES|1|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **3/28**
+
+<!-- pàgina 237 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F 1/000000003** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- PLANTA 2 - SER**|**V. TÉCNICOS**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000164|SILLO NEGRE AMB RODES|2|0,00|
+|9/000000166|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000167|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000169|SILLO NEGRE AMB RODES|1|0,00|
+|9/000000170|ARMARI 7 PORTES|1|0,00|
+|9/000000171|CADIRE DE TELA VERMELLA|1|0,00|
+|9/000000172|ESCRIPTORI AMB CALAIXOS|1|0,00|
+|9/000000174|PRESTATGERIA  BLANC|1|0,00|
+|9/000000175|FOTOCOPIADORA KYOCERA TASKalfa|1|0,00|
+|Clasificación Patrimo|nial: 2.5. Equipos para proceso de información|||
+|9/000000145|ORDINADOR HP PRODESK|1|2.383,20|
+|9/000000146|SAI SOCOMET|1|0,00|
+|9/000000147|IMPRESSORA LASER KYOCERA FS-C5150DN|1|0,00|
+|9/000000150|PLOTTER HP DESINJET T520  A-1|1|0,00|
+|9/000000151|SCANER EPSON A3|1|0,00|
+|9/000000156|ORDINADOR HP|1|0,00|
+|9/000000157|DISC DUR SEAGATE|1|0,00|
+|9/000000160|ORDINADOR HP|1|0,00|
+|9/000000165|ORDINADOR HP PRODESK|1|2.383,20|
+|9/000000168|IMPRESSORA LASER HP|1|0,00|
+|9/000000173|ORDINADOR HP PRODESK|1|2.383,20|
+||Total: 2.- PLANTA 2 - SERV. TÉCNICOS|42|7.149,60|
+|**3.- PLANTA 1 - SAL**|**Ó DE PLENS**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000177|TAULA DE FUSTA|1|0,00|
+|9/000000178|TAULA DE PLENS|1|0,00|
+|9/000000179|SILLO NEGRE AMB RODES|9|0,00|
+|9/000000180|TAULETA DE EL TELÈFON|1|0,00|
+|9/000000192|SILLO NEGRE AMB RODES|9|0,00|
+||Total: 3.- PLANTA 1 - SALÓ DE PLENS|21|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **4/28**
+
+<!-- pàgina 238 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F 1/000000003** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**4.- PLANTA 1 - ADM**|**INISTRACIÓN**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000181|TAULA EN "T"|1|0,00|
+|9/000000182|SILLO NEGRE AMB RODES|1|0,00|
+|9/000000183|ARMARI GRIS DE PERSIANA|4|0,00|
+|9/000000185|ARMARI BAIX GRIS DE PERSIANA|1|0,00|
+|9/000000189|ESCRIPTORI AMB CALAIXOS FUSTA|1|0,00|
+|9/000000196|ESCRIPTORI AMB CALAIXOS FUSTA|1|0,00|
+|9/000000197|ARMARI|1|0,00|
+|9/000000202|ARMARI BAIX FUSTA|1|0,00|
+|Clasificación Patrimo|nial: 2.5. Equipos para proceso de información|||
+|9/000000190|ORDINADOR HP PRODESK|1|2.383,20|
+|9/000000193|ORDINADOR HP PRODESK|1|2.383,20|
+|9/000000199|ORDINADOR HP PORTATIL GRIS|1|0,00|
+||Total: 4.- PLANTA 1 - ADMINISTRACIÓN|14|4.766,40|
+|**5.- PLANTA 1 - ALC**|**ALDIA**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000194|SILLO NEGRE AMB RODES|2|0,00|
+|9/000000195|BANDERES|2|0,00|
+|9/000000198|SILLO NEGRE AMB RODES|1|0,00|
+|9/000000200|TAULA QUADRADA|1|0,00|
+|9/000000201|CADIRA VERD|8|0,00|
+||Total: 5.- PLANTA 1 - ALCALDIA|14|0,00|
+|**6.- PLANTA 1 - JUT**|**JAT**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000205|CADIRE DE TELA ROSA|3|0,00|
+|9/000000206|ARMARI ENCASTAT DE FUSTA|3|0,00|
+|9/000000207|SILLO NEGRE AMB RODES|1|0,00|
+|9/000000208|ESCRIPTORI AMB CALAIXOS GRIS|1|0,00|
+|9/000000210|ARMARI BAIX|1|0,00|
+|9/000000211|ARMARI GRIS DE PERSIANA|3|0,00|
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **5/28**
+
+<!-- pàgina 239 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F 1/000000003** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**6.- PLANTA 1 - JUT**|**JAT**|||
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000209|IMPRESSORA LASER RICOH|1|0,00|
+||Total: 6.- PLANTA 1 - JUTJAT|13|0,00|
+|**7.- PLANTA 1 - OF**|**FICE**|||
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000212|NEVERA CROLLS|1|0,00|
+|9/000000213|MICROONES PANASONIC|1|0,00|
+||Total: 7.- PLANTA 1 - OFFICE|2|0,00|
+|**8.- PLANTA BAIXA**|**- SALÓ DE PLENS**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario|||
+|9/000000214|CADIRES DE TELA ROSA|30|0,00|
+|9/000000217|BANDERES|2|0,00|
+|**9.- PLANTA BAIXA**|Total: 8.- PLANTA BAIXA - SALÓ DE PLENS<br>**- ARCHIVOS**|32|0,00|
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000215|PRESTATGERIES MOVILES DE METALL|8|0,00|
+|9/000000216|CADIRA ROUGE|5|0,00|
+||Total: 9.- PLANTA BAIXA - ARCHIVOS|13|0,00|
+|**Activo Inmu**<br>**1/00000000**<br>**TOTAL**|**CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT -**<br>**3715609CF5631F - 3715610CF5631F**<br>**eble:**<br>**3**|**173**|**15.116,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **6/28**
+
+<!-- pàgina 240 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+###### **Activo Inmueble: CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D 1/000000005** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- PLANTA BAJA (**|**ESPAI JOVE)**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000018|SOFA 3 PLACES|1|0,00|
+|9/000000022|SILLO|2|0,00|
+|9/000000023|CADIRES BLAUS|20|0,00|
+|9/000000024|TAULA BLANCA|3|0,00|
+|9/000000025|SOFA GROC|1|0,00|
+|9/000000027|PRESTATGERIES DE FUSTA|1|0,00|
+|9/000000028|TAULA BLANCA LLARGA|1|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000019|TELEVISIÓ PLANA BOQO|1|0,00|
+|9/000000020|PLAYSTATION 3|1|0,00|
+|9/000000021|ALTAVEUS WORTER NEGRES|1|0,00|
+|9/000000026|FUTBOLIN|1|0,00|
+|9/000000029|MICROONES HKOENING|1|0,00|
+|9/000000033|ENQUADERNADORA|1|0,00|
+|9/000000036|FOTOCOPIADORA BIZHUB C350|1|0,00|
+||Total: 2.- PLANTA BAJA (ESPAI JOVE)|36|0,00|
+|**3.- PLANTA 1 (AUL**|**A FUTBÓL)**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000030|CADIRES BLAUS|26|0,00|
+|9/000000031|TAULA DE FUSTA|1|0,00|
+|9/000000032|TAULERS I CAVALLETS|2|0,00|
+||Total: 3.- PLANTA 1 (AULA FUTBÓL)|29|0,00|
+|**4.- PLANTA 1 (ESC**|**UDERIA COSTA DAURADA)**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000034|CADIRES BLAUS|3|0,00|
+|9/000000035|TAULA DE FUSTA|1|0,00|
+||Total: 4.- PLANTA 1 (ESCUDERIA COSTA DAURADA)|4|0,00|
+|**Activo Inmu**<br>**1/000000005**<br>**TOTAL**|**CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51,**<br>**PERAFORT - 3713416CF5631D**<br>**eble:**<br>|**69**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **7/28**
+
+<!-- pàgina 241 -->
+
+#### **Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**1/000000006**|**ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA CATALUNYA, PERAFORT -**<br>**3914902CF5631S**|
+|---|---|
+
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- AULA DE MUSI**|**CA**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000057|ARMARIS NEGRES DE FUSTA|2|0,00|
+|9/000000058|PRESTATGES DE FUSTA|2|0,00|
+||Total: 2.- AULA DE MUSICA|4|0,00|
+|**3.- SALA DE MEST**|**RES**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000059|TAULA OVALADA GRAN|1|0,00|
+||Total: 3.- SALA DE MESTRES|1|0,00|
+|**Activo Inmu**<br>**1/00000000**<br>**TOTAL**|**ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA**<br>**CATALUNYA, PERAFORT - 3914902CF5631S**<br>**eble:**<br>**6**|**5**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **8/28**
+
+<!-- pàgina 242 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C 1/000000007** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- CLASE BALENES**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000312|MOBILIARI CLASE BALENES|1|0,00|
+||Total: 2.- CLASE BALENES|1|0,00|
+|**3.- CLASE DOFINS**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000313|MOBILIARI CLASE DOFINS|1|0,00|
+||Total: 3.- CLASE DOFINS|1|0,00|
+|**4.- CLASE PETXINES**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000314|MOBILIARI CLASE PETXINES|1|0,00|
+||Total: 4.- CLASE PETXINES|1|0,00|
+|**5.- CLASE  TAURONS**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000315|MOBILIARI CLASE TAURONS|1|0,00|
+||Total: 5.- CLASE  TAURONS|1|0,00|
+|**7.- COCINA**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000316|COCINA|1|0,00|
+||Total: 7.- COCINA|1|0,00|
+|**8.- DIRECCIÓ**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000317|DESPACHO DIRECTORA|1|0,00|
+||Total: 8.- DIRECCIÓ|1|0,00|
+|**9.- SALA TRABAJO**||||
+|Clasificación Patrimonial|: 2.3. Mobiliario|||
+|9/000000318|SALA DE TRABAJO|1|0,00|
+||Total: 9.- SALA TRABAJO|1|0,00|
+|**Activo Inmuebl**<br>**1/000000007**<br>**TOTAL**|**ESCOLA BRESSOL MAR BRAVA EN AVINGUDA**<br>**CATALUNYA 13, PERAFORT - 4013401CF5641C**<br>**e:**|**7**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **9/28**
+
+<!-- pàgina 243 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: MAGATZEM EN CARRER JOAN FUSTER 27 (B) , PERAFORT- 3919207CF5631H 1/000000009** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación general**||||
+|Clasificación Patrimonial: 2.3. M|obiliario|||
+|PRES<br>9/000000085|TATGES METÀL·LICS|27|0,00|
+||Total: 1.- Ubicación general|27|0,00|
+|**Activo Inmueble:**<br>**1/000000009**<br>**TOTAL**|**MAGATZEM EN CARRER JOAN FUSTER 27 (B) ,**<br>**PERAFORT- 3919207CF5631H**|**27**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **10/28**
+
+<!-- pàgina 244 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S 1/000000010** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000037|PÈRGOLA AMB TENDAL DE FUSTA|1|0,00|
+|9/000000043|PÈRGOLA LLARGA AMB TENDAL DE FUSTA|1|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000042|ASCENSOR AQUÀTIC HIDRÀULIC|1|11.658,60|
+||Total: 1.- Ubicación general|3|11.658,60|
+|**2.- VESTUARIOS**||||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000038|CAMILLA NEGRA|1|0,00|
+|9/000000039|CARRO DE CURES|1|0,00|
+|9/000000040|BANCS DE FUSTA|2|0,00|
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000041|SECADORS DE MÀ|2|0,00|
+|**3.- MAGATZEM PL**|Total: 2.- VESTUARIOS<br>**BAJA VESTUARI**|6|0,00|
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000046|CADIRES BLANQUES PLASTIC|12|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000044|PORTAPALETS|1|0,00|
+|9/000000045|DEPURADORA PISCINA|1|0,00|
+||Total: 3.- MAGATZEM PL BAJA VESTUARI|14|0,00|
+|**Activo Inmu**<br>**1/000000010**<br>**TOTAL**|**PISCINES I CAMP DE FUTBOL  EN AVINGUDA**<br>**CATALUNYA, PERAFORT - 3913101CF5631S**<br>**eble:**<br>|**23**|**11.658,60**|
+
+
+Model: **ACTUBIPRO** 
+
+**11/28** 
+
+Pàgina:
+
+<!-- pàgina 245 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 1/000000013 2410104CF5621G** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación genera**|**l**|||
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000223|CORTINES CASAL DE PUIGDELFI|1|6.480,60|
+||Total: 1.- Ubicación general|1|6.480,60|
+|**2.- PLANTA BAIX**||||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000114|CADIRES METÀL·LIQUES NEGRES|10|0,00|
+|9/000000115|CADIRES PLEGABLES DE FUSTA|10|0,00|
+||Total: 2.- PLANTA BAIX|20|0,00|
+|**3.- CONSULTORI ME**|**DICO**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000116|ARMARI BAIX|2|0,00|
+|9/000000117|CAMILLA|2|0,00|
+|9/000000119|TAULA AMB ALA|2|0,00|
+|9/000000120|CADIRES NEGRES|2|0,00|
+|9/000000121|SILLON AMB RODES NEGRES|2|0,00|
+|9/000000127|SILLON AMB RODES NEGRES|2|0,00|
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000118|PORTÀTIL AIRE CONDICIONAT|1|0,00|
+||Total: 3.- CONSULTORI MEDICO|13|0,00|
+|**4.- CONSULTORI IN**|**FERMERA**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000122|ARMARI BAIX|2|0,00|
+|9/000000123|CAMILLA|2|0,00|
+|9/000000125|CADIRES NEGRES|2|0,00|
+|9/000000126|TAULA|2|0,00|
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000124|ELECTROCARDIOGRAFO|1|0,00|
+|9/000000128|NEVERA CORBERO|1|0,00|
+|9/000000129|BASCULA I TALLIMETRO|1|0,00|
+||Total: 4.- CONSULTORI INFERMERA|11|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **12/28**
+
+<!-- pàgina 246 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 1/000000013 2410104CF5621G** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**5.- BIBLIOTECA A**|**NTIGA**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000130|TAULA RECTAGULAR FUSTA|3|0,00|
+|9/000000131|CADIRES NEGRES|10|0,00|
+|9/000000133|ARMARI ESTANTERIA|3|0,00|
+|9/000000134|ARMARI METÀL·LIC|3|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000132|EQUIPS DE SO|1|0,00|
+||Total: 5.- BIBLIOTECA ANTIGA|20|0,00|
+|**Activo Inmu**<br>**1/00000001**<br>**TOTAL**|**CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ**<br>**EN  CARRER NOU 37 - 2410104CF5621G**<br>**eble:**<br>**3**|**65**|**6.480,60**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **13/28**
+
+<!-- pàgina 247 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D 1/000000014** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- CONSULTORI E**|**NFERMERI**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000002|VITRINA MEDICAMENTS|1|0,00|
+|9/000000003|CADIRES GRISES|2|0,00|
+|9/000000004|TAULA ESCRIPTORI ENFERMERI|1|0,00|
+|9/000000005|CARRO DE CURES|1|0,00|
+|9/000000006|CAMILLA|1|0,00|
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles|||
+|9/000000001|NEVERA VACUNAS NEVIR|1|0,00|
+|9/000000007|OTOSCOPI|1|0,00|
+|9/000000008|TENSIOMETRO|1|0,00|
+||Total: 2.- CONSULTORI ENFERMERI|9|0,00|
+|**3.- COSULTORI ME**|**DICO**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000010|CADIRES GRISES|2|0,00|
+|9/000000011|TAULA MEDICO|1|0,00|
+|9/000000012|CAMILLA|1|0,00|
+|9/000000013|PRESTATGERIA BAIXA|1|0,00|
+|9/000000014|CARRO DE CURES|1|0,00|
+|9/000000015|ARMARI BAIX|1|0,00|
+|9/000000016|BUTACA AMB RODES MEDIC|1|0,00|
+|9/000000017|BUTACA AMB RODES ENFERMERI|1|0,00|
+||Total: 3.- COSULTORI MEDICO|9|0,00|
+|**4.- SALA DE ESPE**|**RA**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000009|CADIRES GRISES DE PLASTIC|11|0,00|
+||Total: 4.- SALA DE ESPERA|11|0,00|
+|**Activo Inmu**<br>**1/00000001**<br>**TOTAL**|**CONSULTORI MÈDIC  EN  CARRER COMELLAR,**<br>**PERAFORT - 3713415CF5631D**<br>**eble:**<br>**4**|**29**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **14/28**
+
+<!-- pàgina 248 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F 1/000000015** 
+
+||<br>**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- PLANTA 1, GRUP**|**ESCENIC**|||
+|Clasificación Patrimo<br>|nial: 2.3. Mobiliario|||
+|9/000000071|PENJADOR VERMELL|1|0,00|
+|9/000000072|ESTANTERÍA VERMELLA|1|0,00|
+|9/000000073|CADIRES BLAUS|5|0,00|
+|9/000000074|TAULER I CAVALLETS|1|0,00|
+||Total: 2.- PLANTA 1, GRUP ESCENIC|8|0,00|
+|**3.- PLANTA BAJA**||||
+|Clasificación Patrimo<br>|nial: 2.3. Mobiliario<br>|||
+|9/000000075|TAULA QUADRADA DE VIDRE|1|0,00|
+|9/000000076|SOFÀ TARONJA|1|0,00|
+|9/000000077|SOFÀ BLAU|1|0,00|
+|9/000000078|SOFÀ NEGRE I VERMELL|1|0,00|
+|9/000000079|SILLON BLANC|1|0,00|
+|Clasificación Patrimo<br>|nial: 2.7. Otros bienes muebles<br>|||
+|9/000000080|PLAYSTATION|1|0,00|
+|9/000000081|TV SAMSUNG|1|0,00|
+||Total: 3.- PLANTA BAJA|7|0,00|
+|**Activo Inmue**<br>**1/000000015**<br>**TOTAL**|**CASA DELS MESTRES  EN  CARRER CODONY 12,**<br>**PERAFORT - 3815608CF5631F**<br>**ble:**|**15**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **15/28**
+
+<!-- pàgina 249 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+|**Activo Inmueble**<br>**1/000000016**|**:**<br>**ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816**|**804CF5631F**||
+|---|---|---|---|
+||**Actiu**|||
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000061|TAULA PLEGABLE GRIS|1|0,00|
+|9/000000062|CADIRES DE PLÀSTIC BLANC|5|0,00|
+|9/000000063|ARMARI GRIS METÀL·LIC|1|0,00|
+|9/000000064|PRESTATGERIES BAIXES|1|0,00|
+|**2.- AULA RESTAU**|Total: 1.- Ubicación general<br>**RACIÓ DE MOBLES**|8|0,00|
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario|||
+|9/000000065|TAULERS I CAVALLETS|3|0,00|
+|9/000000066|CADIRES DE TELA GRIS|7|0,00|
+|9/000000067|CADIRES NEGRES|4|0,00|
+|**3.- CUINA**|Total: 2.- AULA RESTAURACIÓ DE MOBLES|14|0,00|
+|Clasificación Patrim|onial: 2.3. Mobiliario|||
+|9/000000068|MOBILIARI DE CUINA|1|0,00|
+|9/000000069|ARMARI DE FUSTA|1|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000070|ESCALA D'ALUMINI|1|0,00|
+||Total: 3.- CUINA|3|0,00|
+|**Activo Inmu**<br>**1/00000001**<br>**TOTAL**|**ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT -**<br>**3816804CF5631F**<br>**eble:**<br>**6**|**25**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **16/28**
+
+<!-- pàgina 250 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+###### **Activo Inmueble: BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S 1/000000031** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000047|PRESTATGERIES GRISES PETITES|7|0,00|
+|9/000000048|TAULELL DE LLIBRES|2|0,00|
+|9/000000049|TAULES RECTANGULARS DE FUSTA|4|0,00|
+|9/000000050|CADIRES DE FUSTA|22|0,00|
+|9/000000051|TAULA AMB ALA|1|0,00|
+|9/000000053|CADIRE NEGRA|1|0,00|
+|9/000000054|PRESTATGERIA AMB CAIXES|1|0,00|
+|9/000000055|PRESTATGERIES GRISES ALTES|7|0,00|
+|9/000000056|ARMARIS NEGRES|2|0,00|
+|9/000000060|PRESTATGERIES BROWN PETITES|4|0,00|
+|Clasificación Patrim|onial: 2.7. Otros bienes muebles|||
+|9/000000052|IMPRESSORA HP DESINGJET BLAU|1|0,00|
+||Total: 1.- Ubicación general|52|0,00|
+|**Activo Inmu**<br>**1/00000003**<br>**TOTAL**|**BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA,**<br>**PERAFORT - 3914902CF5631S**<br>**eble:**<br>**1**|**52**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **17/28**
+
+<!-- pàgina 251 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G 1/000000032** 
+
+||<br>**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gene**|**ral**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000091|BANDERAS|2|0,00|
+|9/000000092|CADIRES DE PLÀSTIC BLANC|3|0,00|
+|9/000000093|CADIRES DE TELA VERMELLA|2|0,00|
+|9/000000094|SILLON VERMELL AMB RODES|1|0,00|
+|9/000000097|TAULA AMB ALA|1|0,00|
+|9/000000098|PANTALLA DE METACRILAT|1|0,00|
+|Clasificación Patrim<br>|onial: 2.5. Equipos para proceso de información<br>|||
+|9/000000095|ORDINADOR PC|1|0,00|
+|Clasificación Patrim<br>|onial: 2.7. Otros bienes muebles<br>|||
+|9/000000096|IMPRESSORA HP DESINGJET BLAU|1|0,00|
+||Total: 1.- Ubicación general|12|0,00|
+|**2.- SALA DE JUNT**|**ES**|||
+|Clasificación Patrim<br>|onial: 2.3. Mobiliario<br>|||
+|9/000000099|CADIRES DE FUSTA|64|0,00|
+|9/000000100|ARMARI AMB PRESTATGE BLANC|1|0,00|
+||Total: 2.- SALA DE JUNTES|65|0,00|
+|**Activo Inm**<br>**1/00000003**<br>**TOTAL**|**ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 -**<br>**2319314CF5621G**<br>**ueble:**<br>**2**|**77**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **18/28**
+
+<!-- pàgina 252 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: 
+
+euros 
+
+**Activo Inmueble: ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G 1/000000033** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación gener**|**al**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000101|TAULER I CAVALLETS|3|0,00|
+|9/000000102|CADIRES GRISES|20|0,00|
+|9/000000103|ARMARI DE FUSTA|1|0,00|
+|9/000000104|MOBILIARI DE CUINA|1|0,00|
+|9/000000105|CADIRES DE TELA VERMELLA|8|0,00|
+||Total: 1.- Ubicación general|33|0,00|
+|**Activo Inmue**<br>**1/000000033**<br>**TOTAL**|**ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 -**<br>**2319314CF5621G**<br>**ble:**|**33**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **19/28**
+
+<!-- pàgina 253 -->
+
+#### **Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+
+<!-- Start of picture text -->
+Activo Inmueble: CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN PALAU, 1 - 3816807CF5631F<br>1/000000036<br><!-- End of picture text -->
+
+||**Act**|**iu**|||
+|---|---|---|---|---|
+|**Nombre**|**Nom bé**||**Quantitat**|**Valor comptable**|
+|**2.- SALA VIDEO**|||||
+|Clasificación Patrimo|nial: 2.3. Mobiliario||||
+|9/000000083|CADIRES BLAUS||32|0,00|
+|9/000000084|APARADOR DE TROFEUS||1|0,00|
+|||Total: 2.- SALA VIDEO|33|0,00|
+|**3.- SALA ACTES**|||||
+|Clasificación Patrimo|nial: 2.3. Mobiliario||||
+|9/000000082|BUTAQUES ENEA||3|0,00|
+|||Total: 3.- SALA ACTES|3|0,00|
+|**Activo Inmue**<br>**1/000000036**<br>**TOTAL**|**CASAL MUNICIPAL DE PERAFOR**<br>**PALAU, 1 - 3816807CF5631F**<br>**ble:**|**T, CARRER DE JOAN**|**36**|**0,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **20/28**
+
+<!-- pàgina 254 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: PARC SKATE AMB CAMP FUTBOL  JUVENIL - 4013401CF5641C 1/000000084** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación genera**|**l**|||
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000226|CAMP FUTBOL  JUVENIL|1|11.876,56|
+|9/000000227|MUR CONTENCIÓ-PAVIMENTACIO PISTA SKATE|1|17.261,80|
+||Total: 1.- Ubicación general|2|29.138,36|
+|**Activo Inmue**<br>**1/000000084**<br>**TOTAL**|**PARC SKATE AMB CAMP FUTBOL  JUVENIL -**<br>**4013401CF5641C**<br>**ble:**|**2**|**29.138,36**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **21/28**
+
+<!-- pàgina 255 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**1/000000094**|**CARRER ANGEL VALLS**|
+|---|---|
+
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación genera**|**l**|||
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000224|PILONA CARRER ANGEL VALLS|1|3.072,90|
+|9/000000225|PERGOLA BIOCLIMATICA CASAL PERAFORT|1|18.053,00|
+||Total: 1.- Ubicación general|2|21.125,90|
+|**Activo Inmue**<br>**1/000000094**<br>**TOTAL**|**CARRER ANGEL VALLS**<br>**ble:**|**2**|**21.125,90**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **22/28**
+
+<!-- pàgina 256 -->
+
+#### **Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**1/000000109**|**CARRER JOAN PALAU**|||
+|---|---|---|---|
+||**Actiu**|||
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**1.- Ubicación general**||||
+|Clasificación Patrimonial|: 2.7. Otros bienes muebles|||
+|9/000000222|PILONA CARRER JOAN PALAU|1|4.752,00|
+||Total: 1.- Ubicación general|1|4.752,00|
+|**Activo Inmuebl**<br>**1/000000109**<br>**TOTAL**|**CARRER JOAN PALAU**<br>**e:**|**1**|**4.752,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **23/28**
+
+<!-- pàgina 257 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Activo Inmueble: MAGATZEM POL INDUSTRIAL 8/000000001** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- PLANTA BAJA**||||
+|Clasificación Patrimon|ial: 2.3. Mobiliario|||
+|9/000000266|CELOSIAS MADERA|11|0,00|
+|9/000000267|ESTANTERIAS METÁLICAS Y MADERA|19|0,00|
+|Clasificación Patrimon|ial: 2.4. Maquinaria y utillaje|||
+|9/000000238|TALADRO DE COLUMNA|1|0,00|
+|9/000000239|BANC DE TREBALL METALICO|1|0,00|
+|9/000000240|BARREDORA|1|0,00|
+|9/000000241|ESCALES D'ALUMINI|4|0,00|
+|9/000000242|PLANCHA COMPACTADORA ZIPPER 163 cc|1|0,00|
+|9/000000243|COMPRESSOR D'AIRE FIAC|1|0,00|
+|9/000000244|LIJADORA MAKITA BO3700|1|0,00|
+|9/000000245|CEPILLADORA MAKITA|1|0,00|
+|9/000000246|TALADRO BOSCH GSR 6-45 TE|1|0,00|
+|9/000000247|TALADRO DE BATERIA BLACK + DECKER|1|0,00|
+|9/000000248|CARGADOR DE BATERIAS MAKITA|1|0,00|
+|9/000000249|CALADORA BOSCH PST 650 L|1|0,00|
+|9/000000250|SOLDADORA|1|0,00|
+|9/000000251|TALADRO BERNER BHD 2-26|1|0,00|
+|9/000000252|PISTOLA DECAPADORA DEWALT D26411|1|0,00|
+|9/000000253|LIJADORA ELÉCTRICA|1|0,00|
+|9/000000254|SOPLADOR BATERIAS MAKINA|1|0,00|
+|9/000000255|CARGADOR DE BATERIAS|1|0,00|
+|9/000000256|GENERADOR ELECTRICIDAD|1|0,00|
+|9/000000257|BATIDORA PARA MEZCLAS|1|0,00|
+|9/000000258|BANC DE TREBALL|1|0,00|
+|9/000000259|AFILADORA ZEPOL|1|0,00|
+|9/000000260|AMOLADORA TITAN|1|0,00|
+|9/000000261|TALADRO PERCUTOR HITACHI|1|0,00|
+|9/000000262|MARTILLO PERCUTOR HITACHI|1|0,00|
+|9/000000263|CORTA BALDOSAS TS-60|1|0,00|
+|9/000000264|MOLDES|1|0,00|
+|9/000000265|SOPLADORA GASOLINA|1|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **24/28**
+
+<!-- pàgina 258 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**8/000000001**|**MAGATZEM POL INDUSTRIAL**|
+|---|---|
+
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**2.- PLANTA BAJA**||||
+|Clasificación Patrimon|ial: 2.4. Maquinaria y utillaje|||
+|9/000000268|SOLDADOR|1|0,00|
+|9/000000269|CORTASETOS SOLO 646|1|0,00|
+|9/000000270|CORTASETOS SOLO 646|1|0,00|
+|9/000000271|MOTOSIERRA TELESCOPICA|1|0,00|
+|9/000000272|DESBROZADORA HONDA|2|0,00|
+|9/000000273|MOCHILAS SULFATADORAS|6|0,00|
+|9/000000274|MAQUINA MARCA-VIALES|2|0,00|
+|Clasificación Patrimon|ial: 2.7. Otros bienes muebles|||
+|9/000000229|CARRO SULFATADORA|1|0,00|
+|9/000000230|FORMIGONERA GROGA|1|0,00|
+|9/000000231|BARBACOES|9|0,00|
+|9/000000232|ESCENARI DESMUNTABLE|1|0,00|
+|9/000000233|CARRO TAULES GRISES PLEGABLES|1|0,00|
+|9/000000234|CARRO NEGRE|1|0,00|
+|9/000000235|CARRETILLA ELEVADORA|1|3.630,00|
+|9/000000236|CARRO GRIS|1|0,00|
+|9/000000237|CADIRES DE FUSTA PLEGABLES|25|0,00|
+||Total: 2.- PLANTA BAJA|116|3.630,00|
+|**3.- PLANTA 1**||||
+|Clasificación Patrimon|ial: 2.3. Mobiliario|||
+|9/000000275|ESTANTERIAS METÁLICAS Y MADERA|5|0,00|
+|9/000000276|LUCES DE NAVIDAD|1|0,00|
+|9/000000277|TAULA PING PONG|1|0,00|
+|9/000000278|ESCALERAS ALUMINIO|1|0,00|
+|9/000000279|CADIRES DE PLASTIC BLANC|300|0,00|
+|9/000000282|ARMARI DE PERSIANA|1|0,00|
+|9/000000283|ESCRIPTORI|1|0,00|
+|9/000000284|SILLON VERMELL AMB RODES|1|0,00|
+|9/000000303|TAULAS RODONAS|3|0,00|
+|9/000000305|TAULAS VERDS|2|0,00|
+|9/000000308|SILLON VERMELL AMB RODES|8|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **25/28**
+
+<!-- pàgina 259 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**8/000000001**|**Actiu**<br>**MAGATZEM POL INDUSTRIAL**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|**3.- PLANTA 1**||||
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000280|NEVERA|1|0,00|
+|9/000000281|FOTOCOPIADORA RICOH ATICIO 3026|1|0,00|
+|9/000000285|IMPRESSORA MULTIFUNCIÓN  HP ENVI 4520|1|0,00|
+|9/000000304|CADIRA DE RODES|2|0,00|
+|9/000000306|NEVERA TEKA|2|0,00|
+|9/000000307|ARMARI CON PERSIANAS|3|0,00|
+||Total: 3.- PLANTA 1|334|0,00|
+|**4.- PLANTA 1 - EQ M**|**USICA**|||
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000286|PRESTATGERIES METALICAS|10|0,00|
+|9/000000287|ALTAVEUS NEGROS PORTABLES|2|0,00|
+|9/000000288|ALTAVEU ALT NEGRO|1|0,00|
+|9/000000289|PANTALLA PORTATIL STAR SILVER|1|0,00|
+|9/000000290|CAJA DE MEZCLAS LAX 602|1|0,00|
+|9/000000291|CAJA DE MEZCLAS XENYX X1204 USB|1|0,00|
+|9/000000292|CONTROL VOLUMEN|1|0,00|
+|9/000000293|ALTAVEU MAKIE ACTIVE|1|0,00|
+|9/000000294|JOC DE MICROFONOS|1|0,00|
+|9/000000295|JOC DE MICROFONOS|3|0,00|
+||Total: 4.- PLANTA 1 - EQ MUSICA|22|0,00|
+|**5.- PLANTA 1 - COCI**|**NA**|||
+|Clasificación Patrimo|nial: 2.3. Mobiliario|||
+|9/000000297|MUEBLES DE COCINA CON FREGADERO Y  Y ENCIMERA|1|0,00|
+|9/000000299|TAULA RECTANGULAR AMB RODES|1|0,00|
+|9/000000300|CADIRES BLAUS|10|0,00|
+|Clasificación Patrimo|nial: 2.7. Otros bienes muebles|||
+|9/000000296|CAFETERA|1|0,00|
+|9/000000298|MICROONDAS DAEWO|1|0,00|
+|9/000000301|TELEVISION RE|1|0,00|
+|9/000000302|CARRO LIMPIEZA|1|0,00|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **26/28**
+
+<!-- pàgina 260 -->
+
+#### **Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+|**Activo Inmueble:**<br>**8/000000001**<br>**MAGATZEM POL INDUSTRIAL**|||
+|---|---|---|
+|**Actiu**|||
+|**Nom bé**<br>**Nombre**<br>**5.- PLANTA 1 - COCINA**|**Quantitat**|**Valor comptable**|
+|Total: 5.- PLANTA 1 - COCINA<br>**6.- PLANTA 1 - GIMNÀS**<br>Clasificación Patrimonial: 2.3. Mobiliario|16|0,00|
+|TAULA RECTANGULAR<br>9/000000309|1|0,00|
+|Clasificación Patrimonial: 2.7. Otros bienes muebles|||
+|MAQUINA PESAS<br>9/000000310|1|0,00|
+|MANCUERNAS<br>9/000000311|1|0,00|
+|Total: 6.- PLANTA 1 - GIMNÀS|3|0,00|
+|**MAGATZEM POL INDUSTRIAL**<br>**Activo Inmueble:**<br>**8/000000001**<br>**TOTAL**|**491**|**3.630,00**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **27/28**
+
+<!-- pàgina 261 -->
+
+**Ajuntament de Perafort** 
+
+### **Ubicación Bienes muebles. Bienes de uso propio** 
+
+Data: 29/10/2020 
+
+Import: euros 
+
+**Sin ubicación específica** 
+
+||**Actiu**|||
+|---|---|---|---|
+|**Nombre**|**Nom bé**|**Quantitat**|**Valor comptable**|
+|Clasificación Patrimo|nial: 2.1. Vehículos|||
+|5/000000002|NISSAN VANETTE - MATRICULA 0451BBP||0,00|
+|5/000000003|NISSAN TERRANO T-4778-AT||10.141,00|
+|5/000000004|FORD TRANSIT - MATRICULA 9052FPN||11.500,00|
+|5/000000005|TRACTOR MASSEY FERGUSON MATRICULA: E-3474-BCB||20.000,00|
+|5/000000006|REMOLC AGRIMECA - J-38257-VE||1.915,00|
+|5/000000007|HONDA MTX-75 MATRICULA: T-6283-V||300,00|
+|5/000000008|NISSAN NAVARA  MATRICULA:4846GGL||0,00|
+|5/000000009|VESPA LX50 MATRICULA:8724BSG||2.500,00|
+|5/000000010|RENAULT KANGOO MATRICULA: 9512BXH||0,00|
+|5/000000011|NISSAN PRIMASTAR MATRICULA: 9364FYV||0,00|
+|5/000000012|COMPRA REMOLC REYCAR, SL DGS-25.15||1.900,00|
+|5/000000013|REMOLC ESCENARI||2.500,00|
+|Clasificación Patrimo<br>|nial: 2.7. Otros bienes muebles|||
+|9/000000135|APARELL DESFIBRIL.LADOR|4|0,00|
+|9/000000184|DESTRUCTORA DE DOCUMENTS|1|0,00|
+|9/000000186|PLASTIFICADORA A3 FELLOWES SATURRI 3i|1|0,00|
+|9/000000187|FAX BROTHER|1|0,00|
+|9/000000188|SCANER HP ENVY 5540|1|0,00|
+|9/000000191|INPRESORA D'ETIQUETES|1|0,00|
+|9/000000228|LONA REMOLC AJUNTAMENT|1|1.295,90|
+|||10|52.051,90|
+|**Sin ubicació**<br>**TOTAL**|**n específica**|**10**|**52.051,90**|
+
+
+Model: **ACTUBIPRO** 
+
+Pàgina: **28/28**
+
+<!-- pàgina 262 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **MOBILIARI** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 263 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **VITRINA MEDICAMENTS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000002</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04318.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 264 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES GRISES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000003</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04319.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 265 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA ESCRIPTORI ENFERMERI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000004</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04320.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 266 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CARRO DE CURES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000005</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04322.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 267 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CAMILLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000006</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04323.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 268 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES GRISES DE PLASTIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000009</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **SALA DE ESPERA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04326.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 269 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES GRISES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000010</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04327.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 270 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA MEDICO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000011</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04328.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 271 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CAMILLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000012</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04329.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 272 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA BAIXA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000013</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04330.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 273 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CARRO DE CURES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000014</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04331.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 274 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **ARMARI BAIX** 
+
+Núm. Ficha: **<u>9/000000015</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04332.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 275 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BUTACA AMB RODES MEDIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000016</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04328.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 276 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BUTACA AMB RODES ENFERMERI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000017</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **COSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04320.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 277 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000018</u>** 
+
+### Nombre: **SOFA 3 PLACES** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04335.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 278 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000022</u>** 
+
+### Nombre: **SILLO** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04339.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 279 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000023</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04340.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 280 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000024</u>** 
+
+### Nombre: **TAULA BLANCA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04341.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 281 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000025</u>** 
+
+### Nombre: **SOFA GROC** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04342.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 282 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000027</u>** 
+
+### Nombre: **PRESTATGERIES DE FUSTA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04344.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 283 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA BLANCA LLARGA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000028</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04345.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 284 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000030</u>** 
+
+### Nombre: **CADIRES BLAUS** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA 1 (AULA FUTBÓL)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04347.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 285 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000031</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA 1 (AULA FUTBÓL)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04348.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 286 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000032</u>** 
+
+### Nombre: **TAULERS I CAVALLETS** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA 1 (AULA FUTBÓL)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04349.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 287 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000034</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA 1 (ESCUDERIA COSTA DAURADA)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+**Adjuntos: Descripción Fecha Tipo Fichero Imagen** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 288 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000035</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA 1 (ESCUDERIA COSTA DAURADA)** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+**Adjuntos: Descripción Fecha Tipo Fichero Imagen** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 289 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PÈRGOLA AMB TENDAL DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000037</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04357.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 290 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CAMILLA NEGRA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000038</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **VESTUARIOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04358.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 291 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CARRO DE CURES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000039</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **VESTUARIOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04359.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 292 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BANCS DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000040</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **VESTUARIOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04361.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 293 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000043</u>** 
+
+### **PÈRGOLA LLARGA AMB TENDAL DE FUSTA** 
+
+### Nombre: 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04365.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 294 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLANQUES PLASTIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000046</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **MAGATZEM PL BAJA VESTUARI** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04371.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 295 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIES GRISES PETITES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000047</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04376.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 296 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULELL DE LLIBRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000048</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04377.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 297 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULES RECTANGULARS DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000049</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04379.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 298 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000050</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04380.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 36  / 36 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 299 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **TAULA AMB ALA** 
+
+Núm. Ficha: **<u>9/000000051</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04381.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 300 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE NEGRA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000053</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04383.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 301 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA AMB CAIXES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000054</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04384.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 302 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIES GRISES ALTES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000055</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04385.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 303 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARIS NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000056</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04386.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 304 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARIS NEGRES DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000057</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **6-  ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **AULA DE MUSICA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04388.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 305 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGES DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000058</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **6-  ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **AULA DE MUSICA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04389.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 306 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA OVALADA GRAN** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000059</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **6-  ESCOLA PUBLICA JOSEP VECIANA EN  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **SALA DE MESTRES** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04391.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 307 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIES BROWN PETITES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000060</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04392.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 308 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA PLEGABLE GRIS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000061</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04395.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 309 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE PLÀSTIC BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000062</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04395.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 310 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI GRIS METÀL·LIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000063</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04398.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 311 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIES BAIXES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000064</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04399.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 312 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULERS I CAVALLETS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000065</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **AULA RESTAURACIÓ DE MOBLES** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04400.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 313 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE TELA GRIS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000066</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **AULA RESTAURACIÓ DE MOBLES** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04402.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 314 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000067</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **AULA RESTAURACIÓ DE MOBLES** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04403.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 315 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI DE CUINA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000068</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **CUINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04404.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 316 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000069</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** 
+
+Ref anterior: Estado: Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **CUINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04405.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 317 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PENJADOR VERMELL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000071</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA 1, GRUP ESCENIC** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04409.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 318 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESTANTERÍA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000072</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA 1, GRUP ESCENIC** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04409.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 319 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000073</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA 1, GRUP ESCENIC** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04410.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 320 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULER I CAVALLETS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000074</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA 1, GRUP ESCENIC** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04411.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 321 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA QUADRADA DE VIDRE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000075</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04413.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 322 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SOFÀ TARONJA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000076</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04414.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 323 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SOFÀ BLAU** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000077</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: 
+
+**0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04415.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 324 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SOFÀ NEGRE I VERMELL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000078</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04416.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 325 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000079</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04417.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 326 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BUTAQUES ENEA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000082</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **119-  CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN PALAU, 1 - 3816807CF5631F** Dependencia: **SALA ACTES** Descripción **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04420.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 327 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000083</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **119-  CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN PALAU, 1 - 3816807CF5631F** Dependencia: **SALA VIDEO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04422.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 328 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **APARADOR DE TROFEUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000084</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **119-  CASAL MUNICIPAL DE PERAFORT, CARRER DE JOAN PALAU, 1 - 3816807CF5631F** Dependencia: **SALA VIDEO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04424.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 329 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGES METÀL·LICS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000085</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **9-  MAGATZEM EN CARRER JOAN FUSTER 27 (B) , PERAFORT- 3919207CF5631H** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04426.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 330 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000086</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **1-  ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04431.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 331 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES TARONGES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000087</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **1-  ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04432.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 332 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULES PLEGABLES GRISES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000088</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **1-  ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04433.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 333 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BANDERAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000091</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04437.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 334 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE PLÀSTIC BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000092</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04438.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 335 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000093</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04439.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 336 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON VERMELL AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000094</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04440.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 337 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **TAULA AMB ALA** 
+
+Núm. Ficha: **<u>9/000000097</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04443.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 338 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PANTALLA DE METACRILAT** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000098</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04444.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 339 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000099</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **SALA DE JUNTES** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04445.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 340 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI AMB PRESTATGE BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000100</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **SALA DE JUNTES** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04447.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 341 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULER I CAVALLETS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000101</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **33-  ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04451.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 342 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES GRISES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000102</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **33-  ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04453.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 343 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000103</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **33-  ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04454.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 344 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI DE CUINA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000104</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **33-  ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04455.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 345 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000105</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **33-  ASSOCIACIÓ DONES de PUIGDELFI EN CARRER NOU 32 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04456.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 346 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CAIXES METÀL·LIQUES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000106</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **VESTUARI SALVAVIDES** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04458.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 347 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **BANC METÀL·LIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000107</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **VESTUARI SALVAVIDES** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04459.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 348 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CAMILLA NEGRA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000108</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **VESTUARI SALVAVIDES** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04460.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 349 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **AIGÜERA D'ACER INOXIDABLE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000110</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **BAR** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.23.07.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 350 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAVES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000113</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **MAGATZEM** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.25.20.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 351 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES METÀL·LIQUES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000114</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **PLANTA BAIX** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.30.02.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 352 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES PLEGABLES DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000115</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **PLANTA BAIX** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.31.08.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 353 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **ARMARI BAIX** 
+
+Núm. Ficha: **<u>9/000000116</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.31.32.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 354 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000117</u>** 
+
+### Nombre: **CAMILLA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.31.35.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 355 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **TAULA AMB ALA** 
+
+Núm. Ficha: **<u>9/000000119</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.31.50.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 356 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000120</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.31.58.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 357 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON AMB RODES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000121</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+**Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.32.03.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 358 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **ARMARI BAIX** 
+
+Núm. Ficha: **<u>9/000000122</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.32.18.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 359 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000123</u>** 
+
+### Nombre: **CAMILLA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.32.26.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 360 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000125</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.32.42.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 361 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Núm. Ficha: Tipo de activo: **Mobiliari** **<u>9/000000126</u>** 
+
+### Nombre: **TAULA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.32.46.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 362 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON AMB RODES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000127</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+**Adjuntos:** 
+
+**Descripción Fecha Tipo Fichero Imagen** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 363 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **TAULA RECTAGULAR FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000130</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **BIBLIOTECA ANTIGA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.34.37.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 364 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000131</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **BIBLIOTECA ANTIGA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.34.53.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 365 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI ESTANTERIA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000133</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **BIBLIOTECA ANTIGA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+**Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.35.29.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 366 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI METÀL·LIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000134</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **BIBLIOTECA ANTIGA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|2020-07-15<br>11.35.37.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 367 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000136</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04461.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 368 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI BLANC AMB VIDRE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000137</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04462.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 36  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 369 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000138</u>** 
+
+### Nombre: **TAULA BLANC** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04463.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 37  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 370 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI BLANC AMB VIDRE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000139</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04464.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 38  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 371 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000140</u>** 
+
+### Nombre: **TAULELL BLANC** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04465.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 39  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 372 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA  BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000141</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04466.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 40  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 373 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000142</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04467.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 41  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 374 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000143</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04469.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 42  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 375 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000144</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04470.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 43  / 43 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 376 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000152</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04480.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 377 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000153</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04482.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 378 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000154</u>** 
+
+### Nombre: **ARMARI BLANC** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04483.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 379 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA  BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000155</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04484.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 380 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000158</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04487.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 381 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000159</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04488.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 382 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000162</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04491.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 383 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO GRIS AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000163</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04492.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 384 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000164</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04493.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 385 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000166</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04495.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 386 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000167</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04498.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 387 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000169</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04500.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 388 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI 7 PORTES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000170</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04501.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 389 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000171</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04502.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 390 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000172</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04503.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 391 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIA  BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000174</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04505.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 392 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **FOTOCOPIADORA KYOCERA TASKalfa** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000175</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04506.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 393 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA VERMELLA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000176</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04507.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 394 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000177</u>** 
+
+### Nombre: **TAULA DE FUSTA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04508.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 395 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000178</u>** 
+
+### Nombre: **TAULA DE PLENS** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04509.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 396 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000179</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04510.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 397 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULETA DE EL TELÈFON** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000180</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04512.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 398 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000181</u>** 
+
+### Nombre: **TAULA EN "T"** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04515.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 399 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000182</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04516.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 400 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI GRIS DE PERSIANA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000183</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04517.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 401 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI BAIX GRIS DE PERSIANA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000185</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04520.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 402 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000189</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04525.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 403 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000192</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04528.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 404 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000194</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ALCALDIA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04532.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 405 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000195</u>** 
+
+### Nombre: **BANDERES** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ALCALDIA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04533.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 406 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000196</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04534.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 407 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000197</u>** 
+
+### Nombre: **ARMARI** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04535.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 408 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000198</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ALCALDIA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04536.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 409 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA QUADRADA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000200</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ALCALDIA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04539.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 34 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 410 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRA VERD** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000201</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ALCALDIA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|.FOTO||Imatge|DSC04540.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 411 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI BAIX FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000202</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04541.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 412 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI ENCASTAT DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000203</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04543.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 413 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI ENCASTAT DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000204</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+**Adjuntos:** 
+
+|**Descripción**<br>**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 414 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRE DE TELA ROSA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000205</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04546.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 415 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI ENCASTAT DE FUSTA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000206</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04547.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 416 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLO NEGRE AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000207</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Document|DSC04548.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 417 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ESCRIPTORI AMB CALAIXOS GRIS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000208</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04549.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 418 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### Nombre: 
+
+### **ARMARI BAIX** 
+
+Núm. Ficha: **<u>9/000000210</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04551.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 419 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **ARMARI GRIS DE PERSIANA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000211</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04552.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 420 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES DE TELA ROSA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000214</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04555.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 421 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **PRESTATGERIES MOVILES DE METALL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000215</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - ARCHIVOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04558.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 422 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000216</u>** 
+
+### Nombre: **CADIRA ROUGE** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - ARCHIVOS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04557.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 423 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000217</u>** 
+
+### Nombre: **BANDERES** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - SALÓ DE PLENS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04561.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 424 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000218</u>** 
+
+### Nombre: **TESTOS** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - HALL** Descripción 
+
+**Adquisición:** Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04562.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 425 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000219</u>** 
+
+### Nombre: **CADIRA ROUGE** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - HALL** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04563.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 426 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000220</u>** 
+
+### Nombre: **ESTACIÓ D'HIGIENE** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - HALL** Descripción **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04564.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 427 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000221</u>** 
+
+**ESCUT PER LES OFICINES DE L'AJUNTAMENT DE MARIA** Nombre: **BONET** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA BAIXA - HALL** Descripción 
+
+**Adquisición:** Título: **Adquisició a títol onerós** Fecha: **31/12/2017 Datos económicos:** Valor económico: **3.200,00 € Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+**Descripción Fecha Tipo Fichero Imagen** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 18 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 428 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **CELOSIAS MADERA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000266</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04619.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 429 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **ESTANTERIAS METÁLICAS Y MADERA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000267</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04620.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 430 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **ESTANTERIAS METÁLICAS Y MADERA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000275</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04637.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 431 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **LUCES DE NAVIDAD** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000276</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04639.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 432 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **TAULA PING PONG** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000277</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04642.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 433 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **ESCALERAS ALUMINIO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000278</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04644.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 434 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **CADIRES DE PLASTIC BLANC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000279</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Datos económicos:** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04645.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 435 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **ARMARI DE PERSIANA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000282</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04650.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 436 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **ESCRIPTORI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000283</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04651.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 437 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON VERMELL AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000284</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04652.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 438 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000297</u>** 
+
+### **MUEBLES DE COCINA CON FREGADERO Y  Y ENCIMERA** 
+
+### Nombre: 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04673.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 439 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **TAULA RECTANGULAR AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000299</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04675.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 440 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **CADIRES BLAUS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000300</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04676.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 441 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **TAULAS RODONAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000303</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04679.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 442 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: 
+
+### **TAULAS VERDS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000305</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04683.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 443 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SILLON VERMELL AMB RODES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000308</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04689.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 444 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000309</u>** 
+
+### Nombre: **TAULA RECTANGULAR** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - GIMNÀS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Temps immemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04692.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 445 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI CLASE BALENES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000312</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **CLASE BALENES** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|Clase Balenes.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 446 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI CLASE DOFINS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000313</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **CLASE DOFINS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO.0||Imatge|Clase Dofins.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 447 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI CLASE PETXINES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000314</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **CLASE PETXINES** Descripción **Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|Clase Petxines.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 448 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **MOBILIARI CLASE TAURONS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000315</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **CLASE  TAURONS** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|Clase taurons.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 449 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+Núm. Ficha: **<u>9/000000316</u>** 
+
+### Nombre: **COCINA** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **COCINA** Descripción 
+
+**Adquisición:** Título: **Temps immemorial Datos económicos:** Valor económico: **0,00 €** 
+
+Fecha: 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|COCINA.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 450 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **DESPACHO DIRECTORA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000317</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+|**Situación:**|
+|---|
+
+
+Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **DIRECCIÓ** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|Despacho directora<br>1.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 451 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.3 Mobiliari** Tipo de activo: **Mobiliari** 
+
+### **SALA DE TRABAJO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000318</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+**Situación:** Localización: **7-  ESCOLA BRESSOL MAR BRAVA EN AVINGUDA CATALUNYA 13, PERAFORT - 4013401CF5641C** Dependencia: **SALA TRABAJO** Descripción 
+
+**Adquisición:** Título: **Temps immemorial** Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Referencia en Archivo de Documentos:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|SALA DE<br>TRABAJO.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 24 
+
+**A fecha: 19/10/2020**
+
+<!-- pàgina 452 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+# **MAQUINÀRIA I UTILLATGE** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 453 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **TALADRO DE COLUMNA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000238</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04584.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 454 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **BANC DE TREBALL METALICO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000239</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04585.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 455 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **BARREDORA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000240</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04587.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 456 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **ESCALES D'ALUMINI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000241</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04588.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 457 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000242</u>** 
+
+### **PLANCHA COMPACTADORA ZIPPER 163 cc** 
+
+### Nombre: 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|---|
+|FOTO||Imatge|DSC04589.JPG|
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 458 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **COMPRESSOR D'AIRE FIAC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000243</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04590.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 459 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **LIJADORA MAKITA BO3700** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000244</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04593.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 460 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CEPILLADORA MAKITA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000245</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04594.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 461 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **TALADRO BOSCH GSR 6-45 TE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000246</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04595.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 462 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000247</u>** 
+
+### **TALADRO DE BATERIA BLACK + DECKER** 
+
+### Nombre: 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|---|
+|FOTO||Imatge|DSC04596.JPG|
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 463 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CARGADOR DE BATERIAS MAKITA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000248</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04598.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 464 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CALADORA BOSCH PST 650 L** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000249</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04600.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 465 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **SOLDADORA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000250</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04601.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 466 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **TALADRO BERNER BHD 2-26** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000251</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04602.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 467 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000252</u>** 
+
+### **PISTOLA DECAPADORA DEWALT D26411** 
+
+### Nombre: 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04603.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 468 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **LIJADORA ELÉCTRICA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000253</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04604.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 469 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **SOPLADOR BATERIAS MAKINA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000254</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04605.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 470 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CARGADOR DE BATERIAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000255</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04606.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 471 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **GENERADOR ELECTRICIDAD** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000256</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04607.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 472 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **BATIDORA PARA MEZCLAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000257</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04608.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 473 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **BANC DE TREBALL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000258</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04609.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 474 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **AFILADORA ZEPOL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000259</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+
+<!-- Start of picture text -->
+Descripción  Fecha  Tipo  Fichero  Imagen<br>FOTO  Imatge  DSC04610.JPG<br><!-- End of picture text -->
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 475 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **AMOLADORA TITAN** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000260</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04611.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 476 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **TALADRO PERCUTOR HITACHI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000261</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04614.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 477 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **MARTILLO PERCUTOR HITACHI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000262</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04614.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 478 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+**CORTA BALDOSAS TS-60** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000263</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04615.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 479 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **MOLDES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000264</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04617.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 480 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **SOPLADORA GASOLINA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000265</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04618.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 481 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **SOLDADOR** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000268</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04623.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 482 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CORTASETOS SOLO 646** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000269</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04624.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 483 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **CORTASETOS SOLO 646** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000270</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04625.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 484 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **MOTOSIERRA TELESCOPICA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000271</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción **Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04626.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 485 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **DESBROZADORA HONDA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000272</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04627.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 486 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **MOCHILAS SULFATADORAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000273</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04630.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 487 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.4 Maquinària i utillatge** Tipo de activo: 
+
+### **MAQUINA MARCA-VIALES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000274</u>** 
+
+**Datos Descriptivos:** Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo **Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Datos económicos:** Valor económico: 
+
+**0,00 €** 
+
+##### **Activos vinculados:** 
+
+##### **<u><mark>Derecho Real referenciado</mark></u>** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04632.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 35 
+
+**A fecha: 20/10/2020**
+
+<!-- pàgina 488 -->
+
+# **<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+## **EQUIPS PER A PROCÉS D’INFORMACIÓ** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 489 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000095</u>** 
+
+### Nombre: 
+
+### **ORDINADOR PC** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04441.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 490 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000145</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PRODESK** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04471.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 491 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000146</u>** 
+
+### Nombre: **SAI SOCOMET** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04472.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 492 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000147</u>** 
+
+### Nombre: 
+
+### **IMPRESSORA LASER KYOCERA FS-C5150DN** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04473.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 493 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000150</u>** 
+
+### Nombre: **PLOTTER HP DESINJET T520  A-1** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04477.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 494 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000151</u>** 
+
+### Nombre: **SCANER EPSON A3** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04479.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 495 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000156</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04485.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 496 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000157</u>** 
+
+### Nombre: **DISC DUR SEAGATE** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04486.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 497 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000160</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04489.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 498 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000165</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PRODESK** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04494.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 499 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000168</u>** 
+
+### Nombre: **IMPRESSORA LASER HP** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04499.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 500 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000173</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PRODESK** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 2 - SERV. TÉCNICOS** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04504.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 501 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000190</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PRODESK** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04526.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 502 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000193</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PRODESK** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04529.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 503 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.5 Equips per a procés d'informació** Núm. Ficha: Tipo de activo: **Equips per a procés de la informació** **<u>9/000000199</u>** 
+
+### Nombre: 
+
+### **ORDINADOR HP PORTATIL GRIS** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Altres mobles no compresos en els** Clasificación **Patrimonial anteriors** Jurídica Ref anterior: Estado: **Bé** Descripción: Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - ADMINISTRACIÓN** Descripción 
+
+##### **Adquisición:** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imatge|DSC04537.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 15 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 504 -->
+
+**<u>AJUNTAMENT DE</u> PERAFORT** **<u>INVENTARI DE BÉNS MUNICIPALS</u>** 
+
+## **ALTRES BÉNS MOBLES** 
+
+
+**ARGUISO-TOPAGRI OCTUBRE 2020**
+
+<!-- pàgina 505 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+### **NEVERA VACUNAS NEVIR** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000001</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04317.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 506 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+Núm. Ficha: **<u>9/000000007</u>** 
+
+### Nombre: **OTOSCOPI** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04324.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 507 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+### **TENSIOMETRO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000008</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **14-  CONSULTORI MÈDIC  EN  CARRER COMELLAR, PERAFORT - 3713415CF5631D** Dependencia: **CONSULTORI ENFERMERI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04325.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 508 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **TELEVISIÓ PLANA BOQO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000019</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04336.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 509 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000020</u>** 
+
+### Nombre: **PLAYSTATION 3** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04337.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 510 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ALTAVEUS WORTER NEGRES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000021</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04338.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 511 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+Núm. Ficha: **<u>9/000000026</u>** 
+
+Nombre: **FUTBOLIN** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04343.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 512 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+Núm. Ficha: **<u>9/000000029</u>** 
+
+### Nombre: **MICROONES HKOENING** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04346.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 513 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+Núm. Ficha: **<u>9/000000033</u>** 
+
+### Nombre: **ENQUADERNADORA** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo 
+
+Ref anterior: Marca Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04350.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 514 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **FOTOCOPIADORA BIZHUB C350** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000036</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **5-  CASA DEL METGE (ESPAI JOVE) EN CARRER NOU 51, PERAFORT - 3713416CF5631D** Dependencia: **PLANTA BAJA (ESPAI JOVE)** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04353.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 515 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **SECADORS DE MÀ** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000041</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **VESTUARIOS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04363.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 516 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ASCENSOR AQUÀTIC HIDRÀULIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000042</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Adquisición a título oneroso** 
+
+Fecha: **31/12/2019** 
+
+##### **Datos económicos:** 
+
+Valor económico: **11.658,60 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04364.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 517 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PORTAPALETS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000044</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **MAGATZEM PL BAJA VESTUARI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04370.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 518 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+### **DEPURADORA PISCINA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000045</u>** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo 
+
+Ref anterior: Marca Número de serie 
+
+##### **Situación:** 
+
+Localización: **10-  PISCINES I CAMP DE FUTBOL  EN AVINGUDA CATALUNYA, PERAFORT - 3913101CF5631S** Dependencia: **MAGATZEM PL BAJA VESTUARI** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04368.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 519 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+### **IMPRESSORA HP DESINGJET BLAU** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000052</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo 
+
+Ref anterior: Marca Número de serie 
+
+##### **Situación:** 
+
+Localización: **31-  BIBLIOTECA MUNICIPAL  EN AVINGUDA CATALUNYA, PERAFORT - 3914902CF5631S** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: 
+
+**0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04382.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 520 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ESCALA D'ALUMINI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000070</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **16-  ESCOLES VELLES EN  CARRER CODONY 1, PERAFORT - 3816804CF5631F** Dependencia: **CUINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04406.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 521 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PLAYSTATION** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000080</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04418.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 522 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **TV SAMSUNG** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000081</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **15-  CASA DELS MESTRES  EN  CARRER CODONY 12, PERAFORT - 3815608CF5631F** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04419.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 523 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**PROJECTOR DE VÍDEO EPSON EB527** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000089</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **1-  ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04435.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 524 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PANTALLA DE VÍDEO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000090</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **1-  ESPAI CULTURAL POLIVALENT de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04434.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 525 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: **Altres** 
+
+### **IMPRESSORA HP DESINGJET BLAU** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000096</u>** 
+
+**Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **32-  ESPAI MUNICIPAL de PUIGDELFI EN CARRER NOU 28 - 2319314CF5621G** Dependencia: **Ubicación general** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04442.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 526 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ARMARI D'ACER INOXIDABLE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000109</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **BAR** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.23.03.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 527 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **NEVERA BEGUDES INFRICO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000111</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **BAR** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.23.12.jpg|
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 528 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ASCENSOR AQUÀTIC HIDRÀULIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000112</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **2-  PISCINES I PISTES ESPORTIVES (PUIGDELFI) EN LG PORTETES PALLAR 1227 - 2619406CF5621N** Dependencia: **Ubicación general** Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019** 
+
+##### **Adquisición:** 
+
+##### **Datos económicos:** 
+
+Valor económico: **11.658,60 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTOS||Imagen|2020-07-15<br>11.27.30.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 529 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PORTÀTIL AIRE CONDICIONAT** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000118</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI MEDICO** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.31.41.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 530 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ELECTROCARDIOGRAFO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000124</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.32.37.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 531 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **NEVERA CORBERO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000128</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.32.56.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 532 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **BASCULA I TALLIMETRO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000129</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **CONSULTORI INFERMERA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.33.17.jpg||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 533 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **EQUIPS DE SO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000132</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **BIBLIOTECA ANTIGA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|2020-07-15<br>11.35.21.jpg||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 534 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**APARELL DESFIBRIL.LADOR** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000135</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+**Situación:** Localización: **-** Dependencia: Descripción 
+
+**Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+**<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 535 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **DESTRUCTORA DE DOCUMENTS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000184</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **-** Dependencia: Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04519.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 536 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000186</u>** 
+
+### Nombre: **PLASTIFICADORA A3 FELLOWES SATURRI 3i** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **-** Dependencia: Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04521.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 537 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000187</u>** 
+
+### Nombre: **FAX BROTHER** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **-** Dependencia: Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04522.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 538 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **SCANER HP ENVY 5540** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000188</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **-** Dependencia: Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04524.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 539 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **INPRESORA D'ETIQUETES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000191</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **-** Dependencia: Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04527.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 35 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 540 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000209</u>** 
+
+### Nombre: **IMPRESSORA LASER RICOH** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - JUTJAT** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04550.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 1  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 541 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **NEVERA CROLLS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000212</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - OFFICE** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: 
+
+**0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04553.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 2  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 542 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **MICROONES PANASONIC** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000213</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **3-  CASA CONSISTORIAL EN CARRER NOU 11 PERAFORT - 3715609CF5631F - 3715610CF5631F** Dependencia: **PLANTA 1 - OFFICE** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04554.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 3  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 543 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PILONA CARRER JOAN PALAU** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000222</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **245-  CARRER JOAN PALAU** Dependencia: **Ubicación general** Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2018 Datos económicos:** Valor económico: **4.752,00 €** 
+
+**Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 4  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 544 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**CORTINES CASAL DE PUIGDELFI** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000223</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **13-  CASAL MUNICIPAL Y CONSULTORI MÈDIC DE PUIGDELFÍ  EN  CARRER NOU 37 - 2410104CF5621G** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2018** 
+
+**Datos económicos:** Valor económico: **6.480,60 €** 
+
+**Adjuntos:** 
+
+**<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 5  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 545 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PILONA CARRER ANGEL VALLS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000224</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **230-  CARRER ANGEL VALLS** Dependencia: **Ubicación general** Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019 Datos económicos:** Valor económico: **3.072,90 € Adjuntos:** **<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 6  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 546 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000225</u>** 
+
+### **PERGOLA BIOCLIMATICA CASAL PERAFORT** 
+
+### Nombre: 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **230-  CARRER ANGEL VALLS** Dependencia: **Ubicación general** Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019 Datos económicos:** Valor económico: **18.053,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**<br>**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 7  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 547 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**CAMP FUTBOL  JUVENIL** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000226</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **220-  PARC SKATE AMB CAMP FUTBOL  JUVENIL - 4013401CF5641C** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Adquisición a título oneroso** 
+
+Fecha: **31/12/2019** 
+
+**Datos económicos:** 
+
+Valor económico: **11.876,56 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04705.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 8  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 548 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000227</u>** 
+
+**MUR CONTENCIÓ-PAVIMENTACIO PISTA SKATE** 
+
+### Nombre: 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **220-  PARC SKATE AMB CAMP FUTBOL  JUVENIL - 4013401CF5641C** Dependencia: **Ubicación general** Descripción 
+
+**Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019 Datos económicos:** Valor económico: **17.261,80 €** 
+
+**Adjuntos:** 
+
+|**Descripción**<br>**Fecha**|**Tipo**|**Fichero**<br>**Imagen**|
+|---|---|---|
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 9  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 549 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**LONA REMOLC AJUNTAMENT** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000228</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie **Situación:** Localización: **-** Dependencia: Descripción **Adquisición:** Título: **Adquisición a título oneroso** Fecha: **31/12/2019 Datos económicos:** Valor económico: **1.295,90 €** 
+
+**Adjuntos:** 
+
+**<u><mark>Descripción Fecha Tipo Fichero Imagen</mark></u>** 
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 10  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 550 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CARRO SULFATADORA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000229</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04573.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 11  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 551 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **FORMIGONERA GROGA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000230</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04576.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 12  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 552 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **BARBACOES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000231</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04577.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 13  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 553 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ESCENARI DESMUNTABLE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000232</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04578.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 14  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 554 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CARRO TAULES GRISES PLEGABLES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000233</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04579.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 15  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 555 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CARRO NEGRE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000234</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04580.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 16  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 556 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CARRETILLA ELEVADORA** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000235</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Adquisición a título oneroso** 
+
+Fecha: 
+
+**31/12/2016** 
+
+**Datos económicos:** Valor económico: **3.630,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04581.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 17  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 557 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CARRO GRIS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000236</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04582.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 18  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 558 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CADIRES DE FUSTA PLEGABLES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000237</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA BAJA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04583.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 19  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 559 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### Nombre: 
+
+### **NEVERA** 
+
+Núm. Ficha: **<u>9/000000280</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+**Situación:** Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04648.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 20  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 560 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **FOTOCOPIADORA RICOH ATICIO 3026** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000281</u>** 
+
+##### **Datos Descriptivos:** 
+
+Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04649.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 21  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 561 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000285</u>** 
+
+### **IMPRESSORA MULTIFUNCIÓN  HP ENVI 4520** 
+
+### Nombre: 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04653.JPG||
+
+
+##### **Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 22  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 562 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PRESTATGERIES METALICAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000286</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04654.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 23  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 563 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ALTAVEUS NEGROS PORTABLES** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000287</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04655.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 24  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 564 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ALTAVEU ALT NEGRO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000288</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04656.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 25  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 565 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **PANTALLA PORTATIL STAR SILVER** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000289</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04660.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 26  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 566 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**CAJA DE MEZCLAS LAX 602** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000290</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04663.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 27  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 567 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+**CAJA DE MEZCLAS XENYX X1204 USB** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000291</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+**Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04664.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 28  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 568 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **CONTROL VOLUMEN** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000292</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04666.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 29  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 569 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ALTAVEU MAKIE ACTIVE** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000293</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04667.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 30  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 570 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **JOC DE MICROFONOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000294</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04668.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 31  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 571 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **JOC DE MICROFONOS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000295</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - EQ MUSICA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04669.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 32  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 572 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000296</u>** 
+
+### Nombre: **CAFETERA** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04672.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 33  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 573 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **MICROONDAS DAEWO** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000298</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04674.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 34  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 574 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000301</u>** 
+
+### Nombre: **TELEVISION RE** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04677.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 35  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 575 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000302</u>** 
+
+### Nombre: **CARRO LIMPIEZA** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - COCINA** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04678.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 36  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 576 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000304</u>** 
+
+### Nombre: **CADIRA DE RODES** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04682.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 37  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 577 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### Nombre: 
+
+### **NEVERA TEKA** 
+
+Núm. Ficha: **<u>9/000000306</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04684.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 38  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 578 -->
+
+**Ajuntament de Perafort** 
+
+### Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **ARMARI CON PERSIANAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000307</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04685.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 39  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 579 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+Núm. Ficha: **<u>9/000000310</u>** 
+
+### Nombre: **MAQUINA PESAS** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - GIMNÀS** Descripción 
+
+**Adquisición:** Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+##### **Datos económicos:** 
+
+Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04693.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 40  / 41 
+
+**A fecha:** 20/10/2020
+
+<!-- pàgina 580 -->
+
+**Ajuntament de Perafort** 
+
+Clasificación Patrimonial: **2.7 Otros bienes muebles** Tipo de activo: 
+
+### **MANCUERNAS** 
+
+### Nombre: 
+
+Núm. Ficha: **<u>9/000000311</u>** 
+
+**Datos Descriptivos:** Epígrafe **Otros muebles no comprendidos en** Clasificación **Patrimonial los anteriores** Jurídica Ref anterior: Estado: **Bé** Marca Modelo Número de serie 
+
+##### **Situación:** 
+
+Localización: **403-  MAGATZEM POL INDUSTRIAL** Dependencia: **PLANTA 1 - GIMNÀS** Descripción 
+
+##### **Adquisición:** 
+
+Título: **Tiempo inmemorial** 
+
+Fecha: 
+
+**Datos económicos:** Valor económico: **0,00 €** 
+
+##### **Adjuntos:** 
+
+|**Descripción**|**Fecha**|**Tipo**|**Fichero**|**Imagen**|
+|---|---|---|---|---|
+|FOTO||Imagen|DSC04696.JPG||
+
+
+**Movimientos:** 
+
+|**Nº de versión**|**Fecha del**<br>**movimiento**|**Motivo**<br>**modificación**|**Descripción**|
+|---|---|---|---|
+|1|31/12/2019||Alta inicial de activos|
+
+
+**Página:** 41  / 41 
+
+**A fecha:** 20/10/2020
+

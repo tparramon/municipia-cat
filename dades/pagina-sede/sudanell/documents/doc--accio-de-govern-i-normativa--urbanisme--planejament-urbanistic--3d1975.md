@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "Anunci en amb plànol Seu Electrònica. Taulell anuncis"
 url: "https://sudanell.eadministracio.cat/preview-document/3ef14270-7af3-4ac4-a194-aed4f9eed5db"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp83q7zki3UAfT1MaaqaxMGEtnGwfv-za68WJ6oZyb4usJ_AesoOtt4lLCgHeTQ0VWxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnkO8F6cubEk09qDNb9iI6eHZ1lx6IYAlgZiI74LgPxLVz3CN9oloA_0o3EcaWZjiGxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 378
 extraccio: "text-natiu"

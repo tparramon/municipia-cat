@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "5978_z_URBA_PROJECTE_firmado_V3"
 url: "https://sudanell.eadministracio.cat/preview-document/d846fc90-ecfd-4f95-ab2a-7460b82a1f5c"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmVMhE0cIM7OaRIok16bkrp3HW-A-nTpz7Z-LJiVEZ_oBrYWKKqbtBXG_TfkHqYDWmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkWtNVlGgrbuONnxc6wjgSSwf4EuzhEbsV9UuhGNL7bVsekr3nIp0b5vxfxOC7Z7jGxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 106
 paraules: 41249
 extraccio: "mixt"

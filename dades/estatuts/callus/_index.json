@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08038",
+  "nom": "Callús",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.callus.cat",
+  "slug_portal": "callus"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2017-ad52b5",
+   "titol": "Estatuts del Patronat Municipal del Casal del Poble",
+   "data": "2017-03-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004850.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004850.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/ET-2017-ad52b5.md",
+   "pagines": 4,
+   "paraules": 2168,
+   "sha256": "ffa604b781097a10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6738280"
+  },
+  {
+   "id": "ET-2017-2288a8",
+   "titol": "Estatuts del Patronat Municipal del Casal del Poble — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2017-01-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022554.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022554.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/ET-2017-2288a8.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "b5dc8236ed82d9f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6738280"
+  },
+  {
+   "id": "ET-2016-81777a",
+   "titol": "Estatuts del Patronat Municipal del Casal del Poble — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2016-12-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016022017.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016022017.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/ET-2016-81777a.md",
+   "pagines": 3,
+   "paraules": 1083,
+   "sha256": "9d2601b7a7167495",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6738280"
+  },
+  {
+   "id": "ET-2016-14d784",
+   "titol": "Estatuts del Patronat Municipal del Casal del Poble — Aprovació inicial de modificació (DOGC 7272)",
+   "data": "2016-12-22",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=769809&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=769809&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2016-14d784.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "c262e5b82f60923f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6738280"
+  }
+ ]
+}

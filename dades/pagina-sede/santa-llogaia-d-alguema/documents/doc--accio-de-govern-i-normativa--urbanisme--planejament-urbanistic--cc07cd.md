@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Annex radis gir -Pla Parcial Sector La Bòbila sgnt"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/9bc12063-8424-4b93-83b1-83b1fc29e081"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsMzlTq5SaVJkfYb-w-6ONvmIJKzAZS0sq-SCpV_CefLWdPmk6EpP5G4lPvXazGH42xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjvmBU4YPxX6QK0AjZJ1AHcsFnzk4wWWwFp5LznaT_fLuoIwD7RZOpWZe5zX3okjGGxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 7
 paraules: 388
 extraccio: "mixt"

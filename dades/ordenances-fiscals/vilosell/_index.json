@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-17",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 13,
+  "pagines": 9,
   "publicacions": 10,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
@@ -190,19 +190,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa per la prestació dels serveis d'intervenció integral de l'administració municipal en les activitats i instal·lacions (BOPG 70)",
    "data": "2026-04-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf",
-   "fitxer": "documents/OF-2026-2129b3.md",
-   "pagines": 4,
-   "paraules": 1627,
-   "sha256": "cd8ff747cbb685d7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 4,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20567255"
+   "fitxa": null
   },
   {
    "id": "OF-2026-4ec0d6",

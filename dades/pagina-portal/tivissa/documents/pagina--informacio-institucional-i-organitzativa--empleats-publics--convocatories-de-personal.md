@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43150"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/tivissa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-15"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 773
+paraules: 1426
 extraccio: "html"
 motor: "6"
 ---
@@ -70,3 +70,50 @@ En la sessió ordinària de la Junta de Govern Local, celebrada el 19 de juliol 
 Podeu descarregar el [certificat de l'acord aquí](https://www.seu-e.cat/documents/28953/0/Llistat+admesos+i+exclosos/ad86faaf-f8eb-4d97-b3a5-6fa73f06fe9c).
 
 En data 19 de setembre de 2023 es va constituir del tribunal qualificador per valorar les proves selectives dels aspirants. Una vegada realitzades les proves i les baremacions s'acorda exposar al públic la relació d'aprovats i els punt obtinguts. Podeu descarregar l'[anunci del resultat de puntuació i baremació aquí](https://www.seu-e.cat/documents/28953/0/Anunci+resultat+puntuaci%C3%B3+i+baremaci%C3%B3/039c1f95-e94e-4e9d-974c-eafaaa08b290).
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Administratiu o tècnic | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22613894) | 2026-12-16T00:00:00 | 2027-01-18T00:00:00 |
+| 1 plaça d'Operari de neteja | 2026-08-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21648658) | 2026-08-18T00:00:00 | 2026-07-06T00:00:00 |
+| 2 places d'Arquitecte | 2024-11-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15135372) | 2024-11-04T00:00:00 | 2024-08-26T00:00:00 |
+| 1 plaça d'Educador | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525530) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 1a | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525608) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Peó especialista | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525616) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Netejador | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525644) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Educador | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639828) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639872) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639880) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 1a | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639899) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Netejador | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639922) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Netejador | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639926) | 2024-09-25T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Agutzil | 2024-07-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525508) | 2024-07-05T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525586) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Netejador | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525631) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639864) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639868) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639876) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 1a | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639903) | 2024-06-27T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Oficial 2a | 2023-12-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16505829) | 2023-12-05T00:00:00 | 2024-01-09T00:00:00 |
+| 1 plaça d'Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525489) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Auxiliar Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525498) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Tècnic superior | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525520) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Auxiliar de ràdio | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525554) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Auxiliar Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639667) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639678) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639682) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639686) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14639844) | 2023-09-20T00:00:00 | 2023-01-30T00:00:00 |
+| 2 places d'Oficial 2a | 2023-08-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15135366) | 2023-08-14T00:00:00 | 2023-05-02T00:00:00 |
+| 1 plaça d'Oficial de 2a | 2023-08-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15869432) | 2023-08-01T00:00:00 | 2023-08-21T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-04-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13525569) | 2023-04-13T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Administratiu | 2023-02-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14811418) | 2023-02-02T00:00:00 |  |
+| 1 plaça de Tècnic cultural | 2023-02-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15135369) | 2023-02-02T00:00:00 |  |
+| 1 plaça de Mestre de la Llar d'Infants Municipal Ding-dong | 2022-05-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13295923) | 2022-05-09T00:00:00 | 2022-06-07T00:00:00 |
+| 2 places de Netejador | 2020-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11027511) | 2020-12-14T00:00:00 | 2021-01-03T00:00:00 |
+| 1 plaça d'Oficial de segona de construcció | 2020-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11013965) | 2020-12-10T00:00:00 | 2020-12-30T00:00:00 |
+| 1 plaça de Tècnic mitjà d'esports | 2020-06-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10301136) | 2020-06-30T00:00:00 | 2020-07-20T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2019-12-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9287296) | 2019-12-27T00:00:00 | 2019-11-05T00:00:00 |
+| 1 plaça d'Administratiu de gestió | 2019-01-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8425218) | 2019-01-17T00:00:00 | 2019-02-01T00:00:00 |
+| 1 plaça d'Administratiu | 2016-11-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6677366) | 2016-11-17T00:00:00 | 2016-11-23T00:00:00 |
+| 1 plaça de Secretari interventor | 2016-02-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6256593) | 2016-02-04T00:00:00 | 2016-01-27T00:00:00 |
+| 1 plaça de Secretari interventor | 2015-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6165976) | 2015-11-20T00:00:00 | 2015-09-25T00:00:00 |

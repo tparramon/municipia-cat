@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "MOD_POUM_LUQSA_SUDANELL_juliol 2020_firmat"
 url: "https://sudanell.eadministracio.cat/preview-document/b7e8b7b3-3709-40d8-9707-3e114d456559"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiv_3KDEBe8UQowKpnl7Ey8SSj3SBsbFKnsOLdBVsETwzWDmypmaOaQeBBGkxwWqumxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl8_Q_h7wJFSYu1uzAg6HBJ1tL3F05c7esZMrFFeC6IMOZbVHP1A44eL7zhwUn0zdWxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 65
 paraules: 17860
 extraccio: "text-natiu"

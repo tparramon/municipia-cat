@@ -1,0 +1,130 @@
+{
+ "municipi": {
+  "ine": "25204",
+  "nom": "Seròs",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://www.seros.cat",
+  "slug_portal": "seros"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/seros/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 14,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-8fe868",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Preu públic de rutes de floració (BOPL 43)",
+   "data": "2025-03-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/43/20254301704.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/43/20254301704.pdf",
+   "fitxer": "documents/OF-2025-8fe868.md",
+   "pagines": 3,
+   "paraules": 1068,
+   "sha256": "f0aee932e496b83a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19031714"
+  },
+  {
+   "id": "OF-2025-7bc82a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 27, preus públics (BOPL 104)",
+   "data": "2025-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/104/202510404590.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/104/202510404590.pdf",
+   "fitxer": "documents/OF-2025-7bc82a.md",
+   "pagines": 3,
+   "paraules": 726,
+   "sha256": "87fe2c9a29ff37f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19031714"
+  },
+  {
+   "id": "OF-2025-82cf67",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic per la prestació del servei de rellotges assistencials (BOPL 170)",
+   "data": "2025-09-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/170/202517007291.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/170/202517007291.pdf",
+   "fitxer": "documents/OF-2025-82cf67.md",
+   "pagines": 3,
+   "paraules": 1026,
+   "sha256": "675f937accbd2dbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19031714"
+  },
+  {
+   "id": "OF-2025-f81f3b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per la prestació del servei de rellotges assistencials (BOPL 203)",
+   "data": "2025-10-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/203/202520308636.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/203/202520308636.pdf",
+   "fitxer": "documents/OF-2025-f81f3b.md",
+   "pagines": 3,
+   "paraules": 1052,
+   "sha256": "05b0a23c468151be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19031714"
+  },
+  {
+   "id": "OF-2025-5f79db",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 27, preus publics (BOPL 208)",
+   "data": "2025-10-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/208/202520808866.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/208/202520808866.pdf",
+   "fitxer": "documents/OF-2025-5f79db.md",
+   "pagines": 2,
+   "paraules": 705,
+   "sha256": "bfb5115ac2753516",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549477"
+  }
+ ]
+}

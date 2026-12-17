@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Certificat_Acord_PLE_24.06.2025_EXP_220.2025"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/37f40890-ebcb-4fb2-a434-73211e98b9c2"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq447oG847yHewtR3Ok31nN-WSARc-9SKvtsPG9qvMlE9hRGfFNz9mJqHBh_qlzltWxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtHowwkQ6VLRgpiNQ_W1bNEa1kNBjpQrSFTpq1AftS9VzC-_DPdYwX9X_vUQpjLufWxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 756
 extraccio: "text-natiu"

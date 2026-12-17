@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08265",
+  "nom": "Sant Vicenç de Torelló",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://santvicencdetorello.cat",
+  "slug_portal": "santvicencdetorello"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santvicencdetorello/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2017-741bd9",
+   "titol": "Ajuntament de Sant Vicenç de Torelló, personal funcionari i laboral",
+   "data": "2017-09-14",
+   "url": "https://cido.diba.cat/convenis_collectius/7261644",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&09/062017000303.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/CV-2017-741bd9.md",
+   "pagines": 6,
+   "paraules": 2684,
+   "sha256": "c83448729b99d4bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

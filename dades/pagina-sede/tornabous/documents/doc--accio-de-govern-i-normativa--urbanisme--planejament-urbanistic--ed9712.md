@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.2.1_Classificació_Tornabous"
 url: "https://tornabous.eadministracio.cat/preview-document/d6e186b1-5f30-4dac-a185-1c43b9c9cbe0"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuh8hZdp6diLqhJvEwqa1SG4gycEkIyBrG5UZloIBAgwX6ylp76mVq6D6dfFLENvWGxBcahb6P1Bdm4H3A-xDMyx4lN786zuDpNoqTPQHxiyj-YFWHEqeDegznSvZhDB3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgG34nEFFR9GcCVXN0EB69UbgQAR7RZ-V-41WiAqdvHzvM6Pn7QBSf9WbVsCMem7W2xBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
 pagines: 1
 paraules: 180
 extraccio: "text-natiu"

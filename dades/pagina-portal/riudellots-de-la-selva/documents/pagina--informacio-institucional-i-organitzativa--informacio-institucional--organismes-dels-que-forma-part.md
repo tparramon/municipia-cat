@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/riudellotsdelaselva/govern-obert-i-transparencia/
 data: "2026-11-17"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 132
+paraules: 287
 extraccio: "html"
 motor: "6"
 ---
@@ -26,3 +26,10 @@ El ple del dia 28 de juny de 2023 va designar als següents regidors com a repre
 | Consell Escolar del CEIP | Sílvia Peraferrer Ribot |
 | Consell de la Llar d’infants | Sílvia Peraferrer Ribot |
 | Consell de participació del Lliri Blau | Montse Vidal Delgado |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1715010007 | Ajuntament de Riudellots de la Selva |
+| Consorci d'Aigües Costa Brava Girona | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9800240003 | 1715010007 | Ajuntament de Riudellots de la Selva |
+| Consorci de les Vies Verdes de Girona | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9821730008 | 1715010007 | Ajuntament de Riudellots de la Selva |
+| Consorci del Ter | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9814030008 | 1715010007 | Ajuntament de Riudellots de la Selva |

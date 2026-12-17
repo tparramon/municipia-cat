@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17094",
+  "nom": "Llívia",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.llivia.org",
+  "slug_portal": "llivia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/llivia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2002-ec9844",
+   "titol": "Estatuts de El Castell de Llívia, SA",
+   "data": "2002-08-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/08/20020820/BOPG_20020820_034_037.pdf&58859f71a93943debf8eec117d65343a7a66f2be7ee71ea54de3bbddf4fff187",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_08_20020820_BOPG_20020820_034_037.pdf",
+   "fitxer": "documents/ET-2002-ec9844.md",
+   "pagines": 4,
+   "paraules": 3882,
+   "sha256": "c0f4f4d4692dc643",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/32875"
+  },
+  {
+   "id": "ET-2002-6f8d2a",
+   "titol": "Estatuts de El Castell de Llívia, SA — Aprovació inicial (BOPG 93)",
+   "data": "2002-05-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/05/20020515/BOPG_20020515_020_020.pdf&a8e64950b6f7c8c6861828022be233244ce06a405f0128315f4f29eca6fa9f67",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_05_20020515_BOPG_20020515_020_020.pdf",
+   "fitxer": "documents/ET-2002-6f8d2a.md",
+   "pagines": 1,
+   "paraules": 918,
+   "sha256": "c162bda37dbaa568",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/32875"
+  }
+ ]
+}

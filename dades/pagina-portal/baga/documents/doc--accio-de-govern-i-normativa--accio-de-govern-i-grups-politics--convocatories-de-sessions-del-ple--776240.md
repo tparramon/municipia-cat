@@ -1,0 +1,98 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--776240"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08016"
+titol: "ANUNCI PLE 2_ORDINARI_28 MARÇ 2025.pdf"
+url: "https://seu-e.cat/documents/2238428/19194699/ANUNCI+PLE+2_ORDINARI_28+MAR%C3%87+2025.pdf/f293b03b-1c89-4c12-8fe2-e4a37e5e2dc2"
+data: "2025-03-28"
+pdf: "https://seu-e.cat/documents/2238428/19194699/ANUNCI+PLE+2_ORDINARI_28+MAR%C3%87+2025.pdf/f293b03b-1c89-4c12-8fe2-e4a37e5e2dc2"
+pagines: 2
+paraules: 441
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ANUNCI (TD08-010): **ANUNCI_CONVOCATORIA PLE ORDINARI 28 03 2025 A LES 19:00 H_25032025** 
+
+SIGNATURES 
+
+**SIGNAT** 25/03/2025 13:45 
+
+Codi per a validació: **2UX0V-QUGP6-AYNDR Pàgina 1 de 2** 
+
+ALTRES DADES 
+
+1.- Alcalde de l'Ajuntament de Bagà. Conformitat 25/03/2025 13:45 
+
+ESTAT 
+
+
+# **Ajuntament de Bagà** 
+
+## **ANUNCI** 
+
+**Número: 2 Òrgan: Ple Sessió: Ordinària Data: 28 de març de 2025 Hora: 19:00 Lloc: Sala de Plens** 
+
+**Sessió de Ple** , de caràcter Ordinària, pel **28 de març de 2025** , a les **19:00 h** , a Sala de Plens de l’Ajuntament amb l’ordre del dia, que aprovo, i que es transcriu a continuació. 
+
+## **ORDRE DEL DIA:** 
+
+|**_Nº_**<br>**_d'Ordre_**|**_Punt d'ordre del dia_**<br>|**_Expedient_**|
+|---|---|---|
+|1|APROVACIÓ ACTA SESSIÓ ANTERIOR DE DATA24<br>GENER 2025<br>||
+|2|RESOLUCIÓ AL·LEGACIONS PRESENTADES<br>PROJECTE MILLORA PLAÇA GALCERAN DE PINÓS<br>||
+|3|RECEPCIÓ URBANITZACIÓ SANT SEBASTIÀ||
+|4|RATIFICACIO COMPROMIS SUBSCRIT AMB FGC<br>PER LES OBRES DE NIU D'ALIGA<br>||
+|5|RESOLUCIÓ AL·LEGACIONS HABITATGES US<br>TURISTIC||
+|6|SUSPENSIO LLICENCIES CARTELLS PUBLICITARIS|2025/2436/395|
+|7|APROVACIO MAPA SOROLLIPROPOSTA MAPA<br>CAPACITAT ACUSTICA|2025/2463/53|
+|8|APROFITAMENTS FORESTALS 2025|2025/2480/333|
+||MODIFICACIO CARTIPAS MUNICIPAL-REGIM<br>||
+|9|ECONÒMIC MEMBRES CORPORACIÓ LEGISLATURA<br>2023 2027|2023/1025/888|
+|10|MANIFEST FUNDACIONAL PLA LESCTURA<br>MUNICIPAL|2025/2749/243|
+|11|APROVACIO COMPTE GESTIOIRECAPTACIO ORGT<br>2024|2025/1639/181|
+|12|ADHESIO ACM  NOU CONTRACTE DE<br>SUBMINISTRAMENT ELECTRIC<br>|2025/1431/430|
+|13|PROPOSTA DE RESOLUCIÓ QUE PRESENTA EL<br>GRUP MUNICIPAL DE BAGÀ ENDAVANT PERALA<br>DECLARACIÓ DELS SONSITOCS DE LES<br>CAMPANES DE LA VILA DE BAGÀ COMABÉ<br>CULTURAL D'INTERÈS LOCAL (BCIL)||
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ANUNCI (TD08-010): **ANUNCI_CONVOCATORIA PLE ORDINARI 28 03 2025 A LES 19:00 H_25032025** 
+
+SIGNATURES 
+
+ESTAT 
+
+1.- Alcalde de l'Ajuntament de Bagà. Conformitat 25/03/2025 13:45 
+
+**SIGNAT** 25/03/2025 13:45 
+
+Codi per a validació: **2UX0V-QUGP6-AYNDR Pàgina 2 de 2** 
+
+ALTRES DADES 
+
+
+# **Ajuntament de Bagà** 
+
+|14|DONAR COMPTE APROVACIO LIQUIDACIO<br>PRESSUPOST 2024|2025/1641/312|
+|---|---|---|
+|15|DONAR COMPTE DECRET ALCALDIA NUMERO<br>2025_187 MODIFICACIO DETERMINACIO AREES<br>GESTIOIDELEGACIO REGIDORIES|2023/1021/895|
+|16|DONAR COMPTE MOROSITAT QUART TRIMESTRE<br>2024IEXECUCIO TRIMESTRAL|2025/1754/159|
+|17|DONAR COMPTE DELS DECRETS D'ALCALDIA DEL<br>2025/46 AL 2025/188||
+|18|DONAR COMPTE DE LES ACTES DE JGL DE DATA<br>10GENER 2025;24GENER 2025;14FEBRER 2025;<br>28FEBRER 2025.||
+|19|ASSUMPTES SOBREVINGUTS||
+|20|PRECSIPREGUNTES||
+
+
+Ajuntament de Bagà, dimarts, 25 de març de 2025 
+
+**Signat electrònicament per qui s’indica.** 
+
+L’Alcalde, Lluís Casas Prados
+

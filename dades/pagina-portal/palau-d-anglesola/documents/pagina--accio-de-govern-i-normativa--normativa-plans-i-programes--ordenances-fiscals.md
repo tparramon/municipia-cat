@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25158"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/elpalaudanglesola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 378
+paraules: 438
 extraccio: "html"
 motor: "6"
 ---
@@ -68,3 +68,9 @@ motor: "6"
 - [Descarrega 14.- Taxa expedició documents i llicències](https://seu-e.cat/documents/2227215/6736904/14.-+Taxa+expedici%C3%B3+documents+i+llic%C3%A8ncies/292fb619-2934-4819-84b4-2a314f3d5659)
 
 - [Descarrega 12.- Taxa ordenança veu pública](https://seu-e.cat/documents/2227215/6736904/12.-+Taxa+ordenan%C3%A7a+veu+p%C3%BAblica/9d612729-59d1-446f-8765-045ec1287d91)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22292503) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-06-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20594026) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18343609) | True |

@@ -1,0 +1,176 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--0c584e"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43103"
+titol: "INFORMES INTERVENCIO 2026-0007 [Pla anual de control Financer 2026]"
+url: "https://perafort.eadministracio.cat/preview-document/48f73aa4-0f59-4dcd-9f64-f3b593fbe5f8"
+pdf: "https://perafort.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu4qbOo0VjgOnCaOeuzYPKwHYKljJjRFD7LqhMyg3z_Z8DaqHg4UVwHj2RUI7q2Ja2xBcahb6P1Bdm4H3A-xDMxWR6uJusWwvyVyHqHXFCZ0ieo3hGTQXXGhG1_PYe8KMx2sOiJZWnJbQwU5479MFC4.pdf"
+pagines: 6
+paraules: 2197
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Perafort** 
+
+
+Exp. Núm.49/2026 
+
+**PLA ANUAL DE CONTROL FINANCER DE L’AJUNTAMENT DE PERAFORT DE RÈGIM DE CONTROL  GENERAL, PER A L’EXERCICI 2026** 
+
+## **1.INTRODUCCIÓ** 
+
+
+Amb data 12 de maig de 2017 es va publicar el Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local (RCIL) que té per objecte el desplegament reglamentari previst en l'article 213 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 demarç (TRLRHL), l’entrada en vigor del qual es va posposar fins l’1 de juliol de 2018. 
+
+El règim de control intern establert en el RCIL es regula sobre la base de l'experiència en l'exercici d'aquesta funció per part de la Intervenció General de l’Administració de l’Estat(IGAE) configurant, per tant, un model consistent amb l'establert per al sector públic estatal. Amb aquest efectes, s’incorporen regles, tècniques i procediments d'auditoria amb la finalitat d’aconseguir millores substancials en l'exercici del control intern en les entitats locals. El control intern de l'activitat economico financera del sector públic local l'ha d'exercir l'òrgan interventor mitjançant l'exercici de la funció interventora i el control financer. 
+
+En relació a la funció interventora, en sessió plenària de data 8 d’agost de 2018 va configurar el model a aplicar en aquesta entitat amb l’aprovació de la substitució de la fiscalització prèvia dels drets i ingressos de la tresoreria de l’entitat local pel control inherent a la presa de raó en comptabilitat, l’aprovació del règim de fiscalització intervenció limitada prèvia de requisits bàsics sobre despeses i obligacions per a l’exercici de la funció interventora. En matèria de control financer s’ha de destacar que el RCIL incorpora importants novetats a  causa de l’inexistent desenvolupament sobre aquesta matèria en l'àmbit local. 
+
+Aquesta modalitat de control financer té per objecte verificar el funcionament dels serveis del sector públic local en l'aspecte econòmic financer per comprovar el compliment de la normativa i de les directrius que els regeixen i, en general, que la seva gestió s'ajusta als principis de bona gestió financera, comprovant que la gestió dels recursos públics es troba orientada per l'eficàcia, l'eficiència, l'economia, la qualitat i la transparència, i pels principis d'estabilitat pressupostària i sostenibilitat financera. El control financer, així definit,comprèn les modalitats de control permanent i d'auditoria pública, incloent, en ambdues, el control d'eficàcia referit en l'article 213 del TRLRHL. 
+
+L'objectiu final és assegurar un model eficaç de control intern que asseguri amb mitjans propis o externs el control efectiu d’almenys el 80% del pressupost general consolidat 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Perafort** 
+
+mitjançant l'aplicació de les modalitats de funció interventora i de control financer. En el transcurs de tres exercicis consecutius i en base a una anàlisi prèvia de riscos, haurà d'haver assolit el 100% d'aquest pressupost. Per assolir aquests   d'habilitar els mitjans necessaris i suficients a l'òrgan interventor. 
+
+Amb la finalitat de planificar l’execució d’aquesta modalitat de control, l’article 31 del RCIL estableix que l'òrgan interventor ha d'elaborar un Pla anual de control financer (PACF) que recollirà totes les actuacions planificables de control permanent i d’auditoria pública a realitzar durant l'exercici, és a dir, amb excepció de les actuacions que derivin d’una obligació legal que s’hagi de realitzar amb caràcter previ a l’adopció dels corresponents acords. 
+
+Per tant, aquest PACF inclourà totes aquelles actuacions que derivin d'una obligació(actuacions obligatòries planificades) i les que anualment es seleccionin sobre la base d'una anàlisi de riscos consistent amb els objectius que es pretenguin aconseguir, les prioritats establertes per cada exercici i els mitjans disponibles (actuacions planificades). 
+
+Per a realitzar l’avaluació de riscos s’han pres en consideració diversos factors com ara el model de control adoptat per aquesta corporació, els resultats d’actuacions de control intern anteriors, el volum de pressupost gestionat, així com la necessària regularitat i rotació de les actuacions a realitzar. 
+
+Finalment, s’incorpora en aquest Pla el control a realitzar sobre els beneficiaris i, si s’escau, sobre les entitats col·laboradores, per raó de les subvencions i ajudes concedides per l’Ajuntament d’Anglès, que es trobin finançades amb càrrec als seus pressupostos generals, d’acord amb el que estableix la Llei 38/2003, de 17 de novembre, general de subvencions. 
+
+En compliment dels preceptes legals exposats, s’ha elaborat aquest Pla que determina el marc de les actuacions de control financer a realitzar durant l’exercici 2025. 
+
+## **2. ACTUACIONS A REALITZAR** 
+
+## 2.1. En matèria de control permanent 
+
+2.1.1 Actuacions a realitzar de caràcter obligatori 
+
+D’acord amb l’article 29.2 del RD 424/2017, el control permanent s'exercirà sobre l'entitat local i els organismes públics en què es realitzi la funció interventora. Amb caràcter obligatori es realitzaran les actuacions previstes en les normes pressupostàries i reguladores de la gestió econòmica del sector públic local atribuïdes a l'òrgan interventor que s’indiquen  a continuació. Aquestes actuacions es realitzaran amb caràcter posterior i mitjançant tècniques d’auditoria. 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+
+<!-- pàgina 3 -->
+
+# **Ajuntament de Perafort** 
+
+2.1.1.L’auditoria de sistemes per verificar que els corresponents registres comptables de factures compleixen amb les condicions de funcionament que preveu la Llei25/2013 i la normativa de desenvolupament i, en particular, que no queden retingudes factures presentades al punt general d'entrada de factures electròniques, dirigides a òrgans o entitats de la respectiva entitat, en cap de les fases del procés, establerta en l’article 12.3 de la Llei 25/2013b). 
+
+2.2.1.L’informe d’avaluació del compliment de la normativa en matèria de morositat previst a l’article 12.2 de la Llei 25/2013.c). 
+
+2.2.2.La verificació de l’existència d'obligacions derivades de despeses realitzades o béns realitzats, o béns i serveis rebuts sense imputació pressupostària (compte 413,només sobre entitats no subjectes a auditoria de comptes), d’acord amb la DA 3ª de laLleiorgànica 9/2013, de 20 de desembre, de control del deute comercial en el sector públic). 
+
+## 2.1.2.Actuacions seleccionades 
+
+Per a realitzar l’avaluació de riscos s’han pres en consideració diversos factors com ara, el model de control adoptat per aquesta corporació, els resultats d’actuacions de control intern anteriors, el volum de pressupost gestionat, així com la necessària regularitat i rotació de les actuacions a realitzar. 
+
+Atenent els criteris exposats anteriorment i analitzades les àrees de risc, es proposa realitzar les actuacions següents: 
+
+- En matèria de contractació, es procedirà a la revisió, dels expedients de contractació procediment obert adjudicats al 2025, a fi de comprovar que es reuneixen els requisits establerts a la LCSP. 
+
+-Es revisaran les hores extraordinàries  de les nòmines er tal de comprovar que reuneixen els requisits legalment establerts. 
+
+- En matèria d’ingressos: 
+
+Es revisaran 10 liquidacions de taxes municipals per a la prestació d’activitats  a fi de comprovar  que reuneixen els requisits establerts a la normativa i/o ordenances municipals 
+
+2.2 En matèria d’auditoria pública 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Perafort** 
+
+
+En no existir cap entitat dependent no es preveuen actuacions en aquesta matèria. 
+
+## 2.3 Control financer de les subvencions i ajuts concedits 
+
+D’acord amb la LGS i l’article 4.1.b.1 del Reial decret 128/2018, el control financer de subvencions s’ha d’entendre amb caràcter obligatori, tot i que el seu exercici s’haurà de modular per cada entitat local atenent els criteris d’eficàcia, eficiència i economia i materialitat. 
+
+## 1.1.1  Ambit   subjectiu 
+
+El control financer de subvencions s'exercirà respecte dels beneficiaris i, si s’escau, de les entitats col·laboradores per raó de les subvencions que pugui concedir l’Ajuntament Perafort. 
+
+## 1.1.2 Actuacions a realitzar 
+
+Complementàriament als controls formals que els centres gestors duen a terme sobre els comptes justificatius que rendeixen els  beneficiaris de subvencions concedides, es durà a terme un control financer sobre una mostra dels mateixos en els termes i procediments establerts a l’article 44 i següents de la Llei 38/2003, de 17 de novembre, general de subvencions. 
+
+L’abast d’aquests treballs per a les subvencions atorgades a l’exercici 2024 inclourà: 
+
+Després de la presentació de la documentació justificativa per part dels beneficiaris de les subvencions dins del termini fixat a la convocatòria o conveni, la Intervenció procedirà a realitzar un control de les justificacions combinant: 
+
+o La selecció directa de les justificacions que seran objecte de control, els quals hagin presentat irregularitats en la primera justificació presentada. 
+
+o La determinació de la resta de justificacions objecte de control mitjançant mostreig aleatori. 
+
+- A realitzar sobre les declaracions responsables presentades pels beneficiaris de subvencions. La Intervenció procedirà a realitzar la comprovació de si realment s’està o no al corrent de les obligacions tributàries i amb la seguretat social seleccionant un màxim de 5 expedients mitjançant mostreig aleatori. 
+
+## **3. MEMÒRIA DE PLANIFICACIÓ** 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+
+<!-- pàgina 5 -->
+
+# **Ajuntament de Perafort** 
+
+Abans de començar les actuacions descrites anteriorment, la Intervenció podrà aprovar  una memòria de planificació dels treballs concretant, entre d’altres, l’abast i objectius del treball, el règim jurídic aplicable, l’equip de treball, el calendari previst per a l’execució de les diferents fases del treball i, si s’escau, el sistema de determinació de mostres i els programes de treball a utilitzar. 
+
+## **4. MOMENT, FORMA I TERMINI PER A LA L’EXERCICI DE LES ACTUACIONS DE CONTROL FINANCER** 
+
+L’execució dels treballs de control financer inclosos en el present Pla, es realitzaran per l’òrgan interventor, de forma continua o amb posterioritat, d’acord amb el que preveuen el RD 424/2017 i les normes tècniques de control financer i auditoria pública dictades per la IGAE. 
+
+## **5. MITJANS DISPONIBLES** 
+
+Donat que els mitjans personals actualment disponibles en la Intervenció d’aquesta entitat no són suficients per afrontar la realització de les actuacions previstes en el present Pla, les actuacions de control permanent obligatori planificat previstes en aquest Pla es duran a terme directament per la Intervenció, sense perjudici de la col·laboració que resulti necessària, mentre que les actuacions seleccionades previstes en matèria de control permanent planificat i control financer de subvencions i auditoria  de sistemes, es realitzaran a través del corresponent  procediment de contractació de firmes privades d’auditoria, d'acord amb allò previst en l'article 34 del RCIL i en la DA 4ª de la Llei general de subvencions. Si s’escau, la contractació es podrà realitzar mitjançant l’adhesió d’aquesta entitat a un sistema de contractació centralitzada o a un acord marc. En tot cas, tots els treballs seran dirigits i supervisats per la Intervenció. 
+
+Als efectes d’allò previst en els articles 4.3 i 34.1 del RCIL es fa constar que, per a la realització de les actuacions de control financer previstes en el present Pla, en el pressupost d’aquesta entitat s’ha consignat un import anual 18.000€ (quantía aproximada necessària per a la contractació de firmes privades d’auditoria) . 
+
+## **6.MODIFICACIÓ DEL PLA** 
+
+La Intervenció podrà modificar el present PACF com a conseqüència de l’execució de controls, en virtut de sol·licitud o mandat legal, per variacions en l'estructura de les entitats objecte de control, per insuficiència de mitjans o per altres raons degudament ponderades. 
+
+## **7. INFORMACIÓ AL PLE** 
+
+Del present Pla, així com de les seves possibles modificacions, se’n donarà compte al ple de 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Perafort** 
+
+
+la corporació. 
+
+Dels treballs i actuacions realitzades s’emetrà el corresponent informe per la Intervenció i es tramitarà d’acord amb el procediment establert en les normes tècniques de control financer i auditoria dictades per la IGAE. D’acord amb els articles 220.3 del RDLeg 2/2004 i 36.1 del RD 424/2017, els informes definitius que resultin de les actuacions incloses en el present Pla, conjuntament amb les al·legacions efectuades, seran enviats, a través del president, al ple de la corporació per al seu coneixement. 
+
+## **8. PUBLICITAT DEL PLA** 
+
+Aquest Pla serà publicat en el Portal de transparència de l’entitat, en virtut del que estableixen els articles 6 de la Llei 19/2013, de 9 de desembre, i 8 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern. 
+
+Perafort, a data de la signatura electrònica 
+
+M. Gloria Grant Vilella Secretària-interventora, 
+
+
+**Ajuntament de Perafort** C/ Nou , 7-11, Perafort. 43152 (Tarragona). Tel. 977625006. Fax: 977610027
+

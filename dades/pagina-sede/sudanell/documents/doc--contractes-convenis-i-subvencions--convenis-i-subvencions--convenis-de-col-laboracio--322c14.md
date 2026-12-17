@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "210525_CONVENI AJUNTAMENT - ELECTRICA SUDANELL_PROMOCIO D&#039;ACTIVITATS CULTURALS 2021"
 url: "https://sudanell.eadministracio.cat/preview-document/64e90fff-acc3-45c8-88fe-395ece34af8a"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjgvoibrI35CdsGl9VDzGSUSOCYTlRGu6CbP3KCX1MEsNRvVREUc9OHtxQYANj1Uf2xBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlbyley4-YRIYY1Pps41TLGUm0SGMh8r86CFx09x2ss9busGRDoCKNQ3XYBp0xKJeGxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 789
 extraccio: "ocr"

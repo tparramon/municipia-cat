@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/sol%C2%B7licitud+participaci%C
 pagines: 1
 paraules: 649
 extraccio: "doc (textutil)"
-motor: "3"
+motor: "6"
 ---
 Sol·licitud d’admissió a convocatòries de selecció de personal i de provisió de llocs de treball.
 

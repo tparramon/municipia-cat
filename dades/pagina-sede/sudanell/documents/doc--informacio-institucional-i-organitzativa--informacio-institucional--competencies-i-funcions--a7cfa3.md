@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "3_Anunci BOP substitució de l&#039;Alcalde per vacances"
 url: "https://sudanell.eadministracio.cat/preview-document/8d6eacf9-6b3b-4082-b199-1cc296152797"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrhGHTwJJxn-A340zCJPaHwhAul8m72ew7jIkk1zdxrYe0K9Yhug0lXO9_5BFmuu7mxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiSANfyRiGbtZZB75AdAJ5Qvpxnzvr0-LYNIMBaSirWRUluAK-qayMdhVaAd5_dAumxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 594
 extraccio: "text-natiu"

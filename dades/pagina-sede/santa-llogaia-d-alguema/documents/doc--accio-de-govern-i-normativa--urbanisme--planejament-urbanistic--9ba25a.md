@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Annexes nov-2021 signats"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/e625144f-8e59-4627-8630-e9cb5e188645"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJubCMQOQhQGD27tSaLVkXLlBr2kiK7YYPoGSqySrRD6b1pONmi3oT0yTASCGHGxh92xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgujUze1bD6ppzu7iWDxpb8Zmbzjdq5eOn676YxdpDkrweQQpd3_WIAUO7yOVaEK1mxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 146
 paraules: 36642
 extraccio: "mixt"

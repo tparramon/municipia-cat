@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "MEMÒRIA nov-2021 signats"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/0ffc9057-81bd-4bf0-b7b7-fb9184393854"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrrWrqGZw5h_EVdxaFRjDtYYqFpbWLRm77zP3Pj3elC3oliEtYvr5Y1IVGgbGTPNXmxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvm6fwmCmYep862jarfj_EME1SHv3EUXO9a_yNPgJu2PXxGOiCDv7Z4qLtDVkIu412xBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 45
 paraules: 17322
 extraccio: "mixt"

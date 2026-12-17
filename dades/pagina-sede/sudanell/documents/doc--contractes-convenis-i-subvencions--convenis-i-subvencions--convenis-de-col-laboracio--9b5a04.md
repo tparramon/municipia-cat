@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "210525_CONVENI AJUNTAMENT - ELECTRIQUES_ INFORMES AUDITORIA"
 url: "https://sudanell.eadministracio.cat/preview-document/c2ae1aae-3c02-4dd0-af66-6f94fe2fcc46"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv8Vfh-dxzFZRge9xX-emLuGzoK40wzeNfy10R2VuDRtthJ24WxZRKmVv91p4yQj22xBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJglpdBo2le5RWX2ctXx0Y7lIfVgXN6QdIgrl1UEiu8-0kNoCR0xPTykwlL_bbRd482xBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 819
 extraccio: "ocr"

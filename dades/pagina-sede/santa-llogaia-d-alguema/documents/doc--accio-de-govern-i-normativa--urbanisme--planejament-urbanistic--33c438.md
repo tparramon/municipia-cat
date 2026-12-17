@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "ESTUDI INUNDABILITAT SUD-5 LA BOBILA - STA LLOGAIA ALGUEMA.compressed - Segona aprovació inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/2e81070d-6908-4a82-8705-660294833b35"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnRkBo-Kp-tvJUXQ-aemvWdqQsKZvA-UcNv2aNfLMLtubAKkF-_ZLEh_s4QzHf9RQmxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgL_UNJGZS_mQuHl9cBAf5xsAiTPjBea8zHPOfOUDoX97LxRiutDV9KngDudXJ0x7mxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 75
 paraules: 13204
 extraccio: "text-natiu"

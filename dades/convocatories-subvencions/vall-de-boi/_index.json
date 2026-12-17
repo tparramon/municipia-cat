@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25043",
+  "nom": "Vall de Boí",
+  "comarca": "Alta Ribagorça",
+  "provincia": "Lleida",
+  "web": "https://www.vallboi.cat",
+  "slug_portal": "lavalldeboi"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/lavalldeboi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-1bac1c",
+   "titol": "Ordenança municipal de subvencions",
+   "data": "2026-02-05",
+   "url": "https://cido.diba.cat/subvencions/20786975",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/239/2025239010342.pdf",
+   "fitxer": "documents/CS-2026-1bac1c.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "aa9a88e168a2d304",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2023-2ab684",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2023-01-02",
+   "url": "https://cido.diba.cat/subvencions/14550039",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-901fb7",
+   "titol": "I Concurs fotogràfic d'INSTAGRAM #elmeuhivernvalldeboi",
+   "data": "2021-01-19",
+   "url": "https://cido.diba.cat/subvencions/11179369",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11179369 (https://www.vallboi.cat/sites/default/files/news/attachment/bases-concurs-hivernvalldeboi-instagram_cast_1.docx: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

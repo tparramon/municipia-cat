@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.3.5_Ordenació SNU"
 url: "https://tornabous.eadministracio.cat/preview-document/ab06d6c4-4ec1-4650-b017-6e7c2f4db506"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlF0Cw9rDjBSDVpxnSaZDXzABXvC582xB9AmrZzTNQql_2-6buwAUPcqw7HhnAxpP2xBcahb6P1Bdm4H3A-xDMyx4lN786zuDpNoqTPQHxiyj-YFWHEqeDegznSvZhDB3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsTeivIpcL_UpmUD-_HBqXl-bB2C7qxuXVyPfHrRVO3qkun4c6vV2yqC4qr_DBMa8WxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
 pagines: 1
 paraules: 2263
 extraccio: "text-natiu"

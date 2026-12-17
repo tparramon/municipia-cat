@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25043",
+  "nom": "Vall de Boí",
+  "comarca": "Alta Ribagorça",
+  "provincia": "Lleida",
+  "web": "https://www.vallboi.cat",
+  "slug_portal": "lavalldeboi"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lavalldeboi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-053851",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de la Vall de Boí per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2023-06-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1620/2023_5_1620_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1620/2023_5_1620_0.pdf",
+   "fitxer": "documents/CVL-2023-053851.md",
+   "pagines": 6,
+   "paraules": 2427,
+   "sha256": "6609d4164589dcc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-eb9678",
+   "titol": "Conveni de col·laboració entre el Departament de Territori i Sostenibilitat de la Generalitat de Catalunya, l'Ajuntament de la Vall de Boí i l'Associació de taxis de la Vall de Boí en la prestació i el compliment de les condicions del servei transport de visitants al Parc Nacional d'Aigüestortes i Estany de Sant Maurici.",
+   "data": "2019-06-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0063/2019_5_0063_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0063/2019_5_0063_0.pdf",
+   "fitxer": "documents/CVL-2019-eb9678.md",
+   "pagines": 6,
+   "paraules": 3465,
+   "sha256": "ecfdc569492e3e76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-1997-bd9aa8",
+   "titol": "Conveni marc de col·laboració entre el Ministeri d'Economia i Hisenda, la Conselleria d'Indústria, Comerç i Turisme del Govern de Catalunya, l'Ajuntament de la Vall de Boí (Lleida), i l'Associació d'Empresaris de Boí Taüll, per al desenvolupament d'un Programa d'Excel·lència Turística a la Vall de Boí.",
+   "data": "1997-11-26",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
