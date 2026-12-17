@@ -1,0 +1,58 @@
+# Graf de fonts de Aiguafreda (Osona).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: Web pròpia: el portal de l'AOC respon les 135 pàgines però no hi penja cap PDF.
+# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "08014"
+nom: "Aiguafreda"
+comarca: "Osona"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/aiguafreda"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.aiguafreda.cat"
+    nota: "Web pròpia: el portal de l'AOC respon les 135 pàgines però no hi penja cap PDF."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances fiscals."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances generals."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.aiguafreda.cat/ajuntament/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.aiguafreda.cat/ajuntament/altres-anuncis"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Altres anuncis i edictes."

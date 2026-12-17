@@ -1,0 +1,35 @@
+# Graf de fonts de Pobla de Montornès (Tarragonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: WordPress: els PDFs pengen a /wp-content/uploads. La transparència és a espublico.
+# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "43111"
+nom: "Pobla de Montornès"
+comarca: "Tarragonès"
+codi_ens: "4311140003"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/pobla-de-montornes"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.lapoblademontornes.cat"
+    nota: "WordPress: els PDFs pengen a /wp-content/uploads. La transparència és a espublico."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.lapoblademontornes.cat/ordenances/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances fiscals; els PDFs són a /wp-content/uploads/<any>/<mes>/."
