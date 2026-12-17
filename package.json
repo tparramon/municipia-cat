@@ -21,8 +21,9 @@
     "test": "node --test tests/*.test.js && npm test -w mcp",
     "publica": "node scripts/publica-text.mjs",
     "cerca": "node scripts/indexa-cerca.mjs",
-    "cerca:global": "node --max-old-space-size=6144 scripts/indexa-cerca-global.mjs",
-    "estadistiques": "node scripts/estadistiques.mjs"
+    "cerca:global": "node --max-old-space-size=6144 --expose-gc scripts/indexa-cerca-global.mjs",
+    "estadistiques": "node scripts/estadistiques.mjs",
+    "comprova:cerca": "node --max-old-space-size=4096 scripts/comprova-cerca-global.mjs"
   },
   "engines": {
     "node": ">=22"
