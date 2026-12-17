@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/0/Delegacions+d%27%C3%A0rees+en+favor+
 pagines: 1
 paraules: 130
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

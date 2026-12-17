@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/Acta+final+Tribunal+Qualificad
 pagines: 2
 paraules: 446
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

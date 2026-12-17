@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/2091992/5815144/Publicaci%C3%B3+al+BOP+26-10-2
 pagines: 2
 paraules: 388
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

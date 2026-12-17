@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/Bases+BOP+Girona+210%2C+de+3+d
 pagines: 4
 paraules: 2749
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
