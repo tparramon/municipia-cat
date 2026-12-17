@@ -4,7 +4,7 @@ import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { resums } from '@/lib/resums.js'
 import { formataData, formataNombre } from '@/lib/dades.js'
-import { documentsDe } from '@/lib/ooff.js'
+import { documentsDe, metriquesDe } from '@/lib/ooff.js'
 import { nomTipus } from '@/lib/tipus.js'
 import { nivellCobertura } from '@/lib/cobertura.js'
 import { contextComarca } from '@/lib/comarques.js'
@@ -18,10 +18,35 @@ const props = defineProps({
 const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
 const dades = ref(null)
 const carregat = ref(false)
+const metriques = ref(null)
 
 onMounted(async () => {
   dades.value = await documentsDe(props.ine)
   carregat.value = true
+  // La cronologia va en un fitxer propi i petit: la genera una feina per
+  // municipi quan canvien les seves dades, no el desplegament sencer. Si encara
+  // no hi és, la secció no es pinta i la fitxa no queda a mitges.
+  metriques.value = await metriquesDe(props.ine)
+})
+
+// La sèrie per any, a punt per a `Barres`: una barra per any i, si l'any no té
+// cap document dins la sèrie, una barra ratllada (un forat, no un zero).
+const anysPublicacio = computed(() => {
+  const m = metriques.value
+  if (!m || !m.anys?.length) return []
+  const perAny = new Map(m.anys.map((x) => [x.any, x.documents]))
+  const forats = new Set(m.forats ?? [])
+  const items = []
+  for (let any = m.anys[0].any; any <= m.anys[m.anys.length - 1].any; any += 1) {
+    const n = perAny.get(any) ?? 0
+    items.push({
+      nom: String(any),
+      valor: n,
+      text: forats.has(any) ? 'cap' : formataNombre(n),
+      buit: forats.has(any),
+    })
+  }
+  return items
 })
 
 const resum = computed(() => dades.value?.resum ?? null)
@@ -258,6 +283,36 @@ async function copiaEnllac() {
         <p class="peu-cobertura mono">
           revisat {{ formataData(dades.revisat) }} · les seccions sense dades s'enllacen al portal oficial
         </p>
+      </section>
+
+      <section v-if="metriques" class="cronologia" aria-labelledby="cronologia-titol">
+        <header class="cronologia-cap">
+          <h2 id="cronologia-titol">Quan publica</h2>
+          <p class="cronologia-nota">
+            Documents amb data, any a any, del primer a l'últim.
+            <template v-if="metriques.sense_data">
+              {{ formataNombre(metriques.sense_data) }} dels
+              {{ formataNombre(metriques.total) }} no porten data i no entren a la sèrie.
+            </template>
+          </p>
+        </header>
+        <div class="cobertura-xifres">
+          <p v-if="metriques.primer">
+            <strong>{{ metriques.primer.slice(0, 4) }}</strong> primer document
+          </p>
+          <p v-if="metriques.ultim">
+            <strong>{{ metriques.ultim.slice(0, 4) }}</strong> darrer document
+          </p>
+          <p>
+            <strong>{{ Math.round((metriques.cobertura_data ?? 0) * 100) }}%</strong> dels
+            documents porten data
+          </p>
+          <p v-if="metriques.forats?.length" class="forat">
+            <strong>{{ metriques.forats.length }}</strong> any(s) sense cap document:
+            <span class="mono">{{ metriques.forats.join(', ') }}</span>
+          </p>
+        </div>
+        <Barres :items="anysPublicacio" llargues etiqueta="Documents publicats per any" />
       </section>
 
       <section v-if="context && resum" class="context" aria-labelledby="context-titol">
@@ -565,6 +620,23 @@ async function copiaEnllac() {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1.5rem;
+}
+
+.cronologia {
+  margin: 2.5rem 0;
+}
+
+.cronologia-cap h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.cronologia-nota {
+  margin: 0 0 1rem;
+  max-width: 62ch;
+  color: var(--tinta-suau, #5a544c);
+  font-size: 0.9rem;
 }
 
 .cobertura {
