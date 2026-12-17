@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PLANOLS-snts11 - Segona Aprovació Inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/f13b4433-3f10-41f3-a384-a3afbdc549a0"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmhu_EtmIdvniHCAI8lRTQwYL0PhPWXyKydx1hImiD0IP5lN-1FYsLjXhWEJXqKk62xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrCoZXo3xXebZDICLWnUH43je2xxNtljdApEjGu-xSAWmm8yMzNMbKoHUxuInMWpqmxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 26
 paraules: 2867
 extraccio: "mixt"

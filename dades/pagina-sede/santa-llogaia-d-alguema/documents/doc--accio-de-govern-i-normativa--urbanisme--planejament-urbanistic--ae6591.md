@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "20180228_PROJECTE DE MODIFICACIO PUNTUAL Nº1 (1)"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/0e569cda-6d5d-4cc7-9dd5-e07ea21fc9d8"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlyg32Kp-XCHmpcUwzwb9mGt9DcnogZLDlHKqHf9GEjg53fXVTpf6AFMdE4WibtSN2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtcOmPxNpAlMYjswi62Jz25UcOpJGndBAXAniA9mZztZ8DVi7X2uboOGELW8CEwhzGxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 77
 paraules: 18626
 extraccio: "mixt"

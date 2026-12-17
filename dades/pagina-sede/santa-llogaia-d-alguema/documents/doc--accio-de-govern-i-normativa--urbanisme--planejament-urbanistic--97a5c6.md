@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PROJECTE DE MODIFICACIO PUNTUAL Nº3 DEL POUM PER A LA DELIMITACIÓ DEL PAU-1.4"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/ff675abe-bf0c-4f94-b32b-485926791273"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv1Mqkc2n-0nmvpsQ-7-LlNGrZ2wh-ik5l2KfWmkRFKAiiP7gr8-fnRHUgtLFTk9lWxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnO3j_ALSIxqR3oAdwgBLBvVIF2tfJeSXYzyoIG3m6gYHlhhPQT2CpW7mBlDbHqxm2xBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 50
 paraules: 31210
 extraccio: "mixt"

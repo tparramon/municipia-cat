@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "OBRES I USOS PROVISIONALS - APARCAMENTS - PETREM - PLANOLS"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/643a01b2-5035-4581-beec-9b2a7c57b409"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJokfEE5woyzFgX0KhniM3Htg5ZWnqA4LLV87ldOMgPi3WZi6J9pVKyXdfPHjhNkH0mxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmP0M06_j8d-EgVCqoNfJXlFHkB7H57UA6cvpzSjLFhoDgD4SIvKs9Taxf_Ua3zqs2xBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 14
 paraules: 3994
 extraccio: "text-natiu"

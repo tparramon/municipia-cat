@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "MPOUM - SIGNAT"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/34a2019f-a954-46b6-b3ca-b6135fc294f3"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmbyxblranFRdbmWzCzwjDQmsKUWcB031Z3_yVja5TLGvF2XV0ChaPaBAo0mgmeBnWxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmB_OmFYHl7fJnCljfgWz9giPPDbhmH4y_hooP1GYU9iniDvEf3EvvfcsqUCkxvPoWxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 37
 paraules: 7583
 extraccio: "mixt"

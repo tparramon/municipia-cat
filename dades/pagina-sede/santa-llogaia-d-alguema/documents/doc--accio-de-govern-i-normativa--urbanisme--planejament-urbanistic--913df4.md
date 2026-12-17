@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PROJECTE DE DIVISIÓ POLIGONAL DEL PAU-5 OBTENINT EL PAU-11 I EL PAU-12"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/130b5823-04b0-4b63-a36f-418e02273722"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgIi8oUkRpSabIlIxcfVJRq0khFnowKVqH3-mQOnEuUQ4bhBCMLsV4gdcGFK861rkWxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmePGJD-ZQfpw6eLi1IXMFTi8btzg1wBXIrumyRXPFvF-yiwxKgh6oOGIVkVLc-k-GxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 23
 paraules: 3644
 extraccio: "mixt"
