@@ -1,0 +1,123 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08117"
+titol: "Convocatòries de personal"
+url: "https://seu-e.cat/ca/web/masiesdevoltrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+data: "2026-12-16"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 1891
+extraccio: "html"
+motor: "6"
+---
+En cas de necessitat, podeu descarregar i omplir la declaració responsable següent:
+
+- [Descarrega Declaració Responsable](https://seu-e.cat/documents/1571672/14105383/Declaraci%C3%B3+Responsable/71c28590-d7db-492c-b53f-e3efd3cd6052)
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| 1 plaça de Tècnic auxiliar de transparència i comunicació | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759641) | 2026-11-12T00:00:00 | 2026-12-02T00:00:00 |
+| 1 plaça de Dinamitzador Biblioaccés | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759657) | 2026-11-12T00:00:00 | 2026-12-02T00:00:00 |
+| 1 plaça d'Administratiu | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22483724) | 2026-11-12T00:00:00 | 2026-12-02T00:00:00 |
+| Borsa de treball de places de Tècnic de promoció econòmica | 2026-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464642) | 2026-11-05T00:00:00 |  |
+| 1 plaça d'Administratiu de comptabilitat | 2026-10-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22076177) | 2026-10-15T00:00:00 | 2026-09-03T00:00:00 |
+| 1 plaça d'Administratiu de comptabilitat | 2026-08-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759580) | 2026-08-14T00:00:00 |  |
+| Borsa de treball de places de Personal de la piscina municipal | 2026-08-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465953) | 2026-08-13T00:00:00 |  |
+| Borsa de treball de places de Tècnic d'educació | 2026-08-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464606) | 2026-08-10T00:00:00 |  |
+| 1 plaça de Tècnic d'educació infantil (TEI) a l'Escola Bressol | 2026-07-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21742462) | 2026-07-17T00:00:00 | 2026-07-05T00:00:00 |
+| 1 plaça de Vigilant en horari nocturn | 2026-07-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21637014) | 2026-07-09T00:00:00 | 2026-06-15T00:00:00 |
+| 1 plaça de Supervisor - Monitor socorrista | 2026-06-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21777676) | 2026-06-17T00:00:00 |  |
+| 1 plaça de Tècnic de gestió administrativa | 2026-06-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759577) | 2026-06-15T00:00:00 |  |
+| 1 plaça de Professor de pintura | 2026-06-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759590) | 2026-06-15T00:00:00 |  |
+| 1 plaça de Professor de dibuix i ceràmica | 2026-06-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21759609) | 2026-06-15T00:00:00 |  |
+| 1 plaça de Monitor socorrista | 2026-06-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21540118) | 2026-06-02T00:00:00 | 2026-05-31T00:00:00 |
+| 1 plaça de Monitor socorrista | 2026-06-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21540146) | 2026-06-02T00:00:00 | 2026-05-31T00:00:00 |
+| 1 plaça de Vigilant municipal adscrit als Serveis d'Administració General | 2025-12-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20424649) | 2025-12-12T00:00:00 | 2025-11-03T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2025-12-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15530086) | 2025-12-09T00:00:00 | 2025-08-26T00:00:00 |
+| 1 plaça de Mestre d'Educació Infantil per l'Escola bressol municipal Can Riva | 2025-09-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19806199) | 2025-09-02T00:00:00 | 2025-08-04T00:00:00 |
+| 1 plaça de Tècnic de promoció econòmica | 2025-08-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18756265) | 2025-08-03T00:00:00 | 2025-02-24T00:00:00 |
+| 1 plaça de Tècnic d'Educació Infantil per a l'Escola bressol municipal Can Riva | 2025-07-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19355942) | 2025-07-22T00:00:00 | 2025-05-28T00:00:00 |
+| Borsa de treball de places de Personal administratiu (nivell A2) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464469) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Personal administratiu (nivell C1) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464484) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Personal administratiu (nivell C2) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464491) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Vigilant | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464498) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Professor de dibuix i ceràmica de l'Escola Municipal de Pintura i Ceràmica Joan Jutglar | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464544) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Professor de pintura de l'Escola Municipal de Pintura i Ceràmica Joan Jutglar | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464571) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Treballador social | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464582) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Tècnic de joventut i esports | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464609) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Tècnic i treballador de serveis personals | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464645) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Tècnic i treballador de serveis personals | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464662) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Personal dels serveis d'urbanisme (nivell A1) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18464666) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Personal dels serveis d'urbanisme (nivell A2) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465113) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Personal de la brigada municipal | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465116) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places d'Operari de neteja d'instal·lacions municipals | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465905) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Tècnic de l'escola bressol municipal (nivell A2) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465908) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Tècnic de l'escola bressol municipal (nivell C1) | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465934) | 2025-04-23T00:00:00 |  |
+| Borsa de treball de places de Cuiner de l'escola bressol municipal | 2025-04-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18465937) | 2025-04-23T00:00:00 |  |
+| 1 plaça d'Operari de neteja d'instal·lacions municipals | 2025-03-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18824498) | 2025-03-05T00:00:00 | 2025-02-18T00:00:00 |
+| 1 plaça de Tècnic d'educació infantil per a l'escola bressol | 2025-01-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18414456) | 2025-01-29T00:00:00 | 2024-12-05T00:00:00 |
+| 1 plaça de Professor de dibuix i ceràmica per a l'Escola Municipal de Pintura i Ceràmica Joan Jutglar | 2024-07-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17526381) | 2024-07-23T00:00:00 | 2024-07-02T00:00:00 |
+| 1 plaça d'Operari de neteja d'instal·lacions municipals | 2024-07-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17526959) | 2024-07-02T00:00:00 | 2024-06-28T00:00:00 |
+| 1 plaça de Professor de pintura de l'Escola Municipal de Pintura i Ceràmica | 2024-07-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17435808) | 2024-07-01T00:00:00 | 2024-06-13T00:00:00 |
+| 1 plaça d'Operari de neteja d'instal·lacions municipals | 2024-06-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10535636) | 2024-06-25T00:00:00 | 2024-05-30T00:00:00 |
+| 1 plaça de Tècnic de gestió administrativa | 2024-03-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16641105) | 2024-03-04T00:00:00 | 2024-01-23T00:00:00 |
+| 2 places d'Administratiu | 2023-12-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16179956) | 2023-12-13T00:00:00 | 2023-11-13T00:00:00 |
+| 1 plaça de Socorrista per a la piscina municipal | 2023-10-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16027768) | 2023-10-31T00:00:00 | 2023-09-29T00:00:00 |
+| 1 plaça de Tècnic de gestió administrativa, adscrit als Serveis Generals | 2023-09-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15722111) | 2023-09-19T00:00:00 | 2023-08-03T00:00:00 |
+| Borsa de treball de places de Tècnic d'educació infantil per a l'escola bressol | 2023-07-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15569926) | 2023-07-28T00:00:00 | 2023-06-28T00:00:00 |
+| 1 plaça d'Administratiu | 2023-07-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15253628) | 2023-07-26T00:00:00 | 2023-05-17T00:00:00 |
+| 2 places d'Administratiu | 2023-06-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15530079) | 2023-06-06T00:00:00 |  |
+| 1 plaça de Tècnic auxiliar de transparència i comunicació | 2023-06-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15530091) | 2023-06-06T00:00:00 |  |
+| 1 plaça de Recepcionista de la piscina municipal | 2023-06-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15453454) | 2023-06-05T00:00:00 | 2023-06-01T00:00:00 |
+| 4 places de Mestre d'escola bressol | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491045) | 2023-04-06T00:00:00 | 2022-07-23T00:00:00 |
+| 1 plaça d'Administratiu | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491061) | 2023-04-06T00:00:00 | 2023-01-09T00:00:00 |
+| 4 places d'Operari de manteniment | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491065) | 2023-04-06T00:00:00 | 2023-01-19T00:00:00 |
+| 3 places d'Oficial 1a per a la Brigada Municipal | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491069) | 2023-04-06T00:00:00 | 2023-01-19T00:00:00 |
+| 1 plaça de Cuiner de l'escola bressol | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491073) | 2023-04-06T00:00:00 | 2023-01-19T00:00:00 |
+| 2 places de Tècnic d'educació infantil | 2023-04-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13491077) | 2023-04-06T00:00:00 | 2022-08-26T00:00:00 |
+| 1 plaça de Dinamitzador del Biblioaccés | 2022-11-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14126121) | 2022-11-15T00:00:00 | 2022-11-05T00:00:00 |
+| Borsa de treball de places de Monitor esportiu-socorrista | 2022-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14069592) | 2022-11-10T00:00:00 | 2022-11-06T00:00:00 |
+| Borsa de treball de places d'Operari de neteja d'edificis | 2022-09-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13780921) | 2022-09-02T00:00:00 | 2022-08-18T00:00:00 |
+| 1 plaça d'Auxiliar administratiu per a l'oficina d'atenció a la ciutadania. Pla local d'ocupació 2022 | 2022-06-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364282) | 2022-06-17T00:00:00 | 2022-06-06T00:00:00 |
+| 1 plaça d'Operari de neteja d'instal·lacions municipals | 2022-06-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7991410) | 2022-06-15T00:00:00 | 2018-11-06T00:00:00 |
+| 1 plaça d'Operari - paleta per a la brigada municipal. Pla local d'ocupació 2022 | 2022-05-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13363978) | 2022-05-27T00:00:00 | 2022-06-06T00:00:00 |
+| Borsa de treball de places de Monitor de lleure per al Casal d'Estiu | 2022-05-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13104014) | 2022-05-17T00:00:00 | 2022-04-24T00:00:00 |
+| Borsa de treball de places de Director esportiu per al Casal d'Estiu | 2022-05-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13104000) | 2022-05-06T00:00:00 | 2022-04-24T00:00:00 |
+| 1 plaça de Tècnic de gestió administrativa | 2022-05-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13071782) | 2022-05-05T00:00:00 | 2022-04-08T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2022-01-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12454707) | 2022-01-03T00:00:00 | 2021-11-24T00:00:00 |
+| 1 plaça de Dinamitzador biblioaccés | 2021-10-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12216282) | 2021-10-11T00:00:00 | 2021-09-20T00:00:00 |
+| 1 plaça de Monitor-socorrista per a la piscina municipal | 2021-06-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11483485) | 2021-06-17T00:00:00 | 2021-05-17T00:00:00 |
+| Borsa de treball de places de Monitor de lleure per als casals d'estiu municipals | 2021-05-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11529502) | 2021-05-27T00:00:00 | 2021-04-26T00:00:00 |
+| 1 plaça de Tècnic auxiliar de transparència i comunicació | 2021-01-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10672887) | 2021-01-26T00:00:00 | 2020-10-22T00:00:00 |
+| 1 plaça de Secretari interventor | 2021-01-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10921256) | 2021-01-18T00:00:00 | 2020-12-20T00:00:00 |
+| 2 places d'Administratiu | 2021-01-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10672867) | 2021-01-12T00:00:00 | 2020-10-22T00:00:00 |
+| 2 places d'Oficial de manteniment | 2021-01-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10678426) | 2021-01-08T00:00:00 | 2020-10-25T00:00:00 |
+| 3 places d'Operari de manteniment | 2021-01-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10678435) | 2021-01-08T00:00:00 | 2020-10-25T00:00:00 |
+| 1 plaça d'Operari de manteniment de les instal·lacions esportives | 2021-01-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10678438) | 2021-01-08T00:00:00 | 2020-10-25T00:00:00 |
+| 1 plaça de Tècnic auxiliar de transparència i comunicació | 2020-08-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10535630) | 2020-08-12T00:00:00 |  |
+| 4 places de Tècnic d'educació infantil | 2020-08-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10535633) | 2020-08-12T00:00:00 |  |
+| 2 places d'Oficial de manteniment | 2020-08-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10535639) | 2020-08-12T00:00:00 |  |
+| Borsa de treball de places de Mestre d'escola bressol | 2020-07-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9646474) | 2020-07-10T00:00:00 | 2020-02-17T00:00:00 |
+| Borsa de treball de places de Tècnic d'educació infantil | 2020-06-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9646480) | 2020-06-16T00:00:00 | 2020-02-17T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2019-10-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8542953) | 2019-10-10T00:00:00 | 2019-03-27T00:00:00 |
+| Borsa de treball de places de Personal administratiu | 2019-07-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8542927) | 2019-07-17T00:00:00 | 2019-03-28T00:00:00 |
+| Borsa de treball de places de Personal per al casal d'estiu municipal | 2019-06-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8685451) | 2019-06-04T00:00:00 | 2019-04-29T00:00:00 |
+| 3 places de Monitor-socorrista | 2019-05-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8530845) | 2019-05-22T00:00:00 | 2019-03-27T00:00:00 |
+| 1 plaça d'Operari de manteniment d'instal·lacions esportives | 2018-10-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7991417) | 2018-10-17T00:00:00 | 2018-11-06T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2018-08-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7991405) | 2018-08-14T00:00:00 |  |
+| 2 places de Mestre d'escola bressol | 2018-07-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7931204) | 2018-07-06T00:00:00 | 2018-07-26T00:00:00 |
+| 1 plaça de Tècnic d'educació infantil | 2018-07-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7931214) | 2018-07-06T00:00:00 | 2018-07-26T00:00:00 |
+| Borsa de treball de places de Personal per al casal d'estiu municipal | 2018-03-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7666658) | 2018-03-29T00:00:00 | 2018-04-18T00:00:00 |
+| Borsa de treball de places d'Orientador laboral | 2017-12-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7240612) | 2017-12-05T00:00:00 | 2017-09-18T00:00:00 |
+| Borsa de treball de places de Personal administratiu | 2017-11-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7130265) | 2017-11-14T00:00:00 | 2017-08-01T00:00:00 |
+| Borsa de treball de places de Tècnic d'educació infantil a l'escola bressol municipal (PFO) | 2017-07-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7141878) | 2017-07-05T00:00:00 | 2017-07-24T00:00:00 |
+| Borsa de treball de places d'Orientador laboral | 2017-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7130245) | 2017-06-29T00:00:00 | 2017-07-18T00:00:00 |
+| Borsa de treball de places de Monitor del casal esportiu 2017 | 2017-05-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6987065) | 2017-05-02T00:00:00 | 2017-05-22T00:00:00 |
+| 1 plaça d'Administratiu de l'Àrea de Serveis Generals | 2017-03-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6843042) | 2017-03-03T00:00:00 | 2017-03-23T00:00:00 |
+| 1 plaça de Dinamitzador biblioaccés | 2017-02-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6817301) | 2017-02-01T00:00:00 | 2017-02-21T00:00:00 |
+| 1 plaça de Coordinador de serveis | 2016-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6581453) | 2016-12-14T00:00:00 | 2016-11-03T00:00:00 |
+| Borsa de treball de places de Monitor de lleure | 2016-05-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6383901) | 2016-05-10T00:00:00 | 2016-05-30T00:00:00 |
+| Borsa de treball de places d'Auxiliar de lleure | 2016-05-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6383915) | 2016-05-10T00:00:00 | 2016-05-30T00:00:00 |
