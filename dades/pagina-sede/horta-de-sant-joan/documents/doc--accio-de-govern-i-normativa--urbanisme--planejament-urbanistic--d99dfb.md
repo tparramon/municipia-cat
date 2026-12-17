@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "PROJECTE EP HORTA DE SANT JOAN_signat"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/172422d0-7c8b-46e9-b24d-fe54c5898468"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjcYPARuvWDBwfbjxpDSoI2T_qyp848BMLHiJfTiRSEOf4SibLt7_0ayXkIq611cr2xBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg0s_FOjbVlk5kORemhs1z5l5PZkOp1I7NRwA4cfxy6gwGtUuR5TN7-_1oZkTxPxYmxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 86
 paraules: 23345
 extraccio: "text-natiu"
