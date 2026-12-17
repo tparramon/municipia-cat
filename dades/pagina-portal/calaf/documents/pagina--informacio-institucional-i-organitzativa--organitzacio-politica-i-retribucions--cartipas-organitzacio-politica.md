@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08031"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/calaf/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-14"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 583
+paraules: 643
 extraccio: "html"
 motor: "6"
 ---
@@ -29,7 +29,7 @@ Retribucions: Dedicació parcial del 64% amb un sou brut de 29.750 € (14 pague
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f29f93819781819fb291939e9394dc919386)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9af7fbe9ffe9e9f7daf9fbf6fbfcb4f9fbee)
 
 #### Jordi Biosca i Pou
 
@@ -43,7 +43,7 @@ Retribucions: Dedicació parcial del 56,33% amb un sou brut de 22.960 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#91f3f8fee2f2f0e1fbd1f2f0fdf0f7bff2f0e5b1)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1c7e75736f7f7d6c765c7f7d707d7a327f7d683c)
 
 #### Montserrat Isern i Vivancos
 
@@ -57,7 +57,7 @@ Retribucions: Dedicació parcial del 32% amb un sou brut de 15.050 € (14 pague
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#147d6771667a62795477757875723a777560)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a7ced4c2d5c9d1cae7c4c6cbc6c189c4c6d3)
 
 #### Roger Rotés i Biosca
 
@@ -71,7 +71,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d0f1209180e1f0f3d1e1c111c1b531e1c09)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dba9b4afbea8b9a99bb8bab7babdf5b8baaf)
 
 #### Laura Sòria i Grau
 
@@ -85,7 +85,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e89b879a81898f849aa88b8984898ec68b899c)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f4879b869d95939886b49795989592da979580)
 
 #### Vicenç Sugrañes i Creus
 
@@ -99,7 +99,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4330362431222d263020350320222f22256d202237)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6417110316050a011707122407050805024a070510)
 
 #### Josep Casulleras i Closa
 
@@ -113,7 +113,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f4939d97da9795989592b49399959d98da979b99)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c7a0aea4e9a4a6aba6a187a0aaa6aeabe9a4a8aa)
 
 #### Neus Aparicio i Cervantes
 
@@ -127,7 +127,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8ee9e7eda0edefe2efe8cee9e3efe7e2a0ede1e3)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#791e101a571a1815181f391e14181015571a1614)
 
 #### Aleix Estruch i Díaz
 
@@ -141,7 +141,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aec9c7cd80cdcfc2cfc8eec9c3cfc7c280cdc1c3)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#016668622f62606d606741666c60686d2f626e6c)
 
 #### Joan Caballol i Pérez
 
@@ -155,7 +155,7 @@ Currículum i biografia
 
 [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dfb5aab1abaca7bcbeabbcbeb3beb99fb8b2beb6b3f1bcb0b2)
+Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c5afb0abb1b6bda6a4b1a6a4a9a4a385a2a8a4aca9eba6aaa8)
 
 #### Omar Salcedo de la Torre
 
@@ -169,7 +169,7 @@ Currículum i biografia
 
 [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-Contacte:[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#610b140f15121902001502000d000721060c00080d4f020e0c)
+Contacte:[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6c061902181f140f0d180f0d000d0a2c0b010d0500420f0301)
 
 ### Organigrama
 
@@ -180,3 +180,9 @@ L'organització mitjançant la qual es defineixen les correspondències entre le
 ### [Accedeix a les Actes de la Junta de Govern](https://calaf.eadministracio.cat/transparency/eeb0f540-bf30-4a29-98ed-cf37eca86bed/)
 
 Espai on trobareu les actes emeses per la Junta de Govern Local relatives a competències delegades del Ple de l'Ajuntament
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-07-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15722733) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-03-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9055475) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2017-07-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6138438) | False |

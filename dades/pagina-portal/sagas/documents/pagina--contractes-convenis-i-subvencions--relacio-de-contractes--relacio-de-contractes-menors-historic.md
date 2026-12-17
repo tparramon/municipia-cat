@@ -1,0 +1,27 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08188"
+titol: "Relació de contractes menors (històric)"
+url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+pagines: 1
+paraules: 938
+extraccio: "html"
+motor: "6"
+---
+| SITUACIO_CONTRACTUAL | EXERCICI | SUBJECTE_AMBIT | ID_AGRUPACIO_ORGANISME | AGRUPACIO_ORGANISME | ID_ORGANISME_CONTRACTANT | ORGANISME_CONTRACTANT | CODI_EXPEDIENT | PROCEDIMENT_ADJUDICACIO | TIPUS_CONTRACTE | DESCRIPCIO_EXPEDIENT | NUMERO_LOT | CODI_CPV | ADJUDICATARI | IMPORT_ADJUDICACIO | DATA_ADJUDICACIO | CONTRACTE | LOT_DESERT | DIES_DURADA | MESOS_DURADA | ANYS_DURADA | NUMERO_PRORROGA | DATA_INICI_PRORROGA | DATA_FI_PRORROGA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 20/2024 | Menor | 5. SERVEIS | Redacció del Pla de sequera del municipi de Sagàs | 1 | 71356000-8 | SOCIEDAD GENERAL DE AGUAS DE BARCELONA, SA Unipersonal | 9036.00 | 2024-06-05 | Redacció del Pla de sequera del municipi de Sagàs | No | 22 | 3 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 83/2023 | Menor | 1. OBRES | Conservació de la infraestructura estratègica de prevenció d'incendis forestals (PPI), al municipi de Sagàs 2024 | 1 | 45112000-5 | GRAVES I EXCAVACIONS CASTELLOT, SA | 18181.82 | 2024-04-15 | Conservació de la infraestructura estratègica de prevenció d'incendis forestals (PPI), al municipi de Sagàs 2024 | No | 16 | 0 | 0 |  |  |  |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 11/2024 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | JOSEP RAMON BUSQUETS PLANAS | 5117.80 | 2024-05-15 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 16/2024 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | JOSEP RAMON BUSQUETS PLANAS | 5360.02 | 2024-07-12 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 16/2024 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | JOSEP RAMON BUSQUETS PLANAS | 5360.02 | 2024-07-12 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 14/2024 | Menor | 1. OBRES | Instal·lació d'un ascensor i construcció de caixa i fosat a les dependències municipals | 1 | 45000000-7 | GISER XXI SERVEIS, SL | 37984.57 | 2024-02-28 | Instal·lació d'un ascensor i construcció de caixa i fosat a les dependències municipals | No | 15 | 0 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 11/2024 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | JOSEP RAMON BUSQUETS PLANAS | 5117.80 | 2024-05-15 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 13-24 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | SALVADOR ROCA TORRAS | 800.00 | 2024-05-24 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 83/2023 | Menor | 1. OBRES | Conservació de la infraestructura estratègica de prevenció d'incendis forestals (PPI), al municipi de Sagàs 2024 | 1 | 45112000-5 | GRAVES I EXCAVACIONS CASTELLOT, SA | 18181.82 | 2024-04-15 | Conservació de la infraestructura estratègica de prevenció d'incendis forestals (PPI), al municipi de Sagàs 2024 | No | 16 | 0 | 0 |  |  |  |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 13-24 | Menor | 5. SERVEIS | Honoraris tècnics | 1 | 71356000-8 | SALVADOR ROCA TORRAS | 800.00 | 2024-05-24 | Honoraris tècnics | No | 1 | 0 | 0 |  |  |  |
+| liquidació | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 20/2024 | Menor | 5. SERVEIS | Redacció del Pla de sequera del municipi de Sagàs | 1 | 71356000-8 | SOCIEDAD GENERAL DE AGUAS DE BARCELONA, SA Unipersonal | 9036.00 | 2024-06-05 | Redacció del Pla de sequera del municipi de Sagàs | No | 22 | 3 | 0 |  |  |  |
+| menor | 2024 | Entitats de l'Administració Local | 0818840003 | Ajuntament de Sagàs | 818840003 | Ajuntament de Sagàs | 14/2024 | Menor | 1. OBRES | Instal·lació d'un ascensor i construcció de caixa i fosat a les dependències municipals | 1 | 45000000-7 | GISER XXI SERVEIS, SL | 37984.57 | 2024-02-28 | Instal·lació d'un ascensor i construcció de caixa i fosat a les dependències municipals | No | 15 | 0 | 0 |  |  |  |
