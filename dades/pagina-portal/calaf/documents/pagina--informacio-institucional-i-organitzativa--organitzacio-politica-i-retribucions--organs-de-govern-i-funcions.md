@@ -55,7 +55,7 @@ Aquestes són obertes i hi pot assistir públic.
 
 La ciutadania les pot seguir presencialment o veure-les posteriorment a [través de la plataforma d'Acta Digital](https://ple.calaf.cat/sesiones). També podeu seguir els Plens de l'Ajuntament de Calaf en directe o veure'ls després des del [Canal Youtube](https://www.youtube.com/watch?v=BBl8cExXVJg&list=PLsJUUdX8chVxFb66Dho5Hh-jrYnjT2rG1).
 
-Si s'escau, pot fer arribar prèviament les seves preguntes vinculades amb l'ordre del dia a través del correu [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cfacaea3aea98facaea3aea9e1acaebb) fins al mateix dia del Ple a les 12h.
+Si s'escau, pot fer arribar prèviament les seves preguntes vinculades amb l'ordre del dia a través del correu [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4023212c21260023212c21266e232134) fins al mateix dia del Ple a les 12h.
 
 Es publiquen les convocatòries dels plens municipals amb les ordres del dia prèvies a la celebració a través del [tauler d'anuncis](https://calaf.eadministracio.cat/board) i xarxes socials - [facebook](https://www.facebook.com/ajcalaf), [instagram](https://www.instagram.com/ajcalaf/) i i [twitter](https://twitter.com/AjuntamentCalaf) -.
 
