@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25096"
 titol: "20241209_Uns altres_Pla__DUPROCIM_LA FULIOLA COPIA CONFIDENCIAL EDITABLE PER ENVIAR"
 url: "https://lafuliola.eadministracio.cat/preview-document/278b5e0e-b92f-479e-a76c-dd69134c6f6b"
-pdf: "https://lafuliola.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgBaSvcqIi_cvnat2dg4BxrcpqL2xFLfSbbbJg6XglAx3ynjyd8V4Bk22mwm7hJHuGxBcahb6P1Bdm4H3A-xDMyZO8Ew3xnLdJjkivy2inrOx0k68B-sBtOKEE0Js2OH2y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://lafuliola.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJitEs-v5e9CZ_sFlX35UXjNR5USEn_HK5H0f_G30b6EkVCCMKldAt0IW-MCWNWhpl2xBcahb6P1Bdm4H3A-xDMzgeJO1Rb0fC0K299uZuo7lDneybbE3e8mXlka1VOmOXS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 153
 paraules: 33018
 extraccio: "mixt"
