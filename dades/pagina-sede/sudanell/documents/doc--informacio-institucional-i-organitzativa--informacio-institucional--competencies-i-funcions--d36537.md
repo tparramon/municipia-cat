@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0136 [Resolució d&#039;Alcaldia - CF SUDANELL G25336173]"
 url: "https://sudanell.eadministracio.cat/preview-document/b9fbac23-68f8-430d-b04b-5a722e66befd"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0VKs-9AUXnDowQ1xzBqpMHcp_6uffmW6RHE9gC0GW3F-IEZ-z10LsSsyO0wEcKMGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmD_3-Bgz80bWphQ-GODQuIz5FxM3zke-U2YP88iOToo_VXNBQ5ytbbmtxHL6Rhqx2xBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 559
 extraccio: "text-natiu"

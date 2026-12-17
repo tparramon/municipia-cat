@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25211"
 titol: "6_210908_Anunci BOP Pla Disposició de Fons"
 url: "https://sudanell.eadministracio.cat/preview-document/61ceb941-c5f8-4a0c-ad06-60bbcc3af98f"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp4WL5L4gKzT2HJSTyaPImFlEGCSpWUe8Z_fwOFIYRPWwmOI_ch16Z_VRemlLb6LrGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsMobCSF1OII9dkvNytq-SFtU-tWWP8KkhmzpCMYeYPWQMp0La64X19x-yGWgEeBCmxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1494
 extraccio: "text-natiu"

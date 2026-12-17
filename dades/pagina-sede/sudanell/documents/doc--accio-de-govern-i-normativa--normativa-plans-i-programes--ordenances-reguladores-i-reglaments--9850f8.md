@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25211"
 titol: "Edicte BOP"
 url: "https://sudanell.eadministracio.cat/preview-document/dbc099cd-d3ff-4d7d-adbc-8bd3b32ae014"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJisRgrjgrPTcrjZHF1VAW7iH-r2lb43Str-C4uYj1X7wR8XTRP5bp_8o4HG1yFtqdGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlIclxK9p2OzX8bTeO8mW_M_mgo5yXaRiYwsoIIeQ4rTTEgRsnHViVhJO3F1RPcIOWxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 145
 extraccio: "text-natiu"

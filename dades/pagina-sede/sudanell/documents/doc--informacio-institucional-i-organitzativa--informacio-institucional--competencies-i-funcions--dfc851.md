@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0066 [Resolució d&#039;Alcaldia - ESCOLA DE FUTBOL BAIX SEGRIÀ G25388646]"
 url: "https://sudanell.eadministracio.cat/preview-document/2be59624-90ff-4ea4-aee6-e82f77439f28"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkrlVlaMRZPf7M9QPhHIbGehR85VyOBN9DK9L3lDA69rtGt65FGMaR39sBIPzBmJKGxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv1QvgpQGJuyTSg1jSm3y96-QRv7LcmkpZWbILHW9yHo32HTjzVfXh17ULGRWxKDgmxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 615
 extraccio: "text-natiu"
