@@ -12,7 +12,7 @@ cdmon (registrador)  →  NS a Cloudflare  →  Pages `municipia`  →  web/dist
 | Registre del domini | cdmon | `municipia.cat`, expira el 2027-12-17 |
 | Nameservers | cdmon → Cloudflare | els dos que assigna Cloudflare en afegir el lloc |
 | Lloc web | Cloudflare Pages | projecte `municipia-cat`, branca de producció `main` |
-| Domini personalitzat | Pages → Custom domains | `municipia.cat` (i `www` com a redirecte) |
+| Domini personalitzat | Pages → Custom domains | `municipia.cat` i `www.municipia.cat`, cadascun amb el seu certificat |
 | Subdomini del projecte | Pages | `municipia-cat.pages.dev`, que **redirigeix** al domini |
 
 ## Per què el DNS és a Cloudflare i no a cdmon
@@ -68,6 +68,20 @@ s'ha de mantenir (si no, es poden deixar fora):
 | A | `smtp` | `46.16.61.250` |
 | TXT | `@` | `v=spf1 include:_spf.srv.cat ~all` |
 | TXT | `_dmarc` | `v=DMARC1; p=quarantine; aspf=s; adkim=r` |
+
+El correu es queda a cdmon, i això té dues conseqüències a Cloudflare que no
+són òbvies:
+
+- **Els protocols que no són HTTP no poden anar pel proxy.** `mail` (és el destí
+  de l'MX), `imap`, `pop3` i `smtp` han de ser **DNS only**. Proxied resolen a
+  les IPs de Cloudflare i el client de correu no hi pot connectar, perquè el
+  proxy només encamina 80 i 443. `webmail` i `autodiscover` són HTTP(S) i poden
+  quedar proxied.
+- **L'Email Routing ha d'estar desactivat i el seu DNS esborrat.** Si la zona
+  queda `synced`, Cloudflare reescriu l'MX a `_dc-mx.<hash>.municipia.cat`: el
+  dashboard ensenya `mail.municipia.cat` però el que es publica és un altre
+  nom. Amb `DELETE /zones/{zone}/email/routing/dns` es treuen els registres
+  interns i l'MX torna a ser el que hi ha al registre.
 
 **No** s'ha de copiar el comodí `*.municipia.cat` de cdmon: és l'aparcament del
 registrador i taparia qualsevol subdomini nou.
