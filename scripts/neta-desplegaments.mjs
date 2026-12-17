@@ -29,7 +29,7 @@ const arg = (nom) => {
   return i === -1 ? null : (process.argv[i + 1] ?? true)
 }
 
-const projecte = arg('projecte') ?? process.env.CLOUDFLARE_PAGES_PROJECT ?? 'municipia'
+const projecte = arg('projecte') ?? process.env.CLOUDFLARE_PAGES_PROJECT ?? 'municipia-cat'
 const conserva = Math.max(0, Number(arg('conserva') ?? 1))
 const aplica = process.argv.includes('--aplica')
 
