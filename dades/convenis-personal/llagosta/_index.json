@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08105",
+  "nom": "Llagosta",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.llagosta.cat",
+  "slug_portal": "lallagosta"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 28,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2010-bd6db0",
+   "titol": "Ajuntament de la Llagosta, empleats públics",
+   "data": "2010-02-08",
+   "url": "https://cido.diba.cat/convenis_collectius/15361",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_02_20100208_BOPB_20100208_021_038.pdf",
+   "fitxer": "documents/CV-2010-bd6db0.md",
+   "pagines": 18,
+   "paraules": 25168,
+   "sha256": "52eee3d75e980747",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "18 de 18 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2005-5d48e1",
+   "titol": "Ajuntament de la Llagosta, personal laboral",
+   "data": "2005-03-16",
+   "url": "https://cido.diba.cat/convenis_collectius/8659",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_02_19990210_DOGC_19990210_040_044.pdf",
+   "fitxer": "documents/CV-2005-5d48e1.md",
+   "pagines": 5,
+   "paraules": 7065,
+   "sha256": "8815aca4da435fee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2005-33a2a1",
+   "titol": "Ajuntament de la Llagosta, personal funcionari",
+   "data": "2005-03-16",
+   "url": "https://cido.diba.cat/convenis_collectius/8658",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_02_19990218_DOGC_19990218_010_014.pdf",
+   "fitxer": "documents/CV-2005-33a2a1.md",
+   "pagines": 5,
+   "paraules": 6592,
+   "sha256": "9b94713d74cc31ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
