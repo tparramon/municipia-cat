@@ -774,22 +774,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--97a5c6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3dde1e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "17182",
-   "titol": "ANTEPROYECTO MODIFICACIÓN POUM DE SANTA LLOGAIA",
-   "url": "https://santallogaiadalguema.eadministracio.cat/preview-document/de58b3dc-a74f-4748-9adb-305be320fff1",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://santallogaiadalguema.eadministracio.cat/transparency/091c2158-fc82-4219-877d-b6d15497c057/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "TimeoutExpired: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmpsn45kj1m/p.png', 'stdout', '-l', 'cat', '--psm', '3']' timed out after 180 seconds"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5ebc91",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1152,6 +1136,22 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e0db0)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3dde1e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17182",
+   "titol": "ANTEPROYECTO MODIFICACIÓN POUM DE SANTA LLOGAIA",
+   "url": "https://santallogaiadalguema.eadministracio.cat/preview-document/de58b3dc-a74f-4748-9adb-305be320fff1",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://santallogaiadalguema.eadministracio.cat/transparency/091c2158-fc82-4219-877d-b6d15497c057/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "TimeoutExpired: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmp6ayw7il0/p.png', 'stdout', '-l', 'cat', '--psm', '3']' timed out after 180 seconds"
   }
  ],
  "pendents": 1

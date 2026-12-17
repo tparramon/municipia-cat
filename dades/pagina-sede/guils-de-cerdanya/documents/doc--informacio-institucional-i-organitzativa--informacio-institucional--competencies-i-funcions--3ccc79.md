@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "Certificat_Acord_JGL_28.10.2024_EXP_526.2024_Compatibilitat_Segona_Activitat_Privada_Joan_Manso_Bosoms"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/eafe9e78-f91d-447a-be23-cd03ecc6f582"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvWaXS1SlZXmWEbYkbXXKc9c4yy1Cvy1ppKnqVwnw5n2bkTG87UYlDmtdq-n35yqjmxBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu8ol2TA8UOHSL9iqBQ90E1Ybzmddz4beuWLMXAfGk662M2TrfvC6VZ0VL20Qd0zaGxBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 5
 paraules: 1408
 extraccio: "text-natiu"
