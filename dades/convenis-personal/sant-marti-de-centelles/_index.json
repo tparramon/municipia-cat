@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08224",
+  "nom": "Sant Martí de Centelles",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.santmarticentelles.cat",
+  "slug_portal": "santmartidecentelles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santmartidecentelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-90a67a",
+   "titol": "Ajuntament de Sant Martí de Centelles, empleats públics",
+   "data": "2026-08-26",
+   "url": "https://cido.diba.cat/convenis_collectius/22105860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3984352",
+   "fitxer": "documents/CV-2026-90a67a.md",
+   "pagines": 3,
+   "paraules": 2020,
+   "sha256": "47766647bbc1eea3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
