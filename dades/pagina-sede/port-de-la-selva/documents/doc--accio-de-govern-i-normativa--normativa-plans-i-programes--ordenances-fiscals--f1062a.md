@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "ANUNCIS OFICIALS 2019-0043 [Anunci al BOP Girona - exposició pública acord d&#039;aprovació provisional modificació de les ordenances fiscals - exercici 2020]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/506b2872-c4bc-4e82-874b-99624724f36b"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhtYCoPRS3nCt8l_LDA_9uazy7Tv6VPGrmk_rC-fozlL-22AnGDbVobFYutJuOd6WmxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu8lASSYuZZjvR5akk4MH74lp1bfWmVvfx_3Za0h6DG6sYLyoIa8EaSFjve0rFR9c2xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 310
 extraccio: "text-natiu"

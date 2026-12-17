@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "MODIFICACIONS AL REGLAMENT DELS VIGILANTS MUNICIPALS DE L’AJUNTAMENT DEL PORT DE LA SELVA, APROVADES INICIALMENT PER ACORD DE PLE DE DATA 9 D’AGOST DE 2018"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/2499640c-9ec4-4079-8246-67f9086ccc81"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuYBYW7RjMtChQusPUAoha-5TmsussZsRQf-1qBHEl4O4QL5WmNg1zTbntNLD6Sc-WxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtr6rPnr5m9JgCUwKuBxFKmFrVgddDZ3fEMzp9nsCQvThk0FrtjFkSjKxlG_ZbDpcmxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1087
 extraccio: "text-natiu"

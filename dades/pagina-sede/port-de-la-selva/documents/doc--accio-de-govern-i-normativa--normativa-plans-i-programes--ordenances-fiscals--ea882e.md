@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "Anunci BOPGirona - Núm. BOP 248 · Núm. edicte 9800 · Data 28-12-2020 - aprovació definitiva de les ordenances fiscals aplicables al proper exercici de 2021."
 url: "https://elportdelaselva.eadministracio.cat/preview-document/0c31a539-578d-4936-b0c4-47638b690848"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhIjLKzFbRb3UQCsVzrpAduOjlht4fipZYb7AuYpFU75gYhhmlldD7BO32Ygzsbm7mxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsmzlAB4yV56iaSsfHYC3lGgS6zXdyiVR5T54LHW3b707lDm65aDXsxdjTktBy4YUWxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 195
 paraules: 72960
 extraccio: "mixt"

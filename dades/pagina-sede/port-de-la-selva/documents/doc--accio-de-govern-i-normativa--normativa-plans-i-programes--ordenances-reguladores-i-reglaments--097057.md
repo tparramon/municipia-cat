@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "PLÀNOL DE DELIMITACIÓ DEL PORT DE LA SELVA SEGONS EL QUE ESTABLEIX LA LLEI 5-2003, DE MESURES DE PREVENCIÓ DELS INCENDIS FORESTALS EN LES URBANITZACIONS, ELS NUCLIS DE POBLACIÓ, LES EDIFICACIONS I LES INSTAL·LACIONS SITUATS EN TERRENYS FORESTALS"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/59c8786e-019a-4fed-aae8-0c62056f878b"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu4JfkjLieqy7M-0rHjBlHFpyseVfunSdC5dz6Nsfszu4xHO_aEZsaT0RwiwK7Rhl2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrvQfEUYbf6JdPVNVQLuT8w4G1hn2w4qGG9CDHOCuiTtQxnZ9mMLFn-LcyuPRGhwqGxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 12
 paraules: 1946
 extraccio: "mixt"
