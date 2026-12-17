@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "Memòria_Avanç_ss"
 url: "https://tornabous.eadministracio.cat/preview-document/ae3ff976-9611-4e20-ae77-112d7e41c889"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhThEApT89KV4pLgouuw_D-q2rxYdQRLsPzLpeTadT7tC4H8R8-mQipw-m0vx7yUj2xBcahb6P1Bdm4H3A-xDMwS40yZCPzB-bljoDmB9t07_-ezfmib0IHGiJZgq9VlFC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgqU_VJnJsIA9rJgt5ztLADQU3ODwOJ3ddVCfcL-w4rYs_ymvyPC9egr5eAg2QzvUGxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
 pagines: 23
 paraules: 5690
 extraccio: "text-natiu"
