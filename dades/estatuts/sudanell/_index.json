@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25211",
+  "nom": "Sudanell",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://www.sudanell.cat",
+  "slug_portal": "sudanell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2016-00c7ef",
+   "titol": "Estatuts de Comercialitzadora Elèctric Sudanell, SL",
+   "data": "2016-06-21",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_118_4337",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_118_4337",
+   "fitxer": "documents/ET-2016-00c7ef.md",
+   "pagines": 1,
+   "paraules": 343,
+   "sha256": "0fb2f471322e38bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6450193"
+  }
+ ]
+}

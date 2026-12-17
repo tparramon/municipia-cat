@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25220",
+  "nom": "Térmens",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.termens.cat",
+  "slug_portal": "termens"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/termens/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-79b7a3",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Térmens, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Térmens en un context de control dels rebrots de la malaltia.",
+   "data": "2021-04-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1703/2021_5_1703_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1703/2021_5_1703_0.pdf",
+   "fitxer": "documents/CVL-2021-79b7a3.md",
+   "pagines": 8,
+   "paraules": 4211,
+   "sha256": "132974c5f3e0b9da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
