@@ -1,0 +1,99 @@
+{
+ "municipi": {
+  "ine": "08014",
+  "nom": "Aiguafreda",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.aiguafreda.cat",
+  "slug_portal": "aiguafreda"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://aiguafreda.eadministracio.cat/transparency/",
+    "cami": ""
+   }
+  ]
+ },
+ "revisat": "2026-12-17",
+ "motor": "6",
+ "resum": {
+  "total": 3,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 3,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 1287,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 4
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4eb01a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08014",
+   "titol": "Anunci nomenament Maria Bonet",
+   "url": "https://aiguafreda.eadministracio.cat/preview-document/1046060f-52d4-49f1-8bee-6e1400025116",
+   "data": null,
+   "dins_de": "https://aiguafreda.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 568,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dbfd094bd0067ad56cb869ead1bb31187618e2fc74a39182470b4c84b1e5344e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4eb01a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--802274",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08014",
+   "titol": "Edicte exposició pública",
+   "url": "https://aiguafreda.eadministracio.cat/preview-document/ac3bfecc-857d-4fce-8b40-8924895edc86",
+   "data": null,
+   "dins_de": "https://aiguafreda.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 286,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "29c9db918a436374ea461ab70defd19560bc3751caab19c924fb6f5fecba5084",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--802274.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--54c482",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08014",
+   "titol": "Edicte exposició pública",
+   "url": "https://aiguafreda.eadministracio.cat/preview-document/d4632b01-5a60-47d3-b2ef-137c202e6a1e",
+   "data": null,
+   "dins_de": "https://aiguafreda.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 433,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2675e0ba8665af545d2ef6f243ed1e38e4cf165d9b0026f9c95194d79ccb224d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--54c482.md"
+  }
+ ],
+ "pendents": 0
+}
