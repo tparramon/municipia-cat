@@ -102,7 +102,7 @@ jobs:
           # La clau no encerta mai (porta el run id): el que es vol és la més
           # nova que comenci per `cerca-`, que és la que va deixar l'última
           # passada de `Mètriques`.
-          key: cerca-${{ github.run_id }}
+          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             cerca-
 
@@ -134,7 +134,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: cau/cerca.tar
-          key: cerca-${{ github.run_id }}
+          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Descomprimeix els índexs de cerca
         if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key != ''
