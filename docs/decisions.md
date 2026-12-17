@@ -1349,3 +1349,73 @@ generador i el client han de canviar alhora, i per això hi ha un test que
 comprova que la suma de tots els blocs és exactament `manifest.documents` i que
 cap fitxer de `tothom/` passa de 25 MiB. El desplegament també ho mira abans de
 publicar, per no tornar a cremar vuit minuts de CI per res.
+
+## 55. Les dades derivades surten del bundle
+
+**El problema.** Fins ara `indexa-web.mjs` escrivia a `web/src/dades/`, i per tant
+els JSON derivats eren *mòduls del bundle*: Vite els havia de resoldre, compilar
+i empaquetar a cada build. Amb 947 fitxers de municipi més les taules, el build
+importava 8.529 mòduls, passava dels 8 GB de heap (la CI va morir dues vegades
+amb `Ineffective mark-compacts near heap limit`) i trigava 125 s en calent. Canviar
+una dada obligava a recompilar-ho tot, quan el que ha canviat és un JSON.
+
+**Decisió.** Els derivats van a `web/public/dades/` i es demanen amb `fetch` des
+de mòduls petits (`web/src/lib/directori.js`, `estadistiques.js`, `resums.js`,
+`ooff.js`). `web/public/` és còpia literal de fitxers: Vite no els mira, els
+copia. El preu és que fa falta `top-level await` perquè les vistes trobin les
+dades carregades en muntar-se, i això obliga a `build.target: 'es2022'` al
+`vite.config.js` (el `es2020` per defecte el rebutja). El preu és petit i el
+guany és que el build passa de 125 s i 8.529 mòduls a 4,6 s i 66 mòduls.
+
+`ooff.js` és el cas extrem: abans feia `import.meta.glob` de les ordenances de
+tots els municipis; ara la llista ve de `index.json` i cada fitxer es demana quan
+cal, memoritzat en un `Map` de promeses. `estadistiques.json` (5,3 MB) i
+`resum.json` (676 KB) només els baixen les rutes que els fan servir.
+
+**Conseqüència per a qui llegeixi el codi.** A `web/src/dades/` ja no hi ha res;
+si un `import` d'allà falla, és que s'ha quedat enrere.
+
+## 56. Desplegament de dades i mètriques, separats
+
+**El problema.** Cada push a `main` regenerava els cinc derivats. Dels 27 minuts
+que trigava el desplegament (run 49978576212: checkout 1m42, derivats 21m11,
+tests 1m13, build 2m05, pujada 41 s), vint eren `cerca` (629 s) i `cerca:global`
+(1.216 s): els dos passos que més memòria i CPU demanen. L'ingesta fa un push
+cada 20-30 minuts, o sigui que el web anava sempre mitja hora endarrerit i cada
+push cremava 20 minuts de runner per recalcular uns índexs que gairebé no havien
+canviat.
+
+**Decisió.** Dues portes.
+
+- `desplega.yml` (cada push): `indexa`, i després `publica` i `estadistiques`
+  alhora. És el que depèn de `dades/` i és barat: 72 s en local, 80 en un runner.
+  Després build i publicació.
+- `metriques.yml` (cron cada 6 h i a mà): els cinc passos sencers, desa els
+  índexs de cerca a la cau d'`actions/cache` i desplega.
+
+Els índexs de cerca viatgen per la cau perquè `publica` esborra
+`web/public/text/` sencer quan arrenca: la restauració va *després* de
+`publica`, mai abans. La cau és un sol `tar` (uns 200 MB comprimits) perquè
+`actions/cache` no accepta patrons, i el workflow de mètriques esborra les
+entrades velles deixant-ne dues: la quota és de 10 GB i cada passada n'afegeix
+una.
+
+**Què queda desfasat, i per què no és incorrecte.** Entre una passada de
+mètriques i la següent, la llista de documents d'un municipi i el percentatge de
+cobertura són al dia, però la cerca no troba els documents nous. No dona
+resultats falsos: cada `cerca.json` porta dins seu la llista de documents i les
+referències hi apunten per posició, i el mateix passa amb el manifest de la cerca
+global — que viatja a la cau amb els seus blocs `docs-<n>.json`. O sigui que la
+fotografia és coherent amb si mateixa i només és més vella.
+
+**Per què no s'ha fet cap altra cosa.** Fer els índexs incrementals (només els
+municipis que han canviat) estalviaria encara més, però el runner arrenca sense
+estat: caldria restaurar la sortida sencera de `publica` de la cau, i això és més
+feina i més punts de fallada que recalcular-la en 54 s. L'optimització que queda
+pels propers dies és el checkout (1m42 per 4,8 GB i 156.878 `.md`): mentre el
+corpus sencer hagi de ser a disc per generar els catàlegs, el desplegament no
+baixarà gaire més dels 4 minuts.
+
+**Xarxa de seguretat.** Si un desplegament de dades no troba la cau (el primer
+cop, o si s'esgota la quota), refà els índexs i els desa ell mateix: la cerca no
+queda mai trencada, només triga un cop.
