@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25204"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/seros/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 112
+paraules: 172
 extraccio: "html"
 motor: "6"
 ---
@@ -21,3 +21,9 @@ motor: "6"
 | Periodicitat sessions 2023-2027 | 11-07-2023 |  | [Periodicitat_sessions_23-27](https://seu-e.cat/documents/27922/0/Periodicitat_sessions_23-27/16d8e455-6dfe-406d-8f93-697a8a3d907a) |  |
 | Nomenament de tinents d'Alcalde 2023-2027 | 07-07-2023 |  | [Nomenament tinents d'alcalde](https://seu-e.cat/documents/27922/0/Nomenament+tinents+d%27alcalde/a01a2436-bc3e-4d47-96fe-2b3a032d6891) |  |
 | Delegacions genèriques de competències d'Alcaldia 2023-2027 | 07-07-2023 |  | [Delegacions genèriques](https://seu-e.cat/documents/27922/0/Delegacions+gen%C3%A8riques/9a2b4897-f942-440c-8c57-491ff22725b8) |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-03-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15733750) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2020-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9046860) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2019-01-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6137418) | False |

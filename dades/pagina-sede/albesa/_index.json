@@ -166,22 +166,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "CTES ANUALS_MEMORIA 2025",
-   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--ab0f66",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -769,6 +753,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "CTES ANUALS_MEMORIA 2025",
+   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 1

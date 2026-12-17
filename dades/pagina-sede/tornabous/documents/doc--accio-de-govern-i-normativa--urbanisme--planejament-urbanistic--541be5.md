@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.4.2a_Ordenació_SU_El Tarròs"
 url: "https://tornabous.eadministracio.cat/preview-document/26b84d83-c5d6-4184-b6d0-28e9e5564d24"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjWRE8qxt08c1S47XjZZYJkgukaVIvjAu6KoEJXCq6oRk3ju-8XcVMonQ5iT83qwZWxBcahb6P1Bdm4H3A-xDMxwpQcaVltORRUgzAKO6YVPg_yvBgrs2db4LpJudBbOlkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJveBRlr7_kRgyVJp2nWnYs1PBCSzD3AGCdBa7tFJ3BQOjWKtJcI6CvHk9PACKevh3GxBcahb6P1Bdm4H3A-xDMwS40yZCPzB-bljoDmB9t07_-ezfmib0IHGiJZgq9VlFC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 295
 extraccio: "text-natiu"
