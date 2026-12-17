@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "ANUNCIS OFICIALS 2021-0101 [Anunci - aprovació de la modificació de la instrucció sobre tramitació de contractes menors]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/4d6675e7-7976-4166-92dd-4d84e36791fd"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrnVSDhImcGRAGB6J9-33TSKInXgC0SKJ0JZXNr1Ke1GQx8-ZT5Ua1N3svap16w0cWxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqdD4t2LD_ypZJUVhdll0GscQBT8UKNUJ2opL4F3I21NRnbD0fQCD_c2LQ8_YwG2d2xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 10
 paraules: 3734
 extraccio: "text-natiu"

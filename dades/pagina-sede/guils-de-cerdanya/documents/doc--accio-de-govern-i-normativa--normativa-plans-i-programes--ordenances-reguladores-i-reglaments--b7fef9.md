@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "PAESC_marc_UP_Vall cerdana_nov22"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/2ae75f91-a06f-42d7-94e1-91b7ef3deb84"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsaTO3QJDWthgTeNMPPEQIrUJQpR_yM0643EfsUk5eLWaSouxzwVhy15-PCTGPg3GmxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmIUqJCDE3ebOvU2O0Med0X2qg4m97Q9AkBIEvGfrZ1tHwvUsImk-bn8DBa1lS9UxGxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 1071
 paraules: 352145
 extraccio: "mixt"

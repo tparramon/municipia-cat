@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Ordenança reguladora del règim d&#039;intervenció i control d&#039;obres"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/a56bd252-3b63-4d34-b75e-48d6ddafb7ce"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrk--bjBX1RI2OiCpHWSvwDIYlwX3fYDwIsThk1blneZbZg1xsYKwKAS24s217jH0GxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi7ycDLDfGuUFIigtAVVi3r5ZTT4_zAXeyse1X0JpjscLSO48ZhvrvMD_dYgNxzNhmxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 35
 paraules: 12415
 extraccio: "text-natiu"

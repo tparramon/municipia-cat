@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.4.1a_Ordenació_SU_Tornabous"
 url: "https://tornabous.eadministracio.cat/preview-document/4b10cde5-913a-42a5-a462-d22d525a9a2b"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtp-j02q9sxwq5o7t3veujdBLFetBaeIWAQxTEHbmMVt933aL-PrwVnNXI62KCN2fGxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjifY8sLB0dx7dE5UwD5kVnTppWg4KLm4mlRiIXwlPWILUjbsep4_BfLSQntYYtedGxBcahb6P1Bdm4H3A-xDMzl_aMmMa5QGOZz-IuNqkbD7eMbrsz_flB_EnZfssvoy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 344
 extraccio: "text-natiu"

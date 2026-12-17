@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "ORDENANÇA IVTNU GUILS DE CERDANYA"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/cbba3b38-c2c1-42b5-bb9f-1d6efe6be8f2"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlPl28rh3C9Jndj4fQiHMpXDzmevBDp2NK2ODaTGH_E-pxi9V3_IG2G2ThOzBm9JVWxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpSIhNRXpJq8qUIIVuNIOmHtrFGnNFC_gXbyqbBNkapIp20jb-83Wzx5LpYtbtMoOmxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 16
 paraules: 6899
 extraccio: "text-natiu"
