@@ -114,7 +114,7 @@ function encua(terme, index) {
   bytesEnMemoria += linia.length
   linies += 1
   if (pila.bytes >= BUFFER_MAX_PILA) buida(clau, pila)
-  else if (bytesEnMemoria >= BUFFER_MAX_TOTAL) buidaLaMesGran()
+  else if (bytesEnMemoria >= BUFFER_MAX_TOTAL) buidaTotes()
 }
 
 function buida(clau, pila) {
@@ -125,17 +125,12 @@ function buida(clau, pila) {
   pila.bytes = 0
 }
 
-function buidaLaMesGran() {
-  let pitjor = null
-  let pitjorClau = null
-  for (const [clau, pila] of piles) {
-    if (!pila.bytes) continue
-    if (!pitjor || pila.bytes > pitjor.bytes) {
-      pitjor = pila
-      pitjorClau = clau
-    }
-  }
-  if (pitjor) buida(pitjorClau, pitjor)
+// Quan el topall global se supera es buiden TOTES les piles amb dades, no
+// només la més gran: buscar la més gran a cada volta és un recorregut de les
+// 100.000 piles i això sol allargava la primera passada mitja hora. Buidar-ho
+// tot és el mateix treball repartit en 56 voltes en lloc de 12.000.
+function buidaTotes() {
+  for (const [clau, pila] of piles) buida(clau, pila)
 }
 
 function apunta(index, termes, parelles) {
