@@ -1,10 +1,20 @@
-import mapa from '@/dades/index.json'
+import { index as mapa } from './directori.js'
 import { descarregaText } from './text-fetch.js'
 
-// Els fitxers generats viuen a web/src/dades/<slug>/. El glob és obert perquè
-// qualsevol municipi ingerit entri sol, sense tocar codi.
-const carregadorsIndex = import.meta.glob('../dades/*/index.json')
-const carregadorsTaules = import.meta.glob('../dades/*/taules/*.json')
+// Els fitxers generats viuen a `web/public/dades/<slug>/` i es demanen amb
+// `fetch`: són dades, no codi. Carregar-los com a mòduls obligava a recompilar
+// el bundle sencer a cada actualització.
+const desa = new Map() // camí -> promesa del JSON
+
+function carrega(cami) {
+  if (!desa.has(cami)) {
+    const promesa = fetch(cami)
+      .then((resposta) => (resposta.ok ? resposta.json() : null))
+      .catch(() => null)
+    desa.set(cami, promesa)
+  }
+  return desa.get(cami)
+}
 
 export function teDocuments(ine) {
   return Boolean(mapa[String(ine)])
@@ -13,10 +23,7 @@ export function teDocuments(ine) {
 export async function documentsDe(ine) {
   const slug = mapa[String(ine)]
   if (!slug) return null
-  const carregador = carregadorsIndex[`../dades/${slug}/index.json`]
-  if (!carregador) return null
-  const modul = await carregador()
-  return modul.default ?? null
+  return carrega(`/dades/${slug}/index.json`)
 }
 
 export function seccionsDe(dades) {
@@ -57,10 +64,7 @@ export async function textDe(ine, id) {
 }
 
 export async function taulaDe(slug, tipus) {
-  const carregador = carregadorsTaules[`../dades/${slug}/taules/${tipus}.json`]
-  if (!carregador) return null
-  const modul = await carregador()
-  return modul.default ?? null
+  return carrega(`/dades/${slug}/taules/${tipus}.json`)
 }
 
 export const ESTATS = {

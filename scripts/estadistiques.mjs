@@ -1,7 +1,7 @@
 // Estadístiques de cobertura per a la portada.
 //
 // Llegeix el que ha deixat `scripts/indexa-web.mjs` (mapa ine->slug, resum per
-// municipi) i el directori, i escriu `web/src/dades/estadistiques.json`:
+// municipi) i el directori, i escriu `web/public/dades/estadistiques.json`:
 // quants municipis hi ha, quants estan ingerits, i el rànquing de documents,
 // pàgines i cobertura de seccions, amb la població per posar-ho en context.
 
@@ -12,11 +12,11 @@ import { nomTipus, tipusDominant } from '../web/src/lib/tipus.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
-const DESTI = resolve(ARREL, 'web/src/dades/estadistiques.json')
+const DESTI = resolve(ARREL, 'web/public/dades/estadistiques.json')
 
 
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
-const resum = JSON.parse(await readFile(resolve(ARREL, 'web/src/dades/resum.json'), 'utf8'))
+const resum = JSON.parse(await readFile(resolve(ARREL, 'web/public/dades/resum.json'), 'utf8'))
 
 // Anys sencers des d'una data ISO fins avui (null si no hi ha data).
 function anysDesDe(iso) {
