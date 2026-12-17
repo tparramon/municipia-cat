@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "PROJECTE COMPLERT obra canonada estrets"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/eea7d7bb-0a7a-479c-ad1a-e06d322a5eec"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpdS1WwIxikmEQxDpmuCrhvnIURBBlBCQmO_UqBjzRECWkVwIqcBpvTG08liqDeGcGxBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJufszSL-0g_61int-gYQ99-O8DWZt35B0QleiFGA2A_XBqXRwS245ybIsPa2NjgCEWxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 299
 paraules: 127564
 extraccio: "mixt"

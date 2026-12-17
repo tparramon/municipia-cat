@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2026-0003 [PRO3_Conveni_CDGG_Horta_2027]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/d31ddd53-83f1-4ce8-8506-7714fcecc8f6"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlsob5ERLGFVg8xbsxgXIpmWqVOFp-NBv8djGQd0A-srW4kIA23Gau09OIOLvCS1v2xBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJthYAoiP86l-nkm8LCAswDEdNfPGIVn4Z1cZv8t_wj5dse_60yiOIsdPeA5C9T7nqGxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 1052
 extraccio: "text-natiu"

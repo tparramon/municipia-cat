@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "PROJECTE_CasetaEres_signat"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/4cca07f9-c84e-40d2-abf3-e8c83d552547"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_VPhV2DHf5FFwjb_4t6zy6iaFEW705gKR2DsbaBfToiTHm5eXruAkozzphVSMXc2xBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvCakXA4KO6V3hP-Vy-s8feOzASRyFsAYwhogAVTI1TTFCmXi6CS1Kgc_Ylth_RKMGxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 183
 paraules: 68932
 extraccio: "text-natiu"
