@@ -56,21 +56,21 @@
  "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
-  "total": 60,
+  "total": 61,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 60,
-  "documents_text": 59,
+  "documents": 61,
+  "documents_text": 60,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 795908,
+  "paraules": 796170,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1765
+  "pagines_pdf": 1766
  },
  "documents": [
   {
@@ -976,22 +976,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8eaf4b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c036c4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25225",
-   "titol": "SOLICITUD",
-   "url": "https://tornabous.eadministracio.cat/preview-document/b2b14af3-2ac2-487b-9943-477ee10c7f30",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/2b6caa56-9db5-43c7-aa67-52933bf49787/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--529bc4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1218,10 +1202,42 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4181e0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c036c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25225",
+   "titol": "SOLICITUD",
+   "url": "https://tornabous.eadministracio.cat/preview-document/b2b14af3-2ac2-487b-9943-477ee10c7f30",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/2b6caa56-9db5-43c7-aa67-52933bf49787/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--baa581",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25225",
+   "titol": "Edicte definitiu núm. 5/2025",
+   "url": "https://tornabous.eadministracio.cat/preview-document/03fa1ecf-bdb6-44e6-a4af-1a9702b26524",
+   "data": null,
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/8afae733-f6d9-49dd-9a5e-f44e20b661f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 262,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e3b13c6fb82ea053e2018d02a547acaae1e658c0b37a65b08937fae198511ac1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--baa581.md"
   }
  ],
- "pendents": 2,
- "avisos": [
-  "tornabous: 1 dels 61 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
- ]
+ "pendents": 1
 }
