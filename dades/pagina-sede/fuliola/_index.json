@@ -120,21 +120,21 @@
  "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
-  "total": 60,
+  "total": 62,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 60,
-  "documents_text": 53,
+  "documents": 62,
+  "documents_text": 55,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 348955,
+  "paraules": 350164,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1370
+  "pagines_pdf": 1375
  },
  "documents": [
   {
@@ -292,22 +292,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--839414.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2d29d0",
@@ -1279,10 +1263,61 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--05c984",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25096",
+   "titol": "anunci definitiu presupost 2023",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/4053cbdc-c147-418e-af29-b6e38003d690",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/a52ca7ff-d5f2-49ee-b79d-4d1c86f7423a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 450,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34b9dbf05a11e76c71e3f3323db0538191e344e8aad91f2ce9b67d7ec1da8874",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--05c984.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c266c6",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25096",
+   "titol": "anunci definitiu presupost 2022",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/b6f57cdd-7e6b-4f42-83d5-487a8e3a22db",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/3555342f-649e-4f1d-a758-17af2bb25a43/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 759,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bde5a429bc5c2e7ccc8b80f0c3e6964d990bbc8e7f45f4c81a6278dbee5a7951",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c266c6.md"
   }
  ],
- "pendents": 3,
- "avisos": [
-  "fuliola: 2 dels 62 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
- ]
+ "pendents": 1
 }
