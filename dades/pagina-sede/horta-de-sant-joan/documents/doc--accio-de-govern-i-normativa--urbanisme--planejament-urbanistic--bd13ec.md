@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "20200828_Memòria valorada reparació camins_SIGNAT"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/df5cfc03-8269-42c8-90e0-10a0d064eaf8"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlQ4PizxcioEMJ4te44NIamKccB_20OgJQqss4wyVwJV-vkAprAJHZV2qGY9_CEseWxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm5-C3sAUNEksk1Jg-4NX_72C_2lxq5l_1pnp22rfWVKjlHmfwfmtaCURb4hYmNyJGxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 28
 paraules: 3187
 extraccio: "mixt"

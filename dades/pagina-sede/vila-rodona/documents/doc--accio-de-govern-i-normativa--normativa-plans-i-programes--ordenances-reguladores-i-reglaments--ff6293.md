@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "1. Consulta pública"
 url: "https://vila-rodona.eadministracio.cat/preview-document/e00d2cd7-fb4c-4568-9fb0-5af6f31b717b"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqKU3zKkmQoB5L2Aadjt8T0haejQzlua4t3r-bWRqH1y_CSk6kz37ZBvXaEfbnofy2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs6lYbpYc6cZr78W6EkSuJKH_oMT8iKhlzzt-W0x8pW8gO1s6cbuBQghshtHbCMPAmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 3
 paraules: 987
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "EDICTE DEFINITIU - PRESSUPOST 2018"
 url: "https://vila-rodona.eadministracio.cat/preview-document/240bc4ca-a55b-4406-95da-0b07d2dd00c0"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmntnfL3E7z19Qb4b95AdF-RmJPYAl982IuKFPom69Ui249lP0RgVovmOPUhPoRgH2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnFCQ7oNiywkemAt6nLqmgIEM04S83PvfRPtOPG-iIcTqEFNkPx03cWjKwINL7lEXWxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 3
 paraules: 679
 extraccio: "text-natiu"

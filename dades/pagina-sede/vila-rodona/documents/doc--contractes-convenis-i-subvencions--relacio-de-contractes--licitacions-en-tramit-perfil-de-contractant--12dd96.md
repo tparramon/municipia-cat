@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43170"
 titol: "Publicació edicte al BOPT - aprov. inicial estudi de viabilitat econòmica Centre de dia - 15-09-25"
 url: "https://vila-rodona.eadministracio.cat/preview-document/61c59e59-85b6-46eb-9602-1b2508014313"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJux1IfNKgkX5y_ukxZK3g3YxXtN-c4g4dqVxaqXUvqx1OUbX_tjpA5Ow2xbynNAJW2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjNK4oYdAnrZPFJ1m5I_QkbEH0gU9Wus6EmKVsu1jsEDAOZZjJKv39RlRFodz0lRbmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 165
 extraccio: "text-natiu"

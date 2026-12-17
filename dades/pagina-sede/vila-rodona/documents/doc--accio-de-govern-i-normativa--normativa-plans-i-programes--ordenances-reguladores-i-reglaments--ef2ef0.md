@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "INFORMES INTERVENCIO 2023-0056 [5.- Informe Intervenció]"
 url: "https://vila-rodona.eadministracio.cat/preview-document/c17da921-8bc7-44f9-bfbf-af2a637e11c5"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlXmUAKecRRtPOG2rjnIVSTAA8UP53Vf5jlMzihWHE072ASKlp83fAH3ddLSV8YLz2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtbxv8KwUaV5jndW6ND7VjawkKY2_Rw-LGlR9UmIsH-8qyEly18_paDGOCKZCsenb2xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 2
 paraules: 855
 extraccio: "text-natiu"

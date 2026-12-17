@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "33 - Plànol02_5_MCA_Vila_rodona_Topo_Colors"
 url: "https://vila-rodona.eadministracio.cat/preview-document/257fe665-4e7b-4947-83d5-a04c1d0a5d74"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl2smQ7w7aAFDUj6Qi_eTOoqdScNsObYbIibJtBvGWGdbCXoujM_vgO__cTqO3AcZWxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqVefsvJNDXAGyWcMqedCSsbBY2BhsZMSxrK5ar5_nPEwiPCd5xT088mPoSeRn5HtWxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 436
 extraccio: "ocr"

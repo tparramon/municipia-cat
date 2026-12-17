@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "publicacio al BOPT 23-10-25"
 url: "https://vila-rodona.eadministracio.cat/preview-document/56aa2653-3e41-4952-8f9e-c7d0646eae1a"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsiwJJuNJVgvl7ORMa9UjMGkC_qzIyJXdXGX2hSTzObmRORe1d1MbQYoqX-GH8gTKmxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmQOM985y63d2zCgdgWqD9cqN6YByAXp-lNGe6D44E6Bf8ZG8vBCs6uYiIO1MpmOOGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 318
 extraccio: "text-natiu"

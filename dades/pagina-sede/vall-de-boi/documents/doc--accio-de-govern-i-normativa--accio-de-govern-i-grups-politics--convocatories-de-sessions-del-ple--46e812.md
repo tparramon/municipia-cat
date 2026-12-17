@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25043"
 titol: "Anunci de la convocatòria"
 url: "https://valldeboi.eadministracio.cat/preview-document/6a618cfa-0e0a-4da3-8288-b9436f7f5fa4"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg3Px0GFo5ptzV0bAwObroLeNSNNNd6risS-pvMk1wzuKIK03cvvmSi5xiuwY6WIGmxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnhej8_oQjkWSqOYS3-ZVKJKRLuTObT7_9CkmUrCaLWk3ol4kqtUwlJuqzqWFFOG92xBcahb6P1Bdm4H3A-xDMwOFvEBoAWD0IKRIYQPtb_R6sNHOqjV3ULoJ9w9Tnq8UG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 1
 paraules: 171
 extraccio: "text-natiu"

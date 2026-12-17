@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "BOPT - Anunci Compte General. Publicació el dia 31-07-24"
 url: "https://vila-rodona.eadministracio.cat/preview-document/a2097a4b-66d7-42bb-9f36-84fa221971f8"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq_w76uD66AipOV8wnsBrz_O3JmUi4tFTvWJjRerJaeYRd40BtSCbm8xQHIX_Aay62xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvmHpI5gBSTBOXvNj_SG0BbDfVgzIJWabyZLSEsb8NVl8rTAo_s6lxq1wtnk5UNi4WxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 372
 extraccio: "ocr"

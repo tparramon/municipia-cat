@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "Memòria CG 2023. Vila-rodona_signat"
 url: "https://vila-rodona.eadministracio.cat/preview-document/4e84b1b0-cf09-4792-9f0f-fd65fe63b4cd"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnZ2g34nn00N52AyfOBDTTVUoR2_8kLDl2uwh6H6xakDtP_mb-2Bg_UwVx71uSXkOGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJup27SOVty7gHz30bllWDZUCT9ZicQ_pGxVlnCf5p53ExPoAx9ThUWX52dr6dAWg2GxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 167
 paraules: 57121
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43170"
 titol: "Estudi de viabilitat econòmica _ Contracte de concessió del centre de dia de Vila-Rodona_21082025"
 url: "https://vila-rodona.eadministracio.cat/preview-document/d60dd546-2ec6-423f-821d-12cc1e99781c"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_JXfvRRGy3DJuWp1RNBKXWmlNGxLXXmWBHzlxI1PnWI-roNqZaeoVZFs7P2MGK5mxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlX6VhVCuIVPImrdcfs1ffihy2UT0ZItAFXVjROIwAC7nhWxBLODbpjCICcGE2BqtGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 93
 paraules: 56763
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2023-0001 [acord prestació serveis informatics CCTA]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/78a12691-fb95-4df7-9d23-8191f340d996"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgprudm8EBA2Gdp0D_xRwdjY4UMdKgG-ZkCcDOfcCIoT7S-QrrZzPaemzAEX8fdfBGxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjBzj150AbhXblhoyocOkFkia88nhKQOPlnm7CqMOjzZ49D00GSeSRrBFFFiAZeDRmxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 10
 paraules: 3047
 extraccio: "ocr"

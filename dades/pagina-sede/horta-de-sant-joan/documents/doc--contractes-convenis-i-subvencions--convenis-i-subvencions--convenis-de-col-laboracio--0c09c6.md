@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2026-0004 [Conveni el Paisatge dels Genis 2026]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/0c490934-241c-4865-acfc-d91508320555"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi7KXFV6cPALA03KkRRMLv2ZaIu_2OB8cIKsC9kPcBHysrT16gXr3mXWF0ncyGxbZ2xBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgBvybgdg7s9GllhHE0vhOmNtbGz9hf0r1mg1UZ4bvW3ifaTLD2SdZGnchzSqATupGxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 14
 paraules: 6501
 extraccio: "ocr"

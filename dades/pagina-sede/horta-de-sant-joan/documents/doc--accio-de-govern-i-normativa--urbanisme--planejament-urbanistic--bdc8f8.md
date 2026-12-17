@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "projecte del Casal"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/35c74552-c2f6-4fce-b7c8-f91f7b82e7e9"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgjiWWi0aOjxgqKA-2FfaJ3wZGKAx6lB73PVpAGWFuOnTTXBB7rSaF86vz5NtcgoamxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpJMl9ZdR2S9BnuQDG4BnNh5_Gfg7eGdY4_95reSVp89fqfHoBPfEzrYaXAaGkiK22xBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 245
 paraules: 112673
 extraccio: "mixt"

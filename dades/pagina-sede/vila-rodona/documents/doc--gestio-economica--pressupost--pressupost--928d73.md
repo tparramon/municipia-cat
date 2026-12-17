@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "Exp. 2022-0401. Anunci Compte General 2021. Dictamen Comissió Especial de Comptes"
 url: "https://vila-rodona.eadministracio.cat/preview-document/9e65b3b9-0411-46d3-8d27-73e2f2f6dfbf"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuTv-qx9RZjfUDuBO0OA8rbSUOiND4l8NBRnIPcZkMe_0bd9j5zdXqx18nEXDADTSmxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpkj721suMaXsHjRvXMbMujTOY4P7PDxHWTz-u0IL4-Vjc9XJj6bJXWPSEG-ctftx2xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 328
 extraccio: "text-natiu"
