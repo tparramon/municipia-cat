@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.2.3 Informe sobre la plantilla i el capítol 1 de despeses del personal"
 url: "https://palamos.eadministracio.cat/preview-document/d757505f-e39d-4d94-8eda-56a49a3ea151"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmt0aYXXwn0i9xXEgNyj6t7X7YC3racxiZJ67B214cHbm_VZ73S9JBT9Vqr1DIhdJGxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjqHE9dehvVkv87mo-qu-PpbdTGyfnCiCxNC5yvpidBNAhmK4Ecb5qLSOhp5phxl3GxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1376
 extraccio: "text-natiu"

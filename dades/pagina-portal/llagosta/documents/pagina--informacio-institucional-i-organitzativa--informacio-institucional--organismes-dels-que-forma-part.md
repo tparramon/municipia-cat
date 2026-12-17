@@ -1,0 +1,21 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+municipi: "08105"
+titol: "Organismes dels que forma part"
+url: "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+data: "2026-11-17"
+font_ens: "https://municat.gencat.cat"
+pagines: 1
+paraules: 150
+extraccio: "html"
+motor: "6"
+---
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Besòs Tordera | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9800960009 | 810560009 | Ajuntament de la Llagosta |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 810560009 | Ajuntament de la Llagosta |
+| Consorci per a la Gestió de Residus del Vallès Oriental | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812880001 | 810560009 | Ajuntament de la Llagosta |
+| Mancomunitat de Municipis del Galzeran | Mancomunitats | Municipi participa en mancomunitat | participa en mancomunitat: | 4 | 9012870005 | 810560009 | Ajuntament de la Llagosta |

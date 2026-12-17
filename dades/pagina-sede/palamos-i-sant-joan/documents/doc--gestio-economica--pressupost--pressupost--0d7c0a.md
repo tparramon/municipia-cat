@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.1. Liquidació del Pressupost exercici anterior i avanç liquidació exercici corrent, almenys a 6 m"
 url: "https://palamos.eadministracio.cat/preview-document/29df18dd-f243-42f0-bb75-de4c0535d5df"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrPufhVnW2ZruHHYgzw00LTH1QxPB3ymLvl-Iwam4VUi5z03LuFaZ7q5LxcYWkScUmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJniH0uzJXI0eGNf9Z9XXbxhRYmaXD2xy2doQBMrGRWcbh6pkV-XwSrchnw4D4o1rBGxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1607
 extraccio: "text-natiu"

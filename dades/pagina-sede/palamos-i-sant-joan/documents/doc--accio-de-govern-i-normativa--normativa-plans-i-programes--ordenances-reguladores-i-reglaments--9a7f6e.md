@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "Certificat d&#039;acord de ple d&#039;aprovació incial de les modificcions a l&#039;ordenança de les zones ADER"
 url: "https://palamos.eadministracio.cat/preview-document/c6426b8c-bc4f-4486-b56f-1eac8d7c7f65"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlUF5ZI0tHY8-DX5xO_SCpATnsQ8YJAxshhNnWD60ktzTiteG3KzyVPHRb7l2Jy7ZmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqCSV4m5ijqjcvfxZ5PZTDyxbbBZGZgjITfGQ5pUmsZHU4Z4Agcog56mkFIT6DsqWGxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 593
 extraccio: "text-natiu"

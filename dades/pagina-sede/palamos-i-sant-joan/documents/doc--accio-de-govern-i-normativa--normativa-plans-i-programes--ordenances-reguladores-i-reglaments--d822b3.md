@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "Ordenança reguladora de la prestació patrimonial pública no tributària per la prestació del servei de vigilància, conservació i manteniment del clavagueram"
 url: "https://palamos.eadministracio.cat/preview-document/8f62a56f-1ff8-4242-af00-c544ab732090"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoC9jhbnVF_GZFHPURl9SpdEL74udMQEU5PwH3tb9nrJGbanPgU7VaKAwfX_bqpVw2xBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpU5LTMr9ZG8V04K84lii13wL3WP2IBgn5RSuMz7l0WqjikyyXY_vScQXkST8-cI9mxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1810
 extraccio: "text-natiu"

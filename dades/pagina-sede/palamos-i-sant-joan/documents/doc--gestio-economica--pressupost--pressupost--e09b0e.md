@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "Estat d&#039;ingressos 2025"
 url: "https://palamos.eadministracio.cat/preview-document/4acbc181-ac33-48df-8b6e-e53af82d5208"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp80ZYnoB3UOdvc_a55ttEMdAqVSxuZ-MXaRTQ1CwTYVCSKdg_sDHz3wknxmfMLfzGxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl6r_c4Niz4wmy6e00lb_lPYYPGhQYBA8Ub6BCTR1SGs1o1sP6AybKeJ40Yx4W5BV2xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1413
 extraccio: "text-natiu"

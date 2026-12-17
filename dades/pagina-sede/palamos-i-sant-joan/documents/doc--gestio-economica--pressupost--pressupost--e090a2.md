@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "2.1. Estat d&#039;ingressos"
 url: "https://palamos.eadministracio.cat/preview-document/dc014562-b0c0-4e5a-8d01-c56f62e40b5c"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJggRN33vbj6-fAY9sGqvuW5OWLyNC9MRfkxOf12A8vVYbNxDjbhcfzTY3ZlLCB4rhWxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjoEMY4XjOcNu-3984hQGWwe980RcHViXEIC9zXxAvD3xuYgoc5EWCMTwtcONyIC42xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1703
 extraccio: "text-natiu"

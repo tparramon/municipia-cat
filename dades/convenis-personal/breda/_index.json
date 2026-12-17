@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17027",
+  "nom": "Breda",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "http://www.breda.cat",
+  "slug_portal": "breda"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/breda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 31,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2022-bcd626",
+   "titol": "Ajuntament de Breda, empleats públics",
+   "data": "2022-10-17",
+   "url": "https://cido.diba.cat/convenis_collectius/14109495",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/14109495 (https://ssl4.ddgi.cat/bopV1/pdf/2022/198/202219808977.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-7e4e93",
+   "titol": "Ajuntament de Breda, personal laboral",
+   "data": "2010-02-23",
+   "url": "https://cido.diba.cat/convenis_collectius/14549",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_02_20090204_BOPG_20090204_023_023.pdf",
+   "fitxer": "documents/CV-2010-7e4e93.md",
+   "pagines": 1,
+   "paraules": 912,
+   "sha256": "445bcc430056ffa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-b25e63",
+   "titol": "Ajuntament de Breda, personal funcionari",
+   "data": "2010-02-05",
+   "url": "https://cido.diba.cat/convenis_collectius/15356",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_02_20100205_09330025.pdf",
+   "fitxer": "documents/CV-2010-b25e63.md",
+   "pagines": 30,
+   "paraules": 16561,
+   "sha256": "b29694f6f2b558f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

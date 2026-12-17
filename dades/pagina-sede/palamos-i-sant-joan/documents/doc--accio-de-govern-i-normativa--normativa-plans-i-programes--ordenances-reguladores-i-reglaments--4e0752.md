@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "1. Decret 2023-72 de 13 de gener, constitució Comissió d&#039;Estudi de l&#039;Ordenança de mercats no sedentaris."
 url: "https://palamos.eadministracio.cat/preview-document/13a21a04-8cab-422f-843b-7ce4fb683875"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJodU7fcng--SMJdW_3wavPo7tjruErEhK9AsFS65el8wN6OitNDXR6GpodNjVTt-XmxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk9tAFfmK61PMJqFmaCENS3HQXoxdMnsRag6bLyIogdajbGwjNKcebDVmDsxyQbig2xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 244
 extraccio: "text-natiu"

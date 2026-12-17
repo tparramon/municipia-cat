@@ -1,0 +1,97 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cb2ba3"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25240"
+titol: "Rapita2"
+url: "http://www.vallfogona.net/wp-content/uploads/2015/04/Rapita2.pdf"
+data: "2015"
+pdf: "http://www.vallfogona.net/wp-content/uploads/2015/04/Rapita2.pdf"
+pagines: 1
+paraules: 195
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ase
+
+24763
+
+631
+
+ese
+
+ESCALA
+1/1000
+
+AJUNTAMENT DE
+VALLFOGONA
+DE BALAGUER
+
+NORMES SUBSIDIÀRIES
+DE PLANEJAMENT
+
+TEXT REFÒS FEBRER—2012
+
+PLANOL RÈGIM JURÍDIC DEL SÒL
+QUALIFICACIÓ URBANÍSTICA
+Il DETERMINACIONS
+ESPECÍFIQUES DE PLANEJAMENT
+
+LLEGENDA
+
+1. RÈGIM JURÍDIC DEL SÒL
+
+S.U. SÒL URBÀ ———-—
+S.A.U. SÒL APTE PER A URBANITZAR L
+P.A.U. POLÍGON D'ACTUACIÓ URBANÍSTICA
+
+L.T. LÍMIT DE TERME MUNICIPAL 9 eeres a
+U.A. UNITAT D'ACTUACIÓ uy
+E.D. ESTUDI DE DETALL a
+P.P. PLÀ PARCIAL uy
+
+2. QUALIFICACIÓ URBANISTICA
+SÒL URBÀ
+El ALINEACIÓ A VIAL
+
+Q
+
+(3 EA AINEACIÓ VIAL RETRANQUEIG 2M
+
+D) EES ALADA 1/O EN FILERA
+
+63) EN ORDENACIÓ AlLLADA
+
+P) EE 1 ALLADA I/O EN FILERA RETRANQUEIG 3M
+P) E 1 EDIFICACIÓ EN FILERA
+
+P) EL EDIFICACIÓ AILLADA
+
+() EA INDUSTRIAL URBA
+
+0) El INDUSTRIAL URBA
+
+P EL 1 PROTECCIÓ VIARIA
+
+SÒ
+
+L NO URBANITZABLE
+EL o) AGRÍCOLA GENERAL
+
+X EL) AGRÍCOLA PROXIMITAT AL NUCLI
+ZEP (1 ZONA ESPECIAL DE PROTECCIÓ
+P EL 1 PROTECCIÓ VIARIA
+P.C. EL 1 PROTECCIó CEMENTIRI
+P.F. Ll PROTECCIÓ FERROCARRIL
+SISTEMES
+El EQUIPAMENTS
+ES) LUURES 1 VERDS
+EE veRos PRIVATS
+
+E J VARIS
+
+DDQOO
+

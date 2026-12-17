@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "9. Decret 2023-3129 de 25 d&#039;octubre, constitució Comissió d&#039;Estudi de l&#039;Ordenança de mercats no sedentaris."
 url: "https://palamos.eadministracio.cat/preview-document/0201ee62-5d5c-4e29-9608-91e4fc30df12"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvM6FOrnrDVM8JsvDLx5I2_Kpfqz64SLDGmfIMhso09dSMlcO7_ofl3_MOMQyyZOBWxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmOSOTHq5Z8H_0FNM0J7gF4uBXXzMF7T-JAqPhO5QNxn_3-9PXEKVV75tE0Sp-WNa2xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 292
 extraccio: "text-natiu"

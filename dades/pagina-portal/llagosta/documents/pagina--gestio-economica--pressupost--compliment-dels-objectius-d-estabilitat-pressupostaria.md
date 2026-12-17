@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/gestio-ec
 data: "2026-01-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 204
+paraules: 347
 extraccio: "html"
 motor: "6"
 ---
@@ -70,3 +70,17 @@ motor: "6"
 [Informe d'intervenció compliment objectius d'estabilitat pressupostària pressupost 2018](https://www.seu-e.cat/documents/29295/8014103/informe+compliment+LO+2.2012152902.pdf/bfa5dac8-fab8-4abc-bb60-621fe71f987c)
 
 [Informe d'intervenció compliment objectius d'estabilitat pressupostària pressupost 2017](https://www.seu-e.cat/documents/29295/7551885/Informe+estabilitat+2017/2c897df8-ff04-4bc5-91e1-6ce56f90e185)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Desconegut |  | No |  |
+| 2023 | Desconegut |  | No |  |
+| 2022 | Necessitat de finançament | -1015773.18 | Sí | 2023-06-06T00:00:00 |
+| 2021 | Capacitat de finançament | 682085.74 | Sí | 2022-04-28T00:00:00 |
+| 2020 | Capacitat de finançament | 467724.41 | Sí | 2021-07-08T00:00:00 |
+| 2019 | Compleix | 233970.91 | Sí | 2020-06-08T00:00:00 |
+| 2018 | Compleix | 1353109.2 | Sí | 2019-10-18T00:00:00 |
+| 2017 | Compleix | 1136503.62 | Sí | 2018-08-17T00:00:00 |
+| 2016 | Compleix | 1269494.37 | Sí | 2017-10-26T00:00:00 |
+| 2015 | Compleix | 993101.24 | Sí | 2016-06-16T00:00:00 |
+| 2025 | Desconegut |  | No |  |

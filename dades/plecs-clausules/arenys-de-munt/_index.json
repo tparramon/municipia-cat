@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08007",
+  "nom": "Arenys de Munt",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "http://www.arenysdemunt.cat",
+  "slug_portal": "arenysdemunt"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "PC-2014-d3fe0c",
+   "titol": "Plecs de clàusules administratives generals",
+   "data": "2014-10-02",
+   "url": "https://cido.diba.cat/contractacio/3496221",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014010148.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/PC-2014-d3fe0c.md",
+   "pagines": 1,
+   "paraules": 117,
+   "sha256": "082cb7f11e3254ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2010-1b0bdb",
+   "titol": "Plec de clàusules administratives generals de caràcter estàndard aplicables als contractes de serveis, subministraments, a altres contractes administratius i als privats i Plec de clàusules administratives generals de contractació de caràcter estàndard ap",
+   "data": "2010-03-11",
+   "url": "https://cido.diba.cat/contractacio/2348195",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100118_BOPB_20100118_018_018.pdf",
+   "fitxer": "documents/PC-2010-1b0bdb.md",
+   "pagines": 1,
+   "paraules": 915,
+   "sha256": "8d5d7de09ea58dc0",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-9efd2a",
+   "titol": "Plecs de clàusules administratives generals aplicables als tipus de contractes d'obres i instal·lacions; consultoria i assistència, serveis i subministraments, altres contractes administratius i privats",
+   "data": "2002-11-07",
+   "url": "https://cido.diba.cat/contractacio/2047158",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021101_BOPB_20021101_021_021.pdf",
+   "fitxer": "documents/PC-2002-9efd2a.md",
+   "pagines": 1,
+   "paraules": 1101,
+   "sha256": "d056b62dbcb3620f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -19,7 +19,7 @@ El servei de comunicació, premsa es presta a través de l'Associació d'Informa
 
 Podeu posar-vos en contacte amb el departament de Comunicació de l'Ajuntament d'Arenys de Mar mitjançant:
 
-- el correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#661614030b150726071403081f1502030b071448050712)
+- el correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b9c9cbdcd4cad8f9d8cbdcd7c0cadddcd4d8cb97dad8cd)
 
 - telefònicament al número 93.795.99.02
 

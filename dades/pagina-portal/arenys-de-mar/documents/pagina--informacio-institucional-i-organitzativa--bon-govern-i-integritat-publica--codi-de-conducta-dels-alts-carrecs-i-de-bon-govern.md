@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/arenysdemar/govern-obert-i-transparencia/informac
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1556
+paraules: 1597
 extraccio: "html"
 motor: "6"
 ---
@@ -140,3 +140,7 @@ Les pautes de conducta a seguir es divideixen en tres grans blocs:
 - Fomentar i facilitar la participació de la ciutadania, i compartir-ne els resultats amb totes aquelles persones que hi han participat.
 
 Aquest [Codi de Conducta ](http://www.arenysdemar.cat/ARXIUS/2016/SECRETARIA/CodiEtic_vFINAL.pdf)va ser signat a Arenys de Mar el dia 11 de febrer de 2016, a Arenys de Mar.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic dels membres electes, personal funcionari i laboral de l'Ajuntament i dels seus ens dependents | 2016-06-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6356153) |  |

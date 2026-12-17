@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/benaventdesegria/govern-obert-i-transparencia/inf
 data: "2016-04-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 790
+paraules: 1062
 extraccio: "html"
 motor: "6"
 ---
@@ -48,3 +48,7 @@ El despoblat d’Alendir correspon al lloc de l’antic castell islàmic d’Ale
 L’antiga Torre Grallera, donada també a Guillem de Benavent, passà aviat (1150) als Torroja i als templers (1177), que la cediren el 1192 als Cladelles. El 1225 passà a la seu de Lleida. N'hi ha restes vora el camí de Torrefarrera a Benavent, al peu d’una altura rocosa i tallada a pic, amb sitges excavades.
 
 El jaciment arqueològic de lo Tossal del Corberó, que hom documenta al final de l’època ibèrica i durant l’ocupació romana, era situat en una antiga elevació que avui és gairebé imperceptible perquè s’ha aprofitat per al conreu de cereals. Sobretot a la meitat S es troben fragments ceràmics fets a torn.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça de l'Ajuntament, 1 | Benavent de Segrià | 973777611 | 973777627 | P2506300I | Segrià | 8103320002 | Lleida | 8002550006 | N | 2025 | 1571 | 2 | 761 |  | Municipis | 25132 | tots els dies de 8h a 14h | N | SI | 234 | H | Benavent de Segrià | ajuntament@benaventdesegria.cat | ajuntament@benaventdesegria.cat | [enllaç](http://www.benaventdesegria.cat) | Lleida | Lleida | benaventins | Benavent de Segrià | Lleida | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=2505390004) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=303155.8413&lat=4618556.0615) | [enllaç](https://goo.gl/maps/ivNj4g82eadFQkws9) |  | Benvolgut Alcalde President | 2020-01-14 | Ajuntament de Benavent de Segrià | Ajuntament de Benavent de Segrià | L01250539 |

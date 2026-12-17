@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "16. ORDENANÇA MERCATS NO SEDENTARIS avantprojecte posterior a la Comissió d&#039;Estudi"
 url: "https://palamos.eadministracio.cat/preview-document/e78878a0-d344-4938-9e0e-cf15653aa9ac"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhPTJ66Zm2HgOhKMWJ_OeiwFqARPB5aQLxPig12sFg65B5bOeOXRz_FcBuTXAH8kQWxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnhZDRplrtV16SC7KXB03P3bvcDaI5FDOgjtkCyQ_Rz2KHyHTBjMoHTmBwEkg2umImxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 43
 paraules: 20159
 extraccio: "text-natiu"
