@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.2.1. Annex de personal"
 url: "https://palamos.eadministracio.cat/preview-document/bb3c4fd7-3173-44c0-9728-f930476be6b5"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs2NsqY6wNpK2jiazV6XvvRbQjmnEAVs07PcOD6QT4K3MELylIkd-RkHjAlJrvTzhGxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgiK2bKv_6sUh78TudBzYOlKWI3srJNTJ8OO89YC54h3bb0RlcJAYmddNWJ0QD0MbWxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 6729
 extraccio: "text-natiu"

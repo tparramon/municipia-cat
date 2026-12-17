@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "7. Informe de CPE Pressupost 2025"
 url: "https://palamos.eadministracio.cat/preview-document/e3d16896-0b2e-47a2-8316-07a01b2c21c4"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoDywNzosdQJ-ERAdRvyw_moHDARslaXOFZ6BfwNmTQtWyeBXLmPOFBR1SOoAKwUXmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuGdKeLDkwDJm0kFhVGbJw-KnTS9KwoPKyj8eoMDsKBJP-43tsjrJmykbJFekoqiZWxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 2412
 extraccio: "text-natiu"

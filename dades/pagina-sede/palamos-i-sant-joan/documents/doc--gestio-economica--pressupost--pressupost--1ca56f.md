@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "Estat de despeses 2025"
 url: "https://palamos.eadministracio.cat/preview-document/e781dea9-4f3c-4583-b165-cfd70ce2bdbb"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_eKuPqVMfuIZr1VxUjLIXl4JRW_C52ZYMa0zm7FqykCdtPmQY0gicfL2F6V46c3GxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgW5l9RC4CEpm3z2J5CkPsNR--Nz4K7mFovLr2l_Hw_E-Uw87CGTnofaWDfnzisyTGxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 8
 paraules: 8648
 extraccio: "text-natiu"

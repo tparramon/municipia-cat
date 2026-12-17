@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "2. ORDENANÇA MERCATS NO SEDENTARIS esborrany previ a la Comissió d&#039;estudi"
 url: "https://palamos.eadministracio.cat/preview-document/efa5e310-cd12-4334-a1a0-eaf2eac1cda3"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpNMY5bOkF-2z7Yp1t_ZPFMThYBsZqDV8nusSstw4G6TmbR35xQoPiNZC8MTMtPw92xBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsVx9YBQJvPjTWm323Ohh1x71GyWJyHCPNPv2WjfVwD16PsuzqWrof4sFV25wu-0aGxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 29
 paraules: 14384
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.3. Annex Programa d&#039;inversions"
 url: "https://palamos.eadministracio.cat/preview-document/a294df0e-4c68-42fd-9314-dc7ea3bcc0f4"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt48XBo4SUYzywEmUHEruiLmHTu6jo4tZhIZ6p-flD5ULkVJXfateg_UrfTpB-3xZmxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvqoPhYXjo1m9UQSS4N3WNRHl2-gxd5tRAb78MsOPd1TgRm4UhsStEtF8yIXgOFZ8mxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 684
 extraccio: "text-natiu"

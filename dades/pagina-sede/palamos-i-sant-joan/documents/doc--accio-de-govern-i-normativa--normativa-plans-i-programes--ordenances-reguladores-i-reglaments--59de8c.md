@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "Certificat acord del Ple - Ordenança reguladora de la PPNT del servei de subministrament d&#039;aigua potable."
 url: "https://palamos.eadministracio.cat/preview-document/1127c42f-5528-4e1e-9b06-ca174e541a8f"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlckhOu13hs1_XBSXB-kQgy7gbdzYwLq7uPGskXowNttnZbGfPEtIk5CFpAeXQkvPWxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhYoGmojN0fQzS3k0hHOHsP68IMyDxoc8RDCIF4gQfmK-wkfAXq1Gm2vuy2a8uP0XmxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 8
 paraules: 2670
 extraccio: "text-natiu"

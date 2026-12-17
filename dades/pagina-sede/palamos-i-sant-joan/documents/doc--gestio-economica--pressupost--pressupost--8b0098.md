@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "4.1 Estat de previsió de moviments i situació del deute A 31-12-2025"
 url: "https://palamos.eadministracio.cat/preview-document/d12a7de9-88ad-4c4f-b0e1-31226a5313ef"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiZ8Kv_aO5NinacBtpv5dWhL0ms_tdzj-cBGSQJOZd2WZKe7_r9fGkmUtYxozboBNWxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq4BvgtzyWAr0eKneSEp5RCyO4QcUj0XYYy6BfdeEIBh4YRf1NkjLbm--FnzCpbX22xBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 1013
 extraccio: "text-natiu"

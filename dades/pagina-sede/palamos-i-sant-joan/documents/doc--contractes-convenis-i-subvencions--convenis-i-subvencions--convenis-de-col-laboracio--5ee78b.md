@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17118"
 titol: "5.5. Annex amb informació relativa als convenis"
 url: "https://palamos.eadministracio.cat/preview-document/fbd92706-08c7-4e26-97a4-60dda86f5854"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtdzeKi9eI0I6xM6PH8gGIrtJUcboYw0mUO4Z8gnkFEujVUepZm9JTnALd6ChJdySWxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrNZqGjahLneFyrxLHp1G2cGAcZ3BERctjz--fYHQWoFATTSwH8HYxm2fIAei0jn22xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 65
 extraccio: "text-natiu"

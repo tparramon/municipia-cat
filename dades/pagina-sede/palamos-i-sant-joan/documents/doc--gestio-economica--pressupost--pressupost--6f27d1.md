@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.6 Informe econòmicofinancer"
 url: "https://palamos.eadministracio.cat/preview-document/de80528e-fcbd-48c5-99a2-5029641ef1b2"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlLTGYS-bIg1v3zCgSCkcUWg9xx2jKWjcU5N-Ac1q6xs8ZICZEdR_sQ46s31us2Zy2xBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqwZ-EGZdt84pzexYwHc1ExiSICD-v23LBNQUKS8Bf0_IwOALbsetz7q3TjEQOZjWmxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 18
 paraules: 4946
 extraccio: "text-natiu"

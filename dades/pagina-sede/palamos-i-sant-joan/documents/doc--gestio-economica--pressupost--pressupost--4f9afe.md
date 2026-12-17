@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "1. Memòria d&#039;Alcaldia"
 url: "https://palamos.eadministracio.cat/preview-document/130d8bf7-fd1a-489c-a188-8adc1a6b1824"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoqPiAATkkL6cXRkzZFxQXYhT_gDuj9eVdiMpqneZxYtB6LRIYB3030HwwbVp9ribmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkowY5fineAXBdNn9EJ4hHWGLi_ebVfYKsjprTeclgpW2TGMHLm4Y1y2kyt23EMx0GxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 7
 paraules: 3368
 extraccio: "text-natiu"

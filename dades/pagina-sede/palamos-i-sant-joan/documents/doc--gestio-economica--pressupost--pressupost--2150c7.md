@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "6. Informe CPE estabilitat pressupostària i sostenibiliat financera_pressupost 2025"
 url: "https://palamos.eadministracio.cat/preview-document/4a3c7281-69fe-4c0b-88dd-c91a0a338607"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlT86z7sjTVXzeENLCmu53BLGi-RLEzcl9mPJ32PtFlvLn8fhHjLf5s1ANz-pHDh6mxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0jrkuvf9Oq8QFTtBXAFF481ZiycbF-vwxyFTWJE7BhAeerFmGSzNL1itcTz8SCImxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 469
 extraccio: "text-natiu"

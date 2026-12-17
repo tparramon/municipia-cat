@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17118"
 titol: "10. Convocatòria Comissió d&#039;Estudi Ordenança mercats no sedentaris - Sessió 4 14-11-2023"
 url: "https://palamos.eadministracio.cat/preview-document/dc11f8e9-0c48-4c6f-9586-12d2ac43f22c"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgV6mO6txLwZ75gnZSSBX9hc8RXKb1VxY_mjY4KumQGm9dzjMU3P9flKZg5PMLQAvmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkR0Gpq62Nrkl1ibXBnwwtHfbhvSXeUvlYQFrN13rvo-csMXDeu6oW-AQf2Id8WRrWxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 362
 extraccio: "text-natiu"

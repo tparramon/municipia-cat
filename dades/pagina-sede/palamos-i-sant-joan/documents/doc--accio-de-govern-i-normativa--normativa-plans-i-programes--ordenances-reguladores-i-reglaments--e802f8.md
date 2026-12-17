@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "6. Acta Comissió d&#039;Estudi avantprojecte d&#039;Ordenança mercats no sedentaris. Sessió 2"
 url: "https://palamos.eadministracio.cat/preview-document/037268fb-6e00-4e7c-84d5-2d5d65fe3cf5"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0TZ-nsguv37GiVk6sXsINRZFT_fPXyWH5I6qVD583PDZnaxdAMWB-TNR8AsY1BLGxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrzu1WV1VecV8qrobOTpk7swVBowqv76iuhC-NJ0v-K1fxJtsSoIBk3R9zzeJob9FmxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1404
 extraccio: "text-natiu"

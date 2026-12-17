@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "Edicte d&#039;aprovació inicial del pressupost únic per a l&#039;any 2025"
 url: "https://palamos.eadministracio.cat/preview-document/663f4f2d-59ab-4b3d-863b-b21191260287"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkF9ObqhnGUHup7G14jMMFZm7soqwjxrKHWb7ZX5kbLSEB4O2RkD7n6ZbcqUUKkKxmxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhqKpO1dvsCg-JOYN6m3qF7TcBNfXjVM6vEt3lBuoGIjwxGiTw1-nwME1R3OYiLGZWxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 173
 extraccio: "text-natiu"

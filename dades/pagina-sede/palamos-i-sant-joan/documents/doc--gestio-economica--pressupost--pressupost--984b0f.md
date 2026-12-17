@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "10.Edicte BOP 242 - Aprovació inicial del pressupost 2026"
 url: "https://palamos.eadministracio.cat/preview-document/f3edc33a-be61-4b4d-8a75-a6feed3d45e5"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnnk8PYToqfVPyRrSh-1rwkwU1AaJ7MB3pXK-LtAmdltNcq9jKLG_deFrcsqDJaoT2xBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkO3wj0-hEfoJ6SuFT4MUc7qFwJP1Zsi00cMWWVqBMdTNPI5wQyx_IpUJbUbk_CU_mxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 167
 extraccio: "text-natiu"

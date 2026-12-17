@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17118"
 titol: "Anunci de cobrança relatiu a l&#039;impost sobre activitats econòmiques de 2025"
 url: "https://palamos.eadministracio.cat/preview-document/180a2763-4fd0-45d5-b052-a669dc359359"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJheC9vPPoxtjcBCnbvUEvrgJYs0l9dM6XT34Pi2sIwufFhBwbdj1aY3qdO2g8RgZW2xBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrJHrkyoebl3YCBtFQIpP0hyUeDUAYVUfUCOZsCdu2mG1askKLpsCi64LjC8X3nRIWxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 738
 extraccio: "mixt"

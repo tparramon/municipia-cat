@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.3 Annex d&#039;inversions"
 url: "https://palamos.eadministracio.cat/preview-document/489954fe-d797-4cfc-b68d-3dc9735a21ab"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmWESbGdTL2u6p6uXOx1NePfq5HpPgviEq9fDtntB-VA1b7LWAr7IKLwe-c9SR4bL2xBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs8223y6WcNmE-NzJ6QbwFX-iRwQ1XaW1LyFaX_9lxBL1pCCGKgYlMtWrNyehJ2m3GxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 724
 extraccio: "text-natiu"
