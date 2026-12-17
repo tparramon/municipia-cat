@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25043"
 titol: "Estudi de seguretat i salut_ poliesportiu_signat"
 url: "https://valldeboi.eadministracio.cat/preview-document/eebb0b79-74d5-4fe0-9338-9ef7b6994c27"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpk2sm5Rzx74eA-B11NxcLD05NnPSS_nUCUUnNV06pNvUQLjq9BPFE465CAvhMv52mxBcahb6P1Bdm4H3A-xDMyjRF7g37Al2LhFyyPnqbJ-FLW80EFBacYDqN1uZE2IuIhjPSSSLkwCzW2eUwIEQBE.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjnnjwY5jgsKOUZiDyxAwLrN5buAfMHbPEHBC2_B5ZJANuQ7MdWaMiawhOuc_pVC3GxBcahb6P1Bdm4H3A-xDMzwbywIIZMznougtckHIorVlSJRls193598zoWJi1XS0R2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 182
 paraules: 76677
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2025-0005 [Conveni CatSalut 2025]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/e9d2fd44-fd7e-466d-b204-c8cf02acd88f"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJprTNOBtiKli0lSWRn7qPGgbs1giRJXChzT-ee5C7vPznBJUQfcMs7W3x2ETM_mjMGxBcahb6P1Bdm4H3A-xDMw_BDzUG4FydPDDmBDUjyWDkHUrFOQMNRqLM6jzAqr8enDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoyQffPXYSRP7qyvSfwk72gDZGXdcA6atB0IOph2YoLM_Ikrj9wuOE2dxgiyzfZnuGxBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1702
 extraccio: "ocr"

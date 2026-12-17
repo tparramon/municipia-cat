@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2025-0004 [Conveni COPATE]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/a4347f5f-8a4e-4298-a637-b91a4c4c8d57"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrSZEfXmDAnKvvz5xaWIxw7VqhxDr08dRAl1-w7oH3w9vk0JIOwAamPSKYn-lbT4MWxBcahb6P1Bdm4H3A-xDMw_BDzUG4FydPDDmBDUjyWDkHUrFOQMNRqLM6jzAqr8enDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg8N4QRpjI5LoELSP2S5r7T7CHvkmrHAifoEymgJ0ZXKoLjAB24FruKDAgl9GP5Zj2xBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 14
 paraules: 6661
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "PROJECTE_Arranjament_piscina_municipal_MODIFICAT_SIGNAT"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/099490ac-0b00-46e7-b53a-2fcd81406e7d"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhgP02FD2OalXB4SzbnVJi_VQmmsfQb87fNqqf6WpH51x7Xm67ykMsbrA6DFtRkbEmxBcahb6P1Bdm4H3A-xDMw_BDzUG4FydPDDmBDUjyWDkHUrFOQMNRqLM6jzAqr8enDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJob0o0wduDOnr9UzaFVJRG9DmrRCs4oqgfK6s-ohmwCcLcUyiNisK4P7MnuQ0ibPomxBcahb6P1Bdm4H3A-xDMzkgzgKQ37ur-ebkbn86Lhru-JyU4TGGDJeq3SfwZHKeS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 245
 paraules: 91967
 extraccio: "mixt"
