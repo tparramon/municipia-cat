@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "Document Ambiental Inicial Estratègic"
 url: "https://tornabous.eadministracio.cat/preview-document/80b4e662-96d7-42c7-b812-af5bbb8d14fb"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrhs0T7uTkSWi8ukihA_kRy6a3KHAa_kYAsYYPBbmP0yKwJFTsLnILRbYRa7lP4iL2xBcahb6P1Bdm4H3A-xDMyx4lN786zuDpNoqTPQHxiyj-YFWHEqeDegznSvZhDB3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhek-wyWEJMCA7O7gFzqn793imozforA8K5h_6Ir59CGHT33iKR5VsLXfrGK93moG2xBcahb6P1Bdm4H3A-xDMxwpQcaVltORRUgzAKO6YVPg_yvBgrs2db4LpJudBbOlkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 119
 paraules: 40421
 extraccio: "mixt"

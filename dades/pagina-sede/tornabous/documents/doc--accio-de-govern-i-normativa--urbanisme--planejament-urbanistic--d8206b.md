@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.2.2_Classificació_El Tarròs"
 url: "https://tornabous.eadministracio.cat/preview-document/9c47a6b9-8745-4de3-ae12-0b155a8399a9"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqyc9ONhuWituddmOpApVf2htyu4FLTN06lm22RQzpJoxLuDXBc9NgSIcPMUIgZ05WxBcahb6P1Bdm4H3A-xDMyx4lN786zuDpNoqTPQHxiyj-YFWHEqeDegznSvZhDB3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlYeaIkRZRibgN6wP41iAK4wDWKzUnj8ywhQgv8NunBNZwXDUZuBmlh9jwxhmsh4vWxBcahb6P1Bdm4H3A-xDMxwpQcaVltORRUgzAKO6YVPg_yvBgrs2db4LpJudBbOlkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 404
 extraccio: "text-natiu"

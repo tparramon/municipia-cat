@@ -1,0 +1,41 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b44a20"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "25002"
+titol: "Anunci aprovació provisional BOP"
+url: "https://ager.eadministracio.cat/preview-document/d084a890-e274-4ac5-b556-0431246471b5"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiUaExvuNguhfCZ8WMisOXKHLBRP54mxaLIrjjJqvmaIC10vVIMeQOKY7ghFfzI1q2xBcahb6P1Bdm4H3A-xDMw1XO5uhd3i0vQzRrwBQH9RNqstwt7dR5HQqOGK4xzokkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 267
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI D'APROVACIÓ PROVISIONAL 
+
+# SUMARI 
+
+Acord del Ple de l’Ajuntament d’Àger pel qual s'aprova provisionalment l’Ordenança fiscal número 12 reguladora de les taxes per la prestació del servei de cementiri municipal 
+
+# TEXT 
+
+Havent-se instruït pels serveis competents d'aquesta Entitat expedienti d'imposició i ordenació de les taxes per la prestació del servei de cementiri municipal, el Ple d'aquesta Entitat, en sessió extraordinària número 6 celebrada el dia 4 de novembre de 2026, va acordar l'aprovació provisional de la referida imposició i ordenació de la taxa. 
+
+I en compliment del que es disposa en l'article 17.2 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, se sotmet l'expedient a informació pública pel termini de trenta dies a comptar des de l'endemà de la inserció d'aquest anunci en el Butlletí Oficial de la Província, perquè les persones interessades puguin examinar l'expedient i presentar les reclamacions que estimin oportunes. 
+
+Durant aquest termini podrà ser examinat per qualsevol persona interessada en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. 
+
+Així mateix, estarà a la disposició de les persones interessades a la seu electrònica d'aquesta entitat [adreça  https://ager.eadministracio.cat/transparency]. 
+
+Si transcorregut aquest termini no s'haguessin presentat reclamacions, es considerarà aprovat definitivament aquest Acord. 
+
+Àger, a data de la signatura electrònica. 
+
+L’Alcaldessa, Mireia Burgués Novau 
+
+
+AJUNTAMENT D’ÀGER Plaça Major, 1 – 25692 Àger Telf. 973455004 – <u>ajuntament@ager.cat</u> – www.ager.cat
+

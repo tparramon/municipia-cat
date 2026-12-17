@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-15",
+ "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
-  "total": 141,
+  "total": 135,
   "pagines": 135,
-  "pagines_text": 11,
-  "documents": 6,
-  "documents_text": 5,
-  "sense_text": 124,
-  "errors": 1,
-  "paraules": 65517,
-  "actualitzat": "2026-12-15",
-  "seccions_amb_data": 11,
-  "seccions_antigues": 5,
+  "pagines_text": 37,
+  "documents": 0,
+  "documents_text": 0,
+  "sense_text": 98,
+  "errors": 0,
+  "paraules": 190642,
+  "actualitzat": "2026-12-17",
+  "seccions_amb_data": 35,
+  "seccions_antigues": 6,
   "actualitzat_propi": "2026-06-22",
-  "seccions_propies_amb_data": 7,
-  "actualitzat_extern": "2026-12-15",
-  "pagines_pdf": 224
+  "seccions_propies_amb_data": 8,
+  "actualitzat_extern": "2026-12-17",
+  "pagines_pdf": 0
  },
  "documents": [
   {
@@ -70,9 +70,9 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "titol": "Actes de Ple",
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 71,
+   "paraules": 1412,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -294,14 +294,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "titol": "Calendari i padrons fiscals",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu",
-   "paraules": 0,
+   "paraules": 402,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -326,14 +326,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "titol": "Estatuts",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 33,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts.md"
   },
   {
    "classe": "pagina",
@@ -358,14 +358,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 60,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -374,14 +374,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "titol": "Ordenances reguladores i reglaments",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 503,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
   },
   {
    "classe": "pagina",
@@ -422,14 +422,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius",
    "titol": "Tipus impositius",
-   "data": "2026-11-06",
+   "data": "2026-12-16",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 3178,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius.md"
   },
   {
    "classe": "pagina",
@@ -566,7 +566,7 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "titol": "Convocatòries de subvencions i ajuts",
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "font_ens": "https://cido.diba.cat/",
    "paraules": 0,
    "pagines": 1,
@@ -776,7 +776,7 @@
    "titol": "Licitacions en tràmit (perfil de contractant)",
    "data": "2016-10-19",
    "font_ens": null,
-   "paraules": 175,
+   "paraules": 26110,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -824,12 +824,12 @@
    "titol": "Relació de contractes adjudicats (històrics)",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 52362,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics.md"
   },
   {
    "classe": "pagina",
@@ -840,12 +840,12 @@
    "titol": "Relació de contractes menors (històric)",
    "data": "2016-05-05",
    "font_ens": "Propi ens",
-   "paraules": 0,
+   "paraules": 26433,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic.md"
   },
   {
    "classe": "pagina",
@@ -888,12 +888,12 @@
    "titol": "Cost efectiu dels serveis",
    "data": "2026-12-02",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 3731,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis.md"
   },
   {
    "classe": "pagina",
@@ -904,12 +904,12 @@
    "titol": "Endeutament",
    "data": "2026-09-16",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 195,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--endeutament.md"
   },
   {
    "classe": "pagina",
@@ -936,12 +936,12 @@
    "titol": "Període Mitjà de Pagament a Proveïdors (PMP)",
    "data": "2026-12-02",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 468,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors.md"
   },
   {
    "classe": "pagina",
@@ -1016,12 +1016,12 @@
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
    "data": "2026-11-05",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 151,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria.md"
   },
   {
    "classe": "pagina",
@@ -1094,14 +1094,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 12481,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1110,14 +1110,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 12481,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa.md"
   },
   {
    "classe": "pagina",
@@ -1126,14 +1126,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 12481,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1142,14 +1142,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos",
    "id": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "titol": "Modificació de pressupostos",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 403,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--modificacio-de-pressupostos.md"
   },
   {
    "classe": "pagina",
@@ -1174,14 +1174,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 10687,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1190,14 +1190,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 10687,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-per-programa.md"
   },
   {
    "classe": "pagina",
@@ -1206,14 +1206,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 10687,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1286,14 +1286,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "titol": "Convocatòries de personal",
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 568,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1318,14 +1318,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
    "titol": "Plantilla d'empleats públics",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 403,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md"
   },
   {
    "classe": "pagina",
@@ -1350,14 +1350,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "titol": "Relació de llocs de treball (RLT)",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 403,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
   },
   {
    "classe": "pagina",
@@ -1398,14 +1398,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
    "titol": "Resultats de les convocatòries de personal",
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 568,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1512,12 +1512,12 @@
    "titol": "Dades generals de l'ens",
    "data": "2026-12-15",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 406,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1528,12 +1528,12 @@
    "titol": "Informació del terme municipal",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 264,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
   },
   {
    "classe": "pagina",
@@ -1656,12 +1656,12 @@
    "titol": "Càrrecs electes",
    "data": "2026-12-05",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 243,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md"
   },
   {
    "classe": "pagina",
@@ -1670,14 +1670,14 @@
    "url": "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "titol": "Cartipàs: organització política",
-   "data": "2026-12-14",
+   "data": "2026-12-17",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 60,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md"
   },
   {
    "classe": "pagina",
@@ -1688,7 +1688,7 @@
    "titol": "Grups polítics/municipals",
    "data": "2026-06-22",
    "font_ens": "Propi ens",
-   "paraules": 59,
+   "paraules": 119,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1992,7 +1992,7 @@
    "titol": "Atenció ciutadana",
    "data": "2026-06-17",
    "font_ens": "Propi ens",
-   "paraules": 53,
+   "paraules": 459,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2190,111 +2190,8 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--c66a37",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25113",
-   "titol": "Programa de participació ciutadana",
-   "url": "https://seu-e.cat/documents/3623728/21152284/Programa+de+participaci%C3%B3+ciutadana/2fcb4e1d-3796-4281-9461-386b91f03d37",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3623728/21152284/Programa+de+participaci%C3%B3+ciutadana/2fcb4e1d-3796-4281-9461-386b91f03d37",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 260,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f1f77e0b1da1f92573a82874373eacad03c9501549feb872aabce75580453fc2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--c66a37.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d2252b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25113",
-   "titol": "Avanç POUM",
-   "url": "https://seu-e.cat/documents/3623728/21152284/Avan%C3%A7+POUM/3eed4bae-e1f7-487e-8ebb-36210a567385",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3623728/21152284/Avan%C3%A7+POUM/3eed4bae-e1f7-487e-8ebb-36210a567385",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 12340,
-   "pagines": 49,
-   "extraccio": "text-natiu",
-   "sha256": "bdab17691095689121b0c639552a7592fa967368b856467f24f3db83e2de129c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d2252b.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--957da1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25113",
-   "titol": "inicial estratègic",
-   "url": "https://seu-e.cat/documents/3623728/21152284/Document+inicial+estrat%C3%A8gic/31a36919-7abc-4ef9-893b-128bb02c495a",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3623728/21152284/Document+inicial+estrat%C3%A8gic/31a36919-7abc-4ef9-893b-128bb02c495a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 47234,
-   "pagines": 154,
-   "extraccio": "mixt",
-   "sha256": "5b75e626c587c93f9d4de971b5b06728286c6ae70877c3482426b89ee918e1e1",
-   "format": "pdf",
-   "avisos": "22 de 154 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--957da1.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1536c6",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "25113",
-   "titol": "Arranjament Entorn Pavelló Poliesportiu",
-   "url": "https://seu-e.cat/documents/3623728/4768129/Arranjament+Entorn+Pavell%C3%B3+Poliesportiu/18c63751-5925-4d0d-9560-3fd4160ca2a4",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3623728/4768129/Arranjament+Entorn+Pavell%C3%B3+Poliesportiu/18c63751-5925-4d0d-9560-3fd4160ca2a4"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--aa1efe",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
-   "ine": "25113",
-   "titol": "ORGANIGRAMA",
-   "url": "https://seu-e.cat/documents/3623728/0/ORGANIGRAMA/c6b2aa6c-018e-4036-a6a4-766f3b920d8b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3623728/0/ORGANIGRAMA/c6b2aa6c-018e-4036-a6a4-766f3b920d8b",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
-   "paraules": 95,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "26583d2a875e088b81a00c11d89ad6883079424b984d56e9f16ec7763e3e695a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--aa1efe.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f1bd30",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
-   "ine": "25113",
-   "titol": "Registre d'activitats de tractament",
-   "url": "https://seu-e.cat/documents/4894641/0/AJUNTAMENT_D_IVARS_D_URGELL_REGISTRE_D_ACTIVITATS_COM_A_RT_%28PUBLIC%29.pdf/2051e880-57e3-460a-b6ab-41c0b946915d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/4894641/0/AJUNTAMENT_D_IVARS_D_URGELL_REGISTRE_D_ACTIVITATS_COM_A_RT_%28PUBLIC%29.pdf/2051e880-57e3-460a-b6ab-41c0b946915d",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
-   "paraules": 3026,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "a90e8b67863b88a14bdfbaf56bd8e460142e9da00dbd2c25fb293416ef0110f8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f1bd30.md"
   }
- ]
+ ],
+ "pendents": 872,
+ "en_curs": true
 }
