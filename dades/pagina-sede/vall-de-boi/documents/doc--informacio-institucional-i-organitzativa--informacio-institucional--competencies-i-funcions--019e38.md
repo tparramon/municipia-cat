@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25043"
 titol: "anunci_aprovacio_inicial_bases"
 url: "https://valldeboi.eadministracio.cat/preview-document/8d3687df-a6cb-4b3e-b8ed-8bc186ce14b7"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkOZ_QP2CqjQsLSw9UcpMShd5uuk3viGJqXJIUYw7Hh_OWAtBEIgqF37zv-_Bv8_MGxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv7FJ-ql5q9RPp3CnQ30TlIu2NzVI5tKP09X8U8TjMqyB3NvH7gotUEVq1ETt1Yq92xBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 10
 paraules: 4221
 extraccio: "text-natiu"

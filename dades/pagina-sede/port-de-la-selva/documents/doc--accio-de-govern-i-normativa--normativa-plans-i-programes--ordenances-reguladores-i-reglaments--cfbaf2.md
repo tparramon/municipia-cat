@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "calendari-fiscal-exercici-2021"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/64fb3672-e5e8-4364-94f0-6f2b9e6a19c5"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuU1jbOg1T7hiUcQ5MM4Yn4Y_u_VjgjwNJg-u9Zmzqqt2pXRj8wd3UykOxN9NDs34GxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsZowX4czrriTWm9lBsrVgRx23clzd1FeBwrGkqdbpvFtRHY4yPmzg3f4uBlOVltgGxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 139
 extraccio: "text-natiu"

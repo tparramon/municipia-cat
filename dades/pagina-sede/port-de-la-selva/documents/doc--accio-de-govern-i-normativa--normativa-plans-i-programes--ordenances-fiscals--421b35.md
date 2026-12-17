@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "Anunci BOPG Ordenances fiscals_exercici 2022"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/af55683a-a1d3-456c-8d88-84780bb9bf20"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkEmm7zOdjaQtgVhX7LTpEYoTgeboZFmqRuZa8OkDBisrCjiDvx2JQwq7S_MAvh5bGxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgBqmBpjxInDU1ivHploLHuW386ax1lRHXY54lRB-IK3HHuutOhMZNXH5yq5k-CYqGxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 199
 paraules: 68366
 extraccio: "text-natiu"

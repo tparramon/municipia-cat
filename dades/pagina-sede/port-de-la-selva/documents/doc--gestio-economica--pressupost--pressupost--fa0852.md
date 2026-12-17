@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17140"
 titol: "Llibre inventari C - afectes al Patrimoni històric i artístic"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/38074b7d-7c17-48a1-8524-6264a15699b1"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJluNvP2QByF6wFEfejNxwTemUNZdw6Nr5PfqDj518GwSODFhd3vOpUUM4fuMg7cwMWxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuJ9sSib5Kfw4JlecklYKi7SNnlEiDTfRe77QYwSfrALS9nC9LdHRGmcZPlVtG2kC2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 6
 paraules: 1462
 extraccio: "text-natiu"

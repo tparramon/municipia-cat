@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "Anunci - d&#039;aprovació definitiva de la modificació de l&#039;Ordenança Fiscal núm. 1 - Impost sobre Béns Immobles"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/8763ca98-cc7e-490b-a72f-3a64356ecf35"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsJd5BeWCSsJC343rlaR1IQa-LvHgZKqCsXSqKB3vL6Ztah_Ef20vj5E3Co-O6BoFWxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk8By5NJouSTLMRn80iNDdEbNXgl3SF48r3KVJIEC0_mSw52ZKN4eLwGUr1jUP8_xGxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 321
 extraccio: "text-natiu"

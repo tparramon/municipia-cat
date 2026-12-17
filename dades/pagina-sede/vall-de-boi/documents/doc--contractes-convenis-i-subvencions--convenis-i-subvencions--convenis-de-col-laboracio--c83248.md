@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25043"
 titol: "Conveni_Ascoveta_AjVdB_ajut_directe_signat"
 url: "https://valldeboi.eadministracio.cat/preview-document/d9aeb074-96d8-4b2c-b522-8b0d3aae4214"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoYclPpKXxWO-l7WkL0cKFQmnRFQVaA7XZQVKpvrTzkAR0COAgpmYrAkOqXYBrk8ImxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpRMBLTsijxElYxK0DUnQQXXHgHUP3wYtpGeJ-Apifj-KiQKYVc8wxHZcrGU-v22AmxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1238
 extraccio: "text-natiu"

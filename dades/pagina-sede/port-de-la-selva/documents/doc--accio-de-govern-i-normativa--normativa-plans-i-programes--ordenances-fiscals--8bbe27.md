@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "Anunci d&#039;aprovació definitiva de la modificació de l&#039;ordenança fiscal núm. 1 - IBI urbana"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/9e4ab99e-571a-4e61-b270-da2a8041fce2"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj0cFNMwFbYJYpFMCajWukRV0dsR9jYGeaBdaox8D71LdkFIaMVSzSF0zRkJNeP3bGxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkWk6WORlU0O7RLEw6PuCa0_hgOst3huX5RhJOuuvLHDyb8cCm4N6vRrUHmDwULPVGxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 373
 extraccio: "text-natiu"

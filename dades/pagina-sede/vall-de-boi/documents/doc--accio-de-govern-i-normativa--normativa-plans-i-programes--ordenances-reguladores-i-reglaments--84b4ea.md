@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "ORDENANCA-HUTS-VALL DE BOÍ"
 url: "https://valldeboi.eadministracio.cat/preview-document/f63e4dae-16d7-4397-9957-0660871f65de"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiO59pK-SVkd_eguQFLJqWht6fbUOO0PKsmrFv27Whiz91C39hxVr3OtlNLkmu8SD2xBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp3WoXVxQQcPmchN-i0W2WZXLyFB5eauk9Mo9Pr_tk47jlMiCVOzIrUlLZYnr3GfIWxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 25
 paraules: 8178
 extraccio: "text-natiu"

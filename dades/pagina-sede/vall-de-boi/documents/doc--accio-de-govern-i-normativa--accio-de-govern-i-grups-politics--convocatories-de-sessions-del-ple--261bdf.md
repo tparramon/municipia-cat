@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25043"
 titol: "DECRET 2024-0060 [Decret de la convocatòria]"
 url: "https://valldeboi.eadministracio.cat/preview-document/dbd4b6ce-c6f0-428e-b724-1733d3764e5f"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrzW-c1JV-CgwCW0DPz2USKp2fks_slpJXd3FnEHlHfpzKXzUVq70Ds9Q_pb-_UT0mxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuo3l5pZ9LJDBdWTJhkSspmwtgPHdEzM8wphIpOwgw0jRlozI3VKG6CUpKTD17Mv-mxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 296
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17140"
 titol: "Anunci de la convocatòria"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/c98ed0f6-6d37-4b88-8f9e-d4f98f025d93"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi1puBRQYdfXSkS7sbmIzdgq1VAcjfmuRj0Uf-giTwW8NpYL0VqN_8d23ARU2SUJP2xBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuImIWxU1X_wZgbaGnJTjlpisrdZMCDDoE2svAilJUW5JaWNwVYFARjO7YWG2DMoD2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 306
 extraccio: "text-natiu"

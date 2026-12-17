@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Anunci aprovació defintiva BOPG Reglament del servei de subministrament d&#039;aigua potable del Port de la Selva"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/9df9da45-c8b6-48e3-b2cb-6d2b2a17ac77"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn4zwr1mKNHT007GEBlQJ4mvM2ec06QuXvXyleGJZF3tzxw8StN_SnKIZS9VZrRsvmxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvy4KPB6RW6aRh8AXAqZnnbg3kwccYZkeV86O8WK7RtvCBeIkxIHAEWftzfmYoHBTGxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 57
 paraules: 28884
 extraccio: "text-natiu"

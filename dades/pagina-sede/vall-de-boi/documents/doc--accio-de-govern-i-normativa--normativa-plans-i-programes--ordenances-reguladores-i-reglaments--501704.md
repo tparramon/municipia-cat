@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "anunci previ modificacio ordenança acces parc nacional"
 url: "https://valldeboi.eadministracio.cat/preview-document/ba71b1cb-a03b-4d93-b766-67c2bb5a9a61"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgGndDGjFAv3Gn1bE2IJwoLoLF2HHiUzwnVgsgpdljZh9RCuQCuXkxIHnr0FuWxvYWxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiaBA45JSPSiTShlHK7nNtet-qkBpQGPyEsJAFAjrZDIBTLsu-h-oeyluofpm_zi52xBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 372
 extraccio: "text-natiu"
