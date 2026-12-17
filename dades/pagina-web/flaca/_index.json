@@ -1,0 +1,122 @@
+{
+ "municipi": {
+  "ine": "17067",
+  "nom": "Flaçà",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.flaca.cat",
+  "slug_portal": "flaca"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "auto",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "http://www.flaca.cat/pla-dordenacio-urbanistica"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://flaca.cat/seu-electronica/ordenances/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://flaca.cat/seu-electronica/perfil-del-contractant/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://flaca.cat/seu-electronica/actes-de-plens/"
+   }
+  ]
+ },
+ "revisat": "2026-12-17",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 0,
+  "sense_text": 0,
+  "errors": 4,
+  "paraules": 0,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0a2ff1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17067",
+   "titol": "Cens d’habitatges buits 2022",
+   "url": "https://flaca.cat/media/sites/135/08-ESTUDI-DE-PERE-CANADAS.pdf",
+   "data": "2022",
+   "pdf": null,
+   "dins_de": "http://www.flaca.cat/pla-dordenacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://flaca.cat/media/sites/135/08-ESTUDI-DE-PERE-CANADAS.pdf (https://flaca.cat/media/sites/135/08-ESTUDI-DE-PERE-CANADAS.pdf: <urlopen error [Errno 61] Connection refused>)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--091497",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17067",
+   "titol": "Ordenances fiscals de 2026",
+   "url": "https://flaca.cat/media/sites/135/ORDENANCES-FISCALS-2026.pdf",
+   "data": "2026",
+   "pdf": null,
+   "dins_de": "https://flaca.cat/seu-electronica/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://flaca.cat/media/sites/135/ORDENANCES-FISCALS-2026.pdf (https://flaca.cat/media/sites/135/ORDENANCES-FISCALS-2026.pdf: <urlopen error [Errno 61] Connection refused>)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0ef51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17067",
+   "titol": "Ordenances fiscals de 2023",
+   "url": "https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2023-PER-PUBLICAR-A-LA-WEB.pdf",
+   "data": "2023",
+   "pdf": null,
+   "dins_de": "https://flaca.cat/seu-electronica/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2023-PER-PUBLICAR-A-LA-WEB.pdf (https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2023-PER-PUBLICAR-A-LA-WEB.pdf: <urlopen error [Errno 61] Connection refused>)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d79c75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17067",
+   "titol": "Ordenances fiscals de 2022",
+   "url": "https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2022-PER-PUBLICAR-A-LA-WEB.pdf",
+   "data": "2022",
+   "pdf": null,
+   "dins_de": "https://flaca.cat/seu-electronica/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2022-PER-PUBLICAR-A-LA-WEB.pdf (https://flaca.cat/media/sites/135/Ordenances-Fiscals-vigents-a-01-01-2022-PER-PUBLICAR-A-LA-WEB.pdf: <urlopen error [Errno 61] Connection refused>)"
+  }
+ ],
+ "pendents": 0,
+ "avisos": [
+  "https://flaca.cat/seu-electronica/actes-de-plens/: RuntimeError: No s'ha pogut llegir https://flaca.cat/seu-electronica/actes-de-plens/: <urlopen error [Errno 61] Connection refused>"
+ ]
+}
