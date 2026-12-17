@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17118",
+  "nom": "Palamós i Sant Joan",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.palamos.cat",
+  "slug_portal": "palamos"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/palamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 44,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CV-2026-6e402f",
+   "titol": "Ajuntament de Palamós, empleats públics",
+   "data": "2026-05-27",
+   "url": "https://cido.diba.cat/convenis_collectius/16035",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2010_08_20100809_BOPG_20100809_004_036.pdf",
+   "fitxer": "documents/CV-2026-6e402f.md",
+   "pagines": 33,
+   "paraules": 25770,
+   "sha256": "d8c262bb2d7f7a17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1995-121454",
+   "titol": "Ajuntament de Palamós, personal funcionari",
+   "data": "1995-09-12",
+   "url": "https://cido.diba.cat/convenis_collectius/1529",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_1995_09_19950912_BOPG_19950912_002_007.pdf",
+   "fitxer": "documents/CV-1995-121454.md",
+   "pagines": 6,
+   "paraules": 7047,
+   "sha256": "defeac9f53e0adec",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1995-d57271",
+   "titol": "Ajuntament de Palamós, personal laboral",
+   "data": "1995-09-07",
+   "url": "https://cido.diba.cat/convenis_collectius/1528",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_1995_09_19950907_BOPG_19950907_012_016.pdf",
+   "fitxer": "documents/CV-1995-d57271.md",
+   "pagines": 5,
+   "paraules": 5828,
+   "sha256": "0d38bb89baae2d07",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
