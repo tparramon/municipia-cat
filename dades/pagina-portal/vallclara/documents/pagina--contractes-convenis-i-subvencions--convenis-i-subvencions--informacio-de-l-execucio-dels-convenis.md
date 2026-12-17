@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 130
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Addenda conveni prestació dels serveis tècnics urbanístics.pdf](https://seu-e.cat/documents/684826/4748265/Addenda+conveni+prestaci%C3%B3+dels+serveis+t%C3%A8cnics+urban%C3%ADstics.pdf/f7290dcc-503a-4555-9d1c-2a4405544a26)
 

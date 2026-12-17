@@ -8,9 +8,9 @@ titol: "Informe intervenció liquidació_2016"
 url: "https://seu-e.cat/documents/684826/4748114/Informe+intervenci%C3%B3+liquidaci%C3%B3_2016/fa5a854d-041e-4f12-81a3-f17f46f891ad"
 pdf: "https://seu-e.cat/documents/684826/4748114/Informe+intervenci%C3%B3+liquidaci%C3%B3_2016/fa5a854d-041e-4f12-81a3-f17f46f891ad"
 pagines: 6
-paraules: 1472
+paraules: 1463
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

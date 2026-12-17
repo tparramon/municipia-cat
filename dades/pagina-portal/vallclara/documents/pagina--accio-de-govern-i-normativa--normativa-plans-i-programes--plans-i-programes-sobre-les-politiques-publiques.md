@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Pla local de Joventut 2021-2024](https://seu-e.cat/documents/684826/0/Pla+local+de+Joventut+2021-2024/fdb63ede-d3e6-4bed-8099-b8b9e20e6953)
 
