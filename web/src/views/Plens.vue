@@ -245,7 +245,7 @@ function teOrdre(sessio) {
 }
 
 .nota {
-  max-width: 46rem;
+  max-width: var(--mesura);
   margin: 0.75rem 0 0;
   font-size: 0.85rem;
   color: var(--ink-soft);
