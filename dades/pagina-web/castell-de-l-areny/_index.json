@@ -1,0 +1,135 @@
+{
+ "municipi": {
+  "ine": "08057",
+  "nom": "Castell de l'Areny",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.castelldelareny.cat",
+  "slug_portal": "castelldelareny"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "auto",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "http://www.castelldelareny.cat/serveis-i-tramits/impostos"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "http://www.castelldelareny.cat/serveis-i-tramits/perfil-de-contractant"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "url": "https://www.castelldelareny.cat/castell-de-lareny/noticies/ajut-convocatoria-dajuts-individuals-de-mobilitat-adrecats-a-lalumnat-densenyaments-post-obligatoris-pel-curs-2025-2026.html"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.castelldelareny.cat/castell-de-lareny/noticies/conveni-acces-equipaments-esportius-municipals-.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-17",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 4803,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 13
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9c310f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08057",
+   "titol": "Anunci convocatòria",
+   "url": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Anunci_convocatoria.pdf",
+   "data": null,
+   "pdf": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Anunci_convocatoria.pdf",
+   "dins_de": "https://www.castelldelareny.cat/castell-de-lareny/noticies/ajut-convocatoria-dajuts-individuals-de-mobilitat-adrecats-a-lalumnat-densenyaments-post-obligatoris-pel-curs-2025-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 334,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ceb882e10a829036a9135be12301749487d4f1e389bb5d1dc148b786039230a8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9c310f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7fbc0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08057",
+   "titol": "Bases convocatòria",
+   "url": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Bases.pdf",
+   "data": null,
+   "pdf": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Bases.pdf",
+   "dins_de": "https://www.castelldelareny.cat/castell-de-lareny/noticies/ajut-convocatoria-dajuts-individuals-de-mobilitat-adrecats-a-lalumnat-densenyaments-post-obligatoris-pel-curs-2025-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2940,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "c79181eb3ec1e63809e973f80ed7c68f1dd9e7b1cdea3e0104bcd0f831451ddd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7fbc0c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3de368",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08057",
+   "titol": "Formulari Sol·licitud",
+   "url": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Formulari_Sol.licitud.pdf",
+   "data": null,
+   "pdf": "https://www.castelldelareny.cat/media/repository/AJUTS_TRANSPORT/convocatoria_2026/Formulari_Sol.licitud.pdf",
+   "dins_de": "https://www.castelldelareny.cat/castell-de-lareny/noticies/ajut-convocatoria-dajuts-individuals-de-mobilitat-adrecats-a-lalumnat-densenyaments-post-obligatoris-pel-curs-2025-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1159,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8c70ec29c47e85d52569fa27b220ac3432663f1bbf150b0c504646ba17b07e1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3de368.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7f93df",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08057",
+   "titol": "Anunci",
+   "url": "https://www.castelldelareny.cat/media/repository/Anunci_conveni_equipaments_esportius.pdf",
+   "data": null,
+   "pdf": "https://www.castelldelareny.cat/media/repository/Anunci_conveni_equipaments_esportius.pdf",
+   "dins_de": "https://www.castelldelareny.cat/castell-de-lareny/noticies/conveni-acces-equipaments-esportius-municipals-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 370,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "995ea3f8733002631cea2456e25362aeeb84e0d5040d327a004ea7be7e9076b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7f93df.md"
+  }
+ ],
+ "pendents": 0
+}

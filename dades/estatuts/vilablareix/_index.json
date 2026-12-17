@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "17215",
+  "nom": "Vilablareix",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.vilablareix.cat",
+  "slug_portal": "vilablareix"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/vilablareix/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2007-ada813",
+   "titol": "Estatuts de Vilablareix Futur, SL",
+   "data": "2007-07-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070717/DOGC_20070717_091_092.pdf&2c847c8976641b870a84931251294449783cce8bf688359261dad7b0c39797b6",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_07_20070717_DOGC_20070717_091_092.pdf",
+   "fitxer": "documents/ET-2007-ada813.md",
+   "pagines": 2,
+   "paraules": 2258,
+   "sha256": "8ab7cd92d3338a94",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/249316"
+  },
+  {
+   "id": "ET-2007-83544b",
+   "titol": "Estatuts de Vilablareix Futur, SL — Aprovació definitiva i creació d'un ens (BOPG 103)",
+   "data": "2007-05-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070524/BOPG_20070524_102_105.pdf&eb3093badbd713bccfa79fe47cf4fd857a8799edf519d77eb707a2a60674e42d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_05_20070524_BOPG_20070524_102_105.pdf",
+   "fitxer": "documents/ET-2007-83544b.md",
+   "pagines": 4,
+   "paraules": 4538,
+   "sha256": "a8c545b29b80fde4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/249316"
+  },
+  {
+   "id": "ET-2007-df9132",
+   "titol": "Estatuts de Vilablareix Futur, SL — Aprovació inicial i creació d'un ens (DOGC 4824)",
+   "data": "2007-02-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/02/20070219/DOGC_20070219_128_128.pdf&b0f3ddbb3c67dbaeb23dd1b1f07a00ed0f46b8294fdf1a502733958cfbc49277",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_02_20070219_DOGC_20070219_128_128.pdf",
+   "fitxer": "documents/ET-2007-df9132.md",
+   "pagines": 1,
+   "paraules": 994,
+   "sha256": "25566fd74be79ae1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/249316"
+  },
+  {
+   "id": "ET-2007-34a387",
+   "titol": "Estatuts de Vilablareix Futur, SL — Aprovació inicial i creació d'un ens (BOPG 34)",
+   "data": "2007-02-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_128_128.pdf&1a631d46976579c3856635eebfbc81b74327708d3694c6b64c1287e8a5dfd9c1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_02_20070216_BOPG_20070216_128_128.pdf",
+   "fitxer": "documents/ET-2007-34a387.md",
+   "pagines": 1,
+   "paraules": 629,
+   "sha256": "86e49aef2a904d76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/249316"
+  }
+ ]
+}

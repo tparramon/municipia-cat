@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08202",
+  "nom": "Sant Celoni",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.santceloni.cat",
+  "slug_portal": "santceloni"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santceloni/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2026-e3b73d",
+   "titol": "Ajuntament de Sant Celoni, personal laboral",
+   "data": "2026-02-25",
+   "url": "https://cido.diba.cat/convenis_collectius/8781",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1998_07_19980703_DOGC_19980703_048_051.pdf",
+   "fitxer": "documents/CV-2026-e3b73d.md",
+   "pagines": 4,
+   "paraules": 4529,
+   "sha256": "e78e0f7d0c7463e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2026-083b67",
+   "titol": "Ajuntament de Sant Celoni, personal funcionari",
+   "data": "2026-02-25",
+   "url": "https://cido.diba.cat/convenis_collectius/8780",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1998_03_19980313_DOGC_19980313_032_035.pdf",
+   "fitxer": "documents/CV-2026-083b67.md",
+   "pagines": 4,
+   "paraules": 5070,
+   "sha256": "c3ae83880e94582f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08053",
+  "nom": "Castellbell i el Vilar",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.castellbellielvilar.cat",
+  "slug_portal": "castellbellielvilar"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2007-aa4c1f",
+   "titol": "Ajuntament de Castellbell i el Vilar, personal laboral",
+   "data": "2007-08-07",
+   "url": "https://cido.diba.cat/convenis_collectius/13118",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070807_DOGC_20070807_028_036.pdf",
+   "fitxer": "documents/CV-2007-aa4c1f.md",
+   "pagines": 9,
+   "paraules": 11743,
+   "sha256": "90d52b4b677b7914",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-4de11a",
+   "titol": "Ajuntament de Castellbell i el Vilar, personal funcionari",
+   "data": "2007-07-31",
+   "url": "https://cido.diba.cat/convenis_collectius/13090",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_07_20070731_DOGC_20070731_062_069.pdf",
+   "fitxer": "documents/CV-2007-4de11a.md",
+   "pagines": 8,
+   "paraules": 10678,
+   "sha256": "3e4ce39c7ef1f68a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
