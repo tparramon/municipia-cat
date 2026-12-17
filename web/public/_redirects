@@ -5,5 +5,8 @@
 # apuntar a una.
 https://municipia-14b.pages.dev/*    https://municipia.cat/:splat    301
 
+# `www` tampoc no és una segona adreça: és un redirecte al vèrtex.
+https://www.municipia.cat/*    https://municipia.cat/:splat    301
+
 # La web és una SPA: qualsevol ruta que no sigui un fitxer el pinta el Vue.
 /*    /index.html   200
