@@ -2,6 +2,7 @@
 # Contracte: dades/portals/README.md · Model: docs/graf-portals.md
 #
 # Per què existeix: WordPress: els PDFs són a /wp-content/uploads. El portal de l'AOC també té les ordenances.
+# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
 # Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
 ---
 esquema: 1
@@ -26,6 +27,7 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
     node: "web"
     metode: "crawl-web"
+    profunditat: 2
     url: "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
     confianca: "verificat"
     comprovat: "2026-12-17"

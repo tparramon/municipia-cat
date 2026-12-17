@@ -1,0 +1,19 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+municipi: "43020"
+titol: "Organismes dels que forma part"
+url: "https://seu-e.cat/ca/web/banyeresdelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+data: "2026-11-17"
+font_ens: "https://municat.gencat.cat"
+pagines: 1
+paraules: 97
+extraccio: "html"
+motor: "6"
+---
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 4302060009 | Ajuntament de Banyeres del Penedès |
+| Mancomunitat Sector Territorial de la Pista de Proves de Vehicles l'Albornar | Mancomunitats | Municipi participa en mancomunitat | participa en mancomunitat: | 4 | 9008980001 | 4302060009 | Ajuntament de Banyeres del Penedès |

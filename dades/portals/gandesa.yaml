@@ -26,6 +26,7 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
     node: "web"
     metode: "crawl-web"
+    profunditat: 2
     url: "https://gandesa.cat/informacio-oficial/ordenances-i-reglaments"
     confianca: "verificat"
     comprovat: "2026-12-17"
@@ -33,6 +34,7 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
     node: "web"
     metode: "crawl-web"
+    profunditat: 2
     url: "https://gandesa.cat/informacio-oficial/ple"
     confianca: "verificat"
     comprovat: "2026-12-17"
@@ -40,6 +42,7 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
     node: "web"
     metode: "crawl-web"
+    profunditat: 2
     url: "https://gandesa.cat/informacio-oficial/decrets"
     confianca: "verificat"
     comprovat: "2026-12-17"
