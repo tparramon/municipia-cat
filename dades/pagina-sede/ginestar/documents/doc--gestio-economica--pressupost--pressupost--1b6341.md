@@ -1,0 +1,90 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--1b6341"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43067"
+titol: "DECRET 2020-0112 [Resolució d&#039;Alcaldia]"
+url: "https://ginestar.eadministracio.cat/preview-document/cac14d9f-4f28-4dcd-ba77-d11a2c3ec097"
+pdf: "https://ginestar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuTZOevAPNxFyMG8ruFwIitZ80KOrE-NobZlsCucl0Z9FjPfW1ZBU1fyi1vXckIrMGxBcahb6P1Bdm4H3A-xDMzkFm5ld0IMxz4FKdeQ-6lR9VLZIpKAwhsX8SiTNK0Svdek9CjBJSV3TJP4K__1KgY.pdf"
+pagines: 2
+paraules: 754
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Resolució d’alcaldia Expedient núm.:** 59/2020 **Procediment:** Tancament i Liquidació del Pressupost 
+
+# **RESOLUCIÓ D'ALCALDIA** 
+
+Vist que, amb data 10 de febrer 2020, es va incoar procediment per aprovar la liquidació del Pressupost de l'exercici  2019. 
+
+Vist que va ser emès informe d'Intervenció, de conformitat amb l'article 191.3 del Text Refós de la Llei d'Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març. 
+
+Vist que amb data 3 d’abril de 2020, es va emetre Informe d'Avaluació del Compliment de l'Objectiu d'Estabilitat Pressupostària, de la Regla de Despesa i del límit de Deute públic. 
+
+Vist que amb data 3 d’abril de 2020, es va emetre informe-proposta per part de la Secretaria d'aquest Ajuntament. 
+
+# **LEGISLACIÓ APLICABLE** 
+
+# La legislació aplicable ve establerta per: 
+
+- Els articles 163, 191 i 193 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març. 
+
+
+— Els articles 89 a 105 del Reial decret 500/1990, de 20 d'abril, pel qual es desenvolupa el Capítol I del Títol VI de la Llei 39/1988, de 28 de desembre, Reguladora de les Hisendes Locals, en matèria de pressupostos. 
+
+- Els articles 3, 11 i 12 de la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
+
+- Els articles 28 i 30 de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern. 
+
+- El article 16 del Reglament de Desenvolupament de la Llei 18/2001, de 12 de desembre, d'Estabilitat Pressupostària, en la seva aplicació a les Entitats Locals aprovat per Reial decret 1463/2007, de 2 de novembre. 
+
+— El Reglament (UE) Núm. 549/2013 del Parlament Europeu i del Consell, de 21 de maig de 2013, relatiu al Sistema Europeu de Comptes Nacionals i Regionals de la Unió Europea (SEC-10). 
+
+- La Guia per a la determinació de la Regla de Despesa de l'article 12 de la Llei Orgànica 2/2012, d'Estabilitat Pressupostària i Sostenibilitat Financera per a Corporacions Locals (IGAE). 
+
+**Ajuntament de Ginestar** 
+
+C/ Ample, 26, Ginestar. 43748 (Tarragona). Tel. 977409005. Fax: 977409389
+
+<!-- pàgina 2 -->
+
+- L'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'Estructura dels Pressupostos de les Entitats Locals. 
+
+- L'Ordre HAP/1781/2013, de 20 de setembre, per la qual s'aprova la Instrucció del model normal de comptabilitat local. 
+
+- L'article 18 de l'Ordre HAP/2105/2012, d'1 d'octubre, per la qual es desenvolupen les obligacions de subministrament d'informació previstes en la Llei orgànica 2/2012. 
+
+— L'article 36 de la Llei 2/2011, de 4 de març, d'economia sostenible. 
+
+— L'article 4.1.b).4t. del Reial decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d'Administració Local amb habilitació de caràcter nacional. 
+
+De conformitat amb l'article 191.3 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i amb l'article 90.1 del Reial decret 500/1990, sobre matèria pressupostària. 
+
+# **RESOLC** 
+
+**PRIMER.** Aprovar la liquidació del Pressupost General de 2019 que compleix amb l’objectiu d’estabilitat pressupostària, regla de la despesa i límit del deute públic. 
+
+**SEGON.** Donar trasllat a Ple de la Corporació en la primera sessió que aquest celebri, d'acord amb quant estableixen els articles 193.4 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i 90.2 del Reial decret 500/1990, de 20 d'abril. 
+
+**TERCER.** Ordenar la remissió de còpia de dita Liquidació als òrgans competents, tant de la Delegació d'Hisenda com de la Comunitat Autònoma. 
+
+**QUART.** La liquidació pressupostària de 2019 s’ha situat en superàvit, per la qual cosa i de conformitat amb l'article 32 Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera, s’haurà de procedir a l’estudi del destí d’aquest superàvit per tal de reduir-ne l'endeutament, si procedeix. 
+
+Ho mana i signa l'Alcaldessa, Conxita Pujol Sarroca, de tot el qual com a Secretària Interventora Tresorera en dono fe. 
+
+|Ginestar, document signat electrònicament.|
+|---|
+
+
+|L'Alcaldessa,                             La Secretària Interventora Tresorera,|
+|---|
+|Signatura: Conxita Pujol Sarroca                 Signatura: Dolors Gisbert Berbis|
+
+
+**Ajuntament de Ginestar** 
+
+C/ Ample, 26, Ginestar. 43748 (Tarragona). Tel. 977409005. Fax: 977409389
+
