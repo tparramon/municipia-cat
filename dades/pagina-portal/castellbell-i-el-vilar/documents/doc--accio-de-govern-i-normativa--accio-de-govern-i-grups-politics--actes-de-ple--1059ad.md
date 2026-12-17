@@ -1,0 +1,213 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1059ad"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08053"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/805380001/2023/49b6270c-4434-4557-9880-000dce8d4496/20230519_ACTA%20DEL%20PLE%202023-0004%20[ACTA%20DE%20LA%20SESSIO%20EXTRAORDINARIA%20DE%20DATA%2028%20D%27ABRIL%20DE%202023%20-%20SORTEIG%20MESES].pdf"
+data: "2023"
+pdf: "https://media.seu-e.cat/acteca/805380001/2023/49b6270c-4434-4557-9880-000dce8d4496/20230519_ACTA%20DEL%20PLE%202023-0004%20[ACTA%20DE%20LA%20SESSIO%20EXTRAORDINARIA%20DE%20DATA%2028%20D%27ABRIL%20DE%202023%20-%20SORTEIG%20MESES].pdf"
+pagines: 9
+paraules: 2901
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DE L’AJUNTAMENT DE CASTELLBELL I EL VILAR DE DATA 28 D’ABRIL DE 2023</u>** 
+
+Essent les nou del matí del dia 28 d’abril de 2023, es reuneixen a l’edifici municipal situat al carrer Burés núm. 6 – edifici Joan Masats -, designat com a lloc per a celebrar la sessió del Ple de la Corporació per Decret d’Alcaldia 179, en virtut de l’article 85 del ROFRJEL, per motiu dels fets ocorreguts a la Casa Consistorial entre el 31 de juliol i el 2 d’agost de 2015 i la declaració de situació d’emergència acordada per Decret d’Alcaldia 173/2015,considerant supòsit de força major; en sessió extraordinària, i prèvia convocatòria, els membres integrants del Ple de la Corporació, sota la presidència de la Sra. Alcaldessa-Presidenta, i assistits per mi la secretària – interventora, que en dona fe. 
+
+# <u>Presidenta:</u> 
+
+Montserrat Badia Moreno 
+
+<u>Assistents:</u> Jordi Calsina Jodas Neus Palacios Ferrer Felix Enrich Puig Tina Barbero Morales Nuria Martorell Soldevila Adrià Valls Sellés Santiago Llopart Bernad Montserrat Roca Sangüesa 
+
+<u>No assisteix, excusant la seva assistència</u> Rosa Nadal Bravo Albert Mulero Miras 
+
+<u>Secretaria - interventora:</u> Maria Ubach Fuentes 
+
+Verificada l’existència del quòrum exigible per a la seva vàlida constitució, d’acord amb l’establert a l’art. 98.c) del DL 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, l’alcaldessa - Presidenta declara oberta la sessió pública, per tal de passar a tractar els assumptes inclosos en l’ordre del dia 
+
+
+# **A) PART RESOLUTIVA** 
+
+# **<u>1.- sorteig dels membres de les meses per les eleccions municipals de 2023</u>** 
+
+Es procedeix al sorteig dels membres de les meses per les eleccions municipals per a 2023, per a cada mesa i secció, i amb un nombre de suplents de 14 per a cada mesa, que evitarà nous sorteig en cas d’impossibilitat de notificació, variacions posteriors al tancament del cens, etc. 
+
+Seguidament es transcriu el resultat dels sorteig efectuat: 
+
+MUNICIPI: CASTELLBELL I EL VILAR DISTRICTE: 01  SECCIÓ: 001   MESA: A NOM DEL LOCAL ELECTORAL: CEIP JAUME BALMES
+
+<!-- pàgina 2 -->
+
+PRESIDENT - NÚM. ORDRE LLISTA: A0505   NIVELL D'ESTUDIS: 4 Nom: E.M. G.G. Identificador: *****830K 
+
+PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0317   NIVELL D'ESTUDIS: 4 Nom: N.C.P. Identificador: *****266R 
+
+PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: A0658   NIVELL D'ESTUDIS: 4 Nom: J.J.R. Identificador: *****858J 
+
+SUPLENTS : 
+
+NÚM. ORDRE LLISTA: A0001   NIVELL D'ESTUDIS: 4 Nom:E.A.D. NÚM. ORDRE LLISTA: A0298   NIVELL D'ESTUDIS: 4 Nom: J.M.C.I. NÚM. ORDRE LLISTA: A0444   NIVELL D'ESTUDIS: 4 Nom: A.F.U. NÚM. ORDRE LLISTA: A0305   NIVELL D'ESTUDIS: 4 Nom: M.G.C.M. NÚM. ORDRE LLISTA: A0088   NIVELL D'ESTUDIS: 4 Nom: E.B.B. NÚM. ORDRE LLISTA: A0659   NIVELL D'ESTUDIS: 4 Nom: P.J.R. NÚM. ORDRE LLISTA: A0133   NIVELL D'ESTUDIS: 4 Nom: G.B.A. NÚM. ORDRE LLISTA: A0163   NIVELL D'ESTUDIS: 4 Nom: G.B.M. NÚM. ORDRE LLISTA: A0140   NIVELL D'ESTUDIS: 4 Nom: O.B.M. NÚM. ORDRE LLISTA: A0301   NIVELL D'ESTUDIS: 4 Nom: J.C.H. NÚM. ORDRE LLISTA: A0058   NIVELL D'ESTUDIS: 4 Nom: X.A.G. NÚM. ORDRE LLISTA: A0167   NIVELL D'ESTUDIS: 4 Nom: D.B.C. 
+
+VOCAL PRIMER - NÚM. ORDRE LLISTA: A0199   NIVELL D'ESTUDIS: 3 
+
+Nom: R.C.G. Identificador: *****762S 
+
+VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0630   NIVELL D'ESTUDIS: 2 
+
+Nom: G.H.C. Identificador: *****602P 
+
+VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: A0134   NIVELL D'ESTUDIS: 2 
+
+Nom: C.B.D. Identificador: *****925H 
+
+|SUPLENTS:||
+|---|---|
+|NÚM. ORDRE LLISTA: A0029|NIVELL D'ESTUDIS: 4<br>Nom: F.A.B.|
+|NÚM. ORDRE LLISTA: A0519|NIVELL D'ESTUDIS: 3<br>Nom: P.G.M|
+|NÚM. ORDRE LLISTA: A0043|NIVELL D'ESTUDIS: 2<br>Nom: J.A.B.|
+
+<!-- pàgina 3 -->
+
+NÚM. ORDRE LLISTA: A0256   NIVELL D'ESTUDIS: 4 Nom: J.C.C. NÚM. ORDRE LLISTA: A0033   NIVELL D'ESTUDIS: 2 Nom: O.A.S. NÚM. ORDRE LLISTA: A0638   NIVELL D'ESTUDIS: 3 Nom: R.H.S. NÚM. ORDRE LLISTA: A0353   NIVELL D'ESTUDIS: 3 Nom: D.D.R. NÚM. ORDRE LLISTA: A0245   NIVELL D'ESTUDIS: 3 Nom: R.C.M. NÚM. ORDRE LLISTA: A0526   NIVELL D'ESTUDIS: 4 Nom: D.G.R. NÚM. ORDRE LLISTA: A0375   NIVELL D'ESTUDIS: 3 Nom: F.E.P. NÚM. ORDRE LLISTA: A0525   NIVELL D'ESTUDIS: 3 Nom: B.G.R. NÚM. ORDRE LLISTA: A0601   NIVELL D'ESTUDIS: 4 Nom: M.G.O. 
+
+VOCAL SEGON - NÚM. ORDRE LLISTA: A0253   NIVELL D'ESTUDIS: 3 
+
+Nom: A.C.A. Identificador: *****788Y 
+
+VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0581   NIVELL D'ESTUDIS: 4 Nom: I.G.S.Identificador: *****810D 
+
+VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: A0656   NIVELL D'ESTUDIS: 2 Nom: M. C.J.V. Identificador: *****567S 
+
+# SUPLENTS: 
+
+NÚM. ORDRE LLISTA: A0533   NIVELL D'ESTUDIS: 3 Nom: C.G.V. NÚM. ORDRE LLISTA: A0250   NIVELL D'ESTUDIS: 4 Nom: C.C.E. NÚM. ORDRE LLISTA: A0572   NIVELL D'ESTUDIS: 3 Nom: N.G.M. NÚM. ORDRE LLISTA: A0070   NIVELL D'ESTUDIS: 2 Nom: J.A.M. NÚM. ORDRE LLISTA: A0555   NIVELL D'ESTUDIS: 3 Nom: J.G.M. NÚM. ORDRE LLISTA: A0538   NIVELL D'ESTUDIS: 4 Nom: A.G.P. NÚM. ORDRE LLISTA: A0528   NIVELL D'ESTUDIS: 4 Nom: S.G.S. NÚM. ORDRE LLISTA: A0660   NIVELL D'ESTUDIS: 3 Nom: A.J.C. NÚM. ORDRE LLISTA: A0013   NIVELL D'ESTUDIS: 4 Nom: S.A.Q. NÚM. ORDRE LLISTA: A0520   NIVELL D'ESTUDIS: 3 Nom: X.G.M. NÚM. ORDRE LLISTA: A0017   NIVELL D'ESTUDIS: 4 Nom: M.M. A.F. NÚM. ORDRE LLISTA: A0514   NIVELL D'ESTUDIS: 3 Nom: L.G.M. 
+
+********************************************************************** MUNICIPI: CASTELLBELL I EL VILAR DISTRICTE: 01  SECCIÓ: 001   MESA: B NOM DEL LOCAL ELECTORAL: CEIP JAUME BALMES 
+
+PRESIDENT - NÚM. ORDRE LLISTA: B0834   NIVELL D'ESTUDIS: 4
+
+<!-- pàgina 4 -->
+
+Nom: N.Z.R. Identificador: *****855C 
+
+PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0270   NIVELL D'ESTUDIS: 4 Nom: R.M.A. Identificador: *****772A 
+
+PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: B0026   NIVELL D'ESTUDIS: 4 Nom: M.L.E. Identificador: *****799J 
+
+SUPLENTS: NÚM. ORDRE LLISTA: B0776   NIVELL D'ESTUDIS: 4 Nom: B.V.L. NÚM. ORDRE LLISTA: B0437   NIVELL D'ESTUDIS: 4 Nom: M.A.P.L. NÚM. ORDRE LLISTA: B0120   NIVELL D'ESTUDIS: 4 Nom: J.M.C. NÚM. ORDRE LLISTA: B0683   NIVELL D'ESTUDIS: 4 Nom: M.A.S.P. NÚM. ORDRE LLISTA: B0511   NIVELL D'ESTUDIS: 4 Nom: J.R.P. NÚM. ORDRE LLISTA: B0579   NIVELL D'ESTUDIS: 4 Nom: R.R.T. NÚM. ORDRE LLISTA: B0711   NIVELL D'ESTUDIS: 4 Nom: M.S.C. NÚM. ORDRE LLISTA: B0152   NIVELL D'ESTUDIS: 4 Nom: M.M.T. NÚM. ORDRE LLISTA: B0688   NIVELL D'ESTUDIS: 4 Nom: A.M S.C. NÚM. ORDRE LLISTA: B0742   NIVELL D'ESTUDIS: 4 Nom: E.T.E. NÚM. ORDRE LLISTA: B0425   NIVELL D'ESTUDIS: 4 Nom: V.P.L. NÚM. ORDRE LLISTA: B0331   NIVELL D'ESTUDIS: 4 Nom: O.O.B. 
+
+VOCAL PRIMER - NÚM. ORDRE LLISTA: B0087   NIVELL D'ESTUDIS: 2 Nom: J.M.P. Identificador: *****556E 
+
+VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0456   NIVELL D'ESTUDIS: 2 Nom: J.P.R.Identificador: *****186B 
+
+VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: B0665   NIVELL D'ESTUDIS: 4 
+
+Nom: L.S.L. Identificador: *****570C 
+
+SUPLENTS NÚM. ORDRE LLISTA: B0066   NIVELL D'ESTUDIS: 4 Nom: M.L.S NÚM. ORDRE LLISTA: B0503   NIVELL D'ESTUDIS: 4 Nom: G.R.F. NÚM. ORDRE LLISTA: B0291   NIVELL D'ESTUDIS: 3 Nom: A.N.M. NÚM. ORDRE LLISTA: B0756   NIVELL D'ESTUDIS: 3 Nom: A.T.M. NÚM. ORDRE LLISTA: B0056   NIVELL D'ESTUDIS: 3 Nom: I.L.M. NÚM. ORDRE LLISTA: B0553   NIVELL D'ESTUDIS: 4 Nom: M.R.M. NÚM. ORDRE LLISTA: B0306   NIVELL D'ESTUDIS: 2 Nom: T.E. O.O. NÚM. ORDRE LLISTA: B0497   NIVELL D'ESTUDIS: 2 Nom: C.R.B.
+
+<!-- pàgina 5 -->
+
+NÚM. ORDRE LLISTA: B0078   NIVELL D'ESTUDIS: 4 Nom: F.A.L.F. NÚM. ORDRE LLISTA: B0368   NIVELL D'ESTUDIS: 4 Nom: S.P.B. NÚM. ORDRE LLISTA: B0767   NIVELL D'ESTUDIS: 4 Nom: M.T.T. NÚM. ORDRE LLISTA: B0521   NIVELL D'ESTUDIS: 4 Nom: P.R.C. 
+
+VOCAL SEGON - NÚM. ORDRE LLISTA: B0743   NIVELL D'ESTUDIS: 4 Nom: L.T.P. Identificador: *****988K 
+
+VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0301   NIVELL D'ESTUDIS: 3 Nom: E.N.F. Identificador: *****576A 
+
+VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: B0246   NIVELL D'ESTUDIS: 4 Nom: L.M.G. Identificador: *****436W 
+
+# SUPLENTS 
+
+NÚM. ORDRE LLISTA: B0183   NIVELL D'ESTUDIS: 2 Nom: J.M.B. NÚM. ORDRE LLISTA: B0352   NIVELL D'ESTUDIS: 3 Nom: F.D. P.C. NÚM. ORDRE LLISTA: B0182   NIVELL D'ESTUDIS: 2 Nom: M.C. M.S. NÚM. ORDRE LLISTA: B0751   NIVELL D'ESTUDIS: 3 Nom: R.T.G. NÚM. ORDRE LLISTA: B0127   NIVELL D'ESTUDIS: 2 Nom: R.M.C. NÚM. ORDRE LLISTA: B0214   NIVELL D'ESTUDIS: 4 Nom: J.I. M.R. NÚM. ORDRE LLISTA: B0221   NIVELL D'ESTUDIS: 4 Nom: A.M.S. NÚM. ORDRE LLISTA: B0598   NIVELL D'ESTUDIS: 3 Nom: A.S.M. NÚM. ORDRE LLISTA: B0398   NIVELL D'ESTUDIS: 3 Nom: Y.P.G. NÚM. ORDRE LLISTA: B0235   NIVELL D'ESTUDIS: 2 Nom: A.M.I. NÚM. ORDRE LLISTA: B0419   NIVELL D'ESTUDIS: 4 Nom: E.P.H. NÚM. ORDRE LLISTA: B0256   NIVELL D'ESTUDIS: 3 Nom: Q.M.L. 
+
+*********************************************************************** 
+
+MUNICIPI: CASTELLBELL I EL VILAR DISTRICTE: 01  SECCIÓ: 002   MESA: A NOM DEL LOCAL ELECTORAL: CEIP JAUME BALMES 
+
+PRESIDENT - NÚM. ORDRE LLISTA: A0680   NIVELL D'ESTUDIS: 4 Nom: R.G.M. Identificador: *****020W 
+
+PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0593   NIVELL D'ESTUDIS: 4 Nom: P.G.V. Identificador: *****003S
+
+<!-- pàgina 6 -->
+
+PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: A0160   NIVELL D'ESTUDIS: 4 Nom: M.B.F. Identificador: *****931X 
+
+SUPLENTS NÚM. ORDRE LLISTA: A0700   NIVELL D'ESTUDIS: 4 Nom: E.M. H.T. NÚM. ORDRE LLISTA: A0270   NIVELL D'ESTUDIS: 4 Nom: A.C.M. NÚM. ORDRE LLISTA: A0698   NIVELL D'ESTUDIS: 4 Nom: J.M. H.M. NÚM. ORDRE LLISTA: A0267   NIVELL D'ESTUDIS: 4 Nom: A.M. C.S. NÚM. ORDRE LLISTA: A0391   NIVELL D'ESTUDIS: 4 Nom: B.D.M. NÚM. ORDRE LLISTA: A0667   NIVELL D'ESTUDIS: 4 Nom: J.G.E. NÚM. ORDRE LLISTA: A0116   NIVELL D'ESTUDIS: 4 Nom: M.E. A.B. NÚM. ORDRE LLISTA: A0031   NIVELL D'ESTUDIS: 4 Nom: M.I. A.Z. NÚM. ORDRE LLISTA: A0118   NIVELL D'ESTUDIS: 4 Nom: A.A.R. NÚM. ORDRE LLISTA: A0432   NIVELL D'ESTUDIS: 4 Nom: D.R.E.R. NÚM. ORDRE LLISTA: A0380   NIVELL D'ESTUDIS: 4 Nom: M.C.S. NÚM. ORDRE LLISTA: A0707   NIVELL D'ESTUDIS: 4 Nom: C.H.C. 
+
+VOCAL PRIMER - NÚM. ORDRE LLISTA: A0070   NIVELL D'ESTUDIS: 2 Nom: V.A.S. Identificador: *****850M VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0733   NIVELL D'ESTUDIS: 3 Nom: J.I.R Identificador: *****534A VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: A0648   NIVELL D'ESTUDIS: 3 Nom: J.G.R. Identificador: *****319R 
+
+# SUPLENTS 
+
+NÚM. ORDRE LLISTA: A0455   NIVELL D'ESTUDIS: 2 Nom: A.F.A. NÚM. ORDRE LLISTA: A0215   NIVELL D'ESTUDIS: 2 Nom: D.C.G. NÚM. ORDRE LLISTA: A0556   NIVELL D'ESTUDIS: 3 Nom: M.V. G.G. NÚM. ORDRE LLISTA: A0185   NIVELL D'ESTUDIS: 4 Nom: E.B.C. NÚM. ORDRE LLISTA: A0760   NIVELL D'ESTUDIS: 4 Nom: A.J.A. NÚM. ORDRE LLISTA: A0685   NIVELL D'ESTUDIS: 3 Nom: S.G.G. NÚM. ORDRE LLISTA: A0168   NIVELL D'ESTUDIS: 3 Nom: G.B.L. NÚM. ORDRE LLISTA: A0159   NIVELL D'ESTUDIS: 4 Nom: M.M.B.C. NÚM. ORDRE LLISTA: A0750   NIVELL D'ESTUDIS: 4 Nom: C.J.G. NÚM. ORDRE LLISTA: A0044   NIVELL D'ESTUDIS: 3 Nom: J.A.R. NÚM. ORDRE LLISTA: A0193   NIVELL D'ESTUDIS: 4 Nom: E.D. B.M. NÚM. ORDRE LLISTA: A0390   NIVELL D'ESTUDIS: 3. Nom: J.D.B. 
+
+VOCAL SEGON - NÚM. ORDRE LLISTA: A0529   NIVELL D'ESTUDIS: 4 Nom: G.G.P. Identificador: *****4257H VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0188   NIVELL D'ESTUDIS: 3 Nom: V.P. B.G. Identificador: *****035R 
+
+VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: A0649   NIVELL D'ESTUDIS: 3
+
+<!-- pàgina 7 -->
+
+Nom: E.G.S. Identificador: *****993Z 
+
+SUPLENTS: 
+
+NÚM. ORDRE LLISTA: A0605   NIVELL D'ESTUDIS: 3 Nom: S.G.R. NÚM. ORDRE LLISTA: A0307   NIVELL D'ESTUDIS: 2. Nom: M.C.D. NÚM. ORDRE LLISTA: A0619   NIVELL D'ESTUDIS: 2 Nom: R.G.E. NÚM. ORDRE LLISTA: A0508   NIVELL D'ESTUDIS: 3 Nom: A.F.B. NÚM. ORDRE LLISTA: A0595   NIVELL D'ESTUDIS: 3 Nom: J.G.P. NÚM. ORDRE LLISTA: A0172   NIVELL D'ESTUDIS: 3 Nom: A.B.C. NÚM. ORDRE LLISTA: A0217   NIVELL D'ESTUDIS: 2 Nom: S.C.G. NÚM. ORDRE LLISTA: A0615   NIVELL D'ESTUDIS: 4 Nom: J.G.C. NÚM. ORDRE LLISTA: A0443   NIVELL D'ESTUDIS: 2 Nom: J.A.E.R. NÚM. ORDRE LLISTA: A0078   NIVELL D'ESTUDIS: 4 Nom: A.A.A. NÚM. ORDRE LLISTA: A0429   NIVELL D'ESTUDIS: 4 Nom: M.J. E.C. NÚM. ORDRE LLISTA: A0392   NIVELL D'ESTUDIS: 4 Nom: E.D.G. 
+
+********************************************************************** 
+
+MUNICIPI: CASTELLBELL I EL VILAR DISTRICTE: 01  SECCIÓ: 002   MESA: B NOM DEL LOCAL ELECTORAL: CEIP JAUME BALMES 
+
+PRESIDENT - NÚM. ORDRE LLISTA: B0414   NIVELL D'ESTUDIS: 4 
+
+Nom: P.P.S. Identificador: *****642E 
+
+PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0032   NIVELL D'ESTUDIS: 4 Nom: J.L.B. Identificador: *****245M 
+
+PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: B0263   NIVELL D'ESTUDIS: 4 Nom: A.O.M. Identificador: *****069X 
+
+SUPLENTS 
+
+NÚM. ORDRE LLISTA: B0254   NIVELL D'ESTUDIS: 4 Nom: E.N.P. NÚM. ORDRE LLISTA: B0515   NIVELL D'ESTUDIS: 4 Nom: A.J. R.M. NÚM. ORDRE LLISTA: B0796   NIVELL D'ESTUDIS: 4 Nom: X.V.M. NÚM. ORDRE LLISTA: B0588   NIVELL D'ESTUDIS: 4 Nom: J.S.C. NÚM. ORDRE LLISTA: B0120   NIVELL D'ESTUDIS: 4 Nom: M.M.R. NÚM. ORDRE LLISTA: B0229   NIVELL D'ESTUDIS: 4 Nom: A.M.S. NÚM. ORDRE LLISTA: B0429   NIVELL D'ESTUDIS: 4 Nom: M.P.T. NÚM. ORDRE LLISTA: B0654   NIVELL D'ESTUDIS: 4 Nom: H.S.S.P. NÚM. ORDRE LLISTA: B0822   NIVELL D'ESTUDIS: 4 Nom: N.V.C. NÚM. ORDRE LLISTA: B0157   NIVELL D'ESTUDIS: 4 Nom: M.A.M.C. NÚM. ORDRE LLISTA: B0541   NIVELL D'ESTUDIS: 4 Nom: D.R.A. NÚM. ORDRE LLISTA: B0659   NIVELL D'ESTUDIS: 4 Nom: C.S.F.
+
+<!-- pàgina 8 -->
+
+VOCAL PRIMER - NÚM. ORDRE LLISTA: B0167   NIVELL D'ESTUDIS: 3 Nom: L.M.L. Identificador: *****618E 
+
+VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0470   NIVELL D'ESTUDIS: 2 Nom: M.R.H. Identificador: *****442W 
+
+VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: B0162   NIVELL D'ESTUDIS: 3 Nom: A.M.R. Identificador: *****630Q 
+
+SUPLENTS NÚM. ORDRE LLISTA: B0114   NIVELL D'ESTUDIS: 3 Nom: A.M.M. NÚM. ORDRE LLISTA: B0467   NIVELL D'ESTUDIS: 4 Nom: D.R.S. NÚM. ORDRE LLISTA: B0153   NIVELL D'ESTUDIS: 4 Nom: D.M.C. NÚM. ORDRE LLISTA: B0233   NIVELL D'ESTUDIS: 4 Nom: G.M.F. NÚM. ORDRE LLISTA: B0633   NIVELL D'ESTUDIS: 4 Nom: A.S.G. NÚM. ORDRE LLISTA: B0686   NIVELL D'ESTUDIS: 3 Nom: J.S.D. NÚM. ORDRE LLISTA: B0113   NIVELL D'ESTUDIS: 4 Nom: A.M.M. NÚM. ORDRE LLISTA: B0314   NIVELL D'ESTUDIS: 2 Nom: Y.P.P. NÚM. ORDRE LLISTA: B0655   NIVELL D'ESTUDIS: 4 Nom: E.S.M. NÚM. ORDRE LLISTA: B0171   NIVELL D'ESTUDIS: 3 Nom: C.M.P. NÚM. ORDRE LLISTA: B0660   NIVELL D'ESTUDIS: 4 Nom: L.S.R. NÚM. ORDRE LLISTA: B0055   NIVELL D'ESTUDIS: 4 Nom: J.L.P. 
+
+VOCAL SEGON - NÚM. ORDRE LLISTA: B0534   NIVELL D'ESTUDIS: 4 Nom: A.R.R. Identificador: *****284N 
+
+VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0547   NIVELL D'ESTUDIS: 3 Nom: I.R.A.Identificador: *****636K 
+
+VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: B0235   NIVELL D'ESTUDIS: 3 Nom: J.D. M.H. Identificador: *****728G 
+
+|SUPLENTS<br>|||
+|---|---|---|
+|NÚM. ORDRE LLISTA: B0401<br>|NIVELL D'ESTUDIS: 3<br>|Nom: M.P.G.|
+|NÚM. ORDRE LLISTA: B0637<br>|NIVELL D'ESTUDIS: 2<br>|Nom: E.S.A.|
+|NÚM. ORDRE LLISTA: B0808<br>|NIVELL D'ESTUDIS: 4<br>|Nom: I.V.S.|
+|NÚM. ORDRE LLISTA: B0510<br>|NIVELL D'ESTUDIS: 3<br>|Nom: C.R.P.|
+|NÚM. ORDRE LLISTA: B0832|NIVELL D'ESTUDIS: 3|Nom: I.Z.M.|
+|NÚM. ORDRE LLISTA: B0331<br>|NIVELL D'ESTUDIS: 4<br>|Nom: R.P.A.|
+|NÚM. ORDRE LLISTA: B0702<br>|NIVELL D'ESTUDIS: 2<br>|Nom: E.T.M.|
+|NÚM. ORDRE LLISTA: B0423<br>|NIVELL D'ESTUDIS: 3<br>|Nom: J.P.S.|
+|NÚM. ORDRE LLISTA: B0255<br>|NIVELL D'ESTUDIS: 3<br>|Nom: A.N.L.|
+|NÚM. ORDRE LLISTA: B0565<br>|NIVELL D'ESTUDIS: 2<br>|Nom: N.R.M.|
+|NÚM. ORDRE LLISTA: B0029|NIVELL D'ESTUDIS: 3|Nom: G.L.B.|
+|NÚM. ORDRE LLISTA: B0028|NIVELL D'ESTUDIS: 4|Nom: E.L.R.|
+
+<!-- pàgina 9 -->
+
+********************************************************************** 
+
+I havent acabat els punts de l’ordre del dia, i no havent més assumptes a tractar, s’aixeca la sessió d’ordre de la Sra. Alcaldessa, quan són les nou i vint del mati, de la què s’estén la present acta que signa la Sra. Alcaldessa – Presidenta i la secretària-interventora, que en dona fe.
+

@@ -1,0 +1,1192 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e1100"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08281"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/828190004/2019/5c8291ed-d0a3-4a27-80cc-9e0f609be134/3-ACTA%2020190403.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/828190004/2019/5c8291ed-d0a3-4a27-80cc-9e0f609be134/3-ACTA%2020190403.pdf"
+pagines: 22
+paraules: 6158
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+dg. 1 Ajuntament
+DE, qeTeià
+
+ACTA DE LA SESSIÓ DE PLE MUNICIPAL
+EFECTUADA EL DIA 3 D'ABRIL DE 2019
+
+identificació de la sessió:
+Núm.: 3/2019
+Caràcter: Extraordinari
+
+A les 21:10 hores, es reuneix el Ple Municipal per efectuar una sessió Extraordinària, que
+presideix l'Alcalde, Sr. Andreu Bosch i Rodoreda.
+
+Hi assisteixen els regidors:
+Sra. Montserrat Riera i Rojas
+Sra. Silvia Marcos i Llagostera
+Sr. Santiago Albert Sesefia
+Sr. Jordi Casanovas i Garcia
+Sr. Andreu Porta i Espelt
+Sr. Oriol Ribera i Esplugas
+Sra. Maria Teresa Casellas i Abella
+Sra. Maria Núria Andinyac i Lladó
+Sr. Abel Ballesteros i Monferrer
+Sr. Alex Castan i Delshorts
+Sr. Francesc Ribas i Paris
+Sra. Gemma Rosell i Duran
+
+Són assistits pel Secretari de la Corporació, Sr. José Maria Blanco Ciurana.
+
+Oberta la sessió, s'entra a atractar els temes inclosos a l'ordre del dia i s'adopten els
+seguents acords:
+
+1. Sorteig per a la designació de membres de les meses electorals en les
+Eleccions Generals del dia 28 d'abril 2019.
+
+De conformitat amb el que disposa l'article 26 de la Llei Orgànica 5/1985, de 19 de
+juny, del Règim Electoral i complertes totes les formalitats legals establertes, es
+procedeix a realitzar el sorteig corresponent mitjançant l'aplicació informàtica
+"CONOCE'" facilitada per l'Institut Nacional d'Estadística, el resultat del qual queda
+recollit en els documents annexos 1 a 8 a aquesta acta.
+
+<!-- pàgina 2 -->
+
+de Teià
+
+LS, Ajuntament
+
+2. PRP2019/432 Expedient de modificació parcial de la Relació de llocs de
+treball, Catàleg retributiu i de la Plantilla orgànica de l'Ajuntament de Teià
+
+Vist el dictamen de la Comissió Informativa de data 28 de març 2019, referent a
+l'aprovació de la modificació parcial de la relació de llocs de treball, catàleg retributiu i
+de la Plantilla orgànica de l'Ajuntament de Teià.
+
+Atès que la relació de llocs de treball d'aquest Ajuntament, aprovada en sessió plenària del
+dia 21 de maig de 2002, ha de ser objecte de modificació parcial per la creació del lloc de
+treball de Sergent de la Policia Local i modificació del lloc de treball d'Enginyer.
+
+Atès que consten a l'expedient tramitat les descripcions del lloc de treball de Sergent de la
+Policia Local i Enginyer, objecte d'aquesta modificació parcial de la relació de llocs de
+treball, amb les seves característiques essencials: denominació, funcions assignades,
+requisits exigits per a ocupar-los, jornada i règim de dedicació, nivell de complement
+específic i destí, forma de provisió i la taula retributiva final derivada de l'aplicació de la
+valoració del lloc de treball.
+
+Atès que la proposta de modificació ha estat objecte de negociació prèvia en la mesa de
+negociació, per aplicació del que disposen els articles 34 i 37 c. del Text Refós de l'"Estatuto
+Basico del Empleado Público", aprovat per Reial Decret Legislatiu 5/2015, 30 d'octubre.
+
+Atès que l'aprovació de la relació de llocs de treballs i concretament de les seves
+modificacions correspon al Ple de l'Ajuntament en virtut del que preveu l'article 22.2.i) de la
+Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, sense que aquesta
+atribució pugui ser objecte de delegació.
+
+Atès que la proposta de modificació de la relació de llocs de treball suposa una modificació de
+la plantilla orgànica aprovada juntament al Pressupost Municipal de l'exercici 2019, realitzada
+en sessió extraordinària de data 18 de desembre de 2018, havent de seguir-se per tant, els
+mateixos tràmits que per a l'aprovació del Pressupost Municipal, per així exigir-ho l'article
+126.3 del Reial Decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el Text Refós de
+les Disposicions legals vigents en matèria de Règim Local.
+
+Atès que l'article 27 del Decret 214/1990, de 30 de juliol, disposa que la plantilla es pot
+modificar amb posterioritat a l'aprovació del pressupost si es tracta d'establir nous serveis,
+ampliar, suprimir o millorar els existents, quan aquestes actuacions no puguin esperar
+l'exercici seguent, com també si la modificació respon a criteris d'organització
+administrativa interna.
+
+Vist l'informe emès pel secretari de la Corporació de data 25 de març de 2019.
+
+<!-- pàgina 3 -->
+
+ed At
+
+cri
+
+Ajuntament
+i de Teià
+
+Qi
+
+-— Serge nt
+
+- QUADRE DE LLOCS DE TREBALL DE LA PLANTILLA LABORAL
+
+PERSONAL EN RÈGIM LABORAL TEMPORAL
+
+TERCER.- EXPOSAR al públic l'expedient de modificació parcial de la relació de
+llocs de treball i modificació de la plantilla orgànica de funcionaris d'aquest
+Ajuntament, per un termini de 15 dies hàbils, a comptar de l'endemà de la publicació
+de l'anunci en el Butlletí Oficial de la Província de Barcelona.
+
+Durant el termini d'exposició pública els interessats podran examinar l'expedient i
+presentar les al-legacions que estimin oportunes. Finalitzat el període d'exposició
+pública, sense haver-se presentat allegacions, l'acord adoptat quedarà
+definitivament aprovat.
+
+QUART.- PUBLICAR íntegrament les característiques essencials del lloc de treball
+objecte de l'expedient de modificació parcial de la relació de llocs de treball i de la
+modificació de la plantilla orgànica de funcionaris d'aquest Ajuntament i els acords
+definitius en el Butlletí Oficial de la Província de Barcelona i vveb municipal, una
+vegada acabat el període d'exposició pública, sense que s'hagin fet d'al-legacions.
+
+CINQUÈ.- TRAMETRE una còpia de l'expedient tramitat de modificació parcial de
+la relació de llocs de treball i modificació de la plantilla orgànica de funcionaris
+d'aquest Ajuntament, a la Subdelegació del Govern de Catalunya i al Departament
+de Presidència de la Generalitat de Catalunya, via EACAT.
+
+SISÈ.- NOTIFICAR els anteriors acords a la representació del personal funcionari
+d'aquest Ajuntament.
+
+<!-- pàgina 4 -->
+
+Ajuntament
+de Teià
+
+El Ple de l'Ajuntament, per unanimitat dels assistents, amb el quòrum de la majoria
+absoluta del nombre legal de membres que composen la Corporació, adopta els
+
+seguents acords:
+
+PRIMER.- APROVAR inicialment l'expedient de modificació parcial de la relació de
+llocs de treball de l'Ajuntament de Teià, aprovada pel Ple de l'Ajuntament, en sessió
+ordinària del dia 21 de març de 2002, en el qual s'inclouen la fitxes descriptives dels
+llocs de treball objecte de modificació, amb assignació de funcions, atribucions i
+comeses que han de realitzar el personal que ocupi els referits llocs de treball i
+determinació de l'escala, subescala, la classe i la categoria a què han de pertànyer
+les persones que ocupin els llocs de treball, així com la taula retributiva final
+
+derivada de l'aplicació de la valoració del lloc de treball.
+
+GES
+
+DENOMINACIÓ DEL LLOC
+
+sergent IPtos JE
+
+(DENOMINACIÓ DEL LLOC IFunNció/R.../
+
+REQUISITS F.P. N.D. IC.ESP
+Enginyer Ísroi —lF I AG ÍBossiORNADA ÍN-LLD ÍGrupA1 — Concurs 25l 123195) 1
+CATÀLEG RETRIBUTIU
+M Salari PEXTRES i
+
+Gompiement l Complement ji combi, Esp. Salari Aquat
+
+Llocs de TrebaH Sup EGEP Nivell C.D. Sou Ba3€ Destinació Específic Dedicació s ensuat Prapasts
+
+i reposta
+A1 25 117708 657,46 1.539,94 3.374,48 5.847,50 46,341,26
+ENGINYER
+8010 JORNADA 941664 525,97 1.231,95 2.699,58 4.678,00 37.073,01
+SERGENT POLICIA LOCAL C1 20 764,19 466,68 1.296,20 714,75 3.241,82 4.846,72 43.748,56
+
+SEGON.- APROVAR la modificació de la plantilla del personal funcionari al servei de
+la Corporació que figura inclosa en la plantilla municipal per aquest exercici,
+aprovada pel Ple de l'Ajuntament en sessió extraordinària del dia 18 de desembre
+
+de 2018, segons el seguent detall:
+
+<!-- pàgina 5 -->
+
+Reed
+DS Ajuntament
+DE, I deTeià
+
+Sense altres assumptes a tractar, quan són les 21:17 hores del dia al començament
+indicat, el president aixeca la sessió, de la qual estenc, com a secretari, aquesta acta, a la
+qual s'annexen els fulls del sorteig corresponent als membres de mesa, que signen els
+regidors.
+
+ectetari
+
+iuntament de Teià
+Secreiuria
+
+<!-- pàgina 6 -->
+
+OSVLVIN 1Q/3Q. VNOZ 3Q TVUOLO313 VLN TLNSQIS38d VR:S
+OSV.LVIN 30 VNOZ 30 TVHOLO3TS VLNNT VI 30 V/3LN3SQIS3Yd VARIS
+
+- LJ
+er oa 1 PISHS "IVOOA UZ 3Q uz
+HLNSO VIRL SUNSNOSS VHSIS BOLOSS 9 NALVIN LNVS 3OLd L8Z0V XL9SCSTLe avui TEN08UVO savsvo eO/Q TIVOOA 92 JQ 02
+EISHS 'TV9OAN UZ 3Q de
+(I) VSSVION SE SdOX D csoov IySL8LELy VINOS ZINDRICON vSsRiv eQ/Q 'TVOOA 02 3Q ol
+SHINSO VI3L SUNANOSS VY3I BIS/S IVOOA JL 3Q uZ
+8 HOLOSS Z VLd LOS OSid 61 SSONOM S31 30 INSHNOL" sssov.— l'IsesgzLe lasor uano LANONYSS 2C/Q TTVOOA ol 3Q 02
+BISAS VOOA 1L 3Q 14
+(VA) VSSVION 8 SdOX 9 Livoy 8589077Ly vIanY1o NVaiL 38 09vIa eC/Q "IVOOA ol 3Q ol
+su BISHS 'V/LNSQIS38d 30 u2
+N3O VAL IUNSNOSS VESIU NOLOSS 4 NONIX VORIVONVU D s600V ATGL00129 GinYa VSN3YOT4 . SETIAY eQ/Q VI3INSGISSYUd 3Q oc
+I h EJSHS V/INSQIS3Nd 30 1L
+SHINSO VIRL S8YSNOSS VUSIY HOLDES 6 TVSSOL D so0c0v So0vzzrsc DUVI vISANO sTaLsvo eQ/O V3INSQIS3Nd 3Q ol
+3. SLN3TdNS / SZINXdNS
+SHLN3O VI3L EJS/IS TIVOOAN 12
+SUNANOSS VUSRI NOLDSS L VLd vod OSld 9 ONYVS VILD 8L00Y rossescri IN3ON sosuns 008v 2Q/Q TIVOOA 92
+SHIN3O VIEL 384 : EISHS IVOOAN dL
+ANÒS3 VASRS HOLOSS 4 VLd Cod OSid 8 (13) XOQVEIN D 00Z0Y so8vrzosc ta8or O1vs A3108 20/Q IVOOA ol
+: BISHS NV/LN3SQIS3Yd
+-— SULN3O VIEL NVNSV OSNVI O OSid 9 (13) 119 9 0sZ0y 304Z0S00y VONVSAYI 8310S VITZdVO eQ/Q V/ALN3QIS3Yd
+— : SÈVINLIL / S3SUVINLIL
+g QIDO3BIQ Í HOLOSTI'NNN INQ MON 1. MNNON9OJ UZ INON9OJ 11 VS3SN VI V O388yO
+- NOIDO3HIQ SOLOAT3 NJ 'lN'a SHSINON o OGITISdV e2 QQIT3dV ol VSSN VI N3 098V9
+S
+s — :suendas s.op8ja sjo uenbiput,s anb so8.1e0 sje 18d SIeUsLL0U Je3s2 Ley 'BPEJUSLLSS (9/1 El 9P Z'LOL 18'4Z SoPuE Si8 quue p109€,p t je19U86 leJ030819 U591 (8p EDjURS:0 (of El 2p 92 'VE,j QUE JR)jULOJUOD JQ
+Le) uo, 'ueljegop 85 uQPpenUNUoo e enb se/sexopo8je Sel/sol DP UEDIpuI
+-— 95 8Nb SOBuE5 soj eued Sopelquiou OpIs Ley 'A97 EUDIp 8P Z'LOL A S'ZZ Soln9jue soj us opia/ge3sa 0/ 3p soj0849 Soj P A (8J9U99 (E10309/3 USLUIBSU (9P LDIULSIO Aa73 El 9p 9Z 'UE jo U9 OJsiMB1d Oj U0D PEPpIULOjUOO 5
+2, Let) ONVLVA v 100 10 i i yaL IVNOTZONYS
+pe É L P.EU0Z 9p (e10398/3 Ejunç ESSN ' 019998 lesue5 8)9usig Idoruny í 122019913 QIOdUOSUNALS
+8p EU0Z 8P JE10398j3 Cjunr ESSiN j U9I998S / JeSsU89 QqUIsIg OIdDIUNIA 1820398/3 UQIDdUOSUNDI9
+
+SASAMN S11 30 QIDISOdINODO V1 3Q QIOVOINNINOS / SVSANN SV1 3a NQOIDISOdNOJ VI 3a NQI9VOINNINOS
+6L0c-p0-8€ SNOI9937A / SANOI9937A
+
+<!-- pàgina 7 -->
+
+de Teià
+
+Gi
+Es Ajuntament
+
+SECCIÓ: 001 MESA: A
+
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT 3
+PRESIDENT SUPLENT 4
+PRESIDENT SUPLENT 5
+PRESIDENT SUPLENT 6
+PRESIDENT SUPLENT 7
+PRESIDENT SUPLENT 8
+
+PRESIDENT SUPLENT 9
+
+VOCAL 1ER
+
+VOCAL 1 SUPLENT 3
+VOCAL 1SUPLENT 4
+VOCAL 1 SUPLENT 5
+VOCAL 1 SUPLENT 6
+VOCAL 1 SUPLENT 7
+VOCAL 1 SUPLENT 8
+
+VOCAL 1 SUPLENT 9
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3
+VOCAL 2 SUPLENT 4
+VOCAL 2 SUPLENT 5
+
+VOCAL 2 SUPLENT 6
+
+VOCAL 2 SUPLENT 7
+VOCAL 2 SUPLENT 8
+
+VOCAL 2 SUPLENT 9
+
+OSCAR CANOVAS ISERTE
+XAVIER COROMINAS JODAR
+RAMON BLANCO ROMERO
+JOSE IGNACIO BLANCO BOZA
+MARIA ALBERT VALLES
+NATALIA DORADO DIAZ l
+
+ANNA BLAY ESTRADA
+
+ANTONIA BAYARRI ALBIOL
+
+ROSA MARIA FERNANDEZ LATORRE
+M. ASUNCION BARNADAS ANDINACH
+NIL FORTEA DURAN
+
+ALVARO ALBERT LOPEZ
+
+MARTA CASTELLARNAU RIERA
+
+EMILIO BAYON MORENO
+
+LUIS GUILLERMO CANELO CALLE
+NURIA FARRE MANUEL
+CRISTINA BLANCO GUILLEM
+SUSAN RAYNE DREGER ÒYCA
+THEO FERNANDEZ BELLIARD
+LAIA DURAN SOLA
+
+IVAN ALAPONT SANCHEZ
+
+<!-- pàgina 8 -->
+
+mx
+
+Ajuntament
+de Teià
+
+Di
+
+I
+
+40/30 VNOZ 3Q'IVUOLOAT3 V. Ne 13a
+
+3Q VNOZ 30 TVUOLOIT3 VIN:
+
+TALNSQIS38d VIUS
+
+VENLVNOIS / i
+
+Òr
+3UINSO EISHS TIVOOA UZ 3Q uz
+VBL 3EUSNOSS VEIRY XOLOSS 61 NALVIN NVO INSXYOL Zzr0a a9eepsvey vgIy ZANILI VM VNNON eQ/Q TIVDOA 02 3Q cc
+38 LN3O VIAL 38YAn0S3 . EUSHS TIVOOA UZ 3Q JL
+VESIS HOLOSS ZOd OSid PL VIUVO3S 30 -VIRIVIN dESOr D l0108 160988265 VNIIVIA SNNNA ZAIV2NO9 eQ/Q IVOOA 02 3Q el
+EISHS VOOA JL 3Q uz
+(1) VYSSVIOU 8 VO3NId D gecog Vesszsesr vv NVINON ZENUYVIN eQ/Q "IVOOA ol JO 02
+L EIS/HS TVOOA 14 3014
+SUIN3O VIAL NVNNV OSNVI S£ SISSV.O OSSONYAIS INYS 9 Lvvog MBZ6SieLL asvnaa sT31svo ONSHOMN eC/Q lTVOOA ol 3Q ol
+OO RUNSOVEBL EIS/S 'V/LNSQIS3Nd 3Q uZ
+SBBSNOSA VESIS HOLOSS O VLd 8'NSLVIN NVO IN3NYOL " 8908 HeeLLS ip SOUV vem VOIONA sC/Q V/ALNSGISSHd 3Q oc
+SUIN3O VIRL 38y3 EISHS 'V/INSQIS3Nd 30 14
+NOSE VESIH HOLOSS Z V.Ld h0d OSid SOL (VI) VESRI 9d 28008 ZESeovver vavn ZAMONYS NOHONSM eQ/Q V/ALNSQISANd 3Q ol
+SLN3aNS / SSLNATdNS
+SUINSO VIAL 38 EISAS VOOA JZ
+UANÒSA V8SIH HOLOSS 4 VLd Lod OSld 9 PIVNST IU 1d sscog SeesvzLsy lu3g1v ZAHONYS OJONSIVIM VQ/Q "IVOOA 02
+SUINSO VILA EISHS IVOOAN JL
+SHINÒSS VESIH HOLOSS lBd OSid 05 1OINOSDINd d3SOr 5 veio8 NLL6SCLLS NVOr SVTIESV9 ZIONYNYSH 2Q/Q NIVOOA ol
+i BIS/S 'V/LN3QIS3HUd
+SHLN3O VIEL 3UUINOSS VISA HOLOSS PL TVSSOL D visog MSEoCLELy NvOr ZANUBVN mo eC/Q V/ALNSQISINd
+SAVINLIL / SS8VINLL
+OIO38Ia ( HOLOSTB'NNNT — iNQ NON INON9OJ UZ MONSOJ JL VS3N VI V O388YO
+NOLO38IQ SOLO3TI NI Na RRSINON " OONT3dV 92 OCI 13dV ol VS3IN VI N3 O98VO
+
+isuendas suopaje sje usnbiputs enb so8.189 Sje J2d Seuatv0u jejsa Ley "epejuavsa (efi Bl 8P Z'LO4 i S'ZZ Sepopze sje quie p.092,p 1 jesousb jesopaje UlB31 (9P 29JuP510 (9/1. El 9P 92 "UE, quie Jejuuojuoo ag
+
+9s anb SOBJE9 SoJ eJed SOpeJquIou Opis UBV 'A87 EUDIp 8P Z'LOL A S'LZ Sojnojue soj ue opioajge3ss oj 8p so398j9 Soj £ A IL18U89 1210398J3 USUUISSY Jop
+
+luell3oP 85 UQPENUQUOS E Enb Se/sa10309/9 sel/s0J 8p veDIpuI
+E9JUPBJQ 497 El 9p 92 "Ve:/9 U5 OJSina1d Oj U09 PepIUOJUCo Eq
+
+OUVLVII El 100 Lo val IVNOTJDUYa
+P EUO0Z 9P jeJ0p8j3 Bjunç ESoN J. 91985 Jjesuso spousiq IdiojunyA 1210399/3 QDdUOSUUNONS
+9Pp EUOZ 9P je1c3ooja Runç. seg ju919985 j JESU89 Oquisig OIdDIUNYY I2.0199/3 UQIOdUOSUNI AS
+
+S3S3IN S31 30 QIDISOdINOI V1 10 QOIOVOINNNOJ / SVSIN SV1 AG NQIDISOdINO9S V1 3Q NOIOVOINNNOS
+
+6L0c-p0-8€
+
+SNOI9977A / SAN0199373
+
+<!-- pàgina 9 -->
+
+Ge
+
+LD Ajuntament
+Le, de Teià
+
+y
+
+SECCIÓ: 001 MESA: B
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT3 — GUILLERMO GARCIA CALOMARDE
+PRESIDENT SUPLENT 4 MONTSERRAT OLIVELLA GARCIA
+PRESIDENT SUPLENTS — RICARD AUGUST MALLAFRE DURAN
+PRESIDENT SUPLENT G — MARIA LUZ MORALES YANCE
+PRESIDENT SUPLENT7 IVAN GOMEZ LAZARO
+PRESIDENT SUPLENT 8. NADIA MARQUEZ ALPANEZ
+
+PRESIDENT SUPLENT 9 I MIREIA OLIVA CORTES
+
+VOCAL 1ER
+VOCAL1SUPLENT3 — GEMMA MARIA GUZMAN SAURO
+VOCAL 1 SUPLENT 4: —EMILIO LINAJE FERRER
+
+VOCAL 1 SUPLENT 5 JAUME LLABERIA VIDAL
+
+VOCAL 1 SUPLENT 6 . ADRIA LAHUERTA ALOS
+
+VOCAL 1 SUPLENT 7 VICTOR LOPEZ TICO
+
+VOCAL 1 SUPLENT 8 ALBERTO 1ÒSE GONZALEZ LAZARO
+
+VOCAL 1 SUPLENT 9 ALEXIS GARCIA CASELLAS
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3 MANUEL TOMAS GALLEGO VIZCAINO "
+VOCAL 2 SUPLENT 4 LLUIS GALINDO CORTES
+
+VOCAL 2 SUPLENT 5 FRANCISCO JAVIER JIMENEZ HERNANDEZ
+VOCAL 2 SUPLENT 6 EVA LAURET PRAT
+
+VOCAL 2 SUPLENT 7 CARLOS MIGUEL LOPEZ GARCIA
+
+VOCAL 2 SUPLENT 8 MARIA LILIA HURTADO FRISACH
+
+VOCAL 2 SUPLENT 9 SILVIA MISSE SUNOL
+
+<!-- pàgina 10 -->
+
+Ajuntament
+
+4
+
+ex
+
+de Teià
+
+y
+
+VENIVNSIS / VINBI
+
+i
+
+ZN
+NP VrUS
+ZANT Vrus
+
+SULN3O VAL EISHS "IVOOA UZ 3Q uZ
+
+3HUSNOSS VUSIN XOLOSS P VLd EC NALVII NVO INSHNOL " 15102 OLZSSCLLL TBv3ve Nvint ONSLUVNI VQ3SNVA eQ/Q TIVOOA 02 JQ 02
+SUN3O VI3L i BISHS TIVOOA UZ 3Q 1L
+
+38U83N0S3 V3iU HOLOSS d VLd 8 NALVIN NVO LNZNYOL " Era gre 1Sv0L5c9y VN38071 Sola sayyoOL eQ/Q "IVDIOAN 02 3Q ol
+3 BIS/AS IVOOA 1h 3Q u2
+
+HLNSO VIBL 38U3NOSS VUSIU HOLOSS S VUSMINS TSONV D 98200 ASLZGSTLS SHOQVATYS 1v8Y0I VaITIVISNA a Q/Q "IVOON ol 3Q oC
+ESS/S IVOOA dl 3014
+
+(VA) VSSVION 0Z VYSSVION 9 zev00 HLLLI Liz Livasno vu3ny 1VdauL vs Q/Q TIVOOA ol 3Q ol
+
+E8SIN3O VI3 : EJS/S N/LNSQIS38d 30 U2
+
+l'38HSNOSS VUSRS YOLOSS LOd OSid 8 S3ALVBVS d3Sor D 81v09 SL eos0Sv 3980r Z3dO1 SVONYA C/Q V/3SLNSQIS3Ud 3Q o
+SMIN3O VIL ENS - EISLS IV/LNSQIS3Ud 3014
+
+NOS3 VA HOLDSS L VLd L0d OSid SL SVHNOS ORIN3 D 95y05 XeSpezLee 10180 LamM1vO VESAOTTIIVA P e/ja) VIALN3QIS3Nd 3Q ol
+SLN3TdNS / SALNA1dNS
+
+SULN3O VAL 38 EJSHS IVOON 12
+
+S3NOS3 VUSIH HOLOSS Z VLd LOS OSid 6 SINNVI LNVS Td 16005 VESLSTELE YSHLS3 VHONVISON Vid sQ/Q "TVOOA 02
+38IN3O VAL 3U /. BISHS "IVOOA 1L
+
+USNOSA VRSh HOLDSS 7 VLd Tod OSld S SVNIA XONSL 9 SLS0O Ulv9ceL8e NANSVO TGN j Salvgvs VNSTUA eQ/Q TIVOOA ol
+S8INSO VEL BISHS 'V/LN3QIS3Ud
+
+3UUSNOSS VUSR NOLDSS 4 Vid LOS OSId 9 OHXVS VILD 08009 HOCSz8sey ONIVIN N3gna OGIVIVO Oluad eQ/Q VIALNSQIS3Ud
+SÈVINLL / SSAVINLIL
+
+QlO881a Í 8HOLOSTS'NNN INQ" INON "NON9OD UZ MNON9QD J4 VS3N VI V 93H8VO
+
+NOIDD38IQ SOLOSTS NJ 'lN'O SUSINON OQITIAdV ec OQRT3dV ol. VS3IN VI N3 O98VO
+
+:sjuenfes s.opaje sie Usnbipuys enb so84Ç9 Sje .8d Sieusuu0u jejsa uey "Ppequouuse leni el 9P Z'LQÍ i S'LZ sepiue sja quie pu0oe,p i Jeseuos jesopeje ea ip PD1URÉ10 19/13 El 8P 9Z 'UE,J que JRjiuuojuoo 2q
+
+J09 £ enb 9 SEJS0J 8p UEDIpur
+
+88 8nb soBJeo soj eJed SOpeJquiou Opls uey 'A87 EUDIP 9P Z'LO4 A S'ZZ Sojnonie so ua opbpajgelse oj ap sopoeje soj € A le18u89 12.0)08/3 U9L1693 l9P 2DIUPSIO - el 9P 9Z 'UE je ua Ojsine1d Oj UO9 PEpIULOJUCI 9Q
+OSVLVIN Es) 100 l: 10 VIAL 1 VNOTZDUVS
+p EU0Z 8p jeJop08j3 Eaunç eseiy J. 9i999S jesue9 epmsia Idpiunyy l810398/3 QPodUOSLUNA US
+9p EU0Z 8p jed008j3 ejunr ESSIN j U9I998S / JesU29 OquisIQ OIdIDIUNYA l81090813 UQIOdUOSUNI.IS
+
+SAS3IN S11 30 QIDISOdINOS VI 3G QIOVOINNANOCS / SVSAIN SV1 AQ NQIDISOdINOS V1 34Q NOI9VOINNNOD
+
+6L02-p0-8€
+
+SNOI9937A / S3NOI99172
+
+<!-- pàgina 11 -->
+
+de Teià
+
+A ari
+dx. 1 Ajuntament
+
+SECCIÓ: 001 MESA: C
+
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT 3
+
+PRESIDENT SUPLENT 4
+
+PRESIDENT SUPLENT 5,
+
+PRESIDENT SUPLENT 6
+PRESIDENT SUPLENT 7
+PRESIDENT SUPLENT 8
+
+PRESIDENT SUPLENT 9
+
+VOCAL 1ER
+
+VOCAL 1 SUPLENT 3
+VOCAL 1 SUPLENT 4
+VOCAL 1 SUPLENT 5
+
+VOCAL 1 SUPLENT 6
+
+VOCAL 1 SUPLENT 7 .
+
+VOCAL 1 SUPLENT 8
+
+VOCAL 1 SUPLENT 9
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3
+VOCAL 2 SUPLENT 4
+VOCAL . SUPLENT 5
+VOCAL 2 SUPLENT 6
+VOCAL 2 SUPLENT 7
+VOCAL 2 SUPLENT 8
+
+VOCAL 2 SUPLENT 9
+
+. GISELA REULL DOMENECH
+
+XAVIER VALENZUELA VALLS
+
+JESUS LUIS VICENTE ARCO DEL
+NILPUCHE GONZALEZ
+
+MARIA MERCEDES RODRIGUEZ LARA
+RAIMON TREPAT RIERA l
+
+XAVIER PASCUAL REIXACH
+
+SILVIA PASTOR MOLINA
+
+ISABEL ROVIRA CENTELLAS
+FRANCISCA ROPERO SANCHEZ
+M. DEL CARMEN YUS LOPEZ
+FRANCESC SECANELL SOLE '" l
+AITOR VIZCARRONDO BERDUGO
+
+ESTHER SUMSI AGUILERA
+
+GUILLERMO TRAVES MESONERO
+GABRIELA ALEJANDRA ZARZA RODRIGUEZ
+OLIMPIA DEL VALLE VAZQUEZ GARCIA
+SARA RALLO MINGUELLA
+
+TERESA PRATS PARES
+
+ANTONIO SANSO PLANS
+
+FRANCESC PASCUAL ARNAU
+
+<!-- pàgina 12 -->
+
+sx
+
+Ajuntament
+de Teià
+
+z
+ARBOINT 'V/)
+Tus
+
+RS
+
+VUNIVNOIS / VAL
+
+. j EISHS TIVOOA UZ 3q uz
+
+839838 INVS 05 OXIVI NVOC DJ s1€0Y H6Z0ZpLLe ISLNYL OOSIONVUS V931Y0 : SST8VHO eQ/Q 'TVOON o2 IQ oc
+
+I Ú . BJSHS "IVOOA UZ 3Q 14
+
+SULNSO VIRL 1380 VUSIY NOLOSS 9Z SIV1V8 ANNYT 5 8ZLOV v82L59e O9VUNYS a38s9I1V sIvsvo Q/Q IVDOA 02 3Q ol
+SRLNSO VIRL 380 V8SlU HO . BISHS V9OA 1, 3a u2
+
+1938 Z V.Ld L0d OSid 3 HOd Z O1€ S (V1:30) VNVd 9d cozov ZESLPLTLy SOLDIA VIOUYZIY 1VNy38. aCQ/Q "IVOOA ol 3q EA
+a : . EIS4S TIVOOA 1L 3014
+
+ULNSO VI3L L3NQ V83IH XOLOSS l8d OSid ZL STIVUIN D EXPOV Vvo659/05€'/. XVIId VV ZINY VNLLIO5 eQ/Q "IVOON ol 3Q ol
+
+i EISHS NJ LNSQISXUd 3Q u2
+
+S8LN3O VIAL L380 VHSIN HOLOSS £ VLd 9 HSANVISVO 9d d4900V.— — I NESSLSÇoy mnnvyd L8VHORS S3NONY I/O NALN3QISAUd JOoc
+3UIN39 i EIS/HS VJINSQIS3Yd 30 LL
+
+VIEL L380 VUSIH SOLOSS 8 HSNOVONIA OLNID NSSSON 9 /. ESpov USpocLL9y VHQNYS. OHVINY Zvia Q/Q JALNSQIS3 Ya 3JQ ol
+SINSTdNS / SSINY ans
+
+3u EISHS TIVOOA 1Z
+
+IN35 VAL L380 Vilary YOLOSS 04 SHOONYU HINONIU3S I sccov XSGZ00LLy . vNO , O9SIMIY SVAONYSVO sQ/Q "IVDOA 02
+3 : . BISAS TIVOOA 14
+
+839838 LNVS CL VLd 59 L'1VQ 30 VI3Ud V INYO 5 gLe0y AS9vLeZ9y vinya : Z3dO1 OSSONYHS Q/Q TIVD9OA ol
+
+A : i EISAS V/IN3QISSUd
+
+839838 LNVS £ VLd Z SANVdIOD SINTI 5 S9spov ALSLGLSLS S3SUONV SiNT dso0: ZvIa a q/Q NV/ALNSQIS3Ud
+
+SEVINLL / SISVINLIL
+
+QI9O3UIQ ( HOLOSTS'ANN INQ . INON NNON9OD UZ INONSOJO JL VSAMN VI V O38NVYO
+
+NOQISO3HIQ UOLO3STA oN TN'Q SUSINON OGITISdV 92 OQITISdV ol VSSIN V1 N3 098V9
+
+isjuendes ssop8j8 Sjs UsnbiputS 8nb S084180 S/e 18d SICUSLU0U 32359 Ley "epeguo,uso 1911 El 8P Z'LOL I S'22 sepie sie quue pu00€,p i (eseueS jesopajs LBeu (op EDiueE:o ief) el ap S2 'VE,j Que 3E)luU0jU0S 8Q
+
+. "Ueije38P 85.u919ENUQU09 £ 8nb Se/sa08/9 Sel/s0j 8p UESIpu:
+88 8nb SoB.e9 sol eJed SOpeiquuou Opis UEy 'A87 EUDIp 8P Z'LOL A S'ZZ Sojnojue soj ús OPIDSIg0158 01 9P S039835 50) E A (19189 (21039813 U5LUI BR) (9P EDIUSBLO £07 El 9P 9Z "VE jo US Ojsinesd
+
+- OUVLVIN 4 00 s L0 VEL l VNO1398V8
+
+P Eu0Z 8p (eJ0pej3 ejunr Í.— ese j 9l999s llesus9 spusia Idioiunyy I220109(3 QIOdUOSUINALO
+
+8p eu0Z 8p (es0pej3 ejunr j— esaiy jupboas i resues ojuasia oidiojunyy l8.002(3 U9Pduosunou)
+SAS S31 30 QIDISOdINOS V1 30 OIOVOINNMNOS / SVYSSIN SV1 1a NOISISOdINOS V1 23QG NOI9VOINNINOSD
+6L0Z-v0-8Z SNOI993734 / S3NOI99373
+
+<!-- pàgina 13 -->
+
+de Teià
+
+el
+ds, 1 Ajuntament
+
+SECCIÓ: 002 MESA: A
+
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT 3
+PRESIDENT SUPLENT 4
+PRESIDENT SUPLENT 5
+PRESIDENT SUPLENT 6
+PRESIDENT SUPLENT 7
+PRESIDENT SUPLENT 8
+
+PRESIDENT SUPLENT 9
+
+VOCAL 1ER
+
+VOCAL 1 SUPLENT 3
+VOCAL 1 SUPLENT 4
+VOCAL 1 SUPLENT 5
+VOCAL 1 SUPLENT 6
+VOCAL 1 SUPLENT 7
+VOCAL 1 SUPLENT 8
+
+VOCAL 1 SUPLENT 9
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3
+VOCAL 2 SUPLENT 4
+VOCAL 2 SUPLENT 5
+VOCAL 2 SUPLENT 6
+VOCAL 2 SUPLENT 7
+VOCAL 2 SUPLENT 8
+
+VOCAL 2 SUPLENT 9
+
+GABRIEL BONICH MARTINEZ
+GRISELDA-DOMENECH LOMBARTE
+ALEX CASANOVAS CARRASCO
+
+ANNA MARIA CREUS LLEBOT
+
+LLUIS ATIENZA BONET
+
+ALFREDO ANDRES MARTINEZ
+
+ROGER CIVIT CARBONELL
+
+MARTI CREUS CORRAL
+
+SILVIA ESCOBAR CU IXART
+
+MARIA CARMEN FORCADA BOTEY
+M CARMEN DIOS DE MORA
+MARC BORRAS LLOPIS
+
+IVET CASANOVAS AMIGO
+
+ANNA CASASUS FORNES
+
+ANA MARÍA AMOROS MENERO
+JORDI BALADA MAGALLON
+VICTOR BLANCO ESPARZA
+RAMON FERREIRA GARCIA
+OIHANE ASTOLA CORRES
+ANTONI ARUMI MAHIQUES
+
+JACINT CAPDEVILA RASPALL
+
+<!-- pàgina 14 -->
+
+. ONVLVII -Q/3Q VNOZ 30 TVJOLO3T3 VINNT VI 3Q V/LN3SQIS3Ud VARIS
+OXVLVIN 3Q VNOZ 30 TVRIOLOSTA VINN VI 30 XRINSQIS3Xer VUS
+
+VUNLVNOIS / VINXIA
+SULN3O VIRL 1380 VU3SIH HO EISHS "IVOOA UZ 3Q UZ
+LO3S £ VLd Z0d OSid Q 8Od Z O18 € (VI 30) VNVId Od s8z08 NG2628082 3SOf COSIONYE4 ZANUIVU RULSSVN 2C/Q TIVOOA 92 JO 02
+BIS/S TV9OA UZ 3Q ULL
+839438 INVS SZ SANVdIMOD SINTI 9 sosog MorCLeSLS SA TSONY 'H nog ONSVAVN eQ/Q TIVOOA 22 3Q ot
+3 BISHS TIVOOA 14 30 uz
+SUINSO VI3L 1380 VESIN BOLDSS ZL INVASTI OD z8108 NZSSGGTLL . INOZNY VNISTV SMOH 2Q/Q TIVOOA ol 3Q 02
+: EJSHS IVOOA 1L AQU
+SULNSO VIRL L38Q VESRI HOLOSS 8 SITIVA OD vseog PSLSLLLSC VOVINOVIANI ZSONYNYSH svu 2Q/Q TIVOOA ol 3Q el 1
+EISUS 'V/LN3SQIS3Ud 3Q UZ
+RUINSO VISL LA8Q VESRI UOLOSS 09 HIANVLSVO Dd 44008 H9peovsec. NSMREVO VIRIVIN NVIVIVO Zalo9 o Q/Q V/3LNSQISSNd 3Q e2
+IHIN3O VIAL 1380 VU3l EISHS V/LN3SQISISUd 3Q 14
+8 HOLOSS Z VLd L0d OSId D NOd L NOSSN3AS 'U DIY3 D sevog rL2Ses09y VOINQU OHONYO OLINAN eQ/Q VISLNSQIS3Nd 3Q ol
+SLNATdNS / S3LNXdNS
+, et BIS/S ITVOOA 12
+830438 LNYS 0Z VLd ZZ SANYdHOD SINTI D vlz08 HSOvpZELy VIEY OTIBOINYd OZNV1 sQ/Q ITVDOA 02
+3 EJSHS TVOOAN UdL
+SIN3O VISL L38Q VS NOLOSS O VLd Ll XSANYVISVO Dd sosog O8es58907 VNY VI3aV ZANSNI9 es NY 4 C/Q YIVOOA ol
+ul SHLN3O VIEL 1380 VS EISHS V/IN3SQIS38d
+— BOLOSS 4 VLd L0V OSid 9 HOd Cl NOSSNSAS "8 DI83 D z8z08 M88L0vvey XSIAVT COSIONYAS OIN3809 vNnT aQ/Q VISINSGIS3Nd
+T) i SAVINLL / SSUVINLIL
+- QIDOSHIQ ( HOLOSTSNNN INQ N INON MON9OD UZ - MON9OS JL VS3N VI V O3H8VO
+G 8 . ' NQIDO38IQ UOLO3T3 NJ Na SSSINON OQIT13dV 02 OO TGV oh VS3IN V1 N3 O98VO
+— :
+he Le) :suenfes suopeje sie usnbiput,s enb so0.1Ç0 Sje .0d S)euauuou je)ss uey 'epejuoruse len 81 8P Z'LOL i S'ZZ Solomue sja quue puooe,p 1 1 jo U1B9. jep 6.0 18/1 El 8P 9Z 'ULJ quie Jejiuuojuo9 aq
+pel — . 1 'UBIje3op 85 UQDENUQUOS P ENb S8/S810998/9 SEVS0J 3P UEDIpuI
+- o 85 enb soBieo soj ejed sopeiquiou opis uey 467 eUDIp 8p Z'LOL A S'ZZ Solnaiue sol ua opbajge3sa of ap sopajs soj e £ JE18U89 1210399/3 USUNS9 (9P EDJUPSIO 491 El 9p 9Z "LE jo US OJSiMB1d OJ U02 PepILLOJUCO Eq
+— :
+ll TP osvavi 1, El z00 1 vaL I VNO1398V8
+p EU0Z 8p ie10398j3 Rjunç J ese j 919988 Jesus epomsig IdiojunyA 181030813 QIOdUOSUUNAMS
+8p EU0Z 8p leJ0)o8j3 juny J— esejy Juoposs/ iesues ausia OidDIUNYA " Pes0p8j3 UgioduosunodS
+LL SASAIN S31 3Q QIDISOdINOO V1 3G OIOVOINNANOS / SVSAIN SV1 3a NQIDISOdINOJI VI 1Q NOIOVOINNINOD
+Ll -
+xi 6102-p0-8€ SN0199373 / SANO0I99373
+
+<!-- pàgina 15 -->
+
+de Teià
+
+cal .
+LL. Ajuntament
+
+SECCIÓ: 002 MESA: B
+
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT 3
+PRESIDENT SUPLENT 4
+PRESIDENT SUPLENT 5
+PRESIDENT SUPLENT 6
+PRESIDENT SUPLENT 7
+"PRESIDENT SUPLENT 8
+
+PRESIDENT SUPLENT 9
+
+VOCAL 1ER
+
+VOCAL 1. SUPLENT 3
+VOCAL 1 SUPLENT 4
+VOCAL 1 SUPLENT 5
+VOCAL 1 SUPLENT 6
+VOCAL 1 SUPLENT 7
+VOCAL 1 SUPLENT 8
+
+VOCAL 1 SUPLENT 9
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3
+VOCAL 2 SUPLENT 4
+VOCAL 2 SUPLENT 5
+VOCAL 2 SUPLENT 6
+VOCAL 2 SUPLENT 7
+VOCAL 2 SUPLENT 8
+
+VOCAL 2 SUPLENT 9
+
+CLAUDIA ORDELMAN SOLER
+ARIANE MILLET RAMIREZ
+DOLORES JURADO MANCHON
+ROSA MARIA'LLADO TORRENT
+BIBIANA MORALES COLOME
+OSCAR JORGE DE GARCIA
+
+SANDRA LLORET ALEMANY
+
+EVA MARRUEDO SAN NICOLAS
+DOLORES GALLEGO QUESADA
+LUIS DAVID GALLEGO RODRIGO
+"ABIGAIL MARTIN LÀBAZUY
+ESTHER.MOLINA ORTS
+NURIA OLIVERAS BOTEY
+
+RAFAELA MANZANO DONA
+
+IRMA OLIVA CORTES
+
+SUSAGNA HORTELANO SANCHEZ
+MARIA ANGELES MORENO BRENES
+QUIM HOSTENCH JIMENEZ
+CARLOS MARCO DILLA
+
+OLGA LLADO VALLS
+
+GEMMA MONTES PRIETO
+
+<!-- pàgina 16 -->
+
+Le
+
+VUNLVNOIS / VINS
+
+OSV.LVIN
+OSV.LVIN
+
+3Q VNOZ 3Q 1VUOLO313 VINE VI 30 V/3LN
+
+7
+
+ex
+
+i EISHS TIVOOA UZ 3a uZ
+
+(91) VANVINNM YZ OCO9 NVO 30 LI 1VX" Live) CLOLGVESp IVUSSSLNOMN Z3NONINOC ZIHONYS eQq/Q IVDOAN 02 JO 02
+
+j i BIS/S TIVOOA UZ 3014
+
+VSIMB 94 LVAIVS NVO " Lec0o NSLZL08LL 3y3d 8SSINC10D9 LVATYS q/Q TIVOOAN ec JQ ol
+
+SMINSO VISL 1380 VI EJS/S "IVOOA 1L 3Q UZ
+
+HOLO3S L V.Ld Z0d OSid Z 0718 Yv NOSSNSAS 'U DIN3 I 91205 DZ8ES00LY Iauor 3anb0sog VI0U q/a IVOOAN ol AQ oc
+. h BISHS TTVOOA LL 3Q di
+
+SHLN3O VI3L 1380 V8SRI XOLDSS S SITIVA DO TLZ0O QZZEvOvSE v1u38 SVI TI3S0Y eQ/Q IVOOA ol 3Q ol
+
+En EISHS 'VILNSQIS38Nd 30 U2
+
+N39 VI3L 1380 VIH HOLDSS ZOd OSid 0L IVQVN NVD D vZS0O McO00ZSSc VIIVIN VEIN TIAYONSA Q/Q 'V/ALN3SQCIS3Yd Jaoc
+: EISHS V/INSQIS34d 3Q 44
+
+U398438 INVS L VLd Z NIMHVQ SSTIVHO D T9y0D MLLL0805€ VSINT VV ZONNIN S38YNOL eq/Qa V(ALN3QIS38Nd 3Q ol
+
+i SINSTaNS / SSINSTaNS
+
+ANIN3O VIEL 1380 Viu : EISHS IVOOA 12
+
+HOLO3S Z VLd l8d OSld LL VERUNVS HOLDOC INSUNOL " Zec05 AVSSCLLSy 3sor ZaNo9 ZAHONYS a Q/Q TIVOOA 02
+I EJSHS TIVOOA JL
+839838 LNVS 8 VLd Z SANVdMOJ SIN T1 D 92500 S6090Z8€Z2 UVIOSO TINLNOM VSOLNSA Q/Q TIVOOA ol
+
+BISHS 'V/IN3QIS3Ud
+
+U393238 LNVS 8 A3SSOd ANVIQ D v9200 QZSSSSZLC OISVSOS VRVIN ZANILSYVA V130 vsog eCq/Q V/ALN3QIS3Ud
+
+SSVINLIL/ SSSVINUL
+
+OIO3NIQ T HOLOSTSMANT —INQ NON INON9OJ UZ NONSOS:/ VSSIN VI V O3UNYO
+
+NOQIDD381Q SOLO313 oN TN'Q 3USINON OGIN3dV 92 OQITI3SdYV ot VS3IN VI N3 OD8VO
+
+isjuendas s.op8je sie usnbipus,s enb so9.189 se 18d SieuoLu0u jeyso Ley "epequouise i9/1 el 8P Z'L0L 1 8'/Z Sapmye sjo quie p1092,p i jesou96 l210398J8 U1692 (op EolugÉ.o Jon) el 2p 92 'ue
+
+85 enb soBueo soj eued SopeJquuou opis uey 'A97 EU51p 9p Z'LOL A 8'/Z Sojnojue sol ue oppajgelsa 0j 8p so)845 soj e A jeseuso) jeloppars U5L1693 (op
+
+ Quie Jejuuoguoo eq
+
+:ueljejep 8S UQIVENUQUOO E 2nb Se/sel0p98ja SEy/S0/ 8p UPDIpuI
+PDJUPBJO 407 El 9P 92 "UE jo US OJSIAD.d OJ UCO PRpIULOJUCS Elel
+
+Ajuntament
+de Teià
+
+ONVL VI o 00 L0 VIaL I VNOT3DNYS
+p EU0Z ap (eJojoeja Bjunr J— esay J 91998 ljesueg epusia idojuny f 7 I8.0399(3 QIdUOSUUNA9
+8p eu0Z ap (e0)06j3 gjunf J— eseiy Juoroas/ lesue9 ouasig OidPiunyy , le1072J3 UgIduoSUNA
+
+S3S3IN S11 30 QIDISOdINOS V1 3Q QIOVOINNAOD / SVSAIN SV1 30 NOIDISOdNOS V1 3QG NOI9VOINNINO9D
+6L02-p0-8€
+
+SNOI99113 / SANOI99373
+
+<!-- pàgina 17 -->
+
+de Teià
+
+sig
+L Ajuntament
+
+Fa
+SECCIÓ: 002. MESA: C
+RESERVES
+PRESIDENT
+PRESIDENT SUPLENT3 — OSCAR MANUEL VALERO MENDOZA
+PRESIDENT SUPLENT 4 — SANDRA PEIRO SALES
+PRESIDENT SUPLENTS — DAVID RIGOLA PENA
+PRESIDENT SUPLENT6 — CRISTINA SIN BENITEZ
+PRESIDENT SUPLENT7 — MARIA ANTONIA UBACH SICILIA
+
+PRESIDENT SUPLENT 8 MAGI VALLCORBA PLANA
+
+PRESIDENT SUPLENT 9 MARTA PANICELLO PASCUAL
+
+VOCAL 1ER
+
+VOGAL 1 SUPLENT 3 ALBERT VILARDELL PARES
+VOCALASUPLENTA — MONTSERRAT VINARDELL BOLART
+VOCAL 1 SUPLENT 5 SANDRA SANCHEZ VALLESPIN
+VOCAL1SUPLENT6, — ELISABET SUMSIAGUILERA
+VOCAL 1 SUPLENT 7 FRANCESC PEREZ LLADO
+
+VOCAL 1 SUPLENT 8 MONTSERRAT RAFECAS DALMAU
+
+VOCAL 1 SUPLENT 9 NURIA SERRA ARAGO
+VOCAL 20N
+VOCAL 2 SUPLENT 3. — 7 MARCOS SALA CEBRIAN
+
+VOCAL 2 SUPLENT 4 DAVID SANZ GARCIA
+VOCAL 2 SUPLENT 5 ORIOL RIBES NICOLAU
+VOCAL 2 SUPLENT 6 CAROLINA ROVIRA MATA
+VOCAL 2 SUPLENT 7 CARLES SANTONJA PEREZ
+VOCAL 2 SUPLENT 8 JOSE JUAN VILAR MARTINEZ
+
+VOCAL 2 SUPLENT 9 :'M ANGELÈS ROMERO IBANEZ
+
+<!-- pàgina 18 -->
+
+Ajuntament
+
+very
+
+ex
+
+de Teià
+
+/
+
+VUNLVNOIS / VNUIA
+
+a RX
+
+CN
+OUVIVI Q/3Q VNOZ 30 TVROLO313 VINNT VI S38d v/8S
+OSVLVIN 3Q VNOZ 3Q TVHOLO3T3 VLNNT V1 30 VI aIS3Hd vis
+
+i LE us i . 1 BISHS TVOOA UZ 3Q UZ
+S3U) STIVA (13) TIALSVO V VLd LL IORIOSINd d3SOr D 0800Y/ O80vEover VINAN S303dS39 10188V i 2 Q/Q TIVOOA 02 JQ 02
+: EISHS IVOOA UZ 3a Uh
+
+VOITIVATIVA Z VLd r'Bd OSId 9 HOd 6 VLETOIA D essov dovezovér VNNY TIaNOguvo nveo eQ/Q TIVDOA 02 3Q ol
+
+. EIS/HS IVOOA Ui 3a uZ
+
+(S31) STIVA (VI) VANIA 8 VLd Oh ANSSLNOM 5 L610V 19000Y9/€ SOTHVO NVNf OTUNNA SVNVSVO eQ/Q TIVOOA ol 30 02
+EISHS "TVOOA JL 3Q 4
+
+(SS STIVA SIVIN £ LVISSINON 9 SLE0Y NLSSSP6Ly asvna3 LUVBINOTI YANO109 VQ/Q TIVOOA ol 3Q ol
+
+BISUS V/LN3QIS3Nd 3Q UZ
+
+(SA) STIVA VRONTIVA P VLd Y SU3J088VO D Z510V SE0vesocs TRONY VINSIS OLIN3S eC/Q V/ALNSQIS3Hd 3Q ec
+
+À : EISHS 'V/INSQIS3Nd 3Q 14
+
+(S31) STIVA (VI) VANIA Z€ NSOCOIN DO Ly2ov 161161099 OOSIONYIS SvA OoSsVIIVO "O/Q'V/ALNSQIS3Xd 3Q ol
+SLNZ1dNS / SSLNA1dNS
+
+BISAS NIVOOA 12
+
+(S31) STIVA VSONTIVA ZZ SUSZOUNVO D VEZOV DSPSG88LY vI1N3e vav11093a svm3dvo vQ/Q ITVOOA 02
+
+EJSHS VOOA dL
+
+(S31) STIVA (13) TIRLSVO 8 VLd 0€ (13) TIBLSVO 2. L980Y DZ8750097 OINOLNY 3SOr vu3usvo Zvia sQ/Q TTVOOA ol
+BISHS NV/LN3SQIS3Ud
+
+(SE) STIVA VEONTIVA 9 VLd Y SHSJONYVO D OSLOV IN208L880 Tavava song OLIN3S eQ/Q V/ALNSQISSNd
+
+i i SÈVINLIL / SSUVINLL
+
+QIDOSHIQ ( XOLOSTS'NNNÍ . . INQ MON NON9OJ UZ INON9OJ 1£ VSSIN VI V O3YNVO
+
+NQIDDSUIQ SOLOST3 NJ) 'lN'G S8BINON OQITI3dV x OCIT13dV ot VS3MN V1 N3 O98VO
+
+:9uenSes s.o308je sjs usnbipur,
+
+LS 8nb S0AUÇO Sje J8d S)LUSLU0U jejss UPy 'Ppejueruss en El 8P Z'LOL i S'LZ Sepiue sje quue puooe,pt lesousó le10709/8 Uu681 jop E9/u86:0 19/1 El 8p 9Z HE, qui jejuuojuco aq
+8s enb SOBJe9 Soj-2Jed SOpeJqUIOU OpIS UEy 'A81 EUDIP 8P Z'LOL A S'ZZ sojnojue soj ua opisajge3se oJ ap s039249 SoJ P.A (219099 J210)99/3 U9U1894 ep
+
+:uejjejop os e enb SEJ/SOJ 8p UBDipu:
+BOJUBB.Q 497 El 9p 9Z "UE (8 UB OJSIMELd Oj UCO PEPJULOJUOS 2Q)
+
+ONVIVA 4 00 L0 VAL 1 VNOTZONVS
+p EUOZ 8p jeJ008j3 Runy esayy j. 919988 ljesueS sppusig IdDIUNYA l8.039813 QlOduOSUUNOJI
+: 8p EUOZ ap jel00ej3 Bjunr: j.— eseyy jugioss j lesuso oasia OIdIDIUNYY IE10909J3 U9IdUOSUNALI
+
+S3SAN SA 1 30 QIDISOdINOO V1 30 QIOVOINNNOCS / SVSAMN SV1 40 NOIDISOdINOS VI 4a NOQISVOINNINOSI
+6L02-v0-8€
+
+SNOI99374 / S3NOI99313
+
+<!-- pàgina 19 -->
+
+Ajuntament
+
+ais
+Ç de Teià
+
+SECCIÓ: 003 MESA: A
+RESERVES
+
+PRESIDENT
+
+PRESIDENT SUPLENT 3 NEELA FONT VILLANUEVA .
+
+PRESIDENT SUPLENT 4 MANUEL BOSCH BIFET
+PRESIDENT SUPLENT 5 MARIA GRAU MOLINA
+PRESIDENT SUPLENTG — ANNA MARIA GIMENO GONZALEZ
+PRESIDENT SUPLENT 7 —. JORDI CLARIANA PATRON
+PRESIDENT SUPLENT 8 — JOSE ANTONIO BLANCH MAURI
+
+PRESIDENT SUPLENT 9 -— CRISTINA ESQUIUS DOMINGÓ
+
+VOCAL 1ER
+
+VOGAL 1 SUPLENT 3 MONICA DIEZ HERREROS
+VOCAL 1 SUPLENT 4 AGUSTIN GARCIA GUTIERREZ
+VOCAL 1 SUPLENT 5 LIDIA CHAPARRO CONESA
+VOCAL 1 SUPLENT 6 , AURELIO CATALINAS GONZALEZ
+VOCAL 1 SUPLENT 7 JUAN JOSE BARRIGAS RUIZ
+VOCAL 1 SUPLENT 8 ALBERT BARRIO MONICO
+VOCAL 1 SUPLENT 9 VINAY FONT VILLANUEVA
+VOCAL 2ON
+VOCAL 2 SUPLENT 3 SABINA FELIU BEGUE
+VOCAL 2 SUPLENT 4 CRISTINA ALCARAZ LOPEZ
+VOCAL 2 SUPLENT 5 JOSEP ESQUIROL PINTO
+VOCAL 2 SUPLENT 6 MARIA CINTA ANDREU CHAVARRIA
+VOCAL 2 SUPLENT 7 ANGEL CHARTE GONZALEZ
+VOCAL 2 SUPLENT 8 CLAUDIA FERNANDEZ LOZANO
+VOCAL 2 SUPLENT 9 MARGARITA CIFRE SERRAT
+
+<!-- pàgina 20 -->
+
+VENIVNOIS / VS
+
+OSV.LVIA
+OSVLVIN
+
+un
+
+V EISHS TTVOOA UZ 3Q UZ
+VOITIVATIVA L0d OSid S INVSS39 9 sss08 DS9Z1Z59y ONVIISASS ONSSOI VAOLNOM VQ/Q IVOOA 92 AO 02
+EISHS "TVOOA UZ 3Q Uh
+
+(S31) STIVA (78) TI3LSVO 8v (13) TI3LSvo 5 89008 rOEZSSeSy OISN3 IVavN EV eQ/Q "IVOOA 02 3Q ol
+
+EISHS TVOOA 1L 3Qu2
+
+(S31) STIVA VSOMNTIVA Z VLd Y SHSJONYV9O D 9e908 VeSSpeees snsar soavd VNVHISNS 2 Q/Q VOOA ol 3Q 02
+BISAS IVOOA JL 3Q 14
+
+(S31) STIVA SIVIN d VLd £ VaISTI1 D E1808 OSOSZLCSZ visav ZINY SNYIOS VQ/Q MVOOA ol 3Q ot
+
+: EIS/S 'V/LNSQIS3Yd 3Q u2
+
+VONTIVATIVA L VLd Ed OSId 9 HOd 6 VLETOI 9 08508 35100909Y SS139NY Ui SvIS3191 VIBNZNSIVA eQ/O V/ALNSQIS3èd 3Q ol
+BISHS V/LN3SQIS3Yd 3Q JL
+
+(S31) STIVA (VI) VANIA V VLd S9 NSOC9IM D 1008 deETSLOCY VLayn vosvay 1v8d eQ/Q V/ALN3SQIS3Nd 3Q ol
+SLN31dNS / SJINAdNS
+
+EISHS "IVOON 12
+
+(SA) STIVA VIONTIVA LL SHSSOUNYS D 96£08 SLESGESSC VISVIN VID39 OLSIN TENS3n0 2 C/Q TIVOOA 92
+
+. EIS/AS IVIOAN JL
+
+(SA) STIVA (18) TIELSVO 8 VLd LZ (13) TI3LSvO D selo8 HCZSvegLy DEVIN x3mIO OSSVIN eQ/Q IVOOA ol
+EISHS V/LN3SQIS3Hd
+
+(S31) STIVA (13) TIELSVO 04 VLd 94 STIVA NVd NV9 9 scz08 8vs620S8ç VNMONYO avi9 SENIAVN eQ/Q V/ALN3QIS3Nd
+SÈVINLL / SSAVINLIL
+
+QIDO38HIQ ( HOLOSTS'ANN INQ INON INON9OJ UZ INON9OJ 14 VS3IN VI V O388VO
+
+NOIDO3UIa BOLOSTA oN/ Na SHSINON OCITISdV 92 OQITISdV oh VS3N Vi N3 098V9
+
+isjuegboes suopo8je sj9 Usnbipui,s enb so8.189 Sje .8d Sjeusu10U 3e3so Ley 'epequeuusa 181 el 9P Z'L04 19:12 Sopiye sjo que PJ092,P i Jes9u25 jeso308/e v59. j8p L9/U8910 (8/1 El 9P 92 ')2) QUE JBjjuojuoS aq
+
+85 8nb soB1eo soj ejed sopesquuou opis ueu '497 eUDIp 8p z'L04 A S'ZZ Sole sol u3 opiosigelss of 8p sop83a soj e A 12191389 (2J0300J3 U9U1893 j9p
+
+"ueljejsp 85 UQIENUAUOS E enb Sejsa/0)08j9 Sey/S0j 8P UPDIpuI
+E9JUPÉ1O 497 El 8P 9Z 'UE j9 US OJSINBd OJ UOO PEpjUUOJUCS Cel
+
+Ajuntament
+de Teià
+
+QUVLVIN 8 c00 l0 val l VNO1398V8
+P EU0Z 8p jeJ0308j3 Eauny ESonN j. 910988 jesusS spousig Idojunyy 121010813 QlOdUOSUUNOL IO
+9p EU0Z 8p le10398J3 Rjuny esaly j upir088 j lesu8s9 Guisig OIdDIUNYA IL.098(3 UQIDdUOSUNDIS
+
+S3SAN SA1 30 QIDISOdINOS V1 30 QIOVOINNANOS / SVSIIN SV1 30 NOIDISOdINOS V1 3Q NOI9VOINNINOD
+SNOI991734 / SAN0I99373
+
+6102-y0-82
+
+<!-- pàgina 21 -->
+
+De Ajuntament
+
+3 de Teià
+
+SECCIÓ: 003 MESA: B
+RESERVES
+
+PRESIDENT
+PRESIDENT SUPLENT 3 ROSER RIPOLL BATLLO
+PRESIDENT SUPLENT 4 MARIA ISABEL SERRAT MACIPE
+PRESIDENT SUPLENT 5 MARCOS VALERO MIRO
+PRESIDENT SUPLENT 6 M. D'AVALL DE FLORS SUBIRANA LOCUTURA
+PRESIDENT SUPLENT 7 JOSE LUIS LOSADA ATANES
+PRESIDENT SUPLENT 8 DAVID PERELLO MORGADO
+
+PRESIDENT SUPLENT 9 - MERCEDES MARIA PEREZ GONZALEZ
+
+VOCAL 1ER
+VOCAL 1 SUPLENT 3 ELIAS LOPEZ GIMENEZ
+VOCAL 1 SUPLENT 4 YLENIA PORRAS RAMONET
+VOCAL 1 SUPLENT 5 ISABEL MARTINEZ ALENA
+VOCAL 1 SUPLENT 6 MARIA CARMEN RUS GARCIA
+VOCAL 1 SUPLENT 7 ANNA LARA ANGUITA
+
+VOCAL 1 SUPLENT 8 CONCEPCION RODRIGUEZ BAUTISTA
+
+VOCAL 1 SUPLENT 9 MARÇAL SANCHEZ COLL
+
+VOCAL 2ON
+
+VOCAL 2 SUPLENT 3 OSCAR LOSADA BARON
+
+VOCAL 2 SUPLENT 4... MARGARITA ROVIRA ESCOLAR
+VOCAL 2 SUPLENT 5 CARLOS REVERTER DOMINGUEZ
+VOCAL 2 SUPLENT 6 SIMEON RIBES CASTELLS
+
+VOCAL 2 SUPLENT 7 FERNANDO REFOLIO GONZALEZ
+VOCAL 2 SUPLENT 8 BALDOMERO ROMERO CORDERO
+
+VOCAL 2 SUPLENT9 —.O MARC ORFILA LOPEZ
+

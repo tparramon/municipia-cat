@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43005",
+  "nom": "Alcover",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.alcover.cat",
+  "slug_portal": "alcover"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/alcover/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2003-9487b6",
+   "titol": "Plec de clàusules administratives generals per a l'alienació o gravàmen de terrenys patrimonials municipals destinats a ús industrial",
+   "data": "2003-11-18",
+   "url": "https://cido.diba.cat/contractacio/2084971",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_11_20031118_BOPT_20031118_020_020.pdf",
+   "fitxer": "documents/PC-2003-9487b6.md",
+   "pagines": 1,
+   "paraules": 962,
+   "sha256": "e5b6ce5cf215e57a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2003-a8b9cd",
+   "titol": "Plec de clàusules administratives generals per a l'alienació o gravamen de terrenys d'ús residencial",
+   "data": "2003-01-18",
+   "url": "https://cido.diba.cat/contractacio/2058149",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_01_20030118_BOPT_20030118_008_008.pdf",
+   "fitxer": "documents/PC-2003-a8b9cd.md",
+   "pagines": 1,
+   "paraules": 985,
+   "sha256": "507a85c8a4a6ab73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

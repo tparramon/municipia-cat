@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08053",
+  "nom": "Castellbell i el Vilar",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.castellbellielvilar.cat",
+  "slug_portal": "castellbellielvilar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "ET-2009-df3236",
+   "titol": "Estatuts d'Impuls Castellbell, SL",
+   "data": "2009-02-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/02/20090206/09029084.pdf&1878e7c02391dd7bb53b797a31e98a3ddb9632fd5c5ed4a5ebaf7219c45ba554",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_02_20090206_09029084.pdf",
+   "fitxer": "documents/ET-2009-df3236.md",
+   "pagines": 1,
+   "paraules": 124,
+   "sha256": "ad235f20627368e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/318452"
+  },
+  {
+   "id": "ET-2009-a77537",
+   "titol": "Estatuts d'Impuls Castellbell, SL — Aprovació definitiva i creació d'un ens (BOPB 21)",
+   "data": "2009-01-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090124/BOPB_20090124_031_036.pdf&e790b6e9d7b14f42818c72e00a2b159c59a06f4f5e3f7aac83251fb27d037af3",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_01_20090124_BOPB_20090124_031_036.pdf",
+   "fitxer": "documents/ET-2009-a77537.md",
+   "pagines": 6,
+   "paraules": 8197,
+   "sha256": "e9ee4172b90d185c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/318452"
+  },
+  {
+   "id": "ET-2008-d2301e",
+   "titol": "Estatuts d'Impuls Castellbell, SL — Aprovació inicial i creació d'un ens (DOGC 5260)",
+   "data": "2008-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/11/20081118/08315099.pdf&16635b7d178d7abaa955074d6ec3eb07a0ce13ffe7684b72150d88922e494078",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_11_20081118_08315099.pdf",
+   "fitxer": "documents/ET-2008-d2301e.md",
+   "pagines": 2,
+   "paraules": 726,
+   "sha256": "8462bfc4c06abbaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/318452"
+  },
+  {
+   "id": "ET-2008-e7be42",
+   "titol": "Estatuts d'Impuls Castellbell, SL — Aprovació inicial i creació d'un ens (BOPB 275)",
+   "data": "2008-11-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081115/B902_20081115_109_109.pdf&62904a35dc2b1fc9eaa383bec436c845084d3e46c0c7b7a1617d709a39a15d97",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_11_20081115_B902_20081115_109_109.pdf",
+   "fitxer": "documents/ET-2008-e7be42.md",
+   "pagines": 1,
+   "paraules": 1279,
+   "sha256": "7f04cf08dd551b49",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/318452"
+  }
+ ]
+}
