@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
-import resums from '@/dades/resum.json'
+import { resums } from '@/lib/resums.js'
 import { formataData, formataNombre } from '@/lib/dades.js'
 import { documentsDe } from '@/lib/ooff.js'
 import { nomTipus } from '@/lib/tipus.js'

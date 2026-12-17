@@ -1,6 +1,6 @@
 <script setup>
 import directori from '@dades/municipis.json'
-import estadistiques from '@/dades/estadistiques.json'
+import { estadistiques } from '@/lib/estadistiques.js'
 
 // Les xifres surten de les estadístiques, no de sumar els municipis u a u:
 // `resum.json` té una entrada per a tots els 947 (els que no tenen portal hi
