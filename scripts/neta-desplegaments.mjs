@@ -7,7 +7,7 @@
 // la resta.
 //
 //   CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... \
-//     node scripts/neta-desplegaments.mjs --projecte municipia [--conserva 1] [--aplica]
+//     node scripts/neta-desplegaments.mjs --projecte municipia-cat [--conserva 1] [--aplica]
 //
 // Sense `--aplica` només diu què faria: és el mode per defecte, perquè esborrar
 // desplegaments no s'ha de poder fer per accident.
@@ -17,7 +17,7 @@
 //   1. Els `--conserva` més nous de producció (per defecte, un).
 //   2. El que el projecte marca com a canònic: és el que serveix el domini.
 //   3. Els que tenen un domini propi associat: el mateix Cloudflare no els deixa
-//      tocar. Els *preview* (`<hash>.municipia-14b.pages.dev`) també surten amb
+//      tocar. Els *preview* (`<hash>.municipia-cat.pages.dev`) també surten amb
 //      un alias, però és el seu subdomini de sempre, no un domini: aquests
 //      s'esborren amb `force`, que és el que Cloudflare demana per un
 //      desplegament amb àlies (error 8000035 si no s'hi passa).
