@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "DECRET 2026-0016 [EXP402026 Decret d&#039;alcaldia nomenament tinents d&#039;alcalde 27012026]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/0b19e873-7e48-4907-add9-48e5e243d27d"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7lVkPbWU98X2_-61FIll76zMOZqvKeI2SMXNLpf1wKCM3Txq3Uv5KS0Y1vgUehpGxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkMW3IYHsdqJb_7NZPo7jXryl2_2SYeLjOug_-vvU0RZmLIVm-dtDppk4FVFWjqIGxBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
 pagines: 2
 paraules: 643
 extraccio: "text-natiu"

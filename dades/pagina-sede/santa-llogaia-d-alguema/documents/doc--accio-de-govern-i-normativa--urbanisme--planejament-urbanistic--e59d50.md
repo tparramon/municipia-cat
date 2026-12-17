@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "2022-031 MEMORIA MODIFICAT 2023_6_26 signat _digilenciat"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/a7db3b35-8c50-4de2-90b7-31e8edc2fb6b"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhOXU_fDliTOqzM9UrEdhvnIG3_7hrC5JFIiDKWpqWKDfzDIsCCfWG4H9oxkwO44J2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm4JIMMJpIvoUjxhdDpOo8mNqfv7-PoMhqWYRHA3QWXizwh_ssRnfihwYwntxQEMEGxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 35
 paraules: 18509
 extraccio: "text-natiu"

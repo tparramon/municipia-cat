@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "DECRET 2026-0017 [EXP422026 Decret de delegació de competencies a regidors 27012026]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/5865b730-0296-4fc1-98ab-a68a3ae149a2"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvZ5-2bAnyK8OYVhGcmuHF3F_T-mIb2eWiEJykaHTgjk7MSb-njAKkqatO15_Io9MmxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj-XwyNsg_9JvQINgKXufUiIbS8W3r9wsZrsRXKfnT3PoIXrGJm63qtJaHUZo2Z-62xBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
 pagines: 2
 paraules: 707
 extraccio: "text-natiu"
