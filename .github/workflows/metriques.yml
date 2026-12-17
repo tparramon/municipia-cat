@@ -123,7 +123,7 @@ jobs:
             echo "Sense CLOUDFLARE_API_TOKEN: no es desplega."
             exit 0
           fi
-          npx --yes wrangler@4 pages deploy web/dist --project-name municipia --branch main
+          npx --yes wrangler@4 pages deploy web/dist --project-name municipia-cat --branch main
 
       - name: Neteja els desplegaments vells
         env:
@@ -134,4 +134,4 @@ jobs:
             echo "Sense CLOUDFLARE_API_TOKEN: no es netegen els desplegaments."
             exit 0
           fi
-          node scripts/neta-desplegaments.mjs --projecte municipia --conserva 1 --aplica
+          node scripts/neta-desplegaments.mjs --projecte municipia-cat --conserva 1 --aplica
