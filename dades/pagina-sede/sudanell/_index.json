@@ -1233,22 +1233,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--c4daf9.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4350e4",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25211",
-   "titol": "conveni signat Biovalor 2",
-   "url": "https://sudanell.eadministracio.cat/preview-document/bbe84777-ad22-4f87-8b60-e1bccd8b3fbd",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://sudanell.eadministracio.cat/transparency/9841660b-1e37-4afa-bfae-089b4cca74a8/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e03557",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -1628,6 +1612,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4202df.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4350e4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25211",
+   "titol": "conveni signat Biovalor 2",
+   "url": "https://sudanell.eadministracio.cat/preview-document/bbe84777-ad22-4f87-8b60-e1bccd8b3fbd",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://sudanell.eadministracio.cat/transparency/9841660b-1e37-4afa-bfae-089b4cca74a8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 1
