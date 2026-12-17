@@ -1,0 +1,337 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--c35a23"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "17226"
+titol: "Patrimoni ajuntament"
+url: "https://seu-e.cat/documents/1266780/0/Patrimoni+ajuntament/0430cb4e-7a2b-45ff-a834-1e94fc3231f6"
+pdf: "https://seu-e.cat/documents/1266780/0/Patrimoni+ajuntament/0430cb4e-7a2b-45ff-a834-1e94fc3231f6"
+pagines: 2
+paraules: 1098
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+9
+z
+
+3323323222233288923323828288 8888
+
+SN
+
+El
+
+2923932823292928938982982392983
+
+2323283228338
+
+ON
+ON
+ON
+on
+oN
+
+on
+
+on
+
+22333383232923223283393
+
+001
+00"
+QoT
+007
+001
+90T
+007
+901
+o0T
+
+qoT
+
+OT
+
+D0'O
+000
+00'0
+00'0
+00'0
+'00'0
+00'0
+:00'0
+D0'C
+00'0
+00'o
+09'0
+00'0
+'g0'0
+00'0
+00'0
+9839
+SV
+00'2
+00'Q
+00'0
+
+SITES
+1902
+zrs
+916
+8605
+iBe19T
+25604
+0240927
+d08T
+TL6
+
+Hd
+A
+ya
+8d
+sd
+
+di
+udi
+ya
+Hd
+sd
+gd
+
+GRRRRAREGGRE EG REERERE SE
+
+yo
+
+yo
+yc
+
+yG
+30
+
+Hd
+Ud
+Hg'
+Ud
+
+31diNOIS3G
+3LdivO2530
+ALANOISIC:
+ILdMODSIO:
+31dMO2530:
+3LdMODS3AI
+JLdINOSSI0:
+3LdMOIS3Q
+31dINO253Q
+3LdivO2530
+314NO2539
+31diN05530
+ALdiQOS1a
+3LdINQOS3Qi
+ALdiNOOS3QI
+1LdiNO 2530
+VSSVUUOS 1Q INVO
+1V841S T3Q IMVO
+310902530:
+aLdmoos30:
+ALdINOSSIA:
+3LdNOSSIO:
+
+aLdmoODs3a —
+
+11diNO553Q
+OTIALSVO 30 INVO:
+S3U31914 30 INvO
+ALdNOOSIA
+3LdMNOIS3Q
+SALUOH SN
+3Ldm0OSa
+3L0NQIS30
+3LdNQIS3Q
+3LdNO553G
+318499530
+3LdM0I530
+
+ALdiNQOSs3a
+ALdiNOOSs3a
+31dMO25S30
+31402530:
+J.LdMODS3A
+3LdMOISIO
+JLdNGOS3C:
+JLdINQOSIa
+JLdINOSS3A:
+JLdNOISIA
+NVY9 VSOTO VI
+SALUQU SI
+S3LYOH S31
+ALdMNOISAO
+3LdMOIS3A:
+3LdINOOS3A
+31402539
+
+ner 00 sr
+
+a
+
+COXOURX VO SsEZ0QEXuyu tn D I
+
+HRRXRXRXRAARXXXXXXX X
+
+x
+
+XXX
+
+HX RX
+
+xx
+
+XXX X
+
+HXRRRXXXX XX X X
+
+RR RARXXXXX X X
+
+x
+
+82060
+sz060
+sT060
+vt060
+ET060
+Z1060
+TT060
+97060
+50066
+89060
+L0069
+so0060
+vODSC
+€0060
+Z0060
+10050
+zç200
+soT0a
+L0060
+90064
+s0050
+vo0060
+c0060
+20050
+Z€E050
+9€060
+ve0s0
+EE060
+ZE060
+52060
+82060
+92060
+sz050
+vz050
+22060
+12060
+02050
+810560
+41060
+sT060
+ET060
+11060
+OT054
+v0060
+Z0060
+t0060
+11200
+66100
+L0060
+s0050
+s00560
+
+v00
+vogi
+v00:
+v00:
+ae
+vo0
+00:
+v00
+
+e00
+
+vog:
+90
+"00
+"00
+90
+
+Es
+
+TIRAR RA RQ d 4
+
+TT 4
+
+4 I
+
+Tea qqa
+
+ada
+
+a Q
+
+1t q ada
+
+CI
+
+<!-- pàgina 2 -->
+
+El ol i Sse/59d 0925596 li di€03.S. èOloasgas) on 3n El 69P4L smomNyal 10) sesseecel El
+B) El l NS8/590) LO4SS08) lL98Vd.v, uo19asans) ou 3n S 69741 EO V38V d'ns CEE L987/826 ial
+l NI l eLZ00y (417411 iNzNYamOal on 3n E 69h41 vuaLaYYVO VI SNaNIs-ansi).— 91 90EZ00£6 igi
+9 3 L 8991590 310€5/9 oj 3n S 69741 Iguvol 19 SvO98£ igil
+P. H L NS8/6D€1 v00ss68 OH an S 69944 L VANIdYId). — 19 85ZS8€
+n C l NS9/69Q TLL8869 o an S 69741. ZE SN9 IVIHISNGNI 10dÍ) — 1d S6v910€6 igi
+h g l S8//69Q SOVESLZ sol. go l 60441 El S3ayl 19 68858£ El
+M, Le) L S711690 Es 9Zp94 sal ao l 69441 La) CONJ 19 L8vSg€ igi
+Li A É NS//69Q LOESSLZ sol ao i 89p4t La IvaLSan) 19 L6SEL/Z6) El
+Li 9 l Sr1469Q 8010157 ou 3n S 69741 Li Mixtayol) 10 LLSS8e
+Mi X L Sv1/60Q 11241721 o 3n S 69741 9 xory) 19 Covi1826)
+Z Li L Ny8/69Q tO0c/v/8l IBAYAS D Ouvdv xOloasans) on an s 69441 z vguoaNY) 19 6082/8926
+MA) sl i Sy/169Q ZOECtLL sol. do E 69741 i 1NO4 130 vòvId) —zd OVPS8E
+B: 3 l 8989/6090 ES0ES/9 iNanydmOal on 3n S 6994L IIVNOIOYN VuaLaYyvol  s9 CL8ZE0ES
+M A i Sv1/69Q LOLOvSZ sol go i 69y41 LL vssvgsosl. 19 EOPSSE
+1 d l SS1/699 2022554. ou 3n S 69PLL Z VNOUO) 19 11958€
+z El L SS4/69€ VLVISZL on 1n S 69741 E VAN N8) 19) 999S8E
+NN 1 L S88/59€ 082818 ou an S 69y4I Z ans3uvnl 19 zsroeseej —
+J hi L 8314690 SOVESLZ o 3n S 69r41 8L VOHOdINS VONONIAY) — AY) L0658€
+J I L 8514/8690 LOVESLL o an S 69pLL L sagul.  D S3858€
+9 3 L NS8:59Q LL0SS68 C3di003.8. òOLS3sgas).— on an S 69441 z VANIgU3d) 19 LS9SERZ6
+1 El L 8911690 E42141 op am s 89hLL 61 VAM nal 19 Z89S8£
+M d I Sv1469Q SO92P94 Qu 3n S 89y41 Es siauol 19 SCSSRE
+B) f L 8899/6590 ZS0ES/9 ou 3n S S9rZi IFIVNOIOYN Vg3l3guvyol xo LL8ZE0£6
+M J L Sy1160€ 909279Z o 3n S 89941 9 siguol 19 QESS8E
+y e) L NS//69Q BOESSLL o 3n S S9v4L y£ SIN9 IVIXISNQNI 109/.— 14 1091426
+hi El i NH4/69Q 81c6PvL oj 3 E 897411 Zh Ssauagavy). 0 0E8S8E
+v MA L NS//59G 106/50Z o S 69941 ££ SINO IMHLSNONI 1OdÍ) — 1d E9SE1/Z6
+IN X 9 460007 OVLteLL sol ao L 69741 1N93NO9S30) ga 882100€6 El
+r hi L Nr//69Q 6eZ6rpL o mm El 69941 VIVA 30 vg3LIYNvOl 80 veLzzogel igi
+1 3 L 8544690) GObESLZ aj 3n El 69741. 0Z VQUOdINS VONONIAYIÍ — AY 16sc99z6) ES
+a i L N99/690 Ll 48669 on 3n S 89741 LE SN9 IVIUISNQN) 10dÍ).— 1d LS9E1425)
+M r L Sv11690 9091784 Ee) Mieio) L 69741 € 1NO3 I Ja vóvId) za ZPPSRE
+y Z) L NS4/69Q1 LOSSSEL o 3n S 6974. t AN3A 130 NVIyd VO d) za 66658£
+NN Li É Sv1/699 LOSZy4L sol 89 i 69pLL É 1NQ4V13g vòVvIdj) za LErSgE
+II Le) L 8858/5690 SE9196€ ol an S 89p4L Savdi. 19 911€9826
+1 X L 8511690 SOPESLL o 3n S 69pLL € ESE) Me) 48eseel
+Ll d L 858.694 Z08ZS18 cj 3n S 69941 El omassosl 10 18108628)
+a) A n L 8884690 Z0vy586 3QU3A VNOZJ).— on 3n El 69711 V83L3YUVO VI SNONIs-onsl.— 91 S0E100€6
+8 Z L S96/690 LOrrS86 SINgAYaInDa) on 3n S 69v41 VeaIINYYO VI SNONI sons). — 51 VOELO0ES gi
+1 i L S84/69Q 041744 o an S 69441 ££ VONOdINS VONONIAY) — Avi 91658£ gi
+P) Y L S59/69Q 6S0€5/9 o 3n S 69741 IMIVNOIYN vuJrayuvol 89 SLSZEGES) El
+1 E) : 8842690 VOPESL/ o) 2n S 69v4L L VNOT3O8vel 19 Ssssge€ igi
+X El i 469000: 1008 sol. qo l 69h4L veSvuyosl.— oi 8ESS8€ gi
+9 X 0 Y80001, 1417717 o 1n S 89741 1N3NOd TVI8LSNQNI — 51 LPZ400€6 gi
+1 i L 85/4590 LLPESLA o an S 69741, E23 VQUOdINS VONONIAVI — AV LL6S8€ El
+9 n L 8891694 9G0ES/9 o 3n S 69r4L IIVNOIOYN VuaLaNYvo)  y0 SL8ZE0ES —
+3 3 Z S91/690 LOr0y94 L'N DUVd veNVd i 0, 69741 8 vssvuyogs).— 10 8994:0€6 ez
+M J L Nv6/69Q 10/6106 g'uor9asgns). o am E 69741 ZS vdOunN3a) AV o995egzS)
+9 hi) L NS8/69Q 8105568 €3 din03,8, èOLSasgOsj). on 3n S S9n1L 9 1010) 9 IS9SESCS LE)
+JOU09 15:G OpunGeSt JOnU09 M6:Q 18undi. oe4e9 op dixvoNI OUEld Sueimeyl. — eeoveg Prosa) g$aupe aj ENodj eneidi 2essal reisodipos (ELDIU) OLSLUAN 18189 UONÍ 8j6is edue.ejoyj. uemqui. ml
+
