@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25053"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/benaventdesegria/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-14"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 234
+paraules: 294
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,9 @@ JUNTA DE GOVERN LOCAL
 Components:Raúl Sales Pujol, Antoni Carré Cuadrat i Àngela Sales i Batallé.
 
 Regidors invitats: Rosa Caselles Mir, Montserrat Bosch Pascual, Ferran Accensi Torres, Antoni Català Solé i Josep Maria Palau i Llovera
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2023-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15768877) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9095296) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2015-08-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6150216) | False |
