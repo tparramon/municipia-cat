@@ -1,12 +1,9 @@
-# El domini de producció és municipia.cat. El subdomini del projecte
-# (`municipia-cat.pages.dev`) i els desplegaments de preview continuen existint,
-# però qui arribi per aquí va al domini: dues adreces per al mateix contingut
-# divideixen els enllaços i les estadístiques, i el `canonical` només pot
-# apuntar a una.
-https://municipia-cat.pages.dev/*    https://municipia.cat/:splat    301
-
-# `www` tampoc no és una segona adreça: és un redirecte al vèrtex.
-https://www.municipia.cat/*    https://municipia.cat/:splat    301
-
 # La web és una SPA: qualsevol ruta que no sigui un fitxer el pinta el Vue.
 /*    /index.html   200
+
+# Aquí no hi ha redirectes de domini. Cloudflare Pages només accepta regles per
+# camí (`Domain-level redirects: ❌` a la doc de redirects): una línia com
+# `https://www.municipia.cat/* https://municipia.cat/:splat 301` es desa però no
+# s'aplica mai, i el visitant rep el contingut igualment. Els redirectes de
+# `www` i del subdomini del projecte viuen a la zona, no al repositori:
+# vegeu `docs/domini.md`.
