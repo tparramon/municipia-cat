@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25043"
 titol: "DECRET 2024-0127 [decret esmena convocatòria ple]"
 url: "https://valldeboi.eadministracio.cat/preview-document/6fc0a8ef-2848-4290-beaf-0f62059e90b4"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJukfT3gjL_qng49VK1---VEWt_W0Lf0foFtyddesojsCxfZOBqvUFQ9mPH1YSxmHm2xBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqSFJd6oqIwh5X6F4f9EEFqsIZKztPhXvSKnz2dPM8PKtM87OygbpqOao3wdAwOiWGxBcahb6P1Bdm4H3A-xDMwOFvEBoAWD0IKRIYQPtb_R6sNHOqjV3ULoJ9w9Tnq8UG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 2
 paraules: 502
 extraccio: "text-natiu"

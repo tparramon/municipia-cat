@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25043"
 titol: "Ordenança Fiscal núm. 2 Reguladora de la Taxa per l&#039;ús de la Sala Polivalent"
 url: "https://valldeboi.eadministracio.cat/preview-document/1a724cf7-2d7c-4aae-bfd7-520eed8c9a31"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvIzXydC9G7K6rNPEi7GAddR9qqLC6DfK4gscV-58o8JhDFTHbqVPSJVk6LQaeqYrGxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkLLRBVzoJiZjA4eY4CKHQhP8wcHEQJzHsE4e_Ilxs_-33Om4mY5c5E98tQSZ1zqQmxBcahb6P1Bdm4H3A-xDMwOFvEBoAWD0IKRIYQPtb_R6sNHOqjV3ULoJ9w9Tnq8UG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 6
 paraules: 1232
 extraccio: "text-natiu"
