@@ -1,0 +1,32 @@
+# Graf de fonts de Pobla de Segur (Pallars Jussà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: La web municipal és lapobladesegur.cat (el directori encara diu pobladesegur.cat); el portal de l'AOC també té actes i ordenances.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "25171"
+nom: "Pobla de Segur"
+comarca: "Pallars Jussà"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/pobla-de-segur"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.lapobladesegur.cat"
+    nota: "La web municipal és lapobladesegur.cat (el directori encara diu pobladesegur.cat); el portal de l'AOC també té actes i ordenances."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.lapobladesegur.cat/ca/informacio-oficial/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Informació oficial: el hub on pengen ordenances, actes i decrets."

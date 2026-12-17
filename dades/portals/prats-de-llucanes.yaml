@@ -1,0 +1,46 @@
+# Graf de fonts de Prats de Lluçanès (Lluçanès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: WordPress amb una secció de transparència pròpia molt completa.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "08171"
+nom: "Prats de Lluçanès"
+comarca: "Lluçanès"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/prats-de-llucanes"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://pratsdellucanes.cat"
+    nota: "WordPress amb una secció de transparència pròpia molt completa."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://pratsdellucanes.cat/ordenances-reglaments-i-preus-publics/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances, reglaments i preus públics."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://pratsdellucanes.cat/ple-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://pratsdellucanes.cat/junta-de-govern-local/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de la Junta de Govern Local."

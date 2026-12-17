@@ -1,0 +1,53 @@
+# Graf de fonts de Lliçà d'Amunt (Vallès Oriental).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: Joomla amb gestor de documents propi (/media/repository/documents_oficials).
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "08107"
+nom: "Lliçà d'Amunt"
+comarca: "Vallès Oriental"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/llica-d-amunt"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.llicamunt.cat"
+    nota: "Joomla amb gestor de documents propi (/media/repository/documents_oficials)."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.llicamunt.cat/seu-electronica/informacio-oficial/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances fiscals."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.llicamunt.cat/seu-electronica/informacio-oficial/ordenances-generals-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances generals i reglaments."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.llicamunt.cat/seu-electronica/informacio-oficial/actes-del-ple-municipal-/plens-municipals-2015-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple 2015-2024; el descobridor automàtic hi va comptar 219 documents."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.llicamunt.cat/seu-electronica/informacio-oficial/actes-de-la-junta-de-govern-local"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de la Junta de Govern Local."

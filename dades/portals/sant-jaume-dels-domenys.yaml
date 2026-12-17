@@ -1,0 +1,46 @@
+# Graf de fonts de Sant Jaume dels Domenys (Baix Penedès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: Web ASP.NET amb pàgines .aspx; la transparència completa és a espublico.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "43137"
+nom: "Sant Jaume dels Domenys"
+comarca: "Baix Penedès"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/sant-jaume-dels-domenys"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.santjaumedelsdomenys.cat"
+    nota: "Web ASP.NET amb pàgines .aspx; la transparència completa és a espublico."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santjaumedelsdomenys.cat/ordenances-fiscals.aspx"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances fiscals."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santjaumedelsdomenys.cat/ordenances.aspx"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances i reglaments."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santjaumedelsdomenys.cat/edictes-bans-anuncis.aspx"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Edictes, bans i anuncis."

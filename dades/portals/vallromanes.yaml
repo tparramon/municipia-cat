@@ -1,0 +1,46 @@
+# Graf de fonts de Vallromanes (Vallès Oriental).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: Web pròpia amb seccions de normativa i ple; el portal de l'AOC no hi té documents.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "08296"
+nom: "Vallromanes"
+comarca: "Vallès Oriental"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/vallromanes"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.vallromanes.cat"
+    nota: "Web pròpia amb seccions de normativa i ple; el portal de l'AOC no hi té documents."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vallromanes.cat/ajuntament/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances fiscals."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vallromanes.cat/ajuntament/normativa/ordenances-generals--reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances generals i reglaments."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vallromanes.cat/ajuntament/19-ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple."

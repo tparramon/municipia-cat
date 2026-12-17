@@ -1,0 +1,737 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5698e2"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "25013"
+titol: "20240215_PLANOLS EXP-584328 &#8211; MT signat (1)"
+url: "https://ajuntamentalfarras.cat/wp-content/uploads/2024/03/20240215_PLANOLS-EXP-584328-MT-signat-1.pdf"
+data: "2024-03-11"
+pdf: "https://ajuntamentalfarras.cat/wp-content/uploads/2024/03/20240215_PLANOLS-EXP-584328-MT-signat-1.pdf"
+pagines: 11
+paraules: 1772
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+- Es - nf,
+ES
+
+La. ivars de No
+
+"1
+
+PETICIONARI SIGNATURA
+MUNTATGI:S AJUNTAMENT D'ALFARRÀS
+e N my
+muy
+uJ/ i (z1. S.L.
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL
+ALFARRÀS
+PROJECTE
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N: 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 443,77 IN 10/2023 1:25.000
+PLÀNOL REFERÈNCIA NÚM. PLANOL
+SITUACIÓ EXP—584328—MT
+
+ITER:2028045
+
+1
+
+<!-- pàgina 2 -->
+
+ACTUACIÓ
+
+PETICIONARI
+
+MI) MUNTATCIES AJUNTAMENT D'ALFARRÀS
+
+ISANIEL ...
+
+LÍNIES D'ALTA I BAIXA TENSIÓ
+
+TERME MUNICIPAL
+ALFARRÀS
+
+PROJECTE
+
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413
+
+PER NOU SUBMINISTRAMENT DE
+
+445,77 RV
+
+SIGNATURA
+
+PLÀNOL
+EMPLAÇAMENT
+
+DATA ESCALA
+10/2023 1:5.000
+REFERÈNCIA NÚM. PLÀNOL
+
+EXP—5845328—MT 2
+
+<!-- pàgina 3 -->
+
+T.M. D'ALFARRÀS
+
+DI
+
+LI L Il 1
+EE i
+——
+S 41 43 45
+
+Carrer de Sant Sebastià
+
+530—32
+
+54 36
+38 40 42 44 46 48 — 50
+
+Línia subt. MT en projecte
+RH5Z1 2x(3x1X240) Al 18/30 RV
+Rasa Mixta (tubulars formigonats)
+
+Línia subt. MT en projecte 7 L- SA 15 —
+RHSZI 2x(3x1x240) Al 18/30 IV Lia mt ME eu projecte ,
+4 tubulars formigonats de X160 mmÍ) RHSZI 2x(3x1x240) Al 18/30 IV Carrer Ronda Su — ÀJ
+Rasa Mixta (tubulars secs) VA ss — — — — un
+- - ) VU) h — Canal dE Pinyana
+11 Ll a ——
+NN 9 M———— ———
+N— ÒÒÒ TT  OMs, Renda Cr —— Nou CT NP 112413 de 400 EVA
+Línia subt. MT en projecte arrer Nonco 24 2LP Telecomanades en projecte
+RH5Z1 2x(3x1x240) Al 18/30 EV - I — -
+directament enterrada - — — u-
+—— III Z
+9
+G— s A
+LX
+SS Empalmaments MT N QS
+FS a Efectuar per EDRD ) ú cen
+Samer de Ta, — MuntatgelD t.l. Retibat V Gual Calçad Total
+I 8gona LL — Tipus / SECCIÓ CABLE 51 ge GE : 7 51 Rases oi (ma) TO 2 a )
+RI Al Línia subt. MT en projecte - - - - m m m
+N RHSZI 2x(3x1x240) Al 18/30 XV Subt. IRH5Z1 3x1x240 Al 520 Terra
+Línia subterrània 25 RV / amb tubulars d'acer de (250 mm Subt. IRH5Z1 3x1x240 Al 3 Panot 230 230
+existent "ALGERRI" / gel per Encreuament de Canal Asfalt 20 20
+a CT LE01237 2 Panot Esp.
+/ TOTAL CABLE 520 3 Total 2350 20 250
+- / Línia subterrània 25 RV PETICIONARI SIGNATURA
+/ este ALTRE MUNTATCIES AJUNTAMENT D'ALFARRÀS MR
+/ a CT 103308 CAI .
+7 SAI - E I. S.L. ha N
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL VAN
+ALFARRÀS j oa—
+— — — Nova línia 25 RV RH5Z1 3x1x240 Al 18/30 RV PROJECTE / NI
+— — — Línia subterrània 25 RV a Abandonar LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+o Línia subterrània 25 RV existent CENTRE DE TRANSFORMACIÓ N' 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 445,// RV 10/2023 1:1.000
+(SN —0Nou centre de transformació / el
+PLÀNOL REFERÈNCIA NÚM. PLÀNOL
+PLANTA GENERAL EXP—584528—MT 3
+
+<!-- pàgina 4 -->
+
+L/25
+ALGERRI . es
+CT LE01237 OO pom
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+DD
+mm ——- CT 103308
+ESQUEMA UNIFILAR PREVIST
+L/25
+ALGERRI . es
+CT LE01237 OO bmommm ms
+I
+I
+DA
+RH5Z1 3 1x24 aL 18/50 RV I
+J,2€ RI l Eu
+LI
+12413 RI s 0 17
+2LP I
+le:
+a 40
+RH5Z 1x240 LL 1 vl
+Vaoit n
+I
+mmmmms CT 103308
+PETICIONARI SIGNATURA
+Es MUNTAITCIES AJUNTAMENT D'ALFARRÀS ig
+SAIIÈI à
+la Eres N
+J/ m Em S.l.. 3 N
+: L
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL DN
+ALFARRÀS a—
+PROJECTE / NI
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 445,// MN 10/2023 as
+PLANOL REFERÈNCIA NÚM. PLÀNOL
+ESQUEMA UNIFILAR DE LA XARXA ELÈCTRICA EXP—584528—MT 4
+
+<!-- pàgina 5 -->
+
+CABINA CGM.3-2LP
+Ampliables - Telecomanades
+
+17 21 39
+
+ar ex
+a Th
+
+7
+
+a
+
+I
+4 do--
+
+LÍNIA RH5Z1 3x1X240 Al 18/30
+L/ALGUAIRE a CT LE01237
+
+LÍNIA RH5Z1 3x1x240 Al 18/30
+L/ALGUAIRE a CT 103308
+
+RV
+
+RV
+
+l PONT RHSZI 3x1x150 Al 18/30 RV
+
+er S I
+
+I
+400 RVA
+
+25/0.420 IV
+
+3x2x240--1x240 Al
+
+illl
+
+S1 S2 S5 S4
+
+ARMARI DE DISTRIBUCIÓ 400V
+
+MUNTATCIES
+
+£ SAI.
+
+LÍNIES D'ALTA I BAIXA TENSIÓ
+
+PETICIONARI
+AJUNTAMENT D'ALFARRÀS
+
+TERME MUNICIPAL
+ALFARRÀS
+
+PROJECTE
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+
+CENTRE DE TRANSFORMACIÓ N' 112413
+PER NOU SUBMINISTRAMENT DE 445,// MN
+
+SIGNATURA
+
+PLÀNOL
+
+ESQUEMA UNIFILAR DEL CT N' 112415
+
+or
+DATA ESCALA
+10/2023 —
+REFERÈNCIA NÚM. PLÀNOL
+EXP—5845328—MT 5
+
+<!-- pàgina 6 -->
+
+454
+
+QQ i l CO Q
+
+ALÇAT PRINCIPAL
+
+e55
+
+—
+
+ri
+
+VA
+
+SIM
+
+ANSNSSN
+
+4.46
+
+4.28
+
+2.
+
+20
+
+0.37
+
+CABINA CGM.3-2LP
+
+Ampliables
+Telecomandades
+
+OD
+
+2.30
+
+LA
+
+Trafo
+400 EVA
+
+QBT
+UNESA AC-4
+
+el
+
+III MA III MA
+
+pà
+
+0.90 0.90 147
+
+o
+N
+o
+
+0.44
+
+El
+
+e.38
+
+VISTA LATERAL
+ESQUERRA
+
+VISTA LATERAL
+DRETA
+
+NOTES:
+Es col-locarà un cartell indicatiu (un d'interior i un d'exterior) amb número de centre transformació 112413
+
+L'enllumenat interior del CT serà l'homologat per Edistribución Redes Digitales SLU
+
+CENTRE PREFABRICAT TIPUS PFU—4 ORMAZABAL
+
+PETICIONARI SIGNATURA
+
+AJUNTAMENT D ALFARRÀS
+
+sl MUNTATGES ALFARR) A,
+SAIIZI. S.L.
+
+NN i
+
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL
+
+ALFARRÀS
+PROJECTE NI
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 443,77 IN 10/2023 1:50
+PLANOL REFERÈNCIA NÚM. PLÀNOL
+DETALLS CONSTRUCTIUS DEL CT N' 112413 EXP—584328-MT 6
+
+<!-- pàgina 7 -->
+
+DETALL ASSENTAMENT DE CT
+
+PREFABRICAT
+
+ÇTTTTETITCTTTT EI CIT ETT TT ITITT ET TS
+Es o 1 o —IiII
+
+Losa de hormigón (requerido si la resistencia del suelo
+es inferior a 1 hg/cm")
+
+Capa de arena de nivelación
+
+Longitud de excavación
+
+Profundidad de excavación
+
+ANICIOUJU m
+
+Espesor de la capa de arena
+
+Dimensiones de la excavación (en mm)
+
+pfu-3 pfu-4 pfu-5 pfu-7
+Longitud (a) 4080 5260 6880 8880
+Resistencia del suelo 5 1 hg/em: s 560
+P : lA
+hofungidad de excavación (B) Resistencia del suelo € 1 hg/cm" — 600
+- del d (o Resistencia del suelo 5 1 Rg/em: 100
+spesor de la capa de arena (c Resistencia del suelo € 1 hg/em" 30—50
+
+PETICIONARI SIGNATURA
+MUNTATGIES AJUNTAMENT D'ALFARRÀS
+SAl-I:I
+u3/ m Em S.l..
+
+LÍNIES D'ALTA I BAIXA TENSIÓ
+
+TERME MUNICIPAL
+ALFARRÀS
+
+PROJECTE
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413
+
+DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 4435,//7 RV 10/2023 ———
+PLÀNOL REFERÈNCIA NÚM. PLANOL
+DETALL ASSENTAMENT DEL CT N' 112413 EXP—584328—MT 7
+
+<!-- pàgina 8 -->
+
+TRANSFORMADOR
+
+CABINES
+
+1
+
+REIXA PROTECCIÓ
+
+QUADRE B.T.
+FERRATGES VARIS
+
+CABLE PAT NEUTRE
+
+ANELLA INTERIOR CT :
+Cu 50 mm AILLAT
+
+CABLE Cu 50 mm
+
+(demo mm mm FF
+
+PIQUES
+SUFICIENTS PER A
+RECTANGLE 8x5 m OBTENIR 57 N
+
+PROFUNDITAT 0,5 m
+
+Configuració Electrode:
+
+5/32
+ELECTRODE PRINCIPAL
+CABLE Cu 50 mm. :
+V
+E
+N
+PIQUES— J 3
+Configuració Electrode: -
+50—25/5/42
+PETICIONARI SIGNATURA
+
+£ EH AJUNTAMENT D'ALFARRÀS N
+SAÍFÍZI. ... N
+
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL
+
+ALFARRÀS (sas
+PROJECTE / J
+LÍNIA SUBTERRÀNIA DE 25 IV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 443,77 IAV 10/2023 a
+PLÀNOL REFERÈNCIA NÚM. PLÀNOL
+DETALLS DE LA POSADA A TERRA DEL CT N' 112413 EXP—584328—MT 8
+
+<!-- pàgina 9 -->
+
+RASES SEGONS NIP—LSMI
+
+2 CIRCUITS M.T. A LA VORERA
+
+VEURE ACABATS SUPERFICIALS
+
+CINTA DE PE
+
+CAPES DE TERRA COMPAC.
+
+CADA 15 cm. 953 PROCTOR
+
+MODIFICAT
+
+PLAQUES DE PE
+
+90
+
+RH5Z1 35x1x240 Al 18/30 RV
+SORRA
+
+30
+
+40
+
+sLl
+
+RASA MIXTA 2C MT £ 2C BT (ENCREUAMENT)
+
+2 CIRCUITS M.T. A LA CALÇADA (ENCREUAMENT)
+
+VEURE ACABATS SUPERFICIALS
+
+CINTA DE PE
+
+CAPES DE TERRA COMPAC.
+CADA 15 cm. 953 PROCTOR
+MODIFICAT
+
+28
+
+10)
+
+FORMIGÓ EN MASSA H—100
+
+120
+
+TUB 9160 PE
+
+50
+
+RH5Z1 3x1x240 Al 18/30 RV È
+
+RASA MIXTA 2C MT
+
+- 1C BT EN VORERA
+
+VEURE ACABATS SUPERFICIALS
+
+CINTA DE PE
+
+CAPES DE TERRA COMPAC.
+CADA 15 cm. 953 PROCTOR
+MODIFICAT
+
+VEURE ACABATS SUPERFICIALS
+
+28
+
+101
+
+FORMIGÓ EN MASSA H—100
+
+TUB 6160 PE
+XZ1 3x1x240--1x150 Al
+
+TUB 6200 PE É
+RH5Z1 3x1x240 Al 18/30 IV È
+
+50
+
+120
+
+CINTA DE PE diç
+CAPES DE TERRA COMPAC.
+CADA 15 em. 9536 PROCTOR
+MODIFICAT
+
+60
+
+PLAQUES DE PE
+
+90
+
+SORRA
+
+TUB 6200 PE
+
+40
+
+RHSZ1 3xix240 Al 18/30 VV (NO/:
+
+MUNTAIGIES
+GAl: L: I. S.L.
+
+LÍNIES D'ALTA I BAIXA TENSIÓ
+
+AJUNTAMENT D'ALFARRÀS
+
+PETICIONARI
+
+TERME MUNICIPAL
+ALFARRÀS
+
+PROJECTE
+
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N"
+
+SIGNATURA
+
+112415
+
+PER NOU SUBMINISTRAMENT DE 445,// IN
+
+PLÀNOL
+DETALLS CONTRUCTIUS DE LES RASES
+
+NN
+DATA ESCALA
+10/2023 1:25
+REFERÈNCIA NÚM. PLÀNOL
+EXP—5845328—MT 9
+
+<!-- pàgina 10 -->
+
+DETALL ENCREUAMENT CANAL DE PINYANA
+SECCIÓ TRANSVERSAL
+
+UPN 100
+ANCORADA A LLOSA DEL PONT
+
+TUB EXTERIOR D'ACER O
+FERRO GALVANITZAT DE 2509x35
+TUB INTERIOR DE PE—AD DE 20096
+CABLE RH5SZ1 3x1x240 Al 18/30 RV
+
+NIVELL AIGUA
+
+PETICIONARI SIGNATURA
+Es MUNTAITCIES AJUNTAMENT D'ALFARRÀS La
+SAIIÈI à
+mu N
+J/ m Em S.l.. 3 N
+t sl
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL 4.4) AN
+ALFARRÀS a—
+PROJECTE / i
+LÍNIA SUBTERRANIA DE 25 RV A NOU
+CENTRE DE TRANSFORMACIÓ N' 112413 DATA ESCALA
+PER NOU SUBMINISTRAMENT DE 443,77 RN 10/2023 ss
+PLANOL REFERÈNCIA NÚM. PLÀNOL
+DETALL ENCREUAMENT CANAL DE PINYANA EXP—584528—MT 10
+
+<!-- pàgina 11 -->
+
+CLAVEGUERAM
+
+A F
+
+has —————— pel
+
+Tub Zi60mm PE ,
+
+EN a
+
+CABLES TELECOMUNICACIONS
+
+D
+
+Cable MT
+
+Empalmament
+
+LD Cable
+
+telecomunicacions
+
+LL
+
+a Sorra
+
+300x150xd40
+
+GAS
+AP: ALTA PRESSIÓ 24 BARS
+MP: MITJA PRESSIÓ £ 4 BARS
+Zona prohibida BP: BAIXA PRESSIÓ £ 4 BARS
+— Empalmament -
+(1
+Q J) :
+Cable MT 3
+CEIC CIU LI Totxo massís
+telecomunicacions Las - GAS — -— - "i
+/
+e ' 4,
+la
+
+——,
+
+Cable d'energia
+
+Zona prohibida
+
+AIGUA
+
+Empalmament
+
+t Amb protecció suplementària £30 cm d'amplada
+
+ALTRES CABLES D'ENERGIA D'ALTRES DISTRIBUIDORS
+
+Cable MT
+
+Canonada
+d'aigua
+
+QUAN
+
+Tub de ferro Gi5Omm
+
+Empalmament sa
+CO) HT IT ET MT 0 ae—————mN t
+Ma, Pd
+FERROCARRIL
+— -
+—
+8 PETICIONARI SIGNATURA
+FE MUNTATCIES AJUNTAMENT D'ALFARRÀS
+DA e AICIzI
+my
+u3/ mm Em S.l..
+LÍNIES D'ALTA I BAIXA TENSIÓ TERME MUNICIPAL
+i ALFARRÀS
+
+PROJECTE
+
+Cable MT
+
+LÍNIA SUBTERRÀNIA DE 25 RV A NOU
+
+CENTRE DE TRANSFORMACIÓ N' 112413
+PER NOU SUBMINISTRAMENT DE 445,// IN
+
+PLÀNOL
+DETALLS D'ENCREUAMENTS AMB ALTRES SERVEIS
+
+EXP—584528—MT
+
+DATA ESCALA
+10/2023 (cotes en metres)
+REFERÈNCIA NÚM. PLÀNOL
+
+11
+

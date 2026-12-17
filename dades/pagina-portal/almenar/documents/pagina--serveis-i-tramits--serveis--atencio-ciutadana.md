@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "25021"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/almenar/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 400
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Vila, 10 | Almenar | 973-770013 | 973-770449 | P2502100G | Segrià | 8103320002 | Lleida | 8002550006 | N | 2025 | 3369 | 2 | 6.647 |  | Municipis | 25126 | tots els dies de 8h-15h | N | SI | 329 | D | Almenar | ajuntament@almenar.cat | ajuntament@almenar.cat | [enllaç](http://www.almenar.cat) | Balaguer | Balaguer | almenarencs | Almenar | Lleida | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=2502150006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=297893.284&lat=4630216.6036) | [enllaç](https://goo.gl/maps/ivNj4g82eadFQkws9) |  | Benvolguda Alcaldessa Presidenta | 2018-01-24 | Ajuntament d'Almenar | Ajuntament d'Almenar | L01250215 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.almenar.cat) | [enllaç](https://seu-e.cat/ca/web/almenar/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/almenar/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/2502150006) | [enllaç](http://www.almenar.cat/seu-electronica) | [enllaç](http://www.almenar.cat/ajuntament/anuncis-1) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/2459085) | Amb seguretat i publicació d'evidències | [enllaç](http://www.almenar.cat/municipi/planol) | [enllaç](http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veureDocument&codintExp=251479&fromPage=load) |  | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | NO | SÍ | SÍ | SÍ | NO | NO | [enllaç](https://representa.cat/representa/ciutada?codi=2502150006) | [enllaç](https://seu-e.cat/web/almenar/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) | [enllaç](https://seu-e.cat/ca/web/almenar/tramits-i-gestions/-/tramits/tramit/14398904) | [enllaç](https://seu-e.cat/ca/web/almenar/tramits-i-gestions/-/tramits/tramit/14398914) |

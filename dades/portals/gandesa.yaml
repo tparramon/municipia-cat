@@ -1,0 +1,46 @@
+# Graf de fonts de Gandesa (Terra Alta).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: WordPress amb un gestor de fitxers propi (/fitxers/<uuid>). També publica al catàleg de serveis de la Diputació (actio.dipta.cat).
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "43064"
+nom: "Gandesa"
+comarca: "Terra Alta"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/gandesa"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://gandesa.cat"
+    nota: "WordPress amb un gestor de fitxers propi (/fitxers/<uuid>). També publica al catàleg de serveis de la Diputació (actio.dipta.cat)."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://gandesa.cat/informacio-oficial/ordenances-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances i reglaments."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://gandesa.cat/informacio-oficial/ple"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://gandesa.cat/informacio-oficial/decrets"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Decrets i resolucions."
