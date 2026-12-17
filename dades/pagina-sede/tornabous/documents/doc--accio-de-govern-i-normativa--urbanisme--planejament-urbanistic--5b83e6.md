@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "Contingut_Avanç"
 url: "https://tornabous.eadministracio.cat/preview-document/13e00b8e-9d41-492b-a2a9-39170d22904e"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsgl4e9msUrXfIO69XDYTYOJy8QRfliG8MnvvswzqPZ1W3Szn7FeJ330TbeuxpFRwWxBcahb6P1Bdm4H3A-xDMxwpQcaVltORRUgzAKO6YVPg_yvBgrs2db4LpJudBbOlkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnzhuk1ACeEiqDH-SVlOFbM4B6f3kPRNSicB7uAy6UNW2WDfCr5kg3Bnkf6eec2F3WxBcahb6P1Bdm4H3A-xDMwS40yZCPzB-bljoDmB9t07_-ezfmib0IHGiJZgq9VlFC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 522
 extraccio: "text-natiu"
