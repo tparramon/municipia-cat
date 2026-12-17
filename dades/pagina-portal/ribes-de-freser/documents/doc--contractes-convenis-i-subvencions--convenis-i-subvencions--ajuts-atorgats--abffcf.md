@@ -1,0 +1,49 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--abffcf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+municipi: "17145"
+titol: "AJUTS ATORGATS 2017"
+url: "https://seu-e.cat/documents/28164/0/AJUTS+ATORGATS+2017.pdf/c068c5f3-a78a-48f3-b9de-ca0a7ff4150b"
+data: "2017"
+pdf: "https://seu-e.cat/documents/28164/0/AJUTS+ATORGATS+2017.pdf/c068c5f3-a78a-48f3-b9de-ca0a7ff4150b"
+pagines: 2
+paraules: 210
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**Pro.**||**Eco.**||**Descripció partida pressupostària**|
+|---|---|---|---|---|
+||231||47200|ANTENCIONS BENEFIQUES I ASSISTENCIALS FAMILIES|
+||231||47201|FONS ASSISTENCIAL MATERIAL ESCOLAR|
+||320||48018|AMPA CEIP MARE DE DÉU DE NÚRIA|
+||320||48019|AMPA SES JOAN TRIADÚ|
+||320||48024|APORTACIÓ AMPA RAMON SURIÑACH|
+||321||48001|SUBVENCIÓ ESCOLA DE NEU -CEIP MARE DE DÉU DE NÚRIA|
+||321||48003|APORTACIÓ SIN JOAN TRIADÚ - SANT JORDI|
+||334||48002|SUBVENCIÓ ASSOCIACIÓ GOSSOS D'ATURA|
+||334||48004|SUBVENCIÓ ESBART DANSAIRE|
+||334||48005|SUBVENCIÓ AMICS DE LA SARDANA|
+||334||48007|SUBVENCIÓ GEGANTS RIBES|
+||334||48009|SUBVENCIÓ DIABLES|
+||334||48010|SUBVENCIÓ CORAL|
+||334||48012|SUBVENCIÓ BOMBERS VOLUNTARIS|
+||334||48013|SUBVENCIÓ ASSOCIACIÓ FOTOGRAFIA|
+||334||48014|SUBVENCIÓ ASSOCIACIÓ DE TEATRE|
+||338||48001|SUBVENCIÓ VEÏNS RIBES ALTES|
+||338||48003|SUBVENCIÓ VEÏNS NTRA SRA GRÀCIA|
+||338||48008|SUBVENCIÓ PATRONAT ST ANTONI|
+||341||48015|SUBVENCIÓ BASTIONS|
+||341||48020|SUBVENCIÓ RIBATANA FC|
+||929||48002|SUBVENCIÓ PROGAT|
+|||||**TOTAL AJUTS ATORGATS 2017**|
+
+<!-- pàgina 2 -->
+
+# **Obligacions reconegudes** 
+
+1.417,75 160,00 3.880,01 900,00 300,00 1.250,00 300,00 1.800,00 1.000,00 4.500,00 3.200,00 1.000,00 1.200,00 500,00 377,52 1.500,00 150,00 100,00 262,44 500,00 1.300,00 1.200,00 **<mark>26.797,72</mark>**
+
