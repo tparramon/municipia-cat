@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08031"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/calaf/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-12-11"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 284
+paraules: 295
 extraccio: "html"
 motor: "6"
 ---
@@ -38,6 +38,8 @@ Actes de 2026 - documents anonimitzats en la seva totalitat
 - [ACTA DE JUNTA DE GOVERN 2025-0011 [Acta sessió ordinària 19-110-2026]_Censurat](https://seu-e.cat/documents/741689/22260652/ACTA+DE+JUNTA+DE+GOVERN+2026-0011+%5BActa+sessi%C3%B3+ordin%C3%A0ria+19-10-2026%5D_Censurat.pdf/c27154a7-0346-4b13-90a6-2fb11d0d1854)
 
 - [ACTA DE JUNTA DE GOVERN 2025-0012 [Acta sessió extraòrdinaria 02-11-2025]_Censurat](https://seu-e.cat/documents/741689/22260652/ACTA+DE+JUNTA+DE+GOVERN+2026-0012+%5BActa+sessi%C3%B3+extraordin%C3%A0ria+2-11-2026%5D_Censurat.pdf/debe8460-c7d7-41a1-94b6-68a521c0b7b2)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0013 [Acta sessió ordinària 16-11-2026]_Censurat](https://seu-e.cat/documents/741689/22260652/ACTA+DE+JUNTA+DE+GOVERN+2026-0013+%5BActa+sessi%C3%B3+ordin%C3%A0ria+16-11-2026%5D_Censurat.pdf/7ec0a262-c9ba-44c1-bec6-4d9dc8eedacd)
 
 Actes de 2025 - documents anonimitzats en la seva totalitat
 
