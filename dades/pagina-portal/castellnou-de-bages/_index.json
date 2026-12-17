@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 49,
   "documents": 218,
-  "documents_text": 202,
+  "documents_text": 201,
   "sense_text": 86,
-  "errors": 13,
-  "paraules": 1114793,
+  "errors": 14,
+  "paraules": 1113005,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 47,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-06-10",
   "seccions_propies_amb_data": 14,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 5471
+  "pagines_pdf": 5469
  },
  "documents": [
   {
@@ -5469,17 +5469,12 @@
    "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 125)",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050526/BOPB_20050526_039_040.pdf&fd69f5d113e013ae8b65adb81df3aa0e11c351ab21b6555e3c7cf210621519e9",
    "data": "2005-05-26",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_05_20050526_BOPB_20050526_039_040.pdf",
+   "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/39571",
-   "paraules": 1788,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "0ae38e9aa3661100ff8c8df7a252b29c4ad1e5b383a0f194673142dbc04521cb",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33fa43.md"
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050526/BOPB_20050526_039_040.pdf&fd69f5d113e013ae8b65adb81df3aa0e11c351ab21b6555e3c7cf210621519e9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d1fa2f",
@@ -6240,5 +6235,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--e16b1c.md"
   }
  ],
- "pendents": 545
+ "pendents": 546
 }
