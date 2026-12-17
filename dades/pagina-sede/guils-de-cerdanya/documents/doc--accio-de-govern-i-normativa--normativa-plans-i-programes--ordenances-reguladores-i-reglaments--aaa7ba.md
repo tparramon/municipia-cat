@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Annex III_PAESC_UP_Vall cerdana_nov22"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/726643b1-f131-47c4-b56e-5697db964736"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrAXOfr3dZS9AdNIjlUmdWVqBDmzi7IayHFR84aOr8mtI1v3sXgECptOiMBfI--deWxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo3G79yNX57COXdC-7Md1seEMDAiXwFdzQG0jDBuvZILPOLgf3YHZgDb2mEYRoGFlWxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 12
 paraules: 3126
 extraccio: "text-natiu"
