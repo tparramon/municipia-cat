@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17118",
+  "nom": "Palamós i Sant Joan",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.palamos.cat",
+  "slug_portal": "palamos"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/palamos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2010-9deedf",
+   "titol": "Estatuts del Consorci Urbanístic pel Desenvolupament de l'Àrea Residencial Estratègica del Sector Roquetes SMU 09 — Aprovació definitiva i creació d'un ens — Anunci emès per INCASÒL, Institut Català del Sòl (BOPG 19)",
+   "data": "2010-01-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/01/20100129/BOPG_20100129_004_005.pdf&6dc6f0d840426b3003b93c593b7b84325439f73891539d2bf3632de4da680f59",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/01/20100129/BOPG_20100129_004_005.pdf&6dc6f0d840426b3003b93c593b7b84325439f73891539d2bf3632de4da680f59 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2010-8142ef",
+   "titol": "Estatuts del Consorci Urbanístic pel Desenvolupament de l'Àrea Residencial Estratègica del Sector Roquetes SMU 09",
+   "data": "2010-01-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/01/20100129/10025038.pdf&3c3acd3a3c47b086b3b415631549ed7635416ada05919e9c48c5b102fe12f5cf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/01/20100129/10025038.pdf&3c3acd3a3c47b086b3b415631549ed7635416ada05919e9c48c5b102fe12f5cf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2009-fb2161",
+   "titol": "Estatuts del Consorci Urbanístic pel Desenvolupament de l'Àrea Residencial Estratègica del Sector Roquetes SMU 09 — Aprovació inicial i creació d'un ens — Anunci emès per INCASÒL, Institut Català del Sòl (DOGC 5437)",
+   "data": "2009-08-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090806/09215092.pdf&185a3d219c343be9ae06e5a560c5d4b89fea2ab88406b7a92320728d8b57be10",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090806/09215092.pdf&185a3d219c343be9ae06e5a560c5d4b89fea2ab88406b7a92320728d8b57be10 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
