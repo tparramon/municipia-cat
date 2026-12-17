@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25211"
 titol: "Ordenança fiscal definitiva per al 2021 i següents de la Taxa reguladora de l&#039;accés a la piscina"
 url: "https://sudanell.eadministracio.cat/preview-document/559fd8c2-d977-475a-9998-bc9e2689a9ad"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiSVvyCAqU77xjAwq7nSxkiUtr3FfqYurf0oi6s7uGEwwyDrouYU4yzzpdt8yZisT2xBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnXSdzZT-jkcN73ExeE4JlM-D2R25EKUBspETeYcKsuVbhVBgWvJlTs5-WbNOoo-FmxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 970
 extraccio: "text-natiu"

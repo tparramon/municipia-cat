@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "MPOUM_LUQSA_planols informacio_SUDANELL_juliol 2020_firmat"
 url: "https://sudanell.eadministracio.cat/preview-document/c0f4f4c4-d893-43e4-9a72-373364f227cc"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJizynZY_NzzNrQS-f2dheVAG0hSGBZJvamlTM4Tq_G5hJ-LO4fSS57GJarjG_9h1U2xBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqaaotrLMUTRQVc4cAqsPp991dUmlpw3gNiEQNMdl5lszwFvEF-ARZRjgWnHryfeCGxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 2456
 extraccio: "text-natiu"

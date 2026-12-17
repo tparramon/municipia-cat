@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0009 [Resolució d&#039;Alcaldia - CORAL VILA VELLA DE SUDANELL G25766650]"
 url: "https://sudanell.eadministracio.cat/preview-document/2b11be80-31cc-4551-b3aa-435b912d7ef1"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjVdqY1inY1GHxW3sW9HlLxeTQaBvIYmHBsv4a0kreRk54kcPLG7VJxPA0SnYfansmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg58V1La8De2DzCroclADnvz2yXdihhx5n_67jnmW3XagOH0RD9M488OsKZc14hoRWxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 497
 extraccio: "text-natiu"

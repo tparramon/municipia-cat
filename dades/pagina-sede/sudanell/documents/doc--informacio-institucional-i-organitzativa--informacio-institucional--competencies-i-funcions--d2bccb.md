@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25211"
 titol: "DECRET 2019-0053 [20190521_Resolució_Resolució d&#039;Alcaldia - SUDANELL CLUB CICLISTA G25724030]"
 url: "https://sudanell.eadministracio.cat/preview-document/f5c986fc-f34a-48bc-b3c4-f957fc8fe6d1"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoqRX5VDxc09JTJGb8koRwnYoL2avgiR-SrNCopuwG7g-Lzv1fxLTjSqiUe_Gq-u6mxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgPcWq02TrAlH-NV-RAIk-oRvkWEG1Y-85nMdeGb7urAJtF8pvaltEE-F1ynQdWQb2xBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 538
 extraccio: "text-natiu"

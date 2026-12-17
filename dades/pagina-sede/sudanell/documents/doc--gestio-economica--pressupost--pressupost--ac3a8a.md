@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25211"
 titol: "2021-E-RC-1059 Comunicat_SM_a_presids_ens_locals_inf_21_2021.pdf"
 url: "https://sudanell.eadministracio.cat/preview-document/7bd714a4-d1f4-449f-b185-388204e86a27"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvblIRBOQH2SSOpyMMGzIOYjMhJtmbqTuXWwu3v4fEEcIJJuLjFlfZCCoARzikjN7mxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoBU_sz3YKzUX2rI94MJa7cNYHbuDBzZd8QKSEKukwV7VSWrlGg3bfN9j2X2Jel8TmxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 285
 extraccio: "text-natiu"
