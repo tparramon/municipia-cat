@@ -1,0 +1,4191 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--625888"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08007"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/27801/17105317/18.2-+JGL+14-05-2024_Anonimitzat.pdf/caed5bcd-79aa-4e0e-a045-bbc9382ca61d"
+pdf: "https://www.seu-e.cat/documents/27801/17105317/18.2-+JGL+14-05-2024_Anonimitzat.pdf/caed5bcd-79aa-4e0e-a045-bbc9382ca61d"
+pagines: 41
+paraules: 8620
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+TEXT ANONIMITZAT
+
+Ajuntament
+d'Arenys de Munt
+
+EXERCICI 2024
+
+ACTA NÚM. 18.
+
+Ala vila d'Areny
+es reuneixen pre
+
+, del dia catorze de maig de dos mil vint-i-quatre,
+ona de la Casa Consistorial, sota la presidència de l'alcalde
+president Sr. Josep Sanchez i Camps, els i les tinent d'alcalde Sra. Montserrat Batista i Alsina, Sr.
+Guiu Muns i Ro a, i Sr. Jordi Maimí i Girbal. Assistits de la secretària
+de l'Ajuntamen z i Munioz-Torrero, a l'objecte de celebrar sessió
+extraordinària, en primera convocatòria, de la Junta de Govern Local d'aquest Ajuntament i amb el
+quòrum suficien sa dita sessió. Assisteixen com a convidades la Sra. Maria
+Àngels Gros i Ar é.
+
+Oberta la sessió xplica que per acord del Ple de data 29/06/2023,
+aquest va deleg ocal efectuar el sorteig públic per la designació de les
+persones que han de formar part de les meses electorals. Per tant, la celebració d'aquesta Junta és
+obligatòria per t nt a la Llei Electoral i sortejar els membres de les meses per
+les eleccions qu ny de 2024.
+
+SORTEIG DELS FORMAR PART DE LES MESES PER A LES ELECCIONS AL
+PARLAMENT EU 024.
+
+Es procedeix a c
+Parlament Euro
+
+embres que constituiran les 11 Meses per a les eleccions al
+juny de 2024, a Arenys de Munt.
+
+Els membres de ant el sorteig, són els seguents:
+
+MUNICIPIO: ARENYS DE MUNT
+DISTRITO: 01 S
+NOMBRE DEL L
+DIRECCIÓN: RBLA FRANCESC MACIA 59
+
+IXA AJUNTAMENT
+
+PRESIDENTE - N
+Nombre:
+
+PRESIDENTE SU
+Nombre:
+
+A0505
+
+PRESIDENTE SU
+Nombre:
+
+EN LISTA: A0311
+
+<!-- pàgina 2 -->
+
+(CVE).
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SU
+Nombre
+
+N LISTA: A0468
+
+PRESIDENTE SU : A0455
+Nombre:
+
+PRESIDENTE SU TA: A0232
+Nombre:
+
+PRESIDENTE SU LISTA: A0534
+Nombre
+
+PRESIDENTE SU A: A0097
+Nombre:
+
+PRESIDENTE SU ORDEN LISTA: A0396
+
+Nombre:
+
+PRESIDENTE SU
+Nombre:
+
+N LISTA: A0152
+
+PRESIDENTE SU
+Nombre:
+
+DEN LISTA: A0237
+
+PRESIDENTE SU
+Nombre:
+
+N2 ORDEN LISTA: A0527
+
+PRESIDENTE SU
+Nombre:
+
+- N2 ORDEN LISTA: A0433
+
+PRESIDENTE SU
+Nombre:
+
+O - N2 ORDEN LISTA: A0112
+
+PRESIDENTE SU
+Nombre:
+
+- N2 ORDEN LISTA: A0030
+
+VOCAL PRIMER
+Nombre:
+
+i
+(o
+
+<!-- pàgina 3 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0184
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0314
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: A0017
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: A0305
+Nombre:
+
+VOCAL 12 SUPLENTE
+Nombre:
+
+NTO - N2 ORDEN LISTA: A0355
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: A0099
+Nombre:
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0226
+Nombre
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0249
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: A0494
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: A0332
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0189
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0583
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0435
+Nombre
+
+<!-- pàgina 4 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE DÉCIMO CUARTO - N2 ORDEN LISTA: A0502
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0475
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0015
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0173
+Nombre: EL
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: A0330
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: A0554
+Nombre: Z PENOS
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: A0463
+Nombre
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: A0537
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0011
+Nombre: ROUSAR
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0018
+Nombre: SSO
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: A0304
+Nombre:
+
+OLAU
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: A0088
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0170
+Nombre COMAS
+
+<!-- pàgina 5 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE DÉCIMO SEGUNDO - N2 ORDEN LISTA: A0431
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0182
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0360
+Nombre:
+
+AE DE de de dE dE dE de de dE de de dd dE dE de de dE de de dd dE dfE dd de dE de de dd ofe dE dd de dE de dfE de de 9fE dd afe 2fE dE dl 2fE de dE od de 2 dE dl 2 de dE de de dd dE dE dd de dE de de de de dfE dd de dE de dfE dE de dE dd de dE de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 001 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: B0499
+
+Nombre: RASCO
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0622
+Nombre: AS
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0593
+Nombre:
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: B0430
+Nombre:
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: B0225
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: B0295
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: B0084
+Nombre:
+
+PRESIDENTE SUPLENTE SÉPTIMO - N2 ORDEN LISTA: B0333
+Nombre:
+
+<!-- pàgina 6 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: B0476
+Nombre: EZ
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: B0127
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: B0714
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0054
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0094
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0706
+Nombre: R
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0038
+Nombre REZ
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0301
+Nombre: NEZ
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0243
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0437
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: B0293
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: B0597
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: B0484
+Nombre
+
+i
+
+<!-- pàgina 7 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: B0203
+Nombre: EZ
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0481
+Nombre:
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0022
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: B0683
+Nombre: STELLS
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: B0248
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0181
+Nombre:
+
+mM
+,
+vn
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0326
+Nombre
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0594
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0505
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0411
+
+Nombre: ORTIZ
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0049
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0715
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: B0298
+Nombre
+
+<!-- pàgina 8 -->
+
+3
+Ú
+6)
+Ll
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+La
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+MM
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+E 5)
+Li
+Ú
+6)
+Ll
+g
+Le)
+u
+FE)
+0
+3
+-
+o
+ha)
+LI
+1
+Li
+par
+Ú
+y
+ui
+EE)
+Ci
+3
+1
+g
+o
+6)
+re)
+Q
+Q
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+EE)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: B0478
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: B0251
+Nombre:
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: B0486
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0290
+Nombre: IGUEZ
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0313
+Nombre:
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: B0660
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: B0180
+Nombre
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0688
+Nombre: OY
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0428
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0169
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0047
+Nombre:
+
+DE de dE dE de dd dfE de 2Àe dfE dE de 2 ofe de dd de de ofe dfE de of dfe de de dfe ofe de afe ofe de ofe ofe de ofe dl ofe ofe ofe ofe de of ofe de ofe afe de ofe dl de od òfe de ade dl dE de dd ofe de ofe de de ofe òfE ofe dfe dl de ade ofe ofe de ofe de de ofe dfE de de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 002 MESA: U
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+<!-- pàgina 9 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE - N2 ORDEN LISTA: U0449
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: U0435
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0781
+Nombre:
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: U0237
+Nombre:
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: U0725
+Nombre:
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: U0734
+Nombre: CHEZ
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: U0668
+Nombre RON
+
+PRESIDENTE SUPLENTE SEPTIMO - N2 ORDEN LISTA: U0744
+Nombre:
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: U0287
+Nombre:
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: U0605
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: U0557
+Nombre: E
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: U0695
+Nombre:
+
+Ú
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: U0160
+Nombre
+
+qm.
+
+i
+
+<!-- pàgina 10 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE DÉCIMO TERCERO - N2 ORDEN LISTA: U0026
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: U0549
+Nombre: -PORTUGUES
+
+VOCAL PRIMERO - N2 ORDEN LISTA: U0084
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: U0506
+Nombre:
+
+P9)
+I
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0273
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: U0079
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: U0003
+Nombre
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: U0526
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: U0127
+Nombre:
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: U0288
+Nombre:
+
+i
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: U0202
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: U0214
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: U0489
+Nombre
+
+i
+
+10
+
+<!-- pàgina 11 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE DÉCIMO PRIMERO - N2 ORDEN LISTA: U0665
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: U0281
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: U0380
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: U0308
+Nombre:
+
+I
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: U0702
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: U0575
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0286
+
+Nombre i
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: U0613
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: U0295
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: U0224
+Nombre:
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: U0259
+
+VOCAL 22 SUPLENTE SÈPTIMO - N2 ORDEN LISTA: U0395
+Nombre: GAS
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: U0544
+Nombre LAZON
+
+11
+
+<!-- pàgina 12 -->
+
+Ajuntament
+d'Arenys de Munt
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: U0280
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: U0670
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: U0360
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: U0417
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: U0537
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: U0043
+Nombre: S
+
+De de dE de de dd dfE de dfe dl dE de 2 dE de de de de ofe dfE de dd dfe de de ofe ofe de afe ofe de ofe ofe de ofe dfe ofe dd ofe ofe de af ofe de ofe de de ofe dfE de od ofe de de dl dE de dd ofe de ofe de de ofe òfe ofe 2fe ofe de de dd ofe de ofe de de ofe dfE de de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 003 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: A0153
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0647
+Nombre: ES
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0149
+Nombre: ERRET
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: A0096
+Nombre:
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: A0540
+Nombre: AS
+
+12
+
+<!-- pàgina 13 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: A0236
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: A0032
+Nombre:
+
+PRESIDENTE SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0436
+Nombre:
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: A0042
+Nombre:
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: A0059
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: A0659
+Nombre: GOMEZ
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0278
+Nombre
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0334
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0488
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0097
+Nombre: RA
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0005
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0001
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0655
+Nombre RA DALI
+
+13
+
+<!-- pàgina 14 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: A0196
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: A0565
+Nombre: N
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: A0399
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: A0596
+Nombre:
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0487
+Nombre:
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0136
+Nombre: A
+
+,
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: A0559
+Nombre
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: A0030
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0361
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0013
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0561
+Nombre: RCIA ROSSELL
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0657
+Nombre: SIO
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0554
+Nombre
+
+14
+
+<!-- pàgina 15 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0665
+Nombre: A
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0482
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: A0244
+Nombre: TALLOPS
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: A0124
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: A0446
+Nombre: UER
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: A0240
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0117
+Nombre
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0723
+Nombre:
+
+)
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: A0508
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: A0128
+Nombre: Z
+
+I
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0354
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0416
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0681
+Nombre
+
+15
+
+<!-- pàgina 16 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE DÉCIMO CUARTO - N2 ORDEN LISTA: A0520
+Nombre:
+
+NE de dE de de de dE de de dE de de de dE de de de de ofe dE de de de de de ofe de de ade ofe de ofe de de ofe ofe de ofe ofe de de afe de de ofe de de ofe de de de ofe de he afe dE de dd ofe de ofe de de ofe dfe de dfe dE de de dd ofe de ofe de de ofe dE de de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 003 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: B0091
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0568
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0135
+
+Nombre: P lA GAVILAN
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: B0273
+Nombre: ES
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: B0575
+Nombre:
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: B0392
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: B0317
+
+PRESIDENTE SUPLENTE SÉPTIMO - N2 ORDEN LISTA: B0083
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: B0622
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: B0711
+
+16
+
+<!-- pàgina 17 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE DÉCIMO - N2 ORDEN LISTA: B0154
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0323
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0334
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0142
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0381
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0172
+Nombre: RRA
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0503
+Nombre
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0666
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: B0552
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: B0391
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: B0046
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: B0779
+Nombre:
+
+)
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0665
+Nombre
+
+17
+
+<!-- pàgina 18 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0671
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: B0873
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: B0143
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0454
+Nombre:
+
+I
+vn
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0741
+Nombre: H
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0214
+Nombre: NDEZ
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0322
+Nombre
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0092
+Nombre: MARESMA
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0786
+Nombre: A CANOSA
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0646
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: B0702
+Nombre: EZ
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: B0625
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: B0128
+Nombre ASTILLO
+
+18
+
+<!-- pàgina 19 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: B0860
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0743
+Nombre:
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0169
+Nombre: E
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: B0051
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: B0782
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0853
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0441
+Nombre
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0015
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0758
+Nombre:
+
+AE DE de de dE dE dE de de dE de de dd dE dE de de dl de dE dd dE dfE ofe de dE de dfe dE dE 9fE dd de dd de dfE de de 9fE dd afe dd dE 9fE 2fE de dl de afe dd dE dfE dE de dE de afe dd dE dE dd de dE de de de de dfE dd de 2fE de dfE dE de dE dd de dE de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 001 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE
+DIRECCIÓN: RBLA FRANCESC MACIÀ 66
+
+PRESIDENTE - N2 ORDEN LISTA: A0576
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0596
+Nombre: LAVELL
+
+19
+
+<!-- pàgina 20 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0389
+Nombre:
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: A0481
+Nombre:
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: A0370
+Nombre: CATALAN
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: A0367
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: A0273
+Nombre:
+
+PRESIDENTE SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0338
+Nombre: TE
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: A0320
+Nombre T
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: A0503
+Nombre: ORIO
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: A0486
+Nombre: S
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0464
+Nombre: RT
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0598
+Nombre: ITORRA
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0419
+Nombre: ROSA
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0163
+Nombre
+
+i
+m
+
+20
+
+<!-- pàgina 21 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0142
+Nombre:
+
+Z
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0022
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0518
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: A0006
+Nombre: BARRERA
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: A0299
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: A0376
+Nombre:
+
+,
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: A0048
+Nombre
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0229
+Nombre: AXARI
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0113
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: A0423
+ESQUINA
+
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: A0134
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0007
+Nombre: RA FERNANDEZ
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0166
+Nombre ARCIA
+
+21
+
+<!-- pàgina 22 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE DÉCIMO TERCERO - N2 ORDEN LISTA: A0013
+Nombre: RTINEZ
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0456
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0192
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0472
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0116
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: A0442
+Nombre:
+
+,
+-
+o
+P
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: A0602
+Nombre
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: A0169
+Nombre: ZA
+
+i
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: A0099
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0586
+Nombre: ESA
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0572
+Nombre:
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: A0141
+Nombre:
+
+m
+Ú
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: A0402
+Nombre U
+
+i
+
+22
+
+<!-- pàgina 23 -->
+
+Ajuntament
+d'Arenys de Munt
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+VOCAL 22 SUPLENTE DÉCIMO PRIMERO - N2 ORDEN LISTA: A0148
+Nombre: ZALEZ
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0579
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0343
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0461
+Nombre: NDEZ
+
+JE DE de de de dE dE de de dE de dE 2 dE dfE de de 2fE de dE dd dE dfE dd de dd de dE dd ofe dl dd de dd de dfE dd de 2fE od afe 2fE dE dfE 9fE de dE od afe 2 dE dfE dd de dl de de dd dE dE dd de dl de de dd de dfE dd de dd de dE dE de dE dd de dE de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 001 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE
+DIRECCIÓN: RBLA FRANCESC MACIÀ 66
+
+PRESIDENTE - N2 ORDEN LISTA: B0127
+
+Nombre: SANCHEZ
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0446
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0412
+Nombre:
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: B0448
+Nombre: SAS
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: B0011
+Nombre: ARRO
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: B0331
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: B0462
+Nombre:
+
+23
+
+<!-- pàgina 24 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE SÉPTIMO - N2 ORDEN LISTA: B0076
+Nombre: LETA
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: B0357
+Nombre:
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: B0461
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: B0574
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0081
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0324
+Nombre:
+
+,
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0565
+Nombre
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0371
+Nombre:
+
+I
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0164
+Nombre:
+
+AS
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0475
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0211
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: B0190
+Nombre: LVAT
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: B0326
+Nombre ZALEZ
+
+24
+
+<!-- pàgina 25 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: B0435
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: B0033
+Nombre:
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0521
+Nombre:
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0243
+Nombre:
+
+—
+I
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: B0337
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: B0504
+Nombre: OZ FERNANDEZ
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0530
+Nombre
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0441
+Nombre: ELLANS
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0105
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0077
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0084
+Nombre: A
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0373
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0410
+Nombre
+
+25
+
+<!-- pàgina 26 -->
+
+3
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+4
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+pr
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+E 5)
+Li
+Ú
+6)
+Ll
+g
+Le)
+u
+FE)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+par
+Ú
+y
+ui
+EE)
+Ci
+3
+1
+g
+o
+6)
+re)
+Q
+Q
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+EE)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: B0095
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: B0559
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: B0154
+Nombre:
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: B0255
+Nombre: LA
+
+I
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0360
+Nombre: EZ SARRA
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0073
+Nombre: NTIAGO
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: B0177
+Nombre
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: B0325
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0201
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0388
+Nombre: A
+
+I
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0173
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0389
+Nombre: UGH
+
+DE de dE de de dd dE de de dE dE de de ofe de de de de ofe dfe de de ofe de he dfe de de af ofe de ofe ofe de ofe ofe ofe ofe ofe de de afe ofe de ofe de de ofe dl de de dfe de de dd dE de dd ofe de ofe de de ofe òfE ofe dfe ofe de de 2fe ofe de ofe de de dd dE de de
+
+MUNICIPIO: ARENYS DE MUNT
+DISTRITO: 02 SECCIÓN: 001 MESA: C
+
+26
+
+<!-- pàgina 27 -->
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE DIRECCIÓN: RBLA FRANCESC MACIÀ 66 
+
+PRESIDENTE - Nº ORDEN LISTA: C0057 
+
+
+<!-- Start of picture text -->
+Nombre:<br>PRESIDENTE SUPLENTE PRIMERO - Nº ORDEN LISTA: C0418<br>Nombre:<br>PRESIDENTE SUPLENTE SEGUNDO - Nº ORDEN LISTA: C0258<br>Nombre: ODA<br>PRESIDENTE SUPLENTE TERCERO - Nº ORDEN LISTA: C0084<br>Nombre:<br>PRESIDENTE SUPLENTE CUARTO - Nº ORDEN LISTA: C0173<br>Nombre: R A<br>PRESIDENTE SUPLENTE QUINTO - Nº ORDEN LISTA: C0041<br>Nombre :<br>PRESIDENTE SUPLENTE SEXTO - Nº ORDEN LISTA: C0181<br>Nombre:<br>PRESIDENTE SUPLENTE SÉPTIMO - Nº ORDEN LISTA: C0216<br>Nombre:<br>PRESIDENTE SUPLENTE OCTAVO - Nº ORDEN LISTA: C0552<br>Nombre:<br>PRESIDENTE SUPLENTE NOVENO - Nº ORDEN LISTA: C0545<br>Nombre:<br>PRESIDENTE SUPLENTE DÉCIMO - Nº ORDEN LISTA: C0144<br>Nombre: GO<br>PRESIDENTE SUPLENTE DÉCIMO PRIMERO - Nº ORDEN LISTA: C0268<br>Nombre :<br><!-- End of picture text -->
+
+27
+
+<!-- pàgina 28 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE DÉCIMO SEGUNDO - N2 ORDEN LISTA: C0419
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: C0454
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: C0460
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: C0073
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0279
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0172
+Nombre: RRA
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: C0164
+Nombre
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: C0162
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: C0372
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: C0353
+Nombre:
+
+E
+
+I
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: C0137
+Nombre: ZDNIAROVA
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: C0466
+Nombre: BADELLA
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: C0538
+Nombre
+
+28
+
+<!-- pàgina 29 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE DÉCIMO - N2 ORDEN LISTA: C0136
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: C0394
+Nombre: -CONSUEGRA
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: C0086
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: C0355
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: C0231
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: C0440
+Nombre:
+
+,
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0235
+Nombre
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0528
+Nombre:
+
+)
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: C0360
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: C0507
+Nombre:
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: C0274
+Nombre: REGUI ALVAREZ
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: C0544
+Nombre: S DE
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: C0492
+Nombre VEDRA
+
+29
+
+<!-- pàgina 30 -->
+
+Ajuntament
+d'Arenys de Munt
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: C0422
+Nombre:
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: C0280
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: C0094
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: C0029
+Nombre: NDEZ
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: C0476
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: C0467
+Nombre: NDEZ
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: C0519
+Nombre EMI
+
+dE de de de 2 de dE de de dE de de de de dE de de 2fE de de de de dfe ofe de de de de he ofe dE ofe de 2fE de dfE de de dE od ofe ofe de dfE dE de dl de dfe of de 9fE ofe de dl de de dd ofe dfe dd de 2fE de de dd de dfe ofe de 2fe de dfe dl de dE dd de de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 002 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: A0083
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0269
+Nombre: AS CORT
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0221
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: A0457
+Nombre:
+
+30
+
+<!-- pàgina 31 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: A0067
+Nombre: 6)
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: A0424
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: A0536
+Nombre:
+
+PRESIDENTE SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0501
+Nombre: OS
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: A0213
+Nombre:
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: A0497
+Nombre: LA
+
+,
+C
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: A0288
+Nombre RRA
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0515
+Nombre: A
+
+I
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0242
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0454
+Nombre: NDEZ
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0484
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0097
+Nombre:
+
+—
+)
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0435
+Nombre RADO FRAILE
+
+31
+
+<!-- pàgina 32 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0370
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: A0168
+Nombre:
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: A0180
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: A0326
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: A0345
+Nombre:
+
+VOCAL 12 SUPLENTE SÈPTIMO - N2 ORDEN LISTA: A0443
+Nombre: ORADO
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0314
+Nombre Z
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: A0024
+Nombre:
+
+I
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: A0523
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0206
+Nombre: TS TEIXIDO
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0255
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: A0329
+Nombre:
+
+—
+—
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0344
+Nombre
+
+32
+
+<!-- pàgina 33 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0327
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0205
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0451
+Nombre: YAN
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: A0244
+Nombre:
+
+I
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: A0546
+Nombre: ULA PRADOS
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: A0189
+Nombre:
+
+i
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: A0034
+Nombre 0)
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: A0315
+Nombre:
+
+)
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: A0061
+Nombre:
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: A0463
+Nombre:
+
+RANO
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: A0297
+Nombre: POS
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: A0411
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: A0036
+Nombre
+
+33
+
+<!-- pàgina 34 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE DÉCIMO TERCERO - N2 ORDEN LISTA: A0004
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: A0227
+Nombre:
+
+AE dE de de de dE de de dE de de he de dE de de dE de de de de dfE ofe de dfe de de de ofe dE dE de dE de dfE de de dE od de 2 dE dfE dl de dE od de of de dfE dE de dE de de dd de dE ofe de dl de de de de ofe dd de dE de dfe dE de dE dd de de de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 002 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: B0260
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0061
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0561
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: B0541
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: B0309
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: B0489
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: B0356
+
+PRESIDENTE SUPLENTE SÉPTIMO - N2 ORDEN LISTA: B0463
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: B0117
+
+34
+
+<!-- pàgina 35 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: B0102
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: B0169
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0245
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0467
+Nombre: ETS
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0082
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0338
+Nombre: TERAS
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0164
+
+Nombre ISTA
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0522
+Nombre: LINA
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0129
+Nombre: LEZ
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: B0379
+Nombre: NDOUZ
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: B0276
+Nombre: OVA
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: B0073
+Nombre:
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: B0577
+Nombre:
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0121
+Nombre:
+
+35
+
+<!-- pàgina 36 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0008
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: B0574
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: B0058
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0380
+Nombre: RNANDEZ
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0402
+Nombre: S
+
+VOCAL 12 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0161
+Nombre: A GOMEZ
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0085
+Nombre LA
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0295
+Nombre: ALBALATE
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0189
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0339
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: B0544
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: B0254
+Nombre: RERO
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: B0408
+Nombre GUEZ
+
+36
+
+<!-- pàgina 37 -->
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: B0024
+Nombre: L
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: B0125
+Nombre:
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: B0216
+Nombre: N
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: B0030
+Nombre:
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: B0297
+Nombre: MEZ LIMON
+
+VOCAL 22 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: B0003
+Nombre: UTIA
+
+VOCAL 22 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: B0405
+Nombre
+
+VOCAL 22 SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: B0328
+Nombre: AR
+
+VOCAL 22 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: B0033
+Nombre:
+
+AE DE de de dE dE dE de de dE de de dd dE dE de de dl de dE dd dE dfE ofe de dE de dfe dE dE 9fE dd de dd de dfE de de 9fE dd afe dd dE 9fE 2fE de dl de afe dd dE dfE dE de dE de afe dd dE dE dd de dE de de de de dfE dd de 2fE de dfE dE de dE dd de dE de
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 002 MESA: C
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: C0610
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: C0240
+Nombre:
+
+37
+
+<!-- pàgina 38 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Es)
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0106
+Nombre:
+
+PRESIDENTE SUPLENTE TERCERO - N2 ORDEN LISTA: C0210
+Nombre:
+
+PRESIDENTE SUPLENTE CUARTO - N2 ORDEN LISTA: C0543
+Nombre:
+
+PRESIDENTE SUPLENTE QUINTO - N2 ORDEN LISTA: C0408
+Nombre:
+
+PRESIDENTE SUPLENTE SEXTO - N2 ORDEN LISTA: C0185
+Nombre:
+
+PRESIDENTE SUPLENTE SEPTIMO - N2 ORDEN LISTA: C0166
+Nombre: SAS
+
+PRESIDENTE SUPLENTE OCTAVO - N2 ORDEN LISTA: C0066
+Nombre
+
+PRESIDENTE SUPLENTE NOVENO - N2 ORDEN LISTA: C0417
+Nombre: E
+
+Ú
+
+PRESIDENTE SUPLENTE DECIMO - N2 ORDEN LISTA: C0063
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: C0450
+Nombre: DEZ
+
+PRESIDENTE SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: C0611
+Nombre: TEVEZ
+
+PRESIDENTE SUPLENTE DECIMO TERCERO - N2 ORDEN LISTA: C0514
+Nombre:
+
+PRESIDENTE SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: C0101
+Nombre
+
+i
+
+38
+
+<!-- pàgina 39 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL PRIMERO - N2 ORDEN LISTA: C0298
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0308
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0294
+Nombre:
+
+VOCAL 12 SUPLENTE TERCERO - N2 ORDEN LISTA: C0510
+Nombre: O CONCHA
+
+VOCAL 12 SUPLENTE CUARTO - N2 ORDEN LISTA: C0383
+Nombre:
+
+VOCAL 12 SUPLENTE QUINTO - N2 ORDEN LISTA: C0342
+Nombre: Z JARABA
+
+VOCAL 12 SUPLENTE SEXTO - N2 ORDEN LISTA: C0115
+Nombre
+
+VOCAL 12 SUPLENTE SEPTIMO - N2 ORDEN LISTA: C0547
+Nombre: STELLS
+
+VOCAL 12 SUPLENTE OCTAVO - N2 ORDEN LISTA: C0582
+Nombre:
+
+VOCAL 12 SUPLENTE NOVENO - N2 ORDEN LISTA: C0224
+Nombre:
+
+VOCAL 12 SUPLENTE DECIMO - N2 ORDEN LISTA: C0347
+Nombre: NA
+
+VOCAL 12 SUPLENTE DECIMO PRIMERO - N2 ORDEN LISTA: C0351
+Nombre: E
+
+)
+
+VOCAL 12 SUPLENTE DECIMO SEGUNDO - N2 ORDEN LISTA: C0452
+Nombre RTINEZ
+
+39
+
+<!-- pàgina 40 -->
+
+Ú
+6)
+El
+g
+ue)
+y
+FE)
+0
+LI
+-
+Lu
+o
+Del
+8)
+dú
+6)
+A
+vs
+"di
+uU
+o
+ri
+1
+Ú
+i
+49)
+o
+6)
+-
+3
+Ú
+Li
+Mu
+LA
+ui
+uU
+ps)
+Li
+Ú
+6)
+Ll
+g
+ue)
+u
+pe)
+0
+3
+cl
+o
+ha)
+LI
+1
+Li
+pr
+Ú
+y
+ui
+rs)
+Ci
+3
+1
+g
+o
+6)
+LD
+Q
+Qu
+Ll
+Lu
+Es)
+ú
+Fi
+"i
+8)
+A
+ps)
+g
+Lu
+EE)
+2
+ú
+Ú
+La
+1
+1
+Ú
+El)
+
+Document signat electrònicament.
+
+Ajuntament
+d'Arenys de Munt
+
+VOCAL 12 SUPLENTE DÉCIMO TERCERO - N2 ORDEN LISTA: C0571
+Nombre: L
+
+VOCAL 12 SUPLENTE DECIMO CUARTO - N2 ORDEN LISTA: C0013
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: C0455
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0370
+Nombre: OL
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0536
+Nombre:
+
+VOCAL 22 SUPLENTE TERCERO - N2 ORDEN LISTA: C0411
+Nombre:
+
+VOCAL 22 SUPLENTE CUARTO - N2 ORDEN LISTA: C0078
+Nombre
+
+VOCAL 22 SUPLENTE QUINTO - N2 ORDEN LISTA: C0064
+Nombre:
+
+VOCAL 22 SUPLENTE SEXTO - N2 ORDEN LISTA: C0079
+Nombre:
+
+VOCAL 22 SUPLENTE SEPTIMO - N2 ORDEN LISTA: C0039
+Nombre: CIA
+
+VOCAL 22 SUPLENTE OCTAVO - N2 ORDEN LISTA: C0309
+Nombre:
+
+VOCAL 22 SUPLENTE NOVENO - N2 ORDEN LISTA: C0094
+Nombre: GORDON
+
+VOCAL 22 SUPLENTE DECIMO - N2 ORDEN LISTA: C0327
+Nombre MER
+
+40
+
+<!-- pàgina 41 -->
+
+VOCAL 2º SUPLENTE DÉCIMO PRIMERO - Nº ORDEN LISTA: C0100 Nombre: VOCAL 2º SUPLENTE DÉCIMO SEGUNDO - Nº ORDEN LISTA: C0196 Nombre: VOCAL 2º SUPLENTE DÉCIMO TERCERO - Nº ORDEN LISTA: C0453 Nombre: VOCAL 2º SUPLENTE DÉCIMO CUARTO - Nº ORDEN LISTA: C0299 Nombre: 
+
+I no havent-hi altres assumptes que tractar, l’alcaldia presidència aixeca la sessió, donant per acabada la mateixa, essent les catorze hores i onze minuts, de la qual cosa jo, el secretari, CERTIFICO. 
+
+, T=Alcalde, OU=Treballador públic de O D.2.5.4.97=VATES-P0800700G, O=Ajuntament d'Arenys de Munt, C=ES Data: 27/6/2024 15:32:45 
+
+.2.5.4 97=VATES-P0800700G, O=Ajuntament d'Arenys de Munt, C=ES Data: 27/6/2024 14:17:33 41
+
