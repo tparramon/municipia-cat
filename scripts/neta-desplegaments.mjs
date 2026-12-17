@@ -18,8 +18,9 @@
 //   2. El que el projecte marca com a canònic: és el que serveix el domini.
 //   3. Els que tenen un domini propi associat: el mateix Cloudflare no els deixa
 //      tocar. Els *preview* (`<hash>.municipia-14b.pages.dev`) també surten amb
-//      un alias, però és el seu subdomini de sempre, no un domini: aquests sí
-//      que s'esborren.
+//      un alias, però és el seu subdomini de sempre, no un domini: aquests
+//      s'esborren amb `force`, que és el que Cloudflare demana per un
+//      desplegament amb àlies (error 8000035 si no s'hi passa).
 
 const API = 'https://api.cloudflare.com/client/v4'
 
@@ -115,7 +116,10 @@ for (const d of esborrar) {
     continue
   }
   try {
-    await crida(`/accounts/${compte}/pages/projects/${projecte}/deployments/${d.id}`, 'DELETE')
+    await crida(
+      `/accounts/${compte}/pages/projects/${projecte}/deployments/${d.id}?force=true`,
+      'DELETE'
+    )
     fets += 1
   } catch (error) {
     // Un desplegament que Cloudflare no deixa esborrar no ha de tombar la
