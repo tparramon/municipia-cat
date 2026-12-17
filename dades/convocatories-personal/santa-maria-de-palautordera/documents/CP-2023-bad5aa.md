@@ -1,0 +1,55 @@
+---
+id: "CP-2023-bad5aa"
+tipus: "convocatories-personal"
+municipi: "08259"
+titol: "2 places de Tècnic auxiliar de biblioteca — Convocatòria (DOGC 8848)"
+data: "2023-02-06"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951052&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951052&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "d9185ea6a07d4929"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13786899"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8848 - 6.2.2023 
+
+CVE-DOGC-A-23031145-2023 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SANTA MARIA DE PALAUTORDERA** 
+
+**EDICTE sobre extracte de convocatòria del concurs de mèrits per cobrir dues places de tècnic/a auxiliar de biblioteca de l'oferta pública d'estabilització de l'Ajuntament de Santa Maria de Palautordera.** 
+
+Edicte pel que es fa públic que en el Butlletí Oficial de la Província de Barcelona de data 15 de desembre de 2022 es van publicar íntegrament les bases que regulen la convocatòria del concurs de mèrits del torn lliure, per a la cobertura de dues places vacants de tècnic/a auxiliar biblioteca, subgrup C1, de la plantilla de personal laboral de l'Ajuntament de Santa Maria de Palautordera, corresponent a l'oferta pública d'estabilització de 2022. 
+
+Segons allò establert a la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat a l'ocupació pública i a l'article 55b) del Decret 214/90, de 30 de juliol, aquesta Alcaldia, per resolució, ha procedit a la convocatòria per a la provisió de l'esmentada plaça. 
+
+Durant el termini de deu dies hàbils, comptats a partir de l'endemà de la publicació d'aquest anunci en el Diari Oficial de la Generalitat de Catalunya, els aspirants podran presentar les instàncies per a participar en el procés selectiu. 
+
+Santa Maria de Palautordera, 31 de gener de 2023 
+
+Jordi Xena Ibáñez 
+
+Alcalde 
+
+(23.031.145) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
