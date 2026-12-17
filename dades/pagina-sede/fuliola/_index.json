@@ -1265,22 +1265,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a)."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--05c984",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1317,6 +1301,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c266c6.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 1
