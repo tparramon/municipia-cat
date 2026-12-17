@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Anunci BOPG aprovació definitiva de l&#039;Ordenança General de Subvencions de l&#039;Ajuntament del Port de la Selva"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/9f73480b-6a9f-4df4-aa6c-3deabae63c2b"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhWbSLgagt4lejEZDyUIHDO8idZ51MXukrZu7dB8qVlV9mj4rQ4Tp8ObtmIZtV0YD2xBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnNayFrcAdQ0ZgO4YWjgDiz1Q4fOV14-U3NtRpLjrnke7fMfIGQzyiUxWEIlhwMJ12xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 8
 paraules: 3810
 extraccio: "text-natiu"

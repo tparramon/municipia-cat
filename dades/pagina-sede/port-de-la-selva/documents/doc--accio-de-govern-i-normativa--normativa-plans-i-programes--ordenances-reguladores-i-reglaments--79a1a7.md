@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "calendari-fiscal-exercici-2022"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/b6c5d750-b002-4ac1-b7b6-4c7d8150600c"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn5gJfWxJz7QfbobzaxmpjzbpJKfg3IPe6fxUj6i7OpgWmW7cesx_VVrutO84pU0UGxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkCsmUPtvsqTtOKiM9SdEDM_4pD6dbLQF2pRwoACeYa2MMopXnckOOa6ldv0yrOaxmxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 204
 extraccio: "text-natiu"

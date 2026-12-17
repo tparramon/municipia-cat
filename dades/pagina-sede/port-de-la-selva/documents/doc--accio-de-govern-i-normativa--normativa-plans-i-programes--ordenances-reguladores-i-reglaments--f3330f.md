@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Pla Local de Joventut del Port de la Selva"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/bd7c7e51-80c1-49f9-9cf6-f1f8c23d200c"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs6FAX2sIatDBsymubtjfI-_xUure1d4DJ2yZCClkCo8-a9IBvGjuafmI7jrFbLVN2xBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs_eHLhlf2dPRpcNvET3MOdHo76l8ji0pwVidlTnyaJlCHuXjsT1aba1UIOFzm-sF2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 98
 paraules: 29420
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17140"
 titol: "ANUNCIS OFICIALS 2023-0099 [Anunci - Acord d&#039;aprovació provisional de la modificació de l&#039;OF núm. 1 - IBI urbana]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/2147ed1f-4bdf-4419-8ba2-d2bc971d6f9c"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqk9OnCFueEfBT-oI3uChNL-zhYvoRNYdgplhyxNAVSU0PGq6b8r6d64eSpnX6EtTGxBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhSpsK_nrxFjvjrwbHkdU8MGwolnJrxIr08gHqqZdcRIs6npY4HQEHy7yl3S0DNLW2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 300
 extraccio: "text-natiu"

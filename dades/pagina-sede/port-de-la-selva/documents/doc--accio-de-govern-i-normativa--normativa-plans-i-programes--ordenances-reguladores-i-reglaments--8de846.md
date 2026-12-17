@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Participació Ciutadana. Accessibilitat."
 url: "https://elportdelaselva.eadministracio.cat/preview-document/f0c97a90-3d22-4819-83c0-2ce50a5134a8"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs5U3IjFtD6bE8p375ay_-hCYxhtwn9hiIzHD7IaZWuwJ-_Glxa5cExbvaqX5PsH_2xBcahb6P1Bdm4H3A-xDMyRHIki298RbHTmE5jT4KuqyKaO1ZKMT9nHA-tYQvxiqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhgvMVAN661zHCl4C4HT_sH27Rbk1VgbRz3OKiZFkA35fOfUM1krw06dvZDollL54mxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 20
 extraccio: "text-natiu"

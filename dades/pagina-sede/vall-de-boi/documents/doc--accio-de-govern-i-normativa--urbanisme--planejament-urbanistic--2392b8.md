@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25043"
 titol: "PBE-POLI BARRUERA_DEFINITIU_signat"
 url: "https://valldeboi.eadministracio.cat/preview-document/eb2c5b4f-6918-45c5-8b10-a99aa86e7e75"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsiBU1R9JNVQxxx47689qR5qJDYhCWNI6zA2IRZri0G2nAifY82wjtJiE4MPhUDYtGxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiI7NxPpecniRs1n54NLTqD7E9GYd5HMEdFgopizGQ5aOeH7sTCX_f5GMUlTDYS6kmxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 507
 paraules: 277079
 extraccio: "mixt"
