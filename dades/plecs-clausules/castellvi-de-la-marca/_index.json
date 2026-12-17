@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08065",
+  "nom": "Castellví de la Marca",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.castellvidelamarca.cat",
+  "slug_portal": "castellvidelamarca"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/castellvidelamarca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2014-87e296",
+   "titol": "Plec de clàusules administratives generals de contractació aplicables als contractes de serveis, de subministraments, d'obres i instal·lacions, de concessió d'obra publica, a altres contractes administratius i als privats",
+   "data": "2014-12-17",
+   "url": "https://cido.diba.cat/contractacio/3617117",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=672112&type=01&language=ca_ES",
+   "fitxer": "documents/PC-2014-87e296.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "3584369ffc9e014f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-e7892a",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2002-12-14",
+   "url": "https://cido.diba.cat/contractacio/2050451",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021104_BOPB_20021104_026_026.pdf",
+   "fitxer": "documents/PC-2002-e7892a.md",
+   "pagines": 1,
+   "paraules": 1219,
+   "sha256": "200af92e548beb33",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
