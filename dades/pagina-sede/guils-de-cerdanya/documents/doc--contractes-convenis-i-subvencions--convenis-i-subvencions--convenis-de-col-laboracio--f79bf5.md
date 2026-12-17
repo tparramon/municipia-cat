@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17082"
 titol: "DECRET 2024-0239 [DECRET NOMENAMENT DPD AJUNTAMENT DE GUILS DE CERDANYA]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/209385a2-6eb4-47c5-9da5-176dec75fed1"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmPvGjMS5lr2rZFZ1L8v6fy4wkSQdjR7WaGCxHgg7rNH3Lb3JHepyj7J4pnwZB6BYGxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnOn426bFumcLYP1YcuytOuJRHXyTR9Q0R7RVCTmvWdGXGJt7x3Ps7NEnrIkzLralGxBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
 pagines: 3
 paraules: 1152
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "DOCUMENT MP-4 - DILIGENCIAT"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/c33238b5-517b-4cae-b538-452bd3378078"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhAxAhaVOTtMLA_FF6gXligehdd-87J5Rfs4M38kRT_a8qXI3pVq2edGzCawb9CSG2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpD8ZM9afCDf767b0YyxYUt3EpasukFfdYeIagcgbvmvOpkTj-cni-Fu-n0Kvl3WxWxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 101
 paraules: 19531
 extraccio: "text-natiu"

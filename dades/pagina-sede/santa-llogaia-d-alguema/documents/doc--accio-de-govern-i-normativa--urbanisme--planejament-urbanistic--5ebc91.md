@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "2022-031 CONJUNT PLANOLS MODIFICAT 2023_6_26 signat diguilenciat"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/926e864d-14a5-415c-8aed-c9102a00b60b"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqEEz7SITYeki31V4TG8udATDT39SLj7IshExEKoKPuUC8Z5Yf-QkutLpINiDHKCY2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_k87DelV55cFvB0KWcqvCaZDyLeZkJouYt0z1FzaL_vkP07j7qqVyNIDcGfMJ_ymxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 14
 paraules: 6810
 extraccio: "text-natiu"

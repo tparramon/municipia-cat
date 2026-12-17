@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Projecte obra civil control d&#039;accés de vehicles a Fontanera"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/6ef67148-da6c-4eb9-9385-f897a3bf4fe7"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrrVX7jpZPvXQ6x5te7w9YUhl1bF0d3IWg1Qr6lDEcEbCJH23dc_E6_wMC4MPbire2xBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpyU6m1hXIAcWSDmStPBQQxwCsvlBgv0TttH615kBy4sCRRr9SWII_Jirh5x8nRE2WxBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
 pagines: 109
 paraules: 51717
 extraccio: "mixt"
