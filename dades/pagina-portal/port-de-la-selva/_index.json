@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 9,
   "documents": 63,
-  "documents_text": 61,
+  "documents_text": 60,
   "sense_text": 126,
   "errors": 2,
   "paraules": 369194,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2025-04-29",
   "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 979
+  "pagines_pdf": 931
  },
  "documents": [
   {
@@ -2682,14 +2682,14 @@
    "url": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
    "data": "2016",
    "pdf": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17",
    "paraules": 20911,
    "pagines": 48,
    "extraccio": "text-natiu",
    "sha256": "c6505b47a4713e119f04af2b7ef092662d9e4b64986bd0e8b2439649ae948a84",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8262b3.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
@@ -3330,5 +3330,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
   }
  ],
- "pendents": 2
+ "pendents": 3
 }
