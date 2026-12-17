@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17118"
 titol: "14. Convocatòria Comissió d&#039;Estudi Ordenança mercats no sedentaris - Sessió 6 25-02-2025"
 url: "https://palamos.eadministracio.cat/preview-document/b7b40fc7-63f2-44ee-b651-8244184477e5"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhTYdZ9XfVP9jxCW7l0vm8ytlZZfCJ_oqC0Jzme85Srtbc2j8XqLaXA6MCMIbbi4lmxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrvduPCqcjqi8Gad2SXxBU109iUGtu5k7yz-HKo9xaVsS0x529azgD3JgQ8wP0JGLGxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 188
 extraccio: "text-natiu"

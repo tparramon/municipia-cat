@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "4.1. Model Estat de previsió de moviments i situació del deute A 31-12-2026"
 url: "https://palamos.eadministracio.cat/preview-document/54472a6d-ad53-4f80-b3c0-e6a3e703f336"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkVxxybkiM3_Yxd5B5cGSN2HtaCG8z_v0-AgX1SGJjePEKh-_X1kF24OKUnEKntKqWxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnnRDlwnBzyVG5-sypTy30nypRWgQY6yf2u6pNDJu9XO_kVbyhzjN5cjiMN8R6SbPWxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 972
 extraccio: "text-natiu"

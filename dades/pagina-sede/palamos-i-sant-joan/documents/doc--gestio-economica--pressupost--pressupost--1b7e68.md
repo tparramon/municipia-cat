@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "8. Proposta de Resolució PR/2025/6484 - GENÈRIC - Acord de Ple"
 url: "https://palamos.eadministracio.cat/preview-document/51733bbc-21ba-4c09-90c2-b44687e8b4bc"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrpY56J-108W3R1u_H-pogek2na5OvNme6Mf00J3P2K07-GQ35GExSjKGrHy7neQDGxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJukxlC4BtL14VBpTjwerloM47oHPueU8hlrOPILa8GSi0jqP7MXcnEBKLqVQ7gLOZ2xBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1126
 extraccio: "text-natiu"

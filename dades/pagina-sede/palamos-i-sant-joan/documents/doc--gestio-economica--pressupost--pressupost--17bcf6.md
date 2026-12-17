@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "7. Informe_CPE_Favorable amb observacions"
 url: "https://palamos.eadministracio.cat/preview-document/0eff3d9d-b310-4f24-aeba-980a45a0809c"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJivknDtC0oaDA3Bk9JQwZMkr6B3SzGtdo58_anQ8qvy04zgGRE7COyAVoPFqUvSsr2xBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqeiA1p63Y2SOD4AzTFm8Krgf6MOawEQawleIh0MpVMojxZxxzjqOwbTYr8xN9s5M2xBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 2406
 extraccio: "text-natiu"

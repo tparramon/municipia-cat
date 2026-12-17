@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.6.1.Informe rectificatiu per error material de l&#039;Informe economicofiancer"
 url: "https://palamos.eadministracio.cat/preview-document/76ae36ed-e4eb-45d5-98be-70ba8b4dcce9"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtg5rD4G1Q7XoN_A8RVRydedXlvEYg7t9Kx6U97ozWyHfYWkPamt2MQXgDCbNcLmj2xBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmK53H9dz4ctLoYLzczat4Yv4qFXQn2fmcExykQz31AAXNXAOGkkipJcPZAr-nzjuGxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 82
 extraccio: "text-natiu"

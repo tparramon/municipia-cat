@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.2.1 Annex de personal 2025"
 url: "https://palamos.eadministracio.cat/preview-document/dddf2864-01c3-46e9-bb6e-6f0482dc5f56"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsSCS4GOjz76cLszc-lpqBJ7c3115H_MIOuvpnmp5f4CLxJUjDHTq2O2OX2lcer44mxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgta2PoawiOo3jUrz6fEEQph1OMezrxenPNkKISVcOiPeb-gWCPkqrcVzgj9orMr82xBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 5567
 extraccio: "text-natiu"
