@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08146",
+  "nom": "Olesa de Bonesvalls",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "http://www.olesadebonesvalls.cat",
+  "slug_portal": "olesadebonesvalls"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "PC-2010-13e41d",
+   "titol": "Plecs de clàusules administratives generals de contractació d'Olesa de Bonesvalls, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als contractes de serveis i de subministraments, a altres contractes admini",
+   "data": "2010-07-21",
+   "url": "https://cido.diba.cat/contractacio/2359566",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_06_20100623_BOPB_20100623_078_079.pdf",
+   "fitxer": "documents/PC-2010-13e41d.md",
+   "pagines": 2,
+   "paraules": 2346,
+   "sha256": "698838fdd63a554c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-845ec7",
+   "titol": "Plec de clàusules administratives generals aplicables als constractes de consultoria i assistència, de serveis i de subministraments",
+   "data": "2002-10-07",
+   "url": "https://cido.diba.cat/contractacio/2034293",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_08_20020819_BOPB_20020819_026_026.pdf",
+   "fitxer": "documents/PC-2002-845ec7.md",
+   "pagines": 1,
+   "paraules": 1262,
+   "sha256": "fbc47598a565b9f2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-b739d5",
+   "titol": "Plec de clàusules administratives generals aplicables als constractes d'obres i instal·lacions",
+   "data": "2002-10-07",
+   "url": "https://cido.diba.cat/contractacio/2034294",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_08_20020819_BOPB_20020819_026_026.pdf",
+   "fitxer": "documents/PC-2002-b739d5.md",
+   "pagines": 1,
+   "paraules": 1262,
+   "sha256": "fbc47598a565b9f2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

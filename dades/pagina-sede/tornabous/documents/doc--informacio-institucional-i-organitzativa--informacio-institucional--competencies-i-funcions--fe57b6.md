@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25225"
 titol: "Declaracions activitats regidors"
 url: "https://tornabous.eadministracio.cat/preview-document/cde0c2f4-68c0-492b-bc3a-6bdd23b61956"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqrU3zrRE3fmOgIICOMWPIp1HQLm3CoWz9ON4lpwwJjDc0b9R001qUl36PFO-ZHrimxBcahb6P1Bdm4H3A-xDMwS40yZCPzB-bljoDmB9t07_-ezfmib0IHGiJZgq9VlFC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrU2TWFmzmAZzKGCg84oBBkchy9SEW1EyaTleVrc9TU_s0TIooWU4txTkZPxYCFyt2xBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
 pagines: 1
 paraules: 98
 extraccio: "text-natiu"

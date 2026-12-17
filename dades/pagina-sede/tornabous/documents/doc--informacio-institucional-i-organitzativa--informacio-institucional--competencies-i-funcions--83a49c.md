@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25225"
 titol: "Declaracions bens regidors"
 url: "https://tornabous.eadministracio.cat/preview-document/b12587dd-d380-4681-80a2-eb18593d0e21"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi89oqbX3eVf8NC47RWRfHDa3PNWbDwGE2kVHBvhhE4dEM30zRQ81adZjnmrOjkkCWxBcahb6P1Bdm4H3A-xDMwS40yZCPzB-bljoDmB9t07_-ezfmib0IHGiJZgq9VlFC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmUXBKstzOncluOxONtj_mD73klngWKYrWwvePYH2_3BcCx38IA8Yp1y8pKyaAsmKWxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
 pagines: 1
 paraules: 175
 extraccio: "text-natiu"
