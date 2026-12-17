@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "A) No hi ha al·legacions: Anuncio aprovació definitiva en el [BOP/Butlletí Informatiu local/DOGC]"
 url: "https://valldeboi.eadministracio.cat/preview-document/e1c0740f-9ae3-410d-8358-9391f84d0b0f"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkM0BwDtE52JZT_JRzofNCRvDmO7QVVEI_9hz5_1fy-lCTQ0oq1Is4izkefnEVohbWxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp2Ze7BrBtFaiv5U4slCB6_L-Kv2NVWJrGsxofbRbZ5dEp-qOxusFn8TwKpejAUF7mxBcahb6P1Bdm4H3A-xDMyjRF7g37Al2LhFyyPnqbJ-FLW80EFBacYDqN1uZE2IuIhjPSSSLkwCzW2eUwIEQBE.pdf"
 pagines: 43
 paraules: 14035
 extraccio: "text-natiu"

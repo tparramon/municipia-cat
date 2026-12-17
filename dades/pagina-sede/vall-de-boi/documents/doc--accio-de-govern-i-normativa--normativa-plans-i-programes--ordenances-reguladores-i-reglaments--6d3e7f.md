@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "Anunci d&#039;aprovació definitiva"
 url: "https://valldeboi.eadministracio.cat/preview-document/e1ae7253-3b6c-47ad-b665-34a46f65ef91"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnrIqr5DYxnBFphJ0YnknC2FMKfCLz45MPQ5JJIzITgKz4RK-v6O4yFa6Zj-5daWXWxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkKmsAfoH9-C_G1yaMZ3Qbk8dL-8b-WXam3j7nyqrRS3t8N2QBz62XHWy4LekEfc_2xBcahb6P1Bdm4H3A-xDMyjRF7g37Al2LhFyyPnqbJ-FLW80EFBacYDqN1uZE2IuIhjPSSSLkwCzW2eUwIEQBE.pdf"
 pagines: 10
 paraules: 3900
 extraccio: "text-natiu"
