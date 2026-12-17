@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-24"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 612
+paraules: 618
 extraccio: "html"
 motor: "6"
 ---
@@ -92,6 +92,8 @@ Certificats Junta de Govern Local 2026 - Acords
 [JGL-19: 30 d'octubre de 2026](https://seu-e.cat/documents/4198878/20186655/2026-10-30.pdf/af5d680b-1c87-4c4d-ae62-60b4e91f233d)
 
 [JGL-20: 20 de novembre de 2026](https://seu-e.cat/documents/4198878/20186655/2026-11-20.pdf/eda74399-c7a7-4873-8b18-b6ff6f9b84b4)
+
+[JGL-21: 04 de desembre de 2026](https://seu-e.cat/documents/4198878/20186655/2026-12-04.pdf/8a508232-6a51-48ef-ac3d-81095cf8409a)
 
 [En aquest enllaç podeu consultar les diferents Juntes de Govern Local exercici 2025](http://www.laroca.cat/ajuntament/informacio-oficial/junta-de-govern-local/juntes-de-govern-local-2025)
 

@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "08181"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-15"
+data: "2026-12-16"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
-paraules: 253
+paraules: 348
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,12 @@ Podeu accedir al document complet mitjançant l'enllaç de descàrrega proporcio
 - [Descarrega Resolució núm. 1517 de 17.07.2025 Esmena resol registre funcionaris habilitats Exp.168020M](https://seu-e.cat/documents/4198878/19708420/Resoluci%C3%B3+n%C3%BAm.+1517+de+17.07.2025+Esmena+resol+registre+funcionaris+habilitats+Exp.168020M/e257dfd7-217f-43aa-8bf2-0f04ff1ccbe8)
 
 - [Descarrega Resolució núm. 2196 de 08.10.2025 Registre funcionaris habilitats Exp. 168020](https://seu-e.cat/documents/4198878/19708420/Resoluci%C3%B3+n%C3%BAm.+2196+de+08.10.2025+Registre+funcionaris+habilitats+Exp.+168020/0296bfd5-2ebf-45b2-94fc-a5c4a5be30cd)
+
+| NOM | DATA_ALTA | DATA_BAIXA | ASSISTIR_INTERESSATS | EXPEDIR_COPIES_AUTENTIQUES |
+| --- | --- | --- | --- | --- |
+| MARIA ANGELES DELGADO ALBERICH | 2024-04-11T00:00:00 |  | SÍ | SÍ |
+| MARTA FONTCUBERTA BERENGUERAS | 2024-04-11T00:00:00 |  | SÍ | SÍ |
+| MIREIA RIERA GUARDIA | 2025-10-08T00:00:00 |  | SÍ | SÍ |
+| NÚRIA BORRELL LANCIS | 2024-04-11T00:00:00 |  | SÍ | SÍ |
+| REBECA GÓMEZ DÍAZ | 2025-07-14T00:00:00 |  | SÍ | SÍ |
+| TERESA CARBONELL PUIGDOLLERS | 2024-04-11T00:00:00 |  | SÍ | SÍ |

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparen
 data: "2026-12-15"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 375
+paraules: 660
 extraccio: "html"
 motor: "6"
 ---
@@ -26,3 +26,7 @@ El Nucli Antic és el nucli històric del municipi i on destaquen l’església 
 El Saió i el Coll del Guix són nuclis disseminats i formats per un conjunt de masos. Hi destaca l’església Santa Anna, del Saió. S’hi arriba per la BV-2233.
 
 La Mallola és una urbanització residencial situada al costat de la C-241. Realitza la festa major el primer cap de setmana de setembre.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ctra. de Valls, 57 -nucli urbà- | Santa Margarida de Montbui | 938034735 | 938052345 | P0825000C | Anoia | 8100690004 | Barcelona | 8000840003 | N | 2025 | 10631 | 2 | 277 |  | Municipis | 08710 | dill. a div. de 8-14,30 i de 17-20/ Dis. de 8 a 14 | N | AI | 316 | H | Santa Margarida de Montbui | ajuntament@montbui.cat | ajuntament@montbui.cat | [enllaç](http://www.montbui.cat) | Igualada | Igualada | montbuiencs | Santa Margarida de Montbui | Penedès | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0825080001) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=383955.9765&lat=4603396.0382) | [enllaç](https://goo.gl/maps/yyhg8nb7cH1JLe697) |  | Benvolgut Alcalde President | 2026-09-30 | Ajuntament de Santa Margarida de Montbui | Ajuntament de Santa Margarida de Montbui | L01082508 |

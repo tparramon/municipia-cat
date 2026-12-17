@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08181"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 727
+paraules: 787
 extraccio: "html"
 motor: "6"
 ---
@@ -87,3 +87,9 @@ Els grups polítics reben una aportació econòmica anual, les aportacions han e
 [RESOLUCIO ADO APORTACIÓ ANUAL ALS GRUPS MUNICIPALS - 4t EXERCICI 2023 i EXERCICI 2024](https://seu-e.cat/documents/4198878/21793631/2024.pdf/69c61d58-22d6-48a0-8f2e-ec106660c99e)
 
 * Aquesta informació s'actualitza cada vegada que hi ha un canvi susceptible de ser publicat.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15685627) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-09-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9068628) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2019-05-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6144642) | False |

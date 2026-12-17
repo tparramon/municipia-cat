@@ -6,10 +6,10 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08181"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-15"
+data: "2026-12-16"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 445
+paraules: 3118
 extraccio: "html"
 motor: "6"
 ---
@@ -48,3 +48,122 @@ motor: "6"
 | Resolució 1571 CONVOCATORIA SUBVENCIONS JOVENTUT 2026 | [PDF](https://seu-e.cat/documents/4198878/21867895/Resoluci%C3%B3+1571+CONVOCATORIA+SUBVENCIONS+JOVENTUT+2026.pdf/53f55a7b-2e47-4226-a1ef-b5dd4e99228c) | [PDF](https://seu-e.cat/documents/4198878/21868116/Anunci+BOPB+convocat%C3%B2ria+subvencions+joventut.pdf/65e1c104-14cf-431c-bd11-902600522f86) | [PDF](https://seu-e.cat/documents/4198878/21868255/Resoluci%C3%B3+1693+ampliaci%C3%B3+termini+JOVENTUT.pdf/0f91cc36-2d36-4b57-a1a1-b70dc7ec1ba4) | [PDF](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/920103) |
 | Resolució 1572 CONVOCATORIA SUBVENCIONS IGUALTAT | [PDF](https://seu-e.cat/documents/4198878/21867895/Resoluci%C3%B3+1572+CONVOCATORIA+SUBVENCIONS+IGUALTAT.pdf/4925100f-8518-4236-bbc5-87d9d5a4236a) | [PDF](https://seu-e.cat/documents/4198878/21868116/Anunci+BOPB+convocat%C3%B2ria+subvencions+igualtat.pdf/1f727425-5ee5-4684-9c1f-c4122473fa1f) | [PDF](https://seu-e.cat/documents/4198878/21868255/Resoluci%C3%B3+1692+ampliaci%C3%B3+termini+IGUALTAT.pdf/2243e3ab-d5fe-45c0-ae1f-b73982f2c0d5) | [PDF](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/920083) |
 | Resolució 1578 CONVOCATORIA SUBVENCIONS ACCIÓ SOCIAL | [PDF](https://seu-e.cat/documents/4198878/21867895/Resoluci%C3%B3+1578+CONVOCATORIA+SUBVENCIONS+ACCIO+SOCIAL.pdf/000d04a1-dd61-484e-b305-ff8b71c34c4c) | [PDF](https://seu-e.cat/documents/4198878/21868116/Anunci+BOPB+convocat%C3%B2ria+subvencions+acci%C3%B3+social.pdf/1bff716d-02cc-4c10-93c5-55d1f97ec418) | [PDF](https://seu-e.cat/documents/4198878/21868255/Resoluci%C3%B3+1706+ampliaci%C3%B3+termini+ACCI%C3%93+SOCIAL.pdf/b2173cd2-1bd4-4268-bccc-767680c20dd0) | [PDF](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/920323) |
+
+| RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
+| --- | --- | --- | --- | --- |
+| Beques per a activitats d'estiu, per a nens i joves del municipi 2026 | 2026-11-24T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21572790) | Beca | Resolt |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'acció social, any 2026 | 2026-07-24T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21988133) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit de cultura, any 2026 | 2026-07-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21980475) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'esports, any 2026 | 2026-07-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21980500) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit de joventut, any 2026 | 2026-07-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21980521) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'igualtat, any 2026 | 2026-07-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21980588) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'educació, any 2026 | 2026-07-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21980617) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de solidaritat, any 2026 | 2026-07-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21972817) | Subvenció | Termini tancat |
+| Premi Romà Planas i Miró de Memorials Populars 2026 | 2026-06-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21808027) | Premi | Termini tancat |
+| Ajuts de menjador escolar, curs 2026-2027 | 2026-06-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21770564) | Ajut | Termini tancat |
+| Beques pel suport a l'escolaritat, suport a les sortides educatives i de convivència escolar, d'activitats de lleure, activitats d'estiu i de transport escolar, curs 2026-2027 | 2026-05-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21572881) | Beca | Termini tancat |
+| Pla estratègic de subvencions | 2026-04-24T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21469887) | Subvenció | Pendent de convocatòria |
+| Beques pel suport a l'escolaritat, suport a les sortides educatives i de convivència escolar, d'activitats de lleure, activitats d'estiu i de transport escolar, curs 2025-2026 | 2025-12-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19326966) | Beca | Resolt |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'acció social, any 2025 | 2025-10-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19581344) | Subvenció | Resolt |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit de cultura, any 2025 | 2025-09-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19581324) | Subvenció | Resolt |
+| 4a Campanya de dinamització comercial 2025 "Compra i guanya a la Roca" | 2025-09-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19842339) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'igualtat, any 2025 | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19581194) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'esports, any 2025 | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19581255) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit d'educació, any 2025 | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19581303) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de solidaritat, any 2025 | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19600017) | Subvenció | Termini tancat |
+| Subvencions a projectes i activitats ciutadanes en l'àmbit de joventut, any 2025 | 2025-06-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19180513) | Subvenció | Termini tancat |
+| Premi Romà Planas i Miró de Memorials Populars 2025 | 2025-05-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19534152) | Premi | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit d'educació, any 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17576119) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de joventut, any 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601090) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de solidaritat, any 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601166) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes a desenvolupar en l'àmbit d'igualtat per a l'exercici 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601227) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció social, any 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601246) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de cultura, any 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601276) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes a desenvolupar en l'àmbit d'esports per a l'exercici 2024 | 2024-06-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17601287) | Subvenció | Termini tancat |
+| Ajuts de menjador per al curs 2024-2025 | 2024-05-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17421341) | Ajut | Termini tancat |
+| Beques escolars i activitats extraescolars, curs 2024-2025 | 2024-04-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17197297) | Beca | Termini tancat |
+| Premi Romà Planas i Miró de memorials populars 2024 | 2024-02-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/16975830) | Premi | Termini tancat |
+| Beques escolars i activitats extraescolars, curs 2023-2024 | 2023-12-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/16633594) | Beca | Termini tancat |
+| 3a Campanya de dinamització comercial 2023 "Compra i guanya a la Roca" | 2023-06-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15495053) | Subvenció | Pendent de termini |
+| Subvencions per a projectes i activitats ciutadanes a desenvolupar en l'àmbit d'igualtat per a l'exercici 2023 | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15336848) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes a desenvolupar en l'àmbit d'esports per a l'exercici 2023 | 2023-04-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15325740) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció social, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15316245) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de cultura, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15316253) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit d'educació, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15316279) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de joventut, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15316290) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de solidaritat, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15316313) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de la igualtat, any 2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/15323202) | Subvenció | Termini tancat |
+| Rua de Carnestoltes 2023 | 2023-02-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/14869556) | Premi | Termini tancat |
+| Beques escolars i activitats extraescolars, curs 2022-2023 | 2022-09-12T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13928820) | Beca | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció social, cultura, esports, joventut, solidaritat, igualtat i educació de l'any 2022 | 2022-06-14T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13506574) | Subvenció | Termini tancat |
+| 2a Campanya de dinamització comercial 2022 "Compra i guanya a la Roca" | 2022-06-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13483751) | Subvenció | Termini tancat |
+| Premis Nit de l'Esport 2022 | 2022-04-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13136849) | Premi | Termini tancat |
+| Premis als millors esportistes de la Roca del Vallès, any 2022 | 2022-03-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13086142) | Premi | Termini tancat |
+| 19è Concurs de punts de llibre de la Biblioteca! | 2022-03-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13086192) | Premi | Termini tancat |
+| Rua de Carnestoltes 2022 | 2022-02-11T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/12904456) | Premi | Termini tancat |
+| Ajuts al teixit empresarial (COVID-19) | 2021-09-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/12139141) | Ajut | Termini tancat |
+| Ajuts adreçats als establiments comercials i empresarials | 2021-09-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/12301331) | Ajut | Pendent de convocatòria |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció social, cultura, esports, joventut, solidaritat, igualtat i educació de l'any 2021 | 2021-09-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/12261110) | Subvenció | Termini tancat |
+| Campanya de dinamització comercial 2021 "Compra i guanya a la Roca" (COVID-19) | 2021-09-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11878114) | Premi | Termini tancat |
+| V Premis la Miranda de petits relats per a adults | 2021-07-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11972078) | Premi | Termini tancat |
+| Prestacions d'urgència social de caràcter econòmic | 2021-06-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11542340) | Ajut | Termini obert |
+| Beques escolars i activitats extraescolars, curs 2021-2022 | 2021-06-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11897497) | Beca | Termini tancat |
+| Rua de Carnestoltes 2021 | 2021-03-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11314002) | Premi | Resolt |
+| 18è Concurs de punts de llibre de la Biblioteca! | 2021-03-12T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11431515) | Premi | Termini tancat |
+| Ajuts socials sobre determinades figures tributàries per a persones que necessiten d'un suport econòmic | 2020-12-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11046783) | Ajut | Pendent de convocatòria |
+| Prestacions econòmiques per atendre persones en situació especial de vulnerabilitat econòmica i social derivada de la COVID-19 | 2020-12-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10068237) | Ajut | Termini tancat |
+| Ajuts als establiments comercials i empresarials amb pèrdues ocasionades per la COVID-19 | 2020-08-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10537091) | Ajut | Termini tancat |
+| IV Premis la Miranda per infants i adults Petits relats de la nostra vida | 2020-07-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9957808) | Premi | Termini tancat |
+| Subvencions per a la realització de projectes i activitats en l'àmbit de l'acció social, cultura, esports, joventut, solidaritat, igualtat i educació per a l'any 2020 | 2020-07-07T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9828956) | Subvenció | Termini tancat |
+| Beques escolars i d'activitats extraescolars, curs 2020-2021 | 2020-06-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10273427) | Beca | Termini tancat |
+| 17è Concurs de punts de llibre de la Biblioteca! | 2020-03-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9974671) | Premi | Termini tancat |
+| Rua de Carnestoltes 2020 | 2020-02-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9760044) | Premi | Termini tancat |
+| Premis als millors esportistes de la Roca del Vallès, any 2020 | 2020-01-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9564102) | Premi | Termini tancat |
+| Premi Romà Planas i Miró de memorials populars 2019 | 2019-11-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/9014636) | Premi | Resolt |
+| Ajuts socials sobre determinades figures tributàries per a persones que necessiten d'un suport econòmic | 2019-11-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7897889) | Ajut | Termini tancat |
+| Ordenança de subvencions | 2019-07-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6349889) | Subvenció | Pendent de convocatòria |
+| Beques escolars i d'activitats extraescolars | 2019-05-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6987364) | Beca | Termini tancat |
+| Rua de Carnestoltes 2019 | 2019-02-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7540739) | Premi | Termini tancat |
+| Concurs de cartells i portada dels programes de la Festa Major 2019 | 2019-02-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/8573514) | Premi | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció social, cultura, esports, joventut i educació de l'any 2019 | 2019-02-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/8542061) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de l'acció cultural, esports, joventut i educació de l'any 2018 | 2018-05-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7712068) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats a l'àmbit de Gent Gran 2018 | 2018-05-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7834856) | Subvenció | Termini tancat |
+| Subvencions d'àmbit de Cultura 2018 | 2018-05-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7834902) | Subvenció | Termini tancat |
+| Subvencions per a projectes de Joventut 2018 | 2018-05-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7834936) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats esportives, any 2018 | 2018-05-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7809546) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats educatives, any 2018 | 2018-05-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7809571) | Subvenció | Termini tancat |
+| Premi Romà Planas i Miró de memorials populars 2018 | 2018-03-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7620340) | Premi | Termini tancat |
+| Subvencions per a projectes i activitats en l'àmbit de joventut, 2017 | 2017-11-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7367997) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats educatives 2017 | 2017-10-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7290512) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats d'acció social | 2017-10-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7290532) | Subvenció | Termini tancat |
+| Ajuts socials sobre determinades figures tributàries a famílies nombroses, famílies monoparentals, persones aturades i persones amb escassa capacitat econòmica | 2017-07-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6962812) | Ajut | Termini tancat |
+| Subvencions per a projectes i activitats esportives 2017 | 2017-07-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7145119) | Subvenció | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes en l'àmbit de la cultura, any 2017 | 2017-06-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/7090976) | Subvenció | Termini tancat |
+| Ajuts socials sobre determinades figures tributàries per a l'exercici 2016 | 2016-10-03T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6584064) | Ajut | Termini tancat |
+| Subvencions per a projectes i activitats ciutadanes per al 2016 | 2016-05-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6381817) | Subvenció | Procés no vigent |
+| Subvencions per a activitats esportives federades i amb competició d'àmbit estatal per a l'exercici 2015 | 2015-06-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6096807) | Subvenció | Procés no vigent |
+| Premi Romà Planas i Miró | 2015-04-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6044708) | Premi | Pendent de convocatòria |
+
+| TITOL | DATA_DE_REGISTRE | BASES_REGULADORES | ID_MINHAP | ID_BDNS |
+| --- | --- | --- | --- | --- |
+| CONVOCATORIA PARA LA CONCESIÓN DE BECAS PARA EL APOYO A LA ESCOLARIZACIÓN, APOYO A LAS SALIDAS EDUCATIVAS Y DE CONVIVENCIA ESCOLAR, DE ACTIVIDADES DE OCIO Y TRANSPORTE ESCOLAR, Y ACTIVIDADES DE VERANO DE LOS NIÑOS Y JÓVENES DEL AYUNTAMIENTO DE LA ROCA | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839639) | 839639 | 1041200 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO ACCIÓN SOCIAL PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839653) | 839653 | 1041214 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE CULTURA PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839654) | 839654 | 1041215 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE EDUCACIÓN PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839655) | 839655 | 1041216 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE DEPORTES PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839656) | 839656 | 1041217 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE IGUALDAD PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839657) | 839657 | 1041218 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE JUVENTUD PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839658) | 839658 | 1041219 |
+| CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTIVIDADES Y PROYECTOS DEL ÁMBITO DE SOLIDARIDAD PARA EL AÑO 2025 | 2025-06-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/839659) | 839659 | 1041220 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE CASAL D¿ESTIU 2025 | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852885) | 852885 | 1054446 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE MARXA DE LA ROCA I MITJA DE MUNTANYA 2025 | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852886) | 852886 | 1054447 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE PESSEBRE VIVENT DE LA TORRETA - REPTE DELS CARGOLS - GRUP DE TEATRE | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852887) | 852887 | 1054448 |
+| SUBVENCIÓ NOMINATIVA PROJECTE LOTS D¿HIGIENE PERSONAL I DE LA LLAR i SUPORT A PERSONES EN RISC D¿EXCLUSIÓ SOCIAL | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852888) | 852888 | 1054449 |
+| SUBVENCIÓ NOMINATIVA PROJECTE Seguretat, Conservació i Difusió del retaule de l¿altar major | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852889) | 852889 | 1054450 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE LA PIRA | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852890) | 852890 | 1054451 |
+| SUBVENCIÓ NOMINATIVA DIVERSOS PROJECTES ACCIONS SOCIALS | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852891) | 852891 | 1054452 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE ACTIVITATS DELS DIABLES DE LA ROCA EN L¿ÀMBIT DE CULTURA | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852892) | 852892 | 1054453 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE ¿TRONAOS FESTIVAL (10 ANYS ENTITAT) | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852893) | 852893 | 1054454 |
+| SUBVENCIÓ NOMINATIVA PROJECTE MAGATZEM D¿ALIMENTS PER A FAMILIES DE LA ROCA DEL VALLÈS QUE PATEIXEN POBRESA O RISC DE POBRESA | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852894) | 852894 | 1054455 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE ACTIVITATS I COMPETICIONS HANDBOL LA ROCA 2025 | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852895) | 852895 | 1054456 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE TEMPORADA 2025 | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852897) | 852897 | 1054458 |
+| SUBVENCIÓ NOMINATIVA PEL PROJECTE ROCAFESTES, CAMINO ROCIO I DIA ANDALUCIA 2025 | 2025-08-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/852898) | 852898 | 1054459 |

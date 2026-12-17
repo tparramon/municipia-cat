@@ -6,10 +6,10 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "08181"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1384
+paraules: 1929
 extraccio: "html"
 motor: "6"
 ---
@@ -90,6 +90,7 @@ Modificacions pressupostàries de l'exercici 2026
 |  | [28-2026 Número 2560 de data 25/11/2026](https://seu-e.cat/documents/4198878/21759310/28-2026.pdf/6c7d5bdd-d55a-4231-81a9-ff05edc116f3) |
 | [29/2026](https://seu-e.cat/documents/4198878/21759305/29-2026.pdf/03a31d3d-f8fc-42fa-894f-f41e4cfb28be) | [29-2026 Número 2545 de data 23/11/2026](https://seu-e.cat/documents/4198878/21759310/29-2026.pdf/360b9912-a6f5-4d0d-96e3-c6b567f2a443) |
 | [30/2026](https://seu-e.cat/documents/4198878/21759305/30-2026.pdf/25481779-f9c1-42dc-9b7e-7b994e7550e8) | [30-2026 Número 2682 de data 14/12/2026](https://seu-e.cat/documents/4198878/21759310/30-2026.pdf/a7c03172-03c7-4413-aceb-a5f120c9f07d) |
+| [31/2026](https://seu-e.cat/documents/4198878/21759305/31-2026.pdf/03600176-b4ff-4e1d-ad3b-44825e88c4e5) | [31-2026 Número 2711 de data 16/12/2026](https://seu-e.cat/documents/4198878/21759310/31-2026.pdf/c23792b8-d2d5-4517-ba2c-8b80a91d1dea) |
 
 Modificacions pressupostàries de l'exercici 2025
 
@@ -119,7 +120,15 @@ Modificacions pressupostàries de l'exercici 2025
 | [24/2025](https://seu-e.cat/documents/4198878/19702674/24-2025/f780ee98-2f19-4d42-934a-f769ec9d22ad) | [Certificat Ple 6/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Aprovaci%C3%B3+Ple+modificaci%C3%B3+24-2025/c6766e19-8ae3-4233-9408-908a9f1a7f2e) |
 | [25/2025](https://seu-e.cat/documents/4198878/19702674/25-2025/bcac9eb7-9641-4729-9ae5-b60a8ec8abbf) | [Certificat Ple 6/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Aprovaci%C3%B3+Ple+modificaci%C3%B3+25-2025/dc355f19-270f-41a9-973d-054db5aa895a) |
 | [26/2025](https://seu-e.cat/documents/4198878/19702674/26-2025/2aa9c52b-3536-4ffa-8126-2d8cae335d64) | [núm. 1523](https://seu-e.cat/documents/4198878/19347790/Decret+d%27Aprovaci%C3%B3+Modificaci%C3%B3+Pressupost+26-2025/0bfd8d40-7768-4df2-a34c-a122757f0e3b) |
+| [27/2025](https://seu-e.cat/documents/4198878/19702674/27-2025.pdf/a2671d67-a568-41d2-aa5b-aab92b7196d1) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+27-2025.pdf/7a0b533f-e85e-45ed-bcfd-7fb415b14092) |
+| [28/2025](https://seu-e.cat/documents/4198878/19702674/28-2025.pdf/d6e498a5-3e75-4650-aadd-112ecb083ecc) | [Certificat Ple 7/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+7-2025+modificaci%C3%B3+28-2025.pdf/46f5be93-dbc2-42bd-ac15-7e25dd0f455d) |
+| [29/2025](https://seu-e.cat/documents/4198878/19702674/29-2025/c61bef79-f497-4b8b-806b-05f68e17337c) | [Certificat Ple 7/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+aprovaci%C3%B3+Ple+modificaci%C3%B3+29-2025/0b7ddb14-6224-42e2-b66a-937a2c68c470) |
 | [30/2025](https://seu-e.cat/documents/4198878/19702674/30-2025/1d780ad0-80dc-488b-8215-4f8f4d700aeb) | [núm. 1822](https://seu-e.cat/documents/4198878/19347790/Decret+d%27Aprovaci%C3%B3+Modificaci%C3%B3+Pressupost+30-2025/7a316526-6878-4eb3-8500-336488389932) |
+| [34/2025](https://seu-e.cat/documents/4198878/19702674/34-2025.pdf/bb652bdb-72e9-4aaf-af22-4796b7dfc568) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+34-2025.pdf/5d7e7e89-f86f-452c-b095-45213e9a1173) |
+| [35/2025](https://seu-e.cat/documents/4198878/19702674/35-2025.pdf/f7d96e71-bb51-4fc9-9b87-60c2cac214e5) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+35-2025.pdf/b473f8bf-1d3c-4b31-a0c5-d577010174a7) |
+| [39/2025](https://seu-e.cat/documents/4198878/19702674/39-2025.pdf/20960d8d-330a-4215-b584-b8c4149a949a) | [núm. 2574](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2574+de+21_11_2025+modificaci%C3%B3+39-2025.pdf/88d9782d-cbc5-4e57-aede-cf11291e38ae) |
+|  | [núm. 2770](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2770+de+15_12_2025+modificaci%C3%B3+41-2025.pdf/43049c86-7aee-47eb-87ce-aa6ffa617b45) |
+| [42/2025](https://seu-e.cat/documents/4198878/19702674/42-2025.pdf/9c2ede1c-5b2d-4fb3-a7a1-4478aadb65ce) | [núm. 2925](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2925+de+30_12_2025+modificaci%C3%B3+42-2025.pdf/642071a0-4aec-42eb-9623-b563e4a6e653) |
 
 Modificacions Pressupostàries de l'exercici 2024
 
@@ -286,6 +295,7 @@ Modificacions Pressupostàries de l'exercici 2023
 |  | [28-2026 Número 2560 de data 25/11/2026](https://seu-e.cat/documents/4198878/21759310/28-2026.pdf/6c7d5bdd-d55a-4231-81a9-ff05edc116f3) |
 | [29/2026](https://seu-e.cat/documents/4198878/21759305/29-2026.pdf/03a31d3d-f8fc-42fa-894f-f41e4cfb28be) | [29-2026 Número 2545 de data 23/11/2026](https://seu-e.cat/documents/4198878/21759310/29-2026.pdf/360b9912-a6f5-4d0d-96e3-c6b567f2a443) |
 | [30/2026](https://seu-e.cat/documents/4198878/21759305/30-2026.pdf/25481779-f9c1-42dc-9b7e-7b994e7550e8) | [30-2026 Número 2682 de data 14/12/2026](https://seu-e.cat/documents/4198878/21759310/30-2026.pdf/a7c03172-03c7-4413-aceb-a5f120c9f07d) |
+| [31/2026](https://seu-e.cat/documents/4198878/21759305/31-2026.pdf/03600176-b4ff-4e1d-ad3b-44825e88c4e5) | [31-2026 Número 2711 de data 16/12/2026](https://seu-e.cat/documents/4198878/21759310/31-2026.pdf/c23792b8-d2d5-4517-ba2c-8b80a91d1dea) |
 
 | Modificació Pressupostària | Decret d'Aprovació |
 | --- | --- |
@@ -313,4 +323,42 @@ Modificacions Pressupostàries de l'exercici 2023
 | [24/2025](https://seu-e.cat/documents/4198878/19702674/24-2025/f780ee98-2f19-4d42-934a-f769ec9d22ad) | [Certificat Ple 6/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Aprovaci%C3%B3+Ple+modificaci%C3%B3+24-2025/c6766e19-8ae3-4233-9408-908a9f1a7f2e) |
 | [25/2025](https://seu-e.cat/documents/4198878/19702674/25-2025/bcac9eb7-9641-4729-9ae5-b60a8ec8abbf) | [Certificat Ple 6/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Aprovaci%C3%B3+Ple+modificaci%C3%B3+25-2025/dc355f19-270f-41a9-973d-054db5aa895a) |
 | [26/2025](https://seu-e.cat/documents/4198878/19702674/26-2025/2aa9c52b-3536-4ffa-8126-2d8cae335d64) | [núm. 1523](https://seu-e.cat/documents/4198878/19347790/Decret+d%27Aprovaci%C3%B3+Modificaci%C3%B3+Pressupost+26-2025/0bfd8d40-7768-4df2-a34c-a122757f0e3b) |
+| [27/2025](https://seu-e.cat/documents/4198878/19702674/27-2025.pdf/a2671d67-a568-41d2-aa5b-aab92b7196d1) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+27-2025.pdf/7a0b533f-e85e-45ed-bcfd-7fb415b14092) |
+| [28/2025](https://seu-e.cat/documents/4198878/19702674/28-2025.pdf/d6e498a5-3e75-4650-aadd-112ecb083ecc) | [Certificat Ple 7/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+7-2025+modificaci%C3%B3+28-2025.pdf/46f5be93-dbc2-42bd-ac15-7e25dd0f455d) |
+| [29/2025](https://seu-e.cat/documents/4198878/19702674/29-2025/c61bef79-f497-4b8b-806b-05f68e17337c) | [Certificat Ple 7/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+aprovaci%C3%B3+Ple+modificaci%C3%B3+29-2025/0b7ddb14-6224-42e2-b66a-937a2c68c470) |
 | [30/2025](https://seu-e.cat/documents/4198878/19702674/30-2025/1d780ad0-80dc-488b-8215-4f8f4d700aeb) | [núm. 1822](https://seu-e.cat/documents/4198878/19347790/Decret+d%27Aprovaci%C3%B3+Modificaci%C3%B3+Pressupost+30-2025/7a316526-6878-4eb3-8500-336488389932) |
+| [34/2025](https://seu-e.cat/documents/4198878/19702674/34-2025.pdf/bb652bdb-72e9-4aaf-af22-4796b7dfc568) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+34-2025.pdf/5d7e7e89-f86f-452c-b095-45213e9a1173) |
+| [35/2025](https://seu-e.cat/documents/4198878/19702674/35-2025.pdf/f7d96e71-bb51-4fc9-9b87-60c2cac214e5) | [Certificat Ple 8/2025](https://seu-e.cat/documents/4198878/19347790/Certificat+Ple+8-2025+modificaci%C3%B3+35-2025.pdf/b473f8bf-1d3c-4b31-a0c5-d577010174a7) |
+| [39/2025](https://seu-e.cat/documents/4198878/19702674/39-2025.pdf/20960d8d-330a-4215-b584-b8c4149a949a) | [núm. 2574](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2574+de+21_11_2025+modificaci%C3%B3+39-2025.pdf/88d9782d-cbc5-4e57-aede-cf11291e38ae) |
+|  | [núm. 2770](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2770+de+15_12_2025+modificaci%C3%B3+41-2025.pdf/43049c86-7aee-47eb-87ce-aa6ffa617b45) |
+| [42/2025](https://seu-e.cat/documents/4198878/19702674/42-2025.pdf/9c2ede1c-5b2d-4fb3-a7a1-4478aadb65ce) | [núm. 2925](https://seu-e.cat/documents/4198878/19347790/Resoluci%C3%B3n+N%C2%BA+2925+de+30_12_2025+modificaci%C3%B3+42-2025.pdf/642071a0-4aec-42eb-9623-b563e4a6e653) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2026 | 2026-11-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21455777) | True |
+| Pla economicofinancer | 2026-07-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7735410) | True |
+| Pressupost i plantilla per a l'any 2025 | 2025-11-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19146322) | True |
+| Pressupost i plantilla per a l'any 2024 | 2025-07-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17000448) | False |
+| Pressupost i plantilla per a l'any 2023 | 2024-10-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15357318) | False |
+| Instrument d'ordenació de la relació de llocs de treball directiu | 2024-01-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16690723) | True |
+| Pressupost i plantilla per a l'any 2022 | 2023-10-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12730073) | False |
+| Pressupost i plantilla per a l'any 2021 | 2022-09-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11855880) | False |
+| Pressupost i plantilla per a l'any 2020 | 2021-08-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9748993) | False |
+| Pressupost i plantilla per a l'any 2019 | 2021-03-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8300100) | False |
+| Pressupost i plantilla per a l'any 2018 | 2020-08-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7389284) | False |
+| Pressupost i plantilla per a l'any 2017 | 2018-06-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6966998) | False |
+| Pressupost i plantilla per a l'any 2016 | 2017-06-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6607067) | False |
+| Pressupost i plantilla per a l'any 2015 | 2016-07-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6003798) | False |
+| Pressupost i plantilla per a l'any 2014 | 2015-06-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1557867) | False |
+| Pressupost i plantilla per a l'any 2013 | 2014-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/433797) | False |
+| Pressupost i plantilla per a l'any 2012 | 2013-04-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/402251) | False |
+| Pressupost i plantilla per a l'any 2011 | 2012-10-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/379827) | False |
+| Pressupost i plantilla per a l'any 2010 | 2011-08-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/348872) | False |
+| Pressupost i plantilla per a l'any 2009 | 2010-05-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/328658) | False |
+| Pressupost i plantilla per a l'any 2008 | 2010-04-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/289455) | False |
+| Pressupost i plantilla per a l'any 2007 | 2009-06-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/232500) | False |
+| Pressupost i plantilla per a l'any 2006 | 2007-09-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/182558) | False |
+| Pressupost i plantilla per a l'any 2005 | 2006-07-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/132360) | False |
+| Pressupost i plantilla per a l'any 2004 | 2005-07-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/90551) | False |
+| Pressupost i plantilla per a l'any 2003 | 2004-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/68885) | False |
+| Pressupost i plantilla per a l'any 2002 | 2003-09-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/49700) | False |

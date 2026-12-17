@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17062"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 42
+paraules: 102
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,9 @@ motor: "6"
 - - [2016](http://www.lescala.cat/ca/ordenances-calendari-fiscal/)
 
 - - [2015](http://www.lescala.cat/ca/ordenances-calendari-fiscal/)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22413589) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-10-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20565370) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18349128) | True |

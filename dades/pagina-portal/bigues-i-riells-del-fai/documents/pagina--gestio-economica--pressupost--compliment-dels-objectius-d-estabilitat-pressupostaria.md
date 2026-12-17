@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/gestio
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 366
+paraules: 514
 extraccio: "html"
 motor: "6"
 ---
@@ -106,3 +106,17 @@ Aquí podràs consultar els informes d'estabilitat i la morositat de l'Ajuntamen
 - [Descarrega Informe de morositat 2020 segon trimestre](https://seu-e.cat/documents/27966/12924203/Informe+de+morositat+2020+segon+trimestre/b92cd068-263c-4cd9-9a5e-9ddd0cc4b9db)
 
 - [Descarrega Informe de morositat 2020 primer trimestre](https://seu-e.cat/documents/27966/12924203/Informe+de+morositat+2020+primer+trimestre/a72387b3-7d8a-4447-bfd1-f3b45f338feb)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Desconegut |  | No |  |
+| 2023 | Necessitat de finançament | -245158.87 | Sí | 2024-04-30T00:00:00 |
+| 2022 | Desconegut |  | No |  |
+| 2021 | Capacitat de finançament | 1478076.11 | Sí | 2022-04-29T00:00:00 |
+| 2020 | Capacitat de finançament | 924208.42 | Sí | 2021-12-14T00:00:00 |
+| 2019 | No compleix | -148277.71 | Sí | 2020-04-28T00:00:00 |
+| 2018 | No compleix | -1389930.75 | Sí | 2019-08-27T00:00:00 |
+| 2017 | Compleix | 1762431.74 | Sí | 2018-04-25T00:00:00 |
+| 2016 | Compleix | 2685531.51 | Sí | 2017-04-27T00:00:00 |
+| 2015 | Compleix | 1965455.95 | Sí | 2016-06-22T00:00:00 |
+| 2025 | No compleix | -954972.76 | Sí | 2026-06-02T00:00:00 |
