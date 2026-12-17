@@ -1,0 +1,128 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--61400f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "17132"
+titol: "PLA DE CONTINGÈNCIA PER UN RETORN PRESENCIAL SEGUR A LA FEINA"
+url: "https://seu-e.cat/documents/2154496/0/PLA+DE+CONTING%C3%88NCIA+PER+UN+RETORN+PRESENCIAL+SEGUR+A+LA+FEINA/fe36a6bd-bb77-4e1a-b8e7-278f483777b5"
+pdf: "https://seu-e.cat/documents/2154496/0/PLA+DE+CONTING%C3%88NCIA+PER+UN+RETORN+PRESENCIAL+SEGUR+A+LA+FEINA/fe36a6bd-bb77-4e1a-b8e7-278f483777b5"
+pagines: 15
+paraules: 974
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN 
+
+REFERÈNCIA 1549-000001-2020 
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 1 de 15 
+
+SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
+<!-- pàgina 2 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 2 de 15
+
+<!-- pàgina 3 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 3 de 15
+
+<!-- pàgina 4 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 4 de 15
+
+<!-- pàgina 5 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 5 de 15
+
+<!-- pàgina 6 -->
+
+ÒRGAN 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 6 de 15 
+
+SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
+<!-- pàgina 7 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 7 de 15
+
+<!-- pàgina 8 -->
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 8 de 15 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
+<!-- pàgina 9 -->
+
+ÒRGAN 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 9 de 15 
+
+SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
+<!-- pàgina 10 -->
+
+ÒRGAN 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 10 de 15 
+
+SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
+<!-- pàgina 11 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 11 de 15
+
+<!-- pàgina 12 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 12 de 15
+
+<!-- pàgina 13 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 13 de 15
+
+<!-- pàgina 14 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020 
+
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 14 de 15
+
+<!-- pàgina 15 -->
+
+DOCUMENT DEC Codi Segur de Verificació: 715bca73-2f0f-40b0-a3f1-398fde8d9b3f Origen: Administració Identificador document original: ES_L01081000_2020_8383138 Data d'impressió: 04/06/2020 13:51:28 Pàgina 15 de 15 
+
+ÒRGAN 
+
+SERVEIS DE SUPORT A SECRETARIA 1549-000001-2020 SIGNATURES 1.- TCAT P PERE TORRENT MARTIN - DNI 40434268S (Alcalde), 04/06/2020 13:09 2.- AJUNTAMENT DE PERALADA. 2020DECR000240 04/06/2020
+
