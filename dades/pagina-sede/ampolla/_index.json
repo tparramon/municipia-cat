@@ -1,0 +1,103 @@
+{
+ "municipi": {
+  "ine": "43906",
+  "nom": "Ampolla",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://ampolla.cat",
+  "slug_portal": "ampolla"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://ampolla.eadministracio.cat/transparency/",
+    "cami": ""
+   },
+   {
+    "url": "https://ampolla.eadministracio.cat/transparency/122faee1-1740-4609-a351-fae6095354f5/",
+    "cami": "1. INSTITUCIONAL / 1.1. ORGANIGRAMA I FUNCIONS"
+   }
+  ]
+ },
+ "revisat": "2026-12-17",
+ "motor": "6",
+ "resum": {
+  "total": 3,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 3,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 1932,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 8
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b361ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43906",
+   "titol": "DECRET correcio errada material APROVACIÓ BASES I CONVOCATORIA",
+   "url": "https://ampolla.eadministracio.cat/preview-document/b9f1e9bf-8a38-41be-bbd8-f888efdbe2c4",
+   "data": null,
+   "dins_de": "https://ampolla.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 394,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a0d632d318de675e10084544995cee912ddc89e4d24b329451b5c5352c54cca3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b361ec.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--07c82c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43906",
+   "titol": "anunci publicació pla disposició de fons",
+   "url": "https://ampolla.eadministracio.cat/preview-document/f0a774ec-2173-455c-8727-a4435340f64c",
+   "data": null,
+   "dins_de": "https://ampolla.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1161,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c6201ceba4b1874c13d135968a33fff524fe24d5375596e3edbc5397a36fabaf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--07c82c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--921961",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43906",
+   "titol": "DECRET 2024-0526 [Resolució PR/2024/910 - Actuació genèrica amb proposta]",
+   "url": "https://ampolla.eadministracio.cat/preview-document/9aef82d8-449b-489b-85b8-a9b14862ea08",
+   "data": null,
+   "dins_de": "https://ampolla.eadministracio.cat/transparency/122faee1-1740-4609-a351-fae6095354f5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 377,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2fe65cc9ccff6ed5edc743e23568e0a532aa61dd6dda97cff7c2ea7a61ea1e16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--921961.md"
+  }
+ ],
+ "pendents": 0
+}
