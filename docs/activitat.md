@@ -67,7 +67,7 @@ d'una línia.
 
 ## Què pot llegir la gràfica
 
-- `web/src/dades/estadistiques.json`
+- `web/public/dades/estadistiques.json`
   - `municipis[]`: `actualitzat`, `actualitzat_propi`,
     `anys_sense_actualitzar`, `anys_sense_actualitzar_propi`,
     `seccions_amb_data`, `seccions_propies_amb_data`, `seccions_antigues`,
@@ -77,8 +77,8 @@ d'una línia.
   - `manteniment.franges`: repartiment per proporció de seccions parades.
   - `mes_actius` i `menys_actius`: el rànquing, amb un mínim de cinc seccions
     pròpies perquè una sola pàgina no faci un extrem.
-- `web/src/dades/resum.json`: el mateix per municipi, sense rànquing.
-- `web/src/dades/<slug>/index.json`: `actualitzat` de cada secció i `data` de
+- `web/public/dades/resum.json`: el mateix per municipi, sense rànquing.
+- `web/public/dades/<slug>/index.json`: `actualitzat` de cada secció i `data` de
   cada document, per fer la sèrie mensual o anual d'un ajuntament.
 
 ## Com es regenera

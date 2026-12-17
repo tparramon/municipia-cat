@@ -265,7 +265,7 @@ tipus), `tipus_dominant` (el que en publica més), `actualitzat`,
 `seccions_amb_data`, `seccions_antigues`, `actualitzat_propi` (la data que
 declara l'ajuntament, sense les seccions que s'omplen soles des d'un dataset) i
 `seccions_propies_amb_data`. `scripts/estadistiques.mjs` els
-agrega a `web/src/dades/estadistiques.json`: el bloc `xifres` porta les xifres
+agrega a `web/public/dades/estadistiques.json`: el bloc `xifres` porta les xifres
 de capçalera amb els denominadors ja calculats, i la portada (`/`) i
 `/dades` no en divideixen cap. L'informe d'OCR
 pendent, amb una fitxa per municipi, viu a `docs/ocr-pendents.md` i el genera
@@ -413,6 +413,7 @@ una llista global d'URLs: el graf és per municipi.
 
 ```
 web/        Vue 3 + Vite, directori public
+            web/public/dades/ arbre, resums, estadístiques i taules (generat)
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
 mcp/        servidor MCP stdio (@municipia/mcp)
 dades/      municipis.json i documents transcrits, versionats
@@ -430,7 +431,7 @@ tests/      tests de node
 ```bash
 npm install                  # instal·la web i mcp
 npm run dev                  # Vite a http://localhost:5173
-npm run build                # build estatic a web/dist (~8 GB de heap)
+npm run build                # build estatic a web/dist (4,6 s)
 npm test                     # tests de dades, text, cerca, portal i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
 npm run publica              # catàleg del corpus i text pla a web/public/
@@ -445,17 +446,30 @@ npm run recull:estat
 npm run informa:ocr          # regenera docs/ocr-pendents.md
 ```
 
-`npm run build` encadena `indexa-web` i Vite; si s'ha interromput un `indexa`
-anterior, cal tornar-lo a executar sencer abans del build. El bundle fa un chunk
-per municipi i per taula (uns 5.000 fitxers, ~450 MB a `web/dist`): això és el
-que fa que el `Desplega` no sigui instantani, no és cap error, és el preu de no
-tenir servidor.
+`npm run build` encadena `indexa-web` i Vite. El bundle és petit (66 mòduls, un
+fitxer per vista i un `municipis.js` amb el directori): les dades de cada
+municipi, les taules, els resums i els índexs de cerca **no són al bundle**, són
+actius de `web/public/` que la web demana amb `fetch`. El que fa que el
+desplegament no sigui instantani és el volum d'aquests actius (~1,2 GB a
+`web/dist`), no la compilació, que dura 4,6 s.
 
 Els derivats es fan amb `npm run deriva`, que els llança en dues onades (vegeu la
 decisió 42 de `docs/decisions.md`): `indexa` i `publica` alhora, i després
-`cerca` i `cerca:global` alhora. Si algun dia es torna a encadenar tot, el
-desplegament torna a trigar el triple. Els temps de cada pas surten al final del
-pas a l'Action.
+`cerca`, `cerca:global` i `estadistiques` alhora. Si algun dia es torna a
+encadenar tot, el desplegament torna a trigar el triple. Els temps de cada pas
+surten al final del pas a l'Action.
+
+A GitHub els derivats van partits en dos workflows (decisió 56):
+
+- `desplega.yml`, a cada push: `npm run deriva:rapid` (`indexa`, i després
+  `publica` i `estadistiques`; uns 72 s) i reaprofita els índexs de cerca d'una
+  cau d'`actions/cache` que deixa l'altre workflow.
+- `metriques.yml`, cada 6 hores: `npm run deriva` sencer i desa els índexs.
+
+Conseqüència: durant unes hores la llista de documents d'un municipi pot anar
+per davant de la cerca. No és cap error i no dona resultats falsos (cada
+`cerca.json` porta la seva pròpia llista de documents), però si algú diu «no surt
+a la cerca», mira primer quan va passar l'última passada de `Mètriques`.
 
 ## Com ho fa servir un agent
 
@@ -478,7 +492,7 @@ Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
    Si reps un 403 amb `error code: 1010`, és la protecció anti-bot de
    `pages.dev` i no el corpus: envia un `User-Agent` identificatiu o llegeix el
    mateix text a `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
-3. **Els JSON derivats** (`web/src/dades/`), si treballes dins del repositori.
+3. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
 
 Regles per a un agent que respongui amb aquest corpus:
 
