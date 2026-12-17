@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "CERTIFICAT 2022-0057 [Exp. 2022-0401. Certificat acord Comissió Especial Comptes. Dictamen Compte General 2021]"
 url: "https://vila-rodona.eadministracio.cat/preview-document/1b39cc4d-9d17-4fa7-8718-31dabfe6433c"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqB6kWZxGDMMCv1-btgLRWBqCS1Qs-X8Fz_RxJso4bwvN3E39hqVIKQNzjxnZO_vLGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkzqCxttNyiE_2_pABCEDPixUM1O-71L2NfSSm0ZZez1dxW3uWj2gG6xzFcl65cOoGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 8
 paraules: 3494
 extraccio: "text-natiu"

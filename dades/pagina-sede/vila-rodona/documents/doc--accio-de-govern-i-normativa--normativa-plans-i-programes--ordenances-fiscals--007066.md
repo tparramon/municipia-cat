@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "Exp. 2023-0661. Certificat acord Ple. Aprovació inicial modificació OF taxa drets examen"
 url: "https://vila-rodona.eadministracio.cat/preview-document/5fa43d47-c358-4ef0-b5a5-a7b0198ac316"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjYbUO_4SB-RNCxAOxZguqr7yoaIVSZ1q5DF4HkSbVdJVGq9-gFTzgqiURObPGL8kGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnz_z64wydBYG6Eb_46GTqcxeCf8v3s3lFu4pPHniGa18UH5PizDO55F0Vbb18SwtmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 4
 paraules: 1109
 extraccio: "text-natiu"

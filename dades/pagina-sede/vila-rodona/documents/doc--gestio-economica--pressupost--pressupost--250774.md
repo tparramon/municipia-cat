@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "CERTIFICAT 2025-0092 [7.1. Exp. 2025-0889. Certificat Dictamen CEC. Compte General 2024]"
 url: "https://vila-rodona.eadministracio.cat/preview-document/eb6bccf5-773e-4c6e-9167-10e64a80fb5e"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg2CwpQ3AFJlqxgLraKSFa7KYiH3v27yP7_0is-E9X6sv1Ul6xWqW2yXydQ1PC8soGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhOFw4VSIE7ya7iDwvDCCl2w_eRUaYmRyWnyEcVylc89s4m6D_O2wQtZlbtyorHaF2xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 8
 paraules: 3810
 extraccio: "text-natiu"

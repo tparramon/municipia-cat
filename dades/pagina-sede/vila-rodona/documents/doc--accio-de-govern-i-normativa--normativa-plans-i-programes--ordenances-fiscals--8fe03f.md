@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "CERTIFICAT 2024-0017 [Certificat d&#039;acord]"
 url: "https://vila-rodona.eadministracio.cat/preview-document/9f098a10-7265-4739-b2be-96c5eff5f1b6"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj2ppllOgRdn9Kwl4_OA77SVMZw3btt0W1RZASt-cO2JdSFZPW3LHXtWwuP6iTvzmGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvjHBynhA9VewwubETXLRraErW2RcA7WRCgKJvFN65BvOCeMD8dW7HLmuz4THUWv52xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 6
 paraules: 1633
 extraccio: "text-natiu"
