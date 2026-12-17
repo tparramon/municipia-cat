@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "Certificat Acord PLE 26.05.2025_EXP 181.2025"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/7a06d807-4626-412c-9197-2a142ad4269c"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpxIpMsAKgL7vK6HGP8PnWvzXAME595DUavyPWqWQG4NmWspgyxTKfGbHtfTgAOqr2xBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJusgDbGPiZl4Ahu5UNWQ4eBda_oLLmUy-HLV6lKFInvAtLDCEw5mNRY4eYjYeR-WcGxBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 3
 paraules: 1132
 extraccio: "text-natiu"

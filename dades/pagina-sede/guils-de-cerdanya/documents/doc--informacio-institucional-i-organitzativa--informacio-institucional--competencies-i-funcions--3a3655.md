@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "APROVACIÓ INCREMENT RETRIBUCIONS AL PERSONAL QUE PRESTA SERVEIS A L’AJUNTAMENT DE GUILS DE CERDANYA SEGONS EL REIAL DECRET LLEI 14/2025, DE 2 DE DESEMBRE, PEL QUE S’APROVEN MESURES URGENTS EN MATÈRIA DE RETRIBUCIONS EN L’ÀMBIT DEL SECTOR PÚBLI"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/f411dd54-7bde-4eb1-a900-3bf25d5fca85"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqYlUevk-3y-8Dw9thZLRI6Z3l421fiD1Qt2ZPxs1HS1UrR2NnLCkQgBHTFsrf2P6mxBcahb6P1Bdm4H3A-xDMyADmeKZF06apWP9v5_Ui3wXtaOwqS7Efk8Uy-mK6zKyipFID34oonuz6SCM82X6MA.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqpvtExyIOyp0UTTqACiIHJGtdFVnZVqdYN0ZoJ6nT_cSADtf42qJGYhffe2pROhKGxBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 4
 paraules: 1514
 extraccio: "text-natiu"
