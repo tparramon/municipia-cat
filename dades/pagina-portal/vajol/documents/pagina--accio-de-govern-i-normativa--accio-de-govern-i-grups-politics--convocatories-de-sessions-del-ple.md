@@ -1,0 +1,20 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "17014"
+titol: "Convocatòries de sessions del Ple"
+url: "https://seu-e.cat/ca/web/lavajol/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+pagines: 1
+paraules: 294
+extraccio: "html"
+motor: "6"
+---
+| TITOL | ORGAN | DATA_INICI | HORA_INICI | LLOC | NUM_SESSIO | TIPUS_SESSIO | ORDRE_DIA | DOCUMENT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PLE ORDINARI DIA 17 DE DESEMBRE DE 2026 | PLE | 2026-12-17T00:00:00 | 16:00:00 | Sala de Plens | PLE2026000006 | Ordinària | 1.0.APROVACIÓ ACTA ANTERIOR<hr>2.0.DONAR COMPTE DELS DECRETS D'ALCALDIA<hr>3.0.RELACIÓ DE FACTURES<hr>5.0.PROP_ACORD RENOVACIO CONVENI XARXA RESCAT<hr>6.0.PROP_ACORD RATIFICACIO ESTATUTS MUME<hr>7.0.PROP_ACORD APROVACIO PRESSUPOST 2027<hr>8.0.FORA DE L'ORDRE DEL DIA<hr>9.0.PRECS I PREGUNTES | [enllaç](https://lavajol.emunicipis.ddgi.cat/OAC/downloadR/5fda1fec-78c1-4110-b46b-918ecff3ba86) |
+| PLE EXTRAORDINARI 13 D'OCTUBRE DE 2026 | PLE | 2026-10-13T00:00:00 | 10:00:00 | Sala de Plens | PLE2026000005 | Extraordinària | 5.0.PROP_ACORD ADJUDICACIO LICITACIO LA FONDA | [enllaç](https://lavajol.emunicipis.ddgi.cat/OAC/downloadR/4b7df0f6-1794-4b20-81a2-a653ad741210) |
+| PLE ORDINARI 24 DE SETEMBRE DE 2026 | PLE | 2026-09-24T00:00:00 | 16:00:00 | Sala de Plens | PLE2026000004 | Ordinària | 1.0.APROVACIÓ ACTA ANTERIOR<hr>2.0.DONAR COMPTE DELS DECRETS D'ALCALDIA<hr>3.0.RELACIÓ DE FACTURES JUNY, JULIOL I AGOST<hr>5.0.PROP_ACORD APROVACIO INICIAL PLA PREVENCIO INCENDIS<hr>6.0.PROP_ACORD MODIFIFICACIO OOFF IVTM<hr>7.0.PROP_ACORD APROVACIO INICIAL ORDENAÇA FISCAL IAE<hr>8.0.PROP_ACORD MODIFICACIO ORDENANÇA FISCAL AIGUA<hr>9.0.PROP_ACORD APROVACIO REGLAMENT AIGUA<hr>10.0.PROP_PLE DEROGACIO REGLAMENT PARELLES DE FET<hr>11.0.FORA DE L'ORDRE DEL DIA<hr>12.0.PRECS I PREGUNTES | [enllaç](https://lavajol.emunicipis.ddgi.cat/OAC/downloadR/95034d06-5f60-404d-8f01-ded2010c7d48) |
+| PLE EXTRAORDINARI 4 D'AGOST DE 2026 | PLE | 2026-08-04T00:00:00 | 10:00:00 | Sala de Plens | PLE2026000003 |  | 1.0.PROP_ACORD APROVACIO INICIAL PROJECTE FONDA<hr>2.0.PROP_ACORD APROVACIO PLE DE CLAUSULES ADMNISTRATIVES PROJECTE LA FONDA<hr>3.0.PROPOSTA ACORD PLE COMPTE GENERAL 2025<hr>4.0.PROP_ACORD PROPOSTA ACORD DONAR COMPTE TRAMESA EXECUCIO PRESSUPOSTARIA 2T_2026 27072026 | [enllaç](https://lavajol.emunicipis.ddgi.cat/OAC/downloadR/260b255a-5faa-4add-b008-3edc62571b76) |
+| PLE ORDINARI 25 DE JUNY DE 2026 | PLE | 2026-06-25T00:00:00 | 16:00:00 | Sala de Plens | PLE2026000002 | Ordinària | 1.0.APROVACIÓ ACTA ANTERIOR<hr>2.0.DONAR COMPTE DELS DECRETS D'ALCALDIA<hr>3.0.RELACIÓ DE FACTURES<hr>5.0.PROP_PLE FESTES LOCALS 2027<hr>6.0.PROP_PLE ADHESIO ACM IBERDROLA<hr>7.0.PROP_PLE MODIFICACIO PLANTILLA PERSONAL<hr>9.0.PROP_PLE DECLARACIO INSTITUCIONAL PLATER<hr>10.0.FORA DE L'ORDRE DEL DIA<hr>11.0.PRECS I PREGUNTES | [enllaç](https://lavajol.emunicipis.ddgi.cat/OAC/downloadR/79ed1060-7454-419d-9425-aceeec650e6c) |
