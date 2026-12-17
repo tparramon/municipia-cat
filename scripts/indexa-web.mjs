@@ -1,9 +1,9 @@
 // Converteix `dades/<tipus>/<municipi>/` + el cataleg del portal en el que
 // consumeix la web:
 //
-//   web/src/dades/index.json            mapa ine -> slug dels municipis
-//   web/src/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
-//   web/src/dades/<slug>/taules/<t>.json taules grans (pressupostos, plantilles)
+//   web/public/dades/index.json            mapa ine -> slug dels municipis
+//   web/public/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
+//   web/public/dades/<slug>/taules/<t>.json taules grans (pressupostos, plantilles)
 //
 // El text dels documents NO es copia aqui: cada document porta la `ruta` del seu
 // `.md` a `dades/`, i la web el demana a `/text/<ine>/<id>.md`. Aixi el
@@ -11,6 +11,12 @@
 // 20.000 per desplegament) i el corpus te un unic lloc de veritat.
 //
 // Els fitxers generats no es comitegen.
+//
+// Son actius estatics i no pas moduls del bundle: la web els demana amb `fetch`.
+// Abans s'importaven (un *chunk* per municipi) i aixo volia dir que cada
+// actualitzacio de dades obligava a reconstruir 8.500 moduls amb el `vite
+// build`; ara una actualitzacio de dades no toca el codi i el desplegament pot
+// publicar els JSON sense compilar res.
 
 import { existsSync, readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
@@ -25,7 +31,7 @@ import {
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
-const DESTI = resolve(ARREL, 'web/src/dades')
+const DESTI = resolve(ARREL, 'web/public/dades')
 
 
 // El nom visible d'un tipus surt de NOMS_TIPUS; si no hi es, del nom de la
@@ -805,7 +811,7 @@ for (const [ine, dadesMunicipi] of municipis) {
 await writeFile(resolve(DESTI, 'index.json'), `${JSON.stringify(mapa, null, 2)}\n`, 'utf8')
 // Resum per municipi per als llistats i els badges del directori.
 await writeFile(
-  resolve(ARREL, 'web/src/dades/resum.json'),
+  resolve(ARREL, 'web/public/dades/resum.json'),
   `${JSON.stringify(resums, null, 2)}\n`,
   'utf8'
 )

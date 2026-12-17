@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
-import estadistiques from '@/dades/estadistiques.json'
+import { estadistiques } from '@/lib/estadistiques.js'
 import { formataData, formataDecimal, formataNombre } from '@/lib/dades.js'
 import Xifres from '@/components/Xifres.vue'
 import Barres from '@/components/Barres.vue'
