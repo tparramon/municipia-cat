@@ -27,7 +27,7 @@ const DESTI = resolve(ARREL, 'web/public/text')
 const PUBLIC = resolve(ARREL, 'web/public')
 // El domini definitiu encara no esta connectat: si no es diu el contrari, les
 // URLs publiques son les del projecte de Pages, que es on hi ha el contingut.
-const SITE = process.env.SITE_URL ?? 'https://municipia-14b.pages.dev'
+const SITE = process.env.SITE_URL ?? 'https://municipia.cat'
 const AVUI = new Date().toISOString().slice(0, 10)
 
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))

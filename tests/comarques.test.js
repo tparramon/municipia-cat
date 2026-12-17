@@ -22,9 +22,11 @@ test('la cobertura de la comarca és la suma de seccions, no la mitjana de munic
   const [munt, pla] = resumPerComarca(municipis, resums)
   assert.equal(munt.comarca, 'Munt')
   assert.equal(pla.comarca, 'Pla')
-  // Pla: 30 + 10 seccions amb contingut sobre 200 seccions revisades
-  // (100 + 100). Gamma no compta al denominador perquè no s'ha revisat.
-  assert.equal(pla.cobertura, 20)
+  // Pla: 30 seccions amb documents sobre 200 seccions revisades (100 + 100).
+  // Gamma no compta al denominador perquè no s'ha revisat. Les 10 seccions que
+  // només tenen el text de la pàgina oficial no hi entren: la cobertura compta
+  // documents, no plantilla.
+  assert.equal(pla.cobertura, 15)
   assert.equal(pla.municipis, 3)
   // Beta té resum però cap secció amb contingut: compta al denominador de la
   // cobertura i no com a revisat, que és el que diu «aquest portal s'ha mirat i

@@ -8,12 +8,15 @@
 // Dues precaucions que fan que les xifres no menteixin:
 //
 // 1. La cobertura d'una comarca no és la mitjana de les cobertures: és la suma
-//    de seccions amb contingut sobre la suma de seccions revisades. Així un
+//    de seccions amb documents sobre la suma de seccions revisades. Així un
 //    municipi amb 135 seccions pesa el mateix que qualsevol altre (tots en
 //    tenen 135), però un municipi que encara no s'ha mirat no arrossega la
 //    mitjana cap avall com si el seu portal estigués buit.
 // 2. La mitjana de documents només compta els municipis que en tenen. Un
 //    poble on encara no hem entrat no és un poble sense documents.
+// 3. Els punts d'una comarca són la mitjana dels punts dels seus municipis amb
+//    documents. És l'única manera de comparar comarques de mides molt
+//    diferents: sumar documents afavoriria sempre la comarca més poblada.
 
 export function resumPerComarca(municipis, resums) {
   const mapa = new Map()
@@ -28,7 +31,9 @@ export function resumPerComarca(municipis, resums) {
       documents: 0,
       pagines: 0,
       seccions: 0,
-      seccionsAmbContingut: 0,
+      seccionsAmbDocuments: 0,
+      punts: 0,
+      ambPunts: 0,
       poblacio: 0,
     }
     entrada.municipis += 1
@@ -36,13 +41,17 @@ export function resumPerComarca(municipis, resums) {
 
     const resum = (resums ?? {})[String(municipi.ine)]
     if (resum) {
-      const ambContingut = (resum.amb_dades ?? 0) + (resum.amb_pagina ?? 0)
+      const ambDocuments = resum.amb_dades ?? 0
       entrada.seccions += resum.seccions ?? 0
-      entrada.seccionsAmbContingut += ambContingut
+      entrada.seccionsAmbDocuments += ambDocuments
       entrada.documents += resum.documents ?? 0
       entrada.pagines += resum.pagines ?? 0
-      if (ambContingut > 0) entrada.revisats += 1
-      if ((resum.documents ?? 0) > 0) entrada.ambDocuments += 1
+      if (ambDocuments > 0) entrada.revisats += 1
+      if ((resum.documents ?? 0) > 0) {
+        entrada.ambDocuments += 1
+        entrada.punts += resum.puntuacio?.punts ?? 0
+        entrada.ambPunts += 1
+      }
     }
     mapa.set(municipi.comarca, entrada)
   }
@@ -50,8 +59,9 @@ export function resumPerComarca(municipis, resums) {
   return [...mapa.values()]
     .map((entrada) => ({
       ...entrada,
+      punts: entrada.ambPunts ? Math.round(entrada.punts / entrada.ambPunts) : 0,
       cobertura: entrada.seccions
-        ? Math.round((entrada.seccionsAmbContingut / entrada.seccions) * 100)
+        ? Math.round((entrada.seccionsAmbDocuments / entrada.seccions) * 100)
         : 0,
     }))
     .sort((a, b) => a.comarca.localeCompare(b.comarca, 'ca'))
@@ -68,12 +78,13 @@ export function contextComarca({ ine, comarca, municipis, resums, veins = 5 }) {
   const ambXifres = germans.map((municipi) => {
     const resum = (resums ?? {})[String(municipi.ine)] ?? null
     const seccions = resum?.seccions ?? 0
-    const ambContingut = (resum?.amb_dades ?? 0) + (resum?.amb_pagina ?? 0)
+    const ambDocuments = resum?.amb_dades ?? 0
     return {
       ine: municipi.ine,
       nom: municipi.nom,
       documents: resum?.documents ?? 0,
-      cobertura: seccions ? Math.round((ambContingut / seccions) * 100) : 0,
+      punts: resum?.puntuacio?.punts ?? 0,
+      cobertura: seccions ? Math.round((ambDocuments / seccions) * 100) : 0,
     }
   })
 
@@ -103,6 +114,7 @@ export function contextComarca({ ine, comarca, municipis, resums, veins = 5 }) {
     ambDocuments: ambDocuments.length,
     revisats: revisats.length,
     mitjanaDocuments: mitjana(ambDocuments, 'documents'),
+    mitjanaPunts: mitjana(ambDocuments, 'punts'),
     mitjanaCobertura: mitjana(revisats, 'cobertura'),
     posicio,
     veins: ordenats.filter((m) => String(m.ine) !== String(ine)).slice(0, veins),

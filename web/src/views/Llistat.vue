@@ -5,7 +5,7 @@ import directori from '@dades/municipis.json'
 import { resums } from '@/lib/resums.js'
 import { estadistiques } from '@/lib/estadistiques.js'
 import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
-import { nivellCobertura, NIVELLS } from '@/lib/cobertura.js'
+import { nivellPuntuacio, NIVELLS } from '@/lib/puntuacio.js'
 import { resumPerComarca } from '@/lib/comarques.js'
 import { visitats } from '@/lib/memoria.js'
 import Xifres from '@/components/Xifres.vue'
@@ -29,7 +29,7 @@ const resultats = computed(() => {
   if (!nivell.value) return municipis.value
   return municipis.value.filter((m) => {
     const resum = resums[String(m.ine)]
-    return resum && nivellCobertura(resum).clau === nivell.value
+    return resum && nivellPuntuacio(resum).clau === nivell.value
   })
 })
 
@@ -53,12 +53,12 @@ const RETOLS = {
   comarca: 'comarca',
   poblacio: 'població',
   documents: 'documents',
-  cobertura: 'cobertura',
+  punts: 'punts',
 }
 
 function llegeixOrdre(valor) {
   const text = String((Array.isArray(valor) ? valor[0] : valor) ?? '')
-  const trobat = /^(codi|nom|comarca|poblacio|documents|cobertura)(-desc)?$/.exec(text)
+  const trobat = /^(codi|nom|comarca|poblacio|documents|punts)(-desc)?$/.exec(text)
   if (!trobat) return null
   return { clau: trobat[1], sentit: trobat[2] ? 'desc' : 'asc' }
 }
@@ -181,14 +181,14 @@ function compara(clau, a, b, factor) {
 const files = computed(() => {
   const llista = resultats.value.map((municipi) => {
     const resum = resumDe(municipi.ine)
-    const nivellMunicipi = resum ? nivellCobertura(resum) : null
+    const nivellMunicipi = resum ? nivellPuntuacio(resum) : null
     return {
       ...municipi,
       resum,
       nivell: nivellMunicipi,
       poblacioOrdenable: numero(municipi.poblacio),
       documents: resum ? numero(resum.documents) : null,
-      cobertura: nivellMunicipi ? nivellMunicipi.cobertura : null,
+      punts: nivellMunicipi ? nivellMunicipi.punts : null,
     }
   })
   const actual = ordre.value
@@ -197,16 +197,12 @@ const files = computed(() => {
   return llista.sort((a, b) => compara(actual.clau, a, b, factor))
 })
 
-function percentatge(valor) {
-  return valor === null || valor === undefined ? '—' : `${valor}%`
-}
-
-// Quants municipis hi ha a cada nivell: surt de la cobertura real de cada
-// portal, no d'una llista feta a mà.
+// Quants municipis hi ha a cada nivell: surt dels punts de cada portal, no
+// d'una llista feta a mà.
 const comptesNivell = computed(() => {
   const comptes = Object.fromEntries(NIVELLS.map((n) => [n.clau, 0]))
   for (const resum of Object.values(resums)) {
-    comptes[nivellCobertura(resum).clau] += 1
+    comptes[nivellPuntuacio(resum).clau] += 1
   }
   return comptes
 })
@@ -307,12 +303,12 @@ const comarques = computed(() => resumPerComarca(directori.municipis, resums))
 
 const barresComarques = computed(() =>
   [...comarques.value]
-    .sort((a, b) => b.cobertura - a.cobertura || b.documents - a.documents)
+    .sort((a, b) => b.punts - a.punts || b.documents - a.documents)
     .slice(0, 8)
     .map((c) => ({
       nom: c.comarca,
-      valor: c.cobertura,
-      text: `${c.cobertura}%`,
+      valor: c.punts,
+      text: `${c.punts}`,
       maxim: 100,
       actiu: comarca.value === c.comarca,
       nota: `${formataNombre(c.documents)} documents · ${c.revisats} de ${c.municipis} municipis amb contingut`,
@@ -401,16 +397,15 @@ function neteja() {
 
     <!-- Rànquing de transparència: tots els municipis es mesuren igual -->
     <section class="nivells" aria-labelledby="nivells-titol">
-      <div class="nivells-cap">
-        <div>
-          <h2 id="nivells-titol" class="subtitular">On és cada municipi</h2>
-          <p class="nota-dades">
-            Nivell calculat amb la cobertura real del portal: seccions amb
-            documents o text sobre el total de seccions revisades. Fes clic per
-            filtrar el llistat. L'últim grup són els portals que encara no hem
-            pogut transcriure.
-          </p>
-        </div>
+      <div class="cap-seccio">
+        <h2 id="nivells-titol" class="subtitular">On és cada municipi</h2>
+        <p class="nota-dades">
+          Els punts mesuren quatre coses alhora: quantes seccions tenen
+          documents, quants documents té cada secció, quant de gros és el corpus
+          i si l'ajuntament hi ha publicat fa poc. Les quatre es multipliquen:
+          qui destaca en una i no té les altres no puja. Fes clic per filtrar el
+          llistat.
+        </p>
       </div>
       <ul class="nivells-llista">
         <li v-for="n in NIVELLS" :key="n.clau">
@@ -431,30 +426,28 @@ function neteja() {
     </section>
 
     <section class="comarques" aria-labelledby="comarques-titol">
-      <div class="comarques-cap">
-        <div>
-          <h2 id="comarques-titol" class="subtitular">Les comarques amb més cobertura</h2>
-          <p class="nota-dades">
-            Seccions del portal amb documents o text sobre el total de seccions
-            revisades de la comarca. Fes clic per veure només els seus municipis.
-          </p>
-        </div>
+      <div class="cap-seccio">
+        <h2 id="comarques-titol" class="subtitular">Les comarques que publiquen més</h2>
+        <p class="nota-dades">
+          Mitjana dels punts dels municipis de la comarca que ja tenen documents.
+          Fes clic per veure només els seus municipis.
+        </p>
       </div>
       <Barres
         :items="barresComarques"
-        etiqueta="Comarques per cobertura del portal"
+        etiqueta="Comarques pels punts de documentació"
         :clica="triaComarca"
         llargues
       />
       <p class="peu-dades">
-        Les {{ formataNombre(comarques.length) }} comarques es mesuren igual: la
-        xifra no és la mitjana de cada portal, sinó el total de la comarca. Un
-        poble on encara no hem entrat no compta com un portal buit.
+        La xifra de cada comarca és la mitjana dels seus municipis amb
+        documents, no el total: sumar documents afavoriria sempre la comarca més
+        poblada. Un poble on encara no hem entrat no compta com un portal buit.
       </p>
     </section>
 
     <section id="directori" class="directori" aria-labelledby="directori-titol">
-      <div class="directori-cap">
+      <div class="cap-seccio">
         <h2 id="directori-titol" class="subtitular">Tria un municipi</h2>
         <p class="nota-dades">
           La mateixa fitxa per a tots: el portal de transparència, secció a
@@ -496,8 +489,8 @@ function neteja() {
             <option value="poblacio-desc">Població (de més a menys)</option>
             <option value="documents">Documents (de menys a més)</option>
             <option value="documents-desc">Documents (de més a menys)</option>
-            <option value="cobertura">Cobertura (de menys a més)</option>
-            <option value="cobertura-desc">Cobertura (de més a menys)</option>
+            <option value="punts">Punts (de menys a més)</option>
+            <option value="punts-desc">Punts (de més a menys)</option>
             <option value="comarca">Comarca (A–Z)</option>
             <option value="codi">Codi INE</option>
           </select>
@@ -571,16 +564,21 @@ function neteja() {
               <span class="fletxa" aria-hidden="true">{{ fletxa('documents') }}</span>
             </button>
           </span>
-          <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('cobertura')">
+          <span
+            class="cela dreta"
+            role="columnheader"
+            :aria-sort="ariaSort('punts')"
+            title="Punts de documentació, de 0 a 100: seccions cobertes, documents per secció, volum i actualitat"
+          >
             <button
               type="button"
               class="orden"
-              :class="{ actiu: esActiva('cobertura') }"
-              :aria-label="etiquetaOrdre('cobertura')"
-              @click="ordena('cobertura')"
+              :class="{ actiu: esActiva('punts') }"
+              :aria-label="etiquetaOrdre('punts')"
+              @click="ordena('punts')"
             >
-              <span>Cobertura</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('cobertura') }}</span>
+              <span>Punts</span>
+              <span class="fletxa" aria-hidden="true">{{ fletxa('punts') }}</span>
             </button>
           </span>
         </div>
@@ -592,10 +590,10 @@ function neteja() {
               <span class="nom">
                 {{ municipi.nom }}
                 <span
-                  v-if="municipi.nivell && municipi.nivell.clau !== 'sense-dades'"
+                  v-if="municipi.nivell && municipi.nivell.clau !== 'pendent'"
                   class="badge mono"
                   :class="municipi.nivell.clau"
-                  :title="`${municipi.nivell.descripcio} Cobertura: ${municipi.nivell.cobertura}%. ${formataNombre(municipi.resum.documents)} documents.`"
+                  :title="`${municipi.nivell.descripcio} ${municipi.nivell.punts} punts sobre 100 · ${formataNombre(municipi.resum.documents)} documents en ${municipi.resum.amb_dades} seccions.`"
                 >
                   {{ municipi.nivell.nom }}
                 </span>
@@ -603,7 +601,7 @@ function neteja() {
               <span class="comarca">{{ municipi.comarca }}</span>
               <span class="poblacio mono">{{ formataNombre(municipi.poblacio) }}</span>
               <span class="documents mono">{{ formataNombre(municipi.documents) }}</span>
-              <span class="cobertura mono">{{ percentatge(municipi.cobertura) }}</span>
+              <span class="punts mono">{{ municipi.punts === null ? '—' : municipi.punts }}</span>
             </RouterLink>
           </li>
         </ol>
@@ -664,9 +662,9 @@ function neteja() {
 
 /* La frase que diu quanta feina queda. És mono i petita: informa, no crida. */
 .peu-portada {
-  margin: 1.25rem 0 0;
-  max-width: 60ch;
-  font-size: 0.75rem;
+  margin: var(--e-4) 0 0;
+  max-width: var(--mesura);
+  font-size: var(--t-xs);
   line-height: 1.5;
   color: var(--ink-faint);
 }
@@ -772,15 +770,6 @@ function neteja() {
   margin: 2.5rem 0;
 }
 
-.nivells-cap {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem 2rem;
-  margin-bottom: 1rem;
-}
-
 .nivells-llista {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -847,30 +836,29 @@ function neteja() {
   color: color-mix(in srgb, var(--paper) 70%, var(--ink));
 }
 
+/* La franja de sota cada nivell: el groc és el nivell més alt (marca) i la
+   resta baixa d'intensitat. El pendent no té franja: no hi ha res a ensenyar,
+   i una taca de color el faria semblar un nivell més. */
 .nivell.capdavanter {
-  border-bottom-color: var(--vermell);
-}
-.nivell.amb-dades {
   border-bottom-color: var(--groc);
+}
+.nivell.consolidat {
+  border-bottom-color: var(--ink);
 }
 .nivell.en-marxa {
   border-bottom-color: var(--ink-soft);
 }
 .nivell.primera-passa {
-  border-bottom-color: var(--ink);
-}
-.nivell.sense-dades {
   border-bottom-color: var(--rule-strong);
+}
+.nivell.pendent {
+  border-bottom-color: transparent;
 }
 
 /* ---- Comarques ---- */
 
 .comarques {
   margin: 2.5rem 0 0;
-}
-
-.comarques-cap {
-  margin-bottom: 1rem;
 }
 
 .comarques :deep(.barres.llargues .barra-fila) {
@@ -888,10 +876,6 @@ function neteja() {
 
 .directori {
   margin: 2.5rem 0 0;
-}
-
-.directori-cap {
-  margin-bottom: 0.5rem;
 }
 
 /* L'ordre també es pot triar des d'aquí quan la capçalera de columnes no hi
@@ -974,7 +958,7 @@ function neteja() {
 }
 
 .orden.actiu .fletxa {
-  color: var(--vermell);
+  color: var(--ink);
 }
 
 .dreta {
@@ -1030,7 +1014,7 @@ function neteja() {
 }
 
 .documents,
-.cobertura {
+.punts {
   text-align: right;
   font-size: 0.78rem;
   color: var(--ink-soft);
@@ -1119,9 +1103,9 @@ function neteja() {
     font-size: 0.78rem;
   }
 
-  /* La cobertura ja la diu la insígnia del nom, i els documents no hi caben. */
+  /* Els punts ja els diu la insígnia del nom, i els documents no hi caben. */
   .documents,
-  .cobertura {
+  .punts {
     display: none;
   }
 
