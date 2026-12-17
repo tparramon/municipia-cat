@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/golmes/govern-obert-i-transparencia/informacio-in
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 731
+paraules: 762
 extraccio: "html"
 motor: "6"
 ---
@@ -74,3 +74,7 @@ Article 57. Publicitat de les condicions d’accés
 1. L’Administració, les institucions públiques i els organismes inclosos en l’article 3.1 han de donar a conèixer els criteris d’acord amb els quals es designa una persona perquè ocupi un alt càrrec. A aquest efecte, han de fer públic el currículum amb els mèrits professionals i tècnics de la persona nomenada.
 
 2. Els nomenaments d’alts càrrecs s’han de fer atenent criteris de competència professional, entre persones amb qualificació i experiència en llocs de responsabilitat en la gestió pública o privada.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta dels alts càrrecs | 2022-07-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13174359) |  |
