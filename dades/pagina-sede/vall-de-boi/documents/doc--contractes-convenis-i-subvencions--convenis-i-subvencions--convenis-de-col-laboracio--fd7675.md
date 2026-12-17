@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25043"
 titol: "Conveni_encomana_de_gestio_i_dret_de_superficie_RPS_2025_Signat"
 url: "https://valldeboi.eadministracio.cat/preview-document/f38da06b-9b23-4221-a3c2-d96455580514"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJubWMtTk3m-AMtgpC6w5g1vazVSkMq7v1kSYBneM4BKSUn64umIAWmtIiBkviBM0jGxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsVXF2qmkiwWCSdDa5KObeeVDQDzwUqSgo9XRXAl3kmzbCHOiepb2kJxw3hSIuYOMWxBcahb6P1Bdm4H3A-xDMwOFvEBoAWD0IKRIYQPtb_R6sNHOqjV3ULoJ9w9Tnq8UG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 20
 paraules: 7578
 extraccio: "mixt"
