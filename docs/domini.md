@@ -11,7 +11,7 @@ cdmon (registrador)  →  NS a Cloudflare  →  Pages `municipia`  →  web/dist
 |---|---|---|
 | Registre del domini | cdmon | `municipia.cat`, expira el 2027-12-17 |
 | Nameservers | cdmon → Cloudflare | els dos que assigna Cloudflare en afegir el lloc |
-| Lloc web | Cloudflare Pages | projecte `municipia`, branca de producció `main` |
+| Lloc web | Cloudflare Pages | projecte `municipia-cat`, branca de producció `main` |
 | Domini personalitzat | Pages → Custom domains | `municipia.cat` (i `www` com a redirecte) |
 | Subdomini del projecte | Pages | `municipia-cat.pages.dev`, que **redirigeix** al domini |
 
@@ -37,9 +37,19 @@ Perquè el domini i el lloc visquin al mateix lloc:
    cdmon és de 3.600 s).
 3. **Recrear els registres de correu** abans o just després del canvi de NS, si
    es vol mantenir el correu del domini (vegeu més avall).
-4. **Afegir el domini al projecte de Pages.** Pages → `municipia` →
-   *Custom domains* → `municipia.cat`. Cloudflare crea el `CNAME` a
-   `municipia-cat.pages.dev` i el certificat.
+4. **Afegir el domini al projecte de Pages.** Pages → `municipia-cat` →
+   *Custom domains* → `municipia.cat`. Quan la zona és al mateix compte,
+   Cloudflare normalment crea el `CNAME` sol; si no ho fa (passa quan hi havia
+   un `A` al vèrtex), cal afegir-lo a mà:
+
+   | Tipus | Nom | Contingut | Proxy |
+   |---|---|---|---|
+   | `CNAME` | `@` | `municipia-cat.pages.dev` | Proxied |
+   | `CNAME` | `www` | `municipia-cat.pages.dev` | Proxied |
+
+   El `CNAME` del vèrtex és vàlid perquè Cloudflare en fa *flattening*; Pages no
+   dona cap IP estable i un `A` no serviria. El certificat (CA Google) s'emet
+   tot seguit.
 5. **`www` → vèrtex.** Afegir `www.municipia.cat` com a domini personalitzat i
    una regla de redirecte 301 cap a `municipia.cat`, o un *Bulk Redirect*.
    El `canonical` de `web/index.html` apunta al vèrtex.
