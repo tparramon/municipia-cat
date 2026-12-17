@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lajonquera/govern-obert-i-transparencia/gestio-ec
 data: "2025-06-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 75
+paraules: 228
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,17 @@ Consulta aquí els objectius d’estabilitat pressupostària de l’ajuntament d
 - [Objectius d’estabilitat pressupostària – Any 2018](https://www.seu-e.cat/documents/1679215/11389611/estabilitat2018/e2a0715d-3d92-4b82-93ca-819c029a547c)
 
 - [Objectius d’estabilitat pressupostària – Any 2017](https://www.seu-e.cat/documents/1679215/11389611/estabilitat2017/fed25994-6d97-4930-a4bf-995446cd6e5b)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 54859.34 | Sí | 2025-04-30T00:00:00 |
+| 2023 | Necessitat de finançament | -1068937.48 | Sí | 2024-03-21T00:00:00 |
+| 2022 | Necessitat de finançament | -376969.57 | Sí | 2023-03-24T00:00:00 |
+| 2021 | Necessitat de finançament | -1040374.27 | Sí | 2022-03-23T00:00:00 |
+| 2020 | Necessitat de finançament | -143801.51 | Sí | 2021-04-08T00:00:00 |
+| 2019 | Compleix | 1365691.28 | Sí | 2020-03-31T00:00:00 |
+| 2018 | No compleix | -147117.66 | Sí | 2019-04-15T00:00:00 |
+| 2017 | Compleix | 659921.39 | Sí | 2018-04-06T00:00:00 |
+| 2016 | Compleix | 778540.3 | Sí | 2017-04-18T00:00:00 |
+| 2015 | Compleix | 1025309.11 | Sí | 2016-04-29T00:00:00 |
+| 2025 | No compleix | 970308.79 | Sí | 2026-05-15T00:00:00 |
