@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25043"
 titol: "DECRET 2026-0230 [Decret d&#039;abstenció d&#039;Alcaldessa]"
 url: "https://valldeboi.eadministracio.cat/preview-document/2d8b2616-56c4-4458-b344-1709cd6a228d"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoG7Qlr0-kXPLLLcME7e0xbz2AQBctv9xbdZBPEqRNJY9qSYxVSDl2VvY5AuxzDkHmxBcahb6P1Bdm4H3A-xDMyjRF7g37Al2LhFyyPnqbJ-FLW80EFBacYDqN1uZE2IuIhjPSSSLkwCzW2eUwIEQBE.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnJGJFTzXgg3O4byVDk4GgXjuZvkihPBbKKufXsd6X-9TNM79nyMj40GQa2joWTXT2xBcahb6P1Bdm4H3A-xDMzwbywIIZMznougtckHIorVlSJRls193598zoWJi1XS0R2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 3
 paraules: 1664
 extraccio: "text-natiu"
