@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2025-0002 [Conveni Centre de dia 2026]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/3e231350-d275-49dc-a8f1-62ff681ebf89"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuXD_xXHOdIBrWQP3D4jN2ym7BOJSZuFo1DvXMBA7P5gZ6_N2-jBR0_I6zpOOCmllWxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJscDus2Vq0nHYPpmklWE3L8VicODSRzRESl2VF8VwIC3cWsrII109hR0OfspQsq3s2xBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 2
 paraules: 1004
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2026-0005 [Conveni SIAD]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/43193658-fd96-4ba1-aac6-eff6d7ffe0ac"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrqv8G9ZeusQkYQ89sXeNoFefY9FV_PT5fmh9IytynTZttdISoSjHXMnG5GOZoSdd2xBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnfykL5J9nuRLfERZec6uG77BE2LGwAb3ZcJNbXDyQqSTCHdjaGGEZd_9xUtlVPwkGxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 2
 paraules: 899
 extraccio: "ocr"

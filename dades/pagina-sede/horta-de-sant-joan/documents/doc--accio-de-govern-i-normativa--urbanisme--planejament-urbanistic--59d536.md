@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "ANNEX_PROJECTE Q1"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/c2645f78-68cd-4917-90df-7c7116052a69"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJheoCpti9xJMYvOckChvvjroLK6FaMZIobf5qSH2JQhd9_UyOXM9z21QJ9M4KO7PamxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuWlctMT_r8pB_9704TBHnxFglqtoCbWeV4mAxxpbzz-YuYh2CU6MMFCnV3GfFUQPmxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 4
 paraules: 440
 extraccio: "text-natiu"
