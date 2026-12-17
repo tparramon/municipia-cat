@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "Certificat d&#039;acord"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/21129ab3-c66b-4950-8122-76869932bbe3"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvQjcj1LbrYYbxwy1dL23ildPr5_eSk9F_AJDYT0WZ8CgnVQ8cxzlqCCGJjRsyiN2mxBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvsNh5umYZW1p_iGjWrEJU1vJVJBoU9bMOwkO67dYS2gPRzKKNUk02Ybe9jD5sh9_WxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1023
 extraccio: "text-natiu"

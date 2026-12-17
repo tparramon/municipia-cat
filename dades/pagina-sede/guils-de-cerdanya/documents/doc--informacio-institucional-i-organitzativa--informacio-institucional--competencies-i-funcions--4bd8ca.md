@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "DECRET 2026-0015 [EXP412026 Decret Nomenament membres JGL 27012026]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/74f5c5ca-5e26-4ed4-9975-c97d78290a05"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuxSz3AfegXAiD1d0AAFGQj3MElZabrH_qTyR0QhFyb_S8XNJzEvE_Ge-COGH4wH92xBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk54hiC3i0jTFQNOpEU3fyBrxIz7VOnmKQyNAcAx81LVTRG-buhCqRuZ0CQ_gjmT52xBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 835
 extraccio: "text-natiu"
