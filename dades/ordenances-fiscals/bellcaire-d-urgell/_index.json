@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25047",
+  "nom": "Bellcaire d'Urgell",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://bellcairedurgell.cat",
+  "slug_portal": "bellcairedurgell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/bellcairedurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 19,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-61bc51",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421608998.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421608998.pdf",
+   "fitxer": "documents/OF-2024-61bc51.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "2211a0697ceca213",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374969"
+  },
+  {
+   "id": "OF-2024-80c6da",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249011014.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249011014.pdf",
+   "fitxer": "documents/OF-2024-80c6da.md",
+   "pagines": 7,
+   "paraules": 3271,
+   "sha256": "3ebedc504f85ef20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374969"
+  },
+  {
+   "id": "OF-2025-f67f2d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i OF núm. 21, taxa per la prestació dels serveis de la llar d'infants municipal Sol Solet (BOPL 209)",
+   "data": "2025-11-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908793.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908793.pdf",
+   "fitxer": "documents/OF-2025-f67f2d.md",
+   "pagines": 1,
+   "paraules": 477,
+   "sha256": "6d16919a59f04934",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556792"
+  },
+  {
+   "id": "OF-2026-48c33e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i OF núm. 21, taxa per la prestació dels serveis de la llar d'infants municipal Sol Solet (BOPL 9)",
+   "data": "2026-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690214.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690214.pdf",
+   "fitxer": "documents/OF-2026-48c33e.md",
+   "pagines": 10,
+   "paraules": 4392,
+   "sha256": "e474c076bc951972",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556792"
+  }
+ ]
+}
