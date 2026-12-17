@@ -21,4 +21,4 @@ Apartado web para enviar cualquier consulta o comentario al Ayuntamiento
 
 - [Entidades y asociaciones abiertas a la participación ciudadana](http://justicia.gencat.cat/ca/serveis/guia_d_entitats/)
 
-Puede contactar con la concejalía de Participación Ciudadana a través del correo electrónico [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#94f7f5f8f5f2bae4f5e6e0fdf7fde4f5f7fdfbd4f7f5f8f5f2baf7f5e0)
+Puede contactar con la concejalía de Participación Ciudadana a través del correo electrónico [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b5b7bab7b0f8a6b7a4a2bfb5bfa6b7b5bfb996b5b7bab7b0f8b5b7a2)

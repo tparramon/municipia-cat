@@ -35,7 +35,7 @@ Retribucions: Dedicació parcial del 64% amb un sou brut de 29.750 € (14 pague
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#422f23312731312f0221232e23246c212336)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1f727e6c7a6c6c725f7c7e737e79317c7e6b)
 
 #### Jordi Biosca i Pou
 
@@ -49,7 +49,7 @@ Retribucions: Dedicació parcial del 56,33% amb un sou brut de 22.960 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#03616a6c70606273694360626f62652d60627723)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b1d3d8dec2d2d0c1dbf1d2d0ddd0d79fd2d0c591)
 
 #### Montserrat Isern i Vivancos
 
@@ -63,7 +63,7 @@ Retribucions: Dedicació parcial del 32% amb un sou brut de 15.050 € (14 pague
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#69001a0c1b071f04290a0805080f470a081d)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#741d0711061a02193417151815125a171500)
 
 #### Roger Rotés i Biosca
 
@@ -77,7 +77,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#acdec3d8c9dfcedeeccfcdc0cdca82cfcdd8)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a6d4c9d2c3d5c4d4e6c5c7cac7c088c5c7d2)
 
 #### Laura Sòria i Grau
 
@@ -91,7 +91,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](https://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0c7f637e656d6b607e4c6f6d606d6a226f6d78)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8dbc7dac1c9cfc4dae8cbc9c4c9ce86cbc9dc)
 
 #### Vicenç Sugrañes i Creus
 
@@ -105,7 +105,7 @@ Retribucions: Dedicació parcial del 20,33% amb un sou brut de 13.160 € (14 pa
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d0a3a5b7a2b1beb5a3b3a690b3b1bcb1b6feb3b1a4)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#36454351445758534555407655575a575018555742)
 
 #### Josep Casulleras i Closa
 
@@ -119,7 +119,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#781f111b561b1914191e381f15191114561b1715)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dcbbb5bff2bfbdb0bdba9cbbb1bdb5b0f2bfb3b1)
 
 #### Neus Aparicio i Cervantes
 
@@ -133,7 +133,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cdaaa4aee3aeaca1acab8daaa0aca4a1e3aea2a0)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b1d6d8d29fd2d0ddd0d7f1d6dcd0d8dd9fd2dedc)
 
 #### Aleix Estruch i Díaz
 
@@ -147,7 +147,7 @@ Retribucions: Com a càrrec electe a l'oposició no té dedicació exclusiva ni 
 
 - [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#74131d175a1715181512341319151d185a171b19)
+- Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#482f212b662b2924292e082f25292124662b2725)
 
 #### Joan Caballol i Pérez
 
@@ -161,7 +161,7 @@ Currículum i biografia
 
 [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9af0eff4eee9e2f9fbeef9fbf6fbfcdafdf7fbf3f6b4f9f5f7)
+Contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fd978893898e859e9c899e9c919c9bbd9a909c9491d39e9290)
 
 #### Omar Salcedo de la Torre
 
@@ -175,4 +175,4 @@ Currículum i biografia
 
 [Declaració de béns patrimonials](http://calaf.eadministracio.cat/transparency/3708cabb-984f-481a-87ae-44ca08174c7c/)
 
-Contacte:[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#543e213a20272c3735203735383532143339353d387a373b39)
+Contacte:[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bad0cfd4cec9c2d9dbced9dbd6dbdcfaddd7dbd3d694d9d5d7)
