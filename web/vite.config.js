@@ -42,6 +42,12 @@ function proxyPdf() {
 
 export default defineConfig({
   plugins: [vue(), proxyPdf()],
+  build: {
+    // Les dades del directori es demanen amb `fetch` a dalt de tot del mòdul
+    // (top-level await): és el que fa que canviar dades no obligui a recompilar
+    // res. El navegador més antic que això deixa fora és de 2021.
+    target: 'es2022',
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

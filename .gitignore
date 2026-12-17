@@ -20,7 +20,7 @@ __pycache__/
 .pytest_cache/
 
 # Generat: surt de dades/balenya a cada build
-web/src/dades/
+web/public/dades/
 
 # Generat: el corpus en text pla per a agents i cercadors
 web/public/text/
@@ -40,6 +40,9 @@ dades/locals/
 ingest/.cache/
 dades/.reserves/
 .ingesta/
+
+# Cau dels índexs de cerca entre workflows (la crea metriques.yml)
+cau/
 
 # El motor d'adquisicio (ingest/, cua, URLs de cada municipi) viu al repositori
 # d'operacio: tparramon/municipia-cat-ops. Aqui nomes hi ha el que cal per

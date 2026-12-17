@@ -39,7 +39,7 @@ partit judicial) i, a més, el corpus transcrit:
 | Municipis amb pla propi vigent (NNSS o POUM) | 942 de 947 | els 5 restants els cobreix un pla plurimunicipal |
 | Municipis de menys de 10.000 habitants | 815 | 546 pendents d'ingerir |
 
-El recompte viu és a `web/src/dades/estadistiques.json`, que genera
+El recompte viu és a `web/public/dades/estadistiques.json`, que genera
 `npm run estadistiques` i alimenta la portada i la pàgina `/mcp`. Les xifres
 d'aquesta taula són del 13 de desembre de 2026 i es mouen cada vegada que el
 bucle d'ingesta acaba un municipi.
@@ -99,13 +99,13 @@ es comitegen aquí.
 npm install                 # instal·la web, mcp i les eines de build
 npm run dev                 # http://localhost:5173
 npm test                    # tests de dades, text, cerca, portal i MCP
-npm run build               # build estàtic a web/dist (necessita ~8 GB de heap)
+npm run build               # build estàtic a web/dist (dades i text són actius, no bundle)
 ```
 
 Derivadors (tots parteixen de `dades/` i es poden tornar a executar sempre):
 
 ```bash
-npm run indexa              # arbre i catàleg de la web (web/src/dades/)
+npm run indexa              # arbre i catàleg de la web (web/public/dades/)
 npm run publica             # text pla per a agents: /text/, llms.txt, sitemap
 npm run cerca               # índex de cerca de cada municipi
 npm run cerca:global        # índex de cerca de tot el corpus
@@ -114,7 +114,18 @@ npm run identitat           # logotips, icones i imatge social
 ```
 
 `npm run deploy` encadena tots els derivadors, el build i la publicació a
-Cloudflare Pages.
+Cloudflare Pages, per a un ordinador de casa.
+
+A la CI van separats (decisió 56 de `docs/decisions.md`):
+
+```bash
+npm run deriva:rapid        # indexa | publica + estadistiques (uns 72 s)
+npm run deriva:metriques    # cerca + cerca:global (uns 20 min)
+```
+
+`desplega.yml` fa només el primer a cada push i reaprofita els índexs de cerca
+d'una cau; `metriques.yml` fa els cinc passos sencers cada 6 hores i deixa la
+cau plena.
 
 ## MCP
 
