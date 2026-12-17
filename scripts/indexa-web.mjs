@@ -28,6 +28,7 @@ import {
   esPlanejamentGeneral,
   tipusDominant,
 } from '../web/src/lib/tipus.js'
+import { puntuacioDe } from '../web/src/lib/puntuacio.js'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
@@ -724,8 +725,15 @@ for (const [ine, dadesMunicipi] of municipis) {
   // Paraules del municipi tal com les publica la web: cada text una vegada
   // (un PDF que surt a dues seccions no compta doble). Es el numero que
   // ensenya la portada; abans estava fixat a zero.
+  //
+  // El planejament del RPUC queda fora: el tenen els 947 municipis i son
+  // milions de paraules que no diuen res de com publica l'ajuntament. Abans
+  // entrava al recompte i hi havia municipis amb zero documents i 2,5 milions
+  // de paraules, que es el que feia que sortissin al capdavant de qualsevol
+  // llista ordenada per volum.
   const vistos = new Set()
   let paraulesTotals = 0
+  let paraulesRpuc = 0
   documentsTotals += vistosText.size
   for (const familia of families) {
     for (const bloc of familia.blocs) {
@@ -734,7 +742,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           for (const doc of grup.documents) {
             if (!doc.paraules || !doc.ruta || vistos.has(doc.ruta)) continue
             vistos.add(doc.ruta)
-            paraulesTotals += doc.paraules
+            if (doc.tipus === 'planejament-rpuc') paraulesRpuc += doc.paraules
+            else paraulesTotals += doc.paraules
           }
         }
       }
@@ -760,6 +769,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       documents: documentsTotals,
       pagines: paginesTotals,
       paraules: paraulesTotals,
+      paraules_rpuc: paraulesRpuc,
       tipus: tipusAmbContingut.size,
       rpuc_documents: rpucDocuments,
       rpuc_expedients: rpucExpedients,
@@ -790,6 +800,10 @@ for (const [ine, dadesMunicipi] of municipis) {
     },
     families,
   }
+
+  // La puntuació es calcula aquí, amb el resum ja complet, perquè la fitxa del
+  // municipi i el llistat no l'hagin de recalcular amb criteris diferents.
+  sortida.resum.puntuacio = puntuacioDe(sortida.resum)
 
   await writeFile(resolve(destiMun, 'index.json'), `${JSON.stringify(sortida)}\n`, 'utf8')
   resums[ine] = {
