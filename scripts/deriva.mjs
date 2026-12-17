@@ -30,7 +30,14 @@ const ONADES = [
     // L'índex global va per porcions (vegeu el capçal del script): la memòria
     // depèn de la pila de termes més gran, no del corpus. Amb 6 GB hi ha marge
     // de sobres; abans, amb tot el corpus en un sol `Map`, 8 GB no hi cabien.
-    { nom: 'cerca:global', fitxer: 'scripts/indexa-cerca-global.mjs', args: ['--max-old-space-size=6144'] },
+    // `--expose-gc` és pel recollit explícit entre piles: sense, el heap pujava
+    // ~10 MB per pila i amb 43.000 piles s'hi acostava igualment (amb el
+    // recollit, el pic es queda a 1,7 GB amb 197.000 documents).
+    {
+      nom: 'cerca:global',
+      fitxer: 'scripts/indexa-cerca-global.mjs',
+      args: ['--max-old-space-size=6144', '--expose-gc'],
+    },
   ],
 ]
 
