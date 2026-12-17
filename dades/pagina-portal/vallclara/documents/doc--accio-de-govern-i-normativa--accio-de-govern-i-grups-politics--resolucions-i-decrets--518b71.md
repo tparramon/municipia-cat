@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4876036/RELACI%C3%93+DECRETS_2017/09f1b
 pagines: 5
 paraules: 1726
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

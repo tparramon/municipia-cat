@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/accio-de-g
 data: "2018-03-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 345
+paraules: 357
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Convocatoria Ple 19 d'abril](https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770)
 
@@ -38,5 +38,5 @@ motor: "3"
 - [Descarrega CONVOCATÒRIA PLE ORDINARI 26_09_17](https://seu-e.cat/documents/684826/4876036/CONVOCAT%C3%92RIA+PLE+ORDINARI+26_09_17/097b53ba-0ed3-461a-8473-de2f2194c0b1)
 
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
-| Ple |  | 14-04-2016 | 18:15 | Sala d'Actes | Ordinària | ORDRE DEL DIA: 1.- Aprovació, si s'escau, de l'esborrany de I'acta de la sessió plenária ordinária celebrada el dia 24 de novembre de 2015. 2.- Assumptes de Presidéncia i dació de compte dels decrets dictats. 3.- Aprovació, si s'escau, d'atribució de les funcions de Tresoreria a la Secretaria lnterventora de I'Ajuntament . 4.- Aprovació inicial, si s'escau, formalització d'un encárrec de gestió amb la Diputació de Tarragona per la implantació del sistema d'lnformació Nacional d'aigua de consum (SINAC) 5.- Aprovació si s'escau, de la relació de béns patrimonials i registre d'interessos que presenten els cárrecs electes municipals, per a la seva inclusió al portal de la transparéncia 6-- Donar compte, del Decret d'Alcaldia núm.13116 de data 4 de marg de 2016 pel qual s'aprova el Pla Pressupostari a mig termini20lT-2019. 7.- Donar compte, del Decret d'Alcaldia núm.21l16 de data 6 d'abril de 2016 pel qual s'aprova la liquidació del pressupost de l'exercici 2015. 8.- Mocióde suport de l'execució del projecte "Abastament a les Comarques de la Segarra, l'Urgell, la Conca de Barberà i l'Anoia" i moció presentada per l'Ajuntament d'Alcover sol·licitant l'adopció de mesures normatives per evitar que es puguin tornar a realitzar festes il·legals com la que va tenir lloca a una cantera abandonada de Mont-ral entre el 1 al 4 de gener de 2016. 9.- Precs i Preguntes | Convocatoria Ple 19 d'abril [Convocatoria Ple 19 d'abril](https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ple |  | 14-04-2016 | 18:15 | Sala d'Actes | Ordinària | ORDRE DEL DIA: 1.- Aprovació, si s'escau, de l'esborrany de I'acta de la sessió plenária ordinária celebrada el dia 24 de novembre de 2015. 2.- Assumptes de Presidéncia i dació de compte dels decrets dictats. 3.- Aprovació, si s'escau, d'atribució de les funcions de Tresoreria a la Secretaria lnterventora de I'Ajuntament . 4.- Aprovació inicial, si s'escau, formalització d'un encárrec de gestió amb la Diputació de Tarragona per la implantació del sistema d'lnformació Nacional d'aigua de consum (SINAC) 5.- Aprovació si s'escau, de la relació de béns patrimonials i registre d'interessos que presenten els cárrecs electes municipals, per a la seva inclusió al portal de la transparéncia 6-- Donar compte, del Decret d'Alcaldia núm.13116 de data 4 de marg de 2016 pel qual s'aprova el Pla Pressupostari a mig termini20lT-2019. 7.- Donar compte, del Decret d'Alcaldia núm.21l16 de data 6 d'abril de 2016 pel qual s'aprova la liquidació del pressupost de l'exercici 2015. 8.- Mocióde suport de l'execució del projecte "Abastament a les Comarques de la Segarra, l'Urgell, la Conca de Barberà i l'Anoia" i moció presentada per l'Ajuntament d'Alcover sol·licitant l'adopció de mesures normatives per evitar que es puguin tornar a realitzar festes il·legals com la que va tenir lloca a una cantera abandonada de Mont-ral entre el 1 al 4 de gener de 2016. 9.- Precs i Preguntes | [Convocatoria Ple 19 d'abril](https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770) |

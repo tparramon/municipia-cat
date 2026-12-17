@@ -1,0 +1,28 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ab04d2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08021"
+titol: "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3826640"
+data: "2025-10-13"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3826640"
+fitxa: "https://cido.diba.cat/normativa_local/17271975"
+pagines: 1
+paraules: 97
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Bellprat** Casa Consistorial 43421 Bellprat Tel. 977 881 240 P0802100H bellprat@diba.cat 
+
+# **EDICTE D’EXPOSICIÓ PÚBLICA** 
+
+S’ha retut el compte general corresponent a l’exercici 2024. Aquest, juntament amb tots els seus justificants i el dictamen emès per la Comissió Especial de Comptes,  resten exposats al públic a la Secretaria de l’entitat per un termini de quinze dies hàbils. Durant aquest termini i vuit dies més, les persones interessades hi poden formular les objeccions i observacions que considerin oportunes. 
+
+Bellprat, 6 d'octubre de 2025 
+
+L'Alcalde, Martí Gual Vidal
+

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Organigrama+de+l%27Ens+2019-202
 pagines: 1
 paraules: 42
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

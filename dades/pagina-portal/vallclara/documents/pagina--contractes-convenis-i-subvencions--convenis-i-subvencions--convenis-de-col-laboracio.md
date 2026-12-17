@@ -1,0 +1,23 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43158"
+titol: "Convenis de col·laboració"
+url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2016-05-18"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 619
+extraccio: "html"
+motor: "6"
+---
+- [Descarrega Relacio_convenis_col_laboracio.pdf](https://seu-e.cat/documents/684826/4748265/Relacio_convenis_col_laboracio.pdf/1ba4fc8e-f997-48d8-8364-769250d88158)
+
+| ANY_SIGNATURA | MATERIA | CODI_SECCIO | SECCIO | NUMERO_CONVENI_DEFINITIU | TITOL_CONVENI | CONVENIS_RELACIONATS | DATA_SIGNATURA | DATA_VIGENCIA | DURADA | VIGENT | PRORROGABLE | OBJECTE | DRETS_I_OBLIGACIONS | COMPLIMENT_I_EXECUCIO | ORGANISMES_SIGNANTS_GENERALITAT | ORGANISMES_SIGNANTS_ENS_LOCALS | ALTRES_ORGANISMES_SIGNANTS | APORTACIONS_PREVISTES_GENERALITAT | APORTACIONS_PREVISTES_ENS_LOCALS | APORTACIONS_PREVISTES_ALTRES_ORGANISMES | TOTAL_APORTACIONS_PREVISTES | PDF_CONVENI | ALTRES_DOCUMENTS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2023 | Col·laboració en àmbits d'interès comú | 11 | Convenis dels ens locals i d'Aran | 2023/11/2961 | Conveni entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Vallclara per a la prestació dels serveis tècnics municipals, Quadrienni 2023 - 2026. |  | 2023-04-05T00:00:00 | 2026-12-31T00:00:00 |  | Sí | No | Establir la col·laboració per la prestació dels serveis tècnics municipals perquè el servei resulti el més efectiu possible. | Continguts, bàsicament, en els pactes segon, tercer, cinquè i setè. |  |  | Ajuntament de Vallclara; Consell Comarcal de la Conca de Barberà |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2961/2023_11_2961_0.pdf) |  |
+| 2023 | Serveis socials | 11 | Convenis dels ens locals i d'Aran | 2023/11/2960 | Conveni entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Vallclara en matèria de Benestar Social per 2023-2026. |  | 2023-04-04T00:00:00 | 2026-04-04T00:00:00 | Prorrogable de forma expressa per un període de fins a 4 anys. | Sí | Sí | Col·laborar entre les parts per a la programació, coordinació, gestió, finançament i prestació de serveis, programes i accions que es presten al Departament de Benestar Social, i segons els criteris i les condicions que s'estableixin en el Contracte Programa quadriennal amb el Departament de Drets Socials, amb el d'Igualtat i Feminismes i amb l'Institut Català de les Dones. | Continguts, bàsicament, en els pactes segon a setè, desè i onzè. |  |  | Consell Comarcal de la Conca de Barberà; Ajuntament de Vallclara |  | 0 | 1894 | 0 | 1894 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2960/2023_11_2960_0.pdf) |  |
+| 2022 | Millora i modernització de l'Administració Pública | 11 | Convenis dels ens locals i d'Aran | 2022/11/3958 | Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Vallclara. |  | 2022-01-26T00:00:00 | 9999-12-31T00:00:00 | Encàrrec de gestió. No s'aplica el termini de vigència de la Llei 40/2015, en els termes del que disposa l'art. 48.9. | Sí | No | Encarregar la gestió informatitzada del padró d'habitants. | Continguts, bàsicament, en les clàusules segona a setena. |  |  | Diputació de Tarragona; Ajuntament de Vallclara |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3958/2022_11_3958_0.pdf) |  |
+| 2021 | Patrimoni, transferències i altres despeses | 5 | Convenis Generalitat amb ens locals i Aran | 2021/5/1540 | Conveni de col·laboració entre l'Ajuntament de Vallclara i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Les Forques). |  | 2021-11-10T00:00:00 | 2025-11-09T00:00:00 | Prorrogable, de forma expressa, per un període màxim de quatre anys més. | Sí | Sí | Establir les condicions de la cessió d'ús al CTTI del terreny titularitat de l'Ajuntament. | Continguts, bàsicament, en les clàusules segona a cinquena, setena i catorzena del conveni. |  | Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) | Ajuntament de Vallclara |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1540/2021_5_1540_0.pdf) |  |

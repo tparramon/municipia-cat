@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Organigrama_de_l_ens/71df6220-3
 pagines: 1
 paraules: 85
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

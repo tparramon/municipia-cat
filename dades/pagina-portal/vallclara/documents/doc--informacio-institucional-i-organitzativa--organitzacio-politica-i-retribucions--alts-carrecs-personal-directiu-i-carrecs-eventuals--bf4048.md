@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Retribucions_carrecs_electes/17
 pagines: 1
 paraules: 75
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

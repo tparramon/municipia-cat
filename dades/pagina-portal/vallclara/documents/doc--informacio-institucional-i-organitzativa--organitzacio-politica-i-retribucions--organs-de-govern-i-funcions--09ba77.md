@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Delegacions+atribucions+als+reg
 pagines: 4
 paraules: 1246
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

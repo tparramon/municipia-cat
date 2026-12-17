@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Annex_inversions.pdf](https://seu-e.cat/documents/684826/4748114/Annex_inversions.pdf/ce5a77f1-8f02-4242-a3c2-18f92ceff2a0)
 
