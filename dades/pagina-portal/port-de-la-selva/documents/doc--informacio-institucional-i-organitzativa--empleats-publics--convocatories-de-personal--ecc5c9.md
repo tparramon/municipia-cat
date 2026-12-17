@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/Resultat+final+concurs+oposici
 pagines: 1
 paraules: 267
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

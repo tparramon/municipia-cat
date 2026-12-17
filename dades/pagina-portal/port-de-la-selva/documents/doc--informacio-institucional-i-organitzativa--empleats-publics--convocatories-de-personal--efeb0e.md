@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/bases+borsa+administratiu-va.p
 pagines: 10
 paraules: 4578
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

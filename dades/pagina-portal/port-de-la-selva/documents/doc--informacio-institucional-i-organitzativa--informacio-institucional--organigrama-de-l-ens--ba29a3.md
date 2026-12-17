@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/0/Organigrama+de+l%27ajuntament/ca7af1
 pagines: 1
 paraules: 118
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

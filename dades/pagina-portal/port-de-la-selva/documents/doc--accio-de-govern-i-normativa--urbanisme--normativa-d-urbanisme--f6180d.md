@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6338970/TP1511-+Memoria+PEU+Paratge+La
 pagines: 97
 paraules: 50062
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
