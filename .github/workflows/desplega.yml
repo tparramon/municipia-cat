@@ -36,7 +36,12 @@ concurrency:
 jobs:
   desplega:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # El camí normal són uns 4 minuts i mig, però quan no hi ha cau (el primer
+    # cop, o si s'esgota la quota) el mateix run refà els índexs de cerca i
+    # passa dels 26. Amb 25 el primer desplegament després d'aquest canvi es va
+    # cancel·lar a mig pujar a Cloudflare (`The operation was canceled.`), just
+    # després d'haver desat la cau: la feina feta i el desplegament perdut.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
