@@ -6,7 +6,7 @@ import { resums } from '@/lib/resums.js'
 import { formataData, formataNombre } from '@/lib/dades.js'
 import { documentsDe, metriquesDe } from '@/lib/ooff.js'
 import { nomTipus } from '@/lib/tipus.js'
-import { nivellCobertura } from '@/lib/cobertura.js'
+import { coberturaDe, nivellPuntuacio } from '@/lib/puntuacio.js'
 import { contextComarca } from '@/lib/comarques.js'
 import { desaVisitat } from '@/lib/memoria.js'
 import Barres from '@/components/Barres.vue'
@@ -102,14 +102,40 @@ const barresTipus = computed(() =>
 )
 
 // Mateixa vara que a la portada: cap municipi té tracte especial.
-const nivell = computed(() => (resum.value ? nivellCobertura(resum.value) : null))
-// Una secció té text si té documents propis o si té documents del RPUC. El
-// planejament no compta per al nivell de cobertura del portal (el tenen tots els
-// municipis), però a la fitxa sí que és contingut que es pot obrir i llegir: si
-// no es mira `n`, la secció d'urbanisme de qualsevol municipi surt morta tot i
-// tenir-hi quaranta documents transcrits.
+const nivell = computed(() => (resum.value ? nivellPuntuacio(resum.value) : null))
+
+// Percentatge de seccions amb documents. És una dada de context (quant s'ha
+// cobert del catàleg), no el número que ordena: això són els punts.
+const cobertura = computed(() => (resum.value ? coberturaDe(resum.value) : 0))
+
+// El detall dels punts, en paraules: un 87 de profunditat no diu res si no és
+// al costat del que mesura.
+const mitjanaPerSeccio = computed(() => {
+  const seccions = resum.value?.amb_dades ?? 0
+  if (!seccions) return '0'
+  return (Math.round(((resum.value?.documents ?? 0) / seccions) * 10) / 10)
+    .toString()
+    .replace('.', ',')
+})
+
+const textActualitat = computed(() => {
+  const n = anysPropi.value
+  if (n === null) return 'sense data declarada'
+  if (n === 0) return 'publica aquest any'
+  return n === 1 ? 'fa 1 any' : `fa ${n} anys`
+})
+// Una secció té text quan l'índex diu `amb-dades`. Comptar-la només perquè té
+// documents enllistats (el planejament del RPUC en té 135 a tots els municipis,
+// sense transcriure) feia que la suma de les famílies no quadrés amb el resum.
 function teText(seccio) {
-  return seccio.estat === 'amb-dades' || (seccio.n ?? 0) > 0
+  return seccio.estat === 'amb-dades'
+}
+
+// Té documents enllistats encara que no n'hagi pogut transcriure cap. La fitxa
+// l'ha de poder obrir: la secció d'urbanisme de qualsevol municipi seria morta
+// tot i tenir-hi quaranta documents transcrits.
+function teDocuments(seccio) {
+  return (seccio.n ?? 0) > 0
 }
 
 const families = computed(() =>
@@ -179,13 +205,31 @@ async function copiaEnllac() {
           </span>
         </p>
 
-        <p v-if="nivell" class="nivell-fitxa">
-          <span class="nivell-etiqueta mono" :class="nivell.clau">{{ nivell.nom }}</span>
-          <span class="nivell-text">
-            {{ nivell.descripcio }}
-            <span class="mono">· {{ nivell.cobertura }}% de les seccions</span>
-          </span>
-        </p>
+        <div v-if="nivell" class="nivell-fitxa">
+          <p class="nivell-linia">
+            <span class="nivell-etiqueta mono" :class="nivell.clau">{{ nivell.nom }}</span>
+            <span class="nivell-punts mono">{{ nivell.punts }}<span class="sobre">/100</span></span>
+            <span class="nivell-text">{{ nivell.descripcio }}</span>
+          </p>
+          <dl class="nivell-detall">
+            <div>
+              <dt>Amplada</dt>
+              <dd><span class="mono">{{ nivell.amplada }}</span> {{ resum.amb_dades }} de {{ resum.seccions }} seccions</dd>
+            </div>
+            <div>
+              <dt>Profunditat</dt>
+              <dd><span class="mono">{{ nivell.profunditat }}</span> {{ mitjanaPerSeccio }} documents per secció</dd>
+            </div>
+            <div>
+              <dt>Volum</dt>
+              <dd><span class="mono">{{ nivell.volum }}</span> {{ formataNombre(resum.documents) }} documents</dd>
+            </div>
+            <div>
+              <dt>Actualitat</dt>
+              <dd><span class="mono">{{ nivell.actualitat }}</span> {{ textActualitat }}</dd>
+            </div>
+          </dl>
+        </div>
 
         <div class="accions-cap">
           <a
@@ -274,7 +318,7 @@ async function copiaEnllac() {
           </p>
         </div>
         <div
-          class="barra"
+          class="portal-barra"
           role="img"
           :aria-label="`${resum.amb_dades} de ${resum.seccions} seccions amb dades`"
         >
@@ -286,8 +330,8 @@ async function copiaEnllac() {
       </section>
 
       <section v-if="metriques" class="cronologia" aria-labelledby="cronologia-titol">
-        <header class="cronologia-cap">
-          <h2 id="cronologia-titol">Quan publica</h2>
+        <header class="cap-seccio">
+          <h2 id="cronologia-titol" class="subtitular">Quan publica</h2>
           <p class="cronologia-nota">
             Documents amb data, any a any, del primer a l'últim.
             <template v-if="metriques.sense_data">
@@ -316,9 +360,11 @@ async function copiaEnllac() {
       </section>
 
       <section v-if="context && resum" class="context" aria-labelledby="context-titol">
-        <div class="context-cap">
-          <p class="etiqueta">La comarca</p>
-          <h2 id="context-titol" class="subtitular">{{ context.comarca }}</h2>
+        <div class="cap-seccio">
+          <div class="context-cap">
+            <p class="etiqueta">La comarca</p>
+            <h2 id="context-titol" class="subtitular">{{ context.comarca }}</h2>
+          </div>
           <p class="nota-dades">
             Les mateixes xifres que a dalt, comparades amb els
             {{ formataNombre(context.ambDocuments) }} municipis de la comarca
@@ -337,7 +383,7 @@ async function copiaEnllac() {
           </div>
           <div v-if="nivell">
             <dt>Cobertura</dt>
-            <dd class="context-valor mono">{{ nivell.cobertura }}%</dd>
+            <dd class="context-valor mono">{{ cobertura }}%</dd>
             <dd v-if="context.revisats > 1" class="context-nota">
               mitjana: {{ context.mitjanaCobertura }}%
             </dd>
@@ -366,8 +412,8 @@ async function copiaEnllac() {
       </section>
 
       <section v-if="perTipus.length" class="publica" aria-labelledby="publica-titol">
-        <div class="publica-cap">
-          <h2 id="publica-titol">Què hi ha publicat</h2>
+        <div class="cap-seccio">
+          <h2 id="publica-titol" class="subtitular">Què hi ha publicat</h2>
           <p class="nota-dades">
             Documents amb text per tipus.
             <template v-if="resum.tipus_dominant">
@@ -381,7 +427,7 @@ async function copiaEnllac() {
 
       <section v-if="dades" class="portal">
         <header class="portal-cap">
-          <h2>El portal, secció a secció</h2>
+          <h2 class="subtitular">El portal, secció a secció</h2>
           <p class="entradeta">
             La mateixa estructura que el portal de transparència de l'Ajuntament.
             Quan tenim el text, s'obre aquí; quan no, hi ha l'enllaç a la font oficial.
@@ -414,6 +460,7 @@ async function copiaEnllac() {
                   class="seccio"
                   :class="{
                     'amb-dades': teText(seccio),
+                    'amb-documents': teDocuments(seccio),
                     'amb-pagina': seccio.estat === 'amb-pagina',
                     'pagina-buida': seccio.estat === 'pagina-buida',
                     'sense-text': seccio.estat === 'sense-text',
@@ -430,18 +477,18 @@ async function copiaEnllac() {
 
                   <span v-if="seccio.n" class="seccio-n mono">
                     {{ formataNombre(seccio.n) }}
-                    {{ seccio.mode === 'taula' ? 'files' : 'docs' }}
+                    {{ seccio.mode === 'taula' ? (seccio.n === 1 ? 'fila' : 'files') : seccio.n === 1 ? 'doc' : 'docs' }}
                   </span>
                   <span v-else-if="seccio.estat === 'amb-pagina'" class="seccio-n mono">
                     text
                   </span>
-                  <span v-else-if="seccio.estat === 'pagina-buida'" class="seccio-n mono buit">
+                  <span v-else-if="seccio.estat === 'pagina-buida'" class="seccio-n mono forat">
                     en blanc
                   </span>
-                  <span v-else-if="seccio.estat === 'sense-text'" class="seccio-n mono buit">
+                  <span v-else-if="seccio.estat === 'sense-text'" class="seccio-n mono forat">
                     sense text
                   </span>
-                  <span v-else class="seccio-n mono buit">—</span>
+                  <span v-else class="seccio-n mono forat">—</span>
 
                   <a
                     class="seccio-fora"
@@ -460,7 +507,7 @@ async function copiaEnllac() {
       </section>
 
       <section v-else-if="carregat" class="bloc">
-        <h2>Documents</h2>
+        <h2 class="subtitular">Documents</h2>
         <div class="targeta buit">
           <p>
             Encara no hi ha documents indexats d'aquest municipi. La canonada
@@ -470,7 +517,7 @@ async function copiaEnllac() {
       </section>
 
       <section class="bloc">
-        <h2>Dades oficials</h2>
+        <h2 class="subtitular">Dades oficials</h2>
         <dl class="graella">
           <div>
             <dt>Població</dt>
@@ -503,7 +550,7 @@ async function copiaEnllac() {
       </section>
 
       <section class="bloc">
-        <h2>Contacte</h2>
+        <h2 class="subtitular">Contacte</h2>
         <ul class="contacte">
           <li v-if="municipi.web">
             <span class="etiqueta">Web</span>
@@ -519,7 +566,7 @@ async function copiaEnllac() {
       </section>
 
       <section class="bloc">
-        <h2>Per a agents</h2>
+        <h2 class="subtitular">Per a agents</h2>
         <p class="entradeta">
           Aquest és el registre exacte que exposa el servidor MCP per a aquest
           municipi.
@@ -564,18 +611,22 @@ async function copiaEnllac() {
 }
 
 .nivell-fitxa {
+  margin: var(--e-4) 0 0;
+  padding: var(--e-4) 0 0;
+  border-top: var(--vora);
+}
+
+.nivell-linia {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.4rem 0.75rem;
-  margin: 0.9rem 0 0;
-  font-size: 0.85rem;
-  color: var(--ink-soft);
+  align-items: center;
+  gap: var(--e-2) var(--e-3);
+  margin: 0;
 }
 
 .nivell-etiqueta {
-  font-size: 0.66rem;
-  letter-spacing: 0.06em;
+  font-size: var(--t-2xs);
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 0.15rem 0.45rem;
   border: 1px solid var(--rule-strong);
@@ -584,35 +635,86 @@ async function copiaEnllac() {
 }
 
 .nivell-etiqueta.capdavanter {
-  background: var(--vermell);
-  border-color: var(--vermell);
-  color: var(--blanc);
-}
-
-.nivell-etiqueta.amb-dades {
   background: var(--groc);
   border-color: var(--groc);
   color: var(--negre);
 }
 
-.nivell-etiqueta.en-marxa {
-  border-color: var(--ink-soft);
-  color: var(--ink);
+.nivell-etiqueta.consolidat {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
 }
 
-.nivell-etiqueta.primera-passa {
+.nivell-etiqueta.en-marxa {
   border-color: var(--ink);
   color: var(--ink);
 }
 
-.nivell-etiqueta.sense-dades {
+.nivell-etiqueta.primera-passa {
+  border-color: var(--rule-strong);
+  color: var(--ink-soft);
+}
+
+.nivell-etiqueta.pendent {
   border-style: dashed;
+  border-color: var(--rule-strong);
   color: var(--ink-faint);
 }
 
-.nivell-text .mono {
+.nivell-punts {
+  font-size: var(--t-xl);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.nivell-punts .sobre {
+  font-size: var(--t-xs);
+  font-weight: 400;
   color: var(--ink-faint);
-  font-size: 0.78rem;
+  margin-left: 0.1rem;
+}
+
+.nivell-text {
+  font-size: var(--t-s);
+  color: var(--ink-soft);
+  flex: 1 1 22rem;
+}
+
+.nivell-detall {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--e-3) var(--e-5);
+  margin: var(--e-4) 0 0;
+  padding: 0;
+}
+
+.nivell-detall div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.nivell-detall dt {
+  font-family: var(--mono);
+  font-size: var(--t-2xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.nivell-detall dd {
+  margin: 0;
+  font-size: var(--t-xs);
+  color: var(--ink-soft);
+}
+
+.nivell-detall dd .mono {
+  display: block;
+  font-size: var(--t-m);
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .accions-cap {
@@ -626,17 +728,11 @@ async function copiaEnllac() {
   margin: 2.5rem 0;
 }
 
-.cronologia-cap h2 {
-  margin: 0 0 0.35rem;
-  font-size: 1.15rem;
-  letter-spacing: -0.01em;
-}
-
 .cronologia-nota {
-  margin: 0 0 1rem;
-  max-width: 62ch;
-  color: var(--tinta-suau, #5a544c);
-  font-size: 0.9rem;
+  margin: 0 0 var(--e-4);
+  max-width: var(--mesura);
+  color: var(--ink-soft);
+  font-size: var(--t-s);
 }
 
 .cobertura {
@@ -653,7 +749,7 @@ async function copiaEnllac() {
 
 .cobertura-xifres p {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: var(--t-s);
   color: var(--ink-soft);
 }
 
@@ -662,9 +758,10 @@ async function copiaEnllac() {
   color: var(--vermell);
 }
 
+/* Abans era `opacity: 0.75`, que baixa el contrast per sota d'AA. */
 .cobertura-xifres p.manteniment.nota {
-  font-size: 0.85em;
-  opacity: 0.75;
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
 }
 
 .cobertura-xifres p.manteniment .anys {
@@ -684,14 +781,16 @@ async function copiaEnllac() {
   margin-right: 0.25rem;
 }
 
-.barra {
+/* La barra de seccions cobertes del portal. No es diu `.barra` perquè aquest
+   nom ja és la barra de dins de cada rànquing al full d'estil global. */
+.portal-barra {
   height: 6px;
   background: var(--rule);
-  margin: 1rem 0 0.6rem;
+  margin: var(--e-4) 0 var(--e-3);
   overflow: hidden;
 }
 
-.barra span {
+.portal-barra span {
   display: block;
   height: 100%;
   background: var(--groc);
@@ -700,7 +799,7 @@ async function copiaEnllac() {
 
 .peu-cobertura {
   margin: 0;
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
 }
 
@@ -718,12 +817,11 @@ async function copiaEnllac() {
 }
 
 .context-cap {
-  margin-bottom: 1rem;
+  margin: 0;
 }
 
-.context-cap h2 {
-  font-size: 1.05rem;
-  margin: 0;
+.context-cap .etiqueta {
+  margin: 0 0 var(--e-1);
 }
 
 .context-xifres {
@@ -802,69 +900,18 @@ async function copiaEnllac() {
   color: var(--ink-faint);
 }
 
-.publica-cap {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.35rem 2rem;
-  margin-bottom: 1rem;
-}
-
-.publica-cap h2 {
-  font-size: 1.05rem;
-  margin: 0;
-}
 
 
-.publica .barra-fila {
-  display: grid;
-  grid-template-columns: minmax(0, 16rem) minmax(0, 1fr) 4rem;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.32rem 0.2rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
-}
-
-.publica .barra-nom {
-  font-family: var(--display);
-  font-weight: 600;
-  font-size: 0.9rem;
-}
-
-.publica .barra-pista {
-  display: block;
-  height: 0.8rem;
-  background: color-mix(in srgb, var(--rule) 45%, transparent);
-}
-
-.publica .barra {
-  display: block;
-  height: 100%;
-  min-width: 1px;
-  /* `.barra` també és la barra de cobertura d'aquesta pàgina, que porta marge:
-     aquí la barra ha d'omplir la pista i res més. */
-  margin: 0;
-  overflow: hidden;
-  background: var(--ink);
-}
-
-.publica li:first-child .barra {
-  background: var(--vermell);
-}
-
-.publica .barra-valor {
-  text-align: right;
-  font-size: 0.78rem;
-}
+/* Les barres de `.publica` són el component `Barres` i porten l'estil del full
+   d'estil: aquí no se'n sobreescriu res. (Les regles que hi havia aquí no
+   arribaven mai al component, perquè l'estil és `scoped`.) */
 
 .portal {
   padding: 2.5rem 0 1rem;
 }
 
-.portal-cap h2 {
-  font-size: 1.35rem;
-  margin: 0 0 0.5rem;
+.portal-cap .subtitular {
+  margin: 0 0 var(--e-2);
 }
 
 .familia {
@@ -959,6 +1006,16 @@ async function copiaEnllac() {
   text-underline-offset: 0.2em;
 }
 
+/* Té documents enllistats però cap de transcrit: es pot obrir, però no és
+   informació publicada per l'ajuntament (el planejament ve del RPUC). */
+.amb-documents:not(.amb-dades) .seccio-nom {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.2em;
+}
+
 .amb-pagina .seccio-nom {
   color: var(--ink-soft);
 }
@@ -986,7 +1043,9 @@ async function copiaEnllac() {
   color: var(--ink-soft);
 }
 
-.seccio-n.buit {
+/* No es diu `.buit`: al full d'estil global `.buit` és el bloc d'estat buit
+   (amb 3rem de padding) i aquí això és una cel·la d'una fila. */
+.seccio-n.forat {
   color: var(--rule-strong);
 }
 
@@ -1006,9 +1065,8 @@ async function copiaEnllac() {
   border-bottom: var(--vora);
 }
 
-.bloc h2 {
-  font-size: 1.35rem;
-  margin-bottom: 1.25rem;
+.bloc .subtitular {
+  margin-bottom: var(--e-5);
 }
 
 .graella {
@@ -1057,7 +1115,7 @@ async function copiaEnllac() {
 .buit p {
   margin: 0 0 0.75rem;
   color: var(--ink-soft);
-  max-width: 58ch;
+  max-width: var(--mesura-text);
 }
 
 .codi-capsa {

@@ -634,7 +634,7 @@ const metode = computed(() => {
   background: var(--paper-alt);
   border-left: 3px solid var(--groc);
   color: var(--ink-soft);
-  max-width: 66ch;
+  max-width: var(--mesura);
 }
 
 .carregant {
@@ -647,7 +647,7 @@ const metode = computed(() => {
   border: var(--vora);
   background: var(--paper-alt);
   padding: 0.75rem 1rem;
-  max-width: 46rem;
+  max-width: var(--mesura-text);
 }
 
 .index-doc summary {
@@ -690,7 +690,7 @@ const metode = computed(() => {
 }
 
 .text {
-  max-width: 70ch;
+  max-width: var(--mesura-text);
   padding: 2rem 0 7rem;
   line-height: 1.65;
 }
@@ -773,7 +773,7 @@ const metode = computed(() => {
 .procedencia {
   border-top: var(--vora);
   padding: 1.5rem 0 7rem;
-  max-width: 70ch;
+  max-width: var(--mesura-text);
 }
 
 .procedencia h2 {

@@ -86,7 +86,7 @@ const eines = [
     </section>
 
     <section class="bloc">
-      <h2>Eines disponibles</h2>
+      <h2 class="subtitular">Eines disponibles</h2>
       <ul class="llista-eines">
         <li v-for="eina in eines" :key="eina.nom">
           <code class="nom-eina mono">{{ eina.nom }}</code>
@@ -96,7 +96,7 @@ const eines = [
     </section>
 
     <section class="bloc">
-      <h2>Sense MCP: text pla</h2>
+      <h2 class="subtitular">Sense MCP: text pla</h2>
       <p class="text">
         El mateix corpus es publica com a fitxers de text, sense autenticació i
         sense JavaScript. Serveix per a un agent que no parli MCP, per a un
@@ -123,7 +123,7 @@ const eines = [
     </section>
 
     <section class="bloc">
-      <h2>Com connectar-lo</h2>
+      <h2 class="subtitular">Com connectar-lo</h2>
       <p class="text">
         Al repositori, executa <code class="mono">npm install</code> i després
         afegeix aquest bloc a la configuració del teu client MCP. Canvia el camí
@@ -133,7 +133,7 @@ const eines = [
     </section>
 
     <section class="bloc">
-      <h2>Estat</h2>
+      <h2 class="subtitular">Estat</h2>
       <div class="targeta">
         <p>
           El directori té {{ directori.meta.total_municipis }} municipis i
@@ -169,33 +169,46 @@ const eines = [
   border-bottom: var(--vora);
 }
 
-.bloc h2 {
-  font-size: 1.35rem;
-  margin-bottom: 1.25rem;
+.bloc .subtitular {
+  margin-bottom: var(--e-5);
 }
 
+/* Cada eina, com una fitxa: el nom a l'esquerra i què fa a la dreta. Abans el
+   nom anava a sobre i la descripció quedava en una columna de 62 caràcters amb
+   mitja pàgina buida al costat. */
 .llista-eines {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  gap: 1.25rem;
+  border-top: 2px solid var(--ink);
 }
 
 .llista-eines li {
-  border-left: 2px solid var(--rule);
-  padding-left: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
+  gap: var(--e-2) var(--e-6);
+  align-items: baseline;
+  padding: var(--e-3) 0;
+  border-bottom: var(--vora);
 }
 
 .nom-eina {
-  font-size: 0.85rem;
-  color: var(--accent);
+  font-size: var(--t-s);
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .llista-eines p {
-  margin: 0.3rem 0 0;
+  margin: 0;
   color: var(--ink-soft);
-  max-width: 62ch;
+  font-size: var(--t-s);
+  max-width: var(--mesura);
+}
+
+@media (max-width: 900px) {
+  .llista-eines li {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .enllacos {
@@ -204,7 +217,7 @@ const eines = [
   padding: 0;
   display: grid;
   gap: 0.6rem;
-  max-width: 68ch;
+  max-width: var(--mesura);
 }
 
 .enllacos li {
@@ -218,7 +231,7 @@ const eines = [
 }
 
 .text {
-  max-width: 62ch;
+  max-width: var(--mesura);
   color: var(--ink-soft);
 }
 
@@ -240,8 +253,8 @@ pre {
 }
 
 .targeta p {
-  margin: 0 0 0.75rem;
-  max-width: 62ch;
+  margin: 0 0 var(--e-3);
+  max-width: var(--mesura);
 }
 
 .estat {

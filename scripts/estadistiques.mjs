@@ -9,6 +9,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { nomTipus, tipusDominant } from '../web/src/lib/tipus.js'
+import { NIVELLS, puntuacioDe } from '../web/src/lib/puntuacio.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
@@ -79,8 +80,17 @@ const municipis = Object.entries(resum)
     // Que publica mes aquest ajuntament, en documents amb text.
     per_tipus: r.per_tipus ?? {},
     tipus_dominant: r.tipus_dominant ?? tipusDominant(r.per_tipus),
+    // Els punts surten de la mateixa funcio que fa servir la fitxa i el
+    // llistat: si es calculessin aqui a part, el ranquing i la insignia podrien
+    // dir coses diferents del mateix ajuntament.
+    punts: (r.puntuacio ?? puntuacioDe({ ...r, anys_sense_actualitzar_propi: anysDesDe(r.actualitzat_propi) })).punts,
+    nivell: null,
   }
 })
+
+for (const m of municipis) {
+  m.nivell = (NIVELLS.find((n) => m.punts >= n.minim) ?? NIVELLS[NIVELLS.length - 1]).clau
+}
 
 // Planejament urbanístic: ve del RPUC i el tenen tots els municipis, tinguin o
 // no portal. Es compta a part perquè és una altra font, no el portal.
@@ -102,6 +112,25 @@ const sortida = {
     amb_text: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_amb_text ?? 0), 0),
   },
   pendents: totalPetits - municipis.filter((m) => (m.poblacio ?? 0) < 10000).length,
+  // Com es reparteixen els punts. Serveix per explicar la metrica sense haver
+  // de confiar-hi: es veu quants municipis hi ha a cada nivell i on son els
+  // talls, que son el p95, el p75 i el p40 de la distribucio.
+  puntuacio: (() => {
+    const ambPunts = municipis.map((m) => m.punts).sort((a, b) => a - b)
+    const q = (p) => (ambPunts.length ? ambPunts[Math.min(ambPunts.length - 1, Math.floor(ambPunts.length * p))] : 0)
+    return {
+      maxim: ambPunts.at(-1) ?? 0,
+      mitjana: ambPunts.length ? Math.round(ambPunts.reduce((n, v) => n + v, 0) / ambPunts.length) : 0,
+      talls: { p40: q(0.4), p75: q(0.75), p95: q(0.95) },
+      nivells: NIVELLS.map((n) => ({
+        clau: n.clau,
+        nom: n.nom,
+        minim: n.minim,
+        descripcio: n.descripcio,
+        municipis: municipis.filter((m) => m.nivell === n.clau).length,
+      })),
+    }
+  })(),
   totals: {
     documents: municipis.reduce((n, m) => n + m.documents, 0),
     pagines: municipis.reduce((n, m) => n + m.pagines, 0),
@@ -159,6 +188,9 @@ const sortida = {
   })(),
   // Rànquings: el que publica més i el que publica menys, en absolut i per
   // habitant (que és on es veu l'esforç real d'un ajuntament petit).
+  // El ranquing de referencia: els punts de documentacio. Es la mateixa vara
+  // que la insignia de cada municipi, no una llista a part.
+  mes_punts: [...municipis].sort((a, b) => b.punts - a.punts || b.documents - a.documents),
   mes_documents: [...municipis].sort((a, b) => b.documents - a.documents),
   mes_pagines: [...municipis].sort((a, b) => b.pagines - a.pagines),
   mes_varietat: [...municipis].sort((a, b) => b.tipus - a.tipus || b.documents - a.documents),
