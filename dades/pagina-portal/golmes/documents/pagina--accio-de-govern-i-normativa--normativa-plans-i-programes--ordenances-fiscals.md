@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25099"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/golmes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 292
+paraules: 352
 extraccio: "html"
 motor: "6"
 ---
@@ -58,3 +58,9 @@ motor: "6"
 [Reglament del Servei Municipal d'abastament d'aigua](https://seu-e.cat/documents/2172507/9907043/REGLAMENT+AIGUA/6ded4a9e-36f7-4ac1-a623-7ba66bed979f).
 
 [Reglament del Servei de recollida d'escombraries.](https://seu-e.cat/documents/2172507/9907043/REGLAMENT+ESCOMBRERIES/9df080d4-e28f-4f2e-bd25-40f28e4b48d7)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22285756) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20499398) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18320422) | True |
