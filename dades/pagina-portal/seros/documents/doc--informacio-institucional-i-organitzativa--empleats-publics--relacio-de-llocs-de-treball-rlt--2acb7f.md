@@ -1,0 +1,58 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--2acb7f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+municipi: "25204"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 7/20 (BOPL 227)"
+url: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_227_7741"
+data: "2020-11-24"
+pdf: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_227_7741"
+fitxa: "https://cido.diba.cat/normativa_local/9720017"
+pagines: 1
+paraules: 203
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Número 227 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dimarts, 24 de novembre de 2020 
+
+
+Número de registre 7791 
+
+# **AJUNTAMENT DE SERÒS** 
+
+_Edicte d’aprovació definitiva de modificació de crèdit 7/2020_ 
+
+El Ple de la Corporació, en sessió ordinària de 30-6-2020, va aprovar inicialment l’expedient de modificació de crèdits 7/2020. 
+
+Exposat al públic mitjançant edicte publicat al BOP número 129, de 7-7-2019, i aprovat definitivament, es publiquen, seguidament, els capítols modificats. 
+
+|ECON.|DESCRIPCIÓ|CRÈDITS EXTRAORDINARIS|SUPLEMENTS DE CRÈDIT|
+|---|---|---|---|
+|2|Despeses corrents en béns i serveis|0,00|20.000,00|
+|4|Transferències corrents|0,00|0,00|
+|6|Inversions reals|0,00|0,00|
+
+
+## Finançament 
+
+Baixes de crèdits de partides de despesa....................................................................................20.000,00 euros 
+
+Contra l’aprovació definitiva d’aquest expedient de modificació de crèdits s’hi pot interposar recurs contenciós administratiu, davant de la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos des de l’endemà de la publicació d’aquest edicte. 
+
+Seròs, 23 de novembre de 2020 
+
+L’alcalde, José Antonio Romia Pujol 
+
+Digitally signed by e- BOP Date: 2020.11.23 13:08:28 CET Reason: Location: es_ca 
+
+Administració Local 
+
+46
+
