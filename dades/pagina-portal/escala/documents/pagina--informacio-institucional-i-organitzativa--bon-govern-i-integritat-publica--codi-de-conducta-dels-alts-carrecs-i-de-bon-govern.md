@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-in
 data: "2026-01-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 410
+paraules: 442
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,7 @@ Aprovar el Codi ètic de conducta i bon govern de l’ajuntament de l’Escala.
 [CODI ÈTIC DE CONDUCTA I BON GOVERN DE L'AJUNTAMENT DE L'ESCALA (document íntegre)](https://seu-e.cat/documents/2475467/14969762/Codi+etic+conducta+bon+govern.pdf/c66bbfaf-d021-4874-95b9-6855f8f66ff8)
 
 - [Descarrega Codi etic conducta bon govern.pdf](https://seu-e.cat/documents/2475467/14969762/Codi+etic+conducta+bon+govern.pdf/c66bbfaf-d021-4874-95b9-6855f8f66ff8)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic de conducta i bon govern | 2022-08-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13859942) |  |

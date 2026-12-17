@@ -6,10 +6,10 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17062"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 823
+paraules: 1241
 extraccio: "html"
 motor: "6"
 ---
@@ -29,3 +29,33 @@ motor: "6"
 | Ple del 12 d'abril de 2021. Aprovar la incorporació de suplements de crèdits, d'import 53.818,18 €, per "Transport Adaptat", "C.Comarcal Alt Empordà - S.Socials", els crèdits extraordinaris a "Mostra arts audiovisuals contemp", "Conveni Skalamàgica. Festa reis" i "Beca Artística de primavera. La procedència dels fons són la minoració de partides "Mostra arts audiovisual contemp.", "Festa de carnaval", "Beques" i "Romanent líquid de tresoreria" | 20-04-2021 | [https://www.seu-e.cat/documents/2475467/13044270/2021_1517.pdf/7051db15-f7f7-4983-b82d-3e3855e3edef](https://www.seu-e.cat/documents/2475467/13044270/2021_1517.pdf/7051db15-f7f7-4983-b82d-3e3855e3edef) |
 | Decret d'Alcaldia número 17. Aprovar la incorporació de romanents de crèdit de 2020 al pressupost de 2021, d'import 1.038.165,08 €. | 02-03-2021 | [https://www.seu-e.cat/documents/2475467/13044270/2021_0923.pdf/9587a2d1-dabd-4cc7-8689-81cb2ccc45e9](https://www.seu-e.cat/documents/2475467/13044270/2021_0923.pdf/9587a2d1-dabd-4cc7-8689-81cb2ccc45e9) |
 | Decret d'Alcaldia número 14. Aprovar una modificació de crèdit, d'import 24.923,48 €, en la modalitat de generació d'ingressos, d'acord amb el següent detall: Aportació conveni LIDL. | 17-02-2021 | [https://www.seu-e.cat/documents/2475467/13044270/2021_1559.pdf/e2aa83e2-0806-4194-be43-d2fa1eebdfb5](https://www.seu-e.cat/documents/2475467/13044270/2021_1559.pdf/e2aa83e2-0806-4194-be43-d2fa1eebdfb5) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22426423) | True |
+| Pressupost i plantilla per a l'any 2026 | 2026-12-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20719924) | True |
+| Pressupost i plantilla per a l'any 2025 | 2026-06-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18376366) | True |
+| Pressupost i plantilla per a l'any 2024 | 2025-05-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16461006) | False |
+| Pressupost i plantilla per a l'any 2023 | 2024-05-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14274731) | False |
+| Pressupost i plantilla per a l'any 2022 | 2023-04-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12552937) | False |
+| Pressupost i plantilla per a l'any 2021 | 2022-06-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10958713) | False |
+| Pressupost i plantilla per a l'any 2020 | 2021-04-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9385607) | False |
+| Pla economicofinancer | 2020-08-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10513111) | True |
+| Pressupost i plantilla per a l'any 2019 | 2020-06-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8247061) | False |
+| Pressupost i plantilla per a l'any 2018 | 2019-05-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7380420) | False |
+| Pressupost i plantilla per a l'any 2017 | 2018-05-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6747414) | False |
+| Pressupost i plantilla per a l'any 2016 | 2017-05-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6263923) | False |
+| Pressupost i plantilla per a l'any 2015 | 2016-06-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1695879) | False |
+| Pressupost i plantilla per a l'any 2014 | 2015-05-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/446432) | False |
+| Pressupost i plantilla per a l'any 2013 | 2014-06-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/422375) | False |
+| Pressupost i plantilla per a l'any 2012 | 2013-06-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/397509) | False |
+| Pressupost i plantilla per a l'any 2011 | 2012-06-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/374168) | False |
+| Pressupost i plantilla per a l'any 2010 | 2011-09-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/349225) | False |
+| Pressupost i plantilla per a l'any 2009 | 2010-06-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/318950) | False |
+| Pressupost i plantilla per a l'any 2008 | 2009-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/277102) | False |
+| Pressupost i plantilla per a l'any 2007 | 2008-07-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/229336) | False |
+| Pressupost i plantilla per a l'any 2006 | 2007-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/258722) | False |
+| Pressupost i plantilla per a l'any 2005 | 2006-06-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/153033) | False |
+| Pressupost i plantilla per a l'any 2004 | 2005-06-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/106290) | False |
+| Pressupost i plantilla per a l'any 2003 | 2004-06-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/71675) | False |
+| Pressupost i plantilla per a l'any 2002 | 2003-06-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/71724) | False |

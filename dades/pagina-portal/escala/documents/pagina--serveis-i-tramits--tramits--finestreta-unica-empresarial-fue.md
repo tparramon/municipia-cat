@@ -7,7 +7,7 @@ municipi: "17062"
 titol: "Finestreta Única Empresarial (FUE)"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue"
 pagines: 1
-paraules: 173
+paraules: 168
 extraccio: "html"
 motor: "6"
 ---
@@ -40,5 +40,3 @@ Celeritat i eficiència
 En xarxa
 
 - Empra un model col·laboratiu de prestació de serveis que preveu acords de col·laboració amb les unitats competents dels tràmits.
-
-[Cerca guiada de tràmits ](https://canalempresa.gencat.cat/ca/tramits-i-formularis/tramit/cerca-guiada/cerca-guiada-de-tramits/)

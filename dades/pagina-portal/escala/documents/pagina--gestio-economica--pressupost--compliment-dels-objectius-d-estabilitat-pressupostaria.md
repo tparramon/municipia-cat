@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/gestio-econom
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 496
+paraules: 649
 extraccio: "html"
 motor: "6"
 ---
@@ -104,3 +104,17 @@ _______________________________________________________________________________
 - 2016. 2n. [Trimestre. Informe d’estabilitat pressupostària i el nivell de deute](https://www.seu-e.cat/documents/2475467/6544608/2n2016Estabilitat_pressupost%C3%A0ria_membret.pdf/a4cff90b-de96-4259-938a-5e891a3d0f20)
 
 - 2016. 1r. [Trimestre. Informe d’estabilitat pressupostària i el nivell de deute](https://www.seu-e.cat/documents/2475467/6544608/1rt2016Estabilitat_pressupost%C3%A0ria_membret.pdf/c527186e-b7ce-4e5a-91c1-8d7163b304f8)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 5149936.46 | Sí | 2025-04-29T00:00:00 |
+| 2023 | Necessitat de finançament | -913775.34 | Sí | 2024-03-28T00:00:00 |
+| 2022 | Capacitat de finançament | -500022.81 | Sí | 2023-04-20T00:00:00 |
+| 2021 | Necessitat de finançament | 2355790.52 | Sí | 2022-04-21T00:00:00 |
+| 2020 | Necessitat de finançament | 1945254.91 | Sí | 2021-04-22T00:00:00 |
+| 2019 | No compleix | 778257.78 | Sí | 2020-04-29T00:00:00 |
+| 2018 | Compleix | 1555466.54 | Sí | 2019-04-26T00:00:00 |
+| 2017 | Compleix | 2781276.2 | Sí | 2018-04-24T00:00:00 |
+| 2016 | Compleix | 3904877.16 | Sí | 2017-04-24T00:00:00 |
+| 2015 | Compleix | 1410545.13 | Sí | 2016-04-19T00:00:00 |
+| 2025 | No compleix | -325760.49 | Sí | 2026-04-13T00:00:00 |

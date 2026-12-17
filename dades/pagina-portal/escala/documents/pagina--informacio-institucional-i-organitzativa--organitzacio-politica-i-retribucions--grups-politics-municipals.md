@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-in
 data: "2024-11-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 217
+paraules: 277
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,9 @@ Josep Bofill Testart Candidatura de Progrés Martí Guinart López Candidatura d
 | Regidors 2019-2022 |  | [Web](http://www.lescala.cat/ca/regidors/) |  |  |  |  |
 | Resultats de les Eleccions Municipals 2019 |  | [Web](http://www.lescala.cat/ca/regidors/) |  | [resultats_eleccions_2019.pdf](https://seu-e.cat/documents/2475467/9611697/resultats_eleccions_2019.pdf/59b97d14-bd8a-4312-8bf1-151fd49c6215) |  |  |
 |  |  | [Web](http://www.lescala.cat/ca/regidors/) |  | [cartipas2015b.jpeg](https://seu-e.cat/documents/2475467/4553346/cartipas2015b.jpeg/deda9c02-85a1-4ccf-a376-383769f02773) |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-07-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19791337) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2023-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15511563) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2019-02-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6160628) | False |

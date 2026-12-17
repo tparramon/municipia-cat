@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08181"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 896
+paraules: 956
 extraccio: "html"
 motor: "6"
 ---
@@ -172,3 +172,9 @@ DEPARTAMENT DE VIA PÚBLICA I SERVEIS
 | --- | --- |
 | Regidoria de Via Pública i Serveis | Sra. Marta Pujol i Armengol |
 | Regidoria de Medi Ambient i Pagesia | Sra. Marta Pujol i Armengol |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15685627) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-09-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9068628) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2019-05-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6144642) | False |

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/inform
 data: "2025-11-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 59
+paraules: 139
 extraccio: "html"
 motor: "6"
 ---
@@ -20,3 +20,10 @@ motor: "6"
 - [Descarrega Reglament per a la prestació de serveis en la modalitat de teletreball](https://seu-e.cat/documents/27966/0/Reglament+per+a+la+prestaci%C3%B3+de+serveis+en+la+modalitat+de+teletreball/b074739a-01aa-4a77-ace4-cfe8238f31bd)
 
 - [Descarrega Pla d'igualtat](https://seu-e.cat/documents/27966/0/Pla+d%27igualtat/a2b436cc-ff62-4372-a3e1-4f64129aa4bf)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ajuntament de Bigues i Riells, personal laboral | 2018-08-07T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/13314) | False |
+| Ajuntament de Bigues i Riells, personal funcionari | 2018-08-07T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/16944) | False |
+| Ajuntament de Bigues i Riells, Policia Local | 2018-08-07T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/7035763) | True |
+| Ajuntament de Bigues i Riells del Fai, empleats públics | 2025-11-07T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/20574020) | True |

@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08262"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/santvicencdecastellet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 76
+paraules: 136
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,9 @@ motor: "6"
 [DELEGACIONS ALCALDIA FINS JUNY 2023](https://seu-e.cat/documents/2576402/15692355/DELEGACIONS+ALCALDIA+2023.pdf/8104a886-df43-4393-8979-ef919870c100)
 
 [DELEGACIONS ALCALDIA 2022](https://seu-e.cat/documents/2576402/14193639/DELEGACIONS+ALCALDIA+2022.pdf/2e7d0a8e-0ceb-44b1-beeb-db10664cdc68)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15699383) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2023-04-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9042359) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2015-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6129612) | False |
