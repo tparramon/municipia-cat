@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Certificat d&#039;acord"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/45ef2ff4-1c9e-4601-9028-3588ac100bc0"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhhxEaB4DN98lWfMl-xHOGYA_391Wb6fUWGtO3g-4IpwBulJ7PEzPBrTa6GPuTu-8WxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrEuQXZbVB_IiTYnimqoTWA_ZmO4mnb1leX8b_k5frPQgZ3ZCN4DOxLKLiM2Ouac9WxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 3
 paraules: 978
 extraccio: "text-natiu"

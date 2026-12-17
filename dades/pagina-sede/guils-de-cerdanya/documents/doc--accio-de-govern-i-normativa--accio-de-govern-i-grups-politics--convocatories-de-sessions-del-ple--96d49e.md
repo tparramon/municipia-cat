@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17082"
 titol: "Anunci de la convocatòria"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/4b7ef235-438c-424a-bc10-f8cd85a408c8"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl5II5ya4OJ3Xz5sT7P2mZ9HhzH-teXFyxK4S_CORtjrgTO6saXGGc3NsW3Rm7v1zmxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtJKTFMalrxKjHDtIyHISKJLuRWZuINaAuJeDGagj-FTN1wWMR6THNfMUNcDh7btemxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 2
 paraules: 287
 extraccio: "text-natiu"
