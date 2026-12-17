@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Anunci en el Butlletí Oficial de la Província i en el Tauló d&#039;Edictes de l&#039;Ajuntament - FERROS PERICH SL B17533811"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/87d68257-2564-4bb2-97a8-3b6f22b3d11d"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtmp3uk49M3E3nPnv8F2zmDAvv5uDEkDyDBPSOTl4BmnG9cZtv40DPfZ4KS__rpbymxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuf32VdH3G7_hwE96kflBc6cJgHXUhMTpfSDjTTcObf5XJOK3fHfkYUy3ksqpZWSQGxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 188
 extraccio: "text-natiu"

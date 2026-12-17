@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Anunci aprovació inicial Compte general 2025"
 url: "https://ager.eadministracio.cat/preview-document/57bcc233-3d9f-48f4-876f-324246870cf5"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrC-5w5LxmmfzHwY8NZblnujUNacUqryY2oX1GMiZt-UMdN1FnJDmpsXC7xgZYLnj2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJinJFivjz8ShwMIDzsgU2t-J97teuS-JpDACZ7xa_H5ntfunDVrCgOr7wLUSLy0SmmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 177
 extraccio: "text-natiu"

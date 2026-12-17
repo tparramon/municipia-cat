@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "CONVENI BORSES TREBALL"
 url: "https://borreda.eadministracio.cat/preview-document/1444806e-e4fc-4697-bcaf-ed7f698212c6"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrLW5Sgzs1llXZ-jFPz0i2KZ4RjK0vClxlB_y0hoKWdbJ7hIWJjUwcn4HKcrraVlN2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqSGg5TY6LSvTkx-hv79xwcImNWo5czg3gFHwMN3vQ5cDBNLnIk1CsmfP-xqndie2WxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 9
 paraules: 2349
 extraccio: "ocr"

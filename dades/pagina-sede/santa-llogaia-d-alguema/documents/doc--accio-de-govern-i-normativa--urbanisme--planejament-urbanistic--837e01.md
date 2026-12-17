@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Mod. 1 POUM SUD-2a i SUD-2b"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/95b77783-0516-44f5-9e56-36558465214d"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp0MDPQFDGGgk092BPXpWEAltTXLwQeSkJ2Fahjwct7IrEL63BZVifsnlzlrMk6DomxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjza0p7fwFi4ItSLlIEst9_o1mvHRbe2hTHtLhgYIiyEOPFYeAq4RBJdIkVua7VywmxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 77
 paraules: 18714
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25043"
 titol: "bop_lleida"
 url: "https://valldeboi.eadministracio.cat/preview-document/830c1c68-dc4c-41e9-a65f-6b9f369c8f43"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgelwofQTAR7ncw0XYCVrf7x3n2QtdchnCe30Z8ovP05eapR2soBwSGv6RS9YyOR82xBcahb6P1Bdm4H3A-xDMxFWuOyW0BHjVllfbORxn_OOH9Iiqdwr4ylXjE22SKJ8S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhVdYCnd0EGTHsBrkU9DcCUjQbZjxDx74VgtS98_5XTTGZus9qOkWReMYGVROv-uCWxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 4
 paraules: 1019
 extraccio: "text-natiu"

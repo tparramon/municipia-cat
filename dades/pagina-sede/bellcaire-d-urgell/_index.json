@@ -57,24 +57,24 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
   "total": 58,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 58,
-  "documents_text": 56,
+  "documents_text": 57,
   "sense_text": 0,
-  "errors": 1,
-  "paraules": 396686,
+  "errors": 0,
+  "paraules": 409716,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 899
+  "pagines_pdf": 925
  },
  "documents": [
   {
@@ -1171,14 +1171,17 @@
    "titol": "ACTA DEL PLE 2021-0006 [06. 2021.11.10 PE]",
    "url": "https://bellcairedurgell.eadministracio.cat/preview-document/c5bcda7d-991f-49dd-80e4-eff7fdc974d6",
    "data": null,
-   "pdf": null,
    "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/da90140b-aa41-4094-b4d7-20084bb18fbf/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+   "paraules": 13030,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "7123c059dffcf27a7c6b6538181f1f40e2c76694b31b57fbc4e4ca18ae822deb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--112c5a.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

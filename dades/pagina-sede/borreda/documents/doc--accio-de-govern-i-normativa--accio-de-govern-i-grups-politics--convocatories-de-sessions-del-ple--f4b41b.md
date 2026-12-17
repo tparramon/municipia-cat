@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08024"
 titol: "bases aprovades convocatoria cessio carros compra"
 url: "https://borreda.eadministracio.cat/preview-document/7421ae88-01a8-42d0-9b30-b4d16a64f95f"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn_1N7-coSweR1L3qkJGkbM73kYs0Yqr6KlvbK6R63fhDelv_AKgQ4HHJlOrpuiBr2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo_wdwYd612KHAkKDEgQ49S53ZpZO1IiVTY0uKZqJmOyDBDKm49SGiu2aAUPvD2KvGxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 390
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci aprovació inicial"
 url: "https://ager.eadministracio.cat/preview-document/8a5179fb-6801-4c53-92d9-960d2514da5b"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh7txXaeyflsgPYjNn3JigpBMAKFwOB4P0mqQrUeiKPelaYMjjawJ_dQ360geICDG2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh_LrmSnEa0sepimFsJokjV8xL8RGtggWFay82lJ5QamMH1oPwD7EHPAT5KKDG7A4GxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 250
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "MANT_castell_collegiata"
 url: "https://ager.eadministracio.cat/preview-document/2a069d45-653a-446c-b5de-ffa438ed114a"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm5zJR1YBgCMgkBuHQ7jWbBvy_hybFW5W4we0bHWBV-OBnBHWg3hhZpSjVZOFjYCRWxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg7u-KoIxhPOJwCgO8LIoJ5CpD2xeXIDUnCcqj3iHhfasUs7453khSTBmbOc42ttvGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 20
 paraules: 5782
 extraccio: "mixt"

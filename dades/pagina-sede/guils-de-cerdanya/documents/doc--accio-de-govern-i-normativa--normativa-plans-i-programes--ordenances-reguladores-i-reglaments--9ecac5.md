@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "W PROJECTE PER A DOS CONSULTORIS WC ADAPATAT SALA POLIVALENT I ARRANJAMENT ESPAI EXTERIOR SG"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/5c2c9409-9491-45c0-bcec-46936ada00fb"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJku0LX8ix_rzyCSLTeVM73OLn7CLVjPMV7-7qIlrNc6qLsorPNtkrirhU_9ZUiBrAGxBcahb6P1Bdm4H3A-xDMzsu8Y0EGkZX8qpYqQEm8RCcMoP0GPJImnPe5bq1Cskxi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtvboMFJcSaWxHNu1VBj9PgXCa5b6U6qtJBdLDtCl2ooaDM2gl4iMCaWMDlbtZLTeGxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 162
 paraules: 98426
 extraccio: "mixt"

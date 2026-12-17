@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "20260420_EBSS 0216A03"
 url: "https://ager.eadministracio.cat/preview-document/78a7f1c7-913b-47a7-93f2-3e1c2a4458aa"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnTp1j22Lfg8wOXGkBqABmomNfGFL5ACUkTEwRfgO8xA1sO6crTAIECIV9tY3ilNc2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvpUnBVgHFhCz7QbgvOB-4BmcZ_UZShIzp-QwsainxrB4CLKGbX-W4HqgUs7c8WwKmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 13
 paraules: 4963
 extraccio: "text-natiu"

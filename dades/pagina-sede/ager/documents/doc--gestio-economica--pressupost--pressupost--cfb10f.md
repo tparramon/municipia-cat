@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Anunci acord inicial"
 url: "https://ager.eadministracio.cat/preview-document/cac37e68-4568-4395-bc7e-edb4505b6604"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk9M21h4l52GAfMJsZtQcuzQpuBLk5hxggeK24m4WAjMyaSoOcYGhm5ax6AVhUmsNGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgguVONJpxsFNBT70g-2CjzW91une3EoDdaUsv94557hTJzEiAIQI8UFq45PS5yKYmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 254
 extraccio: "text-natiu"

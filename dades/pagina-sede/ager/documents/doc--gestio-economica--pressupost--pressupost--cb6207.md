@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "20261013_Certificat_CERTIFICAT 2026-0212 [Certificat Acord de Ple]"
 url: "https://ager.eadministracio.cat/preview-document/389b7821-a661-4dcf-b53a-5c18b630a915"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjv_MijvEKxxFDKRDijwUpiBIaeXN-CDmejGSPCRImrCxwE3i5JYqZtg7rKlfnNlj2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvhhnIaNQXoekA3VQ9Tp61SneD-KKrF_P0lfyOmboXOYVVW6L3XBeQk2XNf9eYx5T2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 726
 extraccio: "text-natiu"

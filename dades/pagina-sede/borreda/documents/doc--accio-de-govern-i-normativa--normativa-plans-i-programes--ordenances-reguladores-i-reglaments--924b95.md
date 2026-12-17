@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "PLA ACCESIBILITAT"
 url: "https://borreda.eadministracio.cat/preview-document/5528cac8-bbe0-4af2-b20e-6265824b204f"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJseP081if8l375SS7vHYogovDpkKQoO6zieOR58VSLVTuMhhbflBu4PF4idXNz_wgWxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn0SZ4LOB6x7XyHKtjYlHsMGVkaOUPbaqtEgwCpxfAoQhi2u48_gZp9i7yUxFtH4wmxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 536
 paraules: 121422
 extraccio: "mixt"

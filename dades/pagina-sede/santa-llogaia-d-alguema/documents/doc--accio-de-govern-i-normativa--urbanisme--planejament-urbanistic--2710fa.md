@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "CONVENI SIGNAT - MIQUEL ROURA COMAS"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/84effc5a-9cef-453b-a1f1-d766aaa7decf"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnIZO8SsudoLm6GfP2jze95G4ljXxYf18uxu4GUHhLKYUJ8GKIIfEUAhDDYjDNGt_mxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh8h3iUf4tgT2AI5cM0vrOPlmEd0OiBnSLqerwudpfviEaFwzLVfw6X6GawPO5M7XGxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 4
 paraules: 990
 extraccio: "mixt"

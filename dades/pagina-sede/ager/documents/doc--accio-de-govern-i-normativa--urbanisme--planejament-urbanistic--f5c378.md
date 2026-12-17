@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20260123_433-22-25 EAE Adequació accés i aparcament de la Pertusa_signat"
 url: "https://ager.eadministracio.cat/preview-document/ab0caf1b-ec10-4ed0-bde8-cfc34e083891"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj-r9W-LgEu8jqfBNdGGVPg6PkJ80NFBj68HFPxUtmv4517KPElNCZh3FvmrQZ3BoWxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvXuhe68yRDXtgl_WmC7WVGVqqC3_7ZQOGTsPvOfXBPXOpP9p1bnXEWyiPJm3e0BWGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 39
 paraules: 19382
 extraccio: "text-natiu"

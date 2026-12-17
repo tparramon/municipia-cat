@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "ban incivisme"
 url: "https://borreda.eadministracio.cat/preview-document/3179db63-effb-4332-bfbf-ca33a2006fc6"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqJ6l9tgby8nE2OZw7kOPD2YHazd5yskUIWa23CAqjEnNyn15SblgZhf4D622vzI32xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjhXx4FsXCQtxTs4RJwTE_HabYpa5hjQv18Y53MCct7vexbSIf_NMSROCuwUviSHF2xBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 172
 extraccio: "text-natiu"

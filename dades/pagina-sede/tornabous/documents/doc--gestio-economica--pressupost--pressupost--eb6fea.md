@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25225"
 titol: "Aprovacio Compte general 2024"
 url: "https://tornabous.eadministracio.cat/preview-document/3f1467c2-207d-4350-8e19-a68df3cb4669"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJni1l9gmOefSfno9NR6R5XxChZdksPeoBbBLzAku8cNJpQWHTnUQLJ1Gd-yIqE7gDGxBcahb6P1Bdm4H3A-xDMw6GiS09I5g4xI9X67JBKUkU4nyooA4T7c1T03uFjarEdh17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh9JKE4h1XQItOGkhok3O48cqFBdHv004bwCfFVvSKR0bPVSLsvc68F1tpouDAettGxBcahb6P1Bdm4H3A-xDMyx4lN786zuDpNoqTPQHxiyj-YFWHEqeDegznSvZhDB3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 162
 extraccio: "text-natiu"

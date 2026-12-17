@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "Anunci aprovació provisional"
 url: "https://ager.eadministracio.cat/preview-document/b94430be-2867-4423-9a6e-5000acc2c232"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpqplNAyFmZk5iqWXilpSF8FoJksq49TQGtPG75f-d-7WIAnY90j5uN8T41ew_Q7mGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlNyMMrcOjs8pm6FysDP71B7_fPWuqhrDEGmi8sAGrcNlRB1e6m2Xwy7f796md-sNGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 267
 extraccio: "text-natiu"

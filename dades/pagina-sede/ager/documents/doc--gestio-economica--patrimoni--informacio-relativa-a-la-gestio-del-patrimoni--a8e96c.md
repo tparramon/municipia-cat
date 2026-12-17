@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "25002"
 titol: "Aunci aprovació provisional carrerer disseminats"
 url: "https://ager.eadministracio.cat/preview-document/d01e53d6-ae7a-4661-babc-bec1e4428292"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvyHsF-ZOu4le9eEUHddjzg8xPc0QiA2uGVNU_dC4nVFBa3N8QK6mPjuMbf0brNsu2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrTD2S_xe3BQrwS4mWPYP7dxDXZJt-9nq_iD3pP9vVxUaAVZ9fQglRYCKeb_oRk6b2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 213
 extraccio: "text-natiu"
