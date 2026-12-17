@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17226",
+  "nom": "Vilamalla",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilamalla.cat",
+  "slug_portal": "vilamalla"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/vilamalla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2022-ae2d91",
+   "titol": "Ajuntament de Vilamalla, personal laboral",
+   "data": "2022-04-14",
+   "url": "https://cido.diba.cat/convenis_collectius/16154",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2010_10_20101014_BOPG_20101014_011_024.pdf",
+   "fitxer": "documents/CV-2022-ae2d91.md",
+   "pagines": 14,
+   "paraules": 11485,
+   "sha256": "b3bcf98ba4de9c3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
