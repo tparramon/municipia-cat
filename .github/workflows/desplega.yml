@@ -40,6 +40,14 @@ jobs:
       - name: Mira si aquest commit encara és el cap de main
         id: fresc
         run: |
+          # Un llançament a mà és una decisió d'una persona: es publica el que
+          # hi ha a la referència que s'ha demanat, encara que no sigui el cap
+          # de main. Serveix per desplegar una branca sense fusionar quan el
+          # desplegament automàtic està trencat.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "salta=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git fetch --quiet --depth=1 origin main
           ultim=$(git rev-parse origin/main)
           aquest=$(git rev-parse HEAD)

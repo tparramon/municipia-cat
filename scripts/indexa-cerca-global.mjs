@@ -11,9 +11,27 @@
 //   index.json    municipis + tots els documents + la llista de porcions
 //   <xx>.json     { termes: { paraula: postings } }  (postings = índexs del
 //                 manifest, delta-codificats i en base64 com a la resta)
+//   docs-<n>.json blocs de 10.000 documents del manifest
 //
 // Els fitxers són generats: no es versionen (`web/public/text/` és al
 // .gitignore) i es reconstrueixen a cada desplegament.
+//
+// **Per què va per porcions i no tot en memòria.** El 16/12/2026 el
+// desplegament va morir amb «JavaScript heap out of memory» aquí: amb 190.000
+// documents el corpus té ~20 milions de termes diferents (molts són números
+// d'expedient i soroll d'OCR que surten una sola vegada). Guardar-los tots en
+// un `Map` de terme -> llista d'índexs, i després una segona còpia amb els
+// postings codificats, són uns 8 GB i el corpus encara ha de créixer.
+//
+// Ara es fa en dues passades i la memòria no depèn de la mida del corpus:
+//
+//   1. Cada document es tokenitza i cada terme s'escriu a una pila temporal
+//      segons les dues primeres lletres (`co`, `jo`, `12`...), en l'ordre dels
+//      documents. Com que els índexs es van escrivint quan es llegeixen, cada
+//      pila ja surt ordenada i no cal ordenar res.
+//   2. Cada pila es carrega tota sola, s'agrupa per terme, es codifica i
+//      s'escriu com una o més porcions. El pitjor cas és la pila més gran
+//      (~5% dels termes), no el corpus sencer.
 //
 // El planejament compartit és el punt delicat: un pla de la Generalitat surt al
 // catàleg de centenars de municipis (43.709 ocurrències per a 785 fitxers), i
@@ -25,8 +43,9 @@
 // l'ordre de sempre, i després els compartits agrupats per fitxer. L'ordre del
 // manifest és intern; el client només el fa servir per numerar els resultats.
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
-import { existsSync } from 'node:fs'
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs'
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parellesDe, termesDe, varints } from './lib/termes.mjs'
@@ -47,26 +66,53 @@ function clauDe(terme, llargada) {
 
 const municipis = JSON.parse(await readFile(resolve(TEXT, 'index.json'), 'utf8'))
 
+// Les piles temporals viuen fora de `SORTIDA`: tot el que hi ha dins acaba al
+// desplegament.
+const PILES = join(tmpdir(), `municipia-cerca-${process.pid}`)
+mkdirSync(PILES, { recursive: true })
+
 // Manifest: cada document té un número global. El municipi també va indexat
 // perquè el client pugui dir de quin poble és cada resultat sense baixar-se res
 // més.
 const docs = []
-const postings = new Map() // terme -> number[] (creixent)
 let saltats = 0
 
-function apunta(index, termes, parelles) {
-  for (const terme of termes) {
-    const llista = postings.get(terme)
-    if (llista) llista.push(index)
-    else postings.set(terme, [index])
+// --- Passada 1: els termes, a les piles ------------------------------------
+
+// Un terme -> dues lletres. S'acumulen en memòria i es buiden a disc per blocs:
+// obrir i tancar un fitxer per terme serien 20 milions de crides.
+const BUFFER_MAX = 512 * 1024
+const piles = new Map() // clau -> { trossos: string[], bytes: number }
+let linies = 0
+
+function encua(terme, index) {
+  const clau = clauDe(terme, 2)
+  let pila = piles.get(clau)
+  if (!pila) {
+    pila = { trossos: [], bytes: 0 }
+    piles.set(clau, pila)
   }
+  // L'índex primer i el terme després: el lector només ha de partir pel
+  // tabulador i no ha de desfer escapaments.
+  const linia = `${index}\t${terme}\n`
+  pila.trossos.push(linia)
+  pila.bytes += linia.length
+  linies += 1
+  if (pila.bytes >= BUFFER_MAX) buida(clau, pila)
+}
+
+function buida(clau, pila) {
+  if (!pila.trossos.length) return
+  appendFileSync(join(PILES, `${clau}.txt`), pila.trossos.join(''))
+  pila.trossos.length = 0
+  pila.bytes = 0
+}
+
+function apunta(index, termes, parelles) {
+  for (const terme of termes) encua(terme, index)
   // Les parelles de noms propis («josep·maria») van al mateix índex: són el
   // que permet cercar «josep maria» com una expressió.
-  for (const parella of parelles) {
-    const llista = postings.get(parella)
-    if (llista) llista.push(index)
-    else postings.set(parella, [index])
-  }
+  for (const parella of parelles) encua(parella, index)
 }
 
 function entrada(municipi, doc) {
@@ -80,16 +126,19 @@ function entrada(municipi, doc) {
   }
 }
 
-// Els catàlegs es llegeixen una vegada i es guarden: es fan dues passades (una
-// per saber quins fitxers es comparteixen i una per indexar) i tornar-los a
-// llegir seria baixar el mateix JSON dues vegades.
-const catalegs = new Map()
+// Els catàlegs es llegeixen tres vegades (una per comptar quins fitxers es
+// comparteixen i dues per indexar). No es guarden en un `Map`: són 947 fitxers
+// petits i tenir-los tots parsed costa més memòria que rellegir-los.
+function* catalegs() {
+  for (const municipi of municipis.municipis) {
+    const cami = resolve(TEXT, municipi.ine, 'index.json')
+    if (!existsSync(cami)) continue
+    yield [municipi, JSON.parse(readFileSync(cami, 'utf8'))]
+  }
+}
+
 const ocurrencies = new Map() // ruta -> quantes vegades surt al corpus
-for (const municipi of municipis.municipis) {
-  const cami = resolve(TEXT, municipi.ine, 'index.json')
-  if (!existsSync(cami)) continue
-  const cataleg = JSON.parse(await readFile(cami, 'utf8'))
-  catalegs.set(municipi.ine, cataleg)
+for (const [, cataleg] of catalegs()) {
   for (const doc of cataleg.documents) {
     if (!doc.ruta) continue
     ocurrencies.set(doc.ruta, (ocurrencies.get(doc.ruta) ?? 0) + 1)
@@ -98,9 +147,7 @@ for (const municipi of municipis.municipis) {
 
 // Primera passada: els documents amb fitxer propi, en l'ordre de sempre. Un sol
 // fitxer, un sol document, així que els índexs ja surten creixents.
-for (const municipi of municipis.municipis) {
-  const cataleg = catalegs.get(municipi.ine)
-  if (!cataleg) continue
+for (const [municipi, cataleg] of catalegs()) {
   for (const doc of cataleg.documents) {
     if (!doc.ruta) continue
     if (ocurrencies.get(doc.ruta) > 1) continue
@@ -111,23 +158,20 @@ for (const municipi of municipis.municipis) {
     }
     let text
     try {
-      text = await readFile(camiText, 'utf8')
+      text = readFileSync(camiText, 'utf8')
     } catch {
       saltats += 1
       continue
     }
-    const index = docs.length
+    apunta(docs.length, termesDe(text), parellesDe(text))
     docs.push(entrada(municipi, doc))
-    apunta(index, termesDe(text), parellesDe(text))
   }
 }
 
 // Segona passada: els fitxers compartits, agrupats. Cada bloc ocupa posicions
 // consecutives del manifest i es llegeix una vegada.
 const blocs = new Map() // ruta -> [{ municipi, doc }]
-for (const municipi of municipis.municipis) {
-  const cataleg = catalegs.get(municipi.ine)
-  if (!cataleg) continue
+for (const [municipi, cataleg] of catalegs()) {
   for (const doc of cataleg.documents) {
     if (!doc.ruta) continue
     if (ocurrencies.get(doc.ruta) === 1) continue
@@ -146,7 +190,7 @@ for (const [ruta, ocurrencia] of blocs) {
   let termes
   let parelles
   try {
-    const text = await readFile(camiText, 'utf8')
+    const text = readFileSync(camiText, 'utf8')
     termes = termesDe(text)
     parelles = parellesDe(text)
   } catch {
@@ -156,11 +200,16 @@ for (const [ruta, ocurrencia] of blocs) {
   // Les ocurrències d'un mateix fitxer van seguides: els índexs que s'apunten
   // són creixents i la llista de cada terme continua ben ordenada.
   for (const { municipi, doc } of ocurrencia) {
-    const index = docs.length
+    apunta(docs.length, termes, parelles)
     docs.push(entrada(municipi, doc))
-    apunta(index, termes, parelles)
   }
 }
+
+for (const [clau, pila] of piles) buida(clau, pila)
+piles.clear()
+console.log(`  ${linies} termes en ${readdirSync(PILES).length} piles`)
+
+// --- Passada 2: cada pila, un índex ----------------------------------------
 
 // Les porcions es desen en paral·lel, però amb un topall: obrir 600 fitxers
 // alhora en un directori de xarxa és pitjor que fer-ho de deu en deu.
@@ -179,9 +228,6 @@ await mkdir(SORTIDA, { recursive: true })
 const TOPALL_PORCIO = 4 * 1024 * 1024
 const PROFUNDITAT_MAX = 6
 
-const codificats = new Map()
-for (const terme of postings.keys()) codificats.set(terme, varints(postings.get(terme)))
-
 function agrupa(termes, llargada) {
   const per = new Map()
   for (const terme of termes) {
@@ -195,7 +241,7 @@ function agrupa(termes, llargada) {
 
 // Mida aproximada del fitxer d'un grup: les claus, els dos punts, les comes i
 // els postings ja codificats.
-function midaGrup(termes) {
+function midaGrup(termes, codificats) {
   let n = 14 // {"termes":{}} i el salt de línia
   for (const terme of termes) {
     n += Buffer.byteLength(JSON.stringify(terme)) + 2 + codificats.get(terme).length + 1
@@ -203,54 +249,76 @@ function midaGrup(termes) {
   return n
 }
 
-let perPorcio = agrupa([...codificats.keys()], 2)
-for (let llargada = 3; llargada <= PROFUNDITAT_MAX; llargada += 1) {
-  const seguent = new Map()
-  let partides = 0
-  for (const [clau, termes] of perPorcio) {
-    if (midaGrup(termes) <= TOPALL_PORCIO) {
-      seguent.set(clau, termes)
-      continue
-    }
-    partides += 1
-    for (const [clauNova, termesNous] of agrupa(termes, llargada)) seguent.set(clauNova, termesNous)
-  }
-  perPorcio = seguent
-  if (partides > 0) {
-    console.log(`  ${partides} porcions partides per la lletra ${llargada}`)
-  }
-  if (partides === 0) break
-}
-
-const massa = [...perPorcio].filter(([, termes]) => midaGrup(termes) > TOPALL_PORCIO)
-if (massa.length > 0) {
-  console.error(
-    `Encara hi ha ${massa.length} porcions de més de ${TOPALL_PORCIO / 1048576} MB ` +
-      `(la pitjor, ${massa.sort((a, b) => midaGrup(b[1]) - midaGrup(a[1]))[0][0]}). ` +
-      `Cal apujar PROFUNDITAT_MAX o baixar TOPALL_PORCIO.`
-  )
-  process.exit(1)
-}
-
-const porcions = [...perPorcio.keys()].sort()
+const porcions = []
 let bytes = 0
 let termes = 0
 
-for (let i = 0; i < porcions.length; i += 10) {
-  const lot = porcions.slice(i, i + 10)
-  await Promise.all(
-    lot.map(async (p) => {
-      const termesPorcio = {}
-      for (const terme of perPorcio.get(p).sort()) {
-        termesPorcio[terme] = codificats.get(terme)
-        termes += 1
+for (const fitxer of readdirSync(PILES).sort()) {
+  const clau = fitxer.replace(/\.txt$/, '')
+  const text = readFileSync(join(PILES, fitxer), 'utf8')
+
+  // Els índexs arriben en ordre de document, o sigui que cada llista ja surt
+  // creixent, que és el que el client espera per desfer les deltes.
+  const postings = new Map()
+  for (const linia of text.split('\n')) {
+    if (!linia) continue
+    const tab = linia.indexOf('\t')
+    const index = Number(linia.slice(0, tab))
+    const terme = linia.slice(tab + 1)
+    const llista = postings.get(terme)
+    if (llista) llista.push(index)
+    else postings.set(terme, [index])
+  }
+
+  const codificats = new Map()
+  for (const [terme, llista] of postings) codificats.set(terme, varints(llista))
+  postings.clear()
+
+  let perPorcio = new Map([[clau, [...codificats.keys()]]])
+  for (let llargada = 3; llargada <= PROFUNDITAT_MAX; llargada += 1) {
+    const seguent = new Map()
+    let partides = 0
+    for (const [clauPorcio, termesPorcio] of perPorcio) {
+      if (midaGrup(termesPorcio, codificats) <= TOPALL_PORCIO) {
+        seguent.set(clauPorcio, termesPorcio)
+        continue
       }
-      const json = `${JSON.stringify({ termes: termesPorcio })}\n`
-      bytes += Buffer.byteLength(json)
-      await writeFile(join(SORTIDA, `${p}.json`), json, 'utf8')
-    })
-  )
+      partides += 1
+      for (const [clauNova, termesNous] of agrupa(termesPorcio, llargada)) {
+        seguent.set(clauNova, termesNous)
+      }
+    }
+    perPorcio = seguent
+    if (partides > 0) console.log(`  ${partides} porcions partides per la lletra ${llargada}`)
+    if (partides === 0) break
+  }
+
+  const massa = [...perPorcio].filter(([, t]) => midaGrup(t, codificats) > TOPALL_PORCIO)
+  if (massa.length > 0) {
+    console.error(
+      `Encara hi ha ${massa.length} porcions de més de ${TOPALL_PORCIO / 1048576} MB ` +
+        `(la pitjor, ${massa.sort((a, b) => midaGrup(b[1], codificats) - midaGrup(a[1], codificats))[0][0]}). ` +
+        `Cal apujar PROFUNDITAT_MAX o baixar TOPALL_PORCIO.`
+    )
+    await rm(PILES, { recursive: true, force: true })
+    process.exit(1)
+  }
+
+  for (const [clauPorcio, termesPorcio] of perPorcio) {
+    const cos = {}
+    for (const terme of termesPorcio.sort()) {
+      cos[terme] = codificats.get(terme)
+      termes += 1
+    }
+    const json = `${JSON.stringify({ termes: cos })}\n`
+    bytes += Buffer.byteLength(json)
+    await writeFile(join(SORTIDA, `${clauPorcio}.json`), json, 'utf8')
+    porcions.push(clauPorcio)
+  }
 }
+
+await rm(PILES, { recursive: true, force: true })
+porcions.sort()
 
 // El manifest porta una entrada per document i cada entrada pesa el mateix
 // (municipi, títol, data, classe). Amb 170.458 documents feia 26,9 MB i
