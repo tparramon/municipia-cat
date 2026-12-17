@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Ban en relació a la situació de sequera que viu el municipi del Port de la Selva"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/c2c10cb0-7d4c-4862-8914-82e736f36da7"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhM43OMdGYay-SWTe31IRIY957kcOXCSwEekn2Red0bcjKw46AQKNgGtO7YuDoI0EmxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmb022PyBj2Z63yD5NOt4ZNy5AEP4gGdP6H9uTdDPQdXPmuPuYE0X6X-CGlZMcrskGxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 382
 extraccio: "text-natiu"

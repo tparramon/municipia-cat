@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "DECRET 2020-0124 [BAN gestió de residus covid19]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/2e0fe124-60ce-451e-a4d9-5ee8663bb754"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt705Tia3Drx4dxFgg6c3m_a1dEgDQqQccqvtEo1jP92cCIgI7PyNnk1EF8R7lCWymxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiGc1x5Qdzv-MSPMgxGWjsjhO7kCl0KTUZQpNWqB90bF8xfaQtX97sC86B6t6dHt82xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 447
 extraccio: "text-natiu"

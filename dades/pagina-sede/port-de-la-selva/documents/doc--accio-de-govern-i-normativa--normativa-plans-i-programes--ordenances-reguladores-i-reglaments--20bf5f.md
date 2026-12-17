@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Acta de la Comissió Especial de Comptes celebrada en data 2 de novembre del 2020"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/ba819a7a-3ef2-4930-a41f-d40597cb9f83"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi-2X9MyO3-ssZcG6YXHAmnk4Gn1BVArMLs63tefuLtDdYsiKW6jik4ya-_XIZVpMWxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnYfj8fqLREpQSHGlO5IWYGiSIraHTn5mxaYbqE-fcwAWN4SxgHyqiqpw75MSkgVh2xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 804
 extraccio: "text-natiu"

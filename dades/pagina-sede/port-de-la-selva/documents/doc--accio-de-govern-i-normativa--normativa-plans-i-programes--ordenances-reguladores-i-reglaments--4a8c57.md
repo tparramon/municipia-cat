@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Acta de la sessió de la comissió especial de comptes celebrada el dia 5 de setembre del 2022"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/60d41a70-6ea6-4bac-b85e-b78f9c7c838a"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvxX57fK6EeELqjXalefFlnkGxy8YkCw4F8zu2NS-zYIgqbIY9bXVpCZVVENG9wwi2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnbiABKRmgqJtnsgZnsqIy3WErB8j5qNBYhBTVRYkVF_PQ4kQ42ViNmfi05eH3Ib92xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 844
 extraccio: "text-natiu"

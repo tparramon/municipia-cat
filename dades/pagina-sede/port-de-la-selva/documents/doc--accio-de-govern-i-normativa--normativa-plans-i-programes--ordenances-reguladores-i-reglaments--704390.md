@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "Certificat d&#039;acord"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/3bcb12e1-bf11-44c1-b195-2295cae2753e"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJojl--77-chGOkIJZ7x3_ypFRx57qPDVfslS5ggm1_Lqm6tS75fLBEr1sedBQZZ_bWxBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnZ6zDaItgjrgo_6WsbEMqG6zbtsNeMvxzYdcFt48v1KqA3qAEWli8mVjwylFvUSTGxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2299
 extraccio: "text-natiu"
