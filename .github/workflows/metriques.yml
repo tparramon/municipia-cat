@@ -1,0 +1,137 @@
+name: Mètriques
+
+# Recrea el que costa memòria i CPU i no canvia amb cada push: els índexs de
+# cerca (el de cada municipi i el de tot el corpus). Va cada 6 hores i, quan
+# acaba, desplega el lloc sencer i deixa els índexs a la cau perquè el
+# desplegament de dades (`desplega.yml`) els pugui reutilitzar.
+#
+# Per què separat: `cerca` i `cerca:global` són 20 dels 27 minuts del
+# desplegament i 6 GB de memòria. Fer-los cada cop que l'ingesta afegeix un
+# document —cada 20-30 minuts— no canviava res per a l'usuari i feia que el web
+# anés sempre mitja hora endarrerit. Ara l'arbre i les xifres surten a cada push
+# i la cerca es refresca cada 6 hores.
+#
+# Es pot llançar a mà (Actions → Mètriques → Run workflow) quan es vulgui la
+# cerca al dia sense esperar el torn.
+
+on:
+  schedule:
+    # 00:00, 06:00, 12:00 i 18:00 UTC (a l'estiu, 02:00, 08:00, 14:00 i 20:00 a
+    # Catalunya). Es tria l'hora de menys trànsit possible perquè ocupa el grup
+    # de concurrència del desplegament mentre dura.
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # Per desar la cau dels índexs i esborrar les velles.
+  actions: write
+
+concurrency:
+  # El MATEIX grup que `desplega.yml`: els dos publiquen a Cloudflare Pages i si
+  # correguessin alhora el que acabi més tard publicaria un estat més vell. Amb
+  # el grup compartit, el desplegament de dades espera que aquest acabi.
+  group: desplega-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  metriques:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      # Les cinc passades, en dues onades. `estadistiques` va amb `cerca` i
+      # `cerca:global` perquè només depèn de `indexa`, i així surt de franc.
+      - name: Regenera tots els derivats
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: npm run deriva
+
+      # La cau és un sol tar perquè `actions/cache` no accepta patrons: es
+      # desa l'arxiu tal qual i el desplegament de dades el desempaqueta damunt
+      # del que ha deixat `publica`. Només hi entren els índexs de cerca: els
+      # catàlegs (`index.json`) es regeneren en 54 s a cada desplegament i no
+      # té cap sentit arrossegar-los.
+      - name: Empaqueta els índexs de cerca
+        run: |
+          mkdir -p cau
+          cd web/public/text
+          find . -name cerca.json -print > /tmp/llista-cau.txt
+          if [ -d tothom ]; then echo ./tothom >> /tmp/llista-cau.txt; fi
+          echo "A la cau: $(find . -name cerca.json | wc -l) cerca.json + l'índex global"
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca.tar"
+
+      - name: Desa la cau dels índexs
+        uses: actions/cache/save@v4
+        with:
+          path: cau/cerca.tar
+          # Únic per run: `actions/cache` no sobreescriu i, si la clau ja
+          # existís, el save fallaria. El desplegament de dades la troba per
+          # `restore-keys: cerca-`, que agafa la més nova.
+          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Cada passada n'afegeix una (uns 200 MB comprimits) i la quota del
+      # repositori és de 10 GB: sense poda, al cap d'un mes el `restore` del
+      # desplegament deixaria de trobar-hi lloc. Es guarden les dues més noves.
+      - name: Esborra les cau velles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --paginate "/repos/${{ github.repository }}/actions/caches?per_page=100" \
+            --jq '.actions_caches[] | select(.key | startswith("cerca-")) | "\(.created_at) \(.id)"' \
+            | sort -r | tail -n +3 | awk '{print $2}' \
+            | while read -r id; do
+                [ -n "$id" ] || continue
+                echo "esborro la cau $id"
+                gh api -X DELETE "/repos/${{ github.repository }}/actions/caches/$id" > /dev/null
+              done
+
+      - name: Build
+        run: npm run build
+
+      - name: Comprova els límits de Cloudflare Pages
+        run: |
+          n=$(find web/dist -type f | wc -l)
+          echo "Fitxers al desplegament: $n (topall 20.000)"
+          if [ "$n" -gt 19000 ]; then
+            echo "Massa fitxers per a Cloudflare Pages (topall 20.000)."
+            exit 1
+          fi
+          if [ -n "$(find web/dist -type f -size +25M -print -quit)" ]; then
+            echo "Cloudflare Pages no accepta cap fitxer de més de 25 MiB:"
+            find web/dist -type f -size +25M -exec ls -lh {} \;
+            exit 1
+          fi
+
+      - name: Publica a Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Sense CLOUDFLARE_API_TOKEN: no es desplega."
+            exit 0
+          fi
+          npx --yes wrangler@4 pages deploy web/dist --project-name municipia --branch main
+
+      - name: Neteja els desplegaments vells
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Sense CLOUDFLARE_API_TOKEN: no es netegen els desplegaments."
+            exit 0
+          fi
+          node scripts/neta-desplegaments.mjs --projecte municipia --conserva 1 --aplica

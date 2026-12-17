@@ -1,10 +1,23 @@
 // Regenera tots els derivats, en l'ordre que demanen les dependències i amb el
 // que es pot fer alhora, fet alhora.
 //
-//   onada 1   indexa      arbre de la web des de `dades/` (+ estadístiques)
+//   onada 1   indexa      arbre de la web des de `dades/` (+ resum per municipi)
 //             publica     catàleg i text pla a `web/public/`
 //   onada 2   cerca       índex invertit de cada municipi
 //             cerca:global  índex invertit de tot el corpus
+//             estadistiques xifres de cobertura de la portada
+//
+// Dues maneres de llançar-lo:
+//
+//   npm run deriva:rapid       `indexa`, i després `publica` i `estadistiques`
+//                              (uns 80 s). És el que fa el desplegament de
+//                              dades: el que ha canviat és `dades/`, no el
+//                              corpus sencer, i el que es publica és l'arbre,
+//                              els catàlegs i les xifres de cobertura.
+//   npm run deriva:metriques   els índexs de cerca, el de cada municipi i el de
+//                              tot el corpus (uns 20 min). Va per cron cada 6
+//                              hores, que és el que costa memòria i CPU.
+//   npm run deriva             tot, com sempre.
 //
 // Les dues de la segona onada només necessiten la sortida de `publica`, i
 // `indexa` no toca res de `publica`. En sèrie el desplegament pagava la suma;
@@ -19,6 +32,20 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+
+// Cada mode és una llista d'onades, igual que `ONADES`: el que va a la mateixa
+// onada va alhora, i una onada no arrenca fins que l'anterior ha acabat tota.
+const MODES = {
+  // `estadistiques` llegeix `resum.json`, que el deixa `indexa`: per això va a
+  // la segona onada i no a la primera. És una passa de dècimes de segon, i si
+  // no hi fos el desplegament ràpid deixaria `estadistiques.json` sense
+  // generar i les rutes /dades i /mcp de la web petarien en carregar.
+  rapid: [['indexa'], ['publica', 'estadistiques']],
+  // Els índexs de cerca només necessiten el que ha deixat `publica` a
+  // `web/public/text`, o sigui que aquest mode s'ha de llançar amb aquesta
+  // sortida ja a lloc (la del desplegament anterior o la d'un `--rapid` abans).
+  metriques: [['cerca', 'cerca:global']],
+}
 
 const ONADES = [
   [
@@ -38,6 +65,7 @@ const ONADES = [
       fitxer: 'scripts/indexa-cerca-global.mjs',
       args: ['--max-old-space-size=6144', '--expose-gc'],
     },
+    { nom: 'estadistiques', fitxer: 'scripts/estadistiques.mjs' },
   ],
 ]
 
@@ -57,8 +85,19 @@ function executa(pas) {
   })
 }
 
+// `--rapid` i `--metriques` deixen només els passos que toquen.
+const modalitat = process.argv.includes('--rapid')
+  ? 'rapid'
+  : process.argv.includes('--metriques')
+    ? 'metriques'
+    : null
+const perNom = new Map(ONADES.flat().map((pas) => [pas.nom, pas]))
+const onades = modalitat
+  ? MODES[modalitat].map((onada) => onada.map((nom) => perNom.get(nom)))
+  : ONADES
+
 const temps = []
-for (const [i, onada] of ONADES.entries()) {
+for (const [i, onada] of onades.entries()) {
   const inici = performance.now()
   console.log(`\n— Onada ${i + 1}: ${onada.map((p) => p.nom).join(' + ')}`)
   try {

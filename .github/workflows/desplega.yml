@@ -1,42 +1,56 @@
 name: Desplega
 
-# Cada push a main desplega la web, i cada 12 hores es refresca encara que no
-# hi hagi pushos. La recopilacio va per un altre cami (ingesta-nuvol.yml): aqui
-# nomes es reconstrueixen els derivats i es publica el que hi ha a `dades/`.
+# Desplegament de dades: el que ha canviat és `dades/`, no el corpus sencer.
+#
+# Aquí només es regenera el que depèn de `dades/` i és barat (`indexa`,
+# `publica` i `estadistiques`, uns 80 s), es publica i prou. Els índexs de cerca
+# —que són els que costen 20 minuts i 6 GB de memòria— no es refan aquí: es
+# baixen de la cau que deixa el workflow `Mètriques` cada 6 hores (vegeu
+# `metriques.yml`). Així el desplegament passa d'uns 27 minuts a uns 4.
+#
+# Conseqüència que cal tenir present: la llista de documents d'un municipi i el
+# percentatge de cobertura s'actualitzen a cada push, però la cerca pot trigar
+# fins a 6 hores a trobar els documents nous. Cada `cerca.json` porta dins seu
+# la llista de documents i les referències hi apunten per posició, o sigui que
+# la cau és sempre coherent amb si mateixa; el que no fa és veure-hi més enllà
+# del dia que es va generar.
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    # Cada 12 hores: el portal es refresca encara que no hi hagi pushos.
-    - cron: '0 */12 * * *'
 
 permissions:
   contents: read
+  # Per restaurar i desar la cau dels índexs de cerca.
+  actions: write
 
 concurrency:
   group: desplega-${{ github.ref }}
   # No es cancel·la el desplegament que ja corre. Amb el bucle d'ingesta fent
-  # push cada 20-30 minuts i un desplegament de ~12, `cancel-in-progress: true`
-  # el matava sempre abans d'arribar a Cloudflare i el web no s'actualitzava
-  # mai. Millor que s'encuin: l'últim publica l'estat més nou.
+  # push cada 20-30 minuts, `cancel-in-progress: true` el matava sempre abans
+  # d'arribar a Cloudflare i el web no s'actualitzava mai. Millor que s'encuin:
+  # l'últim publica l'estat més nou.
   cancel-in-progress: false
 
 jobs:
   desplega:
     runs-on: ubuntu-latest
-    # Regenerar els derivats d'un corpus de 100.000 documents costava uns 25
-    # minuts al runner i el build, uns 10 més. Amb el topall de 45 el
-    # desplegament s'ha tallat a mig camí mes d'un cop.
-    timeout-minutes: 90
+    # El camí normal són uns 4 minuts i mig, però quan no hi ha cau (el primer
+    # cop, o si s'esgota la quota) el mateix run refà els índexs de cerca i
+    # passa dels 26. Amb 25 el primer desplegament després d'aquest canvi es va
+    # cancel·lar a mig pujar a Cloudflare (`The operation was canceled.`), just
+    # després d'haver desat la cau: la feina feta i el desplegament perdut.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          # No cal historial: tot el que es genera surt de l'arbre de treball.
+          fetch-depth: 1
 
       # El bucle d'ingesta fa un push cada 20-30 minuts i un desplegament triga
-      # uns 12. Si mentrestant n'ha arribat un de més nou, aquest run construïa
-      # un estat que ja no és el de main i ocupava el torn del que sí que ho és.
-      # Es mira abans de res i, si ja no som el cap, s'atura aquí.
+      # uns 4. Si mentrestant n'ha arribat un de més nou, aquest run construiria
+      # un estat que ja no és el de main i ocuparia el torn del que sí que ho és.
       - name: Mira si aquest commit encara és el cap de main
         id: fresc
         run: |
@@ -66,23 +80,77 @@ jobs:
       - run: npm ci
         if: steps.fresc.outputs.salta != 'si'
 
-      # Els derivats van en dues onades (`scripts/deriva.mjs`): `indexa` i
-      # `publica` alhora, i després `cerca` i `cerca:global` alhora. El que no
-      # es pot fer és encadenar-los tots, que era el que es feia abans. Al final
-      # del pas surten els temps de cada un: si el desplegament torna a créixer,
-      # ja se sap quin és.
-      - name: Regenera els derivats
+      # `indexa` primer, i després `publica` i `estadistiques` alhora: les xifres
+      # surten del `resum.json` que deixa `indexa`. Tot plegat, uns 80 s.
+      - name: Regenera els derivats de dades
         if: steps.fresc.outputs.salta != 'si'
         env:
           # `indexa` i `publica` també passen dels 4 GB que Node dona per
-          # defecte. El runner en té 16. (L'índex global de cerca porta el seu
-          # propi límit: vegeu `scripts/deriva.mjs`.)
+          # defecte. El runner en té 16.
           NODE_OPTIONS: --max-old-space-size=8192
-        run: npm run deriva
+        run: npm run deriva:rapid
 
-      - name: Tests
+      # Els índexs de cerca viuen a `web/public/text/<ine>/cerca.json` (un per
+      # municipi) i a `web/public/text/tothom/` (el del corpus sencer), i
+      # `publica` esborra `web/public/text` sencer quan arrenca. Per això la cau
+      # es restaura AQUÍ i no abans: si anés abans, la passada de `publica` se
+      # l'enduria.
+      #
+      # La cau és un únic tar perquè `actions/cache` no accepta patrons: es
+      # desa tal qual i es descomprimeix damunt del que ha deixat `publica`.
+      - name: Restaura els índexs de cerca
         if: steps.fresc.outputs.salta != 'si'
-        run: npm test
+        id: cau
+        uses: actions/cache/restore@v4
+        with:
+          path: cau/cerca.tar
+          # La clau no encerta mai (porta el run id): el que es vol és la més
+          # nova que comenci per `cerca-`, que és la que va deixar l'última
+          # passada de `Mètriques`.
+          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            cerca-
+
+      # Sense cau (el primer desplegament després d'aquest canvi, o després
+      # d'esgotar-se la quota) el lloc es publicaria sense cerca i no es
+      # recuperaria fins al cron de Mètriques. En comptes d'això es refan aquí: el
+      # desplegament torna a trigar el que trigava, però la cerca no queda mai
+      # trencada. La cau es desa tot seguit, o sigui que passa un sol cop.
+      - name: Sense cau, refà els índexs de cerca
+        if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key == ''
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: |
+          echo "::warning::No hi ha cap cau d'índexs de cerca. Es refan (uns 20 min); els propers desplegaments ja els trobaran desats."
+          npm run deriva:metriques
+
+      - name: Empaqueta els índexs per desar-los
+        if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key == ''
+        run: |
+          mkdir -p cau
+          cd web/public/text
+          find . -name cerca.json -print > /tmp/llista-cau.txt
+          if [ -d tothom ]; then echo ./tothom >> /tmp/llista-cau.txt; fi
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca.tar"
+
+      - name: Desa la cau dels índexs
+        if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key == ''
+        uses: actions/cache/save@v4
+        with:
+          path: cau/cerca.tar
+          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Descomprimeix els índexs de cerca
+        if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key != ''
+        run: |
+          tar -xf cau/cerca.tar -C web/public/text
+          echo "Índexs restaurats: $(find web/public/text -name cerca.json | wc -l) municipis amb cerca."
+          if [ -d web/public/text/tothom ]; then
+            echo "Índex global: $(du -sh web/public/text/tothom | cut -f1)"
+          else
+            echo "::warning::La cau no portava l'índex global de la cerca."
+          fi
 
       - name: Build
         if: steps.fresc.outputs.salta != 'si'
