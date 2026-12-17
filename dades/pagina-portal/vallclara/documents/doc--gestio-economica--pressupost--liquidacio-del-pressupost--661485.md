@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/684826/4748114/Liquidaci%C3%B3+2022/a30d388d-4
 pagines: 17
 paraules: 4401
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

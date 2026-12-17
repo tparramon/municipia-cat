@@ -59,7 +59,7 @@ Carrer Pompeu Fabra, núm. 5 i 7
 
 Telèfon: 934 729 134
 
-Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b9d6cbdecd97cbd6dad8f9ddd0dbd897dad8cd)
+Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#630c1104174d110c000223070a01024d000217)
 
 Per ser atès presencialment, i segons el tràmit que voleu realitzar, cal disposar de cita prèvia:
 

@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Retribucions+c%C3%A0rrec+electe
 pagines: 1
 paraules: 110
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

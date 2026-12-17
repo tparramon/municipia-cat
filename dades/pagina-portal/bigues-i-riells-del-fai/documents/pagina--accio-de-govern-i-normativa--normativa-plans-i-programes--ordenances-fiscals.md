@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08023"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 298
+paraules: 358
 extraccio: "html"
 motor: "6"
 ---
@@ -130,3 +130,9 @@ A banda de les Ordenances Fiscals modificades, l'Ajuntament de Bigues i Riells d
 - [Descarrega 26_Preus publics_2025](https://seu-e.cat/documents/27966/9071946/26_Preus+publics_2025/b127c04b-f225-4440-a98c-046b99f1a9dc)
 
 - [Descarrega 26_preus publics_25](https://seu-e.cat/documents/27966/9071946/26_preus+publics_25/63314f8b-fe47-4541-9db4-80a40bc87bba)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22386621) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20538552) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-02-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18291657) | True |

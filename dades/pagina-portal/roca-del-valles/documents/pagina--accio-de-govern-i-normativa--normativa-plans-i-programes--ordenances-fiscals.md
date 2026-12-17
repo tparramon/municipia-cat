@@ -6,13 +6,19 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08181"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 34
+paraules: 94
 extraccio: "html"
 motor: "6"
 ---
 Podeu consultar les ordenances fiscals de l’Ajuntament de la Roca del Vallès [accedint a aquest enllaç del web municipal.](http://www.laroca.cat/ajuntament/informacio-oficial/ordenances-fiscals)
 
 * Aquesta informació s'actualitza cada vegada que hi ha un canvi susceptible de ser publicat.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22389608) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18374623) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20467099) | True |

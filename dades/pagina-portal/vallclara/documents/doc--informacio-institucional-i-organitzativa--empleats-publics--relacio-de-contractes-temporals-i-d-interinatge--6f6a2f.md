@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/15250606/contractaci%C3%B3+de+personal+
 pagines: 3
 paraules: 804
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

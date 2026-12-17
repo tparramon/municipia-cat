@@ -1,0 +1,43 @@
+# Graf de fonts de Masarac i Vilarnadal (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: el portal de l'AOC té les 135 pàgines i, des del motor 6,
+# 200 documents (actes de ple del datastore, 52 registres). Però les ordenances
+# fiscals i els edictes no són al portal: són al web municipal, sota
+# /seu-electronica/. Comprovat el 17 de desembre de 2026 (HTTP 200 i 22 + 10
+# PDFs enllaçats).
+---
+esquema: 1
+ine: "17100"
+nom: "Masarac i Vilarnadal"
+comarca: "Alt Empordà"
+codi_ens: "1710020002"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/masarac"
+    nota: "Portal de transparència. Les actes de ple surten del datastore (CODI_ENS 1710020002)."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://masarac.cat"
+    nota: "Web municipal. La portada enllaça al portal, però té una secció pròpia /seu-electronica/ amb els PDFs."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://masarac.cat/seu-electronica/ordenances-fiscals/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "22 PDFs: ordenança general i les numerades (IBI, IAE, IVTM...). El portal no en té cap."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://masarac.cat/seu-electronica/edictes/"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "10 PDFs d'edictes i anuncis."

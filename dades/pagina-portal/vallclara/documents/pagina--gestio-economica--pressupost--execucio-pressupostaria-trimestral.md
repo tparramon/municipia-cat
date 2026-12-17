@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Execucions_pressupost _2T_2016](https://seu-e.cat/documents/684826/4748114/Execucions_pressupost+_2T_2016/dbfa572a-8ec3-4100-8d99-7e3e1b384953)
 

@@ -8,9 +8,9 @@ titol: "CODI CONDUCTA CÀRRECS ELECTES"
 url: "https://seu-e.cat/documents/684826/4742719/CODI+CONDUCTA+C%C3%80RRECS+ELECTES/72762ad1-2e94-4146-986e-bd2b04e0e694"
 pdf: "https://seu-e.cat/documents/684826/4742719/CODI+CONDUCTA+C%C3%80RRECS+ELECTES/72762ad1-2e94-4146-986e-bd2b04e0e694"
 pagines: 7
-paraules: 2168
+paraules: 2150
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -42,7 +42,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 2 -->
 
-
 ## **1. Introducció** 
 
 La Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern estableix que els ens locals han d’elaborar un **codi de conducta** de llurs alts càrrecs que concreti i desenvolupi els principis d’actuació establerts en aquesta llei, n’estableixi altres d’addicionals, si escau, i determini les conseqüències d’incomplir-los. 
@@ -70,7 +69,6 @@ El present codi és aplicable als **alts càrrecs dels ens locals** . Als efecte
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004
 
 <!-- pàgina 3 -->
-
 
 ## **4. Principis ètics i de bon govern** 
 
@@ -100,7 +98,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 4 -->
 
-
 - **Qualitat:** assegurar la qualitat dels serveis que són competència de l’ens locals per garantir el compliment dels seus compromisos, tant pel que fa al procés com al resultat. 
 
 - **Accessibilitat i simplificació:** impulsar una administració accessible i receptiva a les peticions de les persones, mitjançant l’ús d’un llenguatge administratiu clar i comprensible i garantir l’equitat en l’accés als serveis, als recursos i a la informació sobre les matèries o els assumptes que els usuaris tinguin dret a conèixer, respectant sempre la protecció de dades i el dret a la privacitat. 
@@ -127,7 +124,6 @@ C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajun
 
 <!-- pàgina 5 -->
 
-
 Existeix **conflicte d’interessos** quan concorren interessos públics i privats de tal manera que poden afectar l’actuació independent, objectiva, imparcial i honesta en l’exercici de les funcions i en la presa de decisions públiques. 
 
 Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicació d’aquest codi han de seguir els principis següents: 
@@ -147,7 +143,6 @@ Davant d’aquestes situacions, les persones subjectes a l’àmbit d’aplicaci
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004
 
 <!-- pàgina 6 -->
-
 
 - **Publicar,** en el portal de la transparència, **les entrevistes,** reunions o similars que mantinguin amb persones físiques o jurídiques que siguin considerades grups d’interès, d’acord amb el que preveu la Llei 19/2014 de transparència, accés a la informació i bon govern i la normativa de desplegament. 
 
@@ -180,7 +175,6 @@ Les **funcions** d’aquest mecanisme de control intern són:
 C/Placeta, 12 - 43439  Vallclara  Tel. 977 86 92 12   Fax. 877 05 08 35 **- ajuntament@vallclara.cat** - **<u>www.vallclara.cat</u>** NIF: P-4316000-A           Entitat núm.4315890004
 
 <!-- pàgina 7 -->
-
 
 - Promoure la **difusió** i el coneixement del codi. 
 

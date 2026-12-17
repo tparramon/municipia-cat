@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17147"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/ripoll/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 63
+paraules: 123
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,9 @@ Podeu consultar el text complert de les ordenances fiscals si descarregueu l'arx
 - [Descarrega Ordenances Fiscals - 2024](https://seu-e.cat/documents/4735754/0/Ordenances+Fiscals+-+2024/fc45effa-e195-428e-b022-eb1e9b6199f9)
 
 - [Descarrega Ordenances Fiscals 2025](https://seu-e.cat/documents/4735754/0/Ordenances+Fiscals+2025/cf807bb0-c9f6-4e75-9697-6ff9efd4c8b1)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22428576) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-10-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22039628) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18350313) | True |

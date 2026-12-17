@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4742719/Organs_de_govern_i_funcions/195
 pagines: 3
 paraules: 1491
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

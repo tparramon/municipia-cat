@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/gestio-econom
 data: "2026-01-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 484
+paraules: 679
 extraccio: "html"
 motor: "6"
 ---
@@ -104,3 +104,22 @@ _______________________________________________________________________________
 - 2016. 2n. [Trimestre. Informe d’estabilitat pressupostària i el nivell de deute ](https://seu-e.cat/documents/2475467/6544608/2n2016Estabilitat_pressupost%C3%A0ria_membret.pdf/a4cff90b-de96-4259-938a-5e891a3d0f20)
 
 - 2016. 1r. [Trimestre. Informe d’estabilitat pressupostària i el nivell de deute](https://seu-e.cat/documents/2475467/6544608/1rt2016Estabilitat_pressupost%C3%A0ria_membret.pdf/c527186e-b7ce-4e5a-91c1-8d7163b304f8)
+
+| ANY | DEUTE_VIU | NOM ENS | CENS |
+| --- | --- | --- | --- |
+| 2025 | 536835.0 | Ajuntament de l'Escala | 10641 |
+| 2024 | 578122.0 | Ajuntament de l'Escala | 10429 |
+| 2023 | 768584.0 | Ajuntament de l'Escala | 10478 |
+| 2022 | 1147695.0 | Ajuntament de l'Escala | 10520 |
+| 2021 | 831063.0 | Ajuntament de l'Escala | 10497 |
+| 2020 | 1388488.0 | Ajuntament de l'Escala | 10244 |
+| 2019 | 1660137.0 | Ajuntament de l'Escala | 10339 |
+| 2018 | 2441286.0 | Ajuntament de l'Escala | 10417 |
+| 2017 | 3111897.0 | Ajuntament de l'Escala | 10417 |
+| 2016 | 4472331.0 | Ajuntament de l'Escala | 10407 |
+| 2015 | 7087000.0 | Ajuntament de l'Escala | 10400 |
+| 2014 | 8314000.0 | Ajuntament de l'Escala | 10276 |
+| 2013 | 9991000.0 | Ajuntament de l'Escala | 10143 |
+| 2012 | 11740000.0 | Ajuntament de l'Escala | 10513 |
+| 2011 | 10941000.0 | Ajuntament de l'Escala | 10508 |
+| 2010 | 11582000.0 | Ajuntament de l'Escala | 10554 |

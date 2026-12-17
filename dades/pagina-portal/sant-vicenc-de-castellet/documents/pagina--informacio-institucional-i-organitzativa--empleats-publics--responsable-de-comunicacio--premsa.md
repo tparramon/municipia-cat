@@ -6,14 +6,14 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "08262"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/santvicencdecastellet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
-data: "2026-01-13"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 27
+paraules: 30
 extraccio: "html"
 motor: "6"
 ---
-El responsable de comunicació/ premsa de l'Ajuntament de Sant Vicenç de Castellet és:
+El responsable de comunicació/ premsa de l'Ajuntament de Sant Vicenç de Castellet durant l'any 2026 és:
 
 Catpress
 
