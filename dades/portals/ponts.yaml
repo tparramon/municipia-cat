@@ -1,0 +1,39 @@
+# Graf de fonts de Ponts (Noguera).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: Web pròpia amb els plens any a any; les ordenances fiscals també són a espublico.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "25172"
+nom: "Ponts"
+comarca: "Noguera"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/ponts"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.ponts.cat"
+    nota: "Web pròpia amb els plens any a any; les ordenances fiscals també són a espublico."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.ponts.cat/el-municipi/ordenances"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.ponts.cat/ajuntament/informacio-dels-plens"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Actes de ple, agrupats per any."

@@ -1,0 +1,68 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43020"
+titol: "Convocatòries de subvencions i ajuts"
+url: "https://seu-e.cat/ca/web/banyeresdelpenedes/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+data: "2026-12-16"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 1740
+extraccio: "html"
+motor: "6"
+---
+| RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
+| --- | --- | --- | --- | --- |
+| Ajuts per la millora i perfeccionament d'esportistes federats en la modalitat d'esport individual o integrats en equips de fins a quatre membres, any 2026 | 2026-09-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21907539) | Ajut | Pendent de termini |
+| Ajuts d'urgència social per al 2026 | 2026-01-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20880130) | Ajut | Termini obert |
+| Ajuts d'urgència social per al 2025 | 2025-01-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/18685505) | Ajut | Termini tancat |
+| Ajuts d'urgència social per al 2024 | 2024-01-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/16681994) | Ajut | Termini tancat |
+| Ajuts d'urgència social per al 2023 | 2023-11-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/14659251) | Ajut | Resolt |
+| Ajuts per la millora i perfeccionament d'esportistes federats en la modalitat d'esport individual | 2022-09-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13942623) | Ajut | Pendent de convocatòria |
+| Ajuts econòmics per a la rehabilitació de façanes, any 2022 | 2022-03-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/13110200) | Ajut | Termini tancat |
+| Ajuts d'urgència social per al 2022 | 2022-02-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/12811959) | Ajut | Resolt |
+| Ajuts econòmics per a la rehabilitació de façanes, any 2021 | 2021-07-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11978928) | Ajut | Termini tancat |
+| Subvencions destinades a persones treballadores autònomes i microempreses ubicades al municipi afectades per la crisi sanitària provocada per la COVID-19 | 2021-04-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10281709) | Subvenció | Resolt |
+| Subvencions destinades a persones i unitats familiars o de convivència afectades per la COVID-19 | 2021-04-23T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10281741) | Subvenció | Resolt |
+| Ajuts d'urgència social per al 2021 | 2021-02-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/11294878) | Ajut | Termini tancat |
+| Ajuts d'urgència social | 2020-08-07T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/10279732) | Ajut | Termini tancat |
+| Ajuts econòmics per a la rehabilitació de façanes | 2019-09-20T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/8057180) | Ajut | Termini tancat |
+| Ajuts d'urgència social | 2019-02-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6534640) | Ajut | Termini tancat |
+| Ajuts econòmics de caràcter individual per a la rehabilitació de façanes | 2018-06-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/6493118) | Ajut | Pendent de convocatòria |
+
+| TITOL | DATA_DE_REGISTRE | BASES_REGULADORES | ID_MINHAP | ID_BDNS |
+| --- | --- | --- | --- | --- |
+| Acord de data 30 de desembre de 2021 de Junta de Govern Local, pel qual es convoquen subvencions en matèria d'ajuts d'urgència social per a l'any 2022 | 2022-01-18T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/606516) | 606516 | 808076 |
+| Subvenció directa nominativa a l'entitat sense ànim de lucre Institut d'Estudis Penedesencs | 2022-01-18T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/606545) | 606545 | 808105 |
+| Concessió directa de subvencions a entitatsdes culturals, socials, esportives i educatives del municipi de Banyeres del Penedès, año 2021 | 2022-01-18T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/606555) | 606555 | 808115 |
+| Acord de Junta de Govern Local de data 17 de març de 2022, per la que es convoquen ajuts per a la rehabilitació de façanes en el municipi de Banyeres del Penedès | 2022-03-22T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/616605) | 616605 | 818165 |
+| Convocatòria de subvencions a entitats culturals, socials, esportives i educatives de Banyeres del Penedès, any 2022, en règim de concessió directa. | 2022-07-26T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/641129) | 641129 | 842689 |
+| Acord de data 15 de setembre de 2022 de Junta de Govern Local per la qual es concedeix una subvenció directa nominativa a l'Associació Escola de Música Contrapunt per les activitats musicals durant el curs 2021-2022 | 2022-10-18T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/654191) | 654191 | 855751 |
+| Acord de data 29 de setembre de 2022 de Junta de Govern Local, per la que es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Agrupació de defensa forestal (ADF) Clot de Bou | 2022-10-24T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/655255) | 655255 | 856815 |
+| Acord de data 18 d'octubre de 2022 de Junta de Govern Local, per la que es convoca subvenció directa nominativa a la parròquia Santa Eulàlia de Banyeres del Penedès per les obres de manteniment realitzades durant la present anualitat de 2022 | 2022-10-26T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/655914) | 655914 | 857474 |
+| Acord de data 29 de desembre de 2022 de Junta de Govern Local, pel qual es convoquen subvencions en matèria d'ajudes d'urgència social per a l'any 2023 | 2023-01-09T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/669276) | 669276 | 870836 |
+| Acord de data 24 de novembre de 2022 de Junta de Govern Local, per la qual es convoca la subvenció directa nominativa a l'entitat sense ànim de lucre PROGAT CATALUNYA per les seves activitats durant l'exercici 2022 | 2023-01-09T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/669295) | 669295 | 870855 |
+| Acorda de data 24 de novembre de 2022, de Junta de Govern Local, pel que es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Associació Amics de la Ciutat Ibera de Banyeres del Penedès | 2023-01-11T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/670022) | 670022 | 871582 |
+| Acord de data 24 de novembre de 2022, de Junta de Govern Local, pel que es convoca subvenció directa nominativa per a activitats 2022 a l'entitat sense ànim de lucre Institut d'Estudis Penedesencs | 2023-01-11T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/670035) | 670035 | 871595 |
+| Acord de 13 d'abril de 2023 de Junta de Govern Local per la que es convoca subvenció directa nominativa l'Institut d'Estudis Penedesencs per les activitats de conservació i difusió de la cultura popular i tradicional catalana, anualitat 2023 | 2023-05-12T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/694739) | 694739 | 896299 |
+| Acord de Junat de Govern Local de data 18 de maig de 2023, per la que es convoquen subvencions directes nominatives a entitats culturals, socials, esportives i educatives de Banyeres del Penedès, anualitat 2023 | 2023-05-23T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/697486) | 697486 | 899046 |
+| Acord de data 28 de desembre de 2023 de la Junta de Govern Local, pel que es convoquen subvencions en matèria d’Ajuts d’Urgència Social per a l’any 2024 | 2024-01-04T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/737533) | 737533 | 939093 |
+| Acord de data 14 de desembre de 2023 de Junta de Govern Local, per la qual es convoca la subvenció directa nominativa a l'entitat sense ànim de lucre PROGAT CATALUNYA per les seves activitats durant l'exercici 2023 | 2024-01-10T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/738591) | 738591 | 940151 |
+| Acord de data 14 de desembre de 2023 de Junta de Govern Local, per la qual es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Agrupació de defensa forestal (ADF) Clot de Bou, exercici 2023 | 2024-01-10T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/738600) | 738600 | 940160 |
+| Acord de Junta de Govern Local de data 28 de desembre de 2023, per la que es convoca subvenció per finançar el projecte Estades ligüístiques a Irlanda del curs escolar 2022-2023 | 2024-01-17T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/739809) | 739809 | 941369 |
+| Acord de Junta de Govern Local de data 28 de desembre de 2023, per la que es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Escola de Música Contrapunt per les seves activitats durant el curs 2022-2023 | 2024-01-17T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/739836) | 739836 | 941396 |
+| Acord de Junta de Govern Local de data 28 de desembre de 2023, per la que es convoca subvenció directa al Club Patí Banyeres com a suport en la seva participació en el Trofeu Alpha de Mallorca | 2024-01-17T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/739842) | 739842 | 941402 |
+| Acord de Junta de Govern Local de data 25 de juliol de 2024, per la que es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Escola de Música Contrapunt per les sesves activitats durant el curs 2023-2024 | 2024-07-31T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/778367) | 778367 | 979927 |
+| Acord de Junta de Govern Local de data 11 d'abril de 2024, per la que es convoca subvenció per a finançar el projecte Estades ligüístiques a Irlanda del curs escolar 2023-2024 | 2024-08-01T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/778596) | 778596 | 980156 |
+| Acord de Junta de Gobierno Local de data 9 de maig de 2024, per la que es convoquen subvencions directes nominatives a entitats culturals, socials, esportives i educatives de Banyeres del Penedès, anualitat 2024 | 2024-08-01T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/778631) | 778631 | 980191 |
+| Acord de data 12 de setembre de 2024 de Junta de Govern Local, per la qual es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Agrupació de defensa forestal (ADF) Clot de Bou, exercici 2024 | 2024-10-18T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/791857) | 791857 | 993417 |
+| Acord de data 14 de novembre de 2024 de Junta de Govern Local, per la que es convoca la subvenció directa nominativa a l'entitat sense ànim de lucre PROGAT CATALUNYA per les seves activitats durant l'exercici 2024 | 2024-11-25T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/798845) | 798845 | 1000405 |
+| Acord de 14 de novembre de 2024 de Junta de Govern Local per la que es convoca subvenció directa nominativa a l'Institut d'Estudis Penedesencs per les activitats de conservació i difusió de la cultura popular i tradicional catalana, anualitat 2024 | 2024-11-25T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/798861) | 798861 | 1000421 |
+| Acord de data 12 de desembre de 2024 de la Junta de Govern Local, per la qual es convoquen subvencions en matèria d'Ajuts d'Urgència Social per a l'any 2025 | 2024-12-19T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/804434) | 804434 | 1005994 |
+| Acord de Junta de Govern Local de data 11 de juny de 2025, per la qual es convoquen subvencions directes nominatives a entitats culturals, socials, esportives i educatives de Banyeres del Penedès, anualitat 2025 | 2025-08-14T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/851764) | 851764 | 1053325 |
+| Acord de 3 de setembre de 2025, de Junta de Govern Local, pel qual es convoca subvenció directa per raons d'interès públic a l'organització humanitària Creu Roja per les activitats desenvolupades durant l'any 2025 | 2025-09-23T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/858324) | 858324 | 1059885 |
+| Acord de data 3 de setembre de 2025 de Junta de Govern Local, pel que es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Agrupació de defensa forestal (ADF) Clot de Bou, exercici 2025 | 2025-09-24T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/858614) | 858614 | 1060175 |
+| Acord de data 25 de setembre de 2025 de Junta de Govern Local, per la qual es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Progat Catalunya, exercici 2025 | 2025-10-07T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/861176) | 861176 | 1062737 |
+| Acord de 3 de setembre de 2025 de Junta de Govern Local pel qual es convoca subvenció directa nominativa a l'entitat sense ànim de lucre Priorat 2005 - Associació Propietaris | 2025-11-06T00:00:00 | [enllaç](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/867212) | 867212 | 1068773 |

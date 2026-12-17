@@ -1,0 +1,34 @@
+# Graf de fonts de Alfarràs (Segrià).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: WordPress: els PDFs són a /wp-content/uploads. El portal de l'AOC també té les ordenances.
+# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
+# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
+---
+esquema: 1
+ine: "25013"
+nom: "Alfarràs"
+comarca: "Segrià"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/alfarras"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://ajuntamentalfarras.cat"
+    nota: "WordPress: els PDFs són a /wp-content/uploads. El portal de l'AOC també té les ordenances."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "Ordenances (el portal de l'AOC en té el text i enllaça els PDFs del web)."
