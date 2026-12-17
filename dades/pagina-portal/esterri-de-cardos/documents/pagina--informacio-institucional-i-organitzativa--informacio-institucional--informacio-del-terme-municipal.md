@@ -1,0 +1,16 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+municipi: "25087"
+titol: "Informació del terme municipal"
+url: "https://seu-e.cat/ca/web/esterridecardos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+pagines: 1
+paraules: 278
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Casa Consistorial | Esterri de Cardós | 973623185 | 973623185 | P2510900J | Pallars Sobirà | 8102650006 | Lleida | 8002550006 | N | 2025 | 63 | 2 | 165 |  | Municipis | 25571 | dilluns, dimecres i divendres de 9.30 a 13.30. Divenders de 17.00 a 21.00 hores | N | PS | 1.212 | H | Esterri de Cardós | ajuntament@esterricardos.ddl.net | ajuntament@esterricardos.ddl.net | [enllaç](http://esterricardos.ddl.net) | Tremp | Tremp |  | Esterri de Cardós | Alt Pirineu i Aran | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=2508700000) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=357406.7972&lat=4716996.4158) | [enllaç](https://goo.gl/maps/GA25fuWkjGLL1aYW9) |  | Benvolgut Alcalde President | 2025-08-01 | Ajuntament d'Esterri de Cardós | Ajuntament d'Esterri de Cardós | L01250870 |
