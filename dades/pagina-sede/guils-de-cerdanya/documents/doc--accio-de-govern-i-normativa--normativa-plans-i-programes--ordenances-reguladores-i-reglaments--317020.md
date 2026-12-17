@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "PROJECTE BASIC I D EXECUCIO PER A UNA NOVA PLAÇA A GUILS DE CERDANYA TEXT REFOS GENER 2022V2 SG"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/64943ecb-d194-4882-9010-0fca25ceb4c5"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvBQnp5hegjL4OFdiCU17-areEPu-9bXYN8yaS4FP-s5_SyQxqV9_4_AL06gh4VMRGxBcahb6P1Bdm4H3A-xDMyE9ui0B1ztV-Op_A-UPjXESN8Z1D_Nq49oo7BH27q4JYySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJku6_SZl5I2T0o-Mu_AogVApeFPJgKHB9ol0YUosDfNg0VVYVAY_d2ClZUBOyGVVRGxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 187
 paraules: 88337
 extraccio: "mixt"
