@@ -190,6 +190,7 @@ for (const [municipi, cataleg] of catalegs()) {
     }
     apunta(docs.length, termesDe(text), parellesDe(text))
     docs.push(entrada(municipi, doc))
+    if (docs.length % 25000 === 0) console.log(`  ${docs.length} documents llegits`)
   }
 }
 
@@ -256,6 +257,8 @@ await mkdir(SORTIDA, { recursive: true })
 // El client no ho ha de saber: prova les claus de 2 a 6 lletres contra la llista
 // de `porcions` del manifest i es queda la primera que hi és.
 const TOPALL_PORCIO = 4 * 1024 * 1024
+// A partir d'aquí es força un recollit entre lots (vegeu `desem`).
+const PIC_GC = 1200 * 1024 * 1024
 const PROFUNDITAT_MAX = 6
 
 // Quant es pot carregar de cop per decidir les porcions. No és el topall d'una
@@ -287,12 +290,16 @@ function midaGrup(codificats, termes) {
   return n
 }
 
+// Un sol buffer per a totes les piles: amb una clau de quatre lletres hi ha més
+// de cent mil piles i reservar-ne un d'un mega per a cada una és brossa a dojo.
+const LLECTOR = Buffer.allocUnsafe(1 << 20)
+
 // Llegeix un fitxer de pila línia a línia. `readFileSync` + `split('\n')` d'una
 // pila de 60 MB fa un string de 60 MB i milions de strings més, i és el que
 // abans es menjava el heap.
 function* liniesDe(cami) {
   const fd = openSync(cami, 'r')
-  const buffer = Buffer.allocUnsafe(1 << 20)
+  const buffer = LLECTOR
   const descodificador = new StringDecoder('utf8')
   try {
     let resta = ''
