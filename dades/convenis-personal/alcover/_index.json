@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43005",
+  "nom": "Alcover",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.alcover.cat",
+  "slug_portal": "alcover"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/alcover/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2015-1c0510",
+   "titol": "Ajuntament d'Alcover, personal laboral",
+   "data": "2015-11-04",
+   "url": "https://cido.diba.cat/convenis_collectius/18273",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-2ccd8e",
+   "titol": "Ajuntament d'Alcover, personal funcionari",
+   "data": "2015-05-07",
+   "url": "https://cido.diba.cat/convenis_collectius/17023",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2011_11_20111116_BOPT_20111116_006_016.pdf",
+   "fitxer": "documents/CV-2015-2ccd8e.md",
+   "pagines": 11,
+   "paraules": 12846,
+   "sha256": "ece217349f76b565",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
