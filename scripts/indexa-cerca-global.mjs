@@ -26,12 +26,18 @@
 // Ara es fa en dues passades i la memòria no depèn de la mida del corpus:
 //
 //   1. Cada document es tokenitza i cada terme s'escriu a una pila temporal
-//      segons les dues primeres lletres (`co`, `jo`, `12`...), en l'ordre dels
-//      documents. Com que els índexs es van escrivint quan es llegeixen, cada
-//      pila ja surt ordenada i no cal ordenar res.
-//   2. Cada pila es carrega tota sola, s'agrupa per terme, es codifica i
-//      s'escriu com una o més porcions. El pitjor cas és la pila més gran
-//      (~5% dels termes), no el corpus sencer.
+//      segons les tres primeres lletres (`com`, `con`, `123`...), en l'ordre
+//      dels documents. Com que els índexs es van escrivint quan es llegeixen,
+//      cada pila ja surt ordenada i no cal ordenar res. Els buffers en memòria
+//      tenen un topall global: quan s'arriba, es buida la pila més gran.
+//   2. Cada pila es processa tota sola: es llegeix línia a línia (sense
+//      carregar el fitxer sencer), s'agrupa per terme, es codifica i s'escriu
+//      com una o més porcions. El pitjor cas és la pila més gran, no el corpus.
+//
+// Amb claus de dues lletres la pila més gran (`co`) feia 225 MB i la seva
+// agrupació tornava a menjar-se el heap del CI (5,3 GB i fora). Amb tres
+// lletres la pila més gran baixa a una desena part i cada porció es pot
+// descarregar de la memòria abans de començar la següent.
 //
 // El planejament compartit és el punt delicat: un pla de la Generalitat surt al
 // catàleg de centenars de municipis (43.709 ocurrències per a 785 fitxers), i
@@ -43,8 +49,9 @@
 // l'ordre de sempre, i després els compartits agrupats per fitxer. L'ordre del
 // manifest és intern; el client només el fa servir per numerar els resultats.
 
-import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs'
+import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, statSync } from 'node:fs'
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { StringDecoder } from 'node:string_decoder'
 import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -55,10 +62,9 @@ const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 // desplegament (els textos es continuen llegint de l'arrel del repositori).
 const TEXT = resolve(process.env.MUNICIPIA_TEXT ?? resolve(ARREL, 'web/public/text'))
 const SORTIDA = resolve(process.env.MUNICIPIA_TOTHOM ?? resolve(TEXT, 'tothom'))
+const MEMORIA = Boolean(process.env.MUNICIPIA_MEMORIA)
+const gc = globalThis.gc
 
-// Una porció per les dues primeres lletres: «jo» per a «josep», «josefina»…
-// Els termes curts (números) van a la porció del seu prefix igualment. Les que
-// surten massa grans es tornen a partir per la tercera lletra (vegeu més avall).
 function clauDe(terme, llargada) {
   const net = terme.replace(/[^a-z0-9]/g, '')
   return net.slice(0, llargada).padEnd(llargada, '_')
@@ -79,14 +85,21 @@ let saltats = 0
 
 // --- Passada 1: els termes, a les piles ------------------------------------
 
-// Un terme -> dues lletres. S'acumulen en memòria i es buiden a disc per blocs:
+// Un terme -> tres lletres. S'acumulen en memòria i es buiden a disc per blocs:
 // obrir i tancar un fitxer per terme serien 20 milions de crides.
-const BUFFER_MAX = 512 * 1024
+//
+// `BUFFER_MAX_TOTAL` és el que evita que la suma de buffers faci créixer el
+// heap amb el corpus: amb 17.576 piles possibles, nodes de 512 KB cadascuna
+// serien 9 GB. Quan se supera el topall es buida la pila més gran.
+const LLARGADA_PILA = 3
+const BUFFER_MAX_PILA = 512 * 1024
+const BUFFER_MAX_TOTAL = 64 * 1024 * 1024
 const piles = new Map() // clau -> { trossos: string[], bytes: number }
+let bytesEnMemoria = 0
 let linies = 0
 
 function encua(terme, index) {
-  const clau = clauDe(terme, 2)
+  const clau = clauDe(terme, LLARGADA_PILA)
   let pila = piles.get(clau)
   if (!pila) {
     pila = { trossos: [], bytes: 0 }
@@ -97,15 +110,31 @@ function encua(terme, index) {
   const linia = `${index}\t${terme}\n`
   pila.trossos.push(linia)
   pila.bytes += linia.length
+  bytesEnMemoria += linia.length
   linies += 1
-  if (pila.bytes >= BUFFER_MAX) buida(clau, pila)
+  if (pila.bytes >= BUFFER_MAX_PILA) buida(clau, pila)
+  else if (bytesEnMemoria >= BUFFER_MAX_TOTAL) buidaLaMesGran()
 }
 
 function buida(clau, pila) {
   if (!pila.trossos.length) return
   appendFileSync(join(PILES, `${clau}.txt`), pila.trossos.join(''))
+  bytesEnMemoria -= pila.bytes
   pila.trossos.length = 0
   pila.bytes = 0
+}
+
+function buidaLaMesGran() {
+  let pitjor = null
+  let pitjorClau = null
+  for (const [clau, pila] of piles) {
+    if (!pila.bytes) continue
+    if (!pitjor || pila.bytes > pitjor.bytes) {
+      pitjor = pila
+      pitjorClau = clau
+    }
+  }
+  if (pitjor) buida(pitjorClau, pitjor)
 }
 
 function apunta(index, termes, parelles) {
@@ -207,12 +236,17 @@ for (const [ruta, ocurrencia] of blocs) {
 
 for (const [clau, pila] of piles) buida(clau, pila)
 piles.clear()
-console.log(`  ${linies} termes en ${readdirSync(PILES).length} piles`)
+const fitxersPila = readdirSync(PILES).sort()
+console.log(`  ${linies} termes en ${fitxersPila.length} piles`)
+if (MEMORIA) {
+  const mb = (n) => (n / 1048576).toFixed(0)
+  const mides = fitxersPila.map((f) => [f, statSync(join(PILES, f)).size]).sort((a, b) => b[1] - a[1])
+  console.log(`  memòria: ${mb(process.memoryUsage().heapUsed)} MB · piles: ${mb(mides.reduce((n, [, t]) => n + t, 0))} MB`)
+  console.log(`  més grans: ${mides.slice(0, 5).map(([f, t]) => `${f} ${mb(t)} MB`).join(', ')}`)
+}
 
 // --- Passada 2: cada pila, un índex ----------------------------------------
 
-// Les porcions es desen en paral·lel, però amb un topall: obrir 600 fitxers
-// alhora en un directori de xarxa és pitjor que fer-ho de deu en deu.
 await mkdir(SORTIDA, { recursive: true })
 
 // Una porció per les dues primeres lletres no sempre és prou petita. «co»
@@ -228,6 +262,11 @@ await mkdir(SORTIDA, { recursive: true })
 const TOPALL_PORCIO = 4 * 1024 * 1024
 const PROFUNDITAT_MAX = 6
 
+// Si totes les piles d'un mateix parell de lletres sumen poc, es processen
+// juntes i surt una sola porció de dues lletres, com sempre. Si no, cada pila
+// va per separat i les porcions surten de tres lletres en amunt.
+const TOPALL_GRUP = 4 * 1024 * 1024
+
 function agrupa(termes, llargada) {
   const per = new Map()
   for (const terme of termes) {
@@ -241,7 +280,7 @@ function agrupa(termes, llargada) {
 
 // Mida aproximada del fitxer d'un grup: les claus, els dos punts, les comes i
 // els postings ja codificats.
-function midaGrup(termes, codificats) {
+function midaGrup(codificats, termes) {
   let n = 14 // {"termes":{}} i el salt de línia
   for (const terme of termes) {
     n += Buffer.byteLength(JSON.stringify(terme)) + 2 + codificats.get(terme).length + 1
@@ -249,37 +288,68 @@ function midaGrup(termes, codificats) {
   return n
 }
 
+// Llegeix un fitxer de pila línia a línia. `readFileSync` + `split('\n')` d'una
+// pila de 60 MB fa un string de 60 MB i milions de strings més, i és el que
+// abans es menjava el heap.
+function* liniesDe(cami) {
+  const fd = openSync(cami, 'r')
+  const buffer = Buffer.allocUnsafe(1 << 20)
+  const descodificador = new StringDecoder('utf8')
+  try {
+    let resta = ''
+    for (;;) {
+      const llegits = readSync(fd, buffer, 0, buffer.length, null)
+      if (llegits === 0) break
+      const text = resta + descodificador.write(buffer.subarray(0, llegits))
+      let inici = 0
+      let fi = text.indexOf('\n', inici)
+      while (fi !== -1) {
+        yield text.slice(inici, fi)
+        inici = fi + 1
+        fi = text.indexOf('\n', inici)
+      }
+      resta = text.slice(inici)
+    }
+    const cua = resta + descodificador.end()
+    if (cua) yield cua
+  } finally {
+    closeSync(fd)
+  }
+}
+
 const porcions = []
 let bytes = 0
 let termes = 0
 
-for (const fitxer of readdirSync(PILES).sort()) {
-  const clau = fitxer.replace(/\.txt$/, '')
-  const text = readFileSync(join(PILES, fitxer), 'utf8')
-
-  // Els índexs arriben en ordre de document, o sigui que cada llista ja surt
-  // creixent, que és el que el client espera per desfer les deltes.
+// Agrupa i escriu les porcions d'un conjunt de piles. `clauInicial` és la clau
+// de la primera porció (2 lletres si les piles d'un grup van juntes, 3 si va
+// sola) i el partir comença una lletra més enllà.
+async function desem(camins, clauInicial) {
+  // Un terme -> índexs dels documents, en ordre creixent (les piles ja arriben
+  // ordenades pel manifest, o sigui que el client pot desfer les deltes).
   const postings = new Map()
-  for (const linia of text.split('\n')) {
-    if (!linia) continue
-    const tab = linia.indexOf('\t')
-    const index = Number(linia.slice(0, tab))
-    const terme = linia.slice(tab + 1)
-    const llista = postings.get(terme)
-    if (llista) llista.push(index)
-    else postings.set(terme, [index])
+  for (const cami of camins) {
+    for (const linia of liniesDe(cami)) {
+      if (!linia) continue
+      const tab = linia.indexOf('\t')
+      const index = Number(linia.slice(0, tab))
+      const terme = linia.slice(tab + 1)
+      const llista = postings.get(terme)
+      if (llista) llista.push(index)
+      else postings.set(terme, [index])
+    }
   }
 
-  const codificats = new Map()
-  for (const [terme, llista] of postings) codificats.set(terme, varints(llista))
-  postings.clear()
+  // Es codifica sobre el mateix `Map`: una segona estructura amb els postings
+  // en base64 duplicava la memòria de cada pila.
+  for (const [terme, llista] of postings) postings.set(terme, varints(llista))
 
-  let perPorcio = new Map([[clau, [...codificats.keys()]]])
-  for (let llargada = 3; llargada <= PROFUNDITAT_MAX; llargada += 1) {
+  let perPorcio = new Map([[clauInicial, [...postings.keys()]]])
+  for (let llargada = clauInicial.length + 1; llargada <= PROFUNDITAT_MAX; llargada += 1) {
     const seguent = new Map()
     let partides = 0
     for (const [clauPorcio, termesPorcio] of perPorcio) {
-      if (midaGrup(termesPorcio, codificats) <= TOPALL_PORCIO) {
+      if (midaGrup(postings, termesPorcio) <= TOPALL_PORCIO) {
         seguent.set(clauPorcio, termesPorcio)
         continue
       }
@@ -293,12 +363,12 @@ for (const fitxer of readdirSync(PILES).sort()) {
     if (partides === 0) break
   }
 
-  const massa = [...perPorcio].filter(([, t]) => midaGrup(t, codificats) > TOPALL_PORCIO)
+  const massa = [...perPorcio].filter(([, t]) => midaGrup(postings, t) > TOPALL_PORCIO)
   if (massa.length > 0) {
+    const pitjor = massa.sort((a, b) => midaGrup(postings, b[1]) - midaGrup(postings, a[1]))[0][0]
     console.error(
       `Encara hi ha ${massa.length} porcions de més de ${TOPALL_PORCIO / 1048576} MB ` +
-        `(la pitjor, ${massa.sort((a, b) => midaGrup(b[1], codificats) - midaGrup(a[1], codificats))[0][0]}). ` +
-        `Cal apujar PROFUNDITAT_MAX o baixar TOPALL_PORCIO.`
+        `(la pitjor, ${pitjor}). Cal apujar PROFUNDITAT_MAX o baixar TOPALL_PORCIO.`
     )
     await rm(PILES, { recursive: true, force: true })
     process.exit(1)
@@ -307,7 +377,7 @@ for (const fitxer of readdirSync(PILES).sort()) {
   for (const [clauPorcio, termesPorcio] of perPorcio) {
     const cos = {}
     for (const terme of termesPorcio.sort()) {
-      cos[terme] = codificats.get(terme)
+      cos[terme] = postings.get(terme)
       termes += 1
     }
     const json = `${JSON.stringify({ termes: cos })}\n`
@@ -315,6 +385,34 @@ for (const fitxer of readdirSync(PILES).sort()) {
     await writeFile(join(SORTIDA, `${clauPorcio}.json`), json, 'utf8')
     porcions.push(clauPorcio)
   }
+
+  // Tot el d'aquesta pila ja és a disc: que el recolector ho pugui alliberar
+  // abans de començar la següent. Sense això el heap pujava ~10 MB per pila i
+  // amb 1.300 piles no arribava ni a la meitat del corpus.
+  postings.clear()
+  if (gc) gc()
+  if (MEMORIA) {
+    console.log(`  ${clauInicial}: ${(process.memoryUsage().heapUsed / 1048576).toFixed(0)} MB de heap`)
+  }
+}
+
+// Les piles d'un mateix parell de lletres van juntes si sumen poc; si no, una a
+// una, que és el que manté el pic de memòria lligat a la pila més gran.
+const perGrup = new Map()
+for (const fitxer of fitxersPila) {
+  const clau = fitxer.replace(/\.txt$/, '')
+  const grup = clau.slice(0, 2)
+  const cami = join(PILES, fitxer)
+  const entradaGrup = { clau, cami, bytes: statSync(cami).size }
+  const llista = perGrup.get(grup)
+  if (llista) llista.push(entradaGrup)
+  else perGrup.set(grup, [entradaGrup])
+}
+
+for (const [grup, pilesG = []] of [...perGrup].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
+  const total = pilesG.reduce((n, p) => n + p.bytes, 0)
+  if (total <= TOPALL_GRUP) await desem(pilesG.map((p) => p.cami), grup)
+  else for (const pila of pilesG) await desem([pila.cami], pila.clau)
 }
 
 await rm(PILES, { recursive: true, force: true })
