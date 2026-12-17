@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "8. Exp. 2024-0708. Compte General 2023. Anunci Dictamen CEC"
 url: "https://vila-rodona.eadministracio.cat/preview-document/b8c9fb86-775a-49ed-8f2b-d9145fc011a2"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkq_bz2CB5NqG6MPs7MuQoj4r6-jmAdMnQvyIoMI2i2wwnRJJhGSTV61TpxIZg4MPmxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJklbG2_9kXEZmOK55EIStT3IgVyufASk-4yvWecR5kZfPEv_iDqLf_4rMWYnqVCjlGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 322
 extraccio: "text-natiu"

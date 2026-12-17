@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "Anunci aprovació definitiva modificació OF IBI"
 url: "https://vila-rodona.eadministracio.cat/preview-document/67e1160f-e89a-47ee-bc86-2c56f5d2cf2b"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgA2l__XGjFpazE650X28KH4VGhxUhebkVwq63Gznk1k2KDrOpaIz_C9o4CLFPROg2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo_DOGq8VlsnAEe7fzVnfKLuJtF8NVn1uHFxw8z2E6996hzpzZETUoDOkZh92X_4WWxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 15
 paraules: 7323
 extraccio: "text-natiu"

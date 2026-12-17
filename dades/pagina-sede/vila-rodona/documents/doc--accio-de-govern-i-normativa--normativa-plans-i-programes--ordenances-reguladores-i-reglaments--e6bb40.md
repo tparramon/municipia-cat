@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "Anunci aprovació provisional modificació OOFF IBI - 2024"
 url: "https://vila-rodona.eadministracio.cat/preview-document/b6dc8716-e1a3-47ff-96bf-ae8f3584daec"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkHCbCPDXiUiHc1Q6F7LrUFcSRX1OJ2ISt3HboigtIYsWR2kibBB-KGcC-8SJa0TlWxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvJVfWx542ckaRiyG1LdGHtoaWBCYoC6CJptwYbV9U268YCAAWnxnQgf3c5uiGjsvmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 343
 extraccio: "text-natiu"

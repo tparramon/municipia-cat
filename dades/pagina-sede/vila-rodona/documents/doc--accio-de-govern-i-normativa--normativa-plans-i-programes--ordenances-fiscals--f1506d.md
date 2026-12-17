@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "publicacio inicial BOPT - ordenança activitats"
 url: "https://vila-rodona.eadministracio.cat/preview-document/02390932-f092-48d5-b7c2-6ede19a399bd"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmRkhbst__-o3GzbKbPx9y560siI_4vpExX1QQ_5CTs4bJ4rJGn1ZGYTkT4Kk3v8fmxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0i76Yhc_91fGnVmeBk3kBdKovXuc4lskiNU5mqkc75qmGB6IS7YCa0SEg7X65VOmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 328
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "7.- Anunci aprovació provisional a tramitació i l&#039;atorgament de la llicència de les activitats"
 url: "https://vila-rodona.eadministracio.cat/preview-document/cccf94ec-8d37-48c9-bf35-ac6fd92d48d1"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrWu-wX0z6jXs1nx0YlleqjmlE3h30hLYX-ypwnDKrGEpUvSXfF16pYSyA6c8nnjo2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqvI31MCQY0l3XeMwedThLhNdF4bbhSGPw5w5ikQJLGv6YNMvyY3bor-JjIOHiwTxGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 328
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "Memòria CG 2024. Vila-rodona"
 url: "https://vila-rodona.eadministracio.cat/preview-document/610a1e96-e6f8-44a3-a36e-05ff74235877"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJupD6NXjfOp4eCk1lslCFaCBjaMjZcYpZGxXtgnrGgQTP2_HVee9jyAu_KJnxfaMpmxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg6N3iX9Xyp52j6bPCObt_hV_KIfyYUmabOVi5xsqKwPe0_W_cmCpRYaD5AGJfAQRGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 173
 paraules: 61485
 extraccio: "mixt"

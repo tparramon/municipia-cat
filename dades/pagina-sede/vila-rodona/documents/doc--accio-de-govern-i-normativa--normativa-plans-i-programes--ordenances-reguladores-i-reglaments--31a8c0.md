@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "I_20231110_2023_09989 - publicació al BOPT aprovació inicial ordenança IBI 2024"
 url: "https://vila-rodona.eadministracio.cat/preview-document/c71719b3-1f01-42a9-b9fd-08b89266b957"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuD_8fsoK16hmzAfAnZHRIdu18gyplvA1S-T-917h0OFgDF1c0abm1-Hj6JAMmUKH2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsNZej_NOJYAlpH81kDqw1BV7b8ozaaju191-JNvdeljr7Y8sInps6-7MBC9vntN4GxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 343
 extraccio: "text-natiu"

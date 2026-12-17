@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43170"
 titol: "352762 - Publicació al BOPT anunci aprovació definitiva estudi viabiliat Centre de Dia - 19-11-25"
 url: "https://vila-rodona.eadministracio.cat/preview-document/8ac496fb-b042-4fbf-bbb6-e65df5f4c0a3"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoJ06KhGNBfENfy6b2lntLYzp03-I2TeDvpezQJeYvAklyWo3lTZrDxcMfeq46iYoWxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrO41NfPBL74qEhTx0AjP6l5YrX-j1A9dH1C6h2ggRmbDtLQhk-vqA5JouvpODITP2xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 135
 extraccio: "text-natiu"
