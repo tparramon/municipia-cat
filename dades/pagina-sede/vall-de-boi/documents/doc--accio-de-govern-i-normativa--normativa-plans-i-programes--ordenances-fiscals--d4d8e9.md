@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25043"
 titol: "text ordenança fiscal reguladora taxa ús instal·lacions solars fotovoltaiques municipals"
 url: "https://valldeboi.eadministracio.cat/preview-document/77357fe0-7957-4f92-b260-63a002e780d0"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqSlB3hmTWDoSwaja_rOEkJFMflWIGWgn8vi31zAu96RodjB8sIHjdvJY-nMNlJCmWxBcahb6P1Bdm4H3A-xDMzwbywIIZMznougtckHIorVlSJRls193598zoWJi1XS0R2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJodNpDyYbhjEc2RBA-eKRSzyL-MmQt8RRzsS3HSbVn-1KRw03FihpBFtsFyHgvsyrmxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1506
 extraccio: "text-natiu"

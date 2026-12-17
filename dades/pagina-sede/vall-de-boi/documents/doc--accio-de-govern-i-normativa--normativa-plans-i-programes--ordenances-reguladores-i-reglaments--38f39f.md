@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "Anunci de la Consulta Pública"
 url: "https://valldeboi.eadministracio.cat/preview-document/6527c46c-220b-4a1c-9012-dc2370bf6008"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvRwUiw1B-oVG9GJKwmZPgazGc0IV5V4vv5WiMFcPJrcTo-9gnHAs2RCZpUuDqNaaWxBcahb6P1Bdm4H3A-xDMzwbywIIZMznougtckHIorVlSJRls193598zoWJi1XS0R2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrUHtGKC9NWMi5PxDKvkhPQGGpP_ozfMT8dw3lvIZNfq874kw8cUC3Y26E_hzQUpimxBcahb6P1Bdm4H3A-xDMwyaOIi2e_1mpzItstYSgNPbN9GNJSjR-uYieEXEy-XQy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 804
 extraccio: "text-natiu"
