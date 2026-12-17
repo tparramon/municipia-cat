@@ -50,9 +50,10 @@ Perquè el domini i el lloc visquin al mateix lloc:
    El `CNAME` del vèrtex és vàlid perquè Cloudflare en fa *flattening*; Pages no
    dona cap IP estable i un `A` no serviria. El certificat (CA Google) s'emet
    tot seguit.
-5. **`www` → vèrtex.** Afegir `www.municipia.cat` com a domini personalitzat i
-   una regla de redirecte 301 cap a `municipia.cat`, o un *Bulk Redirect*.
-   El `canonical` de `web/index.html` apunta al vèrtex.
+5. **`www` → vèrtex.** Afegir `www.municipia.cat` com a domini personalitzat
+   (cal, perquè tingui certificat propi) i una *Redirect Rule* 301 cap a
+   `municipia.cat`. El `canonical` de `web/index.html` apunta al vèrtex. Vegeu
+   «Al codi» més avall: `_redirects` no serveix per a això.
 
 Els registres que hi havia a cdmon i que cal conservar si el correu del domini
 s'ha de mantenir (si no, es poden deixar fora):
@@ -77,6 +78,17 @@ registrador i taparia qualsevol subdomini nou.
 - `scripts/publica-text.mjs` genera `sitemap.xml`, `robots.txt` i `llms.txt` amb
   `SITE` (`https://municipia.cat`); per generar-los amb un altre domini,
   `SITE_URL=https://... npm run publica`.
-- `web/public/_redirects` fa que `municipia-cat.pages.dev` respongui 301 cap al
-  domini: dues adreces per al mateix contingut divideixen els enllaços i el
-  `canonical` només pot apuntar a una.
+- `web/public/_redirects` **només** porta la caiguda de la SPA. No hi pot haver
+  els redirectes de `www` ni del subdomini del projecte: Pages no accepta
+  regles per domini (`Domain-level redirects: ❌` a la documentació de
+  redirects). Una regla amb la URL sencera es desa, no dona error i no
+  s'aplica mai — el visitant rep el contingut. Els redirectes de domini són a
+  la zona:
+  - **`www` → vèrtex**: *Rules → Redirect Rules*, filtre
+    `http.host eq "www.municipia.cat"`, destí dinàmic
+    `concat("https://municipia.cat", http.request.uri.path)` amb la cadena de
+    consulta conservada, 301.
+  - **`municipia-cat.pages.dev` → vèrtex**: *Bulk Redirects*, una llista amb
+    l'origen `municipia-cat.pages.dev` (només l'amfitrió exacte, sense comodí:
+    els previews `<hash>.municipia-cat.pages.dev` han de continuar responent).
+    És el que recomana la guia *Redirect \*.pages.dev to a custom domain*.
