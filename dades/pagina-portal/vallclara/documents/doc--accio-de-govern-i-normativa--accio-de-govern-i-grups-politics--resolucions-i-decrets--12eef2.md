@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4876036/Relacio_de_resolucions_i_decret
 pagines: 3
 paraules: 520
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

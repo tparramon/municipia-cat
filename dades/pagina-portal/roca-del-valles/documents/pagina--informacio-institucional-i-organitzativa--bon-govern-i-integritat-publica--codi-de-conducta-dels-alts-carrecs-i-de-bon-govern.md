@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/info
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 142
+paraules: 189
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,8 @@ Aquest acord es va exposar al públic pel termini d’un mes, a fi i efecte que 
 - [Descarrega Certificat no al·legacions contra Codi ètic i Bon govern 2024](https://seu-e.cat/documents/4198878/15698860/Certificat+no+al%C2%B7legacions+contra+Codi+%C3%A8tic+i+Bon+govern+2024/45556d6b-54e9-48c2-b411-58d98da09e07)
 
 - [Descarrega Reglament Codi Ètic de conducta i Bon govern dels treballadors i càrrecs públics de l'Ajuntament de la Roca del Vallès](https://seu-e.cat/documents/4198878/15698860/Reglament+Codi+%C3%88tic+de+conducta+i+Bon+govern+dels+treballadors+i+c%C3%A0rrecs+p%C3%BAblics+de+l%27Ajuntament+de+la+Roca+del+Vall%C3%A8s/67a521d9-7b52-4100-886e-94ea763229cc)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta i de bon govern per a càrrecs públics | 2024-12-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13861718) |  |
+| Codi d'acceptació de regals | 2022-08-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13861700) |  |

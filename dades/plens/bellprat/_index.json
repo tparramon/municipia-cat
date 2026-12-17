@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08021",
+  "nom": "Bellprat",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.bellprat.cat",
+  "slug_portal": "bellprat"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "actes"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "sessions": 3,
+  "amb_documents": 3,
+  "documents": 3,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2016": 1,
+   "2011": 1,
+   "2010": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-06-18",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de juny de 2016",
+     "url": "https://media.seu-e.cat/acteca/802140003/2016/2f1063a7-79ff-43a1-8ec3-83f9e855cb09/Ple%20ordinari%2018-06-2016.docx",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fb175d",
+     "paraules": 965
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-06-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-11",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/802140003/2011/597f4e8d-edfe-4a4f-9d1b-304c594da944/Acta%20Bellprat.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6a956a",
+     "paraules": 1688
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2010-10-23",
+   "any": "2010",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 23 de octubre de 2010",
+     "url": "https://media.seu-e.cat/acteca/802140003/2010/1623791d-eca2-49c1-9688-e53c1a839127/Ple%20ordinari%2023-10-2010.%20v%e0lida.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--790ff2",
+     "paraules": 822
+    }
+   ],
+   "origen": "actes",
+   "id": "2010-10-23--ple"
+  }
+ ]
+}

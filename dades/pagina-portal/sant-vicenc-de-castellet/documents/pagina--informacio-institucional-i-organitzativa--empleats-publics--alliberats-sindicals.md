@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/alliberats-si
 municipi: "08262"
 titol: "Alliberats/ades sindicals"
 url: "https://seu-e.cat/ca/web/santvicencdecastellet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals"
-data: "2025-12-22"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 33
@@ -19,4 +19,4 @@ Renovació de representants Síndicals.
 
 - Votacios personal laboral: 13/12/2023.
 
-No hi ha cap alliberat sindical entre els representants de l'Ajuntament de Sant Vicenç de Castellet durant l'any 2025.
+No hi ha cap alliberat sindical entre els representants de l'Ajuntament de Sant Vicenç de Castellet durant l'any 2026.

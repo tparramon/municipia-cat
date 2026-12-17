@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-in
 data: "2024-11-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 529
+paraules: 786
 extraccio: "html"
 motor: "6"
 ---
@@ -62,3 +62,7 @@ El mar i les platges banyades pel sol, es converteixen en eixos de la vida de vi
 L'Escala té un component màgic difícil de definir. Potser és la llum del capvespre... El cert és que a l'Escala tothom i és benvingut.
 
 L'Escala a l'hivern, és un altre món. Si a l'estiu el mar i les platges banyades pel sol es converteixen en eixos de la vida de vilatans i visitants, l'hivern ens porta llargues passejades. L'Escala a l'hivern és paisatges i vestigis dels escalencs d'altres temps; és petits llogarrets rurals fortificats; és el seu nucli urbà, amb el barri vell, el comerç, la gastronomia i la vida que s'hi respira. Si bé a l'estiu l'Escala és mar, a l'hivern ho continua essent, perquè és i ha estat una vila eminentment marinera; perquè és del mar d'on extreu la seva tradicional font de riquesa la pesca i la salaó d'anxoves; perquè no pot ni vol girar-se d'esquena al Mediterrani i perquè és a l'hivern quan les passejades per la platja es viuen més intensament i més íntimament.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pintor Massanet, 34 | Escala | 972-774848 | 972-774284 | P1706800H | Alt Empordà | 8100220002 | Girona | 8001760009 | N | 2025 | 10374 | 2 | 1.625 | L' | Municipis | 17130 |  | N | AE | 14 | H | Escala, l' | web@lescala.cat | web@lescala.cat | [enllaç](http://www.lescala.cat) | Figueres | Girona | escalencs | L'Escala | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1706220002) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=511056.5995&lat=4663670.1671) | [enllaç](https://goo.gl/maps/9KZijwNU3rybQt9K8) |  | Benvolgut Alcalde President | 2026-11-20 | Ajuntament de l'Escala | Ajuntament de l'Escala | L01170622 |

@@ -1,0 +1,53 @@
+# Graf de fonts d'Abella de la Conca (Pallars Jussà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Per què existeix: el portal de l'AOC (seu-e.cat/ca/web/abelladelaconca) té les
+# 135 pàgines però no hi publica cap document; el motor 6 n'ha tret 520.657
+# paraules de text, però cap PDF. Els PDFs són al web municipal, que és un lloc
+# de ddl.net. Comprovat el 17 de desembre de 2026 amb HTTP 200 i els comptes
+# que hi ha a cada arengada.
+---
+esquema: 1
+ine: "25001"
+nom: "Abella de la Conca"
+comarca: "Pallars Jussà"
+revisat: "2026-12-17"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/abelladelaconca"
+    nota: "Portal de transparència. Les 135 pàgines responen, però no pengen cap PDF."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://abellaconca.ddl.net"
+    nota: "Web municipal allotjada a ddl.net. És on viu tota la documentació en PDF."
+  - id: "seu"
+    tipus: "sede"
+    url: "https://abelladelaconca.sedelectronica.es"
+    nota: "Seu electrònica antiga. El tauler (/board) és JavaScript i no en surt cap PDF."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://abellaconca.ddl.net/ajuntament/edictes-anuncis-i-bans"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "36 PDFs (bans, edictes i anuncis). El portal no en té cap."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://abellaconca.ddl.net/ajuntament/projectes-i-memories"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "76 PDFs: projectes d'obra, memòries valorades i el pla de prevenció d'incendis."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://abellaconca.ddl.net/ajuntament/reglaments-i-normatives"
+    confianca: "verificat"
+    comprovat: "2026-12-17"
+    nota: "3 PDFs (tràmit previ i consulta pública de taxes i instal·lacions)."

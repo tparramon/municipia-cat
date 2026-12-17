@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17062"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-16"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 605
+paraules: 1205
 extraccio: "html"
 motor: "6"
 ---
@@ -81,3 +81,42 @@ Canals segurs de denúncia:
 | --- | --- | --- |
 | Ordenança municipal reguladora de les mesures aplicables a l’abastament d’aigua potable i als usos de l’aigua en situació de sequera | 22-01-2024 | [https://www.seu-e.cat/documents/2475467/5037689/Ord_sequera_2023-5261.pdf](https://www.seu-e.cat/documents/2475467/5037689/Ord_sequera_2023-5261.pdf) |
 | Pla Local de Joventut l'Escala 2016-2020 | 30-08-2016 | [https://seu-e.cat/web/escala/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments](https://seu-e.cat/web/escala/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Pla estratègic de subvencions | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19012841) | True |
+| Ordenança dels procediments d'intervenció municipal en l'edificació i l'ús del sòl i el subsol | 2026-11-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22507394) | True |
+| Planejament urbanístic | 2026-09-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6626757) | True |
+| Pla de mesures antifrau | 2025-10-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13823720) | True |
+| Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera | 2024-02-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16789537) | True |
+| Pla de protecció civil | 2023-08-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/381163) | True |
+| Reglament regulador del servei públic d'estacionament de vehicles amb limitació horària a la via pública - Zona blava | 2023-08-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14651827) | True |
+| Pla d'usos dels serveis de temporada de platges | 2023-01-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14615961) | True |
+| Codi ètic de conducta i bon govern | 2022-08-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13859942) | True |
+| Ordenança municipal de circulació | 2022-05-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/30856) | True |
+| Ordenança municipal de telecomunicacions | 2021-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12731351) | True |
+| Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 | 2021-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9987520) | True |
+| Ordenança municipal reguladora dels espais verds i arbrat urbà | 2021-10-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/50255) | True |
+| Ordenança de control i tinença d'animals | 2021-09-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6859345) | True |
+| Ordenança municipal de convivència ciutadana, bon govern i via pública | 2021-08-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/155934) | True |
+| Reglament intern del cos de la Policia Local | 2020-03-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/427582) | True |
+| Pla local de joventut | 2020-01-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19457354) | True |
+| Estatuts del Servei públic de construcció, gestió i explotació d'aparcaments públics | 2019-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/249943) | True |
+| Ordenança de sorolls i vibracions | 2019-03-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/262333) | True |
+| Reglament de la seu electrònica | 2014-09-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1542808) | True |
+| Mapa de capacitat acústica i mapa de soroll | 2014-07-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1563206) | True |
+| Reglament de l'escola bressol municipal Ballmanetes | 2013-11-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/443388) | True |
+| Reglament d'ús i gestió del servei de deixalleria municipal | 2013-02-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/427581) | True |
+| Ordenança municipal d'utilització del servei de wifi | 2011-10-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/389024) | True |
+| Ordenança reguladora d'obres subjectes a règim de comunicació prèvia | 2011-04-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/378086) | True |
+| Reglament del Consell municipal de salut | 2010-02-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/337471) | True |
+| Reglament de mercats del terme municipal | 2008-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/310677) | True |
+| Ordenança reguladora del pla director per ocupació de la via pública | 2008-06-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/298257) | True |
+| Reglament municipal de l'Oficina d'Atenció al Ciutadà | 2007-11-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/262334) | True |
+| Ordenança tècnica i d'integració estètica dels diversos elements tècnics | 2007-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/258692) | True |
+| Ordenança reguladora per a la gestió de residus de la construcció | 2004-05-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/111866) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2003-10-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/50081) | True |
+| Ordenança sobre publicitat al municipi | 2003-10-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/50254) | True |
+| Ordenança reguladora d'aparells condicionadors d'aire i equips de ventilació | 2003-02-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/61507) | True |
+| Ordenança municipal per a la instal·lació i funcionament d'instal·lacions de radiocomunicació | 2002-08-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/32332) | True |
+| Reglament d'Organització i Funcionament del Consell Escolar del Centre Municipal d'educació infantil 'Ballmanetes' | 2001-10-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6686) | True |

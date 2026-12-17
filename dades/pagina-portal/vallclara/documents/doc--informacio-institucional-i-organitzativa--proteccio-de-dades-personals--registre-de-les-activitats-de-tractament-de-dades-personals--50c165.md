@@ -8,9 +8,9 @@ titol: "Modificació RAT V.03"
 url: "https://seu-e.cat/documents/684826/4742719/Modificaci%C3%B3+RAT+V.03/9b573db1-0aec-4886-8b18-dc6a10a7e0f2"
 pdf: "https://seu-e.cat/documents/684826/4742719/Modificaci%C3%B3+RAT+V.03/9b573db1-0aec-4886-8b18-dc6a10a7e0f2"
 pagines: 92
-paraules: 19484
-extraccio: "text-natiu"
-motor: "3"
+paraules: 19271
+extraccio: "mixt"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -767,67 +767,95 @@ Dades tractades:
 
 <!-- pàgina 20 -->
 
-Registre d’Activitats de  Tractament Data: 22/04/24 
+Ajuntament de Vallclara Registre d'Activitats de Tractament J Data: 22/04/24 Versió: 03
 
-Versió: 03 
+Categories de destinataris
 
+Quan es pugui realitzar la comunicació de dades conforme a l'article 6 del RGPD
+relatiu a la legitimació del tractament i en el supòsit que un tercer acrediti interès
+legítim sempre que no prevalgui els interessos, els drets i llibertats de l'interessat.
 
-#### **Categories de destinataris** 
+Portal transparència d'acord amb el que preveu la Llei 19/2014 del 29 de desembre,
+de transparència, accés a la informació pública i bon govern.
 
-Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
+Transferències internacionals No es preveuen
 
-Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern. 
+Termini previst per suprimir les diferents categories de dades
 
-#### **Transferències internacionals** No es preveuen 
+Pel que fa als terminis de conservació s'aplicaran els que es corresponen a les
+taules d'avaluació documental del Departament de Cultura de la Generalitat de
+Catalunya, entre d'altres:
 
-#### **Termini previst per suprimir les diferents categories de dades** 
+eCodi TAAD 044 Alteració de la qualificació jurídica de béns/desafectació de béns.
+Resolució: eliminació total, sempre que les alteracions constin a l'Inventari general
+de béns i no s'hagin produit al:legacions en el tràmit d'informació pública.
 
-Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a les taules  d’avaluació documental  del Departament de Cultura de la Generalitat de Catalunya,  entre d’altres: 
+eCodi TAAD 045 Adquisició de béns immobles per successió intestada. Resolució:
+conservació permanent.
 
- **Codi TAAD 044** Alteració de la qualificació jurídica de béns/desafectació de béns. **Resolució:** eliminació total, sempre que les alteracions constin a l'Inventari general de béns  i no s'hagin produït al·legacions en el tràmit d'informació pública. 
+eCodi TAAD 046 Adquisició de béns immobles per cessió obligatòria: Resolució:
+conservació permanent.
 
- **Codi TAAD 045** Adquisició de béns immobles per successió intestada. **Resolució:** conservació permanent. 
+eCodi TAAD 047 Adquisició de béns immobles per successió administrativa.
+Resolució: conservació permanent.
 
- **Codi TAAD 046** Adquisició de béns immobles per cessió obligatòria: **Resolució:** conservació permanent. 
+eCodi TAAD 048 Adquisició de béns immobles a títol lucratiu: Resolució:
+conservació permanent
 
- **Codi TAAD 047** Adquisició de béns immobles per successió administrativa. **Resolució:** conservació permanent.  **Codi TAAD 048** Adquisició de béns immobles a títol lucratiu: **Resolució:** conservació permanent 
+eCodi TAAD 049 Adquisició de béns immobles per successió testada. Resolució:
+conservació permanent.
 
- **Codi TAAD 049** Adquisició de béns immobles per successió testada. **Resolució:** conservació permanent. 
+eCodi TAAD 050 Adquisició de béns immobles per cessió interadministrativa:
+Resolució: conservació permanent.
 
- **Codi TAAD 050** Adquisició de béns immobles per cessió interadministrativa: **Resolució:** conservació permanent.  **Codi TAAD 051** Expedients d’expropiació forçosa: **Resolució:** conservació permanent. 
+eCodi TAAD 051 Expedients d'expropiació forçosa: Resolució: conservació
+permanent.
 
- **Codi TAAD 052** Adquisició de béns immobles per recuperació d'ofici de béns. **Resolució:** conservació permanent.  **Codi TAAD 053** Adquisició de béns immobles per desnonament administratiu. **Resolució:** conservació permanent.  **Codi TAAD 054** Alienació de béns immobles per permutes. **Resolució:** conservació permanent. 
+eCodi TAAD 052 Adquisició de béns immobles per recuperació d'ofici de béns.
+Resolució: conservació permanent.
 
- **Codi TAAD 055** Cessió d'ús de béns immobles per concessió o arrendament: **Resolució:** conservació permanent.  **Codi TAAD 056** Partió i atermenament de béns: **Resolució:** conservació permanent. 
+eCodi TAAD 053 Adquisició de béns immobles per desnonament administratiu.
+Resolució: conservació permanent.
 
- **Codi TAAD 094** Danys al mobiliari urbà municipal: **Resolució:** conservació de la sèrie sis anys des del tancament de l'expedient. Un cop exhaurit aquest termini, 
+eCodi TAAD 054 0Alienació de béns immobles per permutes. Resolució:
+conservació permanent.
+
+eCodi TAAD 055 Cessió d'ús de béns immobles per concessió o arrendament:
+Resolució: conservació permanent.
+
+eCodi TAAD 056 Partió i atermenament de béns: Resolució: conservació
+permanent.
+
+eCodi TAAD 094 Danys al mobiliari urbà municipal: Resolució: conservació de la
+sèrie Sis anys des del tancament de l'expedient. Un cop exhaurit aquest termini,
 
 20
 
 <!-- pàgina 21 -->
 
-Data: 22/04/24 
+Ajuntament de Vallclara Registre d'Activitats de Tractament J Data: 22/04/24 Versió: 03
 
-Registre d’Activitats de  Tractament 
+aplicació d'un mostreig cronològic, pel qual es conservaran els anys acabats en 0 i 5
+fins a 1980. De l'any 1981 en endavant es conservaran els anys acabats en 1 i 6.
+eCodi TAAD 095 Cessió gratuita de béns: Resolució: conservació permanent.
+eCodi TAAD 096 Adquisició de béns immobles per compra-venda: Resolució:
+conservació permanent.
 
-Versió: 03 
+eCodi TAAD 097 Venda de béns immobles: Resolució: conservació permanent.
+eCodi TAAD 098 Adquisició de béns per prescripció: Resolució: conservació
+permanent.
 
+eCodi TAAD 441 Recollir la documentació generada pels accidents de circulació que
+els vehicles municipals pateixen en l'exercici de la seva activitat. Resolució:
+Destrucció total en un termini de dos anys.
 
-aplicació d'un mostreig cronològic, pel qual es conservaran els anys acabats en 0 i 5 fins a 1980. De l'any 1981 en endavant es conservaran els anys acabats en 1 i 6. 
+Enllaç a 0la 0 informació: —https://analisi.transparenciacatalunya.cat/Sector-P-
+blic/T aules-d-Acc-s-i-Avaluaci-Documental/mmhRuv-/j6u
 
- **Codi TAAD 095** Cessió gratuïta de béns: **Resolució:** conservació permanent. 
+Descripció general de les mesures tècniques i organitzatives de seguretat
 
- **Codi TAAD 096** Adquisició de béns immobles per compra-venda: **Resolució:** conservació permanent. 
-
- **Codi TAAD 097** Venda de béns immobles: **Resolució:** conservació permanent.  **Codi TAAD 098** Adquisició de béns per prescripció: **Resolució:** conservació permanent. 
-
- **Codi TAAD 441** Recollir la documentació generada pels accidents de circulació que els vehicles municipals pateixen en l’exercici de la seva activitat. **Resolució:** Destrucció total en un termini de dos anys. 
-
-Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
-
-#### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
-
-Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
+Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi
+de riscos del tractament realitzat per l'Ajuntament.
 
 21
 
@@ -2884,32 +2912,43 @@ Portal transparència d’acord amb el que preveu la Llei 19/2014 del 29 de dese
 
 <!-- pàgina 72 -->
 
-Registre d’Activitats de  Tractament Data: 22/04/24 Versió: 03 
+Ajuntament de Vallclara Registre d'Activitats de Tractament J Data: 22/04/24 Versió: 03
 
+Quan es pugui realitzar la comunicació de dades conforme a l'article 6 del RGPD
+relatiu a la legitimació del tractament i en el supòsit que un tercer acrediti interès
+legítim sempre que no prevalgui els interessos, els drets i llibertats de l'interessat.
 
-Quan es pugui realitzar la  comunicació de dades conforme a l'article 6 del RGPD relatiu a la legitimació del tractament  i en el supòsit que un tercer acrediti interès legítim sempre que no prevalgui  els interessos, els drets  i llibertats de l’interessat. 
+Transferències internacionals No es preveuen
 
-**Transferències internacionals** No es preveuen 
+Termini previst per suprimir les diferents categories de dades
 
-#### **Termini previst per suprimir les diferents categories de dades** 
+Pel que fa als terminis de conservació s'aplicaran els que es corresponen a les
+taules d'avaluació documental del Departament de Cultura de la Generalitat de
+Catalunya, entre d'altres:
 
-Pel que fa als terminis de conservació s’aplicaran  els que es corresponen a les taules  d’avaluació documental  del Departament de Cultura de la Generalitat de Catalunya, entre d’altres: 
+e Codi TAAD 293 Expedients de llicències d'ús comú especial de béns de
+domini públic. Avaluació: disposició: destrucció total en el termini de quatre anys
+a partir de la data d'atorgament de la llicència.
 
- **Codi TAAD 293** Expedients de llicències d’ús comú especial de béns de domini públic. **Avaluació:** disposició: destrucció total  en el termini de  quatre anys a partir de la data d’atorgament de la llicència. 
+e Codi TAAD 294 Expedients de sanció per ocupació de la via pública.
+Resolució: destrucció total als cinc anys.
 
- **Codi TAAD 294** Expedients de sanció per ocupació de la via pública. **Resolució:** destrucció total als cinc anys. 
+e Codi TAAD 526 Registre d'immobilitzacions de vehicles. Resolució:
+destrucció total en un termini de cinc anys.
 
- **Codi TAAD 526** Registre d’immobilitzacions de vehicles. **Resolució:** destrucció total en un termini de cinc anys. 
+e Codi TAAD 398. Expedients de llicències d'ús privatiu sobre béns de domini
+públic. Avaluació: Disposició: destrucció total.
 
- **Codi TAAD 398.** Expedients de llicències d’ús privatiu sobre béns de domini públic. **Avaluació:** Disposició: destrucció total. 
+e Termini: tres anys des de la finalització de la vigència de la llicència, sempre
+que hagin transcorregut quatre anys des del seu atorgament
 
- Termini: tres anys des de la finalització de la vigència de la llicència, sempre que hagin transcorregut quatre anys des del seu atorgament 
+Enllaç a la informació: https://analisi.transparenciacatalunya.cat/Sector-P-
+blic/T aules-d-Acc-s-i-Avaluaci-Documental/mmhv-/j6u
 
-Enllaç a la informació: <u>https://analisi.transparenciacatalunya.cat/Sector-Pblic/Taules-d-Acc-s-i-Avaluaci-Documental/mmkw-7j6u</u> 
+Descripció general de les mesures tècniques i organitzatives de seguretat
 
-#### **Descripció general de les mesures tècniques i organitzatives de seguretat** 
-
-Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi de riscos del tractament realitzat per l’Ajuntament. 
+Les mesures tècniques, organitzatives i de seguretat es troben recollides a l'anàlisi
+de riscos del tractament realitzat per l'Ajuntament.
 
 72
 

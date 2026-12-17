@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-in
 data: "2026-11-17"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 233
+paraules: 390
 extraccio: "html"
 motor: "6"
 ---
@@ -27,3 +27,10 @@ motor: "6"
 | Consorci Localret | Consorcis |  | Municipi participa en consorci |  |
 | Consorci de Comunicació Local | Consorcis |  | Municipi participa en consorci |  |
 | Parc Natural del Montgrí, Illes Medes i el Baix Ter | Junta Rectora | [Web de l'ens](https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/www.gencat.cat/parcs/illes_medes) | Municipi participa en mancomunitat |  |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1706220002 | Ajuntament de l'Escala |
+| Consorci d'Aigües Costa Brava Girona | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9800240003 | 1706220002 | Ajuntament de l'Escala |
+| Consorci de les Vies Verdes de Girona | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9821730008 | 1706220002 | Ajuntament de l'Escala |
+| Mancomunitat Inter. Vol. Servei de control de mosquits de la Badia de Roses i del Baix Ter | Mancomunitats | Municipi participa en mancomunitat | participa en mancomunitat: | 4 | 9005380001 | 1706220002 | Ajuntament de l'Escala |
