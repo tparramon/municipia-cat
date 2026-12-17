@@ -22,7 +22,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Alcaldessa |  |  |  |  |  |
 | Partit Polític | Junts Impulsem Artesa de Lleida |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | mariona[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#0869627d667c69656d667c48697a7c6d7b6964646d616c69266b697c) |  |  |  |  |  |
+| Correu electrònic | mariona[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#76171c031802171b131802361704021305171a1a131f121758151702) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | 24270 € |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -31,7 +31,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | 1r Tinent d'Alcalde |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | ricard[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#64050e110a100509010a10240516100117050808010d00054a070510) |  |  |  |  |  |
+| Correu electrònic | ricard[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#92f3f8e7fce6f3fff7fce6d2f3e0e6f7e1f3fefef7fbf6f3bcf1f3e6) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -40,7 +40,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | 2a Tinent d'Alcalde |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si amb veu i sense vot |  |  |  |  |  |
-| Correu electrònic | silvia [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a514e554f5a565e554f7b5a494f5e485a57575e525f5a15585a4f) |  |  |  |  |  |
+| Correu electrònic | silvia [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#10717a657e64717d757e64507162647563717c7c757974713e737164) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -49,7 +49,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Regidora |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si, amb veu sense vot |  |  |  |  |  |
-| Correu electrònic | anna[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#f4959e819a809599919a80b49586809187959898919d9095da979580) |  |  |  |  |  |
+| Correu electrònic | anna[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#731219061d07121e161d07331201071600121f1f161a17125d101207) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -58,7 +58,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Regidora |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | Carol[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#afcec5dac1dbcec2cac1dbefcedddbcadccec3c3cac6cbce81cccedb) |  |  |  |  |  |
+| Correu electrònic | Carol[@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#d1b0bba4bfa5b0bcb4bfa591b0a3a5b4a2b0bdbdb4b8b5b0ffb2b0a5) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -109,7 +109,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Alcaldessa |  |  |  |  |  |
 | Partit Polític | Junts Impulsem Artesa de Lleida |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | mariona [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#0869627d667c69656d667c48697a7c6d7b6964646d616c69266b697c) |  |  |  |  |  |
+| Correu electrònic | mariona [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#76171c031802171b131802361704021305171a1a131f121758151702) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | 24270 € |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -118,7 +118,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | 1r Tinent d'Alcalde |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | ricard [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#64050e110a100509010a10240516100117050808010d00054a070510) |  |  |  |  |  |
+| Correu electrònic | ricard [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#92f3f8e7fce6f3fff7fce6d2f3e0e6f7e1f3fefef7fbf6f3bcf1f3e6) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -127,7 +127,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | 2a Tinent d'Alcalde |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si amb veu i sense vot |  |  |  |  |  |
-| Correu electrònic | silvia [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a514e554f5a565e554f7b5a494f5e485a57575e525f5a15585a4f) |  |  |  |  |  |
+| Correu electrònic | silvia [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#10717a657e64717d757e64507162647563717c7c757974713e737164) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -136,7 +136,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Regidora |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si, amb veu sense vot |  |  |  |  |  |
-| Correu electrònic | anna [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#f4959e819a809599919a80b49586809187959898919d9095da979580) |  |  |  |  |  |
+| Correu electrònic | anna [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#731219061d07121e161d07331201071600121f1f161a17125d101207) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |
@@ -145,7 +145,7 @@ Aquí trobaràs els perfils i trajectòries professionals dels representants pol
 | Càrrec | Regidora |  |  |  |  |  |
 | Partit Polític |  |  |  |  |  |  |
 | Membre de la Junta de Govern | Si |  |  |  |  |  |
-| Correu electrònic | Carol [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#afcec5dac1dbcec2cac1dbefcedddbcadccec3c3cac6cbce81cccedb) |  |  |  |  |  |
+| Correu electrònic | Carol [@artesalleida.cat](https://seu-e.cat/cdn-cgi/l/email-protection#d1b0bba4bfa5b0bcb4bfa591b0a3a5b4a2b0bdbdb4b8b5b0ffb2b0a5) |  |  |  |  |  |
 | Tipus | càrrec electe |  |  |  |  |  |
 | Retribució bruta anual | nul |  |  |  |  |  |
 | Dietes anuals (màxim) | nul |  |  |  |  |  |

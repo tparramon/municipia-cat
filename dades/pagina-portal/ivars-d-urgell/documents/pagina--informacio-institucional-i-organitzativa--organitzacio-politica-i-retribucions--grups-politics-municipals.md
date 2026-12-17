@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ivarsdurgell/govern-obert-i-transparencia/informa
 data: "2026-06-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 59
+paraules: 119
 extraccio: "html"
 motor: "6"
 ---
@@ -42,3 +42,9 @@ SRA. SHAUNA BAWN
 SRA. MAITE RAMON I SAMÀ
 
 Portaveu: Sr. Joan Carles Sánchez Rico
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-07-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15678849) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-09-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9027948) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2016-09-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6133168) | False |

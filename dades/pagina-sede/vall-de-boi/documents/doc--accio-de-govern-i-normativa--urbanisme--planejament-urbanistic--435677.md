@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25043"
 titol: "TT Vall de Boí SV (2026)"
 url: "https://valldeboi.eadministracio.cat/preview-document/6370cba4-f77c-46e0-818a-84d054d38780"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpZRxwJ2faxxkEIiS7SMoQWICTv_U9S-uqafFbMnjdTnGfnoHqxlSqCfL-2p3mjhxmxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpoxrAVWe7zGN4xJh4Es5h0-5TjvTbXrWKt9fQAslqakQZ4Aj3GL-Vckn10jy7lZFmxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 125
 paraules: 31029
 extraccio: "mixt"

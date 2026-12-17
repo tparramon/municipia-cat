@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17094",
+  "nom": "Llívia",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.llivia.org",
+  "slug_portal": "llivia"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/llivia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-7f347f",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Llívia per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2023-05-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1616/2023_5_1616_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1616/2023_5_1616_0.pdf",
+   "fitxer": "documents/CVL-2023-7f347f.md",
+   "pagines": 6,
+   "paraules": 2394,
+   "sha256": "6840479979e3134e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-0789f6",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament de Llívia.",
+   "data": "2021-04-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3351/2021_11_3351_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3351/2021_11_3351_0.pdf",
+   "fitxer": "documents/CVL-2021-0789f6.md",
+   "pagines": 9,
+   "paraules": 3755,
+   "sha256": "f86ead17a9f3e503",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PLÀNOLS nov-2021 signats"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/29ce31c3-6eae-408f-9ecd-698fdc22eebf"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu9dd4e1blYJ423kLb-f_lrhq9RZU2PvRYHTadFCBC4584ZX_Nwqnl8PhbmiXWNkvmxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJud2359gx9bLTIwJyFdW50VUCUFkQKVd3VthccwhMhfW_6IpOQGJ63NqMeI-UgMef2xBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 28
 paraules: 2977
 extraccio: "text-natiu"

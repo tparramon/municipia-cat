@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpalaudanglesola/govern-obert-i-transparencia/in
 data: "2019-07-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 412
+paraules: 675
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,17 @@ motor: "6"
 | REGIDOR | CARLES ESQUERDA SERRANO | JxCAT -JUNTS |  | 15-06-2019 | H |  |
 | REGIDORA | IRENE RUESTES GUILLEM | JxCAT -JUNTS |  | 15-06-2019 | D |  |
 | REGIDOR | JOAN BAPTISTA POU LÓPEZ | JxCAT -JUNTS |  | 15-06-2019 | H |  |
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidora | MARIA ROSA CODINA I FELIP | ARA El Palau AM |  |  |  |  | D | 5 |
+| Alcalde President | FRANCESC BALCELLS I TEIXIDÓ | ARA El Palau AM |  |  |  |  | H | 1 |
+| Regidor | MIQUEL GARCIA I TARRAGONA | ARA El Palau AM |  |  |  |  | H | 6 |
+| Regidor | JORDI MARTÍNEZ I ATERO | ARA El Palau AM |  |  |  |  | H | 4 |
+| Regidora | MARTA SERRA I MUIXENCH | ARA El Palau AM |  |  |  |  | D | 2 |
+| Regidor | MARC SOLÉ I GASET | ARA El Palau AM |  |  |  |  | H | 3 |
+| Regidor | GERARD GUILLEM I GIMÉNEZ | ARA El PalauAM |  |  |  |  | H | 8 |
+| Regidor | JORDI CABESTANY I SERRET | ARA El PalauAM |  |  |  |  | H | 7 |
+| Regidora | ERICA POBLETE I DONES | ARA PL |  |  |  |  | D | 10 |
+| Regidora | IRENE RUESTES I GUILLEM | ARA PL |  |  |  |  | D | 9 |
+| Regidor | EDUARD BARON I CERVELLO | ARA PL |  |  |  |  | H | 11 |

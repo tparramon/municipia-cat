@@ -9,9 +9,48 @@
  },
  "font": {
   "plataforma": "web-municipal",
-  "tipus": "pagina-web"
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/tributs-municipals"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/perfil-de-contractant"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/plans-campanyes-i-programes"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/urbanisme"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/pressupostos-i-plantilles"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/juntes-de-govern"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/consistori/regidors"
+   }
+  ]
  },
- "revisat": "2026-12-15",
+ "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
   "total": 15,
@@ -331,5 +370,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86bb4d.md"
   }
- ]
+ ],
+ "pendents": 0
 }

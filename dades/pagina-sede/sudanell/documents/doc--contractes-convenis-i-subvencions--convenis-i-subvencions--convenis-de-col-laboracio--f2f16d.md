@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25211"
 titol: "CERTIFICAT 2019-0047 [191023_Prorroga conveni Escola Bressol 2019-2020.]"
 url: "https://sudanell.eadministracio.cat/preview-document/1108d2b1-da3f-46de-bc12-2bf0970a461a"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvFH1QgkGk8ldexXqgPBbnPFHDFmUheF6yZ8WNDGYTea8zXDzDyw9Hc5HMAtig3UbmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJml05P851o0daHKtfUonie0TZOxQHtnYwAp-cB4watKFeDK26UcAe3qjCVkKSlFGimxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 584
 extraccio: "text-natiu"

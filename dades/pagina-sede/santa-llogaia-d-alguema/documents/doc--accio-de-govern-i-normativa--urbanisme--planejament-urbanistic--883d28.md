@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "SantaLlogaia_PAU1_IA"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/86b110e5-b143-444c-a9f4-e1f7599de389"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr-f2-8qyK4xwHVCVu4FRA7r1FnFBaz65iNVOGpjUDdHYtxtTBxrjmmGK8XTA0JoO2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh6eiPXvXCO26ioioZbnXmvHlT7J0rqJFfZcwUISgxsHKjc0Wh9KhyhwwzhEZbggj2xBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 57
 paraules: 10745
 extraccio: "mixt"

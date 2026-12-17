@@ -27,7 +27,7 @@ Dades de contacte:
 
 Correu de contacte:
 
-- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8eeafeeaceede1fcece7e0fda0edeffa)
+- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9ffbeffbdffcf0edfdf6f1ecb1fcfeeb)
 
 FINALITAT DEL TRACTAMENT DE LES DADES, LEGITIMACIÓ DEL TRACTAMENT I CONSERVACIÓ
 

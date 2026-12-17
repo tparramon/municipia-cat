@@ -1,0 +1,49 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--79fc82"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25008"
+titol: "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals (BOPL 43)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/43/20254301834.pdf"
+data: "2025-03-04"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/43/20254301834.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/19029986"
+pagines: 1
+paraules: 394
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament d' Albesa** 
+
+## **ANUNCI DE L’AJUNTAMENT D’ALBESA RELATIU A L’APROVACIÓ DE PADRONS FISCALS** 
+
+El dia 28 de febrer de 2025 es varen aprovar els següents padrons fiscals: 
+
+- Padró fiscal de la taxa d’escombraries corresponent al 1r semestre de 2025. 
+
+- Padró fiscal de la taxa de servei de cementiri corresponent a l’any 2025. 
+
+- Padró fiscal de la taxa d’entrada de vehicles corresponent a l’any 2025. 
+
+Els padrons fiscals s’exposen al públic durant el termini d’un mes, des de l’endemà de la publicació d’aquest edicte en el Butlletí Oficial de la Província, i estan a disposició dels interessats a la Secretaria d’aquest Ajuntament en horari de dilluns a divendres de 9 a 14 hores. 
+
+D’acord amb el què disposen els articles 102.3 de la Llei 58/2003, de 17 de desembre, general tributària i l’article 14.2.c) del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei de les Hisendes locals, es notifiquen col·lectivament els rebuts derivats d’aquests padrons. 
+
+Contra aquesta resolució, que no exhaureix la via administrativa, podeu interposar recurs de reposició davant  el mateix òrgan que ha dictat l’acte administratiu, en el termini d’un mes a comptar des de l’endemà de rebre aquesta notificació o al de l'acabament del període d'exposició pública del corresponent padró, d’acord amb l’article 14.2 del text refós de la Llei reguladora de les hisendes locals, aprovat mitjançant el Reial Decret Legislatiu 2/2004 de 5 de març  i l’art. 108 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local. 
+
+La interposició del recurs no suspendrà  l'execució de l'acte impugnat ni la recaptació de quotes o drets liquidats, interessos i recàrrecs llevat que sol·liciteu en el mateix recurs de reposició la suspensió de l'acte en els termes  de l'article 224 de la Llei 58/2003, de 17 de desembre, general tributària. 
+
+Albesa, a la data de la signatura electrònica. 
+
+L’alcalde 
+
+**_Carrer Major, 14  Tel,. 973 18 60 07       – 25135 ALBESA  (LLEIDA) –         E-mail:_** **_<u>ajuntament@albesa.cat</u>_** 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per ANTONI BALASCH PARISI -  (FIRMA) en data 28/02/2025
+

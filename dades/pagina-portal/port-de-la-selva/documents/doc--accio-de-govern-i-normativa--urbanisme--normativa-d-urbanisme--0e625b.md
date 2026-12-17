@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/5815144/Anunci+al+DOGC/9ee80f38-0512-4
 pagines: 2
 paraules: 432
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

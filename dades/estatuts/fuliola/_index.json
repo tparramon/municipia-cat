@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25096",
+  "nom": "Fuliola",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.fuliola.cat",
+  "slug_portal": "lafuliola"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/lafuliola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2003-3cb3bc",
+   "titol": "Estatuts del Patronat Municipal de Promoció Econòmica i Polígon Industrial",
+   "data": "2003-06-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/06/20030603/DOGC_20030603_065_065.pdf&ed4b097b3176b64850423a4af6f63e9a34903eb46afcab1bcd00982cf3ec9762",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_06_20030603_DOGC_20030603_065_065.pdf",
+   "fitxer": "documents/ET-2003-3cb3bc.md",
+   "pagines": 1,
+   "paraules": 1249,
+   "sha256": "c5bb8dde1f1bbd25",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71622"
+  },
+  {
+   "id": "ET-2003-c8f2b3",
+   "titol": "Estatuts del Patronat Municipal de Promoció Econòmica i Polígon Industrial — Aprovació definitiva (BOPL 62)",
+   "data": "2003-05-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030520/BOPL_20030520_020_022.pdf&901a0286a67b72de3aebcc6d9a38dcc71d05fdf63e579ef5465abb2f660bd020",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_05_20030520_BOPL_20030520_020_022.pdf",
+   "fitxer": "documents/ET-2003-c8f2b3.md",
+   "pagines": 3,
+   "paraules": 3176,
+   "sha256": "6c9db011b599217b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71622"
+  },
+  {
+   "id": "ET-2003-b97e7d",
+   "titol": "Estatuts del Patronat Municipal de Promoció Econòmica i Polígon Industrial — Aprovació inicial (BOPL 35)",
+   "data": "2003-03-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/03/20030322/BOPL_20030322_034_034.pdf&895468f50ab85168de3c7c95cf1c11d6af4963765fe5bb44a66db4a6fa1dc99c",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_03_20030322_BOPL_20030322_034_034.pdf",
+   "fitxer": "documents/ET-2003-b97e7d.md",
+   "pagines": 1,
+   "paraules": 1021,
+   "sha256": "877d427158433c21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71622"
+  },
+  {
+   "id": "ET-2003-2df996",
+   "titol": "Estatuts del Patronat Municipal de Promoció Econòmica i Polígon Industrial — Aprovació inicial (DOGC 3846)",
+   "data": "2003-03-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/03/20030319/DOGC_20030319_044_044.pdf&324aa16ad3376c15b51c65ec92382ead926cf8735cdf56b1774f3142100414d6",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_03_20030319_DOGC_20030319_044_044.pdf",
+   "fitxer": "documents/ET-2003-2df996.md",
+   "pagines": 1,
+   "paraules": 1140,
+   "sha256": "919d9f24f807bfd3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71622"
+  }
+ ]
+}

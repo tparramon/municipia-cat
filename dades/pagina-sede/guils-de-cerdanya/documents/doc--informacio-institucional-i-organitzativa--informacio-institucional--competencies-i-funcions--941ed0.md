@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "DECRET 2026-0014 [EXP432026 Delegació Alcaldia JGL 27012026]"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/8adaf7f0-ba7a-499d-bc98-5ebb17f2ba5f"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpOtkNOAnCk9vVd1YZgu4nDRa9IRvmezhWn2wdYLE_NqAJYQWN-HJ5Z3SYEo_Ks9HWxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpct7aY9J2wb2wBbLjNvnaMjR2C8CRFKozjnpLk6bQFQjRehcWTs-px55_P3IRICL2xBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 468
 extraccio: "text-natiu"

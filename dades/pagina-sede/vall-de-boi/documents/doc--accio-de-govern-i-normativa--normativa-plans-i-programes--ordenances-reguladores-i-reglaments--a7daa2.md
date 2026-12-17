@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25043"
 titol: "Reglament Municipal de l&#039;Ús de la Sala Polivalent"
 url: "https://valldeboi.eadministracio.cat/preview-document/a0fdcd42-234e-475d-bb97-da9ef1f4749a"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjRPKDNPEKMHBRwWcK8BU8uEvnvlF_lVfInzTElcp8tyUhBzTcNXaAwwsVttGfMtkmxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmi0HWUNzMopZufoI0YCAR3kUl7ZU7n5bTNTtyBxlpyvRby2Caf_Lupx9LalFTk8B2xBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 10
 paraules: 3542
 extraccio: "text-natiu"

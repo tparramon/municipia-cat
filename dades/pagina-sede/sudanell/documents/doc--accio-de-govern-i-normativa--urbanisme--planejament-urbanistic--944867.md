@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25211"
 titol: "20230323_PMU Sudanell 2023_03_09_FIRMATianonimitzat"
 url: "https://sudanell.eadministracio.cat/preview-document/31aa01a0-0844-4918-9884-413fc7b22c23"
-pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhiROVHRV6ggb2kn3_Rfi4GB12XOgUoHdvzB7gVonouMDJrlRn9NGrwCaFPaSBNdXmxBcahb6P1Bdm4H3A-xDMy1moI471i7xmZMQZLNYkfpxS6-V4kOn8J9V0d0NDPuTXDX-C5z9-dkC62TAOcqUD8.pdf"
+pdf: "https://sudanell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvTM5Vv0LWnGmNjIvoXboo1EXuh8-sojnQYJB9eLfMi0WQl7YGey7shJV62mf7oy2mxBcahb6P1Bdm4H3A-xDMxBT8Urv8TS8Ie4_dBgAH0X93ONsHyBQ94veiJOwwjRqUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 113
 paraules: 23153
 extraccio: "mixt"

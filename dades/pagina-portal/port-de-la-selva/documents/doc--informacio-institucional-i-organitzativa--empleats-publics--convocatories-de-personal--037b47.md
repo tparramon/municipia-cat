@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+p
 pagines: 1
 paraules: 134
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

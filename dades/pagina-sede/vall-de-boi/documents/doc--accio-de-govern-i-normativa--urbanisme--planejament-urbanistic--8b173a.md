@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25043"
 titol: "DECRET 2024-0122 [7. Decret d&#039;alcaldia UA-1 Barruera]"
 url: "https://valldeboi.eadministracio.cat/preview-document/a066d91c-e598-434d-8b6d-ff64a5d44723"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlNPCAlugh-S4HAXOmJxd8DbCP-0_4zUUhIGO8dJm0Crd6rjrSOqBDZTRjMgHKO942xBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsjeUfOi4zLBO5uWf2eC_8fjpNXTZfLGGn9Nj1Bx6vrLXIC2szsfU7gEpukbyfJgGGxBcahb6P1Bdm4H3A-xDMyGo2DFzLaOEdkJ8RbfGQw6m1eO51_iY_w1vlL9krjAvC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 752
 extraccio: "text-natiu"

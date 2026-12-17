@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 12,
   "documents": 16,
-  "documents_text": 15,
+  "documents_text": 14,
   "sense_text": 123,
   "errors": 1,
   "paraules": 275154,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2019-12-12",
   "seccions_propies_amb_data": 7,
   "actualitzat_extern": null,
-  "pagines_pdf": 882
+  "pagines_pdf": 875
  },
  "documents": [
   {
@@ -2438,14 +2438,14 @@
    "url": "https://seu-e.cat/documents/2576500/8845626/Certificat+aprovaci%C3%B3+codi+conducta+d%27alts+c%C3%A0rrecs/08b0d6fb-588b-4d83-a7fe-24d6a7a729ad",
    "data": null,
    "pdf": "https://seu-e.cat/documents/2576500/8845626/Certificat+aprovaci%C3%B3+codi+conducta+d%27alts+c%C3%A0rrecs/08b0d6fb-588b-4d83-a7fe-24d6a7a729ad",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2d29d0",
    "paraules": 2415,
    "pagines": 7,
    "extraccio": "text-natiu",
    "sha256": "0f14c7d8c771ec51f166e29dafec19f457730411779db1f46719f5b212555923",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--43be9a.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2d29d0)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--0c4134",
@@ -2480,5 +2480,5 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6 (https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6: ZIP que no sabem llegir a https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bd)"
   }
  ],
- "pendents": 1
+ "pendents": 2
 }

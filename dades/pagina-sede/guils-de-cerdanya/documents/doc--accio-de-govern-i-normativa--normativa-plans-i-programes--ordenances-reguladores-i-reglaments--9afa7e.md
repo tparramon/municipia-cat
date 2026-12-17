@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "Codi Conducta i Bon Govern Càrrecs Públics"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/f55c4885-0702-4f78-91de-4add18563cb5"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJowUcpgi-fspbVwdKC6-hWZOOn-maUmMnD8wFCz9XfczEqGIexpFa5pfv8sXoIUTuWxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl56Z69gos66X6Z5ULSDtyuBxegAX3Gx5TnNBFdTGWt7OUqJLYFrhR8OI3IbyMFjhmxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1344
 extraccio: "text-natiu"

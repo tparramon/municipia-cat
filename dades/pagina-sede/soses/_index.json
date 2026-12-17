@@ -1,0 +1,107 @@
+{
+ "municipi": {
+  "ine": "25210",
+  "nom": "Soses",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://soses.cat",
+  "slug_portal": "soses"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://soses.eadministracio.cat/transparency/ef94bd83-8826-402e-8c94-8a4112f717b7/",
+    "cami": "4. AJUDES"
+   },
+   {
+    "url": "https://soses.eadministracio.cat/transparency/3b3b25dd-b614-448d-b8ee-466536880deb/",
+    "cami": "2. NORMATIVA / 2.2. ORDENANCES I REGLAMENTS"
+   },
+   {
+    "url": "https://soses.eadministracio.cat/transparency/bd524ee1-7a84-4f59-a1f5-a0dba1383dd1/",
+    "cami": "2. NORMATIVA / 2.3. ALTRES DISPOSICIONS"
+   }
+  ]
+ },
+ "revisat": "2026-12-17",
+ "motor": "6",
+ "resum": {
+  "total": 3,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 3,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 4290,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 13
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c3bd14",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "25210",
+   "titol": "PLA ESTRATEGIC DE SUBVENCIONS 2026_SOSES",
+   "url": "https://soses.eadministracio.cat/preview-document/f6cf9671-4826-41b8-93a1-b738b5197ab7",
+   "data": null,
+   "dins_de": "https://soses.eadministracio.cat/transparency/ef94bd83-8826-402e-8c94-8a4112f717b7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2478,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "97bae8d1f8c830669c8d8c9cfa7ef56abea4294578d67c7bcbd516b10cf7fddc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c3bd14.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad743e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25210",
+   "titol": "ORDENANCES I REGLAMENTS 2024-0001 [20240605_Uns altres_20240605_Anunci_publicacio_Soses_Actiu (1)]",
+   "url": "https://soses.eadministracio.cat/preview-document/fd2f7fef-c588-4e52-911f-20e369bd5b96",
+   "data": null,
+   "dins_de": "https://soses.eadministracio.cat/transparency/3b3b25dd-b614-448d-b8ee-466536880deb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1052,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7a269509f63be3214c0dc0ee39d0f6d4d9c15a2da2e9e6b3d1cfe232c3e46d47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad743e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2209a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25210",
+   "titol": "20251214_Uns altres_03_PLA ANUAL NORMATIU 2026",
+   "url": "https://soses.eadministracio.cat/preview-document/84927a58-923b-44a0-a6dd-5b9fbda958fa",
+   "data": null,
+   "dins_de": "https://soses.eadministracio.cat/transparency/bd524ee1-7a84-4f59-a1f5-a0dba1383dd1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 760,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c68405e05b0927422a5942bb300d65855cab087551bdb21b310c97daafb65948",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2209a5.md"
+  }
+ ],
+ "pendents": 0
+}

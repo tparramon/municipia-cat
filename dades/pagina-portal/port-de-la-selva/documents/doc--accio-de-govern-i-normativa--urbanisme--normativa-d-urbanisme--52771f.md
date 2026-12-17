@@ -8,9 +8,9 @@ titol: "memoria+planols"
 url: "https://seu-e.cat/documents/2091992/5815144/memoria%2Bplanols.pdf/15e5cc78-c3d5-4cf3-a6bc-888f9fd7ce56"
 pdf: "https://seu-e.cat/documents/2091992/5815144/memoria%2Bplanols.pdf/15e5cc78-c3d5-4cf3-a6bc-888f9fd7ce56"
 pagines: 15
-paraules: 4073
+paraules: 4007
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -84,8 +84,7 @@ Per tal de procedir a tramitar l’anterior iniciativa, han formulat el Projecte
 
 Els criteris de reparcel·lació seran: 
 
-El dret de les persones propietàries, si no hi ha acord unànime, és proporcional a la superfície de les finques originàries respectives en el moment de l'aprovació definitiva de la delimitació del polígon d'actuació urbanística. 
-
+El dret de les persones propietàries, si no hi ha acord unànime, és proporcional a la superfície de les finques originàries respectives en el moment de l'aprovació definitiva de la delimitació del polígon d'actuació urbanística.
 
 <!-- pàgina 3 -->
 
@@ -99,8 +98,7 @@ Les diferències d'adjudicació han d'ésser objecte de compensació econòmica 
 
 Les plantacions, les obres, les edificacions, les instal·lacions i les millores que no es puguin conservar es valoren amb independència del sòl, i se n'ha de satisfer l'import a les persones propietàries interessades amb càrrec al projecte de reparcel·lació, en concepte de despeses d'urbanització. El projecte ha de justificar els casos en què les despeses necessàries per a deixar els terrenys lliures i preparats per a fer-ne la urbanització són únicament a càrrec de les persones propietàries, d'acord amb el que sigui establert per reglament. 
 
-S'han d'adjudicar com a finques independents les superfícies que compleixin els requisits de parcel·la mínima edificable i tinguin la configuració i les característiques 
-
+S'han d'adjudicar com a finques independents les superfícies que compleixin els requisits de parcel·la mínima edificable i tinguin la configuració i les característiques
 
 <!-- pàgina 4 -->
 
@@ -118,8 +116,7 @@ Els criteris de selecció dels contractistes es portarà a terme en funció de l
 
 **TERCER.-** El termini d'execució de les obres és de 12 mesos 
 
-**QUART.-** Les facultats de vigilància que corresponen a l'Administració. 
-
+**QUART.-** Les facultats de vigilància que corresponen a l'Administració.
 
 <!-- pàgina 5 -->
 
@@ -137,8 +134,7 @@ Un cop efectuada la recepció s’iniciarà un període de garantia d’un any d
 
 **SETÈ.-** Les penalitzacions per incompliment 
 
-La Junta de Concertació serà directament responsable davant l’Ajuntament de la completa urbanització del Polígon d’Actuació, tant pel que fa referència a les característiques tècniques de les obres, com les dels terminis d’execució i transmissió a l’Ajuntament. 
-
+La Junta de Concertació serà directament responsable davant l’Ajuntament de la completa urbanització del Polígon d’Actuació, tant pel que fa referència a les característiques tècniques de les obres, com les dels terminis d’execució i transmissió a l’Ajuntament.
 
 <!-- pàgina 6 -->
 
@@ -158,8 +154,7 @@ Les persones propietàries promotores han de respondre davant tercers dels danys
 
 En tots els casos, les persones propietàries han de constituir fiança en qualsevol de les formes admeses per la legislació de contractes de les administracions públiques, per una quantia del 12% de les despeses estimades d’urbanització, i en els terminis que estableixen els articles 171.3, 178.4 i 183.6 del Decret 305/2006, de 18 de juliol pel qual s’aprova el Reglament de la Llei d’Urbanisme. 
 
-DESÈ.- S’acompanya un avanç del projecte de reparcel·lació, del planejament urbanístic derivat del sector i del projecte d'urbanització. 
-
+DESÈ.- S’acompanya un avanç del projecte de reparcel·lació, del planejament urbanístic derivat del sector i del projecte d'urbanització.
 
 <!-- pàgina 7 -->
 
@@ -174,8 +169,6 @@ Així ho atorguen en prova de conformitat, al lloc i data a dalt esmentats.
 |**Finca 2**|DON JOSEP MARIA INSA RUIZ|DOÑA ISABEL PINEDA<br>LLAURO|JORDI ESTRADA BUJ<br>Aroaespais, s.l.|
 |**Finca 3**|JOELLE VIVES|||
 |**Finca 4.**|FRANCIS JOELLE VIVES|||
-
-
 
 <!-- pàgina 8 -->
 
@@ -193,8 +186,6 @@ Així ho atorguen en prova de conformitat, al lloc i data a dalt esmentats.
 |COSTOS URBANITZACIÓ<br>ENDERROCS I MOV DE TERRES<br>PAVIMENTS<br>XARXA DE CLAVEGUERAM<br>XARXA GAS<br>XARXA D'AIGUA POTABLE I REC<br>XARXA DE BAIXA TENSIÓ<br>ENLLUMENTAT PÚBLIC<br>XARXA DE TELEFONIA|333.000,00 €|.+.IVA.|
 |DESPESES CONNEXIO SERVEIS I EXTENSIÓ F.A.||PENDENT|
 |**TOTAL**|**386.940,00 €**|.+.IVA.|
-
-
 
 <!-- pàgina 9 -->
 
@@ -214,8 +205,6 @@ Així ho atorguen en prova de conformitat, al lloc i data a dalt esmentats.
 |**FINCA 10.**|17149A001001800001BK|785,00|3,56|3,20|0,58|13.764,12|
 ||Aprofitament mitjà|||10,00|1,80||
 |||22.068,10|100,00|100,00|18,00|386.940,00|
-
-
 
 <!-- pàgina 10 -->
 
@@ -589,7 +578,6 @@ GENER 2016
 
 CAP DE BOL 5 . CAP DE BOL
 
-
 <!-- pàgina 14 -->
 
 Parcela 10
@@ -697,7 +685,6 @@ GENER 2016
 
 4
 
-
 <!-- pàgina 15 -->
 
 DR DOQ
@@ -788,5 +775,4 @@ E. 1/500
 GENER 2016
 
 5
-
 

@@ -11,14 +11,14 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-17",
  "motor": "6",
  "resum": {
   "total": 326,
   "pagines": 135,
   "pagines_text": 17,
   "documents": 191,
-  "documents_text": 188,
+  "documents_text": 169,
   "sense_text": 118,
   "errors": 3,
   "paraules": 610846,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2025-02-14",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 1616
+  "pagines_pdf": 1298
  },
  "documents": [
   {
@@ -4324,15 +4324,15 @@
    "url": "https://seu-e.cat/documents/29008/17020662/20201113_Pla+Director+Xarxa+Abastament+d+Aigua+d+Horta+de+Sant+Joan_compressed+%281%29.pdf/f3326d56-70db-4f50-a008-3896c5d2f8ba",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17020662/20201113_Pla+Director+Xarxa+Abastament+d+Aigua+d+Horta+de+Sant+Joan_compressed+%281%29.pdf/f3326d56-70db-4f50-a008-3896c5d2f8ba",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2251e1",
    "paraules": 189691,
    "pagines": 231,
    "extraccio": "mixt",
    "sha256": "dbab2b11e90db28f85dea666b52bf427982c34108dd420c82101298a0aa7e850",
    "format": "pdf",
    "avisos": "4 de 231 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--06c2cf.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2251e1)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--29ef57",
@@ -4536,14 +4536,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+FISCAL+REGULADORA+DEL+SERVEI+D%E2%80%99%C3%9AS+D%E2%80%99EDIFICIS+O+B%C3%89NS+P%C3%9ABLICS.pdf/4e3b7fcd-f831-45f4-8d67-9585b7674054",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+FISCAL+REGULADORA+DEL+SERVEI+D%E2%80%99%C3%9AS+D%E2%80%99EDIFICIS+O+B%C3%89NS+P%C3%9ABLICS.pdf/4e3b7fcd-f831-45f4-8d67-9585b7674054",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--603933",
    "paraules": 1383,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "8cd99794c02250e618c77434fbc0bc8340ea584eeb137f95b237422331d7c12f",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4595f8.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--603933)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdb1af",
@@ -4554,14 +4554,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/MODIFICACI%C3%93+DE+LA+TAXA+PER+L%E2%80%99%C3%9AS+PRIVATIU+D%E2%80%99ESTABLIMENTS+O+LOCALS+MUNICIPALS.pdf/a868d675-8578-4896-9f43-86c3f7307191",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/MODIFICACI%C3%93+DE+LA+TAXA+PER+L%E2%80%99%C3%9AS+PRIVATIU+D%E2%80%99ESTABLIMENTS+O+LOCALS+MUNICIPALS.pdf/a868d675-8578-4896-9f43-86c3f7307191",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4b8c9",
    "paraules": 346,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7ba7599cebe6f16527f057f9c5e0ed8ddd91f4e005b0fefa8dd68b81b1d70bab",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdb1af.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4b8c9)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--652bb9",
@@ -4572,14 +4572,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+FISCAL+REGULADORA+DEL+SERVEI+D%E2%80%99%C3%9AS+D%E2%80%99EDIFICIS+O+B%C3%89NS+P%C3%9ABLICS+MAS+DE+BUROT.pdf/021b6428-f99b-4f80-b9cd-b841f270446f",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+FISCAL+REGULADORA+DEL+SERVEI+D%E2%80%99%C3%9AS+D%E2%80%99EDIFICIS+O+B%C3%89NS+P%C3%9ABLICS+MAS+DE+BUROT.pdf/021b6428-f99b-4f80-b9cd-b841f270446f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f4c214",
    "paraules": 801,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "b51e010e6993f54ef1ae5dbfde19fb9750ad143fe6b827a84d55613074163fa3",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--652bb9.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f4c214)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--feef28",
@@ -4590,14 +4590,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220103_Uns+altres_Ordenan%C3%A7a+Fiscal+Reguladora+de+la+taxa+per+la+prestaci%C3%B3+de+visites+guiades+i+altres+serveis.pdf/f2d52438-5a12-4579-a3e9-11f388533215",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220103_Uns+altres_Ordenan%C3%A7a+Fiscal+Reguladora+de+la+taxa+per+la+prestaci%C3%B3+de+visites+guiades+i+altres+serveis.pdf/f2d52438-5a12-4579-a3e9-11f388533215",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87345d",
    "paraules": 791,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "8523591d6832e0cff76fc5fc7c26634d3c3b2d684e7d58dda20cdda741034ce2",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--feef28.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87345d)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6dcbd",
@@ -4608,14 +4608,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220506_Uns+altres_Modificaci%C3%B3+ordnen%C3%A7a+fiscal+n%C3%BAmero+7.pdf/ff4353ee-4f5c-49e7-8a5d-9491935bc9e4",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220506_Uns+altres_Modificaci%C3%B3+ordnen%C3%A7a+fiscal+n%C3%BAmero+7.pdf/ff4353ee-4f5c-49e7-8a5d-9491935bc9e4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42c17a",
    "paraules": 227,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "289c7ed54852bb88a421d48be90c0ce6585cfafb3dc92cc0d88da2a7c050a864",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6dcbd.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42c17a)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cedd56",
@@ -4626,14 +4626,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20230102_Uns+altres_Modificaci%C3%B3+ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+recollida+d%27escombraries.pdf/8a83067c-dafd-47ad-b60d-b1192873fbdb",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20230102_Uns+altres_Modificaci%C3%B3+ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+recollida+d%27escombraries.pdf/8a83067c-dafd-47ad-b60d-b1192873fbdb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b17957",
    "paraules": 417,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "f6fe02f1a76099bea1e52d67fb1e1bfcd5e27c5a38d11523402ae59aa45fc721",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cedd56.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b17957)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2285fe",
@@ -4644,14 +4644,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20231027_Uns+altres_Ordenan%C3%A7a+fiscal+reguladora+del+preu+p%C3%BAblic+pel+servei+de+rec%C3%A0rrega+de+vehicles+el%C3%A8ctrics+en+estacions+p%C3%BAbliques.pdf/c2b27810-48fd-4088-a5b2-5655754706c4",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20231027_Uns+altres_Ordenan%C3%A7a+fiscal+reguladora+del+preu+p%C3%BAblic+pel+servei+de+rec%C3%A0rrega+de+vehicles+el%C3%A8ctrics+en+estacions+p%C3%BAbliques.pdf/c2b27810-48fd-4088-a5b2-5655754706c4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e738c3",
    "paraules": 818,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "c173ac5e8f31f2ec74a6fc17599a543c952cd5d27cfe8a87aa0f55b131952b7f",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2285fe.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e738c3)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--089742",
@@ -4662,14 +4662,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20240125_Uns+altres_Taxes%2C+impostos+i+preus+p%C3%BAblics_Modificaci%C3%B3+ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+recollida+d%27escombraries+any+2024+5%25+%281%29.pdf/ec424a26-9516-4bcc-a080-0b2a31d7bd73",
    "data": "2024",
    "pdf": "https://seu-e.cat/documents/29008/17015615/20240125_Uns+altres_Taxes%2C+impostos+i+preus+p%C3%BAblics_Modificaci%C3%B3+ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+recollida+d%27escombraries+any+2024+5%25+%281%29.pdf/ec424a26-9516-4bcc-a080-0b2a31d7bd73",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c8d3b",
    "paraules": 251,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "4cfb420d5548b0c3c4e2a8eb539cc9172f11ce49c5992982507ac2e21e04b910",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--089742.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c8d3b)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d80bd0",
@@ -4680,14 +4680,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+REGULADORA+DE+LA+TINEN%C3%87A+D%E2%80%99ANIMALS+DOM%C3%88STICS.pdf/1b6648aa-45bc-4d86-a95b-bb7291f8ea8e",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/ORDENAN%C3%87A+REGULADORA+DE+LA+TINEN%C3%87A+D%E2%80%99ANIMALS+DOM%C3%88STICS.pdf/1b6648aa-45bc-4d86-a95b-bb7291f8ea8e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c20af",
    "paraules": 4590,
    "pagines": 10,
    "extraccio": "text-natiu",
    "sha256": "97678f77db9a63be6f4c3659e84d7ee208adaaadc267a442cc39f444d3a31c03",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d80bd0.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c20af)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a558c0",
@@ -4698,14 +4698,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20210802_Uns+altres_Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/acf4533a-7e84-45e6-b067-e7c7c9d85529",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20210802_Uns+altres_Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/acf4533a-7e84-45e6-b067-e7c7c9d85529",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f188d1",
    "paraules": 2407,
    "pagines": 8,
    "extraccio": "text-natiu",
    "sha256": "425b2ef363a5833829d4105202296fdc7f3023db81cdb27986dfa5ae2dcd6b2f",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a558c0.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f188d1)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ffc64",
@@ -4716,14 +4716,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20210705_ordenan%C3%A7a+municipal+reguladora+de+l%27%C3%A0rea+d%27autocaravanes.pdf/cf11874a-cc72-43a5-b8b3-6bba7dc2ce71",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20210705_ordenan%C3%A7a+municipal+reguladora+de+l%27%C3%A0rea+d%27autocaravanes.pdf/cf11874a-cc72-43a5-b8b3-6bba7dc2ce71",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d16430",
    "paraules": 1827,
    "pagines": 5,
    "extraccio": "text-natiu",
    "sha256": "dfdfc3f158a57392d82b03f36ed2dcae8857761dad4b433b3e11148aaba9c37d",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ffc64.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d16430)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b037d4",
@@ -4734,14 +4734,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220324_Uns+altres_Ordenan%C3%A7a+MERCAT+MARXANT.pdf/376ca851-b699-4c28-bdf0-c5bbc3c3c51b",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220324_Uns+altres_Ordenan%C3%A7a+MERCAT+MARXANT.pdf/376ca851-b699-4c28-bdf0-c5bbc3c3c51b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--310865",
    "paraules": 6931,
    "pagines": 15,
    "extraccio": "text-natiu",
    "sha256": "95997b6e42334e5684eee83a483aa6956ffd7dd2f8acd9f2ae87ed5527d4990c",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b037d4.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--310865)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b208de",
@@ -4752,14 +4752,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220406_Uns+altres_Ordenan%C3%A7a+reguladora+de+les+bases+per+a+la+concessi%C3%B3+d%27ajuts+municipals+per+a+l%27acc%C3%A9s+al+centre+de+dia+d%27Horta+de+Sant+Joan.pdf/a8db9204-76ae-4728-af12-234965e44590",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220406_Uns+altres_Ordenan%C3%A7a+reguladora+de+les+bases+per+a+la+concessi%C3%B3+d%27ajuts+municipals+per+a+l%27acc%C3%A9s+al+centre+de+dia+d%27Horta+de+Sant+Joan.pdf/a8db9204-76ae-4728-af12-234965e44590",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3f62d6",
    "paraules": 4821,
    "pagines": 10,
    "extraccio": "text-natiu",
    "sha256": "c3cfc7a690a8dd6e36e9b2877ca7bb1c1c7146802bad083314279098505d3af9",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b208de.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3f62d6)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf9b75",
@@ -4770,14 +4770,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220506_Uns+altres_Modificaci%C3%B3+Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/26813e45-db12-4b24-ab37-2ec14000895a",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220506_Uns+altres_Modificaci%C3%B3+Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/26813e45-db12-4b24-ab37-2ec14000895a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ae15b",
    "paraules": 2648,
    "pagines": 9,
    "extraccio": "text-natiu",
    "sha256": "f15ff9411e3ab800d3c9d0134a6e05eb72113cb1ce76790d90778d7c7e9774b7",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf9b75.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ae15b)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ddd182",
@@ -4788,14 +4788,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/MODIFICACI%C3%93+DE+L%E2%80%99ARTICLE+53+DEL+REGLAMENT+DEL+SERVEI+DE+PROVE%C3%8FMENT+D%E2%80%99AIGUA+POTABLE+DE+L%E2%80%99AJUNTAMENT+D%E2%80%99HORTA+DE+SANT+JOAN_2022.pdf/9ef954f1-353b-4810-af22-94ed2983b440",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/MODIFICACI%C3%93+DE+L%E2%80%99ARTICLE+53+DEL+REGLAMENT+DEL+SERVEI+DE+PROVE%C3%8FMENT+D%E2%80%99AIGUA+POTABLE+DE+L%E2%80%99AJUNTAMENT+D%E2%80%99HORTA+DE+SANT+JOAN_2022.pdf/9ef954f1-353b-4810-af22-94ed2983b440",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--54e0f2",
    "paraules": 1250,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "7bb22ec2525add3a7763c693de0d5ed72fce5996169ca25f93d09ce8d3037911",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ddd182.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--54e0f2)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bcc01b",
@@ -4806,14 +4806,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20220607_Uns+altres_Modificaci%C3%B3+ordenan%C3%A7a+reguladora+del+preu+p%C3%BAblic+per+a+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal%2C+instal%C2%B7lacions+esportives+i+altres+serveis+an%C3%A0legs.pdf/76182f54-d260-4490-a2d3-9ca084e35a97",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20220607_Uns+altres_Modificaci%C3%B3+ordenan%C3%A7a+reguladora+del+preu+p%C3%BAblic+per+a+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal%2C+instal%C2%B7lacions+esportives+i+altres+serveis+an%C3%A0legs.pdf/76182f54-d260-4490-a2d3-9ca084e35a97",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f7c0f2",
    "paraules": 197,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ccd63988e1f7ad8809747aafd3fb27173d94fffff4e327c9e5025b852ec95e61",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bcc01b.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f7c0f2)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81e203",
@@ -4824,14 +4824,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20230102_Uns+altres_Text+de+l%27Ordenan%C3%A7a+fiscal.pdf/41bea763-5f10-4aad-a64a-d7f61f916c16",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20230102_Uns+altres_Text+de+l%27Ordenan%C3%A7a+fiscal.pdf/41bea763-5f10-4aad-a64a-d7f61f916c16",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669f4b",
    "paraules": 586,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "3c597bcea8cdc4164aba19899f5da79fbcb57c1cbc40c1fdef0fa41fd3be73d8",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81e203.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669f4b)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bfbf43",
@@ -4842,14 +4842,14 @@
    "url": "https://seu-e.cat/documents/29008/17015615/20240125_Uns+altres_Taxes%2C+impostos+i+preus+p%C3%BAblics_2a+Modificaci%C3%B3+Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/2bd1b8a3-e31c-489f-bb5e-a3094e0aaf5d",
    "data": null,
    "pdf": "https://seu-e.cat/documents/29008/17015615/20240125_Uns+altres_Taxes%2C+impostos+i+preus+p%C3%BAblics_2a+Modificaci%C3%B3+Ordenan%C3%A7a+reguladora+estacionaments+espais+naturals.pdf/2bd1b8a3-e31c-489f-bb5e-a3094e0aaf5d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ab2be",
    "paraules": 2632,
    "pagines": 9,
    "extraccio": "text-natiu",
    "sha256": "f2a6b46db635400dab0b677f79bb51aec83fe5adeb79b3761acb1ebd557211dc",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bfbf43.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ab2be)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--74bb71",
@@ -5628,5 +5628,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--d4aeba.md"
   }
  ],
- "pendents": 3
+ "pendents": 22
 }

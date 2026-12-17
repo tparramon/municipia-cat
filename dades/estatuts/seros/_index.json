@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25204",
+  "nom": "Seròs",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://www.seros.cat",
+  "slug_portal": "seros"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/seros/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2010-a9d14c",
+   "titol": "Estatuts de la Llar Residencial per a la Gent Gran de Seròs, SL",
+   "data": "2010-02-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100215/10042025.pdf&ae2dc12fc374a6c23a464114ad363329053b624c161a7159e211c534d758fc62",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_02_20100215_10042025.pdf",
+   "fitxer": "documents/ET-2010-a9d14c.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "aa36952b6e39629a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/324696"
+  },
+  {
+   "id": "ET-2010-1280a5",
+   "titol": "Estatuts de la Llar Residencial per a la Gent Gran de Seròs, SL — Aprovació definitiva i creació d'un ens (BOPL 22)",
+   "data": "2010-02-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100213/BOPL_20100213_033_034.pdf&9ae9f3c888c877936444a2f298131b720929ea6d18ff1555b7c448e452eb6d7e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2010_02_20100213_BOPL_20100213_033_034.pdf",
+   "fitxer": "documents/ET-2010-1280a5.md",
+   "pagines": 2,
+   "paraules": 2147,
+   "sha256": "a88023b54521abf0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/324696"
+  },
+  {
+   "id": "ET-2009-7a7b1e",
+   "titol": "Estatuts de la Llar Residencial per a la Gent Gran de Seròs, SL — Aprovació inicial i creació d'un ens (DOGC 5307)",
+   "data": "2009-01-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/01/20090129/09021070.pdf&eb6f8e957ca5b14bdfa2fcbe7aff4b41c346adab06c82757c025bb4dbfca35e7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_01_20090129_09021070.pdf",
+   "fitxer": "documents/ET-2009-7a7b1e.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "ea887c5f2f9399e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/324696"
+  },
+  {
+   "id": "ET-2009-6ad25a",
+   "titol": "Estatuts de la Llar Residencial per a la Gent Gran de Seròs, SL — Aprovació inicial i creació d'un ens (BOPL 4)",
+   "data": "2009-01-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090106/BOPL_20090106_021_021.pdf&68ca04ee2b5e79f70557262a197c7dd34809cff4d30e1876d4ec91dcb44ab56a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_01_20090106_BOPL_20090106_021_021.pdf",
+   "fitxer": "documents/ET-2009-6ad25a.md",
+   "pagines": 1,
+   "paraules": 1034,
+   "sha256": "e388cabb0ef69258",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/324696"
+  }
+ ]
+}

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Informe subsanacion per tràfic - Segona aprovació inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/85a62748-5871-4c97-ba64-19925b365fc6"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtEWKeBdDcAA4wJe-4cPlKGsMPRL3z7bRmRha1RufTt-3lE1Bt5pVlgSIT9fN7oh-GxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqX10jBsELfRmmS4cpQFdaQz4Iki4ORo1pEqipcP8yB3449XMNAfYmSYDVZTxB7B3mxBcahb6P1Bdm4H3A-xDMz_3bJPzmCN82Qt7olndelmdmmF_1hUeaOh_VDKotxWK4LYmu4YggO-ZW7JZ4D-eN4.pdf"
 pagines: 67
 paraules: 17612
 extraccio: "mixt"

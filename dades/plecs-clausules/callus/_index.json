@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08038",
+  "nom": "Callús",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.callus.cat",
+  "slug_portal": "callus"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "PC-2009-51a1d4",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i al",
+   "data": "2009-04-24",
+   "url": "https://cido.diba.cat/contractacio/2329878",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_04_20090409_BOPB_20090409_056_056.pdf",
+   "fitxer": "documents/PC-2009-51a1d4.md",
+   "pagines": 1,
+   "paraules": 1286,
+   "sha256": "e0fb3afbcb477283",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-bedab5",
+   "titol": "Plec de clàusules administratives generals aplicables als contractes de consultoria i assistència, de serveis i de subministraments",
+   "data": "2002-10-11",
+   "url": "https://cido.diba.cat/contractacio/2045657",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_10_20021011_DOGC_20021011_048_049.pdf",
+   "fitxer": "documents/PC-2002-bedab5.md",
+   "pagines": 2,
+   "paraules": 2311,
+   "sha256": "d46dc2a3d40dc175",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-35ac2a",
+   "titol": "Plec de clàusules administratives generals aplicables als contractes d'obres i instal·lacions",
+   "data": "2002-10-11",
+   "url": "https://cido.diba.cat/contractacio/2045638",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_10_20021005_BOPB_20021005_028_028.pdf",
+   "fitxer": "documents/PC-2002-35ac2a.md",
+   "pagines": 1,
+   "paraules": 1272,
+   "sha256": "6a8c098a57db3439",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
