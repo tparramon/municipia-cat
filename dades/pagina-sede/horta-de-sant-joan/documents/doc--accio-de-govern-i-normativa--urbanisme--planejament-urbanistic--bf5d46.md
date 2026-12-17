@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "Projecte arranjament camins pels temporals_SIGNAT"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/0e36a004-a9a5-4b10-994f-2e4ab0bce453"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjhDNGlYvvsm__YnM04LY-G0izCFLl90rkwMH91FynODLuo9MyFqpHQYBOeFSqtuSGxBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlDraZrvzDExfWc3zL_uegXr8b9ZOborlO9PjDWrVmPxbhjp9W3hpgouWHOIAB-PEmxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 172
 paraules: 59695
 extraccio: "mixt"

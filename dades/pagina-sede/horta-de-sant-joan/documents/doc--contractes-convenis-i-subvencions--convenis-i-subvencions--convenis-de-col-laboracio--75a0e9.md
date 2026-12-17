@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43071"
 titol: "CONVENI 2026-0002 [Conveni Programa Arrelament]"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/df6413f9-222c-413a-99bc-def467ecc5a6"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJieBlX9dxIOpi5X8UkcMWTBhDqEJ3uPhEh-jBDkuM1KCP8Nj2nvYnPjbmsOXfX-5B2xBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoNb6yMrdw8YRRMDIkAXxSBC9G4JWgJ1CkxMJLRzLrYmPuti4dRbZRIW-ZWPWPb2zGxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 22
 paraules: 8827
 extraccio: "ocr"
