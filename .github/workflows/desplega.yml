@@ -146,7 +146,11 @@ jobs:
         run: |
           tar -xf cau/cerca.tar -C web/public/text
           echo "Índexs restaurats: $(find web/public/text -name cerca.json | wc -l) municipis amb cerca."
-          echo "Índex global: $(du -sh web/public/text/tothom 2>/dev/null | cut -f1 || echo 'no n\'hi ha')"
+          if [ -d web/public/text/tothom ]; then
+            echo "Índex global: $(du -sh web/public/text/tothom | cut -f1)"
+          else
+            echo "::warning::La cau no portava l'índex global de la cerca."
+          fi
 
       - name: Build
         if: steps.fresc.outputs.salta != 'si'
