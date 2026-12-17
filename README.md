@@ -160,13 +160,14 @@ font i què és del portal i què és del registre de planejament.
 El mateix corpus que serveix la web es publica com a fitxers de text, sense
 autenticació i sense JavaScript. Surt de `dades/` amb `npm run publica` (el
 desplegament i el bucle d'ingesta ja el generen sols). Les URLs surten del domini
-de producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
+de producció (`https://municipia.cat`); per generar-los amb un altre domini,
+`SITE_URL=https://...`.
 
-- `https://municipia-14b.pages.dev/llms.txt` — mapa del corpus per a un agent.
-- `https://municipia-14b.pages.dev/text/index.json` — municipis disponibles.
-- `https://municipia-14b.pages.dev/text/<ine>/index.json` — catàleg del municipi:
+- `https://municipia.cat/llms.txt` — mapa del corpus per a un agent.
+- `https://municipia.cat/text/index.json` — municipis disponibles.
+- `https://municipia.cat/text/<ine>/index.json` — catàleg del municipi:
   una entrada per document amb títol, data, tipus, URL oficial i camí del text.
-- `https://municipia-14b.pages.dev/text/<ine>/<id>.md` — el text, en markdown amb
+- `https://municipia.cat/text/<ine>/<id>.md` — el text, en markdown amb
   frontmatter de procedència. El serveix una Pages Function a partir dels `.md`
   versionats a `dades/`, amb la cache d'edge al davant.
 
@@ -231,8 +232,9 @@ npx wrangler login          # només el primer cop
 npm run deploy
 ```
 
-Projecte de Cloudflare Pages: `municipia`, publicat a
-https://municipia-14b.pages.dev
+Projecte de Cloudflare Pages: `municipia`, publicat a https://municipia.cat
+(el desplegament també respon a `municipia-cat.pages.dev`, que redirigeix al
+domini; vegeu `docs/domini.md`).
 
 ## Dades i privacitat
 
