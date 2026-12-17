@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "ANUNCIS OFICIALS 2020-0019 [Anunci PAES]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/f6c9b1a1-2c1a-414f-94d3-6cdcdfff4e65"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtuaKE1pUVbSqdwc-7W3LgeP5GJS0VSpBRb2ygHgn2LyKtHuLqUEcfFHB-fmVqEHv2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuDwnf6NJe6bRLbQfHiVn4Obr1--eEhnea3f8w69wPC_w-0qpHCK-Hz9O0r60RKeWmxBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 237
 extraccio: "text-natiu"

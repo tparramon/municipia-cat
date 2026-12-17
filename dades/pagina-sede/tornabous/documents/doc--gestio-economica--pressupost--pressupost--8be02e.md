@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25225"
 titol: "2024"
 url: "https://tornabous.eadministracio.cat/preview-document/0b3dc26c-f04b-49aa-8876-734e81da3874"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoivLtO0ATBNWZkbXN14Au0eixXu7HvQulIQRsjz7zLLEMjGN0EWjcdcXri2EwqH82xBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqZ676i336Q2qDTKDbnnyYhMuDOfi_el7I72kBh9mvUj39rQASts9-ckq8YE_LBLS2xBcahb6P1Bdm4H3A-xDMzl_aMmMa5QGOZz-IuNqkbD7eMbrsz_flB_EnZfssvoy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 482
 extraccio: "text-natiu"

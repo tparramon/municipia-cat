@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "PMU-GUI-2_AI"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/05570c27-18c2-4918-b916-0188571e27d9"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsM7BjRjl4K3qlhuryTXPeqT4KmqnKZCz-Tk7qyRU0yHche2cimLvJiEXnFihUAxJGxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjsrWJNBxA_ap9toGHUuC7Hb9YdtRDDvvqT6QsPWvMHH1xD2R8RgyOiyOgBiixFbFmxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 116
 paraules: 35675
 extraccio: "mixt"

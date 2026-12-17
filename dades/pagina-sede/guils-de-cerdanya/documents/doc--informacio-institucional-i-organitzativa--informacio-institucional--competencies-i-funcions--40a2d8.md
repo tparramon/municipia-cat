@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "Certificat_Acord_JGL_25.02.2025_EXP_46.2025_Compatibilitat_Segona_Activitat_Privada_Jose_Blas_Martinez_Carrasco"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/109c326a-edbf-4a14-a87d-103b17578eb0"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkc2e-4WDHt4JU2SnO44j88HV6T0KAMi9XRIcgw4bO-q4ubpO7Lw7vAtxbpU4zQNSGxBcahb6P1Bdm4H3A-xDMxg8uoS_5HFBvElMUhlXe7jgfauK_j0RYBP1A-pWQQ18i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm-VJ01O_ZV6cdHQ6fML18Mkr6Qd3y452KGVypo9lFWVMBnSQEiXr89wsMM5lK1pwGxBcahb6P1Bdm4H3A-xDMzqH5cxa4UnxmNphu4VrziKWfUi6iBkaoXt9gW2epulVG02mi32WSqO-c8WPmX8en0.pdf"
 pagines: 4
 paraules: 1318
 extraccio: "text-natiu"

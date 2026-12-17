@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17145",
+  "nom": "Ribes de Freser",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.ajribesdefreser.cat",
+  "slug_portal": "ribesdefreser"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/ribesdefreser/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 27,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2016-3a63f6",
+   "titol": "Organisme Autònom de la Residència Municipal de la Gent Gran de Ribes de Freser, personal laboral",
+   "data": "2016-02-23",
+   "url": "https://cido.diba.cat/convenis_collectius/6309855",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/6309855 (https://ssl4.ddgi.cat/bopV1/pdf/2016/36/20163601253.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-6bf22d",
+   "titol": "Ajuntament de Ribes de Freser, personal laboral",
+   "data": "2014-02-07",
+   "url": "https://cido.diba.cat/convenis_collectius/13858",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_04_20080409_08066034.pdf",
+   "fitxer": "documents/CV-2014-6bf22d.md",
+   "pagines": 14,
+   "paraules": 7154,
+   "sha256": "98b3866bb1d51ab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-2cd003",
+   "titol": "Ajuntament de Ribes de Freser, personal funcionari",
+   "data": "2014-02-07",
+   "url": "https://cido.diba.cat/convenis_collectius/13936",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_04_20080422_08067089.pdf",
+   "fitxer": "documents/CV-2014-2cd003.md",
+   "pagines": 13,
+   "paraules": 6911,
+   "sha256": "d367e9dedbc051fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

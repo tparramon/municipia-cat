@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25052",
+  "nom": "Bellvís",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "http://bellvis.cat",
+  "slug_portal": "bellvis"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/bellvis/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-a35dc6",
+   "titol": "Ajuntament de Bellvís, empleats públics",
+   "data": "2025-05-20",
+   "url": "https://cido.diba.cat/convenis_collectius/19481256",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/94/20259404026.pdf",
+   "fitxer": "documents/CV-2025-a35dc6.md",
+   "pagines": 7,
+   "paraules": 2025,
+   "sha256": "ee686e847f93bd39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

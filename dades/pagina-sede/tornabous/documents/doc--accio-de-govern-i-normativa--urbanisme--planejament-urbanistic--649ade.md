@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.4.3a_Ordenació_SU_La Guàrdia"
 url: "https://tornabous.eadministracio.cat/preview-document/6da4ecd1-306e-4955-8733-34d3fbd97c2e"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk_tref1YRhK-a5sTtMP2_sK3aMYx5zdCJm0Ur1hMlqnW1-tTR9ILMGvMIHo-zX8YmxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJou4PWQ83blKNvt1Fd-acM3nOUDHN78p45kQPxBcZDFIZXu2Ym-nQSvimk-Bbi58mGxBcahb6P1Bdm4H3A-xDMzl_aMmMa5QGOZz-IuNqkbD7eMbrsz_flB_EnZfssvoy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 333
 extraccio: "text-natiu"

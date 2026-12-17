@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17140"
 titol: "ANUNCIS OFICIALS 2020-0020 [Anunci modificació calendari tributari]"
 url: "https://elportdelaselva.eadministracio.cat/preview-document/35768a48-bcb4-47ef-9c80-b68f8d5861ed"
-pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkCqMe6FGd_rcMuNVuuzfy5yHPTmiQc6WFYQu_riXpboWQAvrdCvfKIYAt6d7dFy2xBcahb6P1Bdm4H3A-xDMwDdap6Z5r7cdWK8-cp5owGvCR78v9hROUAvabc2RiZgB2sOiJZWnJbQwU5479MFC4.pdf"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgqv3SQgpCC3ewvBei2GNsAadhYVpcw9TgrAgwEw2gtp_ge4c_2a64Ne4Dfz9cJn62xBcahb6P1Bdm4H3A-xDMwsTso95kxjGfq0pg9jzN3aoktc-VWDuSqp99-DXOfv7i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 506
 extraccio: "text-natiu"
