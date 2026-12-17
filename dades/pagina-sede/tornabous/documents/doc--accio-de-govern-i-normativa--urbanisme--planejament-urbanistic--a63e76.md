@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25225"
 titol: "O.2.3_Classificació_La Guàrdia"
 url: "https://tornabous.eadministracio.cat/preview-document/1788f6e7-2334-45d5-adb8-e0061920ce5b"
-pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi5zE3718e6-jLjWvVqJZpnnpbOLvwNH_EbDLHXnAI9HSQFSza48kkktBStkdDg3UmxBcahb6P1Bdm4H3A-xDMw0ZP83vF_GWGDwBG2HVovwO3ryk_58v_ufXjIMXHwh1V0OYAlU68RTn7kVAoA3ViU.pdf"
+pdf: "https://tornabous.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtWSp0-Zfai2x4KleSQr6aFNA5bQq4ixzgkVygutOW522SJ8MLVjYWLB5jus5lW9dWxBcahb6P1Bdm4H3A-xDMzl_aMmMa5QGOZz-IuNqkbD7eMbrsz_flB_EnZfssvoy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 657
 extraccio: "text-natiu"
