@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/informacio-
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1025
+paraules: 1055
 extraccio: "html"
 motor: "6"
 ---
@@ -74,3 +74,7 @@ Els mitjans de comunicació local de titularitat pública han de funcionar amb e
 2on.- Disposar la difusió del Decàleg a la ciutadania mitjançant la seva publicació al web municipal.
 
 Òrgan d'aprovació Ple de l'Ajuntament
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic i de conducta | 2022-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14199135) |  |

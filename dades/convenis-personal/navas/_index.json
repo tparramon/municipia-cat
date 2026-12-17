@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08141",
+  "nom": "Navàs",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.navas.cat",
+  "slug_portal": "navas"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/navas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2019-7a122c",
+   "titol": "Ajuntament de Navàs, personal laboral",
+   "data": "2019-12-19",
+   "url": "https://cido.diba.cat/convenis_collectius/4559",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_04_19990423_DOGC_19990423_019_024.pdf",
+   "fitxer": "documents/CV-2019-7a122c.md",
+   "pagines": 6,
+   "paraules": 8058,
+   "sha256": "9cbce661cc6414e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-e7a056",
+   "titol": "Ajuntament de Navàs, personal funcionari",
+   "data": "2010-05-01",
+   "url": "https://cido.diba.cat/convenis_collectius/10856",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_04_19990423_DOGC_19990423_014_019.pdf",
+   "fitxer": "documents/CV-2010-e7a056.md",
+   "pagines": 6,
+   "paraules": 7931,
+   "sha256": "dea69d39ba83d0cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
