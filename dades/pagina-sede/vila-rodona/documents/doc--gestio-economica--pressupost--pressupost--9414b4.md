@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "Memòria Compte General Vila-rodona. Exercici 2021"
 url: "https://vila-rodona.eadministracio.cat/preview-document/c2d070ef-4986-4bfc-9ea2-0e41339064f4"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjn10Wzj7qw6gD__AvAc9C2IGknZPGDyULVRuVdLqT006SDFVKgK3DppbofC4qNZemxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpJvtI3gc2fDrjNrpM-NeztQKnR4uyIqzp_DUzUJPZvYnhxQkL_atiwNZhpjf-6JtWxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 137
 paraules: 51770
 extraccio: "mixt"

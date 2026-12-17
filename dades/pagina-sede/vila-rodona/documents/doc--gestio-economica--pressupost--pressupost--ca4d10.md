@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43170"
 titol: "Acta d&#039;arqueig a 31-12-21-1"
 url: "https://vila-rodona.eadministracio.cat/preview-document/d544144d-4c37-47f9-ad31-f95a9d9939ae"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJogGYm_ZNAGVAsBAxwOEJHJqZ8pgG37E8updr1ZV9Xxouwc3d9-UITtdUjs6_SmYW2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkcF0Nrxz9wTSwExFTDFFRivAIuX6gqd62Gj0MKN4fVOKte5Y57bs-YcxARwZXofr2xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 327
 extraccio: "text-natiu"

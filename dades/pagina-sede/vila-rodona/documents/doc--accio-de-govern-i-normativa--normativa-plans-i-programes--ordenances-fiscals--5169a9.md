@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "3.2. Informe tècnic econòmic_(2023)"
 url: "https://vila-rodona.eadministracio.cat/preview-document/fa3d0716-7f86-4ccd-bbfe-a1f3e6c6747e"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrxYevwr3uUPCK-ZDFAIaiVoQLYiYPE-cearCB90rymJdNIQBh5IEg8-DJ5OaN6TMGxBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmprffwCwGCh4reDxqH4b4VA4vcXfsv9P33B92M8zSar_Q7Fh_LzoED5NAFN2lkJGGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 10
 paraules: 3884
 extraccio: "text-natiu"

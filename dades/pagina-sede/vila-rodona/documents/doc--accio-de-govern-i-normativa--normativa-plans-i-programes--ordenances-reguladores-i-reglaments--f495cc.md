@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "Exp. 2018-0540. DUPROCIM. Anunci aprovació definitiva"
 url: "https://vila-rodona.eadministracio.cat/preview-document/7410a585-a3d3-4d80-8032-671a456b7430"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpCVfm7PZYP1jNHC0Me-Tno7amw7zDrUQxZl54wYBEjP7X_L5O6P5wEC-MxYJz1-n2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgeQmGf8yQC6Fi43AiySEwwYocV6mvcK86T3K8wjHfQ2LuQVXbMV5oj9tbTYtGUGVmxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 478
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43170"
 titol: "4.2 OF drets examen (2023)"
 url: "https://vila-rodona.eadministracio.cat/preview-document/ed5964e9-8903-467c-ad58-6f80560d2f54"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq8wk8Ykm2Caok7FZxL6wQNnKWEJrIRbycr6HGH9XH-ESa7uqx3Gi57G9ido3NduG2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgRpV8-sjD4GhE54HuOyn6jmHpyF-BH3aMXGby5899T-vwWMGjAy7WGvf8fntyoLbWxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 4
 paraules: 1495
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43170"
 titol: "11. Exp. 2025-0862. Estudi viabilitat Centre Dia Vila-rodona. Anunci aprovació definitiva"
 url: "https://vila-rodona.eadministracio.cat/preview-document/b70788b3-62c0-4360-8c7b-8889297e0a48"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgb1LQn9Fb59Yc4kId6dL6ToRzJQR3Vpmj0Cth-vYQ1VD-klREBZJK1-tlBx7GDPj2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJshph1lWF4j6uhbzbwklC63mw9xXTsEAzVX8MQVOUEbo2zWfXVOyUnJwV15NnvVI12xBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 135
 extraccio: "text-natiu"

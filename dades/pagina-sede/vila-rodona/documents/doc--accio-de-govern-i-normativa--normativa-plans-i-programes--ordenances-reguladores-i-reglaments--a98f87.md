@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43170"
 titol: "25 - Plànol01_2_MCA_Vila_rodona_Orto_Etiquetes"
 url: "https://vila-rodona.eadministracio.cat/preview-document/4e7f28b0-bf25-4318-bf26-a84b9b95463b"
-pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpIbAzUutK7AmwXBvcrfP2aThQwAOzbAgCZh0boY4rG84ZSw4lzSZZFgVY1GJWS4s2xBcahb6P1Bdm4H3A-xDMxmfhcoCqCkQahRI6ifn6Qv_BWwn273bcuIdP4vZnfToDXX7nrZxJfMqIFXqlSppi8.pdf"
+pdf: "https://vila-rodona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgNHOB2yE2G-mzbrMpU5dGHxphMPhgp2jas2ygnA3rQ1l1kLgAuMIxqxNEZDDt7spGxBcahb6P1Bdm4H3A-xDMzt7zZUTj1voYmxvMkI2PZhgMn-kJWN8kCwZ_woLgKX9v2o-e4zIBBpQBP6G68WNxc.pdf"
 pagines: 1
 paraules: 265
 extraccio: "ocr"

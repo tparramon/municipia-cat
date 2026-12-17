@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43071"
 titol: "PROJECTE EXECUITU ENLLUMENAT HORTA Q1_Q3"
 url: "https://hortadesantjoan.eadministracio.cat/preview-document/60a2fded-528e-42b2-9155-24f3fabadaa9"
-pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoX5nem_KNImQ1VyibqKb4qy-hH9v4VD5AkhB_VbhBAdAqazh2RD5FvztT7XEWw3x2xBcahb6P1Bdm4H3A-xDMzvigGxZI5j9a2YvfAoEt8pLLodrq2yNnFtxjLoPoIZKkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://hortadesantjoan.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmvnTZCE3JTePhquW_h7wyZcZX8JqYkiR53DiPXnJsPvoCFe-k7z1ZGzcukk9JNAiWxBcahb6P1Bdm4H3A-xDMyFqJyaYSSX344nBF9PcF4IwzOqWf8xcK_06Th0Za-8clhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 277
 paraules: 82492
 extraccio: "mixt"
