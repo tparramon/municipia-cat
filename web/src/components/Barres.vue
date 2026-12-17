@@ -12,8 +12,8 @@ import { RouterLink } from 'vue-router'
 //   nota   línia petita a sota (context del número)
 //   buit   pinta la barra ratllada (un forat, no un volum)
 //
-// La primera barra va en vermell i la resta en negre: és el mateix criteri a
-// tota la web.
+// La primera barra va en groc (el que va primer) i la resta en negre: és el
+// mateix criteri a tota la web. El vermell queda per als forats.
 const props = defineProps({
   items: { type: Array, default: () => [] },
   etiqueta: { type: String, default: null },
@@ -23,6 +23,9 @@ const props = defineProps({
   // pàgina on és la barra (les comarques de la portada) sense inventar-se una
   // URL per a cada fila.
   clica: { type: Function, default: null },
+  // Un rànquing porta número de posició; un repartiment (els estats d'una
+  // secció, els municipis de cada nivell) no, perquè no hi ha primer ni últim.
+  numerada: { type: Boolean, default: true },
 })
 
 const maxim = computed(() => {
@@ -37,10 +40,14 @@ function amplada(valor) {
 </script>
 
 <template>
-  <ol class="barres" :class="{ llargues }" :aria-label="etiqueta ?? undefined">
+  <ol
+    class="barres"
+    :class="{ llargues, 'sense-posicio': !numerada }"
+    :aria-label="etiqueta ?? undefined"
+  >
     <li v-for="(item, i) in items" :key="item.clau ?? item.nom ?? i">
       <RouterLink v-if="item.to" class="barra-fila" :to="item.to">
-        <span class="barra-posicio mono">{{ i + 1 }}</span>
+        <span v-if="numerada" class="barra-posicio mono">{{ i + 1 }}</span>
         <span class="barra-nom">{{ item.nom }}</span>
         <span class="barra-pista" aria-hidden="true">
           <span class="barra" :class="{ buida: item.buit }" :style="{ width: amplada(item.valor) }"></span>
@@ -54,7 +61,7 @@ function amplada(valor) {
         :aria-pressed="item.actiu ?? undefined"
         @click="clica(item)"
       >
-        <span class="barra-posicio mono">{{ i + 1 }}</span>
+        <span v-if="numerada" class="barra-posicio mono">{{ i + 1 }}</span>
         <span class="barra-nom">{{ item.nom }}</span>
         <span class="barra-pista" aria-hidden="true">
           <span class="barra" :class="{ buida: item.buit }" :style="{ width: amplada(item.valor) }"></span>
@@ -62,7 +69,7 @@ function amplada(valor) {
         <span class="barra-valor mono">{{ item.text ?? item.valor }}</span>
       </button>
       <span v-else class="barra-fila">
-        <span class="barra-posicio mono">{{ i + 1 }}</span>
+        <span v-if="numerada" class="barra-posicio mono">{{ i + 1 }}</span>
         <span class="barra-nom">{{ item.nom }}</span>
         <span class="barra-pista" aria-hidden="true">
           <span class="barra" :class="{ buida: item.buit }" :style="{ width: amplada(item.valor) }"></span>

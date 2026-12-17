@@ -1419,3 +1419,62 @@ baixarà gaire més dels 4 minuts.
 **Xarxa de seguretat.** Si un desplegament de dades no troba la cau (el primer
 cop, o si s'esgota la quota), refà els índexs i els desa ell mateix: la cerca no
 queda mai trencada, només triga un cop.
+
+## 57. Els punts de documentació substitueixen el percentatge de seccions
+
+**El problema.** La mètrica anterior era `(seccions amb documents + seccions amb
+el text de la pàgina) / 135`. Tenia dos vicis que la feien mentir:
+
+- **Comptava la plantilla.** Una secció amb només el text de l'AOC és la
+  descripció de què hi hauria d'haver, no informació publicada. Un ajuntament que
+  no penja res de res podia arribar al 100 % de cobertura només perquè les 135
+  pàgines existien.
+- **Tot pesava igual.** Una secció amb un document valia el mateix que una amb
+  quatre-cents, i el volum del corpus no hi entrava enlloc.
+
+El resultat era el que es veia a la web: municipis amb la insígnia de
+«capdavanter» que no havien publicat pràcticament res, i municipis amb milers de
+documents sense distinció. Bigues i Riells del Fai (08023) n'és el cas que va
+fer saltar l'avís: sortia a dalt de tot amb zero documents transcrits, perquè el
+seu resum tenia 2,5 milions de paraules del RPUC (que després es van separar a
+`paraules_rpuc`) i moltes pàgines de plantilla.
+
+**Decisió.** Un índex compost de quatre dimensions, cadascuna entre 0 i 1, en
+**mitjana geomètrica**:
+
+| Dimensió | Què mesura | Normalització |
+|---|---|---|
+| amplada | seccions amb documents | / 53 (màxim observat) |
+| profunditat | documents per secció coberta | log1p / log1p(113) |
+| volum | documents transcrits | log1p / log1p(1.644) |
+| actualitat | anys des de l'última publicació pròpia | 1 fins a 1 any, 0,2 als 8 |
+
+La mitjana geomètrica és la part que importa: amb una mitjana aritmètica, qui
+destaca en una dimensió compensa les altres i el rànquing menteix. Amb la
+geomètrica, un zero enfonsa el total, que és exactament el que volem dir. És el
+criteri del *Handbook on Constructing Composite Indicators* (OECD/JRC, 2008)
+per als índexs on les dimensions no són intercanviables.
+
+Els sostres són la frontera observada al corpus el 2026, no un ideal: 100 punts
+vol dir «com el millor portal que tenim». Els talls dels nivells (75 / 55 / 28)
+són el p95, el p75 i el p40 de la distribució dels 947 municipis, comptant-hi els
+que no tenen res: 43 capdavanters, 204 consolidats, 275 en marxa, 104 en primera
+passa i 203 pendents.
+
+**Què s'ha descartat, i per què.**
+
+- **Normalitzar per població** (`documents per mil habitants` com a dimensió):
+  els pobles de 38 habitants donen 7.718 documents per mil i el que mesuren és
+  el soroll del denominador. Es queda com a dada de context a `/dades`.
+- **Bandes per quantils calculats a cada build**: la insígnia ballaria entre
+  desplegaments i la fitxa del municipi no tindria la distribució a mà per
+  explicar-se. Els talls són fixos i documentats.
+- **Un exponent de calibratge** (`score^1.5`) per fer baixar els valors alts: és
+  un retoc que no es pot explicar. Si el rànquing no convenç, es canvia una
+  dimensió o un sostre, no un exponent.
+
+**Conseqüències.** `web/src/lib/puntuacio.js` és l'única font de la mètrica (la
+fan servir l'índex, les estadístiques i les vistes). `coberturaDe()` queda com a
+dada de context i només compta `amb_dades`: el percentatge de seccions cobertes
+no és el rànquing. El planejament del RPUC continua fora de la puntuació (el
+tenen tots els municipis) i té el seu agregat a part.
