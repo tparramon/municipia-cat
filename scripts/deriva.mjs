@@ -40,7 +40,7 @@ const MODES = {
   // la segona onada i no a la primera. És una passa de dècimes de segon, i si
   // no hi fos el desplegament ràpid deixaria `estadistiques.json` sense
   // generar i les rutes /dades i /mcp de la web petarien en carregar.
-  rapid: [['indexa'], ['publica', 'estadistiques']],
+  rapid: [['indexa', 'metriques'], ['publica', 'estadistiques']],
   // Els índexs de cerca només necessiten el que ha deixat `publica` a
   // `web/public/text`, o sigui que aquest mode s'ha de llançar amb aquesta
   // sortida ja a lloc (la del desplegament anterior o la d'un `--rapid` abans).
@@ -51,6 +51,13 @@ const ONADES = [
   [
     { nom: 'indexa', fitxer: 'scripts/indexa-web.mjs' },
     { nom: 'publica', fitxer: 'scripts/publica-text.mjs' },
+    // Les mètriques de cada municipi (documents per any, forats, cobertura de
+    // data) van amb `indexa` perquè llegeixen el mateix `dades/` i escriuen al
+    // mateix directori: `web/public/dades/<slug>/metriques.json`. Cost: ~1 s
+    // els 947. La versió fina, un municipi sol quan canvien les seves dades,
+    // viu a `municipia-cat-ops/scripts/metriques-municipi.mjs` i fa servir el
+    // mateix càlcul (`scripts/lib/cronologia.mjs`).
+    { nom: 'metriques', fitxer: 'scripts/metriques.mjs' },
   ],
   [
     { nom: 'cerca', fitxer: 'scripts/indexa-cerca.mjs' },
