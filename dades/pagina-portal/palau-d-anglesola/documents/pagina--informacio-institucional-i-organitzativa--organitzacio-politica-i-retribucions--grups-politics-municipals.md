@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpalaudanglesola/govern-obert-i-transparencia/in
 data: "2019-07-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 123
+paraules: 183
 extraccio: "html"
 motor: "6"
 ---
@@ -60,3 +60,9 @@ Portaveu: Sra. Montserrat Meseguer i Muñoz
 Suplent: Sr. Carles Esquerda i Serrano
 
 - [Descarrega Justificació de les despeses dels partits polítics 2017](https://seu-e.cat/documents/2227215/0/Justificaci%C3%B3+de+les+despeses+dels+partits+pol%C3%ADtics+2017/be094619-86dd-403f-a56a-13c2b69bb511)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-04-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15769000) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2023-04-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9032815) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-11-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6118275) | False |

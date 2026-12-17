@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 46,
   "documents": 203,
-  "documents_text": 168,
+  "documents_text": 166,
   "sense_text": 89,
   "errors": 31,
   "paraules": 986301,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2026-02-13",
   "seccions_propies_amb_data": 3,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 1780
+  "pagines_pdf": 1767
  },
  "documents": [
   {
@@ -3986,14 +3986,14 @@
    "url": "https://media.seu-e.cat/acteca/4314440003/2018/48db9a90-573f-4551-b642-0eaaf4122f68/ACTA%20DEL%20PLE%202018-0003%20[ACTA%20PLE%20EX%2023].pdf",
    "data": "2018",
    "pdf": "https://media.seu-e.cat/acteca/4314440003/2018/48db9a90-573f-4551-b642-0eaaf4122f68/ACTA%20DEL%20PLE%202018-0003%20[ACTA%20PLE%20EX%2023].pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce2ef4",
    "paraules": 4245,
    "pagines": 10,
    "extraccio": "text-natiu",
    "sha256": "4d8c44df32ca0e422334e81bb3d1899642ee76462a6c5d6233dd03d99af344f3",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d0e66.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce2ef4)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db2d8c",
@@ -4004,14 +4004,14 @@
    "url": "https://media.seu-e.cat/acteca/4314440003/2018/fa9f5340-ced6-4259-bd2f-3aef81c24ce6/ACTA%20DEL%20PLE%202018-0002%20[SO%2022%2017-092018].pdf",
    "data": "2018",
    "pdf": "https://media.seu-e.cat/acteca/4314440003/2018/fa9f5340-ced6-4259-bd2f-3aef81c24ce6/ACTA%20DEL%20PLE%202018-0002%20[SO%2022%2017-092018].pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22d891",
    "paraules": 1279,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "e7edafade29c04ff23ba202d4749b30635b4d784658e549bbc8b5e9f930a45ea",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db2d8c.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22d891)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--25f5ee",
@@ -5772,5 +5772,5 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1128645/0/LLISTAT+EQUIPAMENTS/39683153-d8d1-4ae9-bb35-bc17791e1f07 (https://seu-e.cat/documents/1128645/0/LLISTAT+EQUIPAMENTS/39683153-d8d1-4ae9-bb35-bc17791e1f07: ZIP que no sabem llegir a https://seu-e.cat/documents/1128645/0/LLISTAT+EQUIPAMENTS/39683153-d8d1-4ae9-bb35-bc17791e1f07)"
   }
  ],
- "pendents": 358
+ "pendents": 360
 }
