@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/asco/govern-obert-i-transparencia/informacio-inst
 data: "2026-02-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 154
+paraules: 214
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,9 @@ ESQUERRA REPUBLICANA DE CATALUNYA - ACORD MUNICIPAL
 Joan Martínez Borrell
 
 Gemma Jornet Gálvez
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-11-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15714916) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2023-02-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8990229) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2019-03-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6113675) | False |

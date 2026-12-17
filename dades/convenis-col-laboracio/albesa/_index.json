@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25008",
+  "nom": "Albesa",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://albesa.cat",
+  "slug_portal": "albesa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/albesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2019-b4f943",
+   "titol": "Conveni de col·laboració interadministrativa entre la Diputació de Girona i l'Ajuntament d'Albesa (Lleida) per al subministrament de documentació per a l'exercici del control intern a les entitats locals",
+   "data": "2019-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2062/2019_11_2062_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2062/2019_11_2062_0.pdf",
+   "fitxer": "documents/CVL-2019-b4f943.md",
+   "pagines": 4,
+   "paraules": 1553,
+   "sha256": "57490115b0ab84c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
