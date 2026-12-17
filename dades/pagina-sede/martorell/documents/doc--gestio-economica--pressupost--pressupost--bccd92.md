@@ -1,0 +1,54 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--bccd92"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08114"
+titol: "Pressupost 2016 Martorell Gestió del Sòl, Empresa Municipal, S.L."
+url: "https://martorell.eadministracio.cat/preview-document/45abc702-c4dc-43f1-a644-ce9671508d7f"
+pdf: "https://martorell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmC57Y_1xQMCTZH8wKawdjjhIbz55ViUpPf5qtjC_tklvh6nwPnIgnAMjPSRYRm1-WxBcahb6P1Bdm4H3A-xDMxwIztGyRKrnrKyaIC4rDVHJU6Uv69r-nszXzdtcZPT3Rv5Ofb3U-dN5r2wO9cPToA.pdf"
+pagines: 1
+paraules: 306
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ESTATS DE PREVISIÓ D' INGRESSOS I DE DESPESES CORRESPONENTES A L' EXERCICI DE 2016 DE L' ENTITAT MERCANTIL "MARTORELL GESTIÓ DEL SOL, EMPRESA MUNICIPAL, S.L."** 
+
+||**A) ESTAT DE PREVISIÓ D' INGRESS**|**OS**|**Estructura equivalent per la seva**|**TOTAL**|
+|---|---|---|---|---|
+||||**consolidació al Pressupost general**|**PER**|
+|**CAPITOL**|**DENOMINACIO**|**PREVISIO**|**de 2016**|**CAPÍTOLS**|
+|**III**|**TAXES I ALTRES INGRESSOS**|||61.392,00|
+||CONTRACTE DE GESTIÓ AMB L'AJUNTAMENT|25.410,00|16 3011 39900||
+||INGRESSOS PER GESTIONS I TRAMITACIONS DIVERSES|35.982,00|16 3011 39901||
+|**IV**|**TRANSFERÈNCIES CORRENTS**|||14.600,00|
+||SUBVENCIO GENERALITAT - JOVENTUT|6.600,00|16 3011 45080||
+||SUBVENCIO GENERALITAT - XMLLS I HPO|8.000,00|16 3011 45081||
+|**VII**|**TRANSFERÈNCIES DE CAPITAL**|||31.155,00|
+||SUBVENCIO DE L'AJUNTAMENT. COMPRA TORRE BARNOLA|31.155,00|16 3011 76200||
+||**TOTAL INGRESSOS**|**107.147,00**||**107.147,00**|
+||**B) ESTAT DE PREVISIÓ DE DESPES**|**ES**|**Estructura equivalent per la seva**|**TOTALS**|
+||||**consolidació al Pressupost general**|**PER**<br>|
+|**CAPITOL**|**DENOMINACIO**|**PREVISIO**|**de 2016**|**CAPÍTOLS**|
+|**I**|**DESPESES DE PERSONAL**|||**60.278,10**|
+||REMUNERACIONS PERSONAL|44.490,00|16 3011 15000 13000||
+||SEGURETAT SOCIAL|15.788,10|16 3011 21100 16000||
+|**II**|**DESPESES EN BÉNS CORRENTS I SERVEIS**|||**9.229,40**|
+||MATERIAL D'OFICINA|363,00|16 3011 15000 22000||
+||AUDITORIA+FISCAL|3.025,00|16 3011 15000 22798||
+||GESTORIA|2.831,40|16 3011 15000 22799||
+||CORREUS|100,00|16 3011 15000 22201||
+||SERVEIS INFORMATICS|1.600,00|16 3011 15000 22203||
+||DESPESES LOCOMOCIÓ|100,00|16 3011 15000 23120||
+||DIVERSOS|1.210,00|16 3011 15000 22699||
+|**III**|**DESPESES FINANCERES**|||**3.500,00**|
+||INTERESOS FINANCERS|3.500,00|16 3011 01100 31000||
+|**IX**|**PASSIUS FINANCERS**|||**31.155,00**|
+||AMORTITZACIO PRESTEC BBVA|31.155,00|16 3011 01100 91300||
+||**TOTAL DESPESES**|**104.162,50**||**104.162,50**|
+
+
+**<mark>C) RESULTAT DE L'EXERCICI 2016 2.984,50</mark>**
+
