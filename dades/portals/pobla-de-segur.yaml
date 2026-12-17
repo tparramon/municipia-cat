@@ -2,6 +2,7 @@
 # Contracte: dades/portals/README.md · Model: docs/graf-portals.md
 #
 # Per què existeix: La web municipal és lapobladesegur.cat (el directori encara diu pobladesegur.cat); el portal de l'AOC també té actes i ordenances.
+# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
 # Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
 ---
 esquema: 1
@@ -26,6 +27,7 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
     node: "web"
     metode: "crawl-web"
+    profunditat: 2
     url: "https://www.lapobladesegur.cat/ca/informacio-oficial/"
     confianca: "verificat"
     comprovat: "2026-12-17"
