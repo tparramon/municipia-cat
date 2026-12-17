@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "PBE_PL_campanar"
 url: "https://ager.eadministracio.cat/preview-document/e9166db6-10c7-4ac2-a6f1-72a164cd05db"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlylB6yVR0icGNAv8Fo_cmpMVQnJsQavKcIr7YC7dSoiP_EoHqsyBaW8p36QyctVr2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhr_1eGKfYrxIn3rSRAInzlNT8MqOwqNPuGTMV60VH0zJ930kyDz2OCgKPpXkH9rZmxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 32
 paraules: 2195
 extraccio: "mixt"

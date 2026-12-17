@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08024"
 titol: "CONVENIRIERA2023BORREDA signat"
 url: "https://borreda.eadministracio.cat/preview-document/ba7aa92d-88ae-4ed5-816b-c9c95b6f99cd"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoGtUfPhBBKKW6SHP_DpNtziOPtvFc8vKbyrVZiq8MWtu_jUx8UulOp-dHhiDf6fOmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgvkqD9dnNWFzHkbzqOKlfu_eHwPdWbCGbubGMLiFFwFqVBj_ymOjUts2_P-pjqbSWxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1321
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PLANOLS A3 TOTS - primera aprovacio inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/442aff1f-a395-446f-be00-0e7fa7b7d2e7"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtvE2zVGezSzhe14EVS_c0rFoyn8szWdjvpWrwS293ngdhnFF4cUADaC-1PXyAbTJmxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpi5ugiwGgd2-QGaMWXGbHeaISFFZ3gFNKMjo9GQUL4jhf1gkVSbT37NFSdg2O40E2xBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 14
 paraules: 1751
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20251204_M TOTAL 0163A07_red"
 url: "https://ager.eadministracio.cat/preview-document/552a3d2a-ae21-4bc8-9a23-d55e7f9df2c5"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkaO1p3_OS96r5upQ30qQ0FnzyXecNsIwJWvUPUMioNVbY4dflf3tYqwpqZNWjvpvGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJux9o49VPBVwrfpuxXrwjFuCIZeqAlwjEZBUaGY_pZ9v7IUZoaM0t8KmsOZKuI9e3GxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 279
 paraules: 90184
 extraccio: "mixt"

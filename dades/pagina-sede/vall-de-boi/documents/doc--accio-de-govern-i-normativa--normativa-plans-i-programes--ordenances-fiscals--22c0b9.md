@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25043"
 titol: "Ordenança fiscal_llar d&#039;infants"
 url: "https://valldeboi.eadministracio.cat/preview-document/cce836b6-ddf7-43c7-ad98-d9fd55bc1e78"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqp-O5OkfzXv1Sjwf8R6Z5CXArA7yyt4osukozPT39FLp639c7QgsQX7igfMKxNEmGxBcahb6P1Bdm4H3A-xDMxFWuOyW0BHjVllfbORxn_OOH9Iiqdwr4ylXjE22SKJ8S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkYBlwdE38W8NCgzFqKzk1NwtuXqDPxp5C4enoppoRDn4loBvSZj_YhdYqeE2o2NVmxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 3
 paraules: 1398
 extraccio: "text-natiu"

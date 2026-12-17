@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "DIBA_08024_PlanolDelimitacio_Document"
 url: "https://borreda.eadministracio.cat/preview-document/83ec206a-74dd-4dd5-940b-3d80fc3cb358"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvWfJvnP0zSNBpZTFIzhkyDvSTVB5-vQbMPBnhVSpWFEHftZ1rJgcPQLN-i_eu4xaGxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqsdk45DtoH0Lr5p3IPlXFhpBaOT-VhCsYt_BEXhK-SvAzf2plI7gzGyOsd8bPk1MmxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 11
 paraules: 3194
 extraccio: "text-natiu"

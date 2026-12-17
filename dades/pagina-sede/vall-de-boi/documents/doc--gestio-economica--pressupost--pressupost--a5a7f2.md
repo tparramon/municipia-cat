@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25043"
 titol: "Anunci en el Butlletí Oficial de la Província"
 url: "https://valldeboi.eadministracio.cat/preview-document/2150c575-89fd-4983-810a-a7a4e3c73730"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkIw3bQYAcDLOmVyDPzuLWXTY3EGr5RzFR2udm7JCL9dTNCoWo4OqRp7IRXXtoeKWGxBcahb6P1Bdm4H3A-xDMxFWuOyW0BHjVllfbORxn_OOH9Iiqdwr4ylXjE22SKJ8S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvkkz_k2FsApWQhD6wHac751b9dP5-79RKPe5EJmFO6FJaEdO5GFjRrO1yVbiqrVDGxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 7
 paraules: 1509
 extraccio: "text-natiu"

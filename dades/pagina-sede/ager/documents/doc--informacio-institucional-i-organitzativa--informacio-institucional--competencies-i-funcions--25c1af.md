@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci"
 url: "https://ager.eadministracio.cat/preview-document/ac4b986d-e54b-4dff-a680-1acbf5b6a4eb"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJszGo4NjON3v7NsTxeCbHPpHrRX8jaNl0tZDEcbk3qzaJNi8lajCpKloN1ae32Y6CmxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt5QDnAJKvDss_Rq5hQ5C8vDLkcDuWMjJZ4eXGtMm7ENtje-q5U_PdNFwmjHgeOUV2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 17
 paraules: 5723
 extraccio: "text-natiu"

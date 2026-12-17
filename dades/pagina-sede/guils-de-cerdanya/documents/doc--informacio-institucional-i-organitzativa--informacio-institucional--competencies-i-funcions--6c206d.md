@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17082"
 titol: "Certificat_Acord_JGL_25.02.2025_EXP_64.2025"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/2015db5c-e7bf-48f6-8ec3-4f511fd2a11b"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJudEDC1EFtHQRuQxwq7Hbkpbi4diPGLXvvd50GIsf-ds9EvzxCaosarWjCDfWrYG92xBcahb6P1Bdm4H3A-xDMzsu8Y0EGkZX8qpYqQEm8RCcMoP0GPJImnPe5bq1Cskxi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtKZWBIUtR-EZM9MzQwtT-kgxCsIO_DYobO6AvtbMdocNz8c0MHR6_CFc2nCUH9CqWxBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 7
 paraules: 3371
 extraccio: "text-natiu"

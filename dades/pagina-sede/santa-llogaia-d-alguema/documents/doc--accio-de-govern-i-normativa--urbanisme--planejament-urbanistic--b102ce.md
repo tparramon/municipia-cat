@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "Estudi Recuperació Llera - Segona Aprovació Inicial"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/e570fca0-d919-420a-85bd-96f58a2ee9aa"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJor3Y8nTnQcTQ32P5ci3evJjcnxi0izY_--tfvZxIIUl-GBGrZyxP2ZgWNpXAXROsWxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgM3TmwesN-vWvTiZRq53pBis1AAbkKCTE-vH8OeMsrbH5Il57Q5dGHH4sb3QBfV2WxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 23
 paraules: 5781
 extraccio: "mixt"

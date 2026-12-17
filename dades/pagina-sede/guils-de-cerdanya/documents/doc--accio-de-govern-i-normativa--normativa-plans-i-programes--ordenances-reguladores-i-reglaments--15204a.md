@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17082"
 titol: "PROJECTE COMPLERT ARRANJAMENT DELS CARRERS DEL MUNICIPI DE GUILS DE CERDANYA MODIF MARÇ 2022 signat(SUPERVISAT)"
 url: "https://guilsdecerdanya.eadministracio.cat/preview-document/85241d7d-0381-4e70-af9c-184103e98725"
-pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmh6BNbwz2dR-2LYgdkVH9CssQowoeIbDaQABOpg93J3N3wsluwahMqnf1QtD2gzO2xBcahb6P1Bdm4H3A-xDMzsu8Y0EGkZX8qpYqQEm8RCcMoP0GPJImnPe5bq1Cskxi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://guilsdecerdanya.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlfj-Dq3YLZshi8sQtcDyW9MbpHY6xleaW1J4ScsT6VrmKOZUfet5RUJ1SKfwRyVz2xBcahb6P1Bdm4H3A-xDMz-TH0m4HmEjeO9ZaFbbdqOqNTPn55ACOKnqpuBLghXz4ySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 258
 paraules: 65685
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "25043"
 titol: "Anunci en el Butlletí Oficial de la Província"
 url: "https://valldeboi.eadministracio.cat/preview-document/c0b00712-9b01-4c42-a7fe-8b7b8cb50060"
-pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqkOgnSS3upkzn2T6VIvb4MUiI7uo6yQZs5aCX10bKSAmSzaBHLhsYz6mzYs_5hhcGxBcahb6P1Bdm4H3A-xDMxFWuOyW0BHjVllfbORxn_OOH9Iiqdwr4ylXjE22SKJ8S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://valldeboi.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs3_Ov39UfaNKoq5mu-FCyrU8c6jmn6yjX3K0NkPRkWE8FeQ12Y1vvknsqwcPLUw2GxBcahb6P1Bdm4H3A-xDMxvuO3jp3eG6clo5vfki0rG3Meb9AIjwcIGSB1rdg0g7oySOwSGAX2fzTd2-aCZBl0.pdf"
 pagines: 2
 paraules: 430
 extraccio: "text-natiu"

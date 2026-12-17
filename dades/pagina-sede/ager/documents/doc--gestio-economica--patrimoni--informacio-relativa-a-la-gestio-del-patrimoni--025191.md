@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "25002"
 titol: "Anunci"
 url: "https://ager.eadministracio.cat/preview-document/ffa4a474-78e7-42ee-acc6-baa0a343ea34"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlhtAthNL8hNU9I3NkpPdsevOEXx2VFjA-FDaCz9tv3AUYSxHSmawtmN5qOOrO85r2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqNnCdmGZhEXUE_3dtWStgouXayySkHGr22oLCqEJekMuBzRLRjVbjnN6b6DKehke2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 170
 extraccio: "text-natiu"

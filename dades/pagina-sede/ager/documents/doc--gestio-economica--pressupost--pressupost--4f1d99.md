@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "Edicte_Anunci aprovacio definitiva pressupost 2025"
 url: "https://ager.eadministracio.cat/preview-document/961e5190-9d05-4ce5-b0b2-e022b5d2c0b2"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiJkYgk-EBxv0Y1Xk9o5VKB5gNeIYHEUWI4TyLisScCPfV1G_2CWwKm49IpRniKznGxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgHqMn2F8PtXgwvWzCOvE_YCQ179EE_30krvFtzZ-i9PrvKUFf16rUxEWEbElVP_3mxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 699
 extraccio: "text-natiu"

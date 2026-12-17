@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "Anunci BOP"
 url: "https://ager.eadministracio.cat/preview-document/958aafe0-daaa-4e46-b706-e357c90a3dae"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvp7TxBXxlhY_2ab6gk_Ew1Ou137ORLvxw2m7Rn-_Jqb1WgtlfoWMhQIp48tZR1aL2xBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg9Tn-mzDcH8wBKLn-iWhi-wJQC80AnFGwN10nDliuoYu9WvlBSrtB5SDoyHDpUYhWxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 272
 extraccio: "text-natiu"

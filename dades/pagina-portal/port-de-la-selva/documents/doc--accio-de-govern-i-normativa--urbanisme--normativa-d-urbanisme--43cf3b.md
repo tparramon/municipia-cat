@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb
 pagines: 18
 paraules: 2773
 extraccio: "mixt"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

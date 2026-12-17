@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08024"
 titol: "INFORME SINDICATURA CONTROL INTERN 2019-2021"
 url: "https://borreda.eadministracio.cat/preview-document/4c749a37-68e9-4c74-9875-c2be28c5b3fe"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkRSpKBEG7xLqdesesOG5vrZdrkSU69thAFWmo-H2SQSGo60ZYlBU7yt2QvKeZNhrmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn-q7v2oTb8alH3gEKviIl3TCT0xbfCS4c4NKTkyL6rCfpoCuQqF4o6pXUYP0xUogmxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 66
 paraules: 22247
 extraccio: "text-natiu"

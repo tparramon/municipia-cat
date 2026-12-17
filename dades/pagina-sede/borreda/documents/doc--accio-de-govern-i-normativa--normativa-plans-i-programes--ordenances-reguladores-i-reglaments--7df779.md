@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "BAN MUNICIPAL GRIP AVIAR"
 url: "https://borreda.eadministracio.cat/preview-document/eea4d6dd-51e6-46c9-b542-cfa332399846"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJueE3PRQS7sGyLQmNEbKeFlOThPxrEmoKX40z-iZIuHa-_g4pDIH_xqF6xB5oKUqQ2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuTkYUuf7n-m2J6BcgPax2WnIWZFGoJUuEVnFX7gtHdsM2pw030rkkL36CB9S3HukWxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 324
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08024"
 titol: "projecte modificat edar"
 url: "https://borreda.eadministracio.cat/preview-document/006f4b2f-a8e4-4d30-9385-f35213d66daf"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl9QSkMeEGLv4GQ1GMbh9POKkhYJztWlQMWHm-YJh5gMQnH-fVewj0YU8Epb2SlUjmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmCgeJXnyXieVHgCrdF8Y3k0gLOriJSNtnymKqe4yo0NckR-HwM87YMDQmAeDTgi7GxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 201
 paraules: 100432
 extraccio: "mixt"

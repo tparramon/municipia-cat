@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25002"
 titol: "Anunci ordre de prelació definitiu i constitutiu de la borsa de treball"
 url: "https://ager.eadministracio.cat/preview-document/a3938ee0-6a26-4cca-a585-744cd7c79b24"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0DJ5AR4hch64HTpY5gcB5Z-cbSV5aF-p0EUl0IXmwgkcxANla5lsQUCuOAvGuDYWxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJliETzJk0zk7ZyLsSo0Ozm_0ndcHPOwhbw5M8icnula2hqhYpnPxZbChCUBmcMoohGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 167
 extraccio: "text-natiu"

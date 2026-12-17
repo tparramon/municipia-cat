@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "CONVENI SIGNAT"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/f12e690f-c2d1-49b4-81c9-92e8f9635bad"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr9tgduqVbcrr6Gr_D5K9ArnOMscf4OIvKC3_0c_4BzMwq8dwUwNv5wgHHTzZjRxsmxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlCNU-MxSeF5lp43_X8loj8TzhMB9NgMM_qvWxY79nBbPNu5LxCg0ICUHudYv5dhAWxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 10
 paraules: 1984
 extraccio: "mixt"

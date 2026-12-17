@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25002"
 titol: "20260917_Informe_Informe tècnic_Projecte regularització finques 841-26_v2"
 url: "https://ager.eadministracio.cat/preview-document/d722d9c3-3a58-4858-800c-42447d55fdbd"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk29NE8y8yZdxPw1JlcgG07mSEwftiUhyPTpDzWxE9RVT_TAZ7_9iCEFIvlaFCdodmxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkvDCX6eQ1ghpisPRUzj4pPocARmxoRoh8cIwG3iqw_sFJIeswAciAGCfyD-87SKVGxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 58
 paraules: 12988
 extraccio: "mixt"

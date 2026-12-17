@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17182"
 titol: "PAE+EIIP"
 url: "https://santallogaiadalguema.eadministracio.cat/preview-document/ffd357b7-8bba-4399-838b-35f35b4c9282"
-pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnSTg0VxUUZEBatU4pXiYWr3NQH4s2Dnoi_blqDxMzc_4_PA3rcu2wj3BU4_JZurumxBcahb6P1Bdm4H3A-xDMxW7XIo20iUyUIlJNa8BfB-Mu9K4h1NrMpua2S9Xb375_2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santallogaiadalguema.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiRdFy6SBiJcQdvDk00uwEyn_byLQvBAmfiBk431flUzIpWx9_BVz-SS6x5Cy-jwYGxBcahb6P1Bdm4H3A-xDMyMwol0kc3wI9CtT8KPNjLMhiJOIbDPrkyWeNuWw6l5GTlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 80
 paraules: 28013
 extraccio: "mixt"

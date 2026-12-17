@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25002"
 titol: "Anunci aprovació inicial projecte Campanar"
 url: "https://ager.eadministracio.cat/preview-document/8ac60052-773c-454d-8824-f02bb3ec9f7e"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvYa5C6PTiFnOyxuTNiB_BMwfYs7wWruV5kvx6RDZe2uMz8X-PuPSDAatJiDCKRy6WxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhtOuEt_7YZR8TgxGLRtNlcj3h4aQdjE_aEdLxadwMgkcqhX8XNII7HpXZG2xxwE3GxBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 237
 extraccio: "text-natiu"

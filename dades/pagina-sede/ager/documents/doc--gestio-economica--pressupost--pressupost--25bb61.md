@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25002"
 titol: "20240213_Publicació_Anunci_ANUNCI BOP DEFINITIU PRESSUPOST 2024"
 url: "https://ager.eadministracio.cat/preview-document/f1cdcc15-82ef-4735-86a9-c609d51b203b"
-pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp7QgvszRo6MBru_tZ4BGI98AKYLVQuAAoGeVwKHHrwwqhCTrIE5mcKzCuxhst8comxBcahb6P1Bdm4H3A-xDMzD4HKzFxzEM6C6bXA7hDGmv3iMOyhaZXvHFzpZ-CWs3S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://ager.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtpCSaEyDZv9Hap3o7w51qYx3XG1NY9uxLCpZXIvBG0I8oua8vq4TJu_gk8vC5Mzq2xBcahb6P1Bdm4H3A-xDMyH7ju3yG3O0SsotgIoTxiMw1fpuuYMnhYxAHAm6ERCrnDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 626
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08024"
 titol: "gparbm3"
 url: "https://borreda.eadministracio.cat/preview-document/9bf39d2c-6b33-4501-8c8b-fbe068d674b7"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl_UXJN22LpHB_yIwKLDa750d2kYxcWTt1NA9oxcenGx-f1RfADHL7oym5fltV9mXmxBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg8FcdQX5Tg0qdLkOfTU-WbqBazEHHPqR8_xqWYNWhKy57Vi3TXg9ws3FL4RFC8FAmxBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 1906
 extraccio: "text-natiu"

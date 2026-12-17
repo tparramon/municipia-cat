@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08024"
 titol: "ban nova tarifa aigua"
 url: "https://borreda.eadministracio.cat/preview-document/9d7c6036-5b98-40ed-a2f2-7d19e988cab4"
-pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtjkGJXKoOfScGKOJPB_JQ7BKMo19baJfbbgnUs-NCbigHG2zBOl0giGjhXrlR-TU2xBcahb6P1Bdm4H3A-xDMxEbCOZTO3z1gR9WSESvrqE3mo5upBoee_wQ4QnTPXLIz0LK1sFLX4VrOiCGeRw3-A.pdf"
+pdf: "https://borreda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpKvJy_UEHA3kqbZelrIv89PRS3K7vplo1Av6S94kj3fthU2AFJwNvrzsIaO3OAQh2xBcahb6P1Bdm4H3A-xDMxcVeuG2gwYghoU3a8mRY_1uErzgoq_7AbpTVSRo-HpPS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 330
 extraccio: "text-natiu"

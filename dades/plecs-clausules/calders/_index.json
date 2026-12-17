@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08034",
+  "nom": "Calders",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "http://www.calders.cat",
+  "slug_portal": "calders"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/calders/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-16",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2009-50f162",
+   "titol": "Plecs de clàusules administratives generals, aplicables als tipus de contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2009-07-01",
+   "url": "https://cido.diba.cat/contractacio/2331619",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_05_20090506_BOPB_20090506_013_013.pdf",
+   "fitxer": "documents/PC-2009-50f162.md",
+   "pagines": 1,
+   "paraules": 1228,
+   "sha256": "0c4e871091ce976a",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-1998-6ca38d",
+   "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
+   "data": "1998-04-28",
+   "url": "https://cido.diba.cat/contractacio/2073447",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_04_19980428_BOPB_19980428_012_012.pdf",
+   "fitxer": "documents/PC-1998-6ca38d.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "ba622cb9a88531a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Calders.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
