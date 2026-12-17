@@ -130,7 +130,7 @@ function teOrdre(sessio) {
     </template>
 
     <template v-else>
-      <div class="barra">
+      <div class="filtres">
         <div class="anys" role="group" aria-label="Filtra per any">
           <button
             type="button"
@@ -234,8 +234,14 @@ function teOrdre(sessio) {
 </template>
 
 <style scoped>
+.tornar {
+  margin: 0;
+  padding: var(--e-5) 0 0;
+  font-size: var(--t-s);
+}
+
 .cap {
-  padding: 1.25rem 0 1.5rem;
+  padding: var(--e-4) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 
@@ -252,13 +258,16 @@ function teOrdre(sessio) {
   line-height: 1.5;
 }
 
-.barra {
+/* No es diu `.barra`: al full d'estil global `.barra` és la barra d'un
+   rànquing, que és negra i fa tota l'alçada, i aquí pintava una banda negra
+   darrere els filtres. */
+.filtres {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--e-4);
   align-items: center;
   justify-content: space-between;
-  margin: 1.5rem 0 0.5rem;
+  margin: var(--e-5) 0 var(--e-2);
 }
 
 .anys {
@@ -282,8 +291,9 @@ function teOrdre(sessio) {
 .net {
   border: 0;
   padding: 0;
-  color: var(--accent);
+  color: var(--ink);
   text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
 }
 
 .any-boto.actiu {
@@ -426,7 +436,7 @@ function teOrdre(sessio) {
 
 .boto-doc .text {
   font-size: 0.65rem;
-  color: var(--accent);
+  color: var(--ink-faint);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
