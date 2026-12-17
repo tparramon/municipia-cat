@@ -166,7 +166,7 @@ function externUrl(d) {
         <span>{{ seccio.bloc.nom }}</span>
       </nav>
 
-      <header class="cap-seccio">
+      <header class="cap-pagina">
         <h1 class="titular">{{ seccio.nom }}</h1>
         <p class="meta mono">
           <span v-if="compteSeccio">{{ compteSeccio }}</span>
@@ -317,10 +317,12 @@ function externUrl(d) {
     </template>
 
     <template v-else>
-      <h1 class="titular">Secció no trobada</h1>
-      <p class="entradeta">
-        <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>.
-      </p>
+      <header class="cap-pagina">
+        <h1 class="titular">Secció no trobada</h1>
+        <p class="entradeta">
+          <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>.
+        </p>
+      </header>
     </template>
   </div>
 </template>
@@ -339,12 +341,14 @@ function externUrl(d) {
   color: var(--ink-faint);
 }
 
-.cap-seccio {
-  padding: 1.25rem 0 2rem;
+/* No es diu `.cap-seccio`: aquest nom és el patró global de títol+nota en dues
+   columnes i aquí el que hi ha és la capçalera de la pàgina. */
+.cap-pagina {
+  padding: var(--e-5) 0 var(--e-6);
   border-bottom: 2px solid var(--ink);
 }
 
-.cap-seccio .titular {
+.cap-pagina .titular {
   font-size: clamp(1.8rem, 4vw, 2.6rem);
   margin: 0;
 }
@@ -448,10 +452,10 @@ function externUrl(d) {
 
 
 .nota-peu {
-  margin-top: 1.5rem;
-  font-size: 0.75rem;
+  margin-top: var(--e-5);
+  font-size: var(--t-xs);
   color: var(--ink-faint);
-  max-width: 60ch;
+  max-width: var(--mesura);
 }
 
 .docs {
@@ -499,7 +503,7 @@ function externUrl(d) {
 
 .doc-enllac {
   display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr) 7rem;
+  grid-template-columns: 9.5rem minmax(0, 1fr) 7rem;
   gap: 1rem;
   align-items: baseline;
   padding: 0.6rem 0.25rem;
@@ -516,12 +520,14 @@ a.doc-enllac:hover .doc-titol {
 }
 
 .doc-data {
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
+  /* La data va en una línia: si parteix, la fila es fa el doble de alta. */
+  white-space: nowrap;
 }
 
 .doc-titol {
-  font-size: 0.95rem;
+  font-size: var(--t-s);
   line-height: 1.35;
 }
 

@@ -1,1 +1,9 @@
+# La web és una SPA: qualsevol ruta que no sigui un fitxer el pinta el Vue.
 /*    /index.html   200
+
+# Aquí no hi ha redirectes de domini. Cloudflare Pages només accepta regles per
+# camí (`Domain-level redirects: ❌` a la doc de redirects): una línia com
+# `https://www.municipia.cat/* https://municipia.cat/:splat 301` es desa però no
+# s'aplica mai, i el visitant rep el contingut igualment. Els redirectes de
+# `www` i del subdomini del projecte viuen a la zona, no al repositori:
+# vegeu `docs/domini.md`.

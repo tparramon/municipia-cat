@@ -439,7 +439,8 @@ function enllacPagina(doc, fragment) {
 }
 
 .cap {
-  margin: 0 0 1.5rem;
+  margin: 0 0 var(--e-5);
+  padding: var(--e-6) 0 0;
 }
 .eyebrow {
   font-family: var(--mono);
@@ -450,7 +451,7 @@ function enllacPagina(doc, fragment) {
   margin: 0 0 0.4rem;
 }
 .entrada {
-  max-width: 46rem;
+  max-width: var(--mesura);
   color: var(--ink-soft);
 }
 .eines {
@@ -485,7 +486,7 @@ select {
 }
 input:focus-visible,
 select:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--ink);
   outline-offset: 1px;
 }
 .ajuda {
@@ -555,7 +556,7 @@ select:focus-visible {
 }
 .resultat-fragment {
   margin: 0.45rem 0 0;
-  max-width: 52rem;
+  max-width: var(--mesura);
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
