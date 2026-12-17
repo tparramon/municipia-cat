@@ -26,6 +26,16 @@ export async function documentsDe(ine) {
   return carrega(`/dades/${slug}/index.json`)
 }
 
+// Mètriques del municipi: la corba de documents per any, els forats i quatre
+// xifres de capçalera. És un fitxer propi (`metriques.json`, un parell de KB)
+// perquè el genera una feina per municipi i no el desplegament sencer: la fitxa
+// el demana quan s'obre i, si encara no hi és, la secció no es pinta.
+export async function metriquesDe(ine) {
+  const slug = mapa[String(ine)]
+  if (!slug) return null
+  return carrega(`/dades/${slug}/metriques.json`)
+}
+
 export function seccionsDe(dades) {
   if (!dades) return []
   return (dades.families ?? []).flatMap((f) =>
