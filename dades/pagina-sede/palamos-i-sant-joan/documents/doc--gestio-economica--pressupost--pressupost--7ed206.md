@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.4. Annex Beneficis fiscals"
 url: "https://palamos.eadministracio.cat/preview-document/19856da6-1e33-4df4-9bab-b1dd8550945f"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlS3EZlICpc7KCP9-DeUQ-9jgkF0dAGEqgZMbRQgx4egVpemxEdaevdRcu3l6QR6RWxBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjv2t8JuPI-KGh5o1ncsFiO3k3yDDv-obVapmhYSc-kb7QxuWBmu1-LVnkK8yaf4S2xBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 860
 extraccio: "text-natiu"

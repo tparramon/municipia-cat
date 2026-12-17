@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/informaci
 data: "2024-01-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 423
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,31 @@ motor: "6"
 [Plantilla municipal 2016](https://www.seu-e.cat/documents/29295/5741608/Plantilla+municipal+2016/752cfd11-9d1f-4b76-87fe-41d2e2484a33)
 
 [Plantilla municipal 2015](https://www.llagosta.cat/media/repository/seu-electronica/documents/pressupostos-i-plantilles/0303150422_plantilla-2015.pdf)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2026 | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20703318) | True |
+| Pressupost i plantilla per a l'any 2024 | 2026-02-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16487789) | False |
+| Pressupost i plantilla per a l'any 2025 | 2025-11-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19130026) | True |
+| Pressupost i plantilla per a l'any 2023 | 2025-07-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15227984) | False |
+| Pressupost i plantilla per a l'any 2022 | 2023-11-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13238240) | False |
+| Pressupost i plantilla per a l'any 2021 | 2022-09-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11675701) | False |
+| Pressupost i plantilla per a l'any 2020 | 2022-04-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10251650) | False |
+| Pressupost i plantilla per a l'any 2019 | 2021-03-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8721959) | False |
+| Pressupost i plantilla per a l'any 2018 | 2019-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7809424) | False |
+| Pressupost i plantilla per a l'any 2017 | 2018-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7100192) | False |
+| Pressupost i plantilla per a l'any 2016 | 2017-08-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6414439) | False |
+| Pressupost i plantilla per a l'any 2015 | 2016-08-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1683101) | False |
+| Pressupost i plantilla per a l'any 2014 | 2015-08-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1503976) | False |
+| Pressupost i plantilla per a l'any 2013 | 2014-08-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/430988) | False |
+| Pressupost i plantilla per a l'any 2012 | 2013-08-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/401794) | False |
+| Pressupost i plantilla per a l'any 2011 | 2012-08-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/368805) | False |
+| Pressupost i plantilla per a l'any 2010 | 2011-08-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/352840) | False |
+| Pressupost i plantilla per a l'any 2009 | 2010-07-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/322087) | False |
+| Pressupost i plantilla per a l'any 2008 | 2009-09-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/278096) | False |
+| Pressupost i plantilla per a l'any 2007 | 2009-09-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/235705) | False |
+| Pressupost i plantilla per a l'any 2006 | 2007-09-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/191828) | False |
+| Pressupost i plantilla per a l'any 2005 | 2006-07-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/147380) | False |
+| Pressupost i plantilla per a l'any 2004 | 2005-09-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/108031) | False |
+| Pressupost i plantilla per a l'any 2003 | 2004-07-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/72979) | False |
+| Pressupost i plantilla per a l'any 2002 | 2003-10-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/54126) | False |

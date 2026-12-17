@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "3. Bases Execució Palamós"
 url: "https://palamos.eadministracio.cat/preview-document/51a74e91-61e7-4fd3-bc9e-95b0e49cf80f"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlxiVHqAXNtfeTCXGin2xoJiB0VBCrChbt5vJZsuU32bZyoTNgfZPBQbgDtc2YMOFmxBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjbJXGlhjFOryZRrCrB3rcSBVT3vkh5Qi4npWhHh8yPqUJNpjacujiwQxC9qbkVJ6mxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 33
 paraules: 14874
 extraccio: "text-natiu"

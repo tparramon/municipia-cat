@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25053",
+  "nom": "Benavent de Segrià",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://www.benaventdesegria.cat",
+  "slug_portal": "benaventdesegria"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/benaventdesegria/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-757479",
+   "titol": "Acte d'adhesió de l'Ajuntament de Benavent de Segrià al Conveni de col·laboració, de 19 de desembre de 2024, entre el Consorci Localret i el Departament d'Empresa i Treball de la Generalitat de Catalunya.",
+   "data": "2025-09-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0769/2025_5_0769_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0769/2025_5_0769_0.pdf",
+   "fitxer": "documents/CVL-2025-757479.md",
+   "pagines": 2,
+   "paraules": 916,
+   "sha256": "7232276fbe51fd18",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

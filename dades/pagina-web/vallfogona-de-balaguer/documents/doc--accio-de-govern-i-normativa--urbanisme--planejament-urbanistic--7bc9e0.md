@@ -1,0 +1,344 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7bc9e0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25240"
+titol: "Vallfogona de Balaguer1"
+url: "http://www.vallfogona.net/wp-content/uploads/2015/04/Vallfogona-de-Balaguer1.pdf"
+data: "2015"
+pdf: "http://www.vallfogona.net/wp-content/uploads/2015/04/Vallfogona-de-Balaguer1.pdf"
+pagines: 1
+paraules: 405
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+225.36
+
+224,74
+
+22518
+
+226.04
+
+225
+
+224.84
+
+22516
+
+224,64
+
+224.717
+
+224.66
+
+224.80
+
+224.84
+
+225.55
+
+225
+
+225.05
+
+225.217
+
+225.58
+
+225.26
+
+225.55
+
+22551
+
+225.54
+
+225.25
+
+22591
+
+225.38
+
+225.63
+
+225.49
+
+225.80
+
+225./5
+
+225.85
+
+228.
+225.76
+
+225.97
+
+295.87 22D.98
+
+225.87
+
+225.175 .
+225.98
+
+225.98
+
+'226.09
+
+226.24
+
+226.292
+
+'226.03
+
+226.20
+
+22164
+
+22645
+
+226.12
+
+226.19
+
+226.58
+
+221/.52
+
+228.97
+
+'228.98
+
+'226.06
+
+226.15
+
+226.20
+
+228.98
+
+226.3
+
+250.22
+
+250.19
+
+226.24
+
+22
+
+224.67
+
+2515 225 224,78
+
+Lo 22495
+224,54
+
+224,97
+
+224.19
+
+225.1
+
+225.62
+
+224,77
+
+225.55
+
+224.05
+
+22421
+
+224.09
+
+203941 224.08
+
+22419
+
+225.84
+
+225./5
+
+225.22
+
+224.47
+
+22458
+
+224,74
+
+225.59
+
+225.87
+
+225.529
+
+22545
+
+225.49
+
+226.07
+
+225.71
+
+225
+
+224,74
+
+Ú
+
+225.21
+
+226.86
+
+227.172
+
+20724 N
+
+221.718
+
+221,58
+
+22118
+
+229.02
+
+229.05
+
+250.25
+
+228.5/
+
+227.72
+
+ESCALA
+1/1000
+
+AJUNTAMENT DE
+VALLFOGONA
+DE BALAGUER
+
+NORMES SUBSIDIÀRIES
+DE PLANEJAMENT
+
+TEXT REFÒS FEBRER—2012
+
+PLANOL RÈGIM JURÍDIC DEL SÒL
+QUALIFICACIÓ URBANÍSTICA
+Il DETERMINACIONS
+ESPECÍFIQUES DE PLANEJAMENT
+
+LLEGENDA
+1. RÈGIM JURÍDIC DEL SÒL
+S.U.
+
+SÒL URBÀ
+
+225.21
+
+" 226.59
+
+—
+Ds
+
+a
+
+LI
+
+I
+il 22744
+
+22/.44
+
+228,25
+
+S.A.U.
+P.A.U.
+L.T.
+U.A.
+E.D.
+P.P.
+
+SÒL APTE PER A URBANITZAR
+
+V7/7A
+Li
+POLÍGON D'ACTUACIÓ URBANÍSTICA ———-—
+
+72
+72
+(P
+
+LÍMIT DE TERME MUNICIPAL
+UNITAT D'ACTUACIÓ
+
+ESTUDI DE DETALL
+
+PLÀ PARCIAL
+
+2. QUALIFICACIÓ URBANISTICA
+
+SÒL
+
+DDDDDOSAOO
+
+04
+O/
+
+L
+
+X
+ZEP
+P
+
+URBÀ
+
+ES) AUNEACIÓ A VIAL
+
+EES AINEACIÓ VIAL RETRANQUEIG 2M
+
+EE AMLADA 1/0 EN FILERA
+
+EE ORDENACIÓ AILLADA
+
+EZ1 AlLLADA 1/0 EN FILERA RETRANQUEIG 3M
+E 1 EDIFICACIÓ EN FILERA
+EI EDIFICACIÓ AILLADA
+ES INDUSTRIAL URBÀ
+El) INDUSTRIAL URBÀ
+EO J PROTECCIÓ VIARIA
+
+NO URBANITZABLE
+EL 1 AGRÍCOLA GENERAL
+
+EO) AGRÍCOLA PROXIMITAT AL NUCLI
+7 7) ZONA ESPECIAL DE PROTECCIÓ
+
+El PROTECCIÓ VIARIA
+
+P.C. EL 1 PROTECCIÓ CEMENTIRI
+P.F. E 1 PROTECCIÓ FERROCARRIL
+SISTEMES
+
+E El EQUIPAMENTS
+
+V) El LUURES 1 VERDS
+
+VÀ EE veRos PRIVATS
+
+CO E 1 VARIS
+
+Ei NS
+A S X
+NO)25,41
+P
+
+S A
+
+N. N
+

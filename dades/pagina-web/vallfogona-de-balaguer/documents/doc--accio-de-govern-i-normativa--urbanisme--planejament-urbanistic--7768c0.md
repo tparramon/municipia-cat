@@ -1,0 +1,143 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7768c0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25240"
+titol: "Vallfogona de Balaguer5"
+url: "http://www.vallfogona.net/wp-content/uploads/2015/04/Vallfogona-de-Balaguer5.pdf"
+data: "2015"
+pdf: "http://www.vallfogona.net/wp-content/uploads/2015/04/Vallfogona-de-Balaguer5.pdf"
+pagines: 1
+paraules: 632
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+225274 22848
+222,73 LS Ni
+224.21 ls més
+. Le 4
+LS 36:
+LC ge
+, N
+220.7 CX : le
+294,77 225.55 Co , 7
+220,01 223.8 226,21226.27 —J- I
+T o,
+224,91 obert 5 226,27 —
+22662 Da i 22751 eo /
+TI 2637 ú o sal j. dipòsit - I
+224.55 - 2256... S X . : : . 225881
+2530 — 26,22 22225 218 225,26 TA
+317,5 / nor h . 295,37 i
+s : granja I
+219.18 MAP CS qe o 28075: a 225,42 225,30 úl
+219.67 — 225,06 22685 j ,
+1.4 —— 3 205.2 di
+— j 295,34 (ROS 505.
+- LI . ç A —— 7 —
+224415 22 60 — it 225.47
+/ 222100 vada I
+/ - . . 224,15224.22
+// A hi DS 225,5923.34 RS 904 granja
+221 /7 SES — — "225,06
+// / cobert 22547 / 90359 IN 22421 995 ee 225.3 224.4
+4) — 2.06 20346 / 222,38 , 324 ,l, 224,20 ,
+2153/// / —— ap bè / L
+219.16 Ne FR gre SI, / 222.59 224.42
+ADN a er CN del Peri ober ) — cert Z
+L, ip SAR 222,54 — coDer
+5 RN — 5 : 222,41
+A — ) :
+220,37 I
+221,66, / 4 40) N h - 222.37
+22 5 lo Camí 220.18 .
+de Térmens 015 : 221,33 :
+— ll 221,41 221,06
+- EQ 2003 —I É
+- - , 220,34
+220,81 lo Camí de Térmens — 22025 sot 22124
+220,18 20,6
+220.18 220,10
+221,13 220,15 J—e 6 220,34
+221,14 220,97 - o 220 220,08
+. 219,82
+221,36 219,95 219,90
+4624,4
+18,98 1 2
+6 ESCALA
+9 4 1 / 1000
+222,21 220,94 h
+NORMES SUBSIDIARIES
+bbeit DE PLANEJAMENT
+222,20 x
+222,46 TEXI REFÒS FEBRER—2012
+222,12
+(33
+PLANOL REGIM JURIDIC DEL SOL
+QUALIFICACIÓ URBANISTICA
+222,41 y Il DETERMINACIONS
+22262 5 ESPECIFIQUES DE PLANEJAMENT
+. . 222,39
+4 222417 222,41 9
+LLEGENDA
+20245 1. RÈGIM JURÍDIC DEL SÒL
+9060 . 222,28 218, S.U. SÒL URBÀ ———
+' 22218 S.A.U. SÒL APTE PER A URBANITZAR P1
+Ll)
+. 17 74 P.A.U. POLÍGON D'ACTUACIÓ URBANÍSTICA ———
+22218 L.T. LÍMIT DE TERME MUNICIPAL 2 seeee e
+222, U.A. UNITAT D'ACTUACIÓ 773
+222,60 .
+- 222,47 E.D. ESTUDI DE DETALL 773
+222,41
+(o 222,22 P PLA PARCIAL 773
+o -
+i 222418 I 2. QUALIFICACIÓ URBANISTICA
+: . 222,36 8, À À
+222,35 222,55 J SOL URBA
+222,37 222,49 () ES) ALINEACIÓ A VIAL
+i 7 90003 ($ El AINFACIÓ VIAL RETRANQUEIG 2M
+222,52 222,25 L ' 21,90 G) FE Ai40A 1/0 EN FILERA
+222,45 Ç.) — NEN ORDENACIÓ AILLADA
+222,37 I 222,42 222418 (P) El 1 ALLADA I/O EN FILERA RETRANQUEIG 3M
+. 21751
+222,47 . ,
+9 222,60 20253 22247 el) El EDIFICACIÓ EN FILERA
+222,10 m0 P) EI EDIFICACIÓ AILLADA
+P iber .
+LS) cdbgr 900 36 () EES INDUSTRIAL URBÀ
+222,12 222,61 ,
+a it 0) El INDUSTRIAL URBA
+o
+: i P E 1 PROTECCIÓ VIARIA
+: 222,40 222,65 i a) x
+OR IDI 222.1 222,21 222,73 El 01735 SÒL NO URBANITZABLE
+Tm 222,2 EL OO) AGRÍCOLA GENERAL
+221,93 —
+SS co X El AGRÍCOLA PROXIMITAT AL NUCLI
+. : 0,3 ZEP L ZONA ESPECIAL DE PROTECCIÓ
+a SL, us) . 22235 —
+—Í) . P E 1 PROTECCIÓ VIARIA
+221,87 CE ——— 222,27
+cobert P.C. Ll PROTECCIÓ CEMENTIRI
+222,10 4.624.0h6.62 27,35 P.F. L'J PROTECCIÓ FERROCARRIL
+na lo 141'44'49"23
+317,5 SI SISTEMES
+Sé ES) EQUIPAMENTS
+ae El LLIURES I VERDS
+le)
+
+cobert 7
+2
+
+19,45
+
+EE veRos PRIVATS
+
+E 1 VARIS
+
+eJO 516)
+

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17118"
 titol: "Ordenança reguladora de la prestació patrimonial pública no tributària per la prestació del servei d&#039;abastiment d&#039;aigua potable"
 url: "https://palamos.eadministracio.cat/preview-document/c91e977c-63e1-4788-a23f-709be590839c"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrrZyJXkuejjrfMeJp6GlaugL5CdDLDIkU_eSXsSpFJ9F0ttballmD-xo-G3ugg14mxBcahb6P1Bdm4H3A-xDMy3IqZXVPLvUTTG96drDfZeXXn-sVrFEw6g2DGNrsvdgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjp1UuZkfEYYjMw2MtMlnx0H4UsmOQQXCoWSV_8hIK6-stPd55ChK5QMzNEGEdc4qGxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 2356
 extraccio: "text-natiu"

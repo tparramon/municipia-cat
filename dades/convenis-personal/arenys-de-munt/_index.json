@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08007",
+  "nom": "Arenys de Munt",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "http://www.arenysdemunt.cat",
+  "slug_portal": "arenysdemunt"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2025-a04452",
+   "titol": "Ajuntament d'Arenys de Munt, empleats públics",
+   "data": "2025-11-12",
+   "url": "https://cido.diba.cat/convenis_collectius/19858810",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020290&type=01&language=ca_ES",
+   "fitxer": "documents/CV-2025-a04452.md",
+   "pagines": 1,
+   "paraules": 429,
+   "sha256": "617e709b031224f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2025-f84a4f",
+   "titol": "Ajuntament d'Arenys de Munt, personal laboral",
+   "data": "2025-07-23",
+   "url": "https://cido.diba.cat/convenis_collectius/8721",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_01_20030127_DOGC_20030127_013_018.pdf",
+   "fitxer": "documents/CV-2025-f84a4f.md",
+   "pagines": 6,
+   "paraules": 8038,
+   "sha256": "938c81fbc0988c0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2025-3daacb",
+   "titol": "Ajuntament d'Arenys de Munt, personal funcionari",
+   "data": "2025-07-23",
+   "url": "https://cido.diba.cat/convenis_collectius/11638",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_03_20060316_BOPB_20060316_037_038.pdf",
+   "fitxer": "documents/CV-2025-3daacb.md",
+   "pagines": 2,
+   "paraules": 2366,
+   "sha256": "3247d29efde387d1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "Memòria Alcaldia pressupost 2025"
 url: "https://palamos.eadministracio.cat/preview-document/0cd58b83-7158-4491-9fa3-f82390133ea0"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnMCoAPKXQbHl7Ea_wlPPcrfrlOSvcgW4QINRL0t8zhK8ol5msW-OT4f7GHAbDncW2xBcahb6P1Bdm4H3A-xDMzx9G0FEMH8y3Jm7HoF2w_P6__XYqj0dYJg3VGhThwA70I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjSoAMKQ6CM9MN-4x-4ktnFn50P3vtOduvbFWoQe15846Q4sGSlvsL66mVPVRwZnGmxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2372
 extraccio: "text-natiu"

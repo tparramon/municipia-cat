@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17118"
 titol: "Certificat d&#039;acord"
 url: "https://palamos.eadministracio.cat/preview-document/66c537be-fd67-4fec-9f56-9382d2c08dd8"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsq8h8gZM28jYyadGekT7UkOeHhxuZ-Cf4541I4R7_lmbwQ8-CQVAV0MnGYJ-Wi3iWxBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpmGmRRxMbiZm2L80HcMuXQIsF-zzPs8vEZGjbjSK4A8L_u1GiBS4ML-Ju7pxi43eWxBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 493
 extraccio: "text-natiu"

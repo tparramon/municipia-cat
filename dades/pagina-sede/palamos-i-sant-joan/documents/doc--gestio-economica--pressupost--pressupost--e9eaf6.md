@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "6. Informe CPE EPiSF Favorable"
 url: "https://palamos.eadministracio.cat/preview-document/a78ecb5c-9379-49ca-922f-4b4366f64e1c"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlOKjXs-psUSmVAHa1OnDqAdMzFNwqFwgURXAgoIVUbkqLLDGa-jd6VKg5LoqJ4Az2xBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiDVbgLk2W6qCjDysqT-zAx7q2LxuvLDK1NgjYho6AY4oRpfN6543MGdQQ8sC6gWz2xBcahb6P1Bdm4H3A-xDMzTI_CikjS9uNr2iVfCEWYxRqBA_q8vacLbG-Gx1HSZtUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 468
 extraccio: "text-natiu"

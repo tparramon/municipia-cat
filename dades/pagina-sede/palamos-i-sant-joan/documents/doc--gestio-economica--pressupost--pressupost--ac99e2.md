@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "9. Certificat d&#039;acord"
 url: "https://palamos.eadministracio.cat/preview-document/852da65d-432d-416e-a007-b8a79d229370"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsK4eGTyjeZKhEqLHDEYu-9tOQdi3qnROIfQca5oe1di8Gl9llYFB3xa4xjx5z-A_WxBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkHqZB_08JHOl0d3iF9T1c6lSrsFd5gho694Q8sCSTZkJVFSsyHPuv8GU46ZLrDhzmxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1114
 extraccio: "text-natiu"

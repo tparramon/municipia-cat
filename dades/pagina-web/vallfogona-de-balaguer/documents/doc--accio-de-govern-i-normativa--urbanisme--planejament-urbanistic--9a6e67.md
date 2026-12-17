@@ -1,0 +1,122 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9a6e67"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25240"
+titol: "HostalNou1"
+url: "http://www.vallfogona.net/wp-content/uploads/2015/04/HostalNou1.pdf"
+data: "2015"
+pdf: "http://www.vallfogona.net/wp-content/uploads/2015/04/HostalNou1.pdf"
+pagines: 1
+paraules: 216
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+rosca LV-8221 alaguer a la Cra. C-1415
+
+X
+
+o NYO -
+
+u
+— SALA
+ROQUET,
+
+RAVOy
+
+CAMI
+
+—UAN9VIVE
+
+ESCALA
+2 1/1000
+
+—TYNVO—
+
+AJUNTAMENT DE
+VALLFOGONA
+DE BALAGUER
+
+NORMES SUBSIDIÀRIES
+DE PLANEJAMENT
+
+TEXT REFÒS FEBRER—2012
+
+DE
+
+PLANOL RÈGIM JURÍDIC DEL SÒL
+QUALIFICACIÓ URBANÍSTICA
+Il DETERMINACIONS
+ESPECÍFIQUES DE PLANEJAMENT
+
+a LLEGENDA
+Ecos 1. RÈGIM JURÍDIC DEL SÒL
+
+S.U. SÒL URBÀ —
+S.A.U. SÒL APTE PER A URBANITZAR 1
+CARRER P.A.U. POLÍGON D'ACTUACIÓ URBANÍSTICA -—————-
+L.T. LÍMIT DE TERME MUNICIPAL 2 922 2
+U.A. UNITAT D'ACTUACIÓ 7
+E.D. ESTUDI DE DETALL 7
+MAC P.P. PLA PARCIAL a
+
+2. QUALIFICACIÓ URBANISTICA
+
+SÒL URBÀ
+
+EI) ALINEACIÓ A VIAL
+
+ES AUNEACIÓ VIAL RETRANQUEIG 2M
+
+EES ALLADA 1/0 EN FILERA
+
+EN ORDENACIÓ AILLADA
+
+La Ll E1 ALLADA I/O EN FILERA RETRANQUEIG 3M
+EDIFICACIÓ EN FILERA
+
+EDIFICACIÓ AILLADA
+
+INDUSTRIAL URBÀ
+
+Ta
+
+EES INDUSTRIAL URBÀ
+La EJ
+LJ
+
+PROTECCIÓ VIARIA
+
+, 7 BORDDOSAOS
+
+—
+
+NO URBANITZABLE
+El AGRÍCOLA GENERAL
+
+NOGUERA
+
+237,27 X El AGRICOLA PROXIMITAT AL NUCLI
+232,98 ZEP (1 ZONA ESPECIAL DE PROTECCIÓ
+P PROTECCIÓ VIARIA
+
+P.C. EL 1 PROTECCIÓ CEMENTIRI
+
+I
+
+— P.F. EL 1 PROTECCIó FERROCARRIL
+CARRER SISTEMES
+/ E ES) EQUIPAMENTS
+
+El J LLIURES Il VERDS
+
+EN veRDS PRIVATS
+Ge E 1 VARIS
+
+SALVADOR
+
+e31,53
+

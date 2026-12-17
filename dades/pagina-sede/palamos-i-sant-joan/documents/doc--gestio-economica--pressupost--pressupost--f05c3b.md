@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "2.2. Estat de despeses"
 url: "https://palamos.eadministracio.cat/preview-document/eb0b4523-2368-45a7-8cff-09875e220722"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhrZY7SsniJd7TW8bO4XlTBdqSA_d5Wc8uLKXY024g2uvQIcg0P5PLmEeESmtD9rgmxBcahb6P1Bdm4H3A-xDMwBCoEW36kRfHiOpkupry-6uPp_boz5AhfDzBfLTNElskI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpkwRDuet4QPJ6EwlBn1Om6dB6jfyMwvx-oM-r00gBHs4DAVDlbrEMo9ZGHrypE8KWxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 18
 paraules: 8634
 extraccio: "text-natiu"

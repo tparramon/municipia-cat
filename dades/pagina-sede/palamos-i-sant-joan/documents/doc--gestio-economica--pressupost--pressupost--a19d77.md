@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17118"
 titol: "5.2.2. Plantilla de personal"
 url: "https://palamos.eadministracio.cat/preview-document/c2fc7a7a-5589-4fe1-b3c8-df9af91d280d"
-pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjTlgPz8Y-pfNF-6nteHrCDpFu5sXJu9vxqpSYFwJLr6rbFlJk9WPvKNZbF6ZTltY2xBcahb6P1Bdm4H3A-xDMzaeRMNim6PeqJLrBppbvjDIrfgoKF_0F99HLN_DY_roi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://palamos.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmnBEb3uhacA52df6GDJ7Y_T5pGDYpF32seMuXbvTKdUehF0Eb6-UNc9axS3JCMKIWxBcahb6P1Bdm4H3A-xDMxGIzCXVnN5bRtNsDJDH9xk1Ts4nNH7-wsW2zJNo36ini8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 249
 extraccio: "text-natiu"
