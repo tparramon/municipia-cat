@@ -486,12 +486,13 @@ Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
    - `municipia_cerca_documents` per buscar dins d'un municipi.
    - `municipia_taula` per pressupost, plantilla i càrrecs (files i columnes).
    - `municipia_font` per citar la font i la llicència.
-2. **Text pla HTTP**, per a un agent sense MCP o per a un cercador:
-   `/text/index.json`, `/text/<ine>/index.json`, `/text/<ine>/<id>.md` i
-   `/llms.txt`. Cada entrada de catàleg porta `url` (la font oficial) i `fitxer`.
-   Si reps un 403 amb `error code: 1010`, és la protecció anti-bot de
-   `pages.dev` i no el corpus: envia un `User-Agent` identificatiu o llegeix el
-   mateix text a `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
+2. **Text pla HTTP**, per a un agent sense MCP o per a un cercador, a
+   `https://municipia.cat`: `/text/index.json`, `/text/<ine>/index.json`,
+   `/text/<ine>/<id>.md` i `/llms.txt`. Cada entrada de catàleg porta `url` (la
+   font oficial) i `fitxer`. Si reps un 403 amb `error code: 1010`, és la
+   protecció anti-bot de `pages.dev` i no el corpus (el domini propi no la té):
+   envia un `User-Agent` identificatiu o llegeix el mateix text a
+   `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
 3. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
 
 Regles per a un agent que respongui amb aquest corpus:
