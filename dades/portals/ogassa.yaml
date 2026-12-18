@@ -1,0 +1,39 @@
+# Graf de fonts de Ogassa (Ripollès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17112"
+nom: "Ogassa"
+comarca: "Ripollès"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/ogassa"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://ogassa.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://ogassa.cat/lajuntament/codi-detica-i-de-conducta-de-lajuntament-dogassa/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: Codi d'Ètica i de Conducta de l'Ajuntament d'Ogassa, a ogassa.cat/media/sites/102/."
+
+notes: >
+  El web antic (webspobles2.ddgi.cat/ogassa) no resolia; el web viu és ogassa.cat. L'única pàgina amb un PDF propi és la del codi d'ètica i de conducta (1 PDF a /media/sites/102/); els edictes són al BOP de Girona (ssl4.ddgi.cat). Els comptes del portal de l'AOC ja donaven 4 documents.

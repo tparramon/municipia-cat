@@ -1,0 +1,52 @@
+# Graf de fonts de Sant Llorenç de la Muga (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17171"
+nom: "Sant Llorenç de la Muga"
+comarca: "Alt Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+# Prefixos d'un altre domini on el gestor desa tots els documents del web.
+diposits:
+  - "https://docs.hoobaweb.com/2258/"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santllorencdelamuga"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.santllorencdelamuga.cat/ca"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santllorencdelamuga.cat/ca/l-ajuntament/informacio-municipal/normativa-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "23 PDFs a docs.hoobaweb.com/2258/: 18 ordenances fiscals (núm. 1-18) i 5 reguladores (convivència, cementiri, prevenció d'incendis, biblioteca)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santllorencdelamuga.cat/ca/l-ajuntament/informacio-municipal/informacio-urbanistica/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "65 PDFs de POUM i informació urbanística a docs.hoobaweb.com/2258/."
+
+notes: >
+  El web del directori tenia una ç trencada (santllorençdelamuga.cat); el web viu és www.santllorencdelamuga.cat/ca/. Els PDFs no són al domini del web sinó a docs.hoobaweb.com/2258/ (Hooba): per això el dipòsit és a l'arrel. La pàgina de normativa municipal té 23 PDFs (18 ordenances fiscals i 5 reguladores) i la d'informació urbanística 65.

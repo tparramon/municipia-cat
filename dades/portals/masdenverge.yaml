@@ -1,0 +1,32 @@
+# Graf de fonts de Masdenverge (Montsià).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "43078"
+nom: "Masdenverge"
+comarca: "Montsià"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/masdenverge"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.masdenverge.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  []
+
+notes: >
+  El web antic del directori (http://http://www.masdenverge.cat) era mal escrit; el web viu és www.masdenverge.cat. És un web Drupal ('Pilot') amb poques pàgines estàtiques i cap PDF enllaçat a les pàgines de ple, organització o urbanisme (els documents són al portal de l'AOC, que ja té 283 documents).

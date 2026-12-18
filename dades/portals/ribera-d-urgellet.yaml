@@ -1,0 +1,49 @@
+# Graf de fonts de Ribera d'Urgellet (Alt Urgell).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "25185"
+nom: "Ribera d'Urgellet"
+comarca: "Alt Urgell"
+codi_ens: "2518500000"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/riberadurgellet"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.riberaurgellet.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "42 PDFs d'ordenances (majoritàriament fiscals i taxes, també reguladores: animals, soroll, ramaderes, convivència, camins) a la carpeta de la pàgina."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.riberaurgellet.cat/ajuntament/plens"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: acta de sessió de febrer de 2021 (documents/1282131)."
+
+notes: >
+  El web antic (riberaurgellet.ddl.cat) no resolia; el web viu és www.riberaurgellet.cat. La pàgina de reglaments i normatives penja les ordenances (fiscals i reguladores) a la mateixa carpeta de la pàgina (42 PDFs); la de plens té una acta de 2021. La resta d'actes i ordenances són al portal de l'AOC (pàgines amb enllaç directe).
