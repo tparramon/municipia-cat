@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/lesoluges/govern-obert-i-transparencia/informacio
 data: "2017-04-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 137
+paraules: 113
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Personal laboral
+
 Denominació del lloc: auxiliar administratiu
 
 Forma de provisió: concurs .Grup C.2
@@ -33,13 +35,7 @@ Funcions: entrega i recollida de documentació de l’ajuntament, notificacions,
 
 Forma de provisió: concurs .Grup E
 
-| Retribucions personal laboral |
- | 11.390,00 € |
-| Quotes a la seguretat social |
- | 7.950,00 € |
-| Formació i perfeccionament personal laboral |
- | 500,00 € |
-
 | Retribucions personal laboral | 11.390,00 € |
+| --- | --- |
 | Quotes a la seguretat social | 7.950,00 € |
 | Formació i perfeccionament personal laboral | 500,00 € |
