@@ -4,7 +4,8 @@
   "nom": "Fígols",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://figols.cat"
+  "web": "http://figols.cat",
+  "slug_portal": "figols"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 148,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-e97bc7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3692622",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692622",
+   "fitxer": "documents/OF-2024-e97bc7.md",
+   "pagines": 2,
+   "paraules": 590,
+   "sha256": "fcc2b3db70898f77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358379"
+  },
+  {
+   "id": "OF-2024-dcc31e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-19",
+   "url": "http://bop.diba.cat/anunci/3711936",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711936",
+   "fitxer": "documents/OF-2024-dcc31e.md",
+   "pagines": 64,
+   "paraules": 41210,
+   "sha256": "a3f44422f292897e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (64 pàgines). S'ha transcrit el que fa referència a Fígols (pàg. 1–64); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–64",
+   "pagines_text": 64,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358379"
+  },
+  {
+   "id": "OF-2025-fcb9e3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 19/12/2024 / OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "data": "2025-02-11",
+   "url": "http://bop.diba.cat/anunci/3729516",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3729516",
+   "fitxer": "documents/OF-2025-fcb9e3.md",
+   "pagines": 2,
+   "paraules": 630,
+   "sha256": "0d897c32752926a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358379"
+  },
+  {
+   "id": "OF-2025-3008d3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3846021",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846021",
+   "fitxer": "documents/OF-2025-3008d3.md",
+   "pagines": 2,
+   "paraules": 540,
+   "sha256": "25a9cda7e639ac6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525799"
+  },
+  {
+   "id": "OF-2025-1e8794",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3874375",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874375",
+   "fitxer": "documents/OF-2025-1e8794.md",
+   "pagines": 63,
+   "paraules": 39695,
+   "sha256": "454c50af3ef313d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (63 pàgines). S'ha transcrit el que fa referència a Fígols (pàg. 1–63); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–63",
+   "pagines_text": 63,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525799"
+  },
+  {
+   "id": "OF-2026-1ed477",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-27",
+   "url": "http://bop.diba.cat/anunci/4007044",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007044",
+   "fitxer": "documents/OF-2026-1ed477.md",
+   "pagines": 2,
+   "paraules": 532,
+   "sha256": "5d9042f03a52f889",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22386433"
+  },
+  {
+   "id": "OF-2026-b18399",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-17",
+   "url": "http://bop.diba.cat/anunci/4029632",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029632",
+   "fitxer": "documents/OF-2026-b18399.md",
+   "pagines": 86,
+   "paraules": 6208,
+   "sha256": "77ff3d8afa02e551",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (86 pàgines). S'ha transcrit el que fa referència a Fígols (pàg. 1, 38–39, 55–56, 62–63, 69–70, 77–78, 85–86); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 38–39, 55–56, 62–63, 69–70, 77–78, 85–86",
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22386433"
+  }
+ ]
 }

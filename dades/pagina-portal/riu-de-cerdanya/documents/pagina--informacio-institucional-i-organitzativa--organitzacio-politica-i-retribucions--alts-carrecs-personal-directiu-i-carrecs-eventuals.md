@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 125
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # BASE 19. Dietes i despeses de transport i indemnització a càrrecs electes
 

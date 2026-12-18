@@ -4,7 +4,8 @@
   "nom": "Cabanabona",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://cabanabona.ddl.net"
+  "web": "http://cabanabona.ddl.net",
+  "slug_portal": "cabanabona"
  },
  "font": {
   "datasets": [
@@ -13,15 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
-  "amb_text": 2,
+  "amb_text": 3,
   "sense_document": 0,
-  "sense_text": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 20,
-  "ocr": 1
+  "ocr": 2
  },
  "documents": [
   {
@@ -40,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-dcd479",
@@ -48,16 +51,18 @@
    "data": "2022-12-23",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2434/2022_11_2434_0.pdf",
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2434/2022_11_2434_0.pdf",
+   "fitxer": "documents/CVL-2022-dcd479.md",
    "pagines": 6,
-   "paraules": 12,
+   "paraules": 1621,
    "sha256": "447d9270035c9be3",
-   "extraccio": "text-natiu",
-   "estat": "sense-text",
-   "error": "El document no te text llegible ni per OCR.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-b702b6",
@@ -75,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

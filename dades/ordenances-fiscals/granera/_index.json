@@ -4,7 +4,8 @@
   "nom": "Granera",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.granera.cat"
+  "web": "http://www.granera.cat",
+  "slug_portal": "granera"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,130 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 168,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-c5331a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3692620",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692620",
+   "fitxer": "documents/OF-2024-c5331a.md",
+   "pagines": 2,
+   "paraules": 510,
+   "sha256": "ebee15eac9d05478",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358363"
+  },
+  {
+   "id": "OF-2024-df020c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3713512",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713512",
+   "fitxer": "documents/OF-2024-df020c.md",
+   "pagines": 78,
+   "paraules": 34003,
+   "sha256": "2f1ef077dff0dd40",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (78 pàgines). S'ha transcrit el que fa referència a Granera (pàg. 1–78); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–78",
+   "pagines_text": 78,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358363"
+  },
+  {
+   "id": "OF-2025-1f8e14",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 31/12/2024 / OF núm. 11, taxa per la prestació del servei de gestió de la recollida de residus (BOPB 0)",
+   "data": "2025-03-12",
+   "url": "http://bop.diba.cat/anunci/3741858",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741858",
+   "fitxer": "documents/OF-2025-1f8e14.md",
+   "pagines": 1,
+   "paraules": 241,
+   "sha256": "876be43762009e8d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358363"
+  },
+  {
+   "id": "OF-2025-25da93",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3850037",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3850037",
+   "fitxer": "documents/OF-2025-25da93.md",
+   "pagines": 2,
+   "paraules": 518,
+   "sha256": "9c35d9e6f078be61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20538482"
+  },
+  {
+   "id": "OF-2025-b744a4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3876260",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876260",
+   "fitxer": "documents/OF-2025-b744a4.md",
+   "pagines": 82,
+   "paraules": 33890,
+   "sha256": "6c9e3bb853cfabab",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (82 pàgines). S'ha transcrit el que fa referència a Granera (pàg. 1–82); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–82",
+   "pagines_text": 82,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20538482"
+  },
+  {
+   "id": "OF-2026-969b44",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i 1 de contribucions especials / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-11-09",
+   "url": "http://bop.diba.cat/anunci/4012439",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012439",
+   "fitxer": "documents/OF-2026-969b44.md",
+   "pagines": 3,
+   "paraules": 626,
+   "sha256": "d708ca61d0b7fd15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461957"
+  }
+ ]
 }

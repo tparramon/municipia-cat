@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament de Granera esta adherit als plans i els programes comarcals exposats anteriorment, de caràcter general o sectorial, i que estableixen directrius estratègiques per les seves polítiques públiques.

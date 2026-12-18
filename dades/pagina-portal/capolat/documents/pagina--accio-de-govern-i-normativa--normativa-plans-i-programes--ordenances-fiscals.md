@@ -6,13 +6,15 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08045"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 136
+paraules: 199
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Ordenances fiscals 2025
+
 - [OF1 - Impost sobre béns immobles](https://www.seu-e.cat/documents/1671857/19772831/1.IBI.pdf/aebff461-8bb4-4009-8feb-5c973cab520d)
 
 - [OF2 - Impost sobre activitats econòmiques](https://www.seu-e.cat/documents/1671857/19772831/2.IAE.pdf/28c0a48c-2f6f-45c4-9ea6-a756fac5c684)
@@ -38,3 +40,9 @@ motor: "3"
 - [OF12 - Preu públic per la prestació del servei d'atenció domiciliària](https://www.seu-e.cat/documents/1671857/19772831/12.PREU+P%C3%9ABLIC+PER+LA+PRESTACI%C3%93+DEL+SERVEI+D%E2%80%99ATENCI%C3%93+DOMICILI%C3%80RIA.pdf/12abb877-69b3-4977-aa78-971cbe99a9f6)
 
 - [OF13 - Taxa per la celebració de matrimonis i cerimònies civils en dependències municipals](https://www.seu-e.cat/documents/1671857/19772831/13.+TAXA+REGULADORA+DEL+SERVEI+DE+CELEBRACI%C3%93+DE+MATRIMONIS+I+CERIM%C3%92NIES+CIVILS.pdf/14eb52a4-6590-4960-bbaa-08916e6a647a)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22433681) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20458072) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-02-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18360378) | True |

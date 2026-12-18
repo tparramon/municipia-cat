@@ -4,7 +4,8 @@
   "nom": "Senan",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.senan.altanet.org"
+  "web": "http://www.senan.altanet.org",
+  "slug_portal": "senan"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2027
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-8da02a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa pel subministrament de l'aigua potable (BOPT 0)",
+   "data": "2023-10-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231026&anyp=2023&num=09123&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231026&anyp=2023&num=09123&v=i",
+   "fitxer": "documents/OF-2023-8da02a.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "9b81b9b27abb2a54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16262382"
+  },
+  {
+   "id": "OF-2023-de77d7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa pel subministrament de l'aigua potable (BOPT 0)",
+   "data": "2023-12-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231221&anyp=2023&num=11237&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231221&anyp=2023&num=11237&v=i",
+   "fitxer": "documents/OF-2023-de77d7.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "30b9cab58ae86660",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16262382"
+  },
+  {
+   "id": "OF-2026-34d49e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2026-11-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366206",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366206",
+   "fitxer": "documents/OF-2026-34d49e.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "02731be8e77ccbc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22445130"
+  }
+ ]
 }

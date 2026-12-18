@@ -6,12 +6,12 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "08045"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
-data: "2022-06-02"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Capolat disposa d’una sala polivalent dins el mateix edifici municipal així com un cuina totalment equipada. També es poden llogar cadires, carpes, barbacoes, entre d'altres.
 

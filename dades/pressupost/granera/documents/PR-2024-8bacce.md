@@ -1,0 +1,33 @@
+---
+id: "PR-2024-8bacce"
+tipus: "pressupost"
+municipi: "08095"
+titol: "Pressupost i plantilla per a l'any 2023"
+data: "2024-08-08"
+font:
+  url: "http://bop.diba.cat/anunci/3663476"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3663476"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "5086a2f2f780b79a"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14382591"
+---
+
+<!-- pàgina 1 -->
+
+A J U N T A M E N T D E G R A N E R A 
+
+# ANUNCI 
+
+Formulat i lliurat el Compte General del pressupost d’aquesta entitat local corresponent a l’exercici de 2023, s’exposa al públic, junt amb els seus justificants i l’informe de la Comissió d’Hisenda, durant quinze dies. 
+
+Dins aquest termini i vuit dies mes, s’admetran les al·legacions i observacions que puguin formularse per escrit, les quals seran examinades per la Comissió d’Hisenda, i un cop resoltes es sotmetrà al Ple de la corporació perquè pugui ésser aprovat, de conformitat amb el que disposa l’article 212 del Text refós de la reguladora de les hisendes locals. 
+
+L’alcalde, 
+
+Joan Vilaplana Flamarich _(datat i signat electrònicament a Granera el 31/07/2024)_ 
+
+Plaça de l’Església, s/n  –  08183 GRANERA  –  Tel. 93 866 81 52  –   granera@diba.cat  –  www.granera.cat

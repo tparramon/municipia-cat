@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-i
 data: "2024-09-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 601
+paraules: 603
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Singularitats
 
@@ -33,6 +33,10 @@ Organització dels municipis
 
 En el règim comú, el model d’organització actualment vigent no s'ha pogut apartar finalment de l'uniformisme originalment plasmat pel legislador estatal, i en aquests moments la configuració orgànica dels municipis catalans acollits a aquest règim, segons el que disposa l'article 21 de la LRBRL i l'article 48 del TRLMC, descansa en l'estructura següent:
 
+-
+
 L'existència obligatòria de l’alcalde o l'alcaldessa, els tinents d'alcalde, el ple i la comissió especial de comptes en tots els ajuntaments de règim comú.
+
+-
 
 La necessària existència de la junta de govern local i d'òrgans que tinguin per objecte l'estudi, l'informe o la consulta dels assumptes que hagin de ser sotmesos a la decisió del ple o al seguiment de la gestió de l’alcalde o l'alcaldessa, de la junta de govern o dels regidors delegats, en tots els municipis del règim comú amb una població de dret superior a 5.000 habitants o que siguin capital de comarca, i el caràcter potestatiu d'aquests òrgans a la resta de municipis, que els poden establir o no en exercici de la seva potestat d'autoorganització, ja sigui mitjançant acord plenari o mitjançant les corresponents disposicions en el reglament orgànic.

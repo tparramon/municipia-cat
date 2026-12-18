@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 64
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Segons les consultes ateses pel personal del propi ens, hi han dues peticions que destaquen per sobre de les altres:
 

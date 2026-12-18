@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 84
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Agenda d'activitats de Granera](https://www.granera.cat/actualitat/agenda) (portal web de l'Ajuntament de l'ens).
 

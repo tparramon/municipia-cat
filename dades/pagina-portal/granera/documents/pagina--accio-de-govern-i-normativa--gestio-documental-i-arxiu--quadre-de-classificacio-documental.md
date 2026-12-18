@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 77
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Granera es va adherir al Model de Quadre de Classificació per a l'Administració Local (QdCAL) de la Generalitat (Departament de Cultura) el 18/02/2019.
 

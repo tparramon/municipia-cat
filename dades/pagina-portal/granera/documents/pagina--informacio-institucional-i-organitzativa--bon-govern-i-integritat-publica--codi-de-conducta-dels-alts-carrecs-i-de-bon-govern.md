@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 29
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 S'esta adaptant el codi de conducta facilitat pel Consell Comarcal del Moianès a les característiques de l'Ajuntament de Granera. Una vegada redactat i aprovat, es publicarà en aquest espai.
