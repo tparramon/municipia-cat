@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08199",
+  "nom": "Sant Bartomeu del Grau",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.sbg.cat",
+  "slug_portal": "santbartomeudelgrau"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/santbartomeudelgrau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-1998-bd06d4",
+   "titol": "Estatuts d'El Grau",
+   "data": "1998-12-01",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981201/BOPB_19981201_048_048.pdf&9926b97bb6945fe2b2f5c54d642611a9712c70751af4fbf068c6b15699ae31e6",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_12_19981201_BOPB_19981201_048_048.pdf",
+   "fitxer": "documents/ET-1998-bd06d4.md",
+   "pagines": 1,
+   "paraules": 135,
+   "sha256": "98b0219751240bc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Bartomeu del Grau.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/73759"
+  },
+  {
+   "id": "ET-1998-91b82a",
+   "titol": "Estatuts d'El Grau — Aprovació inicial i creació d'un ens (BOPB 277)",
+   "data": "1998-11-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981119/BOPB_19981119_048_051.pdf&9c3f9d0d5175f965176a7e0049da36600d75b0744ba25e7757a2ebdfef77e0ee",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_11_19981119_BOPB_19981119_048_051.pdf",
+   "fitxer": "documents/ET-1998-91b82a.md",
+   "pagines": 4,
+   "paraules": 3236,
+   "sha256": "aec764925bbb5e9b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Bartomeu del Grau.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/73759"
+  }
+ ]
+}
