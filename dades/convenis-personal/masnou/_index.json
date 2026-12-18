@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08118",
+  "nom": "Masnou",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "http://www.elmasnou.cat",
+  "slug_portal": "elmasnou"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/elmasnou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-47f6fd",
+   "titol": "Ajuntament del Masnou, empleats públics",
+   "data": "2023-03-06",
+   "url": "https://cido.diba.cat/convenis_collectius/6169278",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2001-c13e1c",
+   "titol": "Ajuntament del Masnou, personal laboral",
+   "data": "2001-05-30",
+   "url": "https://cido.diba.cat/convenis_collectius/1794",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_09_19990920_DOGC_19990920_010_012.pdf",
+   "fitxer": "documents/CV-2001-c13e1c.md",
+   "pagines": 3,
+   "paraules": 4072,
+   "sha256": "56e14f5cca9d298f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
