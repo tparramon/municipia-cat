@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08252",
+  "nom": "Barberà del Vallès",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.bdv.cat",
+  "slug_portal": "barberadelvalles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2009-812bd8",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als contractes de serveis, de subministraments, a altres contractes administratius i als privats",
+   "data": "2009-09-02",
+   "url": "https://cido.diba.cat/contractacio/2331235",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_04_20090429_BOPB_20090429_018_018.pdf",
+   "fitxer": "documents/PC-2009-812bd8.md",
+   "pagines": 1,
+   "paraules": 1119,
+   "sha256": "69b041fd09c24302",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
