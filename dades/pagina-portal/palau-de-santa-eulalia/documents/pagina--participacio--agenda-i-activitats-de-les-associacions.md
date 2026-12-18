@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-07-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les activitats organitzades per les associacions es comuniquen a través:
 
@@ -20,5 +20,3 @@ Les activitats organitzades per les associacions es comuniquen a través:
 - I de l'apartat d'[Actualitat de la web municipal](https://palaudesantaeulalia.cat/actualitat/).
 
 També podeu consultar l'[Agenda Cultural de l'Alt Empordà](https://agendacultural.altemporda.cat/).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

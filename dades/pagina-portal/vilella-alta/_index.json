@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 343,
@@ -21,13 +21,13 @@
   "documents_text": 195,
   "sense_text": 102,
   "errors": 7,
-  "paraules": 1029444,
-  "actualitzat": "2026-12-17",
+  "paraules": 1029675,
+  "actualitzat": "2026-12-18",
   "seccions_amb_data": 29,
   "seccions_antigues": 3,
   "actualitzat_propi": "2016-08-04",
   "seccions_propies_amb_data": 1,
-  "actualitzat_extern": "2026-12-17",
+  "actualitzat_extern": "2026-12-18",
   "pagines_pdf": 1635
  },
  "documents": [
@@ -94,6 +94,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43173",
+   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "titol": "Convocatòries de sessions del Ple",
+   "data": "2025-06-20",
+   "font_ens": null,
+   "paraules": 275,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
   },
   {
    "classe": "pagina",
@@ -334,6 +350,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43173",
+   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "titol": "Ordenances fiscals",
+   "data": "2026-12-18",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 62,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -1361,6 +1393,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "43173",
+   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "titol": "Resultats de les convocatòries de personal",
+   "data": "2026-12-18",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 236,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "ine": "43173",
    "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
@@ -1694,6 +1742,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "ine": "43173",
+   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "titol": "Exercici dels drets relatius a la protecció de dades personals",
+   "data": "2024-01-09",
+   "font_ens": "Propi ens",
+   "paraules": 0,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -6357,70 +6421,6 @@
    "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=544210&idens=4317320002"
   },
   {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43173",
-   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "titol": "Convocatòries de sessions del Ple",
-   "data": "2025-06-20",
-   "font_ens": null,
-   "paraules": 262,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43173",
-   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "titol": "Ordenances fiscals",
-   "data": "2026-12-11",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 30,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "43173",
-   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "titol": "Resultats de les convocatòries de personal",
-   "data": "2026-12-12",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 50,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "ine": "43173",
-   "url": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "titol": "Exercici dels drets relatius a la protecció de dades personals",
-   "data": "2024-01-09",
-   "font_ens": "Propi ens",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--50fee8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -6453,5 +6453,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b4e8a.md"
   }
  ],
- "pendents": 36
+ "pendents": 242,
+ "en_curs": true
 }

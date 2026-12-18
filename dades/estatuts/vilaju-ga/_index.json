@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17223",
+  "nom": "Vilajuïga",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilajuiga.cat",
+  "slug_portal": "vilajuiga"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2010-21fab0",
+   "titol": "Estatuts de Vilajuïga d'Iniciatives Locals, SL",
+   "data": "2010-02-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100211/10036049.pdf&2a5a61a734aef486731fff01d9c722c10ad63c73e311ad0741d5fdc24c1f65b1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_02_20100211_10036049.pdf",
+   "fitxer": "documents/ET-2010-21fab0.md",
+   "pagines": 1,
+   "paraules": 105,
+   "sha256": "198b67d8c02cf5ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/340260"
+  },
+  {
+   "id": "ET-2009-db7462",
+   "titol": "Estatuts de Vilajuïga d'Iniciatives Locals, SL — Aprovació definitiva i creació d'un ens (BOPG 231)",
+   "data": "2009-12-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_050_052.pdf&696984e6d8b1298099bdc0a12886a0162223291d3c221f9ef198d92492bf1936",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091202_BOPG_20091202_050_052.pdf",
+   "fitxer": "documents/ET-2009-db7462.md",
+   "pagines": 3,
+   "paraules": 3240,
+   "sha256": "d5526e5dd02de563",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/340260"
+  },
+  {
+   "id": "ET-2009-b94ce8",
+   "titol": "Estatuts de Vilajuïga d'Iniciatives Locals, SL — Aprovació inicial i creació d'un ens (BOPG 183)",
+   "data": "2009-09-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090923/BOPG_20090923_048_048.pdf&daa78c8717afc021eb59cec76fdfecdc24f2df01310df8d325b3328333ac3c32",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_09_20090923_BOPG_20090923_048_048.pdf",
+   "fitxer": "documents/ET-2009-b94ce8.md",
+   "pagines": 1,
+   "paraules": 914,
+   "sha256": "0321845c8b59e276",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/340260"
+  }
+ ]
+}
