@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--880ef4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08101"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/810170005/2014/c34effff-f83f-41d9-8712-f31c90ec39c3/20140611082631.pdf"
+data: "2014"
+pdf: "https://media.seu-e.cat/acteca/810170005/2014/c34effff-f83f-41d9-8712-f31c90ec39c3/20140611082631.pdf"
+pagines: 2
+paraules: 233
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de L'Hospitalet Pàgina 1/2
+
+EXTRACTE DELS ACORDS APROVATS
+
+PLE 2014/6 Extraordinari i urgent del dia 10 de juny de 2014
+
+L'AJUNTAMENT PLE, EN SESSIÓ EXTRAORDINÀRIA l URGENT
+CELEBRADA EL DIA 10 DE JUNY DE 2014, VA ADOPTAR ELS ACORDS
+SEGUENTS:
+
+I. PART RESOLUTÒRIA.
+
+ALCALDIA-PRESIDÈNCIA
+
+1 U0104/51
+
+RATIFICAR LA URGÈNCIA DE LA CONVOCATÒRIA D'AQUESTA SESSIÓ.
+
+HISENDA l RECURSOS GENERALS
+
+2 U020206/839  C
+APROVACIÓ DE L'EXPEDIENT DE MODIFICACIÓ DE CRÈDIT 33, DEL
+PRESSUPOST DE L'AJUNTAMENT PER A L'EXERCICI 2014, CORRESPONENT A
+L'EXPEDIENT 110/2014, EN LA MODALITAT DE CRÈDIT EXTRAORDINARI.
+
+3 U020206/840 /N
+APROVACIÓ DE L'AMPLIACIÓ DEL PLA DE SANEJAMENT FINANCER 2012-2014
+D'AQUEST AJUNTAMENT DE L'HOSPITALET DE LLOBREGAT, A L'EXERCICI
+2015.
+
+4 U0204/41 S
+APROVACIÓ DE LA REESTRUCTURACIÓ DEL DEUTE MITJANÇANT UNA
+
+OPERACIÓ FINANCERA DE SUBSTITUCIÓ PER IMPORT 12.227.432,98'- €. AMB
+L'ENTITAT BANCO BILBAO VIZCAYA ARGENTARIA (BBVA).
+
+... (Continua
+
+<!-- pàgina 2 -->
+
+Ajuntament de L'Hospitalet Pàgina 2/2
+
+5 U020206/841 N
+
+APROVACIÓ DE LA DECISIÓ D'AQUEST AJUNTAMENT EN RELACIÓ A LES
+MODIFICACIONS DE LES CONDICIONS FINANCERES DELS PRÈSTECS
+FORMALITZATS EN LA PRIMERA FASE DEL MECANISME DE FINANÇAMENT PER
+AL PAGAMENT A PROVEIDORS DE LES ENTITATS LOCALS.
+
+L'Hospitalet de Llobregat, 10 de juny de 2014
+
+La Vicesecretària en funcions
+de Secretària General del Ple
+
+M. Teresà Redondo del Pozo
+

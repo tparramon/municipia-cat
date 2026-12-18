@@ -1,0 +1,50 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--632aba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/11249960/110121.pdf/c77ea25b-4686-4395-81bf-2bbc3649e91e"
+pdf: "https://www.seu-e.cat/documents/3017083/11249960/110121.pdf/c77ea25b-4686-4395-81bf-2bbc3649e91e"
+pagines: 1
+paraules: 306
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u><mark>ORDRE DEL DIA</mark></u>** 
+
+# **<mark>1.- APROVACIÓ ACTES ANTERIORS</mark>** 
+
+<mark>1.1. JGL2020/51 extraordinari amb urgència 30/12/2020</mark> 
+
+<mark>1.2. JGL2020/52 extraordinari amb urgència 30/12/2020</mark> 
+
+<mark>1.3. JGL2020/53 extraordinari amb urgència 30/12/2020</mark> 
+
+<mark>1.4. JGL2021/1 ordinari 04/01/2021</mark> 
+
+# **<mark>2.1. ÀREA ECOLOGIA URBANA I SEGURETAT – SEGURETAT</mark>** 
+
+2.1.1. ADJUDICACIÓ DEL CONTRACTE SUBMINISTRAMENT, SOTA LA MODALITAT DE RÈNTING, DE 3 VEHICLES (2 Tot Camí 4x2 amb mampara i 1 vehicle sense mampara), AMB DESTINACIÓ AL DEPARTAMENT DE LA POLICIA LOCAL, PER PROCEDIMENT OBERT. 
+
+# **<mark>2.2. ÀREA ECOLOGIA URBANA I SEGURETAT - MEDI AMBIENT</mark>** 
+
+2.2.1. PROPOSTA D’ADJUDICACIÓ DEL CONTRACTE MIXT D’OBRES DE MILLORA, MANTENIMENT I CONSERVACIÓ DELS PASSOS SOTERRATS I FONTS DEL MUNICIPI DE CALAFELL. 
+
+# **<mark>2.3. ÀREA TERRITORI, MOBILITAT I TRANSPORT – URBANISME</mark>** 
+
+2.3.1. PROPOSTA D’ADJUDICACIÓ DEL CONTRACTE DE LES OBRES DEL PROJECTE ZONA ATLETISME AL PARC DEL VILARENC, PER PROCEDIMENT OBERT. 
+
+2.3.2. PROPOSTA D’ADJUDICACIÓ DEL CONTRACTE MIXT PER A LA MILLORA DE LA MUSEÏTZACIÓ DEL RECINTE EMMURALLAT DEL CASTELL DE LA SANTA CREU (FASE 2), PER PROCEDIMENT OBERT, SUBJECTE A REGULACIÓ HARMONITZADA. 
+
+2.3.3. PROPOSTA APROVACIÓ DE LA CERTIFICACIÓ D’OBRES NÚM. 3 MES DE DESEMBRE OBRES DE RENOVACIÓ DE L’ENLLUMENAT DEL CASTELL 
+
+# **<mark>2.4. ÀREA PROMOCIÓ DE LA CIUTAT - PROMOCIÓ ECONÒMICA I OCUPACIÓ</mark>** 
+
+2.4.1. PROPOSTA A LA JUNTA DE GOVERN LOCAL L’ACCEPTACIÓ DE LA SUBVENCIÓ DEL SERVEI D’OCUPACIÓ DE CATALUNYA DINS DE LA CONVOCATÒRIA, PER A L'ANY 2020, PER A LA CONCESSIÓ DE SUBVENCIONS DE LA LÍNIA DONA I L'ACCIÓ COOR DEL PROGRAMA TREBALL I FORMACIÓ (SOC–TRFO DONA I COOR) 
+
+# **<mark>3.- PRECS I PREGUNTES</mark>**
+

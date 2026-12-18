@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1b7e8c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/9234571/jgl4304112019/b8dc3a46-686d-4a5e-a098-f84dbb67ef18"
+pdf: "https://www.seu-e.cat/documents/3017083/9234571/jgl4304112019/b8dc3a46-686d-4a5e-a098-f84dbb67ef18"
+pagines: 1
+paraules: 223
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u><mark>ORDRE DEL DIA</mark></u>** 
+
+# **<mark>1.-  APROVACIÓ ACTA</mark>** 
+
+<mark>1.1. JGL2019/43 ordinari 28/10/2019</mark> 
+
+# **<mark>2.1. ÀREA SERVEIS INTERNS - ADMINISTRACIÓ OBERTA</mark>** 
+
+2.1.1. RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER PELS DANYS I PERJUDICIS DERIVATS D’INFRACCIÓ LLEU DE CIRCULACIÓ A BARCELONA 
+
+# **<mark>2.2. ÀREA TERRITORI, MOBILITAT I TRANSPORT - URBANISME</mark>** 
+
+2.2.1. CERTIFICACIÓ D’OBRES NÚM. 2 ADEQUACIÓ DE LA COBERTA I LA SEGONA PLANTA DE L’EDIFICI DE L’AJUNTAMENT SITUAT A LA PL. CATALUNYA, 1 DE CALAFELL 
+
+# **<mark>2.3. ÀREA D'IGUALTAT I DRETS SOCIALS - FORMACIÓ</mark>** 
+
+2.3.1. PROPOSTA APROVACIÓ CONVENI DE COL·LABORACIÓ ENTRE L'AJUNTAMENT DE CALAFELL I L'EMPRESA 7 I TRIA PER A L'APROFITAMENT DE RECURSOS HUMANS PÚBLICS 
+
+2.3.2. PROPOSTA APROVACIÓ CONVENI ENTRE L'AJUNTAMENT I L'ENTITAT AMPA DE L'ESCOLA LA GINESTA DE SEGUR DE CALAFELL PER  A L'APROFITAMENT DE RECURSOS HUMANS PÚBLICS 
+
+**<mark>2.4. ÀREA PROMOCIÓ DE LA CIUTAT - TURISME</mark>** 
+
+2.4.1. PROPOSTA D'ACCEPTAR SUBVENCIÓ CONCEDIDA PER PART DEL PATRONAT DE TURISME DE LA DIPUTACIÓ DE TARRAGONA  A L'AJUNTAMENT DE CALAFELL PER A LA REALITZACIÓ DE PROGRAMES CONCRETS I ACTIVITATS DE PROMOCIÓ TURÍSTICA , D'IMPORT 2.500 EUROS. 
+
+# **<mark>3.- PRECS I PREGUNTES</mark>**
+

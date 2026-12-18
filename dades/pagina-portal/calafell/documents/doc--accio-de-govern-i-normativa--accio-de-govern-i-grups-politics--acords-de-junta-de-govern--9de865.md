@@ -1,0 +1,122 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9de865"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/13013003/071222/1fe25846-111b-4e12-b773-c411c62ae679"
+pdf: "https://www.seu-e.cat/documents/3017083/13013003/071222/1fe25846-111b-4e12-b773-c411c62ae679"
+pagines: 4
+paraules: 889
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET DE L'ALCALDIA DE LA JUNTA DE GOVERN LOCAL** 
+
+# Sessió de caràcter ordinari 
+
+|1a. CONVOCATÒRIA:|7 de desembre de 2022|A les 09:15 hores|
+|---|---|---|
+|2a. CONVOCATÒRIA:|7 de desembre de 2022|A les 10:15 hores|
+
+
+Em plau convidar-vos a la Sessió que se us notifica a la capçalera d'aquest document segons preveu l'article 8 del Reglament Orgànic Municipal. 
+
+En cas de no poder assistir-hi, li prego que manifesti mitjançant escrit, si s'escau, els motius que li ho impedeixen. 
+
+Els assumptes a tractar són els que figuren a l'ordre del dia que tot seguit reproduïm: 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+# **1.- APROVACIÓ ACTA ANTERIOR** 
+
+1.1. JGL2022/48 ordinari 28/11/2022 
+
+# **2.1. ÀREA SERVEIS INTERNS – PERSONAL** 
+
+2.1.1. PROPOSTA D’ACORD DE RECTIFICACIÓ D’UN ERROR MATERIAL DETECTAT A L’ACORD DE LA JUNTA DE GOVERN LOCAL DE DATA 26 DE SETEMBRE DE 2022, PEL QUAL S’APROVAVEN LES BASES COMUNES REGULADORES DELS PROCESSOS SELECTIUS PER A LA COBERTURA DEFINITIVA DE LES PLACES INCLOSES EN L’OFERTA PÚBLICA D’OCUPACIÓ DE L’ANY 2022 PER ESTABILITZACIÓ D’OCUPACIÓ TEMPORAL 
+
+# **2.2. ÀREA SERVEIS INTERNS - ADMINISTRACIÓ OBERTA** 
+
+2.2.1. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS MATERIALS (RP 31/20) 
+
+2.2.2. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS PERSONALS (RP 26/21) 
+
+
+|Per a descarregar una còpia d|'aquest document consulti la següent pàgina web|
+|---|---|
+|Codi Segur de Validació|26d274fa278143c9a6a8b685355515df001|
+|Url de validació|http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp|
+|Metadades|Classificador:Resolució  -|
+
+<!-- pàgina 2 -->
+
+2.2.3. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS MATERIALS (RP 28/21) 
+
+# **2.3. ÀREA TERRITORI, MOBILITAT I TRANSPORT – URBANISME** 
+
+2.3.1. PROPOSTA D’APROVACIÓ DE L’EXPEDIENT DE CONTRACTACIÓ I DELS PLECS DE CLÀUSULES ECONÒMIQUES ADMINISTRATIVES PARTICULARS I PLEC TÈCNIC QUE HAN DE REGIR LA CONTRACTACIÓ REFERENT A LES OBRES DERIVADES DE LES BASES TÈCNIQUES PER A LA REPARACIÓ DE LES CALÇADES I CLAVEGUERAM DE SEGUR DE CALAFELL, PER PROCEDIMENT OBERT, I INICI DE LA LICITACIÓ. 
+
+# **2.4. ÀREA TERRITORI, MOBILITAT I TRANSPORT - PROJECTES URBANS** 
+
+2.4.1. APROVACIÓ INICIAL DEL MODIFICAT PROJECTE DE MILLORA DE L’ACCESSIBILITAT A LA CIUTADELLA IBÈRICA DE CALAFELL 
+
+2.4.2. APROVACIÓ DE LA CERTIFICACIÓ D’OBRA NÚM. 3 DE LES OBRES D’UN CENTRE CÍVIC A VALLDEMAR 
+
+# **2.5. ÀREA TERRITORI, MOBILITAT I TRANSPORT - MOBILITAT I TRANSPORT** 
+
+2.5.1. PROPOSTA DE  RECTIFICACIÓ DE L’ACORD D’APROVACIÓ DE LA REVISIÓ DE PREUS DEL CONTRACTE PER LA PRESTACIÓ DEL SERVEI DE TRANSPORT URBÀ DE CALAFELL, DE L’ANY 2021. 
+
+# **2.6. ÀREA D'IGUALTAT I DRETS SOCIALS – IGUALTAT** 
+
+2.6.1. PROPOSTA DE CONCESSIÓ DE LES GRATIFICACIONS ATORGADES EN LA 2ª EDICIÓ DEL CERTAMEN “TENS 1 MINUT PER A LA IGUALTAT A CALAFELL?”-2022, ORGANITZAT PER L’ÀREA D’IGUALTAT I DRETS SOCIALS DE L’AJUNTAMENT DE CALAFELL. 
+
+# **2.7. ÀREA D'IGUALTAT I DRETS SOCIALS – FORMACIÓ** 
+
+2.7.1. PROPOSTA D'APROVAR LA LIQUIDACIÓ DEL CONTRACTE PROGRAMA DE GESTIÓ DEL SERVEI PÚBLIC DE LLARS D'INFANTS MUNICIPALS PEL PERÍODE COMPRÈS ENTRE GENER I AGOST DE 2022 
+
+# **2.8. ÀREA ECOLOGIA URBANA I SEGURETAT – SEGURETAT** 
+
+2.8.1. ENCOMANA DE PRESTACIÓ SERVEI DE GRUA MUNICIPAL DEL DEPARTAMENT DE POLICIA LOCAL 
+
+
+|Per a descarregar una còpia d|'aquest document consulti la següent pàgina web|
+|---|---|
+|Codi Segur de Validació|26d274fa278143c9a6a8b685355515df001|
+|Url de validació|http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp|
+|Metadades|Classificador:Resolució  -|
+
+<!-- pàgina 3 -->
+
+# **2.9. ÀREA ECOLOGIA URBANA I SEGURETAT - MEDI AMBIENT** 
+
+2.9.1. APROVACIÓ DE LA FACTURACIÓ DE RESIDUS D’ACORD AMB L’ADHESIÓ DE L’AJUNTAMENT DE CALAFELL AL CONVENI ENTRE ECOVIDRIO I L’AGÈNCIA DE RESIDUS DE CATALUNYA. 
+
+# **2.10. ÀREA D'IGUALTAT I DRETS SOCIALS - ACCIÓ SOCIAL** 
+
+2.10.1. PROPOSTA PER REQUERIR A SAREB EL PAGAMENT DE LA QUANTITAT DINERÀRIA ESTIPULADA EN EL CONVENI SIGNAT ENTRE AMBUDES PARTS, PER UN TOTAL DE 10.500 EUROS, PER LES DESPESES EN CONCEPTE D’ADEQUACIÓ DELS HABITATGES CEDITS PER A LLOGUER SOCIAL.. 
+
+# **2.11. ÀREA SERVEIS INTERNS - GESTIÓ PRESSUPOSTÀRIA I FINANCERA** 
+
+2.11.1. DONAR COMPTE DELS DECRETS NUMS. 264/22, 358/22, 956/22, 1269/22. 1422/22, 1885/22, 2251/22, 2804/22, 3252/22, 3523/22, 3985/22 i 4274/22, D'APROVACIÓ RELACIONS DE FACTURES. 
+
+# **2.13. ÀREA PROMOCIÓ DE LA CIUTAT - PROMOCIÓ ECONÒMICA I OCUPACIÓ** 
+
+2.13.1. DONAR COMPTE DEL DECRET D’ALCALDIA 2022/8260 AMB DATA 29 DE NOVEMBRE DE LA PROPOSTA DE L’ACCEPTACIÓ DE LA SOL·LICITUD PER A LA REALITZACIÓ D’ACCIONS DE FORMACIÓ D’OFERTA EN ÀREES PRIORITÀRIES ADREÇADES PRIORITÀRIAMENT A PERSONES TREBALLADORES DESOCUPADES QUE PROMOU EL SERVEI D’OCUPACIÓ DE CATALUNYA (SOCFOAP) 
+
+# **3.- PRECS I PREGUNTES** 
+
+L'Alcalde Ramon Ferré i Solé 
+
+El secretari accidental Pere Ferré Bundó 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 26d274fa278143c9a6a8b685355515df001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
+<!-- pàgina 4 -->
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 26d274fa278143c9a6a8b685355515df001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+

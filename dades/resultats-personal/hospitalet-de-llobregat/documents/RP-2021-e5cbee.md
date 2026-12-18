@@ -1,0 +1,344 @@
+---
+id: "RP-2021-e5cbee"
+tipus: "resultats-personal"
+municipi: "08101"
+titol: "8 places de Diplomat en Treball Social — Llista d'admesos i exclosos. Data de la prova (TA 0)"
+data: "2021-09-23"
+font:
+  url: "https://seuelectronica2.l-h.cat/siac/Publicacion_ver_doc.aspx?coddoc=SPE15I01CJ&id=338"
+  pdf: "https://seuelectronica2.l-h.cat/siac/Publicacion_ver_doc.aspx?coddoc=SPE15I01CJ&id=338"
+  format: "pdf"
+  finestra: null
+  pagines_text: 7
+  pagines: 7
+  sha256: "684d6bfd909d6188"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/8384820"
+---
+
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+CODI DE VERIFICACIÓ 262N034Y1C2K2H5W03KQ<br>PROCEDIMENT W220 Processos selectius de personal<br>EXPEDIENT NÚM. AJT/58029/2019 DOCUMENT NÚM.  663868/2021<br>ÀREA Equitat, Drets Socials i Recursos Humans<br>UNITAT Selecció i Provisió<br><!-- End of picture text -->
+
+**ANUNCI** 
+
+# **ANUNCI** 
+
+**Concurs - oposició per cobrir 8 places de Diplomat/da en Treball Social, subgrup A2, com a funcionaris/àries de carrera, de les places vacants a la plantilla de funcionaris/àries d'aquest Ajuntament per a l'Àrea d'Equitat, Drets Socials i Recursos Humans** 
+
+Per resolució de l’Àrea d’Equitat, Drets Socials i Recursos Humans núm. 662830/2021 , s’ha resolt: 
+
+**Primer.-** DECLARAR admesos/es per manifestar en la seva instància que reuneixen tots els requisits exigits a les bases de la convocatòria de referència i per haver transcorregut el termini atorgat de deu dies hàbils, comptats a partir de la publicació de la resolució al tauler d’anuncis de l’ajuntament, per fer esmenes i possibles reclamacions, els/les següents aspirants: 
+
+||Interessat/da|Expedient<br>personal|Català|
+|---|---|---|---|
+|1|ABADIA RUIZ, REBECA|AJT/21350/2021||
+|2|AGUILAR UTRERA, MELANIA|AJT/23168/2021||
+|3|AHMAD BADIAS, AHMAD|AJT/19793/2021||
+|4|ALBARRAN RUEDA, YOLANDA|AJT/21454/2021||
+|5|ALCALA SEGUEIRA, MARINA|AJT/22663/2021||
+|6|ALFONSO MUÑOZ, MARIA|AJT/23174/2021||
+|7|ALMELA MOLINS, ISABEL|AJT/22805/2021||
+|8|ALONSO OUBIÑA, MARIA|AJT/19328/2021||
+|9|ALVAREZ GARCIA, ADRIAN|AJT/22951/2021||
+|10|ANDREU REMOLA, LAURA|AJT/23024/2021||
+|11|ANGUITA GODINO, LOURDES|AJT/22826/2021||
+|12|ANTÓN CAYUELA, LAURA|AJT/21423/2021||
+|13|AOULAD TEIXIDO, SAIDA|AJT/23184/2021||
+|14|ARGELICH VALL, HELENA|AJT/22804/2021||
+|15|ARIÑO BADIA, GEMMA|AJT/21320/2021||
+|16|ARTEAGA DÍAZ,BEASLEY ROBERTA|AJT/22912/2021|*|
+
+
+1/7
+
+<!-- pàgina 2 -->
+
+|17|ASPERILLA CEREZA, NURIA|AJT/23179/2021|
+|---|---|---|
+|18|BADENAS CESPEDES, EVA|AJT/22822/2021<br>*|
+|19|<br>BADILLO COLL, MIREIA|AJT/21456/2021|
+|20|BAGUES RECIO, VANESSA|AJT/23028/2021|
+|21|BALAUX ALCAIDE, ANDREA|AJT/21402/2021|
+|22|BALMISA LEÓN, ARIADNA|AJT/21766/2021|
+|23|BAQUES MUNNE, AINA|AJT/21326/2021|
+|24|BARTOLOME PIÑOL, SERGI|AJT/21807/2021|
+|25|BESA ROIG, SANTI|AJT/22627/2021|
+|26|BLANCO ACEDO, SERGI|AJT/23030/2021|
+|27|BLANCO ORTEGA, JAVIER|AJT/22802/2021|
+|28|BLANCO RODRIGUEZ, SACRAMENTO|AJT/23162/2021|
+|29|BLASCO GALAVIS, MARIA CRISTINA|AJT/22800/2021|
+|30|BLASCO LINARES, ELISENDA|AJT/21359/2021|
+|31|BONDIA QUERO, MONTSERRAT|AJT/23150/2021|
+|32|BRASÓ GONZÁLEZ, MERITXELL|AJT/22658/2021|
+|33|BUENO BRAVO, ALICIA|AJT/22684/2021|
+|34|BUSQUIEL DELTELL, NATALIA|AJT/22927/2021|
+|35|CALABUIG MORENO, ALBA|AJT/23158/2021|
+|36|CALANDRIA ORTIZ, ELENA|AJT/22683/2021|
+|37|CALIZAYA BOCANEGRA, NICIDA|AJT/21443/2021|
+|38|CAMINAL AGÜERA, SANDRA|AJT/23157/2021|
+|39|CANALES ALBARRAN, VERONICA|AJT/21438/2021|
+|40|CANO PUERTA, CRISTINA BEATRIZ|AJT/21825/2021|
+|41|CAÑIZARES DEL REY, JORDI|AJT/21084/2021|
+|42|CAÑOTTE CORREA, YRIS KELLY<br>|AJT/21452/2021<br>*|
+|43|CAPELLA MONTILLA, MÓNICA|AJT/23061/2021|
+|44|CAPEROTE PANEQUE, MARIA CARMEN|AJT/21819/2021|
+|45|CARMONA VICENTE, LAURA|AJT/22870/2021|
+|46|CARO , NURIA|AJT/21081/2021|
+|47|CARO GAZAPO, CRISTINA|AJT/22947/2021|
+|48|CARRETERO GONZALVEZ, MONTSERRAT|AJT/21769/2021|
+|49|CARTISANO DUASO, ICARO|AJT/23052/2021|
+|50|CASTILLO DIEZ, MARIA IVANA|AJT/21357/2021|
+|51|CASTRO HUELAMO, SONIA<br>|AJT/21430/2021|
+|52|CATALÁN PARRA, JUDITH|AJT/22948/2021|
+|53|CEJUDO DIAZ, FRANCISCO|AJT/22956/2021|
+|54|CEPAS DIAZ, DANIEL<br>|AJT/22969/2021|
+|55|CERVELLÓ RAMON, MARTA<br>|AJT/23103/2021|
+|56|CERVIÑO BOUZAS, ROBERTO|AJT/23172/2021|
+|57|CHANGUE SOCAYA, ANGELICA DE LOS REYE|AJT/21849/2021|
+|58|CHETAT EL BAKALI, SAFAE|AJT/21809/2021|
+|59|CLAUDIO HIDALGO, MIRIAM|AJT/22624/2021|
+|60|<br>CLOT JIMÉNEZ, MIRIAM|AJT/23056/2021|
+|61|CORNET BURRULL, BERTA|AJT/21405/2021|
+|62|COSTA GUILLEN, FRANCESCA|AJT/22647/2021|
+|63|CRUCES CAÑIZARES, CRISTINA|AJT/21323/2021|
+|64|CUCURELLA OLSINA, LAURA|AJT/23075/2021|
+|65|DE LLOBET NAVARLAZ, ISABEL|AJT/23111/2021|
+|66|DEL RIO LUQUE, MARIA DOLORES|AJT/21806/2021|
+
+
+2/7
+
+<!-- pàgina 3 -->
+
+|67|DELGADO GONZALEZ, MARIA BELÉN|AJT/21822/2021|
+|---|---|---|
+|68|DIAZ PEREZ, MONICA|AJT/21390/2021|
+|69|DIEGUEZ GONZALEZ, MAR|AJT/21459/2021|
+|70|DIEZ PERDIGUERO, ISABEL|AJT/23171/2021|
+|71|DJEME JIMENEZ, ADELA|AJT/22928/2021|
+|72|DURAN SANCHEZ, NURIA|AJT/23104/2021|
+|73|ECHALECU ROCA, ALBERT|AJT/21096/2021|
+|74|ECIJA BERMEJO, ANA|AJT/21450/2021|
+|75|EGEA AGUSTI, TERESA|AJT/22801/2021|
+|76|ESCUDERO YELO, TATIANA|AJT/23164/2021|
+|77|FALOMIR BUXADE, PATRICIA|AJT/22673/2021|
+|78|FAUS ESTRELLA, SANTIAGO|AJT/23148/2021|
+|79|FERNANDEZ DE TERAN MORROS, HAIDEE|AJT/21447/2021|
+|80|FERNANDEZ TEJEA, EVA|AJT/22825/2021|
+|81|FERRE NAVARRO, ALICIA|AJT/23067/2021|
+|82|FLORES MONCLÚS, LAIA|AJT/22629/2021|
+|83|FLORES VAZQUEZ, IRENE|AJT/23037/2021|
+|84|GARCIA BOY, LINA|AJT/21796/2021|
+|85|GARCÍA CUNILL, LAURA|AJT/21391/2021|
+|86|GARCIA DELGADO, RAQUEL|AJT/22637/2021|
+|87|GARCIA MARGARIT, GEMMA|AJT/23082/2021|
+|88|GARCIA SERRANO, MARIA DE LA INMACULADA|AJT/22641/2021|
+|89|GETINO CAÑAS, IGNACIO FERNANDO|AJT/21079/2021|
+|90|GIL BERMUDEZ, PAOLA ANDREA|AJT/22638/2021|
+|91|GIL RICO, MARIA|AJT/23066/2021|
+|92|GIMENEZ BADIA, JOAN MARC|AJT/23176/2021|
+|93|GIMENO FRESNO, SILVIA<br>|AJT/22685/2021|
+|94|GÓMEZ CARRERAS, TERESA|AJT/21457/2021|
+|95|GOMEZ DE CADIZ MARTOS, RAQUEL|AJT/23084/2021|
+|96|GOMEZ ROMERO, NATALIA|AJT/23078/2021|
+|97|GONZÁLEZ BERMEJO, JUDITH|AJT/21076/2021|
+|98|GONZALEZ LUMBRERAS, MONTSERRAT|AJT/21824/2021|
+|99|GONZALEZ SILVA, LAURA|AJT/23021/2021|
+|100|GONZALVEZ CARRERAS, MARIA NEUS|AJT/21820/2021|
+|101|GORRIZ LOZANO, LAURA|AJT/23100/2021|
+|102 <br>|GUERRERO TORO, RAQUEL<br>|AJT/22680/2021|
+|103|GUILLÉN BACHS, LAIA|AJT/22954/2021|
+|104|GUTIERREZ HERNANDEZ, CRISTINA|AJT/22678/2021|
+|105|GUTIERREZ KORTABARRIA, IRAITZ|AJT/23108/2021<br>*|
+|106 <br>|HANAN IHSANE, ASSIA<br>|AJT/21419/2021|
+|107|HERNÀNDEZ DÍAZ, ALBA|AJT/21445/2021|
+|108|HERNANDEZ PENALBA, CORAL|AJT/21771/2021|
+|109|HERNANDEZ RAMBLA, CESAR|AJT/22878/2021|
+|110|HIDALGO FERNANDEZ, PAULA|AJT/22932/2021|
+|111|HITOS PÉREZ, SARA|AJT/22815/2021|
+|112|HOMEDES RABOSO, ESTHER|AJT/22939/2021|
+|113|HURTADO CABRAL, MARIA ROSARIO|AJT/23092/2021|
+|114 <br>|JIMENEZ CHACON, SONIA<br>|AJT/21397/2021|
+|115|JIMÉNEZ HERNÁNDEZ, ANA BELÉN|AJT/21404/2021|
+|116|JORGE CID, LAURA|AJT/22936/2021|
+
+
+3/7
+
+<!-- pàgina 4 -->
+
+|117|JUNYET ROSA, KARLA|AJT/22906/2021|
+|---|---|---|
+|118|LACARTA MOLINERO, AIDA|AJT/23177/2021|
+|119|<br> LEAL SEGOVIA, ALBA|AJT/21077/2021|
+|120|LERA SOETENS, MARIA CRUZ|AJT/23071/2021|
+|121|LINERO CASTRO, ALICIA|AJT/23178/2021|
+|122|LLANGOSTERA SANCHEZ, CRISTINA|AJT/22871/2021|
+|123|LLOPIS ROMEA, RAQUEL|AJT/23180/2021|
+|124|LLURBA CAMA, MARIALBA|AJT/21782/2021|
+|125|LOPEZ ALGAS, MARTA|AJT/21393/2021|
+|126|LÓPEZ IBÁÑEZ, BEATRIZ|AJT/23149/2021|
+|127|LÓPEZ MIGUEL, ALBA|AJT/23045/2021|
+|128|LÓPEZ VILLANUEVA, ANDREA|AJT/22821/2021|
+|129|LUNA ANTUNEZ, ANA CRISTINA|AJT/23159/2021|
+|130|MANEUS MANEUS, CARMEN|AJT/23105/2021|
+|131|MANJON PLAZA, IVAN|AJT/21408/2021|
+|132|MANUEL VAZQUEZ, LAURA|AJT/22817/2021|
+|133|MANZANO GIBERNET, POL|AJT/21810/2021|
+|134|MARTIN HERMOSO, NADIA|AJT/22931/2021|
+|135|MARTIN, LARA|AJT/21800/2021|
+|136|MARTINEZ CASTILLO, AMANDA|AJT/22812/2021|
+|137|MARTÍNEZ FERNÁNDEZ, PAULA|AJT/21814/2021|
+|138|MARTINEZ LEDESMA, JOSEFA|AJT/22914/2021|
+|139|MARTINEZ MONTSERRAT, ANNA MARIA|AJT/22634/2021|
+|140|MARTINEZ MORA, NEREA|AJT/23048/2021|
+|141|MARTINEZ PEREZ, LAURA|AJT/22653/2021|
+|142|MARTINEZ SERRET, MONTSERRAT|AJT/23151/2021|
+|143|MARTINEZ TORRENTE, ALEJANDRA|AJT/21394/2021|
+|144|MARTINEZ VARDE, MARCELA|AJT/23154/2021|
+|145|MARTORELL VELEZ, PATRICIA|AJT/22816/2021|
+|146|MARZAL MARTINEZ, CAROLINA|AJT/22820/2021|
+|147|MATAMOROS PAREJA, CHANTAL|AJT/21451/2021|
+|148|MATAS CHAMORRO, MARIA SANDRA|AJT/23186/2021|
+|149|MELGAR CRUZ, LUCIA|AJT/21843/2021|
+|150|MIRALLES PEREZ, LIDIA|AJT/21845/2021|
+|151|MIRÓ ALARCON, IRIS|AJT/22797/2021|
+|152|MOLINA DELGADO, BEATRIZ|AJT/21353/2021|
+|153|MOLINA RUEDA, ALICIA|AJT/23098/2021|
+|154|MOLINA RUEDA , DAVID|AJT/22952/2021|
+|155|MORENO CEPAS, M DOLORES|AJT/21808/2021|
+|156|MORENO GOMEZ, ESTER|AJT/21774/2021|
+|157|MORENO MIESES, LOILDA IDA BEN|AJT/22671/2021|
+|158|MORUNO SÁNCHEZ, LORENA|AJT/23161/2021|
+|159|MUÑOZ DELGADO, JESUS|AJT/22635/2021<br>*|
+|160|<br> NARVAEZ AGUILAR, EVA|AJT/23063/2021|
+|161|NAVARRO MORALES, ESTHER|AJT/22803/2021|
+|162|NAVARRO POZO, ALBERTO|AJT/21791/2021|
+|163|NOGUEIRA GARRETA, CLAUDIA|AJT/23047/2021|
+|164|NÚÑEZ VILLAGRASA, ALBA ROCÍO|AJT/22642/2021|
+|165|OLIVA MACIAS, ERIC|AJT/23091/2021|
+|166|ORELLANA CONDEMINAS, MARIA DE LAS MERCEDES|AJT/22660/2021|
+
+
+4/7
+
+<!-- pàgina 5 -->
+
+|167 <br>|ORFILA GARZON, IRENE<br>|AJT/23070/2021|
+|---|---|---|
+|168|PAJARES PÉREZ, RAQUEL|AJT/21844/2021|
+|169|<br> PEDRERA ALVAREZ, PATRICIA|AJT/21441/2021|
+|170|PEMAN TOLEDO, VIRGINIA|AJT/21414/2021|
+|171|PENA LOPEZ, MIRIAM|AJT/22967/2021|
+|172|PENIRCOLA CEBRIAN, CLAUDIA|AJT/21848/2021|
+|173|PEÑA CALVET, MONTSERRAT|AJT/22950/2021|
+|174|PEÑA FERRER, CRISTINA|AJT/22872/2021|
+|175|PERALTA FERNANDEZ SHEILA|AJT/21421/2021|
+|176|PEREIRA HARO, LLIA|AJT/21092/2021|
+|177|PEREZ DOMINGUEZ, ALBA|AJT/22909/2021|
+|178|PÉREZ MULA, JESSICA|AJT/23057/2021|
+|179|PEREZ PEREZ, MERCEDES|AJT/21790/2021<br>*|
+|180|PÉREZ SÁNCHEZ, SARA|AJT/21765/2021|
+|181|PEREZ VEREAS, LETICIA|AJT/22806/2021|
+|182|PICAS ASMARATS, ALICIA|AJT/21798/2021|
+|183|PLAZA MARÍN, RAQUEL|AJT/23058/2021<br>*|
+|184|PORTE PUY, NURIA|AJT/21383/2021|
+|185|QUESADA VILANOVA, MÓNICA|AJT/23125/2021|
+|186|RAJA DIAZ, SHAINA ARIF|AJT/21071/2021|
+|187|RAMONEDA ANTON, JUDITH|AJT/21352/2021|
+|188|RAMOS PEÑA, SILVIA|AJT/22626/2021|
+|189|RAYO LORITE, VICTOR|AJT/23102/2021|
+|190|REY CARDONA, MERITXELL|AJT/23109/2021|
+|191|RIOJA RUIZ, ALEXIA|AJT/21440/2021|
+|192|RIOS RUIZ, EVA|AJT/21409/2021|
+|193|ROBLES WONG, MARIA NATALIA|AJT/22681/2021<br>*|
+|194 <br>|RODRIGUEZ GARCIA, MARIA DOLORES<br>|AJT/23062/2021<br>*|
+|195|RODRÍGUEZ GÓMEZ, ELEONOR|AJT/21460/2021<br>*|
+|196|RODRIGUEZ JOAQUINA, MANUELA|AJT/22955/2021|
+|197|ROIG POLONIO, ZOE|AJT/21435/2021|
+|198|ROMAN ROLDAN, JUAN|AJT/23182/2021|
+|199|ROMERO GONZALEZ, LORENA|AJT/23146/2021|
+|200|ROVIRA PUIG, NURIA|AJT/21817/2021|
+|201|RUIZ HERRERA, LAIA|AJT/23166/2021|
+|202 <br>|RUIZ MENDOZA, ELENA<br>|AJT/23074/2021|
+|203|RUZ MARTÍNEZ, MARGARITA|AJT/22645/2021|
+|204|SABBANI ZAITOUNI, HANAN|AJT/22960/2021|
+|205 <br>|SAENZ MUÑOZ, M PILAR<br>|AJT/22943/2021|
+|206|SÁNCHEZ LÓPEZ TERCERO, MARÍA|AJT/22922/2021|
+|207|SANCHEZ MARTIN, JESSICA|AJT/22682/2021|
+|208|SÁNCHEZ NOGALES, EVA|AJT/19775/2021|
+|209|SANCHEZ RUBIALES, M ANTONIA|AJT/23088/2021|
+|210|<br> SANGLAS GARCIA, CARME|AJT/22651/2021|
+|211|SEMBER ROSSI, LISANDRO ABEL|AJT/21073/2021|
+|212|SIMON COBO, MARTA|AJT/23163/2021|
+|213|TEJADA AGUILAR, DEBORA|AJT/23090/2021|
+|214|TORRES BORRULL, JAUME|AJT/22823/2021|
+|215|TOSSES LAGARRIGA, MARINA|AJT/23143/2021|
+|216|UCEDA MARTIN, MARTA|AJT/22619/2021|
+
+
+5/7
+
+<!-- pàgina 6 -->
+
+|217|URGELL MULLOR, SARA|AJT/23040/2021|
+|---|---|---|
+|218|VALENCIA VALENCIA, CRISTINA|AJT/22798/2021|
+|219|VALVERDE MARTINEZ, TAMARA|AJT/22676/2021|
+|220|VARGAS GUZMÁN, LORENA|AJT/21428/2021|
+|221|VELEZ LUNA,JULIANA|AJT/19323/2021|
+|222|VENTURA TORRAS, MARTA|AJT/22910/2021|
+|223|VERA ACEITUNO, ANGELA MARIA|AJT/22622/2021|
+|224|VERDAGUER RIBAS, CLARA|AJT/22877/2021|
+|225|VIDELA ROMERO, YAMIN ELIANA|AJT/21815/2021|
+|226|VIZCAINO OLIVE, PAULA|AJT/21436/2021|
+|227|VIZCARRO GONZÁLEZ, MARINA|AJT/23152/2021|
+|228|YÁÑEZ DOMINGO, ANA REBECA|AJT/21432/2021|
+|229|YARKY TENLLADO, THAIS|AJT/22810/2021|
+|230|YEPES BESOLI, NURIA|AJT/22632/2021|
+|231|YERO BELTRAN, NURYS ALINA|AJT/22818/2021<br>*|
+|232|YUSTA WOLGESCHAFFEN, MONICA|AJT/21378/2021|
+|233|ZAPATA MARCOS,LORENA|AJT/21799/2021|
+
+
+(*) Els/les aspirants marcats/des amb un asterisc a la columna “català” caldrà que aportin la certificació de **nivell de suficiència C1 de llengua catalana** exigida a les bases de la convocatòria, fins a un màxim de **5 dies abans de la realització de la prova de nivell** corresponent, esmentant el seu número d’expedient personal indicat en aquest anunci. En cas que no ho aportin, seran convocats/des a la realització de la prova de nivell corresponent. 
+
+**Segon.-** CONVOCAR els/les aspirants admesos/es definitius/ves a la realització de **l’exercici teòric** que tindrà lloc el dia **14 d’octubre 2021 a les 9:00 hores, a les instal·lacions de La Farga, situada al carrer Girona 8, d’aquesta ciutat, havent de comparèixer amb el corresponent D.N.I., document oficial equivalent amb fotografia o passaport, i portar bolígraf.** 
+
+L’exercici teòric consistirà en contestar diverses preguntes tipus test relacionades amb el temari (comú i específic) que figura a l'annex I d'aquesta convocatòria. Aquest exercici es valorarà de 0 a 20 punts i serà necessari obtenir com a mínim 10 punts per superar aquesta prova 
+
+**Els/les aspirants que hagin aportat certificats d’adequació a proves en cas de diversitat funcional (Certificat EVO) emesos amb ocasió d’aquesta convocatòria, hauran de comunicar-ho a la porta d’entrada a un membre de la organització. Degut a la situació sanitària actual serà obligatori portar mascaretes de protecció** 
+
+**quirúrgiques o FFP2 (no es podrà accedir amb altres tipus de mascaretes) i mantenir la distancia social de seguretat, així com complir les mesures de seguretat obligatòries.** 
+
+**Així mateix, s’informa que es realitzarà un control de temperatura a l’entrada. Les** 
+
+**persones amb una temperatura superior a 37,3 ºC o si presenten símptomes compatibles amb COVID-19, o si han sigut diagnosticats/des o conviuen amb una persona diagnosticada de COVID-19, no podran accedir al recinte.** 
+
+6/7
+
+<!-- pàgina 7 -->
+
+**Tercer.-** PUBLICAR aquests acords a la Seu Electrònica d’aquest Ajuntament. 
+
+Contra aquest acte de tràmit qualificat, de conformitat amb l'article 112.1 de la Llei 39/2015, d’1 d’octubre, del Procediment administratiu comú de les administracions públiques, es podrà interposar, de manera optativa i no simultània, un dels recursos següents: 
+
+Recurs potestatiu de reposició: davant el mateix òrgan que l’ha dictat, en el termini d’un mes, comptat de l’endemà a la seva notificació. El termini màxim per a la resolució 
+
+d’aquest recurs és d’un més des de la seva interposició, transcorregut el qual sense que 
+
+s’hagi rebut notificació de la seva resolució expressa, s’entendrà desestimat per silenci administratiu. Contra la desestimació presumpta es podrà interposar, en el termini de sis mesos a partir de l’endemà a aquell en què s’entengui desestimat per silenci administratiu, recurs contenciós administratiu davant els jutjats contenciosos administratius de Barcelona (arts. 123 i 124 de la Llei 39/2015, d’1 d’octubre del procediment administratiu comú de les administracions públiques i 46 de la Llei 29/1998, 
+
+de 13 de juliol, reguladora de la Jurisdicció contenciós administrativa). 
+
+Recurs contenciós administratiu: directament, davant els jutjats contenciosos administratius de la província de Barcelona, en el termini de dos mesos a partir de l’endemà a la seva notificació, en la forma i amb els requisits establerts a la Llei 29/1998, 
+
+de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. Tot això, sense perjudici de la interposició de qualsevol altre recurs o de l’exercici de qualsevol acció que es considerin adients. 
+
+Tot això, sense perjudici de la interposició de qualsevol altre recurs o de l’exercici de qualsevol acció que es considerin adients. 
+
+(Decret 4465, de 22 de maig)Signat digitalment per: La cap del Servei de Planificació i *Nota: la data de la signatura es correspon amb la data de publicació d’aquest anunci.Desenvolupament dels RH Margarida Rodríguez Lleonart 23-09-2021 18:17 
+
+7/7
