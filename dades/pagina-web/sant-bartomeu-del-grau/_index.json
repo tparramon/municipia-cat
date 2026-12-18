@@ -15,6 +15,22 @@
    {
     "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
     "url": "https://www.sbg.cat/ajuntament/normativa/urbanisme"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+    "url": "https://www.sbg.cat/ajuntament/alcaldia"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.sbg.cat/ajuntament/ple-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.sbg.cat/ajuntament/normativa/normativa-ordenances-generals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.sbg.cat/ajuntament/normativa/ordenances-fiscals/ordenances-fiscals.html"
    }
   ]
  },
@@ -113,8 +129,11 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.sbg.cat/media/repository/documents_oficials/normativa_urbanistica/planols_ordenacio.pdf (https://www.sbg.cat/media/repository/documents_oficials/normativa_urbanistica/planols_ordenacio.pdf: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmpkpvkjqxx/p.png', 'stdout', '-l', 'cat', '--p)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.sbg.cat/media/repository/documents_oficials/normativa_urbanistica/planols_ordenacio.pdf (https://www.sbg.cat/media/repository/documents_oficials/normativa_urbanistica/planols_ordenacio.pdf: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmppqo6ms80/p.png', 'stdout', '-l', 'cat', '--p)"
   }
  ],
- "pendents": 0
+ "pendents": 0,
+ "avisos": [
+  "https://www.sbg.cat/ajuntament/alcaldia: RuntimeError: No s'ha pogut llegir https://www.sbg.cat/ajuntament/alcaldia: HTTP Error 404: Not Found"
+ ]
 }
