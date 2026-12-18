@@ -1,0 +1,534 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5fed55"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08252"
+titol: "Ple núm. 8 (12.06.2024)"
+url: "https://seu-e.cat/documents/28543/17068818/8+Llistat+decrets+12-06_2024_anonimitzat.pdf/cf278d54-1aa2-48f5-a630-2adf38ca79ef"
+data: "2024"
+pdf: "https://seu-e.cat/documents/28543/17068818/8+Llistat+decrets+12-06_2024_anonimitzat.pdf/cf278d54-1aa2-48f5-a630-2adf38ca79ef"
+pagines: 13
+paraules: 7117
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+# **Resolucions d'alcaldia presidència (annex 1)** 
+
+|Número Decret|Data Decret|Expedient|Extracte|
+|---|---|---|---|
+|2024LLDC001365|16/05/2024|UOSD240009|ORDRE NETEJA NAUS|
+|2024LLDC001366|17/05/2024|RHSP24034|PR24001 - Llista provisional de persones admeses i/o<br>excloses|
+|2024LLDC001367|17/05/2024|RHSP22149|EFCO2211 - Llista provisional de persones admeses i/o<br>excloses<br>|
+|2024LLDC001368|17/05/2024|UAOP240061|ATORGAMENT LLICÈNCIA D’OCUPACIÓ TEMPORAL<br>DE LA VIA PÚBLICA<br>|
+|2024LLDC001369|17/05/2024|UAOP240118|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001370|17/05/2024|UAOP240107|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001371|17/05/2024|UAOP230269|UAOP230269 - LEGALITZACIÓ DE LA LLICÈNCIA D'ÚS<br>COMÚ ESPECIAL D'OCUPACIÓ TEMPORAL DE LA<br>VIA PÚBLICA|
+|2024LLDC001372|17/05/2024|UAOP240058|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001373|17/05/2024|UAOP240060|LEGALITZACIÓ I ATORGAMENT LLICÈNCIA D'ÚS<br>COMÚ ESPECIAL D'OCUPACIÓ TEMPORAL DE LA<br>VIA PÚBLICA<br>|
+|2024LLDC001374|17/05/2024|UAOP240063|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001375|17/05/2024|UAOP230341|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA<br>|
+|2024LLDC001376|17/05/2024|UAOP230318|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA<br>|
+|2024LLDC001377|17/05/2024|UAOP230328|LEGALITZACIÓ DE LA LLICÈNCIA D'ÚS COMÚ<br>ESPECIAL D'OCUPACIÓ TEMPORAL DE LA VIA<br>PÚBLICA|
+|2024LLDC001378|17/05/2024|UAOP230324|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001379|17/05/2024|2024N509000005|Danys a  la via pública causats per l'accident de cotxe a<br>dia 27/12/21 al carrer Alsina 6 , causant danys a un arbre<br>i a una pilona. La reparació dels danys ha tingut un cost<br>de 757,81€.  Atestat de policia de referència 239/21.|
+|2024LLDC001380|17/05/2024|TRVA2024/09|<br>Recaptació venda entrades Teatre Municipal<br>Cooperativa (TMC) Abril 2024.|
+|2024LLDC001381|17/05/2024|PHRE230007|PHRE230007 - Resolució sol·licituds inscripció padronal<br>sense justificació d'habitatge|
+|2024LLDC001382|17/05/2024|N774240053|Adjudicació contracte menor, de caràcter privat, del<br>servei de representació de l’espectacle "De Perras y<br>Criadas".|
+|2024LLDC001383|17/05/2024|N774240054 I 55|Adjudicacions de dos contractes menors, de caràcter<br>privat, de serveis de representació d’espectacles "Peix<br>fregit"  i “Ultramar” en la 4ª cantada d’Havaneres de<br>Barberà del Vallès.|
+|2024LLDC001384|17/05/2024|N774240041|Adjudicació de la contractació menor dels serveis de<br>remodelació de l’actual logotip de l’Ajuntament de<br>Barberà del Vallès i l’actualització del manual de la|
+
+
+pàg. **1** de **13** 
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 2 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001385|19/05/2024|PHRE230018|imatge corporativa<br>PHRE230018 - Resolució sol·licituds inscripció padronal<br>sense justificació d'habitatge|
+|---|---|---|---|
+|2024LLDC001386|19/05/2024|PHRE190029|<br>PHRE190029 - Resolució sol·licituds inscripció padronal<br>sense justificació d'habitatge|
+|2024LLDC001387|19/05/2024|2024X505000001|PHCA230003 - Caducitat d'inscripció padronal de les<br>persones estrangeres no comunitàries o assimilades<br>sense autorització de residència de llarga durada període<br>de 01/07/2023 al 30/09/2023|
+|2024LLDC001388|19/05/2024|2024N723003589|APROVACIÓ DE FACTURES "O" CONVIVENCIA,<br>COMUNICACIÓ, OAC I NOVES TECNOLOGIES|
+|2024LLDC001389|21/05/2024|2024N723003597|Aprovació de factures. O. Certificació 1. OBRES PER A<br>LA REFORMA I AMPLIACIÓ DEL MAGATZEM DE LES<br>BRIGADES MUNICIPALS DE L'AJUNTAMENT DE<br>BARBERÀ DEL VALLÈS|
+|2024LLDC001390|21/05/2024|2024N723003595|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001391|21/05/2024|2024N723003594|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001392|21/05/2024|2024N723003540|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001393|21/05/2024|2024N723003539|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001394|21/05/2024|2024N723003618|Aprovació de factures. ADO. Territori i medi ambient|
+|2024LLDC001395|21/05/2024|2024N723003542|Aprovació de factures. ADO. Territori i medi ambient|
+|2024LLDC001396|21/05/2024|<br>2024N723003683|<br>Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001397|21/05/2024|2024N723003682|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001398|21/05/2024|2024N723003659|Aprovació de factures. O. Abonaments. territori i medi<br>ambient|
+|2024LLDC001399|21/05/2024|2024N723003646|APROVACIÓ DE FACTURES"DO"SSTT|
+|2024LLDC001400|21/05/2024|2024N723003658<br>|Aprovació de factures. O. Territori i medi ambient<br>|
+|2024LLDC001401|21/05/2024|2024N723003550|AMPLIACIÓ DE LA CAPACITAT DE LA BASSA DE<br>BOMBAMENT DEL POLÍGON INDUSTRIAL DE CAN<br>SALVATELLA (EBAR) 2ªCERTIFICACIÓ|
+|2024LLDC001402|21/05/2024|2024N723003544|<br>Aprovació de factures. O. Certificació 13. OBRES DE<br>REURBANITZACIÓ DELS CARRERS VERGE DE<br>L´ASSUMPCIÓ, MANUEL DE FALLA I ESCULTOR<br>LLIMONA DEL MUNICIPI DE BARBERÀ DEL VALLÈS|
+|2024LLDC001403|21/05/2024|2024N723003656|Aprovació de factures. Certificació 4. PROJECTE<br>EXECUTIU DEL PASSATGE DE CONNECTIVITAT PER<br>A VIANANTS I BICICLETES ENTRE EL NUCLI URBA<br>DE BARBERA DEL VALLES I EL SECTOR<br>BARICENTRO A TRAVES DEL NUS DEL VALLES.|
+|2024LLDC001404|21/05/2024|UAOP240119|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001405|21/05/2024|UAOP240116|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001406|21/05/2024|2024X922AI034|<br>INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24025461|
+|2024LLDC001407|22/05/2024|2024N723003541|Aprovació de factures. ADO. Compres|
+|2024LLDC001408|22/05/2024|2024N723003647|APROVACIÓ DE FACTURES "O" POL.EQUITAT DE<br>GÈNERE|
+|2024LLDC001409|22/05/2024|N774220017|Pròrroga per a la prestació del servei d'espectacles de<br>focs artificials per a la Festa Major del municipi de<br>Barberà del Vallès.|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 3 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001410<br>|22/05/2024<br>|RHSP24056<br>|NOMENAMENT FUNCIONARIS/ES DE CARRERA<br>|
+|---|---|---|---|
+|2024LLDC001411|22/05/2024|UAOP240091|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001412|22/05/2024|UAOV240004|SOL·LICITUD LLICÈNCIA CONSTRUCCIÓ GUAL<br>PARTICULAR<br>|
+|2024LLDC001413|22/05/2024|UAOV230023|ATORGAMENT LLICÈNCIA DE GUAL PARTICULAR<br>|
+|2024LLDC001414|22/05/2024|UAOV230024|UAOV230024 SOL·LICITUD LLICÈNCIA<br>CONSTRUCCIÓ I ÚS DE GUAL<br>|
+|2024LLDC001415|22/05/2024|UAOV240007|UAOV240007 SOL·LICITUD LLICÈNCIA DE GUAL<br>PARTICULAR<br>|
+|2024LLDC001416|22/05/2024|UAOV230031|UAOV230031 SOL·LICITUD LLICÈNCIA<br>CONSTRUCCIÓ I ÚS DE GUAL|
+|2024LLDC001417|22/05/2024|UAOV230025|UAOV230025 SOL·LICITUD LLICÈNCIA<br>CONSTRUCCIÓ GUAL PARTICULAR<br>|
+|2024LLDC001418|22/05/2024|RHSA24021|DIMISSIÓ DE CONTRACTE LABORAL TEMPORAL<br>|
+|2024LLDC001419|22/05/2024|RHTT24044|AUTORITZACIÓ DE LA PRESTACIÓ DE SERVEIS EN<br>MODALITAT DE TELETREBALL|
+|2024LLDC001420|22/05/2024|N774240012|Inici de tràmits de la contractació del servei de suport<br>auxiliar de monitoratge per a l’atenció a la diversitat<br>durant els casals de vacances d’estiu organitzats per les<br>AMPA/AFA i pels grups d’espai del municipi de Barberà<br>del Vallès.|
+|2024LLDC001421<br>|22/05/2024<br>|2024N723003637<br>|Aprovació de factures_ADO_Cultura<br>|
+|2024LLDC001422|22/05/2024|2024N723003546<br>|Aprovació de factures. ADO. Noves tecnologies. OAC<br>|
+|2024LLDC001423|22/05/2024|2024N704000014|MODIFICACIÓ DE CRÈDIT NÚM. 09/2024 PER<br>TRANSFERÈNCIES DE CRÈDIT ENTRE APLICACIONS<br>DE LA MATEIXA ÀREA DE DESPESA|
+|2024LLDC001424|22/05/2024|ADCC-U049-<br>X518240003<br>|Aprovar la proposta d'informe d'arrelament social a<br>Catalunya<br>|
+|2024LLDC001425|22/05/2024|2024N704000013|MODIFICACIÓ DE CRÈDIT NÚM. 8/2024 PER<br>TRANSFERÈNCIES DE CRÈDIT ENTRE APLICACIONS<br>DE LA MATEIXA ÀREA DE DESPESA|
+|2024LLDC001426|22/05/2024|TRVA2024/02<br>|Recaptació Policia local Abril 2024<br>|
+|2024LLDC001427|22/05/2024|2024N339000003|INSCRIPCIÓ REGISTRE D'ENTITATS MUNICIPAL|
+|2024LLDC001428|22/05/2024|2024N723003622<br>|Aprovació de factures. ADO. Recursos humans<br>|
+|2024LLDC001429|22/05/2024|2024N723003592|APROVACIÓ DE FACTURES "O" EDUCACIÓ,<br>PROT.CIVIL, OF.DRET HABITATGE, SOCIAL, POLICIA<br>I SALUT|
+|2024LLDC001430|22/05/2024|2024N723003548|Aprovació de factures. O. Educació|
+|2024LLDC001431|22/05/2024|2024N723003644|Aprovació de factures. O. Esports|
+|2024LLDC001432|22/05/2024|2024N723003543|Aprovació de factures. ADO. Oficina del dret a<br>l'habitatge. Serveis socials. Policia. Educació|
+|2024LLDC001433|22/05/2024|U130-U006-<br>SPGE240003|Finalització de l'actuació subsidiaria del reallotjament i<br>emmagatzematge provisional derivada d l'aprovació del<br>decret d'Alcaldia de Data 26 de juliol de 2021.|
+|2024LLDC001434|22/05/2024|U130-U006-<br>SPGE240004|<br>Aprovació finalització de l'actuació subsidiària del<br>reallotjament provisional derivada de l'aprovació del<br>decret d'alcaldia núm. 2021LLDC002230, de data 26 de<br>juliol de 2021|
+|2024LLDC001435|22/05/2024|RHTT24047|<br>AUTORITZACIÓ DE LA PRESTACIÓ DE SERVEIS EN<br>MODALITAT DE TELETREBALL|
+|2024LLDC001436|22/05/2024|RHSP24033|BP24002 - Llista provisional de persones admeses i/o<br>excloses|
+|2024LLDC001437|22/05/2024|RHSP24058|NOMENAMENT FUNCIONÀRIA INTERINA|
+|2024LLDC001438|22/05/2024|ADCC-U007-|Control sanitari en establiment: inspecció de|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 4 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|||X231240006<br>|comprovació<br>|
+|---|---|---|---|
+|2024LLDC001439|22/05/2024|ADCC-U007-<br>X231240007|Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001440|22/05/2024|ADCC-U007-<br>X231240008|<br>Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001441|22/05/2024|ADCC-U007-<br>X231240009|<br>Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001442|22/05/2024|ADCC-U007-<br>X231240010|Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001443|22/05/2024|ADCC-U007-<br>X231240012|Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001444|22/05/2024|ADCC-U007-<br>X231240011|Control sanitari en establiment: inspecció de<br>comprovació|
+|2024LLDC001445|22/05/2024|UOMP220014|<br>LEGALITZACIÓ PRÒRROGA LLICÈNCIA D’OBRES|
+|2024LLDC001446|22/05/2024|UOSP230076|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS<br>|
+|2024LLDC001447|22/05/2024|UOSP230074|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS|
+|2024LLDC001448|22/05/2024|UOSP230072|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS|
+|2024LLDC001449|22/05/2024|UOSP230073|MODIFICACIÓ LLICÈNCIA DE SERVEIS PÚBLICS<br>|
+|2024LLDC001450<br>|22/05/2024<br>|UOSP230071<br>|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS<br>|
+|2024LLDC001451|22/05/2024|UOSP230075|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS|
+|2024LLDC001452|22/05/2024|UOSP230069<br>|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS<br>|
+|2024LLDC001453|22/05/2024|2024X180000026|EXP. NÚM.: 2024X180000026 (UOCP240021)<br>COMUNICACIÓ PRÈVIA INSTAL·LACIONS<br>FOTOVOLTAIQUES|
+|2024LLDC001454|24/05/2024|2024N723003726|PROJECTE PER A LA RENOVACIÓ DE LA XARXA<br>SEPARATIVA DE CLAVEGUERAM AL CARRER<br>GORGS LLADÓ. CERTIFICACIÓ NÚM. 2 I LIQUIDACIÓ|
+|2024LLDC001455|24/05/2024|UOSD200011|UOSD200011  - SOBRESEÏMENT I ARXIU<br>D'EXPEDIENT DE PROTECCIÓ DE LA LEGALITAT<br>URBANÍSTICA|
+|2024LLDC001456|24/05/2024|2019N339000002|RESTAR ASSABENTATS CANVI JUNTA ENTITAT|
+|2024LLDC001457|24/05/2024|2024X922AI035|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24025914|
+|2024LLDC001458|24/05/2024|ADCC-U041-<br>X624240008|Aprovació de càrrecs i llistes cobratòries de l'Escola<br>Municipal de Música corresponent al mes d'abril 2024|
+|2024LLDC001459|24/05/2024|UOCP230126|<br>UOCP230126 COMUNICACIÓ PRÈVIA OBRES<br>INSTAL.LACIÓ PLAQUES FOTOVOLTAIQUES|
+|2024LLDC001460|24/05/2024|2024N723003724|Aprovació de factures. O. Abonament. Esports|
+|2024LLDC001461|24/05/2024|2024N723003723|Aprovació de factures. O. Educació. Esports|
+|2024LLDC001462|24/05/2024|U130-U006-<br>X821240068|Sol·licitud de la targeta d'aparcament individual per a<br>persones amb discapacitat|
+|2024LLDC001463|24/05/2024|U130-U006-<br>X821240067|<br>Sol·licitud de la targeta d'aparcament individual per a<br>persones amb discapacitat|
+|2024LLDC001464|24/05/2024|U130-U006-<br>X821240066|Sol·licitud de la targeta d'aparcament individual per a<br>persones amb discapacitat|
+|2024LLDC001465|24/05/2024|U130-U006-<br>X821240065|<br>Sol·licitud de la targeta d'aparcament individual per a<br>persones amb discapacitat|
+|2024LLDC001466|24/05/2024|X829220001|<br>APROVACIÓ DOCUMENT COMPTABLE FASE "O"<br>JUNY 2024 DEL CONTRACTE D'ARRENDAMENT DE<br>HABITATGE DE PROPIETAT PARTICULAR AMB REF.<br>CAD  7667011DF2976N0024PW|
+|2024LLDC001467|24/05/2024|RHSP24059|NOMENAMENT FUNCIONARI INTERÍ|
+|2024LLDC001468|24/05/2024|RHSP24061|NOMENAMENT FUNCIONÀRIA INTERINA (AT)<br>|
+|2024LLDC001469|24/05/2024|RHNO24009|APROVACIÓ DE LA NÒMINA GENERAL I<br>|
+|2024LLDC001470|24/05/2024|RHSP24057|LIQUIDACIONS MAIG 2024<br>NOMENAMENT FUNCIONARI INTERÍ|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 5 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001471|24/05/2024|RHSA24022|CESSAMENT PER COBERTURA DE LA PLAÇA<br>OCUPADA|
+|---|---|---|---|
+|2024LLDC001472|24/05/2024|RHLP24008|<br>Desistiment de jornada reduïda i reincorporació a la<br>jornada de treball ordinària|
+|2024LLDC001473|24/05/2024|2024N454000281|Curs d'actualització de seguretat ciutadana|
+|2024LLDC001474|24/05/2024|2024N454000280|Curs d'actualització de seguretat ciutadana<br>|
+|2024LLDC001475|24/05/2024|2024X9220001|RESOLUCIÓ  DESESTIMACIÓ AL·LEGACIONS -<br>IMPOSICIÓ SANCIÓ|
+|2024LLDC001476|24/05/2024|ADCC-U041-<br>X623240008|Aprovació de càrrecs i llistes cobratòries dels Tallers<br>Culturals corresponent a la 4ª quota del 2n quadrimestre<br>Curs 2023-2024|
+|2024LLDC001477|24/05/2024|ADCC-U041-<br>X623240007|Aprovació de càrrecs i llistes cobratòries dels Tallers<br>Culturals corresponent a la 3ª quota del 2n quadrimestre<br>Curs 2023-2024|
+|2024LLDC001478|24/05/2024|UPVV240001|AL·LEGACIONS AL PLA DIRECTOR URBANÍSTIC<br>METROPOLITÀ.|
+||||(Ref. Exp. 900511/19 Doc. 123/23)|
+|2024LLDC001479|24/05/2024|SSAD240006|<br>SOL·LICITUD  SUBVENCIÓ A LA DIPUTACIÓ DE<br>BARCELONA EN EL MARC DEL PROGRAMA<br>TREBALL, TALENT I TECNOLOGIA, 2024-2026 PEL<br>PROJECTE  "SUMA'T A LA TRANSFORMACIÓ<br>|
+||||DIGITAL 2ªEDICIÓ"(EXP. DIBA 2024/0006318)|
+|2024LLDC001480|27/05/2024|UAOP240115|<br>ATORGAMENT LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001481|27/05/2024|UAOP240114|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001482|27/05/2024|UAOP240072|LEGALITZACIÓ LLICÈNCIA D'ÚS PRIVATIU<br>D’OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA PER<br>OBRES|
+|2024LLDC001483|27/05/2024|UBCU230002|UBCU230002 LLICÈNCIA PER A LA INSTAL·LACIÓ DE<br>DOS PUNTS DE RECÀRREGA PER A VEHICLES<br>ELÈCTRICS|
+|2024LLDC001484|27/05/2024|UODH230009|UODH230009-ORDRE D'EXECUCIÓ<br>|
+|2024LLDC001485|28/05/2024|UOMO230016|RESTAR ASSABENTATS DE LA COMUNICACIÓ<br>PRÈVIA DE PRIMERA UTILITZACIÓ I OCUPACIÓ I<br>DEVOLUCIÓ GARANTIA|
+|2024LLDC001486|28/05/2024|UOLL240007|UOLL240007 Solicitud connexió clavegueram Garraf 7<br>según UOMY210036|
+|2024LLDC001487<br>|29/05/2024<br>|2024N723003872<br>|Aprovació de factures. ADO. Memòria histórica<br>|
+|2024LLDC001488|29/05/2024|2024N723003720|Aprovació de factures. ADO. Territori i medi ambient|
+|2024LLDC001489|29/05/2024|2024X138000003|UODH240003-RAE 2024X138000003|
+|2024LLDC001490|29/05/2024|2024N723003887|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001491|29/05/2024|2024N723003886|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001492|29/05/2024|2024N723003830|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001493|29/05/2024|2024N723003829|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001494|29/05/2024|2024X517000001|BAIXA REGISTRE PARELLES DE FET|
+|2024LLDC001495|29/05/2024|2024N723003674|Aprovació de factures. ADO. Alcaldía|
+|2024LLDC001496|29/05/2024|<br>2024N723003753|<br>Aprovació de factures. ADO. Serveis jurídics|
+|2024LLDC001497|30/05/2024|<br>2024N723003868|<br>Aprovació de factures_O_Cultura|
+|2024LLDC001498|30/05/2024|2024N723003858|Aprovació de factures_ADO_Cultura|
+|2024LLDC001499|30/05/2024|TRVA2024/20|Factures juny 2024 Naus industrials|
+|2024LLDC001500|30/05/2024|2024N723003855|<br>Aprovació d'abonaments_O_Cultura|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 6 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001501<br>|30/05/2024<br>|2024N723003854<br>|Aprovació de factures_O_Cultura<br>|
+|---|---|---|---|
+|2024LLDC001502|30/05/2024|2024N723003828|Aprovació de factures. O. Abonaments. Participació<br>ciutadana|
+|2024LLDC001503|30/05/2024|2024N723003825|Aprovació de factures. O. Participació ciutadana|
+|2024LLDC001504<br>|30/05/2024<br>|2024N723003779<br>|Aprovació de factures_O_Cultura<br>|
+|2024LLDC001505|30/05/2024|2024N723003701|Aprovació de factures_ADO_Cultura|
+|2024LLDC001506|30/05/2024|2024N723003751|Aprovació de factures. ADO. Gestió tributària<br>|
+|2024LLDC001507|30/05/2024|IDO2024/004|APROVACIÓ ASSIGNACIONS MAIG-DESEMBRE 2024<br>GRUPS POLÍTICS MUNICIPALS|
+|2024LLDC001508|30/05/2024|2024N723003797<br>|APROVACIÓ DE FACTURES"DO"SSTT<br>|
+|2024LLDC001509|30/05/2024|2023X180000278|EXP NÚM:UOCP230300-RAE2023X180|
+|2024LLDC001510|30/05/2024|2024N723003794|APROVACIÓ DE FACTURES"O"SSTT|
+|2024LLDC001511|30/05/2024|2024N723003778|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001512|30/05/2024|2024N723003777|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001513<br>|30/05/2024<br>|<br>2024N723003746<br>|<br>Aprovació de factures. O. Territori i medi ambient<br>|
+|2024LLDC001514|30/05/2024|2024N723003748|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001515|30/05/2024|UOLL220038|RESTAR ASSABENTATS PRESENTACIÓ PROJECTE<br>EXECUTIU<br>|
+|2024LLDC001516|30/05/2024|UAOP240124|ATORGAMENT LLICÈNCIA D'ÚS PRIVATIU<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001517|30/05/2024|TRVA2024/24|Modificació dates de càrrec del Calendari Fiscal|
+|2024LLDC001518|30/05/2024|PHRE230021|PHRE230021 - Resolució sol·licituds inscripció padronal<br>sense justificació d'habitatge|
+|2024LLDC001519|30/05/2024|UAII230013|PRENDRE RAÓ DE L'INFORME DE PREVENCIÓ I<br>SEGURETAT EN MATÈRIA D'INCENDIS|
+|2024LLDC001520|30/05/2024|N774240025|Adjudicació de la contractació del servei de transport de<br>contenidors dels residus provinents dels Horts Municipals<br>de Barberà del Vallès.|
+|2024LLDC001521|30/05/2024|SPOV240003|SPOV240003 Aprovació inicial del Projecte de les obres<br>de vàries actuacions a la N-150 corresponents a<br>asfaltats, ampliació de voreres a les parades d'autbús i<br>un nou pas de vianants elevat en el municipi de Barberà<br>del Vallès.|
+|2024LLDC001522|30/05/2024|N774240057|Adjudicació contracte menor, de caràcter privat, del<br>servei de representació de l'espectacle"L'enterrador".|
+|2024LLDC001523|31/05/2024|RHLP24007|Concessió permís per matrimoni|
+|2024LLDC001524|31/05/2024|2024N723003679|Aprovació de factures. ADO. Salut. Educació. Esports.<br>Gent gran|
+|2024LLDC001525|31/05/2024|RHSA24024|<br>RENÚNCIA A NOMENAMENT DE FUNCIONÀRIA<br>INTERINA|
+|2024LLDC001526|31/05/2024|2024N723003822|Aprovació de factures. O. Abonaments. Educació.<br>Joventut|
+|2024LLDC001527|31/05/2024|2024N723003820|Aprovació de factures. O. Educació. Joventut|
+|2024LLDC001528|31/05/2024|2024N723003801|APROVACIÓ DE FACTURES "O" SALUT,<br>LGTBI+,EDUCACIÓ,G.GRAN I JOVENTUT|
+|2024LLDC001529|31/05/2024|2024N723003776|<br>Aprovació de factures. O. Educació|
+|2024LLDC001530|31/05/2024|<br>2024N723003775|<br>Aprovació de factures. ADO. Abonaments. Serveis<br>socials|
+|2024LLDC001531|31/05/2024|2024N723003774|Aprovació de factures. ADO. Serveis socials. Esports|
+|2024LLDC001532|31/05/2024|<br>2024N723003738|<br>Aprovació de factures. ADO. Esports. Recursos humans.<br>Oficina del dret a l'habitatge|
+|2024LLDC001533|31/05/2024|2024N723003754|<br>Aprovació de factures. ADO. Recursos humans|
+|2024LLDC001534|31/05/2024|2024N454000297|17es Jornades Catalanes d'Informació i Documentació|
+|<br>2024LLDC001535|<br>31/05/2024|<br>RHSP24063|<br>NOMENAMENT FUNCIONÀRIA INTERINA|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 7 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001536|31/05/2024|ADCC-U007-<br>X287230045|Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|---|---|---|---|
+|2024LLDC001537|31/05/2024|<br>2024X922AI036|.<br>INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24026700|
+|2024LLDC001538|31/05/2024|2024X922AI037|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24027119|
+|2024LLDC001539|31/05/2024|2024X163000001|UOIA240001 SOL·LICITUD D INFORME SOBRE<br>ADEQUACIÓ D'HABITATGE PER A REAGRUPAMENT<br>FAMILIAR|
+|2024LLDC001540|31/05/2024|2024X163000002|UOIA240002<br>SOL·LICITUD D´INFORME SOBRE ADEQUACIÓ<br>D´HABITATGE PER A REAGRUPAMENT FAMILIAR|
+|2024LLDC001541|31/05/2024|2024X163000003|UOIA240003 SOL·LICITUD INFORME SOBRE<br>ADEQUACIÓ HABITATGE REAGRUPAMENT<br>FAMILIAR 2 PERSONES<br>|
+|2024LLDC001542|31/05/2024|STAV240006|LIMITACIÓ HORÀRIA DE L'OBERTURA<br>D'ESTABLIMENTS  COMERCIALS PER RAONS<br>D'ORDRE PÚBLIC|
+|2024LLDC001543|02/06/2024|2024N723003924|Aprovació de factures. O. Certificació 1. Obres<br>d'ampliacio i reforma interior de l'Arxiu de Barberà del<br>Vallès, Certificació Primera-EXPEDIENT N779230005|
+|2024LLDC001544|02/06/2024|2024N723003901|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001545<br>|02/06/2024<br>|2024N723003900<br>|Aprovació de factures. O. Territori i medi ambient<br>|
+|2024LLDC001546|02/06/2024|2023X163000008|UOIA230020 SOL·LICITUD D'INFORME SOBRE|
+||||ADEQUACIO D'HABITATGE PER A REAGRUPAMENT<br>FAMILIAR INF-01|
+|2024LLDC001547|03/06/2024|UAOP240131<br>|DESISTIMENT PRESUMPTE DE SOL·LICITUD<br>|
+|2024LLDC001548|03/06/2024|2024N723003980<br>|APROVACIÓ DE FACTURES"DO"SSTT<br>|
+|2024LLDC001549|03/06/2024|2024N723003977|APROVACIÓ DE FACTURES"O"SSTT|
+|2024LLDC001550|03/06/2024|2024N723003974|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001551<br>|03/06/2024<br>|2024N723003972<br>|Aprovació de factures. O. Territori i medi ambient<br>|
+|2024LLDC001552|03/06/2024|UAOP240156|APROVACIÓ LLISTA COBRATÒRIA MES DE JUNY DE<br>2024 PER ÚS COMÚ ESPECIAL D'OCUPACIÓ<br>TEMPORAL DE LA VIA PÚBLICA AMB TAULES I<br>CADIRES (TERRASSA-BAR)|
+|2024LLDC001553|03/06/2024|UAOP240128|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001554|03/06/2024|UAOP240133|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001555|03/06/2024|2024X922SAN01<br>7|RESOLUCIÓ SANCIONADORA DELS EXPEDIENTS<br>INCLOSOS EN LA RELACIÓ 24026215|
+|2024LLDC001556|03/06/2024|2024X922AI038|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24028063|
+|2024LLDC001557|03/06/2024|UAOP240026|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001558|03/06/2024|UAOP240084|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001559|03/06/2024|UAOP240059|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001560|03/06/2024|2024N723003959|Aprovació de factures. O. Esports|
+|2024LLDC001561|03/06/2024|<br>ADCC-U007-<br>X287240009|<br>Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|2024LLDC001562|03/06/2024|ADCC-U007-|Llicència per a la tinença i conducció de gossos|
+|||X287240008|<br>potencialment perillosos|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 8 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001563|03/06/2024|ADCC-U007-<br>X287240006|Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|---|---|---|---|
+|2024LLDC001564|03/06/2024|<br>ADCC-U007-<br>X287240004|<br>Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|2024LLDC001565|03/06/2024|ADCC-U007-<br>X287240003|Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|2024LLDC001566|03/06/2024|ADCC-U007-<br>X287240002|Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|2024LLDC001567|03/06/2024|ADCC-U007-<br>X287240001|Llicència per a la tinença i conducció de gossos<br>potencialment perillosos|
+|2024LLDC001568|03/06/2024|2024N723003984|<br>APROVACIÓ DE FACTURES "O" GABINET<br>D'ALCALDIA|
+|2024LLDC001569|03/06/2024|2024X505000002|PHCA230004 - Caducitat d'inscripció padronal de les<br>persones estrangeres no comunitàries o assimilades<br>sense autorització de residència de llarga durada període<br>de 01/10/2023 al 31/12/2023|
+|2024LLDC001570|03/06/2024|2024X505000006|PHBO240001 -Expedient per regularització d'inscripcions<br>padronals|
+|2024LLDC001571|03/06/2024|GTLI2024/10|Aprovació de la liquidació del cànon de la concessió<br>administrativa per a l'ús privatiu de l'espai Mercat<br>Municipal Onze de Setembre corresponent a l'element<br>entitat B-42, per l'exercici 2024 (part proporcional des del<br>26 de maig fins el 31 de desembre)|
+|2024LLDC001572|04/06/2024|2024X922AI039|<br>INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24028604|
+|2024LLDC001573|04/06/2024|UAOP240162<br>|BASES REGULADORES PER A L’ATORGAMENT DE<br>LLICÈNCIA MUNICIPAL PER L’OCUPACIÓ TEMPORAL<br>MITJANÇANT LA INSTAL·LACIÓ D’ESTRUCTURES<br>DESMUNTABLES AMB MOTIU DE LA FESTA MAJOR<br>DE BARBERÀ DEL VALLÈS 2024 I CONVOCATÒRIA<br>|
+|2024LLDC001574|04/06/2024|2023X180000141|EXP. NÚM.: 2023X180000141 (UOCP230174)<br>COMUNICACIÓ PRÈVIA INSTAL·LACIÓ<br>FOTOVOLTAICA|
+|2024LLDC001575<br>2024LLDC001576|04/06/2024<br>04/06/2024|UAOP230042<br>UBVV240013|DEVOLUCIÓ DE GARANTIA<br>APROVACIÓ LLISTA COBRATÒRIA MES JUNY 2024<br>PREU PÚBLIC SERVEI DE MOBILITAT LLOGUER<br>APARCAMENT MUNICIPAL SOTERRAT PG. DOCTOR<br>MORAGAS|
+|2024LLDC001577|04/06/2024|ADCC-U041-<br>X617240004|Aprovació del pagament pels drets de taquilla dels<br>espectacles "La Profecia de l'Estel" i "Les aventures del<br>Mel, Gagà i Tasar".|
+|2024LLDC001578|04/06/2024|N779230012|<br>PLA DE SEGURETAT I SALUT DE LES OBRES DEL<br>PROJECTE PER A LA REURBANITZACIÓ DE LA<br>VORERA OEST DE LA CTRA. DE BARCELONA ENTRE<br>EL NÚM. 197 I EL C. MANUEL DE FALLA A BARBERÀ<br>DEL VALLÈS|
+|2024LLDC001579|05/06/2024|N779230013|Inici de tràmits de la contractació de les obres per al<br>moviment de terres de l'entorn del Castell del municipi de<br>Barberà del Vallès.|
+|2024LLDC001580|05/06/2024|2024N723003982|APROVACIÓ DE FACTURES"O"COMPRES|
+|2024LLDC001581|05/06/2024|2023X505000005|PHBO230004_Expedient per regularització d'inscripcions<br>padronals|
+|2024LLDC001582|05/06/2024|RHNO24010|<br>Aprovació de la nòmina de MAIG 2024 de personal de<br>substitució + liquidacions + noves incorporacions|
+|2024LLDC001583|05/06/2024|RHSP24033|<br>BP24002 - Llista definitiva de persones admeses i/o<br>excloses|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 9 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001584|05/06/2024|ADCC-U038-<br>N052240012|Aprovació del programa "Dia contra la LGBTI-fòbia 2024.<br>Accions de sensibilització"|
+|---|---|---|---|
+|2024LLDC001585|05/06/2024|<br>RHLP24008|<br>Concessió permís per matrimoni|
+|2024LLDC001586|05/06/2024|RHSP22165|ELCO2202 - Llista definitiva de persones admeses i/o<br>excloses|
+|2024LLDC001587|05/06/2024|RHSP24065|FF24010 - Convocatòria de procés de selecció i/o<br>provisió de personal<br>|
+|2024LLDC001588|05/06/2024|2024X922PRSJD<br>C008|INCOACIÓ DELS EXPEDIENTS INCLOSOS A LA<br>RELACIÓ 24026214 PER INFRACCIÓ A L'ARTICLE 11<br>DE LA LSV|
+|2024LLDC001589|05/06/2024|2023X9230008|RESOLUCIÓ D’EXPEDIENT SANCIONADOR<br>2023X9230008|
+|2024LLDC001590|05/06/2024|2024X922PRSJD<br>C009|INCOACIÓ DELS EXPEDIENTS INCLOSOS A LA<br>RELACIÓ 24028904|
+|2024LLDC001591<br>|05/06/2024|2023X9230080|INCOACIO EXPEDIENT SANCIONADOR<br>|
+|2024LLDC001592|05/06/2024|N774220002|1ª pròrroga del contracte dels serveis de vigilància,<br>seguretat i control d’accessos en les piscines d’estiu de<br>la IEM Can Llobet del municipi de Barberà del Vallès.|
+|2024LLDC001593|05/06/2024|N774240047|Inici de tràmits de la contractació del servei de prevenció,<br>detecció i atenció de les violències masclistes (Punts<br>Lila) de l’Ajuntament de Barberà del Vallès|
+|2024LLDC001594|05/06/2024|2023X9230078|INCOACIO EXPEDIENT SANCIONADOR|
+|2024LLDC001595|05/06/2024|N774240018|Inici de tràmits de la contractació del servei d’intervenció<br>socioeducativa no residencial per a infants, adolescents i<br>les seves famílies del municipi de Barberà del Vallès.|
+|2024LLDC001596|05/06/2024|UGVV090001|NOMENAMENT REPRESENTATS AJUNTAMENT EN<br>L'ÀREA RESIDENCIAL ESTRATÈGICA DEL SECTOR<br>ESTACIÓ|
+|2024LLDC001597|05/06/2024|UAOP240043|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001598|05/06/2024|UAOP230365|ATORGAMENT LLICÈNCIA D'ÚS COMÚ ESPECIAL<br>D'OCUPACIÓ TEMPORAL DE LA VIA PÚBLICA|
+|2024LLDC001599|05/06/2024|2023X180000142|UOCP230172|
+|2024LLDC001600|05/06/2024|2024X138000015|UODH240014-RAE 2024X138000015|
+|2024LLDC001601|05/06/2024|2024X138000014|UODH240013-2024X138000014|
+|2024LLDC001602|05/06/2024|2024X138000012|UODH240012-RAE 2024X138000012|
+|2024LLDC001603<br>|05/06/2024<br>|2024X138000011<br>|UODH240011-RAE 2024X138000011<br>|
+|2024LLDC001604|05/06/2024|2024X138000010|UODH240010-RAE 2024X138000010|
+|2024LLDC001605|05/06/2024|2024X138000009|UODH240009-RAE 2024X138000009<br>|
+|2024LLDC001606|05/06/2024|UOSP230059|ATORGAMENT LLICÈNCIA SERVEIS PÚBLICS|
+|2024LLDC001607|05/06/2024|UOCP220203|UOCP220203 MANUEL SANTANDER MARTINEZ|
+|2024LLDC001608|05/06/2024|UOSD240010|UOSD240010 INCOACIÓ D'EXPEDIENT DE<br>PROTECCIÓ DE LA LEGALITAT URBANÍSTICA|
+|2024LLDC001609|05/06/2024|2024X180000037|EXPEDIENT : UOCP240030<br>LEGALITZACIÓ DE LES OBRES A L'INTERIOR D'UN<br>HABITATGE AMB CAMBI DE DISTRIBUCIÓ I SENSE<br>AFECTACIO ESTRUTURAL AL PASSEIG DOCTOR<br>MORAGAS Nº171 1º3ª DE BARBERA DEL VALLES<br>08210|
+|2024LLDC001610|05/06/2024|2024X138000008|UODH240008-RAE 2024X138000008|
+|<br>2024LLDC001611|<br>05/06/2024|<br>2024X138000006|<br>UODH240006-RAE 2024X138000006|
+|2024LLDC001612|05/06/2024|2024X138000005|UODH240005-RAE 2024X138000005|
+|2024LLDC001613|05/06/2024|2024X138000004|UODH240004-RAE 2024X138000004|
+|2024LLDC001614|05/06/2024|2023X138000005|UODH230058  PROPOSTA INCOACIÓ|
+|2024LLDC001615|05/06/2024|2023X138000003|UODH230056  INCOACIÓ EXPEDIENT D'ORDRE<br>D'EXECUCIÓ|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 10 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001616|05/06/2024|2023X138000002|UODH230055 INCOACIÓ EXPEDIENT D'ORDRE<br>D'EXECUCIÓ|
+|---|---|---|---|
+|2024LLDC001617|06/06/2024|2024N723004136<br>|<br>Aprovació de factures_O_Cultura<br>|
+|2024LLDC001618|06/06/2024|2024N723004100|APROVACIÓ DE FACTURES "O" CIUTADANIA I<br>CIVISME|
+|2024LLDC001619|06/06/2024|2024N723003970|Aprovació de factures. ADO. Noves tecnologies. Oficina<br>de comunicació i imatge-Ràdio<br>|
+|2024LLDC001620|06/06/2024|2024X922AI040|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24029578|
+|2024LLDC001621|06/06/2024|2024N723003964|Aprovació de factures. ADO. Serveis jurídics<br>|
+|2024LLDC001622|06/06/2024|2023X9230069|INCOACIÓ EXPEDIENT SANCIONADOR|
+|2024LLDC001623|06/06/2024|2024N723003968|Aprovació de factures. ADO. Salut. Esports. Protecció<br>civil. Policia|
+|2024LLDC001624|06/06/2024|2024X531000001|Eleccions Parlament Europeu 2024 (09/06/2024)|
+|2024LLDC001625|06/06/2024|2024N723004081|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001626|06/06/2024|2024N723004079|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001627|06/06/2024|2024N723003956|Aprovació de factures. ADO. Compres|
+|2024LLDC001628|06/06/2024|ADCC-U041-<br>X624240007<br>|Aprovació del Programa de l' Oferta Formativa de<br>l'Escola Municipal de Música de Barberà del Vallès pel<br>Curs 2024-2025<br>|
+|2024LLDC001629|07/06/2024|2024N723004215|APROVACIÓ DE FACTURES "O" COMPRES, ARXIU I<br>POLÍTIQUES DE GÈNERE|
+|2024LLDC001630|07/06/2024|SSEE2024005|CONSTITUCIÓ DE LA TAULA DE TREBALL<br>D’ORDENANCES FISCALS|
+|2024LLDC001631|07/06/2024|2024N723004159|Aprovació de factures. ADO. Esports. Oficina del dret a<br>l'habitatge. Educació|
+|2024LLDC001632|07/06/2024|RHSA24027|<br>RENÚNCIA A NOMENAMENT DE FUNCIONÀRIA<br>INTERINA|
+|2024LLDC001633|07/06/2024|RHVV24012|Donar compliment a requeriment de la Inspecció de<br>Treball i Seguretat Social|
+|2024LLDC001634|07/06/2024|RHBP24006|<br>CONCESSIÓ DE BESTRETES I/O PRÉSTECS JUNY<br>2024|
+|2024LLDC001635<br>|07/06/2024<br>|RHSP24064<br>|NOMENAMENT FUNCIONARI INTERÍ (AT)<br>|
+|2024LLDC001636|07/06/2024|RHSP24069|LD24001 - Convocatòria de selecció i/o provisió de<br>personal|
+|2024LLDC001637|07/06/2024|RHSP24068|<br>PR24002 - Convocatòria de procés de selecció i/o<br>provisió de personal|
+|2024LLDC001638|07/06/2024|RHSP24036|<br>FF24008 - Llista provisional de persones admeses i/o<br>excloses|
+|2024LLDC001639|07/06/2024|RHSP24035|FF24006 - Llista provisional de persones admeses i/o<br>excloses|
+|2024LLDC001640|07/06/2024|2024N723004202|APROVACIÓ DE FACTURES "O" NOVES<br>TECNOLOGIES|
+|2024LLDC001641|07/06/2024|2024N723004175|Aprovació de factures_ADO_Cultura|
+|2024LLDC001642|07/06/2024|<br>TRVA2024/26|<br>Tribut metropolità 2024 propietats municipals + deute<br>pendent|
+|2024LLDC001643|07/06/2024|2024N016000002|<br>Substitució de l'alcaldia els dies 9 i 10 de juny|
+|2024LLDC001644|08/06/2024|2024N723003954|<br>Aprovació de factures. ADO. Territori i medi ambient|
+|<br>2024LLDC001645|<br>08/06/2024|<br>UAOP240153|<br>ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA|
+|2024LLDC001646|08/06/2024|UAOP240152|ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA|
+|2024LLDC001647|08/06/2024|UAOP240151|ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA|
+|2024LLDC001648|08/06/2024|UAOP240150|<br>ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 11 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001649|08/06/2024|UAOP240148|PER A LA VENDA DE PIROTÈCNIA<br>ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA<br>|
+|---|---|---|---|
+|2024LLDC001650|08/06/2024|UAOP240149|ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA<br>|
+|2024LLDC001651|08/06/2024|UAOP240147|ATORGAMENT LLICÈNCIA ACTIVITAT PROVISIONAL<br>PER A LA VENDA DE PIROTÈCNIA|
+|2024LLDC001652<br>|09/06/2024<br>|IDADO2024/022<br>|Aprovació Ajuts Serveis Socials<br>|
+|2024LLDC001653|09/06/2024|IDADO2024/021|Aprovació menjador escolar. Abril 2024|
+|2024LLDC001654|09/06/2024|ORG24001|Aprovació de bases procés participatiu PAM 2023-2027|
+|2024LLDC001655|10/06/2024|ADCC-U043-<br>X708240019|Aprovació de càrrecs i llistes cobratòries corresponents<br>al mes de maig de 2024 per a la prestació del servei<br>bàsic, el servei interlectiu del migdia i el servei d'acollida<br>de les Llars d'Infants Públiques Municipals.|
+|2024LLDC001656|10/06/2024|UAOP240130|<br>APROVACIÓ LLISTA COBRATÒRIA MES DE MAIG DE<br>2024 PER ÚS COMÚ ESPECIAL D'OCUPACIÓ<br>TEMPORAL DE LA VIA PÚBLICA AMB TAULES I<br>CADIRES (TERRASSA-BAR)|
+|2024LLDC001657|10/06/2024|2024N723004348|APROVACIÓ DE FACTURES"O"SSTT|
+|2024LLDC001658|10/06/2024|2024N723004310|Aprovació de factures. ADO. Territori i medi ambient|
+|2024LLDC001659|10/06/2024|2024N723004308|Aprovació de factura "O" Obres renovació xarxa<br>clavegueram situada darrere de les naus 1 i 2 de Tallers<br>4 C. d'Altamira Certificació núm. 1|
+|2024LLDC001660|10/06/2024|2024N723004265|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001661|10/06/2024|2024N723004262|Aprovació de factures. O. Territori i medi ambient|
+|2024LLDC001662|10/06/2024|IPDI2024/022|APROVACIO FACTURES EMESES A DATA 30/05/2024<br>|
+|2024LLDC001663|10/06/2024|UBVV240012|UBVV240012 DEVOLUCIÓ FIANÇA PK DR MORAGAS<br>PLAÇA 182|
+|2024LLDC001664|10/06/2024|2024N723004255|<br>Aprovació de factures. ADO. Oficina de comunicació i<br>imatge-Ràdio. Noves tecnologies|
+|2024LLDC001665|10/06/2024|SPOV240007|<br>MEMÒRIA TÈCNICA PER ALS TREBALLS DEL RAM<br>DE PINTURA ALS EQUIPAMENTS EDUCATIUS<br>MUNICIPALS|
+|2024LLDC001666|10/06/2024|2024N723004251|Aprovació de factures. ADO. Alcaldía|
+|2024LLDC001667|10/06/2024|2024N723004246|Aprovació de factures. O. Esports|
+|2024LLDC001668|10/06/2024|2023X9230072|INCOACIO EXPEDIENT SANCIONADOR|
+|2024LLDC001669<br>|10/06/2024<br>|2023X9230111<br>|INCOACIO EXPEDIENT SANCIONADOR<br>|
+|2024LLDC001670|10/06/2024|2024N723004327|APROVACIÓ DE FACTURES"O"SERV.JURÍDICS|
+|2024LLDC001671|10/06/2024|2024N723004259|Aprovació de factures. ADO. Serveis jurídics|
+|2024LLDC001672|11/06/2024|<br>RHSP24071|<br>NOMENAMENT FUNCIONARI INTERÍ|
+|2024LLDC001673|11/06/2024|2024N723004194|APROVACIÓ DE FACTURES "O" POLICIA, SOCIAL,<br>JOVENTUT I SALUT.|
+|2024LLDC001674|11/06/2024|2024N723004427|Aprovació de factures_ADO_Cultura|
+|2024LLDC001675|11/06/2024|2024N723004424|Aprovació de facturesOCultura|
+|2024LLDC001676|11/06/2024|<br>ADCC-UO42-<br>X753240048|__<br>Llites cobratòres mes de maig 2024|
+|2024LLDC001677|11/06/2024|<br>UADS23051|UADS23051 - INCOACIÓ EXPEDIENT DE PROTECCIÓ<br>DE LA LEGALITAT URBANÍSTICA|
+|2024LLDC001678|11/06/2024|N774230007|Pròrroga del contracte del servei de control i prevenció<br>de la legionel·losi del camió cuba de jardineria i del<br>servei de neteja i mostreig (Tª, PH i biocida) de la xarxa<br>de reg urbà.|
+|2024LLDC001679|11/06/2024|N774220022|<br>Pròrroga per a la prestació del servei de valoració i<br>incorporació al mapa de gestió cadastral de l'Ajuntament<br>de Barberà del Vallès de les llicències|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 12 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001680|11/06/2024|N774240045|d'obres majors i menors concedides a cada exercici.<br>Inici de tràmits de la contractació del servei de suport<br>auxiliar de monitoratge per a l’atenció a la diversitat<br>durant el casal d’estiu del mes d’agost de 2024 de<br>l’Ajuntament de Barberà del Vallès.|
+|---|---|---|---|
+|2024LLDC001681|11/06/2024|2024X922PRSJD<br>C010|INCOACIÓ DELS EXPEDIENTS INCLOSOS A LA<br>RELACIÓ 24027414 MANCA D'IDENTIFICACIÓ<br>|
+|2024LLDC001682|11/06/2024|2024X922AI041|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24030108|
+|2024LLDC001683|11/06/2024|2024N723004447|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+|2024LLDC001684<br>|11/06/2024|2024N723004445|Aprovació de factures. O. Territori i medi ambient<br>|
+|2024LLDC001685|11/06/2024|N779220011|ANNEX II PLA DE SEGURETAT I SALUT DE LES<br>OBRES D'UN PASSATGE DE CONNECTIVITAT PER A<br>VIANANTS I BICICLETES ENTRE EL NUCLI URBÀ DE<br>BARBERÀ DEL VALLÈS I EL SECTOR BARICENTRO A<br>TRAVÉS DEL NUS DEL VALLES|
+|2024LLDC001686|11/06/2024|ADCC-U063-<br>X807230001|Requeriment previ per a l’anul·labilitat de la resolució de<br>la Direcció dels Serveis Territorials del Departament<br>d’Educació de la Generalitat de Catalunya, de data 18<br>d'abril de 2024, relativa a la darrera sol·licitud municipal<br>d'autorització prèvia per a la desafectació a l'ús escolar<br>de l'edifici annex de l'Escola del Bosc del municipi i les<br>porcions de terreny adjacents al Departament d'Educació<br>esmentat.|
+|2024LLDC001687|11/06/2024|SSAG240004|ACCEPTACIÓ SUBVENCIÓ EN EL MARC DEL<br>PROGRAMA SINGULARS (SOC -SINGULARS),<br>CONVOCATÒRIA 2023 PER AL PROJECTE<br>"ENGEGA'T JOVE", I APROVACIÓ DEL CONVENI DE<br>COL·LABORACIÓ PER A L'EXECUCIÓ CONJUNTA<br>DEL PROJECTE<br>|
+|2024LLDC001688|11/06/2024|RHVV24015|DESIGNACIÓ DE LLETRATS|
+|2024LLDC001689|11/06/2024|UAOP240132|UAOP240132 - REGULACIÓ INSTAL·LACIÓ I<br>FUNCIONAMENT DE TERRASSES ANNEXES A<br>ACTIVITATS DURANT LA FESTA MAJOR 2024|
+|2024LLDC001690|11/06/2024|UOCP220139|UOCP220139|
+|2024LLDC001691|12/06/2024|TRVA2024/08|Autoliquidació IRPF Maig 2024|
+|2024LLDC001692|12/06/2024|RHSP22149|EFCO2211 - Llista definitiva de persones admeses i/o<br>excloses|
+|2024LLDC001693|12/06/2024|RHSP24062|FF24009 - Convocatòria de procés de selecció i/o<br>provisió de personal|
+|2024LLDC001694|12/06/2024|ADCC-UO42-<br>X753240018|<br>Reajustament de les anualitats del contracte<br>administratiu mixte per al subministrament, instal·lació i<br>servei de manteniment de la maquinaria i material de la<br>sala de fitness de la IEM Can Llobet de Barberà del<br>Vallès.|
+|2024LLDC001695|12/06/2024|RHSP24070|NOMENAMENT FUNCIONÀRIA DE CARRERA|
+|2024LLDC001696|12/06/2024|RHSA24028|JUBILACIÓ ORDINÀRIA PER EDAT|
+|2024LLDC001697|12/06/2024|UPNU220003|AUTORITZACIÓ PER A LA INSTAL·LACIÓ DE<br>CÀMERES DE CONTROL DE VEHICLES|
+|2024LLDC001698|12/06/2024|2024N723004512|Aprovació de factures. O. Certificació 2. OBRES PER A<br>LA REFORMA I AMPLIACIÓ DEL MAGATZEM DE LES<br>BRIGADES MUNICIPALS DE L'AJUNTAMENT DE<br>BARBERÀ DEL VALLÈS|
+|2024LLDC001699|12/06/2024|2024N723004500|Aprovació de factures. O. Abonaments. Territori i medi<br>ambient|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
+<!-- pàgina 13 -->
+
+**Expedient:** 2024N018000008 **Ref:** X2024008896 
+
+
+Avinguda Generalitat, 70 Telèfon 93 729 71 71 - Fax 93 719 18 15 08210 Barberà del Vallès e-mail: barbera@bdv.cat web: http://www.bdv.cat 
+
+|2024LLDC001700|12/06/2024|2024N723004496|Aprovació de factures. O. Territori i medi ambient|
+|---|---|---|---|
+|2024LLDC001701|13/06/2024|N777240011|Adjudicació de contracte menor de subministrament d’un<br>etilòmetre.|
+|2024LLDC001702|13/06/2024|RHSP22164|ELCO2201 - Llista definitiva de persones admeses i/o<br>excloses|
+|2024LLDC001703|13/06/2024|PHRE190032<br>|PHRE190032 - Resolució sol·licituds inscripció padronal<br>sense justificació d'habitatge<br>|
+|2024LLDC001704|13/06/2024|2024X505000004<br>|PHBO240002_EXPEDIENT PER A REGULARITZACIÓ<br>D'INSCRIPCIONS PADRONALS<br>|
+|2024LLDC001705|13/06/2024|2024N339000002|INSCRIPCIÓ REGISTRE D'ENTITATS MUNICIPAL<br>|
+|2024LLDC001706|13/06/2024|2024X922AI042|INCOACIÓ DELS EXPEDIENTS SANCIONADORS<br>INCLOSOS A LA RELACIÓ 24031153|
+|2024LLDC001707|13/06/2024|2024N723004442|Aprovació de factures. ADO. Serveis jurídics|
+|2024LLDC001708|13/06/2024|ORG24001|Esmena de bases procés participatiu PAM 2023-2027<br>|
+|2024LLDC001709|13/06/2024|RHRR24015|RECONEIXEMENT ANTIGUITAT I CÒMPUT DE<br>TRIENNIS|
+|2024LLDC001710|13/06/2024|2024N723004538|Aprovació de factures. O. Abonaments. Esports|
+|2024LLDC001711|13/06/2024|2024N723004537|Aprovació de factures. O. Esports|
+|2024LLDC001712|13/06/2024|2024N723004536|Aprovació de factures. O. Educació|
+|2024LLDC001713|14/06/2024|N777240014|Adjudicació de contracte menor de subministrament d’un<br>equip servidor per al sistema informàtic central de<br>l’Ajuntament de Barberà del Vallès.|
+|2024LLDC001714|14/06/2024|ADCC-U038-<br>N052240014|Aprovació del programa "Barberà Orgullosa 2024".<br>|
+|2024LLDC001715|14/06/2024|RHTT24048|AUTORITZACIÓ DE LA PRESTACIÓ DE SERVEIS EN<br>MODALITAT DE TELETREBALL<br>|
+|2024LLDC001716|14/06/2024|RHTT24045|AUTORITZACIÓ DE LA PRESTACIÓ DE SERVEIS EN<br>MODALITAT DE TELETREBALL|
+|2024LLDC001717|14/06/2024|ADCC-UO42-<br>X753240047|Cessió d’ús temporal de l'equipament públic municipal<br>Instal·lació Esportiva Municipal Camp de futbol La<br>Romànica , per a el desenvolupament deI Torneig<br>Benèfic de Futbol.|
+|2024LLDC001718|14/06/2024|2024N723004455|Aprovació de factures. ADO. Territori i medi ambient|
+
+
+L’autenticitat d’aquest document pot ser comprovada mitjançant el Codi Segur de Verificació 18503981-7539-4a9b-98c2-4e13fdb2815d a la Seu Electrònica de l’Ajuntament de Barberà del Vallès
+
