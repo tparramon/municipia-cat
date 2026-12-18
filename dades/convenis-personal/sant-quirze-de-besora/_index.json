@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08237",
+  "nom": "Sant Quirze de Besora",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.ajsantquirze.cat",
+  "slug_portal": "santquirzedebesora"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2007-4c14bb",
+   "titol": "Ajuntament de Sant Quirze de Besora, personal funcionari",
+   "data": "2007-09-07",
+   "url": "https://cido.diba.cat/convenis_collectius/13286",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_09_20070907_DOGC_20070907_004_014.pdf",
+   "fitxer": "documents/CV-2007-4c14bb.md",
+   "pagines": 11,
+   "paraules": 14389,
+   "sha256": "23661186fdd54747",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

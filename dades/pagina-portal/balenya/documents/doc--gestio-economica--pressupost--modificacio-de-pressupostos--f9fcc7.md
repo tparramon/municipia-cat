@@ -1,0 +1,158 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f9fcc7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08017"
+titol: "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació pressupostària — 11/04 (BOPB 242)"
+url: "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041008/BOPB_20041008_034_034.pdf&ea3482d7be8acf6db2edb97d1dc38e1adf79e7020797bcd120ce0564f193926d"
+data: "2004-10-08"
+pdf: "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_10_20041008_BOPB_20041008_034_034.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/109665"
+pagines: 1
+paraules: 1803
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Núm. 242 / Pàg. 34 BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE BARCELONA 8/ 10/2004
+Administració Local
+MATRÍCULA — ARTICLE TIPUSADREÇA DATA HORA INFRACTOR IMPORT MATRÍCULA — ARTICLE TIPUSADREÇA DATA HORA INFRACTOR IMPORT
+M-9055-XC.— 9418 GRA. MATAMOROS,O 08/06/2004 17:27. UTASA'SALMON, JAVIER 96,16 B-9730-SN — 9439 LC/GUIFRE 134 15/07/2004 09:40 VEREDAStVARO, MARIA DOLORES 2404
+B-3207VZ — 9439 L.C/ PARE CLARET,O 05/07/2004 16:42. UTGEStALOS, ESTHER 2404 B-4732-MT 9440 LC/MARINA 28 14/07/2004 12:56 VERGESTGELPI, MARIA ANGELES 1202
+B-3207VZ — 9440 L C/TEMPLEI 08/07/2004 17:00. UTGEStALOS, ESTHER 12,02 B-2958AVU — 9426 L.C/ FRANCESC LAYRET,92 12/07/2004 12:45 VERTEGASCO, VICENTE 3005
+B-3207VZ — 9440 L C/TEMPLE 12/07/2004 11:52. UTGESYALOS, ESTHER 12,02 B-6620-8D — 9439 L.C/ PRINCEP DE BERGARA,22 01/07/2004 10:53 VIA'VIADAL, JORGE 2404
+B-3207VZ — 9442 L.C/ARBRES,I4 13/07/2004 17:23 UTGESYALOS, ESTHER 12,02 B-0959AVP —/9439 LPL. ASSEMBLEA CATALUNYA,O 08/07/2004 17:23 VIATGES NUSRATOURS SL, 2404
+B-3207VZ — 9440 L C/MARINA,20 14/07/2004 11:50. UTGESYALOS, ESTHER 12,02 B-5785-PU — 9415 L.C/ FRANCESC LAYRETI71 15/07/2004 13:01. VIDALYBIOSCA, MARIA RITA 90,15
+M-7614-J8B. 9414 L.C/MUSEU,37 14/07/2004 15:30. UTSETXBOIXADERAS, ANA MARIA 5409 B-8559-RD — 9415 L.C/ EDUARD MARISTANY,O 06/07/2004 13:15 — VIDALYCALVO, NURIA 90,15
+2811CDT 9439 L C/TEMPLEI 17/02/2004 00:00. UTSETAGASULL, MONTSERRAT 2404 B-3698-TX — 9415 L.C/ EDUARD MARISTANY,I 14/07/2004 14:30 VIDALYCERVANTES, NEUS 90,15
+B-7896-IJ 9415 L. AV. CARITGO 05/07/2004 06:45 VACA'LOPEZ, ROBERTO 9015 B-6705-RM 9414 LC/PlIGIBERT,A 14/07/2004 07:09 VIDAL'MORENO, ANA MARIA 5409
+2724CN) 9415 L. AV. ALFONS XIII,564 30/01/2004 11:00. VALDUSIELFCUENCA, JAVIER 9015 B-7383AVL — 370300 G AV. MARTI PUJOLO 23/03/2004 16:45 — VILARMOLINA, FERNANDO 90,15
+2724CN) 9426 L. AV. MARTI PUJOL, 100 19/02/2004 17:20. VALDUSIELCUENCA, JAVIER 3005 B-7949NB. — 9107 G OSCAO 07/07/2004 15:59 VILARO'LOPEZ, XAVIER 96,16
+B-4360-0P.— 9428 L C/ARNUS,25 06/07/2004 19:45 VALENZUELA'SANCHEZ, DOLORES 3005 62818LY 9115 G.C/ MOLI DE LA TORRE,29 05/07/2004 06:56 VILARO'SERRADELL, JORGE 96,16
+BO131-RS 0303 M. CTRA. POMARO 13/07/2004 15:05 VALERO'PEREZ, ROSA MARIA 30051 B-7771NVG — 9440 L.C/ALFONS XIIO 08/07/2004 12:26 VILLARTGUERRERO, MARIA ISABEL 1202
+7273CCL 9428 LPL. DONAO 20/04/2004 22:45 VALLE'CABELLO, RAMON 3005 B-4437-UX 9115 G C/QUEVEDO,JO 04/06/2004 06:44 VILLASBARTEL, JOSE MARIA 96,16
+7273CCL 9423 LPL. DONAO 11/03/2004 03:11 VALLESCABELLO, RAMON 3005 NA-2587-AM 9415 L AV. CARITGO 05/07/2004 07:20 VILLEGAStROMERO, BELEN 90,15
+7273CCL 9423 LPL. DONAO 13/05/2004 03:46 VALLESCABELLO, RAMON 3005 99498NMV 9107 G.C/ ANGEL GUIMERA40 18/03/2004 17:45 — VILLENYPEINADO, ISIDRO 96,16
+7273CCL 9423 LPL. DONAO 16/03/2004 02:42. VALLESCABELLO, RAMON 3005 99498NMV. — 9402 G. CJ ANGEL GUIMERAO 22/03/2004 17:08 VILLENYPEINADO, ISIDRO 96,16
+B-8435-0T.— 9439 L C/GUIFRE218 09/07/2004 17:18 VALLStGRIMALT, JORDI 2404 99498NV. — 9416 L.C/ ANGEL GUIMERA,O 30/04/2004 16:15 — VILLENYPEINADO, ISIDRO 5409
+6543CNS 9120 G.C/ MARE DE DEU DE LORDA, 164 168 18/05/2004 10:43. VALLS'GUBERNAU, JOSE MARIA 96,16 B-0952AVN — 9440 L.C/ TERMES ROMANES,O 06/07/2004 11:57. VIVEStCORDERO, OSCAR 1202
+B-3752-NP.— 9425 L.C/SIMANCAS,I5 04/07/2004 22:15 VARGASSBAZAN, FELIX DE LOS ANG 36,06 B-1445-IM/ 9116 GCI HAVANA/4 07/07/2004 17:45 — VINALSPLATORRE, JOSE 96,16
+S4MBTC 9439 L.C/GUIFRE,206 10/07/2004 10:50. VARGASEMONTALVEZ, FRANCISCO 2404 C-5496-8PL — 14601 L. AV. ALFONS XI11,319 28/03/2004 16:50. VVUS, JJANCONG 7813
+23488RL 9439 LC/ANSELM CLAVEO 05/07/2004 18:44. VAZQUEZ'GONZALEZ, SANTIAGO 2404 B-3540AMV 9440 L C/CREUO 14/07/2004 12:45 XUFREFBANCHS, MONTSERRAT 1202
+B-8690-NV — 9402 G. AV. DOCTOR BASSOLS,O 13/07/2004 16:20. VAZQUEZ'NOVO, ANDRES 96,16 B-2904-NIV. 9426 L.C/ PAU PIFERRER,109 08/07/2004 11:20 VEBRA'DURAN, CESAR 3005
+8336CNL 9439 L.C/ANSELM CLAVEO 08/07/2004 10:00: VAZQUEZRIOS, ANDRES 2404 B-2904-NIV 9115 G C/ORIO,14 15/07/2004 09:40 VEBRA'DURAN, CESAR 96,16
+B-9355VY 910600 G. C/NAPOLS,O 25/03/2004 20:15 VEGARVAZQUEZ, JUANA 96,16 B-9376AVF 9415 LPL. PEP VENTURA,I1 07/04/2004 11:17 VZX BILMAR, S.L2, 90,15
+B-4033-XB.— 9440 LC/PRIM,169 09/07/2004 10:41. VEGA'VEGA, MARIA DOLORES 12,02 B-6854-LP.— 14601 L. AV. ALFONS XIIIO 04/07/2004 08:55 ZACARIAStQUINTANA, JUAN JOSE 7813
+553887) 9415 L.C/AUTONOMIA 42 07/07/2003 08:50. VEHICULOS CRUZS L, 9015 GL5416-AR — 9112 GCI HAVANAO 08/07/2004 12:51. ZAMORA"ZAMBRANO, MANUEL ANTONI 30051
+9348CCT 9415 L. RDA. SANT ANTONI LLEFIA,O 07/07/2003 17:40 VEHICULOS CRUZS L', 9015 B-5888-HD — 9414 L.PIGE. RIU CONGOST,O 24/03/2004 16:50 ZAMORANOTGOMEZ, FIDEL ANGEL 5409
+B-4215VM 9440 LC/SAGUNT,O 08/07/2004 12:00. VELA'LOPEZ, MARIA DEL CARMEN 12,02 6827CHZ 9416 L. AV. MARQUES DE SANT MORL120 14/07/2004 06:30 ZAPATA FERNANDEZ, FRANCISCO GA 5409
+B-0631-TV 9439 L.C/ TERMES ROMANES,O 09/07/2004 13:07. VELASCO'HERNANDEZ, MARIA DOLOR 2404 B-3017VH — 9412 L C/MANILAO 02/07/2004 09:30 ZARCO'NAVARRO, PEDRO 36,06
+B-1378-PX — 9418 G.C/COLOMO 01/07/2004 17:10. VELASCO'SERRANO, ABRAHAM 96,16 B-2184-HT — 9416 L.C/ EDUARD MARISTANY,O 15/07/2004 12:00 ZENG, NVENZHOU 5409
+B-0042-NL 9414 LC/ALFONS XI1559 08/07/2004 08:15 — VELEZ'TEJERO, RODRIGO 5409 B-7939-0X — 9415 L C/LISZT30 06/07/2004 21:20 ZHENGt, SHENGDONG 90,15
+18-3446-DT 941500 LC/COLLI PUJOL,199 25/03/2004 12:40 VENERO'PADILLA, PEDRO ENRIQUE 9015 731585) 9439 LC/GUIFRE216 01/07/2004 12:18 ZHU", JANPING 2404
+B-6125-IG— 9415 LDISS. RESIDENCIA TRIAS I P,O 01/07/2004 13:17. VENTURATALBADALEJO, MONTSERRAT 9015 731585) 9440 LPL. ASSEMBLEA CATALUNYA, 2 05/07/2004 12:10 ZHU", JANPING 1202
+B-9495-IM — 9415 L.C/ FRANCESC LAYRET,97 06/07/2004 10:45 VENTURATGASULL, SILVIA 9015 B-6972-T) 9416 L.DISS. RESIDENCIA TRIAS I P0 23/03/2004 11:35 ZORRILLA'MUNERA, FLORENTINA 5409
+8965CSV 9439 L. AV. MARTI PUJOL, 128 05/07/2004 10:55 VERA"PEREZ, BENITO 2404 C-8925-8IN — 11801 L.C/ AUSIAS MARCH,O 10/07/2004 18:25 ZURITA'VILLAR, RAUL 90,15
+B-0059-PV.— 9115 G.C/ MUNTANYA33 14/07/2004 07:05 VERAPPEREZ, BENITO 96,16 C-8925-BIN — 14601 L.C/AUSIAS MARCH,O 10/07/2004 18:25 ZURITA'VILLAR, RAUL 7813
+022004019517
+—p
+Badalona Badalona El Secretari general, Juan Ignacio Soto
+Valle.
+ANUNCI ANUNCI
+022004019618
+Per resolució de l'Alcaldessa de data 13 de En compliment de l'art. 44.2 del Regla- ——qp
+
+setembre de 2004, es va aprovar amb caràc-
+ter inicial el Projecte de millora de l'accessi-
+bilitat de la Biblioteca i Centre Cívic Sant
+Roc-OMD 6 redactat per Txema de Miguel
+Sanz. Aquest projecte inclou com a docu-
+ments la memòria, el Plec de prescripcions
+tècniques particulars, el pressupost integrat
+pel desglossament d'estat d'amidaments, des-
+composició de preus i pressupost final, els
+plànols i l'estudi de seguretat i salut en la
+construcció. L'import total del projecte, IVA
+inclòs, és de 124.713,15 EUR.
+
+Aquest projecte es sotmet a informació
+pública pel termini de trenta dies naturals
+durant els quals, podrà ésser examinat al Ser-
+vei de Projectes i Control d'Obres de l'Àmbit
+de Serveis del Territori, perquè puguin pre-
+sentar-se reclamacions i/o al-legacions. Si,
+transcorregut aquest termini no n'hi ha cap,
+el projecte s'entendrà que està aprovat defini-
+tivament.
+
+Badalona, 16 de setembre de 2004. .
+
+L'Alcaldessa, p.d., el Regidor de l'Àmbit
+de Serveis del Territori, Francesc López i
+Guardiola.
+
+022004019616
+——aP
+
+ment d'Organització, Funcionament i Règim
+Jurídic de les Entitats Locals i de l'art. 13.3 de
+la Llei 30/92 de 26 de novembre, es proce-
+deix a la publicació de la delegació de com-
+petència decretada per aquesta Alcaldia en
+data d'avui:
+
+"Primer. - Conferir delegació a Jose Anto-
+nio Lara Olivera, regidor d'aquesta Corpora-
+ció, per tal que pugui exercir el dia 25 de
+setembre de 2004, la competència prevista a
+l'art. 51 del Codi Civil d'autoritzar els matri-
+monis civils que es celebrin a Badalona a les
+11/11,30/12/12,30 i 13 hores.
+
+Segon. - Conferir delegació a Asunción
+Garcia Cotillas, regidora d'aquesta Corpora-
+ció, per tal que pugui exercir el dia de 25 de
+setembre de 2004, la competència prevista a
+l'art. 51 del Codi Civil d'autoritzar els matri-
+monis civils que es celebrin a Badalona a les
+13/30 hores.
+
+Tercer. - Donar publicitat a la present
+resolució mitjançant publicació al BUTLLETÍ
+OFICIAL DE LA PROVÍNCIA, als efectes previstos
+per l'art. 13.3 de la Llei 30/1992, de 26 de
+novembre en relació amb l'art. 44 del Regla-
+ment d'Organització, Funcionament i Règim
+Jurídic de les Entitats Locals."
+
+Badalona, 23 de setembre de 2004.
+
+Balenyà
+ANUNCI
+
+Aprovat inicialment pel Ple d'aquest Ajun-
+tament, en sessió ordinària celebrada el dia
+27 de setembre de 2004, l'expedient de crè-
+dit extraordinari núm. 11/04 de l'Ajuntament,
+el mateix romandrà exposat al públic durant
+un termini de quinze dies, a comptar des de
+la publicació d'aquest anunci al BUTLLETÍ OFI-
+CIAL DE LA PROVÍNCIA de Barcelona, a efectes
+del seu examen i presentació de possibles
+reclamacions, de conformitat amb allò que
+disposa el text refós de la Llei Reguladora de
+les Hisendes locals i 38 del Reial Decret
+500/1990, de 20 d'abril.
+
+Transcorregut aquest termini sense que
+s'hagi presentat cap reclamació, l'expedient
+s'entendrà aprovat de forma definitiva, sense
+necessitat d'adoptar-se un nou acord.
+
+Balenyà, 30 de setembre de 2004.
+L'Alcalde, Tomàs Girvent i Oliva.
+022004019608
+—p
+
