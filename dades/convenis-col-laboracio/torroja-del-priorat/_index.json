@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43154",
+  "nom": "Torroja del Priorat",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://torroja.altanet.org",
+  "slug_portal": "torrojadelpriorat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/torrojadelpriorat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-1ae8f0",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament de Torroja del Priorat per a l'execució del Pla Impulsdipta 2024-2027 al Municipi.",
+   "data": "2024-09-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2463/2024_11_2463_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2463/2024_11_2463_0.pdf",
+   "fitxer": "documents/CVL-2024-1ae8f0.md",
+   "pagines": 10,
+   "paraules": 2494,
+   "sha256": "ce76c3f88f78474b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-48fddf",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Torroja del Priorat.",
+   "data": "2022-05-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3960/2022_11_3960_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3960/2022_11_3960_0.pdf",
+   "fitxer": "documents/CVL-2022-48fddf.md",
+   "pagines": 11,
+   "paraules": 5122,
+   "sha256": "3c1311f5e2605df4",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-a366ff",
+   "titol": "Conveni marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i l'Ajuntament de Torroja del Priorat",
+   "data": "2018-05-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1843/2018_11_1843_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1843/2018_11_1843_0.pdf",
+   "fitxer": "documents/CVL-2018-a366ff.md",
+   "pagines": 6,
+   "paraules": 3227,
+   "sha256": "2a3a06490698c8ac",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
