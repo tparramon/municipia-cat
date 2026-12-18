@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Comissió informativa: formada per tots els regidors i sense atribucions resolutòries, la funció de la qual és l'estudi, informe o consulta dels assumptes que s'hagin de sotmetre al Plenari i altres òrgans municipals, i proporcionar als Grups municipals la informació detallada dels assumptes esmentats
