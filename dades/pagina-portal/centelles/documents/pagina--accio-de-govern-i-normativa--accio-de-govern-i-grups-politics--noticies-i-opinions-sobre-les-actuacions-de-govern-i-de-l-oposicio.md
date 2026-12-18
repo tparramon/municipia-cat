@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 57
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les notícies de les actuacions de govern es publiquen a la web [centelles.cat](http://www.centelles.cat) i mensualment al Butlletí Municipal [http://www.centelles.cat/butlleti-municipal-ajuntament-centelles.asp](http://www.centelles.cat/butlleti-municipal-ajuntament-centelles.asp)
 

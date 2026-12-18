@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 721
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El pressupost és la previsió de despeses i ingressos per a un any.
 
