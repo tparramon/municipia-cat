@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08100",
+  "nom": "Gurb",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.gurb.cat",
+  "slug_portal": "gurb"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/gurb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2022-53227f",
+   "titol": "Estatuts del Consell Municipal d'Infants",
+   "data": "2022-01-07",
+   "url": "http://bop.diba.cat/anunci/3172095",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3172095",
+   "fitxer": "documents/ET-2022-53227f.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "5b13559fa85621aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11744010"
+  },
+  {
+   "id": "ET-2021-71d953",
+   "titol": "Estatuts del Consell Municipal d'Infants — Aprovació definitiva (BOPB 0)",
+   "data": "2021-05-19",
+   "url": "http://bop.diba.cat/anunci/3064851",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3064851",
+   "fitxer": "documents/ET-2021-71d953.md",
+   "pagines": 1,
+   "paraules": 252,
+   "sha256": "677d44ab4eea2426",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11744010"
+  }
+ ]
+}
