@@ -1,0 +1,49 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--64b6e0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08285"
+titol: "Moció de suport al Consorci del Ter com a ens gestor de la Xarxa Natura 2000 d"
+url: "https://torello.cat/wp-content/uploads/2025/11/Mocio-de-suport-al-Consorci-del-Ter-com-a-ens-gestor-de-la-Xarxa-Natura-2000-d.pdf"
+data: "2025-11-20"
+pdf: "https://torello.cat/wp-content/uploads/2025/11/Mocio-de-suport-al-Consorci-del-Ter-com-a-ens-gestor-de-la-Xarxa-Natura-2000-d.pdf"
+pagines: 2
+paraules: 788
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Moció de suport al Consorci del Ter com a ens gestor de la Xarxa Natura 2000 d’espais d’aigües continentals de la conca del Ter** 
+
+# **MOTIVACIÓ** 
+
+La Xarxa Natura 2000 és una iniciativa de la Unió Europea creada per protegir els llocs més valuosos per a la biodiversitat i els ecosistemes naturals d'Europa. Aquesta xarxa inclou llocs que són vitals per la conservació de les espècies i els hàbitats, tant en espais terrestres com aquàtics. La Conca del Ter, amb la seva rica biodiversitat i els seus espais d'aigües continentals, és un àmbit natural de gran valor ecològic que forma part d'aquesta xarxa. 
+
+La gestió dels espais naturals protegits des de l'àmbit local és un tema clau per a la preservació i la sostenibilitat dels ecosistemes i el paisatge. Els espais naturals protegits, com els parcs naturals, les reserves naturals o els espais de la Xarxa Natura 2000, són àrees que requereixen una gestió acurada i adaptable a les condicions particulars de cada territori. En aquest sentit, les administracions locals tenim un paper fonamental en el seu manteniment i en la promoció de la seva conservació a través d'una gestió integrada i participativa. 
+
+El Consorci del Ter és una entitat que ha demostrat una gran capacitat per a la gestió i conservació dels recursos naturals de la Conca del Ter, gestionant i executant des de fa molts anys diversos projectes i actuacions per a la protecció i la millora de l'entorn fluvial. Aquest consorci és una referència en la conservació de la biodiversitat aquàtica i en la gestió sostenible de les aigües de la conca. 
+
+En aquest context, es considera fonamental que el Consorci del Ter assumeixi la gestió de la Xarxa Natura 2000 per als espais d'aigües continentals de la Conca del Ter que no disposen d’òrgan de gestió específic. La seva experiència en la gestió de recursos naturals i la seva capacitat de treballar en xarxa amb altres entitats i administracions públiques el converteixen en l'entitat més adequada per a garantir la correcta conservació i gestió dels espais naturals protegits d'aquesta zona. 
+
+# **Per tot això, es proposa al Ple de l’Ajuntament, l’adopció dels acords que segueixen:** 
+
+**Primer.** Donar suport al Consorci del perquè sigui l’ens gestor de la Xarxa 2000 d’aigües, espais d’aigües continentals de la conca del Ter 
+
+**Segon.** Sol·licitar la transferència de la gestió de la Xarxa Natura 2000 al Consorci del Ter que contribuirà a garantir una gestió més eficaç, coherent i integradora dels espais aquàtics, amb l'objectiu de preservar-los per les generacions futures. 
+
+**Tercer.** Reconèixer la importància de la Xarxa Natura 2000 com a eina fonamental per a la protecció dels espais naturals de la zona, especialment dels espais d'aigües continentals, i el seu paper crucial en la conservació de la biodiversitat. Per tal de dotar de coherència la Xarxa Natura 2000 a la conca del Ter, es sol·licita a la Generalitat de Catalunya que s’agilitzi la tramitació de l'ampliació prevista als rius Ter i Freser.
+
+<!-- pàgina 2 -->
+
+**Quart.** Sol·licitar formalment el nomenament del Consorci del Ter com a ens gestor i com a entitat responsable de la gestió de diversos espais d'aigües continentals inclosos dins de la Xarxa Natura 2000: ES5120019 Riberes de l'Alt Ter (Co-gestió amb el CEINR), ES5120011 Riberes del Baix Ter i alguns afluents com <u>ES5120020 Riu Llémena, ES5120023 Rieres de Xuclà i Riudelleques i ES5120029 Riu Brugent, així com de les ampliacions que es puguin fer.</u> 
+
+**Cinquè.** Proposar la signatura d'un contracte programa entre les administracions públiques implicades (Generalitat de Catalunya, Consorci del Ter; Agència Catalana de l’Aigua, etc.) per tal que el Consorci del Ter pugui gestionar aquests espais, amb l'objectiu de garantir que les actuacions de conservació es facin d'acord amb les directrius de la Xarxa Natura 2000 i amb l'objectiu de millorar la qualitat dels espais aquàtics i la biodiversitat de la conca 
+
+**Sisè.** Comprometre’s a treballar conjuntament amb el Consorci del Ter per a impulsar actuacions de restauració ecològica, educació ambiental i sensibilització ciutadana, a fi de garantir que els espais naturals aquàtics de la Conca del Ter siguin conservats de manera eficient i sostenible. 
+
+**Setè.** Manifestar i reconèixer la necessitat de col·laborar amb altres entitats i administracions públiques per a la implementació d’aquesta gestió, i es comprometen a donar suport al Consorci del Ter en la recerca de fons i recursos necessaris per a l’execució dels projectes. 
+
+**Vuitè.** Comunicar l’adopció d’aquesta moció al Consorci del Ter i al Departament de Territori, Habitatge i Transició Ecològica de la Generalitat de Catalunya.
+

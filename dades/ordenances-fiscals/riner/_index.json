@@ -4,7 +4,8 @@
   "nom": "Riner",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://riner.ddl.net"
+  "web": "https://riner.ddl.net",
+  "slug_portal": "riner"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/riner/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2025,
    2027
   ],
-  "pagines": 0
+  "pagines": 18,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
   2025,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-7e7bb2",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa de prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 217)",
+   "data": "2023-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/217/202321709534.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/217/202321709534.pdf",
+   "fitxer": "documents/OF-2023-7e7bb2.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "f0418ea9d968645b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349800"
+  },
+  {
+   "id": "OF-2023-42d0a9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa de prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 248)",
+   "data": "2023-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248111086.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248111086.pdf",
+   "fitxer": "documents/OF-2023-42d0a9.md",
+   "pagines": 3,
+   "paraules": 1135,
+   "sha256": "ab1be6e7d67c290f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16349800"
+  },
+  {
+   "id": "OF-2024-a8486f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel servei de recollida d'escombraries (BOPL 211)",
+   "data": "2024-10-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108883.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108883.pdf",
+   "fitxer": "documents/OF-2024-a8486f.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "f1cd6848e63c1757",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343206"
+  },
+  {
+   "id": "OF-2024-c3a2b0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa pel servei de recollida d'escombraries (BOPL 246)",
+   "data": "2024-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010540.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010540.pdf",
+   "fitxer": "documents/OF-2024-c3a2b0.md",
+   "pagines": 3,
+   "paraules": 1122,
+   "sha256": "bdad1be764970282",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343206"
+  },
+  {
+   "id": "OF-2025-088394",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 36)",
+   "data": "2025-02-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/36/20253601512.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/36/20253601512.pdf",
+   "fitxer": "documents/OF-2025-088394.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "11643286f54a2d40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343206"
+  },
+  {
+   "id": "OF-2025-167d4c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 69)",
+   "data": "2025-04-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/69/20256902950.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/69/20256902950.pdf",
+   "fitxer": "documents/OF-2025-167d4c.md",
+   "pagines": 8,
+   "paraules": 2960,
+   "sha256": "0531b77c5d3b9875",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343206"
+  },
+  {
+   "id": "OF-2026-26b9ad",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 211)",
+   "data": "2026-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109194.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109194.pdf",
+   "fitxer": "documents/OF-2026-26b9ad.md",
+   "pagines": 1,
+   "paraules": 292,
+   "sha256": "06b8e6f32c281126",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437644"
+  }
+ ]
 }

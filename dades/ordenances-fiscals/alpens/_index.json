@@ -4,7 +4,8 @@
   "nom": "Alpens",
   "comarca": "Lluçanès",
   "provincia": "Barcelona",
-  "web": "http://alpens.cat"
+  "web": "https://www.alpens.cat",
+  "slug_portal": "alpens"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,130 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 167,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-dee0e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3693279",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693279",
+   "fitxer": "documents/OF-2024-dee0e0.md",
+   "pagines": 1,
+   "paraules": 573,
+   "sha256": "cad51cf7716abb2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356609"
+  },
+  {
+   "id": "OF-2024-351295",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3714152",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714152",
+   "fitxer": "documents/OF-2024-351295.md",
+   "pagines": 52,
+   "paraules": 30128,
+   "sha256": "6220584162b77728",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (52 pàgines). S'ha transcrit el que fa referència a Alpens (pàg. 1–52); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–52",
+   "pagines_text": 52,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356609"
+  },
+  {
+   "id": "OF-2025-252c7c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 28, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-17",
+   "url": "http://bop.diba.cat/anunci/3833676",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3833676",
+   "fitxer": "documents/OF-2025-252c7c.md",
+   "pagines": 1,
+   "paraules": 531,
+   "sha256": "e8b2cbcc9cf073c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447387"
+  },
+  {
+   "id": "OF-2025-67e936",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 28, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-17",
+   "url": "http://bop.diba.cat/anunci/3872453",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872453",
+   "fitxer": "documents/OF-2025-67e936.md",
+   "pagines": 45,
+   "paraules": 27161,
+   "sha256": "d9cdc681fcbfa3ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Alpens (pàg. 1–45); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–45",
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447387"
+  },
+  {
+   "id": "OF-2026-b73309",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4003260",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003260",
+   "fitxer": "documents/OF-2026-b73309.md",
+   "pagines": 1,
+   "paraules": 619,
+   "sha256": "3f26514ca6688252",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22374136"
+  },
+  {
+   "id": "OF-2026-839080",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-17",
+   "url": "http://bop.diba.cat/anunci/4026737",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026737",
+   "fitxer": "documents/OF-2026-839080.md",
+   "pagines": 67,
+   "paraules": 40022,
+   "sha256": "587655e63e597fc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (67 pàgines). S'ha transcrit el que fa referència a Alpens (pàg. 1–67); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–67",
+   "pagines_text": 67,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22374136"
+  }
+ ]
 }

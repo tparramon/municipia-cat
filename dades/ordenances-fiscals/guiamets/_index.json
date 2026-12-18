@@ -4,7 +4,7 @@
   "nom": "Guiamets",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.guiamets.altanet.org",
+  "web": "https://guiamets.altanet.org",
   "slug_portal": "elsguiamets"
  },
  "font": {
@@ -14,16 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elsguiamets/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 11,
+  "pagines": 17,
   "publicacions": 4,
-  "publicacions_text": 2
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
@@ -35,38 +36,38 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPT 0)",
    "data": "2024-11-13",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241113&anyp=2024&num=10353&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241113&anyp=2024&num=10353&v=i",
+   "fitxer": "documents/OF-2024-67bb73.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "62dff94e1e6e16a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18398899"
   },
   {
    "id": "OF-2025-395663",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 7, taxa de recollida d'escombraries (BOPT 0)",
    "data": "2025-01-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250124&anyp=2025&num=00376&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250124&anyp=2025&num=00376&v=i",
+   "fitxer": "documents/OF-2025-395663.md",
+   "pagines": 5,
+   "paraules": 1756,
+   "sha256": "7d9da8a5ebcc235c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18398899"
   },
   {
    "id": "OF-2025-b887dd",
@@ -95,7 +96,7 @@
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354754",
    "fitxer": "documents/OF-2025-3e689d.md",
    "pagines": 10,
-   "paraules": 3594,
+   "paraules": 3431,
    "sha256": "38f8eace83dafcd1",
    "extraccio": "text-natiu",
    "estat": "extret",

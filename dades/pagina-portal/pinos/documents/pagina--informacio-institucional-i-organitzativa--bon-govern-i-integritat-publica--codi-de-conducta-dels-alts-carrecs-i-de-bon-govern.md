@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D'acord al que estableix la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació publica i bon govern, s’està elaborant un codi ètic i de Bon Govern.
