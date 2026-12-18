@@ -4,7 +4,7 @@
   "nom": "Gratallops",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.gratallops.altanet.org",
+  "web": "https://gratallops.altanet.org",
   "slug_portal": "gratallops"
  },
  "font": {
@@ -21,7 +21,7 @@
   "documents_text": 202,
   "sense_text": 100,
   "errors": 2,
-  "paraules": 1209600,
+  "paraules": 1209611,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 33,
   "seccions_antigues": 2,
@@ -1473,6 +1473,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43069",
+   "url": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
+   "titol": "Competències i funcions",
+   "data": "2024-09-05",
+   "font_ens": "Propi ens",
+   "paraules": 1086,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
    "ine": "43069",
    "url": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
@@ -1726,6 +1742,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "ine": "43069",
+   "url": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "titol": "Exercici dels drets relatius a la protecció de dades personals",
+   "data": "2025-04-03",
+   "font_ens": "Propi ens",
+   "paraules": 0,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -6159,39 +6191,8 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2439e.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43069",
-   "url": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
-   "titol": "Competències i funcions",
-   "data": "2024-09-05",
-   "font_ens": "Propi ens",
-   "paraules": 1075,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "ine": "43069",
-   "url": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "titol": "Exercici dels drets relatius a la protecció de dades personals",
-   "data": "2025-04-03",
-   "font_ens": "Propi ens",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   }
  ],
- "pendents": 105
+ "pendents": 310,
+ "en_curs": true
 }

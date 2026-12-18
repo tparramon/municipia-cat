@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-13"
+data: "2026-12-18"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
-paraules: 469
+paraules: 685
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [7-2014 Acta ple 15/05/2014](http://www.seu-e.cat/documents/2611557/6927387/07-2014+ACTA+PLE+ORDINARI++15+DE+MAIG.pdf_signat.pdf_signat.pdf/58254556-0855-4a80-972a-2d6b3fc6b3c2)
 
@@ -244,3 +244,28 @@ motor: "3"
 [202500005 Acta Ple 28082025](https://seu-e.cat/documents/2611557/15996815/ACTA+PLE+ORDINARI+28+AGOST+2025.pdf/983d5679-07f2-40d4-b221-fda517e16adf)
 
 [202500006 Acta Ple 02102025 ](https://seu-e.cat/documents/2611557/15996815/ACTA+PLE+EXTRAORDINARI+2+OCTUBRE+2025.pdf/cfea63d1-3159-4f97-8233-64ca4f926358)
+
+| DATA_ACORD | TIPUS | ENLLAÇ_ACTA | CODI_ACTA |
+| --- | --- | --- | --- |
+| 2018-06-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/f8bd947c-fe42-4f91-813e-c9b445d589af/06-2018%20ACTA%20PLE%20ORD%2018%20DE%20JUNY%20DE%202018.pdf) | f8bd947c-fe42-4f91-813e-c9b445d589af |
+| 2018-05-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/8929979c-953e-42d5-aa17-1e6d09b5a8d7/05-2018%20ACTA%20PLE%20ORD%2021%20MAIG%202018.pdf) | 8929979c-953e-42d5-aa17-1e6d09b5a8d7 |
+| 2018-04-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/36f96d9b-f12c-4440-a784-218460839954/04-2018%20ACTA%20PLE%20ORD%209%20ABRIL%202018.pdf) | 36f96d9b-f12c-4440-a784-218460839954 |
+| 2018-03-19T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/249e3f35-fb17-45eb-9269-67b419fb6271/03-2018%20ACTA%20PLE%20ORD%2019%20MAR%c7%202018.pdf) | 249e3f35-fb17-45eb-9269-67b419fb6271 |
+| 2018-02-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/19dc8e28-e0c9-446b-a93e-9c4c88aad92e/02-2018%20%20ACTA%20PLE%20ORD%2023%20FEBRER%202018.pdf) | 19dc8e28-e0c9-446b-a93e-9c4c88aad92e |
+| 2018-01-22T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2018/9b40ad79-b33e-4da4-9021-1959bc4795b4/01-2018%20%20ACTA%20PLE%20ORD%2022%20GENER%202018.pdf) | 9b40ad79-b33e-4da4-9021-1959bc4795b4 |
+| 2014-04-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/0542a6b4-ca26-4710-8231-74ae0c0c87e5/06-20124%20membres%20meses%20ACTA%20%20EXTRAORDI%2029%20D%27ABRIL.pdf_signat.pdf_signat.pdf) | 0542a6b4-ca26-4710-8231-74ae0c0c87e5 |
+| 2014-04-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/7e199a2a-dfb2-4317-b758-02b4945f6796/05-2014%20ACTA%20PLE%20ORDINARI%20%2010%20D%27ABRIL.pdf_signat.pdf_signat.pdf) | 7e199a2a-dfb2-4317-b758-02b4945f6796 |
+| 2014-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/4fa1fab1-5812-4fd1-bb9a-ce63e946aa53/04-2014%20ACTA%20PLE%20EXTRAORDINARI%20%2027%20DE%20MAR%c7.pdf_signat.pdf_signat.pdf) | 4fa1fab1-5812-4fd1-bb9a-ce63e946aa53 |
+| 2014-03-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/34c8efd0-d66e-4b51-bab1-e511b70c1187/03-2014%20ACTA%20PLE%20EXTRAORDINARI%20%2010%20DE%20MAR%c7.pdf_signat.pdf_signat.pdf) | 34c8efd0-d66e-4b51-bab1-e511b70c1187 |
+| 2014-03-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/0db37fcf-465f-421d-b2cc-737771690b9d/02-2014%20ACTA%20PLE%20ORDINARI%20%206%20DE%20MAR%c7.pdf_signat.pdf_signat.pdf) | 0db37fcf-465f-421d-b2cc-737771690b9d |
+| 2014-01-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/62fcc1ca-5db7-4e54-8f1b-a0694fbc62fd/01-2014%20ACTA%20PLE%20ORDINARI%20%2023%20DE%20GENER%20DE%202014.pdf_signat.pdf_signat.pdf) | 62fcc1ca-5db7-4e54-8f1b-a0694fbc62fd |
+| 2014-01-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2014/f90bcd86-e1e3-485f-b2e8-1aa1ade8a5aa/01-2014%20ACTA%20PLE%20ORDINARI%20%2023%20DE%20GENER%20DE%202014.pdf_signat.pdf_signat.pdf) | f90bcd86-e1e3-485f-b2e8-1aa1ade8a5aa |
+| 2013-05-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2013/9531f5ef-76c4-42bd-b9f5-c2222fb9fde9/05-2013%20ACTA%20PLE%20ORDINARI%20%2023%20DE%20MAIG%20DE%202013.pdf_signat.pdf_signat.pdf) | 9531f5ef-76c4-42bd-b9f5-c2222fb9fde9 |
+| 2012-10-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/05a9dbc4-3097-4712-91f6-1f8c09fa00e6/11-2012%20membres%20meses%20ACTA%20PLE%20EXTRAORDINARI%2029%20D%27OCTUBRE%20DE%202012.doc) | 05a9dbc4-3097-4712-91f6-1f8c09fa00e6 |
+| 2012-09-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/31496de6-b27b-4af2-9d74-645503e3018e/10-2012%20ACTA%20PLE%20EXTRAORDINARI%20%2027%20DE%20SETEMBRE%20DE%202012.doc) | 31496de6-b27b-4af2-9d74-645503e3018e |
+| 2012-09-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/5ae0819f-6ca2-4ad3-81d1-c077cdf266e7/9-2012%20ACTA%20PLE%20ORDINARI%20%206%20DE%20SETEMBRE%20DE%202012.doc) | 5ae0819f-6ca2-4ad3-81d1-c077cdf266e7 |
+| 2012-09-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/4611f5d7-fbbc-4fc9-8733-85376897043e/9-2012%20ACTA%20PLE%20ORDINARI%20%206%20DE%20SETEMBRE%20DE%202012.doc) | 4611f5d7-fbbc-4fc9-8733-85376897043e |
+| 2012-08-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/31f56df4-7cf4-4db5-a3f4-0fd35e99d583/8-2012%20ACTA%20PLE%20ORDINARI%20%202%20D%27AGOST%20DE%202012.doc) | 31f56df4-7cf4-4db5-a3f4-0fd35e99d583 |
+| 2012-08-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/1c6f853c-c546-4dc6-9b8e-a1b2611c0c10/8-2012%20ACTA%20PLE%20ORDINARI%20%202%20D%27AGOST%20DE%202012.doc) | 1c6f853c-c546-4dc6-9b8e-a1b2611c0c10 |
+| 2012-07-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/67ad1c09-31d0-44dd-877a-47f74936a410/7-2012%20ACTA%20PLE%20ORDINARI%205%20DE%20JULIOL%20DE%202012.doc) | 67ad1c09-31d0-44dd-877a-47f74936a410 |
+| 2012-06-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1720390004/2012/5aa86972-1e60-486a-b0ae-2a552659a222/6-2012%20ACTA%20PLE%20ORDINARI%207%20DE%20JUNY%20DE%202012.doc) | 5aa86972-1e60-486a-b0ae-2a552659a222 |

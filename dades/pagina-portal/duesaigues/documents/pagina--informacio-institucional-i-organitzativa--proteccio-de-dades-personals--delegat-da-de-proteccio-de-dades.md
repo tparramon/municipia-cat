@@ -9,11 +9,13 @@ url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informaci
 data: "2024-07-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 27
+paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Nom : Protecció de dades i Transparència
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 977 29 66 99
 

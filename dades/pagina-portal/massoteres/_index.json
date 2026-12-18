@@ -4,14 +4,14 @@
   "nom": "Massoteres",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://massoteres.cat",
+  "web": "https://www.massoteres.cat",
   "slug_portal": "massoteres"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 167,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbe9a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25132",
-   "titol": "ACTA 9 22.12.2021",
-   "url": "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5074,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "d092fd06079ad6b67ae4785533ecfd57afe7777bf1b15f1cc988538c80859d13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbe9a1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e04da0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e04da0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbe9a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25132",
+   "titol": "ACTA 9 22.12.2021",
+   "url": "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5074,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "d092fd06079ad6b67ae4785533ecfd57afe7777bf1b15f1cc988538c80859d13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbe9a1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3b72dc",

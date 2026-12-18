@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Enllaç [http://cja.gencat.cat/ca/ambits_actuacio/Dictamens/](http://cja.gencat.cat/ca/ambits_actuacio/Dictamens/)
 
