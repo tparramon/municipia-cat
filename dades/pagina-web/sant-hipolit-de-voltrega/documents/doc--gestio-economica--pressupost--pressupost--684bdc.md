@@ -1,0 +1,44 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--684bdc"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08215"
+titol: "Decret modificació de crèdit 12/2020"
+url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/info-economica/modificacions2020/modificacio_de_credit_12_2020_-_transferencia_de_credits.pdf"
+data: "2020"
+pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/info-economica/modificacions2020/modificacio_de_credit_12_2020_-_transferencia_de_credits.pdf"
+pagines: 2
+paraules: 272
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET D’ALCALDIA** 
+
+Atès l’Informe de Secretaria sobre la legislació aplicable i el procediment a seguir, atesa la memòria de l’Alcaldia i l’Informe d’Intervenció favorable, i de conformitat amb l’establert en els articles 179.2 i 181 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals, i els articles 40 a 46 del Reial decret 500/1990, de 20 d’abril, pel qual es desenvolupa el capítol I, del títol VI, del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals, en matèria de pressupostos, 
+
+# **RESOLC** 
+
+**PRIMER.** Aprovar l’expedient de modificació de crèdits núm. 12/2020 al vigent pressupost municipal, amb la modalitat de transferència de crèdits d’acord amb el següent detall: 
+
+# **<u>TRANSFERÈNCIES DE CRÈDIT</u>** 
+
+|**Altes en aplicacions de despeses**|
+|---|
+
+
+# **Baixes en aplicacions de despeses** 
+
+
+**SEGON.** Donar compte al Ple de la Corporació de la present resolució en la primera sessió ordinària que aquest celebri, de conformitat amb l’establert en l’article 42 del Reial decret 2568/1986, de 28 de novembre.
+
+<!-- pàgina 2 -->
+
+**TERCER.** Contra la seva aprovació, en virtut de l’establert en l’article 113 de la Llei 7/1985, els interessats podran interposar directament recurs contenciósadministratiu en la forma i terminis establerts en els articles 25 a 43 de la Llei 29/1998, de 13 de juliol, reguladora de la citada jurisdicció. 
+
+Sant Hipòlit de Voltregà, document signat electrònicament 
+
+L’alcalde,                                       La secretària-interventora accidental,
+
