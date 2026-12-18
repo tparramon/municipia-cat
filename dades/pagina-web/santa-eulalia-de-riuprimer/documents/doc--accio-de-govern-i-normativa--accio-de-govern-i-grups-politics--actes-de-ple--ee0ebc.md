@@ -1,0 +1,294 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee0ebc"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08247"
+titol: "Ple ordinari 5 d'octubre de 2020"
+url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_20204_PLE_ORDINARI_05102020.pdf"
+data: "2020"
+pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_20204_PLE_ORDINARI_05102020.pdf"
+pagines: 20
+paraules: 467
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22 
+
+ALTRES DADES 
+
+Codi per a validació: **KNSEZ-PVL9J-WFFHZ Pàgina 1 de 20** 
+
+1.- Vila València, Concepció, Secretària-Interventora, de Ajuntament de Santa Eulàlia de Riuprimer 
+
+ESTAT
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
+<!-- pàgina 3 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 4 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 5 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 6 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 7 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 8 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 9 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 10 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
+<!-- pàgina 11 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 12 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 13 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
+<!-- pàgina 14 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
+<!-- pàgina 15 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
+<!-- pàgina 16 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 17 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 18 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2020/4** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 19 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+SIGNATURES 
+
+**APROVAT** 06/10/2020 14:22
+
+<!-- pàgina 20 -->
+
+IDENTIFICADORS Núm.: **2020/4** 
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2020/4_PLE ORDINARI 05102020_06102020** 
+
+**APROVAT** 06/10/2020 14:22 
+
+
+SIGNATURES
+
