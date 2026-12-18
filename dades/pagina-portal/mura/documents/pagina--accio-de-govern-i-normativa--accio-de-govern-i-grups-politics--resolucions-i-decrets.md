@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les Resolucions i els Decrets estan disponibles a les Actes de Ple Ordinàries que realitza aquest Ajuntament.
 

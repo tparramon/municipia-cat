@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, l'ajuntament de Caseres no té cap procés participatiu en tràmit.
 

@@ -4,14 +4,14 @@
   "nom": "Maldà",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.malda.cat",
+  "web": "https://www.malda.cat",
   "slug_portal": "malda"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 140,
@@ -2246,6 +2246,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--51d997.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--301d2b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "ine": "25130",
+   "titol": "Càrrecs electes Malda",
+   "url": "https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8 (https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8: ZIP que no sabem llegir a https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34e1a1",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -2262,20 +2276,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34e1a1.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--301d2b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "ine": "25130",
-   "titol": "Càrrecs electes Malda",
-   "url": "https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8 (https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8: ZIP que no sabem llegir a https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-)"
   }
  ],
  "pendents": 1

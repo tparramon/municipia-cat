@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament de Caseres no disposa d'espais de participació ciutadana.
 

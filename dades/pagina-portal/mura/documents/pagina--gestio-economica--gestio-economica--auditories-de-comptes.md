@@ -9,10 +9,42 @@ url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/gestio-economic
 data: "2026-04-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 258
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Per tal de garantir el dret de la ciutadania a saber com gestiona els diners l’Administració pública, aquesta té l’obligació legal de donar a conèixer els comptes anuals complets i els informes d’auditoria de comptes corresponents.
+
+Què són els comptes anuals?
+
+Són un conjunt de documents que mostren la situació financera d’una entitat durant un any. Inclouen, com a continguts principals:
+
+-
+
+El resum de béns i deutes de l'entitat.
+
+-
+
+El compte de resultats, que indica les despeses i els ingressos que s’han produït durant l'any.
+
+-
+
+Altres informes com l'estat de canvis en el patrimoni net i l'estat de fluxos d'efectiu.
+
+Aquesta informació ajuda a comprendre com l'entitat ha gestionat els seus recursos i quina és la seva situació financera en general.
+
+Què són els informes d’auditoria de comptes? Qui els fa?
+
+-
+
+Són documents en què un òrgan extern verifica els comptes anuals presentats per una administració pública.
+
+Per tal d’emetre els seus informes, l’òrgan encarregat examina quines despeses i ingressos s’han produït i determina, principalment, si aquestes operacions compleixen amb la llei i si s’han fet amb criteris d’eficàcia.
+
+-
+
+A Catalunya, l’òrgan extern que emet els informes d’auditoria de comptes de tot el sector públic és la Sindicatura de Comptes.
+
 En aquest apartat et facilitem els informes d’auditoria de comptes ​​de Mura:
 
 L'Ajuntament de Mura no ha estat sotmès a auditories de comptes. Tot i així, tramet periòdicament el compte general a la Sindicatura de Comptes per retre comptes i fiscalitzar la seva activitat:

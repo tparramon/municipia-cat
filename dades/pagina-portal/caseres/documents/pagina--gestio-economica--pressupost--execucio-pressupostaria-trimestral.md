@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/gestio-econo
 data: "2024-09-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 39
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 2024:
 
@@ -23,6 +23,8 @@ motor: "3"
 
 - Quart trimestre
 
+2023:
+
 - [Primer trimestre](https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+1+-+Ejercicio+2023.pdf/3a1d9ac7-679f-4149-9214-c9858baeefab)
 
 - [Segon trimestre](https://seu-e.cat/documents/1256129/14147378/trimestrales_2023_2_F.1.1.9.M%2809-43-041-AA-000+Caseres%29.pdf/e31d2198-b380-4b35-8872-c5db2f13d618)
@@ -30,6 +32,8 @@ motor: "3"
 - [Tercer trimestre](https://seu-e.cat/documents/1256129/14147378/trimestrales_2023_3_F.1.1.9.M.T3%2809-43-041-AA-000+Caseres%29.pdf/0fb1efc1-a7c1-4679-be08-372600b7ded5)
 
 - [Quart trimestre](https://seu-e.cat/documents/1256129/14147378/trimestrales_2023_4_F.1.1.9.T4%2809-43-041-AA-000+Caseres%29.pdf/b9ad0b11-8f56-4a22-96dc-95d288ee5712)
+
+2022:
 
 - [Primer trimestre](https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+de+las+Entidades+Locales.+Trimestre+1+-+Ejercicio+2022.pdf/b2751d25-7598-4226-b9cc-5be27ae7d8c6)
 

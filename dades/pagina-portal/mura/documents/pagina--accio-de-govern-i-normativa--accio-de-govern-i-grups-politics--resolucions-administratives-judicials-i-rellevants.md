@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 337
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat podeu trobar totes les sentències, resolucions administratives i judicials, dictades pels organismes competents, en què la institució n’és part o si alguna d’aquestes ha afectat persones que exerceixen funcions públiques en la institució (com l’alcalde/alcaldessa, els regidors/es).
 

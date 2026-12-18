@@ -4,7 +4,7 @@
   "nom": "Fígols i Alinyà",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://figolsalinya.ddl.net",
+  "web": "https://figolsalinya.ddl.net",
   "slug_portal": "figolsialinya"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/figolsialinya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "amb_text": 0,
@@ -27,10 +27,10 @@
  },
  "documents": [
   {
-   "id": "CP-2024-0cbd88",
+   "id": "CP-2024-e1d3c4",
    "titol": "1 plaça de Peó de la Brigada municipal",
    "data": "2024-04-24",
-   "url": "https://cido.diba.cat/oposicions/17298871",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=493787&idens=2590840003",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -38,11 +38,12 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

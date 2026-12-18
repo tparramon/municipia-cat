@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, l’Ajuntament de Mura disposa d’una única persona contractada mitjançant un pla d’ocupació, amb categoria d’operari de brigada. La vigència del contracte finalitza el mes de juliol de 2026.

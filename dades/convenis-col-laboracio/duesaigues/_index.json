@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43053",
+  "nom": "Duesaigües",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.duesaigues.cat",
+  "slug_portal": "duesaigues"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 32,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-10194c",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Duesaigües.",
+   "data": "2021-06-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4400/2021_11_4400_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4400/2021_11_4400_0.pdf",
+   "fitxer": "documents/CVL-2021-10194c.md",
+   "pagines": 11,
+   "paraules": 4897,
+   "sha256": "598d7c9eba6752d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-dd8a50",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament de Duesaigües en matèria de serveis socials.",
+   "data": "2019-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2849/2019_11_2849_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2849/2019_11_2849_0.pdf",
+   "fitxer": "documents/CVL-2019-dd8a50.md",
+   "pagines": 21,
+   "paraules": 9279,
+   "sha256": "3e6d6bb55a001118",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

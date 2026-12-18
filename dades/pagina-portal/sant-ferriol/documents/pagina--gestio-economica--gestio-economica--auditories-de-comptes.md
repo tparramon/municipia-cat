@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 S’ha publicat al lloc web de la Sindicatura (www.sindicatura.cat) l’informe 9/2025, relatiu al Compte general de les corporacions locals, exercici 2023.
 

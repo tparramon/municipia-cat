@@ -9,12 +9,12 @@ url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/accio-de-g
 data: "2026-02-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 950
+paraules: 966
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple Municipal | 7 | 17-12-2025 | 18:30 | Sala de plens de l'ajuntament | Ordinària | 1.- Aprovació, si s’escau, de l’acta del Ple sessió ordinària de data 17/09/2025 ( Acta num 04/2025) i Ple sessió extraordinària de data 30/10/2025 ( Acta num 05/2025) i Ple sessió extraordinària de data 19/11/2025 ( Acta num 06/2025). 2.- Dació compte Decrets d’Alcaldia del núm. 2025/63 al 2025/91 3.- Aprovació, si s’escau , conveni de col·laboració interadministrativa del catàleg de serveis del departament de joventut del Consell Comarcal de l’Anoia i l’Ajuntament d’Argençola 4.- Precs i preguntes |  |
 | Ple Municipal | 6 | 19-11-2025 | 18:30 | Sala de plens de l'ajuntament. | Extraordinària | 1.- Aprovació, si s’escau, del pressupost i la plantilla municipal per l’ exercici 2026. 2.- Aprovació , si s’escau, de la modificació de l’annex del conveni de col·laboració per la delegació de competències i encàrrec de gestió per la prestació del servei comarcal de recollida, transport i tractament de residus municipals entre el Consell Comarcal de l’Anoia i l’Ajuntament d’Argençola. 3.- Aprovació, si s’escau, modificació de crèdit i suplement de crèdit per crèdit extraordinari 07/2025. |  |
 | Ple Municipal | 5 | 30-10-2025 | 18:30 | Sala de plens de l'ajuntament | Extraordinària | 1.- Aprovació, si s’escau, de la modificació de les ordenances fiscals reguladores dels tributs municipals per l’exercici 2026. |  |

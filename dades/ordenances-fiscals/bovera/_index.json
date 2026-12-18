@@ -4,7 +4,8 @@
   "nom": "Bovera",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://bovera.ddl.net"
+  "web": "https://bovera.ddl.net",
+  "slug_portal": "bovera"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/bovera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 7,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-cc29c0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa d'escombraries (BOPL 215)",
+   "data": "2024-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421508962.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421508962.pdf",
+   "fitxer": "documents/OF-2024-cc29c0.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "9f79c64ff417ea73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371576"
+  },
+  {
+   "id": "OF-2024-87c5b8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPL 215)",
+   "data": "2024-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421508964.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421508964.pdf",
+   "fitxer": "documents/OF-2024-87c5b8.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "71adade7f36936f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371576"
+  },
+  {
+   "id": "OF-2024-62e042",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, Impost sobre béns Immobles (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010895.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010895.pdf",
+   "fitxer": "documents/OF-2024-62e042.md",
+   "pagines": 2,
+   "paraules": 747,
+   "sha256": "6c20c94d40e7171a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371576"
+  },
+  {
+   "id": "OF-2024-db6141",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa d'escombraries (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010894.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010894.pdf",
+   "fitxer": "documents/OF-2024-db6141.md",
+   "pagines": 1,
+   "paraules": 429,
+   "sha256": "a6826d353ee9be54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371576"
+  },
+  {
+   "id": "OF-2025-61e41e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 206)",
+   "data": "2025-10-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/206/202520608777.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/206/202520608777.pdf",
+   "fitxer": "documents/OF-2025-61e41e.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "f8223d9003270638",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20524301"
+  },
+  {
+   "id": "OF-2025-1c7bbe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 240)",
+   "data": "2025-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/240/2025240010420.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/240/2025240010420.pdf",
+   "fitxer": "documents/OF-2025-1c7bbe.md",
+   "pagines": 1,
+   "paraules": 438,
+   "sha256": "0a1226b7d886365b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20524301"
+  }
+ ]
 }

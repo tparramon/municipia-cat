@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/informacio-i
 data: "2019-12-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 66
+paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 COMPOSICIÓ DEL PLE DE L'AJUNTAMENT DE GUIMERÀ
 
@@ -32,6 +32,8 @@ Josep Roselló Minguell
 Miquel Florensa Roca
 
 Marc Corbella Mota
+
+COMISSIÓ ESPECIAL DE COMPTES
 
 Composició de l’actual Comissió Especial de Comptes de l’Ajuntament de Guimerà.
 
