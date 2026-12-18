@@ -1,0 +1,31 @@
+---
+id: "PR-2019-d9cdde"
+tipus: "pressupost"
+municipi: "08017"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 6/19 (BOPB 0)"
+data: "2019-10-29"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019018542.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019018542.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "33fc7faad6b2a48a"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/8508484"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Aprovat inicialment pel Ple d’aquest Ajuntament, en sessió extraordinària celebrada el dia 17 d’octubre de 2019, l’expedient de modificació de crèdits número 06/2019, aquest romandrà exposat al públic durant un termini de quinze dies, a comptar des de la publicació d’aquest anunci al Butlletí Oficial de la Província de Barcelona, a efectes del seu examen i presentació de possibles reclamacions, de conformitat amb allò que disposa l’article 177.2 en relació amb el 169.1 del text refós de la llei reguladora de les Hisendes locals i 38 del Reial Decret 500/1990, de 20 d’abril. 
+
+Transcorregut aquest termini sense que s’hagi presentat cap reclamació, l’expedient s’entendrà aprovat de forma definitiva, sense necessitat d’adoptar-se un nou acord. 
+
+Balenyà, 21 d’octubre de  2019 
+
+Carles Valls Arnó Alcalde 
+
+C. Pista, 2 – 08550 BALENYÀ (BARCELONA) – TEL. 93 889 83 85  –  Email: balenya@diba.cat
