@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "25127"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/llesdecerdanya/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 412
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Major, 1 | Lles de Cerdanya | 973-515047 | 973-515097 | P2515900E | Cerdanya | 8101540003 | Lleida | 8002550006 | N | 2025 | 290 | 2 | 10.151 |  | Municipis | 25726 |  | N | CD | 1.471 | D | Lles de Cerdanya | ajuntament@lles.ddl.net | ajuntament@lles.ddl.net | [enllaç](http://lles.ddl.net) | La Seu d'Urgell | La Seu d'Urgell | llesencs | Lles de Cerdanya | Alt Pirineu i Aran | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=2512720002) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=391931.6761&lat=4693946.1807) | [enllaç](https://goo.gl/maps/QH9Wrz6g6S5fWBsB9) |  | Benvolguda Alcaldessa Presidenta | 2018-01-24 | Ajuntament de Lles de Cerdanya | Ajuntament de Lles de Cerdanya | L01251272 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://lles.ddl.net) | [enllaç](https://seu-e.cat/ca/web/llesdecerdanya/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/llesdecerdanya/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/2512720002) | [enllaç](https://www.seu-e.cat/web/llesdecerdanya/seu-electronica) | [enllaç](https://tauler.seu.cat/inici.do?idens=2512720002) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/3006468) | Amb seguretat i publicació d'evidències | [enllaç](http://oden.diputaciolleida.cat/sitmun/visor-dille.jsp?app=0&ter=46) | [enllaç](http://oden.diputaciolleida.cat/sitmun/visor-dille.jsp?app=0&ter=46) |  |  | NO | NO | SÍ | NO | NO | NO |  | [enllaç](https://seu-e.cat/web/llesdecerdanya/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) | [enllaç](https://seu-e.cat/ca/web/llesdecerdanya/tramits-i-gestions/-/tramits/tramit/14133104) | [enllaç](https://seu-e.cat/ca/web/llesdecerdanya/tramits-i-gestions/-/tramits/tramit/14133124) |
