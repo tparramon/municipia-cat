@@ -4,7 +4,8 @@
   "nom": "Mont-ral",
   "comarca": "Alt Camp",
   "provincia": "Tarragona",
-  "web": "http://www.mont-ral.altanet.org"
+  "web": "https://mont-ral.altanet.org",
+  "slug_portal": "mont-ral"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 9,
   "amb_text": 8,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 62,
-  "ocr": 2,
-  "paraules": 34941
+  "ocr": 3
  },
  "documents": [
   {
@@ -41,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2025-00ba6c",
@@ -59,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-cacbaf",
@@ -77,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-8aad47",
@@ -95,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-a48cfd",
@@ -113,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-195cc6",
@@ -131,7 +137,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-94f4c4",
@@ -149,7 +156,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-3066b9",
@@ -167,7 +175,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-ef4097",
@@ -185,7 +194,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

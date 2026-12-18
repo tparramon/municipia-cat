@@ -4,7 +4,8 @@
   "nom": "Orpí",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://orpi.cat"
+  "web": "https://www.orpi.cat",
+  "slug_portal": "orpi"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,130 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 126,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-26ee58",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-11",
+   "url": "http://bop.diba.cat/anunci/3695053",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695053",
+   "fitxer": "documents/OF-2024-26ee58.md",
+   "pagines": 2,
+   "paraules": 734,
+   "sha256": "e7a626eeac21fb5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383615"
+  },
+  {
+   "id": "OF-2024-70620f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3716339",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716339",
+   "fitxer": "documents/OF-2024-70620f.md",
+   "pagines": 80,
+   "paraules": 52416,
+   "sha256": "728799debefb310b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (80 pàgines). S'ha transcrit el que fa referència a Orpí (pàg. 1–80); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–80",
+   "pagines_text": 80,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383615"
+  },
+  {
+   "id": "OF-2025-7a4c19",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 30/12/2024 / OF núm. 9, taxa per la prestació del servei de residus municipals (BOPB 0)",
+   "data": "2025-02-21",
+   "url": "http://bop.diba.cat/anunci/3734692",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3734692",
+   "fitxer": "documents/OF-2025-7a4c19.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "c598ada373d32557",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383615"
+  },
+  {
+   "id": "OF-2025-5e1aab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-07",
+   "url": "http://bop.diba.cat/anunci/3854661",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3854661",
+   "fitxer": "documents/OF-2025-5e1aab.md",
+   "pagines": 2,
+   "paraules": 557,
+   "sha256": "a897c7f0d1c308c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20585726"
+  },
+  {
+   "id": "OF-2025-739126",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3882230",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882230",
+   "fitxer": "documents/OF-2025-739126.md",
+   "pagines": 39,
+   "paraules": 21174,
+   "sha256": "ad03ebba46c1a448",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Orpí (pàg. 1–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–39",
+   "pagines_text": 39,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20585726"
+  },
+  {
+   "id": "OF-2026-68b367",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2026-11-11",
+   "url": "http://bop.diba.cat/anunci/4014388",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4014388",
+   "fitxer": "documents/OF-2026-68b367.md",
+   "pagines": 2,
+   "paraules": 561,
+   "sha256": "5cd4486411b9021c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22475125"
+  }
+ ]
 }
