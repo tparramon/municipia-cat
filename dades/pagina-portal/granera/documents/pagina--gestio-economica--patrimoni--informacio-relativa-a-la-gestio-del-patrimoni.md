@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu descargar un document amb la gestió integral i descentralitzada del patrimoni municipal (2024). S'inclouen els béns, drets i obligacions de l'ens.
 

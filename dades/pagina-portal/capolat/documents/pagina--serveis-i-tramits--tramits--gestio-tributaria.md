@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 61
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Ordenances Fiscals](https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016022406.pdf&1)
 

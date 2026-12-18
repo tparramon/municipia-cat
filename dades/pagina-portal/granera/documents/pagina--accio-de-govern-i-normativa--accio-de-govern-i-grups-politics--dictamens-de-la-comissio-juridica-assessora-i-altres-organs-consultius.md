@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 800
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Dictàments de la Comissió Jurídica Assessora i altres òrgans consultius](http://portaljuridic.gencat.cat/ca/cerca-dictamen-pjur/) (Disponible: Generalitat de Catalunya)
 

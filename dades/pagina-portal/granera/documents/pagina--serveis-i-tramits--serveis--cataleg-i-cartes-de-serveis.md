@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Granera no disposa d'una carta de serveis en format document on s'especifica com es presten aquests, els compromisos adquirits en termes d’eficàcia i qualitat de la prestació, i els mecanismes de participació de la ciutadania i de les persones usuàries en la millora de la prestació.
 

@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2023-01-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 39
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aquest ajuntament disposa dels següents equipaments:
 
 - Edifici de l'Ajuntament, on hi ha ubicades les oficines i l'axriu municipals, ubicat a la carretera de Vic, s/n.
 
 - Magaztem municipal ubicat a la part posterior de l'Ajuntament.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santsadurnidosormort/indicadors-de-transparencia)

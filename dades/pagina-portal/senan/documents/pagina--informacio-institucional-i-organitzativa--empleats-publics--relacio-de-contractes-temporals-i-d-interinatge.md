@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquests moments no hi ha cap empleat públic amb contracte temporal o interinatge.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 112
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’article 11 de la LTAIPBG estableix que la informació relativa a la gestió econòmica i pressupostària que l’Administració ha de fer pública en aplicació del principi de transparència ha d’incloure el pressupost, amb la descripció de les partides pressupostàries anuals i les dades de llur execució -de manera que se'n pugui conèixer el grau d'execució amb caràcter trimestral.
 

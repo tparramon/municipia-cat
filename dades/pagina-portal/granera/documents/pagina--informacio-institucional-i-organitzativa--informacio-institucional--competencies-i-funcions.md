@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 120
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les competències i funcions de l'Ajuntament de Granera venen regulades segons el règim especial de petits municipis.
 

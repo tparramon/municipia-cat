@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 60
+paraules: 57
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 26_TRIMESTRE_03](https://seu-e.cat/documents/6239631/15603159/26_TRIMESTRE_03/9e52a603-97f7-410d-bbc4-e31660538e06)
 
@@ -50,5 +50,3 @@ motor: "3"
 - [Descarrega 22_TRIMESTRE_02](https://seu-e.cat/documents/6239631/15603159/22_TRIMESTRE_02/673da588-502e-4743-bd9e-d27b5e632121)
 
 - [Descarrega 22_TRIMESTRE_01](https://seu-e.cat/documents/6239631/15603159/22_TRIMESTRE_01/6ad60bd1-38ac-4b14-8e4e-eab3822ea1be)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santsadurnidosormort/indicadors-de-transparencia)

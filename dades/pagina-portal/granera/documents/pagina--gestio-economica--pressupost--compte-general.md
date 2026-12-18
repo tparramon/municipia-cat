@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 87
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Informació dels [comptes generals de Granera](https://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=080958000&l=ca_ES) tramitats a la Sindicatura de Comptes de Catalunya.
 

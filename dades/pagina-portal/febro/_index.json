@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 341,
   "pagines": 135,
   "pagines_text": 32,
   "documents": 206,
-  "documents_text": 115,
+  "documents_text": 198,
   "sense_text": 104,
-  "errors": 90,
-  "paraules": 831455,
+  "errors": 7,
+  "paraules": 902511,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 29,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 1216
+  "pagines_pdf": 1428
  },
  "documents": [
   {
@@ -94,6 +94,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43057",
+   "url": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "titol": "Convocatòries de sessions del Ple",
+   "data": "2024-04-15",
+   "font_ens": null,
+   "paraules": 85,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
   },
   {
    "classe": "pagina",
@@ -1729,6 +1745,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "ine": "43057",
+   "url": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+   "titol": "Exercici dels drets relatius a la protecció de dades personals",
+   "data": "2026-05-12",
+   "font_ens": "Propi ens",
+   "paraules": 0,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
    "ine": "43057",
    "url": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
@@ -2785,12 +2817,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Modificació — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240812&anyp=2024&num=07082&v=i",
    "data": "2024-08-12",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240812&anyp=2024&num=07082&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16759885",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 355,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d9fb182d66a8b9387caa8c80d0f859174beb7eb8f19031291db2d5d9aa6bcf4d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d2b07b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6554cd",
@@ -2800,12 +2836,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Modificació — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10095&v=i",
    "data": "2024-11-12",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10095&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16759885",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 389,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6bede9b9bb7273fe7cc76d886307f32245660d047a1f29fc72c7e9f9781246bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6554cd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f38967",
@@ -2910,12 +2950,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Modificació — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10340&v=i",
    "data": "2023-11-28",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10340&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/14960738",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 296,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7cbccaa0d6578550c41fdbd6df7a1799e179bf3f57f9d3f04fb68b16fa3285d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--18d108.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d8a20e",
@@ -3515,12 +3559,16 @@
    "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09053&v=i",
    "data": "2019-10-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09053&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/9306641",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8890d7bd784cd01814e6ac9cdba110b4be923c60b58062317683e0cf3a8c8912",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc97bb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8eca46",
@@ -3530,12 +3578,16 @@
    "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10869&v=i",
    "data": "2019-12-10",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10869&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/9306641",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 127,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "33db711d4defa310c2240babb9a6882ee181e8d1b779b3e7d15ba787b28b0445",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8eca46.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--002631",
@@ -3564,12 +3616,16 @@
    "titol": "Ordenança reguladora dels aparcaments — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210615&anyp=2021&num=05361&v=i",
    "data": "2021-06-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210615&anyp=2021&num=05361&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/11884794",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 208,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5c380af7fad0ebd2ccc65f6d2f6ad397771751b19fcecf1b09e464b2f790c282",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--460648.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a7fdb",
@@ -3579,12 +3635,16 @@
    "titol": "Ordenança reguladora sobre ús i conservació de camins municipals — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210615&anyp=2021&num=05362&v=i",
    "data": "2021-06-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210615&anyp=2021&num=05362&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/11884804",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 228,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "89a3a6ba8db30bc85e60f82821be3dea481d870bd4c64760c0c30c001b0d95a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a7fdb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f7c02",
@@ -3594,12 +3654,16 @@
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva — 7 fitxers (BOPT 201)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171018&anyp=2017&num=08370&v=i",
    "data": "2017-10-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171018&anyp=2017&num=08370&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/7319773",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 1206,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "006adc4bfef9145224147ba6682771c6c787e0d60dce21d724df683baca0b369",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f7c02.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--198873",
@@ -3683,7 +3747,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11807&v=i",
    "data": "2024-12-27",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11807&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3691,9 +3755,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18651835",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 219,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b310bd4fb95de052de58245ae76a357568fbc00f2f10ab6747212ec72ffa8615",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--751fba.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c41e53",
@@ -3703,7 +3771,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250204&anyp=2025&num=00835&v=i",
    "data": "2025-02-04",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250204&anyp=2025&num=00835&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3711,9 +3779,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18651835",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 497,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8b9d6b01a851ebe3b43a0553816523aad0a87694e75315271596f12cfd67a351",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c41e53.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81fa14",
@@ -3891,7 +3963,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240620&anyp=2024&num=05256&v=i",
    "data": "2024-06-20",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240620&anyp=2024&num=05256&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3899,9 +3971,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/17640928",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 508,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dcba607a18a86fa99bd89984de99ae19f01e01ceefa18b98dbe08c9a9dab1e53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6448a0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e10ebc",
@@ -3911,7 +3987,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 1/24 (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240916&anyp=2024&num=07968&v=i",
    "data": "2024-09-16",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240916&anyp=2024&num=07968&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3919,9 +3995,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/17640928",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 125,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "96e910ab7d57cfd5c9de6f9c736e6bd6517f24e79842ac9300d16e964f1f694e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e10ebc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cffb4e",
@@ -3931,7 +4011,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 1/24 (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241018&anyp=2024&num=09101&v=i",
    "data": "2024-10-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241018&anyp=2024&num=09101&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3939,9 +4019,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/17640928",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 255,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fa1ccf8a4494782a6de7ecbbc3d986407065d592ea607481e734d71ba1748d79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cffb4e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa103e",
@@ -3951,7 +4035,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09667&v=i",
    "data": "2024-11-05",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09667&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -3959,9 +4043,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/17640928",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 137,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a876b2ac292cf9dcfd6fb0cd72b85348c5f5730eccfe6fc290f30ff15f571fca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa103e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c0194",
@@ -3995,7 +4083,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04555&v=i",
    "data": "2023-05-31",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04555&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4003,9 +4091,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/15520625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 202,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b01f0fd6c84db930bc0d3c49fe549160330afedbe11860ba9b9be2a521bbe307",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--11e446.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f6660b",
@@ -4015,7 +4107,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230705&anyp=2023&num=05573&v=i",
    "data": "2023-07-05",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230705&anyp=2023&num=05573&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4023,9 +4115,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/15520625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 460,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ec2aed921d79f19cb1351ed204ec94821848c5282247de73c5707ae994a997ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f6660b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4302fb",
@@ -4035,7 +4131,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241202&anyp=2024&num=10996&v=i",
    "data": "2024-12-02",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241202&anyp=2024&num=10996&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4043,9 +4139,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/15520625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 141,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7b128a2fa9ffb7f12b1a884b49d0b6489d3f6e786c4976c92e09f125cdf820f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4302fb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--54609b",
@@ -4055,7 +4155,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220714&anyp=2022&num=06227&v=i",
    "data": "2022-07-14",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220714&anyp=2022&num=06227&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4063,9 +4163,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/13678818",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 225,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d32dc9e14a5b9f53b066ed2969eb2e7c82c28d91e5d47787082721b186f516a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--54609b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f23feb",
@@ -4075,7 +4179,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220808&anyp=2022&num=06852&v=i",
    "data": "2022-08-08",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220808&anyp=2022&num=06852&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4083,9 +4187,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/13678818",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 530,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5427b63aae51d6a0a0269e03597a0c865cbe22948a908fc7234c9a1b8e2e0d21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f23feb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d1c16a",
@@ -4095,7 +4203,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Correcció d'errades — Anunci 08/08/2022 (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220817&anyp=2022&num=07243&v=i",
    "data": "2022-08-17",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220817&anyp=2022&num=07243&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4103,9 +4211,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/13678818",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 193,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d1b5b501c8c3119e1e9d55a9232f2b47dfd5b37c5720f8202d429623c9829c5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d1c16a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--75fb77",
@@ -4115,7 +4227,7 @@
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200304&anyp=2020&num=01546&v=i",
    "data": "2020-03-04",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200304&anyp=2020&num=01546&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4123,9 +4235,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9886508",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 252,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "70cb20ace7a079dedafafd4d42ac7e0a25719af96fd6b13e42da3f1d105bbcef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--75fb77.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a8155",
@@ -4135,7 +4251,7 @@
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200415&anyp=2020&num=02256&v=i",
    "data": "2020-04-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200415&anyp=2020&num=02256&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4143,9 +4259,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9886508",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 401,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1c462bd0a7ca0adcd814f199f932022b6ba10efeadd417e5fc845c000d806b61",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a8155.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--01b6a1",
@@ -4155,7 +4275,7 @@
    "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211025&anyp=2021&num=09256&v=i",
    "data": "2021-10-25",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211025&anyp=2021&num=09256&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4163,9 +4283,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9886508",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bd2c25e79e8835901080ac0f464a8fd7fc803cc0d4799956119542185a8de6da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--01b6a1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e062dc",
@@ -4175,7 +4299,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210408&anyp=2021&num=02743&v=i",
    "data": "2021-04-08",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210408&anyp=2021&num=02743&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4183,9 +4307,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11536221",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 272,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d266d40f4948adae6c0d522cfd6c905c1203f4ac2179c13531ff0e0d83132c47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e062dc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ea022",
@@ -4195,7 +4323,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210601&anyp=2021&num=04823&v=i",
    "data": "2021-06-01",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210601&anyp=2021&num=04823&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4203,9 +4331,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11536221",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 416,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "26e8cab774dd3802ed8b4f23bcaf5ce3df5c5b86f0d8f22803ce63492dff8a34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ea022.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--659347",
@@ -4215,7 +4347,7 @@
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190204&anyp=2019&num=01141&v=i",
    "data": "2019-02-04",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190204&anyp=2019&num=01141&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4223,9 +4355,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/8488651",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 261,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "365c6b0dcaacb7859668831f97f897bf96a951eb236d26f9611f7a09084d8e89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--659347.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8041b",
@@ -4235,7 +4371,7 @@
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190307&anyp=2019&num=02095&v=i",
    "data": "2019-03-07",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190307&anyp=2019&num=02095&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4243,9 +4379,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/8488651",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 410,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "66af390f032434f4d8e4c38aa58b64df428462e7c6acd70586db55e86baed2ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8041b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c66c2",
@@ -4255,7 +4395,7 @@
    "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210326&anyp=2021&num=02434&v=i",
    "data": "2021-03-26",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210326&anyp=2021&num=02434&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4263,9 +4403,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/8488651",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fbdd0d2203828e10d4c70ef49bc85a42f479ae5f7e851a963b2365ce3ce18006",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c66c2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0ef4ac",
@@ -4275,7 +4419,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial (BOPT 8)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180111&anyp=2018&num=00035&v=i",
    "data": "2018-01-11",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180111&anyp=2018&num=00035&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4283,9 +4427,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "17165d09d165226a21702927f9dcb6bcb92c274c486c8846c6c38a02851cf1c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0ef4ac.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c760d",
@@ -4295,7 +4443,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva (BOPT 35)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180219&anyp=2018&num=01295&v=i",
    "data": "2018-02-19",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180219&anyp=2018&num=01295&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4303,9 +4451,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 428,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dc127693b0a9e20afa8a2227a0cb3df93839b8a47463d2c6cc216efe6bdfee9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c760d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4014fa",
@@ -4315,7 +4467,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Exposició al públic — Massa salarial del personal laboral (BOPT 208)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181030&anyp=2018&num=09001&v=i",
    "data": "2018-10-30",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181030&anyp=2018&num=09001&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4323,9 +4475,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "47938706f2368e61b041d248ece20380229ef73ede6a9e65142d5a8880923c03",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4014fa.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d97b9e",
@@ -4335,7 +4491,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190109&anyp=2018&num=11164&v=i",
    "data": "2019-01-09",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190109&anyp=2018&num=11164&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4343,9 +4499,14 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 195,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "1afffeff009cb2f55697742da4555d46bbb1207517538b629615f93828fc9d47",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d97b9e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31fc85",
@@ -4355,7 +4516,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva de modificació pressupostària — 1/18 (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190208&anyp=2019&num=01200&v=i",
    "data": "2019-02-08",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190208&anyp=2019&num=01200&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4363,9 +4524,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 232,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "984cfbf08521b179112286fca79e4afdf25909ed8dbfc82a6a1f48114e3a4dea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--31fc85.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--415391",
@@ -4375,7 +4540,7 @@
    "titol": "Pressupost i plantilla per a l'any 2018 — Informació pública del compte general (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190527&anyp=2019&num=04664&v=i",
    "data": "2019-05-27",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190527&anyp=2019&num=04664&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4383,9 +4548,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7495431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4a5c470d788fb93c8b60f949b3792a2c9e9c4808d83f5f6980355dd5c3b37bdb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--415391.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--12701f",
@@ -4395,7 +4564,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPT 11)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170117&anyp=2017&num=00104&v=i",
    "data": "2017-01-17",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170117&anyp=2017&num=00104&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4403,9 +4572,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1a6119bfe9eba657839b435cbb777db43f1fc81ffdea1a8f819f71a46d9a739d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--12701f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a436c4",
@@ -4415,7 +4588,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva (BOPT 36)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170221&anyp=2017&num=01175&v=i",
    "data": "2017-02-21",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170221&anyp=2017&num=01175&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4423,9 +4596,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 399,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fe36295ac3b4f6af9f3df4800b0cde43da6a7e801a2c131ed829257c52746b67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a436c4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05a2f6",
@@ -4435,7 +4612,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Exposició al públic — Massa salarial del personal laboral (BOPT 200)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171017&anyp=2017&num=08319&v=i",
    "data": "2017-10-17",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171017&anyp=2017&num=08319&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4443,9 +4620,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 138,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8319e08ffdff5af9266cd0d56191d3d444eaaa7e23a2740b7a6d92c62b9da5ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05a2f6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c7d9f1",
@@ -4455,7 +4636,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 1/17 (BOPT 8)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180111&anyp=2018&num=00034&v=i",
    "data": "2018-01-11",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180111&anyp=2018&num=00034&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4463,9 +4644,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cf35a9dc1677a2fe3010d8a2d45ece329ce4e1e82ce108009cb4cb22df20f388",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c7d9f1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--269f4d",
@@ -4475,7 +4660,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva de modificació pressupostària — 1/17 (BOPT 35)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180219&anyp=2018&num=01296&v=i",
    "data": "2018-02-19",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180219&anyp=2018&num=01296&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4483,9 +4668,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 234,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6a67e44d720f48f79c4c7c577ecead782c9545ca011311c933b8fa64b4276a0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--269f4d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0bfbb",
@@ -4495,7 +4684,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Informació pública del compte general (BOPT 87)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03756&v=i",
    "data": "2018-05-07",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03756&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4503,9 +4692,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6785860",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4afeedda1f3bd847c13cc97ef81fa07b8082b27cf843852e686a8d2fea08ac01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0bfbb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--298a57",
@@ -4515,7 +4708,7 @@
    "titol": "Pla economicofinancer — Exposició al públic — 2017-2018 (BOPT 200)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171017&anyp=2017&num=08320&v=i",
    "data": "2017-10-17",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171017&anyp=2017&num=08320&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4523,9 +4716,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7316630",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5f61818fd8312168a74718c0fba3e8ee04554b3cb65a7b9fd27edcd28926dda5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--298a57.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--78c9d8",
@@ -4535,7 +4732,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPT 290)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151216&anyp=2015&num=11509&v=i",
    "data": "2015-12-16",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151216&anyp=2015&num=11509&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4543,9 +4740,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "06bda72a597b981515ba5154738a373a9c0e42e987c7cd7373cdda850e63e44f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--78c9d8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6382a9",
@@ -4555,7 +4756,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva (BOPT 12)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160120&anyp=2016&num=00130&v=i",
    "data": "2016-01-20",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160120&anyp=2016&num=00130&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4563,9 +4764,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 400,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "96631a604f589e478d7657bf0d54d45f18254c9bed55acbbd6dfc6e41e1beb91",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6382a9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a9d8a3",
@@ -4575,7 +4780,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Exposició al públic — Massa salarial del personal laboral (BOPT 135)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160715&anyp=2016&num=05601&v=i",
    "data": "2016-07-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160715&anyp=2016&num=05601&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4583,9 +4788,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 138,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3f269a17fec631ad023dbbc1aa1f23e1b466554ed9522bc5043b79d144c46ea6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a9d8a3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a0982f",
@@ -4595,7 +4804,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 1/16 (BOPT 11)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170117&anyp=2017&num=00103&v=i",
    "data": "2017-01-17",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170117&anyp=2017&num=00103&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4603,9 +4812,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e9fd87466580bf12718533c230945b8e5a6cec98503a5c4608514efd2ff6a21f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a0982f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a97312",
@@ -4615,7 +4828,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 1/16 (BOPT 37)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170222&anyp=2017&num=01205&v=i",
    "data": "2017-02-22",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170222&anyp=2017&num=01205&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4623,9 +4836,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 186,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7151274c11a703388e1098d372c3d1f5415b6be9c679307784a3637c8dbdc8e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a97312.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--afbd3c",
@@ -4635,7 +4852,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPT 144)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170726&anyp=2017&num=06198&v=i",
    "data": "2017-07-26",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170726&anyp=2017&num=06198&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4643,9 +4860,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6246900",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2098853704f5102468c2ea65dd9e5006b1b53a83b8966ae6496d567217d038f6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--afbd3c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--947710",
@@ -4655,7 +4876,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial (BOPT 285)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141213&anyp=2014&num=12836&v=i",
    "data": "2014-12-13",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141213&anyp=2014&num=12836&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4663,9 +4884,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7258f37f00f468ee91561f45d127f5152d52dead428a863b4774e22df434116e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--947710.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f9d08",
@@ -4675,7 +4900,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPT 9)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00057&v=i",
    "data": "2015-01-13",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00057&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4683,9 +4908,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 400,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "77533da60e451f403762ebf0b9a2ca8982bb3be135056ab3bc267f73f275f7ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f9d08.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0a49e5",
@@ -4695,7 +4924,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Exposició al públic — Massa salarial del personal laboral (BOPT 102)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150504&anyp=2015&num=04439&v=i",
    "data": "2015-05-04",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150504&anyp=2015&num=04439&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4703,9 +4932,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 138,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ceeb056d36fdf5c95bb4d154013df21f8356d7e35961855cd2b0b0970f41206e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0a49e5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d32f3",
@@ -4715,7 +4948,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 1/15 (BOPT 290)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151216&anyp=2015&num=11587&v=i",
    "data": "2015-12-16",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151216&anyp=2015&num=11587&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4723,9 +4956,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "269f67d57b689afb90b9043d5a927e6947f92eb2730ab59f3686937985822cae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d32f3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e931f7",
@@ -4735,7 +4972,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva de modificació pressupostària — 1/15 (BOPT 12)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160120&anyp=2016&num=00131&v=i",
    "data": "2016-01-20",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160120&anyp=2016&num=00131&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4743,9 +4980,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 197,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ce146146926e781ccc16151a113c9995a4f769515034ed1f7841e01fc8c56af4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e931f7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3f94ec",
@@ -4755,7 +4996,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Informació pública del compte general (BOPT 104)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160601&anyp=2016&num=04123&v=i",
    "data": "2016-06-01",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160601&anyp=2016&num=04123&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4763,9 +5004,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1674054",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a00488985285f93478377ff468defcab795ae8ab2ba4646f8afb082bfd517584",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3f94ec.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--43d363",
@@ -4775,7 +5020,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPT 281)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=14833&ebop_any=2013",
    "data": "2013-12-07",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/129087",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4783,9 +5028,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca5927d1d60caaa05882bd164368210b275f064d0f915aca2f237f7a435e8cf3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--43d363.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0aa944",
@@ -4795,7 +5044,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva (BOPT 9)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140113&anyp=2014&num=00058&v=i",
    "data": "2014-01-13",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140113&anyp=2014&num=00058&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4803,9 +5052,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 398,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "922af0f4be24630bee6ffe4567ba53f8f86f4d34ba924c8286719e10ec3b7f93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0aa944.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05d4b0",
@@ -4815,7 +5068,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Exposició al públic — Massa salarial del personal laboral (BOPT 163)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140716&anyp=2014&num=07584&v=i",
    "data": "2014-07-16",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140716&anyp=2014&num=07584&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4823,9 +5076,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 141,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3cb50f0736c90dedc9577d8af96b7e87cf282bb738b71fd50dbca4e5d3c30691",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05d4b0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0c8e17",
@@ -4835,7 +5092,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPT 285)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141213&anyp=2014&num=12835&v=i",
    "data": "2014-12-13",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141213&anyp=2014&num=12835&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4843,9 +5100,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4822504ff4bda1979a9255ffd2e2de90aad4bd5c208583f484c8236076399097",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0c8e17.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e1fd83",
@@ -4855,7 +5116,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 1/14 (BOPT 9)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00056&v=i",
    "data": "2015-01-13",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00056&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4863,9 +5124,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 222,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "37d19287ecbe2b367609eb214a1cbc40db1964d40c020ce036176c321062d4df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e1fd83.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e21c1",
@@ -4875,7 +5140,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Informació pública del compte general (BOPT 102)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150504&anyp=2015&num=04438&v=i",
    "data": "2015-05-04",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150504&anyp=2015&num=04438&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4883,9 +5148,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/444894",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "422a52b43ccc1ba8f9dd61c58abe04d83198586126ab32fe93dcc8c6adfdbd46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e21c1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--afff10",
@@ -4895,7 +5164,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPT 59)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=2934&ebop_any=2013",
    "data": "2013-03-11",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/83607",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4903,9 +5172,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/428137",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8585e5917e8159d4dcd8791445eacccb453e69ce0694d3a9ccb7552213c6416f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--afff10.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3cd5bd",
@@ -4915,7 +5188,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva (BOPT 82)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=4251&ebop_any=2013",
    "data": "2013-04-09",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/88569",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4923,9 +5196,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/428137",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 401,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ffff6b8b13add451a7b7a6b9aa4292b14c7fb77c0ddc0a530caac8107ca69f78",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3cd5bd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1cecb",
@@ -4935,7 +5212,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 1/13 (BOPT 14)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140118&anyp=2014&num=00279&v=i",
    "data": "2014-01-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140118&anyp=2014&num=00279&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4943,9 +5220,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/428137",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c789c73b6919cafd944e4e0fc47161d3de7e26f6db83b67e1577df2eb8018cc2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1cecb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--59fb4c",
@@ -4955,7 +5236,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 1/13 (BOPT 56)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140308&anyp=2014&num=02275&v=i",
    "data": "2014-03-08",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140308&anyp=2014&num=02275&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4963,9 +5244,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/428137",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 192,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a69c103e7863cf25abbf1ed1516e3fabc43d8b044575cf6d62491a22bdb1be1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--59fb4c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4f511",
@@ -4975,7 +5260,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPT 131)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140607&anyp=2014&num=05907&v=i",
    "data": "2014-06-07",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140607&anyp=2014&num=05907&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4983,9 +5268,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/428137",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3c306d9c24156e8b07f5b6b67355b0fd9e7a2f6caf694b31d8d41f66a22c7443",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4f511.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d64321",
@@ -5067,7 +5356,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPT 124)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=6599&ebop_any=2013",
    "data": "2013-05-29",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/98206",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5075,9 +5364,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/402032",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "67ea57b7f893b6b3e867b721d4195c294fbf28330922f0d167e9febff96a433b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fd49ff.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--04b132",
@@ -5735,16 +6028,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240614&anyp=2024&num=05270&v=i",
    "data": "2024-06-14",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240614&anyp=2024&num=05270&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17609566",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8034,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "51639bbbe876202095c45a141726a14c6a91fabc0224e2f1cc0ba56b8f80bd70",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8fd3fc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--be4d08",
@@ -5792,16 +6089,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00348&v=i",
    "data": "2024-01-23",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00348&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16765447",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10694,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "f45512b19b11f1264f736ef60648175f907331de5757a3cb4037056083ef5122",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0ef0aa.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16458f",
@@ -5811,16 +6112,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Correcció d'errades — Annex Temari (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240216&anyp=2024&num=01170&v=i",
    "data": "2024-02-16",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240216&anyp=2024&num=01170&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16765447",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 440,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d9c56b7c993a6244cb670de3888bf28e18e84bd74fda0cae7f6aff5295edd606",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16458f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8847a4",
@@ -5830,16 +6135,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240409&anyp=2024&num=03044&v=i",
    "data": "2024-04-09",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240409&anyp=2024&num=03044&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16765447",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 701,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "832a393f3ccee4b45605da4c58aed377350cc3b73238534f91d142d283478fb3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8847a4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--506fc1",
@@ -5892,16 +6201,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230405&anyp=2023&num=02640&v=i",
    "data": "2023-04-05",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230405&anyp=2023&num=02640&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15087773",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10175,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "de50b046f703fc30f5507be79daa9db1a3faec8da9ca12fbcac2c7078f454494",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--82e0a5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bebf97",
@@ -5949,16 +6262,20 @@
    "titol": "Borsa de treball de places d'Agent Cívic — Bases específiques. Convocatòria (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220712&anyp=2022&num=06172&v=i",
    "data": "2022-07-12",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220712&anyp=2022&num=06172&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13663071",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10205,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "39380aa464eff70a1dea0368c81e9da0317e8df8f393926c34f2c262990f3f2b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e565a2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--17ff37",
@@ -5968,16 +6285,20 @@
    "titol": "Borsa de treball de places d'Agent Cívic — Bases específiques. Convocatòria (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220621&anyp=2022&num=05463&v=i",
    "data": "2022-06-21",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220621&anyp=2022&num=05463&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13547999",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10178,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "58b10db02d555a31a0a62bedc279716cec416348ec5f231b625ad0ab67643511",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--17ff37.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--f0c7d3",
@@ -6024,16 +6345,20 @@
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230818&anyp=2023&num=07306&v=i",
    "data": "2023-08-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230818&anyp=2023&num=07306&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/15933387",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 235,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f7cd32ac9931164321d7188e9526c3a906cabb52ef3fbdc50b3eaa1524f082fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ad6206.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--971425",
@@ -6043,16 +6368,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en l'Alcaldia (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09051&v=i",
    "data": "2019-10-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09051&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 502,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ae60de434ac6671f67d26a03c0056642306904bd3718814189fd01522fb8a041",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--971425.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c9e0ba",
@@ -6062,16 +6391,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Mesa de Contractació Permanent (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09050&v=i",
    "data": "2019-10-15",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191015&anyp=2019&num=09050&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 156,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9f1b3dd9dc4998a6878c42d3580f216b7abd21393c4f0653c93fd27fa1e04170",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c9e0ba.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f37789",
@@ -6081,16 +6414,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10865&v=i",
    "data": "2019-12-10",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10865&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 124,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "698d6b01d4ccffe9082a38a3fed85d1a8b518b707c7b8b31ae0fefba0da6e72b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f37789.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--95c8ac",
@@ -6100,16 +6437,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10867&v=i",
    "data": "2019-12-10",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10867&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 396,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8fc24caa89af115c8e2b2ccd7e550d0f3ef38f9eaffcff3cc82751feeed18200",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--95c8ac.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--11156e",
@@ -6119,16 +6460,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en les regidories (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10866&v=i",
    "data": "2019-12-10",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191210&anyp=2019&num=10866&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 189,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "729c3db8f7ef52da3d2a0ca62cb533e971cf1bdd8a4a2c5794bf8442edd44304",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--11156e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--dc441f",
@@ -6138,16 +6483,20 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en l'Alcaldia (BOPT 0)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220719&anyp=2022&num=06256&v=i",
    "data": "2022-07-19",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220719&anyp=2022&num=06256&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9306197",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 814,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9313342797667c21081fee191839d6c5b783012d3dc94d33e39e652ecce341aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--dc441f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c03bf7",
@@ -6157,16 +6506,20 @@
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPT 147)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150626&anyp=2015&num=06344&v=i",
    "data": "2015-06-26",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150626&anyp=2015&num=06344&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6112721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 145,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "99bde6edd360d48d2938d7426a5af088298f32d4026ecccfe5c3b654fe112eb3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c03bf7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--971346",
@@ -6176,16 +6529,20 @@
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Mesa de Contractació Permanent (BOPT 166)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150718&anyp=2015&num=07187&v=i",
    "data": "2015-07-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150718&anyp=2015&num=07187&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6112721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "feecc7c1da3955f837bc3f7e1d5f07e7c988e3db4df6e1049b4313e8fc3e1b5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--971346.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d6c919",
@@ -6195,16 +6552,20 @@
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Règim de dedicació i retribucions (BOPT 166)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150718&anyp=2015&num=07185&v=i",
    "data": "2015-07-18",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150718&anyp=2015&num=07185&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6112721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 353,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0483ab8eaf08b361cd321ba149641b703021919b5b710a515754dcc29c1dc44d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d6c919.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--88c7fd",
@@ -6214,16 +6575,20 @@
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions del Ple en l'Alcaldia (BOPT 167)",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150720&anyp=2015&num=07228&v=i",
    "data": "2015-07-20",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150720&anyp=2015&num=07228&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6112721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 511,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6678dc3854543c699b0d3c35b1428e960a89b7be9d61ce1de77bc27a156c2300",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--88c7fd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--734251",
@@ -6242,39 +6607,7 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--734251.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43057",
-   "url": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "titol": "Convocatòries de sessions del Ple",
-   "data": "2024-04-15",
-   "font_ens": null,
-   "paraules": 69,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "ine": "43057",
-   "url": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-   "titol": "Exercici dels drets relatius a la protecció de dades personals",
-   "data": "2026-05-12",
-   "font_ens": "Propi ens",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   }
  ],
- "pendents": 91
+ "pendents": 7
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 158
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Registre de convenis de col·laboració i cooperació de la Generalitat:
 

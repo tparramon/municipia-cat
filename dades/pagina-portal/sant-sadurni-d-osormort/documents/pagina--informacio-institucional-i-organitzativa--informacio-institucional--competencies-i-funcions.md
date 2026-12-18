@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2023-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 753
+paraules: 1246
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les competències i funcions dels ajuntaments en general es regulen d'acord amb el que disposa la següent normativa:
 
@@ -19,7 +19,47 @@ Article 86.1 i 2 de l’Estatut d’autonomia de Catalunya, en relació al munic
 
 “1. El municipi és l’ens local bàsic de l’organització territorial de Catalunya i el mitjà essencial de participació de la comunitat local en els afers públics.
 
+2. El govern i l’administració municipals corresponen a l’ajuntament, format per l’alcalde o alcaldessa i els regidors. S’han d’establir per llei els requisits que s’han de complir per a l’aplicació del règim de consell obert.”
+
+Així mateix les competències locals estan emmarcades, per una banda per l’article 84 del propi Estatut d’Autonomia de Catalunya:
+
 “1. Aquest Estatut garanteix als municipis un nucli de competències pròpies que han d’ésser exercides per aquestes entitats amb plena autonomia, subjecta només a control de constitucionalitat i de legalitat.
+
+2. Els governs locals de Catalunya tenen en tot cas competències pròpies sobre les matèries següents, en els termes que determinin les lleis:
+
+a) L’ordenació i la gestió del territori, l’urbanisme i la disciplina urbanística i la conservació i el manteniment dels béns de domini públic local.
+
+b) La planificació, la programació i la gestió d’habitatge públic i la participació en la planificació en sòl municipal de l’habitatge de protecció oficial.
+
+c) L’ordenació i la prestació de serveis bàsics a la comunitat.
+
+d) La regulació i la gestió dels equipaments municipals.
+
+e) La regulació de les condicions de seguretat en les activitats organitzades en espais públics i en locals de concurrència pública. La coordinació mitjançant la Junta de Seguretat dels diversos cossos i forces presents al municipi.
+
+f) La protecció civil i la prevenció d’incendis.
+
+g) La planificació, l’ordenació i la gestió de l’educació infantil i la participació en el procés de matriculació en els centres públics i concertats del terme municipal, el manteniment i l’aprofitament, fora de l’horari escolar, dels centres públics i el calendari escolar.
+
+h) La circulació i els serveis de mobilitat i la gestió del transport de viatgers municipal.
+
+i) La regulació de l’establiment d’autoritzacions i promocions de tot tipus d’activitats econòmiques, especialment les de caràcter comercial, artesanal i turístic i foment de l’ocupació.
+
+j) La formulació i la gestió de polítiques per a la protecció del medi ambient i el desenvolupament sostenible.
+
+k) La regulació i la gestió dels equipaments esportius i de lleure i promoció d’activitats.
+
+l) La regulació de l’establiment d’infraestructures de telecomunicacions i prestació de serveis de telecomunicacions.
+
+m) La regulació i la prestació dels serveis d’atenció a les persones, dels serveis socials públics d’assistència primària i foment de les polítiques d’acolliment dels immigrants.
+
+n) La regulació, la gestió i la vigilància de les activitats i els usos que es porten a terme a les platges, als rius, als llacs i a la muntanya.
+
+3. La distribució de les responsabilitats administratives en les matèries a què fa referència l’apartat 2 entre les diverses administracions locals ha de tenir en compte llur capacitat de gestió i es regeix per les lleis aprovades pel Parlament, pel principi de subsidiarietat, d’acord amb el que estableix la Carta europea de l’autonomia local, pel principi de diferenciació, d’acord amb les característiques que presenta la realitat municipal, i pel principi de suficiència financera.
+
+4. La Generalitat ha de determinar i fixar els mecanismes per al finançament dels nous serveis derivats de l’ampliació de l’espai competencial dels governs locals.”
+
+I pels articles 7, 25 i 27 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local (LBRL):
 
 “Artículo 7.
 
@@ -78,5 +118,3 @@ Artículo 27.
 3. La efectividad de la delegación requerirá su aceptación por el Municipio interesado, y, en su caso, la previa consulta e informe de la Comunidad Autónoma, salvo que por Ley se imponga obligatoriamente, en cuyo caso habrá de ir acompañada necesariamente de la dotación o el incremento de medios económicos para desempeñarlos.
 
 4. Las competencias delegadas se ejercen con arreglo a la legislación del Estado o de las Comunidades Autónomas correspondientes o, en su caso, la reglamentación aprobada por la Entidad local delegante.”
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santsadurnidosormort/indicadors-de-transparencia)
