@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Més avall trobareu la Resolució d'Alcaldia aprovant el Registre de les activitats de tractament de dades de l'Ajuntament de Siurana d'Empordà.
 

@@ -4,7 +4,8 @@
   "nom": "Toses",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://www.toses.cat"
+  "web": "http://www.toses.cat",
+  "slug_portal": "toses"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/toses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2027
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 3,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-2caef4",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 13, taxa per expedició de documents administratius i OF núm. 14, taxa per utilització privativa o aprofitament especial del domini públic local (BOPG 222)",
+   "data": "2023-11-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/222/202322209849.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/222/202322209849.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/222/202322209849.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-75b7f6",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 13, taxa per expedició de documents administratius (BOPG 15)",
+   "data": "2024-01-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150361.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150361.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150361.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-9d3f6f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 8, taxa per la prestació del servei de gestió de residus municipal (BOPG 217)",
+   "data": "2026-11-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709842.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709842.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709842.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

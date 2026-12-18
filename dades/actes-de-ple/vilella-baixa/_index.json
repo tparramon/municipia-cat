@@ -4,7 +4,7 @@
   "nom": "Vilella Baixa",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.vilellabaixa.altanet.org",
+  "web": "https://vilellabaixa.altanet.org",
   "slug_portal": "lavilellabaixa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lavilellabaixa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 38,
   "amb_text": 38,
@@ -42,25 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2025-70cff9",
-   "titol": "Acta del Ple extraordinària del 7 de octubre de 2025",
-   "data": "2025-10-07",
-   "url": "https://media.seu-e.cat/acteca/4317470005/2025/d5848584-325b-4d4c-8eaf-4e7a4eec8825/extraordinaria%2007-10-2025.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/4317470005/2025/d5848584-325b-4d4c-8eaf-4e7a4eec8825/extraordinaria%2007-10-2025.pdf",
-   "fitxer": "documents/AP-2025-70cff9.md",
-   "pagines": 13,
-   "paraules": 5638,
-   "sha256": "8e9c7e2c6b7d71af",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-ef3f10",
@@ -78,7 +61,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-70cff9",
+   "titol": "Acta del Ple extraordinària del 7 de octubre de 2025",
+   "data": "2025-10-07",
+   "url": "https://media.seu-e.cat/acteca/4317470005/2025/d5848584-325b-4d4c-8eaf-4e7a4eec8825/extraordinaria%2007-10-2025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4317470005/2025/d5848584-325b-4d4c-8eaf-4e7a4eec8825/extraordinaria%2007-10-2025.pdf",
+   "fitxer": "documents/AP-2025-70cff9.md",
+   "pagines": 13,
+   "paraules": 5638,
+   "sha256": "8e9c7e2c6b7d71af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-c9c3a3",
@@ -96,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-2c82c5",
@@ -114,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-c9ecc2",
@@ -132,7 +137,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2025-e38ccf",
@@ -150,7 +156,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-d736dc",
@@ -168,7 +175,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-0a3794",
@@ -186,7 +194,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-b6ebb0",
@@ -204,7 +213,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-8e5501",
@@ -222,7 +232,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 29,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-ee9fab",
@@ -240,7 +251,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-eadb2f",
@@ -258,7 +270,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-d45787",
@@ -276,7 +289,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 19,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2024-b342df",
@@ -294,7 +308,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-6fddc6",
@@ -312,7 +327,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 153,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-4d8ec1",
@@ -330,7 +346,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-eab37e",
@@ -348,7 +365,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-67a9c6",
@@ -366,7 +384,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-1efd68",
@@ -384,7 +403,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-e105ab",
@@ -402,7 +422,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-4b1514",
@@ -420,7 +441,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-ba25f3",
@@ -438,7 +460,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-602b6c",
@@ -456,7 +479,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-d897a3",
@@ -474,7 +498,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-d850d3",
@@ -492,7 +517,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2014-8088f2",
@@ -510,7 +536,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2014-49376d",
@@ -528,7 +555,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-460965",
@@ -546,7 +574,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-dbfc5e",
@@ -564,7 +593,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-673586",
@@ -582,7 +612,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-c0d415",
@@ -600,7 +631,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-0982f4",
@@ -618,7 +650,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-b88cc4",
@@ -636,7 +669,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2012-a498f3",
@@ -654,7 +688,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-bc70b3",
@@ -672,7 +707,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-9b67d1",
@@ -690,7 +726,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-536f85",
@@ -708,7 +745,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

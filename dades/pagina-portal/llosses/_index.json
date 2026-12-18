@@ -21,7 +21,7 @@
   "documents_text": 67,
   "sense_text": 105,
   "errors": 137,
-  "paraules": 153017,
+  "paraules": 154208,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 25,
   "seccions_antigues": 1,
@@ -62,6 +62,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17096",
+   "url": "https://seu-e.cat/ca/web/lesllosses/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "titol": "Actes de Ple",
+   "data": "2026-12-18",
+   "font_ens": "https://presidencia.gencat.cat",
+   "paraules": 1279,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
   },
   {
    "classe": "pagina",
@@ -5703,22 +5719,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/108/202110804771.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/108/202110804771.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17096",
-   "url": "https://seu-e.cat/ca/web/lesllosses/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "titol": "Actes de Ple",
-   "data": "2026-12-13",
-   "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 88,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c4ef9e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -5755,5 +5755,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1d0c0b.md"
   }
  ],
- "pendents": 279
+ "pendents": 474,
+ "en_curs": true
 }

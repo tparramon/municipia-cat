@@ -4,7 +4,8 @@
   "nom": "Siurana",
   "comarca": "Alt Empordà",
   "provincia": "Girona",
-  "web": "http://www.siuranaemporda.cat"
+  "web": "http://www.siuranaemporda.cat",
+  "slug_portal": "siurana"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,98 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/siurana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 4,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-65d9c1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 204)",
+   "data": "2024-10-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-085b4e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 242)",
+   "data": "2024-12-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-788b66",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPG 216)",
+   "data": "2025-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-4f8344",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPG 248)",
+   "data": "2025-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

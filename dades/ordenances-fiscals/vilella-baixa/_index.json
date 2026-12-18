@@ -4,7 +4,7 @@
   "nom": "Vilella Baixa",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.vilellabaixa.altanet.org",
+  "web": "https://vilellabaixa.altanet.org",
   "slug_portal": "lavilellabaixa"
  },
  "font": {
@@ -14,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lavilellabaixa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 11,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-38083e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa de subministrament d'aigua (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09518&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09518&v=i",
+   "fitxer": "documents/OF-2024-38083e.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "9441593f5172970e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314877"
+  },
+  {
+   "id": "OF-2024-9a7c60",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa de subministrament d'aigua (BOPT 0)",
+   "data": "2024-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11603&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11603&v=i",
+   "fitxer": "documents/OF-2024-9a7c60.md",
+   "pagines": 1,
+   "paraules": 315,
+   "sha256": "ce3bb6834a5c1c4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314877"
+  },
+  {
+   "id": "OF-2025-67e708",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 15, taxa per la utilització de l'envelat i la pista poliesportiva municipal (BOPT 0)",
+   "data": "2025-10-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351309",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351309",
+   "fitxer": "documents/OF-2025-67e708.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "dbc469f6ca2b83c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401109"
+  },
+  {
+   "id": "OF-2025-0b038a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Of núm. 5, taxa del cementiri municipal (BOPT 0)",
+   "data": "2025-10-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351340",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351340",
+   "fitxer": "documents/OF-2025-0b038a.md",
+   "pagines": 1,
+   "paraules": 240,
+   "sha256": "cded5c4c9ba65ca3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401109"
+  },
+  {
+   "id": "OF-2025-5bd843",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Of núm. 5, taxa del cementiri municipal (BOPT 0)",
+   "data": "2025-12-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354871",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354871",
+   "fitxer": "documents/OF-2025-5bd843.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "8c3263094f94d2e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401109"
+  },
+  {
+   "id": "OF-2026-7035bb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 15, taxa per la utilització de l'envelat i la pista poliesportiva municipal (BOPT 0)",
+   "data": "2026-01-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355043",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355043",
+   "fitxer": "documents/OF-2026-7035bb.md",
+   "pagines": 6,
+   "paraules": 1739,
+   "sha256": "514a6a1f03f83b7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401109"
+  }
+ ]
 }

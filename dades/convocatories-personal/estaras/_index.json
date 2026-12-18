@@ -4,7 +4,7 @@
   "nom": "Estaràs",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://estaras.ddl.net",
+  "web": "https://estaras.ddl.net",
   "slug_portal": "estaras"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
-  "amb_text": 2,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 2,
+  "errors": 0,
+  "pagines": 3,
   "ocr": 0
  },
  "documents": [
@@ -69,19 +69,19 @@
    "titol": "1 plaça d'Agutzil",
    "data": "2022-05-26",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-48553f.md",
+   "pagines": 1,
+   "paraules": 408,
+   "sha256": "6ea6389df2def940",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13473289"
   }
  ]
 }

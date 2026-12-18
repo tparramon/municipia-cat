@@ -4,7 +4,7 @@
   "nom": "Vansa i Fórnols",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://vansafornols.ddl.net",
+  "web": "https://www.lavansaifornols.cat",
   "slug_portal": "lavansaifornols"
  },
  "font": {
@@ -14,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 44,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-9b9bd9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per a l'ocupació de terrenys amb materials de construcció i taxa per a la retirada de vehicles abandonats (BOPL 97)",
+   "data": "2024-05-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/97/20249704068.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/97/20249704068.pdf",
+   "fitxer": "documents/OF-2024-9b9bd9.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "c2645889028ff765",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+  },
+  {
+   "id": "OF-2024-1af4e0",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 97)",
+   "data": "2024-05-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/97/20249704069.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/97/20249704069.pdf",
+   "fitxer": "documents/OF-2024-1af4e0.md",
+   "pagines": 1,
+   "paraules": 273,
+   "sha256": "2b6af3e098567b8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+  },
+  {
+   "id": "OF-2024-6dce48",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 141)",
+   "data": "2024-07-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
+   "fitxer": "documents/OF-2024-6dce48.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "2553726c423b89a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+  },
+  {
+   "id": "OF-2024-a3a424",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 141)",
+   "data": "2024-07-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106080.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106080.pdf",
+   "fitxer": "documents/OF-2024-a3a424.md",
+   "pagines": 30,
+   "paraules": 18766,
+   "sha256": "3b78ea7db1581047",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 30 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+  },
+  {
+   "id": "OF-2024-41a8f5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Impost sobre Bens Immobles (BOPL 194)",
+   "data": "2024-10-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/194/202419407888.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/194/202419407888.pdf",
+   "fitxer": "documents/OF-2024-41a8f5.md",
+   "pagines": 1,
+   "paraules": 252,
+   "sha256": "8f78bdcd0e8cafff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18190941"
+  },
+  {
+   "id": "OF-2024-2cd8e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, Impost sobre Béns Immobles (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010729.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010729.pdf",
+   "fitxer": "documents/OF-2024-2cd8e0.md",
+   "pagines": 10,
+   "paraules": 8735,
+   "sha256": "bb2944460e9bb6a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18190941"
+  }
+ ]
 }

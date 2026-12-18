@@ -4,7 +4,7 @@
   "nom": "Sant Guim de la Plana",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://santguimplana.ddl.net",
+  "web": "https://santguimplana.ddl.net",
   "slug_portal": "santguimplana"
  },
  "font": {
@@ -14,16 +14,77 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 6,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-0bafdc",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Preus públics de la piscina municipal (BOPL 200)",
+   "data": "2023-10-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/200/202320008548.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/200/202320008548.pdf",
+   "fitxer": "documents/OF-2023-0bafdc.md",
+   "pagines": 2,
+   "paraules": 385,
+   "sha256": "577a41d7183b9c76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+  },
+  {
+   "id": "OF-2023-17aeaf",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per l'ús del Local Social (BOPL 200)",
+   "data": "2023-10-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/200/202320008547.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/200/202320008547.pdf",
+   "fitxer": "documents/OF-2023-17aeaf.md",
+   "pagines": 2,
+   "paraules": 460,
+   "sha256": "3da77ddbb1a53806",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+  },
+  {
+   "id": "OF-2024-29cd74",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per l'ús del Local Social (BOPL 1)",
+   "data": "2024-01-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/1/20241011002.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/1/20241011002.pdf",
+   "fitxer": "documents/OF-2024-29cd74.md",
+   "pagines": 2,
+   "paraules": 408,
+   "sha256": "9a9d2e618c4f295c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+  }
+ ]
 }

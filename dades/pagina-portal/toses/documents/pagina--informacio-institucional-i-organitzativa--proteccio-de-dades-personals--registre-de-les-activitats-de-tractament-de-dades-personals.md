@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per Decret de l'Alcaldia 11/20 de 04 de febrer de 2020 es va aprovar la relació d'activitats de tractament de dades de caràcter personal incloses en el Registre d'Activitats de Tractament.
 

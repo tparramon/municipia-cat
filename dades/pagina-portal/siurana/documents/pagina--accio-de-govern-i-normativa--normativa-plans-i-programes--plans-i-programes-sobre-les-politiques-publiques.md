@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Ple de l’Ajuntament de Siurana d'Empordà en sessió ordinària celebrada en data 28 de març de 2025 ha aprovat el Pla d’Acció per l’Energia Sostenible i el Clima de la Plana d’Empordà (PAESC).
 

@@ -8,10 +8,10 @@ titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
 data: "2016-11-25"
 pagines: 1
-paraules: 28
+paraules: 38
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Bé | Classificació del bé | Operació | Import | Prioritat |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Servei públic | Instal·lació esportiva i piscina | Compra- venda |  |  |

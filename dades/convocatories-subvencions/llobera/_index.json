@@ -4,7 +4,7 @@
   "nom": "Llobera",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://llobera.cat",
+  "web": "https://www.llobera.cat",
   "slug_portal": "llobera"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/llobera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
-  "amb_text": 0,
+  "amb_text": 2,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 0,
+  "errors": 0,
+  "pagines": 2,
   "ocr": 0
  },
  "documents": [
@@ -31,36 +31,38 @@
    "titol": "Subvencions per al recanvi de finestres, que redueixin el consum energètic de l'habitatge, situat al terme municipal, any 2022",
    "data": "2022-06-02",
    "url": "https://cido.diba.cat/subvencions/13213637",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13213637 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=926387&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=926387&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2022-d4b1c8.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "f485ffbd7bf42267",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-7f65ce",
    "titol": "Subvencions per a la instal·lació o millora d'un sistema d'aprofitament d'energia solar fotovoltaica, d'autoconsum",
    "data": "2021-12-01",
    "url": "https://cido.diba.cat/subvencions/11847727",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11847727 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=903537&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=903537&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2021-7f65ce.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "67162763a2ad60ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2017-20b62a",
@@ -78,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

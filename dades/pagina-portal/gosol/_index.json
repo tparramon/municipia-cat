@@ -4,7 +4,7 @@
   "nom": "Gósol",
   "comarca": "Berguedà",
   "provincia": "Lleida",
-  "web": "http://gosol.ddl.net",
+  "web": "https://gosol.ddl.net",
   "slug_portal": "gosol"
  },
  "font": {
@@ -21,7 +21,7 @@
   "documents_text": 188,
   "sense_text": 101,
   "errors": 0,
-  "paraules": 1205500,
+  "paraules": 1205839,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 33,
   "seccions_antigues": 1,
@@ -46,6 +46,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "ine": "25100",
+   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "titol": "Actes administratius amb incidència al domini públic i als serveis públics",
+   "data": "2025-04-09",
+   "font_ens": "Propi ens",
+   "paraules": 25,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md"
   },
   {
    "classe": "pagina",
@@ -1457,6 +1473,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25100",
+   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
+   "titol": "Competències i funcions",
+   "data": "2025-03-13",
+   "font_ens": "Propi ens",
+   "paraules": 372,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
    "ine": "25100",
    "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
@@ -2030,6 +2062,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
+   "ine": "25100",
+   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
+   "id": "pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada",
+   "titol": "El meu espai personal",
+   "data": "2025-03-23",
+   "font_ens": "Propi ens",
+   "paraules": 50,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada.md"
   },
   {
    "classe": "pagina",
@@ -5862,55 +5910,8 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f2ca32.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "ine": "25100",
-   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "titol": "Actes administratius amb incidència al domini públic i als serveis públics",
-   "data": "2025-04-09",
-   "font_ens": "Propi ens",
-   "paraules": 25,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25100",
-   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
-   "titol": "Competències i funcions",
-   "data": "2025-03-13",
-   "font_ens": "Propi ens",
-   "paraules": 55,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
-   "ine": "25100",
-   "url": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
-   "id": "pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada",
-   "titol": "El meu espai personal",
-   "data": "2025-03-23",
-   "font_ens": "Propi ens",
-   "paraules": 28,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada.md"
   }
  ],
- "pendents": 346
+ "pendents": 547,
+ "en_curs": true
 }
