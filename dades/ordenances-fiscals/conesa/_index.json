@@ -4,7 +4,8 @@
   "nom": "Conesa",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.conesa.cat"
+  "web": "http://www.conesa.cat",
+  "slug_portal": "conesa"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 13,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-30b6f7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2025-10-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351937",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351937",
+   "fitxer": "documents/OF-2025-30b6f7.md",
+   "pagines": 1,
+   "paraules": 166,
+   "sha256": "f4ef7195f8b7f2a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20540776"
+  },
+  {
+   "id": "OF-2025-2b534e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2025-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354077",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354077",
+   "fitxer": "documents/OF-2025-2b534e.md",
+   "pagines": 3,
+   "paraules": 1155,
+   "sha256": "61eae491e1905d55",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20540776"
+  },
+  {
+   "id": "OF-2026-634d93",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per a la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2026-10-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365141",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365141",
+   "fitxer": "documents/OF-2026-634d93.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "dc178061036be258",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22337718"
+  },
+  {
+   "id": "OF-2026-1b1c25",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "data": "2026-10-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365142",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365142",
+   "fitxer": "documents/OF-2026-1b1c25.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "8ec15a87e1d06f89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22337718"
+  },
+  {
+   "id": "OF-2026-e40cb7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "data": "2026-12-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367372",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367372",
+   "fitxer": "documents/OF-2026-e40cb7.md",
+   "pagines": 6,
+   "paraules": 2567,
+   "sha256": "8dbf11cb0793e978",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22337718"
+  },
+  {
+   "id": "OF-2026-3378c6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per a la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2026-12-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367381",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367381",
+   "fitxer": "documents/OF-2026-3378c6.md",
+   "pagines": 1,
+   "paraules": 318,
+   "sha256": "1c5c5d974756be4c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22337718"
+  }
+ ]
 }

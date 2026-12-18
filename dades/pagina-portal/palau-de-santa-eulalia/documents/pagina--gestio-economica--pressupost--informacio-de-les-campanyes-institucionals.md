@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-07-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2026
+
 Durant aquest any, i fins al moment de l'actualització de la informació, l'Ajuntament no ha portat a terme cap campanya institucional.
 
-Durant aquest any l'Ajuntament no ha portat a terme cap campanya institucional.
+2025
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)
+Durant aquest any l'Ajuntament no ha portat a terme cap campanya institucional.
