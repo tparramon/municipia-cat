@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08129",
+  "nom": "Muntanyola",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.muntanyola.cat",
+  "slug_portal": "muntanyola"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/muntanyola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-a4cf99",
+   "titol": "Adjudicació temporal d'habitatge dotacional per a joves del municipi",
+   "data": "2026-09-15",
+   "url": "https://cido.diba.cat/subvencions/21904056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3968500",
+   "fitxer": "documents/CS-2026-a4cf99.md",
+   "pagines": 15,
+   "paraules": 8090,
+   "sha256": "8d025ef8fd3586d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-9223ca",
+   "titol": "Ajuts econòmics de caràcter universal de suport a la infància i a la família, curs 2020-2021",
+   "data": "2020-12-22",
+   "url": "https://cido.diba.cat/subvencions/11040732",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020020423.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2020-9223ca.md",
+   "pagines": 5,
+   "paraules": 1501,
+   "sha256": "8734b47b7b35ba42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2018-460c73",
+   "titol": "Ajuts per a l'escolarització de nens i nenes de 0 a 3 anys a l'escola bressol municipal, curs 2018-2019",
+   "data": "2018-09-21",
+   "url": "https://cido.diba.cat/subvencions/8092052",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018018406.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2018-460c73.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "6717b8bf1f863ecf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
