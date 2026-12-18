@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Organs_de_govern_i_funcions](https://seu-e.cat/documents/734735/5036452/Organs_de_govern_i_funcions/78da3325-5cd3-418d-832e-e8e02cd4a6c4)
 

@@ -4,7 +4,7 @@
   "nom": "Gallifa",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.gallifa.cat",
+  "web": "https://www.gallifa.cat",
   "slug_portal": "gallifa"
  },
  "font": {
@@ -14,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2027
   ],
-  "pagines": 0
+  "pagines": 6,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-1a5abf",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 39, taxa per la prestació dels serveis de manteniment d'una franja exterior de protecció al voltant de les urbanitzacions, nuclis de població, edificacions i instal·lacions situades en terrenys forestals, de manteniment de les parcel·les i zones verdes, lliures de vegetació seca i massa arbòria aclarida, en les mateixes urbanitzacions per a la prevenció d'incendis forestals i aplicació de les mesures de neteja i creació de franges de seguretat (BOPB 0)",
+   "data": "2023-11-08",
+   "url": "http://bop.diba.cat/anunci/3550187",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3550187",
+   "fitxer": "documents/OF-2023-1a5abf.md",
+   "pagines": 1,
+   "paraules": 382,
+   "sha256": "f032e9d2ea39606c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16331815"
+  },
+  {
+   "id": "OF-2023-168e09",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 39, taxa per la prestació dels serveis de manteniment d'una franja exterior de protecció al voltant de les urbanitzacions, nuclis de població, edificacions i instal·lacions situades en terrenys forestals, de manteniment de les parcel·les i zones verdes, lliures de vegetació seca i massa arbòria aclarida, en les mateixes urbanitzacions per a la prevenció d'incendis forestals i aplicació de les mesures de neteja i creació de franges de seguretat (BOPB 0)",
+   "data": "2023-12-22",
+   "url": "http://bop.diba.cat/anunci/3565678",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3565678",
+   "fitxer": "documents/OF-2023-168e09.md",
+   "pagines": 4,
+   "paraules": 1953,
+   "sha256": "fc621d0642ed1bac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16331815"
+  },
+  {
+   "id": "OF-2026-5f213d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "data": "2026-10-13",
+   "url": "http://bop.diba.cat/anunci/3998813",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3998813",
+   "fitxer": "documents/OF-2026-5f213d.md",
+   "pagines": 1,
+   "paraules": 304,
+   "sha256": "deeea91303cbb091",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315611"
+  }
+ ]
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les sessions ordinàries del Ple es celebren el primer dijous cada 3 mesos a les 20:00h, o sugui, els mesos de març, juny, setembre i desembre, a la Sala de Plens de l'Ajuntament d'Orpí.
 
