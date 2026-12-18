@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 CODI ÈTIC I DE CONDUCTA AJUNTAMENT DE SORA - Aprovat en Sessió Plenària Extraordinària de 22 de gener de 2025
 

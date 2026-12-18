@@ -9,21 +9,12 @@ url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-i
 data: "2016-11-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 83
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| RETRIBUCIONS ALTS CÀRRECS |
- | 8.120,00 € |
-| RETRIBUCIONS PERSONAL FUNCIONARI |
- | 21.000,00 € |
-| RETRIBUCIONS PERSONAL LABORAL |
- | 4.000,00 € |
-| SEGURETAT SOCIAL |
- | 11.500,00 € |
-| TOTAL CAPÍTOL 1 |
- | 44.620,00 € |
-
+|  |  |
+| --- | --- |
 | RETRIBUCIONS ALTS CÀRRECS | 8.120,00 € |
 | RETRIBUCIONS PERSONAL FUNCIONARI | 21.000,00 € |
 | RETRIBUCIONS PERSONAL LABORAL | 4.000,00 € |

@@ -11,8 +11,10 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 234
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2024
+
 [Descarrega Convocatòria ple ordinari 1 - Febrer 2024](https://seu-e.cat/documents/17164264/0/CONVOCATORIA_PLE_1_2024.pdf/67bfdc1e-bdc0-41b0-938a-3714176b0270)
 
 [Descarrega Convocatòria ple ordinari 2 - Març 2024](https://seu-e.cat/documents/17164264/0/CONVOCATORIA_PLE_2_2024.pdf/bc0bdb60-7e4f-4724-8c43-4310070c4e50)
@@ -35,6 +37,8 @@ motor: "3"
 
 [Descarrega Convocatòria ple ordinari 10 - Desembre 2024](https://seu-e.cat/documents/17164264/0/DECRET_CONVOCATORIA_2024_11.pdf/cb9f0077-bf78-4b80-af9d-540c8ceb06f1)
 
+2025
+
 [Descarrega Convocatòria ple ordinari 1 - Febrer 2025](https://seu-e.cat/documents/17164264/0/DECRET_CONVOCATORIA_2025_bona.pdf/0af6b0ff-2542-4182-9cc0-497e7702d706)
 
 [Descarrega Convocatòria ple ordinari 2 - Març 2025](https://seu-e.cat/documents/17164264/0/xxxxxxx.pdf/9bb8ab7a-75af-4445-8cff-80ad803cf42f)
@@ -55,6 +59,8 @@ motor: "3"
 
 [Descarrega Convocatòria ple ordinari 10 - Desembre 2025](https://seu-e.cat/documents/17164264/0/convocatoria+ple+10.pdf/ad9d2a84-bd7a-44e3-9b94-003d63dd0275)
 
+2026
+
 [Descarrega Convocatòria ple ordinari 1 - Gener 2026](https://seu-e.cat/documents/17164264/0/convocatoria+ple+gener+2026.pdf/0241e3a7-23ae-43f3-bbf4-088eab3900f8)
 
 [Descarrega Convocatòria ple ordinari 2 - Març 2026](https://seu-e.cat/documents/17164264/0/convocatoria+ple+mar%C3%A7+2026.pdf/3218cc2e-f978-479e-bc19-60eabdf99bc7)
@@ -70,6 +76,3 @@ motor: "3"
 [Descarrega Convocatòria ple extraordinari 7 - Agost 2026](https://seu-e.cat/documents/17164264/0/Convocato%C3%B2ria+ple+extraordinari+7+-+Agost+2026.pdf/8358f07b-1957-4164-89ba-199d76213c99)
 
 [Descarrega Convocatòria ple ordinari 8 - Setembre 2026](https://seu-e.cat/documents/17164264/0/Convocato%C3%B2ria+ple+ordinari+8+-+Setembre+2026.pdf/c10c32ca-caea-4017-b980-fd98009c1446)
-
-https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
- [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)

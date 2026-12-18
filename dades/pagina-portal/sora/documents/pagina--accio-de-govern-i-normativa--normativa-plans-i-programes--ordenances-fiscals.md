@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08272"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 257
+paraules: 317
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ORDENANCES FISCALS VIGENTS
 
@@ -46,3 +46,9 @@ ORDENANCES FISCALS VIGENTS
 - [Descarrega ORDENANÇA FISCAL NÚM. 14 -REGULADORA DE LA TAXA PER LA TRAMITACIÓ DE LLICÈNCIES, COMUNICACIONS I SERVEIS URBANÍSTICS](https://seu-e.cat/documents/5153065/18709903/ORDENAN%C3%87A+FISCAL+N%C3%9AM.+14+-REGULADORA+DE+LA+TAXA+PER+LA+TRAMITACI%C3%93+DE+LLIC%C3%88NCIES%2C+COMUNICACIONS+I+SERVEIS+URBAN%C3%8DSTICS/ed512b5d-2f53-4ef6-a783-99ecb3300527)
 
 - [Descarrega ORDENANÇA FISCAL NÚM. 15 - REGULADORA DE LES TAXES PELS SERVEIS RELACIONATS AMB ELS ANIMALS DE COMPANYIA](https://seu-e.cat/documents/5153065/18709903/ORDENAN%C3%87A+FISCAL+N%C3%9AM.+15+-+REGULADORA+DE+LES+TAXES+PELS+SERVEIS+RELACIONATS+AMB+ELS+ANIMALS+DE+COMPANYIA/aad4b9a8-aadb-4a56-a2ee-2ac12031165d)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22461439) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-09-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20458224) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18343294) | True |

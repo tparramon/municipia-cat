@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 358
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El terme de Rupit i Pruit neix a partir del terme castral de Castell de Fàbregues, documentat a l’any 968. És en aquest mateix segle, des del 928, que es comencen a trobar referències documentals de llocs del terme. Des de l’inici del segle XI Tot el terme del castell de Fàbregues pertanyia als vescomtes d’Osona o Cardona. L’abandó del castell de Fàbregues va comportar la divisió del terme castral d’aquest en dos, en el castell de Rupit i en el de Fornils,cap al 1040, quan apareix la primera menció del castell de Rupit en el testament del vescomte-bisbe Eriball. Lluny de dividir el domini jurisdiccional dels dos termes, aquest es consolidà; la denominació acostuma a ser sempre en època baixmedieval i moderna terme dels castells de Rupit i Fornils, compartint institucions de govern local com la cúria del batlle i extingint la referència al castell de Fàbregues. Al voltant de l'anomenat castell de la Bastida, de Rupit, es començà a configurar la vila cap al segle XII o inicis del XIII, època en què el castell de Fornils, documentat des de 1177, anava perdent importància.
 

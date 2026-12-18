@@ -8,12 +8,12 @@ titol: "Relació de proveïdors, adjudicataris i/o contractistes"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
 data: "2025-02-28"
 pagines: 1
-paraules: 126
+paraules: 138
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Nom de l'empresa | CIF | Any | Import de contractació | Número de contractes | Prioritat |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | PASQUINA, S.A. | A08**88*2 | 2022 | 37389.0 | 1 |  |
 | D.M. ELECTRÒNICA, S.L. ( | B59**78*1 | 2020 | 1140.0 | 1 |  |
 | VISIÓ SOLAR S.L. ENERGIES RENOVABLES (VIC) | B6**31*22 | 2021 | 9377.98 | 1 |  |

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-i
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 198
+paraules: 202
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els plens tenen lloc el primer dilluns de cada mes, a les 18:00 hores.
 
@@ -23,6 +23,8 @@ El Ple de l'Ajuntament del Brull es celebra en sessió ordinària mensualment, f
 
 Membres de l'òrgan de govern:
 
+-
+
 Foto PERE MEDINA SERRAHIMA
 
 PERE MEDINA SERRAHIMA
@@ -30,6 +32,8 @@ PERE MEDINA SERRAHIMA
 AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20303)
+
+-
 
 Foto MARTA FANDIÑO CUTRINA
 
@@ -39,6 +43,8 @@ AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20304)
 
+-
+
 Foto ORIOL SOLER ADILLON
 
 ORIOL SOLER ADILLON
@@ -46,6 +52,8 @@ ORIOL SOLER ADILLON
 AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20305)
+
+-
 
 Foto NÚRIA ALTÉS SANCHO
 
@@ -55,6 +63,8 @@ AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20306)
 
+-
+
 Foto RAMON ROQUER SALA
 
 RAMON ROQUER SALA
@@ -62,6 +72,8 @@ RAMON ROQUER SALA
 AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20307)
+
+-
 
 Foto DAVID MAS IBAÑEZ
 
@@ -71,6 +83,8 @@ AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20308)
 
+-
+
 Foto DANIEL UBINYANA I VIVION
 
 DANIEL UBINYANA I VIVION
@@ -78,6 +92,3 @@ DANIEL UBINYANA I VIVION
 AB
 
 [Veure fitxa ](https://www.seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20309)
-
-https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
- [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)

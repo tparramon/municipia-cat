@@ -8,10 +8,10 @@ titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/elcogul/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 data: "2017-03-16"
 pagines: 1
-paraules: 30
+paraules: 39
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Normativa | Data de publicació | Enllaç | Documents | Més informació |
-|---|---|---|---|---|
-| Pla d'Ordenació Urbanística del Municipi del Cogul |  | http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=261093&fromPage=load [http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=261093&fromPage=load](http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=261093&fromPage=load) |  |  |
+| --- | --- | --- | --- | --- |
+| Pla d'Ordenació Urbanística del Municipi del Cogul |  | [http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=261093&fromPage=load](http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=261093&fromPage=load) |  |  |

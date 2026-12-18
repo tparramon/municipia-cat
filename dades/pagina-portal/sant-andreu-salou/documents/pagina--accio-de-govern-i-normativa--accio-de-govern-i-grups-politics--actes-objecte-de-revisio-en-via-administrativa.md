@@ -9,24 +9,16 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2026
+
 Durant aquest any, hi ha hagut les següents resolucions:
 
-Sentit de la resolució
-
-Nombre
-
-Estimatoris parcialment
-
-Estimatoris totalment
-
-Desestimatoris
-
-Rectificacions d'errades sense canviar el sentit resolució
-
+|  |  |
+| --- | --- |
 | Sentit de la resolució | Nombre |
 | Estimatoris parcialment | 1 |
 | Estimatoris totalment | 1 |

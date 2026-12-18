@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu formular suggeriments, queixes i propostes als següents correus electrònics:
 

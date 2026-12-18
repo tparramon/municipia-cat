@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquesta matèria, l’Ajuntament de Sora únicament disposa del Reglament de Participació Ciutadana, que constitueix l’instrument normatiu municipal vigent de referència. No consten aprovats altres reglaments específics, protocols o disposicions municipals addicionals en aquest àmbit.
 

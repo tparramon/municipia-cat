@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No consten publicades, de manera individualitzada en aquest apartat, llistes de personal per cada procés de formació i/o promoció. En tot cas, la recopilació, ordenació i eventual publicació d’aquesta informació serà objecte de tractament pel personal administratiu i per la Secretaria municipal.

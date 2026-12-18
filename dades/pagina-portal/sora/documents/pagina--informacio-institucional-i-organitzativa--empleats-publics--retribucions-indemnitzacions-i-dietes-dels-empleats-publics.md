@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 RETRIBUCIONS, DIETES I INDEMNITZACIONS EMPLEATS PÚBLICS 2025
 
