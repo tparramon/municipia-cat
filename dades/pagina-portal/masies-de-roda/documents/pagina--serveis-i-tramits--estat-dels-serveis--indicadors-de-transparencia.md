@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Feu [clic aquí per accedir al Mapa Infoparticipa](https://www.infoparticipa.com/index/mapa/), que mesura la qualitat i la transparència de la informació pública.
 

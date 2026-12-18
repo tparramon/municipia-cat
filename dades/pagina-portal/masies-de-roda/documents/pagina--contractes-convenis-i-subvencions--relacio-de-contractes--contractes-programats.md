@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La previsió de contractació per l'any en curs, la trobareu [al punt 1.2.previsió de contractació d'aquest enllaç](http://www.lesmasiesderoda.cat/public/Ajuntament/Contractaci%C3%B3_i_convenis/).
 

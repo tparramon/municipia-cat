@@ -1,0 +1,250 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--df6d67"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08116"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/811670005/2025/dca2b538-cc28-4d1c-9ded-c5a0b0251ba8/ACTA%20PLE%20ORDINARI%201_25%2009_01%20SIGNADA.pdf"
+data: "2025"
+pdf: "https://media.seu-e.cat/acteca/811670005/2025/dca2b538-cc28-4d1c-9ded-c5a0b0251ba8/ACTA%20PLE%20ORDINARI%201_25%2009_01%20SIGNADA.pdf"
+pagines: 4
+paraules: 1061
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2025/1** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ACTA PLE ORDINARI 1_25 09 _01_10012025** 
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**SIGNAT** 10/01/2025 15:15 
+
+ESTAT 
+
+Codi per a validació: **L7LDU-S3GCR-NXS5M Pàgina 1 de 4** 
+
+1.- Vistós Mas, Jordi, Alcalde, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:15 
+
+2.- Tintó Gimbernat, Montserrat, Secretària-Interventora, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:11 
+
+
+# **<u>ACTA DE SESSIÓ DEL PLE DE L’AJUNTAMENT</u>** 
+
+# **<u>Identificació de la sessió</u>** 
+
+Núm.: 1/25 Caràcter: ordinari Data: 9 de gener de 2025 Horari: de 17.30h. a 17.40 h. Lloc: Casa Consistorial de les Masies de Roda 
+
+# **<u>Assistents</u>** 
+
+Jordi Vistós Mas Griselda Escribano Cornellà Fina Comas Quintana Pilar Cornellà Arbós Joan Baptista Díaz Ruiz Jordi Ribas Ventura Montserrat Tintó Gimbernat, secretària-interventora 
+
+Excusa la seva assistència Maria Carme Puigdollers Colomé. 
+
+# **<u>Ordre del dia</u>** 
+
+1. Lectura i aprovació  de l’esborrany de l’acta de la  sessió anterior  núm. 9/24, de 21_11_2024. 
+
+2. Mocions d’urgència. 
+
+3. Donar compte del període mig de pagament del 3r trimestre de 2024. 
+
+4. Donar compte dels decrets d’alcaldia. 
+
+5. Precs i preguntes. 
+
+Un cop comprovat el quòrum d’assistència necessari l’alcalde obre la sessió. 
+
+Tot seguit es passen a debatre els assumptes relacionats a l’ordre del dia. 
+
+**1. Lectura i aprovació  de l’esborrany de l’acta de la  sessió anterior  núm. 9/24, de 21_11_2024** . 
+
+El Ple aprova l’acta de la sessió anterior número 9_2024, de 21 de novembre de 2024 per unanimitat dels sis membres presents dels set que formen el nombre legal de membres de la Corporació. 
+
+**2 .Mocions d’urgència** 
+
+No n’hi ha. 
+
+**3. Donar compte del període mig de pagament del 3r trimestre de 2024.** 
+
+```
+1
+```
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+
+ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ACTA PLE ORDINARI 1_25 09 _01_10012025** 
+
+**SIGNAT** 10/01/2025 15:15 
+
+Codi per a validació: **L7LDU-S3GCR-NXS5M Pàgina 2 de 4** 
+
+ALTRES DADES 
+
+SIGNATURES 
+
+1.- Vistós Mas, Jordi, Alcalde, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:15 
+
+ESTAT 
+
+2.- Tintó Gimbernat, Montserrat, Secretària-Interventora, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:11 
+
+
+Es dona compte que el període mig de pagament (PMP) del tercer trimestre de 2024 és 2,08 dies. 
+
+El Ple es dona per assabentat. 
+
+# **4. Donar compte dels decrets d’alcaldia.** 
+
+Es dona compte dels decrets d'alcaldia números 174 fins 239 de l’any 2024: 
+
+|DEC_ALC_2024/239_PERMIS DE PAS CURSA ULTRA CLEAN 22 MARÇ<br>2025_23122024|
+|---|
+|DEC_ALC_2024/238_ACCEPTACIO PPI 2025_20122024|
+|DEC_ALC_2024/237_APROVACIO CREDITS INCOBRABLES_19122024|
+|DEC_ALC_2024/236_MODIFICACIO PRESSUPOST 18_24 MAJOR INGRES<br>AUTONOMIA LOCAL 2.0_18122024|
+|DEC_ALC_2024/235_CANVI NOM EXPLOTACIO GRANJA EL GELABERT_17122024|
+|DEC_ALC_2024/234_ALTA PADRO_16122024|
+|DEC_ALC_2024/233_RECO OBLIG SUBV CCO CASSERRES 2024_16122024|
+|DEC_ALC_2024/232_FINAL BAIXA_12122024|
+|DEC_ALC_2024/231_MODIFICACIO PRESSUPOST 17_24 MAJOR INGRES PGI L2<br>FINAL_11122024|
+|DEC_ALC_2024/230_LLIC OB PISCINA SANTACATALINA_10122024|
+|DEC_ALC_2024/229_INICI EXP BAIXA PADRO_09122024|
+|DEC_ALC_2024/228_LLIC OB FOTOVOL BARCONS GINESTA_05122024|
+|DEC_ALC_2024/227_ALTA PADRO_04122024|
+|DEC_ALC_2024/226_SUBV I RECON OBLIG AMPA EMILI TEIXIDOR 2024_29112024|
+|DEC_ALC_2024/225_RECONE OBLIGACIO SUBV CASAL 24_29112024|
+|DEC_ALC_2024/224_ADHESIO ACORD MARC ACM ENERGIA LOT 1 FACTOR<br>ENERGIA_27112024|
+|DEC_ALC_2024/223_SUBV CASAL PENSIONISTA 2024_26112024|
+|DEC_ALC_2024/222_PRORROGA ACORD MARC ACM GAS 2025_26112024|
+|DEC_ALC_2024/221_CONTRACTE MILLORA CAMI RAL_25112024|
+|DEC_ALC_2024/220_RECONE OBLIGACIO SUBV OSONA CANCER 2024_22112024|
+|DEC_ALC_2024/219_MODIFICACIO PRESSUPOST 15_24 MAJOR INGRES<br>AUTONOMIA LOCAL 2.0_21112024|
+|DEC_ALC_2024/218_ALTA PADRO_21112024|
+|DEC_ALC_2024/217_PERMIS ACAMPADA 22 I 23 NOV ARS VOLTREGA_19112024|
+
+
+```
+2
+```
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** 
+
+
+ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ACTA PLE ORDINARI 1_25 09 _01_10012025** 
+
+ESTAT 
+
+**SIGNAT** 10/01/2025 15:15 
+
+ALTRES DADES 
+
+Codi per a validació: **L7LDU-S3GCR-NXS5M Pàgina 3 de 4** 
+
+SIGNATURES 
+
+1.- Vistós Mas, Jordi, Alcalde, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:15 
+
+2.- Tintó Gimbernat, Montserrat, Secretària-Interventora, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:11 
+
+
+|DEC_ALC_2024/216_RECONEIX OBLIGACIO SUBV 2024 INS_14112024|
+|---|
+|DEC_ALC_2024/215_SUBV I RECON OBLIG PENYA BLAUGRANA 2024_12112024|
+|DEC_ALC_2024/214_LLIC OB COLOMER_11112024|
+|DEC_ALC_2024/213_SUBVENCIO NOMINATIVA CONVENI SANT TOMAS<br>2024_08112024|
+|DEC_ALC_2024/212_2 ADO CAST 2024_08112024|
+|DEC_ALC_2024/211_LLIC OB SERRA LLEIDA_07112024|
+|DEC_ALC_2024/210_CONTRACTACIO ZONA OMBRES_05112024|
+|DEC_ALC_2024/209_ALTA PADRO_05112024|
+|DEC_ALC_2024/208_ACCEPTACIO AJUT DIPUTACIO BARCELONA AUTONOMIA<br>LOCAL 2.0_04112024|
+|DEC_ALC_2024/207_APROVACIÓ PRORROGA CONVEI TRANSIT<br>SANCIONS_04112024|
+|DEC_ALC_2024/206_CALENDARI FISCAL 2025_31102024|
+|DEC_ALC_2024/205_LLIC OB  C TARRAGONA 3_ARRODONIMENT BRANCALS<br>OBERTURA_30102024|
+|DEC_ALC_2024/204_CANVI ORIENTACIO TORRENT 416CJ_30102024|
+|DEC_ALC_2024/203_LLIC OB TERRA CUINA PARADOR_30102024|
+|DEC_ALC_2024/202_ACCEPTACIO SUBVENCIO NOMINATIVA CILINDRES<br>COMPOSTADORS 60.000 EUROS_29102024|
+|DEC_ALC_2024/201_ALTA PADRO ALVAREZ_28102024|
+|DEC_ALC_2024/200_ALTA PADRO_25102024|
+|DEC_ALC_2024/198_MODIFICACIO CREDIT 14_2024 MAJOR INGRES SUBV<br>DIPUTACIO BARELONA_23102024|
+|DEC_ALC_2024/199_CONTRACTACIO DIGITALITZACIO XARXA AIGUA_23102024|
+|DEC_ALC_2024/197_RECONEIXEMENT OBLIGACIO SUBV 2024 AMPA MARE DEU<br>SOL PONT_21102024|
+|DEC_ALC_2024/196_RECONEIXEMENT OBLIGACIO PART RESTANT SUBV BTT<br>CASES NOVES_21102024|
+|DEC_ALC_2024/195_ALTA PADRO_21102024|
+|DEC_ALC_2024/193_LLIC OB MOLET_18102024|
+|DEC_ALC_2024/191_ACCEPTACIO AJUT ENERGIES RENOVABLES 2030_17102024|
+|DEC_ALC_2024/192_LLIC OB CLARINET PORTES I FINESTRES_17102024|
+|DEC_ALC_2024/190_CONTRACTE ESTRUCTURA MONUMENT DONANTS DE SANG<br>DE LES MASIES DE RODA_17102024|
+|DEC_ALC_2024/189_MODIFICACIO PRESSUPOST 13_24 MAJOR INGRES PGI L2|
+
+
+```
+3
+```
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** 
+
+
+ACTA PLE (TD10-010): **ACTA_PLE_2025/1_ACTA PLE ORDINARI 1_25 09 _01_10012025** 
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 10/01/2025 15:15 
+
+Codi per a validació: **L7LDU-S3GCR-NXS5M Pàgina 4 de 4** 
+
+SIGNATURES 
+
+1.- Vistós Mas, Jordi, Alcalde, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:15 
+
+2.- Tintó Gimbernat, Montserrat, Secretària-Interventora, de Ajuntament de les Masies de Roda. Signat 10/01/2025 15:11 
+
+
+|PARCIAL_17102024|
+|---|
+|DEC_ALC_2024/194_ALTA PADRO_17102024|
+|DEC_ALC_2024/188_MODIFICACIO PRESSUPOST 12_24 MAJOR INGRES PGI L2<br>PARCIAL_17102024|
+|DEC_ALC_2024/187_CONTRACTACIO ESTUDI FUITES_16102024|
+|DEC_ALC_2024/186_MODIFICACIO CREDIT 11_2024_16102024|
+|DEC_ALC_2024/185_LLIC OB CONSOLIDACIO MURALLA OEST<br>ESQUERDA_15102024|
+|DEC_ALC_2024/184_LLIC OB FOTOVOLTAIQUES ORRA_15102024|
+|DEC_ALC_2024/183_LLIC OB FOTOVOLTAIQUES CONEJO_15102024|
+|DEC_ALC_2024/182_REACT I REDUCCIO A 5 CAVALLS CAL CAPO _14102024|
+|DEC_ALC_2024/181_CANVI NOM EXPLOT EQUINA CAL CAPO_14102024|
+|DEC_ALC_2024/180_LLIC OB TERRA PARADOR_11102024|
+|DEC_ALC_2024/179_LLIC OB IQAP COBERTA AMIANT_11102024|
+|DEC_ALC_2024/178_ALTA PADRO_10102024|
+|DEC_ALC_2024/177_MODIFICACIO PRESSUPOST 10_24  MAJOR INGRES ZONA<br>OMBRES_10102024|
+|DEC_ALC_2024/176_APROVACIO PRESSUPOST VALLMITJANA SUBSTITUCIO<br>CANONADA CAN JAN_08102024|
+|DEC_ALC_2024/175_SUBV I REC OBLIG CLUB PATI RODA 2024_08102024|
+|DEC_ALC_2024/174_PERMIS CURSA LA PLANA GRAVEL OSONA 17 NOV_04102024|
+
+
+El Ple es dona per assabentat. 
+
+**5.Precs i preguntes** No n’hi ha. L’alcalde aixeca la sessió, de la qual estenc, com a secretària, aquesta acta. La secretària Vist i plau L’alcalde 
+
+L’alcalde aixeca la sessió, de la qual estenc, com a secretària, aquesta acta. 
+
+```
+4
+```
+

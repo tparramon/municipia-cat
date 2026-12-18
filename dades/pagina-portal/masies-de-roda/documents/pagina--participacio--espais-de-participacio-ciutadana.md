@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 107
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Hi han diversos esdeveniments durant l'any, en els que la participació i col.laboració ciutadana és molt important. Com ara, la Festa Major, les festes dels barris de Fontanelles i les Cases Noves, la calvalcada dels Reis de l'Orient, i altres activitats organitzades des de l'ajuntament.
 
