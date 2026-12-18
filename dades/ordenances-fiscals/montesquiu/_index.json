@@ -1,0 +1,149 @@
+{
+ "municipi": {
+  "ine": "08131",
+  "nom": "Montesquiu",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.montesquiu.cat",
+  "slug_portal": "montesquiu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montesquiu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 389,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-2044b4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691727",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691727",
+   "fitxer": "documents/OF-2024-2044b4.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "ad2f9331ba4c1763",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343034"
+  },
+  {
+   "id": "OF-2024-15c1ac",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3714616",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714616",
+   "fitxer": "documents/OF-2024-15c1ac.md",
+   "pagines": 196,
+   "paraules": 104051,
+   "sha256": "e38be5230f93416d",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (196 pàgines). S'ha transcrit el que fa referència a Montesquiu (pàg. 1–196); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–196",
+   "pagines_text": 196,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343034"
+  },
+  {
+   "id": "OF-2025-ecd056",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 24/12/2025 / OF núm. 44, preus públics dels serveis de la zona verda de la Font d'en Nando (BOPB 0)",
+   "data": "2025-01-31",
+   "url": "http://bop.diba.cat/anunci/3727277",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3727277",
+   "fitxer": "documents/OF-2025-ecd056.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "737a39741f681fa9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343034"
+  },
+  {
+   "id": "OF-2025-b74eae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes 1 sobre preus públics (16, 29 i 24) (BOPB 0)",
+   "data": "2025-11-27",
+   "url": "http://bop.diba.cat/anunci/3865829",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865829",
+   "fitxer": "documents/OF-2025-b74eae.md",
+   "pagines": 2,
+   "paraules": 604,
+   "sha256": "f9650b329db0aa40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698238"
+  },
+  {
+   "id": "OF-2026-43d0ee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 15 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-03-26",
+   "url": "http://bop.diba.cat/anunci/3915049",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915049",
+   "fitxer": "documents/OF-2026-43d0ee.md",
+   "pagines": 182,
+   "paraules": 88372,
+   "sha256": "c86d754a074b0933",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (182 pàgines). S'ha transcrit el que fa referència a Montesquiu (pàg. 1–182); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–182",
+   "pagines_text": 182,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698238"
+  },
+  {
+   "id": "OF-2026-c42268",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 26/03/2026 (BOPB 0)",
+   "data": "2026-04-02",
+   "url": "http://bop.diba.cat/anunci/3921852",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921852",
+   "fitxer": "documents/OF-2026-c42268.md",
+   "pagines": 7,
+   "paraules": 1855,
+   "sha256": "47038c993696c5f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698238"
+  }
+ ]
+}

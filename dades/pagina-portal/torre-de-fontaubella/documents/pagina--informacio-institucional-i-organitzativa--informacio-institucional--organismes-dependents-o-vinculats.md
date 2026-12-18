@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia
 data: "2026-11-21"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 61
+paraules: 78
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/latorredefontaubella/indicadors-de-transparencia)
-
 | Nom de l'ens dependent | Tipus ens dependent | Web ens dependent | Tipus relació | Descripció tipus pare | Nom complert pare | Codi INE ens fill | Enllaç | Més informació | Prioritat |
-|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | COMUNICAT |  |  |  |  |  |  |  | Aquest ens no disposa d'organismes dependents ni vinculats. |  |

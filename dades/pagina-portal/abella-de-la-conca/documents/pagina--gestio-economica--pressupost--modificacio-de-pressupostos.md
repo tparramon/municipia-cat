@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25001"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/abelladelaconca/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-17"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 393

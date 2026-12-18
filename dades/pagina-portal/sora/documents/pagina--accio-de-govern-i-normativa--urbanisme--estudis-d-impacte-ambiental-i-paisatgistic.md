@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 180
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els estudis d’impacte ambiental i paisatgístic són documents tècnics que tenen per objecte analitzar les possibles conseqüències que l’execució d’un projecte pot comportar sobre el medi ambient, el paisatge i l’entorn, així com determinar les mesures preventives, correctores o compensatòries que resultin necessàries per minimitzar-ne els efectes. Aquests estudis permeten valorar, entre d’altres aspectes, l’afectació sobre el sòl, l’aigua, l’aire, la fauna, la flora, el paisatge, la mobilitat, els recursos naturals i la qualitat de vida de les persones.
 

@@ -99,7 +99,7 @@ arengades:
     comprovat: "2026-12-15"
     nota: "Recursos humans i convocatòries de personal."
 
-  - seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+  - seccio: "serveis-i-tramits/tramits"
     node: "web"
     metode: "crawl-web"
     url: "https://www.vilajuiga.cat/ca/informacio-municipal/acces-a-la-informacio-publica/"

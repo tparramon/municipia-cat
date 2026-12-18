@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La gestió dels tributs de l'Ajuntament de Susqueda està delegada al Consell Comarcal de la Selva, premeu el següent enllaç per consultar la informació del servei: [https://www.selvatributs.cat/presentacio/index.php](https://www.selvatributs.cat/presentacio/index.php)

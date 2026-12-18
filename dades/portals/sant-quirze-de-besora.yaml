@@ -1,0 +1,340 @@
+# Graf de fonts de Sant Quirze de Besora (Osona).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08237"
+nom: "Sant Quirze de Besora"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.ajsantquirze.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-18."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+diposits:
+  - "https://media.seu-e.cat/"
+
+arengades:
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/2025-pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/2026-pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/2027-pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/normativa/ordenances"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "65 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/informacio-dels-regidors"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/normativa/reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "10 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/informacio-oficial/-inventari-de-bens-i-drets"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-extraordinaria-14-de-maig-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-24-de-setembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-30-de-gener-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/organigrama"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-extraordinaria-16-dabril-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-extraordinaria-17-de-desembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-extraordinaria-22-doctubre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-25-de-marc-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-26-de-marc-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-26-de-novembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-27-de-maig-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-28-de-gener-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple/ple-sessio-ordinaria-30-de-juliol-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/reglament-de-participacio-ciutadana"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.ajsantquirze.cat/ajuntament/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.ajsantquirze.cat/ajuntament/convocatories-i-actes-del-ple?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "19 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/reglament-organic-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/cuidat-sant-quirze-pla-local-de-salut"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/2017-enquesta-participativa-escull-el-poble-que-vols"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/la-paraula-del-poble"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/consultes-i-incidencies-aj-sant-quirze-de-besora"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/participacio-ciutadana/processos-de-participacio-ciutadana/votacio-del-personatge-historic-mes-rellevant-de-sant-quirze-de-besora"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/declaracio-de-bens-i-activitats-dels-carrecs-electes"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/grups-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/regidories"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/273-consistori/retribucions"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ajsantquirze.cat/ajuntament/codi-etic"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

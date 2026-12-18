@@ -1,0 +1,346 @@
+# Graf de fonts de Sant Hipòlit de Voltregà (Osona).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08215"
+nom: "Sant Hipòlit de Voltregà"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.santhipolitdevoltrega.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-18."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/ple-municipal/noticies-del-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "43 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/ple-municipal/mocions-del-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "28 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/ple-municipal/actes-del-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/ple-municipal/convocatories-al-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/-ordenanca-fiscal-num-4-impost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-1-impost-sobre-bens-immobles.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-10-taxa-per-assistencies-i-estades-a-la-residencia-davis-i-altres-serveis-analegs.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-11-taxa-per-la-retirada-de-vehicles-abandonats-o-estacionats-defectuosament-o-abusivament-a-la-via-publica.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-12-contribucions-especials.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-2-impost-sobre-activitats-economiques.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-3-impost-sobre-vehicles-de-traccio-mecanica.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-5-impost-sobre-construccions-installacions-i-obres.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-6-taxa-per-la-prestacio-del-servei-de-gestio-de-residus-municipals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-7-taxa-per-laprofitament-especial-del-domini-public-local-a-favor-dempreses-explotadores-de-serveis-de-subministrament-dinteres-general.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-8-taxa-per-la-utilitzacio-de-serveis-esportius-educatius-i-culturals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-fiscals/ordenanca-fiscal-num-9-taxa-per-a-la-realitzacio-serveis-generals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/perfil-del-contractant/contractes-menors"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "28 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/subvencions-i-ajudes"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "19 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/convocatories-de-personal/convocatores-de-personal-tancades"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/govern/regidorses"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "17 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/inventari-de-bens-i-drets"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/perfil-del-contractant/convenis"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/bans-i-avisos"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/ordenances-generals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/normativa/reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/convocatories-de-personal/convocatories-de-personal-en-curs"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/resolucions-judicials"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/pressupostos-i-plantilles"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "121 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/convocatories-de-personal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat//continguts//llista-provisional-dadmesoses-i-exclososes-a-la-convocatoria-del-proces-de-seleccio-per-la-contractacio-duna-tecnica-de-joventut-i-esports.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/proveidors-"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "13 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/govern/codi-etic-i-de-bon-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/govern/declaracio-de-bens-i-activitats-carrecs-electes"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/govern/organs-de-participacio-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santhipolitdevoltrega.cat/1-ajuntament/informacio-oficial/calendaris-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

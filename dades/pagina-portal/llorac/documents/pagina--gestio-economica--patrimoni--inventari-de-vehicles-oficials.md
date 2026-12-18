@@ -8,10 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2016-09-08"
 pagines: 1
-paraules: 30
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | MANTENIMENT | RENAULT | KANGOO |  |  | 1 | 1 |

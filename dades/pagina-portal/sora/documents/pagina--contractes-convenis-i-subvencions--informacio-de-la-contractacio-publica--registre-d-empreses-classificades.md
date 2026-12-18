@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 REGISTRE ELECTRÒNIC EMPRESES LICITADORES I CLASSIFICADES DE LA GENERALITAT DE CATALUNYA (RELI)
 

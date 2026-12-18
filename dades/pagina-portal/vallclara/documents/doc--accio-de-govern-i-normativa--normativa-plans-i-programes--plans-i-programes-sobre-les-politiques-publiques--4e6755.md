@@ -8,9 +8,9 @@ titol: "PLA MUNICIPAL DE LLUITA CONTRA EL CANVI CLIMÀTIC DE VALLCLARA"
 url: "https://seu-e.cat/documents/684826/4876036/PLA+MUNICIPAL+DE+LLUITA+CONTRA+EL+CANVI+CLIM%C3%80TIC+DE+VALLCLARA/d46ccb03-3320-4ef6-8f53-323aff8fd63a"
 pdf: "https://seu-e.cat/documents/684826/4876036/PLA+MUNICIPAL+DE+LLUITA+CONTRA+EL+CANVI+CLIM%C3%80TIC+DE+VALLCLARA/d46ccb03-3320-4ef6-8f53-323aff8fd63a"
 pagines: 113
-paraules: 43219
+paraules: 39553
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -94,7 +94,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 3 -->
 
-
 |5.2|IDENTIFICACIÓ DELS ÀMBITS DE PLANIFICACIÓ...................................................................................... 75|
 |---|---|
 |5.3|ACCIONS D’ALTRES PLANS................................................................................................................ 76|
@@ -119,7 +118,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 4 -->
-
 
 ## **1. INTRODUCCIÓ I OBJECTIUS** 
 
@@ -146,7 +144,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 5 -->
-
 
 Catalunya no n'ha quedat enrere. Tant el Govern de la Generalitat de Catalunya com les corporacions locals han anat assumint els compromisos que la Unió Europea ha acordat en matèria climàtica. Una assumpció que és en la base de la justificació de les successives convocatòries de subvencions als ens locals. Efectivament, des de l'any 2008, han estat sis les convocatòries de subvencions perquè els municipis facin efectives polítiques i accions de mitigació i adaptació al canvi climàtic. Fins ara, centenars de corporacions locals han estat beneficiades amb un import total de subvenció de 5,1 milions d'euros. Aquesta línia de subvencions ha contribuït decisivament a reduir les emissions de gasos amb efecte d'hivernacle dels nostres pobles i ciutats i, progressivament, a establir polítiques efectives d'adaptació als impactes. I cal continuar treballant en aquesta direcció. 
 
@@ -180,7 +177,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 6 -->
 
-
 - Fomentar l'educació, la recerca, el desenvolupament i la transferència de tecnologia, i difondre el coneixement en matèria d'adaptació i mitigació del canvi climàtic. 
 
 - Establir mecanismes que proveeixin informació objectiva i avaluable sobre tots els aspectes relacionats amb el canvi climàtic, la seva evolució temporal i els seus impactes. 
@@ -197,7 +193,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 7 -->
-
 
 ## **2. CARACTERÍSTIQUES DEL MUNICIPI** 
 
@@ -226,7 +221,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 8 -->
 
-
 **Mapa 2** . Distribució de les infraestructures i classificació del sòl del municipi. 
 
 
@@ -249,7 +243,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 9 -->
-
 
 **Taula 1.** Climograma del municipi. 
 
@@ -279,7 +272,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 10 -->
 
-
 Els vents dominants es registren en direcció O. La interacció dels vents amb les temperatures elevades i la baixa precipitació, pot accentuar la sequedat i les oscil·lacions tèrmiques, amb afectes en la vegetació i les condicions mediambientals. 
 
 **Mapa 3** . Direcció dominant del vent en el municipi. 
@@ -307,7 +299,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 11 -->
-
 
 **Mapa 4** . Distribució de l’altitud en el municipi. 
 
@@ -341,7 +332,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 12 -->
-
 
 **Mapa 5** . Distribució dels pendents en el municipi. 
 
@@ -387,7 +377,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 13 -->
 
-
 |Sud|89|7|
 |---|---|---|
 |Sud-est|176|13|
@@ -415,7 +404,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 14 -->
 
-
 **Mapa 6** . Distribució de les orientacions en el municipi. 
 
 
@@ -439,7 +427,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 15 -->
 
-
 **Mapa 7** . Distribució dels cursos fluvials en el municipi. 
 
 
@@ -460,7 +447,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 16 -->
 
-
 **Mapa 8** . Distribució de les zones potencialment inundables. 
 
 
@@ -480,7 +466,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 17 -->
-
 
 **Mapa 9** . Distribució de la naturalesa dels aqüífers en el municipi. 
 
@@ -512,7 +497,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 18 -->
 
-
 **Mapa 10** . Distribució de la vulnerabilitat dels aqüífers en el municipi. 
 
 
@@ -537,7 +521,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 19 -->
-
 
 (µg/m<sup>3</sup> ). La Unió Europea estableix els límits anuals d’aquests components en l’aire en 40 µg/m3 per a zones urbanes. 
 
@@ -575,7 +558,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 20 -->
 
-
 |Fruiters de secà|187,2|13,9|
 |---|---|---|
 |Fruiters de regadiu|2,0|0,1|
@@ -612,7 +594,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 21 -->
-
 
 Els boscos registren una superfície de 510,7 hectàrees (38%) i es concentren majoritàriament en l’extrem sud del municipi. 
 
@@ -659,7 +640,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 22 -->
 
-
 La distribució de la vegetació en el territori es localitza principalment en el sector sudest del municipi. 
 
 **Mapa 13.** Formacions vegetals i espècies dominants en el municipi. 
@@ -682,7 +662,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 23 -->
 
-
 **Mapa 14** . Superfície municipal inclosa en espais naturals protegits. 
 
 
@@ -703,7 +682,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 24 -->
-
 
 **Mapa 15** . Risc d’incendi forestal en el municipi. 
 
@@ -739,7 +717,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 25 -->
 
-
 |Rèptils|4|0,9|
 |---|---|---|
 |**TOTAL**|**436**|**100%**|
@@ -767,7 +744,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 26 -->
-
 
 **Taula 9** . Classificació de les espècies exòtiques en el municipi. 
 
@@ -818,7 +794,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 27 -->
 
-
 La categoria _en perill d'extinció_ inclou espècies que es troben en un risc imminent d'extinció en la seva àrea de distribució natural. Aquestes espècies representen el 5,9% del total d'espècies protegides. 
 
 Les espècies classificades com _vulnerables_ indiquen que es troben en un estat de vulnerabilitat greu i estan en risc d'extinció en un futur proper si no es prenen mesures per protegir-les. Aquest grup constitueix el 13,9% del total de les espècies protegides. 
@@ -846,7 +821,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 28 -->
 
-
 Les contades de Vallclara han acollit des del paleolític grups d’humans, de manera que cada civilització ha intervingut en el paisatge i ha deixat la seva empremta i llegat. Alguns estudis realitzats semblen indicar que el paisatge primitiu estava format per boscos de carrasca, roure i pins, però també hi havia la presència de bosquines d’arboç i llentiscle. Ja en el neolític alguns grups d’humans van començar a modelar el paisatge obrint espais per disposar de terres per a cultivar i a explotar els recursos naturals. Posteriorment els romans instauraren viles al llarg del riu Corb i també s’introduïren cultius bàsics, que han perdurant en el temps en les terres baixes de les serres. 
 
 A l’actualitat, Vallclara forma part de la unitat paisatgística més rica en termes d’usos del sòl i fragmentació del territori. Els marges de pedra seca delimiten de manera clara les parcel·les, i ajuden a crear el paisatge actual, un mosaic variat, dominat pels cultius de secà llenyosos i els conreus herbacis de secà. Un paisatge típicament mediterrani de gran valor històric sobre el qual s’hi superposa una xarxa d’infraestructures modernes que en fan difícil un equilibri visual. 
@@ -869,7 +843,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 29 -->
-
 
 ### **2.3 MEDI SOCIOECONÒMIC** 
 
@@ -911,7 +884,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 30 -->
 
-
 **Gràfic 1** _._ Evolució històrica de la població en el terme municipal. 
 
 
@@ -937,7 +909,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 31 -->
-
 
 **Gràfic 2** . Distribució de la població per sexe i grups d’edat. 
 
@@ -972,7 +943,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 32 -->
-
 
 **Gràfic 4** . Saldo de naixements i defuncions i Saldo de migracions internes i externes en el municipi. 
 
@@ -1012,7 +982,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 33 -->
 
-
 **Gràfic 5** . Afiliacions a la Seguretat Social per sectors en el municipi en el primer trimestre de 2024. 
 
 
@@ -1039,7 +1008,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 34 -->
 
-
 **Mapa 19** . Distribució de la tipologia de cultius en el municipi. 
 
 
@@ -1063,7 +1031,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 35 -->
-
 
 **Gràfic 6.** Distribució per sexe de les persones ocupades, aturades i pensionistes en el municipi. 
 
@@ -1099,7 +1066,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 36 -->
 
-
 En quant als serveis sanitaris, disposa d’un consultori mèdic per a l’atenció de les primeres necessitats de salut de la població. En paral·lel, la farmàcia del poble, a les proximitats del consultori, ofereix servei farmacèutic als habitants del municipi. 
 
 Pel que fa als equipaments socioculturals i religiosos, l'església de Sant Joan Baptista és un punt de referència cultural i religiós. A la vegada, existeix un cementiri municipal. 
@@ -1127,7 +1093,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 37 -->
 
-
 voltant s’estén una zona classificada com a sòl urbanitzable delimitat, que projecta el futur creixement de l’entramat urbà. 
 
 **Mapa 21** . Classificació del sòl en el municipi. 
@@ -1148,7 +1113,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 38 -->
-
 
 **Gràfic 7.** Tipologia d’habitatges en el municipi. 
 
@@ -1180,7 +1144,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 39 -->
 
-
 En sòl urbà hi ha 0,6 hectàrees d'espais lliures i zones verdes, els quals proporcionen àrees de descans i esbarjo per als seus habitants. Aquests espais, que representen una extensió del 2% de l’espai urbà, són importants per a preservar el medi ambient i afavorir el benestar dels ciutadans, oferint l'oportunitat de gaudir de la natura i realitzar activitats recreatives. 
 
 A la vegada, el caràcter agrícola i forestal del municipi dota d'importants espais lliures i zones verdes més enllà dels límits urbans. Aquestes àrees estan constituïdes en la seva majoria per comunitats vegetals que contribueixen a la bellesa paisatgística del municipi i proporcionen una gran varietat d'ecosistemes. Aquests espais estan connectats per una complexa xarxa de camins i carreteres, facilitant l'accés i el gaudi de la natura per als seus habitants i visitants. 
@@ -1204,7 +1167,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 40 -->
-
 
 **Gràfic 8** . Evolució del volum d’aigua consumit en el municipi (m<sup>3</sup> /any). 
 
@@ -1238,7 +1200,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 41 -->
-
 
 A mesura que avança el temps, és essencial tenir en compte els efectes del canvi climàtic en la gestió de l'aigua. Amb l'increment de la temperatura mitjana i la reducció de les precipitacions anuals en el territori, es preveu que els reptes relacionats amb la gestió i l'abastament d'aigua augmentin. El monitoratge dels aqüífers locals, la seva gestió adequada i la moderació en els consums seran cada vegada més importants per fer front als períodes de sequera més freqüents. 
 
@@ -1274,7 +1235,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 42 -->
 
-
 En la lluita contra el canvi climàtic, les iniciatives d'eficiència energètica i l'adopció de tecnologies sostenibles són essencials. La diversitat del consum d'energia en el municipi proporciona una base per a estratègies específiques en cada sector, amb l'objectiu de progressar cap a una comunitat més sostenible i amb una petjada ambiental més reduïda. 
 
 En aquesta línia, l'eficiència energètica dels edificis en el municipi desenvolupa un paper clau. Segons l'Agència Internacional de l'Energia, els edificis representen el 39% del consum global d'energia i el 36% de les emissions de CO<sup>2</sup> . El consum energètic dels edificis està determinat per diversos factors, com l'aïllament, la ventilació, la climatització, l'enllumenat i els sistemes de producció d'energia. 
@@ -1295,7 +1255,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 43 -->
-
 
 **Taula 13** . Registre del consum i emissions energètiques anuals dels edificis en el municipi. 
 
@@ -1336,7 +1295,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 44 -->
-
 
 recents (CTE 2006, CTE 2013, CTE 2019), accentuant la necessitat de modernitzar els edificis existents per reduir-ne l'impacte ambiental. 
 
@@ -1382,7 +1340,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 45 -->
 
-
 **Gràfic 11** . Generació de residus per càpita a diferents escales. 
 
 
@@ -1412,7 +1369,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 46 -->
-
 
 **Gràfic 13.** Distribució de les fraccions en la recollida selectiva municipal (2022). 
 
@@ -1446,7 +1402,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 47 -->
 
-
 **Gràfic 14.** Parc de vehicles en el municipi. 
 
 
@@ -1473,7 +1428,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 48 -->
-
 
 Els desplaçaments interurbans responen a qüestions de mobilitat obligatòria, encapçalada per qüestions laborals i acadèmiques. En concret, pel que fa a desplaçaments per raó d’estudi, el 100% dels estudiants surten del municipi per acomplir amb la seva jornada acadèmica (Idescat, 2023). 
 
@@ -1506,7 +1460,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 49 -->
 
-
 ||•<br>Desigualtats de gènere en el<br>mercat<br>laboral:<br>major<br>nombre<br>d’ocupats ipensionistes homes.||
 |---|---|---|
 |RRITORIAL<br>Indústria,<br>serveis i<br>comerç|•<br>Equipaments<br>i<br>serveis<br>bàsics<br>suficients<br>per<br>satisfer<br>les<br>necessitats dels habitants.|•<br>Dependència<br>externa<br>d’alguns<br>sectors<br>per<br>respondre<br>a<br>la<br>població.|
@@ -1530,7 +1483,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 50 -->
-
 
 ## **3. ORGANITZACIÓ DE L’AJUNTAMENT I CAPACITAT D’ACTUACIÓ** 
 
@@ -1571,7 +1523,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 51 -->
-
 
 **Taula 16** . Vigència dels plans d’emergència d’elaboració obligada o recomanada en el municipi. 
 
@@ -1618,7 +1569,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 52 -->
 
-
 Aquests centres sanitaris proporcionen una àmplia gamma de serveis de salut primaris, incloent-hi assistència mèdica general, atenció a les urgències bàsiques i seguiment de malalties cròniques. També ofereixen una varietat d'altres serveis, com ara serveis de salut mental, serveis de planificació familiar, serveis de nutrició, serveis de treball social i serveis d'atenció mèdica a les minories. Aquests centres són una font important de serveis de salut per a les comunitats que serveixen. 
 
 A més dels serveis de salut, el municipi  té en compte l'atenció social com a part integral del benestar de la comunitat en què s'implementen programes i recursos destinats a l'atenció de persones amb necessitats especials. 
@@ -1652,7 +1602,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 53 -->
 
-
 ### **3.5 SÍNTESI: CAPACITAT D’ADAPTACIÓ** 
 
 |**Àmbit**|**Aspectes que incideixen en la capacitat d'adaptació (al canvi climàtic)**|
@@ -1675,7 +1624,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 54 -->
-
 
 ## **4. RISCOS I VULNERABILITATS** 
 
@@ -1705,7 +1653,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 55 -->
 
-
 D’aquesta manera, l’evolució dels nivells pluviomètrics es caracteritza per una major oscil·lació. Els anys amb registres superior als 45 mm i inferiors als 35 mm són cada vegada més habituals, revelant canvis imprevisibles en la distribució de les precipitacions. Una variabilitat en la quantitat de pluja any rere any que pot tenir implicacions importants en la gestió dels recursos hídrics i en els sectors que depenen de la disponibilitat d'aigua. 
 
 En les temperatures, es detecta un augment sostingut i significatiu de la temperatura. Així es reflecteix en l’evolució de la temperatura mitjana anual, amb un increment d’1,3ºC entre els anys el 2012 (14ºC) i el 2015 (15,3ºC). 
@@ -1731,7 +1678,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 56 -->
-
 
 En consonància amb les alteracions que està experimentant el municipi, el darrer informe de l’IPCC (Grup Intergovernamental sobre el Canvi Climàtic) ha posat de manifest la gran vulnerabilitat dels territoris de la mediterrània en el canvi climàtic. 
 
@@ -1767,7 +1713,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 57 -->
 
-
 A Catalunya, el _Primer informe sobre la generació d’escenaris climàtics regionalitzats per a Catalunya durant el segle XXI_ ha elaborat previsions específiques per a diverses zones, incloent-hi el Pirineu, l’interior i el litoral i prelitoral. Aquestes previsions són essencials per a la planificació de mesures d’adaptació i mitigació del canvi climàtic en cadascuna de les regions catalanes, així com a Vallclara, pertanyent a la zona interior de Catalunya. 
 
 **Mapa 26** . Variacions projectades a Catalunya en el període 2021-2050. 
@@ -1798,7 +1743,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 58 -->
-
 
 ### **4.2 IDENTIFICACIÓ DELS RISCOS PROVOCATS PEL CANVI CLIMÀTIC** 
 
@@ -1854,7 +1798,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 59 -->
 
-
 **Taula 20** . Factors per avaluar els riscos climàtics segons cadascuna de les variables. 
 
 |**Variab**|**les**|**Factors que incideixen**|
@@ -1893,7 +1836,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 60 -->
-
 
 |||C.2|Risc de disminució de la productivitat silvícola|
 |---|---|---|---|
@@ -1938,7 +1880,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 61 -->
 
-
 prèviament exposada, que es basa en l’estudi detallat de les variables de perill, exposició i vulnerabilitat. A la vegada, es consideraran cadascun dels factors que contribueixen a la configuració d’aquestes variables, presentades a la _Taula 21. Factors per avaluar els riscos climàtics segons cadascuna de les variables_ . 
 
 
@@ -1953,7 +1894,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 62 -->
-
 
 ###### **Taula 22** . Avaluació dels riscos climàtics en el municipi. 
 
@@ -1976,7 +1916,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 63 -->
 
-
 |Risc<br>de<br>desincronització<br>entre els cicles<br>biològics<br>d’espècies<br>interdependents|||•<br>Afectació<br>a<br>la<br>superfície<br>forestal (79,3%) i agrícoles<br>(20,1%),<br>comptabilitzades<br>també com a zones verdes<br>urbanes.<br>•<br>En<br>el<br>municipi<br>hi<br>ha<br>registrades<br>436<br>espècies<br>faunístiques<br>autòctones,<br>distribuïdes<br>en<br>9<br>grups.<br>Aquesta diversitat reflecteix la<br>coexistència  i la interacció<br>entre grups d’animals i cap els<br>hàbitats<br>i<br>recursos<br>on<br>conviuen.|•<br>Els insectes (68,6% del total<br>d’espècies), els ocells (24,1%) i<br>els<br>rèptils<br>(0,9%)<br>són<br>especialment vulnerables a la<br>desincronització<br>dels<br>seus<br>cicles biològics, ja que molts<br>insectes<br>són<br>pol·linitzadors<br>importants i molts ocells i rèptils<br>es nodreixen d’insectes.|•<br>Revertir la desincronització<br>entre els cicles biològics és<br>una tasca complexa i de<br>major escala. En aquest<br>cas, les principals mesures<br>municipals han de vetllar<br>per revertir l’escalfament<br>global.|
 |---|---|---|---|---|---|
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**<br>**Sensibilitat**|**ilitat**<br>**Capacitat d’adaptació**|
@@ -1996,7 +1935,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 64 -->
 
-
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
 |||||**Sensibilitat**|**Capacitat d’adaptació**|
@@ -2012,7 +1950,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 65 -->
-
 
 |**Àmbit i risc**||||**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2036,7 +1973,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 66 -->
 
-
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
 |||||**Sensibilitat**|**Capacitat d’adaptació**|
@@ -2052,7 +1988,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 67 -->
-
 
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2075,7 +2010,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 68 -->
 
-
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
 |**p**||||**Sensibilitat**|**Capacitat d’adaptació**|
@@ -2092,7 +2026,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 69 -->
-
 
 |**Àmbit i risc**<br>|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2112,7 +2045,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 70 -->
-
 
 |**Àmbit i risc**<br>**otencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2134,7 +2066,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 71 -->
 
-
 |**Àmbit i risc**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
 |**potencial**||||**Sensibilitat**|**Capacitat d’adaptació**|
@@ -2153,7 +2084,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 72 -->
-
 
 |**Àmbit i risc**<br>**potencial**|**Perills climàtics**|**Impactes**|**Exposició**|**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2175,7 +2105,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 73 -->
-
 
 |**Àmbit i risc**||||**Vulnerab**|**ilitat**|
 |---|---|---|---|---|---|
@@ -2199,7 +2128,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 74 -->
-
 
 L'anàlisi dels riscos derivats del canvi climàtic en el municipi revela una perspectiva essencial per a la planificació i la presa de decisions. La taula següent identifica els riscos resultants de les variables de perillositat climàtica, exposició i vulnerabilitat, classificant-los segons la seva potencialitat de risc: alta, mitjana o baixa. 
 
@@ -2235,7 +2163,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 75 -->
 
-
 |Assegurances<br>i sector financer|F.1|Risc d’augmentar el cost<br>de la cobertura i de les<br>primes de perillositat de<br>les assegurances|Alta|Alta|Alta|**Alt**|
 |---|---|---|---|---|---|---|
 |Energia|G.1|Risc d’escassetat<br>energètica i de pujada de<br>preus de l’energia|Alta|Alta|Mitjana|**Mitjà**|
@@ -2266,7 +2193,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 76 -->
-
 
 ### **4.3 AVALUACIÓ DE LA VULNERABILITAT** 
 
@@ -2321,7 +2247,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 77 -->
 
-
 ## **5. DIAGNOSI I IDENTIFICACIÓ D’ACCIONS** 
 
 ### **5.1 DIAGNOSI** 
@@ -2349,7 +2274,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 78 -->
-
 
 ### **5.2 IDENTIFICACIÓ DELS ÀMBITS DE PLANIFICACIÓ** 
 
@@ -2384,7 +2308,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 79 -->
-
 
 ### **5.3 ACCIONS D’ALTRES PLANS** 
 
@@ -2430,7 +2353,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 80 -->
 
-
 |PAES|Programa o protocol de manteniment dels<br>equipaments i infraestructures municipals|G.1 i H.1|Prevista<br>2018-2020|
 |---|---|---|---|
 |PAES|Actuacions de millora de l’eficiència energètica a<br>l’Ajuntament|G.1 i H.1|Prevista<br>2017-2020|
@@ -2475,7 +2397,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 81 -->
 
-
 |4.|Liderar la gestió per modernitzar la tecnologia tradicional<br>de reg i impulsar el reg de suport eficient per als cultius|E.1, E.2, E.3,<br>F.1 i H.2|Medi Ambient i<br>Agricultura|
 |---|---|---|---|
 |_Edif_|_icis i equipaments municipals_|||
@@ -2516,7 +2437,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 82 -->
 
-
 ## **6. PLA D’ACCIÓ** 
 
 El present _Pla de Lluita contra el Canvi Climàtic_ contempla una sèrie de mesures amb l'objectiu de potenciar la resiliència del municipi davant dels efectes del canvi climàtic. A l'hora d'idear aquestes mesures, s'han tingut en consideració les àrees de competència local i la capacitat d'intervenció de l'Ajuntament enfront dels impactes als quals la localitat és més susceptible. 
@@ -2551,7 +2471,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 83 -->
 
-
 ### **6.1 FITXES DE LES ACCIONS** 
 
 |**Nº acció:**1|**Introduir sistemes d’estalvi d’aigua en l’ús domèstic i les activitats comercials**|
@@ -2577,7 +2496,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 84 -->
-
 
 |**Nº acció:**2|**Ampliar i combinar les solucions per a l’obtenció d’aigua**|
 |---|---|
@@ -2622,7 +2540,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 85 -->
 
-
 |**Nº acció:**3|**Aplicar**|**tarifes de subministram**|**ent amb criteris ambientals**|
 |---|---|---|---|
 |**Risc abordat**|•<br>B.1<br>•<br>B.2|Risc d’escassetat d’aigua<br>Risc d’afectació de la qua|per cobrir la demanda d’aigua<br>litat de l’aigua|
@@ -2646,7 +2563,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 86 -->
 
-
 |**Nº acció:**4|**Liderar la gestió per modernitzar la tecnologia tradicional de reg i impulsar el reg**<br>**de suport eficient per als cultius**|
 |---|---|
 |**Risc abordat**|•<br>E.1 Risc de pèrdua de qualitat dels productes agraris<br>•<br>E.2 Risc d’augmentar les necessitats hídriques dels cultius i disminuir la producció<br>alimentària<br>•<br>E.3 Risc de pèrdua de les zones òptimes per a la producció agrícola de cultius<br>•<br>F.1 Risc d’augmentar el cost de la cobertura i de les primes de perillositat de les<br>assegurances<br>•<br>H.2 Risc de pèrdues econòmiques per restriccions d’aigua, energia i<br>subministraments|
@@ -2669,7 +2585,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 87 -->
-
 
 |**Nº acció:**5|**Millorar l'aïllament tèrmic i l’eficiència energètica dels equipaments i edificis**<br>**municipals**|
 |---|---|
@@ -2713,7 +2628,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 88 -->
 
-
 |**Nº acció:**6|**Instal·l**|**ar plaques solars fotovoltaiques a les cobertes dels edificis municipals**|
 |---|---|---|
 |**Risc abordat**|•<br>G.1<br>•<br>H.1|Risc d’escassetat energètica i de pujada de preus de l’energia<br>Risc d’increment dels preus|
@@ -2739,7 +2653,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 89 -->
 
-
 |**Nº acció:**7|**Instal·l**|**ar calderes de biomassa forestal en els edificis municipals**|
 |---|---|---|
 |**Risc abordat**|•<br>G.1<br>•<br>H.1|Risc d’escassetat energètica i de pujada de preus de l’energia<br>Risc d’increment dels preus|
@@ -2764,7 +2677,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 90 -->
 
-
 |**Nº acció:**8|**Instal·l**|**ar mecanismes d’esta**|**lvi d’aigua en els edificis i equipaments municipals**|
 |---|---|---|---|
 |**Risc abordat**|•<br>B.1<br>•<br>B.2|Risc d’escassetat d’ai<br>Risc d’afectació de la|gua per cobrir la demanda d’aigua<br>qualitat de l’aigua|
@@ -2785,7 +2697,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 91 -->
-
 
 |**Nº acció:**9|**Liderar la gestió per millorar l'ecoeficiència, la protecció solar i l’augment del**<br>**confort tèrmic als habitatges.**|
 |---|---|
@@ -2811,7 +2722,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 92 -->
 
-
 |**Nº acció:**10|**Elaborar programes per prevenir les situacions de pobresa energètica en els**<br>**grups socials més desfavorables**|
 |---|---|
 |**Risc abordat**|•<br>G.1 Risc d’escassetat energètica i de pujada de preus de l’energia<br>•<br>K.1 Risc dels efectes sobre la salut per l’increment de les onades de calor|
@@ -2835,7 +2745,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 93 -->
-
 
 |**Nº acció:**11|**Implantar el sistema porta a porta en la recollida de residus**|
 |---|---|
@@ -2861,7 +2770,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 94 -->
 
-
 |**Nº acció:**12|**Liderar la gestió per implantar energies renovables per a l’autoconsum**|
 |---|---|
 |**Risc abordat**|•<br>G.1 Risc d’escassetat energètica i de pujada de preus de l’energia<br>•<br>H.2 Risc de pèrdues econòmiques per restriccions d’aigua, energia i<br>subministraments<br>•<br>M.1 Risc d’efecte illa de calor|
@@ -2886,7 +2794,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 95 -->
 
-
 |**Nº acció:**13|**Elaborar criteris específics per al disseny de l’espai urbà**|
 |---|---|
 |**Risc abordat**|•<br>A.1 Risc d’augment d’espècies invasores i desaparició d’espècies endèmiques i<br>autòctones<br>•<br>A.2 Risc de desincronització entre els cicles biològics d’espècies interdependents<br>•<br>C.1 Risc de disminució o fragmentació dels hàbitats<br>•<br>I.1 Risc de danys estructurals en infraestructures de transport<br>•<br>M.1 Risc d’efecte illa de calor|
@@ -2909,7 +2816,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 96 -->
 
-
 |**Nº acció:**14|**Aplicar**<br>**enfront**|**una gestió forestal que prioritzi la defensa i protecció dels boscos**<br>**el canvi climàtic**|
 |---|---|---|
 |**Risc abordat**|•<br>A.1<br>autò<br>•<br>A.2<br>•<br>C.4<br>•<br>C.5<br>•<br>M.1|Risc d’augment d’espècies invasores i desaparició d’espècies endèmiques i<br>ctones<br>Risc de desincronització entre els cicles biològics d’espècies interdependents<br>Risc d’incrementar els incendis forestals<br>Risc d’augmentar la mortalitat d’espècies arbòries<br>Risc d’efecte illa de calor|
@@ -2929,7 +2835,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 97 -->
-
 
 |**Nº acció:**15|**Redactar plans d'emergència i protocols d’actuació específics davant fenòmens**<br>**meteorològics extrems**|
 |---|---|
@@ -2955,7 +2860,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 98 -->
 
-
 |**Nº acció:**17|**Ampliar el coneixement i la c**<br>**en els agents involucrats i la**|**onsciència en la relació entre canvi climàtic i salut**<br>**població**|
 |---|---|---|
 |**Risc abordat**|•<br>K.1 Risc dels efectes sobr<br>•<br>H.3 Risc de conflictes labo|e la salut per l’increment de les onades de calor<br>rals per les afectacions en la salut dels treballadors|
@@ -2979,7 +2883,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 99 -->
-
 
 |**Nº acció:**18|**Transferir coneixement sobre**<br>**primari**|**tecnologia i mesures de gestió a usuaris del sector**|
 |---|---|---|
@@ -3005,7 +2908,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 100 -->
 
-
 |**Nº acció:**19|**Atendre**<br>**que pro**|**el cicle de vida de les infraestructures de transport i fomentar mesures**<br>**moguin la mobilitat sostenible**|
 |---|---|---|
 |**Risc abordat**|•<br>I.1|Risc de danys estructurals en infraestructures de transport|
@@ -3030,7 +2932,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 101 -->
-
 
 ### **6.2 EL COST DE NO ACTUAR** 
 
@@ -3062,7 +2963,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 102 -->
 
-
 Pel que fa a la qualitat de l'aigua, les repercussions són també significatives. L'afectació de la qualitat pot posar en perill la salut pública i augmentar les despeses en tractament d'aigua per a la població. 
 
 L'escalada de problemes d'escassetat i qualitat de l'aigua també pot provocar discussions polítiques i la necessitat de prendre decisions crítiques. Les autoritats podrien haver de considerar inversions en infraestructures de tractament d'aigua més avançades, estratègies d'estalvi d'aigua i mesures de preservació de recursos hídrics. Les decisions polítiques en aquest àmbit podrien afectar la vida quotidiana dels habitants i tenir un impacte durador en el futur. 
@@ -3093,7 +2993,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 103 -->
-
 
 ##### **Energia** 
 
@@ -3129,7 +3028,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 104 -->
 
-
 en sobresurt les onades de calor i altes temperatures, cada vegada més freqüents. D’altres fenòmens també són les pluges torrencials. 
 
 L'increment dels costos de reparació o substitució de les infraestructures danyades pot ser considerable, afectant no només l'Ajuntament sinó també les empreses de transport i els usuaris. Aquests danys, a més de conduir a una pèrdua de productivitat econòmica pel deteriorament de la mobilitat, poden generar desconfiança i inseguretat entre els usuaris. 
@@ -3160,7 +3058,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 105 -->
 
-
 Més enllà de l’impacte estructural, aquests fenòmens resulten en greus repercussions socials i econòmiques. I és que els danys provocats per fenòmens climàtics extrems, juntament a la necessitat d'adaptar els edificis al canvi climàtic, poden augmentar significativament els costos de l'habitatge. Això pot dificultar l'accés a l'habitatge per a la població, en especial per a les persones amb menys recursos. A la vegada que les àrees o edificacions més afectades per aquests mateixos riscos poden veure reduït el valor dels seus immobles, afectant negativament en les economies familiars. 
 
 ##### **Altres** 
@@ -3178,7 +3075,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 106 -->
-
 
 ### **6.3 CRONOGRAMA DEL PLA** 
 
@@ -3226,7 +3122,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 107 -->
 
-
 ### **6.4 FONTS DE FINANÇAMENT** 
 
 <mark>El finançament per a les accions d’adaptació i mitigació al canvi climàtic és un aspecte clau per a la seva execució. En el cas del municipi, les fonts de finançament disponibles</mark> poden ser diverses. 
@@ -3268,7 +3163,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 108 -->
 
-
 ##### • **Finançament europeu** 
 
 La Unió Europea també ofereix una sèrie de programes de finançament per a la <mark>mitigació del canvi climàtic i la promoció de l'energia neta i la sostenibilitat. Aquests programes poden ser una font important de finançament per a municipis de Catalunya. Un dels programes europeus més rellevants per a les accions d’adaptació i mitigació al canvi climàtic és el</mark> _<mark>Fons Europeu de Desenvolupament Regional</mark>_ <mark>(FEDER). El FEDER ofereix subvencions per a projectes d'inversió en infraestructura i serveis que contribueixen al desenvolupament regional sostenible.</mark> 
@@ -3297,7 +3191,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 109 -->
-
 
 ## **7. BIBLIOGRAFIA** 
 
@@ -3333,7 +3226,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 
 <!-- pàgina 110 -->
 
-
 <u>https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/infraestructu ra-verda/serveis-ecosistemics/cartografia/index.html</u> 
 
 Generalitat de Catalunya. Departament de Medi Ambient i Sostenibilitat i Centre d’Investigació Ecològica i Aplicacions Forestals. (2023). _Sistema d’informació de les espècies exòtiques de Catalunya_ . http://exocatdb.creaf.cat/base_dades/ 
@@ -3368,7 +3260,6 @@ SIGNAT ELECTRÒNICAMENT PER:
 ```
 
 <!-- pàgina 111 -->
-
 
 Generalitat de Catalunya. Institut Cartogràfic i Geològic de Catalunya. (2023). _Vulnerabilitat intrínseca a la contaminació dels aqüífers_ . <u>https://www.icgc.cat/Administracio-i-empresa/Eines/VisualitzadorsGeoindex/Geoindex-Vulnerabilitat-intrinseca-a-la-contaminacio-dels-aqueifers</u> 
 

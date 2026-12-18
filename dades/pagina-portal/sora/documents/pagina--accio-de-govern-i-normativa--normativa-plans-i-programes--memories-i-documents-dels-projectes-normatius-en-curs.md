@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No consten actualment altres projectes normatius en curs, excepte la modificació de les normes urbanístiques de Cussons, respecte de la qual s’adjunta l’estudi de mobilitat generada corresponent.
 

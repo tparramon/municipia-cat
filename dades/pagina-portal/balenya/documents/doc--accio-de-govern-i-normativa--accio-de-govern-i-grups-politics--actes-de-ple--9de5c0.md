@@ -1,0 +1,191 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9de5c0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08017"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/801740003/2019/a97ccbc2-773b-436c-bfdb-047a28040efd/PLE%2018%2002122019.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/801740003/2019/a97ccbc2-773b-436c-bfdb-047a28040efd/PLE%2018%2002122019.pdf"
+pagines: 27
+paraules: 1865
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA 1032-000018-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 1 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 2 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 3 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 4 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 5 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 6 de 27 
+
+ÒRGAN 
+
+SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 7 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 8 de 27 
+
+ÒRGAN 
+
+SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 9 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 10 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 11 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49 
+
+#
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 12 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 13 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 14 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 15 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49 
+
+#
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 16 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 17 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 18 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49 
+
+#
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 19 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 20 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 21 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 21 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 22 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 23 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 23 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49 
+
+#
+
+<!-- pàgina 24 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 24 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 25 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 25 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 26 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 26 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+
+<!-- pàgina 27 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb460722-d7dc-4dfa-af26-d5f7d1e1a2ae Origen: Administració Identificador document original: ES_L01081000_2020_5847154 Data d'impressió: 03/04/2020 12:40:31 Pàgina 27 de 27 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000018-2019 SIGNATURES 1.- CARLES VALLS ARNÓ - DNI 77475401Q (SIG) (Alcalde), 13/02/2020 13:40 2.- CPISR-1 C MIRIAM MENÉNDEZ GALCERAN (SECRETARIA), 13/02/2020 15:49
+

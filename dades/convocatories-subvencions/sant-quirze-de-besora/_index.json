@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08237",
+  "nom": "Sant Quirze de Besora",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.ajsantquirze.cat",
+  "slug_portal": "santquirzedebesora"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 26,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2023-04f5db",
+   "titol": "Ordenança municipal general de subvencions",
+   "data": "2023-07-10",
+   "url": "https://cido.diba.cat/subvencions/15237230",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=957360&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2023-04f5db.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "ffa0ab294e93d799",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-fbf5b3",
+   "titol": "Ajuts extraordinaris per cessament o reducció de l'activitat de treballadors autònoms i societats en règim de comerciants i de la restauració, per la situació de crisi de la COVID-19, 2a fase",
+   "data": "2020-12-10",
+   "url": "https://cido.diba.cat/subvencions/10987639",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019687.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2020-fbf5b3.md",
+   "pagines": 7,
+   "paraules": 1844,
+   "sha256": "0fecec77f8277b17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-9226d8",
+   "titol": "Ajuts extraordinaris per cessament de l'activitat de treballadors autònoms i societats del nostre municipi, amb motiu de la crisi del coronavirus COVID-19",
+   "data": "2020-05-27",
+   "url": "https://cido.diba.cat/subvencions/9987625",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004779.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2020-9226d8.md",
+   "pagines": 11,
+   "paraules": 2989,
+   "sha256": "14822271475d3e71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-f3d685",
+   "titol": "Ajuts extraordinaris als treballadors assalariats del nostre municipi que han estat acomiadats per la crisi del coronavirus - COVID-19",
+   "data": "2020-04-14",
+   "url": "https://cido.diba.cat/subvencions/9987630",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004778.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2020-f3d685.md",
+   "pagines": 7,
+   "paraules": 1956,
+   "sha256": "dec01c0702be12d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

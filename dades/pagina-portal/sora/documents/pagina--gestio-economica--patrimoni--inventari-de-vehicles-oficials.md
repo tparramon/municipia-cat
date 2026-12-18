@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No consten vehicles oficials municipals objecte d’inventari en aquest apartat. Com a molt, l’Ajuntament disposa de maquinària o eines de manteniment, com ara una talladora de gespa, que no tenen la consideració de vehicle oficial.

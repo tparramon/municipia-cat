@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 82
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La gestió del patrimoni municipal comprèn l’administració, conservació, ús i, si escau, actualització de la situació jurídica i material dels béns de titularitat municipal, d’acord amb la seva classificació i naturalesa.
 

@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "08188"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-04"
+data: "2026-12-18"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants](https://seu-e.cat/documents/1464297/19375174/Acord+com%C3%BA+de+condicions.pdf/a0dac2b6-e261-47e1-8f09-15053f7657ce)
 

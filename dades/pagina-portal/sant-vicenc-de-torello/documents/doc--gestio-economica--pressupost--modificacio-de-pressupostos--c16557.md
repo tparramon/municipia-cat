@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c16557"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08265"
+titol: "Modificació de crèdit 10/2021"
+url: "https://www.seu-e.cat/documents/29439/12929274/Modificaci%C3%B3+de+cr%C3%A8dit+10_2021+-+Suplement+de+cr%C3%A8dit.pdf/6017adfa-42b9-48bb-abc3-3c1fd4c60981"
+data: "2021"
+pdf: "https://www.seu-e.cat/documents/29439/12929274/Modificaci%C3%B3+de+cr%C3%A8dit+10_2021+-+Suplement+de+cr%C3%A8dit.pdf/6017adfa-42b9-48bb-abc3-3c1fd4c60981"
+pagines: 1
+paraules: 247
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Sant Vicenç de Torelló** 
+
+## **MODIFICACIÓ DE CRÈDIT 10/2021 – SUPLEMENT DE CRÈDIT** 
+
+En l’expedient de modificació de crèdits núm. 10/2021, amb un import total de 4.000,00 euros, hi figura la relació en la que es detallen les partides de despeses que s’incrementen, així com les necessitats que s’han d’atendre. 
+
+La modalitat de l’expressada modificació  de crèdit derivada del seu finançament, així com la legislació aplicable és la següent: 
+
+a) MODALITAT:                               CRÈDITS EXTRAORDINARIS 
+
+b) Legislació aplicable:                   1.- Articles 177 TRLRHL 
+
+2.- Articles 35 a 38  R.D. 500/1990 
+
+Vist l’informe de l’interventor i segons disposició dels articles corresponents del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per RD 2/2004, així com del R.D. 500/1990 i de les bases d’execució del pressupost. 
+
+Per tot  això es proposa al Ple de l'Ajuntament l’aprovació del següent acord: 
+
+**ÚNIC.-** Aprovar l’expedient de modificació de crèdits número  10/2021, del pressupost de l’Ajuntament de Sant Vicenç de Torelló de l’exercici 2021, per un import de 4.000,00 euros, segons detall de l’annex, on s’especifiquen les previsions de despesa i el seu finançament. 
+
+**Despeses finançades amb romanent líquid de tresoreria per despeses generals** 
+
+Pressupost de despeses 
+
+|Aplicació<br>pressupostària|Nom|Consignació<br>inicial|Import<br>modificat|Consignació<br>definitiva|
+|---|---|---|---|---|
+|110 934 3590000|Interessos/comissions|1.500,00|4.000,00|5.500,00|
+

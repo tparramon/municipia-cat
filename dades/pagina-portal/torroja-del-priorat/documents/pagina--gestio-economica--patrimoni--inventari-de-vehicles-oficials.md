@@ -8,12 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/torrojadelpriorat/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2026-04-22"
 pagines: 1
-paraules: 36
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/torrojadelpriorat/indicadors-de-transparencia)
-
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Pickup | MITSUBISHI | L200 | Pickup doble cabina | 2022 | 1 |  |

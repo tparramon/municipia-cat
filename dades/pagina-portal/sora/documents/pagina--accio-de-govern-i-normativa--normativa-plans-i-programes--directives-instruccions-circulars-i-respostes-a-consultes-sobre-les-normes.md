@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No consten directives ni circulars aprovades per l’ens local en aquesta matèria. Únicament consten les instruccions que s’adjunten.
 

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08220",
+  "nom": "Sant Julià de Vilatorta",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.vilatorta.cat/",
+  "slug_portal": "santjuliadevilatorta"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santjuliadevilatorta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 40,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2022-bfa2a9",
+   "titol": "Ajuntament de Sant Julià de Vilatorta, empleats públics",
+   "data": "2022-03-15",
+   "url": "https://cido.diba.cat/convenis_collectius/13044356",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3202332",
+   "fitxer": "documents/CV-2022-bfa2a9.md",
+   "pagines": 41,
+   "paraules": 8282,
+   "sha256": "6d5f767c2e7635b6",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (41 pàgines). S'ha transcrit el que fa referència a Sant Julià de Vilatorta (pàg. 1–2, 5–6, 26–27, 31–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 5–6, 26–27, 31–39",
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2017-4c5bf3",
+   "titol": "Ajuntament de Sant Julià de Vilatorta, personal laboral",
+   "data": "2017-03-14",
+   "url": "https://cido.diba.cat/convenis_collectius/6900981",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/062017000069.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CV-2017-4c5bf3.md",
+   "pagines": 25,
+   "paraules": 16295,
+   "sha256": "da59a0c3e4e45dd6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

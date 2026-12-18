@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 59
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D’acord amb el Reglament de Participació Ciutadana, l’Ajuntament de Sora té la voluntat d’impulsar i crear espais de participació ciutadana que afavoreixin la intervenció de la població en la vida pública municipal. Tanmateix, fins al moment, aquests espais no s’han desenvolupat de manera efectiva, principalment per la manca d’iniciatives o de participació ciutadana suficient que n’hagi fet possible l’activació.

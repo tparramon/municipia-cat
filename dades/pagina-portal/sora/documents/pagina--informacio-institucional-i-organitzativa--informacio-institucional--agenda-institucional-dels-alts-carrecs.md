@@ -8,12 +8,12 @@ titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
 data: "2026-04-10"
 pagines: 1
-paraules: 510
+paraules: 532
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Data | Lloc | Horari | Tipus activitat | Grup d'interès | Activitat | Tema | Alt càrrec | Càrrec | Assistents entitat | Altres assistents |
-|---|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-12-2025 | TELEMÀTIC | 12:35 | Altres |  | Reunió | ADHESIÓ CENTRAL DE COMPRES ACM | JOSEP MARIA ISERN CASARAMONA | Alcalde President | Secretari-Interventor | Associació Catalana de Municipis |
 | 12-12-2025 | AJUNTAMENT DE SORA | 11:00 | Altres |  | Reunió | CESSIÓ ÚS TERRENY BOIXADER BCIL CASTELL DE SORA | JOSEP MARIA ISERN CASARAMONA | Alcalde President | Secretari-Interventor | Propietari Terreny |
 | 29-01-2026 | AJUNTAMENT DE SORA | 11:30 | Institucional |  | Acte | RECEPCIÓ CERTIFICAT OLI RECICLAT | JOSEP MARIA ISERN CASARAMONA | Alcalde President | Secretari-Interventor | Associació VI.I.DA |

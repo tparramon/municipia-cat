@@ -8,9 +8,9 @@ titol: "Document únic de Protecció Civil municipal del municipi de_Vallclara"
 url: "https://seu-e.cat/documents/684826/4876036/Document+%C3%BAnic+de+Protecci%C3%B3+Civil+municipal+del+municipi+de_Vallclara/388a6cd1-98f8-4ae4-af12-63fd3cbd555a"
 pdf: "https://seu-e.cat/documents/684826/4876036/Document+%C3%BAnic+de+Protecci%C3%B3+Civil+municipal+del+municipi+de_Vallclara/388a6cd1-98f8-4ae4-af12-63fd3cbd555a"
 pagines: 143
-paraules: 32261
+paraules: 30864
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 
@@ -125,7 +125,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |4.1.3.<br>|Avisos : Organització, Sistemes i Recorreguts _______________________________________ 63|
 
 
-
 **3**
 
 <!-- pàgina 4 -->
@@ -169,7 +168,6 @@ Document Únic de Protecció Civil Municipal de Vallclara 27/11/2023
 |7.4.3.<br>Simbologia elements vulnerables _______________________________________________ 119|
 |7.4.4.<br>Simbologia Incendis forestales _________________________________________________ 119|
 |**_8._**<br>**_ANNEXES ____________________________________________________________ 120_**|
-
 
 
 **4**
@@ -248,7 +246,6 @@ A nivell autonòmic:
 |**EL VILOSELL**|973 175 221|No en disposa|Oest|
 
 
-
 **7**
 
 <!-- pàgina 8 -->
@@ -281,7 +278,6 @@ A nivell autonòmic:
 |---|---|---|---|
 |**POBLACIÓ**<br>**HABITUAL**|86 habitants|2 habitants|88 habitants|
 |**POBLACIÓ ESTACIONAL**<br>**(Turística)**||350 habitants||
-
 
 
 **8**
@@ -341,7 +337,6 @@ A nivell autonòmic:
 |_El mu_|_nicipi de Vallclara no dispo_|_sa de Línia de ferroc_|_arril_|
 
 
-
 **10**
 
 <!-- pàgina 11 -->
@@ -377,7 +372,6 @@ A nivell autonòmic:
 |**COMPANYIA AIGUA POTABLES**|**DADES DE CONTACTE**|
 |---|---|
 |**Ajuntament de Vallclara**|C/ La Placeta, 12 43439 Vallclara|
-
 
 
 **11**
@@ -441,7 +435,6 @@ A nivell autonòmic:
 ||Barranc dels<br>Castanyers|Situat a l’est del municipi, per la zona<br>superior de la Riera del Mas de l’Anglès|
 
 
-
 **13**
 
 <!-- pàgina 14 -->
@@ -468,7 +461,6 @@ La composició de la Comissió municipal de Protecció Civil serà diferent en c
 |---|
 |**CÀRREC**|
 |_No es constitueix degut a la capacitat tècnica i organitzativa del municipi._|
-
 
 
 **14**
@@ -662,7 +654,6 @@ Les seves funcions són:
 |**Cap del Grup local logístic i**<br>**d’acollida**|**Responsable**: 1er tinent i regidor de<br>Serveis Públics i Serveis Generals<br>**Substitut**: Regidora de Benestar<br>Social, Turisme, Esports, Cultura,<br>Festes i Joventut|6|
 
 
-
 **19**
 
 <!-- pàgina 20 -->
@@ -672,7 +663,6 @@ Les seves funcions són:
 |**Cap del Grup local d’avisos a**|**Substitut**: Alcalde i Àrea<br>7|
 |**la població**|d'Urbanisme, Medi Ambient,<br>|
 ||Hisenda i Tresoreria|
-
 
 
 **20**
@@ -770,7 +760,6 @@ Es plantegen quatre sessions de formació i informació anuals. Per una banda, d
 |Periòdic anual:<br>2n trimestre|Sessions informatives:<br>-<br>Generalitats del DUPROCIM.<br>-<br>Riscos que afecten al municipi.<br>Fitxes d’actuació.|Tots els riscos|Comitè d’emergències|
 |Periòdic anual: 3r<br>trimestre|Sessions informatives:<br>-<br>Generalitats del DUPROCIM.<br>-<br>Riscos que afecten al municipi.<br>-<br>Fitxes d’actuació.<br>-<br>Manuals d’actuació.<br>-<br>Supòsits<br>pràctics<br>d’emergència.|Tots els riscos|Comitè d’emergències|
 |Periòdic anual: 4t<br>trimestre|Reunió de coordinació i exercici pràctic:<br>-<br>Repàs del manual d’actuació.<br>-<br>Supòsits<br>pràctics<br>d’emergència.|1 o 2 riscos per<br>any|Comitè d’emergències|
-
 
 
 **23**
@@ -951,7 +940,6 @@ Cal destacar que queden excloses les ajudes de les diferents administracions als
 # 2. DOCUMENT 2. Anàlisi del risc 
 
 
-
 **29**
 
 <!-- pàgina 30 -->
@@ -963,7 +951,6 @@ Cal destacar que queden excloses les ajudes de les diferents administracions als
 |**Emergències**<br>**per**<br>**calor i fred intens**|En cas d’emergències per calor intens:<br>-<br>Calor<br>intensa:<br>temperatura<br>màxima<br>superior al percentil 98 de la temperatura<br>màxima diària dels mesos de juny a agost.<br>-<br>Calor molt intensa: temperatura màxima<br>superior al percentil 98 de la temperatura<br>màxima diària dels mesos de juny a agost<br>més dos graus Celsius.<br>**Per al període 2013-2022, el percentil 98 té un**<br>**valor de 36,3 °C al municipi.**<br>En cas d’emergències per fred intens:<br>-<br>Fred intens: temperatura inferior al<br>percentil 2 de la temperatura mínima<br>diària dels mesos de desembre a març.<br>-<br>Fred molt intens: temperatura inferior al<br>percentil 2 de la temperatura mínima<br>diària dels mesos de desembre a març<br>menys dos graus Celsius.<br>**Per al període 2013-2022, el percentil 2 té un valor**<br>**de -4,8 °C al municipi.**|**No obligat**|
 |||**No obligat**|
 |**Emergències**<br>**per**<br>**actes**<br>**en**<br>**zones**<br>**pública concurrència**|Es preveu que es poden produir emergències per<br>aglomeració de persones en actes de públic<br>concurrència.|Les activitats<br>esmentades no estan<br>afectades pel Decret<br>30/2015.|
-
 
 
 **30**
@@ -990,7 +977,6 @@ Cal destacar que queden excloses les ajudes de les diferents administracions als
 ||Aquests esdeveniments són realitzats als carrers del nucli urbà.|
 
 
-
 **31**
 
 <!-- pàgina 32 -->
@@ -1003,7 +989,6 @@ Cal destacar que queden excloses les ajudes de les diferents administracions als
 |**Risc per nevades**<br>**(NEUCAT):**|El municipi de Vallclara es troba entre els**1107** **m**i els<br>**528** **m**. El nucli urbà es troba a**625** **m**.  Tenint en compte<br>que el nucli urbà es troba per sobre dels 400 metres<br>d’altura, i que l’estimació dels valors màxims anuals de<br>precipitació diària en forma de neu es situen per sota<br>dels 5 cm i 20 cm (llindars de situació meteorològica SMP<br>de nivell 1 i 2 respectivament), d’acord amb els criteris<br>establerts en el pla NEUCAT, el municipi resta obligat a la<br>redacció del pla municipal per episodis de nevades.|**Obligat**|
 |**Risc de ventades**<br>**(VENTCAT)**|El municipi de Vallclara està obligat a la redacció del PAM<br>per vent per no sobrepassar el llindar de ratxa de 20m/s<br>més de 10 dies l’any.|**Obligat**|
 |**Risc**<br>**per**<br>**pandèmies:**|Una emergència associada a malaltia transmissible<br>emergent amb potencial alt risc pot produir-se en un sol<br>episodi però normalment retorna en forma de diverses<br>onades, cadascuna amb característiques particulars pel<br>què fa a l’afectació i a la mortalitat però possiblement<br>més severes que la primera.<br>Davant d’una determinada malaltia, caldrà valorar en<br>cada cas, com a mínim, els paràmetres següents: taxa<br>d’atac, taxa de malaltia clínica dels afectats, taxa de<br>letalitat, taxa de mortalitat i percentatge de casos<br>esperats a la setmana pic. En base a això, caldrà definir<br>en cada cas els grups de risc, la població de més<br>transmissibilitat i el grau de vulnerabilitat dels llocs de<br>pública concurrència i com aquest poden actuar com<br>escenaris que afavoreixen la propagació de l’agent<br>causant.|**No obligat**<br>La població no supera<br>els 20.000 habitants i<br>no es considerat<br>municipi turístic|
-
 
 
 **32**
@@ -1042,7 +1027,6 @@ A continuació es mostren el nombre total i tipus de vegetació afectada pels in
 |2015|0|0|0|
 
 
-
 **33**
 
 <!-- pàgina 34 -->
@@ -1073,7 +1057,6 @@ Pel que respecta als sectors d’incendi, al municipi s’han identificat un tot
 |Sector 1:<br>||Sector situat al sud-est del terme municipal. Limita al sud<br>amb el Serret de la Canal fosca i el Serret de la Mina, a||
 |Serret de la<br>Canal fosca|IIFF01|l’oest amb el Barranc de Viern i al nord amb el riu de Milans.|638,6 Ha.|
 |i Serret de<br>la Mina||La vegetació està dominada per boscos d’aciculifolis amb<br>presència aïllada d’algun camp de fruiters de secà||
-
 
 
 **35**
@@ -1133,7 +1116,6 @@ A la taula següent s’indica el llistat de punts d’aigua ubicats al terme mu
 |PAB-15|Punt natural (Riu de<br>Milans)|150|Sí|No|332.535|4.582.777|
 
 
-
 **38**
 
 <!-- pàgina 39 -->
@@ -1169,7 +1151,6 @@ Al municipi de Vallclara els punts d’emmagatzematge de fundents es troben a:
 |**Descripció**|**Coorden**<br>**X**|**ades UTM**<br>**Y**|
 |---|---|---|
 |Magatzem municipal<br>C/ de la Muralla|331.236|4.582.639|
-
 
 
 **39**
@@ -1215,7 +1196,6 @@ Es disposa de les següents zones d’aparcament:
 |**Codi**|**Localització**|**Característiques**|**Coorden**<br>**X**|**ades UTM**<br>**Y**|
 |---|---|---|---|---|
 |ZA-3|Av. Diputació Tarragona, 6,<br>43439 Vallclara|Aparcament municipal<br>ubicat a l'entrada nord del<br>municipi|331.064|4.582.588|
-
 
 
 **40**
@@ -1294,7 +1274,6 @@ No es contemplem riscos específics al terme municipal de Vallclara.
 # 3. DOCUMENT 3.Vulnerabilitat 
 
 
-
 **43**
 
 <!-- pàgina 44 -->
@@ -1336,7 +1315,6 @@ Actes en zona de perill:
 |Sector 2|sector 3 i a l’est amb el Sector 1. Possibles afectacions a edificacions<br>aïllades del sector, superfície agrícola i al carretera TV-7004.|
 ||Sector localitzat al nord del terme municipal. Limita al sud amb els|
 |Sector 3|sectors 1 i 2. Possibles afectacions als nuclis de població de Vallclara,<br>edificacions de tipus aïllat i la carretera TV-7004.|
-
 
 
 **44**
@@ -1390,7 +1368,6 @@ D’altra banda, les característiques de tallades de cada nucli de població po
 |Pista<br>poliesportiva|Variable|Av. de la<br>Diputació, s/n|Ajuntament de Vallclara<br>977869212<br>Web municipal|Sector 3|X: 331.084<br>Y: 4.582.650|EV-ESP -8|
 
 
-
 **46**
 
 <!-- pàgina 47 -->
@@ -1420,7 +1397,6 @@ D’altra banda, les característiques de tallades de cada nucli de població po
 |Piscina<br>de<br>Vallclara|Variable|C/ de la Piscina,<br>s/n|Ajuntament de Vallclara<br>977869212<br>Web municipal<br>Ebando<br>Avís presencial|Sector 3|X: 331.227<br>Y: 4.582.563|EV-ESP -7|
 
 
-
 **47**
 
 <!-- pàgina 48 -->
@@ -1440,7 +1416,6 @@ D’altra banda, les característiques de tallades de cada nucli de població po
 |Molí de Biern|Sense ús.<br>Deshabitada|Camí del Molí<br>de Biern|Web municipal<br>Ebando<br>Avís presencial|Sector 2|X: 331.367<br>Y: 4.581.128|EV-M -20|
 |Molí<br>de<br>Xafarot|En ruïnes|Camí del Bosc|Joan Sales Homs<br>Web municipal<br>Ebando<br>Avís presencial|Sector 2|X: 332.158<br>Y: 4.582.606|EV-M -21|
 |Era del Rajolet|En ruïnes||Web municipal<br>Ebando|Sector 2|X: 331.290<br>Y: 4.581.909|EV-M -22|
-
 
 
 **48**
@@ -1491,7 +1466,6 @@ Document Únic de Protecció Civil Municipal de Vallclara
 |Era del Rajolet|En ruïnes||Web municipal<br>Ebando<br>Avís presencial|Sector 2|X: 331.290<br>Y: 4.581.909|EV-M -22|
 |Granja<br>de<br>perdius|1||Ramon Batiste<br>669908495<br>Web municipal<br>Ebando|Sector 3|X: 331.594<br>Y: 4.58.2913|EV-RAM -23|
 |Mas granja de<br>Xais|1||Enrique Josa<br>977869267|Sector 3|X: 331.474<br>Y: 4.58.3018|EV-RAM -24|
-
 
 
 **50**
@@ -1681,7 +1655,6 @@ A continuació, es fa un recull de les actuacions principals a realitzar en cada
 |**EMERGÈNCIA 2**|•<br>Controlar el trànsit i l’accés a les zones afectades per l’emergència.<br>•<br>Obrir i habilitar els centres d’acollida i fer l’acolliment de la població<br>afectada, si escau.<br>•<br>Col·laborar en les evacuacions, si escau.<br>•<br>Habilitar punts d’informació a la població.<br>•<br>Registre i organització dels voluntaris ocasionals.<br>•<br>Comunicar canvis de fase d’activació del Pla bàsic d’emergències municipal<br>al CECAT i als integrants del Comitè d’emergències municipal.|
 
 
-
 **57**
 
 <!-- pàgina 58 -->
@@ -1693,7 +1666,6 @@ A continuació, es fa un recull de les actuacions principals a realitzar en cada
 |**EMERGÈNCIA 1**|•<br>Avís als elements vulnerables, transmetre la mesura d’autoprotecció que|
 |**EMERGÈNCIA 2**|estableixi bombers i demanar si tenen necessitats especials.<br>•<br>Obrir i habilitar els centres d’acollida i fer l’acolliment de la població<br>afectada, si escau.<br>•<br>Col·laborar en les evacuacions, si escau.<br>•<br>Habilitar punts d’informació a la població.<br>•<br>Preparar l’avituallament dels grups locals que treballin en l’incendi.<br>•<br>Registre i organització dels voluntaris ocasionals|
 ||•<br>Comunicar canvis de fase d’activació del Pla d’actuació municipal al CECAT i<br>als integrants del Comitè d’emergències municipal.|
-
 
 
 **58**
@@ -1800,7 +1772,6 @@ A continuació, es fa un recull de les actuacions principals a realitzar en cada
 ||`-` Pista poliesportiva.<br>`-` Cementiri municipal.|
 
 
-
 **61**
 
 <!-- pàgina 62 -->
@@ -1857,7 +1828,6 @@ Sistemes/mitjans d’avís a la població:
 |**RISC 3:**<br>**NEUCAT**|Responsable<br>coordinador<br>l’emergència<br>(Alcalde)|i<br>de|Megafonia fixa<br>Web municipal<br>Ebando|Població i elements vulnerables de les<br>zones més aïllades, que es situïn a major<br>cota o zones amb més pendent.|
 
 
-
 **63**
 
 <!-- pàgina 64 -->
@@ -1882,7 +1852,6 @@ Aquesta coordinació es reflecteix, bàsicament, en els següents aspectes:
 |**Durant**|Alcalde o persona<br>que delegui|Intercanvi informació amb el<br>CECAT|Telèfon,<br>Correu electrònic o<br>Xarxa Rescat|
 |**Durant**|Grups locals<br>d’actuació|Col·laboració amb cossos<br>d’emergència|Presencialment|
 |**Fi**|Alcalde o persona<br>que delegui|Comunicar desactivació Pla al<br>CECAT|Telèfon,<br>Correu electrònic o<br>Xarxa Rescat|
-
 
 
 **64**
@@ -1946,7 +1915,6 @@ Possibles zones d’allunyament:
 |**VENTCAT**|Persones que es trobin a l’aire lliure, i<br>de caràcter especialment vulnerable:<br>zones esportives, cementiri...etc.|EV|Persones usuàries d’espais<br>a l’aire lliure (Elements<br>vulnerables)|
 
 
-
 **66**
 
 <!-- pàgina 67 -->
@@ -1975,13 +1943,11 @@ Les zones de confinament es definiran d’acord amb la localització i les carac
 |CA-6|Local Social|Ajuntament de<br>Vallclara|Pl. De Sant<br>Gil Cristià|100<br>persones<br>aprox.|PROCICAT,<br>INFOCAT,<br>NEUCAT i<br>VENTCAT|
 
 
-
 **67**
 
 <!-- pàgina 68 -->
 
 5. DOCUMENT 5. Fitxes d’actuació 
-
 
 
 **68**
@@ -2060,7 +2026,6 @@ Les zones de confinament es definiran d’acord amb la localització i les carac
 - Llistat telefònic 
 
 - Si s’escau, informació sobre avisos a elements vulnerables per a diferents supòsits. 
-
 
 
 **70**
@@ -2776,7 +2741,6 @@ FITXA D'ACTUACIÓ<br>CAP DEL GABINET D’INFORMACIÓ<br>5<br>ACCIONS A REALITZAR
 |**Cap del grup local**<br>**d’avisos a la**<br>**població**|**Titular:**Ramon Nadal<br>Rubio<br>**Substitut:**Raimon Martí i<br>Arbós|Agutzil<br>Alcalde i Àrea d'Urbanisme,<br>Medi Ambient, Hisenda i<br>Tresoreria|629 357 597<br>609 979 414|
 
 
-
 **87**
 
 <!-- pàgina 88 -->
@@ -2808,7 +2772,6 @@ _No es disposa de grup local d’intervenció degut a la capacitat tècnica i or
 |---|---|---|---|
 |**OPERATIU**|**NOM I COGNOMS**|**CÀRREC HABITUAL**|**TELÈFONS**|
 |_No es disposa de gr_|_up local sanitari degut a la ca_|_pacitat tècnica i organitzativ_|_a del municipi._|
-
 
 
 **88**
@@ -2850,7 +2813,6 @@ _No es constitueix degut a la capacitat tècnica i organitzativa del municipi._
 |**SERVEI D’EMERGÈNCIES MÈDIQUES**|||
 
 
-
 **89**
 
 <!-- pàgina 90 -->
@@ -2883,7 +2845,6 @@ Accés per camí en pendent sense pavimentar
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **90**
 
 <!-- pàgina 91 -->
@@ -2907,7 +2868,6 @@ Accés per camí en pendent sense pavimentar
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **91**
 
 <!-- pàgina 92 -->
@@ -2927,7 +2887,6 @@ Accés per camí en pendent sense pavimentar
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **92**
 
 <!-- pàgina 93 -->
@@ -2944,7 +2903,6 @@ Accés per camí en pendent sense pavimentar
 |**d'anar als hospitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació amb mitjans**<br>**propis?**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **93**
@@ -2968,7 +2926,6 @@ Accés per camí regular, millor anar-hi amb un 4x4
 |**d'anar als hospitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació amb mitjans**<br>**propis?**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **94**
@@ -2995,7 +2952,6 @@ Accés per camí regular, millor anar-hi amb un 4x4
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del**|**propietari**||**Telèfon de contacte**|
 
 
-
 **95**
 
 <!-- pàgina 96 -->
@@ -3017,7 +2973,6 @@ Accés pel Camí del Bosc fins al pla de Ruau on s'agafa el camí del Mas de Lla
 |**d'anar als hospitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació amb mitjans**<br>**propis?**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **96**
@@ -3042,7 +2997,6 @@ Accés pel camí en pendent sense pavimentar. El mas se situa en una corba del t
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **97**
 
 <!-- pàgina 98 -->
@@ -3059,7 +3013,6 @@ Accés pel camí en pendent sense pavimentar. El mas se situa en una corba del t
 |**d'anar als hospitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació amb mitjans**<br>**propis?**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **98**
@@ -3090,7 +3043,6 @@ Accés pel camí en pendent sense pavimentar. El mas se situa en una corba del t
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del**|**propietari**||**Telèfon de contacte**|
 
 
-
 **99**
 
 <!-- pàgina 100 -->
@@ -3114,7 +3066,6 @@ Accés per camí en bon estat
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **100**
 
 <!-- pàgina 101 -->
@@ -3131,7 +3082,6 @@ Accés per camí en bon estat
 |**d'anar als hospitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació amb mitjans**<br>**propis?**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **101**
@@ -3155,7 +3105,6 @@ Accés per camí en bon estat
 |**Maquinària**<br>**en**<br>**cas**<br>**d’emergència**|**Nom del propietari**|**Telèfon de contacte**|
 
 
-
 **102**
 
 <!-- pàgina 103 -->
@@ -3172,7 +3121,6 @@ Accés per camí en bon estat
 |**d'anar als ho**|**spitals a fer di**|**àlisi)?**<br>**SÍ**<br>**NO**||
 |**Evacuació a**<br>**propis?**|**mb mitjans**|**SÍ**<br>**NO **||
 |**Maquinària**<br>**d’emergència**|**en**<br>**cas**<br>|**Nom del propietari**|**Telèfon de contacte**|
-
 
 
 **103**
@@ -3194,7 +3142,6 @@ Accés per camí en bon estat
 |**Nombre d'habi**|**tatges**<br>159|||**Nombre d'habit**|**ants:**|89 h|abitants||
 |**Xarxa d'hidrant**|**s**|||**Sí**<br>**No**|||||
 |**Punt de reunió**|<br>Zona d'apar|cament d|el C/|del Priorat|||||
-
 
 
 **104**
@@ -3231,7 +3178,6 @@ Accés per camí en bon estat
 |**PRADES**|977 868 018|_No en disposa_|
 |**VILANOVA DE PRADES**|977 869 056|_No en disposa_|
 |**EL VILOSELL**|973 175 221|_No en disposa_|
-
 
 
 **105**
@@ -3272,7 +3218,6 @@ Accés per camí en bon estat
 |**PAH-11**|70|331.287|4.582.618|
 
 
-
 **106**
 
 <!-- pàgina 107 -->
@@ -3301,7 +3246,6 @@ Accés per camí en bon estat
 |**NOM**|**PERSONA DE CONTACTE**|**DADES DE LOCALITZACIÓ**|
 |**ADF Viern**|Abel Navarro (President de l’ADF)<br>Ajuntament|C/ Placeta, 12 Vallclara<br>645 783 047 (Abel Navarro)<br>977 786 212 (Ajuntament)|
 |**Associació**<br>**de**<br>**caçadors**|Ramon Baptista|669 908 495|
-
 
 
 **107**
@@ -3335,7 +3279,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**Consultori local de Vallclara**|C/ La Placeta, 12 43439 Vallclara<br>977 869 221|
 
 
-
 **108**
 
 <!-- pàgina 109 -->
@@ -3349,7 +3292,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**Incendis**<br>**forestals**|En base<br>•<br>•<br>•|als criteris següents:<br>Grau d’afectació a la població i actuacions sobre la mateixa<br>(informació, evacuació, d’urbanitzacions, barris perifèrics, barris<br>de nuclis urbans, etc.).<br>Extensió (nombre de municipis afectats, nombre d’hectàrees<br>afectades depenent del tipus de terreny, etc.) (per exemple<br>>500 ha).<br>Mitjans necessaris.|EMERGÈNCIA<br>1|
 
 
-
 **109**
 
 <!-- pàgina 110 -->
@@ -3358,7 +3300,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |---|---|---|
 ||•<br>Altres supòsits, a criteri de la Direcció del Pla, que justifiquin<br>l’activació d’un dispositiu preventiu especial.||
 |**Incendis**<br>**forestals**|•<br>Quan es produeixi un GIF o conjunt d’incendis simultanis els<br>efectes dels quals afectin una extensió important del territori.<br>Aquesta<br>circumstància<br>s'avalua<br>a<br>partir<br>dels<br>criteris<br>anteriorment esmentats (per exemple, que posi en perill greu<br>nuclis importants de població, duració superior a 48 hores,<br>requeriment de mitjans externs a Catalunya, etc.)|EMERGÈNCIA<br>2|
-
 
 
 **110**
@@ -3373,7 +3314,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**Nevades**|Com a conseqüència de la neu, es comencin a produir afectacions<br>importants a la xarxa viària i/o ferroviària, algun dels serveis bàsics o a<br>la població en un àmbit territorial reduït o extens.|EMERGÈNCIA|
 
 
-
 **111**
 
 <!-- pàgina 112 -->
@@ -3381,7 +3321,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**RISC**|**SITUACIÓ**|**FASE**<br>**D'ACTIVACIÓ**|
 |---|---|---|
 ||En aquelles situacions en què una o més comarques es trobin en<br>situació de risc extrem per nevades com a conseqüència de l’emissió<br>d’un avís de perill meteorològic SMP graus 5 i 6 per neu per part del<br>Servei Meteorològic de Catalunya, la Direcció del Pla valorarà en cada<br>cas la necessitat d’activar el Pla NEUCAT en ALERTA o en EMERGÈNCIA.<br>Les activacions en emergència es corresponen amb situacions en les<br>que en una zona, comarca o comarques:<br>•<br>Es decideixi tallar el trànsit a un nombre considerable de vies<br>per facilitar les tasques de neteja.<br>•<br>Es comenci a produir el bloqueig de vehicles i/o persones de<br>manera descontrolada.<br>•<br>Es tingui constància que comencen a quedar aïllats nuclis de<br>població com a conseqüència dels talls a les vies de<br>comunicació.<br>•<br>S’interrompi el funcionament de diferents mitjans de transport<br>com RENFE, FGC, autobusos de línia, transport escolar, etc...<br>•<br>Es produeixin talls de subministrament generalitzats i/o de<br>llarga durada d’algun dels serveis bàsics. Especial atenció amb<br>els talls de subministrament elèctric i amb possibles fallades en<br>les telecomunicacions.||
-
 
 
 **112**
@@ -3393,7 +3332,6 @@ El municipi de Vallclara disposa de tractors de propietat de diferents veïns, l
 |**Ventades**|•<br>Previsió de ventades amb un SMP grau 1 a la comarca del<br>Barcelonès.<br>•<br>Previsió de ventades amb un SMP grau 2 a les comarques de<br>densitat de població alta<br>•<br>Previsió de ventades amb un SMP grau 3 a les comarques de<br>densitat de població baixa|PREALERTA|
 |**Ventades**|•<br>Previsió de ventades amb un SMP grau 2 a la comarca de la<br>Conca de Barberà.<br>•<br>Previsió de ventades amb un SMP grau 3 a les comarques de<br>densitat de població alta.<br>•<br>Previsió de ventades amb un SMP grau 4 a qualsevol comarca.<br>•<br>Previsió de ventades amb un SMP grau 5 a qualsevol comarca.<br>•<br>Previsió de ventades amb un SMP grau 6 a qualsevol comarca.<br>•<br>El vent està provocant danys poc importants d’abast territorial<br>limitat.|ALERTA|
 |**Ventades**|•<br>El vent està provocant danys importants i amb un abast<br>territorial extens.|EMERGÈNCIA|
-
 
 
 **113**
@@ -3462,7 +3400,6 @@ Cal incloure a cada mapa la cartografia següent:
 |**Mapa risc in**<br>**forestal**|**cendi**|CECOPAL<br>CRA<br>Centres d’acollida<br>Xarxa de punts<br>d’aigua<br>Xarxa de camins<br>primaris,<br>secundaris<br>i<br>terciaris|Sector 1<br>Sector 2<br>Sector 3|Elements vulnerables<br>per al risc d’incendis<br>forestals<br>(consultar<br>punt 3.2).|Local social|
 |**Mapa**<br>**risc**<br>**nevades**|**de**|CECOPAL<br>CRA<br>Centres d’acollida|Tot el<br>municipi|Elements vulnerables<br>per al risc de nevades<br>(consultar punt 3.2).|Local social|
 |**Mapa de risc**<br>**ventades**|**per**|CECOPAL<br>CRA<br>Centres d’acollida|Tot el<br>municipi|Elements vulnerables<br>per<br>al<br>risc<br>de<br>ventades (consultar<br>punt 3.2).|Local social|
-
 
 
 **116**
@@ -3536,7 +3473,6 @@ Cal incloure a cada mapa la cartografia següent:
 ||Infraestructures de la xarxa viària|
 
 
-
 **118**
 
 <!-- pàgina 119 -->
@@ -3567,7 +3503,6 @@ Cal incloure a cada mapa la cartografia següent:
 ||Primari||
 ||Secundari||
 ||Terciari||
-
 
 
 **119**
@@ -3746,7 +3681,6 @@ Les **mesures** previstes són:
 |...................................|
 |Alcalde/ssa|
 |deVallclara, de/d’<br>de 202|
-
 
 
 **122**

@@ -9,10 +9,10 @@ url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio
 data: "2026-11-21"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 58
+paraules: 78
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Nom de l'ens dependent | Tipus ens dependent | Web ens dependent | Tipus relació | Descripció tipus pare | Nom complert pare | Codi INE ens fill | Enllaç | Més informació | Prioritat |
-|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | L'Ajuntament de Colldejou no té ens depenents no vinculats |  |

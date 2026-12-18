@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-07-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les incidències de serveis es comuniquen a través d'un grup de difusió de Whatsapp. Pots sol·licitar unir-te a aquest grup de difusió enviant un missatge al número 634 079 937 (alcaldia).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega decrets 19042024 a 12072024](https://seu-e.cat/documents/2018310/17097879/decrets+19042024+a+12072024/bbab4993-1a77-45c9-b7ad-d192e82a2a52)
 

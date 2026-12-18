@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No es duen a terme de manera habitual campanyes institucionals específiques. En tot cas, les actuacions que es realitzen tenen principalment per finalitat donar a conèixer a la ciutadania les activitats, actuacions i iniciatives impulsades per l’Ajuntament.
 

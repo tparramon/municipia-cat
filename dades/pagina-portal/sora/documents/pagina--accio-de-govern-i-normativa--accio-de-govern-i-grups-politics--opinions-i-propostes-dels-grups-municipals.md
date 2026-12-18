@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Pel que fa a les opinions i propostes dels grups municipals, consta la col·laboració de l’oposició amb l’equip de govern en l’impuls de la recuperació del Castell de Sora, per tal de relacionar-los amb els germans comarcals Castell de Duocastella i Castell de Montesquiu, amb la finalitat de contribuir a la recuperació i posada en valor del patrimoni històric i cultural. Més enllà d’aquesta línia de treball compartida, no consten altres opinions o propostes específiques objecte de publicació en aquest apartat.
 

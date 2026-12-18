@@ -10,7 +10,7 @@ pdf: "https://seu-e.cat/documents/684826/4876036/CONVOCAT%C3%92RIA+PLE+EXTRAORDI
 pagines: 1
 paraules: 135
 extraccio: "ocr"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

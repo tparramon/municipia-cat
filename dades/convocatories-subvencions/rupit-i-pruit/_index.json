@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08901",
+  "nom": "Rupit i Pruit",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.rupitpruit.cat",
+  "slug_portal": "rupitipruit"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/rupitipruit/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-49f17c",
+   "titol": "Cessió temporal en règim de lloguer de l'habitatge municipal situat al carrer Fossar, núm. 27 A",
+   "data": "2026-11-09",
+   "url": "https://cido.diba.cat/subvencions/21980944",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3973208",
+   "fitxer": "documents/CS-2026-49f17c.md",
+   "pagines": 12,
+   "paraules": 4440,
+   "sha256": "c3bacd6438b8a39d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-584c23",
+   "titol": "Subvencions a autònoms i persones jurídiques, per fer front a les despeses de la taxa de gestió de residus comercials de l'any 2020",
+   "data": "2021-02-25",
+   "url": "https://cido.diba.cat/subvencions/11142930",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022021000333.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CS-2021-584c23.md",
+   "pagines": 7,
+   "paraules": 2460,
+   "sha256": "63a8921d960feded",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

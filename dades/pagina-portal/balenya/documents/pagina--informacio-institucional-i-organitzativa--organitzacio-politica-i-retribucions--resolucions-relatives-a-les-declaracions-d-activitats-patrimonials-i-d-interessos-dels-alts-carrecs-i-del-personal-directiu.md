@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega DECLARACIÓ BÉNS CARLES VALLS 2019](https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+B%C3%89NS+CARLES+VALLS+2019/db7923f8-5895-4742-8b6f-6f8a38b1b802)
 

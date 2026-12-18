@@ -4,7 +4,8 @@
   "nom": "Capafonts",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.capafonts.cat"
+  "web": "http://www.capafonts.cat",
+  "slug_portal": "capafonts"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2027
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-dd89f1",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa recollida d'escombraries i l'impost de béns immobles (BOPT 0)",
+   "data": "2023-11-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10310&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10310&v=i",
+   "fitxer": "documents/OF-2023-dd89f1.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "9ad44f94f454a78f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16452572"
+  },
+  {
+   "id": "OF-2024-786d29",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida d'escombraries (BOPT 0)",
+   "data": "2024-06-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240611&anyp=2024&num=04920&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240611&anyp=2024&num=04920&v=i",
+   "fitxer": "documents/OF-2024-786d29.md",
+   "pagines": 1,
+   "paraules": 179,
+   "sha256": "53b73dce1f0dff27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16452572"
+  },
+  {
+   "id": "OF-2026-3b6da8",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxes per la utilització de l'aparcament i de la pista de pàdel municipals (BOPT 0)",
+   "data": "2026-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366346",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366346",
+   "fitxer": "documents/OF-2026-3b6da8.md",
+   "pagines": 1,
+   "paraules": 347,
+   "sha256": "1683646851fba4e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469884"
+  }
+ ]
 }

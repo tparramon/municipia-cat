@@ -1,0 +1,144 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7171fb"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08083"
+titol: "Ple Ordinari 25 de febrer de 2025"
+url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_25022025.pdf"
+data: "2025"
+pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_25022025.pdf"
+pagines: 3
+paraules: 1006
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ANUNCI (TD08-010): **ANUNCI_NOTIFICACIO DECRET CONVOCATORIA PLE_20022025** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+**SIGNAT** 20/02/2025 15:02 
+
+ALTRES DADES 
+
+Codi per a validació: **ATWXT-ZLTNG-I6S1A** Data d'emissió: **20 de Febrer de 2025 a les 15:03:31 Pàgina 1 de 3** 
+
+1.- Secretaria-Interventora de l'Ajuntament de Folgueroles. Signat 20/02/2025 15:02 
+
+ESTAT 
+
+
+Plaça Verdaguer, 2 – Can Dachs Tel. 938 122 054 folgueroles@diba.cat 
+
+# **ANUNCI NOTIFICACIO DECRET CONVOCATÒRIA PLE** 
+
+**Número: 1 Òrgan: Ple Sessió: Ordinària Data: 25 de febrer de 2025 Hora: 20:00 Lloc: Sala de Plens** 
+
+Ma Pilar Edo Atarés, secretària de l’Ajuntament de Folgueroles pel seu coneixement i efectes, li notifico que l’alcaldia mitjançant el Decret núm. 61, de data 20 de febrer de 2025 ha dictat la següent resolució: 
+
+# **HE RESOLT** 
+
+**PRIMER.-** CONVOCAR Sessió de Ple, de caràcter Ordinària, pel 25 de febrer de 2025, a les 20:00 h, a Sala de Plens de l’Ajuntament amb l’ordre del dia, que aprovo, i que es transcriu a continuació. 
+
+# **ORDRE DEL DIA:** 
+
+|**_Nº_**<br>**_d'Ordre_**|**_Punt d'ordre del dia_**<br>|**_Expedient_**|
+|---|---|---|
+|1|APROVACIÓ ACTA SESSIÓ ANTERIOR<br>||
+|2|PRESA DE POSSESSIÓ DEL CÀRREC DE REGIDOR<br>|2023/1014/386|
+|3|PRENDRE CONEIXEMENT DE PERDUA DE LA<br>CONDICIO DE REGIDOR PER DEFUNCIO<br>|2025/1024/110|
+|4|MODIFICACIÓ MEMBRES DE LA COMISSIÓ DE<br>COMPTES<br>|2023/1014/386|
+|5|MODIFCACIÓ NOMENAMENT REPRESENTANTS DE<br>LA CORPORACIÓ ALS ÒRGANS COL·LEGIATS DE<br>DIFERENTS ORGANISMES<br>|2023/1014/386|
+|6|DEIXAR SENSE EFECTE ACORD DE CREACIÓ DE LA<br>JUNTA DE GOVERN LOCAL|2023/1014/386|
+|7|CALENDARI SESSIONS PLE 2025<br>|2023/1014/386|
+|8|MODIFICACIÓ RÈGIM DE DEDICACIÓIRETRIBUCIÓ<br>REGIDORS SERVEIS<br>|2025/1025/213|
+|9|MODIFICACIÓ PLANTILLA PERSONAL AJUNTAMENT<br>DE FOLGUEROLES|2025/1455/239|
+|10|APROVACIÓ MODIFICACIÓ RELACIÓ LLOCS DE<br>TREBALL DE L'AJUNTAMENT DE FOLGUEROLES<br>|2025/1457/219|
+|11|CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL<br>COMARCAL D'OSONAIL'AJUNTAMENT DE<br>FOLGUEROLES DE PRESTACIÓ DE SERVEIS<br>D'ENGINYERIA MUNICIPAL ITINERANT|2025/1376/202|
+||APROVACIO INICIAL REGLAMENT ESTACIONAMENT||
+|12|REGULAT DE VEHICLES EN LES VIES PUBLIQUESI<br>ESPAIS HABILITATS DE FOLGUEROLES|2024/1218/587|
+|13|SOL·LICITUD PRORROGA PER EXERCICI 2026<br>CONVENI INTERADMINISTRATIU ENTRE EL|2025/1376/132|
+|CODI DE L’E|XPEDIENT: 217  NOM DE L’EXPEDIENT: 2025_217_PLE_1_25/02/2025|20:00:00|
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ANUNCI (TD08-010): **ANUNCI_NOTIFICACIO DECRET CONVOCATORIA PLE_20022025** 
+
+SIGNATURES 
+
+ESTAT 
+
+El document ha estat signat per : 
+
+**SIGNAT** 20/02/2025 15:02 
+
+1.- Secretaria-Interventora de l'Ajuntament de Folgueroles. Signat 20/02/2025 15:02 
+
+ALTRES DADES 
+
+Codi per a validació: **ATWXT-ZLTNG-I6S1A** Data d'emissió: **20 de Febrer de 2025 a les 15:03:31 Pàgina 2 de 3** 
+
+
+Plaça Verdaguer, 2 – Can Dachs Tel. 938 122 054 folgueroles@diba.cat 
+
+||DEPARTAMENT DE DRETS SOCIALSIINCLUSIÓ DE<br>LA GENERALITAT DE CATALUNYAIL¿AJUNTAMENT<br>DE FOLGUEROLES PER AL FINANÇAMENT DEL<br>CENTRE DEL SERVEI D¿ATENCIÓ INTEGRALALA<br>GENT GRANAL¿AMBIT RURAL (SAIAR),A<br>FOLGUEROLES<br>||
+|---|---|---|
+|14|APROVACIÓ INICIAL MODIFICACIÓ BASES DELS<br>PRESSUPOSTOS PARTICIPATIUS DE<br>L'AJUNTAMENT DE FOLGUEROLES<br>|2024/1287/387|
+||MODIFICACIÓ DE L'ORDENANÇA FISCAL NÚMERO||
+|15|28REGULADORA DE LA TAXA PER LA PRESTACIÓ<br>DEL SERVEI DE CASAL D'ESTIU-CASAL JOVE<br>|2025/1216/216|
+|16|MOCIÓ PER ADAPTAR ELS GUALSALES VORERES<br>EN ELS PASSOS DE VIANANTS<br>|2025/1032/217|
+|17|MOCIÓ DE DENÚNCIA DE LA PERSISTÈNCIA DE LA<br>REPRESSIÓAPOLÍTICS CATALANS ARREL DE<br>L'ORGANITZACIÓ DE L'1 D'OCTUBRE<br>|2025/1032/217|
+||MOCIÓ PERALA DIFUSIÓ DE CAMINADESA||
+|18|L'ENTORN DE FOLGUEROLES PERALA PROMOCIÓ<br>DE LA VIDA ACTIVAILA SALUTATRAVÉS DE<br>CARTELLS INFOMATIUS<br>|2025/1032/217|
+|19|MOCIÓ PER L'ORGANITZACIÓ DE TALLERS PER LA<br>PROMOCIÓ DE LA SALUT SEXUAL EN ELS JOVES<br>DEL POBLE<br>|2025/1032/217|
+|20|DONAR COMPTE DECRET NÚMERO 2024_438 DE<br>DATA12DE DESEMBRE DE 2024 DE MODIFICACIÓ<br>DESIGNACIÓ DELS TINENTS D'ALCALDE<br>|2023/1014/386|
+||DONAR COMPTE DECRET NÚMERO 2024_436 DE<br>||
+|21|DATA12DE DESEMBRE DE 2024 DE MODIFICACIÓ<br>DE LES DELEGACIONS DE REGIDORIES<br>|2023/1014/386|
+||DONAR COMPTE DECRET NÚMERO 2024_437 DE<br>||
+|22|DATA12DE DESEMBRE DE 2024 DE MODIFICACIÓ<br>DELS MEMBRES QUE INTEGREN LA JUNTA DE<br>GOVERN LOCAL|2023/1014/386|
+|23|DONAR COMPTE INFORME MOROSITAT QUART<br>TRIMESTRE 2024|2025/1754/144|
+|24|DONAR COMPTE DE L'INFORME DE LA<br>SINDICATURA DE COMPTES RELATIU AL COMPTE<br>GENERAL DE LES CORPORACIONS LOCALS,<br>EXERCICI 2022|2025/1032/217|
+|25|DONAR COMPTE DELS ACORDS DE LA JUNTA DE<br>GOVERN LOCAL DE DATA26DE NOVEMBRE DE<br>2024ADATA28DE GENER DE 2025|2025/1032/217|
+||DONAR COMPTE DE DECRETS DE L'ALCALDIA DES||
+|26|DEL DIA28DE NOVEMBRE DE 2024 AL DIA13DE<br>FEBRER DE 2025|2025/1032/217|
+|27|TEMES SOBREVINGUTS||
+|28|PRECSIPREGUNTES||
+
+
+**SEGON.-** NOTIFICAR  degudament la present convocatòria a tots els membres de CODI DE L’EXPEDIENT: 217  NOM DE L’EXPEDIENT: 2025_217_PLE_1_25/02/2025 20:00:00
+
+<!-- pàgina 3 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ANUNCI (TD08-010): **ANUNCI_NOTIFICACIO DECRET CONVOCATORIA PLE_20022025** 
+
+SIGNATURES El document ha estat signat per : 
+
+**SIGNAT** 20/02/2025 15:02 
+
+ALTRES DADES 
+
+Codi per a validació: **ATWXT-ZLTNG-I6S1A** Data d'emissió: **20 de Febrer de 2025 a les 15:03:31 Pàgina 3 de 3** 
+
+1.- Secretaria-Interventora de l'Ajuntament de Folgueroles. Signat 20/02/2025 15:02 
+
+ESTAT 
+
+
+Plaça Verdaguer, 2 – Can Dachs Tel. 938 122 054 folgueroles@diba.cat 
+
+la Corporació, procedint-se a la seva publicació al Tauler d’Anuncis de l’Ajuntament per a general coneixement. 
+
+**TERCER.-** Advertir que, si per manca de quòrum d’assistència, no es pot celebrar la sessió, aquesta s’entendrà convocada automàticament en segona convocatòria amb el mateix ordre del dia, hora i lloc 25 de febrer de 2025 20:30 a Sala de Plens. 
+
+CODI DE L’EXPEDIENT: 217  NOM DE L’EXPEDIENT: 2025_217_PLE_1_25/02/2025 20:00:00
+
