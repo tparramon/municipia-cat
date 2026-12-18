@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 106
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Granera disposa d'un [canal directe](https://seu-e.cat/ca/web/granera/tramits-i-gestions/-/tramits/tramit/14380618?p_auth=ZRBn08vh) amb l'alcalde on la ciutadania es fa partícep on pot afegir qualsevol comentari, suggeriment, queixa o consulta referent a l'ens, al seu funcionament, estat del poble...perquè l'Alcaldia ho pugui tenir en compte i se li respongui si així ho ha sol·licitat.
 

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A través de les següents taules podeu comprovar les dades estadístiques sobre els percentatges i el volum pressupostari dels contractes adjudicats durant l'anualitat 2019, d'acord amb els procediments de contractació utilitzats per l'Ajuntament de Cabanabona:

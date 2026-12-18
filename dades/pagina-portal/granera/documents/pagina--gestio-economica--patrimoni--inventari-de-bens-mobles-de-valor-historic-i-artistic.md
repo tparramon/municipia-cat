@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 75
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Un Mapa de Patrimoni Cultural és un exhaustiu inventari que recull tots els elements del patrimoni immoble, moble, documental, immaterial i natural d’un municipi, amb l’objectiu de proporcionar al corresponent ajuntament una eina de coneixement i de gestió que li permeti establir mesures de recerca, protecció, conservació i rendibilització social del seu patrimoni cultural i natural.
 

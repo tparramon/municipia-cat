@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Granera no ha format part de cap tipus de resolució administrativa i judicial rellevant. Tantmateix, cap resolució judicial definitiva ha afectat a les persones obligades al compliment de la llei de transparència de Catalunya LTAIPBG amb càrrec públic a l'ens.

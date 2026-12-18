@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les sessions del Ple se celebren el 1r dissabte cada 3 mesos a les 17:00h.
 

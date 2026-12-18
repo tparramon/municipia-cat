@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 254
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Segell amb el qual la Universitat Autònoma de Barcelona (UAB) avalua anualment la informació pública que es comunica als webs corporatius dels ajuntaments catalans que voluntàriament se sotmeten a l’escrutini d’experts. Consulta els resultats dels últims anys:
 

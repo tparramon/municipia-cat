@@ -9,9 +9,44 @@
  },
  "font": {
   "plataforma": "web-municipal",
-  "tipus": "pagina-web"
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.cmss.cat/ca/ajuntament/ordenances-reglaments-i-normativa/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.cmss.cat/ca/ajuntament/el-ple/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "url": "https://www.cmss.cat/ca/ajuntament/el-ple/convocatories/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+    "url": "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/calendari-del-contribuent/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+    "url": "https://www.cmss.cat/ca/ajuntament/l-ajuntament-en-numeros/subvencions-rebudes-per-l-ens/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+    "url": "https://www.cmss.cat/ca/ajuntament/equip-de-govern/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+    "url": "https://www.cmss.cat/ca/ajuntament/competencies-municipals/"
+   }
+  ]
  },
- "revisat": "2026-12-15",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 30,
@@ -633,5 +668,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4620e2.md"
   }
- ]
+ ],
+ "pendents": 0
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 97
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament de Granera disposa d'un portal a la web municipal on es penjen diferents avisos i es van actualitzant amb tot tipus d'informació (es publiquen les diferents incidències que afecten als serveis municipals).
 

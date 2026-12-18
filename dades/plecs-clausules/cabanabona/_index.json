@@ -4,7 +4,8 @@
   "nom": "Cabanabona",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://cabanabona.ddl.net"
+  "web": "http://cabanabona.ddl.net",
+  "slug_portal": "cabanabona"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
   "portal": "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 0,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
   "ocr": 0

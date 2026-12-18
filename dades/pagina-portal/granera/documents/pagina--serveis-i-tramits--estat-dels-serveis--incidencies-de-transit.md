@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 92
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - En l'apartat [Avisos](https://www.granera.cat/actualitat/avisos)[ ](https://www.estany.cat/actualitat/avisos)de la pàgina web de Granera, trobareu tota la informació relacionada amb afectacions al trànsit, si es dona el cas, amb els possibles talls o restriccions, el motiu i el seu termini temporal.
 

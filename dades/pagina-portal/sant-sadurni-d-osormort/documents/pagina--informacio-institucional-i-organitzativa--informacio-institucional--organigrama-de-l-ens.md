@@ -9,45 +9,21 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2023-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 132
+paraules: 119
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’estructura organitzativa, a nivell administatiu, de l’ens local està conformada per una treballador que exerceix les funcions administratives sota la direcció del secretari-interventor.
 
-Enric Riera Santaeulària
+L'impuls de les actuacions municipals correspon a l'alcalde, d'acord amb el següent esquema:
 
-- Comunicació i Noves Tecnologies.
+Alcalde Enric Riera Santaeulària
 
-- Turisme.
-
-- Promoció Econòmica i Social.
-
-- Economia i Hisenda.
-
-- Serveis socials.
-
-- Agricultura, Ramaderia i Pesca.
-
-- Sanitat.
-
-- Joventut i esports.
-
-- Medi ambient
-
-- Cultura
-
-Enric Riera Santeulària
-
-Carme Fàbregas Casanovas
-
-Joan Josep Riera Masgrau
-
-Salvador Arimany Fàbregas
-
-(auxiliar administratiu)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santsadurnidosormort/indicadors-de-transparencia)
-
+|  |  |  |
+| --- | --- | --- |
 | - Comunicació i Noves Tecnologies. - Turisme. - Promoció Econòmica i Social. | - Economia i Hisenda. - Serveis socials. - Agricultura, Ramaderia i Pesca. - Sanitat. - Joventut i esports. | - Medi ambient - Cultura |
 | Enric Riera Santeulària | Carme Fàbregas Casanovas | Joan Josep Riera Masgrau |
+
+Secretaria – intervenció - tresoreria Jean-Pierre Baurier Casanovas
+
+Suport administratiu Salvador Arimany Fàbregas (auxiliar administratiu)

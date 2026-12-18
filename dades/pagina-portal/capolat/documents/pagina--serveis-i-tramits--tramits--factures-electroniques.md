@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/serveis-i-tr
 data: "2021-10-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 227
+paraules: 252
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ### Presentació de factures electròniques. Oblideu-vos del paper.
 
@@ -21,11 +21,15 @@ Podeu accedir-hi mitjançant la plataforma [E-FACT](https://efact.eacat.cat/bust
 
 Es posa a disposició una[ Guia de factura electrònica](https://www.cambrabcn.org/documents/20182/97529/Guia+factura+electr%C3%B2nica-2015.pdf/481c1d24-b6d6-411e-b483-dc16ad192c5e) per facilitar la seva gestió
 
+Beneficis per a les empreses:
+
 - Intercanvi de la informació sense error entre l’Administració i proveïdors (les dades originals arriben a destí per mitjans electrònics sense cap tipus d’entrada manual).
 
 - Registre d’entrada de les factures electròniques per part de les administracions en un termini màxim de 24h des del seu lliurament, així com la reducció dels temps de tramitació.
 
 - Com a proveïdors disposareu de totes les garanties en la recepció i registre de les factures i podreu agilitzar l’inici de còmput dels terminis de cobrament.
+
+- Estalvi de costos en la generació i emissió de factures en format electrònic enlloc de la factura en paper.
 
 #### Dades de Facturació (Codi DIR):
 
