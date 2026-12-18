@@ -4,7 +4,7 @@
   "nom": "Sora",
   "comarca": "Osona",
   "provincia": "Barcelona",
-  "web": "https://www.sora.cat/",
+  "web": "https://www.sora.cat",
   "slug_portal": "sora"
  },
  "font": {
@@ -3295,25 +3295,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258735"
   },
   {
-   "id": "PR-2007-014839",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 51)",
-   "data": "2007-02-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070228/BOPB_20070228_084_084.pdf&f6b4527d9e72db8589fb76d38d1fdc2d8760a4b114d7194c9d9162991d9659ab",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_02_20070228_BOPB_20070228_084_084.pdf",
-   "fitxer": "documents/PR-2007-014839.md",
-   "pagines": 1,
-   "paraules": 753,
-   "sha256": "9440c3e7337e26ae",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/258735"
-  },
-  {
    "id": "PR-2007-d3b00a",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 51)",
    "data": "2007-02-28",
@@ -3329,6 +3310,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/258735"
+  },
+  {
+   "id": "PR-2007-014839",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 51)",
+   "data": "2007-02-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070228/BOPB_20070228_084_084.pdf&f6b4527d9e72db8589fb76d38d1fdc2d8760a4b114d7194c9d9162991d9659ab",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_02_20070228_BOPB_20070228_084_084.pdf",
+   "fitxer": "documents/PR-2007-014839.md",
+   "pagines": 1,
+   "paraules": 753,
+   "sha256": "9440c3e7337e26ae",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/258735"
   },
