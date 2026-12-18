@@ -4,7 +4,8 @@
   "nom": "Balenyà",
   "comarca": "Osona",
   "provincia": "Barcelona",
-  "web": "http://www.balenya.cat"
+  "web": "https://www.balenya.cat",
+  "slug_portal": "balenya"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,63 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 4,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 8,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "ET-2012-bfbd48",
+   "id": "ET-2012-693468",
    "titol": "Estatuts de l'Emissora Municipal Ràdio Pista",
    "data": "2012-07-05",
-   "url": "https://cido.diba.cat/normativa_local/405543",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008761.pdf&dc1bed8d307c479c3b91ffb4c5af18a242233ebef0868679fae2f6c7c50a994d",
-   "fitxer": "documents/ET-2012-bfbd48.md",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612114&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612114&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2012-693468.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "dfe062d76da81699",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/405543"
+  },
+  {
+   "id": "ET-2012-73e545",
+   "titol": "Estatuts de l'Emissora Municipal Ràdio Pista — Aprovació definitiva (BOPB 0)",
+   "data": "2012-06-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014162.pdf&f821ceea83a00476038f34cab14f404abbc6bef30bdf8e76bce7ca6b1bd0b7d7",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014162.pdf&f821ceea83a00476038f34cab14f404abbc6bef30bdf8e76bce7ca6b1bd0b7d7",
+   "fitxer": "documents/ET-2012-73e545.md",
+   "pagines": 5,
+   "paraules": 2046,
+   "sha256": "c90927d5adfe8964",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/405543"
+  },
+  {
+   "id": "ET-2012-767787",
+   "titol": "Estatuts de l'Emissora Municipal Ràdio Pista — Aprovació inicial (BOPB 0)",
+   "data": "2012-04-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008761.pdf&93a106fb81a62ff5704ea40bcd4a8175f12651205713947e0f7a06997b93cef2",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008761.pdf&93a106fb81a62ff5704ea40bcd4a8175f12651205713947e0f7a06997b93cef2",
+   "fitxer": "documents/ET-2012-767787.md",
    "pagines": 1,
    "paraules": 212,
    "sha256": "fa132c4ef84215c2",
@@ -40,7 +80,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/405543"
+  },
+  {
+   "id": "ET-2012-818e97",
+   "titol": "Estatuts de l'Emissora Municipal Ràdio Pista — Aprovació inicial (DOGC 6112)",
+   "data": "2012-04-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=605889&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=605889&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2012-818e97.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "52f67456323736c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/405543"
   }
  ]
 }
