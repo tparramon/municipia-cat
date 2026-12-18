@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08278",
+  "nom": "Taradell",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.taradell.cat",
+  "slug_portal": "taradell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/taradell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "ET-2002-af983c",
+   "titol": "Estatuts de la Escola Bressol Municipal La Xarranca",
+   "data": "2002-04-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/04/20020419/BOPB_20020419_079_079.pdf&1a68c56ad9902b7fee24323a7894764901d2a27f269439d0c982bb935b7f2c74",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_04_20020419_BOPB_20020419_079_079.pdf",
+   "fitxer": "documents/ET-2002-af983c.md",
+   "pagines": 1,
+   "paraules": 1142,
+   "sha256": "495a9d4edea57339",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25209"
+  },
+  {
+   "id": "ET-2002-bd1be5",
+   "titol": "Estatuts de la Escola Bressol Municipal La Xarranca — Aprovació inicial (DOGC 3552)",
+   "data": "2002-01-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020114/DOGC_20020114_242_242.pdf&633932c1cf30c440982de4bcfeee9e39d8786c689fb6450d0325f3914b9df120",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_01_20020114_DOGC_20020114_242_242.pdf",
+   "fitxer": "documents/ET-2002-bd1be5.md",
+   "pagines": 1,
+   "paraules": 1144,
+   "sha256": "958796d6e5ebdf5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25209"
+  }
+ ]
+}

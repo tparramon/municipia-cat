@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Trobareu informació sobre qualitat de l'aire seguint aquest enllaç](http://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/qualitat_de_laire/avaluacio/).
 

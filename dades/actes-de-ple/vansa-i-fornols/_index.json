@@ -4,7 +4,7 @@
   "nom": "Vansa i Fórnols",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://vansafornols.ddl.net",
+  "web": "https://www.lavansaifornols.cat",
   "slug_portal": "lavansaifornols"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 26,
   "amb_text": 26,
@@ -26,24 +26,6 @@
   "ocr": 3
  },
  "documents": [
-  {
-   "id": "AP-2023-4e8754",
-   "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
-   "data": "2023-06-17",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2023/e76f3717-87a0-4285-ac60-5134ec9170cf/01_Acta%20ple%20extra%2017.06.23.docx",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/e76f3717-87a0-4285-ac60-5134ec9170cf/01_Acta%20ple%20extra%2017.06.23.docx",
-   "fitxer": "documents/AP-2023-4e8754.md",
-   "pagines": null,
-   "paraules": 1254,
-   "sha256": "0137b247d8772042",
-   "extraccio": "docx",
-   "estat": "extret",
-   "error": null,
-   "format": "docx",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
-  },
   {
    "id": "AP-2023-23b917",
    "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
@@ -60,7 +42,27 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-4e8754",
+   "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
+   "data": "2023-06-17",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2023/e76f3717-87a0-4285-ac60-5134ec9170cf/01_Acta%20ple%20extra%2017.06.23.docx",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/e76f3717-87a0-4285-ac60-5134ec9170cf/01_Acta%20ple%20extra%2017.06.23.docx",
+   "fitxer": "documents/AP-2023-4e8754.md",
+   "pagines": null,
+   "paraules": 1254,
+   "sha256": "0137b247d8772042",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-01821c",
@@ -78,7 +80,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-915e0c",
@@ -96,25 +99,8 @@
    "format": "rtf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2023-42ec67",
-   "titol": "Acta del Ple extraordinària del 26 de maig de 2023",
-   "data": "2023-05-26",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2023/23d57544-d739-4ed7-894e-fd0e809d412b/05.23_ACTA_20230526_SE.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/23d57544-d739-4ed7-894e-fd0e809d412b/05.23_ACTA_20230526_SE.doc",
-   "fitxer": "documents/AP-2023-42ec67.md",
-   "pagines": null,
-   "paraules": 450,
-   "sha256": "7cc8ff1be8aa25d9",
-   "extraccio": "doc (textutil)",
-   "estat": "extret",
-   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "format": "doc",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-b8a0dd",
@@ -132,7 +118,27 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-42ec67",
+   "titol": "Acta del Ple extraordinària del 26 de maig de 2023",
+   "data": "2023-05-26",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2023/23d57544-d739-4ed7-894e-fd0e809d412b/05.23_ACTA_20230526_SE.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/23d57544-d739-4ed7-894e-fd0e809d412b/05.23_ACTA_20230526_SE.doc",
+   "fitxer": "documents/AP-2023-42ec67.md",
+   "pagines": null,
+   "paraules": 450,
+   "sha256": "7cc8ff1be8aa25d9",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-8025b6",
@@ -150,7 +156,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-febd66",
@@ -168,7 +175,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-e9e977",
@@ -186,7 +194,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2023-820de5",
@@ -204,25 +213,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2022-342cff",
-   "titol": "Acta del Ple extraordinària del 4 de novembre de 2022",
-   "data": "2022-11-04",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2022/de1c4de9-9e72-4e0b-ae05-b04c6506a298/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/de1c4de9-9e72-4e0b-ae05-b04c6506a298/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
-   "fitxer": "documents/AP-2022-342cff.md",
-   "pagines": null,
-   "paraules": 4102,
-   "sha256": "b90f0bac7587f125",
-   "extraccio": "doc (textutil)",
-   "estat": "extret",
-   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "format": "doc",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-f19ce1",
@@ -240,7 +232,27 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-342cff",
+   "titol": "Acta del Ple extraordinària del 4 de novembre de 2022",
+   "data": "2022-11-04",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2022/de1c4de9-9e72-4e0b-ae05-b04c6506a298/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/de1c4de9-9e72-4e0b-ae05-b04c6506a298/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
+   "fitxer": "documents/AP-2022-342cff.md",
+   "pagines": null,
+   "paraules": 4102,
+   "sha256": "b90f0bac7587f125",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-034819",
@@ -258,7 +270,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-113261",
@@ -276,7 +289,8 @@
    "format": "doc",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-61152c",
@@ -294,7 +308,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-ca0428",
@@ -312,7 +327,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-516425",
@@ -330,7 +346,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-b36f86",
@@ -348,7 +365,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-5d25be",
@@ -366,7 +384,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-dc23a3",
@@ -384,7 +403,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-2d977f",
@@ -402,7 +422,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2022-43e3fb",
@@ -420,7 +441,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2021-6e1e1a",
@@ -438,7 +460,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-784b78",
@@ -456,7 +479,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2013-7e0c81",
@@ -474,7 +498,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2011-266adb",
@@ -492,7 +517,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

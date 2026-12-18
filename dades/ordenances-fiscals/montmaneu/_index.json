@@ -4,7 +4,8 @@
   "nom": "Montmaneu",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "https://www.montmaneu.cat"
+  "web": "https://www.montmaneu.cat",
+  "slug_portal": "montmaneu"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,111 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 219,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-5c248c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3690610",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690610",
+   "fitxer": "documents/OF-2024-5c248c.md",
+   "pagines": 2,
+   "paraules": 541,
+   "sha256": "458137ae90d158a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343068"
+  },
+  {
+   "id": "OF-2024-f35626",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3713300",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713300",
+   "fitxer": "documents/OF-2024-f35626.md",
+   "pagines": 108,
+   "paraules": 45277,
+   "sha256": "9862cf36fea25179",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (108 pàgines). S'ha transcrit el que fa referència a Montmaneu (pàg. 1–108); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–108",
+   "pagines_text": 108,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343068"
+  },
+  {
+   "id": "OF-2025-0c0822",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-11",
+   "url": "http://bop.diba.cat/anunci/3855552",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3855552",
+   "fitxer": "documents/OF-2025-0c0822.md",
+   "pagines": 2,
+   "paraules": 475,
+   "sha256": "eea31fee07abf9e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20601756"
+  },
+  {
+   "id": "OF-2025-357911",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3877942",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877942",
+   "fitxer": "documents/OF-2025-357911.md",
+   "pagines": 105,
+   "paraules": 44120,
+   "sha256": "402a54b9bc709924",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (105 pàgines). S'ha transcrit el que fa referència a Montmaneu (pàg. 1–105); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–105",
+   "pagines_text": 105,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20601756"
+  },
+  {
+   "id": "OF-2026-db9bac",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 4 sobre taxes, l'Ordenança de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-06",
+   "url": "http://bop.diba.cat/anunci/4010886",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4010886",
+   "fitxer": "documents/OF-2026-db9bac.md",
+   "pagines": 2,
+   "paraules": 497,
+   "sha256": "7334c42d0ca0bfea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453158"
+  }
+ ]
 }

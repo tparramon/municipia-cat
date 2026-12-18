@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 94
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 2021.02.23 Convocatòria Ple Extraordinari](https://seu-e.cat/documents/734735/0/2021.02.23+Convocat%C3%B2ria+Ple+Extraordinari/9ca7563a-c8ea-4882-9083-cc042ce7c4b3)
 

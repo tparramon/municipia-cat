@@ -4,7 +4,7 @@
   "nom": "Gallifa",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.gallifa.cat",
+  "web": "https://www.gallifa.cat",
   "slug_portal": "gallifa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "amb_text": 2,
@@ -42,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-2b2c69",
@@ -60,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

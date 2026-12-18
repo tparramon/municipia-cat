@@ -1,0 +1,46 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec79d6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08215"
+titol: "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 11/21 (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3135425"
+data: "2021-10-21"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3135425"
+fitxa: "https://cido.diba.cat/normativa_local/11068018"
+pagines: 1
+paraules: 196
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# _ANUNCI D’APROVACIÓ DEFINITIVA_ 
+
+En compliment de l’article 169.1, per remissió del 177.2 del Reial Decret 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, com que durant el termini d’exposició al públic no s’han presentat al·legacions, queda automàticament elevat a definitiu l’acord plenari d’aprovació inicial de la modificació de crèdits 11/2021 en la modalitat de suplement de crèdits i crèdits extraordinaris, adoptat en data 13 de setembre de 2021, i ara es fan públics els capítols modificats. 
+
+# ESTAT DE DESPESES 
+
+|||EUR|
+|---|---|---|
+|Capítol 1|Despeses de personal|2.000,00|
+|Capítol 2|Despeses corrents en béns i serveis|31.798,00|
+|Capítol 6|Inversions reals|48.400,00|
+
+
+ESTAT D’INGRESSOS 
+
+||EUR|
+|---|---|
+|Capítol 8 Actius financers|82.198,00|
+
+
+Contra l’aprovació definitiva, les persones legitimades podran interposar recurs contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos des de l’endemà de la publicació d’aquest anunci. 
+
+Sant Hipòlit de Voltregà, 14 d’octubre de 2021 
+
+L’Alcalde, 
+
+Gerard Sancho Vilalta
+

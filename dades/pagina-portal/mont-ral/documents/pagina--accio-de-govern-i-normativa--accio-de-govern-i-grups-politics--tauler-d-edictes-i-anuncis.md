@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 55
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Projecte anella elèctrica](https://seu-e.cat/documents/734735/8729385/Projecte+anella+el%C3%A8ctrica/4e33b238-159c-4f0f-8de3-d0176cb9934f)
 

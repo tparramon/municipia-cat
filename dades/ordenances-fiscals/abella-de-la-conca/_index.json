@@ -1,0 +1,90 @@
+{
+ "municipi": {
+  "ine": "25001",
+  "nom": "Abella de la Conca",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://abellaconca.ddl.net",
+  "slug_portal": "abelladelaconca"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/abelladelaconca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2026
+  ],
+  "pagines": 14,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-b583b6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per aprofitament especial del domini públic (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409207.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409207.pdf",
+   "fitxer": "documents/OF-2025-b583b6.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "5f318846595122fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+  },
+  {
+   "id": "OF-2025-1412c1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per aprofitament especial del domini públic (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010931.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010931.pdf",
+   "fitxer": "documents/OF-2025-1412c1.md",
+   "pagines": 12,
+   "paraules": 5481,
+   "sha256": "b07f3685ff456bfd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+  },
+  {
+   "id": "OF-2026-5b0251",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Sentència d'anul·lació de l'article 4 de l'Ordenança fiscal de la Taxa per l¿aprofitament especial del domini públic local de les instal·lacions de transport d¿energia elèctrica, gas, aigua i hidrocarburs (BOPL 10)",
+   "data": "2026-01-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100250.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100250.pdf",
+   "fitxer": "documents/OF-2026-5b0251.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "910672e14e5dc29e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+  }
+ ]
+}

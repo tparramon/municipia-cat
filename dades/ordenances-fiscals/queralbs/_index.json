@@ -4,7 +4,8 @@
   "nom": "Queralbs",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://www.ajqueralbs.cat"
+  "web": "http://www.ajqueralbs.cat",
+  "slug_portal": "queralbs"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/queralbs/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-ac4a81",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics de l'ús de les sales de propietat municipal (BOPG 118)",
+   "data": "2025-06-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805635.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805635.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805635.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-e25698",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'ús de les sales de propietat municipal (BOPG 169)",
+   "data": "2025-09-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/169/202516908030.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/169/202516908030.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/169/202516908030.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-35e038",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 9, taxes per la prestació de serveis de cementiri (BOPG 106)",
+   "data": "2026-06-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604609.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604609.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604609.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-689127",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 5, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 106)",
+   "data": "2026-06-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604801.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604801.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604801.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-3b5bb5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 9, taxes per la prestació de serveis de cementiri (BOPG 166)",
+   "data": "2026-08-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607515.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607515.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607515.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-67dda6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 5, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 166)",
+   "data": "2026-08-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607522.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607522.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607522.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

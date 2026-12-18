@@ -1,0 +1,66 @@
+---
+id: "CF-2015-effb4e"
+tipus: "calendaris-padrons"
+municipi: "25100"
+titol: "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 3 padrons fiscals (BOPL 39)"
+data: "2015-02-26"
+font:
+  url: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_39_1893"
+  pdf: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_39_1893"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "eca81627dbcabe97"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/1737549"
+---
+
+<!-- pàgina 1 -->
+
+Número 39 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dijous, 26 de febrer de 2015 
+
+
+Número de registre 1818 
+
+# **AJUNTAMENT DE GÓSOL** 
+
+## _Edicte d’aprovació padrons cobratoris_ 
+
+Per resolució d’alcaldia núm. 18/2015 de data 23 de febrer, es va aprovar els padrons de contribuents corresponent als conceptes de recollida d’escombraries, conservació de cementiri, Taxa per el Servei de Clavegueram. 
+
+Primer. Aprovar el padrons fiscals i les liquidacions inherents a les taxes següents: 
+
+- Taxa pel servei de recollida i transport de residus municipals a l’abocador, corresponent primer i segon període. 
+
+- Taxa per conservació del cementiri municipal. 
+
+- Taxa servei de Clavegueram. 
+
+Segon. El període de cobrança en voluntària es durà a terme en els següents terminis: 
+
+- Taxa pel servei de recollida i transport de residus municipals a l’abocador, corresponent primer i segon període - 30 d’abril de 2015 
+
+- Taxa per conservació del cementiri municipal - 30 d’abril 2015 
+
+- Taxa servei de Clavegueram – 30 d’abril 2015 
+
+Tercer. Sotmetre aquest padró a exposició pública mitjançant edicte exposat en el tauler d’anuncis d’aquest Ajuntament, al BOP de Lleida i a la web municipal de l’Ajuntament de Gósol, per un termini d’1 mes, a comptar des de l’endemà de la darrera publicació, amb la finalitat que tota persona que vulgui presentar al·legacions pugui fer-ho en horari d’oficina. 
+
+Quart. Contra l’acte d’aprovació del padró i de les seves liquidacions es podrà formular davant del mateix òrgan que l’ha dictat, recurs de reposició previ al contenciós administratiu, en el termini d’1 mes, a comptar des de l’endemà de la finalització del termini d’exposició pública, d’acord amb l’establert a l’article 14.2.c) del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei de les hisendes locals. 
+
+Gósol, 23 de febrer de 2015 
+
+L’alcalde, Lluís Campmajó i Puig 
+
+——— 
+
+Digitally signed by e-bop Date: 2015.02.25 13:05:26 CET Reason: Location: es_ca 
+
+Administració Local 
+
+12

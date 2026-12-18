@@ -9,24 +9,14 @@ url: "https://seu-e.cat/ca/web/pratdecomte/govern-obert-i-transparencia/serveis-
 data: "2018-03-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 78
+paraules: 68
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Factures electròniques ](https://efact.eacat.cat/bustia/?emisorId=693)Disponible a: Mapa administració electrònica Consorci AOC
 
-L01431172
-
-Ajuntament de Prat de Comte
-
-L01431172
-
-Ajuntament de Prat de Comte
-
-L01431172
-
-Ajuntament de Prat de Comte
-
+|  |  |
+| --- | --- |
 | Codi oficina comptable: | L01431172 |
 | Oficina comptable: | Ajuntament de Prat de Comte |
 | Codi unitat tramitadora: | L01431172 |

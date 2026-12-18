@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Execucions trimestrals. Trimestre 1. Exercici 2021](https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+1.+Exercici+2021/0f9777a9-5a69-4729-8f56-5eba479dffdf)
 

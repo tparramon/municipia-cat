@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 281
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Al segle IX els comtats catalans, derivats de l'imperi carolingi, fructifiquen en un territori que pròpiament s'estén des del nord fins a la riba del Llobregat i del Cardener. Per l'altre costat, des de la musulmana Lleida s'aferma, als segles IX i X, el poblament i la islmaització de la plana del Mascançà. Entre uns i altres, hi ha una terra de frontera desorganitzada, erma i perillosa. En aquest paisatge, tant sols algunes fumeres s'enlairen, testimoni d'escadussers hàbitats força reduïts i simples, ocupats per un poblament ben migrat. Aquesta és la terra que al segle X serà ocupada pels senyors, que situaran, en els cims els seus castells, a partir dels quals perfilaran un terme propi que permetrà articular tot el territori en castells termenats.
 

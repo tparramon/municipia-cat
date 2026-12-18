@@ -9,36 +9,12 @@ url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/informacio-inst
 data: "2016-05-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 66
+paraules: 62
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Grup
-
-Nivell
-
-Retribució anual
-
-Indemnitzacions anuals
-
-Dietes anuals
-
-C2
-
-17
-
-70.687,83 €
-
-288,00 €
-
-E/AP
-
-41.681,33 €
-
-Altre personal
-
-2.117,13 €
-
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
 | Grup | Nivell | Retribució anual | Indemnitzacions anuals | Dietes anuals |
 | C2 | 17 | 70.687,83 € | 288,00 € |  |
 | E/AP |  | 41.681,33 € |  |  |

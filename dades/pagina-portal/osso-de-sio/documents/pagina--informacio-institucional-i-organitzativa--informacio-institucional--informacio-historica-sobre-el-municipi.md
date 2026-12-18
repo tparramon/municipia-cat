@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 625
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # Font, Enciclopèdia Catalana http://www.enciclopedia.cat/EC-GEC-0047913.xml
 

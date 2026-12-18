@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 321
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La GAIP o Comissió de Garantia del Dret d'Accés a la Informació Pública és un òrgan especialitzat i plenament independent, elegit pel Parlament de Catalunya per una majoria d'almenys tres cinquenes parts, encarregat de vetllar pel compliment i les garanties del dret d'accés a la informació pública. És creada per la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern, que la regula en els seus articles 39 a 44.
 

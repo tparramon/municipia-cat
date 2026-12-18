@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La informació continguda en aquest punt de la Memòria atenent a la Disposició Tercera de l’Ordre MAP/1781/2013 no és obligatòria fins als Comptes Anuals de 2017
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'organigrama polític de l'ajuntament de Pedret i Marzà sorgit de les eleccions pel mandat 2019-2023 és el següent:
 

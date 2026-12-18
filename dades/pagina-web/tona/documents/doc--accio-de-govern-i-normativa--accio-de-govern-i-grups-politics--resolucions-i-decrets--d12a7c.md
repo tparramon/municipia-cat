@@ -1,0 +1,116 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d12a7c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08283"
+titol: "Decret 2024-370 (PDF)"
+url: "https://tona.cat/wp-content/uploads/DECRET_2024-370.pdf"
+data: "2024"
+pdf: "https://tona.cat/wp-content/uploads/DECRET_2024-370.pdf"
+pagines: 3
+paraules: 876
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dependència **Secretaria General** 
+
+Codi de Verificació Electrònica (COVE) 
+
+Codi de Document Codi d' Expedient **SG18I00W2 SG/2024/45** 
+
+# **DECRET D'ALCALDIA** 
+
+# **Decret sobre la no divisió en lots de l'objecte del contracte** 
+
+**Expedient núm.:** SG/2024/45 **Procediment:** Contracte de serveis per procediment obert **Assumpte:** Organització i posterior gestió del casal d'estiu municipal 
+
+Vist l'informe emès pel Sr. Antoni Fajardo Graupera, Secretari de l'Ajuntament de Tona, en el que es justifica la necessitat de no dividir en lots l'objecte del contracte. 
+
+Vistes les característiques del contracte que es pretén adjudicar: 
+
+El signant, Antoni Fajardo Graupera, Secretari de l'Ajuntament de Tona, en relació a l'expedient a dalt esmentat, les característiques del qual són les següents: 
+
+- Tipus de contracte: <mark>Contracte de serveis, d'acord amb l'article 17 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i2014/24/UE, de 26 de febrer de 2014.</mark> 
+
+- Objecte del contracte: L’objecte del contracte és el servei d'organització i posterior gestió del casal d'estiu municipal. 
+
+   - Procediment del contracte: Obert. En aplicació del que disposa la LCSP,  no resulta procedent la regulació harmonitzada. 
+
+   - Divisió en lots: No es preveu la divisió de l'objecte del contracte en lots independents. 
+
+- Codi CPV: 
+
+92000000-1 Serveis de lleure, culturals i esportius 
+
+- Pressupost de licitació: 
+
+En aplicació del que es recull als articles 100 i 101 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, el pressupost base de licitació i el valor estimat del contracte es fixa segons segueix: 
+
+A) El pressupost base de licitació 
+
+El pressupost base de licitació s'estableix en 34.395,00 € més 3.439,50 € d'IVA. 
+
+B) Valor estimat del contracte 
+
+El valor estimat del contracte (VEC) incloses les seves pròrrogues a efectes de determinar el procediment d'adjudicació, la publicitat i competència de l'Òrgan de contractació ascendeix a 103.185,00 €. 
+
+Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
+
+<!-- pàgina 2 -->
+
+Dependència **Secretaria General** 
+
+Codi de Verificació Electrònica (COVE) Codi de Document Codi d' Expedient **SG18I00W2 SG/2024/45** 
+
+|**ANY**|**VE PRESTACIÓ**|**VE**<br>**EVENTUALS**<br>**PRÒRROGUES**|**VE**<br>**EVENTUALS**<br>**MODIFICACIONS**|**TOTAL**|
+|---|---|---|---|---|
+|2024|34.395,00 €||-|34.395,00 €|
+|2025||34.395,00 €|-|34.395,00 €|
+|2026||34.395,00 €|-|34.395,00 €|
+|||||103.185,00 €|
+
+
+- Durada: La durada del contracte es preveu pel casal d'estiu de 2024, iniciant-se el 3 de juny del 2024 i finalitzant el dia 29 de juliol del 2024. 
+
+No obstant, es preveu expressament la possibilitat de prorrogar el contracte, de comú acord per les parts, mitjançant la subscripció de dues anualitats (2) més, (2025 i 2026), fins a una durada màxima total del contracte de tres anualitats (1+1+1), pròrrogues incloses, enteses les anualitats com a períodes de durada del casal d'estiu. 
+
+Les pròrrogues s'hauràn de formalitzar l'any natural corresponent. 
+
+Examinada la documentació que s'acompanya, vist l'informe de secretaria i de conformitat amb allò establert a l'article 99.3 de la  Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la que es transposen al ordenament jurídic espanyol les Directives del Parlament Europeu i del consell 201/23/UE 1 2014/24/UE, de 26 de febrer de 2014; per la present 
+
+# **RESOLC:** 
+
+**Primer.-** No dividir en lots l'objecte del contracte del servei d'organització i posterior gestió del casal d'estiu municipal, d'acord amb l'informe emès per secretaria, el qual assenyala que: 
+
+Es considera motiu vàlid a l'efecte de justificar la no divisió en lots l'objecte del contracte corresponent al servei d'organització i posterior gestió del casal d'estiu municipal, el següent: 
+
+- Per la seva naturalesa, no és possible entendre que les prestacions del contracte puguin tenir una realització i un aprofitament individual i funcional que permeti la seva execució de forma independent. A més caldria exigir una coordinació i planificació global dels treballs per a una correcta execució global de les prestacions que resultaria desproporcionada per a les finalitats d'interès públic que es persegueixen en l'execució del contracte, fet que permet concloure que les prestacions no poden ser executades de forma independent sense menyscabar l'adequada execució dels treballs i una correcta assignació dels recursos públics, proporcionals a la finalitat requerida. 
+
+Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
+
+<!-- pàgina 3 -->
+
+Dependència **Secretaria General** 
+
+
+Codi de Verificació Electrònica (COVE) 
+
+Codi de Document Codi d' Expedient **SG18I00W2 SG/2024/45** 
+
+Per tant atenent la naturalesa del contracte, així com el propi objecte del contracte, no es considera prudent la divisió en lots. 
+
+Ho mana i signa l'alcalde de l'Ajuntament de Tona, en el dia i l'hora que consta a la signatura, i en dona fe el secretari. 
+
+```
+Lluís Ges Parés
+Alcalde
+06-03-2024 09:51:31
+```
+
+Fajardo Graupera, Antoni Secretari 06/03/2024 09:53 
+
+Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
+

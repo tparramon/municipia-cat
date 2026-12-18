@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-inst
 data: "2026-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 579
+paraules: 887
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+# Protecció de dades
+
 ## Protecció de dades personals
 
 En diverses pàgines del web institucional de l’Ajuntament de Gaià, es sol·licita als usuaris dades de caràcter personal: nom, cognoms, adreça, etcètera, per tal de dur a terme la gestió o servei que han sol·licitat, i amb el compliment de les condicions de seguretat i confidencialitat que exigeix la legislació vigent en cada cas.
@@ -34,6 +36,8 @@ Respecte l’exercici d’aquests drets:
 - Dret de cancel·lació: Eliminar unes dades de la persona interessada
 
 - Dret d’oposició: Demanar que es deixin de tractar unes dades de la persona interessada
+
+Indicacions per a l’exercici d’aquests drets:
 
 - Es requereix omplir un [model general de sol·licitud o instància](http://serveis-i-tramits/tramits-i-gestions/instancia-generica.html) i lliurar-lo presencialment a qualsevol [oficina d’atenció ciutadana](http://serveis-i-tramits/oficines-municipals) de l’ajuntament conjuntament amb una fotocòpia del DNI.
 
@@ -61,11 +65,31 @@ INFORMACIÓ RELATIVA AL DELEGAT DE PROTECCIÓ DE DADES (DPD)
 
 Qui és el delegat de protecció de dades (DPD)
 
+El delegat de protecció de dades (DPD) és el garant del compliment de la normativa de protecció de dades a l’ajuntament, que s’encarrega de supervisar, de manera independent, l’aplicació del compliment de la normativa de protecció de dades.
+
 On es troba regulat el delegat de protecció de dades (DPD)
+
+El delegat de protecció de dades es troba regulat en el Reglament (UE) 2016/679 del Parlament Europeu i del Consell (RGPD), de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46/CE .
 
 Quines són les funcions del delegat de protecció de dades (DPD)
 
+L’article 39 de l’RGPD, recull les funcions del delegat de protecció de dades que són les següents:
+
+- Informar i assessorar de les seves obligacions el responsable o l’encarregat del tractament i els empleats que s’ocupen del tractament, de conformitat amb aquest Reglament i amb altres disposicions de protecció de dades de la Unió o dels estats membres.
+
+- Supervisar el compliment del que disposa aquest Reglament, d’altres disposicions de protecció de dades de la Unió o dels estats membres i de les polítiques del responsable o de l’encarregat del tractament en matèria de protecció de dades personals, inclosa l’assignació de responsabilitats, la conscienciació i la formació del personal que participa en les operacions de tractament i les auditories corresponents.
+
+- Oferir l’assessorament que se li sol·licita sobre l’avaluació d’impacte relativa a la protecció de dades i supervisar-ne l’aplicació, de conformitat amb l’article 35.
+
+- Cooperar amb l’autoritat de control.
+
+- Actuar com a punt de contacte de l’autoritat de control per a qüestions relatives al tractament, inclosa la consulta prèvia a què es refereix l’article 36, i fer consultes, si escau, sobre qualsevol altre assumpte.
+
 Quines són les dades de contacte del delegat de protecció de dades (DPD)?
+
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
+- Adreça de contacte:
 
 Servei d’Assistència Municipal i Suport Estratègic – DPD ENS LOCALS
 
@@ -74,3 +98,7 @@ Servei d’Assistència Municipal i Suport Estratègic – DPD ENS LOCALS
 Recinte Mundet. Ed. Migjorn, Bloc B (2a planta)
 
 Pg. Vall d'Hebron, 171
+
+08035 Barcelona
+
+- Telèfon: 934 726 500

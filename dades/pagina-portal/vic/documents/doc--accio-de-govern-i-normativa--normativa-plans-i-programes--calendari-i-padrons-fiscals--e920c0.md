@@ -1,0 +1,81 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e920c0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "08298"
+titol: "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012006703.pdf&6feae0bb8f555664e6c5466b9356bca8ad7ddfb5009ea859e97276738fd69827"
+data: "2012-03-30"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012006703.pdf&6feae0bb8f555664e6c5466b9356bca8ad7ddfb5009ea859e97276738fd69827"
+fitxa: "https://cido.diba.cat/normativa_local/394955"
+pagines: 6
+paraules: 1146
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Divendres, 30 de març de 2012 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Diputació de Barcelona. Organisme de Gestió Tributària** 
+
+## _ANUNCI_ 
+
+En compliment del que disposa l'article 3 del RD 243/1995, de 17 de febrer, pel qual es dicten normes per a la gestió de l'Impost sobre activitats econòmiques, l'Organisme de Gestió Tributària de la Diputació de Barcelona, actuant per delegació dels municipis que es relacionen, anuncia que durant el termini comprès entre els dies 2 i 16 d’abril d'enguany romandrà a disposició del públic a l'ajuntament respectiu la matrícula de l'Impost sobre activitats econòmiques per a l’any 2012, comprensiva dels subjectes passius per quota municipal no exempts de cadascun d’ells, aprovada per resolució número 3781/12, de 8 de març, de la Direcció de Gestió Tributària, en exercici de les competències delegades pel Ministre d’Hisenda a la Diputació de Barcelona en matèria de gestió censal, mitjançant l’Ordre HAC/1766/2003, de 24 de juny, l'Ordre EHA/4254/2004, de 20 de desembre, l'Ordre EHA/4092/2005, de 27 de desembre, l’Ordre EHA/3953/2006, de 19 de desembre, l'Ordre EHA/3814/2007, de 18 de desembre, l'Ordre EHA/652/2009, 5 de març, l'Ordre EHA/3486/2009, de 16 de desembre, i l'Ordre EHA/3359/2010, de 20 de desembre, dictades a l’empara de l’establert en l’article 91.1 del text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març. 
+
+## _RELACIÓ DE MUNICIPIS:_ 
+
+ABRERA AGUILAR DE SEGARRA AIGUAFREDA ALELLA ALPENS AMETLLA DEL VALLÈS, L' ARENYS DE MAR ARENYS DE MUNT ARGENÇOLA ARGENTONA ARTÉS AVIÀ AVINYÓ AVINYONET DEL PENEDÈS BADIA DEL VALLÈS BAGÀ BALENYÀ BALSARENY BARBERÀ DEL VALLÈS BEGUES BERGA BIGUES I RIELLS BORREDÀ BRUC, EL BRULL, EL CABANYES, LES CABRERA DE MAR CABRERA D'ANOIA CABRILS CALAF CALDERS CALDES DE MONTBUI CALDES D'ESTRAC CALELLA CALLDETENES CALLÚS CALONGE DE SEGARRA CAMPINS 
+
+
+1
+
+<!-- pàgina 2 -->
+
+CANET DE MAR CANOVELLES CÀNOVES I SAMALÚS CANYELLES CAPELLADES CARDEDEU CARDONA CARME CASSERRES CASTELL DE L'ARENY CASTELLAR DEL VALLÈS CASTELLAR DE N'HUG CASTELLBELL I EL VILAR CASTELLBISBAL CASTELLCIR CASTELLDEFELS CASTELLET I LA GORNAL CASTELLFOLLIT DEL BOIX CASTELLFOLLIT DE RIUBREGÓS CASTELLGALÍ CASTELLNOU DE BAGES CASTELLOLÍ CASTELLTERÇOL CASTELLVÍ DE LA MARCA CASTELLVÍ DE ROSANES CENTELLES CERCS CERDANYOLA DEL VALLÈS CERVELLÓ COLLBATÓ COLLSUSPINA COPONS CORBERA DE LLOBREGAT CUBELLES DOSRIUS ESPARREGUERA ESPLUGUES DE LLOBREGAT ESPUNYOLA, L' ESTANY, L' FIGARÓ-MONTMANY FOGARS DE MONTCLÚS FOLGUEROLES FONOLLOSA FONT-RUBÍ FRANQUESES DEL VALLÈS, LES GAIÀ GARRIGA, LA GAVÀ GELIDA GIRONELLA GRANADA, LA GUALBA GUARDIOLA DE BERGUEDÀ GURB HOSTALETS DE PIEROLA, ELS IGUALADA JORBA LLACUNA, LA LLAGOSTA, LA LLIÇÀ D'AMUNT LLINARS DEL VALLÈS 
+
+
+2
+
+<!-- pàgina 3 -->
+
+LLUÇÀ MALGRAT DE MAR MALLA MANLLEU MARGANELL MARTORELLES MASIES DE RODA, LES MASIES DE VOLTREGÀ, LES MASQUEFA MATADEPERA MEDIONA MOIÀ MOLINS DE REI MOLLET DEL VALLÈS MONISTROL DE CALDERS MONISTROL DE MONTSERRAT MONTCLAR MONTESQUIU MONTGAT MONTMAJOR MONTMANEU MONTMELÓ MONTORNÈS DEL VALLÈS MONTSENY MUNTANYOLA MURA NAVARCLES NAVÀS NOU DE BERGUEDÀ, LA ÒDENA OLÈRDOLA OLESA DE BONESVALLS OLESA DE MONTSERRAT OLIVELLA OLOST OLVAN ORÍS ORISTÀ ORPÍ ÒRRIUS PACS DEL PENEDÈS PALAFOLLS PALAU-SOLITÀ I PLEGAMANS PALMA DE CERVELLÓ, LA PALLEJÀ PAPIOL, EL PARETS DEL VALLÈS PERAFITA PIERA PINEDA DE MAR PLA DEL PENEDÈS, EL POBLA DE CLARAMUNT, LA POBLA DE LILLET, LA POLINYÀ PONT DE VILOMARA I ROCAFORT PONTONS PRAT DE LLOBREGAT, EL PRATS DE LLUÇANÈS PRATS DE REI, ELS PREMIÀ DE DALT PREMIÀ DE MAR 
+
+
+3
+
+<!-- pàgina 4 -->
+
+PUIGDÀLBER PUIG-REIG PUJALT QUAR, LA RAJADELL RELLINARS ROCA DEL VALLÈS, LA RODA DE TER RUBÍ RUBIÓ RUPIT-PRUIT SAGÀS SALDES SALLENT SANT AGUSTÍ DE LLUÇANÈS SANT ANDREU DE LLAVANERES SANT ANTONI DE VILAMAJOR SANT BARTOMEU DEL GRAU SANT BOI DE LLOBREGAT SANT BOI DE LLUÇANÈS SANT CEBRIÀ DE VALLALTA SANT CELONI SANT CLIMENT DE LLOBREGAT SANT CUGAT DEL VALLÈS SANT CUGAT SESGARRIGUES SANT ESTEVE DE PALAUTORDERA SANT ESTEVE SESROVIRES SANT FELIU DE CODINES SANT FELIU DE LLOBREGAT SANT FELIU SASSERRA SANT FOST DE CAMPSENTELLES SANT FRUITÓS DE BAGES SANT HIPÒLIT DE VOLTREGÀ SANT ISCLE DE VALLALTA SANT JOAN DESPÍ SANT JOAN DE VILATORRADA SANT JULIÀ DE CERDANYOLA SANT JULIÀ DE VILATORTA SANT JUST DESVERN SANT LLORENÇ D'HORTONS SANT LLORENÇ SAVALL SANT MARTÍ D'ALBARS SANT MARTÍ DE CENTELLES SANT MARTÍ DE TOUS SANT MARTÍ SARROCA SANT MARTÍ SESGUEIOLES SANT MATEU DE BAGES SANT PERE DE RIBES SANT PERE DE RIUDEBITLLES SANT PERE DE TORELLÓ SANT PERE DE VILAMAJOR SANT PERE SALLAVINERA SANT POL DE MAR SANT QUINTÍ DE MEDIONA SANT QUIRZE DE BESORA SANT QUIRZE DEL VALLÈS SANT QUIRZE SAFAJA SANT SADURNÍ D'ANOIA SANT SADURNÍ D'OSORMORT SANT SALVADOR DE GUARDIOLA SANT VICENÇ DE CASTELLET 
+
+
+4
+
+<!-- pàgina 5 -->
+
+SANT VICENÇ DE MONTALT SANT VICENÇ DELS HORTS SANT VICENÇ DE TORELLÓ SANTA CECÍLIA DE VOLTREGÀ SANTA COLOMA DE CERVELLÓ SANTA EUGÈNIA DE BERGA SANTA EULÀLIA DE RIUPRIMER SANTA EULÀLIA DE RONÇANA SANTA FE DEL PENEDÈS SANTA MARGARIDA DE MONTBUI SANTA MARGARIDA I ELS MONJOS SANTA MARIA DE BESORA SANTA MARIA DE CORCÓ SANTA MARIA DE MARTORELLES SANTA MARIA DE MERLÈS SANTA MARIA DE MIRALLES SANTA MARIA D'OLÓ SANTA MARIA DE PALAUTORDERA SANTA SUSANNA SANTPEDOR SENTMENAT SEVA SITGES SORA SUBIRATS SÚRIA TAGAMANENT TALAMANCA TARADELL TAVÈRNOLES TAVERTET TEIÀ TIANA TONA TORDERA TORELLÓ TORRE DE CLARAMUNT, LA TORRELAVIT TORRELLES DE FOIX TORRELLES DE LLOBREGAT ULLASTRELL VACARISSES VALLBONA D'ANOIA VALLCEBRE VALLGORGUINA VALLROMANES VECIANA VIC VILADA VILADECANS VILADECAVALLS VILAFRANCA DEL PENEDÈS VILALBA SASSERRA VILANOVA DEL CAMÍ VILANOVA DE SAU VILASSAR DE DALT VILASSAR DE MAR VILOBÍ DEL PENEDÈS VIVER I SERRATEIX 
+
+
+5
+
+<!-- pàgina 6 -->
+
+## _RECURSOS_ 
+
+La inclusió d'un subjecte passiu en la matrícula de quotes municipals dels municipis relacionats, la seva exclusió o l'alteració de qualsevol de les dades a les quals es refereix l'apartat 2 de l'article 2n del RD 243/1995, de 17 de febrer, constitueixen actes administratius contra els quals es pot interposar reclamació econòmica administrativa davant el Tribunal Econòmic Administratiu Regional de Catalunya, previ recurs de reposició obligatori davant la Direcció de Gestió Tributària d'aquest Organisme. El termini d'interposició del recurs de reposició serà d'un mes a comptar des del dia següent al de finalització del període d'exposició pública de la matrícula. 
+
+La interposició del recurs de reposició corresponent no originarà la suspensió dels actes de liquidació subsegüents, de conformitat amb el que disposa l'article 224.1 de la Llei 58/2003, de 17 de desembre, general tributària, llevat que així ho acordi expressament la Direcció de Gestió Tributària d'aquest Organisme, de conformitat amb l'establert en l'article 14 del text refós de la Llei reguladora de les hisendes locals, aprovat per el Reial decret legislatiu 2/2004, de 5 de març. 
+
+Barcelona, 19 de març de 2012 
+
+La directora de Gestió Tributària, Ángela Acín Ferrer 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002 
+
+6
+

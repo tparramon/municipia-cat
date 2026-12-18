@@ -4,7 +4,7 @@
   "nom": "Vilosell",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://www.vilosell.cat",
+  "web": "https://www.vilosell.cat",
   "slug_portal": "elvilosell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -197,7 +197,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002884.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

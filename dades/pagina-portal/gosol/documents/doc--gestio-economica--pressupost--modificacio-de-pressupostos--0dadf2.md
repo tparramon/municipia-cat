@@ -1,0 +1,47 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dadf2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "25100"
+titol: "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPL 45)"
+url: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_45_1740"
+data: "2022-03-07"
+pdf: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_45_1740"
+fitxa: "https://cido.diba.cat/normativa_local/13001384"
+pagines: 1
+paraules: 171
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Número 45 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dilluns, 7 de març de 2022 
+
+
+Número de registre 1660 
+
+# **AJUNTAMENT DE GÓSOL** 
+
+_Aprovació inicial de Pressupost any 2022_ 
+
+## EDICTE 
+
+El Ple de l’Ajuntament, en la sessió ordinària del dia 1 de març de 2022 aprovà inicialment el pressupost de l’Ajuntament de Gósol per a l’exercici de 2022, junt amb les bases d’execució i la plantilla. 
+
+Tots els interessats poden examinar l’expedient a la Secretaria de l’Ajuntament, durant el termini de quinze dies, i presentar les al·legacions i reclamacions que tinguin per convenient. En el supòsit que no es presenti cap reclamació o al·legació, el pressupost es considerarà definitivament aprovat procedint-se a la seva publicació definitiva. 
+
+Aquest és un acte administratiu de tràmit que no admet recurs en via administrativa. 
+
+Gósol, 2 de març de 2022 L’alcalde, Lluís Campmajó i Puig 
+
+Digitally signed by e- BOP Date: 2022.03.04 12:37:54 CET Reason: Location: es_ca 
+
+Administració Local 
+
+15
+

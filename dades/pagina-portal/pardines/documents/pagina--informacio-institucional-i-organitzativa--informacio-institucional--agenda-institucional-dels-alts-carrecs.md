@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1416
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 AGENDA INSTITUCIONAL DE L'IL·LMA. SRA. ALCADESSA DE PARDINES. ANY 2017
 

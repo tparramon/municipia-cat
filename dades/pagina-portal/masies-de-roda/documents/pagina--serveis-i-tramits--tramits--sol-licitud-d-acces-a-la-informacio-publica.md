@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 96
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Si us cal informació que no trobeu, poseu-vos en contacte amb les oficines municipals i sereu atesos.
 
@@ -23,7 +23,7 @@ Podeu fer-ho de les següents maneres:
 
 -Via Internet. 3 opcions:
 
-Podeu enviar-nos un correu electrònic a [[email protected], ](https://seu-e.cat/cdn-cgi/l/email-protection#c1aca0b2a8a4b2b381a5a8a3a0efa2a0b5)
+Podeu enviar-nos un correu electrònic a [[email protected], ](https://seu-e.cat/cdn-cgi/l/email-protection#a0cdc1d3c9c5d3d2e0c4c9c2c18ec3c1d4)
 
 utilitzar la [plataforma de tràmits de la web municipal (ETRAM)](https://www.lesmasiesderoda.cat/public/Serveis_i_tr%C3%A0mits/Tr%C3%A0mits_en_l%C3%ADnia/)
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia/informacio
 data: "2016-07-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 147
+paraules: 133
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 RELACIÓ DE LLOCS DE TREBALL INDIVIDUALITZADA
 
@@ -19,73 +19,16 @@ I AMB INDICACIÓ DE RETRIBUCIONS
 
 ## FUNCIONARIS DE CARRERA
 
-NÚM.
-
-#### COGNOMS I NOM TITULAR
-
-#### DENOMINACIÓ LLOC
-
-### GRUP
-
-NIVELL C.DESTINACIÓ
-
-Francesc Gomez Sanchez
-
-secretaria-intervenció
-
-A
-
-26
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NÚM. | COGNOMS I NOM TITULAR | DENOMINACIÓ LLOC | GRUP | NIVELL C.DESTINACIÓ |
+| 1 | Francesc Gomez Sanchez | secretaria-intervenció | A | 26 |
 
 RETRIBUCIONS ASIGNADES BRUTES
 
 IMPORT ANYAL
 
-NÚM.
-
-SOU
-
-###### TRIENNIS (8)
-
-PAGUES EXTRA.
-
-###### C. DESTINACIÓ
-
-###### C.ESPECÍFIC
-
-C.PRODUCTIVITAT
-
-TOTAL RETRIBUC.
-
-Secretari interventor secretaria agrupada
-
-430,08
-
-889,80
-
-3438,82
-
-1596
-
-7581,56
-
-|
- |
-|
- |
-|
- |
-|
- |
-|
- |
-|
- |
-|
- |
-
-| NÚM. | COGNOMS I NOM TITULAR | DENOMINACIÓ LLOC | GRUP | NIVELL C.DESTINACIÓ |
-| 1 | Francesc Gomez Sanchez | secretaria-intervenció | A | 26 |
-
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | NÚM. | SOU | TRIENNIS (8) | PAGUES EXTRA. | C. DESTINACIÓ | C.ESPECÍFIC | C.PRODUCTIVITAT | TOTAL RETRIBUC. |
 | 1 | Secretari interventor secretaria agrupada | 430,08 | 2 | 889,80 | 3438,82 | 1596 | 7581,56 |

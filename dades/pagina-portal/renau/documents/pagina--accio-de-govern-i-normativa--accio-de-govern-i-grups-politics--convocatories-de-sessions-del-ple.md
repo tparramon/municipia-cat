@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-gover
 data: "2026-06-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1026
+paraules: 1042
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Actes 2025](https://seu-e.cat/documents/2872209/0/Actes+2025/d1c732b7-f297-4106-a40b-461536b737b1)
 
@@ -38,7 +38,7 @@ motor: "3"
 - [Descarrega 2026](https://seu-e.cat/documents/2872209/0/2026/0cb18570-eb55-406d-abe5-d8df4be1f03f)
 
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple 28 de novembre de 2022 |  | 28-11-2022 | 19.30 h | Sala de Plens | Ordinària | ORDRE DEL DIA Secretaria 1. Sessió ordinària del mes d'octubre 2022. Decrets d'Alcaldia 2. Dació de compte dels decrets de la Presidència del núm. 97 al núm. 107 de 2022 3. Donar compte del Decret d'aprovació dels costos efectius dels serveis 2021 Alcaldia 4. Proposta d'Aprovació de l'Increment salarial extraordinari per als empleats públics, exercici 2022. 5. Aprovació inicial 'Aprovació del Pressupost per l'exercici 2023'. 6. Adhesió al territori Leader gestionat pel Consorci Leader de Desenvolupament Rural del Camp. 7. Adjudicació de les obres d'actuació en diferents espais públics i carrers del municipi de Renau. 8. Aprovació inicial projecte de Condicionament i millora del Casal Municipal de Renau. Informació d'Alcaldia i Regidories Precs i preguntes |  |
 | Ple 24 d'octubre de 2022 |  | 24-10-2022 | 19.30 h | Sala de Plens | Ordinària | ORDRE DEL DIA Secretaria 1. Sessió ordinària del mes de setembre 2022. Decrets d'Alcaldia 2. Dació de compte dels decrets de la Presidència del núm. 84 al núm. 96 de 2022. Alcaldia 3. Proposta d'adjudicació del contracte d'instal.lació d'un cabalimetre a l'EDAR de Renau. 4. Proposta d'adjudicació del contracte de substitució de la tanca perimetral de l'EDAR. 5. Proposta aprovació Conveni Baix Gaià. 6. Moció per al reconeixement i l’acompanyament en el dol gestacional, perinatal i neonatal. 7. Moció en defensa de les dones iranianes. 8. Moció en reconeixement i desgreuge de les víctimes del franquisme. Informació d'Alcaldia i Regidories Precs i preguntes |  |
 | Ple 26 de setembre de 2022 |  | 26-09-2022 | 19.30 h | Sala de Plens | Ordinària | ORDRE DEL DIA Secretaria 1. Sessió ordinària del mes d'agost 2022. Decrets d'Alcaldia 2. Dació de compte dels decrets de la Presidència del núm. 74 al núm. 83 de 2022. Alcaldia 3. Informar favorablement/aprovar el Compte General exercici 2021. 4. Proposta d'aprovació de l'Expedient de contractació de les obres d'actuació en diferents espais públics i carrers del municipi de Renau'. 5. Proposta d'aprovació de l'Expedient de suplement de crèdit i crèdit extraordinari Nº1 2022. 6. Informació d'Alcaldia i Regidories. 7. Precs i pregunte |  |

@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/inform
 data: "2017-04-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 121
+paraules: 103
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Personal laboral
+
 Denominació del lloc: auxiliar administratiu
 
 Forma de provisió: concurs .Grup C.2
@@ -31,13 +33,7 @@ Funcions: entrega i recollida de documentació de l’ajuntament, notificacions,
 
 Forma de provisió: concurs .Grup E
 
-| Auxiliar administrativa |
- | 10.276,25 € |
-| Agutxil, manteniment |
- | 3.950,00 € |
-| TOTAL ANUAL PERSONAL |
- | 14.226,25 € |
-
 | Auxiliar administrativa | 10.276,25 € |
+| --- | --- |
 | Agutxil, manteniment | 3.950,00 € |
 | TOTAL ANUAL PERSONAL | 14.226,25 € |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 189
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Actualment a Centelles hi ha diferents canals de participació ciutadana:
 

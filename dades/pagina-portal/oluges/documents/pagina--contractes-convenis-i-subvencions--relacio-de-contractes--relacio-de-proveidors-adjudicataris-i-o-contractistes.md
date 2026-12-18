@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 229
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 39301136R- JOAN BERNAUS ROVIRA- EXCAVACIONS
 

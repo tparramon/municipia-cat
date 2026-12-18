@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 186
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D’acord amb el que preveuen els articles 42 i 44 de la Llei 18/2010, de la Sindicatura de Comptes i l’article 41 del text refós del Reglament de règim interior de la Sindicatura de Comptes, podeu accedir a l’informe 36/2023 amb el següent enllaç, relatiu al seguiment de les recomanacions dels informes del Compte general de les corporacions locals, exercicis
 

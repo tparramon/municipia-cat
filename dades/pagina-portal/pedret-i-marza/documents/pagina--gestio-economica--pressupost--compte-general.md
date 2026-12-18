@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta tota la informació sobre el compte general en el següent enllaç: [http://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=171292000&l=ca_ES](http://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=171292000&l=ca_ES)
 

@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43117",
+  "nom": "Prat de Comte",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://pratdecomte.altanet.org",
+  "slug_portal": "pratdecomte"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/pratdecomte/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 26,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-774c49",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Prat del Comte i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Coll de Bot).",
+   "data": "2022-09-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0974/2022_5_0974_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0974/2022_5_0974_0.pdf",
+   "fitxer": "documents/CVL-2022-774c49.md",
+   "pagines": 7,
+   "paraules": 2718,
+   "sha256": "b44402e01de81109",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-f34d39",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Prat de Comte.",
+   "data": "2022-05-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3927/2022_11_3927_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3927/2022_11_3927_0.pdf",
+   "fitxer": "documents/CVL-2022-f34d39.md",
+   "pagines": 11,
+   "paraules": 4688,
+   "sha256": "74db2cbbf19ebc21",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2015-e136b0",
+   "titol": "Conveni entre l'Agència Catalana de la Joventut i l'Ajuntament de Prat de Comte  per a l'adhesió de l'Alberg de Joventut Ca La Jepa a la Xarxa Nacional d'Albergs Socials a Catalunya.",
+   "data": "2015-09-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_053/2015_5_053_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_053/2015_5_053_0.pdf",
+   "fitxer": "documents/CVL-2015-e136b0.md",
+   "pagines": 8,
+   "paraules": 4098,
+   "sha256": "f6a3875ac5d8f7b7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

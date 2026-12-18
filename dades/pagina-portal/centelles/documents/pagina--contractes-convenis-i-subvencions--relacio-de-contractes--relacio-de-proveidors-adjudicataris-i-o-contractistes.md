@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Proveïdors Ajuntament de Centelles 2019](https://seu-e.cat/documents/2691568/5167760/proveidors-centelles-2019.pdf/27bc580b-fd37-4dd2-bed8-1266ef878ead)
 

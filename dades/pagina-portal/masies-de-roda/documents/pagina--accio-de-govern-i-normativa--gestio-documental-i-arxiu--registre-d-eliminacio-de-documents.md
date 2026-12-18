@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Tots els documents del fons són de titularitat pública i, per tant, estan sotmesos a al normativa d'avaluació, sobre la base de la qual se'n determina la conservació, per raó del valor cultural, informatiu o jurídic, o bé l’eliminació.
 

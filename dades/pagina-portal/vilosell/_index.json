@@ -4,14 +4,14 @@
   "nom": "Vilosell",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://www.vilosell.cat",
+  "web": "https://www.vilosell.cat",
   "slug_portal": "elvilosell"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "ine": "25253",
-   "titol": "Relació de proveïdors 2016",
-   "url": "https://seu-e.cat/documents/28153/0/Relaci%C3%B3+de+prove%C3%AFdors+2016/586fc979-c767-432b-8c23-f1ce019d33ea",
-   "data": "2016",
-   "pdf": "https://seu-e.cat/documents/28153/0/Relaci%C3%B3+de+prove%C3%AFdors+2016/586fc979-c767-432b-8c23-f1ce019d33ea",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "paraules": 512,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "31965b7bd9cbd47906f4bda5ca9c472c7e1b76452694cd010814586f459acb75",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "ine": "25253",
+   "titol": "Relació de proveïdors 2016",
+   "url": "https://seu-e.cat/documents/28153/0/Relaci%C3%B3+de+prove%C3%AFdors+2016/586fc979-c767-432b-8c23-f1ce019d33ea",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/28153/0/Relaci%C3%B3+de+prove%C3%AFdors+2016/586fc979-c767-432b-8c23-f1ce019d33ea",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "paraules": 512,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "31965b7bd9cbd47906f4bda5ca9c472c7e1b76452694cd010814586f459acb75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73.md"
   }
  ],
  "pendents": 0

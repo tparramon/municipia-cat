@@ -4,7 +4,8 @@
   "nom": "Vilamaniscle",
   "comarca": "Alt Empordà",
   "provincia": "Girona",
-  "web": "http://www.vilamaniscle.cat"
+  "web": "http://www.vilamaniscle.cat",
+  "slug_portal": "vilamaniscle"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vilamaniscle/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 7,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-2f4213",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, taxa per a la utilització privativa o l'aprofitament especial del domini públic local i l'OF núm. 8, taxa de clavegueram (BOPG 55)",
+   "data": "2025-03-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-7493de",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, taxa per a la utilització privativa o l'aprofitament especial del domini públic local i l'OF núm. 8, taxa de clavegueram (BOPG 93)",
+   "data": "2025-05-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-2ccd29",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per a la recollida d'escombraries (BOPG 99)",
+   "data": "2025-05-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-cb5c2b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa per a la recollida d'escombraries (BOPG 222)",
+   "data": "2025-11-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-7c6485",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, taxa per a la utilització privativa o l'aprofitament especial del domini públic local (BOPG 129)",
+   "data": "2026-07-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-fc3ff2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, taxa per a la utilització privativa o l'aprofitament especial del domini públic local (BOPG 189)",
+   "data": "2026-10-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-d64d28",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 9, taxa per la recollida d'escombraries (BOPG 206)",
+   "data": "2026-10-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08183",
+  "nom": "Roda de Ter",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.rodadeter.cat",
+  "slug_portal": "rodadeter"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/rodadeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 22,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2006-3ebab9",
+   "titol": "Ajuntament de Roda de Ter, personal laboral",
+   "data": "2006-08-25",
+   "url": "https://cido.diba.cat/convenis_collectius/11062",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_06_20050629_DOGC_20050629_025_035.pdf",
+   "fitxer": "documents/CV-2006-3ebab9.md",
+   "pagines": 11,
+   "paraules": 15204,
+   "sha256": "f937c71a5faa898f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2006-ff1a0c",
+   "titol": "Ajuntament de Roda de Ter, personal funcionari",
+   "data": "2006-07-11",
+   "url": "https://cido.diba.cat/convenis_collectius/11007",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_06_20050615_DOGC_20050615_013_023.pdf",
+   "fitxer": "documents/CV-2006-ff1a0c.md",
+   "pagines": 11,
+   "paraules": 15652,
+   "sha256": "fb2961fb0855514f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

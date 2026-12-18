@@ -11,7 +11,7 @@ font_ens: "https://mediambient.gencat.cat"
 pagines: 1
 paraules: 169
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu consultar les dades de qualitat de l'aire a través dels canals següents:
 

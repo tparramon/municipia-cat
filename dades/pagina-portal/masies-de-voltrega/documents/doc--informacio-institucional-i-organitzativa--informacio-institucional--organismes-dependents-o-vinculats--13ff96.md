@@ -1,0 +1,106 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--13ff96"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats"
+municipi: "08117"
+titol: "Pressupost 2016"
+url: "https://seu-e.cat/documents/1571672/7314727/Pressupost+2016.pdf/63ff0fc4-e8e1-4b4b-8f31-bd2c9fccb00e"
+data: "2016"
+pdf: "https://seu-e.cat/documents/1571672/7314727/Pressupost+2016.pdf/63ff0fc4-e8e1-4b4b-8f31-bd2c9fccb00e"
+pagines: 1
+paraules: 150
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Comunitat de Municipis del Voltreganès
+
+EXERCICI ECONÒMIC DE 2016
+
+RESUM
+ESTAT DE DESPESES
+
+Data obtenció
+
+03/03/2017
+
+CAPÍTOLS
+
+DENOMINACIÓ
+
+Import
+
+a BE ec IN -
+
+o
+
+1. OPERACIONS NO FINANCERES
+1.1 OPERACIONES CORRIENTES
+
+DESPESES DE PERSONAL
+
+DESPESES CORRENTS EN BÉNS I SERVEIS
+DESPESES FINANCERES
+TRANSFERÈNCIES CORRENTS
+
+FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS
+
+1.2 OPERACIONES DE CAPITAL
+INVERSIONS REALS
+
+TRANSFERÈNCIES DE CAPITAL
+
+2. OPERACIONS FINANCERES
+ACTIUS FINANCERS
+
+PASSIUS FINANCERS
+
+9.900,00
+100,00
+18.881,00
+
+TOTAL PRESSUPOST DESPESES
+
+28.881,00
+
+ESTAT D'INGRESSOS
+
+CAPÍTOLS
+
+DENOMINACIÓ
+
+Import
+
+a BR GO NI
+
+o
+
+1. OPERACIONS NO FINANCERES
+4.1 OPERACIONES CORRIENTES
+IMPOSTOS DIRECTES
+
+IMPOSTOS INDIRECTES
+TAXES, PREUS PÚBLICS I ALTRES INGRESSOS
+TRANSFERÈNCIES CORRENTS
+
+INGRESSOS PATRIMONIALS
+1.2 OPERACIONES DE CAPITAL
+
+ALIENACIÓ D'INVERSIONS REALS
+TRANSFERÈNCIES DE CAPITAL
+
+2. OPERACIONS FINANCERES
+ACTIUS FINANCERS
+
+PASSIUS FINANCERS
+
+28.880,00
+
+1,00
+
+TOTAL PRESSUPOST D'INGRESSOS
+
+28.881,00
+

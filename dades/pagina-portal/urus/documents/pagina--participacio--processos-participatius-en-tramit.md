@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 165
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aprovació inicial del Codi de conducta dels alts càrrecs del ens locals.
 

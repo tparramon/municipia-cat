@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En compliment de la normativa de transparència, accés a la informació pública i bon govern, es publica al Portal de Transparència la relació de decrets d’alcaldia aprovats per l’alcalde de Pedret i Marzà, el Sr. Daniel València Garcia, en l’exercici de les seves funcions amb especificació del número de decret, la data i l’objecte.
 

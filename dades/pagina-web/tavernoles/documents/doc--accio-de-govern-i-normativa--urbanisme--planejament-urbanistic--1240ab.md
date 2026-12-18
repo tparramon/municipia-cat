@@ -1,0 +1,19 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1240ab"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08275"
+titol: "O.1.2 - Classificació del sòl i estructura general. Elements catalogats"
+url: "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.2classificaciodelsoliestructurageneral.elementscatalogats.pdf"
+pdf: "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.2classificaciodelsoliestructurageneral.elementscatalogats.pdf"
+pagines: 1
+paraules: 626
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+♦ 42<br> 18<br>♣ 22<br>♦ 4 1<br>♣ 21<br>♦ 40<br>♦ 38<br>♦ 16<br>♦ 1 ♦ 11  19<br>♦ 1<br>♦ 35<br>♦ 6<br> 20 ♦ 8 ♦ 3<br>♦ 2  47 ♦ 36<br>♦ 52 ♦ 2 ♦ 25 ♦ 37<br>♦ 12 ♦ 6<br>♦ 7<br> 4 ♦ 10<br>♦ 5<br>♦ 3 ♦ 2<br>♦ 1<br>♦ 4 ♦ 8<br>♦ 3<br>♦ 15<br>♦ 5<br>♦ 22 ♦ 24<br>♣ 8<br>♦ 13<br>♦ 14<br>♦ 23<br> 21 ♦ 33<br> 12 ♦ 4 4<br>♦ 43<br>♦ 14<br> 1 6<br>♦ 7 ♦ 1 3  17 ♦ 34<br>♦ 32<br>♦ 1<br>♣ 9 ♦ 11<br>♦ 20<br>♦ 50<br>♦ 9 ♦ 46  4 8<br>♦ 4 9 ♦ 27<br>♦ 31<br>♦ 4<br>♦ 4 5<br>♦ 1 0<br>♦ 17<br> 15 ♦ 28<br>♦ 51<br>♦ 26<br>♦ 30<br>♣ 10<br>♦ 18<br>♦ 29<br>♦ 19<br>♦ 6<br>♦ 5<br>♦ 39<br>♦ 7<br>AJUNTAMENT DE TAVÈRNOLES<br>LÍMIT PLA ESPECIAL DE PROTECCIÓ PLA D'ORDENACIÓ URBANÍSTICA MUNICIPAL - P.O.U.M. - Text refós<br>PATRIMONI ARQUITECTÒNIC PATRIMONI ARQUEOLÒGIC / PALEONTOLÒGIC PATRIMONI NATURAL I MILLORA DE L'ESPAI NATURAL<br>                Via de Passejada GUILLERIES-SAVASSONA<br> 1 ELEMENTS MONUMENTALS A CONSERVAR  1 ENTORN I ELEMENT MONUMENTAL ♦ 1 ELEMENTS NATURALS DE VALOR  Sender Gr-2 Gran recorregut 0 100 200 300 400 500<br>O.1.2 SITUACIÓ DELS ELEMENTS CATALOGATS<br>(BCIN) ARQUEOLÒGIC (BCIN)   MV. Meridià Verd<br>♦ 1 ELEMENTS I CONJUNTS D'INTERÈS ♦ 1 JACIMENTS ARQUEOLÒGICS ♣ 1 ARBRES MONUMENTALS  Camí rural sender Plànol general E: 1/10.000<br>ARQUITECTÒNIC<br>RAMON COLOMER OFERIL<br>ABRIL 2015<br>el Raurell<br>Fussimanya<br>la Garriga<br>Casanova<br>del Raurell<br>Coromines<br>i Cabana de Coromines<br>Sabaters<br>Santa Margarida<br>d'Ardola<br>Roviretes<br>Can Llorenç<br>L'Aguilar<br>i Cabana de l'Aguilar<br>els Munts<br>Casadevall<br>Casal de Vilamuntà<br>Masgrau<br>i Cabana de Masgrau<br>Can Món<br>Casanova<br>el Roquet<br>Can Janot<br>Església de Sant<br>Can Tordera Esteve de Tavèrnoles<br>el Xuclà<br>Font de<br>Fussimanya<br>Alzina de Casanova<br>de la Garriga (II)<br>Alzina de Casanova<br>de la Garriga (I)<br>Passarella<br>Font de Santa<br>la Bauma Meandre de<br>Margarida<br>Fussimanya<br>Font del Bauma 81 Plà de Santa<br>Pujol castell de Roca Savassona Margarida<br>del Purpirol<br>Molí del Pujol Sant Feliuet Sant Feliuet<br>de Savassona de Savassona<br>el Pendís Tombes Antropomorfes<br>Tomba 1958<br>Pedres Grabades Puig del Far<br>de Savassona<br>Rec de la Fíbula<br>Pedra del El Dau<br>Conjunt de Sant Feliuet i Pla de Savassona Sacrifici<br>Serrabou<br>Can Ton Xic<br>masoveria de Sant Pere de<br>Savassona Savassona Roure de<br>Benarigues Jaciment Paleontològic Roviretes<br>Can Ton Xic<br>Rectoria<br>Castell de<br>Pedra de Savassona<br>Can Roquet<br>Bauma de la<br>Font del Baronessa<br>Font de la<br>Roquet Baronessa<br>Teuleria de<br>el Roure Gros Can Roquet Savassona<br>del Banús cementiri Roc del Llum<br>i Cabana del Roc de Llum<br>el Banús<br>el Soler<br>i Cabana del Soler Bellacona Cingleres de Vilanova<br>Torrents<br>els Foquers<br>Font dels la Soleia<br>Foquers<br>escales dels Foquers<br>les Punxes<br>Alzina de<br>el Pou<br>Masgrau<br>el Compòsit<br>la Solella de les Valls<br>Els Munts<br>el Torrent<br>de Tavèrnoles<br>Cal Tanyà<br>Molí del<br>Reguer el Malgoig<br>Can Pillet<br>el Reguer<br>el Cós<br>Can Riera<br>NORD.M.<br><!-- End of picture text -->
+

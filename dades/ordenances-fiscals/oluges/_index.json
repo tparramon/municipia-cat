@@ -1,0 +1,71 @@
+{
+ "municipi": {
+  "ine": "25152",
+  "nom": "Oluges",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://oluges.ddl.net",
+  "slug_portal": "lesoluges"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lesoluges/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2026
+  ],
+  "pagines": 2,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2026-805541",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa de subministrament d'aigua potable, ús agrícola (BOPL 155)",
+   "data": "2026-08-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/155/202615506932.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/155/202615506932.pdf",
+   "fitxer": "documents/OF-2026-805541.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "0eff3286bcd3a33a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22117864"
+  },
+  {
+   "id": "OF-2026-f5e43f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa de subministrament d'aigua potable, ús agrícola (BOPL 195)",
+   "data": "2026-10-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508372.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508372.pdf",
+   "fitxer": "documents/OF-2026-f5e43f.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "6d2babda5e69bfea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22117864"
+  }
+ ]
+}

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/serveis-i-
 data: "2024-02-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 820
+paraules: 834
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament dels Garidells, en compliment a la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern garanteix el dret d’accés a la informació pública en els termes indicats en la normativa que resulta d’aplicació.
 
@@ -35,17 +35,29 @@ Objecte del dret:
 
 L'objecte del dret d'accés és la informació pública, en els termes definits als art. 2 b) de l’LTC i 53 del RLTC:
 
+-
+
 qualsevol dades, més enllà de documents
+
+-
 
 preexistents en el moment de presentar la sol·licitud d'accés
 
+-
+
 elaborada o en poder d'una Administració pública, tenint en compte el concepte ampli d'aquest darrer terme
+
+-
 
 amb independència d’estar o no la informació en un arxiu, registre o expedient administratiu, i de si aquest procediment és obert o tancat
 
 D'acord amb el règim de transparència, no són sol·licituds d'accés a informació pública, i per tant, hauran de ser inadmeses, les sol·licituds o peticions
 
+-
+
 que tinguin per objecte la pretensió que les administracions públiques duguin a terme qualsevol altra actuació diferent de la de proporcionar informació pública preexistent (p.e., peticions de fer, consultes o demanda d'explicacions o justificacions)
+
+-
 
 o que s'adrecin a un organismes públic que no és una Administració pública, per exemple, a l'Administració de justícia, al poder legislatiu, o a persones i entitats privades.
 
@@ -55,17 +67,29 @@ Com es pot exercir el dret d’accés:
 
 Per a poder exercir el dret d’accés a la informació pública es pot fer de manera telemàtica o presencial.
 
+-
+
 Telemàtica: mitjançant el [tràmit electrònic ](https://actio.dipta.cat/catalegserveis/id/4306660009/servei/AT010_SERVE_00002?origen=seu)accessible a la Seu electrònica de l'Ajuntament dels Garidells.
+
+-
 
 Presencial: mitjançant la presentació de la sol·licitud al registre de l'Ajuntament dels Garidells (Av. Catalunya, 2 43153 - Els Garidells).
 
 És necessari, en el moment de la presentació de la sol·licitud, la identificació del sol·licitant, a més, en la sol·licitud caldrà indicar:
 
+-
+
 la identitat de la persona sol·licitant (no poden ser anònimes), en la forma que estableix l'article 55 del RLTC;
+
+-
 
 la informació precisa a la qual es vol accedir (no és necessari indicar el document o l'expedient concret)
 
+-
+
 la forma o el format en què el sol·licitant prefereix tenir accés a la informació (en cas que no s'indiqui, l'Administració pot triar el format en què es facilita la informació), i
+
+-
 
 l'adreça de contacte a l'efecte de notificacions, preferentment electrònica.
 
@@ -73,7 +97,11 @@ Només en cas que la informació que es pretengui obtenir contingui dades person
 
 En cas que necessiteu atenció, informació i orientació per les sol·licituds d'accés podeu consultar a:
 
+-
+
 Telèfon 977 625 230
+
+-
 
 Av. Catalunya, 2 43153 - Els Garidells
 
