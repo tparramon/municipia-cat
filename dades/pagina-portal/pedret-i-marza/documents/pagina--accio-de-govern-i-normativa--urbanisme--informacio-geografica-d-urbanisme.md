@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 49
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Tota la informació geogràfica d'urbanisme es pot consultar en el següent [enllaç ](https://dtes.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=cerca&municipiSel=17129&fromPage=load)​
 

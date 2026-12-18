@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 130
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta en aquest espai les mocions presentades al Ple municipal i els corresponents debats de les mateixes, des de l'exercici 2019 fins el 2022. Trobareu informació actualitzada [aquí](https://pedret-marza.cat/lajuntament/accio-de-govern/mocions-aprovades-pel-ple/):
 

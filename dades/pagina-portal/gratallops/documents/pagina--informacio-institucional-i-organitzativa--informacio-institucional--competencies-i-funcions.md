@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informaci
 data: "2024-09-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1075
+paraules: 1086
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D'acord amb l'article 21 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local (LRBRL), l'ALCALDE ostenta la Presidència de la Corporació i té les següents atribucions:
 
@@ -20,6 +20,8 @@ a) Dirigir el govern i l'administració municipal.
 b) Representar l'ajuntament.
 
 c) Convocar i presidir les sessions del Ple, llevat dels supòsits previstos en aquesta llei i en la legislació electoral general, de la Junta de Govern Local, i de qualssevol altres òrgans municipals quan així s'estableixi en disposició legal o reglamentària, i decidir-ne els empats amb vot de qualitat.
+
+d) Dirigir, inspeccionar i impulsar els serveis i les obres municipals.
 
 e) Dictar bans.
 

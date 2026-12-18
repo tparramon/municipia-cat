@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43066"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 332
+paraules: 584
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Ordenança fiscal número 1 reguladora de l’impost sobre béns immobles](https://seu-e.cat/documents/2735452/17971086/Ordenan%C3%A7a+fiscal+n%C3%BAmero+1+reguladora+de+l%E2%80%99impost+sobre+b%C3%A9ns+immobles/cf2f2815-a08f-4021-bca2-816d3973834d)
 
@@ -52,3 +52,22 @@ motor: "3"
 - [Descarrega Ordenança fiscal número 19 reguladora de la taxa per drets d’examen per a les proves d’accés a les places convocades per l'Ajuntament dels Garidells derivades d'oferta pública d'ocupació](https://seu-e.cat/documents/2735452/17971086/Ordenan%C3%A7a+fiscal+n%C3%BAmero+19+reguladora+de+la+taxa+per+drets+d%E2%80%99examen+per+a+les+proves+d%E2%80%99acc%C3%A9s+a+les+places+convocades+per+l%27Ajuntament+dels+Garidells+derivades+d%27oferta+p%C3%BAblica+d%27ocupaci%C3%B3/f9dce969-1201-404f-85ce-5ec203fa761a)
 
 - [Descarrega Ordenança fiscal número 20 reguladora de la taxa per la utilització local socio cultural i utilització de taules i cadires.pdf](https://seu-e.cat/documents/2735452/17971086/Ordenan%C3%A7a+fiscal+n%C3%BAmero+20+reguladora+de+la+taxa+per+la+utilitzaci%C3%B3+local+socio+cultural+i+utilitzaci%C3%B3+de+taules+i+cadires.pdf/720c83c7-3c00-48ca-9f73-971da95b5f15)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Reglament d'ús de la sala adjunta al casal municipal | 2026-10-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22354365) | True |
+| Pla de protecció civil | 2026-07-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7694972) | True |
+| Planejament urbanístic | 2026-03-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7086440) | True |
+| Reglament d'ús del local sociocultural | 2025-01-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12970531) | True |
+| Reglament del servei del cementiri municipal | 2025-01-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18484117) | True |
+| Codi de conducta dels alts càrrecs | 2024-06-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17298691) | True |
+| Instrument de planificació plurianual | 2023-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16575417) | True |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2022-05-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13407979) | True |
+| Bases reguladores del procés de pressupostos participatius | 2022-02-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12533229) | True |
+| Pla de desplegament de fibra òptica | 2020-03-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9879321) | True |
+| Ordenança reguladora del servei de proveïment d'aigua potable | 2018-11-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7997881) | True |
+| Mapa de capacitat acústica | 2015-06-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6094490) | True |
+| Reglament de creació i funcionament de la seu electrònica | 2013-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/441592) | True |
+| Reglament de funcionament del registre electrònic | 2013-06-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/430680) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2012-08-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/413836) | True |
+| Ordenança municipal per regular l'ús de mitjans electrònics per poder utilitzar la plataforma e-TRAM | 2009-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/343570) | True |

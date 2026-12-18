@@ -4,7 +4,8 @@
   "nom": "Ultramort",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.ultramort.cat"
+  "web": "http://www.ultramort.cat",
+  "slug_portal": "ultramort"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-ab3d00",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes (BOPG 213)",
+   "data": "2023-11-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/213/202321309287.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/213/202321309287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/213/202321309287.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2023-1d8a27",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes (BOPG 247)",
+   "data": "2023-12-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011174.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011174.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011174.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-9c98c0",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 7, taxa per la prestació del servei municipal de sanejament i OF núm. 11, taxa pel subministrament d'aigua (BOPG 61)",
+   "data": "2024-03-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102284.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102284.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102284.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-c1c06b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 7, taxa per la prestació del servei municipal de sanejament i OF núm. 11, taxa pel subministrament d'aigua (BOPG 98)",
+   "data": "2024-05-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804201.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804201.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804201.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-595723",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost sobre vehicles de tracció mecànica i OF núm. 6, taxa per la recollida d'escombraries (BOPG 212)",
+   "data": "2024-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209490.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209490.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209490.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-cc3233",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2, impost sobre vehicles de tracció mecànica i OF núm. 6, taxa per la recollida d'escombraries (BOPG 246)",
+   "data": "2024-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011333.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011333.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011333.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17129"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 126
+paraules: 172
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A continuació, es pot consultar el text vigent de les ordenances fiscals aprovades a l'ajuntament de Pedret i Marzà:
 
@@ -28,3 +28,8 @@ A continuació, es pot consultar el text vigent de les ordenances fiscals aprova
 - Ordenança fiscal nº 10 - [Taxa per la recollida d'escombraries ](https://www.seu-e.cat/documents/1553853/13599163/OF+10+-+Taxa+recollida+Escombreries.pdf/5c804c98-2e93-4deb-9230-17212878267f)
 
 - Ordenança fiscal nº 15 - [Taxa per la utilització privativa d'equipaments culturals i cívics del municipi de Pedret i Marzà ](https://www.seu-e.cat/documents/1553853/13599163/OF+15+-+Taxa+utilitz.Equipaments.pdf/0f729e5d-2d70-4af9-9dda-e29e60d28872)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2025-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20608741) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18375464) | True |

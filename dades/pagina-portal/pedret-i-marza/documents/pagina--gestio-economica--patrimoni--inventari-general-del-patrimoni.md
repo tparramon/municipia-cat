@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat es mostra la informació sobre els béns patrimonials propietat de l’Ajuntament de Pedret i Marzà. La revisió i posterior aprovació de l’estat del patrimoni municipal es du a terme amb caràcter anual i el Ple Municipal és l’òrgan de Govern encarregat d’aprovar-lo i donar-ne compte davant la ciutadania.
 

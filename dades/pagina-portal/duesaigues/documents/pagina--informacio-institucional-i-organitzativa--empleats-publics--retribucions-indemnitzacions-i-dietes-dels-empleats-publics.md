@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les nòmines mensuals dels 6 treballadors són :
 

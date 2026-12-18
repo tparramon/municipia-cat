@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 187
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els convenis de col·laboració són acords dels quals se'n deriven obligacions jurídiques de les parts signants. Les administracions públiques poden subscriure’ls amb d’altres administracions públiques dependents o vinculades, per a la consecució de finalitats d’interès compartit, sempre dins l’àmbit de les competències de les administracions signants.
 
