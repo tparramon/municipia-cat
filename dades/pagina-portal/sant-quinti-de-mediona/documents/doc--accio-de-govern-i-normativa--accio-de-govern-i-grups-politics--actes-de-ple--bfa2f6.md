@@ -1,0 +1,345 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bfa2f6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08236"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/823620002/2019/c937395d-85ce-43b5-80e1-1d829e0c75fb/ACTA%20PLE%2023-12-2019.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/823620002/2019/c937395d-85ce-43b5-80e1-1d829e0c75fb/ACTA%20PLE%2023-12-2019.pdf"
+pagines: 28
+paraules: 707
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+SIGNATURES 
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES 
+
+Codi per a validació: **HZLME-5QLN9-YHJ1G Pàgina 1 de 28** 
+
+1.- Pagès Pont, Pol, Alcalde, de l' Ajuntament de Sant Quintí de Mediona.Signat 26/02/2020 19:22 
+
+2.- García Giménez, Isabel, Secretària Interventora, de l' Ajuntament de Sant Quintí de Mediona .Firmado 27/02/2020 10:55
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 11 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 12 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 13 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 14 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 15 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 16 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 17 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 18 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 19 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 20 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 21 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 22 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 23 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 24 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 25 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES
+
+<!-- pàgina 26 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 27 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**APROVAT** 27/02/2020 10:55
+
+<!-- pàgina 28 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE__ACTA DE PLE 23-12-19_07022020** 
+
+
+ESTAT 
+
+**APROVAT** 27/02/2020 10:55 
+
+ALTRES DADES 
+
+
+1.- Pagès Pont, Pol, Alcalde, de l' Ajuntament de Sant Quintí de Mediona.Signat 26/02/2020 19:22 2.- García Giménez, Isabel, Secretària Interventora, de l' Ajuntament de Sant Quintí de Mediona .Firmado 27/02/2020 10:55
+

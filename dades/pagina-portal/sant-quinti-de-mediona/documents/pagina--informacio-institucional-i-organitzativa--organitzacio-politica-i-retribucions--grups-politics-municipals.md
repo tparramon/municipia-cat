@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santquintidemediona/govern-obert-i-transparencia/
 data: "2021-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 149
+paraules: 209
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,9 @@ motor: "6"
 #### L'Alternativa - MESQM - CUP Amunt
 
 - [Paula Ventura Fabregas](https://www.santquintimediona.cat/casa-de-la-vila/organitzacio-municipal/el-consistori/paula-ventura-fabregas-lalternativa.html) (Clica en el nom per més informació)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15686003) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2020-10-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9014847) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-11-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6138429) | False |
