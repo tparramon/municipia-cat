@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-i
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 751
+paraules: 748
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # Història
 
@@ -30,6 +30,3 @@ La diversitat d'altures i fins de constitució geològica del terme, que va del 
 Antigament era un terme essencialment agrícola i ramader, avui dia té encara aquesta característica a la part de Viladrover i un petit sector del Brull, però la dinàmica moderna es decanta més a esdevenir lloc residencial i d'atracció turística i per això compta amb cases de turisme rural, llocs de repòs o d'esports entorn del Camp de Golf, que s'estén per l'antiga gran finca de l'Estanyol, una antiga casa pairal i senyorial del Brull.
 
 Altres grans masies com Casademunt, algun temps Sanatori anti-tuberculós i més tard casa d'Espiritualitat, la Castanyera , residència estival del Cottolengo del pare Alegre de Barcelona revelen que la funció primària agrícola i ramadera s'ha anat substituint per noves funcions socials, benèfiques o d'atracció turística com la residència rural de la Morera i Serradases.
-
-https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
- [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)

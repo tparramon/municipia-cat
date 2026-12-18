@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08117",
+  "nom": "Masies de Voltregà",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.lesmasiesdevoltrega.cat",
+  "slug_portal": "masiesdevoltrega"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/masiesdevoltrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 33,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2015-2a9891",
+   "titol": "Ajuntament de les Masies de Voltregà, personal funcionari",
+   "data": "2015-06-08",
+   "url": "https://cido.diba.cat/convenis_collectius/6094742",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/062015000755.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CV-2015-2a9891.md",
+   "pagines": 13,
+   "paraules": 8688,
+   "sha256": "08e709a50ba7b2e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-6e7839",
+   "titol": "Ajuntament de les Masies de Voltregà, personal laboral",
+   "data": "2015-05-28",
+   "url": "https://cido.diba.cat/convenis_collectius/14894",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_05_20090522_09104073.pdf",
+   "fitxer": "documents/CV-2015-6e7839.md",
+   "pagines": 20,
+   "paraules": 10469,
+   "sha256": "4f4040301d298acb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

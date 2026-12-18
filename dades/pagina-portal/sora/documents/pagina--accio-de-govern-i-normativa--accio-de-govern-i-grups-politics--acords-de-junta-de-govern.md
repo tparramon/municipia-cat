@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 103
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Sora no disposa de Junta de Govern Local.
 

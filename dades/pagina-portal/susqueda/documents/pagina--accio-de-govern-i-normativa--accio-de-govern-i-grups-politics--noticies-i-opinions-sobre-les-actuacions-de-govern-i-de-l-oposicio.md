@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment a l'Ajuntament de Susqueda no hi ha cap grup polític a l'oposició i per aquest motiu només es publiquen els escrits dels membres del govern.

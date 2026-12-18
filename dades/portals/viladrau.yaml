@@ -1,0 +1,472 @@
+# Graf de fonts de Viladrau (Osona).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "17220"
+nom: "Viladrau"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/viladrau/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.viladrau.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-18."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/inventari-de-camins/inventari-de-camins-viladrau-2014"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/pla-de-mesures-antifrau-de-lajuntament-de-viladrau/pla-de-mesures-antifrau-de-lajuntament"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/ordenances"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "54 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=4"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=15"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=9"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=25"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=11"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=23"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=39"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=1"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=14"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=17"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=20"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=22"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=28"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=3"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=5"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=7"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=12"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=18"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=24"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=27"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=19"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=26"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=30"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=33"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=35"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=6"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=8"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=21"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=29"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=34"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/ajuntament/anuncis?page=42"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/pla-especial-urbanistic-la-definicio-del-sistema-de-portada-daigua-potable-al-nucli-de-0"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/modificacio-puntual-nnss-ua23-24/modificacio-puntual-de-les-normes-subsidiaries-de"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/franja-de-foc/franja-de-foc"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/pla-especial-de-proteccio-del-medi-natural-i-del-paisatge-del-parc-del-montseny/pla"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/mapa-de-capacitat-acustica/mapa-de-capacitat-acustica"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/modificacio-puntual-mas-miquel-i-casadevall/modificacio-puntual-de-les-normes-subsidiaries"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/pla-director-de-clavegueram-de-viladrau/pla-director-de-clavegueram-de-viladrau"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/modificacio-puntual-nnss-ua23-24/projecte-durbanitzacio-de-lambit-pa23-mas-molins"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/codi-de-conducta-dels-alts-carrecs-dels-ens-locals/codi-de-conducta-dels-alts-carrecs-dels"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/condicionament-i-eixamplament-de-la-carretera-la-fullaca/condicionament-i-eixamplament-de"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/estudi-de-paisatge-del-nucli-urba-de-viladrau/estudi-de-paisatge-del-nucli-urba-de"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/modificacio-puntual-mas-miquel-i-casadevall/publicacio-dogc-aprovacio-definitiva-de-les"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/modificacio-puntual-nnss-ua23-24/publicacio-dogc-aprovacio-definitiva-de-les-normes"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/obres-de-reparacio-del-carrer-rectoria/projecte-dobres-de-reparacio-del-carrer-rectoria"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.viladrau.cat/ca/normativa/pla-de-control-i-gestio-etica-de-colonies-felines-urbanes-de-viladrau/pla-de-control-i"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

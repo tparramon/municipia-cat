@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Guixers, davant l’aparició del nou mecanisme de participació ciutadana en el procés d’elaboració de les normes, regulat concretament en l’aticle 133 de la LPACAP, considera convenient aprovar aquestes instruccions a fi d’articular el procediment a seguir per efectuar la corresponent consulta pública prèvia en relació als reglaments i/o ordenances municipals.
 

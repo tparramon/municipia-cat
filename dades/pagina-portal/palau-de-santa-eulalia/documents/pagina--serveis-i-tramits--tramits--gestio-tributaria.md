@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-01-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 188
+paraules: 189
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament té delegada la gestió dels impostos a la Xarxa Local de Municipis de la Diputació de Girona (XALOC).
 
@@ -33,7 +33,9 @@ C/ Nou, 169
 
 [Com arribar](https://maps.google.com/?q=42.26487,2.96358)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a574f5e564b54495f5a7b435a5754585c524954555a15585a4f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#16777a62737b6679647277566e777a7975717f6479787738757762)
+
+Horari d'atenció al públic:
 
 De dilluns a divendres de 9:00 a 14:00
 
@@ -47,10 +49,8 @@ Podeu contactar amb aquesta empresa a través de la seva delegació per a la Gar
 
 C. Cistella, 1 - 17744 Navata
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#86e7e2ebefe8eff5f2f4e7e5efe9c6f6f4e9e2e7eff5e7a8e5e9eb)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b6d7d2dbdfd8dfc5c2c4d7d5dfd9f6c6c4d9d2d7dfc5d798d5d9db)
 
 Atenció al client: 972 20 20 78
 
 Reclamacions i incidències: 900 701 108
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

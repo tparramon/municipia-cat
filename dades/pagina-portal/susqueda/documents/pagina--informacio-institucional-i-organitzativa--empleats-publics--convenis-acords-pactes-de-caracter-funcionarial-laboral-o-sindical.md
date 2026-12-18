@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament de Susqueda es troba adherit a l'[Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants](https://cido.diba.cat/convenis_collectius/6008325/condicions-per-als-empleats-publics-dels-ens-locals-de-catalunya-de-menys-de-20000-habitants-dels-seus-organismes-autonoms-i-del-seu-sector-public-instrumental-local), i per tant, les condicions que s'apliquen pels treballadors de l'Ajuntament són les que apareixen en aquest acord.

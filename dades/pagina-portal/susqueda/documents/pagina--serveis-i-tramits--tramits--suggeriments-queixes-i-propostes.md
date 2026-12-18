@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulteu la [relació de suggeriments, queixes i propostes](https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics) que s'han rebut de la ciutadania durant els darrers anys.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 2607
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 DECRETS D'ALCALDIA-PRESIDÈNCIA 2025 I 2026
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 156
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Sora està subjecte als mecanismes de control intern i extern previstos per la normativa d’hisendes locals, així com a les obligacions de rendició i subministrament d’informació economicofinancera a les administracions i òrgans de control competents. En aquest sentit, l’ens ha de trametre, entre d’altres, el pressupost, la liquidació del pressupost, el Compte general, la informació d’execució pressupostària, el període mitjà de pagament i la resta de documentació exigible en cada cas, dins els terminis legalment establerts. El Compte general s’ha de retre abans del 15 d’octubre de l’exercici següent, i la liquidació del pressupost s’ha d’aprovar abans de l’1 de març.
 

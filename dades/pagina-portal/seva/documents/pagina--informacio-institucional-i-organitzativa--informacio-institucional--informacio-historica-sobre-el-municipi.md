@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 290
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El poble de Seva, durant el període medieval i fins el segle XIX, s´anomenava territori Sevedano (de selvàtic) i estava format pels termes de Seva i El Brull – a excepció de la Castanya . A finals del segle X els vescomtes d’Osona hi construïren un castell, i aleshores el territori, començà a denominar-se terme del castell del Brull. És llavors quan el nom de Seva fa referència només a la parròquia de Santa Maria de Seva, dita així per trobar-se a prop d’una vil·la rural coneguda per vil·la Seva. La primitiva capella de Santa Maria ja existia l’any 953. Entre els anys 1048 i 1089, però se n’hi construí una de nova, les restes de la qual ens han arribat fins avui. L’actual església parroquial, reformada entre el 1690 i 1725, conserva del vell temple romànic la nau i la torre del campanar. L’element més característic de Santa Maria de Seva és el seu esvelt cloquer, obra del segle XII, que té prop de 27 metres d’alçada.
 

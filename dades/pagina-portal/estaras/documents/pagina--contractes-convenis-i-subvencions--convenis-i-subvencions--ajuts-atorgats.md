@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament d'Estaràs destina una partida de 3.000 euros en ajuts a les comissions de festes dels diferents nuclis, que distribueix en 600 euros a cadascun d'ells.
 

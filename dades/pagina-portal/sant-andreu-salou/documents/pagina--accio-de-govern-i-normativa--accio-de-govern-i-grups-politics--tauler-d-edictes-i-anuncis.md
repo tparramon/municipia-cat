@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 DECRET APROVA LLISTAT DEFINITIU ADMESOS I EXCLOSOS PROCÉS DE SELECCIÓ ADMINISTRATIU/VA (C1) VACANT, A L'AJUNTAMENT DE SANT ANDREU SALOU OPO 2024
 

@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08131",
+  "nom": "Montesquiu",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.montesquiu.cat",
+  "slug_portal": "montesquiu"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/montesquiu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-6d31a2",
+   "titol": "Adjudicació de pisos en règim de lloguer a la plaça de la República, 11",
+   "data": "2026-09-22",
+   "url": "https://cido.diba.cat/subvencions/19719931",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1007684&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2026-6d31a2.md",
+   "pagines": 1,
+   "paraules": 227,
+   "sha256": "f79d4cf63f53044a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

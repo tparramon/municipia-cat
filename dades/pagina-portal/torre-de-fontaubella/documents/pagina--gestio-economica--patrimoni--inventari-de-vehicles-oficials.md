@@ -8,12 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2026-04-29"
 pagines: 1
-paraules: 36
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/latorredefontaubella/indicadors-de-transparencia)
-
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Serveis generals | Toyota | Hylux | Pick-up | 2016 | 1 | 1 |

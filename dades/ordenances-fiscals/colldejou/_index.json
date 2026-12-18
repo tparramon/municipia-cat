@@ -4,7 +4,8 @@
   "nom": "Colldejou",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.colldejou.altanet.org"
+  "web": "http://www.colldejou.altanet.org",
+  "slug_portal": "colldejou"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 0
+  "pagines": 5,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2024
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-f32d3c",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per recollida, tractament i eliminació d'escombraries (BOPT 0)",
+   "data": "2024-02-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240212&anyp=2024&num=01026&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240212&anyp=2024&num=01026&v=i",
+   "fitxer": "documents/OF-2024-f32d3c.md",
+   "pagines": 4,
+   "paraules": 1597,
+   "sha256": "2c1e8c03bed7f882",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16869123"
+  },
+  {
+   "id": "OF-2024-ca1481",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per recollida, tractament i eliminació d'escombraries (BOPT 0)",
+   "data": "2024-04-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240409&anyp=2024&num=02933&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240409&anyp=2024&num=02933&v=i",
+   "fitxer": "documents/OF-2024-ca1481.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "e5c1b4e3c4bffa02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16869123"
+  }
+ ]
 }

@@ -4,7 +4,8 @@
   "nom": "Tavertet",
   "comarca": "Osona",
   "provincia": "Barcelona",
-  "web": "https://www.tavertet.cat"
+  "web": "https://www.tavertet.cat",
+  "slug_portal": "tavertet"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/tavertet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,111 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 81,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-d2c0e6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3693611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693611",
+   "fitxer": "documents/OF-2024-d2c0e6.md",
+   "pagines": 1,
+   "paraules": 485,
+   "sha256": "1010cde0041eadfa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365238"
+  },
+  {
+   "id": "OF-2024-921b42",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3714761",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714761",
+   "fitxer": "documents/OF-2024-921b42.md",
+   "pagines": 61,
+   "paraules": 39265,
+   "sha256": "240120e2ca12e372",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (61 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1–61); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–61",
+   "pagines_text": 61,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365238"
+  },
+  {
+   "id": "OF-2025-2fc5b1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-11-04",
+   "url": "http://bop.diba.cat/anunci/3849980",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849980",
+   "fitxer": "documents/OF-2025-2fc5b1.md",
+   "pagines": 1,
+   "paraules": 415,
+   "sha256": "887422c3e8efe8dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567711"
+  },
+  {
+   "id": "OF-2025-561cae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3876781",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876781",
+   "fitxer": "documents/OF-2025-561cae.md",
+   "pagines": 16,
+   "paraules": 11174,
+   "sha256": "64ba882db30cf685",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567711"
+  },
+  {
+   "id": "OF-2026-47fd18",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-11-06",
+   "url": "http://bop.diba.cat/anunci/4011509",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011509",
+   "fitxer": "documents/OF-2026-47fd18.md",
+   "pagines": 2,
+   "paraules": 650,
+   "sha256": "93e5cce6bbb87910",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453332"
+  }
+ ]
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament de Susqueda no realitza avaluacions de les polítiques públiques.
 

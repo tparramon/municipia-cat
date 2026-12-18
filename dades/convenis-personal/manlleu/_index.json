@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08112",
+  "nom": "Manlleu",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.manlleu.cat/",
+  "slug_portal": "manlleu"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/manlleu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 65,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-4e9763",
+   "titol": "Ajuntament de Manlleu, empleats públics",
+   "data": "2026-09-28",
+   "url": "https://cido.diba.cat/convenis_collectius/18027",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/062013000242.pdf&4fcb27a23309d5163f27b019b5d68208eba4a4930f650f43c4c56615d80ef1fc",
+   "fitxer": "documents/CV-2026-4e9763.md",
+   "pagines": 56,
+   "paraules": 29202,
+   "sha256": "ac91306d4589c6df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Manlleu (pàg. 1–2, 5–10, 14–28, 32–46, 50–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 5–10, 14–28, 32–46, 50–56",
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-9a671f",
+   "titol": "Ajuntament de Manlleu, personal funcionari",
+   "data": "2010-07-26",
+   "url": "https://cido.diba.cat/convenis_collectius/9023",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_09_20000921_DOGC_20000921_020_027.pdf",
+   "fitxer": "documents/CV-2010-9a671f.md",
+   "pagines": 8,
+   "paraules": 11035,
+   "sha256": "f48c2d03b83bd7ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-670cb0",
+   "titol": "Ajuntament de Manlleu, personal laboral",
+   "data": "2009-02-18",
+   "url": "https://cido.diba.cat/convenis_collectius/8914",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_09_20000914_DOGC_20000914_016_027.pdf",
+   "fitxer": "documents/CV-2009-670cb0.md",
+   "pagines": 12,
+   "paraules": 17497,
+   "sha256": "fab1be50f4d19cbe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

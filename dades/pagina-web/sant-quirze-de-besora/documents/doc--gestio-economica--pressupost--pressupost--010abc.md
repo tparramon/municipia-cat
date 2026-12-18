@@ -1,0 +1,23 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--010abc"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08237"
+titol: "Resum propostes"
+url: "https://www.ajsantquirze.cat/media/repository/noticies/2024/Pressupostos_participatius/Resum_Propostes_Pressupostos_Participatius_2025.pdf"
+data: "2024"
+pdf: "https://www.ajsantquirze.cat/media/repository/noticies/2024/Pressupostos_participatius/Resum_Propostes_Pressupostos_Participatius_2025.pdf"
+pagines: 1
+paraules: 251
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# PRESSUPOSTOS PARTICIPATIUS 2025 
+
+**Del 2 al 8 de desembre: a través de l'aplicació Aj Sant Quirze de Besora Del 2 al 5 de desembre: presencialment a l'Ajuntament de 09:00 a 14:00 hores.** 
+
+MILLORAR L’ENTRADA DEL CAMP 1 MUNICIPAL D’ESPORTS 7.500€ FER DE SENTIT ÚNIC LA PLAÇA BISAURA I LA PLAÇA MAJOR 2 COL·LOCACIÓ DE FANALS A LA 3.500€ ZONA DE LES PISTES DE PÀDEL/TENNIS, PARC MUNICIPAL I 3 ALTRES ZONES INSTAL·LACIÓ D'UNA ESCULTURA 10.000€ DE  BENVINGUDA  I D'IDENTIFICACIÓ  DE SANT 4 QUIRZE CONTRACTACIÓ D'UN 7.000€ DINAMITZADOR PER FOMENTAR EL SENTIMENT COMUNITARI I DE 5 PERTINENÇA AL POBLE CREACIÓ D'UN CIRCUIT MARCAT DE  BICICLETES I PASSEJADES 8.000€ PER TOTS ELS 6 VOLTANTS DEL POBLE AMPLIACIÓ DELS ESPAIS 6.000€ OMBRÍVOLS ALS PARCS INFANTILS A PARTIR DE LA PLANTACIÓ 7 D'ARBRES 8.000€ CREACIÓ D'UNA FIRA DE MENJAR I MÚSICA INTERCULTURAL 8 6.000€ MILLORA DE L'ESPAI DEL PASSEIG DE LA VERNEDA 9 10.000€ INSTAL·LACIÓ D'UN PARC PER A GOSSOS A CAN GUIXÀ 10 10.000€ MILLORAR LES CONDICIONS DE 11 LES ESCALES DEL POBLE 8.000€ CREACIÓ D'UNA GEGANTERIA PRÒPIA DEL POBLE 12 10.000€ COL·LOCACIÓ DE LÀMINES PROTECTORES SOTA ELS GRONXADORS I TOBOGANS DELS 13 PARCS INFANTILS CREACIÓ D'UNA TARGETA 1.500€ MONEDER PER AFAVORIR EL COMERÇ I ASSOCIACIONS 14 LOCALS CREACIÓ D'UNA OFERTA 7.500€ CULTURAL FIXE 15 7.500€
+

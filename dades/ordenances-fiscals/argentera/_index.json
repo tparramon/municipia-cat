@@ -4,7 +4,8 @@
   "nom": "Argentera",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.argentera.cat"
+  "web": "http://www.argentera.cat",
+  "slug_portal": "argentera"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,117 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 32,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-5be265",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPT 0)",
+   "data": "2024-10-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241029&anyp=2024&num=09661&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241029&anyp=2024&num=09661&v=i",
+   "fitxer": "documents/OF-2024-5be265.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "8f1cb37fb349881a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320351"
+  },
+  {
+   "id": "OF-2024-cf3979",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPT 0)",
+   "data": "2024-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11723&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11723&v=i",
+   "fitxer": "documents/OF-2024-cf3979.md",
+   "pagines": 24,
+   "paraules": 12043,
+   "sha256": "c1d019d00b1ace79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320351"
+  },
+  {
+   "id": "OF-2025-f4b5be",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i 2 sobre preus públics (BOPT 0)",
+   "data": "2025-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352663",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352663",
+   "fitxer": "documents/OF-2025-f4b5be.md",
+   "pagines": 1,
+   "paraules": 325,
+   "sha256": "7eaa209b3df2bcca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+  },
+  {
+   "id": "OF-2026-f91473",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 2 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2026-01-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355078",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355078",
+   "fitxer": "documents/OF-2026-f91473.md",
+   "pagines": 5,
+   "paraules": 1865,
+   "sha256": "88ae90602140b89f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+  },
+  {
+   "id": "OF-2026-acde4d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per activitats culturals, turístiques i festives (BOPT 0)",
+   "data": "2026-08-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/363387",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363387",
+   "fitxer": "documents/OF-2026-acde4d.md",
+   "pagines": 1,
+   "paraules": 305,
+   "sha256": "f690d677c4516fbe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+  }
+ ]
 }

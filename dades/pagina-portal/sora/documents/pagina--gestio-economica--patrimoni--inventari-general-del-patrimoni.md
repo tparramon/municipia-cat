@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 101
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 1.INFORME ANUAL RECTIFICACIÓ INVENTARI CLASSIFICACIÓ 2023-2024-ACTUAL](https://seu-e.cat/documents/5153065/19073964/1.INFORME+ANUAL+RECTIFICACI%C3%93+INVENTARI+CLASSIFICACI%C3%93+2023-2024-ACTUAL/ae491d37-a44e-4cd7-ae9c-17d801c74bf3)
 

@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2026
+
 Fins a aquest moment, l'Ajuntament no ha aprovat cap directiva, instrucció, circular i/o resposta sobre alguna norma.
 
-Durant aquest any l'Ajuntament no ha aprovat cap directiva, instrucció, circular i/o resposta sobre alguna norma.
+2025
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)
+Durant aquest any l'Ajuntament no ha aprovat cap directiva, instrucció, circular i/o resposta sobre alguna norma.

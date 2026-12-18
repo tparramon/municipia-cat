@@ -1,0 +1,71 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4f0371"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08201"
+titol: "Convocatòria del ple ordinari del dia 13 de novembre de 2024"
+url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_07/CONVOC_PLE_ORDINARI_13112024_07112024.pdf"
+data: "2024"
+pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_07/CONVOC_PLE_ORDINARI_13112024_07112024.pdf"
+pagines: 1
+paraules: 382
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS Núm. Anotació Sortida: **333** , Data Sortida: **07/11/2024 13:29:00** 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_PLE ORDINARI 13112024_07112024** (versión 3) 
+
+**SIGNAT** 07/11/2024 12:41 
+
+ALTRES DADES 
+
+Codi per a validació: **YKMHF-5UUUL-EQNVL** Data d'emissió: **13 de Novembre de 2024 a les 20:52:47 Pàgina 1 de 1** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde de l'Ajuntament de Sant Boi de Lluçanès. Signat 07/11/2024 12:41 
+
+ESTAT 
+
+
+# **<u>CONVOCATÒRIA DE LA SESSIÓ ORDINÀRIA DEL PLE DE L'AJUNTAMENT DEL DIA 13 DE NOVEMBRE DE 2024</u>** 
+
+Per la present et convoco a la sessió ordinària del Ple de l’Ajuntament del proper dia 13 de novembre de 2024 a les 20:00 a la casa Consistorial, amb el següent: 
+
+# **ORDRE DEL DIA** 
+
+1. APROVACIÓ DE L’ACTA DEL PLE NÚMERO 6/2024 CORRESPONENT A LA SESSIÓ ORDINÀRIA DEL DIA 18 DE SETEMBRE DE 2024. 
+
+2. APROVACIÓ INICIAL DE LA REVISIÓ DEL DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL, DUPROCIM (EXP. 2024_76) 3. APROVACIÓ INICIAL DEL PROJECTE EXECUTIU D’INSTAL·LACIÓ FOTOVOLTAICA SOBRE LA COBERTA I AMB UNA PÈRGOLA A L’ESCOLA AURORA (EXP. 2024_124) 
+
+4. NOMENAMENT DEL JUTGE DE PAU TITULAR I DE LA JUTGESSA DE PAU SUBSTITUTA (EXP. 2024_189) 5. APROVACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL DE L’AJUNTAMENT (EXP. 2024_191) 
+
+6. APROVACIÓ DE L’ADHESIO AL PLA COMARCAL FEMINISTA (EXP. 2024_198) 7. APROVACIÓ INICIAL DEL PLANOL DE DELIMITACIO DE LES URBANITZACIONS, ELS NUCLIS DE POBLACIÓ, LES EDIFICACIONS I LES INSTAL·LACIONS SITUATS EN TERRENYS FORESTALS, AFECTADES PER L’ARTICLE 2 DE LA LLEI 5/203 DE MESURES DE PREVENCIÓ D’INCENDIS FORESTALS (EXP. 2024_201) 
+
+8. APROVACIÓ DE LA INDEMNITZACIÓ PER ASSISTÈNCIA AL PLE (EXP. 2023_226) 
+
+9. APROVACIÓ INICIAL DEL PRESSUPOST MUNICIPAL PEL 2025, LES BASES D’EXECUCIÓ i LA PLANTILLA DE PERSONAL (EXP. 2024_227) 
+
+10. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT 4/2024 (EXP. 2024_228) 
+
+11. PROPOSTES I MOCIONS D’URGÈNCIA. 
+
+12. DONAR COMPTE DELS DECRETS D’ALCALDIA (DES DEL NÚMERO 2024/127 AL NÚMERO 2024/155, AMBDOS INCLOSOS). 
+
+13. PRECS I PREGUNTES. 
+
+L’alcalde, Marc Parés Muns 
+
+Sant Boi de Lluçanès, a la data de la signatura electrònica 
+
+
+CODI DE L’EXPEDIENT: 229  NOM DE L’EXPEDIENT: 2024_229_PLE ORDINARI 7/2024 13112024
+

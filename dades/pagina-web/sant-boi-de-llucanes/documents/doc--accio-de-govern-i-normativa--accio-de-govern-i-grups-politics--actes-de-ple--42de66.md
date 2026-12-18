@@ -1,0 +1,74 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--42de66"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08201"
+titol: "Convocatòria del ple ordinari del dia 2 de maig de 2023"
+url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/CONVOC_PLE_ORDINARI_02052023_26042023.pdf"
+data: "2023"
+pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/CONVOC_PLE_ORDINARI_02052023_26042023.pdf"
+pagines: 1
+paraules: 405
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS Núm. Anotació Sortida: **152** , Data Sortida: **26/04/2023 14:53:00** 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_PLE ORDINARI 02052023_26042023** (versión 5) 
+
+**SIGNAT** 26/04/2023 14:18 
+
+ALTRES DADES 
+
+Codi per a validació: **KSUYK-UXG4C-6L9I6** Data d'emissió: **26 de Abril de 2023 a les 14:56:18 Pàgina 1 de 1** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde de l'Ajuntament de Sant Boi de Lluçanès. Signat 26/04/2023 14:18 
+
+ESTAT 
+
+
+# **<u>CONVOCATÒRIA DE LA SESSIÓ ORDINÀRIA DEL PLE DE L'AJUNTAMENT DEL DIA 2 DE MAIG DE 2023</u>** 
+
+Per la present em plau convocar-vos a la sessió ordinària del Ple de l’Ajuntament que es celebrarà el proper dia 2 de maig de 2023, a les 19:00 a la casa Consistorial, amb el següent: 
+
+# **ORDRE DEL DIA** 
+
+1. SORTEIG DELS MEMBRES DE LA MESA PER A LES ELECCIONS MUNICIPALS DEL DIA 28 DE MAIG DE 2023 (EXP. 2022_204). 
+
+2. APROVACIÓ DE L’ACTA DEL PLE NÚMERO 2/2023 CORRESPONENT A LA SESSIÓ ORDINÀRIA DEL DIA 14 DE MARÇ DE 2023. 
+
+3. APROVACIÓ DE L’ANNEX EN MATÈRIA DE PROTECCIÓ DE DADES AL CONVENI DE DELEGACIÓ DE COMPETÈNCIES PER A LA PRESTACIÓ DELS SERVEIS DE RECOLIDA DE RESIDUS (EXP. 2022_190). 
+
+4. APROVACIÓ DEFINITIVA DEL PROJECTE EXECUTIU PER UNA INSTAL·LACIÓ FOTOVOLTAICA A L’ESCOLA AURORA DE SANT BOI DE LLUÇANÈS (EXP. 2023_3). 
+
+5. APROVACIÓ DEL COMPTE GENERAL 2022 (EXP. 2023_60). 
+
+6. APROVACIÓ DE LA XIFRA DE POBLACIÓ A 1 DE GENER DE 2023 (EXP. 2023_71). 
+
+7. ADHESIO ALS CONVENIS ENTRE L’AGENCIA DE RESIDUS DE CATALUNYA I ELS SISTEMES COL·LECTIUS DE RESPONSABILITAT AMPLIADA DEL PRODUCTOR DE RESIDUS D’APARELLS ELÈCTRICS I ELECTRÒNICS (RAEE) I ELS SISTEMES COL·LECTIUS DE RESPONSABILITAT AMPLIADA DEL PRODUCTOR DE PILES I ACUMULADORS (EXP. 2023_89). 
+
+8. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDITS 2/2023 (EXP. 2023_98). 
+
+9. ADHESIÓ A L’ACORD MARC DE SUBMINISTRAMENT D’EQUIPS PER A LA GENERACIÓ D’ENERGIA SOLAR FOTOVOLTAICA  AMB DESTINACIÓ A LES ENTITATS LOCALS DE CATALUNYA, EXP. 2021.03 (EXP. 2023_100). 
+
+10. PROPOSTES I MOCIONS D’URGÈNCIA. 
+
+11. DONAR COMPTE DELS DECRETS D’ALCALDIA (DES DEL NÚMERO 2023/36 AL NÚMERO 2023/59, AMBDOS INCLOSOS). 
+
+12. PRECS I PREGUNTES. 
+
+L’alcalde, Marc Parés Muns 
+
+Sant Boi de Lluçanès, a la data de la signatura electrònica 
+
+CODI DE L’EXPEDIENT: 100  NOM DE L’EXPEDIENT: 2023_100_PLE ORDINARI 3/2023 02052023
+

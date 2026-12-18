@@ -9,18 +9,30 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2025-08-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 93
+paraules: 99
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2025
+
 Actualment l'Ajuntament de Susqueda no té cap persona que exerceixi com alliberada sindical.
 
-Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
+2024
 
 Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
 
-Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
+2023
 
 Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
+
+2022
+
+Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
+
+2021
+
+Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.
+
+2020
 
 Durant aquest any l'Ajuntament de Susqueda no va tenir cap persona que exercís com alliberada sindical.

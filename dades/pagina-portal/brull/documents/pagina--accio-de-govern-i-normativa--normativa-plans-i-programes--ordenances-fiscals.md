@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08026"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 145
+paraules: 202
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Ordenança fiscal núm. 1 - impost sobre béns immobles](https://seu-e.cat/documents/17164264/0/Ordenan%C3%A7a+fiscal+n.1.pdf/0c956cb0-09c9-4404-879b-dda4abf5b7a7)
 
@@ -33,5 +33,8 @@ motor: "3"
 
 [Ordenança fiscal núm. 15 - taxa per parades, barraques, casetes de venda, espectables o atraccions situats en terreny d’us públic i industries del carrer i ambulants i rodatge cinematogràfic.](https://seu-e.cat/documents/17164264/0/Ordenan%C3%A7a+fiscal+n.15.pdf/61e0750a-fffb-4b08-8f9f-8b957bceb9f2)
 
-https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
- [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22444953) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20576017) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18365361) | True |

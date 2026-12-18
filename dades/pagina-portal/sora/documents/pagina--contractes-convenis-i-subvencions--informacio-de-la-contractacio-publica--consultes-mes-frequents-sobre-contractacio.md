@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 566
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 1. Com s’adjudiquen els contractes de l’Ajuntament?
 

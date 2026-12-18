@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08112",
+  "nom": "Manlleu",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.manlleu.cat/",
+  "slug_portal": "manlleu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/manlleu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "ET-2001-85c87b",
+   "titol": "Estatuts de Manlleu Mitjans de Comunicació, SL — Anunci de referència (DOGC 3524)",
+   "data": "2001-11-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/11/20011129/DOGC_20011129_181_181.pdf&1494f711d15045892c0b9868014c3bf46e9efedee35f39d3c0304eb6fb6e1ad8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_11_20011129_DOGC_20011129_181_181.pdf",
+   "fitxer": "documents/ET-2001-85c87b.md",
+   "pagines": 1,
+   "paraules": 1108,
+   "sha256": "068c2136fe8ab1fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11611"
+  },
+  {
+   "id": "ET-2001-a9f56d",
+   "titol": "Estatuts de Manlleu Mitjans de Comunicació, SL",
+   "data": "2001-11-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/11/20011129/BOPB_20011129_061_063.pdf&a1e17e8881a5c96aef2b18c90ccb9be19c5c69934381b4a852427b824befb3ce",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_11_20011129_BOPB_20011129_061_063.pdf",
+   "fitxer": "documents/ET-2001-a9f56d.md",
+   "pagines": 3,
+   "paraules": 3722,
+   "sha256": "9b71eca67fac4445",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11611"
+  },
+  {
+   "id": "ET-2001-c3e737",
+   "titol": "Estatuts de Manlleu Mitjans de Comunicació, SL — Aprovació definitiva (BOPB 273)",
+   "data": "2001-11-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/11/20011114/BOPB_20011114_031_032.pdf&fd45ea07e6386776f0f8240d5e348d3b2838195d91c2d32b30d1eb43454edecd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_11_20011114_BOPB_20011114_031_032.pdf",
+   "fitxer": "documents/ET-2001-c3e737.md",
+   "pagines": 2,
+   "paraules": 2620,
+   "sha256": "c6103995e046c304",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11611"
+  },
+  {
+   "id": "ET-2001-0011eb",
+   "titol": "Estatuts de Manlleu Mitjans de Comunicació, SL — Aprovació definitiva (DOGC 3512)",
+   "data": "2001-11-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/11/20011113/DOGC_20011113_048_048.pdf&5504e60a117d7b8216ed3257b139f030d3605968d40bfd40d4fe7a531c4917f5",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_11_20011113_DOGC_20011113_048_048.pdf",
+   "fitxer": "documents/ET-2001-0011eb.md",
+   "pagines": 1,
+   "paraules": 1149,
+   "sha256": "ddf03cd32d00e75e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11611"
+  }
+ ]
+}

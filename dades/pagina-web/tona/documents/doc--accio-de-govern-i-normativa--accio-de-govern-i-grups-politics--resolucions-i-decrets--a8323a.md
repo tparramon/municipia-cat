@@ -1,0 +1,66 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a8323a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08283"
+titol: "Decret 370/2025 (PDF)"
+url: "https://tona.cat/wp-content/uploads/DECRET_370_2025.pdf"
+data: "2025"
+pdf: "https://tona.cat/wp-content/uploads/DECRET_370_2025.pdf"
+pagines: 2
+paraules: 432
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|CODI DE<br>VERIFICACIÓ||
+|---|---|
+|EXPEDIENT NÚM.|IN/2025/125<br>DOCUMENT NÚM.<br>IN19I00O9<br>DATA<br>04/03/2025<br>|
+|ÀREA|~~14:32~~<br>Intervenció, tresoreria i serveis econòmics|
+|ASSUMPTE|Acceptació del fons de prestació "Dinamització de l'activitat física i l'esport<br>local" del Catàleg 2025|
+
+
+# **DECRET D'ALCALDIA** 
+
+1. La Junta de Govern de la Diputació de Barcelona en data 27/02/2025 adopta un acord en el que s'aprova la  concessió del fons de prestació “Dinamització de l'activitat física i l'esport local” en el marc de la convocatòria del Catàleg 2025 del Pla de <u>concertació Xarxa de Governs Locals 2024-2027:</u> 
+
+|**Ens**<br>**destinatari**|**NIF**|**Codi XGL**|**Import**<br>**concedit**<br>**2025 (EUR)**|**Operació**|**Posició**|
+|---|---|---|---|---|---|
+|Ajuntament<br>de Tona|P0828300D|25/Y/374488|4.309,00|2503000227|77|
+
+
+2. La convocatòria del Catàleg 2025 inclou el fons de prestació “Dinamització de l’activitat física i l’esport local”, el qual consisteix en el suport econòmic a l’oferta d’activitats fisicoesportives impulsades per ajuntaments, consells comarcals i entitats 
+
+3. L’ajut s’ha d’entendre acceptat per l’ens destinatari si en el termini d’un mes, comptat a partir de la notificació, aquest no manifesta expressament la renúncia. 
+
+4. Els terminis d'execució i de justificació són els següents: 
+
+|**Execució**|**Període**<br>**d'execució**|**Justificació**<br>**voluntària**|**Justificació final**|
+|---|---|---|---|
+|Anual|01/01/2025 –<br>31/12/2025|Fins 15/11/2025|02/01/2026 –<br>30/04/2026|
+
+
+5. L'ens beneficiari podrà destinar el fons actuacions, a càrrec dels capítols 1, 2 i 4 del seu pressupost de despesa. 
+
+# **_Fonaments de dret_** 
+
+L'alcaldia té competència per acceptar l'esmentada subvenció, a tenor de l'art. 21.1, f) de la Llei Reguladores les Bases de Règim Local. 
+
+Per tot l'exposat, 
+
+# **RESOLC:** 
+
+**Primer.-** Acceptar la concessió del fons de prestació “ **Dinamització de l'activitat física i l'esport local** ” atorgat per la Diputació en el marc de la convocatòria del 
+
+Ajuntament de Tona   *   C. Font, 10   *   08551   *   Tona   *   BARCELONA   *   Tel: 938870201   *   Fax: 938870498   *  www.tona.cat
+
+<!-- pàgina 2 -->
+
+Catàleg 2025 del Pla de concertació Xarxa de Governs Locals 2024-2027, concedint a l'Ajuntament de Tona una subvenció per import de **4.309,00** € i amb codi 25/Y/374488. 
+
+Ho mana i signa l'alcalde de l'Ajuntament de Tona, en el dia i l'hora que consta a la signatura, i en dona fe el secretari. 
+
+Lluís Ges Parés Fajardo Graupera, Antoni Alcalde Secretari 05/03/2025 09:31 05-03-2025 09:27:55
+

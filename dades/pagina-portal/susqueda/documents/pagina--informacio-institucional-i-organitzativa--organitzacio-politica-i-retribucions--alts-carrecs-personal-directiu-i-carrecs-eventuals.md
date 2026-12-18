@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Relacio d'indemnitzacions per raó de servei i assistències any 2025](https://seu-e.cat/documents/5594529/16976152/2025+RETRIBUCIONS+REGIDORS.pdf/a422a269-4b0b-42b3-8433-e3e68078cc3d)
 

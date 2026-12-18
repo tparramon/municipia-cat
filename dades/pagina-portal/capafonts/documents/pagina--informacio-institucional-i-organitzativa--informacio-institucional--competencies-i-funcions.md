@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 212
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Capafonts, com a adminsitració local, exerceix les competències i funcions establertes per la Llei 7/1985 Reguladora de les Bases del Règim Local, i el Text Refós de la Llei Municipal i de Règim Local de Catalunya.
 

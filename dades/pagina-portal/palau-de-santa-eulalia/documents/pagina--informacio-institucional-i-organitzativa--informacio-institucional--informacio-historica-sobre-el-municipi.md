@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-07-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 315
+paraules: 312
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El nom de Santa Eulàlia apareix en un document de l’any 915, en el qual s’esmenta la venda d’uns terrenys al comtat d’Empúries, fent referència a la villa que dicitur Sancta Eulalia. Per altra banda, una butlla papal de Benet VIII, de l’any 1017, atribueix diverses possessions del territori, llavors anomenat Sancta Eularia, al monestir de Sant Pere de Camprodon.
 
@@ -28,5 +28,3 @@ Avui dia, el municipi està integrat per dos nuclis diferenciats, el de Santa Eu
 Si voleu conèixer més detalls de la història del municipi, els trobareu aquí:
 
 [Revista Palau de Santa Eulàlia - Web Oficial de l'Ajuntament de Palau de Santa Eulàlia](https://palaudesantaeulalia.cat/cultura-i-patrimoni/revista-palau-de-santa-eulalia/)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

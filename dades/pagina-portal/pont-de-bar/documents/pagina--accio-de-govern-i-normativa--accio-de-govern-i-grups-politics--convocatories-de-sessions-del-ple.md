@@ -8,12 +8,12 @@ titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/elpontdebar/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 data: "2024-12-12"
 pagines: 1
-paraules: 6515
+paraules: 6531
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple | 6/2024 | 18-12-2024 | 19:00 | Casa consistorial | Ordinària | 1r. Aprovació de l’acta de la sessió anterior (05/2024) 2n. Retre compte i ratificació, si escau, decrets de l’alcaldia 3r. Aprovació acta d'operacions de delimitació entre els termes municipals del Pont de Bar i de Lles de Cerdanya 4t. Aprovació del pressupost municipal 2024 5è. Ratificació aprovació compte general 2023 6è. Aprovació del conveni amb el Consell Comarcal de l'Alt Urgell per execució mesures pacte d'estat contra la violència de gènere 2024-2025 (PEVG 2024) 7è. Aprovació del conveni Consell Comarcal de l'Alt Urgell per al manteniment del projecte “Camina Pirineus” xarxa de senders a la carta, l'eina de posicionament ecoturístic de l'Alt Urgell 8è. Revocació competència delegada per refugi d'animals amb AUGEMA i nova delegació amb nou conveni a favor del Consell Comarcal de l'Alt Urgell 9è. Altres assumptes de tràmit, informes i propostes de l’alcaldia i dels regidors 9.1. Escrit de peticions presentat pel regidor Agustí Port Alsina 9.2. Possible redacció del DUPROCIM 9.3. Altres possibles punts d’interès 10è. Torn obert de paraules |  |
 | Ple | 5/2024 | 20-08-2024 | 19:00 | Casa consistorial | Ordinària | 1r. Aprovació de les actes de les sessions anteriors (3 i 4/2024) 2n. Retre compte i ratificació, si escau, decrets de l’alcaldia 3r. Informe Comissió especial comptes i Ple municipal compte general de 2023 4t. Aprovació provisional modificació 3 del catàleg del Pla Especial urbanístic per a la regulació de les masies i cases rurals, del Pont de Bar, per inclusió de la segona part del conjunt edificatori de Cal Miquel Vilella 5è. Dues festes locals per l’any 2025 6è. Aprovació inicial i informació pública PROJECTE d'actuació específica per la reconstrucció de la borda del cortal de Sobeig 7è. Adhesió de l'ajuntament a l’Associació de Viles Termals de Catalunya 8è. Delegació en l'alcaldia per aprovar els plecs i convocar els aprofitaments de caça a les Partides de Bar (APC L-10.246) i Partides de Toloriu i Partides de Bar (APC L-10.217). 8è. Inici tràmits per proposta nomenament de jutge de pau titular del Pont de Bar 9è. Informes i propostes de l’alcaldia i dels regidors 9.1. Projecte Vincles fundació iSocial 10è. Torn obert de paraules |  |
 | Ple | 4/2024 | 14-05-2024 | 19:00 | Casa consistorial | Urgent | Punt previ. Reconeixement urgència de la convocatòria i fixació de l'ordre del dia 1r. Sorteig públic per membres meses electorals properes eleccions al Parlament Europeu del dia 09-06-2024 2n. Ratificació de la dissolució del Consorci Alt Urgell Gestió del Medi Ambient (AUGEMA) |  |

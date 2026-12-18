@@ -1,0 +1,66 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--974896"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08237"
+titol: "Ordre del dia de la convocatòria"
+url: "https://www.ajsantquirze.cat/media/repository/plens/20240326_ODRE_DEL_DIA_PLE_ORDINARI.pdf"
+pdf: "https://www.ajsantquirze.cat/media/repository/plens/20240326_ODRE_DEL_DIA_PLE_ORDINARI.pdf"
+pagines: 3
+paraules: 675
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**De conformitat amb els arts. 46 de la Llei 7/1985, de 2 d’abril, 95 i 100 de la Llei 8/1987, de 15 d’abril, i disposicions concordants, CONVOCO** **<u><mark>SESSIÓ ORDINÀRIA</mark></u> del Ple de l´Ajuntament pel** **<u><mark>DIMARTS, dia 26 de MARÇ de 2024, a 2/4 de 8 hs. de la tarda (19:30 hs.),</mark></u> a la Casa de la Vila, per a tractar els assumptes anotats a continuació. El que li assabento per tal que comparegui a la Sessió indicada o, en cas de no poder assistir-hi, ho comuniqui prèviament a  l´Alcaldia  Presidència.** 
+
+# **<u>1r.- APROVACIÓ ACTA SESSIÓ ANTERIOR</u>** 
+
+# **<u>2n.- INFORMACIÓ DECRETS I RESOLUCIONS D’ALCALDIA</u>** 
+
+**<u>3r.- MOCIONS DELS GRUPS MUNICIPALS</u>** 
+
+**<u>4t.- APROVACIÓ SOL·LICITUD DE PRÒRROGA PER L’ANY 2025 DEL CONVENI INTERADMINISTRATIU ENTRE EL DEPARTAMENT DE DRETS SOCIALS DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT, PER LA PRESTACIÓ DEL SERVEI DE</u> “RESIDÈNCIA ASSISTIDA MUNICIPAL DE SANT** **<u>QUIRZE DE BESORA”</u>** 
+
+**<u>5è.- APROVACIÓ SOL·LICITUD DE PRÒRROGA PER L’ANY 2025 DEL CONVENI INTERADMINISTRATIU ENTRE EL DEPARTAMENT DE DRETS SOCIALS DE LA GENERALITAT DE CATALUNYA I L’AJUNTAMENT, PER LA PRESTACIÓ DEL SERVEI</u> “D’ATENCIÓ INTEGRAL A LA GENT GRAN EN** **<u>L’ÀMBIT RURAL (SAIAR), A SANT QUIRZE DE BESORA”</u>** 
+
+**<u>6è.- APROVACIÓ MINUTA DEL CONVENI TIPUS D’ADHESIÓ AL PROGRAMA</u> “ANEM AL TEATRE”, ORGANITZAT PER LA** **<u>DIPUTACIÓ DE BARCELONA EN COL·LABORACIÓ AMB ELS AJUNTAMENTS, PER ALS CURSOS 2024-25, 2025-26, 2026-27 I</u>** 
+
+CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2024_122_PLE ORDINARI 26 MARÇ 2024 (N. 2/2024) 
+
+Plaça Major, 1 - 08580 **Ajuntament de Sant Quirze de Besora** T. 93 852 90 17 **www.ajsantquirze.cat** info@ajsantquirze.cat
+
+<!-- pàgina 2 -->
+
+**<u>2027-28, A LES COMARQUES DE L’ALT PENEDÈS, L’ANOIA, EL BAGES, EL GARRAF, EL LLUÇANÈS, EL MARESME, EL MOIANÈS I OSONA, I MANIFESTACIÓ DE LA VOLUNTAT DE FORMALITZAR-LO</u>** 
+
+**<u>7è.- APROVACIÓ DONACIÓ A FAVOR DE L’AJUNTAMENT, CASA PROPIETAT SR. ALBERT ANGLADA FREIXER, AMB DIVISIÓ HORITZONTAL, CONSTITUCIÓ D’USDEFRUIT I SERVITUDS DE PAS 8è.- APROVACIÓ CONVENIS DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE SANT QUIRZE DE BESORA I LES SEGÜENTS ENTITATS ESPORTIVES:</u>** 
+
+**<u>a) SOCIETAT DE CAÇADORS DE SANT QUIRZE-MONTESQUIU-SORA b) CLUB EXCURSIONISTA SANT QUIRZE DE BESORA c) ASSOCIACIÓ D’AMICS DEL BILLAR DEL BISAURA d) CLUB DARDS BISAURA e) UNIÓ ESPORTIVA DE SANT QUIRZE f) ASSOCIACIÓ TENNIS TAULA SANT QUIRZE g) ASSOCIACIÓ RECREATIVA DE PESCA DEL BISAURA</u>** 
+
+**<u>9è.-DACIÓ DE COMPTE DE L’INFORME RESUM ANUAL DE L’AJUNTAMENT DELS RESULTATS DEL CONTROL INTERN DE L’EXERCICI 2023</u>** 
+
+**<u>10è.- APROVACIÓ MODIFICACIÓ DE CRÈDIT NÚM. 6/2023, PER TRANSFERÈNCIA ENTRE PARTIDES DEL PRESSUPOST 2023</u>** 
+
+**<u>11è.- APROVACIÓ FACTURES I PAGAMENTS</u>** 
+
+CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2024_122_PLE ORDINARI 26 MARÇ 2024 (N. 2/2024) 
+
+Plaça Major, 1 - 08580 **Ajuntament de Sant Quirze de Besora** T. 93 852 90 17 **www.ajsantquirze.cat** info@ajsantquirze.cat
+
+<!-- pàgina 3 -->
+
+**<u>12è.- APROVACIÓ PROPOSTA D’ACORD PER L’ADQUISICIÓ D’UNA PARTICIPACIÓ SOCIAL DE L’EMPRESA PÚBLICA</u> “SUMAR, SERVEIS PÚBLICS D’ACCIÓ SOCIAL DE CATALUNYA** **<u>MP, S.L.”</u>** 
+
+**<u>13è.- APROVACIÓ CONVENI DE COL·LABORACIÓ ENTRE ELS AJUNTAMENTS DE MONTESQUIU, ORÍS, SANT QUIRZE DE BESORA, SANT VICENÇ DE TORELLÓ, SANTA MARIA DE BESORA, SORA, VIDRÀ I L’AJUNTAMENT DE TORELLÓ PER A LA PRESTACIÓ DEL SERVEI D’INTERMEDIACIÓ LABORAL I ÚS DE LA PLATAFORMA TELEMÀTICA XALOC (PTX) DE LA DIPUTACIÓ DE BARCELONA A LES PERSONES I EMPRESES DELS ESMENTATS AJUNTAMENTS</u>** 
+
+# **<u>14è.- TORN D’INTERVENCIONS DELS GRUPS MUNICIPALS</u>** 
+
+Sant Quirze de Besora, l’Alcalde a data de signatura electrònica. 
+
+CODI DE L’EXPEDIENT: 122  NOM DE L’EXPEDIENT: 2024_122_PLE ORDINARI 26 MARÇ 2024 (N. 2/2024) 
+
+Plaça Major, 1 - 08580 **Ajuntament de Sant Quirze de Besora** T. 93 852 90 17 **www.ajsantquirze.cat** info@ajsantquirze.cat
+

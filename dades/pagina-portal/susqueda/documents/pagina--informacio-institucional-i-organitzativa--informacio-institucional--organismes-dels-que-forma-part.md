@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2022-01-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 128
+paraules: 189
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Susqueda també està adherit als següents organismes:
 
@@ -26,7 +26,11 @@ L'Ajuntament de Susqueda també està adherit als següents organismes:
 - [Federación Nacional de asociaciones y municipios con centrales hidroeléctricas y embalses](http://www.femembalses.org/)
 
 | Nom de l'ens | Tipus d'ens | Web de l'ens | Tipus de relació | Prioritat |
-|---|---|---|---|---|
-| Consorci Localret | Consorci | Web de l'ens [Web de l'ens](https://www.localret.cat/) | Municipi participa en consorci |  |
-| Consorci Vies Verdes de Girona | Consorci | Web de l'ens [Web de l'ens](https://www.viesverdes.cat/es/) | Municipi participa en consorci |  |
-| Consorci del Ter | Consorci | Web de l'ens [Web de l'ens](https://www.consorcidelter.cat/) | Municipi participa en consorci |  |
+| --- | --- | --- | --- | --- |
+| Consorci Localret | Consorci | [Web de l'ens](https://www.localret.cat/) | Municipi participa en consorci |  |
+| Consorci Vies Verdes de Girona | Consorci | [Web de l'ens](https://www.viesverdes.cat/es/) | Municipi participa en consorci |  |
+| Consorci del Ter | Consorci | [Web de l'ens](https://www.consorcidelter.cat/) | Municipi participa en consorci |  |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci del Ter | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9814030008 | 1719460009 | Ajuntament de Susqueda |

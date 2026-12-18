@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 164
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Es té constància de que les valls de Vidrà foren habitades des de temps antics, fins i tot des d'abans del període Neolític. L'etapa medieval de Vidrà és la més interessant i coneguda de la seva història. Cap el 960, el terme de Vidrà estava estructurat en 8 viles rurals: La Salgueda, Palou, Cabagès, Covilplana, Ciuret, Sant Barotmeu de Covildases, Bosquerons i Casa d'Arig amb les Planes. l'any 960 , Ranlo , Abadessa del Monestir de Sant Joan de les Aabadesses i el Bisbe d'Ausosna Ató, van portar a terme la consagració de l'església de Sant Hilari de Vidrà.
 
