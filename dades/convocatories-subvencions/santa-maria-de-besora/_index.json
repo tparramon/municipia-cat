@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08253",
+  "nom": "Santa Maria de Besora",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.santamariabesora.cat/",
+  "slug_portal": "santamariadebesora"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santamariadebesora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-67c0d7",
+   "titol": "Subvenció per a disposar d'un dipòsit d'aigua per a fer un ús més eficient dels recursos hídrics disponibles, any 2025",
+   "data": "2025-07-24",
+   "url": "https://cido.diba.cat/subvencions/19561775",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1016285&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2025-67c0d7.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "230bfe03096d7c44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

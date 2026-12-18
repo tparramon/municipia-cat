@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 60
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La ciutadania pot posar-se en contacte amb l'Ajuntament de Seva mitjançant:
 

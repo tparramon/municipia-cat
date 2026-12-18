@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 405
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | DECRET | Inici contracte | Final contracte | Descripció |
 | --- | --- | --- | --- |

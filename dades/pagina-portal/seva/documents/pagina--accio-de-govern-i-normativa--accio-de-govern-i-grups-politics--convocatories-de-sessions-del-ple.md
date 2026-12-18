@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1055
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Convocatòries de les sessions de ple](https://seu-e.cat/documents/27812/3389188/Convocat%C3%B2ries+de+les+sessions+de+ple/e143e826-8258-45d1-b14c-2ed45428e163)
 
