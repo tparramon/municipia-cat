@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Conveni delegació Entitat Municipal Descentralitzada](https://seu-e.cat/documents/27812/3389992/Conveni+delegaci%C3%B3+Entitat+Municipal+Descentralitzada/f1a6758e-a1d9-429f-8ba2-54a92d23de8f)
 

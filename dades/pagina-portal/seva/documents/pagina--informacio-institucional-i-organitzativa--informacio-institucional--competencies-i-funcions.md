@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 580
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Organització funcional de l’Ajuntament
 
