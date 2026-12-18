@@ -115,6 +115,15 @@ arengades:
     comprovat: "2026-12-18"
     nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
 
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.muntanyola.cat/ajuntament/alcaldia"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "Secció assenyalada a mà (estructura del web revisada el 2026-12-18)."
+
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
   la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
