@@ -4,7 +4,7 @@
   "nom": "Vilella Baixa",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.vilellabaixa.altanet.org",
+  "web": "https://vilellabaixa.altanet.org",
   "slug_portal": "lavilellabaixa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/lavilellabaixa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 5,
   "amb_text": 5,
@@ -42,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-a95f8b",
@@ -60,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-5e71ba",
@@ -78,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-9dba3a",
@@ -96,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2017-1dc113",
@@ -114,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

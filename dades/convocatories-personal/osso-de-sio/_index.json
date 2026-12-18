@@ -4,7 +4,7 @@
   "nom": "Ossó de Sió",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://ossosio.ddl.net",
+  "web": "https://ossosio.ddl.net",
   "slug_portal": "ossodesio"
  },
  "font": {
@@ -14,35 +14,55 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 1,
-  "amb_text": 0,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 0,
+  "errors": 0,
+  "pagines": 7,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CP-2021-7794de",
+   "id": "CP-2021-830713",
    "titol": "1 plaça de Peó de brigada",
    "data": "2021-10-28",
-   "url": "https://cido.diba.cat/oposicions/12358365",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/12358365 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=913187&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=913187&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=913187&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2021-830713.md",
+   "pagines": 1,
+   "paraules": 160,
+   "sha256": "abd1eec7ce793493",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12358365"
+  },
+  {
+   "id": "CP-2021-71c069",
+   "titol": "1 plaça de Peó de brigada — Bases específiques. Convocatòria (BOPL 198)",
+   "data": "2021-10-13",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_198_7889",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_198_7889",
+   "fitxer": "documents/CP-2021-71c069.md",
+   "pagines": 6,
+   "paraules": 2599,
+   "sha256": "f2ebd3316117c1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12358365"
   }
  ]
 }

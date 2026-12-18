@@ -1,0 +1,41 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccb449"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "25074"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPL 98)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/98/20249804073.pdf"
+data: "2024-05-21"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/98/20249804073.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/16959189"
+pagines: 1
+paraules: 206
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Ciutadilla Plaça Major 1 25341 Ciutadilla 
+
+# **<u>Anunci d’aprovació inicial de la modificació de crèdit 02-2024</u>** 
+
+El Ple, en sessió extraordinària de data 14 de maig del 2024, va aprovar inicialment l’expedient de modificació de crèdits mitjançant suplement de crèdit finançat amb romanent líquid de tresoreria de l’exercici 2023 del pressupost de l’Ajuntament de Ciutadilla. 
+
+D’acord amb allò que disposen els articles 177 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, pel que s’aprova el Text refós de la Llei reguladora de les Hisendes Locals, s’exposa al públic per un termini de quinze dies, comptats a partir del següent al de la publicació del present anunci en el Butlletí Oficial de la Província de Lleida, a l’objecte que els interessats podran examinar l’expedient i interposar reclamacions. Si no hi ha reclamacions l’acord inicial es considerarà definitivament aprovat. 
+
+L’expedient es pot consultar a la secretaria de l’Ajuntament en horari d’atenció al públic. 
+
+Ciutadilla , a data de la signatura electrònica 
+
+L’alcalde, 
+
+Òscar Martínez Agustí 
+
+
+Pàgina 1 de 1 
+
+Signat per: Diputació de Lleida 
+
+Document signat per Òscar Martínez Agustí en data 15/05/2024
+

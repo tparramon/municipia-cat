@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/serveis-i-tram
 data: "2025-03-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 28
+paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Des del següent enllaç podràs iniciar i fer seguiment dels teus tràmits personals amb l'Ajuntament de Gósol.
 
 [SEU ELECTRÒNICA - CARPETA CIUTADANA](https://gosol.eadministracio.cat/)
+
+Si vols consultar i fer seguiment dels teus tràmits amb altres administracions pots accedir al servei El Meu Espai del Consorci AOC.
 
 [CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/2510010007/inici)

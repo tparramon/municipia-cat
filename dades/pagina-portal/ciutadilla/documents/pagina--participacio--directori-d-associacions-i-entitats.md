@@ -8,12 +8,12 @@ titol: "Directori d'associacions i entitats"
 url: "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats"
 data: "2020-01-10"
 pagines: 1
-paraules: 306
+paraules: 330
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Nom | Tipus | Número d'inscripció al registre | Data d'inscripció al registre | Adreça | Classificació general | Telèfon | Fax | Adreça electrònica | Web | Documents | Més informació |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Associació Ciutadilla Guifinet | Associació | 61188 | 30-05-2017 | Carrer Major, 4 | Interessos de sectors econòmics, geogràfics o professionals |  |  |  |  |  |  |
 | Associació Juvenil de Ciutadilla | Associació | 52710 | 14-04-0014 | Carrer de Sant Isidre, 1, bxs. | Foment i defensa dels drets cívics, socials i de la persona |  |  |  |  |  |  |
 | Associació de l'Ermita de Sant Roc de Ciutadilla | Associació | 66498 | 05-11-2019 | Plaça Major (Ajuntament de Ciutadilla), 1 | Cultura |  |  |  |  |  |  |

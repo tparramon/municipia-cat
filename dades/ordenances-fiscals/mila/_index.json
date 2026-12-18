@@ -4,7 +4,7 @@
   "nom": "Milà",
   "comarca": "Alt Camp",
   "provincia": "Tarragona",
-  "web": "http://www.mila.altanet.org",
+  "web": "https://mila.altanet.org",
   "slug_portal": "elmila"
  },
  "font": {
@@ -14,18 +14,98 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmila/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 46,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-9f647b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre contribucions especials i 1 sobre autoritzacions ambientals (BOPT 0)",
+   "data": "2024-11-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241108&anyp=2024&num=10155&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241108&anyp=2024&num=10155&v=i",
+   "fitxer": "documents/OF-2024-9f647b.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "a33602bc9a360146",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374524"
+  },
+  {
+   "id": "OF-2024-9d9fbc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 4 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre contribucions especials i 1 sobre autoritzacions ambientals (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=11839&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=11839&v=i",
+   "fitxer": "documents/OF-2024-9d9fbc.md",
+   "pagines": 37,
+   "paraules": 24837,
+   "sha256": "4c89a2245714a48d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374524"
+  },
+  {
+   "id": "OF-2025-6bedf2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2025-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352655",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352655",
+   "fitxer": "documents/OF-2025-6bedf2.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "49a3ed98a0d7ca13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593607"
+  },
+  {
+   "id": "OF-2025-4eda1e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354803",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354803",
+   "fitxer": "documents/OF-2025-4eda1e.md",
+   "pagines": 7,
+   "paraules": 4530,
+   "sha256": "5e6b5b9109db867b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593607"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
   "nom": "Pujalt",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://pujalt.cat",
+  "web": "https://www.pujalt.cat",
   "slug_portal": "pujalt"
  },
  "font": {
@@ -21,7 +21,7 @@
   "documents_text": 179,
   "sense_text": 102,
   "errors": 16,
-  "paraules": 2272687,
+  "paraules": 2274986,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 30,
   "seccions_antigues": 0,
@@ -1473,6 +1473,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08176",
+   "url": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
+   "titol": "Competències i funcions",
+   "data": "2025-04-17",
+   "font_ens": "Propi ens",
+   "paraules": 3072,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
    "ine": "08176",
    "url": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
@@ -1518,6 +1534,22 @@
    "extraccio": "html",
    "estat": "extret",
    "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
+   "ine": "08176",
+   "url": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
+   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi",
+   "titol": "Informació històrica sobre el municipi",
+   "data": "2025-12-01",
+   "font_ens": "Propi ens",
+   "paraules": 768,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi.md"
   },
   {
    "classe": "pagina",
@@ -5822,39 +5854,8 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08176",
-   "url": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
-   "titol": "Competències i funcions",
-   "data": "2025-04-17",
-   "font_ens": "Propi ens",
-   "paraules": 773,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
-   "ine": "08176",
-   "url": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
-   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi",
-   "titol": "Informació històrica sobre el municipi",
-   "data": "2025-12-01",
-   "font_ens": "Propi ens",
-   "paraules": 768,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi.md"
   }
  ],
- "pendents": 118
+ "pendents": 302,
+ "en_curs": true
 }
