@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08057",
+  "nom": "Castell de l'Areny",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.castelldelareny.cat",
+  "slug_portal": "castelldelareny"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-a8e2c2",
+   "titol": "Ajuts individuals de mobilitat adreçats a l'alumnat d'ensenyaments postobligatoris, curs 2025-2026",
+   "data": "2026-11-02",
+   "url": "https://cido.diba.cat/subvencions/22412686",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4009135",
+   "fitxer": "documents/CS-2026-a8e2c2.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "c149e395827ee56f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2025-552df6",
+   "titol": "Ajuts individuals de mobilitat adreçats a l'alumnat d'ensenyaments postobligatoris, curs 2024-2025",
+   "data": "2025-11-26",
+   "url": "https://cido.diba.cat/subvencions/20673351",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865160",
+   "fitxer": "documents/CS-2025-552df6.md",
+   "pagines": 8,
+   "paraules": 3697,
+   "sha256": "30bb0c0af38a4810",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2024-433b98",
+   "titol": "Ordenança general de subvencions",
+   "data": "2024-10-11",
+   "url": "https://cido.diba.cat/subvencions/18211699",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3683424",
+   "fitxer": "documents/CS-2024-433b98.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "85db010aab980968",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

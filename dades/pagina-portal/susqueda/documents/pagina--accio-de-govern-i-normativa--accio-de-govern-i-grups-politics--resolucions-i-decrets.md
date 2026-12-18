@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Relació de decrets de l'any 2025](https://seu-e.cat/documents/5594529/13649329/DECRETS+ANY+2025.pdf/fed9d49b-c34b-476e-9035-17cb0226f688)
 

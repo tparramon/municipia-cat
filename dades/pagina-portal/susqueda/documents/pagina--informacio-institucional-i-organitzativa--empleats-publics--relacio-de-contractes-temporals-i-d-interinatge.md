@@ -9,14 +9,14 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2022-10-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 251
+paraules: 275
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A partir del 17 d'octubre de 2022 ja no disposa de cap treballador temporal, ja que han finalitzat els dos contractes signats durant aquest any.
 
 | Any | Denominació del lloc | Grup | Complement de destí | Complement específic | Règim | Escala/subescala | Forma de provisió | Tipologia | Jornada | Efectius | Prioritat |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 | Auxiliar administratiu | C2 |  |  | Pràctiques professionalitzadores |  | Conveni de col·laboració amb la UdG |  | Borsa de 300 h durant els mesos d'estiu |  |  |
 | 2023 | Auxiliar administratiu | C2 |  |  | Laboral |  | Temporal 2 mesos |  | Borsa de 300 h durant els mesos d'estiu |  |  |
 | 2022 | Conserge de la sala de les columnes de la presa de Susqueda | Agrupacions professionals (anterior Grup E) |  |  | Interí |  |  |  | 16h/mes (caps de setmana) | 1 |  |

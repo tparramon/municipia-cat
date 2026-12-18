@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 197
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Fitxa 01_Casa Consistorial.pdf](https://seu-e.cat/documents/1068919/2457436/Fitxa+01_Casa+Consistorial.pdf/9459a7a6-cbf6-43fa-aeab-0c7bdfe2c66b)
 

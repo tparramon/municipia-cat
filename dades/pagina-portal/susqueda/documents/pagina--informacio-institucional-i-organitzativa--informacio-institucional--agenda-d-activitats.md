@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu consultar l'agenda anual d'activitats previstes per l'any 2022 a Susqueda a través del següent enllaç [http://www.susqueda.cat/el-municipi/festes-i-activitats-culturals/](http://www.susqueda.cat/el-municipi/festes-i-activitats-culturals/)
 

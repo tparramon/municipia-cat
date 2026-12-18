@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Durant l'any 2021 l'Ajuntament de Susqueda no ha estat part en cap procés judicial i per aquest motiu no existeixen resolucions judicials que es puguin publicar.

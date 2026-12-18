@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-econ
 data: "2023-01-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2022
+
 Durant aquest any l'Ajuntament de Susqueda no ha tingut cap auditoria de comptes.
 
 Anys anteriors

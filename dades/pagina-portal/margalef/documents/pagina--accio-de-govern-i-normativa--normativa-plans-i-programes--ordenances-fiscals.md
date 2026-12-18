@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43075"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-17"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 168
+paraules: 228
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Ordenança fiscal número 8: Reguladora de la taxa per ocupació del subsòl, sol i volada.
 
@@ -48,3 +48,9 @@ Ordenança fiscal número 27: Taxa pel servei de clavegueram
 - [Descarrega Ordenança fiscal 16.pdf](https://seu-e.cat/documents/1068919/0/Ordenan%C3%A7a+fiscal+16.pdf/682b266a-db1f-4fd2-88ca-92fdc23effaf)
 
 - [Descarrega Ordenança fiscal 27.pdf](https://seu-e.cat/documents/1068919/0/Ordenan%C3%A7a+fiscal+27.pdf/ff93866c-01b3-4ff5-acc8-c63546695c3a)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22330308) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-11-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21347701) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18315334) | True |
