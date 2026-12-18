@@ -4,7 +4,8 @@
   "nom": "Pardines",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://www.pardines.cat"
+  "web": "http://www.pardines.cat",
+  "slug_portal": "pardines"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,117 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 5,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-cc911d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Ordenança general dels preus públics (BOPG 81)",
+   "data": "2025-04-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/81/20258103577.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/81/20258103577.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/81/20258103577.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-e796e3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Ordenança general dels preus públics (BOPG 71)",
+   "data": "2026-04-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102814.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102814.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102814.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-3cfdf2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 20)",
+   "data": "2026-01-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200496.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200496.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200496.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-6e60fd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 20, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 76)",
+   "data": "2026-04-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/76/20267603024.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/76/20267603024.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/76/20267603024.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-4712d5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 20, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 145)",
+   "data": "2026-07-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506741.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506741.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }

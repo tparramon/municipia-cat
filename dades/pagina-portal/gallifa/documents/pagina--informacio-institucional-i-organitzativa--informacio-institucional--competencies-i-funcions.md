@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 322
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Són les recollides a la [Llei 7/1985 de 2 d'abril, Reguladora de les Bases del Règim Local](https://www.boe.es/buscar/doc.php?id=BOE-A-1985-5392) i el [DECRET LEGISLATIU 2/2003, de 28 d'abril](http://dogc.gencat.cat/ca/pdogc_canals_interns/pdogc_resultats_fitxa/?documentId=320821&language=ca_ES&action=fitxa), pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, per un municipi de 60.195 habitants.
 

@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08246",
+  "nom": "Santa Eugènia de Berga",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.santaeugenia.cat",
+  "slug_portal": "santaeugeniadeberga"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santaeugeniadeberga/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-7e5ac1",
+   "titol": "Ajuntament de Santa Eugènia de Berga, empleats públics",
+   "data": "2024-07-10",
+   "url": "https://cido.diba.cat/convenis_collectius/17735010",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3651375",
+   "fitxer": "documents/CV-2024-7e5ac1.md",
+   "pagines": 2,
+   "paraules": 756,
+   "sha256": "a61ea36bdc071dc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

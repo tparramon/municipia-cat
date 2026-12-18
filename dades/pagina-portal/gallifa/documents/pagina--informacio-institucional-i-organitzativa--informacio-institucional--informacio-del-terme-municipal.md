@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08087"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-15"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 314
+paraules: 576
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Gallifa, és un petit municipi que forma part administrativament del Vallès Occidental però que, geogràficament, mira i viu de cara al Vallès Oriental. Val doncs el dit, tant tòpic, d’estar “a cavall” dels dos Vallès.
 
@@ -32,3 +32,7 @@ Us convidem a visitar, gaudir i compartir, la natura, les vistes i la calma d’
 [Consulta la guia de carrers](https://sitmun.diba.cat/sitmun_gca/?mun_ine=08087&banner=no&mun_ine=08087&banner=no)
 
 [Consulta el municipi en xifres (IDESCAT)](https://www.idescat.cat/emex/?id=080879)
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Ajuntament, 1 | Gallifa | 93-8662121 | 93-8661151 | P0808600A | Vallès Occidental | 8104020002 | Barcelona | 8000840003 | N | 2025 | 171 | 2 | 162 |  | Municipis | 08146 | Tots els dies 8/14,30 i dissabtes 11/13 | N | VC | 502 | H | Gallifa | gallifa@gallifa.cat | gallifa@gallifa.cat | [enllaç](http://www.gallifa.cat) | Sabadell | Terrassa | gallifans | Gallifa | Barcelona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0808790004) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=426413.1385&lat=4616081.7358) | [enllaç](https://goo.gl/maps/xKnc3wHuDHVfHQsN8) |  | Benvolgut Alcalde President | 2026-08-02 | Ajuntament de Gallifa | Ajuntament de Gallifa | L01080879 |

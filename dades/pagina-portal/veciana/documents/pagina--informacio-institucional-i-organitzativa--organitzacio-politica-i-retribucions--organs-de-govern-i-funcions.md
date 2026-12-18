@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/informacio-i
 data: "2024-12-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 75
+paraules: 76
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Alcaldia
+
 Regidor d'Urbanisme, Cultura, Festes i la resta de responsabilitats no delegades.
 
 Regidor responsable del nucli de Veciana.
