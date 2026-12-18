@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Castellar de n'Hug està treballant per donar més informació sobre aquest ítem.
 

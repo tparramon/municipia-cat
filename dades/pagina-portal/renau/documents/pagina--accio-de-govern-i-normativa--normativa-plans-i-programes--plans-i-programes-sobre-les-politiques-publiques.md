@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-gover
 data: "2026-05-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 163
+paraules: 164
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## SUBVENCIONS DIPUTACIÓ DE TARRAGONA ANY 2025
 
@@ -20,6 +20,8 @@ motor: "3"
 ## Aquest conveni del Pla ImpulsDipta, es basa en una iniciativa de la Diputació de Tarragona destinada a donar suport als municipis en diversos àmbits, rebent finançament subvencionat per a diverses àrees.
 
 ## Les àrees que han rebut finançament i els imports assignats per l'anualitat 2025 són els següents:
+
+##
 
 ## *Cultura: S'han atorgat 5.322,83 € per impulsar activitats i projectes culturals.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 54
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Resolució Decrets d'Alcaldia 2022](https://seu-e.cat/documents/2872209/0/Resoluci%C3%B3+Decrets+d%27Alcaldia+2022/d1903597-fe06-44dd-b124-0c84fd87607f)
 

@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/castellardenhug/govern-obert-i-transparencia/serv
 data: "2025-03-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 52
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Des del següent enllaç podràs iniciar i fer seguiment dels teus tràmits personals amb l'Ajuntament de Castellar de n'Hug.
 
 [SEU ELECTRÒNICA - CARPETA CIUTADANA](http://ajcastellardenhug.eadministracio.cat/)
+
+Si vols consultar i fer seguiment dels teus tràmits amb altres administracions pots accedir al servei El Meu Espai del Consorci AOC.
 
 [CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/805220002/inici)

@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 186
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Castellar de n'Hug està en procés d'elaboració d'un "Codi de conducta dels alts càrrecs i de bon govern". No obstant els i les membres del consistori treballaran per:
 

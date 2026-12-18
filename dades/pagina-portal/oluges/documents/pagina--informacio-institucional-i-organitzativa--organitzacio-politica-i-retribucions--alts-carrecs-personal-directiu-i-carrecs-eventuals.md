@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Dedicacions, retribucions i indemnitzacions per assistència a òrgans col·legiats
 
