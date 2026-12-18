@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08057",
+  "nom": "Castell de l'Areny",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.castelldelareny.cat",
+  "slug_portal": "castelldelareny"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2011-3d0217",
+   "titol": "Plecs de clàusules administratives generals de contractació adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i als",
+   "data": "2011-02-16",
+   "url": "https://cido.diba.cat/contractacio/2369667",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_11_20101123_10321118.pdf",
+   "fitxer": "documents/PC-2011-3d0217.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "781c5b89f95f0312",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2005-c80e23",
+   "titol": "Plecs de clàusules administratives generals adequats al text refòs de la Llei de Contractes de les Administracions Públiques aprovat per Reial Decret Legislatiu 2/2000, de 16 de juny, aplicable als contractes d'obres i instal·lacions, de consultoria i ass",
+   "data": "2005-09-08",
+   "url": "https://cido.diba.cat/contractacio/2048775",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021125_BOPB_20021125_009_010.pdf",
+   "fitxer": "documents/PC-2005-c80e23.md",
+   "pagines": 2,
+   "paraules": 2075,
+   "sha256": "4df9f0eebeef3f6b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

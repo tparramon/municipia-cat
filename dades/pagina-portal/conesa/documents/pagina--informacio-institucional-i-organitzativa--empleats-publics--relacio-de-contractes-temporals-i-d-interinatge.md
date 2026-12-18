@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 2022 Relació de contractes temporals i d'interinatge.pdf](https://seu-e.cat/documents/2730530/4571921/2022+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/2e39a1a6-06aa-478f-9572-ccff93520d98)
 

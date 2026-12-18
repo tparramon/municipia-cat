@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 240
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El terme municipal d’Alòs de Balaguer ja era habitat en temps del Paleolític. El nom del municipi és d’orígen desconegut, probablement pre-romà. La primera referència escrita d’Alòs descriu que el Comte d’Urgell, Ermengol II, rep de mans del seu oncle, el Comte de Barcelona, Ramon Borrell, els castells d’Alòs, Montmagastre, Malagastre i Artesa amb data 28 de setembre de 1011.
 

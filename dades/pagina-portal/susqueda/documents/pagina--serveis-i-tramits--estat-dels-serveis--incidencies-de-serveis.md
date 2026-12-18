@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 87
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Susqueda informa de les incidències municipals a través de les següents vies:
 

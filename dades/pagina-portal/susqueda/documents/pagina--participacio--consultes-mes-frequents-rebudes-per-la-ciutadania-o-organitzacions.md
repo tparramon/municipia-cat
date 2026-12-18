@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 369
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Puc anar amb el meu cotxe al Castell de Fornils?
 

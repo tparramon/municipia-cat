@@ -4,7 +4,8 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org"
+  "web": "http://www.llorac.altanet.org",
+  "slug_portal": "llorac"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,155 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2027
   ],
-  "pagines": 0
+  "pagines": 9,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-9a38f7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09601&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09601&v=i",
+   "fitxer": "documents/OF-2024-9a38f7.md",
+   "pagines": 1,
+   "paraules": 227,
+   "sha256": "272a3e5b2d4e4bdf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2024-69090c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2024-12-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11803&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11803&v=i",
+   "fitxer": "documents/OF-2024-69090c.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "79bbe73d5d508c8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2025-cb0f21",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la gestió dels residus de la construcció (BOPT 0)",
+   "data": "2025-09-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350759",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350759",
+   "fitxer": "documents/OF-2025-cb0f21.md",
+   "pagines": 1,
+   "paraules": 374,
+   "sha256": "0e52315bb802023a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2025-def07e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa de servei de recollida d'escombraries (BOPT 0)",
+   "data": "2025-09-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350779",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350779",
+   "fitxer": "documents/OF-2025-def07e.md",
+   "pagines": 2,
+   "paraules": 597,
+   "sha256": "0d6b87e6fb59cba0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2025-11a948",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa de servei de recollida d'escombraries (BOPT 0)",
+   "data": "2025-11-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353067",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353067",
+   "fitxer": "documents/OF-2025-11a948.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "5d5d46a9431c682a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2025-4b9def",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 24/11/2025 (BOPT 0)",
+   "data": "2025-11-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353414",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353414",
+   "fitxer": "documents/OF-2025-4b9def.md",
+   "pagines": 1,
+   "paraules": 312,
+   "sha256": "8c5f0655a0497512",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+  },
+  {
+   "id": "OF-2026-84dffe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa de servei de recollida d'escombraries (BOPT 0)",
+   "data": "2026-10-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364871",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364871",
+   "fitxer": "documents/OF-2026-84dffe.md",
+   "pagines": 2,
+   "paraules": 614,
+   "sha256": "be7d578aab72c6f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22259528"
+  }
+ ]
 }

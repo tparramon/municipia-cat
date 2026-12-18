@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 189
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La Corporació Municipal, en sessió ordinària celebrada el dia 20 d’abril de 2023, va adoptar l'acord d'aprovar inicialment l’inventari de camins públics.
 
