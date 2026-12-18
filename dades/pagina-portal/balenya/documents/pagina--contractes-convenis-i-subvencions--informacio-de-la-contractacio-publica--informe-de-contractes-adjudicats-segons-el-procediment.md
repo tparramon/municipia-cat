@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 80
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Informe de contractes adjudicats segons el procediment de l'Ajuntament de Balenyà
 
