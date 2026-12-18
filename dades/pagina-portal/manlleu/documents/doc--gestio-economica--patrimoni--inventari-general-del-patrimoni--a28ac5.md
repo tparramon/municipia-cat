@@ -1,0 +1,7917 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a28ac5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08112"
+titol: "Llibre inventari agregat 31-12-2025"
+url: "https://seu-e.cat/documents/12043433/16955537/Llibre+inventari+agregat+31-12-2025/914aa6b5-4259-49a8-a636-30383a00031a"
+data: "2025-12-31"
+pdf: "https://seu-e.cat/documents/12043433/16955537/Llibre+inventari+agregat+31-12-2025/914aa6b5-4259-49a8-a636-30383a00031a"
+pagines: 219
+paraules: 92358
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+NIF: P0811100G 
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:15 Pàg. 1 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRETS**|**I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**116**<br>**BÉNS I DRETS REVERTIBLES**|||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|1|24 490 4<br>330204<br>1120035|000<br>85|00|TREBALLS FETS AMB<br>MITJANS PROPIS|9 041 45<br>17.355,58||0|00|||54.248,84|24.490,40|
+|||RECIPIENTS RECOLLIDA<br>D'ESCOMBRARIES<br>|||01/03/2022<br> <br>||||||9.041,45|29.758,44|
+|2|89 550 8<br>310101<br>1120035|400<br>86|00|TREBALLS FETS AMB<br>MITJANS PROPIS|33 985<br>1<br>75.749,98|MANLLEU|0|00|||271.885,88|89.550,84|
+|||VEHICLES AL SERVEI DE<br>RECOLLIDA D'ESCOMBRARIES<br>|||01/03/2022<br>|ALTRES -|GENER<br>|AL<br>|||33.985,71|182.335,04|
+|3|34 738 3<br>300103<br>1120035|900<br>87|00|TREBALLS FETS AMB<br>MITJANS PROPIS|9 359 58<br>16.475,70||0|00|||51.250,76|34.738,39|
+|||SISTEMES DE CONTROL I GESTIO<br>DE RECOLLIDA D'ESCOMBRARIES<br>|||01/03/2022<br>||||||9.359,58|16.512,37|
+|4|8 097 9<br>320201<br>1120035|000<br>88|00|TREBALLS FETS AMB<br>MITJANS PROPIS|2 9 9 28<br>14.550,02||0|00|||44.689,35|8.097,90|
+|||INSTAL·LACIONS AREES<br>APORTACIO SERVEI RECOLLIDA|||01/03/2022||||||2.979,28|36.591,45|
+|**TOTAL S**|**ubepígraf:**||||C. Adq.:<br>**124.131,28**||Dot.:|**55.366,02**||V.B.C.:|**422.074,83**||
+||||||||F.A.:|**156.877,53**||V.C.|**265.197,30**||
+|**TOTAL E**|**pígraf:**|**116**<br>**BÉNS I DRETS REVERTIBLE**|**S**||C. Adq.:<br>**124.131,28**||Dot.:<br>F.A.:|**55.366,02**<br>**156.877,53**||V.B.C.:<br>V.C.|**422.074,83**<br>**265.197,30**||
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 2 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|3 904 050<br>120103<br>112000973|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||3.904,05|3.904,05|
+|||ZONA VERDA - C.TRAS LO MUR<br>|||22/10/1987|||0|0|
+|2|25 720 780<br>120103<br>112001029|0<br>|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>MANLLEU||25.720,78|25.720,78|
+|||ZONA VERDA - C. CASTELLOT, S/N<br>AMB CASACUBERTA.<br>|||26/02/1981|||0|0|
+|3|24 057 540<br>120103<br>112001031|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||24.057,54|24.057,54|
+|||PARC VILADOMAT - C.VOLTREGÀ I<br>C. LLUÇANÈS<br>|||23/12/1982|||0|0|
+|4|54 588 250<br>120103<br>112001032|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||54.588,25|54.588,25|
+|||ZONA VERDA (P-E) - C. EL<br>SERRALLO|||24/05/1995|||0|0|
+|5|120103<br>112001033||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||ZONA VERDA - C.TORRENT MAGÍ,<br>21 - APARCAMENT CAP<br>|||17/09/1993|||0|0|
+|6|309 550<br>120103<br>112001034|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||309,55|309,55|
+|||ZONA VERDA (P-D) - C. PINTOR<br>GUARDIA - 'EL SERRALLO'<br>|||24/05/1995|||0|0|
+|7|1 000<br>120103<br>112001035|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||ZONA VERDA (P-C) - PG. SANT<br>JOAN - 'EL SERRALLO'<br>|||12/07/1994|||0|0|
+|8|1 000<br>120103<br>112001036|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+
+<!-- pàgina 3 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 3 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ZONA VERDA (P-B) - C. VILAMIROSA<br>- 'EL SERRALLO'<br>|||24/05/1995|||0|0|
+|9|18 126 0<br>120103<br>1120010|000<br>37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||18.126,00|18.126,00|
+|||ZONA VERDA - CRTA. DE RODA -<br>U.A. 'LA SALUT'<br>|||26/04/2000|||0|0|
+|10|3 941 0<br>120103<br>1120010|00<br>38|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||3.941,09|3.941,09|
+|||ZONA VERDA (P-210) - C.<br>ESPERANTO- 'MAS ROCA'<br>|||15/01/1993|||0|0|
+|11|1 587 947 6<br>120103<br>1120010|00<br>39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1.587.947,60|1.587.947,60|
+|||PARC DE L'ERM - C. PINTOR<br>GUARDIA, 20 - 'MAS ROCA'<br>|||15/02/1988|||0|0|
+|12|1 342 2<br>120103<br>1120010|000<br>40|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1.342,20|1.342,20|
+|||ZONA VERDA - XAM. C. VILAMIROSA<br>I C. PUIG GUARDIAL<br>|||17/04/2002|||0|0|
+|13|8 938 9<br>120103<br>1120010|900<br>41|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||8.938,99|8.938,99|
+|||ZONA VERDA (P-A) - C. VILAMIROSA<br>- 'EL SERRALLO'<br>|||24/05/1995|||0|0|
+|14|22 397 7<br>120103<br>1120010|900<br>42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||22.397,79|22.397,79|
+|||PARC URBÀ DE L'ARBORETUM<br>(FONT DE TARRÉS)<br>|||25/05/2000|||0|0|
+|15|558 461 7<br>120103<br>1120010|100<br>45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||558.461,71|558.461,71|
+|||PARC URBÀ DE L'ARBORETUM (EL<br>VERDAGUER)|||23/05/2000|||0|0|
+
+<!-- pàgina 4 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 4 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|16|120103<br>112001046||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||9.329,93|9.329,93|
+|||ZONA VERDA (P-1) - CRTA RODA -<br>'CAN PUJADES'<br>|||17/03/2006|||0|0|
+|17|3 436 950<br>120103<br>112001047|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||3.436,95|3.436,95|
+|||ZONA VERDA (P-209) - AV.<br>PUIGMAL, S/N - 'MAS ROCA'<br>|||07/07/1992|||0|0|
+|18|195 535 500<br>120103<br>112001048|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||195.535,50|195.535,50|
+|||ZONA VERDA - PARCEL·LA B - UA1<br>'CAN SANGLÀS'<br>|||08/03/1999|||0|0|
+|19|97 260 710<br>120103<br>112001049|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||97.260,71|97.260,71|
+|||ZONA VERDA - C. VILAMONTÀ 28 -<br>P.P. 'MAS ROCA'<br>|||18/05/2005|||0|0|
+|20|388 274 600<br>120103<br>112001050|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||388.274,60|388.274,60|
+|||PARC URBÀ DE L'ARBORETUM<br>(INSTITUT)|||20/12/2006|||0|0|
+|21|120103<br>112001051||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC URBÀ DE L' ARBORETUM<br>(TEULERIA)<br>|||20/12/2006|||0|0|
+|22|518 029 210<br>120103<br>112001052|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||518.029,21|518.029,21|
+|||ZONA VERDA (P-EST A) -  U.A.3 'LES<br>HORTES'<br>|||04/04/2000<br>|||0|0|
+|23|596 799 47<br>120103<br>112001053|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|436 19<br>0|0 00<br>MANLLEU||599.185,50|596.799,47|
+
+<!-- pàgina 5 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 5 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ZONA VERDA (P-CENTRAL D) - U.A.3<br>'LES HORTES'<br>|||04/04/2000|||436,19|2.386,03|
+|24|14 234 9<br>120103<br>1120010|00<br>54|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||14.234,97|14.234,97|
+|||ZONA VERDA (P-OEST E) - U.A.3<br>'LES HORTES'<br>|||04/04/2000|||0|0|
+|25|3 659 6<br>120103<br>1120010|00<br>55|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||3.659,61|3.659,61|
+|||ZONA VERDA (P-OEST F) - U.A.3<br>'LES HORTES'<br>|||04/04/2000|||0|0|
+|26|27 306 8<br>120103<br>1120010|00<br>57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||27.306,85|27.306,85|
+|||ZONA VERDA CAN BROCATO<br>|||16/07/2008|||0|0|
+|27|105 074 8<br>120103<br>1120010|300<br>58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||105.074,83|105.074,83|
+|||ZONA VERDA (P-1) - U.A. 'TORRENT<br>MAGÍ'<br>|||16/02/1987|||0|0|
+|28|21 812 0<br>120103<br>1120010|00<br>59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||21.812,00|21.812,00|
+|||ZONA VERDA (P-10) - C. COMERÇ,<br>25 - U.A. 'BELLMUNT'<br>|||29/07/1990|||0|0|
+|29|39 168 9<br>120103<br>1120010|00<br>60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||39.168,96|39.168,96|
+|||PARC DEL BENET|||03/02/1989|||0|0|
+|30|47 449 4<br>120103<br>1120010|000<br>61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||47.449,40|47.449,40|
+|||ZONA VERDA (P-11) - C. COMERÇ,<br>17 - U.A. 'BELLMUNT'|||29/07/1990|||0|0|
+
+<!-- pàgina 6 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 6 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|31|120103<br>1120010|62|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||69.057,19|69.057,19|
+|||ZONA VERDA - PG DEL TER - PARC<br>DEL PASSEIG DEL TER<br>|||01/01/1958|||0|0|
+|32|53 735 3<br>120103<br>1120010|00<br>63|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||53.735,35|53.735,35|
+|||PARC DEL MERCAT DEL DILLUNS|||29/04/1960|||0|0|
+|33|24 347 2<br>120103<br>1120010|500<br>64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||24.347,25|24.347,25|
+|||ZONA VERDA (P-ZV1) - U.A. 'FONT<br>DE TARRÉS'<br>|||02/05/2007|||0|0|
+|34|13 176 8<br>120103<br>1120010|900<br>65|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||13.176,89|13.176,89|
+|||ZONA VERDA (P-ZV2) - U.A. 'FONT<br>DE TARRÉS'<br>|||02/05/2007|||0|0|
+|35|26 011 8<br>120103<br>1120010|00<br>66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||26.011,83|26.011,83|
+|||ZONA VERDA (P-ZV3) - U.A. 'FONT<br>DE TARRÉS'<br>|||02/05/2007|||0|0|
+|36|14 061 7<br>120103<br>1120010|800<br>67|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||14.061,78|14.061,78|
+|||ZONA VERDA (P-ZV4) - U.A. 'FONT<br>DE TARRÉS'<br>|||02/05/2007|||0|0|
+|37|79 527 2<br>120103<br>1120010|700<br>68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||79.527,27|79.527,27|
+|||ZONA VERDA (SUD EST) TURBINES<br>- U.A.3 'LES HORTES'<br>|||04/04/2000|||0|0|
+|38|325 484 6<br>120103<br>1120010|300<br>69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||325.484,63|325.484,63|
+|||ZONA VERDA (P-H) TURBINES -<br>U.A. 3 'LES HORTES'|||04/04/2000|||0|0|
+
+<!-- pàgina 7 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 7 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|39|186 999 470<br>120103<br>112001070|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||186.999,47|186.999,47|
+|||ESPAI LLIURE (P-4) - C. DE LA<br>GLEVA - 'LA COMELLA'<br>|||13/12/2001|||0|0|
+|40|31 484 740<br>120103<br>112001071|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||31.484,74|31.484,74|
+|||PARC URBÀ DE LA SALUT - CRTA.<br>DE RODA AMB AV. GARROTXA I C.<br>|||26/04/2000|||0|0|
+|41|44 464 600<br>120103<br>112001072|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||44.464,60|44.464,60|
+|||PARC URBÀ DE L'ARBORETUM<br>(CAPE)<br>|||10/12/1991|||0|0|
+|42|1 926 529 270<br>120103<br>112001073|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1.926.529,27|1.926.529,27|
+|||PARC URBÀ DE L'ARBORETUM (CAL<br>XIC)<br>|||10/12/1991|||0|0|
+|43|91 572 940<br>120103<br>112001346|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||91.572,94|91.572,94|
+|||ZONA VERDA PARCEL·LA "B" - C.<br>VILAMUNTÀ<br>|||10/02/2009|||0|0|
+|44|112 421 170<br>120103<br>112001347|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||112.421,17|112.421,17|
+|||ZONA VERDA PARCEL·LA "D" - C.<br>VILAMUNTÀ<br>|||10/02/2009|||0|0|
+|45|639 880<br>120103<br>112001541|0<br><br>PARC CEMENTIRI|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>01/01/2012|0 00<br>MANLLEU||639,88<br>0|639,88<br>0|
+
+<!-- pàgina 8 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 8 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|46|120103<br>1120015|79|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|MANLLEU||1,00|1,00|
+|||ZONA VERDA VOLTREGA|MANPJA||31/12/2012|||0|0|
+|47|1 0<br>120103<br>1120015|000<br>81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PASSEIG ESTACIÓ|MANPJA||31/12/2012|||0|0|
+|48|1 0<br>120103<br>1120015|000<br>87|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PASSEIG C. MIRALLES|MANPJA||31/12/2012|||0|0|
+|49|1 0<br>120103<br>1120015|000<br>88|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PASSEIG C. ROCA|MANPJA||31/12/2012|||0|0|
+|50|1 0<br>120103<br>1120015|000<br>89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||ZONA VERDA PG. ESTACIÓ I C.<br>RUSIÑOL<br>|MANPJA||31/12/2012|||0|0|
+|51|1 0<br>120103<br>1120015|000<br>90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||ZONA VERDA C. VOLTREGÀ<br>DAVANT ESCOLA CASALS GRÀCIA.<br>|MANPJA||31/12/2012|||0|0|
+|52|1 0<br>120103<br>1120015|000<br>91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||ZONA VERDA C. GARCIA ESTRADA|MANPJA||31/12/2012|||0|0|
+|53|1 0<br>120103<br>1120015|000<br>93<br>ZONA VERDA C. ALBERT DE BENET|00<br>MANPJA|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2012|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+
+<!-- pàgina 9 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 9 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|54|120103<br>1120027|96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||||0|0|
+|||PASSEIG AV. GARROTXA|||01/01/2017|||||0|0|
+|55|120103<br>1120028|89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||PARC ÀNGELA ROCA|||01/01/2017|||||0|0|
+|56|120103<br>1120028|90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||PARC DEL PUIG|||01/01/2017|||||0|0|
+|**TOTAL S**|**ubepígraf:**<br>|**I.1.A**<br>**PARCS I JARDINS**<br>|||C. Adq.:<br>**0**<br>||**7.376.632,80**<br>**436,19**<br>Dot.:<br>F.A.:<br>||V.B.C.:<br>V.C.|**2.386,03**<br>**7.379.018,83**||
+|57|90 831 6<br>120102<br>1120007|100<br>84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|5 632 55<br>0|MANLLEU|0 00|||113.116,17|90.831,61|
+|||AV. DE BELLMUNT|||01/01/1998|||||5.632,55|22.284,56|
+|58|411 984 2<br>120102<br>1120007|000<br>85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|536 25<br>0|MANLLEU|0 00|||415.868,71|411.984,20|
+|||AV. DE LA DIPUTACIÓ|||01/01/1998|||||536,25|3.884,51|
+|59|563 071 0<br>120102<br>1120007|900<br>86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|35 00<br>0|MANLLEU|0 00|||563.243,98|563.071,09|
+|||AV. DE LA GARROTXA|||01/01/1998|||||35,00|172,89|
+|60|835 565 6<br>120102<br>1120007|500<br>87<br>AV. DE LES HORTES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU|0 00|||835.565,65<br>0|835.565,65<br>0|
+|61|540 822 4<br>120102<br>1120007|200<br>88<br>AV. DELS PIRINEUS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 885 85<br>0<br>01/01/1998|MANLLEU|0 00|||566.613,24<br>2.885,85|540.822,42<br>25.790,82|
+
+<!-- pàgina 10 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 10 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|62|159 320 080<br>120102<br>11200078|0<br>9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|843 53<br>0|0 00<br>MANLLEU||188.064,50|159.320,08|
+|||AV. PUIGMAL<br>|||01/01/1998|||7.843,53|28.744,42|
+|63|957 830 130<br>120102<br>11200079|0<br>0|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 2 1 98<br>0|0 00<br>MANLLEU||970.723,92|957.830,13|
+|||AV. ROMA|||01/01/1998|||2.271,98|12.893,79|
+|64|1 000<br>120102<br>11200079|0<br>1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||BDA. D'EN BONET<br>|||01/01/1998|||0|0|
+|65|1 000<br>120102<br>11200079|0<br>2|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||BDA. DE LA  FIDELA<br>|||01/01/1998|||0|0|
+|66|196 824 700<br>120102<br>11200079|0<br>3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||196.824,70|196.824,70|
+|||BDA. DE L'HOSPITAL<br>|||01/01/1998|||0|0|
+|67|68 678 510<br>120102<br>11200079|0<br>4|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||68.678,51|68.678,51|
+|||C. D'ALBERT DE BENET|||01/01/1998|||0|0,00|
+|68|1 000<br>120102<br>11200079|0<br>5|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. ALP|||01/01/1998|||0|0|
+|69|179 076 800<br>120102<br>11200079<br>|0<br>6<br>C. D'ALTA CORTADA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||179.076,80<br>0|179.076,80<br>0|
+|70|9 541 000<br>120102<br>11200079|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||9.541,00|9.541,00|
+
+<!-- pàgina 11 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 11 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. AMISTAT<br>|||01/01/1998|||0|0|
+|71|2 619 3<br>120102<br>1120007|500<br>98<br>C. ANDREU COSTA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||2.619,35<br>0|2.619,35<br>0|
+|72|1 0<br>120102<br>1120007|000<br>99|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. ÀNGEL GUIMERÀ<br>|||01/01/1998|||0|0|
+|73|22 909 6<br>120102<br>1120008|400<br>00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||22.909,64|22.909,64|
+|||C. ANTONI BAIXERAS|||01/01/1998|||0|0|
+|74|167 1<br>120102<br>1120008|500<br>01|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||167,15|167,15|
+|||C. ANTONI FONT FORGAS|||14/05/1998|||0|0|
+|75|169 076 1<br>120102<br>1120008|500<br>02|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||169.076,15|169.076,15|
+|||C. D'ARNALD DE CORCÓ|||01/01/1998|||0|0|
+|76|22 331 6<br>120102<br>1120008|100<br>03<br>C. DE LA BAIXA CORTADA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||22.331,61<br>0|22.331,61<br>0|
+|77|26 002 6<br>120102<br>1120008|200<br>04<br>C. DE BARCELONA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||26.002,62<br>0|26.002,62<br>0|
+|78|472 357 5<br>120102<br>1120008|100<br>05<br>C. DE BELLFORT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|236 01<br>0<br>01/01/1998|0 00<br>MANLLEU||473.722,58<br>236,01|472.357,51<br>1.365,07|
+
+<!-- pàgina 12 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 12 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|79|120102<br>112000806<br>|C. DE BISAURA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||56.071,54<br>0|56.071,54<br>0|
+|80|1 000<br>120102<br>112000807|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DEL BISBE AGUILAR<br>|||01/01/1998|||0|0|
+|81|1 000<br>120102<br>112000808|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DEL BISBE MORGADES<br>|||01/01/1998|||0|0|
+|82|11 933 230<br>120102<br>112000809<br>|0<br><br>C. DE CABRERA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||11.933,23<br>0|11.933,23<br>0|
+|83|199 876 070<br>120102<br>112000810|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||199.876,07|199.876,07|
+|||C. CAL XIC<br>|||01/01/1998|||0|0|
+|84|72 292 560<br>120102<br>112000811|0<br><br>C. DE CAN LLANES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||72.292,56<br>0|72.292,56<br>0|
+|85|9 405 610<br>120102<br>112000812|0<br><br>C. CANIGÓ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||9.405,61<br>0|9.405,61<br>0|
+|86|1 000<br>120102<br>112000813<br>|0<br><br>C. DE CARLES REGÀS CAVALLERIA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|87|8 053 770<br>120102<br>112000814|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||8.053,77|8.053,77|
+
+<!-- pàgina 13 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 13 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. DE CASACUBERTA GALLIFA<br>|||01/01/1998|||0|0|
+|88|18 300 3<br>120102<br>1120008|400<br>15|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||18.300,34|18.300,34|
+|||C. CATALUNYA (ANTIC C.<br>CASANOVAS TONA)<br>|||01/01/1998|||0|0|
+|89|424 727 0<br>120102<br>1120008|000<br>16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||424.727,00|424.727,00|
+|||C. DE CASSERRES<br>|||01/01/1998|||0|0|
+|90|4 878 8<br>120102<br>1120008<br>|100<br>17<br>C. DE CASTELLOT<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||4.878,81<br>0|4.878,81<br>0|
+|91|157 752 2<br>120102<br>1120008|600<br>18|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||157.752,26|157.752,26|
+|||C. DE LA CAVALLERIA<br>|||01/01/1998|||0|0|
+|92|6 132 1<br>120102<br>1120008|300<br>19|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||6.132,13|6.132,13|
+|||C. DE CLAVELLES|||01/01/1998|||0|0|
+|93|48 313 5<br>120102<br>1120008|800<br>20<br>C. DE COLLSACABRA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||48.313,58<br>0|48.313,58<br>0|
+|94|18 148 2<br>120102<br>1120008|100<br>21<br>C. LA COMA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||18.148,21<br>0|18.148,21<br>0|
+|95|40 517 3<br>120102<br>1120008|500<br>22<br>C. COMERÇ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||40.517,35<br>0|40.517,35<br>0|
+
+<!-- pàgina 14 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 14 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|96|120102<br>112000823<br>|C. DEL COMTE<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU||1,00<br>0|1,00<br>0|
+|97|24 745 310<br>120102<br>112000824|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||24.745,31|24.745,31|
+|||C. DEL DOCTOR FLEMING<br>|||01/01/1998|||0|0|
+|98|39 879 020<br>120102<br>112000825|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||39.879,02|39.879,02|
+|||C. DE DOÑA BLANCA<br>|||01/01/1998<br>|||0|0,00|
+|99|6 444 450<br>120102<br>112000826|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|6 43<br>0|0 00<br>MANLLEU||6.477,99|6.444,45|
+|||C. EDUARD RIFÀ|||01/01/1998|||6,43|33,54|
+|100|817 358 790<br>120102<br>112000827|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||817.358,79|817.358,79|
+|||C. D'ENRIC DELARIS|||01/01/1998|||0|0|
+|101|45 613 520<br>120102<br>112000828|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||45.613,52|45.613,52|
+|||C. DE L'ERA D'EN CARBÓ|||01/01/1998|||0|0|
+|102|1 000<br>120102<br>112000829|0<br><br>C. DE L'ESPERANTO|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|103|488 580<br>120102<br>112000830<br>|0<br><br>C. DE L'ESQUIROL<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||488,58<br>0|488,58<br>0|
+|104|11 277 790<br>120102<br>112000831|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||11.277,79|11.277,79|
+
+<!-- pàgina 15 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 15 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. ESTATUT DE SAU<br>|||01/01/1998<br>|||0|0|
+|105|1 891 2<br>120102<br>1120008|900<br>32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|624 96<br>0|0 00<br>MANLLEU||6.250,69|1.891,29|
+|||C. D'ESTEVE ESPONA|||01/01/1998|||624,96|4.359,40|
+|106|106 361 6<br>120102<br>1120008|500<br>33|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||106.361,65|106.361,65|
+|||C. DE FEDANCI<br>|||01/01/1998|||0|0|
+|107|697 0<br>120102<br>1120008|000<br>34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||697,00|697,00|
+|||C. DE LA FONT|||01/01/1998|||0|0|
+|108|1 0<br>120102<br>1120008|000<br>35|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. FONTCUBERTA|||01/01/1998|||0|0|
+|109|1 0<br>120102<br>1120008|000<br>36|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. FRANCESC ABAYÀ GARRIGA|||01/01/1998|||0|0|
+|110|66 954 3<br>120102<br>1120008|400<br>37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|4 2 4<br>4<br>0|0 00<br>MANLLEU||90.220,58|66.954,34|
+|||C. FRANCESC PUGET|||01/01/1998|||4.274,74|23.266,24|
+|111|1 0<br>120102<br>1120008|000<br>38<br>C. FRESER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|112|10 255 8<br>120102<br>1120008|000<br>39<br>C. DE GARCIA ESTRADA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||10.255,80<br>0|10.255,80<br>0,00|
+
+<!-- pàgina 16 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 16 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|113|120102<br>112000840||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||6.052,04|6.052,04|
+|||C. DEL DIAMANT (ANTIC GENERAL<br>WEYLER)<br>|||01/01/1998|||0|0|
+|114|10 103 840<br>120102<br>112000841|0<br><br>C. DE GIRONA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||10.103,84<br>0|10.103,84<br>0|
+|115|1 000<br>120102<br>112000842|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE LA GLEVA|||01/01/1998|||0|0|
+|116|1 000<br>120102<br>112000843|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DEL GREMI DE TONIS<br>|||01/01/1998|||0|0|
+|117|21 721 770<br>120102<br>112000844|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||21.721,77|21.721,77|
+|||C. GUILLERIES<br>|||01/01/1998|||0|0|
+|118|1 000<br>120102<br>112000845|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. GURB|||01/01/1998|||0|0|
+|119|1 000<br>120102<br>112000846|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE L'HORTA D'EN FONT|||01/01/1998|||0|0|
+|120|1 000<br>120102<br>112000848|0<br><br>C. JOAN CODINA VIVET|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|121|13 613 360<br>120102<br>112000849|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||13.613,36|13.613,36|
+
+<!-- pàgina 17 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 17 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. JOAN MARAGALL<br>|||01/01/1998|||0|0|
+|122|1 0<br>120102<br>1120008<br>|000<br>50<br>C. JOAN VILAREGUT<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|123|1 0<br>120102<br>1120008|000<br>51<br>C. JOSEP LLADÓ QUINTANA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|124|6 493 8<br>120102<br>1120008<br>|000<br>52<br>C. DE JOSEP SERRA SIÓ<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||6.493,80<br>0|6.493,80<br>0|
+|125|1 901 9<br>120102<br>1120008|400<br>53<br>C. DE LLEIDA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1.901,94<br>0|1.901,94<br>0|
+|126|1 0<br>120102<br>1120008|000<br>54|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. LLEVANT|||01/01/1998|||0|0|
+|127|1 0<br>120102<br>1120008|000<br>55<br>C. DEL LLUÇANÈS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|128|6 413 6<br>120102<br>1120008|500<br>56<br>C. DE LLUÍS COLL|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||6.413,65<br>0|6.413,65<br>0|
+|129|6 376 0<br>120102<br>1120008|000<br>57<br>C. DE MADIROLES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||6.376,00<br>0|6.376,00<br>0|
+
+<!-- pàgina 18 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 18 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|130|120102<br>112000858<br>|C. DE MASIES DE RODA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||1,00<br>0|1,00<br>0|
+|131|149 000<br>120102<br>112000859<br>|0<br><br>C. DEL MERCAT<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||149,00<br>0|149,00<br>0|
+|132|10 103 840<br>120102<br>112000860|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||10.103,84|10.103,84|
+|||C. MIRALLES<br>|||01/01/1998|||0|0|
+|133|6 765 880<br>120102<br>112000861|0<br><br>C. MIRIANA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||6.765,88<br>0|6.765,88<br>0|
+|134|1 000<br>120102<br>112000862|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DEL MOLINOT|||01/01/1998|||0|0|
+|135|13 298 070<br>120102<br>112000863|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|5<br>0|0 00<br>MANLLEU||13.337,57|13.298,07|
+|||C. DEL MONTSENY|||01/01/1998|||7,57|39,50|
+|136|56 188 550<br>120102<br>112000864|0<br><br>C. DE MONTSERRAT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||56.188,55<br>0|56.188,55<br>0|
+|137|1 000<br>120102<br>112000865<br>|0<br><br>C. MOSSÈN AULET<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|138|1 000<br>120102<br>112000866|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+
+<!-- pàgina 19 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 19 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. DE MOSSÈN CINTO VERDAGUER<br>|||01/01/1998|||0|0|
+|139|1 0<br>120102<br>1120008<br>|000<br>67<br>C. DE MOSSÈN GUARDIET<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|140|1 0<br>120102<br>1120008|000<br>68<br>C. DEL NORD|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|141|15 457 6<br>120102<br>1120008|400<br>69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||15.457,64|15.457,64|
+|||C. DE NÚRIA|||01/01/1998|||0|0|
+|142|1 0<br>120102<br>1120008|000<br>70<br>C. D'ORÍS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|143|7 703 5<br>120102<br>1120008|700<br>71|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1<br>24 81<br>0|0 00<br>MANLLEU||17.249,18|7.703,57|
+|||C. D'OSONA|||01/01/1998|||1.724,81|9.545,61|
+|144|1 0<br>120102<br>1120008|000<br>72<br>C. DE LA PASSIÓ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|145|29 221 6<br>120102<br>1120008|000<br>73<br>C. DE LA PAU|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||29.221,60<br>0|29.221,60<br>0|
+|146|10 961 0<br>120102<br>1120008|800<br>74<br>C. PAU CABALLERIA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||10.961,08<br>0|10.961,08<br>0|
+
+<!-- pàgina 20 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 20 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|147|120102<br>11200087<br>|5<br>C. PEP VENTURA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||1,00<br>0|1,00<br>0|
+|148|23 728 200<br>120102<br>11200087|0<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||23.728,20|23.728,20|
+|||C. DE L'ASTRÒNOM PERICAS<br>|||01/01/1998|||0|0|
+|149|45 241 110<br>120102<br>11200087|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||45.241,11|45.241,11|
+|||C. DEL PINTOR GUÀRDIA<br>|||01/01/1998|||0|0|
+|150|1 110 470<br>120102<br>11200087|0<br>8<br>C. PLA DELS ESTUDIANTS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1.110,47<br>0|1.110,47<br>0|
+|151|13 102 110<br>120102<br>11200087|0<br>9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||13.102,11|13.102,11|
+|||C. DE POMPEU FABRA|||01/01/1998|||0|0|
+|152|18 665 950<br>120102<br>11200088|0<br>0<br>C. DE PONENT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||18.665,95<br>0|18.665,95<br>0|
+|153|962 435 480<br>120102<br>11200088|0<br>1<br>C. DEL PONT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||962.435,48<br>0|962.435,48<br>0|
+|154|1 000<br>120102<br>11200088<br>|0<br>2<br>C. DEL POQUÍ<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|155|1 000<br>120102<br>11200088|0<br>3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+
+<!-- pàgina 21 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 21 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. DE PUIG-AGUT<br>|||01/01/1998<br> <br>|||0|0|
+|156|22 310 540<br>120102<br>11200088|0<br>4|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 68<br>81<br>0|0 00<br>MANLLEU||29.468,27|22.310,54|
+|||C. DE PUIG GUARDIAL<br>|||01/01/1998|||2.687,81|7.157,73|
+|157|6 490 620<br>120102<br>11200088|0<br>5<br>C. DE PUIGPARDINES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||6.490,62<br>0|6.490,62<br>0|
+|158|1 000<br>120102<br>11200088|0<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DEL PUIGSACALM<br>|||01/01/1998|||0|0|
+|159|79 306 920<br>120102<br>11200088|0<br>7<br>C. D'EN RAIMON MAS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||79.306,92<br>0|79.306,92<br>0|
+|160|929 000<br>120102<br>11200088|0<br>8|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||929,00|929,00|
+|||C. DE RIPOLL|||01/01/1998|||0|0|
+|161|1 000<br>120102<br>11200088|0<br>9<br>C. DE ROCA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|162|1 000<br>120102<br>11200089|0<br>0<br>C. DE LA ROCA DEL PONT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|163|1 000<br>120102<br>11200089|0<br>1<br>C. DE ROCAPREVERA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+
+<!-- pàgina 22 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 22 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|164|120102<br>112000892<br>|C. DE ROSSELL<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||1,00<br>0|1,00<br>0|
+|165|13 893 040<br>120102<br>112000893<br>|0<br><br>C. DE RUPIT<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||13.893,04<br>0|13.893,04<br>0|
+|166|30 730 350<br>120102<br>112000894|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||30.730,35|30.730,35|
+|||C. D'EN SANTIAGO RUSIÑOL<br>|||01/01/1998|||0|0|
+|167|1 348 650<br>120102<br>112000895|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1.348,65|1.348,65|
+|||C. SALVADOR JUNCADELLA|||01/01/1998|||0|0|
+|168|1 000<br>120102<br>112000896|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE SANT ANTONI|||01/01/1998|||0|0|
+|169|1 000<br>120102<br>112000897|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE SANT DOMÈNEC|||01/01/1998|||0|0|
+|170|8 874 460<br>120102<br>112000898|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 941<br>6<br>0|0 00<br>MANLLEU||29.829,50|8.874,46|
+|||C. DE SANT FERRAN|||01/01/1998|||2.941,76|20.955,04|
+|171|61 716 630<br>120102<br>112000899<br>|0<br><br>C. DE SANT JAUME<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||61.716,63<br>0|61.716,63<br>0|
+|172|9 771 200<br>120102<br>112000900|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||9.771,20|9.771,20|
+
+<!-- pàgina 23 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 23 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. DE SANT JOAN<br>|||01/01/1998|||0|0|
+|173|234 557 870<br>120102<br>11200090<br>|0<br>1<br>C. DE SANT JORDI<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||234.557,87<br>0|234.557,87<br>0|
+|174|7 755 330<br>120102<br>11200090|0<br>2<br>C. DE SANT JOSEP|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||7.755,33<br>0|7.755,33<br>0|
+|175|4 373 040<br>120102<br>11200090|0<br>3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||4.373,04|4.373,04|
+|||C. SANT MARTÍ|||01/01/1998|||0|0|
+|176|1 000<br>120102<br>11200090|0<br>4|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE SANT MIQUEL DE LA<br>GUÀRDIA<br>|||01/01/1998<br><br>|||0|0|
+|177|7 703 570<br>120102<br>11200090|0<br>5|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1<br>24 81<br>0|0 00<br>MANLLEU||17.249,18|7.703,57|
+|||C. DE SANT PERE|||01/01/1998|||1.724,81|9.545,61|
+|178|1 000<br>120102<br>11200090|0<br>6<br>C. DE SANTA MARIA DE CORCÓ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|179|18 917 300<br>120102<br>11200090|0<br>7<br>C. DEL SERRALLO|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||18.917,30<br>0|18.917,30<br>0|
+|180|1 000<br>120102<br>11200090|0<br>8<br>C. DEL SERRAT DEL MUNT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+
+<!-- pàgina 24 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 24 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|181|120102<br>11200090<br>|9<br>C. SERRAT DE LES ESQUITLLERES<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||1,00<br>0|1,00<br>0|
+|182|449 920<br>120102<br>11200091|0<br>0|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||449,92|449,92|
+|||C. DE SESCORTS<br>|||01/01/1998|||0|0|
+|183|1 000<br>120102<br>11200091|0<br>1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. SOCIETAT EL PROGRÉS<br>|||01/01/1998<br>|||0|0|
+|184|104 577 230<br>120102<br>11200091|0<br>2|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 193 94<br>0|0 00<br>MANLLEU||115.359,21|104.577,23|
+|||C. DE SOGORB|||01/01/1998|||2.193,94|10.781,98|
+|185|1 000<br>120102<br>11200091|0<br>3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. TARAFA|||01/01/1998|||0|0|
+|186|1 000<br>120102<br>11200091|0<br>4|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE TARRAGONA|||01/01/1998|||0|0|
+|187|1 000<br>120102<br>11200091|0<br>5<br>C. DE TAVERTET|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|188|15 862 880<br>120102<br>11200091|0<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|26 62<br>0|0 00<br>MANLLEU||16.002,48|15.862,88|
+|||C. DEL TER<br>|||01/01/1998|||26,62|139,60|
+|189|2 842 780<br>120102<br>11200091|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||2.842,78|2.842,78|
+
+<!-- pàgina 25 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 25 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C. TORELLÓ<br>|||01/01/1998|||0|0|
+|190|13 293 1<br>120102<br>1120009<br>|800<br>18<br>C. TORRENT DE LA BORINA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||13.293,18<br>0|13.293,18<br>0|
+|191|28 612 2<br>120102<br>1120009|800<br>19|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||28.612,28|28.612,28|
+|||C. DE TORRENT I GARRIGA|||01/01/1998|||0|0|
+|192|23 429 8<br>120102<br>1120009|000<br>20<br>C. TORRENT MAGÍ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||23.429,80<br>0|23.429,80<br>0|
+|193|1 0<br>120102<br>1120009|000<br>21|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE TRAS LO MUR|||01/01/1998|||0|0|
+|194|1 0<br>120102<br>1120009|000<br>22|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE TREMP|||01/01/1998|||0|0|
+|195|1 0<br>120102<br>1120009|000<br>23<br>C. D'UMBERT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|196|1 0<br>120102<br>1120009|000<br>24|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE LA VALL DEL GES|||01/01/1998|||0|0|
+|197|41 863 0<br>120102<br>1120009|900<br>25<br>C. DEL SERPENT (ANTIC VAZQUEZ<br>DE MELLA)|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||41.863,09<br>0|41.863,09<br>0|
+
+<!-- pàgina 26 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 26 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|198|120102<br>11200092<br>|6<br>C. DEL VENDRELL<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||1,00<br>0|1,00<br>0|
+|199|1 000<br>120102<br>11200092|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||C. DE LA VERGE DEL PILAR<br>|||01/01/1998|||0|0|
+|200|27 279 710<br>120102<br>11200092|0<br>8|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||27.279,71|27.279,71|
+|||C. DE VILA-SETRÚ<br>|||01/01/1998<br>|||0|0|
+|201|5 695 737 010<br>120102<br>11200092|0<br>9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 219 92<br>0|0 00<br>MANLLEU||5.708.684,63|5.695.737,01|
+|||C. DE VILAMIROSA|||01/01/1998|||2.219,92|12.947,62|
+|202|107 590 180<br>120102<br>11200093|0<br>0|00|INSPECCIÓ FÍSICA O<br>INVENTARI|359 19<br>0|0 00<br>MANLLEU||109.533,82|107.590,18|
+|||C. VILAMONTÀ|||01/01/1998|||359,19|1.943,64|
+|203|19 046 830<br>120102<br>11200093|0<br>1<br>C. DE VOLTREGÀ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||19.046,83<br>0|19.046,83<br>0|
+|204|1 000<br>120102<br>11200093|0<br>2<br>CAMÍ BUXÓ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|205|911 790 170<br>120102<br>11200093<br>|0<br>3<br>CTRA. D'OLOT<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998<br>|0 00<br>MANLLEU<br>||911.790,17<br>0|911.790,17<br>0|
+|206|190 690 630<br>120102<br>11200093|0<br>4|00|INSPECCIÓ FÍSICA O<br>INVENTARI|359 19<br>0|0 00<br>MANLLEU||192.634,27|190.690,63|
+
+<!-- pàgina 27 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 27 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CTRA. DE RODA<br>|||01/01/1998|||359,19|1.943,64|
+|207|1 0<br>120102<br>1120009|000<br>35|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PG. DEL CINGLE<br>|||01/01/1998|||0|0|
+|208|5 697 7<br>120102<br>1120009<br>|200<br>36<br>PG. DEL DOCTOR JOAN OLIVERAS<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||5.697,72<br>0|5.697,72<br>0|
+|209|25 125 4<br>120102<br>1120009|300<br>37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||25.125,43|25.125,43|
+|||PG. DEL PUIG<br>|||01/01/1998|||0|0|
+|210|175 420 4<br>120102<br>1120009|000<br>38|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||175.420,40|175.420,40|
+|||AV. DE L'ESTACIÓ (COSTAT DRET<br>EDIFICI RENFE)<br>|||01/01/1998|||0|0|
+|211|181 937 1<br>120102<br>1120009|00<br>39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||181.937,13|181.937,13|
+|||PG. D'EN MARTÍ PUJOL|||01/01/1998|||0|0|
+|212|438 921 8<br>120102<br>1120009|100<br>40|00|INSPECCIÓ FÍSICA O<br>INVENTARI|5 59<br>01<br>0|0 00<br>MANLLEU||452.416,64|438.921,81|
+|||PG. DE SANT JOAN|||01/01/1998|||5.597,01|13.494,83|
+|213|663 440 7<br>120102<br>1120009|500<br>41|00|INSPECCIÓ FÍSICA O<br>INVENTARI|29 544 36<br>0|0 00<br>MANLLEU||852.008,43|663.440,75|
+|||PG. DEL TER|||01/01/1998|||29.544,36|188.567,68|
+|214|1 0<br>120102<br>1120009|000<br>44<br>PTGE. DE L'ESQUIROL|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+
+<!-- pàgina 28 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 28 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|215|120102<br>1120009<br>|46<br>PL. PLA DELS ÀLBERS<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|MANLLEU<br>||266.376,83<br>0|266.376,83<br>0|
+|216|1 0<br>120102<br>1120009|000<br>47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PL. CRIST REI<br>|||01/01/1998|||0|0|
+|217|25 244 0<br>120102<br>1120009|00<br>48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||25.244,06|25.244,06|
+|||PL. DALT VILA<br>|||01/01/1998<br>|||0|0|
+|218|1 901 781 9<br>120102<br>1120009|00<br>50|00|INSPECCIÓ FÍSICA O<br>INVENTARI|43 66<br>0|0 00<br>MANLLEU||1.902.104,43|1.901.781,91|
+|||PL. DE FRA. BERNADÍ|||01/01/1998|||43,66|322,52|
+|219|61 5<br>120102<br>1120009|200<br>51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|12 63<br>0|0 00<br>MANLLEU||127,34|61,52|
+|||PL. GRÀCIA<br>|||01/01/1998|||12,63|65,82|
+|220|1 0<br>120102<br>1120009|000<br>52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PL. DE GRAU|||01/01/1998|||0|0|
+|221|1 0<br>120102<br>1120009|000<br>53<br>PL. D'EN LLUÍS POU I SOLÀ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|222|1 0<br>120102<br>1120009<br>|000<br>55<br>PL. DE LA QUINTANA<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU<br>||1,00<br>0|1,00<br>0|
+|223|625 976 8<br>120102<br>1120009|00<br>56|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||625.976,80|625.976,80|
+
+<!-- pàgina 29 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 29 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PL. SANT ANTONI DE PÀDUA<br>|||01/01/1998|||0|0|
+|224|1 0<br>120102<br>1120009|000<br>57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PL. SANT HIGINI<br>|||01/01/1998|||0|0|
+|225|1 0<br>120102<br>1120009|000<br>58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PL. DE SANT JORDI|||01/01/1998|||0|0|
+|226|14 218 9<br>120102<br>1120009|300<br>59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||14.218,93|14.218,93|
+|||PL. DE LA SARDANA|||01/01/1998|||0|0|
+|227|1 0<br>120102<br>1120009|000<br>60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PL. DE TRIAS|||01/01/1998|||0|0|
+|228|1 0<br>120102<br>1120009|000<br>61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PTGE. D'ÀNGELA ROCA|||01/01/1998|||0|0|
+|229|1 0<br>120102<br>1120009|000<br>64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||PTGE. MESTRE JAUME ANDREU<br>ROVIRA<br>|||01/01/1998|||0|0|
+|230|5 203 6<br>120102<br>1120009|600<br>66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||5.203,66|5.203,66|
+|||PTGE. DELS OMS|||01/01/1998|||0|0|
+|231|1 0<br>120102<br>1120009|000<br>67<br>PTGE. DEL SERRAT DEL MUNT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+
+<!-- pàgina 30 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 30 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|232|120102<br>1120009|69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||11.839,80|11.839,80|
+|||RDA. DE  MATAGALLS<br>|||01/01/1998|||0|0|
+|233|1 0<br>120102<br>1120009|000<br>70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||CAMÍ DEL VICENÇ|||01/01/1998|||0|0|
+|234|62 422 7<br>120102<br>1120009|300<br>71<br>VIA AUSETÀNIA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998<br> <br>|0 00<br>MANLLEU||62.422,73<br>0|62.422,73<br>0|
+|235|172 621 7<br>120102<br>1120009|600<br>72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 95<br>59<br>0|0 00<br>MANLLEU||181.991,45|172.621,76|
+|||C. FONT DE TARRÉS|||01/01/1998|||1.957,59|9.369,69|
+|236|1 0<br>120102<br>1120009|000<br>74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||VIALITAT CAN SANGLAS|||08/03/1999|||0|0|
+|237|1 0<br>120102<br>1120009|000<br>79<br>VIALITAT LES HORTES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>04/04/2000|0 00<br>MANLLEU||1,00<br>0|1,00<br>0|
+|238|996 906 9<br>120102<br>1120009|000<br>84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||996.906,90|996.906,90|
+|||VIALITAT LA COMELLA (DAVANT LA<br>PIARA)<br>|||13/12/2001|||0|0|
+|239|2 167 6<br>120102<br>1120009|400<br>86<br>C. DE LA INDÚSTRIA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/1998|0 00<br>MANLLEU||2.167,64<br>0|2.167,64<br>0|
+|240|2 960 1<br>120102<br>1120010|000<br>43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||2.960,10|2.960,10|
+
+<!-- pàgina 31 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 31 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PL. LLEVANT|||15/01/1993|||0|0|
+|241|120102<br>1120027|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||C. DE LA TEULERIA|||01/01/2017|||0|0|
+|242|120102<br>1120027|69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PL. DE LA FLAMA DEL CANIGÓ|||01/01/2017|||0|0|
+|243|120102<br>1120027|70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PL. DE L'ESGLÉSIA DE GRÀCIA|||01/01/2017|||0|0|
+|244|120102<br>1120027|72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PL. DE NOSTRE SRA. DE GRÀCIA|||01/01/2017|||0|0|
+|245|120102<br>1120027|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PL. DEL MERCAT|||01/01/2017|||0|0|
+|246|120102<br>1120027|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PLACETA PRUIT|||01/01/2017|||0|0|
+|247|120102<br>1120028|84<br>PTGE. DEL VENDRELL|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU||0<br>0|0<br>0|
+|248|81 9<br>120102<br>1120028|000<br>85<br>PG. DE L'ESTACIÓ|00|INSPECCIÓ FÍSICA O<br>INVENTARI|19 25<br>0<br>01/01/2017|0 00<br>MANLLEU||192,50<br>19,25|81,90<br>110,60|
+
+<!-- pàgina 32 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+Inclòs en ordre del dia 23/4/2026 
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**|**-1120 - A**<br>NIF: P08111|**juntament de Manlle**<br>00G|**u**|||||Pàg.<br>Data obtenc|12<br>32<br>14/04/2026<br>ió<br>xpeen|:17<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRETS**|**I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||||||
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.B**<br>**PLACES I VIALS URBANS**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|249|120102<br>1120028|91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|||0|0|
+|||PL. SANGLAS ALSINA|||01/01/2017||||0|0|
+|250|120102<br>1120028|92|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00||0|0|
+|||PARC D' ÀNGELA ROCA (CARRERS<br>QUE ENVOLTEN EL PARC)|||01/01/2017||||0|0|
+|251|120102<br>1120033|47<br>VIALITAT INTERNA CAN BROCATO|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>31/12/2019||0 00<br>||0<br>0|0<br>0|
+|252|120102<br>1120037|13|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00||382.600,86|0|
+|||TREBALLS AV. PIRINEUS SUD-FASE<br>I|||07/03/2025||||0|382.600,86|
+|**TOTAL S**|**ubepígraf:**<br>|**I.1.B**<br>**PLACES I VIALS URBANS**<br>|||C. Adq.:<br>**0**||**21.494.410,16**<br>**75.767,42**<br>Dot.:<br>F.A.:<br>|V.B.C.:<br>V.C.|**792.327,21**<br>**22.286.737,37**||
+|253|30 448 7<br>120104<br>1120014|900<br>24|00|COMPRA|29.981,31|MANLLEU|0 00||30.448,79|30.448,79|
+|||CAMÍ 20 - CAMÍ DE PALAU<br>|||31/12/2010<br>||||0|0|
+|254|581 7<br>120104<br>1120015|400<br>30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|32 86<br>0|MANLLEU|0 00||614,60|581,74|
+|||CAMÍ 14 - CAMÍ MASNOU|||01/01/2012||||32,86|32,86|
+|255|120104<br>1120028|56|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00||0|0|
+|||CAMÍ 1 - CAMÍ DE LA MORETA|||01/01/2017||||0|0|
+|256|120104<br>1120028|57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00||0|0|
+
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>**
+
+<!-- pàgina 33 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 33 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.1.C**<br>**VIALS NO URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CAMI 2|||01/01/2017|||0|0|
+|257|120104<br>1120028|58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 3 - CAMÍ DE LA GLEVA PER LA<br>VORA DEL TER|||01/01/2017|||0|0|
+|258|120104<br>1120028|59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 4|||01/01/2017|||0|0|
+|259|120104<br>1120028|60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 5 - CAMÍ DEL POQUÍ|||01/01/2017|||0|0|
+|260|120104<br>1120028|61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 6|||01/01/2017|||0|0|
+|261|120104<br>1120028|62|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 7|||01/01/2017|||0|0|
+|262|120104<br>1120028|63|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 8|||01/01/2017|||0|0|
+|263|33 807 7<br>120104<br>1120028|100<br>64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|316 50<br>0|0 00<br>MANLLEU||109.747,61|33.807,71|
+|||CAMÍ 9 - CAMÍ DE LOURDES|||01/01/2017|||7.316,50|75.939,90|
+|264|120104<br>1120028|65<br>CAMÍ 10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU||0<br>0|0<br>0|
+
+<!-- pàgina 34 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 34 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DR**|**ETS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|265|120104<br>1120028|66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||0|0|
+|||CAMÍ 11|||01/01/2017|||0|0|
+|266|120104<br>1120028|67|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 12|||01/01/2017|||0|0|
+|267|120104<br>1120028|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 13|||01/01/2017|||0|0|
+|268|120104<br>1120028|70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 15|||01/01/2017|||0|0|
+|269|120104<br>1120028|71|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 16 - CAMÍ DE LA CASA DE<br>L'HORA|||01/01/2017|||0|0|
+|270|120104<br>1120028|72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 17|||01/01/2017|||0|0|
+|271|120104<br>1120028|73|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 18|||01/01/2017|||0|0|
+|272|120104<br>1120028|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||CAMÍ 19|||01/01/2017|||0|0|
+|273|120104<br>1120028|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+
+<!-- pàgina 35 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia<br>23/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 35 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||||
+||**SUBEPÍGRAF:**|**I.1.C**<br>**VIALS NO URBANS**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||CAMÍ 21|||01/01/2017|||||0|0|
+|274|120104<br>1120028|76|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 22|||01/01/2017|||||0|0|
+|275|120104<br>1120028|77|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 23 - CAMÍ DE PUIGRODON AL<br>MAS ESTRADA|||01/01/2017|||||0|0|
+|276|120104<br>1120028|78|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 24 - CAMÍ DE MALARS|||01/01/2017|||||0|0|
+|277|120104<br>1120028|79|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 25|||01/01/2017|||||0|0|
+|278|120104<br>1120028|80|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 26|||01/01/2017|||||0|0|
+|279|120104<br>1120028|81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||CAMÍ 27|||01/01/2017|||||0|0|
+|280|8 644 8<br>120104<br>1120032|200<br>42|00|EXPROPIACIÓ|1 962 58<br>3.836,46|MANLLEU|0 00|||33.275,44|8.644,82|
+|||CAMÍ - VIAL PÚBLIC PASSATGE LA<br>DEVESA|||22/02/2019|||||1.962,58|24.630,62|
+|**TOTAL S**|**ubepígraf:**|**I.1.C**<br>**VIALS NO URBANS**|||C. Adq.:<br>**33.817,77**||**73.483,06**<br>**9.311,94**<br>Dot.:<br>F.A.:||V.B.C.:<br>V.C.|**100.603,38**<br>**174.086,44**||
+
+<!-- pàgina 36 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**<br>**LLIBRE**|**-1120 -**<br>**A**<br><br>NIF: P08111|**Ajuntament de Manlleu**<br>**LLIBRE A : BÉNS, DRETS I OBLIGA**<br>00G|**CIONS DE L'ENS LOC**|**AL**||||Pàg.<br>Data obtenci|36<br>14/04/2026<br>ó<br>xpeen|12:17<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|281|120101<br>112001|00<br>233<br>HORTS CAN RAMISA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>13/12/2001|MANLLEU||||201.563,18<br>0|0<br>201.563,18|
+|282|120101<br>112001|00<br>240|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|MANLLEU|0 00|||19.461,84|0|
+|||HORTS SOCIALS DE LA COMA<br>||15/01/1993<br>|||||0|19.461,84|
+|283|7 293 3<br>120105<br>112001|500<br>00<br>253|INSPECCIÓ FÍSICA O<br>INVENTARI|08 20<br>0|MANLLEU|0 00|||8.002,55|7.293,35|
+|||EDIALT<br>RENTANTS PÚBLICS - CANAL<br>INDUSTRIAL<br>||23/11/1926<br>|||||708,20|709,20|
+|284|2 655 933<br>120105<br>112001|700<br>00<br>257|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|62 441 1<br>0|MANLLEU|0 00|||2.994.206,72|2.655.933,27|
+|||ANTIC CANAL INDUSTRIAL DEL TER<br>||08/03/1999<br>|||||62.441,17|338.273,45|
+|285|131 783 8<br>120105<br>112001|400<br>00<br>519|ALTA PER OBRA EN<br>CURS|9 385 64<br>141.169,48||0 00|||141.169,48|131.783,84|
+|||RAMPA DE PEIXOS||31/12/2011|||||9.385,64|9.385,64|
+|286|120101<br>112002|00<br>919|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||HORTS CAN SANGLAS||01/01/2017|||||0|0|
+|287|120101<br>112002|00<br>920|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0 00|||0|0|
+|||HORTS PLATJA DEL DOLCET||01/01/2017|||||0|0|
+|**TOTAL S**|**ubepígraf:**|**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**||C. Adq.:<br>**141.169,48**||**2.795.010,46**<br>**72.535,01**<br>Dot.:<br>F.A.:||V.B.C.:<br>V.C.|**569.393,31**<br>**3.364.403,77**||
+
+<!-- pàgina 37 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+||||||||Pàg.<br>Data obten|12:1<br>37<br>14/04/2026<br>ció|7|
+|---|---|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS, DRET**|**S I OBLIGACIONS DE L'ENS L**|**OCAL**||||||
+|**EPÍGRAF:**|**I.1**|**ÚS PÚBLIC**||||||||
+|**SUBEPÍGRAF:**|**I.1.D**|**ALTRES BÉNS D'ÚS PÚBLIC**||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCRI**|**PCIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**||**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**I.1**|**ÚS PÚBLIC**||C. Adq.:<br>**174.987,**|**25**|Dot.:|**158.050,56**<br>V.B.C.:|**33.204.246,41**||
+|||||||F.A.:|**31.739.536,48**<br>V.C.|**1.464.709,93**||
+
+<!-- pàgina 38 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 38 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|28 746 2<br>110103<br>1120010|800<br>30|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|12 00<br>0|0 00<br>MANLLEU||28.890,42|28.746,28|
+|||PARC INFANTIL - PARC C.TORRENT<br>DE LA BORINA, 72<br>|||25/02/1983<br>|||12,00|144,14|
+|2|1 099 477 6<br>110103<br>1120011|700<br>85|00|COMPRA|90 303 50<br>467.731,78|0 00<br>MANLLEU||3.176.848,28|1.099.477,67|
+|||CAMP DE FUTBOL - PG. DEL TER, 51|EDIFUT||21/11/1983|||90.303,50|2.077.370,61|
+|3|571 832 8<br>110101<br>1120011|200<br>86|00|COMPRA|20 160 10<br>489.609,60|0 00<br>MANLLEU||1.055.662,05|571.832,82|
+|||CASA CONSISTORIAL - PL. FRA<br>BERNADÍ, 6<br>|EDIAJU||21/11/1983<br>|||20.160,10|483.829,23|
+|4|669 659 6<br>110101<br>1120011|900<br>87|00|COMPRA|42 252 35<br>330.604,16|0 00<br>MANLLEU||2.143.074,35|669.659,69|
+|||CASA CULTURA 'CAN PUGET' - PL.<br>DALT VILA, 3 (SI-DRAL/CAN<br>|EDIPUG||11/12/1981<br>|||42.252,35|1.473.414,66|
+|5|17 906 9<br>110101<br>1120011|100<br>89|00|COMPRA|1 509 83<br>6.258,57|0 00<br>MANLLEU||76.267,85|17.906,91|
+|||BENESTAR SOCIAL/JUTJAT DE PAU<br>- C. ENRIC DELARIS, 7-9<br>|EDIOPE||13/12/1984<br><br>|||1.509,83|58.360,94|
+|6|2 873 652 6<br>110101<br>1120011|100<br>90|00|COMPRA|9<br>910 83<br>0|0 00<br>MANLLEU||4.908.021,74|2.873.652,61|
+|||PAVELLÓ ESPORTIU MUNICIPAL -<br>PG. DEL TER, 57<br>|EDIPAV||23/12/1982<br>|||97.910,83|2.034.369,13|
+|7|257 587 3<br>110103<br>1120011|900<br>93|00|COMPRA|3 025 62<br>400.929,35|0 00<br>MANLLEU||491.742,98|257.587,39|
+|||PISTES<br>ATLETISME/AEROMODELISME/SKAT<br>|ALINES||23/12/1982<br>|||3.025,62|234.155,59|
+|8|3 612 157 2<br>110101<br>1120011|000<br>94|00|COMPRA|143 291 26<br>934.321,81|0 00<br>MANLLEU||8.313.009,91|3.612.157,20|
+|||PISCINES MUNICIPALS - CTRA. DE<br>RODA, 1|EDIPIS||24/03/1966|||143.291,26|4.700.852,71|
+|9|100101<br>1120011|95|00|COMPRA|1,00|0 00<br>MANLLEU||2.001,00|0|
+
+<!-- pàgina 39 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 39 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TERRENY (PISTES PETANCA) - C.<br>TORRENT I GARRIGA|||01/01/1998|||0|2.001,00|
+|10|100101<br>1120011|96|00|COMPRA|9.465,94|0 00<br>MANLLEU||135.659,04|0|
+|||TERRENY DE L'ESTACIÓ<br>DEPURADORA AIGÜES|||27/07/1972|||0|135.659,04|
+|11|100101<br>1120011|97|00|COMPRA|144.479,21|0 00<br>MANLLEU||144.479,21|0|
+|||TERRENY DEL DIPÒSIT<br>AIGUA/AMPLIACIÓ CAL CODONY -|||28/04/1970|||0|144.479,21|
+|12|100101<br>1120011|98|00|COMPRA|135.225,45|0 00<br>MANLLEU||595.240,76|0|
+|||TERRENY DEL DIPÒSIT<br>AIGUA/AMPLIACIÓ CAN TITELLA -<br>|||28/11/1980|||0|595.240,76|
+|13|174 2<br>100101<br>1120012|800<br>00|00|COMPRA|133.583,35|0 00<br>MANLLEU||134.701,59|174,28|
+|||TERRENY FUTUR CEMENTIRI NOU -<br>MAS NIUBÓ<br>|CEMENT||11/12/1995<br>|||0|134.527,31|
+|14|336 433 1<br>110101<br>1120012|400<br>01|00|COMPRA|08 41<br>329.135,83|0 00<br>MANLLEU||364.580,06|336.433,14|
+|||LAB. ESPAI COWORKING - C.<br>TARAFA, 11<br>|EDIBLA||08/06/1972<br>|||708,41|28.146,92|
+|15|1 096 113 5<br>110101<br>1120012|500<br>02|00|COMPRA|33 192 25<br>1.083.789,71|0 00<br>MANLLEU||1.672.012,63|1.096.113,55|
+|||COL.LEGI POMPEU FABRA - CRTA.<br>RODA, 23<br>|EDIPOM||13/11/1978|||33.192,25|575.899,08|
+|16|182 005 0<br>110101<br>1120012|500<br>03|00|COMPRA|182.005,05|0 00<br>MANLLEU||182.005,05|182.005,05|
+|||LLAR DEL PENSIONISTA -<br>C.MOSSÈN GUARDIET, 1|EDIASV||03/10/1972|||0|0|
+|17|110102<br>1120012|04|00|COMPRA|10,52|0 00<br>MANLLEU||10,52|0|
+|||CEMENTIRI - C. TER, 47 (1/3 DEL<br>TÍTOL)|CEMENT||26/04/1895|||0|10,52|
+
+<!-- pàgina 40 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 40 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|18|110101<br>112001221||00|EXPROPIACIÓ|1.308.194,42|MANLLEU||1.588.589,09|698.362,29|
+|||MAGATZEM BRIGADA I<br>EQUIPAMENTS - PG. DEL TER 9-29<br>|EDIBRI||12/11/2001<br>|||31.643,87|890.226,80|
+|19|715 324 450<br>110101<br>112001226|0<br>|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|34 866 20<br>0|0 00<br>MANLLEU||1.768.351,62|715.324,45|
+|||ESCOLA BRESSOL COLORS - C.<br>TER, 52-54<br>|EDICOL||14/05/1998<br><br>|||34.866,20|1.053.027,17|
+|20|145 074 960<br>110101<br>112001228|0<br>|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|16<br>1 80<br>0|0 00<br>MANLLEU||840.134,50|145.074,96|
+|||DEIXALLERIA MUNICIPAL - C.<br>EDUARD RIFÀ NÚM. 74-76<br>|EDIDEI||10/12/1991<br>|||16.771,80|695.059,54|
+|21|2 405 549 340<br>110101<br>112001230|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|143 625 15<br>0|0 00<br>MANLLEU||7.230.319,32|2.405.549,34|
+|||MERCAT MUNICIPAL - C. PINTOR<br>GUARDIA, 10|EDIMER||15/02/1988|||143.625,15|4.824.769,98|
+|22|110103<br>112001236||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||5.469,21|0|
+|||PARC INFANTIL - PARC<br>CASSERRES<br>|||26/04/2000<br>|||0|5.469,21|
+|23|1 228 592 900<br>110101<br>112001254|0<br>|00|PERMUTA PURA|25 232 45<br>0|0 00<br>MANLLEU||2.121.366,24|1.228.592,90|
+|||COL·LEGI PUIG AGUT - C.<br>BELLFORT, 12<br>|EDIPUI||28/04/1970<br> <br>|||25.232,45|892.773,34|
+|24|57 169 730<br>110101<br>112001344|0<br>|00|EXPROPIACIÓ|3 24<br>68<br>60.101,21|0 00<br>MANLLEU||164.768,24|57.169,73|
+|||EDIFICI "EL CORO" - C. TORRENT<br>MAGÍ, 108|EDIALT||08/07/2004|||3.247,68|107.598,51|
+
+<!-- pàgina 41 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 41 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|25|110101<br>1120014|20|00|EXPROPIACIÓ|38.680,35|MANLLEU||982.190,46|246.431,35|
+|||MAGATZEM I ZONA<br>D'EQUIPAMENTS  (NAUS MATARÓ) -<br>|EDIBRI||24/09/2010<br>|||19.375,47|735.759,11|
+|26|1 335 5<br>110103<br>1120014|00<br>21|00|COMPRA|85 06<br>2.552,00|0 00<br>MANLLEU||2.552,00|1.335,56|
+|||PISTA POLIESPORTIVA PUIG AGUT<br>- C. BELLFORT, 12<br>|ALINES||20/04/2010<br>|||85,06|1.216,44|
+|27|30 241 0<br>110103<br>1120014|00<br>22|00|COMPRA|1 964 11<br>52.277,03|0 00<br>MANLLEU||58.923,97|30.241,09|
+|||PISTA POLIESPORTIVA - C.<br>VILAMONTÀ, 46|ALINES||30/07/2010|||1.964,11|28.682,88|
+|28|110103<br>1120014|94|00|COMPRA|7.759,68|0 00<br>MANLLEU||8.927,88|0|
+|||PARC INFANTIL - PARC PL. PLA<br>DELS ÀLBERS<br>|MANPJA||12/04/2011<br>|||0|8.927,88|
+|29|0 5<br>110103<br>1120015|800<br>78|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0 02<br>0|0 00<br>MANLLEU||1,00|0,58|
+|||PARC INFANTIL - PARC ANGELA<br>ROCA<br>|MANPJA||31/12/2012<br>|||0,02|0,42|
+|30|264 0<br>110105<br>1120020|00<br>82|00|COMPRA|29 33<br>439,95|0 00<br>MANLLEU||439,95|264,05|
+|||CASETA METÀL·LICA INFINITY -<br>CAMP DE FUTBOL (BAR)|FUTBOL||31/12/2016|||29,33|175,90|
+|31|100101<br>1120020|90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||598.800,00|0|
+|||TERRENY TEATRE CENTRE  - C.<br>DEL PONT, 9<br>|||12/12/2016<br>|||0|598.800,00|
+|32|399 326 7<br>110101<br>1120020|00<br>91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|96 318 69<br>0|0 00||4.815.936,28|399.326,76|
+|||TEATRE CENTRE (EDIFICI) - C. DEL<br>PONT, 9|||12/12/2016|||96.318,69|4.416.609,52|
+
+<!-- pàgina 42 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 42 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|33|110103<br>1120021|03|00|COMPRA|6.043,95|||81.982,99|11.946,10|
+|||PARC INFANTIL - PASSEIG DEL TER|||10/05/2017<br>|||2.732,70|70.036,89|
+|34|1 371 1<br>110103<br>1120027|300<br>34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|855 32<br>0|0 00<br>MANLLEU||25.678,85|1.371,13|
+|||ROCODROM CAN TIBA-LI - PG. DEL<br>TER, 21|||01/01/2017|||855,32|24.307,72|
+|35|110103<br>1120028|96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL CAN PUJADAS -<br>CTRA. DE RODA, 14|||01/01/2017|||0|0|
+|36|110103<br>1120028|98|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL BELLMUNT - C.<br>COMERÇ, 17|||01/01/2017|||0|0|
+|37|110103<br>1120028|99|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL DEL BENET - C.<br>GIRONA, 124|||01/01/2017|||0|0|
+|38|110103<br>1120029|00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL VILAMIROSA - C.<br>VILAMIROSA, 124|||01/01/2017|||0|0|
+|39|110103<br>1120029|01|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL - PARC PL.<br>LLEVANT|||01/01/2017|||0|0|
+|40|110103<br>1120029|02<br>PARC INFANTIL - PARC DEL PUIG|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU||0<br>0|0<br>0|
+
+<!-- pàgina 43 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 43 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|41|110103<br>1120029|03|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||0|0|
+|||PARC INFANTIL DE L'ERM - C.<br>PINTOR GUARDIA, 20|||01/01/2017|||0|0|
+|42|110103<br>1120029|04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL - PARC DE<br>L'ARBORÈTUM|||01/01/2017|||0|0|
+|43|110103<br>1120029|05|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL - PARC DEL<br>CEMENTIRI<br>|||01/01/2017<br>|||0|0|
+|44|2 538 2<br>110103<br>1120029|00<br>06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|980 39<br>0|0 00<br>MANLLEU||29.411,85|2.538,27|
+|||PARC INFANTIL MONTSERRAT -<br>CTRA. OLOT/PL. SANGLAS ALSINA<br>|||01/01/2017<br><br>|||980,39|26.873,58|
+|45|4 350 6<br>110103<br>1120029|600<br>07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|89<br>1<br>0|0 00<br>MANLLEU||26.915,35|4.350,66|
+|||PARC INFANTIL DELS VILADOMAT -<br>C. VOLTREGÀ CANTONADA TARAFA<br>|||01/01/2017<br>|||897,17|22.564,69|
+|46|1 387 2<br>110104<br>1120029|00<br>10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 511 49<br>0|0 00<br>MANLLEU||18.137,90|1.387,25|
+|||ENLLUMENAT - CAMP DE FUTBOL|||01/01/2017|||1.511,49|16.750,65|
+|47|110103<br>1120029|14<br>PARC INFANTIL - PARC LA PIARA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>||0<br>0|0<br>0|
+|48|110103<br>1120029|15|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL GARCIA ESTRADA -<br>C. GARCIA ESTRADA, 15|||01/01/2017|||0|0|
+
+<!-- pàgina 44 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 44 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|49|110103<br>1120029|16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||PARC INFANTIL EL SERRALLO - C.<br>SERRALLO, 6-14|||01/01/2017|||0|0|
+|50|110103<br>1120029|17|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||ESPAI LÚDIC CIRCUIT DE SALUT-<br>LES HORTES|||01/01/2017|||0|0|
+|51|110105<br>1120029|30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||MÒDUL PREFABRICAT<br>VESTUARI/SANITARIS - CAMP DE|||01/01/2017|||0|0|
+|52|110105<br>1120029|31|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||MÒDUL PREFABRICAT<br>VESTUARI/SANITARIS - CAMP DE<br>|||01/01/2017<br>|||0|0|
+|53|1 460 9<br>110103<br>1120029|900<br>34|00|COMPRA|204 40<br>4.455,28|0 00||6.132,40|1.460,99|
+|||ESPLANADA PAVELLÓ I ÀREA<br>AUTOCARAVANES (PROJECTE|||23/03/2017|||204,40|4.671,41|
+|54|100101<br>1120029|63|00|COMPRA|306.440,48|0 00<br>MANLLEU||306.440,48|0|
+|||TERRENY CASA CONSISTORIAL -<br>PL. FRA BERNADÍ, 6|EDIAJU||21/11/1983|||0|306.440,48|
+|55|100101<br>1120029|74|00|COMPRA|40.544,65|0 00<br>MANLLEU||40.544,65|0|
+|||TERRENY CASA CULTURA 'CAN<br>PUGET' - PL. DALT VILA, 3|EDIPUG||11/12/1981|||0|40.544,65|
+|56|100101<br>1120029|78|00|COMPRA|18.111,92|0 00<br>MANLLEU||18.111,92|0|
+|||TERRENY BENESTAR<br>SOCIAL/JUTJAT DE PAU - C. ENRIC|EDIOPE||13/12/1984|||0|18.111,92|
+
+<!-- pàgina 45 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 45 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|57|100101<br>112002990||00|COMPRA|315.513,89|MANLLEU||315.513,89|0|
+|||TERRENY PISCINES MUNICIPALS -<br>CTRA. RODA, 1|EDIPIS||24/03/1966|||0|315.513,89|
+|58|100101<br>112002994||00|COMPRA|65.102,23|0 00<br>MANLLEU||65.102,23|0|
+|||TERRENY LAB. ESPAI COWORKING<br>- C. TARAFA, 11|EDIBLA||08/06/1972|||0|65.102,23|
+|59|100101<br>112002998||00|COMPRA|464.481,31|0 00<br>MANLLEU||464.481,31|0|
+|||TERRENY COL.LEGI POMPEU<br>FABRA - CRTA. RODA, 23|EDIPOM||13/11/1978|||0|464.481,31|
+|60|100101<br>112003002||00|COMPRA|78.002,16|0 00<br>MANLLEU||78.002,16|0|
+|||TERRENY LLAR DEL PENSIONISTA -<br>C.MOSSÈN GUARDIET, 1|EDIASV||03/10/1972|||0|78.002,16|
+|61|100101<br>112003006||00|EXPROPIACIÓ|81.313,63|0 00<br>MANLLEU||81.313,63|0|
+|||TERRENY MAGATZEM BRIGADA I<br>EQUIPAMENTS - PG. DEL TER 9-29|EDIBRI||12/11/2001|||0|81.313,63|
+|62|100101<br>112003010||00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>MANLLEU||68.371,75|0|
+|||TERRENY DEIXALLERIA MUNICIPAL<br>- C. EDUARD RIFÀ, 74|EDIDEI||10/12/1991|||0|68.371,75|
+|63|100101<br>112003014||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||183.852,42|0|
+|||TERRENY MERCAT MUNICIPAL - C.<br>PINTOR GUARDIA, 10|EDIMER||15/02/1988|||0|183.852,42|
+|64|100101<br>112003018||00|PERMUTA PURA|0|0 00<br>MANLLEU||164.913,71|0|
+|||TERRENY COL·LEGI PUIG AGUT - C.<br>BELLFORT, 12|EDIPUI||28/04/1970|||0|164.913,71|
+
+<!-- pàgina 46 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 46 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|65|100101<br>1120030|22|00|EXPROPIACIÓ|61.319,65|MANLLEU||61.319,65|0|
+|||TERRENY MAGATZEM I ZONA<br>D'EQUIPAMENTS  (NAUS MATARÓ) -|EDIBRI||24/09/2010|||0|61.319,65|
+|66|100101<br>1120030<br>|39<br>TERRENY ESCOLA BRESSOL<br>COLORS - C. TER, 52-54<br>|00<br>EDICOL|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0<br>14/05/1998|0 00<br>MANLLEU<br>||114.248,43<br>0|0<br>114.248,43|
+|67|0 0<br>100101<br>1120030|00<br>46|00|EXPROPIACIÓ|0|0 00<br>MANLLEU||0|0|
+|||TERRENY EDIFICI "EL CORO" - C.<br>TORRENT MAGÍ, 10|EDIALT||08/07/2004|||0|0|
+|68|100101<br>1120031|11|00|COMPRA|43.124,78|0 00<br>MANLLEU||43.124,78|0|
+|||TERRENY PAVELLÓ ESPORTIU<br>MUNICIPAL - PG. DEL TER, 57<br>|EDIPAV||23/12/1982|||0|43.124,78|
+|69|118 431 1<br>110101<br>1120031|700<br>88|00|COMPRA|118.431,17|0 00<br>MANLLEU||118.431,17|118.431,17|
+|||EDIFICI DE L'ESTACIÓ<br>DEPURADORA AIGÜES<br>|||27/07/1972<br>|||0|0|
+|70|4 804 7<br>110101<br>1120032|400<br>39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|686 66<br>0|0 00||34.333,16|4.804,74|
+|||DEPARTAMENT ESCALES - PL. FRA<br>BERNADÍ, 34|||02/01/2019|||686,66|29.528,42|
+|71|100101<br>1120032|40|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||64.338,41|0|
+|||TERRENY DEPARTAMENT ESCALES<br>- PL. FRA BERNADÍ, 34<br>|||02/01/2019|||0|64.338,41|
+|72|1 116 7<br>100101<br>1120033|200<br>48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||297.051,50|1.116,72|
+|||TERRENY ANTIGA PLANTA<br>POTABILITZADORA - C. TORRENT|||31/12/2019|||0|295.934,78|
+
+<!-- pàgina 47 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 47 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|73|14 088 0<br>110101<br>1120033|000<br>49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 346 93<br>0||0 00||263.050,50|14.088,00|
+|||EDIFICI ANTIGA PLANTA<br>POTABILITZADORA - C. TORRENT<br>|||31/12/2019<br> <br>||||2.346,93|248.962,50|
+|74|35 232 6<br>110103<br>1120034|600<br>60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|6 021<br>9<br>0|MANLLEU|0 00||180.996,79|35.232,66|
+|||PISTA POLIESPORTIVA EXTERIOR<br>PAVELLO<br>|||01/01/2021<br><br>||||6.021,79|145.764,13|
+|75|9 843 6<br>110103<br>1120036|00<br>37|00|COMPRA|4<br>58 84<br>142.765,47|MANLLEU|0 00||142.765,47|9.843,62|
+|||PARC INFANTIL EL SERPENT - PG<br>DEL TER<br>|||07/12/2023<br> <br>||||4.758,84|132.921,85|
+|76|88 9<br>110101<br>1120037|600<br>27|00|EXPROPIACIÓ|3 24<br>23<br>162.361,61|MANLLEU|0 00||162.361,61|88,96|
+|||EQUIPAMENTS COMUNITARIS PTGE<br>VENDRELL 12<br>|||22/12/2025<br> <br>||||3.247,23|162.272,65|
+|77|155 6<br>110101<br>1120037|300<br>30|00|ALTA PER OBRA EN<br>CURS|56 80<br>8<br>2.701.668,16|MANLLEU|0 00||2.840.389,43|155,63|
+|||COMISSARIA DE POLICIA - AV.<br>PUIGMAL, 199|||31/12/2025||||56.807,78|2.840.233,80|
+|**TOTAL S**|**ubepígraf:**|**I.2.A**<br>**IMMOBLES**|||C. Adq.:<br>**10.726.8**|**36,31**|**886.576,68**<br>Dot.:|V.B.C.:|**49.908.295,59**||
+||||||||**16.880.235,55**<br>F.A.:<br>|V.C.|**33.028.060,04**||
+|78|2 300 4<br>200101<br>1120007|400<br>80|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00||2.300,44|2.300,44|
+|||SERVITUD DE PAS - PORXADA 'CAN<br>PUJADES' P3<br>|||13/04/2005||||0|0|
+|79|1 0<br>200101<br>1120009|000<br>78|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00||1,00|1,00|
+|||SERVITUD DE PAS - PORXADES DE<br>LA PL. FRA. BERNADÍ|||22/10/1987||||0|0|
+
+<!-- pàgina 48 -->
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 48 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.B**<br>**DRETS REALS**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|80|200101<br>1120011|51|00|COMPRA|1,00|||1,00|1,00|
+|||SERVITUD DE PAS - PORXADA PL.<br>LLEVANT<br>|EDIALT||15/09/2005|||0|0|
+|81|1 0<br>200101<br>1120011|00<br>52|00|COMPRA|1,00|0 00||1,00|1,00|
+|||DRET D'ÚS AIGÜES DEL TER -<br>CAMP DE FUTBOL<br>|EDIFUT||21/11/1983|||0|0|
+|82|1 0<br>200101<br>1120011|000<br>53|00|COMPRA|1,00|0 00||1,00|1,00|
+|||SERVITUD CANONADA -<br>EQUIPAMENTS LA COMELLA<br>|SAIGUA||13/12/2001|||0|0|
+|83|1 0<br>200101<br>1120011|000<br>54|00|COMPRA|1,00|0 00||1,00|1,00|
+|||SERVITUD D'AQÜEDUCTE -<br>DEPURADORA<br>|SAIGUA||15/09/2005|||0|0|
+|84|300 0<br>200101<br>1120011|000<br>55|00|COMPRA|300,00|0 00||300,00|300,00|
+|||SERVITUD DE LLUM I VISTES -<br>EDIFICI C. ENRIC DELARIS, 7<br>|EDIOPE||07/07/2005|||0|0|
+|85|300 0<br>200101<br>1120011|000<br>56|00|COMPRA|300,00|0 00||300,00|300,00|
+|||SERVITUD DE PAS - CASAL D'AVIS|EDIASV||07/07/2005|||0|0|
+|86|1 0<br>200101<br>1120011|000<br>69|00|COMPRA|1,00|0 00||1,00|1,00|
+|||CONCESSIÓ ADMINISTRATIVA -<br>ESCOLA MUNICIPAL DE MÚSICA<br>|ESCMUS||28/08/2006|||0|0|
+|87|33 001 0<br>200101<br>1120011|000<br>72|00|COMPRA|1,00|0 00||33.001,00|33.001,00|
+|||CONCESSIÓ ADMINISTRATIVA -<br>PARADES MERCAT MUNICIPAL<br>|MERMUN||30/12/1983|||0|0|
+|88|1 0<br>200101<br>1120011|000<br>73|00|COMPRA|1,00|0 00||1,00|1,00|
+|||DRET D'ÚS - CAMP DE FUTBOL A<br>AEC MANLLEU|EDIFUT||18/01/2008|||0|0|
+
+<!-- pàgina 49 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 49 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.B**<br>**DRETS REALS**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|89|1 0<br>200101<br>1120011|000<br>75|00|COMPRA|1,00||0 00|||1,00|1,00|
+|||DRET D'ÚS - NAU MAGATZEM C.<br>CANIGÓ 37 A COLLA CASTELLERA<br>|ACTCUL||25/11/2003|||||0|0|
+|90|1 0<br>200101<br>1120031|000<br>14|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||1,00|1,00|
+|||DRET D'ÚS - NAU MAGATZEM C.<br>CANIGÓ 37 A SOREA<br>|||01/01/2017|||||0|0|
+|91|1 0<br>200101<br>1120031|000<br>55|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||1,00|1,00|
+|||SERVITUD DE PAS - PORXADES PL.<br>DE GRÀCIA<br>|||01/01/2017|||||0|0|
+|92|1 0<br>200101<br>1120031|000<br>56|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||1,00|1,00|
+|||SERVITUD DE PAS - PORXADA I<br>ESCALA EDIFICI AV. ROMA, 92-102<br>|||01/01/2017|||||0|0|
+|93|1 0<br>200101<br>1120031|000<br>57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||1,00|1,00|
+|||SERVITUD DE PAS - PORXADES PL.<br>DEL PLA DELS ÀLBERS<br>|||01/01/2017|||||0|0|
+|94|1 0<br>200101<br>1120031|000<br>58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||1,00|1,00|
+|||DRET D'ÚS - POU (EDIFICI DE LES<br>AIGÜES) - C. ALTA CORTADA 18|||01/01/2017|||||0|0|
+|**TOTAL S**|**ubepígraf:**<br>|**I.2.B**<br>**DRETS REALS**<br>|||C. Adq.:<br>**608,00**||**35.914,44**<br>**0**<br>Dot.:<br>F.A.:<br>||V.B.C.:<br>V.C.|**0**<br>**35.914,44**||
+|95|1 172 6<br>320102<br>1120000|300<br>03|00|COMPRA|1.172,63|MANLLEU|0 00|GENERAL||1.172,63|1.172,63|
+|||SONÒMETRE - AJUNTAMENT|POLCIR||31/12/2005|CASA CON|SISTORIAL|||0|0|
+
+<!-- pàgina 50 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 50 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|96|320103<br>1120000|09|00|COMPRA|1.608,92|MANLLEU|GENERAL|1.608,92|1.608,92|
+|||SISTEMA SEGURETAT ENTRADA<br>CPD - AJUNTAMENT ( POLICIA)<br>|EDIAJU||01/01/2000|POLICIA<br>||0|0|
+|97|1 392 0<br>330102<br>1120000|000<br>17|00|COMPRA|1.392,00|0 00<br>MANLLEU|GENERAL|1.392,00|1.392,00|
+|||ARMARIS RACK INFORMÀTICA -<br>AJUNTAMENT<br>|SINFOR||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|98|9 709 8<br>320103<br>1120000|800<br>34|00|COMPRA|9.709,88|0 00<br>MANLLEU|GENERAL|9.709,88|9.709,88|
+|||CIRCUIT GRAVACIÓ VEUS -<br>AJUNTAMENT (POLICIA)<br>|EDIAJU||01/01/2000|POLICIA<br>||0|0,00|
+|99|345 1<br>320102<br>1120000|000<br>50|00|COMPRA|345,10|0 00<br>MANLLEU|GENERAL|345,10|345,10|
+|||SONÒMETRE - AJUNTAMENT|LLIACT||31/12/2005|CASA CONSISTORIAL||0|0|
+|100|520 0<br>340101<br>1120000|000<br>72|00|COMPRA|520,00|0 00<br>MANLLEU|GENERAL|520,00|520,00|
+|||TAULA SO - CAN PUGET (RÀDIO)|EDIPUG||01/01/2000|CAN PUGET||0|0|
+|101|1 000 0<br>340101<br>1120001|000<br>05|00|COMPRA|1.000,00|0 00<br>MANLLEU|GENERAL|1.000,00|1.000,00|
+|||REDUCTOR ACOPLES - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|102|120 0<br>330102<br>1120001|000<br>1<br>11|00|COMPRA|120,00|0 00<br>MANLLEU|GENERAL|120,00|120,00|
+|||ARMARIS RACK INFORMÀTICA -<br>PAVELLÓ|PAVELL||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|103|982 8<br>340101<br>1120001|500<br>20|00|COMPRA|982,85|0 00<br>MANLLEU|GENERAL|982,85|982,85|
+|||PROJECTOR - BENESTAR SOCIAL|EDIOPE||01/01/2000|BENESTAR SOCIAL||0|0|
+|104|29 216 9<br>320101<br>1120001|200<br>42|00|COMPRA|29.216,92|0 00<br>MANLLEU|GENERAL|29.216,92|29.216,92|
+|||GRUP ELECTRÒGEN -<br>AJUNTAMENT|EDIAJU||01/04/2008|CASA CONSISTORIAL||0|0|
+
+<!-- pàgina 51 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 51 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|105|320101<br>1120001|44|00|COMPRA|1.246,55|MANLLEU|GENERAL|1.246,55|1.246,55|
+|||TRANSFORMADOR GALVANIC -<br>AJUNTAMENT<br>|EDIAJU||31/12/2005|CASA CONSISTORIAL<br>||0|0|
+|106|8 900 0<br>320101<br>1120001|000<br>45|00|COMPRA|8.900,00|0 00<br>MANLLEU|GENERAL|8.900,00|8.900,00|
+|||ESCAIRADORA  SCM S35 - BRIGADA<br>(FUSTERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|107|6 500 0<br>320101<br>1120001|000<br>46|00|COMPRA|6.500,00|0 00<br>MANLLEU|GENERAL|6.500,00|6.500,00|
+|||MOTOSERRA STIL MS 201TC -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|108|260 3<br>320101<br>1120001|600<br>48|00|COMPRA|260,36|0 00<br>MANLLEU|GENERAL|260,36|260,36|
+|||TALADRE  HITACHI DH 28PC -<br>BRIGADA (PALETERIA)<br>|BRIGAD||02/06/2004|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|109|240 0<br>320101<br>1120001|000<br>49|00|COMPRA|240,00|0 00<br>MANLLEU|GENERAL|240,00|240,00|
+|||CARRETILLA METÀL.LICA -<br>BRIGADA<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|110|6 090 0<br>320101<br>1120001|000<br>50|00|COMPRA|6.090,00|0 00<br>MANLLEU|GENERAL|6.090,00|6.090,00|
+|||FORMIGONERA IMER IBERICA -<br>BRIGADA (PALETERIA)<br>|BRIGAD||31/12/2006|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|111|1 147 5<br>320101<br>1120001|100<br>52|00|COMPRA|1.147,51|0 00<br>MANLLEU|GENERAL|1.147,51|1.147,51|
+|||GENERADOR PRAMAC 11000KV -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|BRIGAD||02/06/2004|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|112|6 500 0<br>320101<br>1120001|000<br>53|00|COMPRA|6.500,00|0 00<br>MANLLEU|GENERAL|6.500,00|6.500,00|
+|||SERRA CINTA VILOR - BRIGADA<br>(FUSTERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|113|2 500 0<br>320101<br>1120001|000<br>54|00|COMPRA|2.500,00|0 00<br>MANLLEU|GENERAL|2.500,00|2.500,00|
+
+<!-- pàgina 52 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 52 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOTOSERRA STIL MS 201TC -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|114|7 890 0<br>320101<br>1120001|000<br>55|00|COMPRA|7.890,00|0 00<br>MANLLEU|GENERAL|7.890,00|7.890,00|
+|||SERRA PLANA TM-30 10C MAKITA -<br>BRIGADA (FUSTERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|115|3 500 0<br>320101<br>1120001|000<br>56|00|COMPRA|3.500,00|0 00<br>MANLLEU|GENERAL|3.500,00|3.500,00|
+|||TALADRE PERCUTOR WURTH -<br>BRIGADA (PALETERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|116|6 220 1<br>320101<br>1120001|500<br>57|00|COMPRA|6.220,15|0 00<br>MANLLEU|GENERAL|6.220,15|6.220,15|
+|||GENERADOR KIPO 2000KV<br>INSONORITZAT - BRIGADA (GRUPS<br>|BRIGAD||27/11/2007|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|117|1 200 0<br>320101<br>1120001|000<br>58|00|COMPRA|1.200,00|0 00<br>MANLLEU|GENERAL|1.200,00|1.200,00|
+|||SOLDADORA TIC SELCO GENESIS<br>200 AC-DC- BRIGADA<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|118|572 6<br>320101<br>1120001|000<br>59|00|COMPRA|572,60|0 00<br>MANLLEU|GENERAL|572,60|572,60|
+|||DIPÒSIT GASOIL MÀQUINES -<br>BRIGADA (DIPÒSIT,MOBILIARI I<br>|BRIGAD||15/11/2006|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|119|4 500 0<br>320101<br>1120001|000<br>60|00|COMPRA|4.500,00|0 00<br>MANLLEU|GENERAL|4.500,00|4.500,00|
+|||ENSULFATADORA - BRIGADA<br>(JARDINERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|120|4 500 0<br>320101<br>1120001|000<br>61|00|COMPRA|4.500,00|0 00<br>MANLLEU|GENERAL|4.500,00|4.500,00|
+|||ENSULFATADORA - BRIGADA<br>(JARDINERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|121|800 0<br>320101<br>1120001|000<br>67|00|COMPRA|800,00|0 00<br>MANLLEU|GENERAL|800,00|800,00|
+|||TALLAGESPA ETESIA - BRIGADA<br>(JARDINERIA)|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 53 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 53 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|122|320101<br>1120001|69|00|COMPRA|15.430,20|MANLLEU|GENERAL|15.430,20|15.430,20|
+|||TALLAGESPA OUTLIS WOLF<br>RM46FO - BRIGADA (JARDINERIA)<br>|BRIGAD||07/09/2005|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|123|9 445 6<br>320101<br>1120001|800<br>70|00|COMPRA|9.445,68|0 00<br>MANLLEU|GENERAL|9.445,68|9.445,68|
+|||TALLAGESPA OUTLIS WOLF<br>RM46FO - BRIGADA (JARDINERIA)<br>|BRIGAD||28/05/2002|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|124|1 400 0<br>320101<br>1120001|000<br>72|00|COMPRA|1.400,00|0 00<br>MANLLEU|GENERAL|1.400,00|1.400,00|
+|||DIPÒSIT GASOIL CALDERA -<br>BRIGADA (DIPÒSITS,MOBILIARI I<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|125|18 000 0<br>320101<br>1120001|000<br>73|00|COMPRA|18.000,00|0 00<br>MANLLEU|GENERAL|18.000,00|18.000,00|
+|||GENERADOR ROBIN 6000KV -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|126|1 110 8<br>320101<br>1120001|200<br>77|00|COMPRA|1.110,82|0 00<br>MANLLEU|GENERAL|1.110,82|1.110,82|
+|||GENERADOR AYERBE 8000KV -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|BRIGAD||25/05/2005|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|127|3 056 6<br>320101<br>1120001|300<br>78|00|COMPRA|3.056,63|0 00<br>MANLLEU|GENERAL|3.056,63|3.056,63|
+|||DIPÒSIT BENZINA MÀQUINES -<br>BRIGADA (DIPÒSITS,MOBILIARI I<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|128|2 183 6<br>320101<br>1120001|800<br>79|00|COMPRA|2.183,68|0 00<br>MANLLEU|GENERAL|2.183,68|2.183,68|
+|||PODADORA BATERIA ECHO P10 -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|129|300 0<br>320101<br>1120001|000<br>84|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||PUNTERA MARTELL RETRO -<br>BRIGADA (RETROEXCAVADORA I<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|130|200 0<br>320101<br>1120001|000<br>85|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+
+<!-- pàgina 54 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 54 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CULLERA RETRO DE 40 CM -<br>BRIGADA (RETROEXCAVADORA I<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|131|250 0<br>320101<br>1120001|000<br>86|00|COMPRA|250,00|0 00<br>MANLLEU|GENERAL|250,00|250,00|
+|||PALA LLEVANEU RETRO - BRIGADA<br>(RETROEXCAVADORA I<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|132|250 0<br>320101<br>1120001|000<br>87|00|COMPRA|250,00|0 00<br>MANLLEU|GENERAL|250,00|250,00|
+|||PUES FORQUETES PORTAPALETS<br>RETROEXCAVADORA - BRIGADA<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|133|300 0<br>320101<br>1120001|000<br>92|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||TRANSPALET MANUAL - BRIGADA<br>(PALETERIA)<br>|BRIGAD||29/11/2006|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|134|450 0<br>320101<br>1120001|000<br>94|00|COMPRA|450,00|0 00<br>MANLLEU|GENERAL|450,00|450,00|
+|||MUNTACÀRREGUES DEL<br>PENTALAN - BRIGADA (PALETERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|135|568 4<br>320101<br>1120001|700<br>95|00|COMPRA|568,47|0 00<br>MANLLEU|GENERAL|568,47|568,47|
+|||SOLDADOR TÈCNICA INVERTER<br>1000 - ESCOLA TALLER<br>|BRIGAD||31/12/2008|ESCOLA TALLER<br>||0|0|
+|136|600 0<br>320101<br>1120001|000<br>97|00|COMPRA|600,00|0 00<br>MANLLEU|GENERAL|600,00|600,00|
+|||GENERADOR AYERBE 8000KV -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|137|450 0<br>320101<br>1120001|000<br>98|00|COMPRA|450,00|0 00<br>MANLLEU|GENERAL|450,00|450,00|
+|||MOTOSERRA PODADORA PETITA<br>KOMATSU ZENOAH G2000T -<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|138|600 0<br>320101<br>1120001|000<br>99|00|COMPRA|600,00|0 00<br>MANLLEU|GENERAL|600,00|600,00|
+|||DESBROSSADORA HUSQVARNA<br>325 L - BRIGADA (JARDINERIA)|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 55 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 55 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|139|320101<br>1120002|00|00|COMPRA|1.500,00|MANLLEU|GENERAL|1.500,00|1.500,00|
+|||DESBROSSADORA HUSQVARNA<br>325L - BRIGADA (JARDINERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|140|1 000 0<br>320101<br>1120002|000<br>02|00|COMPRA|1.000,00|0 00<br>MANLLEU|GENERAL|1.000,00|1.000,00|
+|||DESBROSSADORA HUSQVARNA<br>325L - BRIGADA (JARDINERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|141|550 0<br>320101<br>1120002|000<br>03|00|COMPRA|550,00|0 00<br>MANLLEU|GENERAL|550,00|550,00|
+|||MOTOSERRA GRAN STIL MS261C -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|142|300 0<br>320101<br>1120002|000<br>04|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||DESBROSSADORA HUSQVARNA<br>327 LDX - BRIGADA (JARDINERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|143|1 279 2<br>320101<br>1120002|100<br>05|00|COMPRA|1.279,21|0 00<br>MANLLEU|GENERAL|1.279,21|1.279,21|
+|||TALLATANQUES STIL HS81R -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|144|100 0<br>320101<br>1120002|000<br>08|00|COMPRA|100,00|0 00<br>MANLLEU|GENERAL|100,00|100,00|
+|||ASPIRADOR WURTH MASTER -<br>BRIGADA (RENTADOR)<br>|BRIGAD||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|145|4 427 0<br>320101<br>1120002|600<br>10|00|COMPRA|4.427,06|0 00<br>MANLLEU|GENERAL|4.427,06|4.427,06|
+|||MARTELL KOROTA -  BRIGADA<br>(RETROEXCAVADORA I<br>|BRIGAD||31/12/2005|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|146|200 0<br>320103<br>1120002|000<br>11|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||ANTENA RECEPTORA SENYAL<br>MEDIA - CAN PUGET<br>|EDIPUG||01/01/2000|CAN PUGET<br>||0|0|
+|147|233 1<br>320101<br>1120002|000<br>13<br>BUFADOR - CEIP 4 VENTS|00<br>ESC4VE|COMPRA|233,10<br>15/11/2006|0 00<br>MANLLEU<br>CEIP 4 VENTS|GENERAL|233,10<br>0|233,10<br>0|
+
+<!-- pàgina 56 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 56 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|148|233 1<br>320101<br>1120002|000<br>14|00|COMPRA|233,10|0 00<br>MANLLEU|GENERAL|233,10|233,10|
+|||BUFADOR - CEIP POMPEU FABRA|POMPEU||15/11/2006|CEIP POMPEU FABRA||0|0|
+|149|9 000 0<br>320101<br>1120002|000<br>16|00|COMPRA|9.000,00|0 00<br>MANLLEU|GENERAL|9.000,00|9.000,00|
+|||PREMSA EMBALADORA -<br>DEIXALLERIA<br>|DEIXEL||01/01/2000|DEIXALLERIA<br>||0|0|
+|150|7 200 0<br>320101<br>1120002|000<br>17|00|COMPRA|7.200,00|0 00<br>MANLLEU|GENERAL|7.200,00|7.200,00|
+|||TRITURADORA - DEIXALLERIA|DEIXEL||01/01/2000|DEIXALLERIA||0|0|
+|151|500 0<br>320101<br>1120002|000<br>18|00|COMPRA|500,00|0 00<br>MANLLEU|GENERAL|500,00|500,00|
+|||BÀSCULA - DEIXALLERIA|DEIXEL||01/01/2000|DEIXALLERIA||0|0|
+|152|340 0<br>320101<br>1120002|000<br>19|00|COMPRA|340,00|0 00<br>MANLLEU|GENERAL|340,00|340,00|
+|||TRANSPALET MANUAL -<br>DEIXALLERIA|DEIXEL||01/01/2000|DEIXALLERIA<br>||0|0|
+|153|320101<br>1120002|21|00|COMPRA|14.500,00|0 00<br>MANLLEU|GENERAL|14.500,00|0|
+|||PANTALLA FOTOVOLTAICA -<br>DEIXALLERIA<br>|DEIXEL||31/12/2008|DEIXALLERIA<br>||0|14.500,00|
+|154|1 200 0<br>320101<br>1120002|000<br>44|00|COMPRA|1.200,00|0 00<br>MANLLEU|GENERAL|1.200,00|1.200,00|
+|||MOLA DE COLUMNA SUPERLEMA -<br>ESCOLA TALLER<br>|FOROCU||31/12/2008|ESCOLA TALLER<br>||0|0|
+|155|3 804 8<br>320101<br>1120002|100<br>57|00|COMPRA|3.804,81|0 00<br>MANLLEU|GENERAL|3.804,81|3.804,81|
+|||FREGADORA GRAN - PAVELLÓ|EDIPAV||31/12/2005|PAVELLÓ D'ESPORTS||0|0|
+|156|1 500 0<br>320101<br>1120002|000<br>76|00|COMPRA|1.500,00|0 00<br>MANLLEU|GENERAL|1.500,00|1.500,00|
+|||GRUP MEDIDOR VALORS -<br>PISCINES (COBERTA)|EDIPIS||01/01/2000|PISCINES||0|0|
+
+<!-- pàgina 57 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 57 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|157|320101<br>1120002|77|00|COMPRA|3.096,93|MANLLEU|GENERAL|3.096,93|3.096,93|
+|||NETEJADORA FONS PISCINA -<br>PISCINES<br>|EDIPIS||22/09/2005|PISCINES<br>||0|0|
+|158|3 200 0<br>330105<br>1120002|000<br>82|00|COMPRA|3.200,00|0 00<br>MANLLEU|GENERAL|3.200,00|3.200,00|
+|||SALTADOR DE PISCINA DE<br>CARRERES - PISCINES<br>|EDIPIS||31/12/2008|PISCINES<br>||0|0|
+|159|1 200 0<br>340201<br>1120002|000<br>86|00|COMPRA|1.200,00|0 00<br>MANLLEU|GENERAL|1.200,00|1.200,00|
+|||MANTES TÈRMIQUES - PISCINES|EDIPIS||31/12/2008|PISCINES||0|0|
+|160|360 0<br>320101<br>1120002|000<br>87|00|COMPRA|360,00|0 00<br>MANLLEU|GENERAL|360,00|360,00|
+|||DIPÒSIT D'EMMAGATZEMATGE DE<br>PRODUCTES QUÍMICS - PISCINES<br>|EDIPIS||31/12/2008|PISCINES<br>||0|0|
+|161|165 4<br>320101<br>1120002|000<br>91|00|COMPRA|165,40|0 00<br>MANLLEU|GENERAL|165,40|165,40|
+|||MÀNEGA PER REGAR/NETEJAR  -<br>PISCINES (ESTIU)<br>|EDIPIS||31/12/2005|PISCINES<br>||0|0|
+|162|324 5<br>320101<br>1120002|00<br>92|00|COMPRA|324,54|0 00<br>MANLLEU|GENERAL|324,54|324,54|
+|||AGAFADORS DE PISCINA GRAN -<br>PISCINES<br>|EDIPIS||31/12/2005|PISCINES<br>||0|0|
+|163|400 0<br>320101<br>1120002|800<br>94|00|COMPRA|400,08|0 00<br>MANLLEU|GENERAL|400,08|400,08|
+|||CARRO RECULLCORXERES -<br>PISCINES (ESTIU)<br>|EDIPIS||31/12/2005|PISCINES<br>||0|0|
+|164|285 5<br>320101<br>1120002|500<br>95|00|COMPRA|285,55|0 00<br>MANLLEU|GENERAL|285,55|285,55|
+|||RODET RECULLCORXERES SENSE<br>CARRO - PISCINES (ESTIU)<br>|EDIPIS||31/12/2005|PISCINES<br>||0|0|
+|165|72 503 6<br>330203<br>1120003|200<br>03|00|COMPRA|72.503,62|0 00||72.503,62|72.503,62|
+|||FONS BIBLIOGRÀFIC 2017- MUSEU<br>DEL TER|MUSEU||31/12/2008|||0|0|
+
+<!-- pàgina 58 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 58 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|166|80 978 0<br>330203<br>1120003|000<br>04|00|COMPRA|80.978,00|0 00||80.978,00|80.978,00|
+|||FONS FOTOGRÀFIC 2017 - MUSEU<br>DEL TER<br>|MUSEU||31/12/2008|||0|0|
+|167|20 785 7<br>320103<br>1120003|200<br>06|00|COMPRA|20.785,72|0 00<br>MANLLEU|GENERAL|20.785,72|20.785,72|
+|||EMISSORA PORTÀTIL I<br>CARREGADORS - AJUNTAMENT<br>|SEGURE||01/01/2000|POLICIA<br>||0|0|
+|168|1 954 2<br>320103<br>1120003|600<br>08|00|COMPRA|720,00|0 00<br>MANLLEU|GENERAL|1.954,26|1.954,26|
+|||EMISSORA FIXA AMB PEDAL -<br>AJUNTAMENT (POLICIA)<br>|SEGURE||01/01/2000|POLICIA<br>||0|0|
+|169|3 097 2<br>320103<br>1120003|000<br>09|00|COMPRA|3.097,20|0 00<br>MANLLEU|GENERAL|3.097,20|3.097,20|
+|||CIRCUIT VIDEOVIGILÀNCIA -<br>AJUNTAMENT (POLICIA)<br>|EDIAJU||06/10/2004|POLICIA<br>||0|0|
+|170|18 800 5<br>340203<br>1120003|400<br>11|00|COMPRA|14.972,52|0 00<br>MANLLEU||18.800,54|18.800,54|
+|||PISTOLES - AJUNTAMENT (POLICIA)|SEGURE||01/01/2000|POLICIA||0|0|
+|171|962 8<br>340203<br>1120003|300<br>1<br>13|00|COMPRA|962,83|0 00<br>MANLLEU||962,83|962,83|
+|||REVÒLVERS - AJUNTAMENT<br>(POLICIA)<br>|SEGURE||01/01/2000|POLICIA<br>||0|0|
+|172|8 731 6<br>320103<br>1120003|900<br>23|00|COMPRA|8.731,69|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|8.731,69|8.731,69|
+|||CABINA ISCSI FUJITSU SIEMENS<br>SX80 - AJUNTAMENT<br>|ADMELE||08/08/2008|CASA CONSISTORIAL<br>||0|0|
+|173|371 2<br>340203<br>1120003|100<br>45|00|COMPRA|371,20|0 00<br>MANLLEU||371,21|371,21|
+|||PALS DE DEFENSA - AJUNTAMENT<br>(POLICIA)|SEGURE||18/11/2008|POLICIA||0|0|
+|174|100 0<br>330202<br>1120003|000<br>46|00|COMPRA|100,00|0 00<br>MANLLEU|GENERAL|100,00|100,00|
+
+<!-- pàgina 59 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 59 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MICROONES - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|175|420 0<br>320103<br>1120003|000<br>47|00|COMPRA|420,00|0 00<br>MANLLEU|GENERAL|420,00|420,00|
+|||DETECTOR XIP GOSSOS/GATS -<br>AJUNTAMENT<br>|TIANDO||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|176|150 0<br>330201<br>1120003|000<br>49|00|COMPRA|150,00|0 00<br>MANLLEU|GENERAL|150,00|150,00|
+|||MÀQUINA D'ESCRIURE -<br>AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|177|320103<br>1120003|52|00|COMPRA|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAIXA FORTA - AJUNTAMENT|SEGURE||01/01/2000|CASA CONSISTORIAL||0|0|
+|178|430 0<br>330201<br>1120003|000<br>62|00|COMPRA|430,00|0 00<br>MANLLEU|GENERAL|430,00|430,00|
+|||DESTRUCTORA DE DOCUMENTS -<br>AJUNTAMENT<br>|EDIAJU||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|179|200 0<br>330201<br>1120003|000<br>63|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||TALLADORA PLÀNOLS -<br>AJUNTAMENT<br>|EDIAJU||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|180|220 0<br>330202<br>1120003|000<br>75|00|COMPRA|220,00|0 00<br>MANLLEU|GENERAL|220,00|220,00|
+|||CD - CAN PUGET (RÀDIO)|EDIPUG||01/01/2000|CAN PUGET||0|0|
+|181|70 0<br>330202<br>1120003|000<br>89|00|COMPRA|70,00|0 00<br>MANLLEU|GENERAL|70,00|70,00|
+|||DVD - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|182|240 0<br>340101<br>1120003|000<br>90|00|COMPRA|240,00|0 00<br>MANLLEU|GENERAL|240,00|240,00|
+|||MICRÒFON SENSE FILS - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|183|150 0<br>330201<br>1120003|000<br>96|00|COMPRA|150,00|0 00<br>MANLLEU|GENERAL|150,00|150,00|
+
+<!-- pàgina 60 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 60 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PLASTIFICADORA DE CARNETS -<br>PISCINES<br>|EDIPIS||31/12/2008|PISCINES<br>||0|0|
+|184|300 0<br>330201<br>1120003|000<br>98|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||PLASTIFICADORA A3 - BENESTAR<br>SOCIAL<br>|EDIOPE||01/01/2000|BENESTAR SOCIAL<br>||0|0|
+|185|285 0<br>330202<br>1120004|000<br>21|00|COMPRA|285,00|0 00<br>MANLLEU|GENERAL|285,00|285,00|
+|||FRIGORÍFIC - AJUNTAMENT|EDIAJU||02/09/2008|CASA CONSISTORIAL||0|0|
+|186|433 7<br>330202<br>1120004|400<br>24|00|COMPRA|433,74|0 00<br>MANLLEU|BAIXA-PL.<br>SEGONA|433,74|433,74|
+|||CÀMERA FOTOGRÀFICA -<br>AJUNTAMENT<br>|EDIAJU||11/04/2003|CASA CONSISTORIAL<br>||0|0|
+|187|529 8<br>330202<br>1120004|100<br>27|00|COMPRA|529,81|0 00<br>MANLLEU|GENERAL|529,81|529,81|
+|||CÀMERA FOTOGRÀFICA -<br>AJUNTAMENT<br>|EDIAJU||13/09/2006|CASA CONSISTORIAL<br>||0|0,00|
+|188|257 8<br>330202<br>1120004|300<br>29|00|COMPRA|257,83|0 00<br>MANLLEU|GENERAL|257,83|257,83|
+|||CÀMERA FOTOGRÀFICA -<br>AJUNTAMENT<br>|EDIAJU||31/12/2005|CASA CONSISTORIAL<br>||0|0|
+|189|314 9<br>330202<br>1120004|500<br>30|00|COMPRA|314,95|0 00<br>MANLLEU|GENERAL|314,95|314,95|
+|||CÀMERA FOTOGRÀFICA -<br>AJUNTAMENT|EDIAJU||24/11/2004|CASA CONSISTORIAL||0|0|
+|190|108 1<br>330202<br>1120004|800<br>33|00|COMPRA|108,18|0 00<br>MANLLEU|GENERAL|108,18|108,18|
+|||FRIGORÍFIC - CAN PUGET|EDIPUG||01/01/2000|CAN PUGET||0|0|
+|191|300 0<br>330202<br>1120004|000<br>36|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||RENTADORA - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||0|0|
+|192|108 1<br>330202<br>1120004|800<br>39|00|COMPRA|108,18|0 00<br>MANLLEU|GENERAL|108,18|108,18|
+
+<!-- pàgina 61 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 61 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||FRIGORÍFIC - DEIXALLERIA|EDIDEI||01/01/2000|DEIXALLERIA||0|0|
+|193|1 600 0<br>330202<br>1120004|000<br>42|00|COMPRA|1.600,00|0 00<br>MANLLEU|GENERAL|1.600,00|1.600,00|
+|||SECADORA - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|194|200 0<br>330202<br>1120004|000<br>44|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||TELEVISIÓ - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||31/12/2008|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|195|150 0<br>330202<br>1120004|000<br>46|00|COMPRA|150,00|0 00<br>MANLLEU|GENERAL|150,00|150,00|
+|||DVD - ESCOLA BRESSOL COLORS<br>|EDICOL||31/12/2008|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|196|300 0<br>330202<br>1120004|000<br>47|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||CÀMERA FOTOGRÀFICA - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||31/12/2008|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|197|100 0<br>330202<br>1120004|000<br>50|00|COMPRA|100,00|0 00<br>MANLLEU|GENERAL|100,00|100,00|
+|||ASPIRADORA - CAN PUGET|EDICOL||31/12/2008|CAN PUGET||0|0|
+|198|308 0<br>330202<br>1120004|000<br>56|00|COMPRA|308,00|0 00<br>MANLLEU|GENERAL|308,00|308,00|
+|||CÀMERA FOTOGRÀFICA - PISCINES|EDIPIS||03/04/2006|PISCINES||0|0|
+|199|7 740 0<br>340101<br>1120004|000<br>58|00|COMPRA|7.740,00|0 00<br>MANLLEU|GENERAL|7.740,00|7.740,00|
+|||SISTEMA MICROFONIA -<br>AJUNTAMENT<br>|EDIAJU||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|200|400 0<br>340101<br>1120004|000<br>60|00|COMPRA|400,00|0 00<br>MANLLEU|GENERAL|400,00|400,00|
+|||ANTENA RECEPTORA SENYAL<br>MEDIA - AJUNTAMENT|EDIAJU||14/05/2002|CASA CONSISTORIAL||0|0|
+|201|230 0<br>340101<br>1120004|000<br>61|00|COMPRA|230,00|0 00<br>MANLLEU|GENERAL|230,00|230,00|
+
+<!-- pàgina 62 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 62 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MESCLADOR SO - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|202|670 0<br>340101<br>1120004|000<br>62|00|COMPRA|670,00|0 00<br>MANLLEU|GENERAL|670,00|670,00|
+|||AMPLIFICADOR POTÈNCIA -<br>AJUNTAMENT<br>|EDIAJU||01/01/2000|CASA CONSISTORIAL<br>||0|0|
+|203|1 600 0<br>340101<br>1120004|000<br>65|00|COMPRA|1.600,00|0 00<br>MANLLEU|GENERAL|1.600,00|1.600,00|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|EDIPUG||01/01/2000|CAN PUGET||0|0|
+|204|123 1<br>340101<br>1120004|000<br>66|00|COMPRA|123,10|0 00<br>MANLLEU|GENERAL|123,10|123,10|
+|||MICRÒFON SHENNEISER MD-441 -<br>CAN PUGET (RÀDIO)<br>|EDIPUG||01/01/2000|CAN PUGET<br>||0|0|
+|205|1 500 0<br>340101<br>1120004|000<br>67|00|COMPRA|1.500,00|0 00<br>MANLLEU|GENERAL|1.500,00|1.500,00|
+|||TAULA SO - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|206|600 0<br>340101<br>1120004|000<br>68|00|COMPRA|600,00|0 00<br>MANLLEU|GENERAL|600,00|600,00|
+|||AMPLIFICADOR POTÈNCIA -<br>PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|207|600 0<br>340101<br>1120004|000<br>69|00|COMPRA|600,00|0 00<br>MANLLEU|GENERAL|600,00|600,00|
+|||AMPLIFICADOR POTÈNCIA -<br>PAVELLÓ<br>|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS<br>||0|0|
+|208|3 810 0<br>340101<br>1120004|000<br>70|00|COMPRA|3.810,00|0 00<br>MANLLEU|GENERAL|3.810,00|3.810,00|
+|||ALTAVEUS - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|209|300 0<br>330202<br>1120004|000<br>77|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||EQUIP DE MUSICA - PISCINES|EDIPIS||31/12/2008|PISCINES||0|0|
+|210|302 5<br>340101<br>1120004|000<br>78<br>AMPLIFICADOR MÚSICA - LA COVA|00<br>EDISID|COMPRA|302,50<br>01/01/2000|0 00<br>MANLLEU<br>LA COVA ( CAN PUGET)|GENERAL|302,50<br>0|302,50<br>0|
+
+<!-- pàgina 63 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 63 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|211|320 0<br>340101<br>1120004|000<br>79|00|COMPRA|320,00|0 00<br>MANLLEU|GENERAL|320,00|320,00|
+|||AMPLIFICADOR MÚSICA - LA COVA|EDISID||01/01/2000|LA COVA ( CAN PUGET)||0|0|
+|212|520 0<br>340101<br>1120004|000<br>80|00|COMPRA|520,00|0 00<br>MANLLEU|GENERAL|520,00|520,00|
+|||AMPLIFICADOR MÚSICA - LA COVA|EDISID||01/01/2000|LA COVA ( CAN PUGET)||0|0|
+|213|340 0<br>340101<br>1120004|000<br>81|00|COMPRA|340,00|0 00<br>MANLLEU|GENERAL|340,00|340,00|
+|||AMPLIFICADOR MÚSICA - LA COVA|EDISID||01/01/2000|LA COVA ( CAN PUGET)||0|0|
+|214|340 0<br>340101<br>1120004|000<br>82|00|COMPRA|340,00|0 00<br>MANLLEU|GENERAL|340,00|340,00|
+|||AMPLIFICADOR MÚSICA - LA COVA|EDISID||01/01/2000|LA COVA ( CAN PUGET)||0|0|
+|215|2 480 0<br>340201<br>1120004|000<br>91|00|COMPRA|2.480,00|0 00<br>MANLLEU|GENERAL|2.480,00|2.480,00|
+|||TORNIQUET MÀ - PISCINES|EDIPIS||01/01/2000|PISCINES||0|0|
+|216|2 025 0<br>330102<br>1120004|000<br>94|00|COMPRA|0 01<br>2.025,00|0 00<br>MANLLEU|GENERAL|2.025,01|2.025,00|
+|||TAULES - AFA MIQUEL MARTÍ I POL|ESCADU||01/01/2000|ESCOLA D'ADULTS<br>MIQUEL MARTÍ I POL||0,01|0,01|
+|217|900 0<br>330102<br>1120005|000<br>00|00|COMPRA|0 01<br>900,00|0 00<br>MANLLEU|GENERAL|900,01|900,00|
+|||BUCS - AFA MIQUEL MARTÍ I POL<br>|ESCADU||28/04/2004<br>|ESCOLA D'ADULTS<br>MIQUEL MARTÍ I POL<br>||0,01|0,01|
+|218|920 0<br>330102<br>1120005|000<br>02|00|COMPRA|0 01<br>920,00|0 00<br>MANLLEU|GENERAL|920,01|920,00|
+|||ARMARIS - AFA MIQUEL MARTÍ I<br>POL|ESCADU||01/01/2000|ESCOLA D'ADULTS<br>MIQUEL MARTÍ I POL||0,01|0,01|
+|219|2 753 6<br>330102<br>1120005|600<br>46<br>04|00|COMPRA|2.753,66|0 00<br>MANLLEU|GENERAL|2.753,66|2.753,66|
+|||GUIXETES - AJUNTAMENT (POLICIA)|SEGURE||01/01/2000|POLICIA||0|0|
+|220|1 509 1<br>320103<br>1120005|700<br>06|00|COMPRA|1.509,17|0 00<br>MANLLEU|GENERAL|1.509,17|1.509,17|
+
+<!-- pàgina 64 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 64 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ARMER - AJUNTAMENT (POLICIA)|SEGURE||01/01/2000|POLICIA||0|0|
+|221|1 245 3<br>330102<br>1120005|600<br>07|00|COMPRA|0 01<br>1.245,36|0 00<br>MANLLEU|GENERAL|1.245,37|1.245,36|
+|||VITRINES - AJUNTAMENT|EDIAJU||05/10/2005|CASA CONSISTORIAL||0,01|0,01|
+|222|1 153 9<br>330102<br>1120005|600<br>08|00|COMPRA|191 65<br>498,48|0 00<br>MANLLEU|GENERAL|2.415,17|1.153,96|
+|||TAULES - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||191,65|1.261,21|
+|223|4 615 3<br>330109<br>1120005|200<br>12|00|COMPRA|4.615,32|0 00<br>MANLLEU|GENERAL|4.615,32|4.615,32|
+|||TAULA REUNIONS 1A PL -<br>AJUNTAMENT<br>|EDIAJU||31/12/2005|CASA CONSISTORIAL<br>||0|0|
+|224|1 500 0<br>330109<br>1120005|000<br>13|00|COMPRA|1.500,00|0 00<br>MANLLEU|GENERAL|1.500,00|1.500,00|
+|||TAULA TREBALL ALCALDE -<br>AJUNTAMENT<br>|EDIAJU||17/12/2003|CASA CONSISTORIAL<br>||0|0|
+|225|6 500 0<br>330109<br>1120005|00<br>15|00|COMPRA|6.500,00|0 00<br>MANLLEU|BAIXA-PL.<br>SEGONA|6.500,00|6.500,00|
+|||TAULA PLENS - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|226|3 132 0<br>330109<br>1120005|000<br>20|00|COMPRA|3.132,00|0 00<br>MANLLEU|GENERAL|3.132,00|3.132,00|
+|||MAQUETA MANLLEU - MUSEU DEL<br>TER|EDIAJU||26/07/2006|MUSEU DEL TER||0|0|
+|227|1 200 0<br>320102<br>1120005|000<br>24|00|COMPRA|1.200,00|0 00<br>MANLLEU|GENERAL|1.200,00|1.200,00|
+|||TEODOLIT - AJUNTAMENT|ELAPRO||01/01/2000|CASA CONSISTORIAL||0|0|
+|228|3 174 6<br>330109<br>1120005|600<br>25|00|COMPRA|3.174,66|0 00<br>MANLLEU|GENERAL|3.174,66|3.174,66|
+|||TAULA REUNIONS ALCALDE -<br>AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|229|1 000 0<br>330102<br>1120005|000<br>26|00|COMPRA|375,00|0 00<br>MANLLEU|GENERAL|1.000,00|1.000,00|
+
+<!-- pàgina 65 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 65 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ARXIVADORS - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|230|22 080 0<br>330102<br>1120005|000<br>29|00|COMPRA|0 01<br>3.450,00|0 00<br>MANLLEU|GENERAL|22.080,01|22.080,00|
+|||ARMARIS - AJUNTAMENT|EDIAJU||11/11/2005|CASA CONSISTORIAL||0,01|0,01|
+|231|29 189 5<br>330102<br>1120005|600<br>40|00|COMPRA|1 244 80<br>2.590,00|0 00<br>MANLLEU|GENERAL|35.444,82|29.189,56|
+|||CADIRAM - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||1.244,80|6.255,26|
+|232|1 500 0<br>330102<br>1120005|000<br>46|00|COMPRA|1.300,00|0 00<br>MANLLEU|GENERAL|1.500,00|1.500,00|
+|||ESTANTERIES - AJUNTAMENT|EDIAJU||31/12/2008|CASA CONSISTORIAL||0|0|
+|233|8 008 7<br>330102<br>1120005|700<br>55|00|COMPRA|168 28<br>2.700,00|0 00<br>MANLLEU|GENERAL|9.030,52|8.008,77|
+|||BUCS - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||168,28|1.021,75|
+|234|5 222 7<br>320103<br>1120005|600<br>63|00|COMPRA|5.222,76|0 00<br>MANLLEU|GENERAL|5.222,76|5.222,76|
+|||GÀBIES GOSSOS - SERVEIS<br>SOCIALS  (SALUT PÚBLICA)<br>|REANDO||01/01/2000|BENESTAR SOCIAL<br>||0|0|
+|235|250 0<br>330102<br>1120005|000<br>88|00|COMPRA|250,00|0 00<br>MANLLEU|GENERAL|250,00|250,00|
+|||ARXIVADORS - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)<br>|EDIBRI||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|236|1 100 0<br>330102<br>1120005|000<br>2<br>92|00|COMPRA|1.100,00|0 00<br>MANLLEU|GENERAL|1.100,00|1.100,00|
+|||TAULES - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)|EDIBRI||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+|237|720 0<br>330102<br>1120005|000<br>4<br>95|00|COMPRA|720,00|0 00<br>MANLLEU|GENERAL|720,00|720,00|
+|||BUCS - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)<br>|EDIBRI||31/12/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|238|1 150 0<br>330102<br>1120005|000<br>5<br>96|00|COMPRA|1.150,00|0 00<br>MANLLEU|GENERAL|1.150,00|1.150,00|
+
+<!-- pàgina 66 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 66 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DR**|**ETS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ARMARIS - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)<br>|EDIBRI||01/01/2000<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|239|5 377 4<br>330102<br>1120006|000<br>02|00|COMPRA|1 289 96<br>0|0 00<br>MANLLEU|GENERAL|12.899,70|5.377,40|
+|||CADIRAM - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||1.289,96|7.522,30|
+|240|250 0<br>330102<br>1120006|000<br>2<br>03|00|COMPRA|250,00|0 00<br>MANLLEU|GENERAL|250,00|250,00|
+|||ARXIVADORS - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||0|0|
+|241|920 0<br>330102<br>1120006|000<br>04|00|COMPRA|0 01<br>920,00|0 00<br>MANLLEU|GENERAL|920,01|920,00|
+|||ARMARIS - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||0,01|0,01|
+|242|422 8<br>330102<br>1120006|300<br>08|00|COMPRA|20 58<br>360,00|0 00<br>MANLLEU|GENERAL|565,71|422,83|
+|||BUCS - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||20,58|142,88|
+|243|300 0<br>330102<br>1120006|000<br>09|00|COMPRA|0 01<br>300,00|0 00<br>MANLLEU|GENERAL|300,01|300,00|
+|||TAULES DE REUNIONS - CAN<br>PUGET<br>|EDIPUG||31/12/2008<br>|CAN PUGET<br>||0,01|0,01|
+|244|200 0<br>330102<br>1120006|000<br>10|00|COMPRA|0 01<br>200,00|0 00<br>MANLLEU|GENERAL|200,01|200,00|
+|||ESTANTERIES - CAN PUGET|EDIPUG||31/12/2008|CAN PUGET||0,01|0,01|
+|245|690 0<br>330102<br>1120006|000<br>14|00|COMPRA|0 01<br>690,00|0 00<br>MANLLEU|GENERAL|690,01|690,00|
+|||ARMARIS - TRIPIJOC|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC||0,01|0,01|
+|246|3 000 0<br>330102<br>1120006|000<br>15|00|COMPRA|3.000,00|0 00<br>MANLLEU|GENERAL|3.000,00|3.000,00|
+|||JOCS INFANTILS - TRIPIJOC<br>|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|247|180 0<br>330102<br>1120006|000<br>1<br>16|00|COMPRA|180,00|0 00<br>MANLLEU|GENERAL|180,00|180,00|
+|||BUCS - TRIPIJOC|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC||0|0|
+
+<!-- pàgina 67 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 67 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|248|590 700<br>330102<br>112000618|0<br>|00|COMPRA|205,00|0 00<br>MANLLEU|GENERAL|590,70|590,70|
+|||TAULES - TRIPIJOC<br>|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|249|2 532 810<br>330102<br>112000619|0<br>|00|COMPRA|1.260,00|0 00<br>MANLLEU|GENERAL|2.532,81|2.532,81|
+|||CADIRAM - TRIPIJOC<br>|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|250|400 000<br>330102<br>112000620|0<br>4<br>|00|COMPRA|400,00|0 00<br>MANLLEU|GENERAL|400,00|400,00|
+|||ESTANTERIES - TRIPIJOC<br>|EDITRI||01/01/2000<br>|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|251|80 000<br>330102<br>112000622|0<br>|00|COMPRA|0 01<br>80,00|0 00<br>MANLLEU|GENERAL|80,01|80,00|
+|||BUCS - DEIXALLERIA|EDIDEI||01/01/2000|DEIXALLERIA||0,01|0,01|
+|252|460 000<br>330102<br>112000623|0<br>|00|COMPRA|460,00|0 00<br>MANLLEU|GENERAL|460,00|460,00|
+|||ARMARIS - DEIXALLERIA|EDIDEI||01/01/2000|DEIXALLERIA||0|0|
+|253|50 000<br>330102<br>112000624|0<br>|00|COMPRA|0 01<br>50,00|0 00<br>MANLLEU|GENERAL|50,01|50,00|
+|||PRESTATGERIES - DEIXALLERIA|EDIDEI||01/01/2000|DEIXALLERIA||0,01|0,01|
+|254|360 000<br>330102<br>112000625|0<br>2<br>|00|COMPRA|360,00|0 00<br>MANLLEU|GENERAL|360,00|360,00|
+|||CADIRAM - DEIXALLERIA|EDIDEI||01/01/2000|DEIXALLERIA||0|0|
+|255|488 410<br>330102<br>112000626|0<br>2<br>|00|COMPRA|488,41|0 00<br>MANLLEU|GENERAL|488,41|488,41|
+|||TUMBONES MOBILS - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|256|2 364 830<br>330102<br>112000627|0<br>4<br>|00|COMPRA|2.364,83|0 00<br>MANLLEU|GENERAL|2.364,83|2.364,83|
+|||TUMBONES FIXES - ESCOLA<br>BRESSOL COLORS|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"||0|0|
+
+<!-- pàgina 68 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 68 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|257|330102<br>112000628|11<br>|00|COMPRA|1.100,00|MANLLEU|GENERAL|1.100,00|1.100,00|
+|||LLITETS DE NADONS - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||03/11/2004<br>|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|258|6 699 930<br>330102<br>112000629|0<br>|00|COMPRA|1 189 53<br>1.933,33|0 00<br>MANLLEU|GENERAL|13.829,05|6.699,93|
+|||JOCS INFANTILS - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||1.189,53|7.129,12|
+|259|1 400 000<br>330102<br>112000630|0<br>2<br>|00|COMPRA|1.400,00|0 00<br>MANLLEU|GENERAL|1.400,00|1.400,00|
+|||PARCS DE FUSTA LACTANTS -<br>ESCOLA BRESSOL COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|260|1 349 720<br>330102<br>112000632|0<br>|00|COMPRA|1.349,72|0 00<br>MANLLEU|GENERAL|1.349,72|1.349,72|
+|||TRONES - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|261|400 000<br>330102<br>112000633|0<br>1<br>|00|COMPRA|400,00|0 00<br>MANLLEU|GENERAL|400,00|400,00|
+|||TAULES DE REUNIONS - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|262|4 687 450<br>330102<br>112000634|0<br>|00|COMPRA|1.330,00|0 00<br>MANLLEU|GENERAL|4.687,45|4.687,45|
+|||CADIRAM - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|263|777 430<br>330102<br>112000636|0<br>|00|COMPRA|777,43|0 00<br>MANLLEU|GENERAL|777,43|777,43|
+|||CARROS MENJADOR - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|264|1 765 990<br>330102<br>112000637|0<br>|00|COMPRA|1.765,99|0 00<br>MANLLEU|GENERAL|1.765,99|1.765,99|
+|||TAULES - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|265|1 862 660<br>330102<br>112000639|0<br>|00|COMPRA|1.862,66|0 00<br>MANLLEU|GENERAL|1.862,66|1.862,66|
+
+<!-- pàgina 69 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 69 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TUMBONES LLITETS - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|266|10 998 210<br>330102<br>112000643|0<br>6<br>|00|COMPRA|10.998,21|0 00<br>MANLLEU|GENERAL|10.998,21|10.998,21|
+|||ESTRUCTURES MODULARS -<br>ESCOLA BRESSOL COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|267|2 110 000<br>330102<br>112000644|0<br>8<br>|00|COMPRA|2.110,00|0 00<br>MANLLEU|GENERAL|2.110,00|2.110,00|
+|||COTXETS NADÓ - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|268|621 300<br>330102<br>112000645|0<br>6<br>|00|COMPRA|621,30|0 00<br>MANLLEU|GENERAL|621,30|621,30|
+|||CANVIADOR DE BOLQUERS -<br>ESCOLA BRESSOL COLORS<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0,00|
+|269|1 800 000<br>330102<br>112000646|0<br>1<br>|00|COMPRA|1.800,00|0 00<br>MANLLEU|GENERAL|1.800,00|1.800,00|
+|||CONSTRUCCIÓ DE FUSTA - ESCOLA<br>BRESSOL COLORS (PATI)<br>|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|270|2 282 000<br>330102<br>112000648|0<br>30<br>|00|COMPRA|2.282,00|0 00<br>MANLLEU|GENERAL|2.282,00|2.282,00|
+|||CAMINADORS  I TRICICLES -<br>ESCOLA BRESSOL COLORS<br>|EDICOL||03/11/2004|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|271|600 000<br>330202<br>112000658|0<br>|00|COMPRA|600,00|0 00<br>MANLLEU|GENERAL|600,00|600,00|
+|||RENTAPLATS - ESCOLA BRESSOL<br>COLORS|EDICOL||31/12/2008|ESCOLA BRESSOL<br>"COLORS"||0|0|
+|272|300 000<br>330102<br>112000660|0<br>1<br>|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||CARROS DE NETEJA - ESCOLA<br>BRESSOL COLORS<br>|EDICOL||31/12/2008|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|273|3 910 000<br>330102<br>112000662|0<br>|00|COMPRA|3.910,00|0 00<br>MANLLEU|GENERAL|3.910,00|3.910,00|
+|||ARMARIS - ESCOLA BRESSOL<br>COLORS|EDICOL||28/07/2004|ESCOLA BRESSOL<br>"COLORS"||0|0|
+
+<!-- pàgina 70 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 70 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|274|330102<br>112000667||00|COMPRA|690,00|MANLLEU|GENERAL|690,00|690,00|
+|||ARMARIS - ESCOLA TALLER|FOROCU||31/12/2008|ESCOLA TALLER||0|0|
+|275|2 536 910<br>330102<br>112000668|0<br>17<br>|00|COMPRA|2.536,91|0 00<br>MANLLEU|GENERAL|2.536,91|2.536,91|
+|||CADIRAM - JUTJAT DE PAU<br>|EDIOPE||01/01/2000<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0|0|
+|276|200 000<br>330102<br>112000669|0<br>|00|COMPRA|0 01<br>200,00|0 00<br>MANLLEU|GENERAL|200,01|200,00|
+|||TAULELLS (MOSTRADORS) - JUTJAT<br>DE PAU<br>|EDIOPE||01/01/2000|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|277|2 340 000<br>330102<br>112000671|0<br>6<br>|00|COMPRA|2.340,00|0 00<br>MANLLEU|GENERAL|2.340,00|2.340,00|
+|||ARMARIS - JUTJAT DE PAU<br>|EDIOPE||01/01/2000<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0|0|
+|278|1 700 000<br>330102<br>112000673|0<br>|00|COMPRA|0 01<br>1.700,00|0 00<br>MANLLEU|GENERAL|1.700,01|1.700,00|
+|||TAULES - JUTJAT DE PAU<br>|EDIOPE||01/01/2000|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|279|320 000<br>330102<br>112000680|0<br>1<br>|00|COMPRA|320,00|0 00<br>MANLLEU|GENERAL|320,00|320,00|
+|||EXPOSITORS - BENESTAR SOCIAL|EDIBSO||07/09/2005|BENESTAR SOCIAL||0|0|
+|280|372 470<br>330102<br>112000682|0<br>|00|COMPRA|29 08<br>266,67|0 00<br>MANLLEU|GENERAL|557,49|372,47|
+|||TAULES DE REUNIONS - BENESTAR<br>SOCIAL|EDIBSO||07/09/2005|BENESTAR SOCIAL||29,08|185,02|
+|281|1 250 000<br>330102<br>112000683|0<br>|00|COMPRA|1.250,00|0 00<br>MANLLEU|GENERAL|1.250,00|1.250,00|
+|||ARXIVADORS - BENESTAR SOCIAL|EDIBSO||07/09/2005|BENESTAR SOCIAL||0|0|
+|282|190 690<br>330102<br>112000684|0<br><br>ESTANTERIES - CAN PATALARGA|00<br>EDIBSO|COMPRA|100,00<br>07/09/2000|0 00<br>MANLLEU<br>BENESTAR SOCIAL|GENERAL|190,69<br>0|190,69<br>0|
+
+<!-- pàgina 71 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 71 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|283|330102<br>112000689|1<br>|00|COMPRA|200,00|MANLLEU|GENERAL|200,00|200,00|
+|||CARROS DE NETEJA - BENESTAR<br>SOCIAL|EDIBSO||31/12/2008|BENESTAR SOCIAL<br>||0|0|
+|284|330102<br>112000691||00|COMPRA|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|285|956 690<br>330102<br>112000692|0<br>|00|COMPRA|223<br>0<br>0|0 00<br>MANLLEU|GENERAL|2.237,08|956,69|
+|||CADIRAM - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||223,70|1.280,39|
+|286|90 000<br>330102<br>112000694|0<br>1<br>|00|COMPRA|90,00|0 00<br>MANLLEU|GENERAL|90,00|90,00|
+|||TAULA AUXILIAR - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|287|50 000<br>330102<br>112000696|0<br>|00|COMPRA|50,00|0 00<br>MANLLEU|GENERAL|50,00|50,00|
+|||PRESTATGERIES - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|288|20 280<br>330102<br>112000697|0<br>1<br>|00|COMPRA|20,28|0 00<br>MANLLEU|GENERAL|20,28|20,28|
+|||VITRINES - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|289|200 000<br>330102<br>112000698|0<br>1<br>|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||GUIXETES - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|290|400 000<br>330102<br>112000699|0<br>4<br>|00|COMPRA|400,00|0 00<br>MANLLEU|GENERAL|400,00|400,00|
+|||CARROS DE TRANSPORT -<br>PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|291|200 000<br>330102<br>112000700|0<br>1<br>|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||CAMILLA FERRO - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|292|200 000<br>330102<br>112000701|0<br><br>PRESTATGERIES - PISCINES|00<br>EDIPIS|COMPRA|200,00<br>01/01/2000|0 00<br>MANLLEU<br>PISCINES|GENERAL|200,00<br>0|200,00<br>0|
+
+<!-- pàgina 72 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 72 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|293|205 000<br>330102<br>11200070|0<br>2|00|COMPRA|205,00|0 00<br>MANLLEU|GENERAL|205,00|205,00|
+|||TAULES - PISCINES|EDIPIS||01/01/2000|PISCINES||0|0|
+|294|360 000<br>330102<br>11200070|0<br>2<br>4|00|COMPRA|360,00|0 00<br>MANLLEU|GENERAL|360,00|360,00|
+|||BUCS - PISCINES|EDIPIS||31/12/2008|PISCINES||0|0|
+|295|300 000<br>330102<br>11200070|0<br>1<br>5|00|COMPRA|300,00|0 00<br>MANLLEU|GENERAL|300,00|300,00|
+|||TAULELLS (MOSTRADORS) -<br>BENESTAR SOCIAL<br>|EDIOPE||01/01/2000<br>|BENESTAR SOCIAL<br>||0|0|
+|296|8 095 730<br>330102<br>11200070|0<br>6|00|COMPRA|31 29<br>7.950,00|0 00<br>MANLLEU|GENERAL|8.262,92|8.095,73|
+|||ARMARIS - BENESTAR SOCIAL|EDIOPE||01/01/2000|BENESTAR SOCIAL||31,29|167,19|
+|297|5 838 630<br>330102<br>11200071|0<br>0|00|COMPRA|5<br>02<br>5.591,05|0 00<br>MANLLEU|GENERAL|6.161,28|5.838,63|
+|||CADIRAM - BENESTAR SOCIAL|EDIOPE||08/04/2003|BENESTAR SOCIAL||57,02|322,65|
+|298|3 924 810<br>330102<br>11200071|0<br>1|00|COMPRA|60 01<br>3.690,00|0 00<br>MANLLEU|GENERAL|4.290,15|3.924,81|
+|||TAULES - BENESTAR SOCIAL|EDIOPE||01/01/2000|BENESTAR SOCIAL||60,01|365,34|
+|299|2 813 510<br>330102<br>11200071|0<br>5|00|COMPRA|31 20<br>2.700,00|0 00<br>MANLLEU|GENERAL|3.012,02|2.813,51|
+|||BUCS - BENESTAR SOCIAL|EDIOPE||01/01/2000|BENESTAR SOCIAL||31,20|198,51|
+|300|900 000<br>330102<br>11200071|0<br>6|00|COMPRA|900,00|0 00<br>MANLLEU|GENERAL|900,00|900,00|
+|||ESTANTERIES - BENESTAR SOCIAL|EDIOPE||01/01/2000|BENESTAR SOCIAL||0|0|
+|301|1 320 910<br>330102<br>11200072|0<br>4|00|COMPRA|0 01<br>1.320,91|0 00<br>MANLLEU|GENERAL|1.320,92|1.320,91|
+|||TAULES - SI-DRAL|EDISID||01/01/2000|SI-DRAL (CAN PUGET)||0,01|0,01|
+|302|1 830 000<br>330102<br>11200072|0<br>9|00|COMPRA|0 01<br>1.830,00|0 00<br>MANLLEU|GENERAL|1.830,01|1.830,00|
+|||ARMARIS - SI-DRAL|EDISID||01/01/2000|SI-DRAL (CAN PUGET)||0,01|0,01|
+
+<!-- pàgina 73 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 73 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DR**|**ETS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|303|200 000<br>330102<br>112000734|0<br>1<br>|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||GUIXETES - SI-DRAL|EDISID||31/12/2008|SI-DRAL (CAN PUGET)||0|0|
+|304|540 000<br>330102<br>112000736|0<br>|00|COMPRA|0 01<br>540,00|0 00<br>MANLLEU|GENERAL|540,01|540,00|
+|||BUCS - SI-DRAL|EDISID||01/01/2000|SI-DRAL (CAN PUGET)||0,01|0,01|
+|305|3 210 000<br>330102<br>112000738|0<br>|00|COMPRA|0 01<br>2.310,00|0 00<br>MANLLEU|GENERAL|3.210,01|3.210,00|
+|||CADIRAM - SI-DRAL|EDISID||28/04/2004|SI-DRAL (CAN PUGET)||0,01|0,01|
+|306|26 280 740<br>330109<br>112000752|0<br>|00|COMPRA|50 82<br>26.023,44|0 00<br>MANLLEU|GENERAL|26.531,64|26.280,74|
+|||AQUARI - MUSEU DEL TER|MUSEU||31/12/2008|MUSEU DEL TER||50,82|250,90|
+|307|5 415 950<br>330105<br>112000763|0<br>|00|COMPRA|168 9<br>4.006,79|0 00<br>MANLLEU|GENERAL|5.696,56|5.415,95|
+|||MARCADORS ELECTRÒNICS -<br>PAVELLÓ<br>|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS<br>||168,97|280,61|
+|308|470 000<br>330105<br>112000764|0<br>4<br>|00|COMPRA|470,00|0 00<br>MANLLEU|GENERAL|470,00|470,00|
+|||PORTERIES HOQUEI - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|309|192 000<br>330105<br>112000768|0<br>4<br>|00|COMPRA|192,00|0 00<br>MANLLEU|GENERAL|192,00|192,00|
+|||PALS VOLEIBOL - PAVELLÓ|EDIPAV||01/01/2000|PAVELLÓ D'ESPORTS||0|0|
+|310|1 500 000<br>330102<br>112000771|0<br>2<br>|00|COMPRA|1.500,00|0 00<br>MANLLEU|GENERAL|1.500,00|1.500,00|
+|||CADIRA DE RODES - PISCINES<br>(COBERTA I ESTIU)|EDIPIS||01/01/2000|PISCINES||0|0|
+|311|200 000<br>320102<br>112000775|0<br>|00|COMPRA|200,00|0 00<br>MANLLEU|GENERAL|200,00|200,00|
+|||CRONÒMETRE - PISCINES<br>(COBERTA)|PISCCU||15/04/2008|PISCINES||0|0|
+|312|570 960<br>320103<br>112000995|0<br>|00|COMPRA|570,96|0 00<br>MANLLEU|GENERAL|570,96|570,96|
+
+<!-- pàgina 74 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 74 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CAIXA FORTA - AJUNTAMENT|TRESOR||31/12/2005|CASA CONSISTORIAL||0|0|
+|313|3 005 0<br>330109<br>1120009|600<br>96|00|COMPRA|3.005,06|0 00<br>MANLLEU|GENERAL|3.005,06|3.005,06|
+|||GEGANT GALDERIC - SEPE<br>(CULTURA)<br>|ACTCUL||31/12/2005|CAN PUGET<br>||0|0|
+|314|3 005 0<br>330109<br>1120009|600<br>97|00|COMPRA|3.005,06|0 00<br>MANLLEU|GENERAL|3.005,06|3.005,06|
+|||GEGANT MARIA ASSUMPTA - SEPE<br>(CULTURA)<br>|ACTCUL||31/12/2005|CAN PUGET<br>||0|0|
+|315|4 507 5<br>330109<br>1120009|900<br>98|00|COMPRA|4.507,59|0 00<br>MANLLEU|GENERAL|4.507,59|4.507,59|
+|||GEGANT JORDI - SEPE (CULTURA)|ACTCUL||31/12/2005|CAN PUGET||0|0|
+|316|4 507 5<br>330109<br>1120009|900<br>99|00|COMPRA|4.507,59|0 00<br>MANLLEU|GENERAL|4.507,59|4.507,59|
+|||GEGANT MONTSERRAT - SEPE<br>(CULTURA)<br>|ACTCUL||31/12/2005|CAN PUGET<br>||0|0|
+|317|3 491 8<br>330109<br>1120010|800<br>00|00|COMPRA|3.491,88|0 00<br>MANLLEU|GENERAL|3.491,88|3.491,88|
+|||GEGANTETA M. GLEVA - SEPE<br>(CULTURA)<br>|ACTCUL||31/12/2005|CAN PUGET<br>||0|0|
+|318|601 0<br>330109<br>1120010|100<br>01|00|COMPRA|601,01|0 00<br>MANLLEU|GENERAL|601,01|601,01|
+|||GEGANTET ELOI - SEPE (CULTURA)|ACTCUL||31/12/2005|CAN PUGET||0|0|
+|319|10 421 6<br>330109<br>1120010|400<br>02|00|COMPRA|10.421,64|0 00<br>MANLLEU|GENERAL|10.421,64|10.421,64|
+|||HAIMA - SEPE (CULTURA)|CAVALR||31/12/2001|CAN PUGET||0|0|
+|320|3 962 6<br>330109<br>1120010|800<br>03|00|COMPRA|3.962,68|0 00<br>MANLLEU|GENERAL|3.962,68|3.962,68|
+|||CARROSSA DE REIS - SEPE<br>(CULTURA)|CAVALR||31/12/2005|CAN PUGET||0|0|
+|321|1 981 3<br>330109<br>1120010|300<br>05|00|COMPRA|1.981,33|0 00<br>MANLLEU|GENERAL|1.981,33|1.981,33|
+
+<!-- pàgina 75 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 75 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CARROSSA DE REIS - SEPE<br>(CULTURA)<br>|CAVALR||31/12/2005|CAN PUGET<br>||0|0|
+|322|758 150<br>330109<br>112001006|0<br>|00|COMPRA|758,15|0 00<br>MANLLEU|GENERAL|758,15|758,15|
+|||CARROSSA DE REIS - SEPE<br>(CULTURA)<br>|CAVALR||31/12/2005|CAN PUGET<br>||0|0|
+|323|300 510<br>330102<br>112001011|0<br>1<br>|00|COMPRA|300,51|0 00<br>MANLLEU|GENERAL|300,51|300,51|
+|||TAULELLS (MOSTRADORS) -<br>PISCINES<br>|EDIPIS||01/01/2000|PISCINES<br>||0|0|
+|324|311 630<br>330102<br>112001016|0<br>|00|COMPRA|311,63|0 00<br>MANLLEU|GENERAL|311,63|311,63|
+|||CAMILLA DE PELL NEGRE -<br>PISCINES (COBERTA I ESTIU)<br>|EDIPIS||31/12/2008|PISCINES<br>||0|0|
+|325|460 000<br>330102<br>112001017|0<br>2<br>|00|COMPRA|460,00|0 00<br>MANLLEU|GENERAL|460,00|460,00|
+|||ARMARIS - PISCINES|EDIPIS||01/01/2000|PISCINES||0|0|
+|326|212 360<br>330105<br>112001018|0<br>1<br>|00|COMPRA|212,36|0 00<br>MANLLEU|GENERAL|212,36|212,36|
+|||TOBOGANS - PISCINES|EDIPIS||31/12/2008|PISCINES||0|0|
+|327|240 000<br>330105<br>112001025|0<br>1<br>|00|COMPRA|240,00|0 00<br>MANLLEU|GENERAL|240,00|240,00|
+|||CISTELLES DE BASQUET - TRIPIJOC<br>|EDITRI||01/01/2000|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|328|2 303 680<br>340103<br>112001026|0<br>|00|COMPRA|2.303,68|0 00<br>MANLLEU|GENERAL|2.303,68|2.303,68|
+|||BATERIA  AMB PEDALS I PLATET-<br>LA COVA<br>|EDISID||16/04/2002|LA COVA ( CAN PUGET)<br>||0|0|
+|329|1 631 150<br>300103<br>112001027|0<br>|00|COMPRA|0|0 00||1.631,15|1.631,15|
+|||ELEMENTS INFORMÀTICS<br>INVENTARIABLES GLOBALMENT<br>|SINFOR||30/12/2005|||0|0|
+|330|1 065 754 740<br>330108<br>112001028|0<br>|00|COMPRA|0|0 00||1.065.754,74|1.065.754,74|
+
+<!-- pàgina 76 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 76 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOBILIARI URBÀ 2000|MANVPU||01/01/2000|||0|0|
+|331|17 400 0<br>310101<br>1120010|000<br>81|00|COMPRA|17.400,00|0 00<br>MANLLEU||17.400,00|17.400,00|
+|||FURGONETA - BRIGADA - B5428BGH<br>|BRIGAD||28/06/2006|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|332|55 680 0<br>310101<br>1120010|000<br>86|00|COMPRA|55.680,00|0 00<br>MANLLEU||55.680,00|55.680,00|
+|||RETROEXCAVADORA JCB -<br>BRIGADA (RETROEXCAVADORES I<br>|BRIGAD||11/05/2005|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|333|314 8<br>310101<br>1120010|000<br>97|00|COMPRA|314,80|0 00<br>MANLLEU||314,80|314,80|
+|||TURISME - SERVEIS SOCIALS -<br>4183BPJ<br>|SSSAD||24/11/2004|BENESTAR SOCIAL<br>||0|0|
+|334|19 720 0<br>310101<br>1120011|000<br>12|00|COMPRA|19.720,00|0 00<br>MANLLEU||19.720,00|19.720,00|
+|||FURGONETA - BRIGADA - 7415CKH<br>|BRIGAD||18/11/2008|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|335|3 834 4<br>310101<br>1120011|600<br>13|00|COMPRA|3.834,46|0 00<br>MANLLEU||3.834,46|3.834,46|
+|||REMOLC - BRIGADA - B24691R<br>|BRIGAD||01/01/2000|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|336|3 834 4<br>310101<br>1120011|600<br>14|00|COMPRA|3.834,46|0 00<br>MANLLEU||3.834,46|3.834,46|
+|||REMOLC - BRIGADA - R5781BBG<br>|BRIGAD||01/01/2001|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|337|56 140 9<br>320201<br>1120011|100<br>76|00|COMPRA|1,00|0 00||56.140,91|56.140,91|
+|||INSTAL-LACIONS SEMAFÒRIQUES -<br>MOBILIARI URBÀ<br>|MANVPU||01/01/1992|||0|0|
+|338|280 892 1<br>320201<br>1120011|600<br>77|00|COMPRA|1,00|0 00||280.892,16|280.892,16|
+|||INSTAL-LACIÓ HIDROELÈCTRICA -<br>CAN SANGLAS|ALTING||01/01/1945|||0|0,00|
+
+<!-- pàgina 77 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 77 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|339|320201<br>112001178||00|COMPRA|1,00|||217.449,89|217.449,89|
+|||INSTAL-LACIÓ HIDROELÈCTRICA -<br>CAN FILTEX<br>|ALTING||01/01/1947<br>|||0|0|
+|340|161 268 93<br>320201<br>112001179|0<br>|00|COMPRA|689 16<br>1,00|0 00||168.817,62|161.268,93|
+|||INSTAL-LACIÓ HIDROELÈCTRICA -<br>CAN BUIXÓ<br>|ALTING||01/01/1947|||689,16|7.548,69|
+|341|111 308 010<br>320201<br>112001180|0<br>|00|COMPRA|1,00|0 00||111.308,01|111.308,01|
+|||INSTAL-LACIÓ HIDROELÈCTRICA -<br>CAN SALAMÍ<br>|ALTING||01/01/1947|||0|0|
+|342|40 898 830<br>320201<br>112001181|0<br>|00|COMPRA|1,00|0 00||40.898,83|40.898,83|
+|||INSTAL-LACIÓ FOTOVOLTAICA -<br>DEIXALLERIA<br>|DEIXEL||01/01/2003<br>|||0|0|
+|343|566 000 490<br>320201<br>112001182|0<br>|00|COMPRA|31 219 99<br>1,00|0 00||961.145,68|566.000,49|
+|||XARXA DISTRIBUCIÓ D'AIGÜES -<br>INSTAL.LACIÓ GENERAL<br>|SAIGUA||01/01/1992<br>|||31.219,99|395.145,19|
+|344|670 660 010<br>320201<br>112001183|0<br>|00|COMPRA|50 638 24<br>1,00|0 00||1.233.906,04|670.660,01|
+|||XARXA CLAVEGUERAM -<br>INSTAL.LACIÓ GENERAL<br>|CLAVEG||01/01/1992<br>|||50.638,24|563.246,03|
+|345|1 198 295 450<br>320201<br>112001184|0<br>|00|COMPRA|60 992 44<br>1,00|0 00||1.525.815,71|1.198.295,45|
+|||XARXA D'ENLLUMENAT PÚBLIC -<br>INSTAL.LACIÓ GENERAL<br>|ENLLPU||01/01/1992|||60.992,44|327.520,26|
+|346|25 720 780<br>320201<br>112001231|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00||25.720,78|25.720,78|
+|||ESTACIÓ TRANSFORMADORA -<br>PARCEL.LA 175 - EL SERRALLO|EDIALT||24/05/1995|||0|0|
+
+<!-- pàgina 78 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 78 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|347|320201<br>112001234<br>|ESTACIÓ TRANSFORMADORA -<br>PARCEL.LA 176 - EL SERRALLO<br>|00<br>EDIALT|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>24/05/1995|||1.125,09<br>0|1.125,09<br>0|
+|348|6 750 260<br>320201<br>112001235|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00||6.750,26|6.750,26|
+|||ESTACIÓ TRANSFORMADORA - C.<br>EDUARD RIFÀ, (22,24,26) - LA<br>|EDIALT||27/07/2006|||0|0|
+|349|19 000 000<br>320101<br>112001294|0<br>|00|COMPRA|19.000,00|0 00<br>MANLLEU|GENERAL|19.000,00|19.000,00|
+|||GENERADOR ENERGIA - CAN<br>PUGET<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|350|736 840<br>320101<br>112001295|0<br>|00|COMPRA|736,84|0 00<br>MANLLEU|GENERAL|736,84|736,84|
+|||GENERADOR DE RDS LINK - CAN<br>PUGET<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|351|811 370<br>330202<br>112001299|0<br>|00|COMPRA|811,37|0 00<br>MANLLEU|GENERAL|811,37|811,37|
+|||PLATINA CASSETTE - CAN PUGET<br>(RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|352|270 460<br>330202<br>112001300|0<br>|00|COMPRA|270,46|0 00<br>MANLLEU|GENERAL|270,46|270,46|
+|||PLATINA CASSETTE - CAN PUGET<br>(RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+|353|71 120<br>330202<br>112001302|0<br>|00|COMPRA|71,12|0 00<br>MANLLEU|GENERAL|71,12|71,12|
+|||MINIDISC - CAN PUGET|RADMAN||01/01/2000|CAN PUGET||0|0|
+|354|71 120<br>330202<br>112001303|0<br>|00|COMPRA|71,12|0 00<br>MANLLEU|GENERAL|71,12|71,12|
+|||MINIDISC - CAN PUGET|RADMAN||01/01/2000|CAN PUGET||0|0|
+|355|609 330<br>330202<br>112001304|0<br>|00|COMPRA|609,33|0 00<br>MANLLEU|GENERAL|609,33|609,33|
+
+<!-- pàgina 79 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 79 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CD - CAN PUGET|RADMAN||01/01/2000|CAN PUGET||0|0|
+|356|439 880<br>330202<br>112001305|0<br>|00|COMPRA|439,88|0 00<br>MANLLEU|GENERAL|439,88|439,88|
+|||VIDEO - CAN PUGET (RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+|357|609 330<br>330202<br>112001306|0<br>|00|COMPRA|609,33|0 00<br>MANLLEU|GENERAL|609,33|609,33|
+|||CD - CAN PUGET|RADMAN||01/01/2000|CAN PUGET||0|0|
+|358|593 080<br>330202<br>112001307|0<br>|00|COMPRA|593,08|0 00<br>MANLLEU|GENERAL|593,08|593,08|
+|||PLATINA CASSETTE - CAN PUGET<br>(RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|359|525 280<br>330202<br>112001308|0<br>|00|COMPRA|525,28|0 00<br>MANLLEU|GENERAL|525,28|525,28|
+|||CD - CAN PUGET (RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+|360|444 930<br>330202<br>112001309|0<br>|00|COMPRA|444,93|0 00<br>MANLLEU|GENERAL|444,93|444,93|
+|||CD - CAN PUGET (RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+|361|120 000<br>330202<br>112001310|0<br>|00|COMPRA|120,00|0 00<br>MANLLEU|GENERAL|120,00|120,00|
+|||TOCADISC - CAN PUGET (RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+|362|240 420<br>330202<br>112001311|0<br>|00|COMPRA|240,42|0 00<br>MANLLEU|GENERAL|240,42|240,42|
+|||PLAT TOCADISC TECHNICS - CAN<br>PUGET (RÀDIO)<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|363|240 420<br>330202<br>112001312|0<br>|00|COMPRA|240,42|0 00<br>MANLLEU|GENERAL|240,42|240,42|
+|||PLAT TOCADISC TECHNICS - CAN<br>PUGET (RÀDIO)<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|364|751 270<br>340101<br>112001313|0<br>|00|COMPRA|751,27|0 00<br>MANLLEU|GENERAL|751,27|751,27|
+|||TAULA SO - CAN PUGET (RÀDIO)|RADMAN||01/01/2000|CAN PUGET||0|0|
+
+<!-- pàgina 80 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 80 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|365|340101<br>1120013|15|00|COMPRA|124,44|MANLLEU|GENERAL|124,44|124,44|
+|||MICRÒFON SHENNEISER - CAN<br>PUGET (RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|366|124 4<br>340101<br>1120013|400<br>16|00|COMPRA|124,44|0 00<br>MANLLEU|GENERAL|124,44|124,44|
+|||MICRÒFON SHENNEISER - CAN<br>PUGET (RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|367|124 4<br>340101<br>1120013|500<br>17|00|COMPRA|124,45|0 00<br>MANLLEU|GENERAL|124,45|124,45|
+|||MICRÒFON SHENNEISER - CAN<br>PUGET (RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|368|140 0<br>340101<br>1120013|000<br>19|00|COMPRA|140,00|0 00<br>MANLLEU|GENERAL|140,00|140,00|
+|||SINTONITZADOR - CAN PUGET<br>(RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|369|3 505 7<br>340101<br>1120013|200<br>20|00|COMPRA|3.505,72|0 00<br>MANLLEU|GENERAL|3.505,72|3.505,72|
+|||PROCESSADOR - CAN PUGET<br>(RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|370|2 204 5<br>340101<br>1120013|100<br>21|00|COMPRA|2.204,51|0 00<br>MANLLEU|GENERAL|2.204,51|2.204,51|
+|||RÀDIOENLLAÇ TRANSMISSOR LINK<br>- CAN PUGET (RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|371|1 328 2<br>340101<br>1120013|400<br>22|00|COMPRA|1.328,24|0 00<br>MANLLEU|GENERAL|1.328,24|1.328,24|
+|||RÀDIOENLLAÇ  LINK - CAN PUGET<br>(RÀDIO)<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|372|3 327 2<br>340101<br>1120013|000<br>23|00|COMPRA|3.327,20|0 00<br>MANLLEU|GENERAL|3.327,20|3.327,20|
+|||RÀDIOENLLAÇ RECEPTOR - CAN<br>PUGET (RÀDIO)<br>|RADMAN||01/01/2000|CAN PUGET<br>||0|0|
+|373|4 400 0<br>340101<br>1120013|000<br>24<br>TAULA SO - CAN PUGET (RÀDIO)|00<br>RADMAN|COMPRA|4.400,00<br>01/01/2000|0 00<br>MANLLEU<br>CAN PUGET|GENERAL|4.400,00<br>0|4.400,00<br>0|
+
+<!-- pàgina 81 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 81 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|374|341 2<br>340101<br>1120013|000<br>25|00|COMPRA|341,20|0 00<br>MANLLEU|GENERAL|341,20|341,20|
+|||MICRÒFON SHENNEISER - CAN<br>PUGET (RÀDIO)<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|375|341 2<br>340101<br>1120013|000<br>26|00|COMPRA|341,20|0 00<br>MANLLEU|GENERAL|341,20|341,20|
+|||MICRÒFON SHENNEISER - CAN<br>PUGET (RÀDIO)<br>|RADMAN||31/12/2005|CAN PUGET<br>||0|0|
+|376|1 360 1<br>340101<br>1120013|400<br>27|00|COMPRA|1.360,14|0 00<br>MANLLEU|GENERAL|1.360,14|1.360,14|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|RADMAN||31/12/2005|CAN PUGET||0|0|
+|377|320103<br>1120013|29|00|COMPRA|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INCENDI - CAN PUGET|RADMAN||31/12/2005|CAN PUGET||0|0|
+|378|36 277 4<br>310101<br>1120013|000<br>41|00|COMPRA|35.727,40|0 00<br>MANLLEU||36.277,40|36.277,40|
+|||CAMIÓ - DEIXALLERIA - 2660GLB|DEIXEL||24/03/2009|DEIXALLERIA||0|0|
+|379|4 600 0<br>310101<br>1120013|000<br>42|00|COMPRA|4.600,00|0 00<br>MANLLEU||4.600,00|4.600,00|
+|||FURGONETA - ESCOLA TALLER -<br>6397BFT<br>|FOROCU||31/12/2009|CAN PUGET<br>||0|0|
+|380|66 566 4<br>330108<br>1120013|000<br>49|00|COMPRA|66.566,40|0 00||66.566,40|66.566,40|
+|||MOBILIARI URBÀ 2009|MANVPU||24/03/2009|||0|0|
+|381|8 071 3<br>320101<br>1120013|000<br>88|00|COMPRA|8.071,30|0 00<br>MANLLEU|GENERAL|8.071,30|8.071,30|
+|||DESBROSSADORA SEIENT ETESIA<br>ATILA - BRIGADA (JARDINERIA)<br>|BRIGAD||17/11/2009|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|382|3 485 8<br>320101<br>1120014|700<br>14<br>REMOLC 750KG - ESCOLA TALLER|00<br>BRIGAD|COMPRA|3.485,87<br>01/01/2001|0 00<br>MANLLEU<br>ESCOLA TALLER|GENERAL|3.485,87<br>0|3.485,87<br>0|
+
+<!-- pàgina 82 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 82 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|383|320101<br>1120014|17|00|COMPRA|8.700,00|MANLLEU|GENERAL|8.700,00|8.700,00|
+|||CARRO ELEVADOR - DEIXALLERIA|DEIXEL||26/06/2007|DEIXALLERIA||0|0|
+|384|1 111 8<br>320101<br>1120014|700<br>19|00|COMPRA|1.111,87|0 00<br>MANLLEU|GENERAL|1.111,87|1.111,87|
+|||REMOLC  GEGANTS - SEPE<br>(CULTURA)<br>|BRIGAD||01/01/2001|CAN PUGET<br>||0|0,00|
+|385|574 9<br>300103<br>1120014|000<br>40|00|COMPRA|349,28|0 00||574,90|574,90|
+|||ELEMENTS INFORMÀTICS<br>INVENTARIABLES GLOBALMENT<br>|SINFOR||28/12/2010|||0|0|
+|386|1 362 8<br>320101<br>1120014|800<br>42|00|COMPRA|1.362,88|0 00<br>MANLLEU|GENERAL|1.362,88|1.362,88|
+|||FRESADORA PETITA ALEJANDRO<br>BORDA - BRIGADA (PALETERIA)<br>|BRIGAD||14/09/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|387|506 8<br>320101<br>1120014|700<br>44|00|COMPRA|506,87|0 00<br>MANLLEU|GENERAL|506,87|506,87|
+|||TALADRE WURTH MASTER -<br>BRIGADA (PALETERIA)<br>|BRIGAD||28/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|388|460 2<br>320101<br>1120014|00<br>45|00|COMPRA|460,20|0 00<br>MANLLEU|GENERAL|460,20|460,20|
+|||ASPIRADOR/BUFADOR SH 86C-ED -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||28/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|389|1 746 4<br>320101<br>1120014|000<br>46|00|COMPRA|1.746,40|0 00<br>MANLLEU|GENERAL|1.746,40|1.746,40|
+|||MARTELL HILTI - BRIGADA<br>(PALETERIA)<br>|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|390|389 4<br>320101<br>1120014|000<br>47|00|COMPRA|389,40|0 00<br>MANLLEU|GENERAL|389,40|389,40|
+|||MOLA ESMOLAR MR 150 - BRIGADA<br>(FUSTERIA)<br>|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|391|544 7<br>320101<br>1120014|400<br>48|00|COMPRA|544,74|0 00<br>MANLLEU|GENERAL|544,74|544,74|
+|||DESBROSSADORA STIL FS 130R -<br>BRIGADA (JARDINERIA)|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 83 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 83 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|392|122 580<br>320101<br>112001449|0<br>|00|COMPRA|122,58|0 00<br>MANLLEU|GENERAL|122,58|122,58|
+|||PODADORA EN ALÇADA PERXA<br>STIL HT 131 - BRIGADA<br>|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|393|3 339 400<br>320101<br>112001450|0<br>|00|COMPRA|3.339,40|0 00<br>MANLLEU|GENERAL|3.339,40|3.339,40|
+|||SOLDADOR PORTATIL SELCO<br>GENESIS 145 - BRIGADA<br>|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|394|3 210 000<br>340201<br>112001457|0<br>|00|COMPRA|3.210,00|0 00<br>MANLLEU|GENERAL|3.210,00|3.210,00|
+|||DESFIBRIL·LADOR CARDÍAC -<br>PISCINES<br>|EDIPIS||07/09/2010|PISCINES<br>||0|0|
+|395|187 450<br>320101<br>112001471|0<br>|00|COMPRA|187,45|0 00<br>MANLLEU|GENERAL|187,45|187,45|
+|||CIZALLA DE PEU - BRIGADA<br>(SERRALLERIA)<br>|BRIGAD||16/09/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|396|371 700<br>320101<br>112001472|0<br>|00|COMPRA|371,70|0 00<br>MANLLEU|GENERAL|371,70|371,70|
+|||MOLA HITACHI G135 R3 - BRIGADA<br>(JARDINERIA)<br>|BRIGAD||31/12/2010|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|397|955 800<br>330102<br>112001473|0<br>|00|COMPRA|955,80|0 00<br>MANLLEU|GENERAL|955,80|955,80|
+|||CADIRAM - MERCAT|EDIMER||31/12/2010|MERCAT MUNICIPAL||0|0|
+|398|80 888 920<br>330108<br>112001490|0<br>|00|COMPRA|0|0 00||80.888,92|80.888,92|
+|||MOBILIARI URBÀ 2010|MANVPU||31/12/2010|||0|0|
+|399|247 210<br>300103<br>112001493|0<br>|00|COMPRA|247,21|0 00||247,21|247,21|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|SINFOR||24/03/2011|||0|0|
+|400|34 016 500<br>330108<br>112001495|0<br><br>MOBILIARI URBÀ 2011|00<br>MANVPU|COMPRA|1.308,38<br>11/03/2011|0 00||34.016,50<br>0|34.016,50<br>0|
+
+<!-- pàgina 84 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 84 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|401|330202<br>112001499||00|COMPRA|558,73|MANLLEU|GENERAL|558,73|558,73|
+|||APARELL AIRE CONDICIONAT<br>PORTATIL - PISCINES<br>|EDIPIS||20/06/2011|PISCINES<br>||0|0|
+|402|525 01<br>320101<br>112001510|0<br>|00|COMPRA|525,01|0 00<br>MANLLEU|GENERAL|525,01|525,01|
+|||DESBROSSADORA STIL FS 130R -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||15/09/2011|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|403|472 510<br>320101<br>112001511|0<br>|00|COMPRA|472,51|0 00<br>MANLLEU|GENERAL|472,51|472,51|
+|||DESBROSSADORA HUSQVARNA<br>355R - BRIGADA (JARDINERIA)<br>|BRIGAD||31/08/2011|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|404|168 180<br>320101<br>112001512|0<br>|00|COMPRA|168,18|0 00<br>MANLLEU|GENERAL|168,18|168,18|
+|||BUFADOR  BG 86D - BRIGADA<br>(JARDINERIA)<br>|BRIGAD||15/09/2011|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|405|285 500<br>330202<br>112001513|0<br>|00|COMPRA|285,50|0 00<br>MANLLEU|GENERAL|285,50|285,50|
+|||FRIGORÍFIC - AJUNTAMENT|EDIAJU||15/09/2011|CASA CONSISTORIAL||0|0|
+|406|497 900<br>330202<br>112001522|0<br>|00|COMPRA|497,90|0 00<br>MANLLEU|GENERAL|497,90|497,90|
+|||TELEVISIÓ - ESCOLA BRESSOL<br>COLORS<br>|EDICOL||31/12/2011|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|407|21 181 000<br>310101<br>112001525|0<br>|00|COMPRA|21.181,00|0 00<br>MANLLEU||21.181,00|21.181,00|
+|||RETROEXCAVADORA -<br>DEIXALLERIA - E6088BCH<br>|DEIXEL||26/01/2012|DEIXALLERIA<br>||0|0|
+|408|8 848 840<br>330108<br>112001529|0<br>|00|COMPRA|446,28|0 00||8.848,84|8.848,84|
+|||MOBILIARI URBÀ 2012|MANVPU||30/03/2012|||0|0|
+|409|132 900<br>330202<br>112001532|0<br>|00|COMPRA|132,90|0 00<br>MANLLEU|GENERAL|132,90|132,90|
+|||WESTERN DIGITAL - MERCAT<br>MUNICIPAL|EDIMER||17/07/2012|MERCAT MUNICIPAL||0|0|
+
+<!-- pàgina 85 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**<br>**LLIBRE**|**-1120 - A**<br>**A**<br><br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**juntament de Man**<br>**LLIBRE A : BÉNS, DRE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|**lleu**<br>**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**||Pàg.<br>Data obtenció|1<br>85<br>14/04/2026|2:17|
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|410|330202<br>11200153|6|00|COMPRA|110,00|MANLLEU|GENERAL|110,00|110,00|
+|||FRIGORIFIC - TRIPIJOC<br>|EDITRI||30/05/2012|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|411|2 245 92<br>330202<br>11200153|00<br>7|00|COMPRA|2.245,92|0 00<br>MANLLEU|GENERAL|2.245,92|2.245,92|
+|||ASPIRADORA TTLX 115-01 -<br>BRIGADA (PINTURA)<br>|BRIGAD||31/07/2012|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|412|235 00<br>330202<br>11200153|00<br>9|00|COMPRA|235,00|0 00<br>MANLLEU|GENERAL|235,00|235,00|
+|||FORN - ÚS ESPECIAL (ALTRES)|EDIPIA||01/08/2012|ALTRES - GENERAL||0|0|
+|413|286 53<br>320101<br>11200157|00<br>5|00|COMPRA|286,53|0 00<br>MANLLEU|GENERAL|286,53|286,53|
+|||TRANSPALET - BANC D'ALIMENTS<br>|SERBAS||15/12/2012|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||0|0,00|
+|414|9 040 70<br>330108<br>11200160|00<br>1|00|COMPRA|1.064,80|0 00||9.040,70|9.040,70|
+|||MOBILIARI URBÀ 2013|MANVPU||31/01/2013|||0|0|
+|415|17 028 00<br>310101<br>11200160|00<br>2|00|COMPRA|17.028,00|0 00<br>MANLLEU||17.028,00|17.028,00|
+|||TURISME - POLICIA - 0800HNX|POLCIR||14/02/2013|POLICIA||0|0|
+|416|1 130 14<br>340101<br>11200160|00<br>5|00|COMPRA|1.130,14|0 00<br>MANLLEU|GENERAL|1.130,14|1.130,14|
+|||PROJECTOR - CAN PUGET|ACTCUL||17/04/2013|CAN PUGET||0|0|
+|417|2 328 71<br>320201<br>11200161|00<br>1|00|COMPRA|183<br>0<br>2.755,50|0 00||2.755,50|2.328,71|
+|||INSTAL·LACIONS - CAN PUGET<br>(RÀDIO)<br>|RADMAN||29/04/2013|||183,70|426,79|
+|418|3 025 00<br>320101<br>11200161|00<br>5|00|COMPRA|3.025,00|0 00<br>MANLLEU|GENERAL|3.025,00|3.025,00|
+|||APILADOR - BANC D'ALIMENTS|SERBAS||09/05/2013|NAUS MATARÓ (BANC<br>D'ALIMENTS)||0|0|
+
+<!-- pàgina 86 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 86 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|419|340101<br>1120016|28|00|COMPRA|733,66|MANLLEU|GENERAL|733,66|733,66|
+|||EQUIP DE SO PORTABLE - MERCAT<br>MUNICIPAL (AULA MERCAT)<br>|EDIMER||30/09/2013|MERCAT MUNICIPAL<br>||0|0|
+|420|782 5<br>320101<br>1120016|800<br>30|00|COMPRA|782,58|0 00<br>MANLLEU|GENERAL|782,58|782,58|
+|||MOTOSERRA GRAN STIL MS261C -<br>BRIGADA (JARDINERIA)<br>|BRIGAD||15/10/2013|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|421|199 0<br>330202<br>1120016|000<br>33|00|COMPRA|199,00|0 00<br>MANLLEU|GENERAL|199,00|199,00|
+|||VITROCERAMICA - ÚS ESPECIAL<br>(ALTRES)<br>|EDIPIA||30/11/2013|ALTRES - GENERAL<br>||0|0|
+|422|33 880 0<br>310101<br>1120016|000<br>42|00|COMPRA|33.800,00|0 00<br>MANLLEU||33.880,00|33.880,00|
+|||MINIBUS ADAPTAT - SERVEIS<br>SOCIALS - 0115HGC<br>|TRADAP||04/03/2014<br>|BENESTAR SOCIAL<br>||0|0|
+|423|421 7<br>320101<br>1120016|400<br>44|00|COMPRA|4 44<br>426,18|0 00<br>MANLLEU|GENERAL|426,18|421,74|
+|||MOTOSERRA PODADORA PETITA<br>KOMATSU ZENOAH G2000T -<br>|BRIGAD||15/02/2014|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||4,44|4,44|
+|424|289 0<br>330202<br>1120016|000<br>45|00|COMPRA|289,00|0 00<br>MANLLEU|GENERAL|289,00|289,00|
+|||RENTADORA - ÚS ESPECIAL<br>(ALTRES)<br>|EDIPIA||18/02/2014<br>|ALTRES - GENERAL<br>||0|0|
+|425|3 704 9<br>320101<br>1120016|900<br>46|00|COMPRA|8 68<br>3.783,67|0 00<br>MANLLEU|GENERAL|3.783,67|3.704,99|
+|||PLAT DE DESBROSSAR MARTELLS<br>BHF48 - BRIGADA (JARDINERIA)<br>|BRIGAD||02/04/2014|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||78,68|78,68|
+|426|1 362 4<br>330108<br>1120016|600<br>47|00|COMPRA|605,00|0 00||1.362,46|1.362,46|
+|||MOBILIARI URBÀ 2014|MANVPU||31/03/2014|||0|0|
+|427|1 782 6<br>320101<br>1120016|700<br>48|00|COMPRA|32 33<br>1.815,00|0 00<br>MANLLEU|GENERAL|1.815,00|1.782,67|
+|||PERFORADORA WURTH DS 300 -<br>BRIGADA (PALETERIA)|BRIGAD||20/03/2014|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||32,33|32,33|
+
+<!-- pàgina 87 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 87 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|428|6 450 0<br>310101<br>1120016|000<br>54|00|COMPRA|6.000,00|0 00<br>MANLLEU||6.450,00|6.450,00|
+|||FURGONETA - BRIGADA - 2816CYS<br>|BRIGAD||30/04/2014|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|429|7 779 4<br>310101<br>1120017|900<br>04|00|COMPRA|7.779,49|0 00<br>MANLLEU||7.779,49|7.779,49|
+|||MOTOCICLETA - POLICIA - 8595HZP|POLCIR||08/09/2014|POLICIA||0|0|
+|430|7 779 4<br>310101<br>1120017|900<br>05|00|COMPRA|7.779,49|0 00<br>MANLLEU||7.779,49|7.779,49|
+|||MOTOCICLETA - POLICIA - 8592HZP|POLCIR||08/09/2014|POLICIA||0|0|
+|431|2 958 0<br>330105<br>1120017|900<br>1<br>13|00|COMPRA|2.958,09|0 00<br>MANLLEU|GENERAL|2.958,09|2.958,09|
+|||TUNEL SORTIDA DE JUGADORS -<br>PAVELLÓ<br>|EDIFUT||20/10/2014|PAVELLÓ D'ESPORTS<br>||0|0|
+|432|1 886 4<br>320103<br>1120017|500<br>15|00|COMPRA|1.886,45|0 00<br>MANLLEU|GENERAL|1.886,45|1.886,45|
+|||CENTRAL TELEFONICA - CAN<br>PUGET<br>|EDIBSO||30/10/2014|CAN PUGET<br>||0|0|
+|433|9 680 0<br>310101<br>1120017|00<br>16|00|COMPRA|9.680,00|0 00<br>MANLLEU||9.680,00|9.680,00|
+|||FURGONETA - BRIGADA - 8663GDB<br>|BRIGAD||24/11/2014<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|434|2 228 7<br>320101<br>1120017|400<br>18|00|COMPRA|185 21<br>2.413,95|0 00<br>MANLLEU|GENERAL|2.413,95|2.228,74|
+|||ESMOLADORA INFORMADORS -<br>ESCOLA TALLER<br>|BRIGAD||03/12/2014<br> <br>|ESCOLA TALLER<br>||185,21|185,21|
+|435|29 087 4<br>320103<br>1120017|900<br>20|00|COMPRA|2 13<br>59<br>21.556,15|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|36.519,30|29.087,49|
+|||CENTRAL TELEFONICA -<br>AJUNTAMENT<br>|EDIAJU||25/11/2014|CASA CONSISTORIAL<br>||2.137,59|7.431,81|
+|436|2 099 8<br>330105<br>1120017|300<br>20<br>25<br>TATAMIS - PISCINES|00<br>EDIPIS|COMPRA|2.099,83<br>27/12/2014|0 00<br>MANLLEU<br>PISCINES|GENERAL|2.099,83<br>0|2.099,83<br>0|
+
+<!-- pàgina 88 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 88 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|437|494 6<br>340101<br>1120017|500<br>31|00|COMPRA|38 96<br>533,61|0 00<br>MANLLEU|GENERAL|533,61|494,65|
+|||PROJECTOR - MUSEU DEL TER|MUSEU||31/10/2014|MUSEU DEL TER||38,96|38,96|
+|438|380 5<br>320101<br>1120020|500<br>22|00|COMPRA|3<br>42<br>449,10|0 00<br>MANLLEU|GENERAL|449,10|380,55|
+|||DESBROSSADORA HUSQVARNA<br>525 RJX - BRIGADA (JARDINERIA)<br>|BRIGAD||31/10/2015<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||37,42|68,55|
+|439|403 1<br>320101<br>1120020|800<br>23|00|COMPRA|39 1<br>470,09|0 00<br>MANLLEU|GENERAL|470,09|403,18|
+|||COMPRESOR WURTH - BRIGADA<br>(FUSTERIA)<br>|BRIGAD||16/09/2015<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||39,17|66,91|
+|440|456 2<br>320101<br>1120020|100<br>24|00|COMPRA|44 31<br>531,80|0 00<br>MANLLEU|GENERAL|531,80|456,21|
+|||TALADRE BATERIA 28V WURTH<br>BS-28-A - BRIGADA (FUSTERIA)<br>|BRIGAD||15/09/2015<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||44,31|75,59|
+|441|409 7<br>320101<br>1120020|000<br>26|00|COMPRA|40 33<br>484,00|0 00<br>MANLLEU|GENERAL|484,00|409,70|
+|||ATORNILLADOR BS 18-A POWER<br>COMBI - PAVELLÓ<br>|EDIPAV||04/11/2015<br>|PAVELLÓ D'ESPORTS<br>||40,33|74,30|
+|442|1 150 3<br>320101<br>1120020|300<br>29|00|COMPRA|112 93<br>1.355,20|0 00<br>MANLLEU|GENERAL|1.355,20|1.150,33|
+|||ASPIRADOR SOLDADURA TALLER<br>SRF MASTER - BRIGADA<br>|||25/10/2015<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||112,93|204,87|
+|443|2 555 7<br>340101<br>1120020|600<br>40|00|COMPRA|254 53<br>3.054,38|0 00<br>MANLLEU|GENERAL|3.054,38|2.555,76|
+|||TAULA SO - CAN PUGET (RÀDIO)|||17/12/2015|CAN PUGET||254,53|498,62|
+|444|1 126 2<br>320102<br>1120020|100<br>43|00|COMPRA|1.126,21|0 00<br>MANLLEU|GENERAL|1.126,21|1.126,21|
+|||CONDUCTÍMETRE PORTÀTIL AMB<br>MALETA - MUSEU DEL TER<br>|CERM||08/07/2015<br>|MUSEU DEL TER<br>||0|0|
+|445|5 315 1<br>340201<br>1120020|700<br>46|00|COMPRA|552 56<br>6.630,80|0 00<br>MANLLEU|GENERAL|6.630,80|5.315,17|
+|||DESFIBRIL·LADOR CARDÍAC -<br>AJUNTAMENT|||20/05/2016|CASA CONSISTORIAL||552,56|1.315,63|
+
+<!-- pàgina 89 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 89 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|446|237 740<br>330202<br>112002056|0<br>|00|COMPRA|11 26<br>249,00|0 00<br>MANLLEU|GENERAL|249,00|237,74|
+|||FRIGORIFIC - AJUNTAMENT|10URB||15/06/2016|CASA CONSISTORIAL||11,26|11,26|
+|447|874 100<br>330105<br>112002058|0<br>|00|COMPRA|42<br>9<br>916,89|0 00<br>MANLLEU|GENERAL|916,89|874,10|
+|||MICRO-CISTELLA GRADUABLE<br>BASQUET - PAVELLÓ<br>|PAVELL||20/06/2016<br>|PAVELLÓ D'ESPORTS<br>||42,79|42,79|
+|448|6 779 040<br>330102<br>112002059|0<br>|00|COMPRA|512 63<br>4.933,34|0 00<br>MANLLEU|GENERAL|7.291,67|6.779,04|
+|||MOBLES DE CUINA - BIBLIOTECA<br>BBVA<br>|BIBBVA||29/07/2016<br>|BIBLIOTECA BBVA<br>||512,63|512,63|
+|449|789 800<br>320101<br>112002066|0<br>|00|COMPRA|85 34<br>1.024,19|0 00<br>MANLLEU|GENERAL|1.024,19|789,80|
+|||MOTOSERRA MS150 TEC-E 25R 1/4''<br>PM3 - BRIGADA (JARDINERIA)<br>|02BRI||30/09/2016<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||85,34|234,39|
+|450|1 351 760<br>330202<br>112002069|0<br>|00|COMPRA|122 02<br>1.473,78|0 00<br>MANLLEU|GENERAL|1.473,78|1.351,76|
+|||VITROCERÀMICA - ÚS ESPECIAL<br>(ALTRES)<br>|SERBAS||30/10/2016<br> <br>|ALTRES - GENERAL<br>||122,02|122,02|
+|451|39 811 520<br>310101<br>112002071|0<br>|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|2 6<br>12<br>30.325,00|0 00<br>MANLLEU||51.742,00|39.811,52|
+|||TURISME - POLICIA - 4372JSD|POLCIR||31/10/2016|POLICIA||2.677,12|11.930,48|
+|452|3 678 400<br>320103<br>112002075|0<br>|00|COMPRA|3.678,40|0 00<br>MANLLEU|GENERAL|3.678,40|3.678,40|
+|||TERMINAL EXPENEDOR DE<br>TICKETS AMB PANTALLA TACTIL-<br>|OACMUL||07/12/2016<br>|CASA CONSISTORIAL<br>||0|0|
+|453|317 700<br>330202<br>112002079|0<br>|00|COMPRA|31 99<br>349,69|0 00<br>MANLLEU|GENERAL|349,69|317,70|
+|||TELEVISIÓ - MUSEU DEL TER|14MIT||30/11/2016|MUSEU DEL TER||31,99|31,99|
+|454|450 960<br>320101<br>112002086|0<br>|00|COMPRA|49 91<br>599,00|0 00<br>MANLLEU|GENERAL|599,00|450,96|
+
+<!-- pàgina 90 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 90 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||HIDRONETEJADORA STIHL RE 163 -<br>BRIGADA (RENTADOR)<br>|||19/12/2016|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||49,91|148,04|
+|455|13 055 6<br>310101<br>1120020|900<br>94|00|COMPRA|11.822,03|0 00<br>MANLLEU||13.055,69|13.055,69|
+|||TURISME - SERVEIS TERRITORIALS<br>- 9209JXK<br>|||22/02/2017<br>|CASA CONSISTORIAL<br>||0|0|
+|456|1 335 0<br>340201<br>1120020|600<br>97|00|COMPRA|153<br>1.845,25|0 00<br>MANLLEU|GENERAL|1.845,25|1.335,06|
+|||DESFRIBIL·LADOR CARDÍAC<br>PORTÀTIL - BENESTAR SOCIAL<br>|||27/04/2017<br>|BENESTAR SOCIAL<br>||153,77|510,19|
+|457|1 523 2<br>340201<br>1120020|900<br>98|00|COMPRA|1 5 45<br>2.105,40|0 00<br>MANLLEU|GENERAL|2.105,40|1.523,29|
+|||DESFRIBIL·LADOR CARDÍAC -<br>BENESTAR SOCIAL<br>|||27/04/2017|BENESTAR SOCIAL<br>||175,45|582,11|
+|458|17 908 0<br>310101<br>1120020|000<br>99|00|COMPRA|17.908,00|0 00<br>MANLLEU||17.908,00|17.908,00|
+|||CARRETILLA AUSA - BRIGADA -<br>E6642BDN<br>|||19/05/2017<br>|CAN PUGET<br>||0|0|
+|459|869 6<br>320101<br>1120021|200<br>00|00|COMPRA|100 83<br>1.210,00|0 00<br>MANLLEU|GENERAL|1.210,00|869,62|
+|||TALADRE WURTH SB-13 - BRIGADA<br>(JARDINERIA)<br>|||18/05/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||100,83|340,38|
+|460|1 060 1<br>330201<br>1120021|200<br>01|00|COMPRA|1.060,12|0 00<br>MANLLEU|GENERAL|1.060,12|1.060,12|
+|||MULTIFUNCIÓ RICOH MP301SP -<br>ESCOLA D'ADULTS (PQPI)<br>|||07/04/2017|SI-DRAL (CAN PUGET)<br>||0|0,00|
+|461|1 331 0<br>330201<br>1120021|000<br>02|00|COMPRA|1.331,00|0 00<br>MANLLEU|GENERAL|1.331,00|1.331,00|
+|||MULTIFUNCIÓ RICOH MPC2050AD -<br>ESCOLA BRESSOL COLORS<br>|||07/04/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|462|1 0<br>310101<br>1120021|000<br>04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||FURGONETA - MUSEU DEL TER -<br>3213GFB|||01/01/2017|MUSEU DEL TER||0|0|
+
+<!-- pàgina 91 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 91 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|463|1 0<br>310101<br>1120021|000<br>06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||1,00|1,00|
+|||CAMIÓ - BRIGADA - B7271OX<br>|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|464|2 358 7<br>330201<br>1120021|00<br>08|00|COMPRA|2.358,76|0 00<br>MANLLEU|GENERAL|2.358,76|2.358,76|
+|||MULTIFUNCIO RICOH MP301SP -<br>SERVEIS PERSONALS<br>|||29/05/2017<br>|INFORMÀTICA<br>||0|0|
+|465|251 7<br>330102<br>1120021|900<br>23|00|COMPRA|29 59<br>295,85|0 00<br>MANLLEU|GENERAL|295,86|251,79|
+|||TAULES - BANC ALIMENTS<br>|||28/06/2017<br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||29,59|44,07|
+|466|9 985 8<br>330108<br>1120021|700<br>24|00|COMPRA|299 43<br>707,69|0 00||10.285,30|9.985,87|
+|||MOBILIARI URBÀ 2017|||28/06/2017|||299,43|299,43|
+|467|1 046 4<br>320101<br>1120021|400<br>25|00|COMPRA|122 42<br>1.469,12|0 00<br>MANLLEU|GENERAL|1.469,12|1.046,44|
+|||FORMIGONERA IMER IBERICA -<br>BRIGADA (PALETERIA)<br>|||15/06/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||122,42|422,68|
+|468|10 589 0<br>320101<br>1120021|700<br>26|00|COMPRA|1 244<br>14.937,34|0 00<br>MANLLEU|GENERAL|14.937,34|10.589,07|
+|||TRACTOR SEIENT TORO Z 6000-29 -<br>BRIGADA (JARDINERIA)<br>|||30/06/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||1.244,77|4.348,27|
+|469|989 7<br>340101<br>1120021|600<br>27|00|COMPRA|116 05<br>1.392,71|0 00<br>MANLLEU|GENERAL|1.392,71|989,76|
+|||PROJECTOR - AJUNTAMENT|||22/06/2017|CASA CONSISTORIAL||116,05|402,95|
+|470|0 0<br>330102<br>1120021|000<br>1<br>46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULES DECORATIVES -<br>AJUNTAMENT<br>|||26/07/2017<br>|CASA CONSISTORIAL<br>||0|0,01|
+|471|0 0<br>330102<br>1120021|000<br>7<br>52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 92 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 92 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||SEPARADORS - AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL||0,01|0,01|
+|472|0 0<br>330102<br>1120021|000<br>157<br>53|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL||0,01|0,01|
+|473|0 0<br>330201<br>1120021|100<br>55|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||PLASTIFICADORA - AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL||0|0|
+|474|0 0<br>320103<br>1120021|100<br>57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DETECTOR DE LÍNIES<br>ELÈCTRIQUES - AJUNTAMENT<br>|||01/01/2017<br>|CASA CONSISTORIAL<br>||0|0|
+|475|0 0<br>340101<br>1120021|000<br>58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ANTENA RECEPTORA SENYAL<br>MEDIA - AJUNTAMENT<br>|||01/01/2017<br>|CASA CONSISTORIAL<br>||0|0,01|
+|476|0 0<br>330102<br>1120021|000<br>1<br>59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MÒDUL DE FUSTA - AJUNTAMENT<br>(SALA DE PLENS)<br>|||01/01/2017|CASA CONSISTORIAL<br>||0,01|0,01|
+|477|0 0<br>320103<br>1120021|100<br>61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DETECTOR XIP GOSSOS/GATS -<br>AJUNTAMENT<br>|||01/01/2017|CASA CONSISTORIAL<br>||0|0|
+|478|0 0<br>320103<br>1120021|100<br>64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||ARMER - AJUNTAMENT (POLICIA)|||01/01/2017|POLICIA||0|0|
+|479|0 0<br>340101<br>1120021|000<br>70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 93 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 93 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MICRÒFON INHALÀMBRIC -<br>AJUNTAMENT<br>|||01/01/2017<br>|CASA CONSISTORIAL<br>||0|0,01|
+|480|0 000<br>330102<br>112002179|0<br>5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||BUCS - JUTJAT PAU<br>|||01/01/2017<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|481|0 000<br>330102<br>112002180|0<br>2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ESTANTERIES - JUTJAT PAU<br>|||01/01/2017<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|482|0 000<br>330102<br>112002181|0<br>5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ARXIVADORS - JUTJAT DE PAU<br>|||01/01/2017<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|483|0 000<br>330102<br>112002182|0<br>17<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - JUTJAT DE PAU|||01/01/2017|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||0,01|0,01|
+|484|330102<br>112002187|3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES - DEIXALLERIA|||01/01/2017|DEIXALLERIA||0|0|
+|485|330102<br>112002188|3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GUIXETES - DEIXALLERIA|||01/01/2017|DEIXALLERIA||0|0|
+|486|330202<br>112002189||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MICROONES - DEIXALLERIA<br>|||01/01/2017|DEIXALLERIA<br>||0|0|
+|487|0 010<br>330201<br>112002193|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+
+<!-- pàgina 94 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 94 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DESTRUCTORA DE DOCUMENTS -<br>DEIXALLERIA<br>|||01/01/2017<br>|DEIXALLERIA<br>||0|0|
+|488|0 000<br>330102<br>112002198|0<br>11<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - TRIPIJOC<br>|||01/01/2017<br>|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0,01|0,01|
+|489|0 000<br>330202<br>112002199|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CUINA DE GAS - TRIPIJOC<br>|||01/01/2017<br>|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0,01|0,01|
+|490|0 000<br>330102<br>112002203|0<br>3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - AFA MIQUEL<br>MARTÍ I POL<br>|||01/01/2017<br>|ESCOLA D'ADULTS<br>MIQUEL MARTÍ I POL<br>||0,01|0,01|
+|491|0 000<br>330202<br>112002205|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TELEVISIÓ - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|492|0 000<br>330102<br>112002206|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||EXPOSITORS - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|493|0 000<br>330102<br>112002207|0<br>50<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CADIRAM - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|494|0 000<br>330102<br>112002208|0<br>27<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULES - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|495|0 000<br>330102<br>112002209|0<br>2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 95 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 95 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BUCS - COWORKING<br>|||01/01/2017<br>|LAB ESPAI COWORKING<br>||0,01|0,01|
+|496|0 000<br>330102<br>112002210|0<br>10<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ARMARIS - COWORKING<br>|||01/01/2017<br>|LAB ESPAI COWORKING<br>||0,01|0,01|
+|497|0 000<br>330202<br>112002211|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||FRIGORIFIC - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|498|0 000<br>330202<br>112002212|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MICROONES - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|499|0 000<br>330102<br>112002213|0<br>2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULELLS (MOSTRADORS) -<br>COWORKING<br>|||01/01/2017<br>|LAB ESPAI COWORKING<br>||0,01|0,01|
+|500|0 000<br>330102<br>112002215|0<br>49<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ESTANTERIES - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|501|0 000<br>330102<br>112002217|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||GUIXETES - COWORKING|||01/01/2017|LAB ESPAI COWORKING||0,01|0,01|
+|502|0 000<br>330102<br>112002218|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||EXPOSITORS - CAN PATALARGA<br>|||01/01/2017<br>|CAN PATALARGA (CAN<br>PUGET)<br>||0,01|0,01|
+|503|0 000<br>330102<br>112002219|0<br>9<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CADIRAM - CAN PATALARGA|||01/01/2017|CAN PATALARGA (CAN<br>PUGET)||0,01|0,01|
+
+<!-- pàgina 96 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**LLIBRE**|**0-1120 - A**<br>**A**<br>|**juntament de Manl**<br>**LLIBRE A : BÉNS, DRE**|**leu**<br>**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|12:1<br>96<br>14/04/2026|7|
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|504|0 000<br>330102<br>112002220|0<br>5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULES - CAN PATALARGA|||01/01/2017|CAN PATALARGA (CAN<br>PUGET)||0,01|0,01|
+|505|0 000<br>330102<br>112002221|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ARMARIS - CAN PATALARGA<br>|||01/01/2017<br>|CAN PATALARGA (CAN<br>PUGET)<br>||0,01|0,01|
+|506|0 000<br>330102<br>112002222|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - CAN<br>PATALARGA<br>|||01/01/2017<br>|CAN PATALARGA (CAN<br>PUGET)<br>||0,01|0,01|
+|507|0 000<br>320101<br>112002223|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ASPIRADOR/BUFADOR - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0|0,01|
+|508|0 000<br>330102<br>112002225|0<br>62<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CADIRAM - CAMP DE FUTBOL|||01/01/2017|CAMP DE FUTBOL||0,01|0,01|
+|509|0 000<br>330102<br>112002226|0<br>5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULES - CAMP DE FUTBOL|||01/01/2017|CAMP DE FUTBOL||0,01|0,01|
+|510|0 000<br>330102<br>112002227|0<br>2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||BUCS - CAMP DE FUTBOL|||01/01/2017|CAMP DE FUTBOL||0,01|0,01|
+|511|0 000<br>330102<br>112002228|0<br>2<br><br>GUIXETES - CAMP DE FUTBOL|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0<br>01/01/2017|0 00<br>MANLLEU<br>CAMP DE FUTBOL|GENERAL|0,01<br>0,01|0<br>0,01|
+
+<!-- pàgina 97 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 97 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|512|330102<br>112002229|3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0,01|0|
+|||ARMARIS - CAMP DE FUTBOL|||01/01/2017|CAMP DE FUTBOL||0,01|0,01|
+|513|0 000<br>330102<br>112002230|0<br>3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0,01|0,01|
+|514|1 807 810<br>330105<br>112002231|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|356 11<br>0|0 00<br>MANLLEU|GENERAL|3.561,04|1.807,81|
+|||MARCADORS ELECTRÒNICS -<br>CAMP DE FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||356,11|1.753,23|
+|515|0 000<br>340101<br>112002232|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||EQUIP MEGAFONIA - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0|0,01|
+|516|0 000<br>330105<br>112002233|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||XARXA DE PROTECCIÓ - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0,01|0,01|
+|517|0 000<br>330105<br>112002235|0<br>4<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PORTERIES FUTBOL 11 - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0,01|0,01|
+|518|0 000<br>330105<br>112002236|0<br>6<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PORTERIES FUTBOL 7 - CAMP DE<br>FUTBOL<br>|||01/01/2017<br>|CAMP DE FUTBOL<br>||0,01|0,01|
+|519|0 000<br>330102<br>112002237|0<br>1<br><br>CADIRAM - LA COVA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0<br>01/01/2017|0 00<br>MANLLEU<br>LA COVA ( CAN PUGET)|GENERAL|0,01<br>0,01|0<br>0,01|
+
+<!-- pàgina 98 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 98 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|520|0 000<br>330102<br>112002238|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||GUIXETES - LA COVA|||01/01/2017|LA COVA ( CAN PUGET)||0,01|0,01|
+|521|0 000<br>330202<br>112002242|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MINICADENA - SIDRAL|||01/01/2017|SI-DRAL (CAN PUGET)||0,01|0,01|
+|522|0 000<br>330202<br>112002243|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CÀMERA FOTOGRÀFICA - SIDRAL|||01/01/2017|SI-DRAL (CAN PUGET)||0,01|0,01|
+|523|0 000<br>330102<br>112002244|0<br>18<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - SI-DRAL<br>|||01/01/2017<br>|SI-DRAL (CAN PUGET)<br>||0,01|0,01|
+|524|0 000<br>330202<br>112002245|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MICROONES - SIDRAL|||01/01/2017|SI-DRAL (CAN PUGET)||0,01|0,01|
+|525|0 000<br>330102<br>112002246|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ARXIVADORS - SI-DRAL|||01/01/2017|SI-DRAL (CAN PUGET)||0,01|0,01|
+|526|0 010<br>330201<br>112002247|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||TALLADORA DE PAPER - SI-DRAL|||01/01/2017|SI-DRAL (CAN PUGET)||0|0|
+|527|0 000<br>330102<br>112002248|0<br>21<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PRESTATGERIES - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|528|0 000<br>330202<br>112002250|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 99 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 99 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||FRIGORIFIC - CAN PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0,01|0,01|
+|529|0 000<br>330202<br>112002251|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MICROONES - CAN PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0,01|0,01|
+|530|0 000<br>330202<br>112002252|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CÀMERA FOTOGRÀFICA - CAN<br>PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0,01|0,01|
+|531|0 000<br>330202<br>112002253|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CÀMERA FOTOGRÀFICA - CAN<br>PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0,01|0,01|
+|532|0 000<br>330202<br>112002254|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TELEVISIÓ - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|533|0 000<br>330102<br>112002256|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ARMARIS - BANC D' ALIMENTS<br>|||01/01/2017<br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||0,01|0,01|
+|534|0 000<br>330102<br>112002257|0<br>12<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CADIRAM - BANC D' ALIMENTS<br>|||01/01/2017<br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||0,01|0,01|
+|535|0 000<br>330102<br>112002258|0<br>1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULELLS (MOSTRADORS) - BANC<br>D'ALIMENTS<br>|||01/01/2017<br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||0,01|0,01|
+|536|0 000<br>330102<br>112002259|0<br>14<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 100 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 100 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ESTANTERIES - BANC D' ALIMENTS<br>|||01/01/2017<br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||0,01|0,01|
+|537|0 0<br>330202<br>1120022|000<br>69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||VIDEO - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|538|0 0<br>330202<br>1120022|000<br>70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CD - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|539|0 0<br>330202<br>1120022|000<br>71|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||CD - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|540|4 161 4<br>330102<br>1120022|200<br>73|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 688 92<br>0|0 00<br>MANLLEU|GENERAL|16.889,19|4.161,42|
+|||TAULELLS (MOSTRADORS) - CAN<br>PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||1.688,92|12.727,77|
+|541|0 0<br>340101<br>1120022|000<br>74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TAULA SO - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|542|0 0<br>340101<br>1120022|000<br>75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MICRÒFON SHENNEISER MD-441 -<br>CAN PUGET (RÀDIO)<br>|||01/01/2017<br>|CAN PUGET<br>||0|0,01|
+|543|0 0<br>340101<br>1120022|000<br>77|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|544|0 0<br>340101<br>1120022|000<br>78<br>ALTAVEUS - CAN PUGET (RÀDIO)|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0<br>01/01/2017|0 00<br>MANLLEU<br>CAN PUGET|GENERAL|0,01<br>0|0<br>0,01|
+
+<!-- pàgina 101 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 101 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|545|0 0<br>340101<br>1120022|000<br>79|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|546|0 0<br>340101<br>1120022|000<br>80|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|547|0 0<br>340101<br>1120022|000<br>81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)<br>|||01/01/2017<br>|CAN PUGET<br>||0|0,01|
+|548|0 0<br>340101<br>1120022|000<br>82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)<br>|||01/01/2017<br>|CAN PUGET<br>||0|0,01|
+|549|0 0<br>340101<br>1120022|000<br>83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|550|0 0<br>340101<br>1120022|000<br>84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|551|0 0<br>340101<br>1120022|000<br>85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET (RÀDIO)|||01/01/2017|CAN PUGET||0|0,01|
+|552|0 0<br>340101<br>1120022|000<br>86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ALTAVEUS - CAN PUGET|||01/01/2017|CAN PUGET||0|0,01|
+|553|0 0<br>310101<br>1120022|100<br>87|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0,01|0,01|
+
+<!-- pàgina 102 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 102 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BICICLETA - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|554|0 0<br>340101<br>1120022|000<br>88|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||PROJECTOR - CAN PUGET|||01/01/2017|CAN PUGET||0|0,01|
+|555|0 0<br>330202<br>1120022|100<br>89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||CÀMERA DE VIDEO - CAN PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0|0|
+|556|0 0<br>330102<br>1120022|000<br>2<br>91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||EXPOSITORS - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|557|0 0<br>320103<br>1120022|100<br>92|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>ULTRALINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|558|0 0<br>320103<br>1120022|100<br>93|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>ULTRALINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|559|0 0<br>320103<br>1120022|100<br>94|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>LINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|560|0 0<br>320103<br>1120022|100<br>95|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>ULTRALINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|561|0 0<br>320103<br>1120022|100<br>96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+
+<!-- pàgina 103 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 103 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DIFUSOR DE SENYAL BEHRINGER<br>ULTRALINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|562|0 0<br>320103<br>1120022|100<br>97|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>LINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|563|0 0<br>320103<br>1120022|100<br>98|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL BEHRINGER<br>LINK - CAN PUGET (RÀDIO)<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|564|0 0<br>320103<br>1120022|00<br>99|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||DIFUSOR DE SENYAL DOD 460H<br>HEADPHONES - CAN PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0|0|
+|565|0 0<br>330202<br>1120023|000<br>00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||MINICADENA - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|566|0 0<br>320103<br>1120023|100<br>03|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||CAIXA FORTA - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|567|0 0<br>340103<br>1120023|000<br>04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||TECLAT PIANO - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|568|0 0<br>330201<br>1120023|100<br>05|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||PLASTIFICADORA - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|569|0 0<br>330201<br>1120023|100<br>06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+
+<!-- pàgina 104 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 104 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TALLADORA DE PAPER - CAN<br>PUGET<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|570|0 0<br>330201<br>1120023|100<br>07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||TALLADORA DE PAPER - CAN<br>PUGET<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|571|0 0<br>330201<br>1120023|100<br>08|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||MÀQUINA DE FORADAR - CAN<br>PUGET<br>|||01/01/2017|CAN PUGET<br>||0|0|
+|572|0 0<br>330201<br>1120023|100<br>09|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||ENQUADERNADORA - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|573|0 0<br>330201<br>1120023|100<br>10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0,01|
+|||ENQUADERNADORA - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|574|0 0<br>330102<br>1120023|000<br>1<br>11|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 01<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||SEPARADORS - CAN PUGET|||01/01/2017|CAN PUGET||0,01|0,01|
+|575|0 0<br>340101<br>1120023|000<br>12|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ETAPA IMG STAGE LINE 200W - CAN<br>PUGET<br>|||01/01/2017<br>|CAN PUGET<br>||0|0,01|
+|576|0 0<br>340101<br>1120023|000<br>13|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0 00<br>0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ETAPA AEQ - CAN PUGET|||01/01/2017|CAN PUGET||0|0,01|
+|577|1 863 4<br>300103<br>1120023|100<br>14|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.863,41|1.863,41|
+
+<!-- pàgina 105 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**<br>**LLIBRE**|**-1120 - A**<br>**A**<br>|**juntament de Manl**<br>**LLIBRE A : BÉNS, DRET**|**leu**<br>**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|1<br>105<br>14/04/2026|2:17|
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ELEMENTS INFORMÀTICS<br>INVENTARIABLES GLOBALMENT<br>|||01/01/2017|||0|0|
+|578|1 500 01<br>330204<br>11200231|0<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.500,01|1.500,01|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2008<br>|||01/01/2017|||0|0|
+|579|100 739 54<br>330204<br>11200231|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||100.739,54|100.739,54|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2017|||01/01/2017|||0|0|
+|580|340102<br>11200231|9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||EQUIPAMENT SUPORT D'ACTES<br>2017<br>|||01/01/2017<br>|||0|0|
+|581|661 23<br>330102<br>11200232|00<br>48<br>1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|3 4<br>0|0 00<br>MANLLEU|GENERAL|734,70|661,23|
+|||PRESTATGERIES - BANC<br>D'ALIMENTS|||01/01/2017|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||73,47|73,47|
+|582|320301<br>11200232|5|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||ESTRIS I EINES 2012|||01/01/2017|||0|0|
+|583|275 22<br>330202<br>11200232|00<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|30 65<br>0|0 00<br>MANLLEU|GENERAL|305,87|275,22|
+|||FRIGORIFIC - BANC D'ALIMENTS<br>|||01/01/2017<br><br>|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||30,65|30,65|
+|584|341 10<br>330202<br>11200232|0<br>7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|3<br>90<br>0|0 00<br>MANLLEU|GENERAL|379,00|341,10|
+|||CONGELADOR - BANC D'ALIMENTS|||01/01/2017|NAUS MATARÓ (BANC<br>D'ALIMENTS)||37,90|37,90|
+
+<!-- pàgina 106 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 106 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|585|330202<br>112002341||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||MICROONES - BENESTAR SOCIAL|||01/01/2017|BENESTAR SOCIAL<br>||0|0|
+|586|330201<br>112002342||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLADORA DE PAPER - BENESTAR<br>SOCIAL|||01/01/2017|BENESTAR SOCIAL<br>||0|0|
+|587|320301<br>112002345|ESTRIS I EINES 2017|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00||0<br>0|0<br>0|
+|588|330102<br>112002354|3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES DE REUNIONS - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||0|0|
+|589|330105<br>112002355|8<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CISTELLES DE BASQUET - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+|590|1 362 770<br>330105<br>112002356|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|219 86<br>0|0 00<br>MANLLEU|GENERAL|2.242,26|1.362,77|
+|||PORTERIES FUTBOL SALA -<br>PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||219,86|879,49|
+|591|330102<br>112002357|5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SEPARADORS - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+|592|330105<br>112002358|1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CATIFA (BATECO) 2500 M2 -<br>PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+
+<!-- pàgina 107 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 107 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|593|330102<br>112002359|6<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||ARMARIS - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||0|0|
+|594|330102<br>112002360|2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARROS DE NETEJA - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+|595|330102<br>112002361|1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULELLS (MOSTRADORS) -<br>PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||0|0|
+|596|330105<br>112002363|1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PODIS - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||0|0|
+|597|330105<br>112002364|2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MINITRAM (ELÀSTICA PER SALTAR)<br>- PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||0|0|
+|598|330105<br>112002365|2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TATAMIS - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+|599|320101<br>112002366||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GENERADOR - PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+|600|330105<br>112002368|2<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CORTINES SEPARADORES -<br>PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS||0|0|
+
+<!-- pàgina 108 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 108 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|601|330102<br>112002370|CADIRAM - ESCOLA TALLER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|MANLLEU<br>ESCOLA TALLER<br>|GENERAL|0<br>0|0<br>0|
+|602|330102<br>112002371|5<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES - ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|603|330102<br>112002372|16<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GUIXETES - ESCOLA TALLER|||01/01/2017|ESCOLA TALLER||0|0|
+|604|330102<br>112002373|1<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PRESTATGERIES - ESCOLA TALLER|||01/01/2017|ESCOLA TALLER||0|0|
+|605|330102<br>112002377|3<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CASETES INFANTILS - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|606|330201<br>112002378||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLASTIFICADORA - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|607|330202<br>112002379||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CÀMERA FOTOGRÀFICA - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|608|330202<br>112002380||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CÀMERA FOTOGRÀFICA - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"||0|0|
+
+<!-- pàgina 109 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 109 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|609|330102<br>1120023|27<br>82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||PRESTATGERIES - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|610|340101<br>1120023|83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PROJECTOR - ESCOLA BRESSOL<br>COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|611|330201<br>1120023|84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLADORA DE PAPER - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|612|330202<br>1120023|85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONGELADOR - ESCOLA BRESSOL<br>COLORS<br>|||01/01/2017<br>|ESCOLA BRESSOL<br>"COLORS"<br>||0|0|
+|613|110 8<br>330102<br>1120023|800<br>94|00|INSPECCIÓ FÍSICA O<br>INVENTARI|12 41<br>0|0 00<br>MANLLEU|GENERAL|123,29|110,88|
+|||ARMARIS - MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||12,41|12,41|
+|614|110 8<br>330202<br>1120023|800<br>95|00|INSPECCIÓ FÍSICA O<br>INVENTARI|12 41<br>0|0 00<br>MANLLEU|GENERAL|123,29|110,88|
+|||FORN - MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||12,41|12,41|
+|615|39 6<br>330202<br>1120023|000<br>96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|4 40<br>0|0 00<br>MANLLEU|GENERAL|44,00|39,60|
+|||KITCHEN AID AMB 4 COMPLEMENTS<br>- MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL<br>||4,40|4,40|
+|616|330202<br>1120024|00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||REPRODUCTOR CD - MERCAT<br>MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||0|0|
+
+<!-- pàgina 110 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 110 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|617|330202<br>1120024|03|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FORN VAPOR - MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||0|0|
+|618|330202<br>1120024|04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VITROCERÀMICA - MERCAT<br>MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL<br>||0|0|
+|619|330202<br>1120024|05|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CUINA DE GAS - MERCAT<br>MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL<br>||0|0|
+|620|330202<br>1120024|06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TELEVISIÓ - MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||0|0|
+|621|340103<br>1120024|07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TECLAT PIANO - CAN PUGET|||01/01/2017|CAN PUGET||0|0|
+|622|330102<br>1120024|3<br>08|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PRESTATGERIES - MERCAT<br>MUNICIPAL<br>|||01/01/2017<br>|MERCAT MUNICIPAL<br>||0|0|
+|623|52 730 9<br>330102<br>1120024|300<br>09|00|INSPECCIÓ FÍSICA O<br>INVENTARI|6 065 95<br>0|0 00<br>MANLLEU|GENERAL|60.659,48|52.730,93|
+|||PRESTATGERIES - BIBLIOTECA<br>BBVA<br>|||01/01/2017<br>|BIBLIOTECA BBVA<br>||6.065,95|7.928,55|
+|624|22 447 5<br>330102<br>1120024|100<br>10<br>CADIRAM - BIBLIOTECA BBVA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 410 39<br>0<br>01/01/2017|0 00<br>MANLLEU<br>BIBLIOTECA BBVA|GENERAL|25.737,28<br>2.410,39|22.447,51<br>3.289,77|
+
+<!-- pàgina 111 -->
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**LLIBRE**|**0-1120 - A**<br>**A**<br><br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**juntament de Man**<br>**LLIBRE A : BÉNS, DRE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|**lleu**<br>**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|1<br>111<br>14/04/2026|2:17|
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|625|330202<br>11200241|1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|1.593,14|1.433,79|
+|||APARELL PER REFRIGERAR<br>ALTERNATIU (AC PORTATIL) -<br>|||01/01/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||159,35|159,35|
+|626|1 433 79<br>330202<br>11200241|00<br>2|00|INSPECCIÓ FÍSICA O<br>INVENTARI|159 35<br>0|0 00<br>MANLLEU|GENERAL|1.593,14|1.433,79|
+|||APARELL PER REFRIGERAR<br>PORTATIL - MERCAT MUNICIPAL<br>|||01/01/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||159,35|159,35|
+|627|1 433 79<br>330202<br>11200241|00<br>3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|159 35<br>0|0 00<br>MANLLEU|GENERAL|1.593,14|1.433,79|
+|||APARELL PER REFRIGERAR<br>PORTATIL - MERCAT MUNICIPAL<br>|||01/01/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||159,35|159,35|
+|628|22 807 50<br>330102<br>11200241|00<br>6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 469 90<br>0|0 00<br>MANLLEU|GENERAL|25.277,40|22.807,50|
+|||ARMARIS - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||2.469,90|2.469,90|
+|629|10 392 21<br>330102<br>11200241|00<br>46<br>9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 154<br>1<br>0|0 00<br>MANLLEU|GENERAL|11.546,92|10.392,21|
+|||BUCS - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||1.154,71|1.154,71|
+|630|1 859 94<br>330102<br>11200242|00<br>0|00|INSPECCIÓ FÍSICA O<br>INVENTARI|206<br>0<br>0|0 00<br>MANLLEU|GENERAL|2.066,71|1.859,94|
+|||CARRETS  VARIS -  BIBLIOTECA<br>BBVA|||01/01/2017|BIBLIOTECA BBVA||206,70|206,77|
+|631|13 439 84<br>330102<br>11200242|00<br>1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 488 2<br>0|0 00<br>MANLLEU|GENERAL|14.928,11|13.439,84|
+|||TAULES - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||1.488,27|1.488,27|
+|632|340101<br>11200242|3<br>PROJECTOR - BIBLIOTECA BBVA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>BIBLIOTECA BBVA|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 112 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 112 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|633|340101<br>1120024|24|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||APARELL MEGAFONIA PORTÀTIL -<br>BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|634|330202<br>1120024|25|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||EQUIP HIFI - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|635|330202<br>1120024|27|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||REPRODUCTOR CD - BIBLIOTECA<br>BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|636|330202<br>1120024|30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MINICADENA - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|637|7 509 0<br>320103<br>1120024|000<br>31|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|7.509,00|7.509,00|
+|||ARC DE SEGURETAT - BIBLIOTECA<br>BBVA<br>|||01/01/2017<br><br>|BIBLIOTECA BBVA<br>||0|0|
+|638|5 416 1<br>330102<br>1120024|100<br>33|00|INSPECCIÓ FÍSICA O<br>INVENTARI|58<br>91<br>0|0 00<br>MANLLEU|GENERAL|6.004,02|5.416,11|
+|||ESTACIÓ DE TREBALL (PERMET<br>GRABACIÓ D' ETIQUETES RFDI -<br>|||22/08/2017<br>|BIBLIOTECA BBVA<br>||587,91|587,91|
+|639|2 168 4<br>330102<br>1120024|500<br>34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|236 43<br>0|0 00<br>MANLLEU|GENERAL|2.404,88|2.168,45|
+|||BÚSTIA EXTERIOR DE RETORN DE<br>DOCUMENTS - BIBLIOTECA BBVA<br>|||01/01/2017<br>|BIBLIOTECA BBVA<br>||236,43|236,43|
+|640|369 7<br>330102<br>1120024|600<br>36<br>ESTANTERIES - BIBLIOTECA BBVA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|52 15<br>0<br>01/01/2017|0 00<br>MANLLEU<br>BIBLIOTECA BBVA|GENERAL|521,51<br>52,15|369,76<br>151,75|
+
+<!-- pàgina 113 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 113 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|641|330201<br>1120024|37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||DESTRUCTORA DE DOCUMENTS -<br>BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|642|330202<br>1120024|38|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MICROONES - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|643|330201<br>1120024|39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENQUADERNADORA - BIBLIOTECA<br>BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|644|330201<br>1120024|40|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLASTIFICADORA - BIBLIOTECA<br>BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|645|330201<br>1120024|41|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLADORA DE PAPER -<br>BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||0|0|
+|646|330202<br>1120024|42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TELEVISIÓ - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|647|330202<br>1120024|43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TELEVISIÓ - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|648|330202<br>1120024|44<br>TELEVISIÓ - BIBLIOTECA BBVA|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>BIBLIOTECA BBVA|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 114 -->
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 114 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|649|330102<br>1120024|3<br>46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||TAULELLS (MOSTRADORS) -<br>BIBLIOTECA BBVA<br>|||01/01/2017<br>|BIBLIOTECA BBVA<br>||0|0|
+|650|354 6<br>330102<br>1120024|000<br>1<br>47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|39 40<br>0|0 00<br>MANLLEU|GENERAL|394,00|354,60|
+|||CANVIADOR DE BOLQUERS -<br>BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA<br>||39,40|39,40|
+|651|330102<br>1120024|2<br>48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES DECORATIVES -<br>BIBLIOTECA BBVA<br>|||01/01/2017<br>|BIBLIOTECA BBVA<br>||0|0|
+|652|1 332 2<br>330102<br>1120024|200<br>49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|146 00<br>0|0 00<br>MANLLEU|GENERAL|1.478,22|1.332,22|
+|||IL·LUMINACIÓ - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||146,00|146,00|
+|653|656 0<br>330109<br>1120024|100<br>52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 95<br>0|0 00<br>MANLLEU|GENERAL|728,96|656,01|
+|||TAULA ACER INOXIDABLE -<br>MERCAT MUNICIPAL (AULA<br>|||01/01/2017<br>|MERCAT MUNICIPAL<br>||72,95|72,95|
+|654|1 871 6<br>330102<br>1120024|300<br>53|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 1 44<br>0|0 00<br>MANLLEU|GENERAL|2.714,50|1.871,63|
+|||TAULES - MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL||271,44|842,87|
+|655|1 239 9<br>320301<br>1120024|700<br>54<br>ESTRIS I EINES 2008|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00||1.239,97<br>0|1.239,97<br>0|
+|656|986 0<br>320301<br>1120024|000<br>55<br>ESTRIS I EINES 2010|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00||986,00<br>0|986,00<br>0|
+
+<!-- pàgina 115 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 115 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|657|320101<br>1120024|57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||TRACTOR SEIENT HUSTLER -<br>BRIGADA (JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|658|320101<br>1120024|58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TRACTOR SEIENT HUSTLER -<br>BRIGADA (JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|659|320101<br>1120024|59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLATAFORMA DESBROSSADORA<br>HONDA UM 536 - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|660|320101<br>1120024|60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TRACTOR SEIENT ISEKI  AMB<br>RECOLLIDOR - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|661|320101<br>1120024|61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARRETILLA ABONADORA<br>ESPARCIDOR - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|662|320101<br>1120024|63|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESBROSSADORA HUSQVARNA<br>335  LS - BRIGADA (JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|663|320101<br>1120024|64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESBROSSADORA HUSQVARNA<br>335 LS - BRIGADA (JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|664|320101<br>1120024|65|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 116 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 116 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BUFADOR BG 86D - BRIGADA<br>(JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|665|320101<br>1120024|66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BUFADOR BG 86D - BRIGADA<br>(JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|666|320101<br>1120024|67|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BUFADOR BG 86D - BRIGADA<br>(JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|667|320101<br>1120024|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLATANQUES STIL HS81R -<br>BRIGADA (JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|668|320101<br>1120024|69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PODADORA EN ALÇADA PERXA<br>STIL HT 131 - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|669|320101<br>1120024|70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||REMOLC 750KG - BRIGADA<br>(JARDINERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|670|320101<br>1120024|71|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PALA PASTADORA RETRO -<br>BRIGADA (RETROEXCAVADORA I|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|671|320101<br>1120024|72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CULLERA RETRO DE 60 CM -<br>BRIGADA (RETROEXCAVADORA I|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 117 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 117 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|672|320101<br>1120024|73|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||GENERADOR ROBIN 3000KV -<br>BRIGADA (GRUPS ELECTRÒGENS)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|673|320101<br>1120024|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GENERADOR PRAMAC E 8.000KV -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|674|320101<br>1120024|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GENERADOR PRAMAC E 8000KV -<br>BRIGADA (GRUPS|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|675|320101<br>1120024|76|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GENERADOR ROBIN 3000KV -<br>BRIGADA (GRUP ELECTRÒGENS)<br>|||01/01/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|676|88 017 5<br>320201<br>1120024|000<br>77|00|COMPRA|21 054 96<br>578,99|0 00||315.827,03|88.017,50|
+|||XARXA FIBRA ÒPTICA MUNICIPAL|||11/07/2017|||21.054,96|227.809,53|
+|677|746 1<br>320101<br>1120024|900<br>81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 91<br>0|0 00<br>MANLLEU|GENERAL|995,00|746,19|
+|||TALLADORA DE PAVIMENTS<br>HUSQVARNA FS400 - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||82,91|248,81|
+|678|320101<br>1120024|82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARRETILLA METÀL·LICA MANUAL<br>PORTAPAQUETS - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|679|320101<br>1120024|84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC BOSCH GWS - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 118 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**LLIBRE**|**0-1120 - A**<br>**A**<br>|**juntament de Manl**<br>**LLIBRE A : BÉNS, DRE**|**leu**<br>**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|12:17<br>118<br>14/04/2026||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|680|320101<br>11200248|5|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC BOSCH GWS - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|681|320101<br>11200248|6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC PETIT WURTH - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|682|320101<br>11200248|7|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC PETIT WURTH EWS 8-115<br>LIGAT - BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|683|320101<br>11200248|8|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC WURTH - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|684|320101<br>11200248|9|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC GRAN HITACHI CM12Y -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|685|320101<br>11200249|1|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DISC GRAN WURTH  EWS 24-230S -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|686|320101<br>11200249|2|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL BOSCH - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|687|320101<br>11200249|8|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 119 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 119 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MARTELL BOSCH - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|688|320101<br>1120024|99|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL BOSCH - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|689|320101<br>1120025|00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL PETIT HITACHI - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|690|320101<br>1120025|01|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL GRAN  HITACHI H655B -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|691|320101<br>1120025|02|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL WURTH MH 10-SE -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|692|320101<br>1120025|03|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL WURTH BMH 32XE -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|693|320101<br>1120025|04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL BARRENA WURTH MH 45<br>XE - BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|694|320101<br>1120025|05|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARTELL GRAN WURTH MN 10-SE -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 120 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 120 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|695|320101<br>1120025|06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||PASTADORA WURTH RW 1010 -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|696|320101<br>1120025|07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PASTADORA WURTH RW 1010 -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|697|320101<br>1120025|08|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PASTADORA RUBÍ - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|698|320101<br>1120025|10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MAQUINILLO BATERIA WURTH B5<br>18A - BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|699|320101<br>1120025|11|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BUFADOR STIHL BG- 86C - BRIGADA<br>(PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|700|320101<br>1120025|12|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DECAPADOR HITACHI RH 600T -<br>BRIGADA (PALETERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|701|320101<br>1120025|13|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||REGRUIXADORA SCM SP1 -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|702|320101<br>1120025|14|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 121 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 121 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TUPI - BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|703|320101<br>1120025|15|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MÀQUINA D'OBRA UNIVERSAL -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|704|320101<br>1120025|16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARRO ASPIRACIÓ - BRIGADA<br>(FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|705|320101<br>1120025|17|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENCOLADORA DE CANTOS VITAP -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|706|320101<br>1120025|18|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||INGLETADORA LEGNA SR3000 -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|707|320101<br>1120025|19|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||INGLETADORA VIRUTEX TM33W -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|708|320101<br>1120025|20|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MÀQUINA DE FORADAR - BRIGADA<br>(FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|709|320101<br>1120025|21|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE JUARISTI - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER||0|0|
+
+<!-- pàgina 122 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 122 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|710|320101<br>1120025|22|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||TALADRE BATERIA 28V WURTH BS<br>28A - BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|711|320101<br>1120025|23|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE WURTH BS 28A -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|712|320101<br>1120025|24|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE CARGOLADOR CURT<br>WURTH H24MLS - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|713|320101<br>1120025|25|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||RAMBO H28WAS WURTH H-24MLS -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|714|320101<br>1120025|26|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ORBITAL WIN WURTH 160 -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|715|320101<br>1120025|27|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ORBITAL WIN WURTH 160 -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|716|320101<br>1120025|28|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||POLIDORA BANPA WURTH  WV690 -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|717|320101<br>1120025|29|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 123 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 123 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CLAVADORA PNEUMÀTICA WURTH<br>DSK 1550 - BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|718|320101<br>1120025|30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA BATERIA WURTH EWS 28A -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|719|320101<br>1120025|31|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA WURTH EWS 17 R5Q -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|720|320101<br>1120025|32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||POLIDORA PLANA B04566 MAKITA -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|721|320101<br>1120025|33|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRESADORA FR 192N MAKITA -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|722|320101<br>1120025|34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CALADORA JI6SAW WURTH -<br>BRIGADA (FUSTERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|723|320101<br>1120025|35|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRESADORA GRAN HUSQVARNA<br>PG80SF - BRIGADA (PINTURA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|724|320101<br>1120025|36|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRESADORA PETITA ALEJANDRO<br>BORDA - BRIGADA (PINTURA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 124 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 124 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|725|320101<br>1120025|37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||BUFADOR BATERIA STIHL BGA 85 -<br>BRIGADA (FUSTERIA)<br>|||01/01/2017<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|726|1 061 2<br>340201<br>1120025|800<br>39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|11<br>92<br>0|0 00<br>MANLLEU|GENERAL|1.415,15|1.061,28|
+|||DESFIBRIL·LADOR CARDÍAC -<br>PAVELLÓ|||01/01/2017|PAVELLÓ D'ESPORTS<br>||117,92|353,87|
+|727|320101<br>1120025|42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BUFADOR STIHL BGA 85 - BRIGADA<br>(PINTURA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|728|320101<br>1120025|43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BATEDORA FABER - BRIGADA<br>(PINTURA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|729|320101<br>1120025|44|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE KROS - BRIGADA<br>(PINTURA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|730|320101<br>1120025|45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONTINUA SELCO NEOMIG 2400 -<br>BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|731|320101<br>1120025|46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONTINUA GALAGAR COMPACT<br>3000 - BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|732|320101<br>1120025|47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 125 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 125 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TALADRE PERCUTOR WURTH<br>070225A - BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|733|320101<br>1120025|48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE PERCUTOR BATERIA<br>WURTH 0702320X - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|734|320101<br>1120025|49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE WURTH 0702322X -<br>BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|735|320101<br>1120025|50|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE BATERIA WURTH<br>0700647A - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|736|320101<br>1120025|51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE COLUMNA MG - BRIGADA<br>(SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|737|320101<br>1120025|52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALADRE DE COLUMNA WURTH<br>070A624X - BRIGADA|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|738|320101<br>1120025|53|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA D.125 BOSCH GWS 1000 -<br>BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|739|320101<br>1120025|54|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA D.230 HILTI DAG 230 D -<br>BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 126 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 126 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|740|320101<br>1120025|55|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||MOLA D.180 ATLAS COPCO -<br>BRIGADA (SERRALLLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|741|320101<br>1120025|56|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA DE BATERIA WURTH BS 28A -<br>BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|742|320101<br>1120025|57|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA D.125 DE BATERIA HITACHI<br>G14DSL - BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|743|320101<br>1120025|58|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA D.125 EWS 125S - BRIGADA<br>(SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|744|320101<br>1120025|59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SERRACINTA BELFEX - BRIGADA<br>(SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|745|320101<br>1120025|60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SERRACINTA FAT 220 - BRIGADA<br>(SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|746|320101<br>1120025|61|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ESMOLADOR BROQUES TIVALY<br>PRO - BRIGADA (SERRALLERIA)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|747|320101<br>1120025|62|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 127 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 127 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||ENGRASSADOR - BRIGADA (TALLER<br>MECÀNIC)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|748|320101<br>1120025|63|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARREGADOR DE BATERIES -<br>BRIGADA (TALLER MECÀNIC)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|749|320101<br>1120025|64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ARRENCADOR WURTH BOOSTER<br>SHG 12-700 - BRIGADA (TALLER|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|750|320101<br>1120025|65|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BUIDADOR  D'OLIS - BRIGADA (<br>TALLER MECÀNIC)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|751|320103<br>1120025|66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GÀBIES GATS - SERVEIS SOCIALS<br>(SALUT PÚBLICA)|||01/01/2017|BENESTAR SOCIAL<br>||0|0|
+|752|320101<br>1120025|67|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SILU POTASSA ERRA - BRIGADA<br>(DIPÒSIT,MOBILIARI I ALTRES)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|753|330202<br>1120025|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRIGORÍFIC - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|754|330202<br>1120025|69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MICROONES - BRIGADA (DIPÒSITS,<br>MOBILIARI I ALTRES)|||01/01/2017|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||0|0|
+
+<!-- pàgina 128 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 128 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|755|320101<br>1120025|70|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||CONTINUA SELCO NEOMIG 322 -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|756|320101<br>1120025|71|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONTINUA SELCO NEOMIG 242 -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|757|320101<br>1120025|72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONTINUA AMB CARRO GALAGAR<br>D12 A - ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|758|320101<br>1120025|73|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOLDADOR ELECTRODES - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|759|320101<br>1120025|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOLDADOR ELECTRODES - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|760|320101<br>1120025|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOLDADOR SELCO GENESIS 240 -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|761|320101<br>1120025|76|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MOLA GRAN D.180 DEWOLT -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|762|320101<br>1120025|77|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 129 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 129 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOLA PETITA D.125 DEWOLT -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|763|320101<br>1120025|78|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLASMA SELCO GENESIS 30 -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|764|320101<br>1120025|79|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOLDADOR SELCO GENESIS 145 -<br>BRIGADA|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|765|320101<br>1120025|80|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CIRCULAR METABO KS-EURO -<br>ESCOLA TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|766|320101<br>1120025|81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRESOLI - ESCOLA TALLER|||01/01/2017|ESCOLA TALLER||0|0|
+|767|320101<br>1120025|82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||RIBOT MAKITA N1923B - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|768|320101<br>1120025|83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLANXA APLACADORA - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|769|320101<br>1120025|86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||APARELL PESCA ELÈCTRICA -<br>MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+
+<!-- pàgina 130 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 130 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|770|320101<br>1120025|87|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||APARELL PESCA ELÈCTRICA -<br>MUSEU DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|771|340101<br>1120025|88|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|772|340101<br>1120025|89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|773|340101<br>1120025|90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|774|340101<br>1120025|91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|775|340101<br>1120025|92|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER||0|0|
+|776|330202<br>1120025|93|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TELEVISIÓ - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|777|4 348 4<br>330102<br>1120025|200<br>96<br>CADIRAM - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 680 19<br>0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|16.801,64<br>1.680,19|4.348,42<br>12.453,22|
+
+<!-- pàgina 131 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 131 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|778|3 782 250<br>330102<br>112002597|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|91 81<br>0|0 00<br>MANLLEU|GENERAL|7.917,73|3.782,25|
+|||TAULES - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||791,81|4.135,48|
+|779|2 064 240<br>330102<br>112002598|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|229 41<br>0|0 00<br>MANLLEU|GENERAL|2.293,65|2.064,24|
+|||PRESTATGERIES - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||229,41|229,41|
+|780|330102<br>112002599||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULELLS (MOSTRADORS) - MUSEU<br>DEL TER<br>|||01/01/2017<br>|MUSEU DEL TER<br>||0|0|
+|781|2 064 240<br>330102<br>112002600|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|229 41<br>0|0 00<br>MANLLEU|GENERAL|2.293,65|2.064,24|
+|||ARMARIS - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||229,41|229,41|
+|782|2 064 240<br>330102<br>112002601|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|229 41<br>0|0 00<br>MANLLEU|GENERAL|2.293,65|2.064,24|
+|||BUCS - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||229,41|229,41|
+|783|330102<br>112002602|2<br><br>VITRINES - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|0<br>0|0<br>0|
+|784|330102<br>112002604|3<br><br>EXPOSITORS - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|0<br>0|0<br>0|
+|785|330102<br>112002605|1<br><br>ARXIVADORS - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 132 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 132 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|786|330102<br>1120026|07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||0|0|
+|||QUADRE MANLLEU 1906 - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|787|330201<br>1120026|08|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENQUADERNADORA - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|788|330201<br>1120026|09|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENQUADERNADORA - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER||0|0|
+|789|330201<br>1120026|10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESTRUCTORA DE DOCUMENTS -<br>MUSEU DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|790|330201<br>1120026|11|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLADORA DE PAPER -  MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|791|330201<br>1120026|12|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PLASTIFICADORA - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER||0|0|
+|792|330202<br>1120026|13|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRIGORIFIC - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|793|330202<br>1120026|14<br>FRIGORÍFIC - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 133 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**LLIBRE**|**0-1120 -**<br>**A**<br>|**Ajuntament de Manl**<br>**LLIBRE A : BÉNS, DRET**|**leu**<br>**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|12:17<br>133<br>14/04/2026||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|794|330202<br>112002|615|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MICROONES - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|795|330202<br>112002|616|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CONGELADOR - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|796|320102<br>112002|617|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FORN MUFLA - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|797|320102<br>112002|618|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BALANÇA DE PRECISIÓ - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|798|320102<br>112002|619|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||LUPA - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|799|320102<br>112002|621|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||OXÍMETRE POLAROGRAFIC PRO20 -<br>MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|800|320102<br>112002|622|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SONES PH - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|801|320102<br>112002|623<br>SONES PH - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 134 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 134 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|802|320102<br>1120026|24|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||SONDA CONDUCTIVITAT - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|803|320102<br>1120026|25|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ESTUFA MICROBIOLÒGICA - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|804|320102<br>1120026|26|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BOMBA DE BUIT - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|805|330102<br>1120026|1<br>27|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ESTANTERIES - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|806|330102<br>1120026|1<br>28|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARROS DE NETEJA - MUSEU DEL<br>TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|807|310101<br>1120026|29|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA HOME - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|808|310101<br>1120026|30<br>BICICLETA HOME - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER||0<br>0|0<br>0|
+|809|310101<br>1120026|31<br>BICICLETA HOME - MUSEU DEL TER|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>MUSEU DEL TER||0<br>0|0<br>0|
+
+<!-- pàgina 135 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 135 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|810|310101<br>1120026|32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||0|0|
+|||BICICLETA DONA - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|811|310101<br>1120026|33|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA DONA - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|812|310101<br>1120026|34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA DONA - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|813|310101<br>1120026|35|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA NEN - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|814|310101<br>1120026|36|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA NEN - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|815|310101<br>1120026|37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA NEN - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|816|310101<br>1120026|38|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||BICICLETA NEN - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|817|330202<br>1120026|41|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PANTALLA DE PLASMA - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|818|330202<br>1120026|42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 136 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 136 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PANTALLA DE PLASMA - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|819|320101<br>1120026|43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ZODIAC 2.5 MTS - MUSEU DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|820|2 686 2<br>330204<br>1120026|000<br>44|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.686,20|2.686,20|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2016|||01/01/2017|||0|0|
+|821|330109<br>1120026|45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS EL LLAMINER - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|822|330109<br>1120026|46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS EL NEGRITO - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|823|330109<br>1120026|47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS EL MANYO - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|824|330109<br>1120026|48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS EL NEGRE - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|825|330109<br>1120026|49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS EL XULO - SEPE<br>(CULTURA)|||18/09/2017|CAN PUGET||0|0|
+
+<!-- pàgina 137 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 137 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|826|330109<br>1120026|50|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS L'AVI - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|827|330109<br>1120026|51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS L' ÀVIA  - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|828|330109<br>1120026|52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS LA BRUIXA - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|829|330109<br>1120026|53|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS LA MONYOS - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|830|330109<br>1120026|54|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CAPGROSSOS POPEYE - SEPE<br>(CULTURA)|||01/01/2017|CAN PUGET<br>||0|0|
+|831|340201<br>1120026|55|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESFIBRIL·LADOR CARDÍAC -<br>MERCAT MUNICIPAL|||01/01/2017|MERCAT MUNICIPAL<br>||0|0|
+|832|340201<br>1120026|56|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESFIBRIL·LADOR CARDÍAC<br>PORTATIL - AJUNTAMENT (VEHICLE<br>|||01/01/2017|POLICIA<br>||0|0|
+|833|220 0<br>320103<br>1120026|000<br>58<br>ARMER - AJUNTAMENT (POLICIA)|00|COMPRA|220,00<br>28/09/2017|0 00<br>MANLLEU<br>POLICIA|GENERAL|220,00<br>0|220,00<br>0|
+
+<!-- pàgina 138 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 138 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|834|2 266 3<br>320101<br>1120026|500<br>59|00|COMPRA|2 3 01<br>3.276,15|0 00<br>MANLLEU|GENERAL|3.276,15|2.266,35|
+|||FREGADORA PETITA - PAVELLÓ|||13/09/2017|PAVELLÓ D'ESPORTS||273,01|1.009,80|
+|835|1 266 8<br>340201<br>1120026|100<br>60|00|COMPRA|153<br>1.845,25|0 00<br>MANLLEU|GENERAL|1.845,25|1.266,81|
+|||DESFIBRIL·LADOR CARDÍAC -<br>BIBLIOTECA BBVA|||06/10/2017|BIBLIOTECA BBVA<br>||153,77|578,44|
+|836|330202<br>1120026|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||EQUIP DE MÚSICA - PISCINES|||01/01/2017|PISCINES||0|0|
+|837|1 178 6<br>340101<br>1120026|000<br>72|00|INSPECCIÓ FÍSICA O<br>INVENTARI|143 54<br>0|0 00<br>MANLLEU|GENERAL|1.722,51|1.178,60|
+|||EQUIP MEGAFONIA PORTABLE -<br>CAN PUGET|||16/10/2017|CAN PUGET<br>||143,54|543,91|
+|838|320101<br>1120026|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DIPÒSIT D'EMMAGATZEMATGE DE<br>PRODUCTES QUÍMICS - PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|839|320101<br>1120026|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DIPÒSIT D'EMMAGATZEMATGE DE<br>PRODUCTES QUÍMICS - PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|840|320101<br>1120026|76|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MÀNEGA PER REGAR/NETEJAR -<br>PISCINES (COBERTA)<br>|||01/01/2017<br>|PISCINES<br>||0|0|
+|841|1 134 0<br>330102<br>1120026|000<br>79<br>CADIRAM - PISCINES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|245 55<br>0<br>01/01/2017|0 00<br>MANLLEU<br>PISCINES|GENERAL|2.455,71<br>245,55|1.134,00<br>1.321,71|
+
+<!-- pàgina 139 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 139 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|842|330102<br>1120026|3<br>80<br>ESTANTERIES - PISCINES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|MANLLEU<br>PISCINES|GENERAL|0<br>0|0<br>0|
+|843|330201<br>1120026|81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESTRUCTORA DE DOCUMENTS -<br>PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|844|330102<br>1120026|3<br>82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CARROS DE NETEJA - PISCINES|||01/01/2017|PISCINES||0|0|
+|845|330201<br>1120026|83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENQUADERNADORA - PISCINES|||01/01/2017|PISCINES||0|0|
+|846|330201<br>1120026|84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TALLADORA DE PAPER - PISCINES|||01/01/2017|PISCINES||0|0|
+|847|320102<br>1120026|85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FOTÒMETRE - PISCINES<br>(COBERTA)|||01/01/2017|PISCINES<br>||0|0|
+|848|320102<br>1120026|86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FOTÒMETRE - PISCINES (ESTIU)|||01/01/2017|PISCINES||0|0|
+|849|330105<br>1120026|9<br>87<br>CARROS MATERIAL - PISCINES|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU<br>PISCINES|GENERAL|0<br>0|0<br>0|
+
+<!-- pàgina 140 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 140 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|850|320102<br>1120026|88|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||TURBÍMETRE - PISCINES|||01/01/2017|PISCINES||0|0|
+|851|330102<br>1120026|93|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||RELLOTGES BROQUES - PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|852|330102<br>1120026|1<br>94|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||RELLOTGE DIGITAL - PISCINES|||01/01/2017|PISCINES||0|0|
+|853|330102<br>1120026|3<br>95|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CANVIADOR DE BOLQUERS -<br>PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|854|330105<br>1120026|4<br>96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CISTELLES MÒBILS BÀSQUET -<br>PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|855|330105<br>1120026|2<br>97|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PORTERIES WATERPOLO -<br>PISCINES|||01/01/2017|PISCINES<br>||0|0|
+|856|320101<br>1120026|98|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GRUP MEDIDOR VALORS -<br>PISCINES (COBERTA)|||01/01/2017|PISCINES<br>||0|0|
+|857|320101<br>1120026|99|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GRUP MEDIDOR VALORS -<br>PISCINES (ESTIU)|||01/01/2017|PISCINES||0|0|
+
+<!-- pàgina 141 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 141 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|858|330102<br>112002701|15<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||CADIRAM DE PEDRA - PISCINES<br>(ENTRADA)|||01/01/2017|PISCINES<br>||0|0|
+|859|330201<br>112002704||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESTRUCTORA DE DOCUMENTS -<br>AJUNTAMENT<br>|||01/01/2017|CASA CONSISTORIAL<br>||0|0|
+|860|2 358 760<br>330201<br>112002707|0<br>|00|COMPRA|2.358,76|0 00<br>MANLLEU|GENERAL|2.358,76|2.358,76|
+|||MULTIFUNCIÓ RICOH MP301SP -<br>BENESTAR SOCIAL<br>|||29/05/2017|INFORMÀTICA<br>||0|0|
+|861|2 358 760<br>330201<br>112002708|0<br>|00|COMPRA|2.358,76|0 00<br>MANLLEU|GENERAL|2.358,76|2.358,76|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>POLICIA (ADMINISTRACIÓ 1R PIS)<br>|||29/05/2017|INFORMÀTICA<br>||0|0|
+|862|2 358 760<br>330201<br>112002709|0<br>|00|COMPRA|2.358,76|0 00<br>MANLLEU|GENERAL|2.358,76|2.358,76|
+|||MULTIFUNCIO RICOH MPC2504SP -<br>PISCINES<br>|||29/05/2017|INFORMÀTICA<br>||0|0|
+|863|2 358 760<br>330201<br>112002710|0<br>|00|COMPRA|2.358,76|0 00<br>MANLLEU|GENERAL|2.358,76|2.358,76|
+|||MULTIFUNCIO RICOH MPC2504SP<br>-BIBLIOTECA BBVA<br>|||29/05/2017|INFORMÀTICA<br>||0|0|
+|864|2 364 430<br>330201<br>112002711|0<br>|00|COMPRA|2.364,43|0 00<br>MANLLEU|GENERAL|2.364,43|2.364,43|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>SERVEIS PERSONALS|||29/05/2017|INFORMÀTICA<br>||0|0|
+|865|330102<br>112002713|106<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||GUIXETES EMPOTRADES -<br>PISCINES|||01/01/2017|PISCINES||0|0|
+
+<!-- pàgina 142 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 142 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|866|330102<br>1120027|16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|7.532,89|3.072,25|
+|||TAULES - CAN PUGET<br>|||01/01/2017<br><br>|CAN PUGET<br>||753,28|4.460,64|
+|867|745 1<br>340101<br>1120027|100<br>23|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82<br>9<br>0|0 00<br>MANLLEU|GENERAL|993,49|745,11|
+|||VIDEOPROJECTOR - MUSEU DEL<br>TER<br>|||01/01/2017<br>|MUSEU DEL TER<br>||82,79|248,38|
+|868|10 318 3<br>300102<br>1120027|00<br>24|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 049 86<br>0|0 00<br>MANLLEU|GENERAL|14.825,95|10.318,34|
+|||XARXA WIFI<br>|||01/01/2017<br>|INFORMÀTICA<br>||2.049,86|4.507,61|
+|869|90 151 7<br>300102<br>1120027|200<br>26|00|INSPECCIÓ FÍSICA O<br>INVENTARI|8 543 56<br>0|0 00<br>MANLLEU|GENERAL|107.380,67|90.151,72|
+|||XARXA INFORMÀTICA|||01/01/2017|INFORMÀTICA<br>||8.543,56|17.228,95|
+|870|330102<br>1120027|29|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES - ÚS ESPECIAL (ALTRES)|||01/01/2017|ALTRES - GENERAL||0|0|
+|871|330102<br>1120027|30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CADIRAM - ÚS ESPECIAL (ALTRES)|||01/01/2017|ALTRES - GENERAL||0|0|
+|872|330102<br>1120027|4<br>31|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ARMARIS - ÚS ESPECIAL (ALTRES)|||01/01/2017|ALTRES - GENERAL||0|0|
+|873|330202<br>1120027|32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FRIGORÍFIC - ÚS ESPECIAL<br>(ALTRES)|||01/01/2017|ALTRES - GENERAL||0|0|
+
+<!-- pàgina 143 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 143 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|874|330102<br>1120027|1<br>33<br>VITRINES - ÚS ESPECIAL (ALTRES)|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|MANLLEU<br>ALTRES - GENERAL|GENERAL|0<br>0|0<br>0|
+|875|330108<br>1120027|37<br>MOBILIARI URBÀ 2015|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00||0<br>0|0<br>0|
+|876|320103<br>1120027|39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INTRUSIÓ - TRIPIJOC|||01/01/2017|CENTRE OBERT INFANTIL<br>TRIPIJOC<br>||0|0|
+|877|320103<br>1120027|42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INTRUSIÓ - CEIP 4 VENTS|||01/01/2017|CEIP 4 VENTS||0|0|
+|878|320103<br>1120027|43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INCENDI - CEIP 4 VENTS|||01/01/2017|CEIP 4 VENTS||0|0|
+|879|320103<br>1120027|44|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INTRUSIÓ - ESCOLA<br>TALLER|||01/01/2017|ESCOLA TALLER<br>||0|0|
+|880|320103<br>1120027|45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL INTRUSIÓ - ESCOLA<br>ADULTS MIQUEL MARTÍ I POL|||01/01/2017|ESCOLA D'ADULTS<br>MIQUEL MARTÍ I POL||0|0|
+|881|66 4<br>320103<br>1120027|900<br>47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|11 23<br>0|0 00<br>MANLLEU|GENERAL|78,65|66,49|
+|||CENTRAL TELEFONICA - ESCOLA<br>BRESSOL COLORS|||01/01/2017|ESCOLA BRESSOL<br>"COLORS"||11,23|12,16|
+
+<!-- pàgina 144 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 144 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|882|320103<br>1120027|48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||CENTRAL TELEFONICA - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER<br>||0|0|
+|883|320103<br>1120027|49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||CENTRAL TELEFONICA - ESCOLA<br>CEIP PUIG-AGUT<br>|||01/01/2017<br><br>|CEIP PUIG-AGUT<br>||0|0|
+|884|235 264 8<br>300104<br>1120027|00<br>51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|29<br>31 98<br>0|0 00<br>MANLLEU||271.964,69|235.264,84|
+|||SERVIDORS|||01/01/2017|||29.731,98|36.699,85|
+|885|21 607 4<br>300104<br>1120027|200<br>52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||21.607,42|21.607,42|
+|||ESCÀNERS|||01/01/2017|||0|0|
+|886|11 759 5<br>300104<br>1120027|600<br>53|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||11.759,56|11.759,56|
+|||LECTORS CODI DE BARRES<br>|||01/01/2017|||0|0|
+|887|1 046 0<br>320103<br>1120027|300<br>54|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|1.046,03|1.046,03|
+|||EMISSORA FIXE AMB PEDAL I<br>BATERIES - AJUNTAMENT (POLICIA)|||01/01/2017|POLICIA<br>||0|0|
+|888|300104<br>1120027|55<br>PISSARRES DIGITALS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU||0<br>0|0<br>0|
+|889|5 856 9<br>300104<br>1120027|400<br>61<br>PLOTTERS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/01/2017|0 00<br>MANLLEU||5.856,94<br>0|5.856,94<br>0|
+
+<!-- pàgina 145 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 145 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|890|300104<br>1120027|65|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||201.975,02|146.237,10|
+|||ORDINADORS SOBRETAULA|||01/01/2017|||36.263,58|55.737,92|
+|891|30 061 3<br>300104<br>1120027|500<br>66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2 080 81<br>0|0 00<br>MANLLEU||34.554,04|30.061,35|
+|||ORDINADORS PORTÀTILS|||01/01/2017|||2.080,81|4.492,69|
+|892|6 941 6<br>330202<br>1120028|200<br>86|00|COMPRA|848 24<br>8.482,44|0 00<br>MANLLEU|GENERAL|8.482,44|6.941,62|
+|||FRIGORÍFIC - BANC D'ALIMENTS<br>|||26/10/2017|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||848,24|1.540,82|
+|893|11 495 0<br>310101<br>1120028|000<br>93|00|COMPRA|11.495,00|0 00<br>MANLLEU||11.495,00|11.495,00|
+|||FURGONETA - BRIGADA - 5207GVS<br>|||13/12/2017<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|894|1 296 1<br>340201<br>1120029|300<br>11|00|COMPRA|160 9<br>1.931,67|0 00<br>MANLLEU|GENERAL|1.931,67|1.296,13|
+|||DESFIBRIL·LADOR CARDÍAC -<br>INSTITUT DEL TER<br>|||13/12/2017<br>|INSTITUT DEL TER<br>||160,97|635,54|
+|895|1 296 1<br>340201<br>1120029|300<br>12|00|COMPRA|160 9<br>1.931,67|0 00<br>MANLLEU|GENERAL|1.931,67|1.296,13|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA CARME-VEDRUNA<br>|||13/12/2017<br>|CEIP POMPEU FABRA<br>||160,97|635,54|
+|896|1 296 1<br>340201<br>1120029|300<br>13|00|COMPRA|160 9<br>1.931,66|0 00<br>MANLLEU|GENERAL|1.931,66|1.296,13|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA PUIG-AGUT<br>|||13/12/2017<br>|CEIP PUIG-AGUT<br>||160,97|635,53|
+|897|343 4<br>320101<br>1120029|000<br>48|00|COMPRA|43 40<br>520,91|0 00<br>MANLLEU|GENERAL|520,91|343,40|
+|||TALADRE FUSTERIA BATERIA BS<br>28-A COMBI - BRIGADA<br>|||02/02/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||43,40|177,51|
+|898|1 302 1<br>320101<br>1120029|900<br>55|00|COMPRA|164 92<br>1.979,10|0 00<br>MANLLEU|GENERAL|1.979,10|1.302,19|
+
+<!-- pàgina 146 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 146 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||GENERADOR BENZA WGS200AC -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|||08/02/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||164,92|676,91|
+|899|585 9<br>320101<br>1120029|300<br>56|00|COMPRA|4 31<br>891,77|0 00<br>MANLLEU|GENERAL|891,77|585,93|
+|||MARTELL BOSCH - BRIGADA|||12/02/2018|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||74,31|305,84|
+|900|300104<br>1120029|1<br>66<br>CABINES DISCS|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017|0 00<br>MANLLEU||0<br>0|0<br>0|
+|901|157 2<br>340201<br>1120029|600<br>67|00|COMPRA|20 00<br>240,00|0 00<br>MANLLEU|GENERAL|240,00|157,26|
+|||CADIRA DE RODES - MUSEU DEL<br>TER<br>|||20/02/2018<br>|MUSEU DEL TER<br>||20,00|82,74|
+|902|211 0<br>320101<br>1120029|900<br>72|00|COMPRA|26 80<br>321,62|0 00<br>MANLLEU|GENERAL|321,62|211,09|
+|||ASPIRADOR NT-20/1 AP<br>BAST.501398 - MUSEU DEL TER<br>|||15/02/2018|MUSEU DEL TER<br>||26,80|110,53|
+|903|1 468 2<br>300103<br>1120030|600<br>34|00|COMPRA|375,45|0 00||1.468,26|1.468,26|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|||01/03/2018<br>|||0|0|
+|904|6 442 7<br>320101<br>1120030|100<br>35|00|COMPRA|821 66<br>9.859,99|0 00<br>MANLLEU|GENERAL|9.859,99|6.442,71|
+|||GENERADOR AIRE CALENT -<br>ROCÒDROM<br>|||28/02/2018<br>|CAN PUGET<br>||821,66|3.417,28|
+|905|4 021 2<br>320101<br>1120030|400<br>49|00|COMPRA|503 00<br>6.036,00|0 00<br>MANLLEU|GENERAL|6.036,00|4.021,24|
+|||ELEVADOR STP 400 - PISCINES|||03/01/2018|PISCINES||503,00|2.014,76|
+|906|16 364 9<br>320103<br>1120031|100<br>00|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|16.364,91|0 00<br>MANLLEU|GENERAL|16.364,91|16.364,91|
+
+<!-- pàgina 147 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 147 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||EMISSORES XARXA RESCAT<br>(EXERCICI OPCIÓ DE COMPRA) -<br>|||01/01/2017<br><br>|POLICIA<br>||0|0|
+|907|447 1<br>330202<br>1120031|000<br>66|00|COMPRA|5<br>89<br>578,90|0 00<br>MANLLEU|GENERAL|578,90|447,10|
+|||CONGELADOR - ESCOLA BRESSOL<br>COLORS<br>|||12/04/2018<br>|ESCOLA BRESSOL<br>"COLORS"<br>||57,89|131,80|
+|908|1 041 9<br>330201<br>1120031|300<br>67|00|COMPRA|18 19<br>1.060,12|0 00<br>MANLLEU|GENERAL|1.060,12|1.041,93|
+|||MULTIFUNCIÓ RICOH MP301SP -<br>RADIO MANLLEU<br>|||20/02/2018<br>|INFORMÀTICA<br>||18,19|18,19|
+|909|3 786 3<br>330201<br>1120031|500<br>68|00|COMPRA|66 01<br>3.852,36|0 00<br>MANLLEU|GENERAL|3.852,36|3.786,35|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>SERVEIS PERSONALS<br>|||20/02/2018<br><br>|INFORMÀTICA<br>||66,01|66,01|
+|910|3 657 5<br>330201<br>1120031|600<br>69|00|COMPRA|63<br>5<br>3.721,31|0 00<br>MANLLEU|GENERAL|3.721,31|3.657,56|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>SERVEIS ECONOMICS<br>|||20/02/2018<br>|INFORMÀTICA<br>||63,75|63,75|
+|911|15 719 2<br>310101<br>1120031|300<br>70|00|COMPRA|603<br>16.323,00|0 00<br>MANLLEU||16.323,00|15.719,23|
+|||FURGONETA - BRIGADA - 9458HVJ<br>|||19/04/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||603,77|603,77|
+|912|975 9<br>320101<br>1120031|500<br>71|00|COMPRA|126 95<br>1.523,51|0 00<br>MANLLEU|GENERAL|1.523,51|975,95|
+|||TALLAGESPA O.WOLF AMB<br>RECOLLIDOR - BRIGADA<br>|||25/04/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||126,95|547,56|
+|913|975 9<br>320101<br>1120031|500<br>72|00|COMPRA|126 95<br>1.523,51|0 00<br>MANLLEU|GENERAL|1.523,51|975,95|
+|||TALLAGESPA O.WOLF AMB<br>RECOLLIDOR - BRIGADA<br>|||25/04/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||126,95|547,56|
+|914|14 054 9<br>310101<br>1120031|200<br>73|00|COMPRA|545 0<br>14.599,99|0 00<br>MANLLEU||14.599,99|14.054,92|
+|||FURGONETA - BRIGADA - 0502JGX|||20/04/2018|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||545,07|545,07|
+
+<!-- pàgina 148 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 148 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|915|330202<br>112003174||00|COMPRA|485,29|MANLLEU|GENERAL|485,29|380,45|
+|||FRIGORÍFIC - MERCAT MUNICIPAL<br>(AULA MERCAT)<br>|||28/02/2018<br><br>|MERCAT MUNICIPAL<br>||48,52|104,84|
+|916|238 310<br>320101<br>112003175|0<br>|00|COMPRA|30<br>8<br>369,41|0 00<br>MANLLEU|GENERAL|369,41|238,31|
+|||FRESADORA ENSAMBLADORA HVF<br>710-S - BRIGADA<br>|||05/04/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||30,78|131,10|
+|917|266 320<br>330202<br>112003176|0<br>|00|COMPRA|33 29<br>332,95|0 00<br>MANLLEU|GENERAL|332,95|266,32|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br><br>|CAN PUGET<br>||33,29|66,63|
+|918|143 200<br>330202<br>112003177|0<br>|00|COMPRA|1<br>90<br>179,00|0 00<br>MANLLEU|GENERAL|179,00|143,20|
+|||FRIGORIFIC - BIBLIOTECA BBVA<br>|||01/01/2018<br>|BIBLIOTECA BBVA<br>||17,90|35,80|
+|919|366 280<br>330202<br>112003179|0<br>|00|COMPRA|48 90<br>489,00|0 00<br>MANLLEU|GENERAL|489,00|366,28|
+|||FRIGORÍFIC - ESCOLA BRESSOL<br>COLORS<br>|||06/07/2018<br>|ESCOLA BRESSOL<br>"COLORS"<br>||48,90|122,72|
+|920|44 786 240<br>320201<br>112003181|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|5 598 28<br>0|0 00||84.058,37|44.786,24|
+|||ANTIGA PLANTA POTABILITZADORA<br>- C. TORRENT LA BORINA, S/N<br>|||01/01/2018<br>|||5.598,28|39.272,13|
+|921|156 070<br>320101<br>112003184|0<br>|00|COMPRA|20 92<br>251,10|0 00<br>MANLLEU|GENERAL|251,10|156,07|
+|||TALLATANQUES HSA 86<br>GANIVE.620 MM - BRIGADA<br>|||17/07/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||20,92|95,03|
+|922|107 350<br>330202<br>112003185|0<br>|00|COMPRA|14 39<br>143,95|0 00<br>MANLLEU|GENERAL|143,95|107,35|
+|||FRIGORIFIC - BENESTAR SOCIAL|||17/07/2018|BENESTAR SOCIAL||14,39|36,60|
+|923|55 870<br>330202<br>112003186|0<br>|00|COMPRA|49<br>74,94|0 00<br>MANLLEU|GENERAL|74,94|55,87|
+|||MICROONES - BENESTAR SOCIAL|||17/07/2018|BENESTAR SOCIAL||7,49|19,07|
+
+<!-- pàgina 149 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 149 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|924|320101<br>1120031|96|00|COMPRA|4.815,00|MANLLEU|GENERAL|4.815,00|2.902,19|
+|||TRACTOR TIMECUTTER Z4200 -<br>BRIGADA (JARDINERIA)<br>|||08/10/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||401,25|1.912,81|
+|925|14 633 2<br>320201<br>1120031|800<br>98|00|COMPRA|2 045 64<br>13.421,14|0 00||30.792,70|14.633,28|
+|||SISTEMA VIDEOVIGILANCIA I<br>CONTROL ACCES PLAÇA FRA<br>|||09/10/2018<br>|||2.045,64|16.159,42|
+|926|670 6<br>330201<br>1120032|100<br>00|00|COMPRA|49 34<br>719,95|0 00<br>MANLLEU|GENERAL|719,95|670,61|
+|||MULTIFUNCIÓ RICOH MP301SPF -<br>POLICIA (PLANTA BAIXA)<br>|||20/07/2018<br>|INFORMÀTICA<br>||49,34|49,34|
+|927|670 6<br>330201<br>1120032|100<br>01|00|COMPRA|49 34<br>719,95|0 00<br>MANLLEU|GENERAL|719,95|670,61|
+|||MULTIFUNCIÓ RICOH MP301SPF -<br>POLICIA (OAC)<br>|||20/07/2018<br>|INFORMÀTICA<br>||49,34|49,34|
+|928|670 6<br>330201<br>1120032|100<br>02|00|COMPRA|49 34<br>719,95|0 00<br>MANLLEU|GENERAL|719,95|670,61|
+|||MULTIFUNCIÓ RICOH MP301SPF -<br>BENESTAR SOCIAL<br>|||20/07/2018<br>|INFORMÀTICA<br>||49,34|49,34|
+|929|1 014 3<br>330201<br>1120032|700<br>03|00|COMPRA|4 63<br>1.089,00|0 00<br>MANLLEU|GENERAL|1.089,00|1.014,37|
+|||MULTIFUNCIÓ RICOH MP2550CSP -<br>JUTJAT DE PAU<br>|||20/07/2018<br>|INFORMÀTICA<br>||74,63|74,63|
+|930|1 859 4<br>330201<br>1120032|500<br>04|00|COMPRA|395 88<br>1.210,00|0 00<br>MANLLEU|GENERAL|3.714,07|1.859,45|
+|||MULTIFUNCIÓ RICOH MPC2050 -<br>BRIGADA<br>|||20/07/2018<br>|INFORMÀTICA<br>||395,88|1.854,62|
+|931|6 420 2<br>330201<br>1120032|400<br>13|00|COMPRA|18 82<br>7.139,06|0 00<br>MANLLEU|GENERAL|7.139,06|6.420,24|
+|||MULTIFUNCIÓ RICOH MPC4504exSP<br>- SERVEIS GENERALS<br>|||22/10/2018<br>|INFORMÀTICA<br>||718,82|718,82|
+|932|2 814 5<br>330201<br>1120032|600<br>14|00|COMPRA|315 1<br>3.129,73|0 00<br>MANLLEU|GENERAL|3.129,73|2.814,56|
+
+<!-- pàgina 150 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 150 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>BENESTAR SOCIAL<br>|||22/10/2018<br><br>|INFORMÀTICA<br>||315,17|315,17|
+|933|3 368 4<br>330201<br>1120032|700<br>15|00|COMPRA|3<br>15<br>3.745,62|0 00<br>MANLLEU|GENERAL|3.745,62|3.368,47|
+|||MULTIFUNCIÓ RICOH MPC2504SP -<br>CORWORKING<br>|||22/10/2018<br>|INFORMÀTICA<br>||377,15|377,15|
+|934|4 102 2<br>330201<br>1120032|400<br>16|00|COMPRA|459 32<br>4.561,56|0 00<br>MANLLEU|GENERAL|4.561,56|4.102,24|
+|||MULTIFUNCIÓ RICOH MPC2504exSP<br>- MUSEU<br>|||22/10/2018<br>|INFORMÀTICA<br>||459,32|459,32|
+|935|14 374 5<br>310101<br>1120032|700<br>17|00|COMPRA|1 615 43<br>15.990,00|0 00<br>MANLLEU||15.990,00|14.374,57|
+|||FURGONETA - BRIGADA - 7431JNP<br>|||23/10/2018|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||1.615,43|1.615,43|
+|936|3 439 9<br>320103<br>1120032|000<br>18|00|COMPRA|3.439,90|0 00<br>MANLLEU|GENERAL|3.439,90|3.439,90|
+|||SISTEMA VIDEOVIGILANCIA -<br>BIBLIOTECA BBVA<br>|||30/11/2018<br>|BIBLIOTECA BBVA<br>||0|0|
+|937|306 1<br>340101<br>1120032|700<br>20|00|COMPRA|43 40<br>520,89|0 00<br>MANLLEU|GENERAL|520,89|306,17|
+|||PROJECTOR - BIBLIOTECA BBVA|||12/12/2018|BIBLIOTECA BBVA||43,40|214,72|
+|938|2 772 1<br>330201<br>1120032|400<br>21|00|COMPRA|3 3 86<br>3.146,00|0 00<br>MANLLEU|GENERAL|3.146,00|2.772,14|
+|||MULTIFUNCIÓ RICOH MPC4503SP -<br>SERVEIS TECNICS<br>|||14/12/2018<br>|INFORMÀTICA<br>||373,86|373,86|
+|939|330 4<br>330202<br>1120032|800<br>23|00|COMPRA|46 90<br>469,00|0 00<br>MANLLEU|GENERAL|469,00|330,48|
+|||RENTAPLATS - MERCAT MUNICIPAL<br>(AULA MERCAT)|||15/12/2018|MERCAT MUNICIPAL||46,90|138,52|
+|940|48 5<br>330202<br>1120032|500<br>24|00|COMPRA|6 89<br>68,99|0 00<br>MANLLEU|GENERAL|68,99|48,55|
+|||MICROONES - MERCAT MUNICIPAL<br>(AULA MERCAT)|||15/12/2018|MERCAT MUNICIPAL||6,89|20,44|
+
+<!-- pàgina 151 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 151 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|941|340101<br>1120032|25|00|COMPRA|411,53|MANLLEU|GENERAL|411,53|241,62|
+|||ALTAVEUS - MERCAT MUNICIPAL<br>(AULA MERCAT)<br>|||15/12/2018<br><br>|MERCAT MUNICIPAL<br>||34,29|169,91|
+|942|190 6<br>330202<br>1120032|600<br>26|00|COMPRA|2<br>09<br>270,96|0 00<br>MANLLEU|GENERAL|270,96|190,66|
+|||CÀMERA FOTOGRÀFICA -<br>BIBLIOTECA BBVA<br>|||18/12/2018|BIBLIOTECA BBVA<br>||27,09|80,30|
+|943|421 0<br>320102<br>1120032|800<br>27|00|COMPRA|421,08|0 00<br>MANLLEU|GENERAL|421,08|421,08|
+|||BINOCULARS - MUSEU DEL TER|||17/12/2018|MUSEU DEL TER<br>||0|0|
+|944|320101<br>1120032|44|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||VIRUTEX - BRIGADA (FUSTERIA)|||29/03/2019|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|945|320101<br>1120032|45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SERRA CINTA NOVA TALLER<br>FORTEX - BRIGADA (SERRALLERIA)|||29/03/2019|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||0|0|
+|946|320101<br>1120032|46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOLDADOR SELCO GENESIS 140 -<br>ESCOLA TALLER<br>|||29/03/2019<br>|ESCOLA TALLER<br>||0|0|
+|947|20 800 1<br>300104<br>1120032|100<br>51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|084 14<br>0|0 00<br>MANLLEU||37.071,72|20.800,11|
+|||IMPRESSORES SOBRETAULA|||03/04/2019|||7.084,14|16.271,61|
+|948|3 003 0<br>340102<br>1120032|800<br>53<br>EQUIPAMENT SUPORT D'ACTES<br>2019|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>05/04/2019|0 00||3.003,08<br>0|3.003,08<br>0|
+
+<!-- pàgina 152 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 152 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|949|340101<br>1120032|59|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||SISTEMA MICROFONIA INTERNA<br>(TAULA DE SO) - BIBLIOTECA BBVA|||25/04/2019|BIBLIOTECA BBVA<br>||0|0|
+|950|340101<br>1120032|60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SISTEMA DE MICROFONIA<br>ACTIVITATS - BIBLIOTECA BBVA|||25/04/2019|BIBLIOTECA BBVA<br>||0|0|
+|951|330201<br>1120032|62|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ENQUADERNADORA - AJUNTAMENT|||26/04/2019|CASA CONSISTORIAL||0|0|
+|952|330102<br>1120032|2<br>64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||EXPOSITORS - AJUNTAMENT|||26/04/2019|CASA CONSISTORIAL||0|0|
+|953|330102<br>1120032|4<br>65|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULES DE REUNIONS -<br>AJUNTAMENT<br>|||26/04/2019<br>|CASA CONSISTORIAL<br>||0|0|
+|954|848 5<br>340201<br>1120032|300<br>66|00|COMPRA|126 88<br>1.522,64|0 00<br>MANLLEU|GENERAL|1.522,64|848,53|
+|||DESFIBRIL·LADOR CARDÍAC - CAMP<br>DE FUTBOL<br>|||25/04/2019|CAMP DE FUTBOL<br>||126,88|674,11|
+|955|421 0<br>320102<br>1120032|800<br>86|00|COMPRA|421,08|0 00<br>MANLLEU|GENERAL|421,08|421,08|
+|||BINOCULARS - MUSEU DEL TER|||17/12/2018|MUSEU DEL TER||0|0|
+|956|266 3<br>330202<br>1120032|200<br>88|00|COMPRA|33 29<br>332,95|0 00<br>MANLLEU|GENERAL|332,95|266,32|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br>|CAN PUGET<br>||33,29|66,63|
+|957|266 3<br>330202<br>1120032|200<br>89|00|COMPRA|33 29<br>332,95|0 00<br>MANLLEU|GENERAL|332,95|266,32|
+
+<!-- pàgina 153 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 153 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br>|CAN PUGET<br>||33,29|66,63|
+|958|266 3<br>330202<br>1120032|200<br>90|00|COMPRA|33 29<br>332,95|0 00<br>MANLLEU|GENERAL|332,95|266,32|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br>|CAN PUGET<br>||33,29|66,63|
+|959|266 3<br>330202<br>1120032|200<br>91|00|COMPRA|33 29<br>332,95|0 00<br>MANLLEU|GENERAL|332,95|266,32|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br>|CAN PUGET<br>||33,29|66,63|
+|960|266 4<br>330202<br>1120032|200<br>92|00|COMPRA|33 30<br>332,96|0 00<br>MANLLEU|GENERAL|332,96|266,42|
+|||CALEFACTOR - CAN PUGET<br>(ESCOLA DE MUSICA)<br>|||01/01/2018<br>|CAN PUGET<br>||33,30|66,54|
+|961|180 7<br>320101<br>1120032|500<br>93|00|INSPECCIÓ FÍSICA O<br>INVENTARI|26 1<br>0|0 00<br>MANLLEU|GENERAL|314,10|180,75|
+|||ASPIRADOR/BUFADOR - CAMP DE<br>FUTBOL|||04/02/2019|CAMP DE FUTBOL<br>||26,17|133,35|
+|962|340101<br>1120033|00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||AMPLIFICADOR - CAN PUGET|||02/05/2019|CAN PUGET||0|0|
+|963|300104<br>1120033|01|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+|||RFID - ORDINADOR/LECTOR CODI<br>BARRES/SENSOR|||03/05/2019|||0|0|
+|964|340101<br>1120033|04|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MICRÒFON SENSE FILS - CAN<br>PUGET|||03/05/2019|CAN PUGET<br>||0|0|
+|965|340101<br>1120033|05|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 154 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 154 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PROJECTOR - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|966|340101<br>1120033|06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ALTAVEUS SPEAKER - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|967|340101<br>1120033|07|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||INSTAL·LACIÓ FOCUS - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|968|340101<br>1120033|08|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PROJECTOR - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|969|340103<br>1120033|09|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PIANO IMPERIAL - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|970|340101<br>1120033|10|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||RETROPROJECTOR - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|971|340101<br>1120033|11|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ALTAVEUS - CAN PUGET|||03/05/2019|CAN PUGET||0|0|
+|972|320101<br>1120033|16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DESBROSSADORA - CEIP 4 VENTS|||10/05/2019|CEIP 4 VENTS||0|0|
+|973|618 0<br>320101<br>1120033|700<br>19|00|COMPRA|93 26<br>1.119,18|0 00<br>MANLLEU|GENERAL|1.119,18|618,07|
+|||DESBROSSADORA HUSQVARNA<br>525 LK - BRIGADA (JARDINERIA)|||17/05/2019|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||93,26|501,11|
+
+<!-- pàgina 155 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 155 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|974|340101<br>112003320||00|COMPRA|569,49|MANLLEU|GENERAL|569,49|311,22|
+|||PROJECTOR - BENESTAR SOCIAL|||11/06/2019|BENESTAR SOCIAL||47,45|258,27|
+|975|290 890<br>330202<br>112003321|0<br>|00|COMPRA|44 99<br>449,90|0 00<br>MANLLEU|GENERAL|449,90|290,89|
+|||RENTADORA - ESCOLA BRESSOL<br>COLORS<br>|||15/07/2019<br><br>|ESCOLA BRESSOL<br>"COLORS"<br>||44,99|159,01|
+|976|309 380<br>320101<br>112003322|0<br>|00|COMPRA|4<br>85<br>574,22|0 00<br>MANLLEU|GENERAL|574,22|309,38|
+|||DESBROSSADORA FSA 90R 25-2 -<br>BRIGADA (JARDINERIA)<br>|||15/07/2019<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||47,85|264,84|
+|977|304 530<br>320101<br>112003323|0<br>|00|COMPRA|4<br>10<br>565,21|0 00<br>MANLLEU|GENERAL|565,21|304,53|
+|||MOTOSSERRA MSA 200 C-BQ 30R<br>PM3 - BRIGADA (JARDINERIA)<br>|||15/07/2019<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||47,10|260,68|
+|978|399 450<br>320101<br>112003324|0<br>|00|COMPRA|61<br>8<br>741,37|0 00<br>MANLLEU|GENERAL|741,37|399,45|
+|||TALLAGESPA STHIL - BRIGADA<br>(JARDINERIA)<br>|||15/07/2019|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||61,78|341,92|
+|979|1 877 440<br>300103<br>112003326|0<br>|00|COMPRA|588,06|0 00||1.877,44|1.877,44|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT|||14/10/2019|||0|0|
+|980|330105<br>112003327|0<br>|00|COMPRA|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PORTERIES FUTBOL SALA -<br>PAVELLO<br>|||22/10/2019<br>|PAVELLÓ D'ESPORTS<br>||0|0|
+|981|922 930<br>330102<br>112003328|0<br>12<br>|00|COMPRA|148 01<br>1.480,17|0 00<br>MANLLEU|GENERAL|1.480,17|922,93|
+|||CARROS TRANSPORT ALIMENTS -<br>EL SARRO<br>|||07/10/2019|NAUS MATARÓ (BANC<br>D'ALIMENTS)<br>||148,01|557,24|
+|982|4 643 660<br>330204<br>112003329|0<br>|00|COMPRA|560,48|0 00||4.643,66|4.643,66|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2019|||11/11/2019|||0|0|
+
+<!-- pàgina 156 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 156 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|983|265 4<br>330202<br>1120033|100<br>30|00|COMPRA|43 56<br>435,60|0 00<br>MANLLEU|GENERAL|435,60|265,41|
+|||ASPIRADORA INDUSTRIAL ISS 30-L<br>AUTOMÀTICA - POLICIA<br>|||28/11/2019<br>|POLICIA<br>||43,56|170,19|
+|984|309 9<br>320101<br>1120033|100<br>31|00|COMPRA|50 23<br>602,82|0 00<br>MANLLEU|GENERAL|602,82|309,91|
+|||SERRA SABLE SBS1300-VES -<br>BRIGADA (FUSTERIA)<br>|||31/10/2019<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||50,23|292,91|
+|985|2 166 6<br>330108<br>1120033|200<br>32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|352 10<br>0|0 00||2.816,88|2.166,62|
+|||MOBILIARI URBÀ 2019|||06/11/2019|||352,10|650,26|
+|986|185 8<br>330202<br>1120033|300<br>33|00|COMPRA|30 12<br>301,29|0 00<br>MANLLEU|GENERAL|301,29|185,83|
+|||RENTADORA - ÚS ESPECIAL<br>(ALTRES)<br>|||31/10/2019<br>|BENESTAR SOCIAL<br>||30,12|115,46|
+|987|645 2<br>330202<br>1120033|300<br>34|00|COMPRA|106 23<br>1.062,38|0 00<br>MANLLEU|GENERAL|1.062,38|645,23|
+|||APARELL AIRE CONDICIONAT -<br>EDIFICI BRIGADA - VESTUARI<br>|||05/12/2019<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||106,23|417,15|
+|988|142 5<br>320101<br>1120033|700<br>35|00|COMPRA|23 19<br>278,30|0 00<br>MANLLEU|GENERAL|278,30|142,57|
+|||ESCAIRE MULTIANGLE - BRIGADA<br>(SERRALLERIA)<br>|||08/11/2019<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||23,19|135,73|
+|989|450 6<br>320101<br>1120033|500<br>36|00|COMPRA|3 40<br>880,88|0 00<br>MANLLEU|GENERAL|880,88|450,65|
+|||TALADRE PERCUTOR (H28-MAS) -<br>BRIGADA (PALETERIA)<br>|||11/11/2019<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||73,40|430,23|
+|990|888 7<br>320101<br>1120033|300<br>37|00|COMPRA|143 98<br>1.727,86|0 00<br>MANLLEU|GENERAL|1.727,86|888,73|
+|||NIVELL LASER - BRIGADA<br>(PALETERIA)<br>|||30/10/2019<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||143,98|839,13|
+|991|212 9<br>330202<br>1120033|400<br>39|00|COMPRA|34 98<br>349,80|0 00<br>MANLLEU|GENERAL|349,80|212,94|
+
+<!-- pàgina 157 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 157 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||VITROCERAMICA - ÚS ESPECIAL<br>(ALTRES)<br>|||30/11/2019<br>|PIS CR GIRONA, 98 2 1<br>||34,98|136,86|
+|992|219 0<br>330202<br>1120033|300<br>40|00|COMPRA|35 98<br>359,80|0 00<br>MANLLEU|GENERAL|359,80|219,03|
+|||FORN - ÚS ESPECIAL (ALTRES)|||30/11/2019|PIS CR GIRONA, 98 2 1||35,98|140,77|
+|993|334 2<br>330202<br>1120033|100<br>41|00|COMPRA|54 90<br>549,00|0 00<br>MANLLEU|GENERAL|549,00|334,21|
+|||FRIGORÍFIC - ÚS ESPECIAL<br>(ALTRES)<br>|||30/11/2019<br>|PIS CR GIRONA, 98 2 1<br>||54,90|214,79|
+|994|182 0<br>330202<br>1120033|200<br>42|00|COMPRA|29 90<br>299,00|0 00<br>MANLLEU|GENERAL|299,00|182,02|
+|||RENTADORA - ÚS ESPECIAL<br>(ALTRES)<br>|||30/11/2019<br>|PIS CR GIRONA, 98 2 1<br>||29,90|116,98|
+|995|4 945 4<br>320103<br>1120033|200<br>43|00|COMPRA|85 02<br>5.730,44|0 00<br>MANLLEU|GENERAL|5.730,44|4.945,42|
+|||CONTROL VISITES: PANTALLES,<br>SOFTWARE I HARDWARE -<br>|||17/12/2019<br>|BENESTAR SOCIAL<br>||785,02|785,02|
+|996|298 2<br>340101<br>1120033|900<br>45|00|COMPRA|49 40<br>592,90|0 00<br>MANLLEU|BAIXA-PL.<br>SEGONA|592,90|298,29|
+|||PROJECTOR PORTATIL -<br>AJUNTAMENT<br>|||18/12/2019<br>|CASA CONSISTORIAL<br>||49,40|294,61|
+|997|42 2<br>330202<br>1120033|200<br>50|00|COMPRA|13<br>71,39|0 00<br>MANLLEU|GENERAL|71,39|42,22|
+|||MICROONES - ESCOLA BRESSOL<br>COLORS|||31/01/2020|ESCOLA BRESSOL<br>"COLORS"||7,13|29,17|
+|998|244 965 6<br>320201<br>1120033|800<br>56|00|ALTA PER OBRA EN<br>CURS|40 808 98<br>612.134,76|0 00||612.134,76|244.965,68|
+|||CAPTACIO AIGUA ETAP OSONA<br>SUD|||31/12/2019|||40.808,98|367.169,08|
+|999|1 977 0<br>300104<br>1120033|400<br>6<br>58|00|COMPRA|1.977,04|0 00<br>MANLLEU||1.977,04|1.977,04|
+|||IMPRESSORES TERMIQUES<br>PORTATILS|||13/03/2020|||0|0|
+
+<!-- pàgina 158 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 158 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.000|876 530<br>340101<br>11200335|0<br>9|00|COMPRA|151 2<br>1.815,28|0 00<br>MANLLEU|GENERAL|1.815,28|876,53|
+|||PROJECTOR - MUSEU DEL TER|||17/03/2020|MUSEU DEL TER||151,27|938,75|
+|1.001|112 530<br>330202<br>11200336|0<br>0|00|COMPRA|19 42<br>194,27|0 00<br>MANLLEU|GENERAL|194,27|112,53|
+|||DVD - MUSEU DEL TER|||17/03/2020|MUSEU DEL TER||19,42|81,74|
+|1.002|39 910 000<br>340102<br>11200336|0<br>1|00|COMPRA|4.016,66|0 00||39.910,00|39.910,00|
+|||EQUIPAMENT SUPORT D'ACTES<br>2020<br>|||15/03/2020<br>|||0|0|
+|1.003|20 320<br>330102<br>11200336|0<br>1<br>2|00|COMPRA|3 50<br>35,00|0 00<br>MANLLEU|GENERAL|35,00|20,32|
+|||LLIT - CR. GIRONA, 98 2N 1A|||12/03/2020|PIS CR GIRONA, 98 2 1||3,50|14,68|
+|1.004|40 650<br>330102<br>11200336|0<br>2<br>3|00|COMPRA|00<br>70,01|0 00<br>MANLLEU||70,01|40,65|
+|||LLITS - PL. GRAU, 3 2N|||12/03/2020|PIS PL GRAU, 3 1R i 2N||7,00|29,36|
+|1.005|46 460<br>330102<br>11200336|0<br>4<br>4|00|COMPRA|8 00<br>80,01|0 00<br>MANLLEU|GENERAL|80,01|46,46|
+|||TAULETES DE NIT - CR. GIRONA, 98<br>2N 1A<br>|||12/03/2020|PIS CR GIRONA, 98 2 1||8,00|33,55|
+|1.006|46 460<br>330102<br>11200336|0<br>4<br>5|00|COMPRA|8 00<br>80,01|0 00<br>MANLLEU||80,01|46,46|
+|||TAULETES DE NIT - PL. GRAU, 3 2N|||12/03/2020|PIS PL GRAU, 3 1R i 2N||8,00|33,55|
+|1.007|2 000 820<br>330105<br>11200336|0<br>2<br>6|00|COMPRA|333 4<br>3.334,76|0 00<br>MANLLEU|GENERAL|3.334,76|2.000,82|
+|||CORTINES SEPARADORES - CARPA<br>PAVELLO|||01/01/2020|PAVELLÓ D'ESPORTS||333,47|1.333,94|
+|1.008|620 960<br>320301<br>11200336|0<br>7<br>ESTRIS I EINES 2020|00|INSPECCIÓ FÍSICA O<br>INVENTARI|116 68<br>0<br>01/01/2020|0 00||816,87<br>116,68|620,96<br>195,91|
+
+<!-- pàgina 159 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 159 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.009|340101<br>1120033|68|00|COMPRA|1.017,61|MANLLEU|GENERAL|1.017,61|477,66|
+|||AMPLIFICADOR POTÈNCIA - MUSEU<br>DEL TER<br>|||15/05/2020<br>|MUSEU DEL TER<br>||84,80|539,95|
+|1.010|165 8<br>340101<br>1120033|300<br>69|00|COMPRA|29 44<br>353,32|0 00<br>MANLLEU|GENERAL|353,32|165,83|
+|||MICROFON OPTIMUS PM-5Z<br>A-240MZ - MUSEU DEL TER<br>|||15/05/2020<br>|MUSEU DEL TER<br>||29,44|187,49|
+|1.011|2 812 3<br>320103<br>1120033|900<br>70|00|COMPRA|505 46<br>2.544,11|0 00<br>MANLLEU|GENERAL|3.538,37|2.812,39|
+|||CAMERES CIRCUIT CTTV - MUSEU<br>DEL TER<br>|||15/05/2020<br>|MUSEU DEL TER<br>||505,46|725,98|
+|1.012|3 274 1<br>320103<br>1120033|100<br>71|00|COMPRA|581 25<br>4.068,76|0 00<br>MANLLEU|GENERAL|4.068,76|3.274,11|
+|||CAMERES CIRCUIT CTTV - MUSEU<br>DEL TER<br>|||15/05/2020<br>|MUSEU DEL TER<br>||581,25|794,65|
+|1.013|291 6<br>330102<br>1120033|500<br>1<br>72|00|COMPRA|52 03<br>520,30|0 00<br>MANLLEU|GENERAL|520,30|291,65|
+|||ARMARIS RACK INFORMÀTICA -<br>MUSEU DEL TER<br>|||25/05/2020<br><br>|MUSEU DEL TER<br>||52,03|228,65|
+|1.014|783 4<br>340201<br>1120033|200<br>73|00|COMPRA|13<br>41<br>1.648,99|0 00<br>MANLLEU|GENERAL|1.648,99|783,42|
+|||DESFIBRIL·LADOR CARDÍAC -<br>POLICIA<br>|||20/04/2020<br>|POLICIA<br>||137,41|865,57|
+|1.015|529 3<br>330102<br>1120033|300<br>2<br>77|00|COMPRA|91 96<br>919,60|0 00<br>MANLLEU||919,60|529,33|
+|||LLITERES - PL GRAU, 3 1R|||31/03/2020|PIS PL GRAU, 3 1R i 2N||91,96|390,27|
+|1.016|264 6<br>330102<br>1120033|600<br>1<br>78|00|COMPRA|45 98<br>459,80|0 00<br>MANLLEU||459,80|264,66|
+|||LLITERA - PL GRAU 3 2N|||31/03/2020|PIS PL GRAU, 3 1R i 2N||45,98|195,14|
+|1.017|138 1<br>330102<br>1120033|400<br>6<br>79|00|COMPRA|24 00<br>240,00|0 00<br>MANLLEU||240,00|138,14|
+|||CADIRAM - PL GRAU 3 2N|||31/03/2020|PIS PL GRAU, 3 1R i 2N||24,00|101,86|
+
+<!-- pàgina 160 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 160 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.018|330102<br>11200338|3<br>0|00|COMPRA|1.380,60|MANLLEU|GENERAL|1.380,60|794,69|
+|||LLITERES - CR GIRONA, 98 2N 1A|||31/03/2020|PIS CR GIRONA, 98 2 1||138,06|585,91|
+|1.019|161 170<br>330102<br>11200338|0<br>1<br>1|00|COMPRA|28 00<br>280,00|0 00<br>MANLLEU|GENERAL|280,00|161,17|
+|||TAULES - CR GIRONA 98 2N 1A|||31/03/2020|PIS CR GIRONA, 98 2 1||28,00|118,83|
+|1.020|138 140<br>330102<br>11200338|0<br>6<br>2|00|COMPRA|24 00<br>240,00|0 00<br>MANLLEU|GENERAL|240,00|138,14|
+|||CADIRAM - CR GIRONA 98 2N 1A<br>|||31/03/2020<br>|PIS CR GIRONA, 98 2 1<br>||24,00|101,86|
+|1.021|38 832 850<br>330108<br>11200338|0<br>3|00|COMPRA|141 25<br>33.222,97|0 00||57.130,15|38.832,85|
+|||MOBILIARI URBA 2020|||20/07/2020|||7.141,25|18.297,30|
+|1.022|221 510<br>330202<br>11200338|0<br>4|00|COMPRA|41 40<br>414,00|0 00<br>MANLLEU|GENERAL|414,00|221,51|
+|||FRIGORIFIC - POLICIA LOCAL|||26/08/2020|POLICIA||41,40|192,49|
+|1.023|330108<br>11200338|7|00|COMPRA|0|0 00||0|0|
+|||MALLES OMBRES - PLAÇA FRA<br>BERNADI|||02/07/2020|||0|0|
+|1.024|330108<br>11200338|8|00|COMPRA|0|0 00||0|0|
+|||INSTAL·LACIO OMBRES - PLAÇA<br>FRA BERNADI<br>|||03/07/2020<br>|||0|0|
+|1.025|222 850<br>320101<br>11200339|0<br>3|00|COMPRA|42 08<br>504,98|0 00<br>MANLLEU|GENERAL|504,98|222,85|
+|||NEBULITZADOR DESINFECCIÓ -<br>PAVELLO<br>|||15/09/2020<br><br>|PAVELLÓ D'ESPORTS<br>||42,08|282,13|
+|1.026|670 810<br>330102<br>11200339|0<br>4<br>6|00|COMPRA|12<br>26<br>1.272,68|0 00<br>MANLLEU|GENERAL|1.272,68|670,81|
+|||BANCS RESINA - PISCINA COBERTA|||24/09/2020|PISCINES||127,26|601,87|
+|1.027|454 660<br>320101<br>11200339|0<br>7|00|COMPRA|86 21<br>1.034,55|0 00<br>MANLLEU|GENERAL|1.034,55|454,66|
+
+<!-- pàgina 161 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 161 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||NEBULITZADOR DESINFECCIÓ -<br>PAVELLO<br>|||23/09/2020<br>|PAVELLÓ D'ESPORTS<br>||86,21|579,89|
+|1.028|9 537 4<br>310101<br>1120033|500<br>98|00|COMPRA|1 815 00<br>14.520,00|0 00<br>MANLLEU||14.520,00|9.537,45|
+|||CARRETILLA ELEVADORA STILL<br>RX70/30 - BRIGADA - E8667BGH<br>|||30/09/2020<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||1.815,00|4.982,55|
+|1.029|248 1<br>330202<br>1120033|600<br>99|00|COMPRA|4<br>90<br>479,00|0 00<br>MANLLEU|GENERAL|479,00|248,16|
+|||SECADORA - ESCOLA BRESSOL<br>COLORS<br>|||27/10/2020<br>|ESCOLA BRESSOL<br>"COLORS"<br>||47,90|230,84|
+|1.030|510 763 7<br>320201<br>1120034|400<br>00|00|COMPRA|109 238 96<br>9.075,00|0 00||1.638.585,15|510.763,74|
+|||COORDINACIO I COMUNICACIO PLA<br>OBRES MODERNITZACIO<br>|||28/10/2020<br>|||109.238,96|1.127.821,41|
+|1.031|399 0<br>320101<br>1120034|400<br>16|00|COMPRA|5 94<br>911,32|0 00<br>MANLLEU|GENERAL|911,32|399,04|
+|||MAQUINA DESINFECTANT - PISCINA|||30/09/2020|PISCINES||75,94|512,28|
+|1.032|2 736 5<br>300103<br>1120034|000<br>17|00|COMPRA|2.639,70|0 00||2.736,50|2.736,50|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT|||05/12/2020|||0|0|
+|1.033|330102<br>1120034|0<br>18|00|COMPRA|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TAULELLS (MOSTRADORS) - CAN<br>PUGET (SALA EXPOSICIONS)<br>|||04/12/2020<br>|CAN PUGET<br>||0|0|
+|1.034|1 145 6<br>330105<br>1120034|200<br>1<br>19|00|COMPRA|223 85<br>2.238,50|0 00<br>MANLLEU|GENERAL|2.238,50|1.145,62|
+|||PORTERIES HANDBOL<br>ANTIBANDALIQUES - ESCOLA<br>|||19/11/2020<br>|CEIP PUIG-AGUT<br>||223,85|1.092,88|
+|1.035|203 9<br>320101<br>1120034|400<br>20|00|COMPRA|40 13<br>481,58|0 00<br>MANLLEU|GENERAL|481,58|203,94|
+|||GENERADOR PORTATIL OZO -<br>BRIGADA|||02/12/2020|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||40,13|277,64|
+
+<!-- pàgina 162 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 162 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.036|320101<br>1120034|21|00|COMPRA|496,58|MANLLEU|GENERAL|496,58|209,50|
+|||ASPIRADORA INDUSTRIAL -<br>PAVELLO ESPORTS<br>|||09/12/2020<br>|PAVELLÓ D'ESPORTS<br>||41,38|287,08|
+|1.037|1 156 9<br>330204<br>1120034|000<br>22|00|COMPRA|215 61<br>779,94|0 00||1.372,51|1.156,90|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2020<br>|||11/12/2020<br> <br>|||215,61|215,61|
+|1.038|10 114 2<br>310101<br>1120034|200<br>24|00|COMPRA|1 998<br>5<br>15.990,00|0 00<br>MANLLEU||15.990,00|10.114,22|
+|||FURGO - BRIGADA - 4199JMJ<br>|||10/12/2020<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||1.998,75|5.875,78|
+|1.039|107 4<br>340101<br>1120034|600<br>25|00|COMPRA|21 33<br>256,04|0 00<br>MANLLEU|GENERAL|256,04|107,46|
+|||AMPLIFICADOR-REPRODUCTOR<br>MP3 - MUSEU DEL TER<br>|||18/12/2020<br>|MUSEU DEL TER<br>||21,33|148,58|
+|1.040|719 9<br>320101<br>1120034|900<br>26|00|COMPRA|142 6<br>1.712,15|0 00<br>MANLLEU|GENERAL|1.712,15|719,99|
+|||PANTALLA FOTOVOLTAICA -<br>MUSEU DEL TER<br>|||15/12/2020<br>|MUSEU DEL TER<br>||142,67|992,16|
+|1.041|560 2<br>320103<br>1120034|600<br>27|00|COMPRA|111 14<br>777,99|0 00<br>MANLLEU|GENERAL|777,99|560,26|
+|||ARMARI TAULETES ALTA<br>SEGURETAT - MUSEU DEL TER<br>|||17/12/2020<br><br>|MUSEU DEL TER<br>||111,14|217,73|
+|1.042|8 616 9<br>320103<br>1120034|300<br>28|00|COMPRA|1<br>10 2<br>1.317,46|0 00<br>MANLLEU|GENERAL|11.972,05|8.616,93|
+|||SISTEMA VIDEOCONFERENCIA -<br>AJUNTAMENT (SALA REUNIONS 1R|||18/12/2020|CASA CONSISTORIAL<br>||1.710,27|3.355,12|
+|1.043|330109<br>1120034|32|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BÚSTIA FIGURA PATGE REIAL -<br>MUSEU DEL TER<br>|||25/10/2020|MUSEU DEL TER<br>||0|0|
+|1.044|953 7<br>300104<br>1120034|700<br>1<br>43|00|COMPRA|953,77|0 00<br>MANLLEU||953,77|953,77|
+
+<!-- pàgina 163 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 163 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PC NUC PER VIDEOCONFERENCIES<br>- CASA CONSISTORIAL - SALA<br>|||10/02/2021<br>|||0|0|
+|1.045|794 0<br>330202<br>1120034|000<br>58|00|COMPRA|159 41<br>1.594,18|0 00<br>MANLLEU|GENERAL|1.594,18|794,00|
+|||RENTAGOTS INDUSTRIAL - CAN<br>PUGET (SALA EXPOSICIONS)<br>|||08/01/2021<br>|CAN PUGET<br>||159,41|800,18|
+|1.046|16 646 8<br>330204<br>1120034|700<br>59|00|COMPRA|3 898 21<br>8.143,30|0 00||23.389,30|16.646,87|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2021<br>|||15/04/2021<br><br>|||3.898,21|6.742,43|
+|1.047|219 5<br>320101<br>1120034|300<br>62|00|COMPRA|46<br>5<br>561,00|0 00<br>MANLLEU|GENERAL|561,00|219,53|
+|||TALLATANQUES HS64R - BRIGADA<br>(JARDINERIA)<br>|||22/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||46,75|341,47|
+|1.048|497 2<br>320101<br>1120034|500<br>63|00|COMPRA|105 89<br>1.270,75|0 00<br>MANLLEU|GENERAL|1.270,75|497,25|
+|||REGENERADOR HONDA RH480K1 -<br>BRIGADA (GRUPS ELECTRÒGENS)<br>|||22/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||105,89|773,50|
+|1.049|4 813 5<br>320101<br>1120034|700<br>64|00|COMPRA|1 025 06<br>12.300,73|0 00<br>MANLLEU|GENERAL|12.300,73|4.813,57|
+|||TRACTOR DESBROSSADORA 4X4<br>ETESIA MOD. AK98X - BRIGADA<br>|||22/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||1.025,06|7.487,16|
+|1.050|164 6<br>320101<br>1120034|300<br>65|00|COMPRA|35 06<br>420,75|0 00<br>MANLLEU|GENERAL|420,75|164,63|
+|||MOTOSERRA MS 151 TC-E 1/4' P -<br>BRIGADA (JARDINERIA)<br>|||22/04/2021<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||35,06|256,12|
+|1.051|173 3<br>320101<br>1120034|200<br>66|00|COMPRA|36<br>6<br>441,15|0 00<br>MANLLEU|GENERAL|441,15|173,32|
+|||PODADORA ALÇADA BATERIA<br>HTA86 - BRIGADA (JARDINERIA)<br>|||15/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||36,76|267,83|
+|1.052|589 4<br>320101<br>1120034|700<br>67|00|COMPRA|125 02<br>1.500,25|0 00<br>MANLLEU|GENERAL|1.500,25|589,47|
+|||GENERADOR HONDA EU221T G -<br>BRIGADA (GRUPS ELECTROGENS)|||15/04/2021|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||125,02|910,78|
+
+<!-- pàgina 164 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 164 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.053|320101<br>1120034|68|00|COMPRA|1.186,24|MANLLEU|GENERAL|1.186,24|466,08|
+|||TALLAGESPA TRACCIO V3 PHTS3<br>ETESIA PRO 46 - BRIGADA<br>|||15/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||98,85|720,16|
+|1.054|231 6<br>320101<br>1120034|00<br>69|00|COMPRA|49 51<br>594,16|0 00<br>MANLLEU|GENERAL|594,16|231,68|
+|||DESBROSSADORA HUSQVARNA<br>535RX - BRIGADA (JARDINERIA)<br>|||28/04/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||49,51|362,48|
+|1.055|48 498 1<br>340102<br>1120034|700<br>71|00|COMPRA|8 935 31<br>5.965,30|0 00||57.433,48|48.498,17|
+|||EQUIPAMENT SUPORT D'ACTES<br>2021<br>|||10/05/2021<br> <br>|||8.935,31|8.935,31|
+|1.056|25 118 3<br>320201<br>1120034|500<br>72|00|COMPRA|5 99<br>85<br>12.274,34|0 00||89.968,06|25.118,35|
+|||INSTAL·LACIONS I EQUIPAMENTS<br>DEL CARRIL BICI<br>|||22/06/2021<br>|||5.997,85|64.849,71|
+|1.057|131 2<br>330102<br>1120034|400<br>1<br>73|00|COMPRA|28 91<br>289,19|0 00<br>MANLLEU|GENERAL|289,19|131,24|
+|||PANELLS INFORMATIUS -<br>AJUNTAMENT<br>|||18/06/2021<br><br>|CASA CONSISTORIAL<br>||28,91|157,95|
+|1.058|12 394 8<br>320201<br>1120034|200<br>74|00|COMPRA|2<br>55 50<br>33.727,12|0 00||41.332,59|12.394,82|
+|||LAVABOS PUBLICS ZONA<br>EMBARCADOR - PG DEL TER<br>|||28/06/2021|||2.755,50|28.937,77|
+|1.059|12 927 8<br>300103<br>1120034|800<br>75|00|COMPRA|5.936,76|0 00||12.927,88|12.927,88|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|||09/07/2021<br>|||0|0|
+|1.060|892 7<br>320101<br>1120034|500<br>77|00|COMPRA|200 65<br>2.407,90|0 00<br>MANLLEU|GENERAL|2.407,90|892,75|
+|||FREGADORA COMAC MEDIA 26B -<br>PAVELLÓ|||21/07/2021|PAVELLÓ D'ESPORTS||200,65|1.515,15|
+
+<!-- pàgina 165 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 165 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.061|310101<br>112003481|TURISME - POLICIA - 9542LMS|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|57.100,00<br>18/01/2021|MANLLEU<br>POLICIA||57.100,00<br>7.137,50|35.355,06<br>21.744,94|
+|1.062|2 037 440<br>330108<br>112003485|0<br>|00|COMPRA|4 1 8<br>3.774,99|0 00||3.774,99|2.037,44|
+|||PRISMATIC PER MIRADOR - PG DEL<br>TER<br>|||07/09/2021<br>|||471,87|1.737,55|
+|1.063|243 210<br>330102<br>112003486|0<br>2<br>|00|COMPRA|56 8<br>568,70|0 00<br>MANLLEU|GENERAL|568,70|243,21|
+|||PISSARRES - PAVELLO|||22/09/2021|PAVELLÓ D'ESPORTS||56,87|325,49|
+|1.064|121 580<br>330102<br>112003487|0<br>1<br>|00|COMPRA|28 43<br>284,35|0 00<br>MANLLEU|GENERAL|284,35|121,58|
+|||PISSARRES - PISCINA|||22/09/2021|PISCINES||28,43|162,77|
+|1.065|300103<br>112003488||00|COMPRA|0|0 00||0|0|
+|||5 TABLETS SAMSUNG GALAXY -<br>ESCOLA BRESSOL COLORS<br>|||24/09/2021<br>|||0|0|
+|1.066|1 794 330<br>320101<br>112003489|0<br>|00|COMPRA|421 45<br>5.057,50|0 00<br>MANLLEU|GENERAL|5.057,50|1.794,33|
+|||CARRETO ELEVADOR GIR 0<br>TIMECUTTER - BRIGADA<br>|||29/09/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||421,45|3.263,17|
+|1.067|6 857 890<br>320201<br>112003490|0<br>|00|COMPRA|1 644 39<br>7.018,00|0 00||24.666,10|6.857,89|
+|||ESTACIO DE RECARREGA DE<br>VEHICLES ELECTRICS - POLIGON|||28/09/2021|||1.644,39|17.808,21|
+|1.068|266 650<br>320101<br>112003491|0<br>|00|COMPRA|62 55<br>750,68|0 00<br>MANLLEU|GENERAL|750,68|266,65|
+|||SOLDADOR INVERTER ESI160 -<br>BRIGADA (SERRALLERIA)<br>|||27/09/2021<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||62,55|484,03|
+|1.069|155 900<br>320101<br>112003492|0<br>|00|COMPRA|36<br>6<br>441,15|0 00<br>MANLLEU|GENERAL|441,15|155,90|
+
+<!-- pàgina 166 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 166 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PODADORA ALÇADA BATERIA<br>HTA86 - BRIGADA (JARDINERIA)<br>|||05/10/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||36,76|285,25|
+|1.070|154 6<br>320101<br>1120034|200<br>93|00|COMPRA|36 53<br>438,43|0 00<br>MANLLEU|GENERAL|438,43|154,62|
+|||DESBROSSADORA HUSQVARNA<br>525LK - BRIGADA (JARDINERIA)<br>|||08/10/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||36,53|283,81|
+|1.071|1 095 5<br>330102<br>1120034|600<br>1<br>94|00|COMPRA|260 00<br>2.600,00|0 00<br>MANLLEU|GENERAL|2.600,00|1.095,56|
+|||CADIRA PODOLOGIA - BENESTAR<br>SOCIAL (ASVAT)<br>|||15/10/2021<br>|BENESTAR SOCIAL<br>||260,00|1.504,44|
+|1.072|7 862 3<br>330108<br>1120034|200<br>95|00|COMPRA|1 923 29<br>1.936,00|0 00||15.386,37|7.862,32|
+|||MOBILIARI URBÀ 2021|||25/10/2021|||1.923,29|7.524,05|
+|1.073|231 4<br>330201<br>1120034|900<br>96|00|COMPRA|55<br>0<br>445,64|0 00<br>MANLLEU|GENERAL|445,64|231,49|
+|||DESTRUCTORA DE DOCUMENTS -<br>JUTJAT DE PAU<br>|||05/11/2021<br>|JUTJAT DE PAU (EDIFICI<br>BENESTAR SOCIAL)<br>||55,70|214,15|
+|1.074|10 429 5<br>320201<br>1120034|700<br>97|00|COMPRA|3 8 3 98<br>5.628,92|0 00||58.110,12|10.429,57|
+|||SORRER PER GOSSOS|||05/11/2021|||3.873,98|47.680,55|
+|1.075|1 787 8<br>330105<br>1120034|900<br>2<br>99|00|COMPRA|433 32<br>4.333,20|0 00<br>MANLLEU|GENERAL|4.333,20|1.787,89|
+|||PORTERIES FUTBOL<br>ANTIBANDALIQUES - PISTA PG DEL<br>|||16/11/2021<br>|DOMINI PÚBLIC<br>||433,32|2.545,31|
+|1.076|548 8<br>340201<br>1120035|400<br>00|00|COMPRA|133 82<br>1.605,85|0 00<br>MANLLEU|GENERAL|1.605,85|548,84|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA POMPEU FABRA<br>|||25/11/2021|CEIP POMPEU FABRA||133,82|1.057,01|
+|1.077|548 8<br>340201<br>1120035|400<br>01|00|COMPRA|133 82<br>1.605,85|0 00<br>MANLLEU|GENERAL|1.605,85|548,84|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA BRESSOL COLORS<br>|||25/11/2021<br><br>|ESCOLA BRESSOL<br>"COLORS"<br>||133,82|1.057,01|
+|1.078|740 7<br>330102<br>1120035|800<br>3<br>02|00|COMPRA|180<br>4<br>1.807,41|0 00<br>MANLLEU|GENERAL|1.807,41|740,78|
+
+<!-- pàgina 167 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 167 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOBLES PER DVD - BIBLIOTECA<br>BBVA|||26/11/2021|BIBLIOTECA BBVA||180,74|1.066,63|
+|1.079|2 720 280<br>330105<br>112003503|0<br>3<br>|00|COMPRA|665 04<br>6.650,41|0 00<br>MANLLEU|GENERAL|6.650,41|2.720,28|
+|||CISTELLES DE BASQUET 3X3 -<br>PARQUING PAVELLÓ<br>|||29/11/2021<br>|PAVELLÓ D'ESPORTS<br>||665,04|3.930,13|
+|1.080|6 416 970<br>330102<br>112003504|0<br>4<br>|00|COMPRA|1 5 3 00<br>15.730,00|0 00<br>MANLLEU||15.730,00|6.416,97|
+|||MOBLES CAMERINO - TEATRE<br>MUNICIPAL<br>|||03/12/2021<br>|TEATRE MUNICIPAL<br>||1.573,00|9.313,03|
+|1.081|1 261 080<br>320101<br>112003505|0<br>|00|COMPRA|309 13<br>3.709,64|0 00<br>MANLLEU|GENERAL|3.709,64|1.261,08|
+|||REMOLC INDUSTRIAL PA 22500 -<br>BRIGADA (JARDINERIA)<br>|||03/12/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||309,13|2.448,56|
+|1.082|1 261 080<br>320101<br>112003506|0<br>|00|COMPRA|309 13<br>3.709,64|0 00<br>MANLLEU|GENERAL|3.709,64|1.261,08|
+|||REMOLC INDUSTRIAL PA 22500 -<br>BRIGADA (JARDINERIA)<br>|||03/12/2021<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||309,13|2.448,56|
+|1.083|1 795 460<br>330102<br>112003507|0<br>40<br>|00|COMPRA|443 40<br>4.434,05|0 00<br>MANLLEU|GENERAL|4.434,05|1.795,46|
+|||CADIRAM - ASVAT|||14/12/2021|BENESTAR SOCIAL||443,40|2.638,59|
+|1.084|698 600<br>330102<br>112003508|0<br>1<br>|00|COMPRA|1 2 64<br>1.726,46|0 00<br>MANLLEU|GENERAL|1.726,46|698,60|
+|||CARRETO ACTIVITATS MUSICALS -<br>ESCOLA BRESSOL ELS PICAROLS<br>|||15/12/2021<br>|ESCOLA BRESSOL<br>PICAROLS||172,64|1.027,86|
+|1.085|1 316 670<br>330102<br>112003509|0<br>1<br>|00|COMPRA|325 38<br>3.253,87|0 00<br>MANLLEU|GENERAL|3.253,87|1.316,67|
+|||CARRETO ACTIVITATS MUSICALS -<br>ESCOLA BRESSOL COLORS<br>|||15/12/2021<br><br>|ESCOLA BRESSOL<br>"COLORS"<br>||325,38|1.937,20|
+|1.086|1 217 000<br>330102<br>112003510|0<br>1<br>|00|COMPRA|300<br>5<br>3.007,55|0 00<br>MANLLEU|GENERAL|3.007,55|1.217,00|
+|||MOBLE AMB MIRALLS I ALTRES<br>COMPLEMENTS - ESCOLA|||15/12/2021|ESCOLA BRESSOL<br>"COLORS"||300,75|1.790,55|
+
+<!-- pàgina 168 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 168 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.087|330102<br>1120035|1<br>11|00|COMPRA|1.854,78|MANLLEU|GENERAL|1.854,78|750,51|
+|||MOBLE AMB MIRALLS I ALTRES<br>COMPLEMENTS - ESCOLA<br>|||15/12/2021<br>|ESCOLA BRESSOL<br>PICAROLS<br>||185,47|1.104,27|
+|1.088|3 046 4<br>330102<br>1120035|300<br>12|00|COMPRA|60 05<br>1.263,46|0 00<br>MANLLEU|GENERAL|7.600,66|3.046,43|
+|||JOCS INFANTILS - ESCOLA<br>BRESSOL ELS PICAROLS<br>|||14/12/2021<br>|ESCOLA BRESSOL<br>PICAROLS<br>||760,05|4.554,23|
+|1.089|177 6<br>330102<br>1120035|000<br>2<br>13|00|COMPRA|43 86<br>438,61|0 00<br>MANLLEU|GENERAL|438,61|177,60|
+|||MOBLES SUPERBAIX SEIENT -<br>ESCOLA BRESSOL COLORS<br>|||14/12/2021<br>|ESCOLA BRESSOL<br>"COLORS"<br>||43,86|261,01|
+|1.090|88 8<br>330102<br>1120035|000<br>1<br>14|00|COMPRA|21 93<br>219,30|0 00<br>MANLLEU|GENERAL|219,30|88,80|
+|||MOBLE SUPERBAIX SEIENT -<br>ESCOLA BRESSOL ELS PICAROLS<br>|||14/12/2021<br><br>|ESCOLA BRESSOL<br>PICAROLS<br>||21,93|130,50|
+|1.091|189 2<br>330102<br>1120035|600<br>1<br>15|00|COMPRA|46<br>4<br>467,45|0 00<br>MANLLEU|GENERAL|467,45|189,26|
+|||TAULA DE JOCS - ESCOLA<br>BRESSOL ELS PICAROLS<br>|||14/12/2021<br>|ESCOLA BRESSOL<br>PICAROLS<br>||46,74|278,19|
+|1.092|1 222 5<br>330102<br>1120035|100<br>1<br>16|00|COMPRA|302 11<br>3.021,18|0 00<br>MANLLEU|GENERAL|3.021,18|1.222,51|
+|||MOBLE AMB COMPLEMENTS -<br>ESCOLA BRESSOL ELS PICAROLS<br>|||15/12/2021<br>|ESCOLA BRESSOL<br>PICAROLS<br>||302,11|1.798,67|
+|1.093|782 6<br>330102<br>1120035|800<br>1<br>17|00|COMPRA|193 42<br>1.934,20|0 00<br>MANLLEU|GENERAL|1.934,20|782,68|
+|||MOBLE AMB COMPLEMENTS -<br>ESCOLA BRESSOL COLORS<br>|||15/12/2021<br>|ESCOLA BRESSOL<br>"COLORS"<br>||193,42|1.151,52|
+|1.094|2 900 5<br>320103<br>1120035|400<br>18|00|COMPRA|13 89<br>4.997,24|0 00<br>MANLLEU|GENERAL|4.997,24|2.900,54|
+|||7 CAMARES REVEAL D3 I<br>LLICENCIES MANTENIMENT -<br>|||09/12/2021<br>|CASA CONSISTORIAL<br>||713,89|2.096,70|
+|1.095|8 353 9<br>320103<br>1120035|400<br>20|00|COMPRA|2 0 4 28<br>14.520,00|0 00<br>MANLLEU|GENERAL|14.520,00|8.353,94|
+
+<!-- pàgina 169 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 169 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||SISTEMA VIDEOCONFERENCIA I<br>VIDEOACTA - AJUNTAMENT (SALA<br>|||22/12/2021<br>|CASA CONSISTORIAL<br>||2.074,28|6.166,06|
+|1.096|412 280<br>320101<br>112003521|0<br>|00|COMPRA|102 3<br>1.228,50|0 00<br>MANLLEU|GENERAL|1.228,50|412,28|
+|||MOTOAIXADA HONDA - HORTS<br>|||22/12/2021<br>|HORTS<br>||102,37|816,22|
+|1.097|13 561 960<br>310101<br>112003524|0<br>|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|3 0 8 43<br>24.627,50|0 00<br>MANLLEU||24.627,50|13.561,96|
+|||FURGONETA - EL SARRO - 1189LSL|||06/08/2021|BENESTAR SOCIAL||3.078,43|11.065,54|
+|1.098|11 054 970<br>320103<br>112003525|0<br>|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|2 630 42<br>18.413,00|0 00<br>MANLLEU|GENERAL|18.413,00|11.054,97|
+|||TERMINALS HOMOLOGATS XARXA<br>RESCAT - AJUNTAMENT (POLICIA)<br>|||19/10/2021<br>|POLICIA<br>||2.630,42|7.358,03|
+|1.099|1 489 840<br>300103<br>112003529|0<br>|00|COMPRA|121 42<br>1.611,26|0 00||1.611,26|1.489,84|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|||21/04/2022<br>|||121,42|121,42|
+|1.100|1 318 820<br>340101<br>112003530|0<br>|00|COMPRA|359 50<br>4.314,00|0 00<br>MANLLEU|GENERAL|4.314,00|1.318,82|
+|||PROCESSADOR AUDIO DIGITAL -<br>CAN PUGET (RÀDIO)<br>|||02/05/2022<br>|CAN PUGET<br>||359,50|2.995,18|
+|1.101|17 342 270<br>310101<br>112003531|0<br>|00|COMPRA|4 8 4 33<br>20.905,22|0 00<br>MANLLEU||38.994,72|17.342,27|
+|||FURGONETA - BRIGADA - 2570LVX<br>|||13/01/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||4.874,33|21.652,45|
+|1.102|10 859 440<br>330108<br>112003533|0<br>|00|COMPRA|3 198 45<br>5.512,40|0 00||25.587,92|10.859,44|
+|||MOBILIARI URBA 2022 - 1|||01/01/2022|||3.198,45|14.728,48|
+|1.103|1 241 760<br>330108<br>112003534|0<br>|00|COMPRA|310 44<br>2.483,53|0 00||2.483,53|1.241,76|
+
+<!-- pàgina 170 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 170 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOBILIARI URBA 2022 - 2|||01/01/2022|||310,44|1.241,77|
+|1.104|299 9<br>320102<br>1120035|600<br>37|00|COMPRA|4 99<br>524,97|0 00<br>MANLLEU|GENERAL|524,97|299,96|
+|||BINOCULARS - MUSEU DEL TER|||01/01/2022|MUSEU DEL TER||74,99|225,01|
+|1.105|20 674 5<br>310101<br>1120035|300<br>41|00|COMPRA|5 890 8<br>47.127,02|0 00<br>MANLLEU||47.127,02|20.674,53|
+|||CAMIO BASCULANT ISUZU 35<br>BOLQUET I GRUA - BRIGADA -<br>|||29/06/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||5.890,87|26.452,49|
+|1.106|100 420 4<br>320103<br>1120035|100<br>43|00|COMPRA|35 521 91<br>41.217,44|0 00<br>MANLLEU|GENERAL|248.653,74|100.420,41|
+|||SISTEMA DE VIGILANCIA EIX<br>COMERCIAL - SEGURETAT<br>|||30/06/2022<br>|DOMINI PÚBLIC<br>||35.521,91|148.233,33|
+|1.107|291 8<br>320101<br>1120035|000<br>44|00|COMPRA|83 60<br>1.003,29|0 00<br>MANLLEU|GENERAL|1.003,29|291,80|
+|||DESBROSSADORA HUSQVARNA<br>535RX - BRIGADA (JARDINERIA)<br>|||06/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||83,60|711,49|
+|1.108|291 8<br>320101<br>1120035|000<br>45|00|COMPRA|83 60<br>1.003,29|0 00<br>MANLLEU|GENERAL|1.003,29|291,80|
+|||DESBROSSADORA HUSQVARNA<br>535RX - BRIGADA (JARDINERIA)<br>|||06/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||83,60|711,49|
+|1.109|118 3<br>320101<br>1120035|100<br>46|00|COMPRA|33 95<br>407,41|0 00<br>MANLLEU|GENERAL|407,41|118,31|
+|||POLIDORA ROTO ORBITAL ETS 150<br>E TWIN - BRIGADA (FUSTERIA)<br>|||08/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||33,95|289,10|
+|1.110|80 8<br>320101<br>1120035|100<br>47|00|COMPRA|23 19<br>278,30|0 00<br>MANLLEU|GENERAL|278,30|80,81|
+|||MESCLADOR ELECTRIC RW1010 -<br>BRIGADA (PINTURA)<br>|||08/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||23,19|197,49|
+|1.111|281 4<br>320101<br>1120035|700<br>49|00|COMPRA|81 41<br>976,93|0 00<br>MANLLEU|GENERAL|976,93|281,47|
+|||TALADRE PERCUTOR (H28-MAS) -<br>BRIGADA (PALETERIA)<br>|||18/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||81,41|695,46|
+|1.112|127 0<br>320101<br>1120035|300<br>50|00|COMPRA|36 83<br>442,00|0 00<br>MANLLEU|GENERAL|442,00|127,03|
+
+<!-- pàgina 171 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 171 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOTOSERRA ECHO CS-2511TES/25<br>- BRIGADA (JARDINERIA)<br>|||21/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||36,83|314,97|
+|1.113|1 018 530<br>320101<br>112003553|0<br>|00|COMPRA|295 52<br>3.546,27|0 00<br>MANLLEU|GENERAL|3.546,27|1.018,53|
+|||ASPIRADORA HUSQVARNA -<br>BRIGADA<br>|||22/07/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||295,52|2.527,74|
+|1.114|1 417 950<br>330102<br>112003554|0<br>22<br>|00|COMPRA|411 41<br>4.114,18|0 00<br>MANLLEU||4.114,18|1.417,95|
+|||CADIRAM - OFICINA HABITATGE|||22/07/2022|OFICINA HABITATGE||411,41|2.696,23|
+|1.115|855 230<br>330102<br>112003555|0<br>4<br>|00|COMPRA|248 14<br>2.481,43|0 00<br>MANLLEU||2.481,43|855,23|
+|||TAULES - OFICINA HABITATGE|||22/07/2022|OFICINA HABITATGE||248,14|1.626,20|
+|1.116|202 280<br>330102<br>112003556|0<br>3<br>|00|COMPRA|58 69<br>586,95|0 00<br>MANLLEU||586,95|202,28|
+|||BUCS - OFICINA HABITATGE|||22/07/2022|OFICINA HABITATGE||58,69|384,67|
+|1.117|282 950<br>320101<br>112003558|0<br>|00|COMPRA|80 56<br>966,79|0 00<br>MANLLEU|GENERAL|966,79|282,95|
+|||MARTELL PERCUTOR COMBO<br>TRIPLE -BRIGADA<br>|||28/06/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||80,56|683,84|
+|1.118|93 240<br>320101<br>112003564|0<br>|00|COMPRA|28 41<br>340,98|0 00<br>MANLLEU|GENERAL|340,98|93,24|
+|||TALADRE CARGOLADOR BS 28-A<br>BOX - BRIGADA<br>|||20/09/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||28,41|247,74|
+|1.119|630 890<br>330201<br>112003565|0<br>|00|COMPRA|189 06<br>1.512,50|0 00<br>MANLLEU|GENERAL|1.512,50|630,89|
+|||MULTIFUNCIÓ HP COLOR LASER<br>E78330DN - OFICINA HABITATGE<br>|||31/08/2022<br>|OFICINA HABITATGE<br>||189,06|881,61|
+|1.120|254 750<br>330202<br>112003566|0<br>|00|COMPRA|8 2<br>782,79|0 00<br>MANLLEU|GENERAL|782,79|254,75|
+|||TELEVISIÓ - MERCAT MUNICIPAL<br>(AULA CUINA)<br>|||30/09/2022<br><br>|MERCAT MUNICIPAL<br>||78,27|528,04|
+|1.121|42 150 870<br>330204<br>112003569|0<br>|00|COMPRA|13<br>68 94<br>10.285,00|0 00||82.613,74|42.150,87|
+
+<!-- pàgina 172 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 172 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CONTENIDORS I GALLEDES<br>D'ESCOMBRARIES 2022<br>|||27/10/2022<br>|||13.768,94|40.462,87|
+|1.122|132 0<br>320101<br>1120035|800<br>71|00|COMPRA|42 0<br>504,90|0 00<br>MANLLEU|GENERAL|504,90|132,08|
+|||BUFADOR STHL BGA86 - BRIGADA<br>(JARDINERIA)<br>|||11/11/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||42,07|372,82|
+|1.123|158 3<br>320101<br>1120035|200<br>72|00|COMPRA|50 56<br>606,75|0 00<br>MANLLEU|GENERAL|606,75|158,32|
+|||ASPIRADOR INDUSTRIAL ISS 30-L<br>AUTOMATIC- BRIGADA<br>|||14/11/2022<br><br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||50,56|448,43|
+|1.124|17 703 8<br>340102<br>1120035|900<br>73|00|COMPRA|5<br>6<br>09<br>5.082,00|0 00||28.835,52|17.703,89|
+|||EQUIPAMENT SUPORT D'ACTES<br>2022<br>|||23/11/2022<br>|||5.767,09|11.131,63|
+|1.125|1 831 8<br>320101<br>1120035|300<br>74|00|COMPRA|586 51<br>7.038,16|0 00<br>MANLLEU|GENERAL|7.038,16|1.831,83|
+|||FRESADORA CNC MAKER -<br>TECHHUB<br>|||17/11/2022<br>|CASA CONSISTORIAL<br>||586,51|5.206,33|
+|1.126|325 5<br>320101<br>1120035|200<br>75|00|COMPRA|105 24<br>1.262,98|0 00<br>MANLLEU|GENERAL|1.262,98|325,52|
+|||GRAVADOR LASER MASTER 3 -<br>TECHHUB<br>|||28/11/2022<br>|CASA CONSISTORIAL<br>||105,24|937,46|
+|1.127|89 4<br>320101<br>1120035|100<br>76|00|COMPRA|28 96<br>347,63|0 00<br>MANLLEU|GENERAL|347,63|89,41|
+|||TALLATANQUES HSA 100 - BRIGADA<br>(JARDINERIA)<br>|||30/11/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||28,96|258,22|
+|1.128|121 6<br>320301<br>1120035|500<br>77|00|COMPRA|39 33<br>275,32|0 00||275,32|121,65|
+|||ESTRIS I EINES 2022|||28/11/2022|||39,33|153,67|
+|1.129|2 635 0<br>300104<br>1120035|400<br>1<br>78|00|COMPRA|93 80<br>3.428,84|0 00<br>MANLLEU||3.428,84|2.635,04|
+|||EQUIP PER VIDEOCONFERENCIES -<br>CASA CONSISTORIAL - SALA|||05/12/2022|||793,80|793,80|
+
+<!-- pàgina 173 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 173 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.130|330201<br>1120035|79|00|COMPRA|1.512,50|MANLLEU|GENERAL|1.512,50|604,47|
+|||MULTIFUNCIÓ HP COLOR LASER<br>E78330DN - LAB ESPAI COWORKING<br>|||21/10/2022<br>|LAB ESPAI COWORKING<br>||189,06|908,03|
+|1.131|880 5<br>330105<br>1120035|600<br>2<br>82|00|COMPRA|285 44<br>2.854,45|0 00<br>MANLLEU|GENERAL|2.854,45|880,56|
+|||PORTERIES FUTBOL 7 - CAMP DE<br>FUTBOL<br>|||01/12/2022<br><br>|CAMP DE FUTBOL<br>||285,44|1.973,89|
+|1.132|542 8<br>320101<br>1120035|600<br>83|00|COMPRA|1<br>8<br>2.134,44|0 00<br>MANLLEU|GENERAL|2.134,44|542,86|
+|||GENERADOR DAGARTECH DGH<br>8000 B - BRIGADA (GRUPS<br>|||13/12/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||177,87|1.591,58|
+|1.133|248 4<br>320101<br>1120035|600<br>84|00|COMPRA|81 41<br>976,93|0 00<br>MANLLEU|GENERAL|976,93|248,46|
+|||TALADRE PERCUTOR (H28-MAS) -<br>BRIGADA (PALETERIA)<br>|||13/12/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||81,41|728,47|
+|1.134|261 0<br>320101<br>1120035|200<br>89|00|COMPRA|85 60<br>1.027,29|0 00<br>MANLLEU|GENERAL|1.027,29|261,02|
+|||COMBO TRIPLE - BRIGADA<br>|||14/12/2022<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||85,60|766,27|
+|1.135|1 840 6<br>340102<br>1120035|800<br>91|00|COMPRA|636 09<br>1.452,00|0 00||3.180,49|1.840,68|
+|||EQUIPAMENT SUPORT D'ACTES<br>2023<br>|||30/01/2023<br>|||636,09|1.339,81|
+|1.136|1 929 0<br>320101<br>1120036|300<br>04|00|COMPRA|665 50<br>7.986,00|0 00<br>MANLLEU|GENERAL|7.986,00|1.929,03|
+|||NETEJADORA FONS - PISCINES|||07/02/2023|PISCINES||665,50|6.056,97|
+|1.137|400 0<br>320101<br>1120036|900<br>05|00|COMPRA|138 42<br>1.661,14|0 00<br>MANLLEU|GENERAL|1.661,14|400,09|
+|||ARRENCADOR I CARREGADOR DE<br>BATERIES - BRIGADA (TALLER<br>|||10/02/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||138,42|1.261,05|
+|1.138|94 6<br>320101<br>1120036|400<br>06|00|COMPRA|32 90<br>394,87|0 00<br>MANLLEU|GENERAL|394,87|94,64|
+|||RADIAL BATERIA - BRIGADA<br>(TALLER MECANIC)|||15/02/2023|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||32,90|300,23|
+
+<!-- pàgina 174 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 174 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.139|254 0<br>320101<br>1120036|300<br>07|00|COMPRA|89 50<br>1.074,06|0 00<br>MANLLEU|GENERAL|1.074,06|254,03|
+|||POLIDORA DE FORMIGO - BRIGADA<br>(FUSTERIA)<br>|||01/03/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||89,50|820,03|
+|1.140|204 1<br>330201<br>1120036|000<br>09|00|COMPRA|1 84<br>574,75|0 00<br>MANLLEU|GENERAL|574,75|204,10|
+|||DESTRUCTORA DE DOCUMENTS -<br>AJUNTAMENT (ARXIU)<br>|||28/02/2023<br> <br>|CASA CONSISTORIAL<br>||71,84|370,65|
+|1.141|2 658 0<br>330108<br>1120036|700<br>10|00|COMPRA|1 03<br>65<br>4.446,75|0 00||8.301,23|2.658,07|
+|||MOBILIARI URBÀ 2023<br>|||19/04/2023<br> <br>|||1.037,65|5.643,16|
+|1.142|4 987 3<br>310101<br>1120036|200<br>11|00|COMPRA|1 8 4<br>4<br>14.997,95|0 00<br>MANLLEU||14.997,95|4.987,32|
+|||TURISME - POLICIA - 1139 GVL<br>|||05/05/2023<br>|POLICIA<br>||1.874,74|10.010,63|
+|1.143|402 4<br>330202<br>1120036|400<br>12|00|COMPRA|154 30<br>1.543,00|0 00<br>MANLLEU|GENERAL|1.543,00|402,44|
+|||CÀMERA FOTOGRÀFICA - CAN<br>PUGET (MITJANS COMUNICACIÓ)<br>|||24/05/2023<br>|CAN PUGET<br>||154,30|1.140,56|
+|1.144|675 7<br>320103<br>1120036|200<br>19|00|COMPRA|269 55<br>1.886,85|0 00<br>MANLLEU|GENERAL|1.886,85|675,72|
+|||DETECTOR HUMITAT CENTRE<br>PROCES DADES<br>|||30/06/2023<br>|CASA CONSISTORIAL<br>||269,55|1.211,13|
+|1.145|11 896 7<br>310101<br>1120036|100<br>22|00|COMPRA|4 860 11<br>37.900,00|0 00<br>MANLLEU||38.880,94|11.896,71|
+|||FURGO ELECTRIC - DIFERENTS<br>SERVEIS MUNICIPALS - 3972 MHT<br>|||18/07/2023<br>|ALTRES - GENERAL<br>||4.860,11|26.984,23|
+|1.146|375 6<br>300103<br>1120036|200<br>23|00|COMPRA|154 5<br>618,31|0 00||618,31|375,62|
+|||TV 50IN BLINE 3840X2160 -<br>AJUNTAMENT (OAC)<br>|||28/07/2023<br>|||154,57|242,69|
+|1.147|6 973 4<br>320101<br>1120036|900<br>26|00|COMPRA|3 154 06<br>37.848,80|0 00<br>MANLLEU|GENERAL|37.848,80|6.973,49|
+|||ROBOT COL·LABORATIU CRX10IAL -<br>TECHHUB|||16/10/2023|ALTRES - GENERAL||3.154,06|30.875,31|
+
+<!-- pàgina 175 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 175 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.148|4 670 3<br>320201<br>1120036|500<br>28|00|COMPRA|15 64<br>36<br>18.016,90|0 00||234.710,59|4.670,35|
+|||ZONA BAIXES EMISSIONS|||31/10/2023|||15.647,36|230.040,24|
+|1.149|65 3<br>320101<br>1120036|900<br>29|00|COMPRA|31 00<br>372,00|0 00<br>MANLLEU|GENERAL|372,00|65,39|
+|||TALADRE BS 28-A COMBI BOX -<br>BRIGADA<br>|||22/11/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||31,00|306,61|
+|1.150|111 0<br>320101<br>1120036|900<br>30|00|COMPRA|52 66<br>631,96|0 00<br>MANLLEU|GENERAL|631,96|111,09|
+|||CALADORA APS 18 COMPACT -<br>BRIGADA<br>|||22/11/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||52,66|520,87|
+|1.151|69 4<br>320101<br>1120036|000<br>31|00|COMPRA|32 90<br>394,87|0 00<br>MANLLEU|GENERAL|394,87|69,40|
+|||RADIAL BATERIA 125 MM EWS 28-A<br>BOX - BRIGADA<br>|||22/11/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||32,90|325,47|
+|1.152|167 7<br>320101<br>1120036|700<br>32|00|COMPRA|9 53<br>954,37|0 00<br>MANLLEU|GENERAL|954,37|167,77|
+|||MARTELL PERCUTOR MH -10SE -<br>BRIGADA<br>|||22/11/2023<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||79,53|786,60|
+|1.153|100 2<br>320101<br>1120036|600<br>33|00|COMPRA|4<br>59<br>571,12|0 00<br>MANLLEU|GENERAL|571,12|100,26|
+|||BATERIA POWER PACK LI-ION 28 V -<br>BRIGADA<br>|||23/11/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||47,59|470,86|
+|1.154|4 299 3<br>300103<br>1120036|500<br>34|00|COMPRA|2 083 62<br>1.028,50|0 00||8.334,56|4.299,35|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|||27/11/2023<br>|||2.083,62|4.035,21|
+|1.155|905 6<br>330105<br>1120036|700<br>2<br>35|00|COMPRA|434 39<br>4.343,90|0 00<br>MANLLEU|GENERAL|4.343,90|905,67|
+|||PORTERIES FUTBOL 11 - CAMP DE<br>FUTBOL<br>|||01/12/2023<br>|CAMP DE FUTBOL<br>||434,39|3.438,23|
+|1.156|340 9<br>320101<br>1120036|400<br>36|00|COMPRA|166 3<br>1.996,50|0 00<br>MANLLEU|GENERAL|1.996,50|340,94|
+
+<!-- pàgina 176 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 176 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||HIDRONETEJADORA COMET KPPRO<br>- BRIGADA<br>|||14/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||166,37|1.655,56|
+|1.157|151 2<br>320101<br>1120036|600<br>38|00|COMPRA|4 31<br>891,77|0 00<br>MANLLEU|GENERAL|891,77|151,26|
+|||GENERADOR AMB ARRANC<br>ELECTRIC - BRIGADA (GRUPS<br>|||19/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||74,31|740,51|
+|1.158|1 077 0<br>320101<br>1120036|400<br>39|00|COMPRA|524 16<br>6.290,01|0 00<br>MANLLEU|GENERAL|6.290,01|1.077,04|
+|||TRACTOR TALLAGESPA TORO<br>GIRO ZERO - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||524,16|5.212,97|
+|1.159|73 6<br>320101<br>1120036|000<br>40|00|COMPRA|35 82<br>429,91|0 00<br>MANLLEU|GENERAL|429,91|73,60|
+|||2 ENSULFATADORES PULMIC<br>PEGASUS - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||35,82|356,31|
+|1.160|320 5<br>320101<br>1120036|400<br>41|00|COMPRA|156 00<br>1.872,00|0 00<br>MANLLEU|GENERAL|1.872,00|320,54|
+|||GENERADOR HONDA EU22IT G -<br>BRIGADA<br>|||12/12/2023<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||156,00|1.551,46|
+|1.161|97 3<br>320101<br>1120036|500<br>42|00|COMPRA|4<br>38<br>568,65|0 00<br>MANLLEU|GENERAL|568,65|97,35|
+|||TALLAGESPA BATERIA STIHL RMA<br>448 VC - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||47,38|471,30|
+|1.162|59 5<br>320101<br>1120036|200<br>43|00|COMPRA|28 9<br>347,65|0 00<br>MANLLEU|GENERAL|347,65|59,52|
+|||TALLATANQUES BATERIA STIHL<br>HSA100 - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||28,97|288,13|
+|1.163|46 4<br>320101<br>1120036|100<br>44|00|COMPRA|22 59<br>271,15|0 00<br>MANLLEU|GENERAL|271,15|46,41|
+|||BUFADOR BATERIA STIHL BGA86 -<br>BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||22,59|224,74|
+|1.164|52 2<br>320101<br>1120036|500<br>45|00|COMPRA|25 43<br>305,16|0 00<br>MANLLEU|GENERAL|305,16|52,25|
+|||BUFADOR STIHL BG 86 D - BRIGADA|||12/12/2023|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)||25,43|252,91|
+
+<!-- pàgina 177 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 177 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.165|320101<br>1120036|46|00|COMPRA|2.308,61|MANLLEU|GENERAL|2.308,61|395,30|
+|||2 TALLAGESPES HONDA HRN536<br>VYE PREMIUM - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||192,38|1.913,31|
+|1.166|292 5<br>320101<br>1120036|000<br>47|00|COMPRA|142 35<br>1.708,21|0 00<br>MANLLEU|GENERAL|1.708,21|292,50|
+|||2 DESBROSSADORES HUSQVARNA<br>545RX - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||142,35|1.415,71|
+|1.167|87 1<br>320101<br>1120036|600<br>48|00|COMPRA|42 42<br>509,15|0 00<br>MANLLEU|GENERAL|509,15|87,16|
+|||TALLATANQUES STIHL HLA135 -<br>BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||42,42|421,99|
+|1.168|222 7<br>320101<br>1120036|100<br>49|00|COMPRA|108 39<br>1.300,75|0 00<br>MANLLEU|GENERAL|1.300,75|222,71|
+|||GENERADOR DAGARTECH DGH<br>8000 - BRIGADA<br>|||12/12/2023<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||108,39|1.078,04|
+|1.169|80 0<br>320101<br>1120036|300<br>50|00|COMPRA|38 95<br>467,49|0 00<br>MANLLEU|GENERAL|467,49|80,03|
+|||2 BATERIES STIHL AP 300 -<br>BRIGADA<br>|||12/12/2023<br><br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||38,95|387,46|
+|1.170|1 087 5<br>320103<br>1120036|400<br>51|00|COMPRA|535<br>0<br>3.749,95|0 00<br>MANLLEU|GENERAL|3.749,95|1.087,54|
+|||SISTEMA VIDEOCONFERENCIA I<br>PRESENTACIONS 75" -  MUSEU DEL<br>|||21/12/2023<br>|MUSEU DEL TER<br>||535,70|2.662,41|
+|1.171|216 5<br>340101<br>1120036|300<br>52|00|COMPRA|106 66<br>1.279,95|0 00<br>MANLLEU|GENERAL|1.279,95|216,53|
+|||PROJECTOR NEC P554U - MUSEU<br>DEL TER<br>|||21/12/2023<br>|MUSEU DEL TER<br>||106,66|1.063,42|
+|1.172|11 099 2<br>310101<br>1120036|400<br>62<br>TURISME - POLICIA - 6997-MJK|00|ALTA PER<br>ARRENDAMENT<br>FINANCER (LÍSING I<br>ALTRES)|4 946 55<br>39.572,40<br>04/10/2023|0 00<br>MANLLEU<br>POLICIA||39.572,40<br>4.946,55|11.099,24<br>28.473,16|
+
+<!-- pàgina 178 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 178 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.173|310101<br>112003668||00|COMPRA|55.570,84|MANLLEU||55.570,84|13.188,55|
+|||FURGONETA  - BRIGADA - 1240MMR<br>|||08/02/2024<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||6.946,35|42.382,29|
+|1.174|992 510<br>300103<br>112003669|0<br>|00|COMPRA|669 34<br>1.647,63|0 00||2.677,40|992,51|
+|||ELEMENTS INFORMATICS<br>INVENTARIABLES GLOBALMENT<br>|||29/04/2024<br>|||669,34|1.684,89|
+|1.175|237 310<br>320201<br>112003670|0<br>|00|COMPRA|162 82<br>2.442,36|0 00||2.442,36|237,31|
+|||AFORADOR DE TRANSIT AMB<br>RADAR VIACOUNT<br>|||18/07/2024<br>|||162,82|2.205,05|
+|1.176|1 246 890<br>320103<br>112003671|0<br>|00|COMPRA|863 60<br>6.045,23|0 00<br>MANLLEU|GENERAL|6.045,23|1.246,89|
+|||SISTEMES CCTV - CÀMARES<br>AJUNTAMENT (POLICIA)<br>|||23/07/2024<br>|POLICIA<br>||863,60|4.798,34|
+|1.177|250 700<br>330202<br>112003674|0<br>|00|COMPRA|219 9<br>2.199,78|0 00<br>MANLLEU|GENERAL|2.199,78|250,70|
+|||CÀMERA CAMCORDER PANASONIC<br>- CAN PUGET (MITJANS<br>|||11/11/2024<br>|CAN PUGET<br>||219,97|1.949,08|
+|1.178|164 000<br>320103<br>112003677|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||WT6C3C8C243E0F DELL OPTIPLEX<br>3000 THIN CLIENT<br>|||01/01/2024<br><br>|CASA CONSISTORIAL<br>||82,00|410,02|
+|1.179|7 425 940<br>320103<br>112003678|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|3<br>12 9<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|25.990,80|7.425,94|
+|||SYNETO HYPER 4211-P32 G3|||01/01/2024|CASA CONSISTORIAL||3.712,97|18.564,86|
+|1.180|7 425 940<br>320103<br>112003679|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|3<br>12 9<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|25.990,80|7.425,94|
+|||SYNETO HYPER 4211 P32 G3<br>|||01/01/2024<br><br>|CASA CONSISTORIAL<br>||3.712,97|18.564,86|
+|1.181|5 587 000<br>320103<br>112003680|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|2<br>93 50<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|19.554,52|5.587,00|
+
+<!-- pàgina 179 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 179 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||SYNETO HYPER 3127 G3|||01/01/2024|CASA CONSISTORIAL||2.793,50|13.967,52|
+|1.182|1 768 1<br>320103<br>1120036|800<br>81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|884 09<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|6.188,64|1.768,18|
+|||SWITCHS SAN FC BROCADE  G610|||01/01/2024|CASA CONSISTORIAL||884,09|4.420,46|
+|1.183|1 768 1<br>320103<br>1120036|800<br>82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|884 09<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|6.188,64|1.768,18|
+|||SWITCHS SAN FC BROCADE G610<br>|||01/01/2024|CASA CONSISTORIAL||884,09|4.420,46|
+|1.184|164 0<br>320103<br>1120036|000<br>83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.185|164 0<br>320103<br>1120036|000<br>84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.186|164 0<br>320103<br>1120036|000<br>85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.187|164 0<br>320103<br>1120036|000<br>86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.188|164 0<br>320103<br>1120036|000<br>87|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.189|164 0<br>320103<br>1120036|000<br>88<br>DELL OPTIPLEX 3000 THIN CLIENT|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0<br>01/01/2024|0 00<br>MANLLEU<br>CASA CONSISTORIAL|BAIXA- PL.<br>PRIMERA|574,02<br>82,00|164,00<br>410,02|
+
+<!-- pàgina 180 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 180 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1.190|320103<br>1120036|89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT<br>|||01/01/2024<br>|CASA CONSISTORIAL<br>||82,00|410,02|
+|1.191|164 0<br>320103<br>1120036|000<br>90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.192|164 0<br>320103<br>1120036|000<br>91|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT<br>|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.193|164 0<br>320103<br>1120036|000<br>92|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.194|164 0<br>320103<br>1120036|000<br>93|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.195|164 0<br>320103<br>1120036|000<br>94|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.196|164 0<br>320103<br>1120036|000<br>95|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.197|164 0<br>320103<br>1120036|000<br>96|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+|||DELL OPTIPLEX 3000 THIN CLIENT<br>|||01/01/2024<br>|CASA CONSISTORIAL<br>||82,00|410,02|
+|1.198|164 0<br>320103<br>1120036|000<br>97|00|INSPECCIÓ FÍSICA O<br>INVENTARI|82 00<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|574,02|164,00|
+
+<!-- pàgina 181 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**<br>**LLIBRE**|**-1120 - A**<br>**A**<br>|**juntament de Manl**<br>**LLIBRE A : BÉNS, DRET**|**leu**<br>**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**||Pàg.<br>Data obtenció|1<br>181<br>14/04/2026|2:17|
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DELL OPTIPLÑEX 3000 THIN CLIENT<br>|||01/01/2024|CASA CONSISTORIAL||82,00|410,02|
+|1.199|8 656 88<br>320103<br>11200369|00<br>8|00|INSPECCIÓ FÍSICA O<br>INVENTARI|4 328 44<br>0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|30.299,08|8.656,88|
+|||CABINA STORAGE ETERNUS AF150<br>S3|||01/01/2024|CASA CONSISTORIAL||4.328,44|21.642,20|
+|1.200|98 01<br>340101<br>11200369|00<br>9|00|COMPRA|88 12<br>1.057,54|0 00<br>MANLLEU|GENERAL|1.057,54|98,01|
+|||EQUIP DE SO PORTATIL AMB DOS<br>MICROS LD ROAD BUDDY 10 HBH -|||21/11/2024|CAN PUGET||88,12|959,53|
+|1.201|328 19<br>330109<br>11200370|00<br>0|00|COMPRA|302 50<br>3.025,00|0 00<br>MANLLEU|GENERAL|3.025,00|328,19|
+|||GEGANT ROMÀ DE VILANOVA DE<br>SAU - SEPE (CULTURA)<br>|||01/12/2024<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||302,50|2.696,81|
+|1.202|1 198 96<br>320103<br>11200370|0<br>1|00|COMPRA|1 113 54<br>7.794,82|0 00<br>MANLLEU|GENERAL|7.794,82|1.198,96|
+|||2 CAMERES PERSONALS REVEAL<br>K7 MKII - POLICIA<br>|||04/12/2024<br>|POLICIA<br>||1.113,54|6.595,86|
+|1.203|290 23<br>330105<br>11200370|00<br>4<br>4|00|COMPRA|2 5 8<br>2.758,73|0 00<br>MANLLEU|GENERAL|2.758,73|290,23|
+|||CISTELLES DE BASQUET - PAVELLO|||13/12/2024|PAVELLÓ D'ESPORTS||275,87|2.468,50|
+|1.204|320103<br>11200370|6|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|BAIXA- PL.<br>PRIMERA|82.658,88|0|
+|||144 DELL OPTIPLEX 3000 THIN<br>CLIENT|||01/01/2024|CASA CONSISTORIAL||0|82.658,88|
+|1.205|51 57<br>320103<br>11200371|00<br>9|00|COMPRA|95 0<br>665,50|0 00<br>MANLLEU|BAIXA-PL. BAIXA|665,50|51,57|
+|||TECLAT ANTI-VANDÀLIC PER AL<br>MOSTRADOR D'AUTO-SERVEI<br>|||17/06/2025<br>|CASA CONSISTORIAL<br>||95,07|613,93|
+|1.206|40 40<br>320103<br>11200372|00<br>0|00|COMPRA|83 31<br>583,22|0 00<br>MANLLEU|GENERAL|583,22|40,40|
+|||PANTALLA DE CRIDES SERVEI<br>GESTIO DEL TORN - BENESTAR|||08/07/2025|BENESTAR SOCIAL||83,31|542,82|
+
+<!-- pàgina 182 -->
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 182 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|1.207|320101<br>112003721||00|COMPRA|17.042,85|MANLLEU|GENERAL||17.042,85|112,84|
+|||CABINA DESCONTAMINACIÓ<br>AMIANT - DEIXALLERIA<br>|||03/12/2025<br>|DEIXALLERIA<br>|||1.420,23|16.930,01|
+|1.208|21 470<br>320103<br>112003722|0<br>|00|COMPRA|522 6<br>3.658,75|0 00<br>MANLLEU|GENERAL||3.658,75|21,47|
+|||GABINET CONTROL EMERGÈNCIES|||17/12/2025|CASA CONSISTORIAL|||522,67|3.637,28|
+|1.209|123 230<br>330109<br>112003723|0<br>|00|COMPRA|4 99<br>89<br>49.978,93|0 00<br>MANLLEU|GENERAL||49.978,93|123,23|
+|||CARROSSES REIS|||23/12/2025|CAN PUGET|||4.997,89|49.855,70|
+|1.210|4 810<br>330202<br>112003725|0<br>|00|COMPRA|35 89<br>358,99|0 00<br>MANLLEU|GENERAL||358,99|4,81|
+|||RENTADORA - HABITATGE|||13/11/2025|ALTRES - GENERAL|||35,89|354,18|
+|**TOTAL S**|**ubepígraf:**|**I.2.C**<br>**MOBLES**|||C. Adq.:<br>**2.997.09**|**677.108,02**<br>**4,87**<br>Dot.:||V.B.C.:|**13.196.687,78**||
+|||||||**8.511.451,38**<br>F.A.:<br>||V.C.|**4.685.236,40**||
+|1.211|1 000<br>400102<br>112001354|0<br>|00|COMPRA|1,00|0 00|||1,00|1,00|
+|||MARCA MANLLEU CONNECTA|ALCALD||25/05/2009||||0|0|
+|1.212|3 735 590<br>400101<br>112001616|0<br>|00|COMPRA|3.735,59|0 00|||3.735,59|3.735,59|
+|||CATALEG MUNICIPAL DE CAMINS<br>DE MANLLEU<br>|MANVPU||29/05/2013<br>||||0|0|
+|1.213|5 339 340<br>400101<br>112002089|0<br>|00|COMPRA|589 66<br>5.929,00|0 00|||5.929,00|5.339,34|
+|||REVISIÓ DEL CATÀLEG DE MASIES I<br>CONSTRUCCIONS EN SÒL NO<br>|||30/12/2016||||589,66|589,66|
+|1.214|22 822 380<br>600201<br>112002958|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||22.822,38|22.822,38|
+|||PROGRAMARI A MIDA|||01/01/2017||||0|0|
+|1.215|550 816 670<br>600201<br>112002959|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|65 116 34<br>0|0 00|||722.113,72|550.816,67|
+
+<!-- pàgina 183 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 183 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||||
+||**SUBEPÍGRAF:**|**I.2.D**<br>**DRETS DE PROPIETAT IMMAT**|**ERIAL**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||LLICÈNCIES ESTÀNDAR<br>|||01/01/2017|||||65.116,34|171.297,05|
+|1.216|29 234 0<br>600201<br>1120029|500<br>60|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||29.234,05|29.234,05|
+|||SISTEMES OPERATIUS<br>|||01/01/2017|||||0|0|
+|1.217|9 343 4<br>130103<br>1120030|100<br>94||ARRENDAMENT|0||0 00|||9.343,41|9.343,41|
+|||MILLORES EN L'EDIFICI<br>ARRENDAMENT LOCAL ACTIVITATS|||31/12/2017|||||0|0|
+|1.218|110101<br>1120030|96|00|ARRENDAMENT|0||0 00|||0|0|
+|||ARRENDAMENT LOCAL A LA<br>PARRÒQUIA DE SANTA MARIA ON|||31/12/2017|||||0|0|
+|1.219|130103<br>1120030|97||ARRENDAMENT|0||0 00|||0|0|
+|||MILLORES EN L'EDIFICI<br>ARRENDAMENT LOCAL A|||31/12/2017|||||0|0|
+|1.220|110101<br>1120031|15|00|ARRENDAMENT|0||0 00|||0|0|
+|||ARRENDAMENT LOCAL ACTIVITATS<br>JUVENILS TRIPIJOC - C.ENRIC|||31/12/2017|||||0|0|
+|1.221|110101<br>1120035|62|00|ARRENDAMENT|0||0 00|||0|0|
+|||ARRENDAMENT ANTIGA FONDA<br>CAN XARAN - C. VENDRELL, 15|||01/01/2022|||||0|0|
+|1.222|110101<br>1120035|63|00|ARRENDAMENT|0||0 00|||0|0|
+|||ARRENDAMENT EDIFICI FUNDACIÓ<br>ANTIGA CAIXA MANLLEU - C. ENRIC|||02/03/2022|||||0|0|
+|**TOTAL S**|**ubepígraf:**|**I.2.D**<br>**DRETS DE PROPIETAT IM**|**MATERIAL**||C. Adq.:<br>**9.665,59**||**621.292,44**<br>**65.706,00**<br>Dot.:<br>F.A.:||V.B.C.:<br>V.C.|**171.886,71**<br>**793.179,15**||
+
+<!-- pàgina 184 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120-1120 -**|**Ajunt**|**ament de Manlleu**|||Pàg.<br>Data obten|12:17<br>184<br>14/04/2026<br>ció||
+|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS L**|**OCAL**|||||
+|**EPÍGRAF:**|**I.2**|**SERVEI PÚBLIC**||||||
+|**SUBEPÍGRAF:**|**I.2.D**|**DRETS DE PROPIETAT IMMATERIAL**||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT**|**.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCR**|**IPCIÓ**<br>**C. COST**|**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**I.2**|**SERVEI PÚBLIC**|C. Adq.:<br>**13.734.**|**204,77**|Dot.:<br>**1.629.390,70**<br>V.B.C.:|**63.934.076,96**||
+||||||F.A.:<br>**26.048.893,81**<br>V.C.|**37.885.183,15**||
+
+<!-- pàgina 185 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 185 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|168 580 320<br>110101<br>112001238|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|9 285 60<br>0|0 00<br>MANLLEU||464.305,02|168.580,32|
+|||MOLÍ DE DALT O MIARONS - PG.<br>DEL TER, 47<br>|EDIMOL||23/05/2003<br><br>|||9.285,60|295.724,70|
+|2|960 489 820<br>110101<br>112001239|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|4<br>33 86<br>0|0 00<br>MANLLEU||2.386.720,24|960.489,82|
+|||MUSEU DEL TER - PG. DEL TER, 2|MUSEU||15/01/1993|||47.733,86|1.426.230,42|
+|3|153 569 790<br>110101<br>112001531|0<br>|00|COMPRA|11 323 66<br>568.564,83|0 00<br>MANLLEU||572.546,21|153.569,79|
+|||IMMOBLE (ANTIGA COOPERATIVA) -<br>PL. FRA BERNADÍ, 5|EDICOP||12/06/2012|||11.323,66|418.976,42|
+|4|100101<br>112003026||00|COMPRA|181.435,17|0 00<br>MANLLEU||181.435,17|0|
+|||TERRENY IMMOBLE (ANTIGA<br>COOPERATIVA) - PL. FRA|EDICOP||12/06/2012|||0|181.435,17|
+|5|100101<br>112003037||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||179.761,19|0|
+|||TERRENY MOLÍ DE DALT O<br>MIARONS - PG. DEL TER, 47|EDIMOL||23/05/2003|||0|179.761,19|
+|6|100101<br>112003041||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||84.606,05|0|
+|||TERRENY MUSEU DEL TER - PG.<br>DEL TER, 2|MUSEU||15/01/1993|||0|84.606,05|
+|7|100101<br>112003232||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||203.236,00|0|
+|||TERRENY DESTINAT A<br>EQUIPAMENTS COMUNITARIS - C.|||31/12/2018|||0|203.236,00|
+
+<!-- pàgina 186 -->
+
+Aprovat pel PLE Inclòs en ordre del dia 29/4/2026 23/4/2026 
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N Data obtenció 14/04/2026 12:17 Pàg. 186 
+
+|NIF: P08111|00G|||xpeen|
+|---|---|---|---|---|
+|**1120-1120 -**|**Ajuntament de Manlleu**||Pàg.<br>Data obten|12:17<br>186<br>14/04/2026<br>ció|
+|**A**<br>**LLIBRE**|**LLIBRE A : BÉNS, DRETS I OBLIGACIONS DE L'ENS L**|**OCAL**|||
+|**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||
+|**SUBEPÍGRAF:**|||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**<br>**PLANTA**|**F.A.**<br>**V.B.C.**|
+||**DESCRIPCIÓ**<br>**C. COST**|**D- ALTA**|**UBICACIÓ**<br>**ESPAI**|**V.C.**<br>**DOT. AMORT**|
+|**TOTAL Subepígraf:**||C. Adq.:<br>**750.000,00**|**68.343,12**<br><br>Dot.:<br>V.B.C.:|**4.072.609,88**|
+||||**1.282.639,93**<br>F.A.:<br>V.C.|**2.789.969,95**|
+|**TOTAL Epígraf:**|**III.1**<br>**IMMOBLES**|C. Adq.:<br>**750.000,00**|Dot.:<br>**68.343,12**<br>V.B.C.:|**4.072.609,88**|
+||||F.A.:<br>**1.282.639,93**<br>V.C.|**2.789.969,95**|
+
+<!-- pàgina 187 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+||||||||||P<br>|àg.<br>Data obte|1<br>187<br>14/04/2026<br>nció|2:17|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**||||||||
+|**EPÍGRAF:**|**III.2**|**DRETS REALS**|||||||||||
+|**SUBEPÍGRAF:**|||||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRI**|**PCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|23 032 3<br>130103<br>1120017<br>1|500<br>34||00|COMPRA|5.438,95|MANLLEU|0|00|||23.032,35|23.032,35|
+||MILLOR<br>BBVA<br>|ES EN L'EDIFICI BIBLIOTECA|EDIBBV||28/02/2015<br>||||||0|0|
+|8 847 2<br>130103<br>1120035<br>2|400<br>61||00|COMPRA|2 6 1 22<br>31.812,16||0|00|||32.054,75|8.847,24|
+||MILLOR<br>ARREN|ES EN EL SOLAR<br>DAT AL C. CANIGÓ, 21|||09/09/2022||||||2.671,22|23.207,51|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**37.251,11**||Dot.:|**2.671,22**||V.B.C.:|**55.087,10**||
+||||||||F.A.:|**31.879,59**||V.C.|**23.207,51**||
+|**TOTAL Epígraf:**|**III.2**|**DRETS REALS**|||C. Adq.:<br>**37.251,11**||Dot.:|**2.671,22**||V.B.C.:|**55.087,10**||
+||||||||F.A.:|**31.879,59**||V.C.|**23.207,51**||
+
+<!-- pàgina 188 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 188 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|8 973 0<br>330102<br>1120020|800<br>45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|8.973,08|8.973,08|
+|||QUADRES (PINTURES)  - CAN<br>PUGET<br>|ACTCUL||31/12/2015|CAN PUGET<br>||0|0|
+|2|3 791 3<br>320103<br>1120029|300<br>32|00|COMPRA|3.791,33|0 00<br>MANLLEU|GENERAL|3.791,33|3.791,33|
+|||TRANSMISSOR 500 WATS CENTRE<br>EMISSOR SANT JAUME - CAN<br>|||16/11/2017<br>|ALTRES - GENERAL<br>||0|0|
+|3|609 6<br>320101<br>1120029|500<br>54|00|COMPRA|13<br>925,65|0 00<br>MANLLEU|GENERAL|925,65|609,65|
+|||MARTELL PERCUTOR MH 10SE<br>CJTO - BRIGADA<br>|||05/02/2018<br>|MAGATZEM DE LA<br>BRIGADA (NAU PYSESA)<br>||77,13|316,00|
+|4|1 035 7<br>340201<br>1120031|000<br>91|00|COMPRA|139 65<br>1.675,85|0 00<br>MANLLEU|GENERAL|1.675,85|1.035,70|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA BRESSOL PICAROLS<br>|||02/08/2018<br>|ESCOLA BRESSOL<br>PICAROLS<br>||139,65|640,15|
+|5|1 035 7<br>340201<br>1120031|000<br>92|00|COMPRA|139 65<br>1.675,85|0 00<br>MANLLEU|GENERAL|1.675,85|1.035,70|
+|||DESFIBRIL·LADOR CARDÍAC - CEIP<br>4 VENTS<br>|||02/08/2018<br>|CEIP 4 VENTS<br>||139,65|640,15|
+|6|1 035 7<br>340201<br>1120031|000<br>93|00|COMPRA|139 65<br>1.675,85|0 00<br>MANLLEU|GENERAL|1.675,85|1.035,70|
+|||DESFIBRIL·LADOR CARDÍAC -<br>ESCOLA CASALS GRACIA<br>|||02/08/2018<br>|ESCOLA CASALS GRÀCIA<br>||139,65|640,15|
+|7|640 2<br>330201<br>1120031|400<br>94|00|COMPRA|31 56<br>671,80|0 00<br>MANLLEU|GENERAL|671,80|640,24|
+|||DESTRUCTURA DE DOCUMENTS -<br>AJUNTAMENT|||18/05/2018|CASA CONSISTORIAL||31,56|31,56|
+|**TOTAL S**|**ubepígraf:**||||C. Adq.:<br>**10.416,33**|**17.121,40**<br>**527,64**<br>Dot.:<br>F.A.:|V.B.C.:<br>V.C.|**2.268,01**<br>**19.389,41**||
+
+<!-- pàgina 189 -->
+
+Aprovat pel PLE Inclòs en ordre del dia 29/4/2026 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+||||||||Pàg.<br>Data obten|12:1<br>189<br>14/04/2026<br>ció|7|
+|---|---|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS,**|**DRETS I OBLIGACIONS DE L'ENS L**|**OCAL**||||||
+|**EPÍGRAF:**|**III.3**|**MOBLES**||||||||
+|**SUBEPÍGRAF:**||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**||**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**III.3**|**MOBLES**||C. Adq.:<br>**10.416,33**|Dot.:|**527,64**|V.B.C.:|**19.389,41**||
+||||||F.A.:|**17.121,40**|V.C.|**2.268,01**||
+
+<!-- pàgina 190 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 190 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.4**<br>**DRETS DE PROPIETAT IMMAT**<br>**III.4.A**<br>**PROPIETAT INTEL·LECTUAL**|**ERIAL**|||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|115 959 1<br>400101<br>1120023|800<br>22|00|INSPECCIÓ FÍSICA O<br>INVENTARI|15 944 03<br>0|0 00||167.546,05|115.959,18|
+|||PLA D'ORDENACIO URBANISTICA -<br>POUM (APROVACIÓ INICIAL)|||01/01/2017|||15.944,03|51.586,87|
+|2|400101<br>1120027|77|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.BIBLIOTECAMANLLEU.CAT|||01/01/2017|||0|0|
+|3|400101<br>1120027|78|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.FEMXARXA.CAT|||01/01/2017|||0|0|
+|4|400101<br>1120027|79<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.MERCATMANLLEU.CAT|||01/01/2017|||0|0|
+|5|400101<br>1120027|80|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>HTTP://TRANPARENCIA.MANLLEU.C|||01/01/2017|||0|0|
+|6|400101<br>1120027|81|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.MANLLEU.CAT|||01/01/2017|||0|0|
+|7|400101<br>1120027|82|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.BADANADAL.CAT|||01/01/2017|||0|0|
+|8|400101<br>1120027|83|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 191 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:17 Pàg. 191 
+
+|**LLIBRE**|**A**<br>|**LLIBRE A : BÉNS, DRET**|**S I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**III.4**<br>**DRETS DE PROPIETAT IMMAT**|**ERIAL**|||||||
+||**SUBEPÍGRAF:**|**III.4.A**<br>**PROPIETAT INTEL·LECTUAL**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.PORCICERSA.CAT|||01/01/2017|||0|0|
+|9|400101<br>1120027|84|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.MANLLEUEMPRESES.COM|||01/01/2017|||0|0|
+|10|400101<br>1120027|85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.PREMISINNOVACAT.COM|||01/01/2017|||0|0|
+|11|400101<br>1120027|86|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.ENTITATSMANLLEU.CAT|||01/01/2017|||0|0|
+|12|400101<br>1120027|87|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.ELCANAL.CAT|||01/01/2017|||0|0|
+|13|400101<br>1120027|88|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.MANLLEUCOMERC.CAT|||01/01/2017|||0|0|
+|14|400101<br>1120027|89|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>HTTP://TRAMITS.MANLLEU.CAT|||01/01/2017|||0|0|
+|15|400101<br>1120027|90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||WEBS DE DOMINI PÚBLIC -<br>WWW.MUSEUDELTER.CAT|||01/01/2017|||0|0|
+
+<!-- pàgina 192 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+Inclòs en ordre del dia 23/4/2026 
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120**|**-1120 -**<br>NIF: P0811|**Ajunt**<br>100G|**ament de Manlleu**||||||Pàg.<br>Data obten|12:17<br>192<br>14/04/2026<br>ció<br>xpeen||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**LLIBRE**|**A**<br>||**LLIBRE A : BÉNS, DRETS I OBLIGA**|**CIONS DE L'ENS LOC**|**AL**|||||||
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.4**<br>**III.4.A**|**DRETS DE PROPIETAT IMMATERIAL**<br>**PROPIETAT INTEL·LECTUAL**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT**|**.**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRI**|**PCIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**|||**ESPAI**|**DOT. AMORT**|**V.C.**|
+|16|400101<br>112002|791|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|||||0|0|
+|||WEBS<br>WWW.T|DE DOMINI PÚBLIC -<br>ER.NET||01/01/2017|||||0|0|
+|17|400101<br>112002|792|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||0|0|
+|||WEBS<br>WWW.R|DE DOMINI PÚBLIC -<br>ADIOMANLLEU.CAT||01/01/2017|||||0|0|
+|**TOTAL S**|**ubepígraf:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**||C. Adq.:<br>**0**||Dot.:|**15.944,03**|V.B.C.:|**167.546,05**||
+||||||||F.A.:<br>|**115.959,18**<br>|V.C.|**51.586,87**||
+|18|400102<br>112002|767|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||0|0|
+|||MARCA|INNOVACAT (PREMIS)||01/01/2017|||||0|0|
+|**TOTAL S**|**ubepígraf:**|**III.4.B**|**PROPIETAT INDUSTRIAL**||C. Adq.:<br>**0**||Dot.:|**0**|V.B.C.:|**0**||
+||||||||F.A.:|**0**|V.C.|**0**||
+|**TOTAL E**|**pígraf:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**||C. Adq.:<br>**0**||Dot.:|**15.944,03**|V.B.C.:|**167.546,05**||
+||||||||F.A.:|**115.959,18**|V.C.|**51.586,87**||
+
+<!-- pàgina 193 -->
+
+Aprovat pel PLE Inclòs en ordre del dia 29/4/2026 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+||||||||Pàg.<br>Data obte|1<br>193<br>14/04/2026<br>nció|2:17|
+|---|---|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS, D**|**RETS I OBLIGA**|**CIONS DE L'ENS LO**|**CAL**|||||
+|**EPÍGRAF:**|**III.5**|**QUOTES,PARTS ALÍQUO**|**TES I TÍT REPRESE**|**NTATIUS DE CAP D'EMP**||||||
+|**SUBEPÍGRAF:**||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|500101<br>1120016<br>1|29||00|COMPRA|8.215,00|0|00|12.987,00|0|
+||ACCIONS|CREACCIÓ (VIC)|EMPEMP||21/10/2013|||0|12.987,00|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**8.215,00**|Dot.:|**0**<br>V.B.C.:|**12.987,00**||
+|||||||F.A.:|**0**<br>V.C.|**12.987,00**||
+|**TOTAL Epígraf:**|**III.5**|**QUOTES,PARTS AL**|**ÍQUOTES I TÍT REPR**|**ESENTATIUS DE C**|C. Adq.:<br>**8.215,00**|Dot.:|**0**<br>V.B.C.:|**12.987,00**||
+|||||||F.A.:|**0**<br>V.C.|**12.987,00**||
+
+<!-- pàgina 194 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**1120-1120 -**|**Ajunt**|**ament de Manl**|**leu**|||||Pàg.<br>Data obten|1<br>194<br>14/04/2026<br>ció|2:17|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**A**<br>**LLIBRE**||**LLIBRE A : BÉNS, DRE**|**TS I OBLIGA**|**CIONS DE L'ENS L**|**OCAL**||||||
+|**EPÍGRAF:**|**III.6**|**CRÈDITS I DRETS  DE CARAC**|**TER PERSON**|**AL**|||||||
+|**SUBEPÍGRAF:**|||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT**|**.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCR**|**IPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**|**DOT. AMORT**|**V.C.**|
+|62 220 1<br>110101<br>112001<br>1|900<br>733||00|ARRENDAMENT|6 918 18<br>0|0|00||345.954,75|62.220,19|
+||ARREN<br>BBVA -|DAMENT LOCAL BIBLIOTECA<br>C. DEL PONT, 16-18|EDIBBV||01/01/2015||||6.918,18|283.734,56|
+|100101<br>112003<br>2|560||00|ARRENDAMENT|0|0|00||0|0|
+||ARREN<br>21 (APA|DAMENT SOLAR C. CANIGÓ,<br>RCAMENT VEHICLES)|||25/07/2022||||0|0|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**0**|Dot.:|**6.918,18**|V.B.C.:|**345.954,75**||
+|||||||F.A.:|**62.220,19**|V.C.|**283.734,56**||
+|**TOTAL Epígraf:**|**III.6**|**CRÈDITS I DRETS  DE CA**|**RACTER PER**|**SONAL**|C. Adq.:<br>**0**|Dot.:<br>F.A.:|**6.918,18**<br>**62.220,19**|V.B.C.:<br>V.C.|**345.954,75**<br>**283.734,56**||
+
+<!-- pàgina 195 -->
+
+Aprovat pel PLE Inclòs en ordre del dia 29/4/2026 23/4/2026 **SERVEI DE PATRIMONI** Expedient 203931N Data obtenció 14/04/2026 12:17 Pàg. 195 
+
+
+|NIF: P0811|100G|||||xpeen|
+|---|---|---|---|---|---|---|
+|**1120-1120 -**|**Ajuntament de**|**Manlleu**|||Pàg.<br>Data obtenci|12:17<br>195<br>14/04/2026<br>ó|
+|**A**<br>**LLIBRE**|**LLIBRE A : BÉN**|**S, DRETS I OBLIGACIONS DE L'ENS L**|**OCAL**||||
+|**EPÍGRAF:**|**III.6**<br>**CRÈDITS I DRETS  D**|**E CARACTER PERSONAL**|||||
+|**SUBEPÍGRAF:**|||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**F.A.**<br>**V.B.C.**|
+||**DESCRIPCIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**|**ESPAI**|**V.C.**<br>**DOT. AMORT**|
+|**TOTAL LLIBRE:**|**A**<br>**LLIBRE A : BÉN**|**S, DRETS I OBLIGACIONS DE L'ENS LOCA**|C. Adq.:<br>**14.839.**|**205,74**|**1.937.211,47**<br>Dot.:<br>V.B.C.:|**102.233.972,39**|
+||||||**59.455.128,11**<br>F.A.:<br>V.C.|**42.778.844,28**|
+
+<!-- pàgina 196 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SERVEI DE PATRIMONI<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+|**LLIBRE INVENTARI A**<br>La comprovació de l'autenticitat|AJUNTAMENT DE MANLL|**1120-1120 - A**<br>NIF: P0811100|**juntament de Manll**<br>G|**eu**||||Pàg.<br>Data obtenció|1<br>1<br>14/04/2026<br>Expedient 2|1:42<br>03931N|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**GRE**<br>d'aque|EU|**Patrimoni públic sòl**|||||||||
+|**GAT -**<br>st docu||**B**<br>**LLIBRE**|**LLIBRE B : ELS AFECTE**|**S AL SEU**|**PATRIMONI MUNIC**|**IPAL DEL SÒL**|||||
+|**SE**<br>ment i||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**FYC**<br>resta||**SUBEPÍGRAF:**|||||||||
+|**U 2**<br>de||**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|**12**<br>la inf|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**846**<br>ormac||B00101<br>11200120<br>1|9|00|COMPRA|165.716,25|0 00<br>MANLLEU||165.716,25|0|
+|ió està|||TERRENY - C. SANT MARTÍ, 48 - ELS<br>RENTANTS<br>|||10/07/1992<br><br>|||0|165.716,25|
+|disp||8 892 47<br>B00201<br>11200121<br>2|00<br>0|00|COMPRA|80<br>03<br>6.255,32|0 00<br>MANLLEU||46.606,85|8.892,47|
+|onible|||CASA ESCORXADOR 1 - PG DEL<br>TER, 1<br>|EDIPIA||18/12/1947<br>|||807,03|37.714,38|
+|a htt|**C**|6 896 01<br>B00201<br>11200121<br>3|00<br>1|00|COMPRA|194 33<br>6.710,27|0 00<br>MANLLEU||16.427,30|6.896,01|
+|ps:/|**od**||CASA ESCORXADOR 2 - PG DEL<br>|EDIPIA||18/12/1947|||194,33|9.531,29|
+|/tra|**i S**||TER, 2<br>||||||||
+|mits.|**egu**|6 432 56<br>B00201<br>11200121<br>4|00<br>2|00|COMPRA|185 00<br>6.255,34|0 00<br>MANLLEU||15.505,98|6.432,56|
+|manlle|**r de V**||CASA ESCORXADOR 3 - PG DEL<br>TER, 3<br>|EDIPIA||18/12/1947<br>|||185,00|9.073,42|
+|u.cat|**erifi**|6 316 67<br>B00201<br>11200121<br>5|00<br>3|00|COMPRA|182 6<br>6.141,58|0 00<br>MANLLEU||15.275,62|6.316,67|
+|/|**cació**||CASA ESCORXADOR 4 - PG DEL<br>TER, 4<br>|EDIPIA||18/12/1947<br>|||182,67|8.958,95|
+||**: HD**|5 737 39<br>B00201<br>11200121<br>6|0<br>4|00|COMPRA|1 1 03<br>5.572,93|0 00<br>MANLLEU||14.125,35|5.737,39|
+||**CA A**||CASA ESCORXADOR 5 - PG DEL<br>TER, 5<br>|EDIPIA||18/12/1947<br>|||171,03|8.387,96|
+||**R9**|16 447 56<br>B00201<br>11200121<br>7|00<br>5|00|COMPRA|386 3<br>16.086,35|0 00<br>MANLLEU||35.405,43|16.447,56|
+||**U Q**||CASA ESCORXADOR 6 - PG DEL|EDIPIA||18/12/1947|||386,37|18.957,87|
+||**C2**||TER, 6<br>||||||||
+|Pàg|**4 T**|13 460 80<br>B00201<br>11200121<br>8|00<br>6|00|COMPRA|344 42<br>17.249,56|0 00<br>MANLLEU||17.249,56|13.460,80|
+|. 196|**N9U**||HABITATGE - C. MONTSENY, 4 3R<br>1A|EDIALT||17/12/1986|||344,42|3.788,76|
+
+<!-- pàgina 197 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**Patrim**<br>**LLIBRE**|**0-1120 - A**<br>**oni públic sòl**<br>**B**<br><br>NIF: P0811100|**juntament de Manl**<br>**LLIBRE B : ELS AFECT**<br>G|**leu**<br>**ES AL SEU**|**PATRIMONI MUNIC**|**IPAL DEL SÒL**||Pàg.<br>Data obtenció|11<br>2<br>14/04/2026<br>xpeen|:42<br>|
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|9|B00201<br>11200121|7|00|COMPRA|21.902,24|MANLLEU||127.615,14|55.909,79|
+|||HABITATGE ÚS ESPECIAL -  PLAÇA<br>GRAU, 3|EDIPIA||17/10/1977|||2.531,97|71.705,35|
+|10|B00201<br>11200121|8|00|COMPRA|0|0 00<br>MANLLEU||0|0|
+|||NAU MAGATZEM - C. CANIGÓ, 37|ACTCUL||29/05/2000|||0|0|
+|11|68 799 65<br>B00201<br>11200121|00<br>9|00|COMPRA|2 232 08<br>113.441,48|0 00<br>MANLLEU||113.441,48|68.799,65|
+|||NAU MAGATZEM - C. SOGORB, 99|POLCIR||14/06/1995|||2.232,08|44.641,83|
+|12|B00201<br>11200122|0|00|COMPRA|0|0 00<br>MANLLEU||0|0|
+|||APARCAMENT NUM. 22 - C. TRAS<br>LO MUR|CONOQU||01/07/1982|||0|0|
+|13|B00201<br>11200122|3|00|EXPROPIACIÓ|0|0 00<br>MANLLEU||0|0|
+|||HABITATGE ÚS ESPECIAL - PG<br>SANT JOAN, 50|ACTCUL||21/12/2001|||0|0|
+|14|B00101<br>11200124|1|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||121.885,25|0|
+|||TERRENY EQUIP. (P-178) - AV.<br>PUIGMAL, 199 - EL SERRALLO|||12/07/1994|||0|121.885,25|
+|15|B00101<br>11200124|4|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||3.434,37|0|
+|||TERRENY PARCEL·LA 14 - C. LA<br>COMA, 49 - MAS ROCA|||15/01/1993|||0|3.434,37|
+|16|B00101<br>11200124|5|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||30.834,45|0|
+
+<!-- pàgina 198 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+|**LLIBRE INVENTARI A**<br>La comprovació de l'autenticitat|AJUNTAMENT DE MANLL|**1120-1120 - A**<br>NIF: P0811100|**juntament de Manl**<br>G|**leu**||||Pàg.<br>Data obtenció|1<br>3<br>14/04/2026<br>Expedient 2|1:42<br>03931N|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**GRE**<br>d'aque|EU|**Patrimoni públic sòl**|||||||||
+|**GAT -**<br>st docu||**B**<br>**LLIBRE**|**LLIBRE B : ELS AFECT**|**ES AL SEU P**|**ATRIMONI MUNICI**|**PAL DEL SÒL**|||||
+|**SE**<br>ment||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**FYC**<br>i rest||**SUBEPÍGRAF:**|||||||||
+|**U 2**<br>a de l||**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|**12**<br>a in|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**846**<br>formaci|||TERRENY PARCEL·LA 50 - C.<br>PUIG-GUARDIAL, 157 - EL|||24/05/1995|||0|30.834,45|
+|ó est||B00101<br>11200125<br>17|5|00|PERMUTA PURA|0|0 00<br>MANLLEU||116.813,26|0|
+|à dispo|||TERRENY PERMUTA - PG DEL TER,<br>30 (APARCAMENT GAS)|||11/12/2007|||0|116.813,26|
+|nible||B00101<br>11200125<br>18|6|00|PERMUTA PURA|0|0 00<br>MANLLEU||161.267,29|0|
+|a http|**Co**||TERRENY PERMUTA - PG DEL TER,<br>32 (APARCAMENT GAS)|||11/12/2007|||0|161.267,29|
+|s://tr|**di**|B00101<br>11200305<br>19|1|00|COMPRA|7.643,98|0 00<br>MANLLEU||7.643,98|0|
+|amits.m|**Segur**||TERRENY CASA ESCORXADOR 1 -<br>PG DEL TER, 1|EDIPIA||18/12/1947|||0|7.643,98|
+|anll|**de**|B00101<br>11200305<br>20|5|00|COMPRA|8.111,96|0 00<br>MANLLEU||8.111,96|0|
+|eu.cat/|**Verific**||TERRENY CASA ESCORXADOR 2 -<br>PG DEL TER, 2|EDIPIA||18/12/1947|||0|8.111,96|
+||**aci**|B00101<br>11200305<br>21|9|00|COMPRA|7.877,96|0 00<br>MANLLEU||7.877,96|0|
+||**ó: HD**||TERRENY CASA ESCORXADOR 3 -<br>PG DEL TER, 3|EDIPIA||18/12/1947|||0|7.877,96|
+||**CA**|B00101<br>11200306<br>22|3|00|COMPRA|7.097,98|0 00<br>MANLLEU||7.097,98|0|
+||**AR9U**||TERRENY CASA ESCORXADOR 4 -<br>PG DEL TER, 4|EDIPIA||18/12/1947|||0|7.097,98|
+||**QC**|B00101<br>11200306<br>23|7|00|COMPRA|6.785,98|0 00<br>MANLLEU||6.785,98|0|
+|Pàg.|**24 TN**||TERRENY CASA ESCORXADOR 5 -<br>PG DEL TER, 5<br>|EDIPIA||18/12/1947|||0|6.785,98|
+|198 de 21|**9U 7JK2**|0 00<br>B00101<br>11200307<br>24|00<br>1|00|COMPRA|0|0 00<br>MANLLEU||0|0|
+
+<!-- pàgina 199 -->
+
+Aprovat pel PLE Inclòs en ordre del dia 29/4/2026 23/4/2026 
+
+
+## **SERVEI DE PATRIMONI** 
+
+|**LLIBRE INVENTARI A**<br>La comprovació de l'autenticitat|AJUNTAMENT DE MANLL|**11**|**20-1120 - A**<br>NIF: P0811100|**juntament de Manll**<br>G|**eu**||||Pàg.<br>Data obtenció|1<br>4<br>14/04/2026<br>Expedient 2|1:42<br>03931N|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**GRE**<br>d'aque|EU|**Patri**|**moni públic sòl**|||||||||
+|**GAT -**<br>st docu||**LLIB**|**B**<br>**RE**|**LLIBRE B : ELS AFECTE**|**S AL SEU**|**PATRIMONI MUNIC**|**IPAL DEL SÒL**|||||
+|**SE**<br>ment|||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**FYC**<br>i resta|||**SUBEPÍGRAF:**|||||||||
+|**U 2**<br>de l||**CLA**|**N. BÉ**<br>**SSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|**12**<br>a in||||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**846**<br>formaci||||TERRENY CASA ESCORXADOR 6 -<br>PG DEL TER, 6|EDIPIA||18/12/1947|||0|0|
+|ó est||25|B00101<br>11200307|5|00|COMPRA|7.392,67|0 00<br>MANLLEU||7.392,67|0|
+|à disp||||TERRENY HABITATGE - C.<br>MONTSENY, 4 3R 1A|EDIALT||17/12/1986|||0|7.392,67|
+|onibl||26|B00101<br>11200307|9|00|COMPRA|9.386,68|0 00<br>MANLLEU||9.386,68|0|
+|e a http|**Co**|||TERRENY HABITATGE ÚS ESPECIAL<br>-  PLAÇA GRAU, 3|EDIPIA||17/10/1977|||0|9.386,68|
+|s://tr|**di**|27|B00101<br>11200308|3|00|COMPRA|48.617,78|0 00<br>MANLLEU||48.617,78|0|
+|amits.m|**Segur**|||TERRENY NAU MAGATZEM - C.<br>SOGORB, 99|POLCIR||14/06/1995|||0|48.617,78|
+|anll|**de**|28|B00101<br>11200308|7|00|COMPRA|1.884,52|0 00<br>MANLLEU||1.884,52|0|
+|eu.cat/|**Verific**|||TERRENY APARCAMENT NUM. 22 -<br>C. TRAS LO MUR|CONOQU||01/07/1982|||0|1.884,52|
+||**aci**|29|B00101<br>11200309|1|00|EXPROPIACIÓ|52.445,43|0 00<br>MANLLEU||52.445,43|0|
+||**ó: HD**|||TERRENY HABITATGE ÚS ESPECIAL<br>- PG SANT JOAN, 50|ACTCUL||21/12/2001|||0|52.445,43|
+||**CA**|30|B00101<br>11200310|6|00|COMPRA|226.751,78|0 00<br>MANLLEU||226.751,78|0|
+||**AR9U**|||TERRENY NAU MAGATZEM - C.<br>CANIGÓ, 37|ACTCUL||29/05/2000|||0|226.751,78|
+||**QC**|31|B00101<br>11200324|1|00|CESSIÓ<br>|0|0 00||302.159,05|0|
+|Pà|**24**|||||URBANÍSTICA<br>OBLIGATÒRIA||||||
+|g. 1|**TN9**|||TERRENY C. RUSIÑOL, 40-42|||31/12/2018|||0|302.159,05|
+|99 d|**U 7**|32|6 216 13<br>B00201<br>11200332|00<br>5|00|COMPRA|1 002 12<br>46.020,00|0 00<br>MANLLEU||50.107,21|6.216,13|
+
+<!-- pàgina 200 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+|**LLIBRE**<br>La comprova|AJUNTAM|NIF: P0811100G||||||Expedient 20|3931N|
+|---|---|---|---|---|---|---|---|---|---|
+|**INVENTARI A**<br>ció de l'autenticitat|ENT DE MANLL|**1120-1120 - Ajuntament de Manll**|**eu**||||Pàg.<br>Data obtenció|11:<br>5<br>14/04/2026|42|
+|**GRE**<br>d'aqu|EU|**Patrimoni públic sòl**||||||||
+|**GAT -**<br>est docu||**B**<br>**LLIBRE B : ELS AFECTE**<br>**LLIBRE**|**S AL SEU P**|**ATRIMONI MUNIC**|**IPAL DEL SÒL**|||||
+|**SE**<br>ment i||**III.1**<br>**IMMOBLES**<br>**EPÍGRAF:**||||||||
+|**FYC**<br>resta||**SUBEPÍGRAF:**||||||||
+|**U 2**<br>de l||**N. BÉ**<br>**QUANT.**<br>**CLASSIFICACIÓ**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|**12**<br>a in||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**846**<br>forma||HABITATGE - C. GIRONA, 98 2N 1A|||14/10/2019|||1.002,12|43.891,08|
+|<br>ció e||B00101<br>112003352<br>33|00|COMPRA|18.980,00|0 00<br>MANLLEU||20.236,48|0|
+|stà||TERRENY HABITATGE - C. GIRONA,<br>|||14/10/2019|||0|20.236,48|
+|dis||98 2N 1A<br>||||||||
+|poni||3 220 3200<br>B00201<br>112003401<br>34|00|COMPRA|813 68<br>12.867,22|0 00<br>MANLLEU||40.687,90|3.220,32|
+|ble a||HABITATGE - C. CAVALLERIA, 27 1R<br>|||21/07/2020|||813,68|37.467,58|
+|ht|**C**|1A||||||||
+|tps://|**odi**|B00101<br>112003402<br>35|00|COMPRA|3.821,78|0 00<br>MANLLEU||3.821,78|0|
+|tramits|**Segu**|TERRENY HABITATGE - C.<br>CAVALLERIA, 27 1R 1A<br>|||21/07/2020<br>|||0|3.821,78|
+|.man|**r de**|2 885 0300<br>B00201<br>112003403<br>36|00|COMPRA|16 36<br>11.697,61|0 00<br>MANLLEU||35.819,64|2.885,03|
+|lleu|**Ve**|HABITATGE - C. CAVALLERIA, 27 1R<br>|||21/07/2020|||716,36|32.934,61|
+|.cat|**rif**|2A||||||||
+|/|**ica**|B00101<br>112003404<br>37|00|COMPRA|3.474,39|0 00<br>MANLLEU||3.474,39|0|
+||**ció:**|TERRENY HABITATGE - C.|||21/07/2020|||0|3.474,39|
+||**H**|CAVALLERIA, 27 1R 2A<br>||||||||
+||**DC**|5 444 8200<br>B00201<br>112003405<br>38|00|COMPRA|1 361 11<br>22.225,62|0 00<br>MANLLEU||68.057,26|5.444,82|
+||**A A**|HABITATGE - C. CAVALLERIA, 27 2N|||21/07/2020|||1.361,11|62.612,44|
+||**R9U**|1A||||0 00||||
+||**Q**|B00101<br>112003406<br>39|00|COMPRA|6.601,38|<br>MANLLEU||6.601,38|0|
+||**C24**|TERRENY HABITATGE - C.<br>|||21/07/2020|||0|6.601,38|
+|Pà|**T**|CAVALLERIA, 27 2N 1A<br>||||||||
+|. 2|**N9**|2 865 6100<br>B00201<br>112003407<br>40|00|COMPRA|16 36<br>11.697,61|0 00<br>MANLLEU||35.819,64|2.865,61|
+
+<!-- pàgina 201 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+|**LLIBRE INVENTARI A**<br>La comprovació de l'autenticitat|AJUNTAMENT DE MANLL|**1120-1120 - A**<br>NIF: P0811100|**juntament de Manl**<br>G|**leu**||||Pàg.<br>Data obtenció|1<br>6<br>14/04/2026<br>Expedient 2|1:42<br>03931N|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**GRE**<br>d'aque|EU|**Patrimoni públic sòl**|||||||||
+|**GAT -**<br>st docu||**B**<br>**LLIBRE**|**LLIBRE B : ELS AFECT**|**ES AL SEU P**|**ATRIMONI MUNICIP**|**AL DEL SÒL**|||||
+|**SE**<br>ment i||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**FYC**<br>resta||**SUBEPÍGRAF:**|||||||||
+|**U 2**<br>de l||**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|**12**<br>a in|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|**846**<br>formaci|||HABITATGE - C. CAVALLERIA, 27 2N<br>2A|||21/07/2020|||716,36|32.954,03|
+|ó es||B00101<br>11200340<br>41|8|00|COMPRA|3.474,39|0 00<br>MANLLEU||3.474,39|0|
+|tà disp|||TERRENY HABITATGE - C.<br>CAVALLERIA, 27 2N 2A<br>|||21/07/2020<br>|||0|3.474,39|
+|onibl||590 83<br>B00201<br>11200340<br>42|00<br>9|00|COMPRA|124 04<br>4.550,39|0 00<br>MANLLEU||6.203,19|590,83|
+|e a h|||PARKING - C. CAVALLERIA, 27 AP1|||21/07/2020|||124,04|5.612,36|
+|ttps:/|**Cod**|B00101<br>11200341<br>43|0|00|COMPRA|2.549,61|0 00<br>MANLLEU||2.549,61|0|
+|/tramits|**i Segu**||TERRENY PARKING - C.<br>CAVALLERIA, 27 AP1<br>|||21/07/2020<br>|||0|2.549,61|
+|.ma|**r d**|827 24<br>B00201<br>11200341<br>44|00<br>1|00|COMPRA|1 3 6<br>6.370,55|0 00<br>MANLLEU||8.684,44|827,24|
+|nlleu.|**e Ve**||PARKING - C. CAVALLERIA, 27 AP2|||21/07/2020|||173,67|7.857,20|
+|cat/|**rific**|B00101<br>11200341<br>45|2|00|COMPRA|3.569,45|0 00<br>MANLLEU||3.569,45|0|
+||**ació:**||TERRENY PARKING - C.<br>CAVALLERIA, 27 AP2<br>|||21/07/2020<br>|||0|3.569,45|
+||**HD**|590 83<br>B00201<br>11200341<br>46|00<br>3|00|COMPRA|124 04<br>4.550,39|0 00<br>MANLLEU||6.203,18|590,83|
+||**CA**||PARKING - C. CAVALLERIA, 27 AP3|||21/07/2020|||124,04|5.612,35|
+||**AR9**|B00101<br>11200341<br>47|4|00|COMPRA|2.549,61|0 00<br>MANLLEU||2.549,61|0|
+||**U QC2**||TERRENY PARKING - C.<br>CAVALLERIA, 27 AP3|||21/07/2020|||0|2.549,61|
+|Pàg.|**4 TN**|B00101<br>11200361<br>48|3|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||154.401,80|0|
+|201 d|**9U 7**||TERRENY C.COMERÇ 38 Finca<br>Registral 15300|||01/01/2023|||0|154.401,80|
+
+<!-- pàgina 202 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+Inclòs en ordre del dia 23/4/2026 
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**Patrim**|**0-1120 -**<br>**oni públic sòl**<br>NIF: P08111|**Ajuntament de Man**<br> <br>00G|**lleu**<br>||||Pàg.<br>Data obtenció|1<br>7<br>14/04/2026<br>xpeen|1:42<br>|
+|---|---|---|---|---|---|---|---|---|---|
+|**LLIBRE**|**B**<br>|**LLIBRE B : ELS AFEC**|**TES AL SEU P**|**ATRIMONI MUNICIPA**|**L DEL SÒL**|||||
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|49|B00101<br>1120036|14|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||108.093,34|0|
+|||TERRENY C. COMERÇ 38 Finca<br>Registral 15301|||01/01/2023|||0|108.093,34|
+|50|B00101<br>1120036|15|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||56.102,10|0|
+|||TERRENY C. COMERÇ, 38 Finca<br>Registral 15302|||01/01/2023|||0|56.102,10|
+|51|B00101<br>1120036|16|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||53.925,70|0|
+|||TERRENY C. COMERÇ, 38 Finca<br>Registral 15303|||01/01/2023|||0|53.925,70|
+|52|B00101<br>1120036|17|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||153.918,18|0|
+|||TERRENY C. COMERÇ, 38 Finca<br>Registral 15304|||01/01/2023|||0|153.918,18|
+|53|B00101<br>1120036|18|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||60.454,88|0|
+|||TERRENY C. COMERÇ, 38 Finca<br>Registral 15305|||01/01/2023|||0|60.454,88|
+|54|B00101<br>1120036|63|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||552.464,27|0|
+|||TERRENY PARCEL·LA 4- PLA<br>PARCIAL LA COROMINA NORD|||01/01/2024|||0|552.464,27|
+|55|B00101<br>1120036|64|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||151.581,40|0|
+|||TERRENY PARCEL·LA 8 -PLA<br>PARCIAL LA COROMINA NORD|||01/01/2024|||0|151.581,40|
+
+<!-- pàgina 203 -->
+
+NIF: P0811100G **<mark>1120-1120 - Ajuntament de Manlleu</mark> Patrimoni públic sòl LLIBRE B EPÍGRAF: III.1 IMMOBLES SUBEPÍGRAF: CLASSIFICACIÓ N. BÉ QUANT. DESCRIPCIÓ** 56 B00101 112003665 00 TERRENY PARCEL·LA 10 -PLA PARCIAL LA COROMINA NORD 57 B00101 112003666 00 TERRENY PARCEL·LA 11 -PLA PARCIAL LA COROMINA NORD 58 B00101 112003712 00 TERRENY ROTONDA CR VILACETRU-AV.ROMA - Finca **TOTAL Subepígraf: TOTAL Epígraf: III.1 IMMOBLES** 
+
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+Data obtenció 14/04/2026 11:42 Pàg. 8 
+
+|**Patrimoni públic sòl**|||||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**B**<br>**LLIBRE**||**LLIBRE B : ELS AFEC**|**TES AL SEU P**|**ATRIMONI MUNICIPA**|**L DEL SÒL**||||||||
+|**EPÍGRAF:**|**III.1**|**IMMOBLES**|||||||||||
+|**SUBEPÍGRAF:**|||||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRI**|**PCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|B00101<br>1120036<br>56|65||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|||||556.234,10|0|
+||TERRE<br>PARCIA|NY PARCEL·LA 10 -PLA<br>L LA COROMINA NORD|||01/01/2024||||||0|556.234,10|
+|B00101<br>1120036<br>57|66||00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|0|00|||557.318,91|0|
+||TERRE<br>PARCIA|NY PARCEL·LA 11 -PLA<br>L LA COROMINA NORD|||01/01/2024||||||0|557.318,91|
+|B00101<br>1120037<br>58|12||00|EXPROPIACIÓ|120.000,00|MANLLEU|0|00|||179.125,21|0|
+||TERRE<br>VILACE|NY ROTONDA CR<br>TRU-AV.ROMA - Finca|||18/02/2025||||||0|179.125,21|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**1.034.328,0**|**4**|Dot.:<br>F.A.:|**211.533,71**<br>**12.066,28**||V.B.C.:<br>V.C.|**4.357.705,08**<br>**4.569.238,79**||
+|**TOTAL Epígraf:**|**III.1**|**IMMOBLES**|||C. Adq.:<br>**1.034.328,0**|**4**|Dot.:<br>F.A.:|**12.066,28**<br>**211.533,71**||V.B.C.:<br>V.C.|**4.569.238,79**<br>**4.357.705,08**||
+
+<!-- pàgina 204 -->
+
+||||SIGNAT PER<br>Inclòs en ordre del dia<br>23/4/2026<br>SIGNAT PER<br>Aprovat pel PLE<br>29/4/2026|
+|---|---|---|---|
+|**LLIBRE INVENTARI A**<br>La comprovació de l'autenticitat|AJUNTAMENT DE MANLL|**1120-1120 - Ajuntament de Manlleu**<br>NIF: P0811100G|11:42<br>9<br>14/04/2026<br>Pàg.<br>Data obtenció<br>**SERVEI DE PATRIMONI**<br>Expedient 203931N|
+|**GRE**<br>d'aqu|EU|**Patrimoni públic sòl**||
+|**GAT - SEFYCU 2**<br>est document i resta de l||**B**<br>**LLIBRE B : ELS AFECTES AL SEU PATRIMONI MUNICIPAL DEL SÒL**<br>**LLIBRE**<br>**N. BÉ**<br>**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**<br>**CLASSIFICACIÓ**<br>**COST ADQUI.**<br>**III.1**<br>**IMMOBLES**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**F.A.**<br>**V.B.C.**<br>**CENTRE**<br>**PLANTA**|
+|**12**<br>a inf||**DESCRIPCIÓ**<br>**C. COST**<br>**D- ALTA**|**V.C.**<br>**DOT. AMORT**<br>**UBICACIÓ**<br>**ESPAI**|
+|**846**<br>ormació està dispo||**TOTAL LLIBRE:**<br>**B**<br>**LLIBRE B : ELS AFECTES AL SEU PATRIMONI MUNICIPAL D**<br>C. Adq.:<br>**1.034.32**|**4.569.238,79**<br>**4.357.705,08**<br>**211.533,71**<br>**12.066,28**<br>Dot.:<br>V.B.C.:<br>F.A.:<br>V.C.<br>**8,04**|
+|nible a https://tramits.manlleu.cat/<br>Pàg. 204 de 21|**Codi Segur de Verificació: HDCA AR9U QC24 TN9U 7JK2**|||
+
+<!-- pàgina 205 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 1 
+
+|**LLIBRE**|**C**<br>|**LLIBRE C : ELS AFECT**|**ES AL PATR**|**IMONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|17 835 3<br>C10201<br>1120003|800<br>02|00|COMPRA|26.744,00|0 00||26.744,00|17.835,38|
+|||COL·LECCIÓ D'OBJECTES 2017 -<br>MUSEU DEL TER<br>|MUSEU||31/12/2008|||0|8.908,62|
+|2|230 0<br>C20102<br>1120005|000<br>23|00|COMPRA|230,00|0 00<br>MANLLEU|GENERAL|230,00|230,00|
+|||BUST - AJUNTAMENT|EDIAJU||01/01/2000|CASA CONSISTORIAL||0|0|
+|3|31 210 6<br>C10301<br>1120007|800<br>51|00|COMPRA|39.000,00|0 00<br>MANLLEU|GENERAL|39.589,00|31.210,68|
+|||EXPOSICIÓ PERMANENT - MUSEU<br>DEL TER<br>|MUSEU||31/12/2008|MUSEU DEL TER<br>||0|8.378,32|
+|4|24 401 0<br>C20102<br>1120009|900<br>90|00|COMPRA|24.401,09|0 00<br>MANLLEU|GENERAL|24.401,09|24.401,09|
+|||ANGELOT- AJUNTAMENT<br>|EDIAJU||12/11/2002|CASA CONSISTORIAL<br>||0|0|
+|5|1 050 5<br>C20102<br>1120009|700<br>91|00|COMPRA|2.100,00|0 00<br>MANLLEU|GENERAL|2.100,00|1.050,57|
+|||LA VIOLETERA - AJUNTAMENT<br>|EDIAJU||31/12/2008|CASA CONSISTORIAL||0|1.049,43|
+|6|4 061 5<br>C20102<br>1120013|800<br>96|00|COMPRA|5.800,00|0 00<br>MANLLEU|GENERAL|5.800,00|4.061,58|
+|||MAQUETA DE FUSTA - SOTA<br>ESCALES PLAÇA FRA. BERNARDI|ALCALD||31/12/2009|ALTRES - GENERAL<br>||0|1.738,42|
+|7|C20102<br>1120020|44|00|COMPRA|45.000,00|0 00<br>MANLLEU||45.000,00|0|
+|||LA IL·LUSTRACIÓ DEL MÓN -<br>ESCALES PL. FRA. BERNADÍ|ALCALD||16/11/2015|DOMINI PÚBLIC<br>||0|45.000,00|
+|8|C20102<br>1120021|49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||ESCUT FUSTA - AJUNTAMENT<br>(POLICIA)|||01/01/2017|POLICIA<br>||0|0,01|
+|9|C20103<br>1120021|66|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+
+<!-- pàgina 206 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 2 
+
+|**LLIBRE**|**C**<br>|**LLIBRE C : ELS AFEC**|**TES AL PATR**|**IMONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||URNA ELECTORAL ANTIGA -<br>AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL<br>||0|0,01|
+|10|C20103<br>1120021|67|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||URNA ELECTORAL ANTIGA -<br>AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL<br>||0|0,01|
+|11|C20103<br>1120021|68|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||URNA ELECTORAL ANTIGA -<br>AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL<br>||0|0,01|
+|12|C20103<br>1120021|69|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||URNA ELECTORAL ANTIGA -<br>AJUNTAMENT|||01/01/2017|CASA CONSISTORIAL<br>||0|0,01|
+|13|C20102<br>1120022|90|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0,01|0|
+|||SERP - CAN PUGET|||01/01/2017|CAN PUGET||0|0,01|
+|14|C20102<br>1120027|00|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||L'ESPORT - PISCINES (ESTIU)|||01/01/2017|PISCINES||0|0|
+|15|C10301<br>1120027|14|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FONS FOTOGRÀFIC CARLES<br>MOLIST - BIBLIOTECA BBVA|||01/01/2017|BIBLIOTECA BBVA||0|0|
+|16|C20102<br>1120028|26|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||BALL DE GEGANTS - PLAÇA<br>SANGLAS ALSINA|||01/01/2017|DOMINI PÚBLIC||0|0|
+
+<!-- pàgina 207 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 3 
+
+|**LLIBRE**|**C**<br>|**LLIBRE C : ELS AFECTE**|**S AL PATR**|**IMONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|17|C20102<br>1120028|29|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU||0|0|
+|||BENVINGUDA - ROTONDA PG. SANT<br>JOAN /AV. PIRINEUS|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|18|C20102<br>1120028|30|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||TERRA, TREBALL I PROGRÉS -<br>CTRA. D'OLOT / FRANCESC PUGET /|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|19|C20102<br>1120028|31|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||EL SERPENT DE MANLLEU -<br>AV.ROMA / C. VILA-SETRÚ|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|20|C20102<br>1120028|32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||LA SARDANA - PLAÇA DE LA<br>SARDANA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|21|C20102<br>1120028|33|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||LES TRES FÀBRIQUES - PG DEL<br>TER / C. VENDRELL|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|22|C20102<br>1120028|34|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SOCIETAT ELS PESCADORS -<br>PG.DEL TER|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|23|C20102<br>1120028|35|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FONT I CAPELLA - PG. SANT JOAN /<br>C. TORELLÓ.|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|24|C20102<br>1120028|36|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+
+<!-- pàgina 208 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 4 
+
+|**LLIBRE**|**C**<br>|**LLIBRE C : ELS AFECTE**|**S AL PATR**|**IMONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MOSSÈN JOAN PUNTÍ I COLLELL -<br>PLAÇA  DALT VILA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|25|C20102<br>1120028|37|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||FOCS DE SANT JOAN - PLACETA DE<br>LA FLAMA DEL CANIGÓ|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|26|C20102<br>1120028|39|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MONUMENT A VERDAGUER -<br>PARTERRE  / CRTA. D'OLOT / C.|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|27|C20102<br>1120028|40|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MONÒLIT GERMÀ VICTORI - PG DEL<br>TER (PISTA LA SALLE)|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|28|C20102<br>1120028|41|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||MARE I NENA - PLACETA<br>C.VILAMIROSA / C. DOÑA BLANCA.|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|29|C20102<br>1120028|42|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||LA MARE DE DÉU - PARTERRE C.<br>DE LA FONT / MURALLA ESGLÉSIA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|30|C20102<br>1120028|43|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||EL TREBALL - PARTERRE CRTA.<br>D'OLOT / PP EL VERDAGUER (ZONA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|31|C20102<br>1120028|44|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||PARC DELS VILADOMAT - C.<br>VOLTREGÀ / C. ESTATUT DE SAU|||01/01/2017|DOMINI PÚBLIC||0|0|
+
+<!-- pàgina 209 -->
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 5 
+
+|**LLIBRE**|**C**<br>|**LLIBRE C : ELS AFECTE**|**S AL PATR**|**IMONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|32|C20102<br>1120028|45|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|MANLLEU|GENERAL|0|0|
+|||LA MANLLEUENCA - C. DEL<br>SERPENT|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|33|C20102<br>1120028|46|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||ELS CAIGUTS - C.DE LA FONT<br>(MURALLA PARRÒQUIA STA.MARIA)|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|34|C20102<br>1120028|47|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||JOSEP ROQUÉ - C. RUSIÑOL|||01/01/2017|DOMINI PÚBLIC||0|0|
+|35|C20102<br>1120028|48|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SARDANES - PG DEL TER|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|36|C20102<br>1120028|49|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||SANT ANTONI DE PÀDUA - PLAÇA<br>SANT ANTONI DE PÀDUA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|37|C20102<br>1120028|50|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||DIPUTACIÓ DE  BARCELONA - AV.<br>DIPUTACIÓ / C. VILAMIROSA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|38|C20102<br>1120028|51|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+|||AL·LEGORIA RIU TER - C. SANT<br>JORDI, FAÇANA EDIFICI BBVA|||01/01/2017|DOMINI PÚBLIC<br>||0|0|
+|39|C20102<br>1120028|52|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|17.453,16|0|
+|||FONT DE LA MARE DE DÉU - C. DE<br>LA FONT|||01/01/2017|DOMINI PÚBLIC||0|17.453,16|
+
+<!-- pàgina 210 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|**112**<br>**LLIBRE**|**0-1120 -**<br>**C**<br><br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajuntament de Manll**<br>**LLIBRE C : ELS AFECTE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|**eu**<br>**S AL PATRI**|**MONI HISTORICO - A**|**RTÍSTIC**|||Pàg.<br>Data obten|12<br>6<br>14/04/2026<br>ció|:21|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**|**DOT. AMORT**|**V.C.**|
+|40|C20102<br>112002|853|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0<br>MANLLEU|00|GENERAL|0|0|
+|||FAMÍLIA, RELIGIÓ I TREBALL - PG<br>DE SANT JOAN / C. TORELLÓ|||01/01/2017|DOMINI PÚBLIC<br>|||0|0|
+|41|C20102<br>112002|854|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0<br>MANLLEU|00|GENERAL|0|0|
+|||DR. JOAN OLIVERAS - PG. DR. JOAN<br>OLIVERAS|||01/01/2017|DOMINI PÚBLIC<br>0|00||0|0|
+|42|C20102<br>112002|882|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|<br>MANLLEU||GENERAL|0|0|
+|||MONUMENT A FRA BERNADÍ -<br>PLAÇA FRA BERNADÍ|||01/01/2017|DOMINI PÚBLIC<br>|||0|0|
+|43|C20102<br>112003|423|00|COMPRA|5.000,00|0<br>MANLLEU|00|GENERAL|5.000,00|0|
+|||ESCULTURA HOMENATGE<br>VICTIMES COVID-19 - PLAÇA DE|||07/12/2020|DOMINI PÚBLIC<br>|||0|5.000,00|
+|44|C20102<br>112003|519|00|COMPRA|5.000,00|0<br>MANLLEU|00|GENERAL|5.000,00|0|
+|||ESCULTURA - PISOS CAN GARCIA|||15/12/2021|DOMINI PÚBLIC|||0|5.000,00|
+|**TOTAL S**|**ubepígraf:**|**I.2.C**<br>**MOBLES**|||C. Adq.:<br>**153.275,09**|Dot.:<br>F.A.:|**78.789,30**<br>**0**|V.B.C.:<br>V.C.|**92.528,01**<br>**171.317,31**||
+|**TOTAL E**|**pígraf:**|**I.2**<br>**SERVEI PÚBLIC**|||C. Adq.:<br>**153.275,09**|Dot.:<br>F.A.:|**0**<br>**78.789,30**|V.B.C.:<br>V.C.|**171.317,31**<br>**92.528,01**||
+
+<!-- pàgina 211 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:21 Pàg. 7 
+
+|**C**<br>**LLIBRE**|**LLIBRE C : ELS AFECTE**|**S AL PATRI**|**MONI HISTORICO - A**|**RTÍSTIC**|||||
+|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|C10301<br>1120016<br>1|73|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+||FONS DOCUMENTAL DE L'ARXIU<br>HISTÒRIC - ARXIU COMARCAL|||07/08/2014|ARXIU COMARCAL<br>D'OSONA<br>||0|0|
+|C10301<br>1120016<br>2|74|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+||FONS ROQUÉ - ARXIU COMARCAL<br>D'OSONA|||08/08/2014|ARXIU COMARCAL<br>D'OSONA<br>||0|0|
+|C10301<br>1120016<br>3|75|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+||FONS REGÀS - AJUNTAMENT|||08/08/2014|CASA CONSISTORIAL<br>||0|0|
+|C10301<br>1120016<br>4|76|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU|GENERAL|0|0|
+||LLIBRE DE PRIVILEGIS ATORGATS<br>A MANLLEU - AJUNTAMENT|||08/08/2014|CASA CONSISTORIAL<br>||0|0|
+|C20101<br>1120026<br>5|06|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||0|0|
+||QUADRE PINTURA VERNIS - MUSEU<br>DEL TER|||01/01/2017|MUSEU DEL TER||0|0|
+|**TOTAL Subepígraf:**||||C. Adq.:<br>**0**|**0**<br>Dot.:|V.B.C.:|**0**||
+||||||**0**<br>F.A.:|V.C.|**0**||
+|**TOTAL Epígraf:**|**III.3**<br>**MOBLES**|||C. Adq.:<br>**0**|Dot.:<br>**0**<br>F.A.:<br>**0**|V.B.C.:<br>V.C.|**0**<br>**0**||
+
+<!-- pàgina 212 -->
+
+|||SIGNAT PER<br>Aprovat pel PLE<br>29/4/2026|SIGNAT PER<br>Inclòs en ordre del dia<br>23/4/2026|
+|---|---|---|---|
+|NIF: P0811100G|||**SERVEI DE PATRIMONI**<br>Expedient 203931N|
+|**1120-1120 - Ajuntament de Manlleu**|||12:21<br>8<br>14/04/2026<br>Pàg.<br>Data obtenció|
+|**C**<br>**LLIBRE C : ELS AFECTES AL PATRIMONI HISTORICO -**<br>**LLIBRE**|**ARTÍSTIC**|||
+|**III.3**<br>**MOBLES**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||||
+|**N. BÉ**<br>**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**<br>**CLASSIFICACIÓ**|**COST ADQUI.**|**CENTRE**|**F.A.**<br>**V.B.C.**<br>**PLANTA**|
+|**DESCRIPCIÓ**<br>**C. COST**|**D- ALTA**|**UBICACIÓ**|**V.C.**<br>**DOT. AMORT**<br>**ESPAI**|
+|**TOTAL LLIBRE:**<br>**C**<br>**LLIBRE C : ELS AFECTES AL PATRIMONI HISTORICO - ART**|C. Adq.:<br>**153.275,**|**78.789,30**<br>**0**<br>Dot.:<br>F.A.:<br>**09**|**171.317,31**<br>**92.528,01**<br>V.B.C.:<br>V.C.|
+
+<!-- pàgina 213 -->
+
+Aprovat pel PLE<br>29/4/2026<br>SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:23 Pàg. 1 
+
+|**LLIBRE**|**E**<br>|**LLIBRE E : ELS CEDITS**|**A ALTRES**|**ADM . O PARTICULA**|**RS PERÒ REVE**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|1 000<br>110105<br>112001166|0<br>|00|COMPRA|1,00|0 00||1,00|1,00|
+|||CONCESSIÓ ADMINISTRATIVA -<br>EMBARCADOR DEL TER<br>|OPEGEN||19/05/2006|||0|0|
+|2|121 001 530<br>110101<br>112001191|0<br>|00|COMPRA|121.001,53|0 00<br>MANLLEU||121.001,53|121.001,53|
+|||ESCORXADOR MUNICIPAL - PG.<br>TER, 22<br>|FOROCU||18/12/1947<br>|||0|0|
+|3|164 528 230<br>110101<br>112001192|0<br>|00|COMPRA|4 232 42<br>219.549,73|0 00<br>MANLLEU||219.549,73|164.528,23|
+|||TANATORI MUNICIPAL - C.<br>CASTELLOT, 15<br>|CEMENT||17/03/1988|||4.232,42|55.021,50|
+|4|8 901 830<br>100101<br>112001345|0<br>|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||1.150.362,46|8.901,83|
+|||TERRENY ESCOLA BRESSOL ELS<br>PICAROLS<br>|ALINES||10/02/2009|||0|1.141.460,63|
+|5|21 851 000<br>100101<br>112001723|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>MANLLEU||21.851,00|21.851,00|
+|||TERRENY PARKING SUBSÒL -  PL.<br>FRA BERNADI<br>|MANVPU||20/12/2014<br>|||0|0|
+|6|475 198 670<br>110101<br>112002048|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|29 234 3<br>0|0 00||1.461.718,90|475.198,67|
+|||ESCOLA BRESSOL (SUARA)<br>|||30/09/2009<br> <br>|||29.234,37|986.520,23|
+|7|1 721 178 250<br>110101<br>112002049|0<br>|00|INSPECCIÓ FÍSICA O<br>INVENTARI|122 4<br>51<br>0|0 00<br>MANLLEU||6.132.878,25|1.721.178,25|
+|||PARKING - PL. FRA BERNARDI|||19/12/2011|||122.477,51|4.411.700,00|
+|8|100101<br>112002982||00|COMPRA|98.257,64|0 00<br>MANLLEU||98.257,64|0|
+|||TERRENY ESCORXADOR<br>MUNICIPAL - PG. TER, 22|FOROCU||18/12/1947|||0|98.257,64|
+
+<!-- pàgina 214 -->
+
+NIF: P0811100G **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+
+Aprovat pel PLE<br>29/4/2026<br><!-- End of picture text -->
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+Data obtenció 14/04/2026 12:23 Pàg. 2 
+
+|**E**<br>**LLIBRE**||**LLIBRE E : ELS CEDIT**|**S A ALTRES**|**ADM . O PARTICULAR**|**S PERÒ REVE**||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**I.2**|**SERVEI PÚBLIC**|||||||||
+|**SUBEPÍGRAF:**|**I.2.A**|**IMMOBLES**|||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRI**|**PCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|100101<br>1120029<br>9|86||00|COMPRA|216.992,62|MANLLEU|||216.992,62|0|
+||TERRE<br>C. CAS|NY TANATORI MUNICIPAL -<br>TELLOT, 15|CEMENT||17/03/1988||||0|216.992,62|
+|**TOTAL Subepígraf:**|**I.2.A**|**IMMOBLES**|||C. Adq.:<br>**655.802,52**|Dot.:<br>F.A.:|**2.512.660,51**<br>**155.944,30**|V.B.C.:<br>V.C.|**6.909.952,62**<br>**9.422.613,13**||
+|2 841 3<br>310101<br>1120035<br>10|700<br>81||00|TREBALLS FETS AMB<br>MITJANS PROPIS|1 185 43<br>1.521,32|0<br>MANLLEU|00||9.483,54|2.841,37|
+||VEHICL<br>VOLUM|E SERVEI RECOLLIDA<br>INOSOS - 4309 LZL|||01/07/2022|ALTRES - GENER|AL||1.185,43|6.642,17|
+|**TOTAL Subepígraf:**|**I.2.C**|**MOBLES**|||C. Adq.:<br>**1.521,32**|Dot.:<br>F.A.:|**2.841,37**<br>**1.185,43**|V.B.C.:<br>V.C.|**6.642,17**<br>**9.483,54**||
+|**TOTAL Epígraf:**|**I.2**|**SERVEI PÚBLIC**|||C. Adq.:<br>**657.323,84**|Dot.:<br>F.A.:|**157.129,73**<br>**2.515.501,88**|V.B.C.:<br>V.C.|**9.432.096,67**<br>**6.916.594,79**||
+
+<!-- pàgina 215 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:23 Pàg. 3 
+
+|**LLIBRE**|**E**<br>|**LLIBRE E : ELS CEDITS**|**A ALTRES**|**ADM . O PARTICU**|**LARS PERÒ REVE**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|100101<br>112001207||00|COMPRA|62.033,93|0 00<br>MANLLEU||71.678,40|0|
+|||TERRENY APARCAMENT - C. SANT<br>FERRAN, 13<br>|||18/09/1956|||0|71.678,40|
+|2|29 135 000<br>110101<br>112001208|0<br>|00|COMPRA|26.742,64|0 00<br>MANLLEU||50.189,72|29.135,00|
+|||EDIFICI AIGÜES - C. ALTA<br>CORTADA, 18|SAIGUA||22/11/1971|||0|21.054,72|
+|3|100101<br>112001222||00|EXPROPIACIÓ|15.830,03|0 00<br>MANLLEU||50.109,69|0|
+|||TERRENY CEIP 4 VENTS - AV.<br>PIRINEUS, 19-21|||26/04/2004|||0|50.109,69|
+|4|100101<br>112001232||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00||588.743,17|0|
+|||TERRENY EQUIPAMENTS<br>DESTINATS A CENTRE D'EDUCACIÓ|||20/12/2006|||0|588.743,17|
+|5|100101<br>112001237||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00||6.043,73|0|
+|||TERRENY CENTRE CÍVIC<br>FREDERICA MONTSENY - AV.|||15/01/1993|||0|6.043,73|
+|6|100101<br>112001242||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||160.330,27|0|
+|||TERRENY PARCEL·LA 10 - C.<br>COMERÇ, 54-56 - LA TEULERIA|||20/12/2006|||0|160.330,27|
+|7|100101<br>112001243||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||143.775,97|0|
+|||TERRENY PARCEL·LA 4 - C.<br>ESQUIROL, 1 - PMU 1 CAN PUJADES|||17/03/2006|||0|143.775,97|
+
+<!-- pàgina 216 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:23 Pàg. 4 
+
+|**LLIBRE**|**E**<br>|**LLIBRE E : ELS CEDITS**|**A ALTRES**|**ADM . O PARTICU**|**LARS PERÒ REVE**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|8|100101<br>112001246||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|MANLLEU||79.617,28|0|
+|||TERRENY PARCEL·LA 8, ILLA 2 - C.<br>TAVERTET 49 - LA TEULERIA|||20/12/2006|||0|79.617,28|
+|9|100101<br>112001247||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||80.128,22|0|
+|||TERRENY PARCEL·LA 9, ILLA 2 - C.<br>TAVERTET 51 - LA TEULERIA|||20/12/2006|||0|80.128,22|
+|10|100101<br>112001248||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||236.760,27|0|
+|||TERRENY PARCEL·LA 11, ILLA 2 - C.<br>TAVERTET, 53 - C.TEULERIA,9|||20/12/2006|||0|236.760,27|
+|11|100101<br>112001249||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||81.284,74|0|
+|||TERRENY PARCEL·LA 12 - C.<br>TEULERIA, 11|||20/12/2006|||0|81.284,74|
+|12|100101<br>112001250||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||237.611,37|0|
+|||TERRENY PARCEL·LA 13, ILLA 2 - C.<br>COMERÇ, 58 - C.TEULERIA, 13|||20/12/2006|||0|237.611,37|
+|13|100101<br>112001405||00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||108.584,52|0|
+|||TERRENY C. VILAMUNTÀ, 34 -<br>PARCEL·LA "C" C/ VILAMUNTÀ|||10/02/2009|||0|108.584,52|
+
+<!-- pàgina 217 -->
+
+Aprovat pel PLE 29/4/2026 
+
+
+SIGNAT PER<br><!-- End of picture text -->
+
+
+Inclòs en ordre del dia 23/4/2026 
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+# **<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+Data obtenció 14/04/2026 12:23 Pàg. 5 
+
+|**LLIBRE**|**E**<br>|**LLIBRE E : ELS CEDITS**|**A ALTRES**|**ADM . O PARTICU**|**LARS PERÒ REVE**|||||
+|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|14|100101<br>1120014|06|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|MANLLEU||108.584,52|0|
+|||TERRENY C. VILAMUNTÀ, 32 -<br>PARCEL·LA "E" C/ VILAMUNTÀ|||10/02/2009|||0|108.584,52|
+|15|100101<br>1120016|06|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||214.760,00|0|
+|||TERRENY PARCEL·LA 177 EL<br>SERRALLO - CENTRE MALALTS|||14/05/2013|||0|214.760,00|
+|16|100101<br>1120029|69|00|COMPRA|11.461,13|0 00<br>MANLLEU||11.461,13|0|
+|||TERRENY EDIFICI AIGÜES - C. ALTA<br>CORTADA, 18<br>|SAIGUA||22/11/1971|||0|11.461,13|
+|17|2 406 019 8<br>110101<br>1120031|500<br>02|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||2.413.100,99|2.406.019,85|
+|||CENTRE CÍVIC FREDERICA<br>MONTSENY - AV. PUIGMAL, 137<br>|||15/01/1993|||0|7.081,14|
+|18|16 2<br>110101<br>1120031|800<br>17|00|EXPROPIACIÓ|0|0 00||816,75|16,28|
+|||CEIP 4 VENTS - AV. PIRINEUS, 19-21|||26/04/2004|||0|800,47|
+|19|110101<br>1120031|21|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||0|0|
+|||EDIFICI PARCEL·LA 4 - C.<br>ESQUIROL, 1 - PMU 1 CAN PUJADES|||17/03/2006|||0|0|
+|20|110101<br>1120031|25|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>MANLLEU||0|0|
+|||EDIFICI C. VILAMUNTÀ, 34 -<br>PARCEL·LA "C" C/ VILAMUNTÀ|||10/02/2009|||0|0|
+
+<!-- pàgina 218 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+**<mark>1120-1120 - Ajuntament de Manlleu</mark>** 
+
+||||||||||Pàg.<br>Data obte|12:23<br>6<br>14/04/2026<br>nció||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**E**<br>**LLIBRE**||**LLIBRE E : ELS CEDI**|**TS A ALTRES**|**ADM . O PARTICU**|**LARS PERÒ REVE**|||||||
+|**EPÍGRAF:**|**III.1**|**IMMOBLES**||||||||||
+|**SUBEPÍGRAF:**||||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT**<br>**DESCRI**|**.**<br>**PCIÓ**|**C. COST**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**<br>**D- ALTA**|**CENTRE**<br>**UBICACIÓ**||**PLANTA**<br>**ESPAI**||**V.B.C.**<br>**DOT. AMORT**|**F.A.**<br>**V.C.**|
+|110101<br>1120031<br>21|29<br>EDIFICI<br>PARCE|C. VILAMUNTÀ, 32 -<br>L·LA "E" C/ VILAMUNTÀ|00|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>10/02/2009|MANLLEU||||0<br>0|0<br>0|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**116.067,73**||Dot.:|**0**|V.B.C.:|**4.643.580,74**||
+||||||||F.A.:|**2.435.171,13**|V.C.|**2.208.409,61**||
+|**TOTAL Epígraf:**|**III.1**|**IMMOBLES**|||C. Adq.:<br>**116.067,73**||Dot.:|**0**|V.B.C.:|**4.643.580,74**||
+||||||||F.A.:|**2.435.171,13**|V.C.|**2.208.409,61**||
+
+<!-- pàgina 219 -->
+
+Aprovat pel PLE Inclòs en ordre del dia<br>29/4/2026 23/4/2026<br>SIGNAT PER SIGNAT PER<br><!-- End of picture text -->
+
+
+## **SERVEI DE PATRIMONI** 
+
+Expedient 203931N 
+
+|NIF: P0811|100G|||||xpeen|
+|---|---|---|---|---|---|---|
+|**1120-1120 -**|**Ajuntament de M**|**anlleu**|||Pàg.<br>Data obtenci|12:23<br>7<br>14/04/2026<br>ó|
+|**E**<br>**LLIBRE**|**LLIBRE E : ELS C**|**EDITS A ALTRES ADM . O PARTICUL**|**ARS PERÒ REVE**||||
+|**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||
+|**SUBEPÍGRAF:**|||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**F.A.**<br>**V.B.C.**|
+||**DESCRIPCIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**|**ESPAI**|**V.C.**<br>**DOT. AMORT**|
+|**TOTAL LLIBRE:**|**E**<br>**LLIBRE E : ELS C**|**EDITS A ALTRES ADM . O PARTICULARS**|C. Adq.:<br>**773.391,57**|**157.129,73**<br>Dot.:<br>|V.B.C.:|**14.075.677,41**|
+|||||**4.950.673,01**<br>F.A.:|V.C.|**9.125.004,40**|
+
