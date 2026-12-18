@@ -1,0 +1,22 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "43066"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2026-12-15"
+font_ens: "https://municat.gencat.cat"
+pagines: 1
+paraules: 397
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Avgda. Catalunya, 2 | Garidells | 977-625230 | 977-625731 | P4306700H | Alt Camp | 8100170005 | Tarragona | 8004330008 | N | 2025 | 211 | 2 | 302 | Els | Municipis | 43153 |  | N | AC | 132 | H | Garidells, els | aj.garidells@altanet.org | aj.garidells@altanet.org | [enllaç](http://www.elsgaridells.cat) | Valls | Valls | garidellencs | Els Garidells | Tarragona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4306660009) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=353080.5924&lat=4563246.2101) | [enllaç](https://goo.gl/maps/R7GfovThSScVTqs58) |  | Benvolgut Alcalde President | 2026-11-20 | Ajuntament dels Garidells | Ajuntament dels Garidells | L01430666 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.elsgaridells.cat) | [enllaç](https://seu-e.cat/ca/web/garidells/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/garidells/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/4306660009) | [enllaç](https://seuelectronica.dipta.cat/garidells/) | [enllaç](https://tauler.seu.cat/inici.do?idens=4306660009) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/32426127) | Amb seguretat sense publicació d'evidències | [enllaç](https://www.google.es/maps/place/Avinguda+Catalunya,+2,+43153+Els+Garidells,+Tarragona/@41.2070898,1.2478677,18z/data=!4m2!3m1!1s0x12a3fe63b0f5a263:0xb161e7a115c13433) |  |  |  | NO | NO | SÍ | NO | NO | NO | [enllaç](https://representa.cat/representa/ciutada?codi=4306660009) | [enllaç](https://seu-e.cat/web/garidells/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) |  |  |
