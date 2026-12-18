@@ -4,7 +4,8 @@
   "nom": "Ogassa",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://webspobles2.ddgi.cat/ogassa"
+  "web": "https://ogassa.cat/",
+  "slug_portal": "ogassa"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,117 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/ogassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 5,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-1ce6f5",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 10, taxa de recollida de deixalles (BOPG 214)",
+   "data": "2023-11-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409135.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409135.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409135.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2023-dbd08a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 10, taxa de recollida de deixalles (BOPG 246)",
+   "data": "2023-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/246/2023246011290.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/246/2023246011290.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/246/2023246011290.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-67cbb9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost sobre circulació de vehicles de tracció mecànica (BOPG 207)",
+   "data": "2024-10-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709072.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709072.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709072.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-c96797",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 20, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 136)",
+   "data": "2025-07-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606448.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606448.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606448.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-9939ed",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 20, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 71)",
+   "data": "2026-04-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102829.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102829.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
 }
