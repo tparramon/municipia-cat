@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulteu els espais de notícies i opinió següents:
 

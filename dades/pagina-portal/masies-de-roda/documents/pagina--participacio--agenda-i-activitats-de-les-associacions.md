@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Pots posar-te en contacte amb les entitats i associacions del poble, [fent clic en aquest enllaç](http://www.lesmasiesderoda.cat/public/El_poble/Entitats_i_associacions/).
 

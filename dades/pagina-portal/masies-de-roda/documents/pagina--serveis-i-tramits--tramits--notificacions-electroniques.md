@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 43
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 -Per[ informació sobre l'e-notum, fes clic en aquest enllaç](http://web.aoc.cat/blog/serveis/e-notum/).
 

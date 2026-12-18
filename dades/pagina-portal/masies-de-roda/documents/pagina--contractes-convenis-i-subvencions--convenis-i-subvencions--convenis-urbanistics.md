@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Al punt 2.2. d'aquest enllaç](http://www.lesmasiesderoda.cat/public/Ajuntament/Contractaci%C3%B3_i_convenis/), hi trobareu els convenis urbanístics formalitzats per aquest Ajuntament.
 
