@@ -1,0 +1,96 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--273bed"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/15292249/260923.pdf/755a4cf7-ed30-4acf-8d3a-ee923bb00d82"
+pdf: "https://www.seu-e.cat/documents/3017083/15292249/260923.pdf/755a4cf7-ed30-4acf-8d3a-ee923bb00d82"
+pagines: 3
+paraules: 859
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET DE L'ALCALDIA DE LA JUNTA DE GOVERN LOCAL** 
+
+||Sessió de caràcter ordinari|
+|---|---|
+|1a. CONVOCATÒRIA:|<br>A les 10:00 hores<br>26 de<br>setembre<br>de<br>2023|
+|2a. CONVOCATÒRIA:|<br>A les 11:00 hores<br>26 de<br>setembre<br>de<br>2023|
+
+
+Em plau convidar-vos a la Sessió que se us notifica a la capçalera d'aquest document segons preveu l'article 8 del Reglament Orgànic Municipal. 
+
+La sessió se celebra a distància segons modificació de l’article 6.4 del Capítol I del Reglament Orgànic Municipal. 
+
+En cas de no poder assistir-hi, li prego que manifesti mitjançant escrit, si s'escau, els motius que li ho 
+
+impedeixen. 
+
+Els assumptes a tractar són els que figuren a l'ordre del dia que tot seguit reproduïm: 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+**1.APROVACIÓ ACTA ANTERIOR** 1.1. JGL2023/36 ordinari 19/09/2023 
+
+# **2.1. ÀREA DRETS SOCIALS I GOVERN OBERT - QUALITAT DE VIDA** 
+
+2.1.1. PROPOSTA D’APROVACIÓ DEL CONVENI A SIGNAR ENTRE L’AJUNTAMENT DE CALAFELL I L’ ASSOCIACIÓ DE GENT GRAN DE LA PLATJA DE CALAFELL PER A L’ATORGAMENT D’UNA SUBVENCIÓ PER IMPORT DE 3.000 EUROS, PER A L’ANY 2023. 2.1.2. PROPOSTA D’APROVACIÓ DEL CONVENI A SIGNAR ENTRE L’AJUNTAMENT DE CALAFELL I LA LLAR DELS PESCADORS JUBILATS DE CALAFELL PER A L’ATORGAMENT D’UNA SUBVENCIÓ PER IMPORT DE 3.000 EUROS, PER A L’ANY 2023. 
+
+2.1.3. PROPOSTA D’APROVACIÓ DEL CONVENI A SIGNAR ENTRE L’AJUNTAMENT DE CALAFELL I L’ ASSOCIACIÓ DE GENT GRAN DE SEGUR DE CALAFELL PER A L’ATORGAMENT D’UNA SUBVENCIÓ PER IMPORT DE 3.000 EUROS, PER A L’ANY 2023. 
+
+2.1.4. PROPOSTA D’APROVACIÓ DEL CONVENI A SIGNAR ENTRE L’AJUNTAMENT DE CALAFELL I L’ASSOCIACIÓ FIBROMIÀLGIA (SPLAF), SOL POTS LLUITAR? PER A L’ATORGAMENT D’UNA SUBVENCIÓ PER IMPORT DE 1.000 EUROS, PER A L’ANY 2023. 
+
+2.1.5. REQUERIR A SAREB EL PAGAMENT DE LA QUANTITAT DINERÀRIA ESTIPULADA EN EL CONVENI SIGNAT ENTRE AMBDUES PARTS, PER UN IMPORT TOTAL DE 3.000,00 EUROS, PER LES DESPESES EN 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació e527811ce011404790eefdd6932a174c001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
+<!-- pàgina 2 -->
+
+CONCEPTE D’ADEQUACIÓ DE L’HABITATGE CEDIT PER A LLOGUER SOCIAL SITUAT AL PG. MARÍTIM DE SANT JOAN DE DÉU. 
+
+# **2.2. ÀREA ESTRATÈGIA URBANA – URBANISME** 
+
+2.2.1. APROVACIÓ DEL PROJECTE MODIFICAT DEL PROJECTE CENTRE CÍVIC A VALLDEMAR 
+
+2.2.2. APROVACIÓ DE LA CERTIFICACIÓ D’OBRES NÚM. 4 OBRES DE LES BASES TÈCNIQUES PER LA REPARACIÓ DE LES VORERES DE SEGUR DE CALAFELL 
+
+# **2.3. ÀREA ESTRATÈGIA URBANA - MEDI AMBIENT I ESPAIS VERDS** 
+
+2.3.1. RECTIFICACIÓ D’ERROR MATERIAL DE L’ACORD DE LA JUNTA DE GOVERN LOCAL DE 21 D’AGOST DE 2023 RELATIU A L’ACCEPTACIÓ DEL CÀNON DE RESIDUS 2022. 
+
+2.3.2. PROPOSTA D’ APROVACIÓ AL CANVI D’IMPORT DEL CÀNON DEL SERVEI DE TEMPORADA GU1 PER REDUCCIÓ DE DIES PER INDICACIÓ MUNICIPAL. 
+
+2.3.3. APROVACIÓ DELS IMPORTS DEL FONS DE REPOSICIÓ 2022. 
+
+# **2.4. ÀREA ORGANITZACIÓ INTERNA I SEGURETAT - HISENDA** 
+
+2.4.1. PROPOSTA DE CONCESSIÓ D’UN AVAL PER GARANTIR L'OPERACIÓ DE CRÈDIT A CURT TERMINI DE 650.000 EUROS QUE HA HAGUT DE CONCERTAR CEMSSA PER COBRIR POSSIBLES DESFASES TEMPORALS DE TRESORERIA 
+
+# **2.5. ÀREA PROMOCIÓ DE LA CIUTAT - CULTURA** 
+
+2.5.1. PROPOSTA D’APROVACIÓ DE LA REVOCACIÓ PARCIAL DELS IMPORTS DE LES SUBVENCIONS CONCEDIDES A DIFERENTS ENTITATS CULTURALS DURANT L’EXERCICI 2022, PER ACORD DE LA JUNTA DE GOVERN LOCAL DE DATA 3 D’OCTUBRE DE 2022. 
+
+# **2.6. ÀREA PROMOCIÓ DE LA CIUTAT - ESPORTS** 
+
+2.6.1. CELEBRACIÓ DE L’ESDEVENIMENT ESPORTIU “TORNEIG CALAFELL ARENA” QUE ES CELEBRARÀ DEL 22 AL 24 DE SETEMBRE A CALAFELL 
+
+2.6.2. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 2023/6036, DE DATA 30 D’AGOST DE 2023, CORRESPONENT A L’APROVACIÓ DE LA CELEBRACIÓ DEL “X OPEN BENÈFIC VILA DE CALAFELL” QUE ES VA A CELEBRAR EL 2 DE SETEMBRE A CALAFELL 
+
+# **2.7. ÀREA DRETS SOCIALS I GOVERN OBERT - OCUPACIÓ** 
+
+2.7.1. DONAR COMPTE DEL DECRET D’ALCALDIA 6258/2023 DE DATA 7 DE SETEMBRE DE 2023 RELATIU A L’APROVACIÓ DE LES BASES DE SELECCIÓ QUE HAN DE REGIR LA CONTRACTACIÓ DE 8 TREBALLADORS/ES A CÀRREC DE LA SUBVENCIÓ DEL SERVEI D’OCUPACIÓ DE CATALUNYA EN LA CONVOCATÒRIA ANTICIPADA PER A L'ANY 2023 EN RELACIÓ AMB LES ACTUACIONS DEL PROGRAMA TREBALL I FORMACIÓ. 
+
+# **3.- PRECS I PREGUNTES.** 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació e527811ce011404790eefdd6932a174c001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
+<!-- pàgina 3 -->
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació e527811ce011404790eefdd6932a174c001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
