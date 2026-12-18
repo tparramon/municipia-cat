@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08215",
+  "nom": "Sant Hipòlit de Voltregà",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.santhipolitdevoltrega.cat",
+  "slug_portal": "santhipolitdevoltrega"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 78,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2017-d1c717",
+   "titol": "Ajuntament de Sant Hipòlit de Voltregà, empleats públics",
+   "data": "2017-05-05",
+   "url": "https://cido.diba.cat/convenis_collectius/7008837",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/062017000156.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CV-2017-d1c717.md",
+   "pagines": 68,
+   "paraules": 40846,
+   "sha256": "03a0249df6405e9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 68,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-e6f292",
+   "titol": "Ajuntament de Sant Hipòlit de Voltregà, personal laboral",
+   "data": "2010-04-08",
+   "url": "https://cido.diba.cat/convenis_collectius/15599",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_04_20100408_BOPB_20100408_014_023.pdf",
+   "fitxer": "documents/CV-2010-e6f292.md",
+   "pagines": 10,
+   "paraules": 13822,
+   "sha256": "f04dea82ae997293",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
