@@ -17,12 +17,12 @@
  "revisat": "2026-12-18",
  "resum": {
   "total": 918,
-  "amb_text": 494,
+  "amb_text": 495,
   "sense_document": 423,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 4345,
+  "errors": 0,
+  "pagines": 4348,
   "ocr": 39
  },
  "documents": [
@@ -5974,10 +5974,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-29a5f5",
+   "id": "CP-2024-4a9729",
    "titol": "1 plaça de Cap del servei de mediació — Llista d'admesos i exclosos (TA 0)",
    "data": "2024-07-16",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RE&id=4403",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RD&id=4403",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -5993,10 +5993,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-4a9729",
+   "id": "CP-2024-29a5f5",
    "titol": "1 plaça de Cap del servei de mediació — Llista d'admesos i exclosos (TA 0)",
    "data": "2024-07-16",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RD&id=4403",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RE&id=4403",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -13118,10 +13118,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2020-807e2e",
+   "id": "CP-2020-4e4937",
    "titol": "3 places d'Agent de la Guàrdia Urbana — Llista d'admesos i exclosos (TA 0)",
    "data": "2020-10-09",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH14I2HM&id=2848",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH14I2HH&id=2848",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -13137,10 +13137,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2020-4e4937",
+   "id": "CP-2020-807e2e",
    "titol": "3 places d'Agent de la Guàrdia Urbana — Llista d'admesos i exclosos (TA 0)",
    "data": "2020-10-09",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH14I2HH&id=2848",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH14I2HM&id=2848",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -17169,19 +17169,19 @@
    "titol": "1 plaça d'Agent cívic — Oferta pública (DOGC 6842)",
    "data": "2015-03-31",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/PDF/6842/1415634.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/PDF/6842/1415634.pdf (https://portaldogc.gencat.cat/utilsEADOP/PDF/6842/1415634.pdf: HTTP Error 404: Not Found)",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/PDF/6842/1415634.pdf",
+   "fitxer": "documents/CP-2015-36afdf.md",
+   "pagines": 3,
+   "paraules": 578,
+   "sha256": "30295a9b27bc4f27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/6223121"
   },
   {
    "id": "CP-2015-3389cd",
