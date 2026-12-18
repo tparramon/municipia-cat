@@ -4,7 +4,7 @@
   "nom": "Lladorre",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "https://lladorre.ddl.net/",
+  "web": "https://lladorre.ddl.net",
   "slug_portal": "lladorre"
  },
  "font": {
@@ -18,10 +18,10 @@
  "resum": {
   "total": 45,
   "amb_text": 43,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 2,
   "pagines": 267,
   "ocr": 2
  },
@@ -512,8 +512,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "ajuntament-lladorre.tavascan.net: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -551,7 +551,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf (http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
+   "error": "No s'ha pogut llegir http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf (http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf: ajuntament-lladorre.tavascan.net: 6 fallades seguides; no es torna a prov",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

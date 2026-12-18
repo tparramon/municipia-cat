@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 516
+paraules: 523
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 BIBLIOBUS
 
@@ -89,6 +89,8 @@ Telèfon: 938227666
 
 Fax: 938827031
 
+a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Web: [http://escolavallcebre.blogspot.com.es/](http://escolavallcebre.blogspot.com.es/)
 
 L'escola pública de Vallcebre, Serrat Voltor, s'intengra dins la ZER Alt Berguedà, conjuntament amb les escoles de Gósol i Sant Julià de Cerdanyola. Aqiest sistema d'Escoles Rurals es basa en l'existència d'un professorat fixe per centre, i una sèrie de professors/es itinerants per les diferents escoles de la ZER per matèries específiques. Des de la ZER s'articulen diferents activitats conjuntes entre totes les escoles integrants de la xarxa. L'atenció personalitzada als alumnes i l'estreta relació entre l'escola, els i les alumnes, les seves famílies, l'AMPA i el municipi són alguns dels punts forts d'aquest sistema d'ensenyament.
@@ -108,3 +110,7 @@ PISTA POLIESPORTIVA
 Codi postal: 08699
 
 Municipi: Vallcebre
+
+Telèfon: 938227031
+
+Fax: 938227094

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l’Ajuntament de l'Espunyola no gestiona cap Registre de licitadors propi.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Expedient aprovació pressupost 2016_bases execució.pdf](https://seu-e.cat/documents/1967891/3809914/Expedient+aprovaci%C3%B3+pressupost+2016_bases+execuci%C3%B3.pdf/5e935ee6-8ac8-497e-8c70-c2434d579f12)
 

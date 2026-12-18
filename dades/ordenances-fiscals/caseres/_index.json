@@ -4,7 +4,8 @@
   "nom": "Caseres",
   "comarca": "Terra Alta",
   "provincia": "Tarragona",
-  "web": "http://www.caseres.altanet.org"
+  "web": "https://caseres.altanet.org",
+  "slug_portal": "caseres"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,130 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 127,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-36920c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 19 sobre taxes i 4 sobre preus públics (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09777&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09777&v=i",
+   "fitxer": "documents/OF-2024-36920c.md",
+   "pagines": 3,
+   "paraules": 1292,
+   "sha256": "6eee0fe9649fb097",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+  },
+  {
+   "id": "OF-2024-219b16",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 19 sobre taxes (BOPT 0)",
+   "data": "2024-12-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11845&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11845&v=i",
+   "fitxer": "documents/OF-2024-219b16.md",
+   "pagines": 77,
+   "paraules": 20090,
+   "sha256": "b9238fe9b0d537c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 77,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+  },
+  {
+   "id": "OF-2025-d67140",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 27/12/2024 (BOPT 0)",
+   "data": "2025-02-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00774&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00774&v=i",
+   "fitxer": "documents/OF-2025-d67140.md",
+   "pagines": 44,
+   "paraules": 18203,
+   "sha256": "67ae7a5ffca5d13a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 44,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+  },
+  {
+   "id": "OF-2026-54a68c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost de construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-09-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364584",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364584",
+   "fitxer": "documents/OF-2026-54a68c.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "d5244862dd2f8b57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22229929"
+  },
+  {
+   "id": "OF-2026-fee9ce",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost de construccions, instal·lacions i obres / Article 3 (BOPT 0)",
+   "data": "2026-11-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366493",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366493",
+   "fitxer": "documents/OF-2026-fee9ce.md",
+   "pagines": 1,
+   "paraules": 461,
+   "sha256": "e90dec47fcc45aa7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22229929"
+  },
+  {
+   "id": "OF-2026-89d9f6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Taxes per llicència urbanística i per ús privatiu de locals i espais públics municipals (BOPT 0)",
+   "data": "2026-12-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367168",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367168",
+   "fitxer": "documents/OF-2026-89d9f6.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "1a25a0bf2b50b11c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22605214"
+  }
+ ]
 }

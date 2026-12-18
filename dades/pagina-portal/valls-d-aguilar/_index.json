@@ -4,14 +4,14 @@
   "nom": "Valls d'Aguilar",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://vallsaguilar.ddl.net",
+  "web": "https://vallsaguilar.ddl.net",
   "slug_portal": "lesvallsdaguilar"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 185,
@@ -2249,6 +2249,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--063ef2.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--6e908c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+   "ine": "25906",
+   "titol": "Sentència TSJC 68-2014",
+   "url": "https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c",
+   "data": "2014",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1e7432",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2265,20 +2279,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1e7432.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--6e908c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
-   "ine": "25906",
-   "titol": "Sentència TSJC 68-2014",
-   "url": "https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c",
-   "data": "2014",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520",
@@ -2300,25 +2300,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25906",
-   "titol": "Projecte bàsic portada aigua Argestues.Descripció-pressupost",
-   "url": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.Descripci%C3%B3-pressupost/8f5d40ed-95b9-4be9-b632-6bdade7ced3a",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.Descripci%C3%B3-pressupost/8f5d40ed-95b9-4be9-b632-6bdade7ced3a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 6132,
-   "pagines": 20,
-   "extraccio": "ocr",
-   "sha256": "d6bdf2060a6cd4acacd80162c99215abd2565601726270eb1c0b751e760d253c",
-   "format": "pdf",
-   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--2e057b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2336,6 +2317,25 @@
    "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "25906",
+   "titol": "Projecte bàsic portada aigua Argestues.Descripció-pressupost",
+   "url": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.Descripci%C3%B3-pressupost/8f5d40ed-95b9-4be9-b632-6bdade7ced3a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.Descripci%C3%B3-pressupost/8f5d40ed-95b9-4be9-b632-6bdade7ced3a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 6132,
+   "pagines": 20,
+   "extraccio": "ocr",
+   "sha256": "d6bdf2060a6cd4acacd80162c99215abd2565601726270eb1c0b751e760d253c",
+   "format": "pdf",
+   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--e8e69e",
@@ -2471,25 +2471,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3a1045.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5c7072",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "ine": "25906",
-   "titol": "Castellot",
-   "url": "https://seu-e.cat/documents/2773898/0/Castellot/4953a1ea-c8c4-49b9-a91d-5a9d1eb7d96e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Castellot/4953a1ea-c8c4-49b9-a91d-5a9d1eb7d96e",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "paraules": 274,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "823e8f71ab50f6dd23b73c96bfc34e0cbe27066a326c229fcd6ac3ed6d58ff7a",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5c7072.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--4d65b6",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
@@ -2507,6 +2488,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--4d65b6.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5c7072",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "ine": "25906",
+   "titol": "Castellot",
+   "url": "https://seu-e.cat/documents/2773898/0/Castellot/4953a1ea-c8c4-49b9-a91d-5a9d1eb7d96e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Castellot/4953a1ea-c8c4-49b9-a91d-5a9d1eb7d96e",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "paraules": 274,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "823e8f71ab50f6dd23b73c96bfc34e0cbe27066a326c229fcd6ac3ed6d58ff7a",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5c7072.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--524aa2",
@@ -2661,25 +2661,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--1763cc.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--cef82f",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "ine": "25906",
-   "titol": "Església Junyent",
-   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Junyent/319ded7f-ef03-4aa2-9c2d-6560288bef5d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Junyent/319ded7f-ef03-4aa2-9c2d-6560288bef5d",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "paraules": 247,
-   "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "2f883048c237951dc9d13561344637fa58b03bf6389ad1f902d1bc61097f21a4",
-   "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--cef82f.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3ca7c4",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
@@ -2699,23 +2680,23 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3ca7c4.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--9b1190",
+   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--cef82f",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
    "ine": "25906",
-   "titol": "Església Miravall",
-   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Miravall/e6ea40b1-2a8a-4e85-9cbc-6546f39c1c17",
+   "titol": "Església Junyent",
+   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Junyent/319ded7f-ef03-4aa2-9c2d-6560288bef5d",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Miravall/e6ea40b1-2a8a-4e85-9cbc-6546f39c1c17",
+   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Junyent/319ded7f-ef03-4aa2-9c2d-6560288bef5d",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "paraules": 594,
-   "pagines": 3,
+   "paraules": 247,
+   "pagines": 2,
    "extraccio": "mixt",
-   "sha256": "e1ba2545f540f8e1caef28a468818abedf571658c194683ac094ebfca4a99aa2",
+   "sha256": "2f883048c237951dc9d13561344637fa58b03bf6389ad1f902d1bc61097f21a4",
    "format": "pdf",
-   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--9b1190.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--cef82f.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--b5793d",
@@ -2735,6 +2716,25 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--b5793d.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--9b1190",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "ine": "25906",
+   "titol": "Església Miravall",
+   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Miravall/e6ea40b1-2a8a-4e85-9cbc-6546f39c1c17",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Miravall/e6ea40b1-2a8a-4e85-9cbc-6546f39c1c17",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "paraules": 594,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "e1ba2545f540f8e1caef28a468818abedf571658c194683ac094ebfca4a99aa2",
+   "format": "pdf",
+   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--9b1190.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5b20af",
@@ -3136,5 +3136,5 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--792184.md"
   }
  ],
- "pendents": 2
+ "pendents": 1
 }

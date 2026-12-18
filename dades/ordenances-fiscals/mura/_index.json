@@ -4,7 +4,8 @@
   "nom": "Mura",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.mura.cat"
+  "web": "https://www.mura.cat",
+  "slug_portal": "mura"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 193,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-099249",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3691158",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691158",
+   "fitxer": "documents/OF-2024-099249.md",
+   "pagines": 2,
+   "paraules": 540,
+   "sha256": "64d772d79e192e6b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320261"
+  },
+  {
+   "id": "OF-2024-2d41ba",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3712912",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712912",
+   "fitxer": "documents/OF-2024-2d41ba.md",
+   "pagines": 94,
+   "paraules": 55854,
+   "sha256": "64c2471a06dd0aa0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (94 pàgines). S'ha transcrit el que fa referència a Mura (pàg. 1–94); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–94",
+   "pagines_text": 94,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320261"
+  },
+  {
+   "id": "OF-2025-8071c3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3846540",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846540",
+   "fitxer": "documents/OF-2025-8071c3.md",
+   "pagines": 2,
+   "paraules": 602,
+   "sha256": "c78e385444c7fb7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525804"
+  },
+  {
+   "id": "OF-2025-4820bb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878788",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878788",
+   "fitxer": "documents/OF-2025-4820bb.md",
+   "pagines": 90,
+   "paraules": 51626,
+   "sha256": "a4b624b57a3f77c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (90 pàgines). S'ha transcrit el que fa referència a Mura (pàg. 1–90); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–90",
+   "pagines_text": 90,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525804"
+  },
+  {
+   "id": "OF-2026-11009e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 20, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "data": "2026-03-12",
+   "url": "http://bop.diba.cat/anunci/3910083",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910083",
+   "fitxer": "documents/OF-2026-11009e.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "f97d4751c1b36038",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525804"
+  },
+  {
+   "id": "OF-2026-712599",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 20, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "data": "2026-05-15",
+   "url": "http://bop.diba.cat/anunci/3938868",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3938868",
+   "fitxer": "documents/OF-2026-712599.md",
+   "pagines": 4,
+   "paraules": 1628,
+   "sha256": "fe70f91cc2f5abad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525804"
+  }
+ ]
 }
