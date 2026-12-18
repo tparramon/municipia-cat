@@ -1,0 +1,52 @@
+---
+id: "RP-2020-d4cceb"
+tipus: "resultats-personal"
+municipi: "08112"
+titol: "1 plaça de Treballador familiar — Convocatòria (BOE 52)"
+data: "2020-02-29"
+font:
+  url: "https://www.boe.es/boe/dias/2020/02/29/pdfs/BOE-A-2020-2918.pdf"
+  pdf: "https://www.boe.es/boe/dias/2020/02/29/pdfs/BOE-A-2020-2918.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "e7b875e5b5d042db"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/9766545"
+---
+
+<!-- pàgina 1 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 52** 
+
+**Sábado 29 de febrero de 2020** 
+
+**Sec. II.B.   Pág. 21380** 
+
+
+## **II. AUTORIDADES Y PERSONAL** 
+
+## **B. Oposiciones y concursos** 
+
+# ADMINISTRACIÓN LOCAL 
+
+**2918** _Resolución de 14 de febrero de 2020, del Ayuntamiento de Manlleu (Barcelona), referente a la convocatoria para proveer una plaza._ 
+
+En el «Boletín Oficial de la Provincia de Barcelona», de 14 de febrero de 2020, y en el «Diario Oficial de la Generalitat de Catalunya», de 13 de febrero de 2020, se han publicado íntegramente las bases que han de regir la convocatoria para proveer: 
+
+Una plaza de Servicios Especiales, categoría Trabajador/a Familiar, grupo C2, de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre. 
+
+El plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado». 
+
+Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en el tablón de anuncios electrónico de la Corporación. 
+
+Manlleu, 14 de febrero de 2020.–El Alcalde, Àlex Garrido i Serra. 
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**https://www.boe.es** 
+
+**D. L.: M-1/1958 - ISSN: 0212-033X**
