@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17157"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-data: "2026-12-17"
+data: "2026-12-18"
 pagines: 1
 paraules: 4415
 extraccio: "html"

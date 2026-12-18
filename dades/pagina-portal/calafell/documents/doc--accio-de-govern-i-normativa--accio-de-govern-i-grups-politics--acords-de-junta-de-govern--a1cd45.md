@@ -1,0 +1,86 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a1cd45"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/11249960/091221/7d2b7448-77a7-468a-bcc2-548534cb716f"
+pdf: "https://www.seu-e.cat/documents/3017083/11249960/091221/7d2b7448-77a7-468a-bcc2-548534cb716f"
+pagines: 2
+paraules: 659
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET DE L'ALCALDIA DE LA JUNTA DE GOVERN LOCAL** 
+
+||**Sessió de caràcter ordinari**|
+|---|---|
+|1a. CONVOCATÒRIA:|9 de desembre de 2021<br>A les 09:15 hores|
+|2a. CONVOCATÒRIA:|9 de desembre de 2021<br>A les 10:15 hores|
+
+
+Em plau convidar-vos a la Sessió que se us notifica a la capçalera d'aquest document segons preveu l'article 8 del Reglament Orgànic Municipal. 
+
+En cas de no poder assistir-hi, li prego que manifesti mitjançant escrit, si s'escau, els motius que li ho impedeixen. 
+
+Els assumptes a tractar són els que figuren a l'ordre del dia que tot seguit reproduïm: 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+# **1.- APROVACIÓ ACTA ANTERIOR** 
+
+1.1. JGL2021/48 ordinari 29/11/2021 
+
+# **2.1. ÀREA TERRITORI, MOBILITAT I TRANSPORT – URBANISME** 
+
+2.1.1. EXPEDIENT 13926/2021. DECRET INICIANT EXPEDIENT D’ADQUISICIÓ DIRECTA SOLAR AVDA. STA. MARIA MONTSERRAT 168 DE SEGUR. 
+
+2.1.2. PROPOSTA D’APROVACIÓ DE LA LIQUIDACIÓ DEL CONTRACTE PROGRAMA DE SERVEI DE CONTROL DE L’ESTACIONAMENT AMB HORARI LIMITAT DE VEHICLES A LA VIA PÚBLICA DE L’EXERCICI 2020 
+
+# **2.2. ÀREA PROMOCIÓ DE LA CIUTAT – CULTURA** 
+
+2.2.1. PROPOSTA D’APROVACIÓ ACTUACIÓ DE L’ESCOLA DE MÚSICA CONTRAPUNT EL DIA 12 DE DESEMBRE DE 2021 A LES 12 HORES A LA PLAÇA DE CAL MANILA, ORGANITZADA PER L’AJUNTAMENT DE CALAFELL 
+
+# **2.3. ÀREA SERVEIS INTERNS - GESTIÓ TRIBUTÀRIA** 
+
+2.3.1. APROVACIÓ DEL CALENDARI FISCAL DE COBRAMENT EN VOLUNTÀRIA DELS TRIBUTS PER A L'EXERCICI 2022 
+
+# **2.4. ÀREA D'IGUALTAT I DRETS SOCIALS – JOVENTUT** 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació b85242ffe23d410aa147aa687825ee6e001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
+<!-- pàgina 2 -->
+
+2.4.1. PROPOSTA APROVACIÓ PRIMERA ADDENDA AL CONVENI DE COL•LABORACIÓ DE LA GENERALITAT DE CATALUNYA MITJANÇANT EL DEPARTAMENT D’EDUCACIÓ I L’AJUNTAMENT DE CALAFELL PER AL PLA EDUCATIU D’ENTORN CURS 2021-2022 
+
+2.4.2. PROPOSTA  D’APROVACIÓ LA  INCORPORACIÓ D’UNA BONIFICACIÓ DEL 33% A LES FAMÍLIES MONOPARENTALS QUE GAUDEIXIN DEL SERVEI DE LES LLARS D’INFANTS MUNICIPALS, A L’APARTAT DE DESCOMPTES DE L’ARTICLE  4.8.1 ESCOLES BRESSOL MUNICIPALS DE L’ORDENANÇA FISCAL 4.8 REGULADORA  DELS PREUS PÚBLICS PER SERVEIS DE CULTURA I ENSENYAMENT, AIXÍ COM ELIMINAR EN EL TÍTOL I EN L’APARTAT DESCOMPTES LA REFERÈNCIA AL CURS 2015-2016. 
+
+# **2.5. ÀREA D'IGUALTAT I DRETS SOCIALS – FORMACIÓ** 
+
+2.5.1. PROPOSTA APROVACIÓ DEL CONVENI ENTRE L’AJUNTAMENT DE CALAFELL I L’INSTITUT LA TALAIA PER L’ATORGAMENT D’UNA SUBVENCIÓ NOMINATIVA EXTRAORDINÀRIA PER A L’EXERCICI 2021 DE 3.000 EUROS. 
+
+# **2.6. ÀREA D'IGUALTAT I DRETS SOCIALS - ACCIÓ SOCIAL** 
+
+2.6.1. PROPOSTA DE RENÚNCIA DE LA SUBVENCIÓ CONCEDIDA PER LA DIPUTACIÓ DE TARRAGONA, PER IMPORT TOTAL DE 8.000 EUROS, PER AL DESENVOLUPAMENT DE POLÍTIQUES MUNICIPALS D’HABITATGE, CONVOCATÒRIA 2021, DESTINADA A LA REDACCIÓ, COORDINACIÓ I IMPLEMENTACIÓ DEL PLA LOCAL D’HABITATGE PÚBLIC A CALAFELL. 
+
+# **2.7. ÀREA PROMOCIÓ DE LA CIUTAT – COMERÇ** 
+
+2.7.1. DONAR COMPTE A LA JUNTA DE GOVERN LOCAL DE L’APROVACIÓ DEL DECRET DE L’ALCALDIA 2021/7478 DE DATA 26 DE NOVEMBRE DE 2021. 
+
+# **2.8. ÀREA SERVEIS INTERNS – CONTRACTACIÓ** 
+
+2.8.1. DONAR COMPTE DEL DECRET NÚM. 6816/2021, DE DATA 29 D’OCTUBRE DE 2021, DICTAT PEL TINENT D’ALCALDE DE SERVEIS INTERNS, REFERENT A LA SOL·LICITUD D’ABONAMENT DELS INTERESSOS DE DEMORA DEL FONS SOCIAL D’AJUT PER JUBILACIÓ, FORMULADA PELS SRS. ANA PLANDOLIT GENE, LLUIS MARCET SANCHEZ, CARME PALAU JUNCOSA I JOSE PARDO AGÜERA. 
+
+# **2.- PRECS I PREGUNTES** 
+
+
+L'Alcalde Ramon Ferré i Solé 
+
+Secretari Alexandre Pallarès Cervilla 
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació b85242ffe23d410aa147aa687825ee6e001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-17"
+data: "2026-12-18"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1017
@@ -17,8 +17,8 @@ motor: "6"
 | --- | --- | --- | --- |
 | 2026-07-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/f0e4e110-8d95-47ae-9eb2-974af16b0e6a/ACTA%20PLE%20ORDINARI%205-2026.pdf) | f0e4e110-8d95-47ae-9eb2-974af16b0e6a |
 | 2026-06-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/d50aa4e3-8fbb-4670-b9c7-29715195f17d/acta%20ple%204.pdf) | d50aa4e3-8fbb-4670-b9c7-29715195f17d |
-| 2026-03-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/1f3950ab-b3fe-4d39-acde-32afbbcd8e5d/ACTA%20PLE%20EXTRAORDINARI%2016.03.2026.pdf) | 1f3950ab-b3fe-4d39-acde-32afbbcd8e5d |
 | 2026-03-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/19c6ade8-c4df-45cd-849e-6e625698e76b/acta%20ple%20extraordinaria.pdf) | 19c6ade8-c4df-45cd-849e-6e625698e76b |
+| 2026-03-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/1f3950ab-b3fe-4d39-acde-32afbbcd8e5d/ACTA%20PLE%20EXTRAORDINARI%2016.03.2026.pdf) | 1f3950ab-b3fe-4d39-acde-32afbbcd8e5d |
 | 2026-01-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/92af0e41-7ae7-4657-8a7b-7751b031480a/ACTA%20PLE%20ORDINARI%2021.01.2026.pdf) | 92af0e41-7ae7-4657-8a7b-7751b031480a |
 | 2026-01-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2026/806997c3-109f-4989-a8ec-1d63dd78a580/ACTA%20PLE.pdf) | 806997c3-109f-4989-a8ec-1d63dd78a580 |
 | 2025-11-18T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1715760009/2025/27d38ece-49a4-46d8-8173-4ff61ce0013c/ACTA%20SESSIO%20PLE%2018%20NOV.pdf) | 27d38ece-49a4-46d8-8173-4ff61ce0013c |

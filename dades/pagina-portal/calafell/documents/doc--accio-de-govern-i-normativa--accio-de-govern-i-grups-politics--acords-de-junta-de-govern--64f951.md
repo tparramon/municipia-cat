@@ -1,0 +1,95 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--64f951"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/15292249/170423.pdf/082fc26b-1937-4dcd-b3aa-99f9d3effda3"
+pdf: "https://www.seu-e.cat/documents/3017083/15292249/170423.pdf/082fc26b-1937-4dcd-b3aa-99f9d3effda3"
+pagines: 2
+paraules: 665
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET DE L'ALCALDIA DE LA JUNTA DE GOVERN LOCAL** 
+
+# **Sessió de caràcter ordinari** 
+
+|1a. CONVOCATÒRIA:|17 d'abril de 2023|A les 09:15 hores|
+|---|---|---|
+|2a. CONVOCATÒRIA:|17 d'abril de 2023|A les 10:15 hores|
+
+
+Em plau convidar-vos a la Sessió que se us notifica a la capçalera d'aquest document segons preveu l'article 8 del Reglament Orgànic Municipal. 
+
+En cas de no poder assistir-hi, li prego que manifesti mitjançant escrit, si s'escau, els motius que li ho impedeixen. 
+
+Els assumptes a tractar són els que figuren a l'ordre del dia que tot seguit reproduïm: 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+# **1.- APROVACIÓ ACTA ANTERIOR** 
+
+1.1. JGL2023/15 ordinari 11/04/2023 
+
+# **2.1. ÀREA SERVEIS INTERNS - GESTIÓ TRIBUTÀRIA** 
+
+2.1.1. APROVACIÓ DEL PADRÓ DE L’IMPOST SOBRE BÉNS IMMOBLES DE NATURALESA URBANA DE L’EXERCICI 2023 
+
+2.1.2. APROVACIÓ DEL PADRÓ DE L’IMPOST SOBRE BÉNS IMMOBLES DE CARACTERÍSTIQUES ESPECIALS DE L’EXERCICI 2023 
+
+# **2.2. ÀREA SERVEIS INTERNS - ADMINISTRACIÓ OBERTA** 
+
+2.2.1. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS PER DANYS MATERIALS (RP 20/20) 
+
+2.2.2. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS PERSONALS (RP 8/22) 
+
+# **2.3. ÀREA TERRITORI, MOBILITAT I TRANSPORT - URBANISME** 
+
+2.3.1. PROPOSTA D’APROVACIÓ DE LA DOTACIÓ ECONÒMICA I CONTINUITAT DE LA TRAMITACIÓ DEL CONTRACTE DE L’ESTUDI DE MOBILITAT URBANA SOSTENIBLE DEL MUNICIPI DE CALAFELL 
+
+2.3.2. PROPOSTA DE MODIFICACIÓ DEL CONTRACTE D’OBRES DEL PROJECTE DE MILLORA DE L’ACCESSIBILITAT A LA CIUTADELLA IBÉRICA DE CALAFELL. 
+
+
+|Per a descarregar una còpia d|'aquest document consulti la següent pàgina web|
+|---|---|
+|Codi Segur de Validació|5d38bcd572d14c80aa1625c18e8b8b08001|
+|Url de validació|http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp|
+|Metadades|Classificador:Resolució  -|
+
+<!-- pàgina 2 -->
+
+2.3.3. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT PER A  LA CONCESSIÓ DE PRÒRROGA EN CONTRACTE D’OBRES DEL PROJECTE D’URBANITZACIÓ DE LA ZONA COMPRESA ENTRE LA CARRETERA DE BARCELONA, CARRER BAIXADOR, CARRER DE BARCELONA, CARRER PISUERGA I PLAÇA LOLA BORONAT (FASE1) 
+
+# **2.4. ÀREA D'IGUALTAT I DRETS SOCIALS - ACCIÓ SOCIAL** 
+
+2.4.1. PROPOSTA D’ACCEPTACIÓ DE LA REVOCACIÓ DEL FINANÇAMENT CONCEDIT A L’AJUNTAMENT DE CALAFELL, MITJANÇANT LA QUARTA ADDENDA EXTRAORDINÀRIA COVID-19, MESURA 45.12 – SERVEIS D’ATENCIÓ DOMICILIÀRIA (SAD) I MESURA 45.14 REFORÇ DELS SERVEIS BÀSICS D’ATENCIÓ SOCIAL (SBAS), DEL CONTRACTE PROGRAMA DE L’EXERCICI 2021, I PROCEDIR AL REINTEGRAMENT PARCIAL DELS IMPORTS QUE ASCENDEIXEN A 310,45 EUROS I 8.531,90 EUROS RESPECTIVAMENT, A FAVOR DE LA GENERALITAT DE CATALUNYA, DEPARTAMENT DE DRETS SOCIALS. 
+
+# **2.5. ÀREA PROMOCIÓ DE LA CIUTAT - PROMOCIÓ ECONÒMICA I OCUPACIÓ** 
+
+2.5.1. PROPOSTA DE L’APROVACIÓ DE LA CELEBRACIÓ I LES MESURES DE SEGURETAT DEL CALAFELL FAMILY WEEKEND, ELS DIES 29, 30 D’ABRIL I 1 DE MAIG DE 2023, A DIFERENTS INDRETS DEL MUNICIPI DE CALAFELL. 
+
+# **2.6. ÀREA PROMOCIÓ DE LA CIUTAT - COMERÇ** 
+
+2.6.1. PROPOSTA DE RESOLUCIÓ EN RELACIÓ A LA CELEBRACIÓ DE LES JORNADES DE DINAMITZACIÓ DEL SECTOR DE LA RESTAURACIÓ  DEL FÒRUM CALAFELL AL CARRER MONTSERRAT 
+
+# **2.7. ÀREA PROMOCIÓ DE LA CIUTAT - TURISME** 
+
+2.7.1. PROPOSTA D’APROVACIÓ DE LA REVOCACIÓ DE SUBVENCIONS A CARROSSES PARTICIPANTS A LES RUES DEL CARNAVAL XURIGUÉ DE CALAFELL 2022. 
+
+# **2.8. ÀREA ECOLOGIA URBANA I SEGURETAT - PROTECCIÓ CIVIL** 
+
+2.8.1. PROPOSTA DE NOMENAMENT DE VOLUNTARIS I VOLUNTÀRIES DE PROTECCIÓ CIVIL DE CALAFELL 
+
+2.8.2. RENUNCIA DE LA SUBVENCIÓ DEL DEPARTAMENT D’INTERIOR DE LA GENERALITAT EN MATÈRIA D’EQUIPAMENT DESTINAT A L’HABILITACIÓ DE CENTRES D’ACOLLIDA DE PERSONES AFECTADES EN EMERGÈNCIES 
+
+# **3.- PRECS I PREGUNTES** 
+
+L’Alcalde El Secretari Ramon Ferré i Solé Alexandre Pallarès Cervilla 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 5d38bcd572d14c80aa1625c18e8b8b08001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
