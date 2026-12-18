@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ulla/govern-obert-i-transparencia/informacio-inst
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 480
+paraules: 511
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,7 @@ o) Mantenir la deguda reserva respecte dels fets o informacions coneguts per ra�
 2. Les administracions i els organismes compresos en l’àmbit d’aplicació d’aquesta llei han d’incloure, en els plecs de clàusules contractuals i en les bases de convocatòria de subvencions o ajuts, els principis ètics i les regles de conducta als quals han d’adequar l’activitat els contractistes i les persones beneficiàries, i han de determinar els efectes d’un eventual incompliment d’aquests principis.
 
 3. El Govern, els ens locals i els altres organismes i institucions públiques inclosos en l’article 3.1 han d’elaborar un codi de conducta de llurs alts càrrecs que concreti i desenvolupi els principis d’actuació a què fa referència l’apartat 1, n’estableixi altres d’addicionals, si escau, i determini les conseqüències d’incomplir-los, sens perjudici del règim sancionador establert per aquesta llei."
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta dels alts càrrecs | 2023-03-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11276497) |  |

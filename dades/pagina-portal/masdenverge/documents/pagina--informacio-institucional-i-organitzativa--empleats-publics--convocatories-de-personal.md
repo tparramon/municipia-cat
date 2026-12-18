@@ -8,7 +8,7 @@ titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
 data: "2025-12-23"
 pagines: 1
-paraules: 734
+paraules: 934
 extraccio: "html"
 motor: "6"
 ---
@@ -20,3 +20,16 @@ motor: "6"
 | CONTRACTACIÓ DE JOVE EN PRÀCTIQUES | 1 | 01-10-2019 | 25-10-2019 | LLAR INFANTS |  |  | MESTRE/A D'EDUCACIÓ INFANTIL |  | Demandants d'ocupació no ocupats/des (DONO) al Servei d'Ocupació de Catalunya. |  |  | 28-10-2019 | AJUNTAMENT |  | Programa de Joves en Pràctiques. Els requisits obligatoris que cal complir són: - Joves menors de 29 anys beneficiaris del programa de la Garantia Juvenil a Catalunya. - Demandants d'ocupació no ocupats/des (DONO) al Servei d'Ocupació de Catalunya. - No haver participat en el programa per als anys 2017 i 2018. - Disposar del títol de Mestre/a en l'especialitat Educació Infantil. |
 | BORSA TREBALL NETEJA -PISCINA 2019 |  | 29-05-2019 |  | BORSA TREBALL NETEJA -PISCINA | [BORSA TREBALL NETEJA](https://seu-e.cat/documents/28355/8384348/BORSA+TREBALL+NETEJA/9a90dd88-2bd1-4544-9059-6808988ae939) | VALORACIO DE MERITS I ENTREVISTA | PERSONAL LABORAL TEMPORAL |  |  |  |  |  |  |  | ANUNCI Es fa públic que l’Ajuntament de Masdenverge per acord del Ple de la corporació de data 30 d’Abril de 2019 es va aprovar les bases per a la constitució d’una borsa de treball de personal laboral temporal, en la categoria de peó de neteja d'edificis i instal·lacions de l’Ajuntament de Masdenverge, mitjançant sistema de sistema selectiu concurs de valoració de mèrits i entrevista. L’endemà de la seva publicació al BOPT s’obrirà el termini per a la presentació de sol·licituds per participar en aquest procés selectiu. Les esmentades bases es publicaran íntegrament al taulell d’anuncis i al web de la l’Ajuntament de Masdenverge, així com la resta de publicacions en relació a aquest procés de selecció. |
 | BORSA TREBALL SOCORRISTE MONITOR/A PISCINA 2019 |  | 29-05-2019 |  | 001_2019 | [2019 BASES SOCORRISTA I MONITOR](https://seu-e.cat/documents/28355/8384348/2019+BASES+SOCORRISTA+I+MONITOR/c0035a34-a35a-4245-97d4-1c869e468510) | VALORACIO MERITS I ENTREVISTA | LABORAL TEMPORAL |  |  |  |  |  |  |  | Es fa públic que l’Ajuntament de Masdenverge per acord del Ple de la corporació de data 30 d’Abril de 2019 es va aprovar les bases per a la constitució d’una borsa de treball de socorristes i monitors/res de piscina, mitjançant sistema de sistema selectiu concurs de valoració de mèrits i entrevista. L’endemà de la seva publicació al BOPT s’obrirà el termini per a la presentació de sol·licituds per participar en aquest procés selectiu. Les esmentades bases es publicaran íntegrament al taulell d’anuncis i al web de la l’Ajuntament de Masdenverge, així com la resta de publicacions en relació a aquest procés de selecció. |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places de Tècnic de la llar d'infants | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20689868) | 2025-12-23T00:00:00 | 2025-12-04T00:00:00 |
+| 1 plaça d'Educador de llar d'infants | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13221463) | 2024-11-20T00:00:00 | 2023-02-13T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13221530) | 2024-11-20T00:00:00 | 2023-02-13T00:00:00 |
+| 1 plaça de Peó | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13221533) | 2024-11-20T00:00:00 | 2023-02-13T00:00:00 |
+| 2 places d'Operari de neteja | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13221539) | 2024-11-20T00:00:00 | 2023-02-13T00:00:00 |
+| 1 plaça de Peó | 2024-10-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13221536) | 2024-10-04T00:00:00 | 2023-02-13T00:00:00 |
+| Borsa de treball de places de Peó per a la brigada municipal | 2024-07-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17536743) | 2024-07-04T00:00:00 | 2024-06-06T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2020-03-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9950425) | 2020-03-19T00:00:00 | 2020-04-20T00:00:00 |
+| Borsa de treball de places de Peó de neteja d'edificis i instal·lacions | 2019-06-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8894844) | 2019-06-04T00:00:00 | 2019-06-19T00:00:00 |
+| Borsa de treball de places de Socorrista i monitor de la piscina municipal | 2019-05-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8889699) | 2019-05-31T00:00:00 | 2019-06-14T00:00:00 |

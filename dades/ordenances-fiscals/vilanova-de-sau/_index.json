@@ -1,0 +1,151 @@
+{
+ "municipi": {
+  "ine": "08303",
+  "nom": "Vilanova de Sau",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.vilanovadesau.cat/",
+  "slug_portal": "vilanovadesau"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilanovadesau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-9d34a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-16",
+   "url": "http://bop.diba.cat/anunci/3685451",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-09058b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm 8, taxa per la prestació del servei de gestió de residus municipals i OF núm. 9 de la prestació de serveis en la piscina municipal de Vilanova de Sau (BOPB 0)",
+   "data": "2024-12-09",
+   "url": "http://bop.diba.cat/anunci/3707029",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-c3ac78",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-09",
+   "url": "http://bop.diba.cat/anunci/3829284",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-a89887",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-25",
+   "url": "http://bop.diba.cat/anunci/3864229",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-a9aab0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 8, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2026-10-22",
+   "url": "http://bop.diba.cat/anunci/4005272",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2026-871ab6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4005666",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

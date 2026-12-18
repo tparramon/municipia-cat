@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08101",
+  "nom": "Hospitalet de Llobregat",
+  "comarca": "Barcelonès",
+  "provincia": "Barcelona",
+  "web": "http://www.l-h.cat",
+  "slug_portal": "hospitaletdellobregat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/hospitaletdellobregat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "ET-2001-5981f4",
+   "titol": "Estatuts de l'Agència de Desenvolupament Urbà",
+   "data": "2001-08-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/08/20010831/BOPB_20010831_031_033.pdf&670173e9528f1742a5ec2718bc4f741cbd0a639db00d10fcd544bad85f638ec1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_08_20010831_BOPB_20010831_031_033.pdf",
+   "fitxer": "documents/ET-2001-5981f4.md",
+   "pagines": 3,
+   "paraules": 3172,
+   "sha256": "7a0ce5302e2b40c8",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/4171"
+  },
+  {
+   "id": "ET-2001-c0c066",
+   "titol": "Estatuts de l'Agència de Desenvolupament Urbà — Aprovació inicial de modificació (BOPB 147)",
+   "data": "2001-06-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/06/20010620/BOPB_20010620_040_041.pdf&eb0920f1ebc92cc152c5e086f0e7c7e1e475624e17511ff8dda76ca5b2901da8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_06_20010620_BOPB_20010620_040_041.pdf",
+   "fitxer": "documents/ET-2001-c0c066.md",
+   "pagines": 2,
+   "paraules": 2748,
+   "sha256": "cde51738027a4efc",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/4171"
+  }
+ ]
+}

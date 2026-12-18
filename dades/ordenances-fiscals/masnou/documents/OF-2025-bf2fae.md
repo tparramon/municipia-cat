@@ -1,0 +1,37 @@
+---
+id: "OF-2025-bf2fae"
+tipus: "ordenances-fiscals"
+municipi: "08118"
+titol: "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics (BOPB 0)"
+data: "2025-10-20"
+font:
+  url: "http://bop.diba.cat/anunci/3836695"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3836695"
+  fitxa: "https://cido.diba.cat/normativa_local/20458133"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "80d8c4f11a56e90d"
+  extraccio: "text-natiu"
+---
+
+<!-- pàgina 1 -->
+
+**EDICTE.-** Aprovació inicial de la modificació de les ordenances fiscals reguladores de preus públics per al proper exercici 2026, expedient X2025020057 
+
+Aprovat inicialment per la Junta de Govern Local d’aquest Ajuntament del Masnou, en sessió pública celebrada el 16 d’octubre de 2025, l’expedient de modificació de les ordenances fiscals reguladores de preus públics per al proper exercici 2026, expedient X2025020057, se sotmet a informació pública pel termini de 30 dies hàbils, a fi que s’hi puguin presentar al·legacions i reclamacions, mitjançant la inserció dels anuncis corresponents al Butlletí Oficial de la Província de Barcelona, a un dels mitjans de comunicació escrita diària, a la publicació “El Masnou Viu” i al tauler d’edictes electrònic de l’Ajuntament, de conformitat amb l'establert en els articles 15 a 19 (Ambdós inclosos) del Reial decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei Reguladora de les Hisendes Locals, a l’objecte que tots els que es considerin interessats per l’aprovació de l’esmentat expedient puguin formular, per escrit, les al·legacions u observacions que estimin oportunes, acompanyades dels documents que les justifiquin. 
+
+El termini d’informació pública començarà a comptar a partir de l’endemà del dia de la publicació de l’anunci al BOPB. 
+
+En el supòsit que no es produeixin reclamacions de cap mena l’esmentat acord d’aprovació provisional es considerarà aprovat definitivament a tots els efectes sense necessitat de cap tràmit ulterior. 
+
+L’expedient es podrà consultar a la Regidoria d’Hisenda de l’Ajuntament del Masnou, situada al carrer Barcelona, número 5,  08320 El Masnou (Barcelona), de dilluns a divendres de 9:00 a 14:00 hores. 
+
+El Masnou, a la data de la signatura electrònica 
+
+[Firma01-01] 
+
+**L'alcalde JAUME OLIVERAS MARISTANY 17/10/2025** 
+
+Núm. expedient: **X2025020057** Codi de verificació electrònic: **116fc0dc-0869-4a85-ad2c-9c0a46db4c51**

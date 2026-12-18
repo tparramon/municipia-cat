@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08096",
+  "nom": "Granollers",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.granollers.cat",
+  "slug_portal": "granollers"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-7469f4",
+   "titol": "Ajuntament de Granollers, personal laboral",
+   "data": "2025-11-07",
+   "url": "https://cido.diba.cat/convenis_collectius/802",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2025-462e8b",
+   "titol": "Ajuntament de Granollers, personal funcionari",
+   "data": "2025-11-07",
+   "url": "https://cido.diba.cat/convenis_collectius/9915",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2004-853eff",
+   "titol": "Patronat Municipal d'Escola Municipal de Treball de Granollers",
+   "data": "2004-01-29",
+   "url": "https://cido.diba.cat/convenis_collectius/9700",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_01_20040129_DOGC_20040129_042_046.pdf",
+   "fitxer": "documents/CV-2004-853eff.md",
+   "pagines": 5,
+   "paraules": 6444,
+   "sha256": "bdbbba1b6953325a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1996-8a9bd9",
+   "titol": "Patronat Municipal d'Escoles Bressol de Granollers",
+   "data": "1996-08-26",
+   "url": "https://cido.diba.cat/convenis_collectius/1523",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1523 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

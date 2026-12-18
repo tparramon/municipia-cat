@@ -1,0 +1,30 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6aca09"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08008"
+titol: "Pressupost i plantilla per a l'any 2025 — Informació pública del compte general (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3993829"
+data: "2026-10-01"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3993829"
+fitxa: "https://cido.diba.cat/normativa_local/18664965"
+pagines: 1
+paraules: 124
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Confeccionat el Compte General del Pressupost corresponent a l'exercici 2025, i informat favorablement per la Comissió Especial de Comptes, se sotmet a exposició pública per un termini de quinze, segons estableix l'article 212.3 del RDL 2/2004 pel qual s'aprova el Text refós de la Llei de les hisendes locals amb l'objecte de què es puguin formular observacions i reclamacions. En el supòsit de no formular-se'n el Compte General es portarà a consideració del Ple per a la seva aprovació. 
+
+Argençola a 24 de setembre de 2026. 
+
+L’Alcalde Francesc Ferrer Alegre 
+
+> Plaça de Lluís Maria Xirinacs  s/n     08717-Argençola    Telf i fax 938092000    E-mail argensola@diba.cat 1 
+
+www.argencola.cat
+

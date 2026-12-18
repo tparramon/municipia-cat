@@ -1,0 +1,22 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "43102"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2026-12-15"
+font_ens: "https://municat.gencat.cat"
+pagines: 1
+paraules: 405
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Major, 3 | Paüls | 977-492283 | 977-492385 | P4310400I | Baix Ebre | 8100940003 | Tarragona | 8004330008 | N | 2025 | 558 | 2 | 4.372 |  | Municipis | 43593 | Dilluns a divendres de 9 a 14h. | N | BB | 378 | H | Paüls | aj.pauls@pauls.cat | aj.pauls@pauls.cat | [enllaç](http://www.pauls.oasi.org) | Tortosa | Tortosa | paulencs | Paüls | Terres de l'Ebre | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4310210007) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=281082.7088&lat=4533395.1137) | [enllaç](https://goo.gl/maps/oLtD7sa6KrM8xUWK7) |  | Benvolgut Alcalde President | 2013-01-10 | Ajuntament de Paüls | Ajuntament de Paüls | L01431021 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.pauls.oasi.org) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4310210007) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4310210007) | [enllaç](https://www.seu-e.cat/mygov/4310210007) | [enllaç](https://www.seu-e.cat/web/pauls) | [enllaç](https://tauler.seu.cat/inici.do?idens=4310210007) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/29178171) | Amb seguretat i publicació d'evidències | [enllaç](http://www.pauls.altanet.org/) |  |  | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | NO | SÍ | SÍ | NO | NO | NO |  | [enllaç](https://actio.dipta.cat/catalegserveis/id/4310210007) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4310210007) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4310210007) |

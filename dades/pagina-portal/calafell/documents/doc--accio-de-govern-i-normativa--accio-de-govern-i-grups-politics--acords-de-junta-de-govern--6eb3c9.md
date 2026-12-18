@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6eb3c9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/11249960/130921/60d97b81-a04d-4dc7-9c3f-adf1724fea80"
+pdf: "https://www.seu-e.cat/documents/3017083/11249960/130921/60d97b81-a04d-4dc7-9c3f-adf1724fea80"
+pagines: 1
+paraules: 217
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u><mark>ORDRE DEL DIA</mark></u>** 
+
+# **<mark>1.-  APROVACIO ACTA</mark>** 
+
+<mark>1.1. JGL2021/36 ordinari 06/09/2021</mark> 
+
+# **<mark>2.1. ÀREA TERRITORI, MOBILITAT I TRANSPORT - URBANISME</mark>** 
+
+2.1.1. APROVACIÓ DE LA CERTIFICACIÓ D’OBRES NÚM. 5 PER LA MILLORA DE L’ACCESSIBILITAT DE L’EDIFICI DE L’AJUNTAMENT DE LA PL. CATALUNYA, 1. LOT 1 
+
+# **<mark>2.2. ÀREA TERRITORI, MOBILITAT I TRANSPORT - MOBILITAT I TRANSPORT</mark>** 
+
+2.2.1. ADJUDICACIÓ DEL CONTRACTE DEL SERVEI DE TRANSPORT ESCOLAR DE CALAFELL PER PROCEDIMENT OBERT HARMONITZAT. 
+
+# **<mark>2.3. ÀREA D'IGUALTAT I DRETS SOCIALS - FORMACIÓ</mark>** 
+
+2.3.1. PROPOSTA APROVACIÓ DEL CONVENI ENTRE L’AJUNTAMENT DE CALAFELL I  L’ESCOLA VILAMAR PER L’ATORGAMENT D’UNA SUBVENCIÓ NOMINATIVA PER A L’EXERCICI 2021 DE 1.150 EUROS. 
+
+2.3.2. PROPOSTA APROVACIÓDEL CONVENI ENTRE L’AJUNTAMENT DE CALAFELL I L’AMPA ESCOLA LA GINESTA PER A L’ATORGAMENT D’UNA SUBVENCIÓ NOMINATIVA PER A L’EXERCICI 2021 DE 1.200 EUROS. 
+
+**<mark>2.4. ÀREA PROMOCIÓ DE LA CIUTAT - TURISME</mark>** 
+
+2.4.1. PROPOSTA DE SOL.LICITAR SUBVENCIÓ AL PATRONAT DE TURISME DE LA DIPUTACIÓ DE TARRAGONA PER A PROGRAMES CONCRETS I ACTIVITATS DE PROMOCIÓ TURÍSTICA PER A L'ANY 2021. 
+
+# **<mark>3.- PRECS I PREGUNTES</mark>**
+
