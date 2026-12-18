@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 69
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'organitgrama polític de l'Ajuntament d'Ogassa és el següent:
 

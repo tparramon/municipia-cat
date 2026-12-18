@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santllorencdelamuga/govern-obert-i-transparencia/
 data: "2022-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 731
+paraules: 728
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Acta Junta Govern 1-10-2015](https://seu-e.cat/documents/1644511/0/Acta+Junta+Govern+1-10-2015/49529940-7756-4071-b00d-70076dcd1b30)
 
@@ -240,5 +240,3 @@ motor: "3"
 - [Descarrega Acta Junta de Govern 14-02-2022](https://seu-e.cat/documents/1644511/0/Acta+Junta+de+Govern+14-02-2022/1531b6c9-5bcb-4895-9384-27a735dd8792)
 
 - [Descarrega Acta Junta de Govern 10-03-2022](https://seu-e.cat/documents/1644511/0/Acta+Junta+de+Govern+10-03-2022/11d4b2c0-65c7-48da-8846-7f52315f2a79)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santllorencdelamuga/indicadors-de-transparencia)

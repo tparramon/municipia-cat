@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santllorencdelamuga/govern-obert-i-transparencia/
 data: "2021-07-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 881
+paraules: 878
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Decret 1 2016](https://seu-e.cat/documents/1644511/0/Decret+1+2016/271a99bc-5e71-481a-b550-c5f239568737)
 
@@ -382,5 +382,3 @@ motor: "3"
 - [Descarrega Decret 45-2019](https://seu-e.cat/documents/1644511/0/Decret+45-2019/41afbdd2-a405-489d-845b-6a0e18faff87)
 
 - [Descarrega Decret 46-2019](https://seu-e.cat/documents/1644511/0/Decret+46-2019/49092cb7-92cc-4fec-8bcc-50cf801681d2)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santllorencdelamuga/indicadors-de-transparencia)
