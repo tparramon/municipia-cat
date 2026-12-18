@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08083",
+  "nom": "Folgueroles",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.folgueroles.cat",
+  "slug_portal": "folgueroles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/folgueroles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2010-fb8586",
+   "titol": "Ajuntament de Folgueroles, personal laboral",
+   "data": "2010-05-07",
+   "url": "https://cido.diba.cat/convenis_collectius/15772",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_05_20100507_BOPB_20100507_038_048.pdf",
+   "fitxer": "documents/CV-2010-fb8586.md",
+   "pagines": 11,
+   "paraules": 14422,
+   "sha256": "b1fa30ddc2b266cc",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

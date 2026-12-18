@@ -4,7 +4,7 @@
   "nom": "Omellons",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://www.omellons.cat",
+  "web": "https://www.omellons.cat",
   "slug_portal": "elsomellons"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "amb_text": 10,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 11,
+  "pagines": 12,
   "ocr": 0
  },
  "documents": [
@@ -164,19 +164,19 @@
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Regidories (BOPT 0)",
    "data": "2019-07-15",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190715&anyp=2019&num=06170&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190715&anyp=2019&num=06170&v=i",
+   "fitxer": "documents/CT-2019-88c512.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "46f5fa89ac1f3dbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9042810"
   },
   {
    "id": "CT-2015-def103",

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 126
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les consultes més freqüents per part de ciutadans o entitats, són les següens:
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 247
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Calendari de conservació és l'eina de gestió documental que estableix les regles i temps que es conserven els documents en funció del seu valor.
 

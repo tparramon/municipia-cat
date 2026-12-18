@@ -1,0 +1,151 @@
+{
+ "municipi": {
+  "ine": "08215",
+  "nom": "Sant Hipòlit de Voltregà",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.santhipolitdevoltrega.cat",
+  "slug_portal": "santhipolitdevoltrega"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 19,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-7a7592",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-22",
+   "url": "http://bop.diba.cat/anunci/3685317",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685317",
+   "fitxer": "documents/OF-2024-7a7592.md",
+   "pagines": 2,
+   "paraules": 497,
+   "sha256": "7b18a4da176e63c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18287220"
+  },
+  {
+   "id": "OF-2024-6de870",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-13",
+   "url": "http://bop.diba.cat/anunci/3706793",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3706793",
+   "fitxer": "documents/OF-2024-6de870.md",
+   "pagines": 114,
+   "paraules": 2224,
+   "sha256": "98f35010cfabc610",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (114 pàgines). S'ha transcrit el que fa referència a Sant Hipòlit de Voltregà (pàg. 90–93, 101–102, 113–114); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "90–93, 101–102, 113–114",
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18287220"
+  },
+  {
+   "id": "OF-2025-0cb03d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-28",
+   "url": "http://bop.diba.cat/anunci/3838672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838672",
+   "fitxer": "documents/OF-2025-0cb03d.md",
+   "pagines": 2,
+   "paraules": 473,
+   "sha256": "a87fde921e9f81ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508182"
+  },
+  {
+   "id": "OF-2025-18ae57",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3873009",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3873009",
+   "fitxer": "documents/OF-2025-18ae57.md",
+   "pagines": 114,
+   "paraules": 1434,
+   "sha256": "8d3c55d19d712f2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (114 pàgines). S'ha transcrit el que fa referència a Sant Hipòlit de Voltregà (pàg. 105–106, 113–114); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "105–106, 113–114",
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508182"
+  },
+  {
+   "id": "OF-2026-7a12c4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4002886",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4002886",
+   "fitxer": "documents/OF-2026-7a12c4.md",
+   "pagines": 1,
+   "paraules": 405,
+   "sha256": "bf5a677c7679cee2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22374243"
+  },
+  {
+   "id": "OF-2026-5a59d6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-16",
+   "url": "http://bop.diba.cat/anunci/4026215",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026215",
+   "fitxer": "documents/OF-2026-5a59d6.md",
+   "pagines": 99,
+   "paraules": 671,
+   "sha256": "930371ca96f2f53a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (99 pàgines). S'ha transcrit el que fa referència a Sant Hipòlit de Voltregà (pàg. 98–99); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "98–99",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22374243"
+  }
+ ]
+}

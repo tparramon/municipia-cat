@@ -4,7 +4,7 @@
   "nom": "Bassella",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://bassella.ddl.net",
+  "web": "https://www.bassella.cat",
   "slug_portal": "bassella"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/bassella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 16,
   "amb_text": 9,
@@ -266,7 +266,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12345820 (https://bassella.ddl.net/actualitat/noticies/sobre-el-periode-de-presentacio-de-sol-licituds-de-subvencions-per-a-infants-i-joves-del-municipi/model-subvencio-formacio-estudis-postobligatoris.pdf/@@do: <urlopen error [SSL: CERTIFICATE_",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12345820 (https://bassella.ddl.net/actualitat/noticies/sobre-el-periode-de-presentacio-de-sol-licituds-de-subvencions-per-a-infants-i-joves-del-municipi/model-subvencio-formacio-estudis-postobligatoris.pdf/@@do: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -285,7 +285,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12109088 (https://bassella.ddl.net/actualitat/noticies/sobre-el-periode-de-presentacio-de-sol-licituds-de-subvencions-per-a-infants-i-joves-del-municipi/model-subvencio-activitats-extraescolars.pdf/@@download: <urlopen error [SSL: CERTIFICATE_VE",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12109088 (https://bassella.ddl.net/actualitat/noticies/sobre-el-periode-de-presentacio-de-sol-licituds-de-subvencions-per-a-infants-i-joves-del-municipi/model-subvencio-activitats-extraescolars.pdf/@@download: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

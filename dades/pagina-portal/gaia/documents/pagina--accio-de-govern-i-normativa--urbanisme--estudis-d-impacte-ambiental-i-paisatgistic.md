@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/accio-de-govern
 data: "2026-05-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 181
+paraules: 314
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+ESTUDIS D'IMPACTE I INTEGRACIÓ PAISATGÍSTICA
+
 Els estudis d'impacte i integració paisatgística (EIIP) són documents tècnics destinats a considerar les conseqüències que tenen sobre el paisatge alguns projectes i actuacions -en els casos previstos per la normativa vigent-, i a exposar els criteris adoptats per a la seva integració.
 
 Marc legal:
@@ -35,4 +37,16 @@ Marc legal:
 
 -[ ](https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme)[Normativa urbanística](https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme)
 
+L'avaluació ambiental inclou:
+
 Avaluació ambiental estratègica de plans i programes
+
+L'avaluació ambiental de plans i programes té com a objecte garantir la integració dels valors i dels criteris ambientals en la preparació, l'aprovació i el seguiment dels plans i els programes que poden tenir efectes significatius en el medi ambient.
+
+En fase de planejament urbanístic garanteix que els efectes mediambientals d'aquests instruments es considerin i s'integrin adequadament durant el seu procés de redacció i d'adopció.
+
+Avaluació d'impacte ambiental de projectes
+
+L'avaluació d'impacte ambiental de projectes és el conjunt d'estudis i anàlisis tècnics que permeten valorar els efectes que l'execució d'un determinat projecte pot causar sobre el medi ambient. En el cas de les infraestructures, aquests efectes acostumen a afectar extenses parts d'un territori amb usos diferents.
+
+Més informació: [Medi Ambient i Sostenibilitat (Generalitat de Catalunya)](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/avaluacio_ambiental/)

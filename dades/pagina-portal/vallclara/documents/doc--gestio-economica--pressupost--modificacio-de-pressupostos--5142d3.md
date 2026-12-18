@@ -1,0 +1,40 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5142d3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43158"
+titol: "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPT 146)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170728&anyp=2017&num=06315&v=i"
+data: "2017-07-28"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170728&anyp=2017&num=06315&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/6236608"
+pagines: 1
+paraules: 131
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Divendres, 28 de juliol de 2017 - Número 146 
+
+# **Administració Local** 
+
+# **2017-06315** 
+
+# **Ajuntament de Vallclara** 
+
+EDICTE D’EXPOSICIÓ PÚBLICA COMPTE GENERAL 2016 
+
+S’ha rebut el compte general de l’Ajuntament de Vallclara corresponent a l’exercici 2016, integrat pel de la corporació, juntament amb tots els seus justifi cants i el dictamen emès per la Comissió Especial de Comptes, que resten exposats al públic a la Secretaria de l’Ajuntament per un termini de quinze dies hàbils. Durant aquest termini i vuit dies més, les persones interessades hi poden formular les objeccions i observacions que considerin oportunes. 
+
+Vallclara, 18 de juliol de 2017 L’alcalde, Rosendo Roig Nadal 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+

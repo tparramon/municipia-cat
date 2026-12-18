@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08275"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-15"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 428
+paraules: 683
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 # El municipi
 
@@ -40,3 +40,7 @@ Una característica destacada és la inversió tèrmica, que produeix una import
 Les precipitacions mitjanes anuals oscil·len entre els 700 i els 1.000 mm. A l’hivern es produeix el mínim règim pluviomètric (100-150 mm), i a la primavera i la tardor es registra el major règim de precipitacions (200-250 mm).
 
 Accés als registres meteorològics a través de [meteosona](https://www.meteosona.com/estacio/Tavernoles/).
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça de l'Església, 1 | Tavèrnoles | 93-8887308 | 93-8887308 | P0827500J | Osona | 8102490004 | Barcelona | 8000840003 | N | 2025 | 354 | 2 | 1.902 |  | Municipis | 08519 |  | N | OS | 537 | H | Tavèrnoles | tavernoles@tavernoles.cat | tavernoles@tavernoles.cat | [enllaç](https://www.tavernoles.cat) | Vic | Vic |  | Tavèrnoles | Catalunya Central | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0827500000) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=444181.3832&lat=4644682.6453) | [enllaç](https://goo.gl/maps/UDPrpoWhdSevy25x6) |  | Benvolgut Alcalde President | 2023-07-24 | Ajuntament de Tavèrnoles | Ajuntament de Tavèrnoles | L01082750 |

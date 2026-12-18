@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1192
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L’article 86.1 i 2 de l’Estatut d’autonomia de Catalunya, en relació al municipi i a l’autonomia municipal disposa:
 

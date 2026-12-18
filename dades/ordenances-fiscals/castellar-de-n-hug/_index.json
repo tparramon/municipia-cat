@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08052",
+  "nom": "Castellar de n'Hug",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.ajcastellardenhug.cat",
+  "slug_portal": "castellardenhug"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castellardenhug/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2027
+  ],
+  "pagines": 68,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2024,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-52de81",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-11-06",
+   "url": "http://bop.diba.cat/anunci/3549774",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3549774",
+   "fitxer": "documents/OF-2023-52de81.md",
+   "pagines": 1,
+   "paraules": 388,
+   "sha256": "ee9bc17c1c16573c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16314905"
+  },
+  {
+   "id": "OF-2023-c719a4",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-12-22",
+   "url": "http://bop.diba.cat/anunci/3567976",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3567976",
+   "fitxer": "documents/OF-2023-c719a4.md",
+   "pagines": 66,
+   "paraules": 44658,
+   "sha256": "9bd3a88e26665609",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 66,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16314905"
+  },
+  {
+   "id": "OF-2026-7da7ad",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-26",
+   "url": "http://bop.diba.cat/anunci/4003941",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003941",
+   "fitxer": "documents/OF-2026-7da7ad.md",
+   "pagines": 1,
+   "paraules": 387,
+   "sha256": "6a7f10d998105845",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22382771"
+  }
+ ]
+}

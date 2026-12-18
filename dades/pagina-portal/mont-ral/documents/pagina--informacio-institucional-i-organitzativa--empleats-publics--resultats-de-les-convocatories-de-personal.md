@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "43091"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 958
+paraules: 1145
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ACTA DE CONSTITUCIÓ DEL TRIBUNAL I REALITZACIÓ DEL PROCÉS SELECTIU PER A LA CONSTITUCIÓ D’UNA BOSA DE TREBALL DE FUNCIONARI INTERI, D’ADMINISTRATIU/IVA, PER CONCURS OPOSICIÓ DE L’AJUNTAMENT DE MONT-RAL.
 
@@ -45,33 +45,18 @@ DNI NOM
 
 ...810*A Conde Juncosa, Maria Rosa
 
-...024*Z Medina Carmona, Francesca
-
-...695*D De la Peña Manjon , Juan Antonio
+...024*Z Medina Carmona, Francesca ...695*D De la Peña Manjon , Juan Antonio
 
 Tot seguit, es lliuren les proves als aspirants i s’informa del desenvolupament del procés selectiu i del contingut de la prova. Cap dels aspirants formula observacions sobre la prova.
 
 A les 11.05 finalitza la prova de coneixements teòrics. El Tribunal es reuneix de nou i procedeix a corregir la prova. El resultat de la prova és el següent:
 
-Aspirants
-
-Puntuació
-
-Ribé Canyellas, Meritxell
-
-6,5
-
-Conde Juncosa, Maria Rosa
-
-5,0
-
-Medina Carmona, Francesca
-
-NO APTE
-
-De la Peña Manjón, Juan Antonio
-
-NO APTE
+| Aspirants | Puntuació |
+| --- | --- |
+| Ribé Canyellas, Meritxell | 6,5 |
+| Conde Juncosa, Maria Rosa | 5,0 |
+| Medina Carmona, Francesca | NO APTE |
+| De la Peña Manjón, Juan Antonio | NO APTE |
 
 D’acord amb les bases que regeixen la convocatòria queden eliminats del procés selectiu els aspirants que no han obtingut la qualificació mínima de 5 punts.
 
@@ -85,31 +70,17 @@ Tot seguit, es lliura la prova als aspirants i s’informa del contingut. Se’l
 
 A les 13.15h finalitza la prova de coneixements pràctics. El Tribunal es reuneix de nou i procedeix a valorar-la, essent el resultat el següent:
 
-Aspirants
-
-Puntuació
-
-Ribé Canyellas, Meritxell
-
-5,32
-
-Conde Juncosa, Maria Rosa
-
-6,78
+| Aspirants | Puntuació |
+| --- | --- |
+| Ribé Canyellas, Meritxell | 5,32 |
+| Conde Juncosa, Maria Rosa | 6,78 |
 
 L’òrgan tècnic de selecció acorda aprovar i fer públiques les qualificacions finals corresponents a la fase d’oposició.
 
-Aspirants
-
-Puntuació total fase d’oposició
-
-Ribé Canyellas, Meritxell
-
-11,82
-
-Conde Juncosa, Maria Rosa
-
-11,78
+| Aspirants | Puntuació total fase d’oposició |
+| --- | --- |
+| Ribé Canyellas, Meritxell | 11,82 |
+| Conde Juncosa, Maria Rosa | 11,78 |
 
 ### FASE DE CONCURS
 
@@ -119,31 +90,10 @@ Pel que fa a l’entrevista, es valoren 3 competències: la gestió de conflicte
 
 El resultat total, de la fase de concurs, és el següent:
 
-Aspirants
-
-Entrevista
-
-Experiència laboral
-
-Formació
-
-Titulació superior
-
-TOTAL
-
-Conde Juncosa, Maria Rosa
-
-1,75
-
-1,75
-
-Ribé Canyellas, Meritxell
-
-2,25
-
-0,40
-
-2,65
+| Aspirants | Entrevista | Experiència laboral | Formació | Titulació superior | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| Conde Juncosa, Maria Rosa | 1,75 | 0 | 0 | 0 | 1,75 |
+| Ribé Canyellas, Meritxell | 2,25 | 0 | 0,40 | 0 | 2,65 |
 
 Atesa la puntuació global obtinguda pels aspirants en el procés selectiu, el Tribunal acorda:
 
@@ -151,17 +101,10 @@ Atesa la puntuació global obtinguda pels aspirants en el procés selectiu, el T
 
 2n) Proposar la constitució de la borsa de treball, de conformitat amb les bases de les reguladores del procés selectiu, formada pels d’aspirants aprovats segons el següent ordre de puntuació:
 
-Aspirants
-
-Puntuació
-
-Ribé Canyellas, Meritxell
-
-14,47
-
-Conde Juncosa, Maria Rosa
-
-13,53
+| Aspirants | Puntuació |
+| --- | --- |
+| Ribé Canyellas, Meritxell | 14,47 |
+| Conde Juncosa, Maria Rosa | 13,53 |
 
 3r) Exposar al públic la relació de candidats que han superat el procés selectiu
 
@@ -173,24 +116,18 @@ Si es vol impugnar la present resolució, que no posa fi a la via administrativa
 
 #
 
-| Aspirants | Puntuació |
-| Ribé Canyellas, Meritxell | 6,5 |
-| Conde Juncosa, Maria Rosa | 5,0 |
-| Medina Carmona, Francesca | NO APTE |
-| De la Peña Manjón, Juan Antonio | NO APTE |
-
-| Aspirants | Puntuació |
-| Ribé Canyellas, Meritxell | 5,32 |
-| Conde Juncosa, Maria Rosa | 6,78 |
-
-| Aspirants | Puntuació total fase d’oposició |
-| Ribé Canyellas, Meritxell | 11,82 |
-| Conde Juncosa, Maria Rosa | 11,78 |
-
-| Aspirants | Entrevista | Experiència laboral | Formació | Titulació superior | TOTAL |
-| Conde Juncosa, Maria Rosa | 1,75 | 0 | 0 | 0 | 1,75 |
-| Ribé Canyellas, Meritxell | 2,25 | 0 | 0,40 | 0 | 2,65 |
-
-| Aspirants | Puntuació |
-| Ribé Canyellas, Meritxell | 14,47 |
-| Conde Juncosa, Maria Rosa | 13,53 |
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| 1 plaça d'Agutzil - Operari de serveis varis | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16533267) | 2026-12-14T00:00:00 | 2026-11-17T00:00:00 |
+| 1 plaça d'Administratiu | 2026-11-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16533263) | 2026-11-30T00:00:00 | 2026-10-07T00:00:00 |
+| 1 plaça d'Agutzil | 2023-12-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13427477) | 2023-12-12T00:00:00 | 2023-07-24T00:00:00 |
+| Borsa de treball de places d'Administratiu | 2023-08-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15708590) | 2023-08-10T00:00:00 | 2023-07-19T00:00:00 |
+| 1 plaça de Secretari interventor de l'agrupació de Mont-ral - Capafonts | 2023-01-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14030199) | 2023-01-23T00:00:00 | 2022-11-04T00:00:00 |
+| Borsa de treball de places d'Agutzil | 2022-10-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13927527) | 2022-10-11T00:00:00 | 2022-10-04T00:00:00 |
+| Borsa de treball de places d'Agent Cívic | 2022-06-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13239186) | 2022-06-14T00:00:00 | 2022-05-17T00:00:00 |
+| Borsa de treball de places d'Administratiu | 2021-09-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12005722) | 2021-09-28T00:00:00 | 2021-08-11T00:00:00 |
+| Borsa de treball de places d'Agent cívic | 2021-08-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11965931) | 2021-08-17T00:00:00 | 2021-07-08T00:00:00 |
+| 1 plaça de Secretari Interventor de l'agrupació de Mont-ral - Capafonts | 2021-02-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11223596) | 2021-02-11T00:00:00 |  |
+| Borsa de treball de places d'Agutzil | 2019-11-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9215377) | 2019-11-08T00:00:00 | 2019-10-17T00:00:00 |
+| Borsa de treball de places d'Agutzil | 2019-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9155676) | 2019-09-20T00:00:00 | 2019-09-18T00:00:00 |
+| 1 plaça d'Administratiu | 2019-06-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8582020) | 2019-06-03T00:00:00 | 2019-05-02T00:00:00 |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 700
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El pressupost municipal és el document que recull en xifres, de forma conjunta i sistemàtica, les obligacions (despeses) que, com a màxim, es poden reconèixer i les previsions de drets (ingressos) que es liquidaran durant l’exercici (any natural). L'estructura bàsica és la següent: es divideix en ingressos (d'on surten els diners?) i en despeses (en què es gasten?).
 

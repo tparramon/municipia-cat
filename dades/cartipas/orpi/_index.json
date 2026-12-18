@@ -4,7 +4,8 @@
   "nom": "Orpí",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://orpi.cat"
+  "web": "https://www.orpi.cat",
+  "slug_portal": "orpi"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,25 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 3,
-  "amb_text": 3,
+  "total": 5,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 3,
+  "pagines": 5,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2026-e81ea3",
+   "id": "CT-2026-964a73",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2026-09-03",
-   "url": "https://cido.diba.cat/normativa_local/22146757",
+   "url": "http://bop.diba.cat/anunci/3987196",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3987196",
-   "fitxer": "documents/CT-2026-e81ea3.md",
+   "fitxer": "documents/CT-2026-964a73.md",
    "pagines": 1,
    "paraules": 271,
    "sha256": "c9250f099cdfa3c2",
@@ -40,15 +42,16 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22146757"
   },
   {
-   "id": "CT-2019-4f2d12",
+   "id": "CT-2019-2dcdbf",
    "titol": "Cartipàs municipal per al mandat 2019-2023",
    "data": "2019-06-28",
-   "url": "https://cido.diba.cat/normativa_local/8994589",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019011784.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
-   "fitxer": "documents/CT-2019-4f2d12.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019011784.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019011784.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2019-2dcdbf.md",
    "pagines": 1,
    "paraules": 148,
    "sha256": "acad0f4c136a3a11",
@@ -58,15 +61,54 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8994589"
   },
   {
-   "id": "CT-2015-42ffb4",
+   "id": "CT-2015-177b35",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPB 0)",
+   "data": "2015-08-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020053.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020053.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2015-177b35.md",
+   "pagines": 1,
+   "paraules": 324,
+   "sha256": "8f7482961a9c294c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6146992"
+  },
+  {
+   "id": "CT-2015-a0867e",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Regidories (BOPB 0)",
+   "data": "2015-08-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020054.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020054.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2015-a0867e.md",
+   "pagines": 1,
+   "paraules": 595,
+   "sha256": "c04aa7bc9b775bed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6146992"
+  },
+  {
+   "id": "CT-2015-34d2b8",
    "titol": "Cartipàs municipal per al mandat 2015-2019",
    "data": "2015-08-07",
-   "url": "https://cido.diba.cat/normativa_local/6146992",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020058.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
-   "fitxer": "documents/CT-2015-42ffb4.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020058.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015020058.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2015-34d2b8.md",
    "pagines": 1,
    "paraules": 444,
    "sha256": "b829cecc377ec33a",
@@ -76,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6146992"
   }
  ]
 }

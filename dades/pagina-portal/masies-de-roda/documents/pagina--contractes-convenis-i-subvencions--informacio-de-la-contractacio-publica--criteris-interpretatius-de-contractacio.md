@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta les resolucions i informes a la web de la Generalitat de Catalunya, [en aquest enllaç](http://economia.gencat.cat/ca/70_ambits_actuacio/contractacio_publica/junta_consultiva_de_contractacio_administrativa/informes_recomanacions_instruccions_acords_i_altra_documentacio/).
 

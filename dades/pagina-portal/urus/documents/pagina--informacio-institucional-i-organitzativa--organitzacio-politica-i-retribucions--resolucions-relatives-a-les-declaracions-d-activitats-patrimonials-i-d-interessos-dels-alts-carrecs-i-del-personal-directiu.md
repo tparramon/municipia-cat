@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Declaració d'interessos, d'activitats i béns del càrrecs electes de l'Ajuntament d'Urús
 

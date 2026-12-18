@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 130
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Doneu la vostra opinió. Feu suggeriments. Participeu!!
 
@@ -23,7 +23,7 @@ Ho podeu fer de les següents maneres:
 
 -Via Internet. 3 opcions:
 
-Podeu enviar-nos un correu electrònic a [[email protected],](https://seu-e.cat/cdn-cgi/l/email-protection#523f33213b37212012363b30337c313326)
+Podeu enviar-nos un correu electrònic a [[email protected],](https://seu-e.cat/cdn-cgi/l/email-protection#6d000c1e04081e1f2d09040f0c430e0c19)
 
 utilitzar la [plataforma de tràmits del nostre web (ETRAM)](https://www.lesmasiesderoda.cat/public/Serveis_i_tr%C3%A0mits/Tr%C3%A0mits_en_l%C3%ADnia/)
 

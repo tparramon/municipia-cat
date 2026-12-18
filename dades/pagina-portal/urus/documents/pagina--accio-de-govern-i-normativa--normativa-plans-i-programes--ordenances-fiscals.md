@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17206"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 263
+paraules: 309
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Ordenances fiscals en vigor 2025
 
@@ -44,3 +44,8 @@ Ordenances fiscals en vigor 2025
 - [Descarrega OF. 14 TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL](https://seu-e.cat/documents/1761372/13057437/OF.+14%09TAXA+PER+APROFITAMENT+ESPECIAL+DEL+DOMINI+P%C3%9ABLIC+LOCAL%2C+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS+D%E2%80%99INTER%C3%88S+GENERAL/5b364a49-8dc5-436c-aab5-8b0545170fe9)
 
 - [Descarrega OF. 15 ORDENANÇA FISCAL REGULADORA DE LA TAXA PER L OCUPACIÓ DE TERRENYS D ÚS PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES,TANQUES, PUNTALS, BASTIDES, GRUES I ALTRES INSTAL LACIONS ANÀLOGUES](https://seu-e.cat/documents/1761372/13057437/OF.+15%09ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+PER+L+OCUPACI%C3%93+DE+TERRENYS+D+%C3%9AS+P%C3%9ABLIC+AMB+MERCADERIES%2C+MATERIALS+DE+CONSTRUCCI%C3%93%2C+RUNES%2CTANQUES%2C+PUNTALS%2C+BASTIDES%2C+GRUES+I++ALTRES+INSTAL+LACIONS+AN%C3%80LOGUES/ee77eda0-d34c-459d-b614-54630391f89c)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2025 | 2024-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18384123) | True |
+| Ordenances fiscals per a l'any 2024 | 2023-12-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16229597) | True |

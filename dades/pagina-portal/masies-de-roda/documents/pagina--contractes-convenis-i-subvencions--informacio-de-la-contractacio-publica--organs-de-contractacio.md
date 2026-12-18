@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 -Per a contractacions d'import inferior al 10% dels recursos ordinaris, l'organ de contractació és [l'alcalde](http://www.lesmasiesderoda.cat/public/Ajuntament/La_Corporaci%C3%B3_Municipal/).
 

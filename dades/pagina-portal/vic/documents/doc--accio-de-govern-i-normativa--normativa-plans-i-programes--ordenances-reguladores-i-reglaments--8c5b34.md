@@ -1,0 +1,54 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c5b34"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08298"
+titol: "Reglament del servei d'abastament d'aigua potable — Aprovació inicial de modificació (DOGC 9731)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1052764&type=01&language=ca_ES"
+data: "2026-08-17"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1052764&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/73607"
+pagines: 1
+paraules: 230
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9731 - 17.8.2026 
+
+CVE-DOGC-A-26222048-2026 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE VIC** 
+
+### **Anunci sobre aprovació del Reglament del servei d'abastament d'aigua potable (exp. 10432/2026)** 
+
+El Ple municipal, en la sessió del dia 27 de juliol de 2026, ha aprovat inicialment el Reglament del servei d'abastament d'aigua potable, la qual cosa es posa en coneixement del públic en general, fent notar que el termini d'informació pública i d'audiència, per tal que es pugui formular les al·legacions que es considerin pertinents, és de TRENTA DIES a comptar a partir de l'endemà de la data de la darrera publicació d'aquest anunci al Butlletí Oficial de la Província de Barcelona i al Diari Oficial de la Generalitat de Catalunya. Si passat aquest termini no es presenta cap al·legació, el reglament quedarà definitivament aprovat. 
+
+Durant aquest període l'expedient es troba disponible, per a la seva consulta, a la seu electrònica municipal de l'Ajuntament de Vic, a l'espai “tauler d'anuncis”, accedint a través de l'enllaç: Seu Electrònica Ajuntament de Vic - Inici 
+
+Codi de verificació: 9EGXGZFYM5DDC299PMDR97G6S 
+
+Vic, 10 d'agost de 2026 
+
+Joan Costa Rosell 
+
+Secretari, p. d. Vicesecretari 
+
+(26.222.048) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

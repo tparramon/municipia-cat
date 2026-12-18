@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Viver i Serrateix no ha atorgat subvencions i ajuts públics superiors a 10.000€ i, per tant, no es publiquen les retribucions que perceben les persones que formen part dels òrgans de direcció o administració de les persones jurídiques beneficiàries.

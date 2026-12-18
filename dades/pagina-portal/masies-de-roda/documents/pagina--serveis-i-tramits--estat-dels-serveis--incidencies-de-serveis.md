@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En cas d'incidències en serveis de gestió municipal, consulteu les notícies a la nostra web, des d'on n'informarem puntualment. [Feu clic aquí per accedir-hi](http://www.lesmasiesderoda.cat/public/Actualitat/Not%C3%ADcies/).
 

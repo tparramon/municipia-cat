@@ -1,0 +1,62 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e9d65"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43151"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació inicial (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190111&anyp=2019&num=00038&v=i"
+data: "2019-01-11"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190111&anyp=2019&num=00038&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/8403311"
+pagines: 1
+paraules: 284
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT
+DE
+
+LA TORRE DE FONTAUBELLA
+
+(Priorat)
+
+AJUNTAMENT DE LA TORRE DE FONTAUBELLA
+EDICTE
+
+En la secretaria intervenció d'aquesta entitat local i de conformitat amb el que
+disposen els articles 112 de la Llei 7/1985, de 2 d'abril, i 169.1 del Reial Decret
+Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei reguladora de
+les hisendes locals, es troba exposat al públic, per poder-hi fer reclamacions, el
+Pressupost general per a l'exercici 2019, aprovat inicialment pel Ple de l'Ajuntament,
+en la sessió del dia 22 de desembre de 2018.
+
+Les persones legítimament interessades, segons el que disposa l'article 170.1 del Reial
+Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text Refós de la Llei
+reguladora de les hisendes locals esmentat, i pels motius enumerats en el número 2 de
+l'article 151, podran presentar reclamacions amb subjecció als tràmits seguents:
+
+a) Termini d'exposició i admissió de reclamacions: Quinze dies hàbils a partir del
+seguent des de la data de publicació d'aquest anunci en el Butlletí Oficial de la
+província de Tarragona.
+
+b) Oficina de presentació: Registre General
+c) Òrgan davant el qual es reclama: Ple de l'Ajuntament.
+En el supòsit que no es presenti cap reclamació, el pressupost es considerarà
+
+definitivament aprovat.
+
+La Torre de Fontaubella, 24 de desembre de 2018.
+
+CPISR-1 C Signat digitalment
+
+Jaume Rofes per CPISR-1 C Jaume
+Rofes Anglès
+
+ILSRSRS res Anglès
+Alcalde
+
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 11-01-2019/ CVE 2019-00038 J.— Pàg. 1-1 1 https://dipta.cat/ebop/ A DiputacióTarragona
+

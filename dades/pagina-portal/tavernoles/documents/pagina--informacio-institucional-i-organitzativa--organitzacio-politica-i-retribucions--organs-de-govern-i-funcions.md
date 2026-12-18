@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 71
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Ple de l'Ajuntament està format per l'alcalde i tots els regidors i regidores escollits segons la normativa electoral.
 

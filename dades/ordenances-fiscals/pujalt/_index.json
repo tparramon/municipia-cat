@@ -4,7 +4,8 @@
   "nom": "Pujalt",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://pujalt.cat"
+  "web": "https://www.pujalt.cat",
+  "slug_portal": "pujalt"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 105,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-0a1656",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-18",
+   "url": "http://bop.diba.cat/anunci/3698495",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3698495",
+   "fitxer": "documents/OF-2024-0a1656.md",
+   "pagines": 1,
+   "paraules": 445,
+   "sha256": "f681c0121cfbf0af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427225"
+  },
+  {
+   "id": "OF-2024-7c474f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716813",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716813",
+   "fitxer": "documents/OF-2024-7c474f.md",
+   "pagines": 46,
+   "paraules": 26960,
+   "sha256": "877266278c7e3409",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Pujalt (pàg. 1–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–46",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427225"
+  },
+  {
+   "id": "OF-2025-43c075",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-21",
+   "url": "http://bop.diba.cat/anunci/3837896",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3837896",
+   "fitxer": "documents/OF-2025-43c075.md",
+   "pagines": 2,
+   "paraules": 596,
+   "sha256": "05b57c69bdb67a89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467132"
+  },
+  {
+   "id": "OF-2025-32c3d4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-15",
+   "url": "http://bop.diba.cat/anunci/3873515",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3873515",
+   "fitxer": "documents/OF-2025-32c3d4.md",
+   "pagines": 39,
+   "paraules": 26199,
+   "sha256": "4ec5b4899c5f0545",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Pujalt (pàg. 1–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–39",
+   "pagines_text": 39,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467132"
+  },
+  {
+   "id": "OF-2026-2293a7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per llicències urbanístiques o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2026-05-13",
+   "url": "http://bop.diba.cat/anunci/3940005",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3940005",
+   "fitxer": "documents/OF-2026-2293a7.md",
+   "pagines": 7,
+   "paraules": 3213,
+   "sha256": "6f41b4f6688e069c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467132"
+  },
+  {
+   "id": "OF-2026-51e68f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per llicències urbanístiques o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2026-07-13",
+   "url": "http://bop.diba.cat/anunci/3969028",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3969028",
+   "fitxer": "documents/OF-2026-51e68f.md",
+   "pagines": 8,
+   "paraules": 3211,
+   "sha256": "cd4afbe246d966b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467132"
+  },
+  {
+   "id": "OF-2026-e6ddd0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-12",
+   "url": "http://bop.diba.cat/anunci/4015128",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015128",
+   "fitxer": "documents/OF-2026-e6ddd0.md",
+   "pagines": 2,
+   "paraules": 663,
+   "sha256": "9336363f9a0352e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22482177"
+  }
+ ]
 }

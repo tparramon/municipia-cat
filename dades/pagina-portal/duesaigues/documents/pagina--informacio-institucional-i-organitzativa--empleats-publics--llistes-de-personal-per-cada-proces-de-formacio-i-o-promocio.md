@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informaci
 data: "2024-10-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 46
+paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Creació borsa i llistat definitiu
 
@@ -20,5 +20,5 @@ Creació borsa i llistat definitiu
 - [Descarrega Anunci llistat def](https://seu-e.cat/documents/4832351/10615644/Anunci+llistat+def/06e31cea-3725-43a3-88d1-8d6409182e44)
 
 | Convocatòria | Descripció | Llista de personal | Prioritat |
-|---|---|---|---|
-| Llistat provisional aspirants Monitor/a menjador | llistat provisional monitor/a menjador | Llista de personal [Llista de personal](https://seu-e.cat/documents/4832351/10808605/llistat+provisional/d8a4cb03-9eb0-4ec2-a636-3846a7f6d04d) |  |
+| --- | --- | --- | --- |
+| Llistat provisional aspirants Monitor/a menjador | llistat provisional monitor/a menjador | [Llista de personal](https://seu-e.cat/documents/4832351/10808605/llistat+provisional/d8a4cb03-9eb0-4ec2-a636-3846a7f6d04d) |  |

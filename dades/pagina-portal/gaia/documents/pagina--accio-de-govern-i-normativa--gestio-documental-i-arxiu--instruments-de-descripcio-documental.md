@@ -9,10 +9,18 @@ url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/accio-de-govern
 data: "2026-05-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 31
+paraules: 100
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Per poder identificar i localitzar documentació pública tenim al nostre abast tot un seguit d'instruments de gestió documental.
+
+El servei d'arxiu municipal posa a la vostra disposició els següents instruments de descripció:
+
+- El Quadre de classificació documental, que estructura de forma jeràrquica i ordenada tota la documentació municipal.
+
+- L’Inventari del fons documental municipal que, a partir del quadre de classificació, concreta la documentació de què disposa l'administració
+
 Per trobar les dades de l'inventari, feu clic a l'enllaç [Instruments de descripció documental](https://dadesobertes.diba.cat/datasets/inventaris-documentals-dels-arxius-municipals).
 
 Una vegada a la pàgina de la Diputació de Barcelona nomès haureu de buscar Ajuntament de Gaià.

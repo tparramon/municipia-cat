@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu accedir al [planejament urbanístic municipal (POUM) ](https://www.lesmasiesderoda.cat/ajuntament/urbanisme/)des de la pàgina web municipal, seguint aquest enllaç.
 

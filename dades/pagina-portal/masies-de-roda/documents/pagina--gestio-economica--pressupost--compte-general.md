@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 103
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [COMPTES GENERALS TRAMITATS.](http://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=081167000&l=ca_ES)
 

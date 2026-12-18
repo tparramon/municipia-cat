@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 917
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A continuació es poden consultar el Plans i els Programes anuals i pluriennals que estableixen les directrius estratègiques de les polítiques públiques de l’Ajuntament de Centelles:
 

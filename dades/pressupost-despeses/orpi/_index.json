@@ -4,7 +4,8 @@
   "nom": "Orpí",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://orpi.cat"
+  "web": "https://www.orpi.cat",
+  "slug_portal": "orpi"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost/despeses-per-programa",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 223,
   "columnes": 9

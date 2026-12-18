@@ -1,0 +1,66 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--56ab82"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08285"
+titol: "Resum4T"
+url: "https://torello.cat/wp-content/uploads/2026/09/Resum4T.pdf"
+data: "2026-09-29"
+pdf: "https://torello.cat/wp-content/uploads/2026/09/Resum4T.pdf"
+pagines: 1
+paraules: 679
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció28/09/2026_ 
+
+_12:52:50PM_ 
+
+**Ajuntament de Torelló** 
+
+_1_ 
+
+PRESSUPOST D´INGRESSOS 
+
+2025 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES.|6.560.515,42||6.560.515,42|6.564.530,97|6.322.521,77|28.161,54|6.294.360,23|270.170,74|4.015,55|
+|2|IMPOSTOS INDIRECTES.|581.093,41||581.093,41|383.063,31|329.876,25|9.449,46|320.426,79|62.636,52|-198.030,10|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS.|3.279.095,77|446.282,51|3.725.378,28|3.846.558,76|3.119.129,50|4.737,14|3.114.392,36|732.166,40|121.180,48|
+|4|TRANSFERÈNCIA CORRENTS.|6.289.107,54|528.316,54|6.817.424,08|6.710.450,37|6.707.663,57|3.372,20|6.704.291,37|6.159,00|-106.973,71|
+|5|INGRESSOS PATRIMONIALS.|339.942,14||339.942,14|288.742,43|247.376,70|219,00|247.157,70|41.584,73|-51.199,71|
+|6|ALIENACIÓ D´INVERSIONS REALS.||||21.900,00|21.900,00||21.900,00||21.900,00|
+|7|TRANSFERÈNCIES DE CAPITAL.|18.709,18|995.916,61|1.014.625,79|853.084,47|863.573,13|10.488,66|853.084,47||-161.541,32|
+|8|ACTIUS FINANCERS.||8.039.239,71|8.039.239,71||||||-8.039.239,71|
+|9|PASSIUS FINANCERS.|8.232.975,16|-1.435.817,44|6.797.157,72|200.000,00|200.000,00||200.000,00||-6.597.157,72|
+||Suma total ingressos|25.301.438,62|8.573.937,93|33.875.376,55|18.868.330,31|17.812.040,92|56.428,00|17.755.612,92|1.112.717,39|-15.007.046,24|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2025 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL.|6.802.882,40|483.616,78|7.286.499,18|6.731.071,64|6.669.911,17|85.965,40|6.583.945,77|147.125,87|555.427,54|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS.|8.394.937,06|680.319,75|9.075.256,81|7.693.503,57|7.265.184,24|10.606,60|7.254.577,64|438.925,93|1.381.753,24|
+|3|DESPESES FINANCERES.|64.100,00|835,00|64.935,00|50.214,16|50.308,76|94,60|50.214,16||14.720,84|
+|4|TRANSFERÈNCIES CORRENTS.|1.053.175,49|113.764,45|1.166.939,94|948.019,18|714.499,84|1.501,86|712.997,98|235.021,20|218.920,76|
+|5|FONDO DE CONTINGENCIA Y OTROS<br>IMPREVISTOS|190.026,19|-97.681,90|92.344,29||||||92.344,29|
+|6|INVERSIONS REALS.|8.373.817,48|6.201.308,44|14.575.125,92|4.321.570,30|4.151.601,77||4.151.601,77|169.968,53|10.253.555,62|
+|7|TRANSFERÈNCIES DE CAPITAL.|50.000,00|177.660,42|227.660,42|49.515,92|41.343,04||41.343,04|8.172,88|178.144,50|
+|9|PASSIUS FINANCERS.|372.500,00|1.014.114,99|1.386.614,99|1.385.890,57|1.385.890,57||1.385.890,57||724,42|
+||**Suma total despeses**|25.301.438,62|8.573.937,93|33.875.376,55|21.179.785,34|20.278.739,39|98.168,46|20.180.570,93|999.214,41|12.695.591,21|
+||**Diferència. . .**||||-2.311.455,03|-2.466.698,47|-41.740,46|-2.424.958,01|113.502,98|-2.311.455,03|
+

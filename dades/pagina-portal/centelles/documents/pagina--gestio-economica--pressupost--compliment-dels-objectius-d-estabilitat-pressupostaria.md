@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-eco
 data: "2026-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 350
+paraules: 503
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En aquest apartat s'informa del compliment dels objectius derivats de la normativa en estabilitat pressupostària que determina la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera, del compliment dels objectius d’estabilitat pressupostària.
 
@@ -120,3 +120,17 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 - [Execucions 2n trimestre 2016](https://seu-e.cat/documents/2691568/3840097/2trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/c5fcf167-1530-4a44-a49b-2eaeec490342)
 
 - [Execucions 1r trimestre 2016](https://seu-e.cat/documents/2691568/3840097/1trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/03c9b50b-97c7-4114-ad24-e43dde9b166f)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 2489268.33 | Sí | 2025-04-24T00:00:00 |
+| 2023 | Necessitat de finançament | -6038903.99 | Sí | 2024-03-27T00:00:00 |
+| 2022 | Capacitat de finançament | 1437487.37 | Sí | 2023-04-12T00:00:00 |
+| 2021 | Necessitat de finançament | -897344.4 | Sí | 2022-06-15T00:00:00 |
+| 2020 | Capacitat de finançament | 3992863.76 | Sí | 2021-04-30T00:00:00 |
+| 2019 | No compleix | -1445508.82 | Sí | 2020-04-30T00:00:00 |
+| 2018 | No compleix | -1120598.29 | Sí | 2019-07-30T00:00:00 |
+| 2017 | Compleix | 1138071.71 | Sí | 2018-03-23T00:00:00 |
+| 2016 | Compleix | 1045609.1 | Sí | 2017-04-18T00:00:00 |
+| 2015 | Compleix | 816060.89 | Sí | 2016-04-15T00:00:00 |
+| 2025 | Compleix | 1374693.34 | Sí | 2026-06-09T00:00:00 |

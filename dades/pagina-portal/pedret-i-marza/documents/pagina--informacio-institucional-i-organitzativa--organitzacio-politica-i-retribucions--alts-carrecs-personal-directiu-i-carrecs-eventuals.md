@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 182
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per acord del Ple en data 08/07/2019 l'Ajuntament va establir el següent règim de dedicacions, retribucions, assistències i indemnitzacions a favor dels membres de la Corporació:
 

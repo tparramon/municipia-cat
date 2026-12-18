@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament de Prat de Comte no disposa de cap directiva, instrucció ni circular sobre les interpretacions de les normes; ni tampoc ha rebut consultes rellevants sobre aquestes.

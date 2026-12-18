@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per consultar resolucions administratives rellevants, [feu clic en aquest enllaç](http://www.lesmasiesderoda.cat/public/Ajuntament/Resolucions_i_decrets/).
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 » [Enquesta de Valoració del Cau de Bruixes 2017](https://goo.gl/forms/tIje8ONnC5kiTMO73)
 

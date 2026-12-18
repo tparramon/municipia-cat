@@ -1,0 +1,63 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--d35e00"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08283"
+titol: "Pressupost despeses per capítol i article(PDF, 253 KiB)(s'obre en una finestra nova)"
+url: "https://tona.cat/wp-content/uploads/Pressupost_despeses_per_capitol_i_article_2026.pdf"
+pdf: "https://tona.cat/wp-content/uploads/Pressupost_despeses_per_capitol_i_article_2026.pdf"
+pagines: 1
+paraules: 366
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 11/11/2025 1:46:02PM_ 
+
+_Pàg._ 
+
+_1_ 
+
+(AVANTPROJECTE) 
+
+# **Ajuntament de Tona** 
+
+## **PRESSUPOST DE DESPESES DE 2026 RESUM PER CAPÍTOL I ARTICLE** 
+
+|Class|ificació|Ó|Crèdits in|icials|
+|---|---|---|---|---|
+|CAPÍTOL|ARTICLE|DENOMINACI DE LES APLICACIONS|ARTICLE|CAPÍTOL|
+||10|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.|55.408,21||
+||11|PERSONAL EVENTUAL.|52.763,95||
+||12|PERSONAL FUNCIONARI.|1.477.202,53||
+||13|PERSONAL LABORAL.|1.133.328,79||
+||14|ALTRE PERSONAL.|44.466,66||
+||15|INCENTIUS AL RENDIMENT.|148.602,45||
+||16|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL<br>EMPLEADOR.|927.747,38||
+|**1**||**DESPESES DE PERSONAL.**<br>**1**<br>**TOTAL CAPÍTOL**||**3.839.519,97**|
+||20|ARRENDAMENTS I CÀNONS.|87.384,12||
+||21|REPARACIONS, MANTENIMENT I CONSERVACIÓ.|319.355,45||
+||22|MATERIAL, SUBMINISTRAMENTS I ALTRES.|3.621.418,41||
+||23|INDEMNITZACIONS PER RAÓ DEL SERVEI.|71.596,44||
+||25|TRABAJ REALITZATS PER ADMONES PÚBLIC I ALTRES ENTID.<br>PÚBLIC|2.454.178,01||
+|**2**||**DESPESES CORRENTS EN BÉNS I SERVEIS.**<br>**2**<br>**TOTAL CAPÍTOL**||**6.553.932,43**|
+||31|DE PRÉSTECS I ALTRES OPERACIONS FINANCERES EN EUROS.|12.000,00||
+||35|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.|2.800,00||
+|**3**||**DESPESES FINANCERES.**<br>**3**<br>**TOTAL CAPÍTOL**||**14.800,00**|
+||45|A COMUNITATS AUTÒNOMES.|3.500,00||
+||46|A ENTITATS LOCALS.|57.665,00||
+||48|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|141.445,66||
+||49|A L'EXTERIOR.|3.100,00||
+|**4**||**TRANSFERÈNCIES CORRENTS.**<br>**4**<br>**TOTAL CAPÍTOL**||**205.710,66**|
+||50|FONS DE CONTINGÈNCIA|84.354,65||
+|**5**||**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**<br>**5**<br>**TOTAL CAPÍTOL**||**84.354,65**|
+||60|INVERS NOVA EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL|1.775.000,00||
+||61|INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL|45.255,60||
+||62|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|174.500,00||
+|**6**||**INVERSIONS REALS.**<br>**6**<br>**TOTAL CAPÍTOL**||**1.994.755,60**|
+||91|AMORTITZACIÓ DE PRÉSTECS I D'OPERACIONS EN EUROS.|243.748,01||
+|**9**||**PASSIUS FINANCERS.**<br>**9**<br>**TOTAL CAPÍTOL**||**243.748,01**|
+|||**Sumen els crèdits . . .**|**12.936.821,32**|**12.936.821,32**|
+

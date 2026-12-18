@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 226
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Extracte decrets 1t 2017](https://www.seu-e.cat/documents/2611557/6185778/extracte+decrets+1t+2017.pdf/a06b39e0-5c2c-4c7f-9e4d-41f44dcdec4c)
 

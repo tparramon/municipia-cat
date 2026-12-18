@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 MODIFICACIÓ PUNTUAL DEL PLA D’ORDENACIÓ URBANÍSTICA MUNICIPAL DE BEUDA
 

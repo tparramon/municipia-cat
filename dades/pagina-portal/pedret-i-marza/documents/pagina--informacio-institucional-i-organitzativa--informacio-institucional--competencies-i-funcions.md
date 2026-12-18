@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/informa
 data: "2024-06-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 380
+paraules: 431
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+La normativa bàsica sobre règim local defineix les competències pròpies que, amb caràcter general, té el municipi per a la gestió dels seus interessos, que el faculten per promoure activitats i prestar els serveis públics que contribueixin a satisfer les necessitats de la comunitat veïnal.
+
 D'acord amb el que estableix l'article 25 de la Llei de bases de Règim local, el municipi exercirà com a competències pròpies, en els termes de la legislació de l'Estat i de les comunitats autònomes, les matèries següents:
 
 - Urbanisme: planejament, gestió, execució i disciplina urbanística. Protecció i gestió del Patrimoni històric. Promoció i gestió de l'habitatge de protecció pública amb criteris de sostenibilitat financera. Conservació i rehabilitació de l'edificació.
@@ -32,6 +34,8 @@ D'acord amb el que estableix l'article 25 de la Llei de bases de Règim local, e
 - Informació i promoció de l'activitat turística d'interès i àmbit local.
 
 - Fires, proveïments, mercats, llotges i comerç ambulant.
+
+- Protecció de la salubritat pública.
 
 - Cementiris i activitats funeràries.
 

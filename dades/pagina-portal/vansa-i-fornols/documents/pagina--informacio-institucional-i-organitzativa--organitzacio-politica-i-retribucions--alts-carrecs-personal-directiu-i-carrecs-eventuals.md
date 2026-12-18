@@ -8,13 +8,17 @@ titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
 data: "2017-02-01"
 pagines: 1
-paraules: 43
+paraules: 64
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+|  |  |
+| --- | --- |
 | Càrrec actual: | Regidor |
 | Ajuntament: | La vansa i Fòrnols |
-| Formació / estudis: | Ciències Empresarials, màrketring i RR.PP. |
+| F ormació / estudis: | Ciències Empresarials, màrketring i RR.PP. |
 
-| Professió actual: | Agricultura i ramaderia |
-| Professions anteriors: | Cap de compres sector privat. |
+|  |  |
+| --- | --- |
+| P r ofessió actual: | Agricultura i ramaderia |
+| P r ofessions anteriors: | Cap de compres sector privat. |

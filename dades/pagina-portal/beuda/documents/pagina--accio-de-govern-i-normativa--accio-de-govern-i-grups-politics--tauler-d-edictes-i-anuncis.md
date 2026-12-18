@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 MEMÒRIA VALORADA PER A LA REDUCCIÓ DE LES PRESSIONS A LA XARXA D'AIGUA POTABLE DEL TM DE BEUDA
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Accés al catàleg de tràmits electrònics](https://seu-e.cat/ca/web/gaia/tramits-i-gestions/-/tramits/tots)
 

@@ -4,7 +4,8 @@
   "nom": "Renau",
   "comarca": "Tarragonès",
   "provincia": "Tarragona",
-  "web": "http://www.renau.altanet.org"
+  "web": "https://renau.altanet.org",
+  "slug_portal": "renau"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,136 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 27,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-1ab7c9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Impost sobre béns immobles (BOPT 0)",
+   "data": "2023-09-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07777&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07777&v=i",
+   "fitxer": "documents/OF-2023-1ab7c9.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "293076c01c882ec1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15996137"
+  },
+  {
+   "id": "OF-2023-ffeb2a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Impost sobre béns immobles (BOPT 0)",
+   "data": "2023-11-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231109&anyp=2023&num=09665&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231109&anyp=2023&num=09665&v=i",
+   "fitxer": "documents/OF-2023-ffeb2a.md",
+   "pagines": 11,
+   "paraules": 6125,
+   "sha256": "067ab6bbef0548cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15996137"
+  },
+  {
+   "id": "OF-2024-806106",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxes del servei d'escombraries i del servei del clavegueram (BOPT 0)",
+   "data": "2024-11-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09826&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09826&v=i",
+   "fitxer": "documents/OF-2024-806106.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "c0f30a4a17ae1795",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358816"
+  },
+  {
+   "id": "OF-2024-d34338",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxes del servei d'escombraries i del servei del clavegueram (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12233&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12233&v=i",
+   "fitxer": "documents/OF-2024-d34338.md",
+   "pagines": 8,
+   "paraules": 3009,
+   "sha256": "482493cf22041bd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358816"
+  },
+  {
+   "id": "OF-2025-db8a31",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la utilització del complex esportiu (BOPT 0)",
+   "data": "2025-07-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348436",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348436",
+   "fitxer": "documents/OF-2025-db8a31.md",
+   "pagines": 4,
+   "paraules": 1243,
+   "sha256": "f00647e2965975a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358816"
+  },
+  {
+   "id": "OF-2025-4e5c7d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la utilització del complex esportiu (BOPT 0)",
+   "data": "2025-10-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350673",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350673",
+   "fitxer": "documents/OF-2025-4e5c7d.md",
+   "pagines": 2,
+   "paraules": 299,
+   "sha256": "bf82b711c4f40ef0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358816"
+  }
+ ]
 }

@@ -4,7 +4,8 @@
   "nom": "Veciana",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.veciana.cat"
+  "web": "https://www.veciana.cat",
+  "slug_portal": "veciana"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 37,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-220d07",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPB 0)",
+   "data": "2024-11-08",
+   "url": "http://bop.diba.cat/anunci/3695241",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695241",
+   "fitxer": "documents/OF-2024-220d07.md",
+   "pagines": 2,
+   "paraules": 818,
+   "sha256": "e3804fe0d3eae744",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375584"
+  },
+  {
+   "id": "OF-2024-7da557",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716492",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716492",
+   "fitxer": "documents/OF-2024-7da557.md",
+   "pagines": 12,
+   "paraules": 4904,
+   "sha256": "2013039dd8c41896",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375584"
+  },
+  {
+   "id": "OF-2025-48fbcb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2025-06-10",
+   "url": "http://bop.diba.cat/anunci/3780700",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780700",
+   "fitxer": "documents/OF-2025-48fbcb.md",
+   "pagines": 2,
+   "paraules": 772,
+   "sha256": "1d18dabb52078ac3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375584"
+  },
+  {
+   "id": "OF-2025-b5e7e4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2025-08-07",
+   "url": "http://bop.diba.cat/anunci/3803405",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3803405",
+   "fitxer": "documents/OF-2025-b5e7e4.md",
+   "pagines": 5,
+   "paraules": 1814,
+   "sha256": "137fd0a72ae34069",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375584"
+  },
+  {
+   "id": "OF-2025-65eeec",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (10, 12 i 17) (BOPB 0)",
+   "data": "2025-11-04",
+   "url": "http://bop.diba.cat/anunci/3850423",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3850423",
+   "fitxer": "documents/OF-2025-65eeec.md",
+   "pagines": 2,
+   "paraules": 785,
+   "sha256": "45543ec2c1044322",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567296"
+  },
+  {
+   "id": "OF-2025-30eef4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (10, 12 i 17) (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880621",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880621",
+   "fitxer": "documents/OF-2025-30eef4.md",
+   "pagines": 13,
+   "paraules": 5127,
+   "sha256": "056ac8607246e709",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567296"
+  },
+  {
+   "id": "OF-2026-e98902",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 17, taxa per l¿ús d¿espais municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-09",
+   "url": "http://bop.diba.cat/anunci/4023254",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4023254",
+   "fitxer": "documents/OF-2026-e98902.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "13e2a090a308bf9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22628121"
+  }
+ ]
 }

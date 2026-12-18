@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Conveni de cooperació entre l’Ajuntament de Beuda i l’Organisme de Salut Pública de la Diputació de Girona (Dipsalut) regulador de la cessió d’ús temporal i gratuïta d’un desfibril·lador
 

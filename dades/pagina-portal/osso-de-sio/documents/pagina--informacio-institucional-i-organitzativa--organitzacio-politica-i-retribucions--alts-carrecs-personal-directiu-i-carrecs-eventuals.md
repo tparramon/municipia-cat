@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 416
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 PROPOSTA D’ALCALDIA DEL RÈGIM D’INDEMNITZACIONS ALS REGIDORS EN L’EXERCICI DE LES SEVES FUNCIONS.
 

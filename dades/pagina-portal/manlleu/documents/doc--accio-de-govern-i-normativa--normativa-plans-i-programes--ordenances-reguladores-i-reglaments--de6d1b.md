@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de6d1b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08112"
+titol: "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal, 2a aprovació (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3106267"
+data: "2021-07-30"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3106267"
+fitxa: "https://cido.diba.cat/normativa_local/6713198"
+pagines: 1
+paraules: 363
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# _ANUNCI_ 
+
+Sobre aprovació inicial Pla d’Ordenació Urbanística Municipal 
+
+El Ple de l’Ajuntament, en la sessió ordinària del passat 29 de juny de 2021, ha aprovat inicialment, per segona vegada, el Pla d’Ordenació Urbanística Municipal (POUM), d’iniciativa pública i que formula l’Ajuntament de Manlleu, com a instrument d’ordenació urbanística integral del terme municipal que ha de substituir el vigent PGOU (DOGC núm. 1065, de 7.11.1988), el qual es formalitza en els següents documents: 
+
+01. Memòria informativa. 
+
+02. Memòria d’ordenació. 03. Memòria social. 
+
+04. Plànols d’informació. 
+
+05. Plànols d’ordenació. 06. Normativa. 
+
+07. Catàleg de béns protegits. 08. Estudi d’avaluació de la mobilitat generada. 09. Documents ambientals (estudi ambiental estratègic). 
+
+10. Agenda i avaluació econòmica i financera de les actuacions a desenvolupar. Informe de sostenibilitat econòmica. 
+
+11. Estudi d’inundabilitat de detall 2D. 
+
+12. Estudi d’identificació de riscos geològics. 
+
+13. Resum comprensiu. 14. Informe de les al·legacions presentades a la primera aprovació inicial. 
+
+Simultàniament, s’ha decidit sotmetre la referida documentació en què es formalitza el POUM i el corresponent expedient administratiu a un tràmit d’informació pública de 45 dies hàbils, amb la publicació dels corresponents edictes al Butlletí Oficial de la Província, al Diari Oficial de la Generalitat de Catalunya, a dos dels diaris de premsa periòdica de més divulgació en l’àmbit municipal i a la seu electrònica municipal, <u>www.manlleu.cat en la qual es pot consultar tota la documentació íntegra per mitjans telemàtics. El termini</u> d’informació pública es computarà des de la darrera de les publicacions obligatòries esmentades. 
+
+Aquest termini d’exposició pública s’ampliarà en 1 mes atès que coincidirà parcialment amb el mes d’agost, d’acord amb el que preveu la Disposició Addicional Desena del TRLUC. 
+
+Durant aquest termini d’informació pública, totes les persones físiques o jurídiques, podran: 
+
+- a) Consultar la documentació escrita i gràfica que integra el POUM i obtenir-ne còpia. b) Presentar al·legacions o suggeriments, així com els informes o documents que considerin oportú aportar en relació amb l’expedient sotmès a informació pública. 
+
+L’alcalde Àlex Garrido i Serra Manlleu, 20-07-2021
+
