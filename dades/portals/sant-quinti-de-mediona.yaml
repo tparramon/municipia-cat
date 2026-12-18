@@ -1,0 +1,32 @@
+# Graf de fonts de Sant Quintí de Mediona (Alt Penedès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "08236"
+nom: "Sant Quintí de Mediona"
+comarca: "Alt Penedès"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santquintidemediona"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.santquintimediona.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  []
+
+notes: >
+  El web és una plataforma Pilot amb les pàgines de tràmits i informació oficial (HTTP 200), però cap de les pàgines inspeccionades no enllaça cap PDF estàtic: els documents es carreguen per JavaScript o viuen al portal de l'AOC (seu-e.cat) i a la seu. El graf deixa el web corregit i el portal com a font; no hi ha cap arengada crawl-web perquè no hi ha res a rastrejar.
