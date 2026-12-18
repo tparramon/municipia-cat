@@ -4,7 +4,8 @@
   "nom": "Ullastret",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.ullastret.cat"
+  "web": "http://www.ullastret.cat",
+  "slug_portal": "ullastret"
  },
  "font": {
   "datasets": [
@@ -13,34 +14,36 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/ullastret/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
-  "amb_text": 1,
+  "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 0,
-  "pagines": 4,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "ET-2016-0f259f",
+   "id": "ET-2016-d2fdc0",
    "titol": "Estatuts de la Comissió de Festes",
    "data": "2016-08-30",
-   "url": "https://cido.diba.cat/normativa_local/6538453",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/165/201616507358.pdf",
-   "fitxer": "documents/ET-2016-0f259f.md",
-   "pagines": 4,
-   "paraules": 1242,
-   "sha256": "322132304340d93d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/165/201616507358.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/165/201616507358.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/165/201616507358.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 4,
-   "motor": "3"
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

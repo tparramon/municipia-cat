@@ -9,25 +9,16 @@ url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/gestio-eco
 data: "2026-09-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 76
+paraules: 90
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament d' Argençola és titular dels següents vehicles:
 
-| Tipus de vehicle |
- | Marca i model |
- | Matrícula |
- | Ús |
- | Valor |
-| Pick up |
- | Nissan Np 300 |
- | 9757HFH |
- | Brigada d'obres |
- |
-
-17441.83€
+| Tipus de vehicle | Marca i model | Matrícula | Ús | Valor |
+| --- | --- | --- | --- | --- |
+| Pick up | Nissan Np 300 | 9757HFH | Brigada d'obres | 17441.83€ |
 
 | Tipus de vehicle | Marca i model | Matrícula | Ús | Valor |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Pick up | Nissan Np 300 | 9757HFH | Brigada d'obres | 17441.83€ |

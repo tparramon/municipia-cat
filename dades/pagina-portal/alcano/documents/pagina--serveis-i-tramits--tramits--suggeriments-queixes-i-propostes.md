@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 153
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Qui ho pot sol·licitar?
 

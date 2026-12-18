@@ -9,24 +9,14 @@ url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 66
+paraules: 62
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Factures electròniques ](https://efact.eacat.cat/bustia/?emisorId=307)Disponible a: Mapa administració electrònica Consorci AOC
 
-L01430419
-
-Ajuntament de Caseres
-
-L01430419
-
-Ajuntament de Caseres
-
-L01430419
-
-Ajuntament de Caseres
-
+|  |  |
+| --- | --- |
 | Codi oficina comptable: | L01430419 |
 | Oficina comptable: | Ajuntament de Caseres |
 | Codi unitat tramitadora: | L01430419 |

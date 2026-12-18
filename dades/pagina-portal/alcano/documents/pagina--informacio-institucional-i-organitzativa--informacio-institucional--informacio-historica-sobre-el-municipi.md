@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 286
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## Petita història d'Alcanó
 

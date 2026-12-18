@@ -4,7 +4,8 @@
   "nom": "Odèn",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://www.oden.cat"
+  "web": "https://www.oden.cat",
+  "slug_portal": "oden"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,155 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/oden/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 37,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-164033",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxes per la utilització privativa del sòl i per l'aprofitament especial del vol dels terrenys comunals, com a béns del domini públic del municipi, amb línies aèries de transport o distribució d'energia elèctrica en alta tensió que no subministrin energia elèctrica al veïnat (BOPL 215)",
+   "data": "2023-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509284.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509284.pdf",
+   "fitxer": "documents/OF-2023-164033.md",
+   "pagines": 9,
+   "paraules": 4584,
+   "sha256": "5e9bd73c90846a3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333217"
+  },
+  {
+   "id": "OF-2023-1f92b3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxes per la utilització privativa del sòl i per l'aprofitament especial del vol dels terrenys comunals, com a béns del domini públic del municipi, amb línies aèries de transport o distribució d'energia elèctrica en alta tensió que no subministrin energia elèctrica al veïnat (BOPL 219)",
+   "data": "2023-11-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/219/202321909601.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/219/202321909601.pdf",
+   "fitxer": "documents/OF-2023-1f92b3.md",
+   "pagines": 2,
+   "paraules": 544,
+   "sha256": "629ea5eb3caef6f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333217"
+  },
+  {
+   "id": "OF-2023-7bcd7b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Taxes per la utilització privativa del sòl i per l'aprofitament especial del vol dels terrenys comunals, com a béns del domini públic del municipi, amb línies aèries de transport o distribució d'energia elèctrica en alta tensió que no subministrin energia elèctrica al veïnat (BOPL 248)",
+   "data": "2023-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248011024.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248011024.pdf",
+   "fitxer": "documents/OF-2023-7bcd7b.md",
+   "pagines": 10,
+   "paraules": 4489,
+   "sha256": "1fe9eb67c7a6f25a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333217"
+  },
+  {
+   "id": "OF-2024-3cff09",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel servei de recollida de residus (BOPL 211)",
+   "data": "2024-10-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108670.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108670.pdf",
+   "fitxer": "documents/OF-2024-3cff09.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "b3738b01fac81563",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343637"
+  },
+  {
+   "id": "OF-2024-a0f6fe",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 8, taxa per la prestació del servei de recollida de residus municipals (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010630.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010630.pdf",
+   "fitxer": "documents/OF-2024-a0f6fe.md",
+   "pagines": 5,
+   "paraules": 1844,
+   "sha256": "d6711ebc0a8d73ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343637"
+  },
+  {
+   "id": "OF-2025-c4ee27",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida de residus municipals (BOPL 35)",
+   "data": "2025-02-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/35/20253501440.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/35/20253501440.pdf",
+   "fitxer": "documents/OF-2025-c4ee27.md",
+   "pagines": 1,
+   "paraules": 227,
+   "sha256": "4a8f3d5217f1f45b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343637"
+  },
+  {
+   "id": "OF-2025-0bfd04",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la prestació del servei de recollida de residus municipals (BOPL 70)",
+   "data": "2025-04-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/70/20257002906.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/70/20257002906.pdf",
+   "fitxer": "documents/OF-2025-0bfd04.md",
+   "pagines": 9,
+   "paraules": 3560,
+   "sha256": "b9cb79a0b0f38979",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343637"
+  }
+ ]
 }
