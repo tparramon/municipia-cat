@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ulla/govern-obert-i-transparencia/informacio-inst
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 68
+paraules: 280
 extraccio: "html"
 motor: "6"
 ---
@@ -42,3 +42,15 @@ Regidors de l'oposició:
 Annexos:
 
 - Retribucions i assistències de l'alcalde i els regidors de l'Ajuntament d'Ullà.
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidora | DOLORS SUBIRANA GOU | MOU - AM |  |  | 05/07/2023 |  | D | 6 |
+| Regidora | SÍLVIA FERRER RASCLOSA | MOU - AM |  |  | 05/07/2023 |  | D | 8 |
+| Regidora | LAIA CAMÓS CRISTAU | MOU - AM |  |  | 05/07/2023 |  | D | 9 |
+| Regidora | ANNA MUNTADAS SABATA | MOU - AM |  |  | 05/07/2023 |  | D | 7 |
+| Alcalde President | JOSE (JOSEP) LOPEZ RUIZ | PSC-CP |  |  | 05/07/2023 |  | H | 1 |
+| Regidora | MARIA CARMEN RODRIGUEZ HERNANDEZ | PSC-CP |  |  | 05/07/2023 |  | D | 5 |
+| Regidor | JAVIER PEREZ JIMENEZ | PSC-CP |  |  | 05/07/2023 |  | H | 2 |
+| Regidor | JOSE MARIA LLORET MARISTANY | PSC-CP |  |  | 05/07/2023 |  | H | 3 |
+| Regidor | KEVIN VILAVELLA ANGULO | PSC-CP |  |  | 05/07/2023 |  | H | 4 |
