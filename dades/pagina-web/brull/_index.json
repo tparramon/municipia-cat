@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "08026",
+  "nom": "Brull",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.elbrull.cat",
+  "slug_portal": "elbrull"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.elbrull.cat/participacio-ciutadana/consultes-publiques-previes"
+   }
+  ]
+ },
+ "revisat": "2026-12-18",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 379,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--participacio--processos-participatius-en-tramit--14277d",
+   "classe": "document",
+   "seccio": "participacio/processos-participatius-en-tramit",
+   "ine": "08026",
+   "titol": "CONSULTA PÚBLICA PRÈVIA – ELABORACIÓ DE L’ ORDENANÇA REGULADORA DEL PREU PUBLIC PEL SERVEI DE RECÀRREGA DE VEHICLES ELÈCTRICS EN ESTACIONS PÚBLIQUES",
+   "url": "https://www.elbrull.cat/media/repository/ajuntament/CONSULTES_PREVIES/CONSULTA_PuBLICA_PReVIA.docx",
+   "data": null,
+   "pdf": "https://www.elbrull.cat/media/repository/ajuntament/CONSULTES_PREVIES/CONSULTA_PuBLICA_PReVIA.docx",
+   "dins_de": "https://www.elbrull.cat/participacio-ciutadana/consultes-publiques-previes",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 379,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "ee6d61cada29ada818d02a633680edd60d461a3a8b075ff2a00afdf492b67f99",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--14277d.md"
+  }
+ ],
+ "pendents": 0
+}
