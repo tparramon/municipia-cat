@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43037",
+  "nom": "Calafell",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "http://calafell.cat",
+  "slug_portal": "calafell"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-5ce89a",
+   "titol": "Ajuntament de Calafell, personal laboral",
+   "data": "2023-04-20",
+   "url": "https://cido.diba.cat/convenis_collectius/6525",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_04_19990412_DOGC_19990412_019_020.pdf",
+   "fitxer": "documents/CV-2023-5ce89a.md",
+   "pagines": 2,
+   "paraules": 2572,
+   "sha256": "788ec6449f5a3c4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2023-71b543",
+   "titol": "Ajuntament de Calafell, personal funcionari",
+   "data": "2023-04-20",
+   "url": "https://cido.diba.cat/convenis_collectius/1345",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_06_20010611_DOGC_20010611_083_087.pdf",
+   "fitxer": "documents/CV-2023-71b543.md",
+   "pagines": 5,
+   "paraules": 6819,
+   "sha256": "54a0ee0462a45045",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
