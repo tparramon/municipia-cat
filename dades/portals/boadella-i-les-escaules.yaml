@@ -1,0 +1,48 @@
+# Graf de fonts de Boadella i les Escaules (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17029"
+nom: "Boadella i les Escaules"
+comarca: "Alt Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/boadellailesescaules"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://bile.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://bile.cat/lajuntament/ple-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: decret d'alcaldia de convocatòria de ple extraordinari."
+
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://bile.cat/llei-de-transparencia3/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: proposta d'acord de rectificació de l'inventari (2023)."
+
+notes: >
+  El web antic (webspobles2.ddgi.cat/boadellailesescaules) no resolia; el web viu és bile.cat. El web té poques pàgines amb PDFs estàtics: la de transparència (un acord d'inventari) i la del ple (decret de convocatòria). Els edictes són al BOP de Girona (ssl4.ddgi.cat).
