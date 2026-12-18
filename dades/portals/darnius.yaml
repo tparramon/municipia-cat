@@ -1,0 +1,32 @@
+# Graf de fonts de Darnius (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17060"
+nom: "Darnius"
+comarca: "Alt Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/darnius"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://darnius.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  []
+
+notes: >
+  El web antic (ca.darnius.cat) no resolia; el web viu és darnius.cat. Les pàgines d'ordenances, pressupost, actes de ple, edictes i perfil del contractant són enllaços a la seu-e i al BOP de Girona (ssl4.ddgi.cat, tallacircuits); el web no publica cap PDF propi enllaçat estàticament. Els 59 documents del municipi surten del portal de l'AOC.

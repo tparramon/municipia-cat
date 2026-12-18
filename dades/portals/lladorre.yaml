@@ -1,0 +1,32 @@
+# Graf de fonts de Lladorre (Pallars Sobirà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "25123"
+nom: "Lladorre"
+comarca: "Pallars Sobirà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/lladorre"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://lladorre.ddl.net"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  []
+
+notes: >
+  El web antic (ajuntament-lladorre.tavascan.net) no resolia; el web viu és lladorre.ddl.net. És un web DDL/Gestiona amb les pàgines d'ordenances, actes de ple i urbanisme sense PDFs estáticos (el contingut es carrega dinàmicament); els 9 documents del municipi surten del portal de l'AOC.

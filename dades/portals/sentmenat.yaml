@@ -1,0 +1,110 @@
+# Graf de fonts de Sentmenat (Vallès Occidental).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "08267"
+nom: "Sentmenat"
+comarca: "Vallès Occidental"
+codi_ens: "826710007"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/sentmenat"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.sentmenat.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://sentmenat.eadministracio.cat/info.1"
+    nota: "Seu electrònica pròpia (eadministracio.cat)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    diposits:
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository/Ajuntament/Normativa/"
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository/Transparencia/normativa/"
+      - "http://sentmenat.webmunicipal.diba.cat/media/repository/Transparencia/normativa/"
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository/Transparencia/Informacio_Economica_Financera/subvencions/"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/normativa/ordenances-reglaments-i-estatuts"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "21 PDFs (ordenances i reglaments) a la carpeta de la pàgina i als dipòsits del gestor diba; la resta d'enllaços del web són almenú."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    diposits:
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository/Ajuntament/Plens/"
+      - "http://sentmenat.webmunicipal.diba.cat/media/repository/Ajuntament/Plens/"
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository/Noticies/2023/"
+      - "http://sentmenat.webmunicipal.diba.cat/media/repository/Noticies/2023/"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/organs-de-govern/el-ple/convocatories-de-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "32 PDFs de convocatòries de ple (2022-2026), repartits entre www.sentmenat.cat/media/repository i el dipòsit diba."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/normativa/planejament-urbanistic-vigent"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "22 PDFs de planejament urbanístic vigent (zonificació i normativa) a www.sentmenat.cat/media/repository/."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/normativa/plans-locals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 PDFs: Pla d'Igualtat de Gènere i Pla Local de Joventut."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    diposits:
+      - "https://sentmenat.webmunicipal.diba.cat/media/repository//Repositori_hemeroteca/"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/organs-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "Reglament Orgànic Municipal (ROM) i documents dels òrgans de govern; alguns PDFs pengen del dipòsit diba (Repositori_hemeroteca)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/organs-de-govern/junta-de-govern-local"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: certificat de delegacions de la Junta de Govern Local."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.sentmenat.cat/1-ajuntament/consistori/equip-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "7 PDFs: acord de govern 2023-2027, currículums i declaracions de béns de l'equip de govern."
+
+notes: >
+  El directori tenia el web antic (ajsentmenat.cat); el web viu és sentmenat.cat. Els PDFs pengen del web municipal i de dos repositoris del gestor de la Diputació de Barcelona (sentmenat.webmunicipal.diba.cat), per això calen dipòsits. Les pàgines d'ordenances fiscals i d'informació econòmica del web són enllaços a la seu-e i no publiquen cap PDF propi.
