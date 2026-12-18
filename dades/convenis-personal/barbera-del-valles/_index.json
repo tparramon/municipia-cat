@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08252",
+  "nom": "Barberà del Vallès",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.bdv.cat",
+  "slug_portal": "barberadelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 28,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-0eac4f",
+   "titol": "Ajuntament de Barberà del Vallès, empleats públics",
+   "data": "2023-04-20",
+   "url": "https://cido.diba.cat/convenis_collectius/7602816",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-1a188a",
+   "titol": "Ajuntament de Barberà del Vallès i Patronat Municipal d'Esports, personal funcionari",
+   "data": "2010-11-29",
+   "url": "https://cido.diba.cat/convenis_collectius/4579",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_05_19990507_DOGC_19990507_018_030.pdf",
+   "fitxer": "documents/CV-2010-1a188a.md",
+   "pagines": 13,
+   "paraules": 18395,
+   "sha256": "36876302d6059e7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-a26ce1",
+   "titol": "Ajuntament de Barberà del Vallès i Patronat Municipal d'Esports, personal laboral",
+   "data": "2010-11-22",
+   "url": "https://cido.diba.cat/convenis_collectius/4599",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_05_19990514_DOGC_19990514_069_083.pdf",
+   "fitxer": "documents/CV-2010-a26ce1.md",
+   "pagines": 15,
+   "paraules": 21113,
+   "sha256": "c141b9428d1a1494",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
