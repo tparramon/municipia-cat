@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 355,
@@ -21,13 +21,13 @@
   "documents_text": 219,
   "sense_text": 99,
   "errors": 0,
-  "paraules": 1344032,
-  "actualitzat": "2026-12-17",
+  "paraules": 1344475,
+  "actualitzat": "2026-12-18",
   "seccions_amb_data": 33,
   "seccions_antigues": 3,
   "actualitzat_propi": "2024-09-10",
   "seccions_propies_amb_data": 2,
-  "actualitzat_extern": "2026-12-17",
+  "actualitzat_extern": "2026-12-18",
   "pagines_pdf": 2306
  },
  "documents": [
@@ -94,6 +94,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43015",
+   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "titol": "Convocatòries de sessions del Ple",
+   "data": "2016-05-23",
+   "font_ens": "Propi ens",
+   "paraules": 108,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
   },
   {
    "classe": "pagina",
@@ -334,6 +350,38 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43015",
+   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "titol": "Ordenances fiscals",
+   "data": "2026-12-18",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 198,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43015",
+   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "titol": "Ordenances reguladores i reglaments",
+   "data": "2026-12-17",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 479,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
   },
   {
    "classe": "pagina",
@@ -926,6 +974,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "ine": "43015",
+   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
+   "titol": "Inventari de vehicles oficials",
+   "data": "2016-06-07",
+   "font_ens": null,
+   "paraules": 45,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md"
   },
   {
    "classe": "pagina",
@@ -6241,70 +6305,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aef5f5.md"
   },
   {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43015",
-   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "titol": "Convocatòries de sessions del Ple",
-   "data": "2016-05-23",
-   "font_ens": "Propi ens",
-   "paraules": 101,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43015",
-   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "titol": "Ordenances fiscals",
-   "data": "2026-12-11",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 137,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43015",
-   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "titol": "Ordenances reguladores i reglaments",
-   "data": "2026-12-11",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 118,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-   "ine": "43015",
-   "url": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-   "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "titol": "Inventari de vehicles oficials",
-   "data": "2016-06-07",
-   "font_ens": null,
-   "paraules": 31,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3b98e3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -6398,5 +6398,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad810f.md"
   }
  ],
- "pendents": 148
+ "pendents": 415,
+ "en_curs": true
 }
