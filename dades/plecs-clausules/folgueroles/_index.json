@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08083",
+  "nom": "Folgueroles",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.folgueroles.cat",
+  "slug_portal": "folgueroles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/folgueroles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "PC-2014-ad4d25",
+   "titol": "Plec de clàusules administratives generals de contractació aplicables als contractes de serveis, de subministraments, d'obres i instal·lacions, de concessió d'obra publica, a altres contractes administratius i als privats",
+   "data": "2014-10-29",
+   "url": "https://cido.diba.cat/contractacio/3536574",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014014821.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/PC-2014-ad4d25.md",
+   "pagines": 1,
+   "paraules": 372,
+   "sha256": "c0f58aa9ef3f5244",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2009-bb4c20",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i al",
+   "data": "2009-11-17",
+   "url": "https://cido.diba.cat/contractacio/2327648",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_03_20090310_B901_20090310_072_072.pdf",
+   "fitxer": "documents/PC-2009-bb4c20.md",
+   "pagines": 1,
+   "paraules": 1360,
+   "sha256": "9fa499779cc81028",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-3391e0",
+   "titol": "Plec de clàusules administratives generals aplicables als contractes de consultoria i assistència, de serveis i de subministraments",
+   "data": "2002-11-28",
+   "url": "https://cido.diba.cat/contractacio/2034066",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_09_20020924_BOPB_20020924_023_024.pdf",
+   "fitxer": "documents/PC-2002-3391e0.md",
+   "pagines": 2,
+   "paraules": 2399,
+   "sha256": "aeb917c23189b745",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-9bcba9",
+   "titol": "Plec de clàusules administratives generals aplicables als contractes d'obres i instal·lacions",
+   "data": "2002-11-28",
+   "url": "https://cido.diba.cat/contractacio/2034053",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_09_20020924_BOPB_20020924_023_024.pdf",
+   "fitxer": "documents/PC-2002-9bcba9.md",
+   "pagines": 2,
+   "paraules": 2399,
+   "sha256": "aeb917c23189b745",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
