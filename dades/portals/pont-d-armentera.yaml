@@ -1,0 +1,57 @@
+# Graf de fonts de Pont d'Armentera (Alt Camp).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "43113"
+nom: "Pont d'Armentera"
+comarca: "Alt Camp"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/elpontdarmentera"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://pontdarmentera.altanet.org"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://pontdarmentera.altanet.org/ajuntament/ordenances-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "4 fitxers (3 .doc i 1 PDF) d'ordenances i reglaments."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://pontdarmentera.altanet.org/ajuntament/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "24 fitxers .doc d'ordenances fiscals a /sites/pontdarmentera/files/."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://pontdarmentera.altanet.org/ajuntament/actes-plens"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "21 fitxers .doc d'actes de ple."
+
+notes: >
+  El web antic (elpontdarmentera.com) no resolia; el web viu és pontdarmentera.altanet.org. Els PDFs i fitxers .doc pengen de /sites/pontdarmentera/files/; el motor llegeix els .doc antics. Les pàgines d'ordenances i actes tenen 4, 24 i 21 documents.

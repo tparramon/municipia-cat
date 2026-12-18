@@ -1,0 +1,93 @@
+# Graf de fonts de Port de la Selva (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17140"
+nom: "Port de la Selva"
+comarca: "Alt Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+# Prefixos d'un altre domini on el gestor desa tots els documents del web.
+diposits:
+  - "https://docs.hoobaweb.com/1349/"
+  - "https://docs.gestionaweb.cat/1349/"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/elportdelaselva"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.elportdelaselva.cat/ca"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://elportdelaselva.eadministracio.cat/transparency"
+    nota: "Seu electrònica pròpia (eadministracio.cat)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/accio-de-govern/convocatories-acords-i-actes-de-ple/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "26 PDFs d'actes i convocatòries de ple (docs.hoobaweb.com/1349 i docs.gestionaweb.cat/1349)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/accio-de-govern/acords-de-junta-de-govern/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "37 PDFs d'actes de Junta de Govern (docs.hoobaweb.com/1349)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/gestio-economica/el-pressupost-de-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "18 PDFs del pressupost de 2026 (memòria, bases d'execució, estats d'ingressos i despeses)."
+
+  - seccio: "gestio-economica/pressupost/compte-general"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/gestio-economica/el-compte-general/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF del dictamen del Compte General 2023 (docs.gestionaweb.cat/1349); la pàgina enllaça també 3 anuncis al BOP de Girona que no es rastregen."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/empleats-publics/plantilla-de-personal/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 PDFs de plantilla de personal (2024 i 2025)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.elportdelaselva.cat/ca/l-ajuntament/informacio-institucional/el-ple/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF de delegació de competències del ple a la junta de govern."
+
+notes: >
+  El web antic (ca.elportdelaselva.cat) no resolia; el web viu és www.elportdelaselva.cat/ca/. Els PDFs no són al web sinó al gestor Hooba/Gestiona (docs.hoobaweb.com/1349 i docs.gestionaweb.cat/1349): per això els dipòsits són a l'arrel del fitxer.

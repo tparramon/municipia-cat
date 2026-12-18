@@ -1,0 +1,80 @@
+# Graf de fonts de Teià (Maresme).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "08281"
+nom: "Teià"
+comarca: "Maresme"
+codi_ens: "828190004"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/teia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://teia.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://teia.eadministracio.cat/info.0"
+    nota: "Seu electrònica pròpia (eadministracio.cat)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://teia.cat/ajuntament/institucional/normativa/ordenances-fiscals?view=records&table_id=11&design=14&detail_design=0&page_title=Ordenances%20fiscals&filter_col=any&filter_val=2026"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "46 PDFs de la taula d'ordenances fiscals 2026 a /documents/ordenancesFiscals/2026/ (inclou 5 documents del menú del web)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://teia.cat/ajuntament/institucional/normativa/ordenances-municipals?view=records&table_id=5&page_title=Ordenances%20Municipals&design=12&detail_design=0"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "23 PDFs de la taula d'ordenances i reglaments a /documents/ordenances/ (19 propis + 4 del menú)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://teia.cat/ajuntament/institucional/organs-govern/juntes-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "25 PDFs: 20 actes de Junta de Govern (Acta_JGL_* a /documents/plens/) i 5 documents del menú."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://teia.cat/ajuntament/institucional/organs-govern/decrets-alcaldia"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "24 PDFs: 20 resolucions i decrets de 2026 a /documents/transparencia/resolucions/2026/ i 4 documents del menú."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://teia.cat/ajuntament/institucional/organs-govern/plens-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 document propi (convocatòria d'audiència pública prèvia al ple) + 4 documents del menú. Els plens no pengen PDF en aquesta pàgina."
+
+notes: >
+  El web antic (www.teia.cat) no resolia; el web viu és teia.cat. Les taules d'ordenances i de decrets es serveixen en HTML estàtic amb els PDFs a /documents/ordenancesM, /documents/ordenancesFiscals i /documents/plens. Les pàgines de plens/decrets arrosseguen cinc documents del menú (organigrama, competències, plantilla i RLT), que es queden a la primera arengada.

@@ -1,0 +1,48 @@
+# Graf de fonts de Vilanova de Sau (Osona).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "08303"
+nom: "Vilanova de Sau"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/vilanovadesau"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.vilanovadesau.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "22 PDFs: 21 actes i convocatòries de ple (2024-2026) i 1 de competències i funcions del ple, a /media/repository/."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/normativa-urbanistica"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: ordenança municipal reguladora de les llicències urbanístiques."
+
+notes: >
+  El web del directori era hwww.vilanovadesau.cat (mal escrit); el web viu és www.vilanovadesau.cat. Els documents pengen de /media/repository/ (dipòsit acceptat). La pàgina de ple municipal concentra 22 PDFs (21 actes i convocatòries de ple + 1 de competències), per això l'arengada va a actes-de-ple.

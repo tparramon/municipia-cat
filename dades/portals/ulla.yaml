@@ -1,0 +1,48 @@
+# Graf de fonts de Ullà (Baix Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17204"
+nom: "Ullà"
+comarca: "Baix Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/ulla"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://ajulla.org"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://ajulla.org/seu-electronica/edictes/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "6 PDFs propis d'edictes i anuncis a ajulla.org/media/sites/179/ (la pàgina també enllaça 30 edictes al BOP de Girona, ssl4.ddgi.cat, que no es rastregen)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://ajulla.org/lajuntament/plens-2/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "38 PDFs d'actes de ple (2020-2024) a ajulla.org/media/sites/179/."
+
+notes: >
+  El web antic (webspobles2.ddgi.cat/ulla) no resolia; el web viu és ajulla.org. Els edictes i les actes de ple pengen PDFs propis a ajulla.org/media/sites/179/; és l'únic web dels 17 amb actes de ple penjades directament.

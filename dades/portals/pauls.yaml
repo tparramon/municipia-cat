@@ -1,0 +1,70 @@
+# Graf de fonts de Paüls (Baix Ebre).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "43102"
+nom: "Paüls"
+comarca: "Baix Ebre"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/pauls"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "http://www.pauls.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "gestiona"
+    tipus: "gestiona"
+    url: "https://actio.dipta.cat/catalegserveis/id/4310210007?origen=seu"
+    nota: "Gestiona de la Diputació de Tarragona (catàleg de serveis)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.pauls.cat/ordenances"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "30 PDFs d'ordenances i reglaments a /sites/pauls/files/recursos/ (inclou ordenances fiscals i reguladores)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.pauls.cat/urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "9 PDFs d'urbanisme: POUM, classificació i qualificació del sòl, delimitació de zones i foto aèria."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.pauls.cat/personal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 PDFs: plantilla de personal i informació de l'ajuntament."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.pauls.cat/informacio-plens"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 PDF: calendari dels òrgans de govern."
+
+notes: >
+  El web antic (www.pauls.oasi.org) no resolia; el web viu és www.pauls.cat. Els PDFs pengen de www.pauls.cat/sites/pauls/files/recursos/ (acceptat pel dipòsit de fitxers). Les pàgines d'ordenances, urbanisme, personal i informació de plens tenen 30, 9, 2 i 1 PDFs respectivament.

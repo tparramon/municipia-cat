@@ -1,0 +1,51 @@
+# Graf de fonts de Vajol (Alt Empordà).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+#
+# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
+---
+esquema: 1
+ine: "17014"
+nom: "Vajol"
+comarca: "Alt Empordà"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/lavajol"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.lavajol.cat"
+    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.lavajol.cat/govern-obert/ordenances-fiscals/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "17 PDFs d'ordenances fiscals i reglaments a www.lavajol.cat/media/sites/240/2024/07/."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    diposits:
+      - "http://webspoblesnou.ddgi.cat/lavajol2/"
+      - "https://webspoblesnou.ddgi.cat/lavajol2/"
+    profunditat: 1
+    url: "https://www.lavajol.cat/lajuntament/actes-plens-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "8 PDFs d'actes de ple (2021-2022) a webspoblesnou.ddgi.cat/lavajol2/media/sites/240/."
+
+notes: >
+  El web del directori era ca.lavajol.cat (sense www); el web viu és www.lavajol.cat. Les ordenances fiscals pengen de www.lavajol.cat/media/sites/240/ (17 PDFs) i les actes de ple són al gestor de la Diputació de Girona (webspoblesnou.ddgi.cat/lavajol2/), per això cal dipòsit. Els edictes són al BOP de Girona (ssl4.ddgi.cat) i no es rastregen.
