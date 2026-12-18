@@ -1,0 +1,5141 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--462797"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+municipi: "17220"
+titol: "projecte_de_reforma_de_can_sia_-_volum_3-4.pdfProjecte de reforma de Can Sià - Volum 3/4"
+url: "https://www.viladrau.cat/sites/default/files/projecte_de_reforma_de_can_sia_-_volum_3-4.pdf"
+pdf: "https://www.viladrau.cat/sites/default/files/projecte_de_reforma_de_can_sia_-_volum_3-4.pdf"
+pagines: 52
+paraules: 11173
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+GSPublisherVersion 0.0.100.100
+BÀSIC-EXECUTIU v1.01
+REFORMA CAN SIÀ
+C. PARE CLARET, 4 - VILADRAU, 17406 - AJUNTAMENT DE VILADRAU
+NOVEMBRE 2022
+REF:PR22.06 - Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 28/11/2022
+Edifici  Can  Maurici   -   F.Camprodon  1, 2A  -  08500 VIC
+93 880 02 11    /    info@4Rarq.com   /    www.4Rarq.com
+VOLUM 3/4
+V. DOCUMENTACIÓ
+GRÀFICA
+
+<!-- pàgina 3 -->
+
+33941759S MANEL 
+ALCUBIERRE (R: 
+B63378475) 
+2022.12.09 20:58:43 
++01'00'
+
+<!-- pàgina 7 -->
+
+Edifici Can Maurici  -  F.Camprodon 1, 2A - 08500 VIC
+93 880 02 11   /  info@4Rarq.com   /   www.4Rarq.com
+1.1
+SITUACIÓ I EMPLAÇAMENT
+ESCALA 1:500, 1:200, 1:5000
+INFORMACIÓ
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+ED
+ED
+ED
+ED
+E
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+ED
+CO
+CO
+CO
+CO
+MO
+818,24
+818,39
+819,64
+820,02
+821,78
+821,53
+820,08
+818,44
+Font de la
+Germana Josefa
+Sant Martí
+2
+1 7 -1 9
+6
+1
+3
+5
+7 -9
+1
+2
+2
+1 2
+1 4
+1 3
+1 5
+11-1 3
+1
+3
+4
+8
+4
+1 7
+1 6
+1 5
+ET
+Carrer del Pare Claret
+Plaça Major
+Carrer Mercè Torres
+123456789
+10
+11
+BAJA
+SUBE
+11C x 0,17
+10H x 0,22
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+CARRER PARE CLARET
+CARRER MERCÈ TORRES
+EMPLAÇAMENT
+1:500
+ORTOFOTO
+1:500
+EMPLAÇAMENT
+1:200
+SITUACIÓ
+1:5000
+
+<!-- pàgina 8 -->
+
+1.2
+FOTOGRAFIES ESTAT ACTUAL
+ESCALA 1:200
+INFORMACIÓ
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+123456789
+10
+11
+BAJA
+SUBE
+11C x 0,17
+10H x 0,22
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+PARE CLARET
+ACCÉS C. MERCÈ TORRES
+CONSULTORI
+Planta Baixa
+1:200
+CONSULTÒRI MÈDIC
+EXTERIOR
+ACCÉS C. MERCÈ TORRES
+1
+2
+3
+4
+5
+6
+1
+2
+3
+4
+5
+6
+7
+8
+7
+8
+
+<!-- pàgina 9 -->
+
+1.3
+FOTOGRAFIES ESTAT ACTUAL
+ESCALA 1:200
+INFORMACIÓ
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+BAJA
+SUBE
+9C x 0,17
+8H x 0,29
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+BAJA
+SUBE
+13C x 0,19
+12H x 0,28
+CASAL AVIS
+BANYS
+SALA POLIVALENT
+CORREUS
+1
+2
+3
+BAJA
+SUBE
+3C x 0,20
+2H x 0,25
+Planta Primera
+1:200
+Planta Sotacoberta
+1:200
+SALA POLIVALENT
+CASAL D'AVIS
+ACCÉS CORREUS
+1
+2
+3
+4
+5
+6
+1
+7
+2
+3
+4
+5
+6
+7
+
+<!-- pàgina 10 -->
+
+2.1
+PLANTES
+ESCALA 1:100
+ESTAT ACTUAL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+BAJA
+SUBE
+9C x 0,17
+8H x 0,29
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+BAJA
+SUBE
+13C x 0,19
+12H x 0,28
+11,86
+3,10
+16,15
+8,91
+1,34
+1,36
+3,49
+1,36
+1,36
+8,03
+12,69
+12,52
+7,71
+0,10
+1,67
+1,45
+0,20
+6,09
+2,50
+0,10
+1,75
+0,10
+1,30
+0,10
+0,98
+2,01
+8,48
+2,34
+2,21
+2,14
+SALA ESPERA
+CASAL AVIS
+A: 97,37 m2
+DISTRIBUÏDOR
+CASAL AVIS
+A: 10,81 m2
+DISTRIBUÏDOR
+CASAL AVIS
+A: 3,28 m2
+BANY
+CASAL AVIS
+A: 1,16 m2
+MAQUINA ASCENSOR
+CASAL AVIS
+A: 3,47 m2
+MAQUINA ASCENSOR
+CASAL AVIS
+A: 4,96 m2
+BANY
+BANYS
+A: 3,41 m2
+BANY
+BANYS
+A: 1,26 m2
+BANY
+BANYS
+A: 1,12 m2
+BANY
+BANYS
+A: 2 m2
+DISTRIBUÏDOR
+BANYS
+A: 9,36 m2
+ESCALES
+COMÚ
+A: 17,04 m2
+11,86
+3,10
+16,15
+8,91
+7,98
+12,71
+2,00
+0,10
+1,50
+0,10
+1,15
+0,10
+1,89
+1,93
+5,46
+0,10
+2,45
+0,10
+0,58
+2,55
+12,52
+9,44
+4,26
+1,91
+2,45
+SALA
+SALA POLIVALENT
+A: 109,6 m2
+DISTRIBUÏDOR
+SALA POLIVALENT
+A: 3,55 m2
+BANY
+SALA POLIVALENT
+A: 3,71 m2
+BANY
+SALA POLIVALENT
+A: 1,24 m2
+BANY
+SALA POLIVALENT
+A: 3,75 m2
+SALA
+CORREUS
+A: 10,51 m2
+SALA
+CORREUS
+A: 7,45 m2
+DISTRIBUÏDOR
+COMÚ
+A: 18,36 m2
+1
+2
+3
+BAJA
+SUBE
+3C x 0,20
+2H x 0,25
+ACCÉS C. MERCÈ TORRES, Planta Baixa
+BÚSTIES
+ESCALA
+11,96
+3,01
+14,97 m²
+BANYS, Planta Primera
+CASAL AVIS, Planta Primera
+COMÚ, Planta Primera
+Ú
+BANY
+BANY
+BANY
+BANY
+DISTRIBUÏDOR
+BANY
+DISTRIBUÏDOR
+DISTRIBUÏDOR
+MAQUINA ASCENSOR
+MAQUINA ASCENSOR
+SALA ESPERA
+ESCALES
+1,12
+1,26
+2,00
+3,41
+26,40
+34,19 m²
+1,16
+3,28
+10,81
+3,47
+4,96
+97,37
+121,05 m²
+26,40
+CORREUS, Planta Sotacoberta
+SALA POLIVALENT, Planta Sotacoberta
+SALA
+SALA
+BANY
+BANY
+BANY
+DISTRIBUÏDOR
+SALA
+7,45
+10,51
+17,96 m²
+1,24
+3,71
+3,75
+3,55
+109,60
+121,85 m²
+SUPERFÍCIES ÚTILS ACTUALS
+SUPERFÍCIES ÚTILS ACTUALS
+SUPERFÍCIES ÚTILS ACTUALS
+COMÚ, Planta Sotacoberta
+DISTRIBUÏDOR
+18,36
+44,76 m²
+CONSULTORI, Planta Baixa
+BANY
+CONSULTORI 1
+CONSULTORI 2
+CONSULTORI 3
+DISTRIBUÏDOR
+MAGATZEM
+SALA ESPERA
+4,72
+12,31
+11,21
+15,61
+8,15
+5,10
+41,83
+98,93 m²
+SUPERFÍCIES CONSTRUÏDES
+Can Sià
+Planta Baixa
+Planta Primera
+Planta Sotacoberta
+160,99
+206,78
+206,78
+574,55 m²
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+BAJA
+SUBE
+11C x 0,17
+10H x 0,22
+11,86
+3,10
+8,91
+16,15
+5,03
+0,10
+1,83
+0,10
+4,23
+7,92
+1,75
+0,10
+5,16
+5,30
+3,28
+0,10
+2,73
+4,09
+0,10
+3,00
+3,12
+2,80
+2,91
+0,10
+6,84
+1,78
+BÚSTIES
+ACCÉS C. MERCÈ TORRES
+A: 11,96 m2
+ESCALA
+ACCÉS C. MERCÈ TORRES
+A: 3,01 m2
+CONSULTORI 1
+CONSULTORI
+A: 12,31 m2
+CONSULTORI 2
+CONSULTORI
+A: 11,21 m2
+CONSULTORI 3
+CONSULTORI
+A: 15,61 m2
+MAGATZEM
+CONSULTORI
+A: 5,1 m2
+BANY
+CONSULTORI
+A: 4,72 m2
+DISTRIBUÏDOR
+CONSULTORI
+A: 8,15 m2
+SALA ESPERA
+CONSULTORI
+A: 41,83 m2
+453,71 m²
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+Planta Baixa
+1:100
+
+<!-- pàgina 11 -->
+
+2.2
+ALÇATS
+ESCALA 1:100
+ESTAT ACTUAL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+8,84
+8,51
+8,92
+8,61
+9,25
+6,76
+16,21
+coberta pendent 28%
+coberta pendent 28%
+10,42
+8,88
+2,98
+9,34
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+CARRE
+1 Alçat Sud
+1:100
+2 Alçat Est
+1:100
+3 Alçat Nord
+1:100
+
+<!-- pàgina 12 -->
+
+2.3
+SECCIONS LONGITUDINALS (I)
+ESCALA 1:100
+ESTAT ACTUAL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+±0,00
++3,30
++6,35
++1,75
++5,75
++1,75
++5,75
+±0,00
++3,30
++6,35
+PB
+P1
+SOTACOBERTA
+P1
+SOTACOBERTA
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+CARRE
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
+S-2 Secció 2
+1:100
+S-1 Secció 1
+1:100
+MOSCA SECCIONS
+1:500
+
+<!-- pàgina 13 -->
+
+2.4
+SECCIONS LONGITUDINALS (II)
+ESCALA 1:100
+ESTAT ACTUAL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+±0,00
++3,30
++6,35
+-1,65
++1,75
++5,75
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+CARRE
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
+-1,80
++3,30
++6,35
+S-3 Secció 3
+1:100
+MOSCA SECCIONS
+1:500
+S-4 Secció 4
+1:100
+
+<!-- pàgina 14 -->
+
+2.5
+SECCIONS TRANSVERSALS
+ESCALA 1:100
+ESTAT ACTUAL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
++3,30
++6,35
+±0,00
++1,75
++5,75
++3,30
+-1,80
++3,30
++6,35
+PB
+±0,00
++3,30
++6,35
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+CARRE
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
+S-C Secció C
+1:100
+S-B Secció B
+1:100
+Secció D
+1:100
+MOSCA SECCIONS
+1:500
+
+<!-- pàgina 15 -->
+
+3.1
+PLANTES ENDERROC
+ESCALA 1:100
+GROC I VERMELL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+BAJA
+SUBE
+11C x 0,17
+10H x 0,22
+1
+2
+3
+4
+5
+6
+7
+8
+9
+BAJA
+SUBE
+9C x 0,17
+8H x 0,29
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+BAJA
+SUBE
+13C x 0,19
+12H x 0,28
+1
+2
+3
+BAJA
+SUBE
+3C x 0,20
+2H x 0,25
+anta Baixa
+100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+A enderrocar
+
+<!-- pàgina 16 -->
+
+3.2
+PLANTES G i V
+ESCALA 1:100
+GROC I VERMELL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+BAJA
+SUBE
+11C x 0,17
+10H x 0,22
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+BAJA
+SUBE
+9C x 0,17
+8H x 0,29
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+BAJA
+SUBE
+13C x 0,19
+12H x 0,28
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+A enderrocar
+A construïr
+
+<!-- pàgina 17 -->
+
+3.3
+SECCIONS LONGITUDINALS (I)
+ESCALA 1:100
+GROC I VERMELL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+tr 1
+S-Estr 1
+CARRER MERC
+S-GV-D
+S-GV-D
+S-GV-B
+S-GV-B
+S-GV-4
+S-GV-C
+S-GV-C
+S-GV-3
+S-GV-2
+S-GV-1
+S-GV-1 Secció Groc i Vermell 1
+1:100
+S-GV-2 Secció Groc i Vermell 2
+1:100
+MOSCA SECCIONS GROC I VERMELL
+1:500
+A enderrocar
+A construïr
+
+<!-- pàgina 18 -->
+
+3.4
+SECCIONS LONGITUDINALS G i V
+(II)
+ESCALA 1:100
+GROC I VERMELL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+tr 1
+S-Estr 1
+CARRER MERC
+S-GV-D
+S-GV-D
+S-GV-B
+S-GV-B
+S-GV-4
+S-GV-C
+S-GV-C
+S-GV-3
+S-GV-2
+S-GV-1
+S-GV-3 Secció Groc i Vermell 3
+1:100
+MOSCA SECCIONS GROC I VERMELL
+1:500
+S-GV-4 Secció Groc i Vermell 4
+1:100
+A enderrocar
+A construïr
+
+<!-- pàgina 19 -->
+
+3.5
+SECCIONS TRANSVERSALS G i V
+ESCALA 1:100
+GROC I VERMELL
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+tr 1
+S-Estr 1
+CARRER MERC
+S-GV-D
+S-GV-D
+S-GV-B
+S-GV-B
+S-GV-4
+S-GV-C
+S-GV-C
+S-GV-3
+S-GV-2
+S-GV-1
+S-GV-C Secció Groc i Vermell C
+1:100
+S-GV-B Secció Groc i Vermell B
+1:100
+S-GV-D Secció Groc i Vermell D
+1:100
+MOSCA SECCIONS GROC I VERMELL
+1:500
+A enderrocar
+A construïr
+
+<!-- pàgina 20 -->
+
+4.1
+PLANTES DISTRIBUCIÓ
+ESCALA 1:100
+DEFINICIÓ ARQUITECTÒNICA PROPOSTA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+SUPERFÍCIES ÚTILS PROPOSTA
+COTA -1,80, Planta Baixa
+COTA +0,00, Planta Baixa
+INSTAL·LACIONS
+BANY
+DESPATX ATENCIÓ 1
+DESPATX ATENCIÓ 2
+DISTRIBUÏDOR
+ESCALA
+INSTAL·LACIONS
+OAC
+TALLAFRED
+VIGILANTS
+10,99
+10,99 m²
+4,35
+7,65
+7,42
+11,12
+3,24
+3,92
+39,24
+2,34
+7,42
+86,70 m²
+COTA +1,75, Planta Primera
+COTA +3,30, Planta Primera
+BANYS
+DISTRIBUÏDOR
+DISTRIBUÏDOR
+ESCALA
+SALA PLENS
+COMPTABILITAT
+DISTRIBUÏDOR
+ESCALA
+SECRETARIA
+TÈCNICS I ADMIN
+8,19
+2,86
+17,10
+3,24
+42,30
+73,69 m²
+12,79
+6,08
+5,04
+16,37
+47,11
+87,39 m²
+SUPERFÍCIES ÚTILS PROPOSTA
+COTA +5,75, Planta Sotacoberta
+COTA +6,35, Planta Sotacoberta
+BANYS
+DISTRIBUÏDOR
+DISTRIBUÏDOR
+DISTRIBUÏDOR
+ESCALA
+INSTAL·LACIONS
+MAGATZEM
+OFFICE
+SALA NETEJA
+ALCALDIA
+DISTRIBUÏDOR
+REGIDORS
+REUNIONS
+10,51
+5,50
+6,51
+9,05
+1,44
+5,33
+5,78
+10,36
+3,99
+58,47 m²
+21,28
+15,93
+31,77
+14,58
+83,56 m²
+400,80 m²
+SUPERFÍCIES CONSTRUÏDES
+Can Sià
+Planta Baixa
+Planta Primera
+Planta Sotacoberta
+160,99
+206,78
+206,78
+574,55 m²
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1,50
+1,50
+1,50
+1,50
+OAC
+OAC
+rampa
+6%
+iƟnerari accessible
+bany
+accessible
+OAC
+COTA +0,00
+A: 39,24 m2
+TALLAFRED
+COTA +0,00
+A: 2,34 m2
+DISTRIBUÏDOR
+COTA +0,00
+A: 11,12 m2
+BANY
+COTA +0,00
+A: 4,35 m2
+INSTAL·LACIONS
+COTA -1,80
+A: 10,99 m2
+INSTAL·LACIONS
+COTA +0,00
+A: 3,92 m2
+DESPATX ATENCIÓ 1
+COTA +0,00
+A: 7,65 m2
+ESCALA
+COTA +0,00
+A: 3,24 m2
+DESPATX ATENCIÓ 2
+COTA +0,00
+A: 7,42 m2
+Comunicació
+Ascensor
+VIGILANTS
+COTA +0,00
+A: 7,42 m2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+bany
+accessible
+rampa
+10%
+BANYS
+COTA +1,75
+A: 8,19 m2
+DISTRIBUÏDOR
+COTA +1,75
+A: 2,86 m2
+TÈCNICS I ADMIN
+COTA +3,30
+A: 47,11 m2
+SECRETARIA
+COTA +3,30
+A: 16,37 m2
+COMPTABILITAT
+COTA +3,30
+A: 12,79 m2
+ESCALA
+COTA +1,75
+A: 3,24 m2
+ESCALA
+COTA +3,30
+A: 5,04 m2
+SALA PLENS
+COTA +1,75
+A: 42,3 m2
+Ascensor
+1,50
+1,50
+1,50
+1,50
+iƟnerari accessible
+seients NO ﬁxes
+DISTRIBUÏDOR
+COTA +1,75
+A: 17,1 m2
+DISTRIBUÏDOR
+COTA +3,30
+A: 6,08 m2
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+iƟnerari accessible
+bany
+accessible
+ALCALDIA
+COTA +6,35
+A: 21,28 m2
+DISTRIBUÏDOR
+COTA +6,35
+A: 15,93 m2
+DISTRIBUÏDOR
+COTA +5,75
+A: 6,51 m2
+DISTRIBUÏDOR
+COTA +5,75
+A: 9,05 m2
+DISTRIBUÏDOR
+COTA +5,75
+A: 5,5 m2
+INSTAL·LACIONS
+COTA +5,75
+A: 5,33 m2
+MAGATZEM
+COTA +5,75
+A: 5,78 m2
+BANYS
+COTA +5,75
+A: 10,51 m2
+SALA NETEJA
+COTA +5,75
+A: 3,99 m2
+ESCALA
+COTA +5,75
+A: 1,44 m2
+REGIDORS
+COTA +6,35
+A: 31,77 m2
+REUNIONS
+COTA +6,35
+A: 14,58 m2
+OFFICE
+COTA +5,75
+A: 10,36 m2
+Ascensor
+1,50
+1,50
+1,50
+1,20
+1,20
+1,50
+SUPERFÍCIES ÚTILS PROPOSTA
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 21 -->
+
+4.2
+ALÇATS
+ESCALA 1:100
+DEFINICIÓ ARQUITECTÒNICA PROPOSTA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+8,84
+8,51
+8,92
+8,61
+9,25
+6,76
+16,21
+3,42
+8,64
+7,75
+coberta pendent 28%
+coberta pendent 28%
+10,42
+8,88
+2,98
+9,34
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+CARRE
+1 Alçat Sud
+1:100
+2 Alçat Est
+1:100
+3 Alçat Nord
+1:100
+
+<!-- pàgina 22 -->
+
+4.3
+SECCIONS LONGITUDINALS (I)
+ESCALA 1:100
+DEFINICIÓ ARQUITECTÒNICA PROPOSTA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+123456789
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+123456789
+9C x 0,17
+8H x 0,30
+CARR
+CAR
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
+±0,00
++3,30
++6,35
++1,75
++5,75
++1,75
++5,75
+±0,00
++3,30
++6,35
+PB
+P1
+SOTACOBERTA
+P1
+SOTACOBERTA
+MOSCA SECCIONS
+1:500
+S-2 Secció 2
+1:100
+S-1 Secció 1
+1:100
+
+<!-- pàgina 23 -->
+
+4.4
+SECCIONS LONGITUDINALS (II)
+ESCALA 1:100
+DEFINICIÓ ARQUITECTÒNICA PROPOSTA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+D8
+±0,00
++3,30
++6,35
+-1,65
++1,75
++5,75
+2,50
+0,40
+0,40
+2,25
+0,40
+0,40
+3,00
+0,57
+0,40
+3,04
+0,35
+3,00
+0,70
+0,30
+2,84
+1,73
+2,50
+0,40
+2,70
+0,35
+0,40
+2,05
+0,25
+PB
+P1
+SOTACOBERTA
+123456789
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+123456789
+9C x 0,17
+8H x 0,30
+CARR
+CAR
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
+-1,80
++1,75
++5,75
++8,95
+±0,00
++3,30
++6,35
++10,35
+3,25
+0,30
+3,00
+0,70
+0,30
+2,75
+0,25
+0,19
+1,00
+0,40
+1,45
+8,15
+3,50
+S-3 Secció 3
+1:100
+MOSCA SECCIONS
+1:500
+S-4 Secció 4
+1:100
+
+<!-- pàgina 24 -->
+
+4.5
+SECCIONS TRANSVERSALS
+ESCALA 1:100
+DEFINICIÓ ARQUITECTÒNICA PROPOSTA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+D3
+D5
++3,30
++6,35
+±0,00
++1,75
+-1,80
++1,75
++5,75
+3,25
+0,30
+3,70
+0,30
+2,75
+0,44
+7,96
+1,45
+0,30
+3,65
+2,95
+123456789
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+1
+2
+3
+4
+5
+6
+7
+8
+123456789
+9C x 0,17
+8H x 0,30
+CARRE
+S-D
+S-D
+S-1
+S-B
+S-B
+S-4
+S-C
+S-C
+S-3
+S-2
+S-A
+S-A
++1,75
++5,75
+2,60
+1,05
+0,35
+2,50
+3,40
+0,02
+0,28
+3,00
+0,02 0,68
+0,30
+2,75
+PB
+P1
+SOTACOBERTA
+D6
+D7
+±0,00
++3,30
++6,35
+2,50
+0,40
+0,40
+2,30
+0,35
+0,40
+S-C Secció C
+1:100
+MOSCA SECCIONS
+1:500
+S-B Secció B
+1:100
+Secció D
+1:100
+
+<!-- pàgina 25 -->
+
+5.1
+PLANTA BAIXA I PRIMERA OBRA
+ESCALA 1:100
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+2,49
+0,45
+0,08
+2,30
+1,80
+1,30
+1,60
+0,80
+4,08
+0,80
+1,64
+8,91
+7,34
+0,75
+1,30
+0,75
+1,17
+0,75
+4,09
+16,15
+3,10
+5,24
+3,20
+1,40
+1,40
+0,62
+11,86
+1,20
+0,45
+0,07
+4,35
+0,08
+1,90
+0,08
+1,92
+0,11
+2,31
+0,08
+2,12
+0,08
+2,04
+0,08
+2,26
+0,04
+0,22
+2,48
+0,22
+1,97
+0,22
+3,06
+3,26
+0,08
+9,07
+3,71
+0,08
+2,09
+0,20
+6,60
+1,78
+0,22
+4,47
+0,06
+4,21
+3,04
+alçada fals sostre = 2,50m
+alçada fals
+sostre
+= 2,50m
+fals sostre fonoabsorbent
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+D1
+4,62
+0,08
+3,37
+1,58
+0,85
+1,63
+0,80
+1,59
+0,85
+1,61
+8,91
+1,34
+6,26
+1,32
+1,00
+1,13
+0,71
+3,42
+0,95
+1,01
+1,05
+6,88
+16,15
+1,68
+0,75
+4,45
+0,75
+3,27
+0,97
+11,86
+0,00
+1,72
+0,08
+2,19
+2,62
+1,98
+0,08
+1,04
+0,08
+7,77
+1,89
+4,50
+0,86
+0,08
+9,79
+0,12
+2,09
+0,20
+1,51
+0,08
+1,95
+0,11
+3,56
+0,08
+3,14
+0,07
+2,36
+0,07
+3,24
+0,60
+7,31
+0,63
+0,58
+0,07
+8,48
+1,86
+2,70
+5,52
+alçada fals sostre = 2,25m
+alçada fals sostre
+ = 3,00m
+alçada fals sostre
+ = 3,40m
+alçada fals sostre
+ = 2,60m
+fals sostre fonoabsorbent
+fals sostre
+fonoabsorbent
++ llana de roca (4cm)
+Planta Baixa
+1:100
+Planta Primera
+1:100
+
+<!-- pàgina 26 -->
+
+5.2
+SOTACOBERTA I COBERTA OBRA
+ESCALA 1:100
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+D2
+0,07
+4,55
+0,08
+3,39
+1,20
+0,25
+0,08
+5,10
+0,08
+4,00
+0,11
+1,81
+1,71
+0,75
+4,47
+0,75
+2,51
+0,70
+0,96
+11,86
+1,71
+0,60
+1,85
+0,60
+1,82
+0,60
+1,73
+8,91
+1,11
+0,85
+0,88
+3,42
+1,01
+0,95
+1,05
+0,99
+5,88
+16,15
+1,93
+2,09
+0,20
+3,22
+0,27
+2,78
+1,54
+0,07
+0,30
+0,48
+7,22
+0,08
+1,52
+0,08
+1,02
+1,36
+0,08
+3,62
+0,08
+1,42
+0,08
+2,13
+2,75
+0,08
+1,30
+1,96
+0,08
+2,29
+0,08
+3,00
+1,95
+4,20
+3,35
+1,43
+0,07
+2,14
+0,06
+7,00
+0,11
+alçada fals sostre
+ = 2,50m
+alçada fals sostre = 3,00m
+5,53
+9,92
+3,23
+9,53
+2,93
+8,72
+3,54
+2,86
+3,40
+2,34
+7,92
+7,86
+2,32
+8,92
+3,45
+6,18
+2,72
+2,30
+3,53
+1,86
+9,88
+2,90
+Planta Sotacoberta
+1:100
+Coberta
+1:100
+
+<!-- pàgina 27 -->
+
+5.3
+DETALLS CONSTRUCTIUS EDIFICI
+ESCALA 1:20, 1:5
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+Aïllament tèrmic llana de roca (8cm)
+Placa pladur (1,3cm)
+Aïllament tèrmic llana de roca (4cm)
+Barrera de vapor
+Carpinteria de fusta
+Paret existent
+Aplacat de pedra de Sant Vicenç (2cm), encolat
+Aïllament tèrmic llana de roca (4cm)
+Placa pladur (1,3cm)
+Carpinteria de fusta. Fulla fixa.
+Paret existent
+Enmarcat de fusta (2cm)
+D4
+Encadellat de fusta de castanyer (2,2cm)
+Cola (0,5cm)
+Tira LED encastada al terra
+Vidre 8+8 transparent amb cantell polit
+U d'alumini pintat negre (18x80mm)
+Parquet industrial de castanyer (2cm)
+Biga de fusta
+Gero
+Arrebossat
+Peça ceràmica de remat
+Teula mixta
+Peça ceràmica
+Aïllament tèrmic llana de roca (4cm)
+Placa pladur (1,3cm)
+Paret existent
+Rajola gres 60x60
+Làmina separadora
+Morter cola (0,5cm)
+Aïllament XPS (5cm)
+Làmina impermeable
+Capa de compressió (5cm)
+Formigó de pendents
+Làmina separadora
+Làmina separadora
+Dau de formigó
+Bigueta autoportant de formigó
+Morter
+Paret existent
+Veure plànol
+"DETALLS MUR CORTINA (III)"
+Rajola gres 60x60 (1Ccm)
+Recrescut de morter autoanivellant
+de ciment C20 (3cm)
+Morter cola (0,5cm)
+Terra radiant de baix espessor (1cm)
+Capa compressió existent (5cm)
+Làmina separadora
+Reomplert de les voltes existents
+Tira LED
+Placa pladur
+Guies pladur
+Conductes
+renovació d'aire
+Trasdossat de pladur
+amb 8cm de llana de roca
+ i barrera de vapor
+Mur de façana existent
+Placa pladur
+Divisòria interior
+Perfileria d'alumini
+Guia pladur
+Divisòria interior
+Perfileria d'alumini
+Encadellat de fusta de castanyer (2,2cm)
+Cola (0,5cm)
+Parquet industrial de castanyer (2cm)
+Biga de fusta
+Jàssera metàl·lica
+Tubular metàl·lica 50x60mm (10mm)
+Xapa metàl·lica plegada (10mm)
+Bigueta entre voltes
+D1 Planta trobada finestres amb mur existent
+1:20
+D2 Planta finestres interiors
+1:20
+D3 Secció barana escala
+1:20
+D4 Detall Perfil d'alumini i tira LED
+1:5
+D5 Trobades cobertes
+1:20
+D6 Caixó fals sostre amb voltes
+1:20
+D7 Trobada inferior i superior divisories interior amb forjat
+1:20
+D8 Trobada escala amb forjat existent
+1:20
+
+<!-- pàgina 28 -->
+
+5.4
+DETALLS MUR CORTINA (I)
+ESCALA
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+EXTERIOR
+EXTERIOR
+EXTERIOR
+EXTERIOR
+EXTERIOR
+3300
+8230
+7426
+3603
+2349
+91123
+1080
+1080
+1080
+155
+60
+1020
+1200
+A
+B
+A
+B
+155
+155
+ALÇAT MUR CORTINA GENERAL (E 1:40)
+SECCIÓ HORITZONTAL PER PORTA (E 1:3)
+SECCIÓ HORITZONTAL TROBADA INTERMITJA (E 1:2)
+CARACTERÍSTIQUES DEL SISTEMA
+MUNTANTS I TRAVESSERS DE FUSTA I ALUMINI:
+Retícula formada per muntants i travessers interiors de fusta laminada de pi Radiata amb acabat
+vernissat, color similar al castanyer. Secció dels perfils de 155x60mm.
+Perfils d'alumini per l'exterior amb junta EPDM i sense tapeta exterior vista.
+Vidre sellat amb silicona
+VIDRE MUR CORTINA:
+8 mm templat / 16Ar/LamiGlass 5+5.1
+VIDRE LLUERNARI:
+8 mm templat / 16Ar/LamiGlass 5+5.2
+
+<!-- pàgina 29 -->
+
+5.5
+DETALLS MUR CORTINA (II)
+ESCALA
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+EXTERIOR
+EXTERIOR
+EXTERIOR
+8 T/16/5+5
+90°
+60
+155
+76°
+104°
+76°
+SECCIÓ LONGITUDINAL (E 1:2)
+TROBADA INTERMITJA (E 1:3)
+TEULA CERÀMICA
+XAPA INOX
+TELA ASFÀLTICA
+COBERTA VENTILADA
+IMPERMEABILITZACIÓ
+VIDRE DECALAT
+SECCIÓ LONGITUDINAL (E 1:2)
+
+<!-- pàgina 30 -->
+
+5.6
+DETALLS MUR CORTINA (III)
+ESCALA
+OBRA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+TROBADA FAÇANA AMB LLUERNARI (E 1:2)
+
+<!-- pàgina 35 -->
+
+6.5
+ESCALA
+ESCALA 1:100, 1:50
+ESTRUCTURA
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
++1,750
++5,750
+±0,000
++3,300
++6,350
++1,75
++5,75
+±0,00
++3,30
+SorƟda cota +0,00
+Arribada cota +1,75
+Arribada cota +3,30
+SorƟda cota +1,75
+Replà cota +1,75
+Replà cota +3,30
+*Totes les bigues seràn de
+fusta laminada de castanyer
+ GL32, amb unions mecàniques
+metàl·liques
+30x10
+30x15
+20x10
+30x10
+30x10
+30x10
+30x15
+20x10
+20x10
+20x10
+20x10
+S-Esc 1
+S-Esc 2
+S-Esc 1
+S-Esc 2
+SorƟda cota +3.30
+Arribada cota +5,75
+Arribada cota +6,35
+Replà cota +5,75
+Replà cota +6,35
+SorƟda cota +5,75
+30x10
+30x15
+30x10
+20x10
+20x10
+20x10
+20x10
+20x10
+20x10
+20x10
+30x15
+30x15
+20x10
+20x10
+20x10
+20x10
+20x10
+30x15
+30x10
+30x10
+Secció Escala 1
+1:100
+Secció Escala 2
+1:100
+Planta Baixa
+1:50
+Planta Primera
+1:50
+
+<!-- pàgina 36 -->
+
+7.1
+FORJATS
+ESCALA 1:200, 1:20
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,175
+9H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,175
+13H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+N
+0,05
+0,10
+0,05
+0,05
+0,20
+0,05
+0,70
+0,35 aprox.
+0,05
+1,42
+0,30 aprox.
+0,05
+Planta Baixa
+1:200
+Planta Primera
+1:200
+Planta Sotacoberta
+1:200
+F1
+Aïllament XPS (5cm);  làmina protecció radó; làmina
+geotexƟl; capa compressió (5cm); cavity (10xm); formigó
+pobre (5cm)
+Solera nova aïllada
+F2
+Capa compressió (5cm); biguetes metà·liques (gruix desconegut) cal
+aplicar pintura contra incèndis a la part vista ; Reblert de formigó amb
+revoltons d'encadellat ceràmic
+Forjat existent de bigues metàl·liques i revoltons d'encadellat ceràmic
+F3
+Capa compressió (5cm); biguetes de fomigó
+(20 cm); revoltons ceràmics (20 cm); arrebossat de
+morter (2cm)
+Forjat nou biguetes de formigó i revoltons
+F4
+Composició desconeguda
+Forjat existent de composició desconeguda
+Codi del tancament
+Nom del tancament
+Previsualització
+Capes
+(de superior a inferior)
+Cal repicar els primers 5cm, formats per
+2cm de rajola i 3cm de morter
+Cal repicar els primers 5cm, formats per
+2cm de rajola i 3cm de morter
+Cal repicar el paviment i la solera existent
+*Veure Memòria ConstrucƟva del Projecte ExecuƟu, pel
+compliment de les exigències del CTE de cada un dels
+elements construcƟus
+
+<!-- pàgina 37 -->
+
+7.2
+COBERTES I PAVIMENTS
+ESCALA 1:200
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,175
+9H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,175
+13H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+N
+Codi del tancament
+Nom del tancament
+Previsualizació
+Gruix total
+Capes (de superior a
+inferior)
+Codi del tancament
+Nom del tancament
+Previsualizació
+Gruix total
+Capes (de superior a
+inferior)
+Planta Baixa
+1:200
+Planta Primera
+1:200
+Planta Sotacoberta
+1:200
+Coberta
+1:200
+*Veure Memòria ConstrucƟva del Projecte ExecuƟu, pel
+compliment de les exigències del CTE de cada un dels
+elements construcƟus
+
+<!-- pàgina 38 -->
+
+7.3
+TANCAMENTS VERTICALS
+ESCALA 1:200
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,175
+9H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,172
+8H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,175
+13H x 0,300
+1
+2
+3
+4
+4C x 0,150
+3H x 0,300
+N
+Codi del tancament
+T.VE-00
+T.VE-01
+Nom del tancament
+Façana de gero arrebossat amb placa PYL amb
+aïllament interior
+Previsualització
+Gruix total
+0,27
+0,18
+Capes (d'exterior a
+interior)
+Arrebossat de morter (2cm); Gero (13,5cm); Aïllament
+Llana de roca (8cm); Barrera de Vapor; Placa pladur
+(1,5cm)
+Arrebossat de morter (2cm); Gero (13,5cm);
+Arrebossat de morter (2cm)
+T.VI-01
+T.VI-03
+T.VI-20
+T.VI-23
+T.VI-24
+Tancament interior amb gero i trasdossat amb
+aïllament per una cara (ascensor)
+Tancament interior amb gero i trasdossat amb
+aïllament per una cara, i enguixat per l'altra cara
+Envà de guix laminat (PYL) amb doble placa
+Trasdossat de guix laminat (PYL) (mitgeres)
+Trasdossat de guix laminat (PYL) i barrera de vapor
+(façanes)
+0,20
+0,22
+0,08
+0,07
+0,11
+Placa pladur (1,5cm); Aïllament Llana de roca (4cm);
+Gero acústic (13,5cm)
+Placa pladur (1,5cm); Aïllament Llana de roca (4cm);
+Gero acústic (13,5cm); Enguixat (1,5cm)
+Placa pladur (1,5cm); Aïllament Llana de roca (4cm);
+Placa pladur (1,5cm)
+Placa pladur (1,5cm); Aïllament Llana de roca (4cm)
+Placa pladur (1,5cm); Barrera de Vapor; Aïllament
+Llana de roca (8cm)
+Codi del tancament
+Nom del tancament
+Previsualització
+Gruix total
+Capes (d'exterior a
+interior)
+Planta Baixa
+1:200
+Planta Primera
+1:200
+Planta Sotacoberta
+1:200
+Coberta
+1:200
+A tots els banys, s'uƟlitzarà placa de pladur hidròfuga i
+s'enrajolaran les parets ﬁns a una alçada de 2,10m.
+*
+*
+*
+*
+*
+*
+*
+*
+A totes les parets en contacte amb el terreny, s'afegirà una
+làmina de protecció contra el radó
+*
+*
+*Veure Memòria ConstrucƟva del Projecte ExecuƟu, pel
+compliment de les exigències del CTE de cada un dels
+elements construcƟus
+*
+
+<!-- pàgina 39 -->
+
+7.4
+DIVISÒRIES INTERIORS PB
+ESCALA 1:50, 1:100
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+04
+0,22
+0,80
+1,23
+0,08
+0,22
+0,80
+1,02
+0,04
+0,04
+1,10
+0,80
+0,22
+0,04
+0,04
+0,80
+0,21
+2,50
+BANY
+DESPATX
+ATENCIÓ
+1
+DESPATX
+ATENCIÓ
+2
+VIGILANTS
+3,11
+0,04
+0,80
+0,04
+2,50
+M2
+M1
+M2 PB
+1:50
+M1 PB
+1:50
+Planta Baixa
+1:100
+CARACTERÍSTIQUES DEL SISTEMA
+MUNTANTS I TRAVESSERS D'ALUMINI:
+Perfils d'alumini 72x43, acabat lacat epoxy color negre
+Pas de cablejat horitzontal i vertical per interior dels perfils.
+MAMPARA DE VIDRE:
+1 vidre laminat transparent 5+5.
+Unió entre vidres mitjançant perfil de policarbonat transparent
+MAMPARA CEGA:
+1 panells cecs de 19mm, de bilaminat estàndar, color RAL a escollir, amb material fonoabsorbent a l'interior.
+Unió entre panells amb perfil d'alumini interior.
+
+<!-- pàgina 40 -->
+
+7.5
+DIVISÒRIES INTERIORS P1
+ESCALA 1:50, 1:100
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+0,28
+0,80
+2,01
+0,36
+0,80
+2,85
+COMPTABILITAT
+SECRETARIA
+2,10
+8,41
+M8
+M7
+M6
+5,02
+0,04
+2,10
+0,82
+M8 P1
+1:50
+M7 P1
+1:50
+Planta Primera
+1:100
+M6 ESCALA
+1:50
+
+<!-- pàgina 41 -->
+
+7.6
+DIVISÒRIES INTERIORS P2
+ESCALA 1:50, 1:100
+TANCAMENTS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+2,30
+0,49
+0,80
+0,84
+0,04
+2,96
+0,76
+0,80
+2,37
+ALCALDIA
+REUNIONS
+M10
+M11
+0,15
+4,18
+0,08
+0,36
+3,59
+3,00
+REGIDORS
+M11 P2
+1:50
+Planta Sotacoberta
+1:100
+M10 P2
+1:50
+
+<!-- pàgina 44 -->
+
+8.1
+INCÈNDIS
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+SORTIDA
+D'EDIFICI
+SORTIDA
+SORTIDA
+MITGERES EI120
+MITGERES EI120
+ESTRUCTURA R90
+ESTRUCTURA R60
+ESTRUCTURA R60
+zona de risc
+especial baix
+OAC
+ZONA ÚS PÚBLIC
+A: 22,75 m2
+12 persones
+TALLAFRED
+OCUPACIÓ OCASIONAL
+A: 2,34 m2
+0 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 11,12 m2
+0 persones
+BANY
+BANYS
+A: 4,35 m2
+2 persones
+INSTAL·LACIONS
+OCUPACIÓ OCASIONAL
+A: 10,99 m2
+0 persones
+INSTAL·LACIONS
+OCUPACIÓ OCASIONAL
+A: 3,92 m2
+0 persones
+DESPATX ATENCIÓ 1
+ZONA OFICINES
+A: 7,65 m2
+1 persona
+ESCALA
+OCUPACIÓ OCASIONAL
+A: 3,24 m2
+0 persones
+OAC
+ZONA OFICINES
+A: 16,49 m2
+2 persones
+DESPATX ATENCIÓ 2
+ZONA OFICINES
+A: 7,42 m2
+1 persones
+VIGILANTS
+ZONA OFICINES
+A: 7,42 m2
+1 persones
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+SORTIDA
+SORTIDA
+SORTIDA
+MITGERES EI120
+MITGERES EI120
+SORTIDA
+D'EDIFICI
+ORÍGEN EVACUACIÓ
+RECORREGUT  EVACUACIÓ
+(<50m)
+ESTRUCTURA R60
+ESTRUCTURA R60
+ORÍGEN EVACUACIÓ
+BANYS
+BANYS
+A: 8,19 m2
+3 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 2,86 m2
+0 persones
+TÈCNICS I ADMIN
+ZONA OFICINES
+A: 47,11 m2
+5 persones
+SECRETARIA
+ZONA OFICINES
+A: 16,37 m2
+2 persones
+COMPTABILITAT
+ZONA OFICINES
+A: 12,79 m2
+2 persones
+ESCALA
+OCUPACIÓ OCASIONAL
+A: 3,24 m2
+0 persones
+ESCALA
+OCUPACIÓ OCASIONAL
+A: 5,04 m2
+0 persones
+SORTIDA
+SALA PLENS
+ZONA ÚS PÚBLIC
+A: 42,3 m2
+22 persones
+DISTRIBUÏDOR
+ZONA ÚS PÚBLIC
+A: 17,1 m2
+10 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 6,08 m2
+0 persones
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+SORTIDA
+SORTIDA
+SORTIDA
+MITGERES EI120
+MITGERES EI120
+RECORREGUT  EVACUACIÓ
+(<50m)
+ORÍGEN EVACUACIÓ
+ESTRUCTURA R60
+ESTRUCTURA R60
+SORTIDA
+ALCALDIA
+ZONA OFICINES
+A: 21,28 m2
+3 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 15,93 m2
+0 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 6,51 m2
+0 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 9,05 m2
+0 persones
+DISTRIBUÏDOR
+OCUPACIÓ OCASIONAL
+A: 5,5 m2
+0 persones
+INSTAL·LACIONS
+OCUPACIÓ OCASIONAL
+A: 5,33 m2
+0 persones
+MAGATZEM
+MAGATZEM
+A: 5,78 m2
+1 persona
+BANY
+BANYS
+A: 10,51 m2
+4 persones
+SALA NETEJA
+MAGATZEM
+A: 3,99 m2
+1 persona
+ESCALA
+OCUPACIÓ OCASIONAL
+A: 1,44 m2
+0 persones
+REGIDORS
+ZONA OFICINES
+A: 31,77 m2
+4 persones
+REUNIONS
+ZONA OFICINES
+A: 14,58 m2
+2 persones
+OFFICE
+ZONA OFICINES
+A: 10,36 m2
+2 persones
+LLEGENDA INSTAL·LACIONS
+Extintor Pols ABC eficàcia 21A 113B
+INSTAL·LACIÓ CONTRA INCENDIS
+Extintor CO2
+Senyalització segons UNE-23.033
+SORTIDA
+Rètol conforme la norma UNE 23034:1988
+Llum d'emergència
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 45 -->
+
+8.2
+ACS
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+2
+1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+EQUIP ACS
+KOSNER KCA 110L
+AEROTERMIA ACS
+LLEGENDA INSTAL·LACIONS
+Xarxa de subministrament
+Escomesa
+Conjunt d'entrada general a l'edifici
+Comptador
+INSTAL·LACIÓ AIGUA FREDA I ACS
+Connexió de servei
+2
+1
+Comptador
+Aixeta d'aigua freda
+Aixeta d'aigua calenta
+Clau de pas
+2
+Muntant
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 46 -->
+
+8.3
+SANEJAMENT
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+Ø110
+Ø75
+Ø110
+Ø125
+Connexió a xarxa pública
+Connexió a xarxa pública
+Connexió a xarxa pública
+Ø125
+Recuperadors
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+Ø110
+Ø75
+Ø75
+Ø110
+Ø125
+Ø75
+Ø75
+Ø110
+Recuperadors
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+Ø110
+Ø75
+Ø75
+Ø110
+Ø75
+Ø75
+sobreixidor
+LLEGENDA INSTAL·LACIONS
+Baixant fecal
+Baixant pluvial
+INSTAL·LACIÓ DE SANEJAMENT
+Tub enterrat
+Tub per fals sostre
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 47 -->
+
+8.4
+CLIMATITZACIÓ
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+FANCOIL
+KOSNER UTXE-Z1 340
+800x200mm
+800x200mm
+col·lector
+555x1600x250mm
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+EQUIP 1x1 CONDUCTES
+KOSNER KSTI-24/71 CD R-32 NOVA
+3/8"-5/8"
+600x200mm
+400x200mm
+400x200mm
+col·lector
+radiador
+774x1100cm (h=249mm)
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+EQUIP 1x1 CONDUCTES
+KOSNER KSTI-24/71 CD R-32 NOVA
+3/8"-5/8"
+EQUIP ACS
+KOSNER KCA 110L
+AEROTERMIA ACS
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+DPI/DI 200LTs
+col·lector
+radiador
+(a coberta)
+(a coberta)
+radiador
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 48 -->
+
+8.5
+VENTILACIÓ
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+Extracció
+Caudal Ventilació
+225m³/h
+Caudal Ventilació
+90m³/h
+Caudal Ventilació
+90m³/h
+Caudal Ventilació
+45m³/h
+RECUP.
+KOSNER KRC 1 DPE
+480 m3/h 50 Pa
+1100x1050x370mm
++BATERIA F/C
+Ø200mm
+Ø200mm
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+Extracció
+Extracció
+RECUP.
+KOSNER KRC 1 DPE
+480 m3/h 50 Pa
+1100x1050x370mm
++BATERIA F/C
+Caudal Ventilació
+1350m³/h
+Caudal Ventilació
+270m³/h
+Caudal Ventilació
+90m³/h
+Caudal Ventilació
+90m³/h
+Ø200mm
+Ø200mm
+Ø300mm
+Ø300mm
+EQUIP 1x1 CONDUCTES
+KOSNER KSTI-24/71 CD R-32 NOVA
+3/8"-5/8"
+600x200mm
+400x200mm
+400x200mm
+774x1100x249mm
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+Extracció
+Extracció
+Extracció
+RECUP.
+KOSNER KRC 1 DPE
+480 m3/h 50 Pa
+1100x1050x370mm
++BATERIA F/C
+RECUP.
+KOSNER KRC 2+ DPE
+1780 m³/h
+370x1100x1200mm
++BATERIA F/C
+RECUP.
+KOSNER KRC 1 DPE
+480 m3/h 50 Pa
+1100x1050x370mm
++BATERIA F/C
+Caudal Ventilació
+270m³/h
+Caudal Ventilació
+90m³/h
+Caudal Ventilació
+90m³/h
+Ø200mm
+Ø200mm
+Ø200mm
+Ø200mm
+Caudal Ventilació
+423m³/h
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 49 -->
+
+8.6
+INSTAL·LACIONS COBERTA
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+DPI/DI 200LTs
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+EQUIP AEROTERMIA
+KOSNER AQUARIS MD 16 MONOBLOC
+Circuit Terra P0
+Circuit Terra P1
+Circuit Terra P2
+Circuit F/C entrada + bateries Recup
+Circuit radiadors
+Coberta
+1:100
+Secció 4
+1:100
+
+<!-- pàgina 50 -->
+
+8.7
+IL·LUMINACIÓ
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+3
+3
+3
+2
+3
+3
+2
+3
+5
+5
+2
+2
+2
+LED a sostre
+LED a sostre
+A.1.2
+A.1.2
+A.1.2
+B.6.1
+B.6.1
+B.6.1
+B.5.1
+B.5.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.3.1
+B.2.1
+B.2.1
+B.2.1
+B.2.1
+7
+7
+7
+6
+6
+6
+LED a sostre
+LED a sostre
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+3
+3
+3
+2
+5
+5
+5
+3
+3
+3
+LED a sostre
+LED a sostre
+Ɵra LED verƟc
+resseguint mu
+Ɵra LED verƟcal,
+resseguint mur corƟn
+B.6.1
+7
+7
+7
+9
+7
+7
+10
+4
+4
+4
+4
+4
+4
+LED a sostre
+LED a sostre
+LED a terra
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.6.1
+B.6.1
+B.6.1
+B.4.1
+B.4.1
+B.4.1
+B.4.1
+B.5.1
+B.5.1
+B.2.1
+B.2.1
+B.2.1
+B.2.1
+B.1.1
+B.1.1
+B.1.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+2
+2
+2
+1
+1
+1
+3
+3
+3
+3
+3
+3
+Ɵra LED a sostre, resseguint lluernari
+Ɵra LED a sostre, resseguint lluernari
+Ɵra LED verƟcal,
+resseguint mur c
+Ɵra LED verƟcal,
+resseguint mur corƟna
+Ɵra LED a terra. Perﬁl empotrable.
+Ɵra LED a terra. Perﬁl empotrable.
+B.3.1
+B.3.1
+6
+6
+6
+6
+8
+8
+9
+6
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.5.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.6.1
+B.4.1
+B.4.1
+B.4.1
+B.4.1
+B.4.1
+B.4.1
+B.4.1
+B.1.1
+B.1.1
+B.1.1
+B.1.1
+B.2.1
+B.2.1
+B.2.1
+B.2.1
+B.2.1
+LLEGENDA INSTAL·LACIONS
+Downlight superficial
+Llum d'emergència
+Aplic a paret
+Downlight empotrat
+1
+IL·LUMINACIÓ
+2
+3
+Downlight empotrat. Llum regulable
+4
+Lluminària suspesa lineal. Llum directa i indirecta.
+Foco superficial
+5
+Lluminària suspesa lineal. Llum directa.
+Lluminària suspesa circular. Llum directa i indirecta.
+Lluminària suspesa circular. Llum directa.
+6
+7
+8
+9
+Tira LED
+Lluminària suspesa amb carril. Combinació focos i
+LEDS. Llum regulable
+10
+Cablejat elèctric per conducte de plàstic
+Cablejat elèctric per fals sostre
+Carril electrificat
+A.1.2
+B.2.1
+B.3.1
+B.4.1
+B.5.1
+B.6.1
+Línia elèctrica vinculada A.1.2
+Línia elèctrica vinculada B.1.1
+Línia elèctrica vinculada B.2.1
+Línia elèctrica vinculada B.3.1
+Línia elèctrica vinculada B.4.1
+Línia elèctrica vinculada B.5.1
+Línia elèctrica vinculada B.6.1
+B.1.1
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 51 -->
+
+8.8
+ELECTRICITAT
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+10C x 0,18
+9H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+QGP A
+QGP B
+Rack
+DomòƟca
+Endolls B.1.2
+SAI B.7.1
+Endolls B.8.1
+Endolls A.1.2
+Endolls A.2.1
+Ascensor a.3.1
+Endolls B.1.2
+SAI B.7.1
+Endolls B.1.2
+SAI B.7.1
+Endolls B.1.2
+SAI B.7.1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+9C x 0,17
+8H x 0,30
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+14C x 0,18
+13H x 0,30
+Endolls B.2.2
+SAI B.7.1
+Endolls B.2.2
+SAI B.7.1
+Endolls B.2.2
+SAI B.7.1
+Endolls B.5.2
+SAI B.7.2
+B.5.1
+B.5.1
+Endoll a sostre
+per projector
+1
+2
+3
+4
+4C x 0,15
+3H x 0,30
+N
+QGP C
+Endolls C.7.1
+Endolls B.4.2
+SAI B.7.2
+B.5.1
+B.5.1
+Endolls B.3.2
+SAI B.7.1
+Endolls B.3.2
+SAI B.7.1
+Endolls B.3.2
+SAI B.7.1
+LLEGENDA INSTAL·LACIONS
+Xarxa de subministrament
+Escomesa
+Caixa de Protecció i Mesura
+Caixa General de Comandaments
+INSTAL·LACIÓ ELÈCTRICA
+Detector de presència
+Interruptor simple 10A
+Centralització d'interruptors, amb control domòtic
+Presa de corrent
+Punt de treball encastat a paret
+(2 bases 16A/II Pilot + 2 bases 16A/II Pilot vermell + 2 RJ45 Cat.6)
+Interruptor conmutat 10A
+Punt de treball encastat a terra
+(2 bases 16A/II Pilot + 2 bases 16A/II Pilot vermell + 2 RJ45 Cat.6)
+Punt de treball encastat a sota escriptori
+(2 bases 16A/II Pilot + 2 bases 16A/II Pilot vermell + 2 RJ45 Cat.6)
+Punt de sortida del cablejat
+Extractor elèctric
+Planta Baixa
+1:100
+Planta Primera
+1:100
+Planta Sotacoberta
+1:100
+
+<!-- pàgina 52 -->
+
+8.9
+ESQUEMA UNIFILAR
+ESCALA 1:100
+INSTAL·LACIONS
+LA PROPIETAT: AJUNTAMENT DE VILADRAU
+REFORMA CAN SIÀ
+Arxiu: 221117_Bàsic-Executiu v1.01.pln imp: 30/11/2022
+C. PARE CLARET, 4
+L'ARQUITECTE: MANEL ALCUBIERRE ROCA
+REF:PR22.06
+INTERVINENTS
+VISAT
+PROJECTE
+ENTREGA
+PLÀNOL
+BÀSIC-EXECUTIU v1.01
+VILADRAU - 17406
+NOVEMBRE 2022
+4x25 mm2
+10
+QGD
+0,6/1 kV XLPE
+RZI-K (AS)
+D.P.S.
+IGA
+IV
+63
+DI
+A.
+m
+KWH
+QPM TMF1
+43,64
+3x230/400V
+ICP
+Reg. 63 A.
+63 A.
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+ENLLUMENAT
+W
+78
+II pols
+10 A.
+4x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+5
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+A.1.0
+IVpols
+16 A.
+4x16+TTx16 mm2 (0,6/1 kV)
+m
+20
+SUBQUADRE B
+IVpols
+50 A.
+A.1.1
+A.1.2
+4x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+5
+ENDOLLS 400 V
+W
+11085
+II pols
+16 A.
+A.2.1
+4/40/30 mA
+A.2.0
+B.0.0
+4x6,0+TTx6,0 mm2 (0,6/1 kV)
+m
+10
+ASCENSOR
+W
+10.000
+IVpols
+20 A.
+A.3.1
+4/40/300 mA
+A.3.0
+4x16+TTx16 mm2 (0,6/1 kV)
+m
+20
+SUBQUADRE C
+IVpols
+50 A.
+B.0.0
+QGP A
+C
+C
+C
+D
+D
+D
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+25
+ENLLUMENAT
+W
+389
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+25
+ENDOLLS 230 V
+W
+3680
+4/40/30 mA
+B.1.0
+II pols
+16 A.
+B.1.1
+B.1.2
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+25
+ENLLUMENAT
+W
+788
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+25
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+B.2.0
+II pols
+16 A.
+B.2.1
+B.2.2
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+25
+ENLLUMENAT
+W
+348
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+25
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+B.3.0
+II pols
+16 A.
+B.3.1
+B.3.2
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+30
+ENLLUMENAT
+W
+1206
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+B.4.0
+II pols
+16 A.
+B.4.1
+B.4.2
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+30
+ENLLUMENAT
+W
+386
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+B.5.0
+II pols
+16 A.
+B.5.1
+B.5.2
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+30
+ENLLUMENAT
+W
+319
+II pols
+10 A.
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS 230 V
+W
+3680
+2/40/30 mA
+B.6.0
+II pols
+16 A.
+B.6.1
+B.6.2
+2/40/30 mA
+B.7.0
+4x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS SAI 230 V
+W
+3680
+II pols
+16 A.
+B.7.1
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS SAI 230 V
+W
+3680
+II pols
+16 A.
+B.7.2
+2/40/30 mA
+B.8.0
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+30
+ENDOLLS RACK 230 V
+W
+3680
+II pols
+16 A.
+B.8.1
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+20
+MANIOBRA
+W
+100
+II pols
+6 A.
+B.8.2
+2/40/30 mA
+B.9.0
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+25
+DOMÒTICA
+W
+250
+II pols
+10 A.
+B.9.1
+2/40/30 mA
+B.10.0
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+10
+RENOVACIÓ P0
+W
+250
+II pols
+10 A.
+B.10.1
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+15
+RENOVACIÓ P1
+W
+250
+II pols
+10 A.
+B.10.1
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+20
+RENOVACIÓ P2
+W
+250
+II pols
+10 A.
+B.10.1
+2/40/30 mA
+B.11.0
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+10
+ALARMA
+W
+100
+II pols
+10 A.
+B.11.1
+IVpols
+50 A.
+QGP B
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+4x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+10
+AEROTÈRMIA 1
+W
+5000
+IVpols
+16 A.
+4x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+10
+4/40/30 mA
+C.1.0
+IVpols
+16 A.
+C.1.1
+C.2.1
+IVpols
+50 A.
+4/40/30 mA
+C.2.0
+AEROTÈRMIA 2
+W
+5000
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+15
+II pols
+16 A.
+C.3.1
+2/40/30 mA
+C.3.0
+AEROTÈRMIA ACS
+W
+1580
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+12
+II pols
+16 A.
+C.4.1
+2/40/30 mA
+C.4.0
+FAN COIL SALA DE PLENS
+W
+2250
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+12
+II pols
+10 A.
+C.4.2
+RENOVACIÓ SALA DE PLENS
+W
+900
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+18
+II pols
+16 A.
+C.5.1
+2/40/30 mA
+C.5.0
+FAN COIL ESCALA
+W
+1390
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+18
+II pols
+10 A.
+C.5.2
+RENOVACIÓ ESCALA
+W
+250
+QGP C
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+II pols
+6 A.
+C.6.1
+2/40/30 mA
+C.6.0
+CLIMA MESCLADORA
+W
+100
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+II pols
+6 A.
+C.6.2
+CLIMA CIRCUIT 1
+W
+150
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+II pols
+6 A.
+C.6.3
+CLIMA CIRCUIT 2
+W
+150
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+II pols
+6 A.
+C.6.4
+CLIMA CIRCUIT 3
+W
+150
+2x1,5+TTx1,5 mm2 (0,6/1 kV)
+m
+5
+II pols
+6 A.
+C.6.5
+CLIMA CIRCUIT 4
+W
+250
+2x2,5+TTx2,5 mm2 (0,6/1 kV)
+m
+15
+II pols
+16 A.
+C.7.1
+2/40/30 mA
+C.5.0
+ENDOLLS OFFICE
+W
+3680
+D
+D
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+SIMBOLOGIA
+INTERRUPTOR SECCIONADOR
+INTERRUPTOR MAGNETOTÈRMIC
+INTERRUPTOR DIFERENCIAL
+PROTECCIÓ SOBRETENSIONS
+C
+CONTACTOR
+TEMPORITZADOR
+

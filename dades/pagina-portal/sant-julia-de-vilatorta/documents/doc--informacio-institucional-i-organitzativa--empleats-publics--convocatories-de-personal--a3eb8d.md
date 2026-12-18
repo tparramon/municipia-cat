@@ -1,0 +1,250 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a3eb8d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08220"
+titol: "Borsa de treball de places de Vigilant municipal — Bases específiques. Convocatòria (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018003994.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+data: "2018-02-28"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018003994.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+fitxa: "https://cido.diba.cat/oposicions/7620279"
+pagines: 8
+paraules: 2916
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+## **ANUNCI** 
+
+Es fa púbic que la Junta de Govern Local, en sessió de data 4 de desembre de 2017, ha aprovat les següents bases i convocatòria del procés selectiu de la borsa de treball: 
+
+# **BASES PER A LA SELECCIÓ D’UNA BORSA DE TREBALL DE VIGILANT MUNICIPAL, FUNCIONARI INTERÍ, DE L’AJUNTAMENT DE SANT JULIÀ DE VILATORTA** 
+
+## **1. Objecte de la convocatòria** 
+
+Aquestes bases hauran de regir la convocatòria del procés selectiu d’una borsa de treball de vigilant municipal, funcionari interí de l’Ajuntament de Sant Julià de Vilatorta mitjançant concurs-oposició, per a cobrir les possibles vacants i substitucions que puguin produir-se durant dos anys d’acord amb el que s’estableix als arts. 94 i 95.2 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals. 
+
+## **2. Característiques del lloc de treball** 
+
+El lloc de treball correspon al Grup AP agrupacions professionals EBEP. 
+
+Seran funcions de la persona seleccionada les definides en l’article 13 de la Llei 16/1991, de 10 de juliol de les policies locals de Catalunya i altres normes de caràcter legal o reglamentari, això és: 
+
+- Custodiar i vigilar béns, serveis, instal·lacions i dependències municipals. 
+
+- Ordenar i regular el trànsit dins el nucli urbà, d’acord amb les normes de circulació. 
+
+- Participar en les tasques d’auxili al ciutadà i de protecció civil, d’acord amb el que disposen les lleis. 
+
+- Vetllar pel compliment dels reglaments, de les ordenances, dels bans, de les resolucions i de les altres disposicions i actes municipals. 
+
+I en general: 
+
+- Vetllar per la seguretat i salut en el seu lloc de treball, utilitzant adequadament maquinària, eines o substàncies relacionades amb la seva activitat, així com els mitjans i equips de protecció posats a la seva disposició, d’acord amb els procediments establerts i la normativa vigent en matèria de prevenció de riscos laborals. 
+
+- Adoptar en el tractament de dades de caràcter personal les mesures d’índole tècnica i organitzativa establertes per la Corporació i acomplir la normativa vigent en matèria de protecció de dades de caràcter personal, així com 
+
+
+1
+
+<!-- pàgina 2 -->
+
+mantenir el deure de secret i confidencialitat en relació a les mateixes, que subsistirà fins i tot una vegada acabada la seva relació laboral/funcionarial amb la Corporació. 
+
+- I, en general, totes aquelles de caràcter similar que li siguin atribuïdes. 
+
+## **3. Requisits dels/de les aspirants** 
+
+Per prendre part en aquesta convocatòria i ser admès/a, les persones aspirants hauran de complir els requisits següents: 
+
+- a) Tenir ciutadania espanyola o la de qualsevol dels estats membres de la Unió Europea o d'aquells estats membres que, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els hi sigui d'aplicació la lliure circulació de treballadors/ores en els termes en què aquesta es troba definida en el Tractat Constitutiu de la Comunitat Europea. 
+
+   - D'acord amb el que estableix l'article 4 del Decret 389/1996, de 2 de desembre, els/les nacionals d'altres estats membres de la Unió Europea hauran d'acreditar la seva nacionalitat. 
+
+- b) Haver complert 18 anys i no excedir l'edat de jubilació forçosa. c) No estar inhabilitat/ada per a l'exercici de les funcions públiques ni estar separat/ada mitjançant expedient disciplinari del servei de cap administració publica. 
+
+- d) No concórrer en cap causa d'incompatibilitat, d'acord amb el que estableix la Llei 21/1987, de 26 de novembre, de la Generalitat de Catalunya, i la Llei 53/1984, de 26 de desembre, d'incompatibilitats del personal al servei de les administracions públiques. 
+
+- e) Acreditar coneixements de nivell de suficiència de català (certificat nivell C1). L’acreditació es farà mitjançant la presentació d’un certificat de coneixement de català lliurat per la Secretaria de Política Lingüística o un dels altres títols, diplomes i certificats que són considerats equivalents, d’acord amb el Decret 161/2002, d’11 de juny, sobre el coneixement del català en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya. 
+
+- f) Titulació de l’ESO, graduat escolar, formació professional de primer grau o equivalent o bé estar en condicions d’obtenir-la en la data de finalització del termini de presentació de sol·licituds. 
+
+- g) No patir cap malaltia o defectes físic o psíquic que impedeix el normal exercici de les funcions pròpies de la categoria. 
+
+- h) Estar en possessió del permís de conduir de classe B i de l’autorització per poder conduir vehicles prioritaris (BTP). 
+
+
+2
+
+<!-- pàgina 3 -->
+
+Aquestes condicions s’hauran de complir com a màxim el dia d’acabament de presentació d’instàncies, data amb referència a la qual es farà la valoració de mèrits. 
+
+## **4. Publicitat de la convocatòria i presentació de les sol·licituds** 
+
+Les bases i la convocatòria es publicaran íntegrament en el Butlletí Oficial de la Província, al Diari Oficial de la Generalitat de Catalunya, en el tauler d’anuncis de l’Ajuntament i a la pàgina web de l’Ajuntament  http://www.vilatorta.cat. Els restants i successius anuncis de cada convocatòria es faran públics únicament al tauler d'anuncis de la Corporació i a la pàgina web de l’Ajuntament. 
+
+Els/les aspirants que desitgin prendre part en el procés de selecció poden optar per un dels dos sistemes: 
+
+- <u>Presencialment:  han de presentar al registre general de l'Ajuntament, plaça del</u> Marquès de la Quadra, 1 de Sant Julià de Vilatorta (CP 08504), en horari d’oficina ( de dilluns a divendres de 10:00 a 14:00 i dimarts i dijous de 17:00 a 20:00 h) en el termini de 20 dies naturals comptadors a partir de l'endemà de la publicació de l'anunci de la convocatòria al Butlletí Oficial de la Província, una sol·licitud en el model oficial i normalitzat que es facilitarà gratuïtament a les dependències municipals i a la pàgina web http://www.vilatorta.cat, juntament amb la documentació que es relaciona a continuació, adreçada a l’alcalde de la corporació, de conformitat amb el que disposa l'article 16 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+- <u>Telemàticament: A la pàgina web de l’Ajuntament de Sant Julià de Vilatorta https://www.seu-e.cat/web/santjuliadevilatorta/govern-obert-itransparencia/informacio-institucional-i-organitzativa/empleatspublics/convocatories-de-personal, caldrà omplir el formulari i trametre’l a</u> través de la seu electrònica, adjuntant la documentació que es relaciona a continuació, en el termini de 20 dies naturals comptadors a partir de l'endemà de la publicació de l'anunci de la convocatòria al Butlletí Oficial de la Província. 
+
+En qualsevol dels dos sistemes, a la instància s'acompanyarà: 
+
+1. La documentació acreditativa dels requisits i les condicions exigides en la base segona: 
+
+- Fotocòpia del DNI 
+
+- Títol que acrediti el coneixement de la llengua catalana al nivell exigit en la convocatòria 
+
+- Resguard del pagament de la taxa. 
+
+2. La documentació acreditativa dels mèrits al·legats en la fase de concurs, sense que el tribunal qualificador pugui valorar d'altres no aportats en aquest moment. 
+
+
+3
+
+<!-- pàgina 4 -->
+
+Tota la documentació relacionada en l'apartat 1 i 2 haurà d'estar compulsada si es presenten fotocòpies. 
+
+L’import de la taxa pels drets d’examen és de 10,39 €, essent el 50% del que preveu l’ordenança fiscal 16 de l’Ajuntament de Sant Julià de Vilatorta, per tractar-se d’un procés selectiu per a formar part d’una borsa de treball. El pagament es podrà fer efectiu directament a la Tresoreria municipal o per transferència bancària al compte núm. ES47 0182 6035 43 0201673342, essent precís que quedi clar davant l’entitat destinatària de la transferència que el pagament es fa en concepte de drets d’examen. 
+
+## **5. Òrgan de selecció** 
+
+L’òrgan de selecció estarà format per els titulars següents: 
+
+President/a: El/La secretari/ària de la Corporació 
+
+Vocals: Un professional relacionat amb la matèria designat per l’Institut de Seguretat Pública de Catalunya 
+
+Un funcionari del cos de vigilants municipal 
+
+Secretari/ària: Un funcionari de la Corporació. 
+
+La designació dels membres del Tribunal inclourà la dels suplents respectius. 
+
+La composició del Tribunal es farà pública en el mateix anunci d'admesos i exclosos. 
+
+El tribunal no podrà constituir-se ni actuar sense l'assistència de més de la meitat dels seus membres, siguin titulars o suplents. 
+
+El tribunal podrà disposar la incorporació a les seves tasques d'assessoria especialitzada, per a totes o alguna de les proves. 
+
+L’abstenció i/o recusació de membres del Tribunal s’ha d’ajustar al que preveuen els articles 28 i 29 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+L’òrgan de selecció actuarà amb plena autonomia funcional, garantint la legalitat del procés i l’objectivitat de la seva decisió selectiva. Resoldrà els dubtes que puguin sorgir en l’aplicació d’aquestes bases i prendre els acords necessaris per garantir el desenvolupament del procés selectiu establint els criteris que s’hagin de seguir en tot allò no previst a les bases. 
+
+
+4
+
+<!-- pàgina 5 -->
+
+## **6. Procés de selecció** 
+
+Aquest procés té dues fases diferenciades: la primera fase, d’oposició; la segona, de concurs. 
+
+## **7. Desenvolupament del procés selectiu** 
+
+Fase d’oposició: consta de tres proves, totes de caràcter obligatori a excepció de la primera en el supòsit que ja s’hagi acreditat els coneixements: un exercici de coneixements de català, una prova psicotècnica, i l’entrevista. Només hi haurà una convocatòria per cada prova i s’exclourà del procés selectiu la persona que no hi comparegui 
+
+Fase d’oposició : 
+
+1. Prova de català: Consistirà en la realització d’una prova per tal d’acreditar el coneixement de la llengua catalana en el grau adient a les funcions pròpies de les places convocades. La valoració d’aquesta prova serà d’apte/a o no apte/a. Els aspirants que vulguin quedar exempts/tes d’aquesta prova hauran d’acreditar, abans de la seva realització, que tenen el nivell C1 o superior. L’acreditació es farà mitjançant la presentació d’un certificat de coneixement de català lliurat per la Secretaria de Política Lingüística o un dels altres títols, diplomes i certificats que són considerats equivalents. 
+
+2. Prova psicotècnica: Consistirà en la realització de diversos tests d’aptituds i personalitat. Les proves psicotècniques seran elaborades i valorades per una empresa externa que avaluarà les aptituds cognitives en relació a les funcions del lloc de treball. 
+
+   - Aquesta prova tindrà caràcter eliminatori i es qualificarà com a apte/a o no apte/a, essent excloses del procés selectiu les persones que no la superin 
+
+3. Entrevista: Serà obligatòria. Consistirà en mantenir un diàleg amb l’òrgan de selecció sobre qüestions vinculades a les funcions a desenvolupar en el lloc de treball i l’experiència professional de l’aspirant. Es qualificarà entre 0 i 3 punts. 
+
+## Fase de concurs: 
+
+La fase de concurs consisteix en valorar el nivell d’experiència relacionat amb la tasca a exercir. Únicament es valoraran els mèrits al·legats i acreditats documentalment, fins a un màxim de 7 punts, de conformitat amb les escales següents: 
+
+## a) Experiència professional: 
+
+
+5
+
+<!-- pàgina 6 -->
+
+Per a serveis prestats a l’Administració pública, realitzant funcions de vigilant o equivalent, a raó de 0.20 punts per mes treballat. 
+
+Per a serveis prestats a l’empresa privada, realitzant funcions de vigilant o equivalent, a raó de 0.15 punts per cada sis mesos treballats. 
+
+La puntuació màxima per l’experiència no superarà els 5 punts. 
+
+## b) Formació específica 
+
+Només es valorarà la formació específica d’acord amb les funcions i el perfil necessaris per desenvolupar el lloc de treball objecte de la convocatòria i amb un màxim de 2 punts. 
+
+Cursos de menys de 10 hores o sense acreditació de durada: 0,10 punts Cursos de 10 a 20 hores: 0,15 punts Cursos de 21 a 40 hores: 0,30 punts Cursos de 41 a 60 hores: 0,50 punts Cursos de 61 o més hores: 0,75 punts 
+
+## **8. Llista de persones aprovades** 
+
+Un cop finalitzada la qualificació de les persones aspirants, l’òrgan de selecció farà pública al tauler d’anuncis i a la pàgina web la llista de persones aprovades per ordre descendents de puntuació final. 
+
+El tribunal remetrà una còpia de l’acta a l’alcalde o regidor/a delegat/da amb les persones aspirants que passaran a formar part de la borsa de treball per a cobrir substitucions i/o baixes i vacants, per rigorós ordre de puntuació, contra la qual es podrà formular recurs d’alçada en el termini d’un mes. La borsa de treball temporal, tindrà una durada màxima de 2 anys i l’objectiu de cobrir futures necessitats que puguin sorgir a l’Ajuntament i amb el perfil de la posició convocada. 
+
+Un cop feta la proposta de contractació, la persona interessada haurà de manifestar en el termini d’un dia laborable que accepta o renuncia a l’oferta de treball. La manca de manifestació s’entendrà com a rebuig de l’oferta. 
+
+L’aspirant seleccionat/ada s’haurà d’incorporar de forma immediata el següent dia hàbil a la publicació de la llista operant el factor de disponibilitat immediata com a primer criteri selectiu quant les persones amb major puntuació no es puguin incorporar amb la immediatesa requerida. 
+
+
+6
+
+<!-- pàgina 7 -->
+
+La crida dels/de les candidats/es es farà mitjançant el telèfon indicat pel candidat/ata i paral·lelament s’enviarà un correu electrònic, i si no es trobés la persona s’intentarà una vegada més al llarg del dia mitjançant el telèfon. Si la comunicació és impossible es passarà al següent candidat/ata de la llista i la manca de manifestació s’entendrà com a rebuig de l’oferta. 
+
+L’aspirant proposat per ocupar la plaça convocada, presentarà a la Secretaria de la Corporació el dia de la signatura del contracte els documents acreditatius de reunir les condicions que s’exigeixen. 
+
+La persona aspirant proposada haurà de presentar a l’Ajuntament, l’endemà de la data de comunicació, per qualsevol dels mitjans admesos en la seva sol·licitud, de la necessitat d’incorporació per cobrir la vacant, sense requeriment previ, els documents acreditatius –original o fotocòpia compulsada- de les condicions que es detallen a continuació: 
+
+## a) DNI 
+
+b) Certificat mèdic oficial 
+
+c) Declaració jurada de no haver estat separat mitjançant expedient disciplinari del servei de l’Administració pública, ni haver estat inhabilitat per condemna penal per exercir càrrecs públics. 
+
+d) Declaració d’incompatibilitats 
+
+e) Targeta d’ afiliació a la Seguretat Social, si en disposa. 
+
+f) Número de compte corrent 
+
+Si l’aspirant proposat no presenta la documentació exigida, o de l’examen d’aquesta es dedueix que li falta algun dels requisits assenyalats en les bases, no es podrà adoptar el corresponent acord de nomenament, quedant anul·lades totes les actuacions, sense perjudici de la responsabilitat en què s’hagi pogut incórrer per falsedat en la instància de la sol·licitud de prendre part en el procés selectiu. 
+
+## **9. Incidències** 
+
+L’òrgan de selecció està facultat per resoldre els dubtes que es presentin així com també qualsevol incidència, i per prendre els acords que calgui per garantir el funcionament correcte del procés selectiu. 
+
+## **10. Recursos/Règim d’impugnació i/o al·legacions** 
+
+Contra les resolucions definitives i els actes de tràmit de l'alcalde, si aquests actes decideixen directament o indirectament els fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu o produeixen indefensió o perjudici 
+
+
+7
+
+<!-- pàgina 8 -->
+
+irreparable a drets i interessos legítims, les persones interessades podran interposar, d'acord amb l'article 115 de Llei 39/2015, d’1 d’octubre del Procediment Administratiu Comú de les Administracions Públiques, potestativament, recurs de reposició davant l'alcalde en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, o recurs contenciós administratiu d'acord amb l'article 46 de la Llei 29/1988, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar a partir de l'endemà de la seva publicació o notificació, davant els jutjats contenciosos administratius de Barcelona, d'acord amb el que preveu l'article 8 de la Llei esmentada. 
+
+Contra les resolucions definitives i els actes de tràmit del tribunal, per tractar-se d'òrgans dependents de la Presidència, si aquests últims decideixen directament o indirectament el fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu o produeixen indefensió o perjudici irreparable a drets i interessos legítims, les persones interessades podran interposar en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, recurs d'alçada davant de l'alcalde. 
+
+Els actes i les resolucions dels tribunals qualificadors, per tractar-se d'òrgans dependents de la Presidència de la corporació, s'ajustaran als criteris que s'estableixen a l'article 114 de la Llei 39/2015, d’1 d’octubre del Procediment Administratiu Comú de les Administracions Públiques. 
+
+El Tribunal està facultat per resoldre els dubtes o les discrepàncies que s'originin durant el desenvolupament del procés de selecció, i per a prendre els acords necessaris pel bon ordre. 
+
+Sant Julià de Vilatorta, 6 de febrer de 2018 
+
+L’alcalde 
+
+Joan Carles Rodríguez Casadevall 
+
+
+8
+
