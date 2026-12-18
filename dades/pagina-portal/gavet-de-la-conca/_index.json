@@ -4,7 +4,7 @@
   "nom": "Gavet de la Conca",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://www.gavet.cat",
+  "web": "https://gavet.cat",
   "slug_portal": "gavetdelaconca"
  },
  "font": {
@@ -16,14 +16,14 @@
  "resum": {
   "total": 340,
   "pagines": 135,
-  "pagines_text": 34,
+  "pagines_text": 35,
   "documents": 205,
   "documents_text": 205,
-  "sense_text": 101,
+  "sense_text": 100,
   "errors": 0,
-  "paraules": 634492,
+  "paraules": 634697,
   "actualitzat": "2026-12-18",
-  "seccions_amb_data": 29,
+  "seccions_amb_data": 30,
   "seccions_antigues": 1,
   "actualitzat_propi": "2024-04-12",
   "seccions_propies_amb_data": 2,
@@ -366,6 +366,22 @@
    "extraccio": "html",
    "estat": "extret",
    "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25098",
+   "url": "https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "titol": "Ordenances reguladores i reglaments",
+   "data": "2026-12-17",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 205,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
   },
   {
    "classe": "pagina",
@@ -5959,23 +5975,8 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8792ed.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25098",
-   "url": "https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "titol": "Ordenances reguladores i reglaments",
-   "data": "2026-12-11",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   }
  ],
- "pendents": 251
+ "pendents": 478,
+ "en_curs": true
 }

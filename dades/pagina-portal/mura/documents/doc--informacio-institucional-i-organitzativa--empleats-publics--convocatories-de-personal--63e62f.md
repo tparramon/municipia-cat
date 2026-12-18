@@ -1,0 +1,34 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--63e62f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08139"
+titol: "1 plaça d'Operari de serveis. Rubik 10 — Convocatòria (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3551669"
+data: "2023-11-16"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3551669"
+fitxa: "https://cido.diba.cat/oposicions/16386901"
+pagines: 1
+paraules: 265
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**DOCUMENT** IDENTIFICADORS ANUNCI (TD08-010): **ANUNCI_CONVOCATORIA OFERTA 1 PLAÇA OPERARI SERVEIS RUBIK 10_20102023** ALTRES DADES El document ha estat signat per :SIGNATURES ESTAT **SIGNAT** Codi per a validació: **2B140-QSD7M-JM2F7** 1.- Canals Palau, Josep, Alcalde, de Ajuntament de Mura. Signat 20/10/2023 11:58 20/10/2023 11:58 **Pàgina 1 de 1** 
+
+
+<!-- Start of picture text -->
+Ajuntament de Mura<br><!-- End of picture text -->
+
+# **ANUNCI** 
+
+Per resolució de l’Alcaldia de data 19 d’octubre de 2023 s’ha convocat procés de selecció urgent per cobrir un lloc de treball temporal a jornada parcial (30 hores setmanals) per un període de 6 mesos d’operari de serveis, adreçat a persones inscrites com a demandants d’ocupació en el Servei d’Ocupació de Catalunya en situació d’atur procedents dels serveis socials bàsics del municipi de Mura, que per diferents circumstàncies es troben en una situació de vulnerabilitat social, provocada per la manca de feina, acreditada pels serveis socials. Les bases que regulen aquest procés selectiu s’han publicat íntegrament al tauler d’anuncis del web municipal www.mura.cat. 
+
+Les persones interessades a participar en aquest procés de selecció hauran de presentar la instància i la documentació requerida, en el Registre General de l’Ajuntament dins del termini improrrogable de 15 dies naturals a partir de l’endemà de la publicació d’aquest anunci al BOPB. L’Alcalde, 
+
+_Signat i datat electrònicament per qui s’indica_ 
+
+**Ajuntament de Mura** Pl. Ajuntament, s/n Mura 08278 Telefon i fax 938317226 e-mai <mark>l mura@diba.cat C</mark> IF P0813800J
+

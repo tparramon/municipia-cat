@@ -8,12 +8,12 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2025-11-17"
 pagines: 1
-paraules: 59
+paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Vehicle | New Holland | Mini-cargadora |  | 2024 | 1 |  |
 | Vehicle | Ausa | M250HL |  | 2010 | 1 |  |
 | Vehicle | Land Rover | Defender | Cotxe | 2007 | 1 |  |
