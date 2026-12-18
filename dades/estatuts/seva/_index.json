@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08269",
+  "nom": "Seva",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.seva.cat",
+  "slug_portal": "seva"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/seva/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "ET-2007-58c732",
+   "titol": "Estatuts de Seva Societat Municipal de Serveis, SLU",
+   "data": "2007-11-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071123/07319085.pdf&08d6242200441f15763c9fae10ff5339330d1af343150dcf5c13a5256f56da61",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_11_20071123_07319085.pdf",
+   "fitxer": "documents/ET-2007-58c732.md",
+   "pagines": 2,
+   "paraules": 269,
+   "sha256": "360447c303d70852",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/261075"
+  },
+  {
+   "id": "ET-2007-6001ae",
+   "titol": "Estatuts de Seva Societat Municipal de Serveis, SLU — Aprovació definitiva i creació d'un ens (BOPB 260)",
+   "data": "2007-10-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071030/B901_20071030_117_120.pdf&0aa7f5c2a8549ff293d4a38e2efda79c3308b224578f842af4827355885ca0f9",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_10_20071030_B901_20071030_117_120.pdf",
+   "fitxer": "documents/ET-2007-6001ae.md",
+   "pagines": 4,
+   "paraules": 5215,
+   "sha256": "e39d877d1681e38f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/261075"
+  },
+  {
+   "id": "ET-2007-1ca406",
+   "titol": "Estatuts de Seva Societat Municipal de Serveis, SLU — Aprovació definitiva i creació d'un ens (DOGC 4944)",
+   "data": "2007-08-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/08/20070809/DOGC_20070809_140_140.pdf&13b90077f6c67ca7aab0561f45a507ae736cebf4554f86a18c47146dbf724dec",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070809_DOGC_20070809_140_140.pdf",
+   "fitxer": "documents/ET-2007-1ca406.md",
+   "pagines": 1,
+   "paraules": 1295,
+   "sha256": "255e99b23d30413e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/261075"
+  },
+  {
+   "id": "ET-2007-cec52e",
+   "titol": "Estatuts de Seva Societat Municipal de Serveis, SLU — Aprovació inicial i creació d'un ens (BOPB 189)",
+   "data": "2007-08-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070808/BOPB_20070808_069_069.pdf&f6859befc8b14ea0130a06232072fa9d9fb958b84655c8a30b018907008d8174",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_08_20070808_BOPB_20070808_069_069.pdf",
+   "fitxer": "documents/ET-2007-cec52e.md",
+   "pagines": 1,
+   "paraules": 1238,
+   "sha256": "18670fc29bb642c6",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/261075"
+  }
+ ]
+}
