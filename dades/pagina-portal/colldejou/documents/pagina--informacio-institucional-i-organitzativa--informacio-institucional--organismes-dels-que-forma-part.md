@@ -9,10 +9,10 @@ url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio
 data: "2026-11-17"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 42
+paraules: 49
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Nom de l'ens | Tipus d'ens | Web de l'ens | Tipus de relació | Prioritat |
-|---|---|---|---|---|
-| Consorci de la Serra de Llaberia | Consorci | Web de l'ens [Web de l'ens](http://www.serrallaberia.org/) | Municipi participa en consorci |  |
+| --- | --- | --- | --- | --- |
+| Consorci de la Serra de Llaberia | Consorci | [Web de l'ens](http://www.serrallaberia.org/) | Municipi participa en consorci |  |

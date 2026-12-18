@@ -4,7 +4,8 @@
   "nom": "Sagàs",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.sagas.cat"
+  "web": "http://www.sagas.cat",
+  "slug_portal": "sagas"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,130 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 69,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-905f53",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-08",
+   "url": "http://bop.diba.cat/anunci/3694058",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694058",
+   "fitxer": "documents/OF-2024-905f53.md",
+   "pagines": 1,
+   "paraules": 326,
+   "sha256": "4ff00b69a4aa9e16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375504"
+  },
+  {
+   "id": "OF-2024-4ed5f4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3711877",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711877",
+   "fitxer": "documents/OF-2024-4ed5f4.md",
+   "pagines": 29,
+   "paraules": 18350,
+   "sha256": "8fa5bec435dcf2c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375504"
+  },
+  {
+   "id": "OF-2025-4b58ca",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació i OF núm. 5, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-10-22",
+   "url": "http://bop.diba.cat/anunci/3838860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838860",
+   "fitxer": "documents/OF-2025-4b58ca.md",
+   "pagines": 1,
+   "paraules": 378,
+   "sha256": "07b5bff771e00f82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20472403"
+  },
+  {
+   "id": "OF-2025-f68e73",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Ordenança general de gestió, inspecció i recaptació i OF núm. 5, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3874368",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874368",
+   "fitxer": "documents/OF-2025-f68e73.md",
+   "pagines": 36,
+   "paraules": 21820,
+   "sha256": "d99e428a57f66013",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Sagàs (pàg. 1–36); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–36",
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20472403"
+  },
+  {
+   "id": "OF-2026-3a41f0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-21",
+   "url": "http://bop.diba.cat/anunci/4004363",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4004363",
+   "fitxer": "documents/OF-2026-3a41f0.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "db6950146466969d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360902"
+  },
+  {
+   "id": "OF-2026-0b1f79",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Preu públic per la venda del llibre Un cop d'ull (BOPB 0)",
+   "data": "2026-10-27",
+   "url": "http://bop.diba.cat/anunci/4004429",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4004429",
+   "fitxer": "documents/OF-2026-0b1f79.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "7a58cac2e2c22020",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360902"
+  }
+ ]
 }

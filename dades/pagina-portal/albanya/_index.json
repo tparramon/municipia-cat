@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
-  "total": 336,
+  "total": 442,
   "pagines": 135,
   "pagines_text": 35,
-  "documents": 201,
-  "documents_text": 114,
+  "documents": 307,
+  "documents_text": 116,
   "sense_text": 100,
-  "errors": 87,
-  "paraules": 425207,
+  "errors": 191,
+  "paraules": 425623,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 27,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-08-10",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 735
+  "pagines_pdf": 737
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f770d6",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
-   "ine": "17003",
-   "titol": "ALBANYÀ - REGISTRE D'ACTIVITATS DE TRACTAMENT",
-   "url": "https://seu-e.cat/documents/5112648/0/ALBANY%C3%80+-+REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT/296ba710-9f48-4dc2-9373-99a210fdbe56",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/5112648/0/ALBANY%C3%80+-+REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT/296ba710-9f48-4dc2-9373-99a210fdbe56",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
-   "paraules": 4721,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "ae0e9cb499616452f7ef0b4a06db547066fea66b84a365ae26f7d3df12ce6fd7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f770d6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f63364",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2945,7 +2927,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21078849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf: <urlopen error [Errno 61] Connection refused>)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e3641b",
@@ -2960,7 +2942,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21078849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/82/20268203590.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/82/20268203590.pdf: <urlopen error [Errno 61] Connection refused>)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/82/20268203590.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/82/20268203590.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55",
@@ -2975,7 +2957,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21078849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78",
@@ -2990,7 +2972,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21078849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f",
@@ -3005,7 +2987,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18926233",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fea6a4",
@@ -3020,7 +3002,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18926233",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003650.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003650.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003650.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003650.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070",
@@ -3035,7 +3017,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18926233",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e",
@@ -3050,7 +3032,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18926233",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb",
@@ -3065,7 +3047,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16799160",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b134ee",
@@ -3080,7 +3062,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16799160",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--393417",
@@ -3095,7 +3077,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16799160",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--74b328",
@@ -3110,7 +3092,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15325655",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3d811f",
@@ -3125,7 +3107,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15325655",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6",
@@ -3140,7 +3122,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15325655",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452",
@@ -3155,7 +3137,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12856804",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2119b3",
@@ -3170,7 +3152,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12856804",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74",
@@ -3185,7 +3167,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12856804",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
@@ -3200,7 +3182,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11264292",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--312707",
@@ -3215,7 +3197,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11264292",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
@@ -3230,7 +3212,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11264292",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec",
@@ -3245,7 +3227,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9721607",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe",
@@ -3264,7 +3246,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9721607",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1",
@@ -3279,7 +3261,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9721607",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84",
@@ -3294,7 +3276,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9721607",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc4836",
@@ -3309,7 +3291,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8458686",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--405190",
@@ -3324,7 +3306,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8458686",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551",
@@ -3339,7 +3321,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8458686",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3",
@@ -3354,7 +3336,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7540974",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
@@ -3369,7 +3351,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7540974",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7",
@@ -3384,7 +3366,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7540974",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb",
@@ -3399,7 +3381,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7540974",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--798e0b",
@@ -3414,7 +3396,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6811941",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608",
@@ -3429,7 +3411,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6811941",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b",
@@ -3444,7 +3426,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6342324",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe52c7",
@@ -3459,7 +3441,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6342324",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1",
@@ -3474,7 +3456,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1709351",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/16/2015160714.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/16/2015160714.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/16/2015160714.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/16/2015160714.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae",
@@ -3489,7 +3471,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1709351",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18",
@@ -3504,7 +3486,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1709351",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fc698",
@@ -3519,7 +3501,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/446824",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/245/2013245014201.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/245/2013245014201.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/245/2013245014201.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/245/2013245014201.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3e8b3e",
@@ -4300,7 +4282,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22452890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59a83d",
@@ -4315,7 +4297,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--350ecf",
@@ -4330,7 +4312,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--394e70",
@@ -4345,7 +4327,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--097d70",
@@ -4360,7 +4342,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d90f3f",
@@ -4375,7 +4357,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--625b44",
@@ -4390,7 +4372,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aaeec5",
@@ -4405,7 +4387,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c389cb",
@@ -4420,7 +4402,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d34cb",
@@ -4435,7 +4417,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b398e0",
@@ -4450,7 +4432,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--568e39",
@@ -4537,7 +4519,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/128/202112805834.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/128/202112805834.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/128/202112805834.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/128/202112805834.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--416c23",
@@ -4571,7 +4553,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/223/2022223010089.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/223/2022223010089.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/223/2022223010089.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/223/2022223010089.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--079f5a",
@@ -4605,7 +4587,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801291.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801291.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801291.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801291.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21ac3c",
@@ -4620,7 +4602,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009578.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009578.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009578.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/220/202322009578.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f351cd",
@@ -4635,7 +4617,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/30/2024300969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/30/2024300969.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/30/2024300969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/30/2024300969.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73b3eb",
@@ -4650,7 +4632,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/63/20246302435.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/63/20246302435.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/63/20246302435.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/63/20246302435.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--da3424",
@@ -4722,7 +4704,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011515.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011515.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011515.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011515.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d9eabf",
@@ -4756,7 +4738,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/130/202613005934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/130/202613005934.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/130/202613005934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/130/202613005934.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f63fc",
@@ -4790,7 +4772,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8013021",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/172/202617207709.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/172/202617207709.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/172/202617207709.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/172/202617207709.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8a684",
@@ -4824,7 +4806,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21054805",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/26/2026260760.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/26/2026260760.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/26/2026260760.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/26/2026260760.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2df7d1",
@@ -4839,7 +4821,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21054805",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602603.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602603.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602603.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602603.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fe175d",
@@ -4854,7 +4836,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/17584828",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411204904.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411204904.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411204904.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411204904.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e9167",
@@ -4884,7 +4866,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16845897",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270833.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270833.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270833.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270833.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a8c53",
@@ -4899,7 +4881,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/10728305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507045.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507045.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507045.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507045.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aecdc4",
@@ -4914,7 +4896,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/10728305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/105/202110504599.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/105/202110504599.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/105/202110504599.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/105/202110504599.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4dee5c",
@@ -4929,7 +4911,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8344867",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/242/2018242010703.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/242/2018242010703.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/242/2018242010703.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/242/2018242010703.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ff5d24",
@@ -4944,7 +4926,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7451849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014706.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014706.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ba611",
@@ -4959,7 +4941,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7451849",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010467.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010467.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010467.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010467.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44bd77",
@@ -4974,7 +4956,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7326278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108644.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108644.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--196423",
@@ -5008,7 +4990,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6435240",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505040.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505040.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1ab336",
@@ -5023,7 +5005,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1639177",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/211/2014211011636.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/211/2014211011636.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/211/2014211011636.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/211/2014211011636.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b693d7",
@@ -5038,7 +5020,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/423975",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014767.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014767.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014767.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014767.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b3fbb",
@@ -5463,7 +5445,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20719543",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230011069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230011069.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230011069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230011069.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f9329",
@@ -5483,7 +5465,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20719543",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012012.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012012.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012012.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012012.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb984e",
@@ -5503,7 +5485,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20719543",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010620.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010620.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010620.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010620.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3b5a0",
@@ -5523,7 +5505,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22596746",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a81827",
@@ -5543,7 +5525,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18676873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011501.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011501.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011501.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011501.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9934cc",
@@ -5563,7 +5545,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18676873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501743.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501743.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501743.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501743.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05d3ef",
@@ -5583,7 +5565,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18676873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/89/20268903742.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/89/20268903742.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/89/20268903742.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/89/20268903742.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--23ee10",
@@ -5603,7 +5585,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16504389",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010433.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010433.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010433.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010433.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4b26a",
@@ -5623,7 +5605,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16504389",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100248.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100248.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100248.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100248.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05d566",
@@ -5643,7 +5625,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16504389",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/107/202410704585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/107/202410704585.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/107/202410704585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/107/202410704585.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--01179c",
@@ -5663,7 +5645,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16504389",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108019.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108019.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108019.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108019.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--282664",
@@ -5683,7 +5665,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14879695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/29/20232901032.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/29/20232901032.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/29/20232901032.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/29/20232901032.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6920e3",
@@ -5703,8 +5685,2142 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14879695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501697.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501697.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501697.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501697.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c63c7a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària (BOPG 234)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010432.pdf",
+   "data": "2023-12-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14879695",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010432.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/234/2023234010432.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--51b524",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPG 131)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105808.pdf",
+   "data": "2024-07-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14879695",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105808.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38b060",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010567.pdf",
+   "data": "2021-12-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12669192",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010567.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010567.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd9ff5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva (BOPG 38)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/38/20223801337.pdf",
+   "data": "2022-02-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12669192",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/38/20223801337.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/38/20223801337.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b88ca2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació — Plantilla (BOPG 78)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803228.pdf",
+   "data": "2022-04-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12669192",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803228.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803228.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0abac3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 1/22 (BOPG 2)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/2/20232012132.pdf",
+   "data": "2023-01-03",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12669192",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/2/20232012132.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/2/20232012132.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b1782",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Informació pública del compte general (BOPG 137)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/137/202313705929.pdf",
+   "data": "2023-07-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12669192",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/137/202313705929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/137/202313705929.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cbd8d8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPG 240)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009310.pdf",
+   "data": "2020-12-15",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/11033223",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009310.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009310.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2f27d0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 2/21 (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010563.pdf",
+   "data": "2021-12-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/11033223",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010563.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010563.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6760c1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPG 173)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307896.pdf",
+   "data": "2022-09-09",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/11033223",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307896.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307896.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f02711",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPG 239)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/239/201923909903.pdf",
+   "data": "2019-12-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9527710",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/239/201923909903.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/239/201923909903.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c26e0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 3/20 (BOPG 240)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009311.pdf",
+   "data": "2020-12-15",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9527710",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009311.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/240/202024009311.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a2893a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPG 72)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/72/20217202908.pdf",
+   "data": "2021-04-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9527710",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/72/20217202908.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/72/20217202908.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3feed5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial (BOPG 238)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/238/2018238010535.pdf",
+   "data": "2018-12-13",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/8325268",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/238/2018238010535.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/238/2018238010535.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--295b0c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPG 102)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/102/202010203011.pdf",
+   "data": "2020-05-27",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/8325268",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/102/202010203011.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/102/202010203011.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d0d3e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial (BOPG 240)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010468.pdf",
+   "data": "2017-12-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7454323",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010468.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010468.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aeee03",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Informació pública del compte general (BOPG 147)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/147/201914706080.pdf",
+   "data": "2019-08-01",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7454323",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/147/201914706080.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/147/201914706080.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b81c5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPG 239)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/239/2016239010562.pdf",
+   "data": "2016-12-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6725655",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/239/2016239010562.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/239/2016239010562.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b601b7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 2/17 (BOPG 205)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/205/201720508804.pdf",
+   "data": "2017-10-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6725655",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/205/201720508804.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/205/201720508804.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6ea838",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Informació pública del compte general (BOPG 109)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904828.pdf",
+   "data": "2018-06-06",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6725655",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904828.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a13483",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pla economicofinancer — Exposició al públic (BOPG 240)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010469.pdf",
+   "data": "2017-12-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7451842",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010469.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/240/2017240010469.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0c15fb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/243/2015243011773.pdf",
+   "data": "2015-12-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6249274",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/243/2015243011773.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/243/2015243011773.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7011b5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva (BOPG 42)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/42/20164201515.pdf",
+   "data": "2016-03-02",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6249274",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/42/20164201515.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/42/20164201515.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b78d63",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 1/16 (BOPG 242)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/242/2016242010556.pdf",
+   "data": "2016-12-21",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6249274",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/242/2016242010556.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/242/2016242010556.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d80fec",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPG 75)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/75/20177503045.pdf",
+   "data": "2017-04-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6249274",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/75/20177503045.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/75/20177503045.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--66948f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/243/2014243014086.pdf",
+   "data": "2014-12-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1680723",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/243/2014243014086.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/243/2014243014086.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d91dc7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPG 186)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/186/201518609090.pdf",
+   "data": "2015-09-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1680723",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/186/201518609090.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/186/201518609090.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c8805",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Informació pública del compte general (BOPG 59)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/59/20165902298.pdf",
+   "data": "2016-03-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1680723",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/59/20165902298.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/59/20165902298.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cbf813",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPG 242)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/242/2013242014161.pdf",
+   "data": "2013-12-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/446297",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/242/2013242014161.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/242/2013242014161.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e1b208",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014197.pdf",
+   "data": "2013-12-20",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/446297",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014197.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014197.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4b6e4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva (BOPG 148)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808379.pdf",
+   "data": "2014-08-05",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/446297",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808379.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808379.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--35c735",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPG 178)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/178/201417809826.pdf",
+   "data": "2014-09-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/446297",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/178/201417809826.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/178/201417809826.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--35c986",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Informació pública del compte general (BOPG 72)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157203931.pdf",
+   "data": "2015-04-15",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/446297",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157203931.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157203931.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aada1c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPG 247)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014711.pdf",
+   "data": "2012-12-28",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/422634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014711.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014711.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7aa91",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva (BOPG 107)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/107/201310706285.pdf",
+   "data": "2013-06-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/422634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/107/201310706285.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/107/201310706285.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5aa151",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 1/13 (BOPG 198)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/198/2013198011190.pdf",
+   "data": "2013-10-15",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/422634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/198/2013198011190.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/198/2013198011190.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81fe42",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 1/13 (BOPG 248)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/248/2013248014690.pdf",
+   "data": "2013-12-31",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/422634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/248/2013248014690.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/248/2013248014690.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0d2d73",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPG 87)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/87/20148704697.pdf",
+   "data": "2014-05-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/422634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/87/20148704697.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/87/20148704697.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5eadbf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial (BOPG 17)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120125/BOPG_20120125_032_032.pdf&4ff441836d1cc580abbb51b2e5a7f53da730f4f79b06dd16a1746eb9c7b40369",
+   "data": "2012-01-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120125/BOPG_20120125_032_032.pdf&4ff441836d1cc580abbb51b2e5a7f53da730f4f79b06dd16a1746eb9c7b40369 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--128a9c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (BOPG 109)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120606/BOPG_20120606_045_046.pdf&58f7297166c4b1f77d75adf9989b3a4595b6b10a7ba4a693a82b5414c46c4034",
+   "data": "2012-06-06",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120606/BOPG_20120606_045_046.pdf&58f7297166c4b1f77d75adf9989b3a4595b6b10a7ba4a693a82b5414c46c4034 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f46a81",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 1/12 (BOPG 119)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/119/201211907194.pdf",
+   "data": "2012-06-20",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/119/201211907194.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/119/201211907194.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0ee2c7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 2/12 (BOPG 202)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011667.pdf",
+   "data": "2012-10-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011667.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--639e84",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 2/12 (BOPG 249)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014755.pdf",
+   "data": "2012-12-31",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014755.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/249/2012249014755.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e6b7dc",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPG 83)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/83/20138304781.pdf",
+   "data": "2013-04-30",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/399173",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/83/20138304781.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/83/20138304781.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9621ab",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPG 250)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/12/20101231/BOPG_20101231_079_079.pdf&fe71ccfbd910278e166bfb5640f38ad850f8c79804201b7904ac8f549a9beee2",
+   "data": "2010-12-31",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/12/20101231/BOPG_20101231_079_079.pdf&fe71ccfbd910278e166bfb5640f38ad850f8c79804201b7904ac8f549a9beee2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a41001",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (BOPG 95)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110518/BOPG_20110518_028_028.pdf&9f766855ede8fa7b2a49df93b753eaabdf7983f91bbfd1d0481de6005e5b8b08",
+   "data": "2011-05-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110518/BOPG_20110518_028_028.pdf&9f766855ede8fa7b2a49df93b753eaabdf7983f91bbfd1d0481de6005e5b8b08 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e9219e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 1/11 (BOPG 244)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111223/BOPG_20111223_044_044.pdf&3f672cf34204b428d70fb10d6c808f1abec3e8f422b8bac03ee8c320e1ce25a8",
+   "data": "2011-12-23",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111223/BOPG_20111223_044_044.pdf&3f672cf34204b428d70fb10d6c808f1abec3e8f422b8bac03ee8c320e1ce25a8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fd989d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva de modificació pressupostària — 1/11 (BOPG 30)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120213/BOPG_20120213_040_040.pdf&9585c738d62145624be8273d62269abc505b66444c7e57ec9253b35c329e79d8",
+   "data": "2012-02-13",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120213/BOPG_20120213_040_040.pdf&9585c738d62145624be8273d62269abc505b66444c7e57ec9253b35c329e79d8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--598bfd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPG 109)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120606/BOPG_20120606_044_044.pdf&94d30ea7dce24bcc81605715c5e8c82c0308470b6cb196db273013413ea4870d",
+   "data": "2012-06-06",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120606/BOPG_20120606_044_044.pdf&94d30ea7dce24bcc81605715c5e8c82c0308470b6cb196db273013413ea4870d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fc2375",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPG 98)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100524/BOPG_20100524_095_095.pdf&2c2fc0020a538371c6f5473363be393766e9925ae41a188ada7020cf47efe7ab",
+   "data": "2010-05-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/357453",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100524/BOPG_20100524_095_095.pdf&2c2fc0020a538371c6f5473363be393766e9925ae41a188ada7020cf47efe7ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccda4a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (DOGC 5635)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100525/10138106.pdf&92b8dd1238fc1768b755f26b391ad871295bb787bfb1d87158884e3353cd643b",
+   "data": "2010-05-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/357453",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100525/10138106.pdf&92b8dd1238fc1768b755f26b391ad871295bb787bfb1d87158884e3353cd643b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--419912",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPG 100)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100526/BOPG_20100526_080_080.pdf&f6e5eda449174e0679becf55ffc7b3b903527e77f4edb983d2baa345995b33bc",
+   "data": "2010-05-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/357453",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100526/BOPG_20100526_080_080.pdf&f6e5eda449174e0679becf55ffc7b3b903527e77f4edb983d2baa345995b33bc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d86dea",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPG 155)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/08/20100813/BOPG_20100813_011_011.pdf&ae43b6d5b1a98519f86221da4c479b88f328d3dc11278c1fc3b60c376f90513d",
+   "data": "2010-08-13",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/357453",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/08/20100813/BOPG_20100813_011_011.pdf&ae43b6d5b1a98519f86221da4c479b88f328d3dc11278c1fc3b60c376f90513d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7facdf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Informació pública del compte general (BOPG 65)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110404/BOPG_20110404_059_059.pdf&f05b8be3c68f455f2eb4614390220d638298aba543f6ee1859c5a2ec4f273abe",
+   "data": "2011-04-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/357453",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110404/BOPG_20110404_059_059.pdf&f05b8be3c68f455f2eb4614390220d638298aba543f6ee1859c5a2ec4f273abe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--edfcdb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (DOGC 5408)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/06/20090626/09169128.pdf&12ccc1470d8d34e70388b924b012b4217b1a9bb916483d08a4aae197e4331ba5",
+   "data": "2009-06-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/335272",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/06/20090626/09169128.pdf&12ccc1470d8d34e70388b924b012b4217b1a9bb916483d08a4aae197e4331ba5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b6df4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPG 128)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090707/BOPG_20090707_036_036.pdf&154690de385a130fbb0b36f6204d63766dbd0340ff374693fa4f6721c279e493",
+   "data": "2009-07-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/335272",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090707/BOPG_20090707_036_036.pdf&154690de385a130fbb0b36f6204d63766dbd0340ff374693fa4f6721c279e493 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd18e0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPG 171)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090904/BOPG_20090904_002_003.pdf&3f3d10dcfbbbede975bcbf900697a25a54ce666872723363599806e2f53ea3eb",
+   "data": "2009-09-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/335272",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090904/BOPG_20090904_002_003.pdf&3f3d10dcfbbbede975bcbf900697a25a54ce666872723363599806e2f53ea3eb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d23ac1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPG 204)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/10/20101022/BOPG_20101022_049_049.pdf&27a3032c89241c408eb12c0b88d96e37498450f35ec4bd400b8c176ea0f6a8d6",
+   "data": "2010-10-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/335272",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/10/20101022/BOPG_20101022_049_049.pdf&27a3032c89241c408eb12c0b88d96e37498450f35ec4bd400b8c176ea0f6a8d6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ef678d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5145)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/06/20080604/08149220.pdf&112c0fefefbc7048aa39d7ce662d557f61822bcef8dbce19019604902b6827ab",
+   "data": "2008-06-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/305118",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/06/20080604/08149220.pdf&112c0fefefbc7048aa39d7ce662d557f61822bcef8dbce19019604902b6827ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e468e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPG 113)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080611/BOPG_20080611_042_042.pdf&9eae28020b158474738397ba66bf2199c34c7e7d2a17138b7e933d7031af6c30",
+   "data": "2008-06-11",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/305118",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080611/BOPG_20080611_042_042.pdf&9eae28020b158474738397ba66bf2199c34c7e7d2a17138b7e933d7031af6c30 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7706fa",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPG 165)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080827/BOPG_20080827_008_009.pdf&e7b982310bd11ed56d457b2a590d3ba38db56610786714f914888239aa3adfb3",
+   "data": "2008-08-27",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/305118",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080827/BOPG_20080827_008_009.pdf&e7b982310bd11ed56d457b2a590d3ba38db56610786714f914888239aa3adfb3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--afffc4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Informació pública del compte general (BOPG 75)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100421/BOPG_20100421_027_027.pdf&cac3757c4bd19c59b764a9855c18abafedbaf08b219bfc82d178c2a3185ecf18",
+   "data": "2010-04-21",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/305118",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100421/BOPG_20100421_027_027.pdf&cac3757c4bd19c59b764a9855c18abafedbaf08b219bfc82d178c2a3185ecf18 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7020bd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial (BOPG 111)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060612/BOPG_20060612_025_025.pdf&f56595b662c7117a9e67a59a4117937f64b25e79ce78e38edc06996472b24026",
+   "data": "2006-06-12",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/210269",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060612/BOPG_20060612_025_025.pdf&f56595b662c7117a9e67a59a4117937f64b25e79ce78e38edc06996472b24026 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bfee66",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (DOGC 4710)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/09/20060901/DOGC_20060901_056_056.pdf&8b51eb83ec0e6ee613f0e8c8a7a8ae425bb44f5f20a56f4ae4d4da0a94870cb3",
+   "data": "2006-09-01",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/210269",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/09/20060901/DOGC_20060901_056_056.pdf&8b51eb83ec0e6ee613f0e8c8a7a8ae425bb44f5f20a56f4ae4d4da0a94870cb3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ebdee5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (BOPG 180)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060920/BOPG_20060920_012_012.pdf&0fd5ca70f59e5eb4f889bb64331bf3b5adf975af660258d65651cdb11cddf3b2",
+   "data": "2006-09-20",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/210269",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060920/BOPG_20060920_012_012.pdf&0fd5ca70f59e5eb4f889bb64331bf3b5adf975af660258d65651cdb11cddf3b2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--97a1ab",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPG 168)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090901/BOPG_20090901_009_009.pdf&2d590c556f5489b91c83428bca911a5c66a1e1e4df81a19f0c78b5478aa2a27e",
+   "data": "2009-09-01",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/210269",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090901/BOPG_20090901_009_009.pdf&2d590c556f5489b91c83428bca911a5c66a1e1e4df81a19f0c78b5478aa2a27e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--769357",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPG 99)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070518/BOPG_20070518_007_007.pdf&acd11d20354e73473c53e8b5dff4f1f1a763be0ed14ab34768b5807a756e806e",
+   "data": "2007-05-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/256433",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070518/BOPG_20070518_007_007.pdf&acd11d20354e73473c53e8b5dff4f1f1a763be0ed14ab34768b5807a756e806e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--71e5a3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de modificació de plantilla (DOGC 5017)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071127/07324063.pdf&d775f5a8d8907345b1d9b08a416e8ebea94b894901e4ed11ea8d0386095e39df",
+   "data": "2007-11-27",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/256433",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071127/07324063.pdf&d775f5a8d8907345b1d9b08a416e8ebea94b894901e4ed11ea8d0386095e39df (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--55c6c5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPG 237)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071207/BOPG_20071207_019_020.pdf&8339b155f0ee265847eae26d7a3740b99495f36ecffb41b529a9e846d33d6f75",
+   "data": "2007-12-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/256433",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071207/BOPG_20071207_019_020.pdf&8339b155f0ee265847eae26d7a3740b99495f36ecffb41b529a9e846d33d6f75 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e1dfed",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPG 118)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050621/BOPG_20050621_036_036.pdf&b85e75edb6bcda96cb67d53595cbc49b41b003188b3e719b0e5d9856bce4f982",
+   "data": "2005-06-21",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050621/BOPG_20050621_036_036.pdf&b85e75edb6bcda96cb67d53595cbc49b41b003188b3e719b0e5d9856bce4f982 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8384e2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPG 190)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_011_012.pdf&cd47c942e1e253606bb01cb0e3ed2db8636b66c59cf9b7f9b313a63fe0bb0972",
+   "data": "2005-10-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_011_012.pdf&cd47c942e1e253606bb01cb0e3ed2db8636b66c59cf9b7f9b313a63fe0bb0972 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a7696",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (DOGC 4487)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/10/20051011/DOGC_20051011_277_277.pdf&99fc59467d37278fa46a43803a5698076ef3cf5dc8698e11f388e9270ba3b3cc",
+   "data": "2005-10-11",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/10/20051011/DOGC_20051011_277_277.pdf&99fc59467d37278fa46a43803a5698076ef3cf5dc8698e11f388e9270ba3b3cc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31c22a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària — 1/05 (BOPG 42)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080228/BOPG_20080228_020_020.pdf&634a65cbd427367062a0ae589587d929c4a6e5a3357d82ff45ba6e943ae7db19",
+   "data": "2008-02-28",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080228/BOPG_20080228_020_020.pdf&634a65cbd427367062a0ae589587d929c4a6e5a3357d82ff45ba6e943ae7db19 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b430ff",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva de modificació pressupostària — 1/05 (BOPG 95)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080516/BOPG_20080516_011_011.pdf&85a467166020542d14cf7119c61c968335c5b0e27847d927c0781b510c74e859",
+   "data": "2008-05-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080516/BOPG_20080516_011_011.pdf&85a467166020542d14cf7119c61c968335c5b0e27847d927c0781b510c74e859 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6f568a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Informació pública del compte general (BOPG 104)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080529/BOPG_20080529_016_016.pdf&d7b2ae031106568752676670fe7f58f5c6b392257e6b5e1eb222e4d6c0fab69d",
+   "data": "2008-05-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/161326",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080529/BOPG_20080529_016_016.pdf&d7b2ae031106568752676670fe7f58f5c6b392257e6b5e1eb222e4d6c0fab69d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fe6e61",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial (BOPG 82)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040429/BOPG_20040429_016_016.pdf&17d10657d0b1b0558e5fc051aafc359cdb51ad881de9e328a36ff7a131841dfa",
+   "data": "2004-04-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040429/BOPG_20040429_016_016.pdf&17d10657d0b1b0558e5fc051aafc359cdb51ad881de9e328a36ff7a131841dfa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a86a5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació de crèdit (BOPG 88)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040507/BOPG_20040507_052_053.pdf&d46b313bdcbd92d0b82e08a6a78ec703b42687147ff7c66b27f62cca42bb4b3a",
+   "data": "2004-05-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040507/BOPG_20040507_052_053.pdf&d46b313bdcbd92d0b82e08a6a78ec703b42687147ff7c66b27f62cca42bb4b3a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--179e66",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPG 108)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040604/BOPG_20040604_011_012.pdf&75cbeeebb51e9f6991b299b44dd1aa22ef76b3af16b9420eb939d62680633484",
+   "data": "2004-06-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040604/BOPG_20040604_011_012.pdf&75cbeeebb51e9f6991b299b44dd1aa22ef76b3af16b9420eb939d62680633484 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--51b64d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (DOGC 4148)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040607/DOGC_20040607_158_158.pdf&bf6a2d70832efc4037232c5dde1ccd1a2255cd027759a44e7cfafd39266b3f45",
+   "data": "2004-06-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040607/DOGC_20040607_158_158.pdf&bf6a2d70832efc4037232c5dde1ccd1a2255cd027759a44e7cfafd39266b3f45 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d92a40",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva de modificació de crèdit (BOPG 121)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040623/BOPG_20040623_029_029.pdf&5f008d1e0d2e78813b717b0037b504aa1e26a032320b7767e4384b5a4f0dab5a",
+   "data": "2004-06-23",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040623/BOPG_20040623_029_029.pdf&5f008d1e0d2e78813b717b0037b504aa1e26a032320b7767e4384b5a4f0dab5a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d86fa",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació de crèdit — 1/04 (BOPG 214)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061109/BOPG_20061109_028_028.pdf&757d0041ca546d2df003e92d36506a3cd18a4a359b61f52a231726a49da41f3d",
+   "data": "2006-11-09",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111143",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061109/BOPG_20061109_028_028.pdf&757d0041ca546d2df003e92d36506a3cd18a4a359b61f52a231726a49da41f3d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e483c0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 78)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_065_065.pdf&cafd0f54a1851ff5e874940ccc9bb0b52507949b420e9f882c4008b9a1208a21",
+   "data": "2003-04-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_065_065.pdf&cafd0f54a1851ff5e874940ccc9bb0b52507949b420e9f882c4008b9a1208a21 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0ef7ed",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPG 105)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_046_047.pdf&bdb1198456071c070f543fd9d08ce7fdc3cfe846779e276fdac8d8db5dcd7e6e",
+   "data": "2003-06-03",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_046_047.pdf&bdb1198456071c070f543fd9d08ce7fdc3cfe846779e276fdac8d8db5dcd7e6e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--255127",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva de modificació de plantilla (BOPG 214)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/11/20031110/BOPG_20031110_013_013.pdf&8b867e2ff60c593649c0d40eac20b794351e73dcae4e79738a3a752feb3b9c1f",
+   "data": "2003-11-10",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/11/20031110/BOPG_20031110_013_013.pdf&8b867e2ff60c593649c0d40eac20b794351e73dcae4e79738a3a752feb3b9c1f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9cac03",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial de modificació de crèdit — 2/03 (BOPG 243)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/12/20051222/BOPG_20051222_003_003.pdf&91aa1d94573117f121a03bc39148355ad964a604bd0c8a72cc0e87319fadb161",
+   "data": "2005-12-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/12/20051222/BOPG_20051222_003_003.pdf&91aa1d94573117f121a03bc39148355ad964a604bd0c8a72cc0e87319fadb161 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--40729c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva de modificació de crèdit — 2/03 (BOPG 34)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_019_019.pdf&65c37737996c075785e196cff5c6143931194435cd6c8073f9c48077d35bf4fd",
+   "data": "2006-02-17",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_019_019.pdf&65c37737996c075785e196cff5c6143931194435cd6c8073f9c48077d35bf4fd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ee4ded",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva de transferència de crèdit — 3/03 (BOPG 34)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_018_018.pdf&91a2a9c8a79fdf34157ce0e79c81b76f48e24cdedf16753bb77d7b8dfc5876d2",
+   "data": "2006-02-17",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_018_018.pdf&91a2a9c8a79fdf34157ce0e79c81b76f48e24cdedf16753bb77d7b8dfc5876d2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f5b2a5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva de transferència de crèdit — 1/03 (BOPG 34)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_017_018.pdf&df8e33c0123f0cfafe29ff31758a139ca3f5e402bd9be91dbe74ebd0e1f0da3d",
+   "data": "2006-02-17",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060217/BOPG_20060217_017_018.pdf&df8e33c0123f0cfafe29ff31758a139ca3f5e402bd9be91dbe74ebd0e1f0da3d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bfb625",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Informació pública del compte general (BOPG 169)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060904/BOPG_20060904_032_032.pdf&2e633a77cb18f44fed768eda7935c6f0696d55fde331ca49a0854b55acb66581",
+   "data": "2006-09-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71553",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060904/BOPG_20060904_032_032.pdf&2e633a77cb18f44fed768eda7935c6f0696d55fde331ca49a0854b55acb66581 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f45e7a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 67)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/04/20020408/BOPG_20020408_017_017.pdf&b9384f9f9e64f1c83032ffcd15a48039b522cf2d628793c2ca5925e8c1f971f5",
+   "data": "2002-04-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/31027",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/04/20020408/BOPG_20020408_017_017.pdf&b9384f9f9e64f1c83032ffcd15a48039b522cf2d628793c2ca5925e8c1f971f5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2c5b5b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPG 100)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/05/20020524/BOPG_20020524_019_019.pdf&81aef4c57a43db557646c7a196134ebc686b7ae3eafe767e6295c8726edc0caa",
+   "data": "2002-05-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/31027",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/05/20020524/BOPG_20020524_019_019.pdf&81aef4c57a43db557646c7a196134ebc686b7ae3eafe767e6295c8726edc0caa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fcaead",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de transferència de crèdit (BOPG 88)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040507/BOPG_20040507_053_053.pdf&996b578b5e86fd6eaad5afe948ec475d80de9fd337a844209c8e36f61f6e3d5e",
+   "data": "2004-05-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/31027",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040507/BOPG_20040507_053_053.pdf&996b578b5e86fd6eaad5afe948ec475d80de9fd337a844209c8e36f61f6e3d5e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14786b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de transferència de crèdit (BOPG 122)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040625/BOPG_20040625_006_007.pdf&17520ccd0cffc1b2e29f26d68328a2f21ba4868794d3af0c49b8e9e22af6ac01",
+   "data": "2004-06-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/31027",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040625/BOPG_20040625_006_007.pdf&17520ccd0cffc1b2e29f26d68328a2f21ba4868794d3af0c49b8e9e22af6ac01 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2088b2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17003",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Informació pública del compte general (BOPG 157)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040816/BOPG_20040816_006_006.pdf&83b62a6ba2e58ca415bf42949578e9ef31555a01db0aec4bdbf37a85550a795a",
+   "data": "2004-08-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/31027",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040816/BOPG_20040816_006_006.pdf&83b62a6ba2e58ca415bf42949578e9ef31555a01db0aec4bdbf37a85550a795a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--974755",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "Borsa de treball de places de Personal de neteja — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1700310007&idEdicte=1700310007_729467",
+   "data": "2026-09-16",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/22191233",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=1700310007&idEdicte=1700310007_729467"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af48e3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "Borsa de treball de places de Personal de neteja — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1700310007&idEdicte=1700310007_733247",
+   "data": "2026-10-01",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/22191233",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=1700310007&idEdicte=1700310007_733247"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--69b669",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Oferta pública (BOPG 99)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904312.pdf",
+   "data": "2022-05-24",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904312.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904312.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e5cda",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Oferta pública (DOGC 8676)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929164&type=01&language=ca_ES",
+   "data": "2022-05-26",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929164&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f741c10ba9207749e9c9b9c8408e8c76bfe64fa468e699df290e333bd4cd5d73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e5cda.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1e798a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Bases específiques. Convocatòria (BOPG 247)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011971.pdf",
+   "data": "2022-12-29",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011971.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011971.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--280952",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Convocatòria (DOGC 9241)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=993847&type=01&language=ca_ES",
+   "data": "2024-09-04",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=993847&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "paraules": 242,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6fce5ee8c8a7f86fc1e411be67fac36db3b30fa1b5f032dceebbdc912b31120a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--280952.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--306db0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_500290&idens=1700310007",
+   "data": "2024-09-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_500290&idens=1700310007"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a783a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova — Prova de català (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_522027&idens=1700310007",
+   "data": "2024-12-04",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_522027&idens=1700310007"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--23599d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17003",
+   "titol": "1 plaça de Netejador d'instal·lacions municipals — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_524967&idens=1700310007",
+   "data": "2024-12-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444316",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=1700310007_524967&idens=1700310007"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d63f54",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17003",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPG 136)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605871.pdf",
+   "data": "2023-07-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15768031",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605871.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605871.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--80784d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17003",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 136)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605870.pdf",
+   "data": "2023-07-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15768031",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605870.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605870.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7b7046",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17003",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Alcaldia i delegacions en les regidories (BOPG 136)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605869.pdf",
+   "data": "2023-07-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15768031",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605869.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605869.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f770d6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+   "ine": "17003",
+   "titol": "ALBANYÀ - REGISTRE D'ACTIVITATS DE TRACTAMENT",
+   "url": "https://seu-e.cat/documents/5112648/0/ALBANY%C3%80+-+REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT/296ba710-9f48-4dc2-9373-99a210fdbe56",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/5112648/0/ALBANY%C3%80+-+REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT/296ba710-9f48-4dc2-9373-99a210fdbe56",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
+   "paraules": 4721,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ae0e9cb499616452f7ef0b4a06db547066fea66b84a365ae26f7d3df12ce6fd7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--f770d6.md"
   }
  ],
- "pendents": 193
+ "pendents": 191
 }

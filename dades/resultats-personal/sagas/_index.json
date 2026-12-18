@@ -4,7 +4,8 @@
   "nom": "Sagàs",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.sagas.cat"
+  "web": "http://www.sagas.cat",
+  "slug_portal": "sagas"
  },
  "font": {
   "datasets": [
@@ -13,34 +14,74 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 8,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "RP-2022-770090",
+   "id": "RP-2022-3f00ef",
    "titol": "2 places d'Informador turístic (PFO)",
    "data": "2022-06-22",
-   "url": "https://cido.diba.cat/oposicions/13483577",
-   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2894/Inst%C3%A0ncia_ajuntament_Sag%C3%A0s.pdf",
-   "fitxer": "documents/RP-2022-770090.md",
+   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2964/22.06.2022_LLista_qualificacions_finals_sag%C3%A0s.pdf",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2964/22.06.2022_LLista_qualificacions_finals_sag%C3%A0s.pdf",
+   "fitxer": "documents/RP-2022-3f00ef.md",
    "pagines": 1,
-   "paraules": 321,
-   "sha256": "c4b65db572480de1",
+   "paraules": 127,
+   "sha256": "5de29cc8e9e4f04e",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483577"
+  },
+  {
+   "id": "RP-2022-f122ae",
+   "titol": "2 places d'Informador turístic (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2022-06-20",
+   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
+   "fitxer": "documents/RP-2022-f122ae.md",
+   "pagines": 1,
+   "paraules": 163,
+   "sha256": "23bf5e6fe27d773c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483577"
+  },
+  {
+   "id": "RP-2022-b359ba",
+   "titol": "2 places d'Informador turístic (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2022-06-09",
+   "url": "https://bop.diba.cat/anunci/3253859/aprovacio-de-les-bases-i-la-convocatoria-del-proces-selectiu-per-a-la-contractacio-de-2-informadors-es-turistics-ques-en-regim-de-personal-funcionari-interi-a-traves-del-pla-de-concertacio-de-la-xarxa-de-governs-locals-2020-2023-ajuntament-de-sagas",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3253859",
+   "fitxer": "documents/RP-2022-b359ba.md",
+   "pagines": 6,
+   "paraules": 2548,
+   "sha256": "039035febfb2daf4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483577"
   }
  ]
 }
