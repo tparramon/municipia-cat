@@ -1,0 +1,132 @@
+{
+ "municipi": {
+  "ine": "43078",
+  "nom": "Masdenverge",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "https://www.masdenverge.cat/",
+  "slug_portal": "masdenverge"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 13,
+  "publicacions": 5,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0fdabc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 9 sobre taxes (BOPT 0)",
+   "data": "2024-10-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09648&v=i",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2024-ef1637",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 9 sobre taxes (BOPT 0)",
+   "data": "2024-12-16",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241216&anyp=2024&num=11615&v=i",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OF-2025-0db24c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2025-10-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351412",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351412",
+   "fitxer": "documents/OF-2025-0db24c.md",
+   "pagines": 1,
+   "paraules": 318,
+   "sha256": "a3390cc688d6d749",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20448637"
+  },
+  {
+   "id": "OF-2025-c3782e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2025-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354603",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354603",
+   "fitxer": "documents/OF-2025-c3782e.md",
+   "pagines": 11,
+   "paraules": 3791,
+   "sha256": "a43efbf726341f1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20448637"
+  },
+  {
+   "id": "OF-2026-f57a8d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes (5, 7, 9, 15 i 28) (BOPT 0)",
+   "data": "2026-10-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365636",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365636",
+   "fitxer": "documents/OF-2026-f57a8d.md",
+   "pagines": 1,
+   "paraules": 357,
+   "sha256": "ff0ab442d5b6b59d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383296"
+  }
+ ]
+}

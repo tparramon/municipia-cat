@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 414
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Segons l'article 12.1, article 13 i article 14 del Reglament (UE) 2016/679 del Parlament Europeu i de Consell de 27 d'abril de 2016, s'estableix l'obligació del responsable de Tractament d'informar a l'interessat sobre:
 
