@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu consultar l'actualitat a l'enllaç de [notícies](https://www.granera.cat/actualitat/noticies) del web de l'Ajuntament de Granera.
 

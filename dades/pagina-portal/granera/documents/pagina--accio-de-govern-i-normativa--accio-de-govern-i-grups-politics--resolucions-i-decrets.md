@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 57
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Trobareu a continuació una taula-resum del la relació de resolucions i decrets del període 2017-2024, amb les resolucions que tenen incidència sobre el domini públic, amb les que afecten la gestió dels serveis públics i amb les que estan subjectes a publicació, en aplicació de la Llei de Transparència.
 

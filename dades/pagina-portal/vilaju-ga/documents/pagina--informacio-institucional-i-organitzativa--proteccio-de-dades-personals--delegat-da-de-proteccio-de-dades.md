@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia/informacio
 data: "2022-10-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 147
+paraules: 230
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,7 @@ Telèfon: 972.18.52.05
 Adreça: Pujada de Sant Martí, núm. 4-5, 17004 Girona
 
 - [Descarrega Decret designacio delegat proteccio dades.pdf](https://seu-e.cat/documents/3180178/13647692/Decret+designacio+delegat+proteccio+dades.pdf/76b8a13e-7341-451b-ab78-7852fb9627d4)
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

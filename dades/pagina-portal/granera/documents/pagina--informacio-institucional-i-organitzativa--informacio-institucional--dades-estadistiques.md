@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 308
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment disposem d'un ampli ventall de dades estadístiques que ens serveixen per analitzar la situació actual d’un municipi determinat amb un ampli vessant d’indicadors de tot tipus: econòmics, demogràfics, socials, polítics...Ens possibilita si més no de quantificar la realitat i disposar dels elements que ens en permetin l'anàlisi.
 

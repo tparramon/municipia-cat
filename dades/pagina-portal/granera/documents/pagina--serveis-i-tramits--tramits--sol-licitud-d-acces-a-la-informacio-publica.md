@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Granera no disposa de tràmit electrònic específic per sol·licitar accés a la informació pública. Per tant, mitjançant aquest [enllaç](https://seu-e.cat/ca/web/granera/tramits-i-gestions/-/tramits/tramit/14380548?p_auth=ZRBn08vh) podeu accedir al tràmit d'instància genèrica que permet presentar una sol·licitud a aquest ens quan no existeixi un tràmit específic que s'adapti a la necessitat demandant.

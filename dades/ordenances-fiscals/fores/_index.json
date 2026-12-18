@@ -4,7 +4,8 @@
   "nom": "Forès",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.fores.cat"
+  "web": "http://www.fores.cat",
+  "slug_portal": "fores"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,39 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "exercicis": [
    2027
   ],
-  "pagines": 0
+  "pagines": 1,
+  "publicacions": 1,
+  "publicacions_text": 1,
+  "amb_text": 1
  },
  "exercicis": [
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2026-b526a4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. OR/M-08, taxa de recollida, transport i tractament d'escombraries i residus sòlids urbans (BOPT 0)",
+   "data": "2026-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366379",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366379",
+   "fitxer": "documents/OF-2026-b526a4.md",
+   "pagines": 1,
+   "paraules": 227,
+   "sha256": "967bd26415b881ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469781"
+  }
+ ]
 }

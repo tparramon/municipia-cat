@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Conveni concertació Pla ImpulsDipta](https://seu-e.cat/documents/1273875/4609812/Conveni+concertaci%C3%B3+Pla+ImpulsDipta/39a66d54-70f4-4284-a0e4-885be29d8228)
 

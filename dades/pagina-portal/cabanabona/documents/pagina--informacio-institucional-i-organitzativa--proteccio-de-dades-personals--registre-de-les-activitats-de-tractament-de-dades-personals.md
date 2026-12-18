@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Mitjançant Decret d'alcaldia de data 27 d'abril de 2020 es va aprovar el Registre d'activitats de tractament de l'Ajuntament de Cabanabona, que presenta el contingut i estructura següents:
 

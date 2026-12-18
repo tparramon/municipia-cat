@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2026-12-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 544
+paraules: 541
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Al ple ordinari del dia 14 de desembre de 2026 es donarà compte dels decrets que consten al document d'aquest [enllaç](https://bpm.santsadurnidosormort.cat/OAC/download/f13c74ae-cb44-4e59-b175-dcf9a7a814af).
 
@@ -62,5 +62,3 @@ Al ple ordinari del dia 13 de juny de 2022 es va donar compte dels decrets que c
 Al ple ordinari del dia 28 de març de 2022 es va donar compte dels decrets que consten al document d'aquest [enllaç](https://bpm.santsadurnidosormort.cat/OAC/download/00ef5f7c-8235-4b99-9ab1-f377626a09a2).
 
 Al ple ordinari del dia 7 de febrer de 2022 es va donar compte dels decrets que consten al document d'aquest [enllaç](https://bpm.santsadurnidosormort.cat/OAC/download/40107581-ab8d-46fe-a893-cf9dff0723c5).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santsadurnidosormort/indicadors-de-transparencia)

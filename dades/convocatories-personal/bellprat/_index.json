@@ -4,7 +4,8 @@
   "nom": "Bellprat",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.bellprat.cat"
+  "web": "http://www.bellprat.cat",
+  "slug_portal": "bellprat"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,63 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 4,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 24,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CP-2024-17dc6c",
+   "id": "CP-2024-e07722",
+   "titol": "1 plaça d'Administratiu — Convocatòria (DOGC 9315)",
+   "data": "2024-12-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002393&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002393&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2024-e07722.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "0b7d601c6aafb5c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18605058"
+  },
+  {
+   "id": "CP-2024-b283c0",
    "titol": "1 plaça d'Administratiu",
    "data": "2024-12-20",
-   "url": "https://cido.diba.cat/oposicions/18605058",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002437&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002437&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2024-b283c0.md",
+   "pagines": 2,
+   "paraules": 513,
+   "sha256": "154c8af295d4a00c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18605058"
+  },
+  {
+   "id": "CP-2024-c05b78",
+   "titol": "1 plaça d'Administratiu — Oferta pública (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711574",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711574",
-   "fitxer": "documents/CP-2024-17dc6c.md",
+   "fitxer": "documents/CP-2024-c05b78.md",
    "pagines": 1,
    "paraules": 424,
    "sha256": "8d50aa9f6cae775e",
@@ -40,7 +80,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18605058"
+  },
+  {
+   "id": "CP-2024-0da69c",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711578",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711578",
+   "fitxer": "documents/CP-2024-0da69c.md",
+   "pagines": 20,
+   "paraules": 7406,
+   "sha256": "c23d24a8d63673f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18605058"
   }
  ]
 }

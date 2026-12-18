@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-i
 data: "2026-11-17"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 68
+paraules: 167
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Enllaços a les webs dels organismes dels que forma part l'Ajuntament:
 
@@ -24,3 +24,8 @@ Estatuts del Consorci del Moianès (aprovats el 22/07/2006) i del Consorci per a
 - [Descarrega Estatuts Consorci Gestió Residus del Vallès Oriental](https://seu-e.cat/documents/3398199/0/Estatuts+Consorci+Gesti%C3%B3+Residus+del+Vall%C3%A8s+Oriental/3a81f0f8-1d93-46fb-937b-fd82caf0be3d)
 
 - [Descarrega Estatuts Consorci del Moianès](https://seu-e.cat/documents/3398199/0/Estatuts+Consorci+del+Moian%C3%A8s/398e7502-ee2c-4009-9a63-3d3bcec994ad)
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci per a la Gestió de Residus del Vallès Oriental | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812880001 | 809580001 | Ajuntament de Granera |
+| Consorci per a la Promoció dels Municipis del Moianès | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9811800000 | 809580001 | Ajuntament de Granera |

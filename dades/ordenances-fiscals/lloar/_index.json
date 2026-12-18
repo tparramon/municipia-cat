@@ -14,16 +14,96 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/ellloar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "exercicis": [
    2026
   ],
-  "pagines": 0
+  "pagines": 26,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-729733",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPT 0)",
+   "data": "2025-10-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352082",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352082",
+   "fitxer": "documents/OF-2025-729733.md",
+   "pagines": 1,
+   "paraules": 214,
+   "sha256": "72b952b3d691210f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508387"
+  },
+  {
+   "id": "OF-2025-687158",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 4, impost sobre construccions, obres i instal·lacions (ICIO) (BOPT 0)",
+   "data": "2025-10-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352114",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352114",
+   "fitxer": "documents/OF-2025-687158.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "2d20225730106c1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508387"
+  },
+  {
+   "id": "OF-2025-fbbfaf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 4, impost sobre construccions, obres i instal·lacions (ICIO) (BOPT 0)",
+   "data": "2025-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354502",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354502",
+   "fitxer": "documents/OF-2025-fbbfaf.md",
+   "pagines": 9,
+   "paraules": 4025,
+   "sha256": "31e7779df2dfc87e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508387"
+  },
+  {
+   "id": "OF-2025-7ca413",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354488",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354488",
+   "fitxer": "documents/OF-2025-7ca413.md",
+   "pagines": 15,
+   "paraules": 5500,
+   "sha256": "94a98b2def338c31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508387"
+  }
+ ]
 }
