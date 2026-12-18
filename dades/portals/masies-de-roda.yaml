@@ -1,0 +1,112 @@
+# Graf de fonts de Masies de Roda (Osona).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08116"
+nom: "Masies de Roda"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/lesmasiesderoda/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.lesmasiesderoda.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-18."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/ajuntament/normativa/ordenances-fiscals/ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.lesmasiesderoda.cat/ajuntament/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "23 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.lesmasiesderoda.cat/ajuntament/urbanisme/planejament-derivat"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/serveis-i-tramits/serveis/arxiu-municipal-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/directori-d-associacions-i-entitats"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/serveis-i-tramits/serveis/cessio-despais-sala-polivalent-sala-de-plens-sala-dentitats-i-altres.html"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.lesmasiesderoda.cat/ajuntament/urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "19 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/serveis-i-tramits/subvencions-i-ajuts"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/ajuntament/resolucions-i-decrets"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.lesmasiesderoda.cat/ajuntament/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

@@ -1,58 +1,356 @@
-# Graf de fonts de Aiguafreda (Osona).
-# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
-#
-# Per què existeix: Web pròpia: el portal de l'AOC respon les 135 pàgines però no hi penja cap PDF.
-# Les arengades van amb `profunditat: 2`: són pàgines índex i els PDFs pengen de les pàgines filles.
-# Comprovat el 17 de desembre de 2026 amb HTTP 200 i els PDFs comptats a cada arengada.
----
 esquema: 1
-ine: "08014"
-nom: "Aiguafreda"
-comarca: "Osona"
-revisat: "2026-12-17"
-
-base: "cataleg"
-
+ine: 08014
+nom: Aiguafreda
+comarca: Osona
+revisat: '2026-12-18'
+base: cataleg
 nodes:
-  - id: "aoc"
-    tipus: "portal-aoc"
-    url: "https://seu-e.cat/ca/web/aiguafreda"
-    nota: "Portal de transparència de l'AOC."
-  - id: "web"
-    tipus: "web-municipal"
-    url: "https://www.aiguafreda.cat"
-    nota: "Web pròpia: el portal de l'AOC respon les 135 pàgines però no hi penja cap PDF."
-
+- id: aoc
+  tipus: portal-aoc
+  url: https://seu-e.cat/ca/web/aiguafreda
+  nota: Portal de transparència de l'AOC.
+- id: web
+  tipus: web-municipal
+  url: https://www.aiguafreda.cat
+  nota: 'Web pròpia: el portal de l''AOC respon les 135 pàgines però no hi penja cap PDF.'
+- id: aoc-dades
+  tipus: dataset-aoc
+  url: https://dadesobertes.seu-e.cat
+  nota: Catàleg CKAN de l'AOC.
 arengades:
-  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 2
-    url: "https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals"
-    confianca: "verificat"
-    comprovat: "2026-12-17"
-    nota: "Ordenances fiscals."
-  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 2
-    url: "https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals"
-    confianca: "verificat"
-    comprovat: "2026-12-17"
-    nota: "Ordenances generals."
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 2
-    url: "https://www.aiguafreda.cat/ajuntament/ple-municipal"
-    confianca: "verificat"
-    comprovat: "2026-12-17"
-    nota: "Actes de ple."
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 2
-    url: "https://www.aiguafreda.cat/ajuntament/altres-anuncis"
-    confianca: "verificat"
-    comprovat: "2026-12-17"
-    nota: "Altres anuncis i edictes."
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+  node: web
+  metode: crawl-web
+  profunditat: 2
+  url: https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals
+  confianca: verificat
+  comprovat: '2026-12-17'
+  nota: Ordenances fiscals.
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 2
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals
+  confianca: verificat
+  comprovat: '2026-12-17'
+  nota: Ordenances generals.
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 2
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal
+  confianca: verificat
+  comprovat: '2026-12-17'
+  nota: Actes de ple.
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+  node: web
+  metode: crawl-web
+  profunditat: 2
+  url: https://www.aiguafreda.cat/ajuntament/altres-anuncis
+  confianca: verificat
+  comprovat: '2026-12-17'
+  nota: Altres anuncis i edictes.
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-de-circulacio-i-seguretat-viaria.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-de-civisme-i-convivencia-ciutadana.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-de-recollida-de-residus-municipals.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-general-de-subvencions-de-lajuntament-daiguafreda.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-reguladora-de-la-installacio-i-us-de-terrasses-per-l-ocupacio-de-la-via-publica-de-l-ajuntament-d-aiguafreda.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-public-de-lescola-municipal-de-musica-daiguafreda.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-reguladora-de-la-tinenca-i-proteccio-dels-animals.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/ordenanca-reguladora-de-les-mesures-aplicables-a-labastament-daigua-potable-i-als-usos-de-laigua-en-situacio-de-sequera.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/reglament-municipal-de-lajuntament-daiguafreda-de-prestacions-de-caracter-social.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/normativa--ordenances-generals/reglament-regulador-del-servei-public-de-la-biblioteca-les-escoles-velles-daiguafreda.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals/ord06-ordenanca-fiscal-general-reguladora-de-contribucions-especials.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals/ord14-taxa-per-prestacio-de-serveis-en-cementiris-locals-conduccio-de-cadavers-i-altres-serveis-funebres-de-caracter-local.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals/ord16-taxa-per-llicencies-o-la-comprovacio-dactes-o-actuacions-comunicades-en-materia-durbanisme.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.aiguafreda.cat/ajuntament/normativa/ordenances-fiscals?pag=2
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-14-dabril-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-14-de-maig-de-2024-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-21-de-juliol-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-24-doctubre-de-2024.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-27-doctubre-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-28-doctubre-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-30-de-juliol-de-2024-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-4-de-novembre-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-celebrada-el-dia-8-de-juliol-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-extraordinaria-urgent-celebrada-el-dia-29-dabril-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-16-de-desembre-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-16-de-juny-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-16-de-setembre-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-17-de-desembre-de-2024.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-17-de-juny-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-17-de-marc-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-17-de-setembre-de-2024-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-18-de-juny-de-2024-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-18-de-marc-de-2025.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal/ple-de-la-sessio-ordinaria-celebrada-el-dia-8-de-setembre-de-2026.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.aiguafreda.cat/ajuntament/normativa
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal?lang=ca&pag=2
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal?lang=ca&pag=3
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 19 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.aiguafreda.cat/ajuntament/ple-municipal?lang=ca&pag=4
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).

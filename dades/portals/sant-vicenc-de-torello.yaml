@@ -1,0 +1,121 @@
+# Graf de fonts de Sant Vicenç de Torelló (Osona).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08265"
+nom: "Sant Vicenç de Torelló"
+comarca: "Osona"
+revisat: "2026-12-18"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santvicencdetorello/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://santvicencdetorello.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-18."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santvicencdetorello.cat/201-ajuntament/informacio-oficial/subvencions"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santvicencdetorello.cat/201-ajuntament/informacio-oficial/subvencions"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santvicencdetorello.cat/201-ajuntament/informacio-oficial/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santvicencdetorello.cat/201-ajuntament/informacio-oficial/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santvicencdetorello.cat/161-serveis/arxiu-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santvicencdetorello.cat/161-serveis/arxiu-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santvicencdetorello.cat/201-ajuntament/participacio-ciutadana/regulacio-participacio-ciutadana"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.santvicencdetorello.cat/201-ajuntament/participacio-ciutadana/regulacio-participacio-ciutadana"
+    confianca: "verificat"
+    comprovat: "2026-12-18"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

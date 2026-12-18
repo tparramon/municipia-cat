@@ -1,48 +1,311 @@
-# Graf de fonts de Vilanova de Sau (Osona).
-# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
-#
-# Revisat el 2026-12-18 amb HTTP 200 i recompte de documents de cada arengada.
----
 esquema: 1
-ine: "08303"
-nom: "Vilanova de Sau"
-comarca: "Osona"
-revisat: "2026-12-18"
-
-base: "cataleg"
-
+ine: 08303
+nom: Vilanova de Sau
+comarca: Osona
+revisat: '2026-12-18'
+base: cataleg
 nodes:
-  - id: "aoc"
-    tipus: "portal-aoc"
-    url: "https://seu-e.cat/ca/web/vilanovadesau"
-    nota: "Portal de transparència de l'AOC."
-  - id: "web"
-    tipus: "web-municipal"
-    url: "https://www.vilanovadesau.cat"
-    nota: "Web municipal viva (HTTP 200); el directori antic tenia un altre domini."
-  - id: "aoc-dades"
-    tipus: "dataset-aoc"
-    url: "https://dadesobertes.seu-e.cat"
-    nota: "Catàleg CKAN de l'AOC."
-
+- id: aoc
+  tipus: portal-aoc
+  url: https://seu-e.cat/ca/web/vilanovadesau
+  nota: Portal de transparència de l'AOC.
+- id: web
+  tipus: web-municipal
+  url: https://www.vilanovadesau.cat
+  nota: Web municipal viva (HTTP 200); el directori antic tenia un altre domini.
+- id: aoc-dades
+  tipus: dataset-aoc
+  url: https://dadesobertes.seu-e.cat
+  nota: Catàleg CKAN de l'AOC.
 arengades:
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 1
-    url: "https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal"
-    confianca: "verificat"
-    comprovat: "2026-12-18"
-    nota: "22 PDFs: 21 actes i convocatòries de ple (2024-2026) i 1 de competències i funcions del ple, a /media/repository/."
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: '22 PDFs: 21 actes i convocatòries de ple (2024-2026) i 1 de competències i funcions del ple, a /media/repository/.'
+- seccio: accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/normativa-urbanistica
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: '1 PDF: ordenança municipal reguladora de les llicències urbanístiques.'
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-26-de-setembre-de-2024-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-12-dagost-de-2024-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-13-dabril-de-2026-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-14-doctubre-de-2024-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-15-dabril-de-2024-ordinari.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-15-de-gener-de-2024-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-15-de-maig-de-2024-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-17-de-juny-de-2024-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-19-de-febrer-de-2024-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-2-de-desembre-de-2024-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-2-de-febrer-del-2026-ordinari.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-2-de-juny-de-2025-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-29-de-juliol-de-2024-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-3-de-febrer-de-2025-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-3-de-marc-de-2025-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-4-dagost-de-2025-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-5-de-setembre-de-2024-extraordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-6-doctubre-de-2025-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-7-dabril-de-2025-ordinari-.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal/ple-9-de-marc-del-2026-extraordinari.html
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/modificacions-del-pressupost
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 54 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal?pag=5
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 32 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/estat-dexecucio-del-pressupost
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 32 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal?pag=4
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 23 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal?pag=2
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern/ple-municipal?pag=3
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/inventari-general-de-patrimoni
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/subvencions-municipals
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/endeutament-i-estabilitat-pressupostaria
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: participacio/processos-participatius-en-tramit
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/participacio-ciutadana/canal-de-comunicacio-amb-lajuntament
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/convenis
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 0
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/relacio-completa-de-proveidors
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+- seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes
+  node: web
+  metode: crawl-web
+  profunditat: 1
+  url: https://www.vilanovadesau.cat/ajuntament/govern
+  confianca: verificat
+  comprovat: '2026-12-18'
+  nota: 8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18).
+notes: 'El web del directori era hwww.vilanovadesau.cat (mal escrit); el web viu és www.vilanovadesau.cat. Els documents pengen de /media/repository/ (dipòsit acceptat). La pàgina de ple municipal concentra 22 PDFs (21 actes i convocatòries de ple + 1 de competències), per això l''arengada va a actes-de-ple.
 
-  - seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 1
-    url: "https://www.vilanovadesau.cat/ajuntament/informacio-oficial-normativa-i-gestio-recursos-economics/normativa-urbanistica"
-    confianca: "verificat"
-    comprovat: "2026-12-18"
-    nota: "1 PDF: ordenança municipal reguladora de les llicències urbanístiques."
-
-notes: >
-  El web del directori era hwww.vilanovadesau.cat (mal escrit); el web viu és www.vilanovadesau.cat. Els documents pengen de /media/repository/ (dipòsit acceptat). La pàgina de ple municipal concentra 22 PDFs (21 actes i convocatòries de ple + 1 de competències), per això l'arengada va a actes-de-ple.
+  '
