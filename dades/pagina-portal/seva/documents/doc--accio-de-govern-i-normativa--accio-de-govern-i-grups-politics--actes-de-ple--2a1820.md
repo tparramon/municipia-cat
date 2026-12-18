@@ -1,0 +1,105 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a1820"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08269"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/826900000/2017/299f9c48-5f1b-4835-a26b-ee7e2bf9cb60/10%2027.12.2017%20signada.pdf"
+data: "2017"
+pdf: "https://media.seu-e.cat/acteca/826900000/2017/299f9c48-5f1b-4835-a26b-ee7e2bf9cb60/10%2027.12.2017%20signada.pdf"
+pagines: 13
+paraules: 936
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 1 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 1032-000008-2017 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 2 de 13 
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 
+
+- 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 
+
+2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 3 de 13 
+
+IDENTIFICADORS 1032-000008-2017 
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 
+
+1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 
+
+2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 4 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 5 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 6 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 7 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 8 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 9 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 10 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 11 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 12 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: eb36faaa-16cf-4ec7-b1b9-50e5d4a748f9 Origen: Administració Identificador document original: 1362736 Data d'impressió: 19/03/2018 13:29:19 Pàgina 13 de 13 
+
+ÒRGAN IDENTIFICADORS SERVEIS DE SUPORT A SECRETARIA 1032-000008-2017 SIGNATURES 1.- TCAT P MERITXELL CARRERA COMERMA - DNI 33946319K (SECRETARIA), 22/02/2018 14:17 2.- TCAT P FRANCESC XAVIER RIEROLA ROVIRA - DNI 77294855C (Alcalde), 27/02/2018 10:56
+
