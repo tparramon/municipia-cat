@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 49
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Certificat acord Ple 20-12-2018 Aprovació del Registre de les Activitats de Tractament dades personals.pdf](https://seu-e.cat/documents/1341420/13868986/Certificat+acord+Ple+20-12-2018+Aprovaci%C3%B3+del+Registre+de+les+Activitats+de+Tractament+dades+personals.pdf/334c82bf-aae6-4415-b3b9-ea4c3207683f)
 

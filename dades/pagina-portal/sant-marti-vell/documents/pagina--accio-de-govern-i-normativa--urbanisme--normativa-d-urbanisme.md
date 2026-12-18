@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Modificació puntual núm. 4 del Pla d'Ordenació Urbanística Municipal de Sant Martí Vell
 
