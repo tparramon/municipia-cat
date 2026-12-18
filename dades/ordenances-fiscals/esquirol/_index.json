@@ -1,0 +1,132 @@
+{
+ "municipi": {
+  "ine": "08254",
+  "nom": "Esquirol",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.lesquirol.cat",
+  "slug_portal": "esquirol"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/esquirol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 246,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b1ae23",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3690952",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690952",
+   "fitxer": "documents/OF-2024-b1ae23.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "410dc26ca402ab50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333194"
+  },
+  {
+   "id": "OF-2024-0401bc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 17 sobre taxes, 1 de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3712708",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712708",
+   "fitxer": "documents/OF-2024-0401bc.md",
+   "pagines": 187,
+   "paraules": 94538,
+   "sha256": "2b6e82cd4ece6548",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (187 pàgines). S'ha transcrit el que fa referència a Esquirol (pàg. 1–187); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–187",
+   "pagines_text": 187,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333194"
+  },
+  {
+   "id": "OF-2025-59f8a7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 24, taxa per la prestació del servei de l'escola bressol i OF núm. 28, taxa per la gestió de residus municipals (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3850906",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3850906",
+   "fitxer": "documents/OF-2025-59f8a7.md",
+   "pagines": 1,
+   "paraules": 392,
+   "sha256": "0a7299c92708c157",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584087"
+  },
+  {
+   "id": "OF-2025-05e6bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 24, taxa per la prestació del servei de l'escola bressol i OF núm. 28, taxa per la gestió de residus municipals (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3880124",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880124",
+   "fitxer": "documents/OF-2025-05e6bd.md",
+   "pagines": 56,
+   "paraules": 30667,
+   "sha256": "1e48adaa5c68e757",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Esquirol (pàg. 1–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–56",
+   "pagines_text": 56,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584087"
+  },
+  {
+   "id": "OF-2026-64cede",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — 1 ordenança fiscal sobre impostos i 6 sobre taxes (BOPB 0)",
+   "data": "2026-11-12",
+   "url": "http://bop.diba.cat/anunci/4015204",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015204",
+   "fitxer": "documents/OF-2026-64cede.md",
+   "pagines": 1,
+   "paraules": 382,
+   "sha256": "74ec97a1554437b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22482117"
+  }
+ ]
+}
