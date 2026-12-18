@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/torrojadelpriorat/govern-obert-i-transparencia/in
 data: "2022-01-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 28
+paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Àrees, responsables i dades de contacte
 
@@ -20,5 +20,3 @@ Alcaldia: Joan Sentís Peri ([[email protected]](https://seu-e.cat/cdn-cgi/l/ema
 Secretaria Intervenció: Biel Llop Guiu ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection))
 
 Administració: Elena Capafons López ([[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection))
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/torrojadelpriorat/indicadors-de-transparencia)
