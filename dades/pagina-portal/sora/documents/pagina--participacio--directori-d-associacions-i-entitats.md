@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No consta un directori municipal d’associacions i entitats formalment constituït i actualitzat. En aquest moment, l’Ajuntament de Sora no disposa d’un cens o directori específic d’associacions i entitats objecte de publicació en aquest apartat.

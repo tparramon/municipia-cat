@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-i
 data: "2016-11-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 204
+paraules: 230
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 RÈGIM DE DEDICACIÓ DELS MEMBRES POLÍTICS DE LA CORPORACIÓ, I DEL SEU RÈGIM DE RETRIBUCIONS I INDEMNITZACIONS.
 
@@ -22,5 +22,7 @@ La percepció d’aquestes retribucions, en règim de dedicació parcial, la per
 Establir, amb efectes del dia 13 de juny de 2015, data de constitució d'aquest Ajuntament, a favor dels membres de la Corporació que no exerceixin els seus càrrecs en règim de dedicació exclusiva o parcial, el règim d’indemnitzacions següent:
 
 - Per assistència a les sessions de Ple: 100 E
+
+Establir a favor dels membres de la Corporació el dret a ser indemnitzats per les despeses efectivament realitzades en l’exercici del càrrec, prèvia acreditació documental d’aquestes.
 
 Entre aquests, s’estableix el preu de quilometratge: 0,30 Euros per quilòmetre.

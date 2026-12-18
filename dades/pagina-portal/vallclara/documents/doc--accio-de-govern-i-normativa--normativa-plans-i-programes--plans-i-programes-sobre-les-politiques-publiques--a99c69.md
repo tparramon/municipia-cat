@@ -8,9 +8,9 @@ titol: "PLA DE MESURES ANTIFRAU AJUNTAMENT DE VALLCLARA"
 url: "https://seu-e.cat/documents/684826/4876036/PLA+DE+MESURES+ANTIFRAU+AJUNTAMENT+DE+VALLCLARA/57d13941-ea0e-41f7-8742-19fc273e1a6e"
 pdf: "https://seu-e.cat/documents/684826/4876036/PLA+DE+MESURES+ANTIFRAU+AJUNTAMENT+DE+VALLCLARA/57d13941-ea0e-41f7-8742-19fc273e1a6e"
 pagines: 68
-paraules: 20766
+paraules: 19560
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

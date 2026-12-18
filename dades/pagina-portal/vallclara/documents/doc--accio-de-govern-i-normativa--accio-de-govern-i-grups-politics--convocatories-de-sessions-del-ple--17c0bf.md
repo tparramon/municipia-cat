@@ -6,11 +6,12 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43158"
 titol: "Convocatoria Ple 19 d'abril"
 url: "https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770"
+data: "2016-04-14"
 pdf: "https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770"
 pagines: 1
 paraules: 380
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

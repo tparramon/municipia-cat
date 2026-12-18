@@ -9,8 +9,12 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-08-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 71
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament no disposa d'arquitecte/a i enginyer/a dins de la plantilla personal tècnic propi. No obstant, sí que es disposa del suport tècnic del personal del [Consell Comarcal del Gironès](https://www.girones.cat/arees/mediambient-cooperacio-i-serveis-tecnics/altres-serveis/).
+
+| Nom del tècnic | Càrrec | Correu electrònic | Telèfon | Prioritat |
+| --- | --- | --- | --- | --- |
+| Montserrat Pérez Garcia | Secretària-interventora | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) | 972 46 30 37 |  |

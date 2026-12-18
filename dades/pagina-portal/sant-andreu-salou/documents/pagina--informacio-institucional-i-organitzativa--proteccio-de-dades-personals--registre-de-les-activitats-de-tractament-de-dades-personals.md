@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'any 2018 l'Ajuntament va aprovar el seu Registre d'activitats de tractament i l'ha actualitzat dues vegades, una al mateix 2018 i una altra l'any 2024.
 

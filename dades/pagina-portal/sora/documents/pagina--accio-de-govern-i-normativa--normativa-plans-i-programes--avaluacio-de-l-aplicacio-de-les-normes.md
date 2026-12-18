@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No es duu a terme, de manera específica i formalitzada, una avaluació sistemàtica de l’aplicació de les normes, atesa la dimensió reduïda de l’Ajuntament de Sora i la seva estructura organitzativa limitada.

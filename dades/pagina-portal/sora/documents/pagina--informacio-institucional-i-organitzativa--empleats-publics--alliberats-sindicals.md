@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 288
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els alliberats i alliberades sindicals són empleats públics o treballadors que, d’acord amb la normativa laboral i de funció pública aplicable i amb el règim de representació sindical, poden disposar totalment o parcialment de temps sindical per exercir funcions de representació, defensa i participació en matèria laboral, sindical i de condicions de treball, sense necessitat de prestar durant aquest temps les funcions ordinàries del seu lloc de treball en la mateixa mesura que la resta de personal.
 

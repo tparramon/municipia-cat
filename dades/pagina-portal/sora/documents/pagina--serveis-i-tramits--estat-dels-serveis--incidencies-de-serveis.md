@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les incidències relatives als serveis municipals es comuniquen habitualment a través de les xarxes socials municipals i, si escau, mitjançant els canals de missatgeria instantània utilitzats per l’Ajuntament, com ara WhatsApp.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Durant els anys 2020, 2021, 2022 i 2024 l'Ajuntament no ha rebut cap resolució administrativa o judicial rellevant.
 

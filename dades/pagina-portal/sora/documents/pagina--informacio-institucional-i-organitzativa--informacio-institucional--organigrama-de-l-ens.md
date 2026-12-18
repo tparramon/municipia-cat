@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1076
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Correspon a l’alcalde la direcció política i institucional de l’Ajuntament de Sora, així com la representació màxima de la corporació municipal davant la ciutadania, les administracions públiques, les entitats i qualsevol altre organisme públic o privat. Li correspon impulsar, coordinar i supervisar l’acció de govern municipal, vetllant pel compliment del programa de govern i per la defensa dels interessos generals del municipi.
 

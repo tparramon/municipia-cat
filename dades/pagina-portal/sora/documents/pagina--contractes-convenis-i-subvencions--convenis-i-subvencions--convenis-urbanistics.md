@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 234
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consten els següents convenis urbanístics i instruments assimilables relacionats amb actuacions urbanístiques i de cessió de sòl de l’Ajuntament de Sora:
 

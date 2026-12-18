@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 89
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ESTATS D'EXECUCIÓ TANT DE DESPESES COM INGRESSOS
 

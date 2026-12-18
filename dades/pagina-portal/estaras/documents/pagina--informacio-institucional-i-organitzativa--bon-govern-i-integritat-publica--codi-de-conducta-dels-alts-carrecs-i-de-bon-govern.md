@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1636
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 codi de conducta dels alts càrrecs dels ens locals
 

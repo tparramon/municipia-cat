@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/gestio-econo
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 466
+paraules: 463
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’article 11 de la LTAIPBG estableix que la informació relativa a la gestió econòmica i pressupostària que l’Administració ha de fer pública en aplicació del principi de transparència ha d’incloure el pressupost, amb la descripció de les partides pressupostàries anuals i les dades de llur execució -de manera que se'n pugui conèixer el grau d'execució amb caràcter trimestral.
 
@@ -28,6 +28,3 @@ Segons l’Ordre esmentada, el Ministeri publica periòdicament, a través de la
 Els ens locals obligats a enviar al Ministeri la informació sobre l’execució trimestral del pressupost, per tal que figuri en la central d’informació econòmica financera de les administracions públiques, poden extreure la informació per publicar-la de la informació tramesa a l’Estat. Pel que fa als ens locals no obligats a la tramesa d’aquesta informació
 
 (població no superior a 5.000 habitants) faran pública aquesta informació en la forma que s’estableixi en el reglament de desenvolupament de la LTAIPGB.
-
-https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
- [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)

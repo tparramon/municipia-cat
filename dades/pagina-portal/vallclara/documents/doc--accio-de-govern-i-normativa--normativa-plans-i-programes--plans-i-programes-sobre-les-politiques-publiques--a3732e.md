@@ -11,7 +11,7 @@ pdf: "https://seu-e.cat/documents/684826/0/Pla+local+de+Joventut+2021-2024/fdb63
 pagines: 22
 paraules: 4751
 extraccio: "text-natiu"
-motor: "3"
+motor: "6"
 ---
 <!-- pàgina 1 -->
 

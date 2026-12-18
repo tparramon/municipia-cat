@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 55
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 INFORME SEGUIMENT DE LES RECOMANACIONS DELS INFORMES DEL COMPTE GENERAL DE LES CORPORACIONS LOCALS EXERCICIS 2004- 2021
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern
 data: "2026-08-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 482
+paraules: 508
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # Informació sobre el planejament urbanístic i el Plànol de delimitació per a la prevenció d’incendis forestals
 
@@ -72,3 +72,7 @@ El Ple de l’Ajuntament de Sora va aprovar definitivament aquest Plànol de del
 - [Descarrega PLÀNOL DELIMITACIÓ_ANNEX 1](https://seu-e.cat/documents/5153065/21673159/PL%C3%80NOL+DELIMITACI%C3%93_ANNEX+1/3f83efea-e38b-4431-9646-a425db123ecd)
 
 - [Descarrega PLÀNOL DELIMITACIÓ_ANNEX 2](https://seu-e.cat/documents/5153065/21673159/PL%C3%80NOL+DELIMITACI%C3%93_ANNEX+2/d56496a1-600d-4d11-bbfe-2fb1186c0f3d)
+
+| Descripció | Enllaç | Prioritat |
+| --- | --- | --- |
+| Plans territorials: general, parcials, sectorials i directors | [http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/](http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/) |  |
