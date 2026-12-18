@@ -8,10 +8,10 @@ titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/vilanovadesau/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
 data: "2023-09-05"
 pagines: 1
-paraules: 44
+paraules: 58
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Bé | Classificació del bé | Operació | Import | Bé de valor històric i artístic | Ubicació | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Pont gòtic de finals del segle XV | Bé immoble |  |  | Sí | Pont de Malafogassa. |  |
