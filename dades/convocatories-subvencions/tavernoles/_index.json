@@ -4,7 +4,8 @@
   "nom": "Tavèrnoles",
   "comarca": "Osona",
   "provincia": "Barcelona",
-  "web": "https://www.tavernoles.cat"
+  "web": "https://www.tavernoles.cat",
+  "slug_portal": "tavernoles"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 51,
   "amb_text": 47,
   "sense_document": 4,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 235,
   "ocr": 0
@@ -40,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2026-d2aedd",
@@ -58,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2026-58c514",
@@ -76,7 +80,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2026-25bc88",
@@ -94,7 +99,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2025-f70ae7",
@@ -112,7 +118,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2025-3cce49",
@@ -130,7 +137,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2025-6e00f9",
@@ -148,7 +156,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2025-5d9af3",
@@ -166,7 +175,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2024-7d747b",
@@ -184,7 +194,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2024-1f86a9",
@@ -202,7 +213,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2024-0165cd",
@@ -220,7 +232,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2024-e60dd7",
@@ -238,7 +251,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2024-b873ba",
@@ -256,7 +270,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-e3fd1e",
@@ -274,7 +289,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-4a9167",
@@ -292,7 +308,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-fcfa39",
@@ -310,7 +327,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-025891",
@@ -328,7 +346,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2023-790869",
@@ -346,7 +365,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-fb87de",
@@ -364,7 +384,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-9938de",
@@ -382,7 +403,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-583ff4",
@@ -400,7 +422,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-8d0fc6",
@@ -418,7 +441,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-204527",
@@ -436,7 +460,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-d4c139",
@@ -454,7 +479,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-acbcc1",
@@ -472,7 +498,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-16e573",
@@ -490,7 +517,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-839d71",
@@ -508,7 +536,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-c7353f",
@@ -526,7 +555,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-abab56",
@@ -544,7 +574,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-2825f2",
@@ -562,7 +593,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-3937e4",
@@ -580,7 +612,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2021-6731bc",
@@ -598,7 +631,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2020-916188",
@@ -616,7 +650,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2020-348b2b",
@@ -634,7 +669,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2020-27247b",
@@ -652,7 +688,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-d28f6e",
@@ -670,7 +707,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-71a648",
@@ -688,7 +726,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-4b4e06",
@@ -706,7 +745,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-dc7c9e",
@@ -724,7 +764,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-4c39c0",
@@ -742,7 +783,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2019-f2fe07",
@@ -760,7 +802,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2018-e35827",
@@ -778,7 +821,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2018-cea49f",
@@ -796,7 +840,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2018-edb1db",
@@ -814,7 +859,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2017-06140e",
@@ -832,7 +878,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2017-161e4e",
@@ -850,7 +897,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2017-1cde07",
@@ -868,7 +916,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2016-fd79fc",
@@ -886,7 +935,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2016-658f24",
@@ -904,7 +954,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2015-dfeb13",
@@ -922,7 +973,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2015-f43148",
@@ -940,7 +992,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

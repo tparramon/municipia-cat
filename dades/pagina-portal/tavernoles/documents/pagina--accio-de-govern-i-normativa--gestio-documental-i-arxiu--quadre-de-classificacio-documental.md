@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 99
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Quadre de Classificació documental corporatiu és una estructura jeràrquica i lògica de conceptes que reflecteixen les funcions, activitats i operacions de l’organització.
 

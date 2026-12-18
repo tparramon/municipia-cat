@@ -10,7 +10,7 @@ data: "2026-01-16"
 pagines: 1
 paraules: 81
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 164
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Organisme de Gestió Tributària de la Diputació de Barcelona té delegades les funcions de gestió i de cobrament dels principals tributs municipals.
 

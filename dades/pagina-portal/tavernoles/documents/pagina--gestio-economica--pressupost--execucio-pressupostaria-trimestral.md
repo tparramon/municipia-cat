@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 [EXECUCIÓ PRESSUPOSTÀRIA 1R TRIMESTRE 2026](https://seu-e.cat/documents/988282/3365041/estat+execucio+1tr+2026.pdf/cfafe01b-34d5-4769-8a7a-21b95f054eae)
 

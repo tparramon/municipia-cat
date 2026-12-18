@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 507
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Per incidències de trànist podeu consultar el [Mapa Continu de Trànsit](https://mct.gencat.cat/) de la Generalitat de Catalunya.
 

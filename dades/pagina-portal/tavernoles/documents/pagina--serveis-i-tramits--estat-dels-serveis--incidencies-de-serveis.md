@@ -10,7 +10,7 @@ data: "2026-08-25"
 pagines: 1
 paraules: 793
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Títol | Serveis que afecta | Hora inici | Data inici | Hora fi | Data fi | Descripció | Enllaç | Adjunts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

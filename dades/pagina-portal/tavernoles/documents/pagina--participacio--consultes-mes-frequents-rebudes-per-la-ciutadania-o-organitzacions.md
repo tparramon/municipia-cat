@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Aquí podeu fer [queixes, suggeriments i propostes](https://seu-e.cat/ca/web/tavernoles/tramits-i-gestions/-/tramits/tramit/13910202?p_auth=tGDF5M9D).
 

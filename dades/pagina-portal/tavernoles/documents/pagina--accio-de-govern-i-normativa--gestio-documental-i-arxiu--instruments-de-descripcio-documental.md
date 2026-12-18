@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 81
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Per poder identificar i localitzar documentació pública tenim al nostre abast tot un seguit d'instruments de gestió documental.
 
