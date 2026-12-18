@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 135
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Any | Denominació del lloc | Grup | Complement de destí | Complement específic | Règim | Escala/subescala | Forma de provisió | Tipologia | Jornada | Efectius | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

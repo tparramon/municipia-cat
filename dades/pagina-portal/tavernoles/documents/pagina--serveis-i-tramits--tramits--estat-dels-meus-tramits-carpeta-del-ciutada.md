@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El meu espai personal o Carpeta Ciutadana és l'entorn de comunicació entre l'Ajuntament i cada ciutadà o ciutadana, que permet la consulta, prèvia identificació o certificat digital, sobre l’estat dels seus tràmits, determinats rebuts, el padró d'habitants, el registre municipal, les dades del cens electoral o altres.

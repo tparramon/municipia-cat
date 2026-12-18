@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Aquí podeu consultar el [Registre de les Activitats de tractament de dades personals de l'Ajuntament de Tavèrnoles](https://seu-e.cat/documents/988282/3365299/RAT.pdf/0dae4e54-1437-41be-82a9-63d229c7eea9).
 

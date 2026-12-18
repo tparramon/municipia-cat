@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Durant l'anualitat 2026, l'Ajuntament no ha redactat cap estudi d'impacte ambiental i paisatgístic.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 363
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Qui és el delegat de protecció de dades (DPD)?
 

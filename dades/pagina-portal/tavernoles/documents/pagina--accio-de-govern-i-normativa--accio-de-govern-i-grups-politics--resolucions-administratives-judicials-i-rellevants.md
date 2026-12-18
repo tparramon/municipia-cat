@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Durant els anys 2022, 2023, 2024, 2025 i 2026, ni l'Ajuntament de Tavèrnoles ni les persones que exerceixen funions públiques en aquest Ajuntament, han estat part processal de cap resolució administrativa i/o judicial de rellevància pública.

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 167
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament posa a disposició de les empreses el servei de facturació electrònica, donant compliment a la Llei 25/2013 d'Impuls de la Factura Electrònica i Creació del Registre Comptable de Factures al Sector Públic.
 
