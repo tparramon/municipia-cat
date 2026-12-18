@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43102",
+  "nom": "Paüls",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.pauls.cat/",
+  "slug_portal": "pauls"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-025629",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Paüls per a la implantació del primer cicle de l'educació infantil a l'escola rural escola Sant Roc - Zer Riu i Serra, 43001851.",
+   "data": "2023-03-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0741/2023_5_0741_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0741/2023_5_0741_0.pdf",
+   "fitxer": "documents/CVL-2023-025629.md",
+   "pagines": 5,
+   "paraules": 2250,
+   "sha256": "856fb87baa6532ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-3bcf9b",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Paüls.",
+   "data": "2022-02-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3923/2022_11_3923_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3923/2022_11_3923_0.pdf",
+   "fitxer": "documents/CVL-2022-3bcf9b.md",
+   "pagines": 11,
+   "paraules": 4855,
+   "sha256": "1f3d56c2e8ea520c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-61e77a",
+   "titol": "Conveni entre BASE-Gestió d'Ingressos i l'Ajuntament d'Albinyana per a la implantació de caixers automàtics",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2870/2018_11_2870_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2870/2018_11_2870_0.pdf",
+   "fitxer": "documents/CVL-2018-61e77a.md",
+   "pagines": 5,
+   "paraules": 1494,
+   "sha256": "100f9a5b05d6706d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+---
+id: "OR-2021-ecf2ee"
+tipus: "ordenances-reguladores"
+municipi: "08118"
+titol: "Reglament del Consell Municipal de Promoció Econòmica — Aprovació inicial de modificació — Article 3.1 (BOPB 0)"
+data: "2021-08-03"
+font:
+  url: "http://bop.diba.cat/anunci/3107890"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3107890"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "2a5368161e92bedc"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6251393"
+---
+
+<!-- pàgina 1 -->
+
+EDICTE.- Aprovació inicial de la modificació parcial de l’article 3.1 del Reglament del Consell Municipal de Promoció Econòmica 
+
+Aprovat inicialment pel Ple d’aquest Ajuntament del Masnou, en sessió ordinària celebrada el 22 de juliol de 2021, l’expedient d’aprovació inicial de la modificació parcial de l’article 3.1 del Reglament del Consell Municipal de Promoció Econòmica, se sotmet a informació pública pel termini de trenta dies hàbils, mitjançant la inserció dels anuncis corresponents al Butlletí Oficial de la Província de Barcelona, al Diari Oficial de la Generalitat de Catalunya, al tauler d’edictes electrònic de l’Ajuntament i al portal web de transparència municipal, de conformitat amb el que determina l’art. 178.1.b) del Decret legislatiu 2/2003, del 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de regim local de Catalunya, a l’objecte que tots els que es considerin interessats puguin formular, per escrit, les al·legacions u observacions que estimin oportunes, acompanyades dels documents que les justifiquin. 
+
+El termini d’informació pública començarà a comptar a partir de l’endemà del dia de la publicació de l’anunci al BOPB. 
+
+Disposar que, si no s’hi formula cap al·legació ni reclamació durant el termini d’informació pública i audiència, aquesta modificació del Reglament del Consell Municipal de Promoció Econòmica que s’aprova inicialment, quedarà aprovada sense necessitat de cap tràmit ulterior, i es procedirà a la seva publicació. 
+
+L’expedient es podrà consultar al tauler d’edictes electrònic de l’Ajuntament. 
+
+El Masnou, [Firma01-01] 
+
+**La secretària accidental MARTA MANEN SANCHEZ 26/07/2021** 
+
+Núm. expedient: X2015004530 Codi de verificació electrònic: **ebe1ce8e-a545-43f6-98ad-c6ff7909cb5e**

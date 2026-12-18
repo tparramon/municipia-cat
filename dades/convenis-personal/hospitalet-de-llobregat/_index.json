@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08101",
+  "nom": "Hospitalet de Llobregat",
+  "comarca": "Barcelonès",
+  "provincia": "Barcelona",
+  "web": "http://www.l-h.cat",
+  "slug_portal": "hospitaletdellobregat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/hospitaletdellobregat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-1997-67386e",
+   "titol": "Ajuntament de l'Hospitalet de Llobregat, personal laboral",
+   "data": "1997-01-15",
+   "url": "https://cido.diba.cat/convenis_collectius/1586",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=140160&type=01&language=ca_ES",
+   "fitxer": "documents/CV-1997-67386e.md",
+   "pagines": 16,
+   "paraules": 19709,
+   "sha256": "8fde6311d5cc62ab",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

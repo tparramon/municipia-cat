@@ -1,0 +1,115 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ca2277"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/15292249/240423.pdf/7ef8d7ba-c6fd-430a-97d1-49efc880d8f5"
+pdf: "https://www.seu-e.cat/documents/3017083/15292249/240423.pdf/7ef8d7ba-c6fd-430a-97d1-49efc880d8f5"
+pagines: 3
+paraules: 790
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **DECRET DE L'ALCALDIA DE LA JUNTA DE GOVERN LOCAL** 
+
+||Sessió de caràcter or|dinari|
+|---|---|---|
+|1a. CONVOCATÒRIA:|24 d'abril de 2023|A les 09:15 hores|
+|2a. CONVOCATÒRIA:|24 d'abril de 2023|A les 10:15 hores|
+
+
+Em plau convidar-vos a la Sessió que se us notifica a la capçalera d'aquest document segons preveu l'article 8 del Reglament Orgànic Municipal. 
+
+En cas de no poder assistir-hi, li prego que manifesti mitjançant escrit, si s'escau, els motius que li ho impedeixen. 
+
+Els assumptes a tractar són els que figuren a l'ordre del dia que tot seguit reproduïm: 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+# **1.- APROVACIÓ ACTA ANTERIOR** 
+
+1.1. JGL2023/16 ordinari 17/04/2023 
+
+# **2.1. ÀREA SERVEIS INTERNS - ADMINISTRACIÓ OBERTA** 
+
+2.1.1. PROPOSTA DE RESOLUCIÓ DE L’EXPEDIENT DE RECLAMACIÓ PATRIMONIAL INSTAT PER DANYS PERSONALS (RP 9/22) 
+
+2.1.2. APROVACIÓ DEL RECONEIXEMENT DEL DRET A PERCEBRE LA INDEMNITZACIÓ EN RELACIÓ A LA RECLAMACIÓ PER RESPONSABILITAT PATRIMONIAL FORMULADA PER LIBERTY SEGUROS SA I EL SENYOR FRANCISCO JOSE PEREZ NAVAL 
+
+# **2.2. ÀREA TERRITORI, MOBILITAT I TRANSPORT - URBANISME** 
+
+2.2.1. SUSPENSIÓ TRAMITACIÓ DE L’APROVACIÓ INICIAL DEL “PROJECTE EXECUTIU DE CONSTRUCCIÓ D’UN GIMNÀS AL SOLAR UBICAT AL CARRER RAMON LLULL DE CALAFELL“ 
+
+2.2.2. SUSPENSIÓ TRAMITACIÓ DE L’APROVACIÓ INICIAL DEL “PROJECTE EXECUTIU D’URBANITZACIO DELS ENTORNS DEL “PROJECTE DEL TANCAMENT DE LA PISTA ESPORTIVA I NOUS VESTIDORS A L’INSTITUT CAMÍ DE MAR I LA URBANITZACIÓ DEL SEU ENTORN. (Lot 2 Urbanització de l’entorn.)” 
+
+# **2.3. ÀREA D'IGUALTAT I DRETS SOCIALS - IGUALTAT** 
+
+2.3.1. PROPOSTA D’APROVACIÓ DE L’ENCÀRREC A L’EMPRESA MUNICIPAL CEMSSA PEL SERVEI DE CANGURATGE EN EQUIPAMENT MUNICIPALS -  “CALAFELL CONCILIA” - PER ALS EXERCICIS  2023 I 2024 
+
+# **2.4. ÀREA PROMOCIÓ DE LA CIUTAT - PROMOCIÓ ECONÒMICA I OCUPACIÓ** 
+
+2.4.1. APROVAR LA CELEBRACIÓ DE LA CLOENDA DE LA TEMPORADA DE LA RUTA DEL XATÓ 2023 
+
+
+|Per a descarregar una còpia d|'aquest document consulti la següent pàgina web|
+|---|---|
+|Codi Segur de Validació|cd4298aaa7ad428283e8e85590388ddd001|
+|Url de validació|http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp|
+|Metadades|Classificador:Resolució  -|
+
+<!-- pàgina 2 -->
+
+# **2.5. ÀREA PROMOCIÓ DE LA CIUTAT - COMERÇ** 
+
+2.5.1. PROPOSTA D’APROVACIÓ DE LES NORMES DE FUNCIONAMENT DEL SORTEIG DE LA CAMPANYA COMERCIAL DEL DIA DE LA MARE 2023  “FELIÇ DIA DE LA MARE”. 
+
+# **2.6. ÀREA PROMOCIÓ DE LA CIUTAT - CULTURA** 
+
+2.6.1. PROPOSTA D’APROVACIÓ DE LES NORMES REGULADORES I LA XXI CONVOCATÒRIA DEL CERTAMEN DE CARTELLS DE LA FESTA MAJOR 2023 
+
+# **2.7. ÀREA PROMOCIÓ DE LA CIUTAT - ESPORTS** 
+
+2.7.1. PROPOSTA APROVACIÓ  DE LA  CONVOCATÒRIA PER A L’ATORGAMENT DE SUBVENCIONS PER A ACTIVITATS ESPORTIVES I PER A LA PROMOCIÓ ESPORTIVA EN RÈGIM DE COMPETÈNCIA COMPETITIVA PER A L’ANY 2023 DE L’AJUNTAMENT DE CALAFELL 
+
+# **2.8. ÀREA ECOLOGIA URBANA I SEGURETAT - MEDI AMBIENT** 
+
+2.8.1. APROVACIÓ DE LA CERTIFICACIÓ D’OBRA NÚM 1 DE LES OBRES DERIVADES DE LA MEMÒRIA VALORADA DE LES OBRES DE CONSERVACIÓ, MANTENIMENT I MILLORA DEL TORRENT DE LA TALAIA AL SEU PAS ENTRE FERRADURA I LA C-31. 
+
+# **2.9. ÀREA ECOLOGIA URBANA I SEGURETAT - MANTENIMENT** 
+
+2.9.1. PROPOSTA D’ADJUDICACIÓ DEL CONTRACTE DE SUBMINISTRAMENT DE MATERIAL PER A L’EQUIP DE MANTENIMENT DE L'AJUNTAMENT DE CALAFELL PER LOTS (MATERIAL DE FONTANERIA, MATERIAL ELÈCTRIC, FERRETERIA, PINTURA, SENYALITZACIÓ VERTICAL, MATERIAL DE CONSTRUCCIÓ, FORMIGÓ AMB CUBA) I DE SERVEI DE CAMIÓ GRUA, PER PROCEDIMENT OBERT, SUBJECTE A REGULACIÓ HARMONITZADA. 
+
+# **2.10. ÀREA ECOLOGIA URBANA I SEGURETAT - SEGURETAT** 
+
+2.10.1. EXPEDIENT PER APROVAR, SI ESCAU, L'ENCOMANA DE PRESTACIÓ DE SERVEI DE GRUA MUNICIPAL DE CALAFELL 
+
+2.10.2. EXPEDIENT PER APROVAR, SI ESCAU, L'ENCOMANA DE PRESTACIÓ DE SERVEI D'ATENCIÓ AL CIUTADÀ DEL DEPARTAMENT DE LA POLICIA LOCAL 
+
+# **2.11. ÀREA SERVEIS INTERNS - SERVEIS JURÍDICS** 
+
+2.11.1. DONAR COMPTE DE LA SENTÈNCIA 81/2023,  DE DATA 17 DE MARÇ DE 2023, DEL JUTJAT CONTENCIOS ADMINISTRATIU NÚM. 1 DE TARRAGONA, REFERENT AL PROCEDIMENT ABREUJAT 251/2021. 
+
+2.11.2. DONAR COMPTE DE L’AUTO NUM. 110/2023, DE DATA 28 DE MARÇ DE 2023, DEL JUTJAT CONTENCIOS ADMINISTRATIU NÚM. 2 DE TARRAGONA, REFERENT AL PROCEDIMENT ABREUJAT 390/2021 
+
+# **3.- PRECS I PREGUNTES** 
+
+L’Alcalde 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació cd4298aaa7ad428283e8e85590388ddd001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Resolució  -
+
+<!-- pàgina 3 -->
+
+El Secretari 
+
+
+|Per a descarregar una còpia d|'aquest document consulti la següent pàgina web|
+|---|---|
+|Codi Segur de Validació|cd4298aaa7ad428283e8e85590388ddd001|
+|Url de validació|http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp|
+|Metadades|Classificador:Resolució  -|
+

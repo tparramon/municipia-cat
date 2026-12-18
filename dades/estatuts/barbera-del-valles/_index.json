@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08252",
+  "nom": "Barberà del Vallès",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.bdv.cat",
+  "slug_portal": "barberadelvalles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "ET-2004-fd3e9b",
+   "titol": "Estatuts del Consell Econòmic i Social",
+   "data": "2004-10-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/10/20041005/DOGC_20041005_161_161.pdf&30891efc72ecb2e38c76b75570c782663c90fac88ed1c9b5fd1ac77687bfaaf4",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_10_20041005_DOGC_20041005_161_161.pdf",
+   "fitxer": "documents/ET-2004-fd3e9b.md",
+   "pagines": 1,
+   "paraules": 1133,
+   "sha256": "d7866a809dca23fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+  },
+  {
+   "id": "ET-2004-7e0231",
+   "titol": "Estatuts del Consell Econòmic i Social — Aprovació definitiva (BOPB 224)",
+   "data": "2004-09-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040917/BOPB_20040917_032_034.pdf&b7888fd6e47d91f391eccd0a5fda3e8a2c080a4239f322b5e72ad399e2b2bc44",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_09_20040917_BOPB_20040917_032_034.pdf",
+   "fitxer": "documents/ET-2004-7e0231.md",
+   "pagines": 3,
+   "paraules": 2987,
+   "sha256": "645471cb8bb89cd3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+  },
+  {
+   "id": "ET-2004-27dd4c",
+   "titol": "Estatuts del Consell Econòmic i Social — Aprovació inicial (DOGC 4178)",
+   "data": "2004-07-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/07/20040720/DOGC_20040720_145_145.pdf&6b7eb838313535e7494b65da6ccbdeab0101c971f63da550c4b7c2ce269d5bdf",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_07_20040720_DOGC_20040720_145_145.pdf",
+   "fitxer": "documents/ET-2004-27dd4c.md",
+   "pagines": 1,
+   "paraules": 1067,
+   "sha256": "24353226ebff5bd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+  },
+  {
+   "id": "ET-2004-cfb0fd",
+   "titol": "Estatuts del Consell Econòmic i Social — Aprovació inicial (BOPB 170)",
+   "data": "2004-07-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040716/BOPB_20040716_058_058.pdf&7a064d0deb0b13e0e19ad94fbad98603544ef686bf75d37ae63cd3eeb3bae2e5",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_07_20040716_BOPB_20040716_058_058.pdf",
+   "fitxer": "documents/ET-2004-cfb0fd.md",
+   "pagines": 1,
+   "paraules": 1116,
+   "sha256": "3c8727574895a9cd",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+  }
+ ]
+}

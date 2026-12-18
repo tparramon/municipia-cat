@@ -1,0 +1,229 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbf3d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08281"
+titol: "Classificacio Final per Categories"
+url: "https://teia.cat/images/Docs/Classificacio_Final_per_Categories.pdf"
+data: "2024-04-18"
+pdf: "https://teia.cat/images/Docs/Classificacio_Final_per_Categories.pdf"
+pagines: 7
+paraules: 2168
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA</mark> 
+
+# <mark>DE TEIA</mark> 
+
+<mark>15/04/12</mark> 
+
+# <mark>Cursa</mark> 
+
+|I|nd. Masc||||
+|---|---|---|---|---|
+|Pl<br>|N°<br>Piloto|Cl<br>|Tiempo|Moy/Ec|
+|1|158<br>GONZALO RAMIREZ Eduard|Ind. M<br>|3:10:01.69|13 Laps|
+|2|132<br>ZUBERO ALDEKOA Julen|Ind. M<br>|3:11:34.92|<br>01:33.231|
+|3|127<br>QUINTANA ZARATE Aitor|Ind. M<br>|3:02:10.08|12 Laps|
+|4|104<br>ROMAN MOLINA Jordi|Ind. M<br>|3:06:52.51|04:42.430|
+|5|153<br>LLORENS NUNEZ Daniel|Ind. M<br>|3:12:27.32|10:17.247|
+|6|137<br>ZUNIGA MONREAL Aritz|Ind. M<br>|3:15:50.34|13:40.265|
+|7|142<br>ANGLAS TARRATS Marti|Ind. M<br>|3:02:33.59|11 Laps|
+|8|162<br>FRANCESC PADRO|Ind. M<br>|3:10:41.95|08:08.360|
+|9|148<br>PINATELLI ROIG Josep|Ind. M<br>|3:10:45.10|08:11.512|
+|10|128<br>DE LA MORENA SAEZ DE IBARRA Aitor|Ind. M<br>|3:12:57.30|10:23.707|
+|11|146<br>SANTERVAS NUNEZ Ruben|Ind. M<br>|3:13:07.54|10:33.953|
+|12|110<br>PEREZ VALLS Tony|Ind. M<br>|3:03:07.62|10 Laps|
+|13|145<br>PEREZ PEREZ Hernan|Ind. M<br>|3:06:09.55|03:01.925|
+|14|138<br>MARTIN MUNOZ Toni|Ind. M<br>|3:09:25.24|06:17.612|
+|15|133<br>DEL ARCO Alex|Ind. M<br>|3:12:30.52|09:22.892|
+|16|149<br>TORRES ROSILLO Ricard|Ind. M<br>|2:57:32.63|9 Laps|
+|17|154<br>MATEU ARBO Josep|Ind. M<br>|3:00:58.40|03:25.775|
+|18|130<br>HERNANDEZ GIMENEZ Rodrigo|Ind. M<br>|3:01:08.86|03:36.238|
+|19|125<br>VALLS BARO Josep|Ind. M<br>|3:01:10.08|03:37.459|
+|20|119<br>RIGUEIRO DOMINGO Jordi|Ind. M<br>|3:05:23.65|07:51.023|
+|21|161<br>JUANJO FERNANDEZ|Ind. M<br>|3:06:05.16|08:32.534|
+|22|108<br>BALLESTER VILLENA Antonio|Ind. M<br>|3:11:30.87|13:58.247|
+|23|136<br>ISANTA GARCIA Joan|Ind. M<br>|3:12:07.01|14:34.389|
+|24|105<br>NOMEN GALOFRE Eduard|Ind. M<br>|3:15:07.82|17:35.195|
+|25|163<br>JOAN GRAS|Ind. M<br>|3:17:09.13|19:36.502|
+|26|143<br>GIMENEZ NAVARRO Ferran|Ind. M<br>|3:17:09.16|19:36.539|
+|27|159<br>PONS-SERES DE BRAUWER Joan Antoni|Ind. M<br>|3:17:12.68|19:40.053|
+|28|131<br>MONLEON Carles|Ind. M<br>|3:20:58.17|23:25.540|
+|29|139<br>PIFERRER RODRIGUEZ Joan|Ind. M<br>|2:50:23.85|8 Laps|
+|30|157<br>GASSO NAVARRO Antoni|Ind. M<br>|3:00:09.29|09:45.438|
+|31|156<br>MANANES Alfons|Ind. M<br>|3:08:40.49|18:16.638|
+|32|103<br>BLEDA DEL VALLE Jaume|Ind. M<br>|2:55:44.64|7 Laps|
+|33|120<br>FLO PARTAGAS Kim|Ind. M<br>|3:03:01.06|<br>07:16.416|
+
+
+<mark>www.orion-timing.com         Results on www.CSI-TIMING.COM</mark> 
+
+<mark>15/04/12 at 15H56             Page 1 / 7</mark>
+
+<!-- pàgina 2 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA</mark> 
+
+# <mark>DE TEIA</mark> 
+
+
+# <mark>Cursa</mark> 
+
+|I|nd. Masc|||
+|---|---|---|---|
+|Pl<br>|N°<br>Piloto|Cl<br>Tiempo|Moy/Ec|
+|34|116<br>LOPEZ MARTINEZ David|Ind. M<br>3:07:21.22|11:36.581|
+|35|164<br>ALBERT HOMEDES|Ind. M<br>3:11:42.58|15:57.944|
+|36|144<br>MIRALTA BORDAS Adam|Ind. M<br>3:22:34.56|26:49.918|
+|37|124<br>PUIG PAREJA Xavier|Ind. M<br>2:23:41.09|6 Laps|
+|38|155<br>ROVIRA MATEU Enric|Ind. M<br>2:38:32.90|14:51.813|
+|39|109<br>MARINA MARINA Ivan|Ind. M<br>2:48:22.18|24:41.095|
+|40|102<br>CARBONELL LIRIO Joan Francesc|Ind. M<br>2:57:19.16|33:38.068|
+|41|126<br>RODRIGUEZ  PIEDAD David|Ind. M<br>3:00:48.80|37:07.717|
+|42|129<br>REQUENA LOPEZ Emilio|Ind. M<br>2:41:47.40|5 Laps|
+|43|160<br>CESAR TASIAS|Ind. M<br>1:40:43.21|4 Laps|
+|44|135<br>FENOLL LLORENS Jonatan|Ind. M<br>2:48:16.30|1:07:33.0|
+|45|115<br>SICILIA MALUENDA Eladio|Ind. M<br>3:00:11.35|1:19:28.1|
+|46|134<br>RODRIGUEZ CARNIO Adria|Ind. M<br>1:33:51.28|3 Laps|
+|47|165<br>JOSE ANTONIO LOZANO|Ind. M<br>2:10:39.08|36:47.806|
+
+<!-- pàgina 3 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA DE TEIA</mark> 
+
+
+<mark>Cursa</mark> 
+
+|Ind. Fem.|||
+|---|---|---|
+|Pl<br>N°<br>Piloto|Cl<br>Tiempo<br>M|oy/Ec|
+|1<br>152<br>PETIT LLOP Merce|Ind. F<br>3:08:38.98|11 Laps|
+|2<br>151<br>LAUCO MARTINEZ Nuria|Ind. F<br>3:14:52.11|10 Laps|
+|3<br>150<br>DELCARA GORDILLO Ester|Ind. F<br>2:28:55.97|6 Laps|
+||15/04/12 at 15H5|6             Page 3 / 7|
+
+<!-- pàgina 4 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA DE TEIA</mark> 
+
+
+# <mark>Cursa</mark> 
+
+|P|ar. Masc.||||
+|---|---|---|---|---|
+|Pl<br>N|°<br>Piloto|Cl|Tiempo|Moy/Ec|
+|1|36<br>ORIOL BUCH-CRISTIAN COFINE|Par. M|3:12:25.42|14 Laps|
+|2|22<br>DAVID PRUNA-JAUME RIBOSA|Par. M|3:03:56.57|13 Laps|
+|3|63<br>GUSTAVO DACOSTA-VICTOR UBEDA|Par. M|3:04:46.91|00:50.333|
+|4|69<br>CARLES TORRENTE-MARC|Par. M|3:06:40.75|12 Laps|
+|5|39<br>SERGI GÜELL-SERGI OLLER|Par. M|3:07:58.35|01:17.609|
+|6|7<br>PEDRO SUBIRANA-JORDI AVELLANA|Par. M|3:12:07.64|05:26.898|
+|7|47<br>FERNANDO PEREZ-MANUEL GONZALO|Par. M|3:13:28.93|06:48.187|
+|8|30<br>JORDI SANCHEZ-JORDI ALBERCH|Par. M|3:16:39.98|09:59.231|
+|9|16<br>MANUEL ROCA-JAUME VIDAL|Par. M|3:02:29.21|11 Laps|
+|10|9<br>AITOR SALVADO-ALBERT SEVILLA|Par. M|3:03:22.70|00:53.495|
+|11|27<br>JORDI MARTINEZ-MARIUS BADIA|Par. M|3:06:13.83|03:44.628|
+|12|48<br>ADRIA ALSINA-ERIC ALSINA|Par. M|3:08:14.41|05:45.202|
+|13|62<br>JORDI  TEMPORAL-JOAN GIRO|Par. M|3:10:03.88|07:34.674|
+|14|33<br>ISAAC ABANADES-IVAN ABANADES|Par. M|3:10:23.33|07:54.125|
+|15|42<br>JONATHAN ANAYA-ANTONIO MOSTAZO|Par. M|3:12:20.08|09:50.873|
+|16|66<br>ALBERT ARIZA-TOTI SANTAREN|Par. M|3:12:59.47|10:30.269|
+|17|10<br>RAMON SEOANE-MANUEL OLIVA|Par. M|3:14:05.10|11:35.897|
+|18|18<br>STEFANO SANTE-JOHN GALINDO|Par. M|3:14:07.50|11:38.290|
+|19|17<br>JORDI GARRIGA-XAVIER JULIA|Par. M|3:16:17.61|13:48.404|
+|20|74<br>EMILI PEREZ-RICARD FARREIRA|Par. M|3:16:20.26|13:51.055|
+|21|2<br>TONI PALOMINO-FRANCESC PASCUAL|Par. M|3:16:40.02|14:10.813|
+|22|67<br>XAVO SOLER-JORDI ROIG|Par. M|3:01:38.16|10 Laps|
+|23|1<br>CARLOS GIL-SERGI TARREGA|Par. M|3:02:02.34|00:24.173|
+|24|21<br>XAVIER CATARINEU-FRANCISCO ABR|Par. M|3:02:15.38|00:37.222|
+|25|11<br>DAVID DIAZ-JUAN SERRANO|Par. M|3:02:28.87|00:50.703|
+|26|38<br>ROBERT HYLTON-DANIEL MARTINEZ|Par. M|3:03:51.78|02:13.622|
+|27|6<br>DAVID APARICIO-ANDREU CASALS|Par. M|3:05:27.70|03:49.533|
+|28|73<br>ORIOL  MAS-XAVIER CELMA|Par. M|3:05:31.48|03:53.313|
+|29|65<br>JORDI AIZA-ALBERT HOMEDES|Par. M|3:05:49.71|04:11.547|
+|30|23<br>JAVI JAIMEZ-LLUIS MARCIAL|Par. M|3:06:43.74|05:05.573|
+|31|8<br>JOSEP DOMENECH-ALBERTO TORRADO|Par. M|3:08:14.24|06:36.080|
+|32|68<br>JOAN RENGEL-ORIOL VILA|Par. M|3:09:48.83|08:10.667|
+|33|19<br>JORDI ROYES-JOSEP MATEU|Par. M|3:10:56.47|09:18.311|
+
+<!-- pàgina 5 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA DE TEIA</mark> 
+
+
+# <mark>Cursa</mark> 
+
+|P|ar. Masc.||||
+|---|---|---|---|---|
+|Pl<br>N|°<br>Piloto|Cl|Tiempo|Moy/Ec|
+|34|24<br>BERN DONADEU-EDUARDO ALVAREZ|Par. M|3:12:06.58|10:28.415|
+|35|37<br>XAVIER HERNANDEZ-JORDI GARCIA|Par. M|3:12:08.34|10:30.175|
+|36|3<br>SERGIO SANCHEZ-FRANCESC TUGAS|Par. M|3:12:12.48|10:34.319|
+|37|34<br>XAVIER RODRIGUEZ-SERGIO PEREZ|Par. M|3:12:24.26|10:46.102|
+|38|13<br>ALEX JIMENEZ-QUIM CALPE|Par. M|3:14:53.28|13:15.122|
+|39|75<br>JOAN ELSEN-JOAN DELGADO|Par. M|3:16:20.38|14:42.222|
+|40|26<br>JORGE OTERO-ANGEL MATA|Par. M|3:17:24.57|15:46.411|
+|41|43<br>JOSEP MARIA FERNANDEZ-JOSRDI C|Par. M|3:21:47.21|20:09.043|
+|42|40<br>XAVI AMATRIAIN-AXEL PANCHO|Par. M|3:01:44.79|9 Laps|
+|43|28<br>JAIME BALASCH-JUAN BADIA|Par. M|3:02:33.19|00:48.397|
+|44|14<br>XAVIER MONTSEGUI-DANI BARBENS|Par. M|3:11:28.26|09:43.470|
+|45|44<br>MARC MOSEGUI-ARNAU CASADO|Par. M|3:19:31.35|17:46.560|
+|46|45<br>CARLOS VILLEGAS-CARLOS VILLEGA|Par. M|2:42:30.86|8 Laps|
+|47|77<br>JOAN REINA-JORDI GOMEZ|Par. M|2:58:24.71|15:53.855|
+|48|32<br>ISAAC RUIZ-CARLES RAMENTOL|Par. M|3:01:33.15|19:02.293|
+|49|12<br>JOAN CASAS-ALBERT VALLVERDU|Par. M|3:02:51.62|20:20.761|
+|50|15<br>JUAN IZQUIERDO-BLAS CANTERO|Par. M|3:15:56.90|33:26.041|
+|51|76<br>JAVIER MARTIN-OSCA VICO|Par. M|2:49:40.73|7 Laps|
+|52|41<br>JOHN CALEB SHEARN-ALBERT SEMPE|Par. M|2:55:18.94|05:38.211|
+|53|46<br>JOSE MANUEL SANTIN-JORDI SANTI|Par. M|3:09:31.76|19:51.033|
+|54|29<br>ROBERT COSTA-DANIEL BIGAS|Par. M|2:49:02.07|6 Laps|
+|55|5<br>MARTI COLOMER-JOSEP RIBAS|Par. M|2:56:49.88|07:47.807|
+|56|35<br>BORJA FAIXAT-ERIC SERCH|Par. M|2:56:49.99|07:47.925|
+|57|25<br>OSCAR NORTES-FCO. JAVIER MORAL|Par. M|1:48:28.50|4 Laps|
+|58|4<br>VICTOR OLAETXEA-JORDI TELLEZ|Par. M|1:01:34.35|3 Laps|
+|59|20<br>ORIOL ALVAREZ-RICARD PUIG|Par. M|1:32:39.09|31:04.741|
+|60|31<br>JOAN MARTINEZ-FRANCISCO ROSA|Par. M|1:03:38.92|2 Laps|
+|61|49<br>ARNAU REBOLLO-CARLOS VERA|Par. M|30:32.311|1 Lap|
+
+<!-- pàgina 6 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA DE TEIA</mark> 
+
+
+# <mark>Cursa</mark> 
+
+|P|ar. Mixtes|||
+|---|---|---|---|
+|Pl<br>|N°<br>Piloto|Cl<br>Tiempo|Moy/Ec|
+|1|61<br>RAUL HERNANDEZ-ARIADNA TUDEL|Par. M<br>3:12:31.99|13 Laps|
+|2|57<br>SERGI IZQUIERDO-ANNA ROVIRA|Par. M<br>3:04:48.37|11 Laps|
+|3|70<br>SILVIA VILARDELL-OSCAR MATEO|Par. M<br>3:16:07.33|11:18.957|
+|4|71<br>SILVIA PINEDA-MARC MARTI|Par. M<br>3:03:16.42|10 Laps|
+|5|78<br>LLUIS GARCIA-ESTEFANIE ROCIER|Par. M<br>2:55:09.66|7 Laps|
+|6|55<br>CESAR ABELENDA-MATILDE NUNEZ|Par. M<br>2:14:21.31|5 Laps|
+|7|59<br>CLAUDIA BROTONS-JUAN GASSO|Par. M<br>2:41:26.42|4 Laps|
+|8|56<br>JAVIER RODRIGUEZ-NURIA AVELEND|Par. M<br>1:30:13.31|3 Laps|
+
+<!-- pàgina 7 -->
+
+# <mark>1er  PREMI GAES RESISTENCIA</mark> 
+
+# <mark>DE TEIA</mark> 
+
+
+# <mark>Cursa</mark> 
+
+|P|ar. Fem||||
+|---|---|---|---|---|
+|Pl<br>N|°<br>Piloto|Cl|Tiempo<br>M|oy/Ec|
+|1|51<br>LAURA BALETA-NOEMIA LOPES|Par. F|3:10:54.88|10 Laps|
+|2|52<br>ESTER LOPEZ-JUDITH AGUAS|Par. F|3:16:13.39|9 Laps|
+|3|50<br>LAIA POCIELLO-NATALIA ALOY|Par. F|2:40:05.85|4 Laps|
+|||15/0|4/12 at 15H56|Page 7 / 7|
+||15H56||||
+

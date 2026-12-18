@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Sol.licitud d'accés a la informació pública](https://seu-e.cat/ca/web/vilanovadesau/tramits-i-gestions/-/tramits/tramit/13981630?p_auth=8A8QdzwG)
 

@@ -1,0 +1,2494 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--77322f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/1709500000/2011/6d3e6511-71c4-48a0-b7d3-9362739a009b/12.2011-2410-PLE-EXT.doc"
+data: "2011"
+pdf: "https://media.seu-e.cat/acteca/1709500000/2011/6d3e6511-71c4-48a0-b7d3-9362739a009b/12.2011-2410-PLE-EXT.doc"
+pagines: 1
+paraules: 2489
+extraccio: "doc (textutil)"
+motor: "6"
+---
+ACTA DEL PLE DE LA CORPORACIÓ
+
+Núm.: 12/11
+
+Dia: 24 d’octubre de 2011
+
+Sessió: extraordinària
+
+Horari: de 19:30 a 19:45 hores
+
+Lloc: Sala d’Actes de la Casa de la Vila
+
+Presideix:
+
+Romà Codina Maseras, Alcalde-President
+
+Assisteixen els regidors:
+
+Ester Olivé Güell
+
+Jordi Martinez Puig
+
+Idoia de Saracibar Garriga
+
+Josep Valls Mendez
+
+Ignasi Riera Garriga
+
+Arseni Frigola Bosch
+
+Marc Fuertes Garcia
+
+Alejandro Romerales Salvador
+
+Juan Diez Mateo
+
+Elena Aleinik Molchan
+
+Fernando Manuel Barbero Sanchez
+
+Oscar Portela Justel
+
+Joan Bernat Pané
+
+Anna Pascual Batlle
+
+Susana Yerro Heras
+
+Enric Martinez Maiz
+
+Leonardo Fernandez Esquinas
+
+Jordi Orobitg Solé
+
+Carles Arbó i Blanch, interventor de fons
+
+Rafel Josep Garcia i Jiménez, secretari general
+
+Excusen la seva inassistència, per causa justificada, el senyor:
+
+Josep Cortés Rovira
+
+1.- SORTEIG PER DESIGNAR ELS MEMBRES QUE COMPOSARAN LES MESES ELECTORALS per a les properes ELECCIONS GENERALS DEL 20 DE NOVEMBRE DE 2011.
+
+El Sr. Alcalde presenta la següent proposta:
+
+Convocades les Eleccions Generals, es procedeix donar compliment al previst a l’article 26 de la Llei orgànica de Règim Electoral i fer proposta a la Junta Electoral de Zona de les persones que han de formar les Meses Electorals el proper dia 20 de novembre de 2011.
+
+L'article 25 de la Llei Orgànica del Règim Electoral General, assenyala:
+
+La Mesa Electoral està formada per un President i dos Vocals.
+
+En el supòsit de concurrència d'eleccions, la Mesa Electoral és comú per a totes elles.
+
+L'article 26, assenyala:
+
+La formació de les Meses és competència dels Ajuntaments sota la supervisió de les Juntes Electorals de Zona.
+
+El President i els Vocals de cada Mesa són designats per sorteig públic entre la totalitat de les persones incloses a la llista d’electors de la Mesa corresponent, que sàpiguen llegir i escriure i siguin menors de setanta anys, si bé a partir dels seixanta-cinc podran manifestar la seva renuncia en el termini de set dies. El President haurà de tenir el títol de Batxillerat o el de Formació Professional de segon grau o, subsidiàriament, el de Graduat Escolar o equivalent.
+
+Es procedirà de la mateixa forma per al nomenament de 2 suplents per cadascun dels membres de la Mesa.
+
+Els sorteigs esmentats més amunt es realitzaran entre els dies vint-i-cinquè i vint-i-novè posteriors a la convocatòria.
+
+Per a la propera consulta electoral s'ha previst un total de vint-i-set Meses Electorals i amb la finalitat d'alleugerir el sorteig es proposa el següent:
+
+La designació es farà mitjançant un procés informàtic en la forma següent:
+
+Prèviament al començament del Ple, s’ha introduït al programa el Cens Electoral, establint criteris per tal que només figurin com a candidats a membres de les Meses Electorals aquelles persones que compleixin les condicions de titulació i edat que fixa la Llei per a poder ser President o Vocal.
+
+La previsió és extreure un número –de forma automàtica- per a President i dos altres pels dos vocals i utilitzar el mateix per a cada Mesa Electoral. A partir d’aquest número, el programa informàtic ens assenyalarà cada 37 el President i els seus suplents i de la mateixa manera s’actuarà en el cas dels vocals.
+
+Segons preveu l’article 27 de la Llei Electoral no poden desenvolupar el càrrecs de President i Vocal de les Meses Electorals els que es presentin com a candidats.
+
+Per això, seguint el criteri de les anteriors convocatòries, en el supòsit de sortir elegit per algun dels càrrecs indicats, una persona que figuri en una candidatura o algun dels funcionaris compromesos en funcions electorals, serà substituït pel que segueixi a la llista.
+
+Un cop realitzat el sorteig, dóna el següent resultat:
+
+DISTRICTE 1 / SECCIO 1 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+ANA MARIA
+
+CONDE
+
+CONDE
+
+1r.VOCAL
+
+RAFAEL DANIEL
+
+ASSAEL
+
+BALBASTRE
+
+2n.VOCAL
+
+ANTONIO
+
+ESPAÑA
+
+COLOBRANS
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+PEDRO
+
+FLORES
+
+LOPEZ
+
+de PRESIDENT
+
+MONICA
+
+GOMEZ
+
+GIL
+
+de 1r. VOCAL
+
+JOSE MARIA
+
+BEDMAR
+
+RODRIGUEZ
+
+de 1r. VOCAL
+
+JORGE
+
+BUSQUETS
+
+TORRUELLA
+
+de 2n. VOCAL
+
+NATALIO DELACRUZ
+
+FERNANDEZ
+
+SAAVEDRA
+
+de 2n. VOCAL
+
+MARIA YOLANDA
+
+GARCIA
+
+FERNANEZ
+
+DISTRICTE 1 / SECCIO 1 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+JUAN CARLOS
+
+MUÑOZ
+
+GRIMALDO
+
+1r.VOCAL
+
+NIKOLAY DONTCHEV
+
+MAGUEROV
+
+PETROV
+
+2n.VOCAL
+
+JOSEFA
+
+POMARES
+
+FERIA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARIA
+
+PIZARRO
+
+ECHEGOYEN
+
+de PRESIDENT
+
+JUAN ANTONIO
+
+ROMERO
+
+GUTIERREZ
+
+de 1r. VOCAL
+
+RAFAEL
+
+MARTINEZ
+
+GIL
+
+de 1r. VOCAL
+
+JOSE ANTONIO
+
+MOLINA
+
+DUQUE
+
+de 2n. VOCAL
+
+TERESA
+
+REDONDO
+
+VAZQUEZ
+
+de 2n. VOCAL
+
+JAIME
+
+ROMEO
+
+ALARY
+
+DISTRICTE 1 / SECCIO 2 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MONICA
+
+ARNAU
+
+JANER
+
+1r.VOCAL
+
+XAVIER
+
+FORNAGUERA
+
+SOLIGUER
+
+2n.VOCAL
+
+VERONICA
+
+CARMONA
+
+CARMONA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARIA PILAR
+
+CASEDAS
+
+CONTE
+
+de PRESIDENT
+
+MARIA DEL MAR
+
+GALLART
+
+CARLES
+
+de 1r. VOCAL
+
+RAUL
+
+GOMEZ
+
+GARCIA
+
+de 1r. VOCAL
+
+ALFREDO
+
+HEREDIA
+
+HERNADEZ
+
+de 2n. VOCAL
+
+JUDITH
+
+CORNET
+
+NOTARIO
+
+de 2n. VOCAL
+
+HANANE
+
+EL AMRARI
+
+ALAMI
+
+DISTRICTE 1 / SECCIO 2 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MANUEL
+
+VELAZQUEZ
+
+VAZQUEZ
+
+1r.VOCAL
+
+MONTSERRAT
+
+SAGARO
+
+PLANIOL
+
+2n.VOCAL
+
+GEMMA
+
+ORTONEDA
+
+GUILLEN
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+JOEL
+
+MATEU
+
+SALAS
+
+de PRESIDENT
+
+ELISABET
+
+PI
+
+WILLEMS
+
+de 1r. VOCAL
+
+HENRY EFRAIN
+
+SOLIS
+
+MONCADA
+
+de 1r. VOCAL
+
+JOAQUIN
+
+VEIGA
+
+SANTOS
+
+de 2n. VOCAL
+
+MARIONA
+
+PLANESAS
+
+GALLART
+
+de 2n. VOCAL
+
+BEATRIZ ESTER
+
+REGUEIRO
+
+KASZCZUK
+
+DISTRICTE 1 / SECCIO 3 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+JAVIER
+
+GONZALEZ
+
+LOMBARDIA
+
+1r.VOCAL
+
+ALBERTO
+
+GIMENEZ
+
+CABRILLANA
+
+2n.VOCAL
+
+JAIME
+
+LLAMAS
+
+GOMEZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARTIN FACUNDO
+
+HERRERA
+
+PACE
+
+de PRESIDENT
+
+RAFAEL
+
+LAREO
+
+BARONE
+
+de 1r. VOCAL
+
+ORLANDO LUIS
+
+GONZALEZ
+
+TAJES
+
+de 1r. VOCAL
+
+SANDRA
+
+HERNANDEZ
+
+ARRANZ
+
+de 2n. VOCAL
+
+CARLES
+
+ALBERCH
+
+VERGES
+
+de 2n. VOCAL
+
+ALBERT
+
+AMAYA
+
+CASTRO
+
+DISTRICTE 1 / SECCIO 3 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MARIA SOL
+
+SERRANO
+
+GALLARDO
+
+1r.VOCAL
+
+MARIA ISABEL
+
+SIMON
+
+BARBERAN
+
+2n.VOCAL
+
+MANUEL
+
+MARTINEZ
+
+ZARCERO
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MONICA
+
+TORRES
+
+LOSADA
+
+de PRESIDENT
+
+ALBERTO
+
+VIÑUALES
+
+GIL
+
+de 1r. VOCAL
+
+FRANCISCO
+
+TEJADA
+
+VALLERO
+
+de 1r. VOCAL
+
+MARIA TERESA
+
+VALLESPINOS
+
+SERRA
+
+de 2n. VOCAL
+
+MONICA
+
+MIRA
+
+OJEDA
+
+de 2n. VOCAL
+
+MERCEDES
+
+MORENO
+
+FABREGAT
+
+DISTRICTE 2 / SECCIO 1 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+NARCIS
+
+FORS
+
+IBORRA
+
+1r.VOCAL
+
+MOISES
+
+COLL
+
+MACIA
+
+2n.VOCAL
+
+ANTONIO
+
+JUSTICIA
+
+URENDEZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MIQUEL
+
+GRIFOLL
+
+COLLS
+
+de PRESIDENT
+
+CRISTIAN
+
+ARBO
+
+LACK
+
+de 1r. VOCAL
+
+JOSE MARIA
+
+DAMAS
+
+TORREJIMENO
+
+de 1r. VOCAL
+
+JORDI
+
+FARRAS
+
+ALVAREZ
+
+de 2n. VOCAL
+
+ISIDORO
+
+LLORCA
+
+CIURANA
+
+de 2n. VOCAL
+
+MARCEL
+
+ARBO
+
+LACK
+
+DISTRICTE 2 / SECCIO 1 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MIGUEL
+
+SANCEZ
+
+HERNANDEZ
+
+1r.VOCAL
+
+IGNACIO
+
+ROCA
+
+TRIADO
+
+2n.VOCAL
+
+JOSEP ANTONI
+
+MENAL
+
+GUILLEN
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+CONCEPCION
+
+TREMOLEDA
+
+NOGAREDA
+
+de PRESIDENT
+
+MONTSERRAT
+
+MATAS
+
+TRAVESA
+
+de 1r. VOCAL
+
+JOSE MARIA
+
+RUSCALLEDA
+
+TRESSERRAS
+
+de 1r. VOCAL
+
+JORDI
+
+SERRA
+
+AGUSTI
+
+de 2n. VOCAL
+
+JESSICA
+
+NAVARRO
+
+GOMEZ
+
+de 2n. VOCAL
+
+JOSEP MARIA
+
+PEDRAGOSA
+
+RIVERO
+
+DISTRICTE 2 / SECCIO 2 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+SILVIA
+
+AMILLS
+
+ONTIVEROS
+
+1r.VOCAL
+
+BEATRIS
+
+FERNANDEZ
+
+GRIGORYAN
+
+2n.VOCAL
+
+FRANCISCO
+
+BOADES
+
+ENRICH
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARIA DEL MAR
+
+CASES
+
+VILADEVALL
+
+de PRESIDENT
+
+ABEL
+
+ESQUERRA
+
+DOMENECH
+
+de 1r. VOCAL
+
+JOSEP LLUIS
+
+GARCIA
+
+PERXES
+
+de 1r. VOCAL
+
+ALONSO
+
+GOMEZ
+
+VERA
+
+de 2n. VOCAL
+
+LAURA
+
+CASES
+
+GIL
+
+de 2n. VOCAL
+
+MONTSERRAT
+
+COS
+
+MATEO
+
+DISTRICTE 2 / SECCIO 2 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MARIADELS ANGELS
+
+TORRENS
+
+CAMARASA
+
+1r.VOCAL
+
+ANGEL
+
+PICO
+
+SERRATUSELL
+
+2n.VOCAL
+
+CARLOS
+
+LAGO
+
+PEREZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+ALEXANDRE
+
+MARGELI
+
+VOELP
+
+de PRESIDENT
+
+M. ASUNCION
+
+ORTIZ
+
+GONZALEZ
+
+de 1r. VOCAL
+
+MIGUEL ANGEL
+
+RECUERO
+
+HUERTAS
+
+de 1r. VOCAL
+
+JOAQUIN
+
+ROMERO
+
+MARTI
+
+de 2n. VOCAL
+
+YOLANDA
+
+MAGRIA
+
+BARRIOS
+
+de 2n. VOCAL
+
+ROSER
+
+MAS
+
+MARQUES
+
+DISTRICTE 2 / SECCIO 3 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MARIA SOLEDAD
+
+CLAVEROL
+
+BUIRA
+
+1r.VOCAL
+
+JUAN ANTONIO
+
+BONILLA
+
+AGUSTIN
+
+2n.VOCAL
+
+ESPERANZA
+
+FULGUEIRAS
+
+YAÑEZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+ANTONIO
+
+DURAN
+
+JUAN
+
+de PRESIDENT
+
+JOSEP
+
+GALIANO
+
+ESTRADA
+
+de 1r. VOCAL
+
+MARIO ALEJANDRO
+
+CARACOCHE
+
+FRANCO
+
+de 1r. VOCAL
+
+MONTSERRAT
+
+CLARO
+
+SAYAGO
+
+de 2n. VOCAL
+
+ALBERTO
+
+GARNIER
+
+LACUEVA
+
+de 2n. VOCAL
+
+M. DOLORES
+
+GOMEZ
+
+RUIZ
+
+DISTRICTE 2 / SECCIO 3 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+PABLO
+
+MALAGARRIGA
+
+BUNNIES
+
+1r.VOCAL
+
+SANTIAGO
+
+MARTIN
+
+MORET
+
+2n.VOCAL
+
+MARIA INES
+
+REINA
+
+MACIAS
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+GEORGINA
+
+MONTSERRAT
+
+GOMEZ
+
+de PRESIDENT
+
+MARINA
+
+PECHKOVA
+
+PECHKOVA
+
+de 1r. VOCAL
+
+ELENA
+
+MIÑANA
+
+BOLIVAR
+
+de 1r. VOCAL
+
+MONICA
+
+MUÑOZ
+
+SANCHEZ
+
+de 2n. VOCAL
+
+JUAN RAMON
+
+RODRIGUEZ
+
+FERNANDEZ
+
+de 2n. VOCAL
+
+ADOLFO
+
+RUFIAN
+
+ALBA
+
+DISTRICTE 3 / SECCIO 1 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MIGUEL PEDRO
+
+GARCIA
+
+MARTINEZ
+
+1r.VOCAL
+
+SARA
+
+BAYO
+
+CORRALERO
+
+2n.VOCAL
+
+RUBEN ALBERTO
+
+FRANCIA
+
+MORALES
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+ANDRES
+
+KRASNOSHTANOV
+
+SCURIJIN
+
+de PRESIDENT
+
+IGNACIO
+
+ALVAREZ
+
+GONZALEZ
+
+de 1r. VOCAL
+
+JUAN
+
+BRUGUE
+
+RIBAS
+
+de 1r. VOCAL
+
+ROSA
+
+CASCALES
+
+MORALES
+
+de 2n. VOCAL
+
+MARIA MERCEDES
+
+GARCIA HIERRO
+
+CORDERO
+
+de 2n. VOCAL
+
+MARIA ASUNCIO
+
+GONZALEZ
+
+GARRIGA
+
+DISTRICTE 3 / SECCIO 1 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MARIA ELISA
+
+RODRIGUEZ
+
+DE LA FUENTE
+
+1r.VOCAL
+
+DANIEL
+
+MENDEZ
+
+BUSCH
+
+2n.VOCAL
+
+JUAN ANTONIO
+
+ROBLES
+
+CALABRIA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+FREDERIC
+
+SERRA
+
+CASALS
+
+de PRESIDENT
+
+ANNA
+
+VIÑAS
+
+CENTENO
+
+de 1r. VOCAL
+
+MARIA CARMEN
+
+MORENO
+
+HUNGRIA
+
+de 1r. VOCAL
+
+JOSE MODESTO
+
+NUÑEZ
+
+VADILLO
+
+de 2n. VOCAL
+
+MANUELA
+
+RUANO
+
+EXPOSITO
+
+de 2n. VOCAL
+
+LAURA
+
+SANCHEZ
+
+MOLINERO
+
+DISTRICTE 3 / SECCIO 2 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+GABRIEL EDUARDO
+
+BUGNON
+
+SOTO
+
+1r.VOCAL
+
+ITXASO
+
+ABAURREA
+
+ARAGONES
+
+2n.VOCAL
+
+ROMA
+
+CASTIELLA
+
+JORDI
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+CESAR ALBERTO
+
+CASTRO
+
+PEREZ
+
+de PRESIDENT
+
+JUAN
+
+DULSAT
+
+RODRIGUEZ
+
+de 1r. VOCAL
+
+OLIRA
+
+ALVES
+
+SEVERO
+
+de 1r. VOCAL
+
+SERGIO ANTONIO
+
+AVILA
+
+OYUELA
+
+de 2n. VOCAL
+
+ANTONIO
+
+COMAS
+
+BALTRONS
+
+de 2n. VOCAL
+
+ANDRES
+
+DIAZ
+
+ADAME
+
+DISTRICTE 3 / SECCIO 2 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+DANIEL
+
+LJUBISAVLJEVIC
+
+KATANIC
+
+1r.VOCAL
+
+XAVIER
+
+TIBAU
+
+RAGOLTA
+
+2n.VOCAL
+
+ROSER
+
+MAS
+
+FONTRODONA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+LAURA
+
+MARTINEZ
+
+MARTINEZ
+
+de PRESIDENT
+
+LUIS
+
+MORANDEIRA
+
+RIVAS
+
+de 1r. VOCAL
+
+BEGOÑA
+
+VALLS
+
+MENDEZ
+
+de 1r. VOCAL
+
+CRISTINA
+
+VILLANUEVA
+
+SANCHEZ
+
+de 2n. VOCAL
+
+JANINE
+
+MIRO
+
+BENOIT
+
+de 2n. VOCAL
+
+IGNACIO ARTURO
+
+MOURIÑO
+
+MOURIÑO
+
+DISTRICTE 3 / SECCIO 3 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+JOSE
+
+CARRETO
+
+MOLINERO
+
+1r.VOCAL
+
+JAVIER
+
+CAPDEFERRO
+
+BUENO
+
+2n.VOCAL
+
+ANTONIO
+
+AGUILAR
+
+ARJONA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+WALTER DAMIAN
+
+FELIPPETTI
+
+PEREZ
+
+de PRESIDENT
+
+ILDEFONSO
+
+BOTE
+
+VALIENTE
+
+de 1r. VOCAL
+
+EDUARD
+
+CATALAN
+
+FULLADOSA
+
+de 1r. VOCAL
+
+AITOR
+
+CRESPO
+
+BENAVENTE
+
+de 2n. VOCAL
+
+MARIA CARMEN
+
+AMADOR
+
+BENITEZ
+
+de 2n. VOCAL
+
+CRISTIAN
+
+BALLESTE
+
+SALLES
+
+DISTRICTE 3 / SECCIO 3 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+ISABEL MULERO
+
+DE CORAZON
+
+DEL JESUS
+
+1r.VOCAL
+
+MIGUEL
+
+JARAMILLO
+
+ESCUDERO
+
+2n.VOCAL
+
+ISABEL
+
+NIETO
+
+CARRILLO
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARIA DIVINA
+
+IBARZO
+
+ARTIEDA
+
+de PRESIDENT
+
+CARLES
+
+MULLERA
+
+RODRIGUEZ
+
+de 1r. VOCAL
+
+CRISTOBAL ARTURO
+
+LASO
+
+SILVA
+
+de 1r. VOCAL
+
+JUAN CARLOS
+
+LOZANO
+
+MUÑOZ
+
+de 2n. VOCAL
+
+NURIA
+
+GARCIA
+
+GARCIA
+
+de 2n. VOCAL
+
+DAVID
+
+GIL
+
+SARABIA
+
+DISTRICTE 3 / SECCIO 3 / MESA C
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+FRANCESC XAVIER
+
+VALLS
+
+GARCIA
+
+1r.VOCAL
+
+LUISA
+
+SANCHEZ
+
+ALVAREZ
+
+2n.VOCAL
+
+MARIA DEL CARMEN
+
+PRIETO
+
+GONZALEZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+JUAN
+
+REVERTE
+
+FONT
+
+de PRESIDENT
+
+MANUEL
+
+SANMARTIN
+
+FALCON
+
+de 1r. VOCAL
+
+MIGUEL
+
+SCHWARZE
+
+CASTAÑER
+
+de 1r. VOCAL
+
+JESUS
+
+DE TENA
+
+MARIN
+
+de 2n. VOCAL
+
+MARC
+
+RIBERA
+
+MORENO
+
+de 2n. VOCAL
+
+ROBERTO GUSTAVO
+
+RODRIGUEZ
+
+SALAS
+
+DISTRICTE 3 / SECCIO 4 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+ELISABET
+
+FLORES
+
+COZAR
+
+1r.VOCAL
+
+BARTOLOME
+
+ARAGON
+
+CANTILLO
+
+2n.VOCAL
+
+MARIA ROSA
+
+ESTUDILLO
+
+MEJIAS
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+EVA MARIA
+
+GONZALEZ
+
+MUÑOZ
+
+de PRESIDENT
+
+JOSE RAUL
+
+LOPEZ
+
+SORIA
+
+de 1r. VOCAL
+
+MOISES
+
+BECERRA
+
+GAONA
+
+de 1r. VOCAL
+
+ANTONIO
+
+CABAS
+
+BLANCO
+
+de 2n. VOCAL
+
+JUAN
+
+FLORES
+
+SANCHEZ
+
+de 2n. VOCAL
+
+ANTONIA
+
+GARCIA
+
+FERNANDEZ
+
+DISTRICTE 3 / SECCIO 4 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+JUANA MARIA
+
+TALAVERA
+
+SAENZ
+
+1r.VOCAL
+
+TAMARA
+
+MONTORO
+
+ARDILA
+
+2n.VOCAL
+
+MONTSERRAT
+
+ROQUETA
+
+HERRERA
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MARIA TERESA
+
+MARTORELL
+
+PONS
+
+de PRESIDENT
+
+JOAN ROMA
+
+ORTIZ
+
+BARNES
+
+de 1r. VOCAL
+
+JOAQUIN
+
+NAVARRO
+
+ANDRES
+
+de 1r. VOCAL
+
+ANTONIA
+
+PARRA
+
+CABRERO
+
+de 2n. VOCAL
+
+MANUEL
+
+SANCHEZ
+
+CALDERA
+
+de 2n. VOCAL
+
+JOSE GABRIEL
+
+SANTIAGO
+
+RODRIGUEZ
+
+DISTRICTE 4 / SECCIO 1 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+BREA
+
+COT
+
+FUSTE
+
+1r.VOCAL
+
+IÑAKI
+
+BUSTERO
+
+MORAL
+
+2n.VOCAL
+
+MONTSERRAT
+
+GARCIA
+
+DONCEL
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+GEMMA
+
+FERRER
+
+ARBO
+
+de PRESIDENT
+
+JOSE LUIS
+
+GONZALEZ
+
+GUALDA
+
+de 1r. VOCAL
+
+ENRIQUE
+
+CARRERAS
+
+WEBER
+
+de 1r. VOCAL
+
+JOAN
+
+COLL
+
+TUDELA
+
+de 2n. VOCAL
+
+ALEJANDRA
+
+GOMEZ
+
+CASTILLA
+
+de 2n. VOCAL
+
+JOSE
+
+GUIRADO
+
+MARTINEZ
+
+DISTRICTE 4 / SECCIO 1 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MANUEL ALBERTO
+
+PINEDA
+
+BOSCH
+
+1r.VOCAL
+
+JAIME
+
+MORENO
+
+PEREZ
+
+2n.VOCAL
+
+CARMEN
+
+RUBIO
+
+MORILLO
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+ESTER
+
+ROBLES
+
+GONZALEZ
+
+de PRESIDENT
+
+JORDI ENRIQUE
+
+STOUTE
+
+MARCO
+
+de 1r. VOCAL
+
+VICTOR
+
+NIETO
+
+PALLARES
+
+de 1r. VOCAL
+
+JORGE
+
+PARDO
+
+GARCIA
+
+de 2n. VOCAL
+
+CRISTINA
+
+SFETTINA
+
+HARO
+
+de 2n. VOCAL
+
+JUAN
+
+TOMAS
+
+PEREZ
+
+DISTRICTE 4 / SECCIO 2 / MESA A
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+LORENA ISABEL SOFIA
+
+GOMEZ
+
+ARROYO
+
+1r.VOCAL
+
+MAURICIO IGNACIO
+
+CIFUENTES
+
+OLGUIN
+
+2n.VOCAL
+
+LAURA
+
+GUINDULAIN
+
+LOPEZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+MIGUEL ANGEL
+
+BARRANCO
+
+ESTEVEZ
+
+de PRESIDENT
+
+MARIA CARMEN
+
+FANECA
+
+ABAS
+
+de 1r. VOCAL
+
+SONIA
+
+DIAZ
+
+LOPEZ
+
+de 1r. VOCAL
+
+MANEL
+
+ESQUERRA
+
+DOMENECH
+
+de 2n. VOCAL
+
+ARACELI
+
+LACOBA
+
+MONTES
+
+de 2n. VOCAL
+
+IKRAMI
+
+AD DARDAK
+
+ED DARDAKI
+
+DISTRICTE 4 / SECCIO 2 / MESA B
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+ROSA MARIA
+
+MARTINEZ
+
+CORTES
+
+1r.VOCAL
+
+INMACULADA
+
+ORRIOLS
+
+FRANCO
+
+2n.VOCAL
+
+FRANCISCO JAVIER
+
+SORIA
+
+RUIZ
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+BARBARA FLORENCIA
+
+PRIDA
+
+CABALLERO
+
+de PRESIDENT
+
+ROSENBERG
+
+URRESTI
+
+VASQUEZ
+
+de 1r. VOCAL
+
+ANA
+
+PEREZ
+
+CABEZA
+
+de 1r. VOCAL
+
+HEMA
+
+PRIDHNANI
+
+PRIDHNANI
+
+de 2n. VOCAL
+
+JUAN MANUEL
+
+VELASCO
+
+CACERES
+
+de 2n. VOCAL
+
+YASMINA
+
+MARTIN
+
+EGEA
+
+DISTRICTE 4 / SECCIO 3 / MESA U
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+MARTA
+
+BORI
+
+BATALLER
+
+1r.VOCAL
+
+MIGUEL
+
+PEREZ
+
+PEREZ
+
+2n.VOCAL
+
+ENRIQUE
+
+VADILLO
+
+MARTIN
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+EMILIANA
+
+DURAN
+
+ALVARO
+
+de PRESIDENT
+
+JOSE MANUEL
+
+HERENCIA
+
+JUSTEL
+
+de 1r. VOCAL
+
+NURIA
+
+PUJOL
+
+MANZANEDA
+
+de 1r. VOCAL
+
+MARIA TERESA
+
+RODRIGUEZ
+
+EXPOSITO
+
+de 2n. VOCAL
+
+JACINT
+
+AGULLO
+
+LEON
+
+de 2n. VOCAL
+
+NICOLAS
+
+BARBA
+
+HONOUR
+
+DISTRICTE 4 / SECCIO 4 / MESA U
+
+TITULARS
+
+NOM
+
+1r.COGNOM
+
+2n.COGNOM
+
+PRESIDENT
+
+JULIO
+
+GARCIA
+
+AMBROJO
+
+1r.VOCAL
+
+ANTONIA
+
+ALGUACIL
+
+SANCHEZ
+
+2n.VOCAL
+
+JUAN CARLOS
+
+GONZALEZ
+
+RIOS
+
+SUPLENTS
+
+1r.COGNOM
+
+2n.COGNOM
+
+de PRESIDENT
+
+OLGA ESTHER
+
+LEVY
+
+DE DIOS
+
+de PRESIDENT
+
+MARLENY
+
+OCAMPO
+
+MEJIA
+
+de 1r. VOCAL
+
+DULCE N ISABEL
+
+BERMUDEZ
+
+VIANA
+
+de 1r. VOCAL
+
+MONICA
+
+CAPARROS
+
+GRIMAO
+
+de 2n. VOCAL
+
+OSCAR
+
+LAGO
+
+CERDAN
+
+de 2n. VOCAL
+
+ESTEBAN
+
+MARTIN
+
+CONDE
+
+I sense més assumptes per tractar, el Sr. President aixeca la sessió, de la qual, com a Secretari, estenc aquesta acta.
+
+PAGE 3
+
+PAGE 1

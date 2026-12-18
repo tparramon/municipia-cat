@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08267",
+  "nom": "Sentmenat",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.sentmenat.cat/",
+  "slug_portal": "sentmenat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/sentmenat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2015-63cd3d",
+   "titol": "Ajuntament de Sentmenat, personal laboral",
+   "data": "2015-12-14",
+   "url": "https://cido.diba.cat/convenis_collectius/8413",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_06_20000606_DOGC_20000606_013_018.pdf",
+   "fitxer": "documents/CV-2015-63cd3d.md",
+   "pagines": 6,
+   "paraules": 8199,
+   "sha256": "4030e094ba3b89e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-095ee9",
+   "titol": "Ajuntament de Sentmenat, personal funcionari",
+   "data": "2015-12-14",
+   "url": "https://cido.diba.cat/convenis_collectius/8419",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_06_20000605_DOGC_20000605_048_054.pdf",
+   "fitxer": "documents/CV-2015-095ee9.md",
+   "pagines": 7,
+   "paraules": 9363,
+   "sha256": "b556fac0ea56dd4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

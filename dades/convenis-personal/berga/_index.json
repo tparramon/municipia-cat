@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08022",
+  "nom": "Berga",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.ajberga.cat",
+  "slug_portal": "berga"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/berga/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 53,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2022-2c3dbe",
+   "titol": "Ajuntament de Berga, empleats públics",
+   "data": "2022-10-04",
+   "url": "https://cido.diba.cat/convenis_collectius/1480077",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/062014000481.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CV-2022-2c3dbe.md",
+   "pagines": 30,
+   "paraules": 18220,
+   "sha256": "c61e9799ce9dd059",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-324747",
+   "titol": "Ajuntament de Berga, personal laboral",
+   "data": "2014-03-14",
+   "url": "https://cido.diba.cat/convenis_collectius/12508",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_01_20070122_DOGC_20070122_027_037.pdf",
+   "fitxer": "documents/CV-2014-324747.md",
+   "pagines": 11,
+   "paraules": 15602,
+   "sha256": "221cfc9af6c1ebf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-7deb25",
+   "titol": "Ajuntament de Berga, personal funcionari",
+   "data": "2007-02-06",
+   "url": "https://cido.diba.cat/convenis_collectius/12554",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_02_20070206_DOGC_20070206_035_046.pdf",
+   "fitxer": "documents/CV-2007-7deb25.md",
+   "pagines": 12,
+   "paraules": 16888,
+   "sha256": "b2d4ba9636acaf45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

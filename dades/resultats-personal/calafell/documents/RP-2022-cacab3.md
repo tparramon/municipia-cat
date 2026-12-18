@@ -1,0 +1,194 @@
+---
+id: "RP-2022-cacab3"
+tipus: "resultats-personal"
+municipi: "43037"
+titol: "1 plaça de Dinamitzador esportiu — Oferta pública (DOGC 8673)"
+data: "2022-05-23"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928612&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928612&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 4
+  pagines: 4
+  sha256: "4e4b465e8c963a9e"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13427545"
+---
+
+<!-- pàgina 1 -->
+
+1/4 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8673 - 23.5.2022 
+
+CVE-DOGC-A-22138001-2022 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE CALAFELL** 
+
+### **ANUNCI sobre aprovació de l'oferta pública d'ocupació per a l'estabilització de l'Ajuntament de Calafell.** 
+
+Per acord de la Junta de Govern Local de data 16 de maig de 2022, es va acordar, entre d'altres extrems, aprovar l'Oferta Pública d'Ocupació per a l'estabilització de l'ocupació temporal, emparada en la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l'ocupació pública, per a l'exercici 2022 d'aquest Ajuntament, de conformitat amb la legislació vigent, i que inclou les següents places: 
+
+1. Per estabilització d'ocupació temporal segons l'art. 2.1 de la Llei 20/2021: 
+
+#### PERSONAL FUNCIONARI DE CARRERA 
+
+|**Denominació plaça **|**Escala **|**Subescala - Classe **|**GRUP **|**Jornada **|**Núm. Places**|**Sistema accés**|**Torn**|
+|---|---|---|---|---|---|---|---|
+|Arquitecte|AE|Tècnica - Superior|A1|C|1|Concurs-Oposició|Lliure|
+|Enginyer tècnic|AE|Tècnica – Grau mitjà|A2|C|1|Concurs-Oposició|Lliure|
+|Auxiliar administratiu|AG|Auxiliar|C2|C|6|Concurs-Oposició|Lliure|
+|Inspector|AE|Tècnica - Auxiliar|C2|C|1|Concurs-Oposició|Lliure|
+|Subaltern|AG|Subalterna|AP|C|1|Concurs-Oposició|Lliure|
+|Total|||||10|||
+
+
+#### PERSONAL LABORAL FIX 
+
+|**Denominació plaça **|**GRUP **|**Jornada **|**Núm. Places**|**Sistema accés**|**Torn**|
+|---|---|---|---|---|---|
+|Educador social|A2|C|1|Concurs-Oposició|Lliure|
+|Educador social|A2|T/P|1|Concurs-Oposició|Lliure|
+|Treballador social|A2|T/P|1|Concurs-Oposició|Lliure|
+|Auxiliar de ràdio|C2|C|1|Concurs-Oposició|Lliure|
+|Oficial 1a|C2|C|1|Concurs-Oposició|Lliure|
+|Total|||5|||
+
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/4 
+
+
+CVE-DOGC-A-22138001-2022 
+
+AG: Administració General 
+
+AE: Administració Especial 
+
+Jornada: C – Completa, T/P – Temps parcial 
+
+2. Per estabilització d'ocupació temporal segons la DA 6 de la Llei 20/2021: 
+
+#### PERSONAL FUNCIONARI DE CARRERA 
+
+|**Denominació**<br>**plaça**|**Escala**|**Subescala - Classe**|**GRUP **|**Jornada**|**Núm.**<br>**Places**|**Sistema**<br>**accés**|**Torn**|
+|---|---|---|---|---|---|---|---|
+|Lletrat|AE|Tècnica - Superior|A1|C|1|Concurs|Lliure|
+|Arquitecte|AE|Tècnica - Superior|A1|C|1|Concurs|Lliure|
+|Economista|AE|Tècnica|A1|C|1|Concurs|Lliure|
+|Bibliotecària|AE|Tècnica – Grau mitjà|A2|C|1|Concurs|Lliure|
+|Enginyer tècnic|AE|Tècnica – Grau mitjà|A2|C|1|Concurs|Lliure|
+|Tècnic|AE|Tècnica – Grau mitjà|A2|C|1|Concurs|Lliure|
+|Administratiu|AG|Administrativa|C1|C|1|Concurs|Lliure|
+|Delineant|AE|Tècnica – Grau mitjà|C1|C|1|Concurs|Lliure|
+|Tècnic auxiliar|AE|Tècnica – Grau mitjà|C1|C|1|Concurs|Lliure|
+|Auxiliar<br>administratiu|AG|Auxiliar|C2|C|29|Concurs|Lliure|
+|Auxiliar delineació|AE|Tècnica - Auxiliar|C2|C|1|Concurs|Lliure|
+|Inspector|AE|Tècnica - Auxiliar|C2|C|4|Concurs|Lliure|
+|Agent|AE|Serveis especials- Policia Local|C2|C|1|Concurs|Lliure|
+|Auxiliar inspector|AE|Serveis especials- Personal<br>d'Oficis|AP|C|2|Concurs|Lliure|
+|Operari<br>manteniment|AE|Serveis especials- Personal<br>d'Oficis|AP|C|2|Concurs|Lliure|
+|Subaltern|AG|Subalterna|AP|C|7|Concurs|Lliure|
+|Total|||||55|||
+
+
+#### PERSONAL LABORAL FIX
+
+<!-- pàgina 3 -->
+
+3/4 
+
+
+CVE-DOGC-A-22138001-2022 
+
+|**Denominació plaça**|**GRUP **|**Jornada **|**Núm. Places **|**Sistema accés**|**Torn**|
+|---|---|---|---|---|---|
+|Tècnic superior|A1|C|3|Concurs|Lliure|
+|Educador social|A2|C|2|Concurs|Lliure|
+|Tècnic mitjà|A2|C|8|Concurs|Lliure|
+|Treballador social|A2|C|5|Concurs|Lliure|
+|Tècnic auxiliar|C1|C|2|Concurs|Lliure|
+|Auxiliar administratiu|C2|C|8|Concurs|Lliure|
+|Auxiliar biblioteca|C2|C|1|Concurs|Lliure|
+|Auxiliar de ràdio|C2|C|3|Concurs|Lliure|
+|Auxiliar de turisme|C2|C|3|Concurs|Lliure|
+|Auxiliar disseny gràfic|C2|C|1|Concurs|Lliure|
+|Coordinador/a esportiu/va / dinamitzador/ joventut|C2|C|1|Concurs|Lliure|
+|Informador de patrimoni|C2|C|4|Concurs|Lliure|
+|Informador de patrimoni|C2|T/P|1|Concurs|Lliure|
+|Monitor|C2|C|2|Concurs|Lliure|
+|Oficial 1a|C2|C|9|Concurs|Lliure|
+|Oficial 2a|C2|C|2|Concurs|Lliure|
+|Vigilant Policia Local|C2|C|1|Concurs|Lliure|
+|Peó/operari manteniment|AP|C|20|Concurs|Lliure|
+|Subaltern|AP|C|4|Concurs|Lliure|
+|Subaltern<br>Total|AP|T/P|2<br>82|Concurs|Lliure|
+
+
+AG: Administració General 
+
+AE: Administració Especial 
+
+Jornada: C – Completa, T/P – Temps parcial 
+
+3. Per estabilització d'ocupació temporal segons la DA 8 de la Llei 20/2021: 
+
+PERSONAL FUNCIONARI DE CARRERA
+
+<!-- pàgina 4 -->
+
+4/4 
+
+
+CVE-DOGC-A-22138001-2022 
+
+|**Denominació plaça **|**Escala **|**Subescala - Classe **|**GRUP **|**Jornada **|**Núm. Places **|**Sistema accés**|**Torn**|
+|---|---|---|---|---|---|---|---|
+|Administratiu|AG|Administrativa|C1|C|1|Concurs|Lliure|
+|Auxiliar administratiu|AG|Auxiliar|C2|C|3|Concurs|Lliure|
+|Total|||||4|||
+
+
+#### PERSONAL LABORAL FIX 
+
+|**Denominació plaça**|**GRUP **|**Jornada **|**Núm. Places **|**Sistema accés**|**Torn**|
+|---|---|---|---|---|---|
+|Educador social|A2|C|1|Concurs|Lliure|
+|Oficial 1a|C2|C|4|Concurs|Lliure|
+|Peó/operari manteniment|AP|C|1|Concurs|Lliure|
+|Professor|AP|C|2|Concurs|Lliure|
+|Professor|AP|T/P|2|Concurs|Lliure|
+|Total|||10|||
+
+
+AG: Administració General 
+
+AE: Administració Especial 
+
+Jornada: C – Completa, T/P – Temps parcial 
+
+Tanmateix, va acorda deixar sense efectes les Ofertes Públiques d'Ocupació de l'Ajuntament de Calafell dels anys 2018, 2019, 2020 i 2021, únicament en relació a les places que van ser incorporades per ser sotmeses a procés d'estabilització de l'ocupació temporal. Les referides ofertes públiques mantindran la seva vigència pel que fa a les places de nova creació i les subjectes a taxa de reposició. 
+
+La qual cosa es fa pública per a coneixement general. 
+
+Calafell, 17 de maig de 2022 
+
+Alexandre Pallarès Cervilla 
+
+Secretari 
+
+(22.138.001)

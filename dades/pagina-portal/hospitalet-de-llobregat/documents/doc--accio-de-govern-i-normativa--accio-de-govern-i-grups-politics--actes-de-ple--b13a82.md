@@ -1,0 +1,72 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b13a82"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08101"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/810170005/2012/2fccc17d-686c-4781-8e63-8785fe7616a3/Extractes%20Ple%20extraordinari%2023-10-2012.pdf"
+data: "2012"
+pdf: "https://media.seu-e.cat/acteca/810170005/2012/2fccc17d-686c-4781-8e63-8785fe7616a3/Extractes%20Ple%20extraordinari%2023-10-2012.pdf"
+pagines: 2
+paraules: 218
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+4) Ajuntament de L'Hospitalet Pàgina 1/2
+
+EXTRACTE DELS ACORDS APROVATS
+
+PLE 2012/13 Extraordinari del dia 23 d'octubre de 2012
+L'AJUNTAMENT PLE, EN SESSIÓ EXTRAORDINÀRIA CELEBRADA
+EL DIA 23 D'OCTUBRE DE 2012, VA ADOPTAR ELS ACORDS SEGUENTS:
+
+I. PART RESOLUTÒRIA.
+
+ALCALDIA-PRESIDÈNCIA
+
+1 U0104/3
+ACUERDO PARA APROBAR QUE EL RESPONSABLE DEL ÀREA DE
+SEGURIDAD CONVIVÈNCIA Y CIVISMO INFORME AL PLENO DEL
+AYUNTAMIENTO DEL ACTUAL MODELO DE SEGURIDAD APLICADO EN LA
+CIUDAD I EL PLAN LOCAL DE SEGURIDAD.
+
+(ES VA REBUTJAR)
+
+2 U0104/4
+ACUERDO PARA APROBAR QUE EL RESPONSABLE DEL ÀREA DE
+SEGURIDAD CONVIVENCIA Y CIVISMO INFORME AL PLENO DEL
+AYUNTAMIENTO DEL ESTADO DE LA SEGURIDAD CIUDADANA EN
+L'HOSPITALET DE LLOBREGAT.
+
+(ES VA REBUTJAR)
+
+.. Continua
+
+<!-- pàgina 2 -->
+
+4, Ajuntament de L'Hospitalet Pàgina 2/2
+
+3 U0104/5
+ACUERDO 0 PARA APROBAR QUE EL RESPONSABLE DEL ÀREA DE
+SEGURIDAD CONVIVENCIA Y CIVISMO INFORME AL PLENO DEL
+AYUNTAMIENTO DEL MAPA DELINCUENCIAL DE LA CIUDAD.
+
+(ES VA REBUTJAR)
+
+4 U0104/6
+APROBAR QUE EL RESPONSABLE DEL ÀREA DE SEGURIDAD
+CONVIVENCIA Y CIVISMO INFORME AL PLENO DEL AYUNTAMIENTO DEL
+PLAN DE SERVICIOS DE LA GUARDIA URBANA.
+
+(ES VA REBUTJAR)
+
+L'Hospitalet de Llobregat, 24 d'octubre de 2012
+
+LA Vicesetretària, en funcions de
+Secretària "General del Ple
+
+M. Teresa Redondo del Pozo
+

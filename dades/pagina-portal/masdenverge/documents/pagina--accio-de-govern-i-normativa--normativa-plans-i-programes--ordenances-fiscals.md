@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43078"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 479
+paraules: 539
 extraccio: "html"
 motor: "6"
 ---
@@ -80,3 +80,9 @@ ORDENACES FISCALS 2026
 | Aprovació provisional ordenança fiscal número 7 d'escombreries | 10-05-2023 | [https://www.dipta.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2023&dini=&mini=&dfi=&mfi=&index1=156&index2=210&index3=304&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit](https://www.dipta.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2023&dini=&mini=&dfi=&mfi=&index1=156&index2=210&index3=304&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit) |
 | ACORD MODIFICACIÓ ORDENANÇA FISCAL NÚM 30 | 14-07-2022 | [https://www.dipta.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2022&dini=&mini=&dfi=&mfi=&index1=156&index2=210&index3=304&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit](https://www.dipta.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2022&dini=&mini=&dfi=&mfi=&index1=156&index2=210&index3=304&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit) |
 | ACORD MODIFICACIÓ ORDENANÇA FISCAL NÚM 10 | 21-10-2019 | [https://www.diputaciodetarragona.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2019&dini=&mini=&dfi=&mfi=&index1=158&index2=208&index3=301&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit](https://www.diputaciodetarragona.cat/ebop/index.php?op=rcerca&vw=0&ebop_any=2019&dini=&mini=&dfi=&mfi=&index1=158&index2=208&index3=301&index4=&qua1=&n_exp=&num_bop=&cod_af=&order=0&n_rege=&neteja=0&ok=submit) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22383296) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20448637) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18304400) | True |

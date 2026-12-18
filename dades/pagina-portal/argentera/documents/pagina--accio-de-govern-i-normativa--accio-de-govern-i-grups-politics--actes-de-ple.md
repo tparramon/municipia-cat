@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-17"
+data: "2026-12-18"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 990
@@ -23,8 +23,8 @@ motor: "6"
 | 2024-09-19T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/e2fd4dce-f7ba-48d4-bcf9-e47d5b6a8161/8-19set24ord.pdf) | e2fd4dce-f7ba-48d4-bcf9-e47d5b6a8161 |
 | 2024-08-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/65bad599-ea5d-4555-b9bf-9ce6a819302c/8-14agost24extr.pdf) | 65bad599-ea5d-4555-b9bf-9ce6a819302c |
 | 2024-08-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/f502bd8b-da5b-4ab5-90c4-9d256148678f/7-14agost24extr.pdf) | f502bd8b-da5b-4ab5-90c4-9d256148678f |
-| 2024-06-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/b44b1e79-c881-4641-b498-237539a63c2e/6-20juny24ord.pdf) | b44b1e79-c881-4641-b498-237539a63c2e |
 | 2024-06-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/c51b9531-91b9-45ff-9f1c-66d4b4048ab1/6-20juny24ord.pdf) | c51b9531-91b9-45ff-9f1c-66d4b4048ab1 |
+| 2024-06-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/b44b1e79-c881-4641-b498-237539a63c2e/6-20juny24ord.pdf) | b44b1e79-c881-4641-b498-237539a63c2e |
 | 2024-05-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/82124285-e998-494e-a612-bd52538e643e/5-13maig24extr.pdf) | 82124285-e998-494e-a612-bd52538e643e |
 | 2024-05-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/0706f9fd-09c4-4e00-8897-7b4a3d93a945/04.13maigext1830h.pdf) | 0706f9fd-09c4-4e00-8897-7b4a3d93a945 |
 | 2024-05-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4301730008/2024/11430110-4cb1-4e89-9cde-e1ab95458e9f/5-3maig24extr.pdf) | 11430110-4cb1-4e89-9cde-e1ab95458e9f |

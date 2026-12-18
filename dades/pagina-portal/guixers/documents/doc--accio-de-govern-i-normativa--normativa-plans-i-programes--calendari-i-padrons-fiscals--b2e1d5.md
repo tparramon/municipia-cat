@@ -1,0 +1,47 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b2e1d5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25111"
+titol: "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa de l'aigua, 2n trimestre (BOPL 168)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/168/202616807417.pdf"
+data: "2026-09-02"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/168/202616807417.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/21153634"
+pagines: 1
+paraules: 355
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Guixers** 
+
+## <u>ANUNCI APROVACIÓ PADRÓ FISCAL</u> 
+
+L’Alcalde per resolució d’Alcaldia de data 31 d’agost de 2026, ha aprovat inicialment el padró fiscal següent: 
+
+- Padró d’obligats tributaris per a la liquidació de la taxa de l’aigua per al segon trimestre de l’exercici 2026. 
+
+El padrons fiscals s’exposen al públic pel termini d’un mes, des de l’endemà̀ de la publicació́ d’aquest edicte en el Butlletí́ Oficial de la Província, i estan a disposició́ dels interessats en la Secretaria d’aquest Ajuntament. 
+
+D’acord amb el que disposen els articles 102.3 de la Llei 58/2003, de 17 de desembre, General Tributaria i l’art. 14.2.c) del Reial decret legislatiu 2/2004, de 5 de març, pel que s’aprova el Text refós de la Llei de les Hisendes Locals, es notifiquen col·lectivament els rebuts derivats d’aquest padró́. 
+
+Contra aquest acord es podrà̀ interposar recurs de reposició́, previ al contenciós administratiu, davant del mateix òrgan que l’ha dictat, pel període d’un mes a comptar de l’endemà̀ de la finalització́ del termini d’exposició́ al públic del padró́ fiscal. L’esmentat recurs s’entendrà̀ desestimat si transcorre un mes des de la seva interposició́ sense que es notifiqui la seva resolució́. 
+
+Contra la desestimació́ del recurs de reposició́ es podrà̀ interposar recurs contenciós administratiu davant del Jutjat Contenciós Administratiu de la ciutat de Lleida, en el termini de dos mesos comptats des de l’endemà̀ de la notificació́ de l’acord resolutori, en el termini de sis mesos a comptar des de l’endemà̀ del dia en que s’hagi d’entendre desestimat. Tot això̀ d’acord amb l’establert als articles 8.1 i 46.1 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció́ contenciosa administrativa. 
+
+Guixers, a data de la signatura electrònica 
+
+L’Alcalde, 
+
+Jordi Selga Feixas 
+
+
+**Ajuntament de Guixers** Casa Nova de Valls S/N, GUIXERS. 25285 (Lleida). Tel. 973492541. Fax: 
+
+Signat per: Diputació de Lleida 
+
+Document signat per JORDI SELGA FEIXAS -  (FIRMA) en data 31/08/2026
+

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08022",
+  "nom": "Berga",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.ajberga.cat",
+  "slug_portal": "berga"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/berga/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-17",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2010-78abeb",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als contractes de serveis, de subministraments, a altres contractes administratius i als privats",
+   "data": "2010-02-12",
+   "url": "https://cido.diba.cat/contractacio/2346139",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091218_BOPB_20091218_058_059.pdf",
+   "fitxer": "documents/PC-2010-78abeb.md",
+   "pagines": 2,
+   "paraules": 2488,
+   "sha256": "06b2492375bb5c00",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-c32d15",
+   "titol": "Plec de clàusules administratives generals",
+   "data": "2002-03-25",
+   "url": "https://cido.diba.cat/contractacio/2023068",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_03_20020325_DOGC_20020325_093_093.pdf",
+   "fitxer": "documents/PC-2002-c32d15.md",
+   "pagines": 1,
+   "paraules": 1218,
+   "sha256": "cab37a58534f4a34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

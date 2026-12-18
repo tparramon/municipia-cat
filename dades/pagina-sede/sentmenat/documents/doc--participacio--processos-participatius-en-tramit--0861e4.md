@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08267"
 titol: "Incorporació de senders i consulta massiva de fonts històriques al Catàleg de camins municipals"
 url: "https://sentmenat.eadministracio.cat/preview-document/ec1afba0-6118-4a72-a823-1cea0ac647b5"
-pdf: "https://sentmenat.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkK0TU8oRBT-S0U0O9g1N30lBEo5wEEQVp4kZa4JKtP6oFZIrSw9kVcGFtE6Ds38jGxBcahb6P1Bdm4H3A-xDMwETy7p-nqk_SRN_3ikHmXR38gK9Ndyz52kCfZOVFHtUzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://sentmenat.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn352YdHbJI-18EhDwKFV8PH2aektKEmOEV2nnOg-oSDTHg2VZzx0UxOoz8hARqxnmxBcahb6P1Bdm4H3A-xDMyoxRD9Y9HfPpE-8akNa2fXIkvQwoj4aINFbDnSr3Os0XDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 33
 paraules: 13639
 extraccio: "text-natiu"
