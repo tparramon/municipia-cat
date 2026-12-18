@@ -10,7 +10,7 @@ data: "2016-04-25"
 pagines: 1
 paraules: 89
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |

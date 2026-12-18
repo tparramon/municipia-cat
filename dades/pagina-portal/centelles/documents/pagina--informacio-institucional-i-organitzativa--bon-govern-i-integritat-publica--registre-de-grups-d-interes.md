@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 120
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - Lídia Clua Serra: Assessorament artístic en espectacles familiars.
 

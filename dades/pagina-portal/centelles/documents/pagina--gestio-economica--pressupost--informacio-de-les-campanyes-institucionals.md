@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 260
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Primer semestre de 2017 ](http://www.centelles.cat/transparencia/campanyes-institucionals-2017.asp)
 
