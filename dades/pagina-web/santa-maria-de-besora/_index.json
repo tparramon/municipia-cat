@@ -15,6 +15,14 @@
    {
     "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
     "url": "https://www.santamariabesora.cat/ajuntament-seu-electronica/lajuntament-informa/urbanisme"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.santamariabesora.cat/ajuntament-seu-electronica/informacio-oficial"
+   },
+   {
+    "seccio": "serveis-i-tramits/tramits",
+    "url": "https://www.santamariabesora.cat/ajuntament-seu-electronica/serveis-i-tramits"
    }
   ]
  },
@@ -59,5 +67,9 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bab494.md"
   }
  ],
- "pendents": 0
+ "pendents": 0,
+ "avisos": [
+  "santa-maria-de-besora.yaml: la secció serveis-i-tramits/tramits no és al catàleg.",
+  "https://www.santamariabesora.cat/ajuntament-seu-electronica/informacio-oficial: ValueError: https://www.santamariabesora.cat/ajuntament-seu-electronica/informacio-oficial: els 1 documents que enllaca són fora de la seva carpeta (/ajuntament-seu-electronica/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica."
+ ]
 }
