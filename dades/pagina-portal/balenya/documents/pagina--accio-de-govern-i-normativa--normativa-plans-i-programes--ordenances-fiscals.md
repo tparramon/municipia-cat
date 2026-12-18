@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08017"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 197
+paraules: 257
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Impost Béns Immobles](https://seu-e.cat/documents/1953261/14827760/Impost+B%C3%A9ns+Immobles/270ec687-092f-4dea-9aa0-0b217b61c674)
 
@@ -72,3 +72,9 @@ motor: "5"
 - [Descarrega Taxa instal·lació de caixers automàtics](https://seu-e.cat/documents/1953261/14827760/Taxa+instal%C2%B7laci%C3%B3+de+caixers+autom%C3%A0tics/3cea042f-ec7d-4969-9164-2d87d07a7cf1)
 
 - [Descarrega Taxa serveis animals de companyia](https://seu-e.cat/documents/1953261/14827760/Taxa+serveis+animals+de+companyia/18951c6a-369a-4ecb-b03b-6624c21e54e7)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22421395) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20515549) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-05-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18333250) | True |
