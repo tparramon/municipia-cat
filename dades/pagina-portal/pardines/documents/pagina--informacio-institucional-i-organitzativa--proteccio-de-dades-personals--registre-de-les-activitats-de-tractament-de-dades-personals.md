@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En compliment de l’article 30 del Reglament (UE) 2016/679 del Parlament Europeu i del Consell , de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i de l’article 31 de la Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals.
 

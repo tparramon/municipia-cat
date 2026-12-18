@@ -8,11 +8,11 @@ titol: "Agenda i activitats de les associacions"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions"
 data: "2023-10-30"
 pagines: 1
-paraules: 30
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Associació | Agenda | Activitats | Prioritat |
-|---|---|---|---|
-| ADF El Pinyó | Agenda [Agenda](https://sfadf.org/) |  |  |
-| Fundació Llorens Artigas | Agenda [Agenda](https://www.fundacio-artigas.com/agenda.html) |  |  |
+| --- | --- | --- | --- |
+| ADF El Pinyó | [Agenda](https://sfadf.org/) |  |  |
+| Fundació Llorens Artigas | [Agenda](https://www.fundacio-artigas.com/agenda.html) |  |  |

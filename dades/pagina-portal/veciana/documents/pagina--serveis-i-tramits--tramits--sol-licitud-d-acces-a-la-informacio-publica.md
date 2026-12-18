@@ -9,17 +9,11 @@ url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/serveis-i-tr
 data: "2024-12-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 747
+paraules: 749
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Aquest tràmit us permet exercir el vostre dret d'accés a la informació pública -tant a títol individual com en nom i representació de qualsevol persona jurídica legalment constituïda- de què disposa aquests ens.
-
-La sol·licitud la podreu presentar per qualsevol mitjà que permeti tenir constància de la vostra identitat, la informació sol·licitada, una adreça de contacte (preferentment electrònica) a efectes de comunicacions i la forma en què preferiu accedir a la informació sol·licitada. Tot i que no és necessari que motiveu la vostra sol·licitud d'accés a la informació ni cal que tingueu un interès personal, si exposeu els motius pels quals la sol·liciteu aquests podran ser tinguts en compte a l'hora de resoldre la vostra sol·licitud.
-
-El dret d'accés a la informació pública es pot exercir a partir dels 16 anys i només pot ser denegat o restringit si el coneixement o la divulgació de la informació comporta un perjudici per a la seguretat pública; la investigació o la sanció de les infraccions penals, administratives o disciplinàries; el secret o la confidencialitat en els procediments tramitats per l'Administració pública, si el secret o la confidencialitat són establerts per una norma amb rang de llei; el principi d'igualtat de les parts en els processos judicials o la tutela judicial efectiva; els drets dels menors d'edat; la intimitat i els altres drets privats legítims o per al secret professional i els drets de propietat intel·lectual i industrial.
-
-En el cas que es tracti d'informació que contingui dades personals, es pot donar accés a la informació, amb la prèvia ponderació raonada de l' interès públic en la divulgació i els drets de les persones afectades.
+Aquest tràmit us permet exercir el vostre dret d'accés a la informació pública -tant a títol individual com en nom i representació de qualsevol persona jurídica legalment constituïda- de què disposa aquests ens. La sol·licitud la podreu presentar per qualsevol mitjà que permeti tenir constància de la vostra identitat, la informació sol·licitada, una adreça de contacte (preferentment electrònica) a efectes de comunicacions i la forma en què preferiu accedir a la informació sol·licitada. Tot i que no és necessari que motiveu la vostra sol·licitud d'accés a la informació ni cal que tingueu un interès personal, si exposeu els motius pels quals la sol·liciteu aquests podran ser tinguts en compte a l'hora de resoldre la vostra sol·licitud. El dret d'accés a la informació pública es pot exercir a partir dels 16 anys i només pot ser denegat o restringit si el coneixement o la divulgació de la informació comporta un perjudici per a la seguretat pública; la investigació o la sanció de les infraccions penals, administratives o disciplinàries; el secret o la confidencialitat en els procediments tramitats per l'Administració pública, si el secret o la confidencialitat són establerts per una norma amb rang de llei; el principi d'igualtat de les parts en els processos judicials o la tutela judicial efectiva; els drets dels menors d'edat; la intimitat i els altres drets privats legítims o per al secret professional i els drets de propietat intel·lectual i industrial. En el cas que es tracti d'informació que contingui dades personals, es pot donar accés a la informació, amb la prèvia ponderació raonada de l' interès públic en la divulgació i els drets de les persones afectades.
 
 QUI EL POT DEMANAR?
 
@@ -65,4 +59,6 @@ Per correu postal
 
 A l'adreça de les oficines municipals: Plaça de Ramon Servitje, s/n 08289 Veciana
 
-Per correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#443221272d252a25043221272d252a256a272530) o bé completant la instància que s’adjunta a continuació.
+Per internet
+
+Per correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ec9a898f858d828dac9a898f858d828dc28f8d98) o bé completant la instància que s’adjunta a continuació.

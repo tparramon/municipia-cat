@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 S'adjunta certificat de l'acord de ple de data 27/09/22 d'aprovació del codi de conducta dels alts càrrecs, d'aquesta Administració Local.
 
