@@ -13,6 +13,7 @@
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { porcioGlobal } from '../web/src/lib/cerca.js'
+import { llegeixPorcio } from './lib/porcions.mjs'
 
 const ARREL = resolve(process.argv[2] ?? 'web/public/text/tothom')
 const manifest = JSON.parse(readFileSync(join(ARREL, 'index.json'), 'utf8'))
@@ -20,7 +21,7 @@ const manifest = JSON.parse(readFileSync(join(ARREL, 'index.json'), 'utf8'))
 let comprovats = 0
 const fallats = []
 for (const clau of manifest.porcions) {
-  const { termes } = JSON.parse(readFileSync(join(ARREL, `${clau}.json`), 'utf8'))
+  const { termes } = llegeixPorcio(ARREL, manifest, clau)
   for (const terme of Object.keys(termes)) {
     const trobada = porcioGlobal(manifest, terme)
     if (trobada !== clau) fallats.push([terme, clau, trobada])
