@@ -4,6 +4,7 @@ import { RouterLink } from 'vue-router'
 import { fontDe, formataData, formataNombre, pdfDe } from '@/lib/dades.js'
 import { documentsDe, documentsDeSeccio, seccioDe, taulaDe } from '@/lib/ooff.js'
 import TaulaDades from '@/components/TaulaDades.vue'
+import TaulaOoff from '@/components/TaulaOoff.vue'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -208,8 +209,10 @@ function externUrl(d) {
         <p v-else class="buit">Aquesta secció encara no té cap taula indexada.</p>
       </section>
 
-      <!-- Documents -->
-      <section v-else class="bloc">
+      <template v-else>
+        <TaulaOoff v-if="seccio.ooff" :ooff="seccio.ooff" :ine="ine" />
+        <!-- Documents -->
+        <section class="bloc">
         <div v-if="documents.length" class="eines">
           <div v-if="anysDocuments.length > 1" class="anys" role="tablist" aria-label="Any">
             <button
@@ -313,7 +316,8 @@ function externUrl(d) {
             Encara no hi ha documents indexats en aquesta secció.
           </template>
         </p>
-      </section>
+        </section>
+      </template>
     </template>
 
     <template v-else>
