@@ -1,0 +1,77 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c17d10"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08023"
+titol: "23062022 Acords de Junta de Govern Local"
+url: "https://seu-e.cat/documents/27966/9121798/23062022+Acords+de+Junta+de+Govern+Local/c3a8a800-d3ad-481e-9aec-02017b7fce37"
+data: "2022-06-23"
+pdf: "https://seu-e.cat/documents/27966/9121798/23062022+Acords+de+Junta+de+Govern+Local/c3a8a800-d3ad-481e-9aec-02017b7fce37"
+pagines: 2
+paraules: 481
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ADVERTIMENT: La versió dels textos de les actes de les sessions realitzades per la Junta de Govern Local que es penja a la seu electrònica té finalitats exclusivament informatives. Les actes es troben transcrites en els llibres habilitats legalment, protocol·litzats amb la rúbrica del president i el segell de la corporació, que en tot cas prevalen en cas de divergència amb la versió electrònica que trobeu penjada. El present document és una versió de l’acta de la reunió realitzada per la Junta de Govern Local en la data que s’indica, de la qual només se n’ha mantingut l’ordre del <u>dia.</u> 
+
+# **Secretaria general** 
+
+**ACTA DE SESSIÓ DE LA JUNTA DE GOVERN LOCAL DE L’AJUNTAMENT DE BIGUES I RIELLS DEL FAI** 
+
+**Identificació de la sessió** Sessió núm.: 18 Núm. d’exp.: SCR/2022/179 Caràcter: Extraordinari Data: 23 de juny de 2022 Hora: 14:00 Lloc: alcaldia 
+
+# **<u><mark>Hi assisteixen</mark></u>** 
+
+Alcalde President - GALIANO PERALTA, JOAN JOSEP Grup d'ERC-AM - ESCOBAR GOMERA, MARIA TERESA Grup d'ERC-AM - TRIPIANA RIVAS, JOSE ANTONIO Grup d'ERC-AM - CANO SÁNCHEZ, JESÚS Grup d’ERC-AM - VERDUGO PÉREZ, ANTONIO Secretari interventor - HIERRO MEDINA, ANTONIO JOSÉ 
+
+# **<mark>S’han excusat d’assistir-hi:</mark>** 
+
+# **ORDRE DEL DIA** 
+
+1. Proposta d’aprovació llicència d'obres majors per la construcció d’un habitatge unifamiliar aïllat al carrer Padró, núm. 29 (LLI/2022/145) 
+
+2. Proposta d’aprovació Plec de Clàusules Administratives Particulars i el Plec de Prescripcions Tècniques per iniciar l’expedient de contractació del servei de menjador escolar per l’escola bressol “La Puput” (CON/2022/57) 
+
+3. Proposta d’aprovació ajuts pel Casal d’Estiu de l’any 2021 (SCR/2021/48) 
+
+4. Proposta d’aprovació ajuts targetes moneder per a la compra d’aliments durant l’estiu de l’any 2022 (SCR/2022/165) 
+
+5. Proposta d’aprovació ajut d’urgència social per manutenció (SSS/2022/300) 
+
+1/2
+
+<!-- pàgina 2 -->
+
+4 Av. Prat de la Riba, 167
+
+i 08415 Bi i Riells del Fai
+eo ME Es EE ull
+Bigues I Riells del Fal vvvvvv.biguesiriells.cat
+
+6. Proposta d'aprovació ajut d'urgència social per manutenció (SSS/2022/301)
+7. Proposta d'aprovació ajut d'urgència social per transport (SSS/2022/302)
+8. Proposta d'aprovació ajut d'urgència social per transport (SSS/2022/417)
+
+La Junta de Govern Local, ho aprova tot per unanimitat.
+
+l no havent-hi cap més punt en l'ordre dia, essent les 14:37h, l'alcalde president aixeca la sessió,
+
+de la qual, com a secretari, estenc aquesta acta.
+
+Signat electrònicament, a Bigues i Riells del Fai, a la data que figura a la signatura.
+
+Visti plau
+
+ae
+Hierro Medina,
+Antonio José Galiano Peralta,
+
+Secretari . J
+interventor Ajuntament de Alcalde
+
+27/06/2022 Bigues i Riells del Fai 28/06/2022
+15:05 10:35
+

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08294",
+  "nom": "Vallgorguina",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.vallgorguina.cat",
+  "slug_portal": "vallgorguina"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/vallgorguina/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2012-665356",
+   "titol": "Ajuntament de Vallgorguina, personal laboral",
+   "data": "2012-07-09",
+   "url": "https://cido.diba.cat/convenis_collectius/9241",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_08_19990827_DOGC_19990827_042_043.pdf",
+   "fitxer": "documents/CV-2012-665356.md",
+   "pagines": 2,
+   "paraules": 2533,
+   "sha256": "f4daf4c8e466a51f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2003-83aeee",
+   "titol": "Ajuntament de Vallgorguina, personal funcionari",
+   "data": "2003-06-23",
+   "url": "https://cido.diba.cat/convenis_collectius/9233",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_06_20030623_DOGC_20030623_031_036.pdf",
+   "fitxer": "documents/CV-2003-83aeee.md",
+   "pagines": 6,
+   "paraules": 7950,
+   "sha256": "4b2c7d40e261f868",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
