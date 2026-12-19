@@ -1,0 +1,348 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eb7a4c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43019"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4301920002/2015/6cb03fbc-d62b-4f8d-8cb1-706795eac657/2015-04-27.PLE.pdf"
+data: "2015-04-27"
+pdf: "https://media.seu-e.cat/acteca/4301920002/2015/6cb03fbc-d62b-4f8d-8cb1-706795eac657/2015-04-27.PLE.pdf"
+pagines: 4
+paraules: 975
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n" 01430192 (Art. 8, R.D. 382/86)
+
+ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA
+
+27 D'ABRIL DE 2015
+
+Assisteixen:
+
+e — Alcalde — President: RAFAEL VIDAL IBARS
+
+e —Regidors/res: JOSEP MARTINEZ COSTA, PABLO MESA HERNANDEZ, ANTONIO
+CASANOVA CASTELLÓ, VICENTE BIARNÉS BIARNES, MARIA TERESA FAURA
+
+AJUNTAMENT D'ASCÓ
+
+CLUA, SALVADOR FLORIDO FLÒRIDO.
+e —Absents: ANGELINES GIRONÉS SANZ, PAU D. SERRANO DE YZAGUIRRE
+
+e — Secretària: LIDIA MARTORELL DOMINGO
+
+A Ascó, essent les 13 hores i 00 minuts del dia 27 d'abril de 2015, es reuneixen en primera
+convocatòria, a la Casa Consistorial i en la seva Sala de Sessions, les persones relacionades
+anteriorment, a l'objecte de celebrar la sessió extraordinària del Ple al qual han estat
+
+convocats.
+
+Obert l'acte per la Presidència, es dóna compte dels assumptes inclosos a l'ordre del dia, i es van
+
+adoptar els seguents acords:
+
+(Ribera d'Ebre)
+
+1.- SORTEIG DELS MEMBRES DE LA MESA ELECTORAL PER A LES ELECCIONS
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei
+Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals
+establertes, es procedeix al sorteig públic per a la formació de la mesa electoral que es
+constituirà el dia 24/05/2015, per a les eleccions convocades mitjançant Reial Decret 100/2004,
+
+resultant les persones que s'expressen i per als càrrecs que es detallen.
+
+SECCIÓ: 1
+
+MESA: A
+
+TITULARS:
+
+PRESIDENT: DNI
+DOMENECH ARTIGUES, CRISTINA —177834856G
+1r VOCAL: DNI
+BIARNES CLIVILLE, MONTSERRAT / 39878995P
+2n VOCAL: DNI
+GUTIERREZ RIOZ, FERNANDO 13785083X
+SUPLENTS:
+
+DEL PRESIDENT: DNI
+ALCOBER GIMENO, PEDRO 39902353R
+DEL PRESIDENT: DNI
+
+DAURA ANTON, OLEGUER 398513108
+DEL 1r VOCAL: DNI
+GARRIDO PUIG, CONSTANTI 47856189C
+DEL 1r VOCAL: DNI
+
+JUAN GARCIA, EVA 47859209G
+
+C/ Hospital, n" 2. - 43791 ASCÓ - Tel. 977 405006 - Fax977 4061 10 -
+
+ajuntament 8 asco.cat
+
+<!-- pàgina 2 -->
+
+Entitat inscrita al Rogistre d'Entitats Locals, n" 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+DEL 2n VOCAL: DNI
+FRANCO TRIGO, JOSE CARLOS 46114947Q
+DEL 2n VOCAL: DNI
+CLIVILLE JORNET, JUAN RAMON / 77884505L
+
+SECCIÓ: 1 - MESA: A
+
+RESERVES ADDICIONALS:
+
+(Ribera d'Ebre)
+
+DEL PRESIDENT: JORNET RECHA, PILAR
+
+DNi 78578852L
+
+DEL PRESIDENT: BIARNES CLIVILLE, NATIVIDAD
+
+DNi 39878996D
+
+DEL PRESIDENT: HEREDIA PROS, SARAI
+
+DNI 47855343VV
+
+DEL PRESIDENT: LLERENA REBULL, ANTONIA
+
+DNi 39670436J
+
+DEL PRESIDENT: CABALLERO PARRAMON, NATIVIDAD AINHOA
+
+DNI 39736832F
+
+DEL PRESIDENT: CABALLERO PARRAMON, CESAR
+
+DNI 39738833P
+
+DEL PRESIDENT: CLIVILLE PEREZ, ALBERT
+
+DNI 77834859F
+
+DEL 1r VOCAL: DOMENECH MARTINEZ, TRINIDAD
+
+DNI 39875198Y
+
+DEL 1r VOCAL: ALTADILL FAIGET, JUAN RAMON
+
+DNI 39843467S
+
+DEL 1r VOCAL: LOPEZ AVILA, MARCOS
+
+DNI 73570688J
+
+DEL 1r VOCAL: GIMENO INES, MARIA
+
+DNI 172108682
+
+DEL 1r VOCAL: BORRELL MOLES, ROSA MARIA
+
+DNI 77884504H
+
+DEL 1r VOCAL: BORRELL BATISTE, JOSE MIGUEL
+
+DNI 78577302X
+
+DEL 1r VOCAL: JORDA RIUS, ROSER
+
+DNI 77834943E
+
+DEL 2n VOCAL: FAIGET ANGOSTO, AMELIA
+
+DNI 39865208R
+
+DEL 2n VOCAL: FONDEVILLA VALL, MANUEL
+
+DNI 78058867H
+
+DEL 2n VOCAL: LLAVERIA HERRERO, JAVIER
+
+DNI 38494340E
+
+DEL. 2n VOCAL: BORRAS ARAGONES, M DOLORES PEPITA
+
+DNI 77832631X
+
+DEL 2n VOCAL: CAMPOS PEDRET, VICENS
+
+DNI 39838403B
+
+DEL 2n VOCAL: GONÇALVES DO OUTEIRO, MARIA DA SOLEDADE
+
+DNI 37270707N
+
+DEL 2n VOCAL: BORRELL BORRAS, MIQUEL
+
+DNI 47824814V
+
+SECCIÓ: 1
+
+MESA: B
+
+TITULARS:
+
+PRESIDENT: DNI
+SERRA GRISO, CARMEN 39866221E
+4r VOCAL: DNI
+SABATE VALLES, GEMMA /39926918E
+2n VOCAL: DNI
+
+SOLE LLOMBART, MIREIA /77835976C
+
+C/ Hospital, n' 2 - 43791 ASCÓ - Tel. 977 405006 -
+
+Fax 977 4061 10 - ajuntamenteasco.cat
+
+<!-- pàgina 3 -->
+
+Entitat Inscrita al Rogistro d'Entitats Locals, n" 01480192 (Art. 8, R.D, 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+SUPLENTS:
+
+DEL PRESIDENT: DNI
+SERRANO SERRANO, OLGA 78579640VV
+DEL PRESIDENT: DNI
+MONTANA SORIA, CONSUELO / 77881408G
+DEL 1r VOCAL: DNI
+MARTIN GIMENEZ, ANTONIO 24108124F
+DEL 1r VOCAL: DNI
+
+RIUS RIUS, ROSA 39835422C
+DEL 2n VOCAL: DNI
+
+ROIGE TORRES, JOSE RAMON / 77834830R
+DEL 2n VOCAL: DNI
+TARRAGO GRAU, ANA MARIA —/ 39861461T
+
+SECCIÓ: 1 - MESA: B
+
+RESERVES ADDICIONALS:
+
+(Ribera d'Ebre)
+
+DEL PRESIDENT: MARTINEZ BORRELL, ANNA
+
+DNI 47859446B
+
+DEL PRESIDENT: ROIGE MONTORNES, NURIA
+
+DNI 39919940J
+
+DEL PRESIDENT: VILLANUEVA ESTEBAN, ANTONIO
+
+DNI 36916715J
+
+DEL PRESIDENT: MUNOZ MONTORNES, ANDREU ANTONI
+
+DNI 39886945T
+
+DEL PRESIDENT: PROS FRANQUET, AMADEO
+
+DNI 78579609V
+
+DEL PRESIDENT: RIBES SERRA, JOSEP MARIA
+
+DNI 39881718V
+
+DEL PRESIDENT: SERRA GUILLEN, SANTIAGO
+
+DNi 39905068E
+
+DEL 1r VOCAL: MORCILLO FAURA, CRISTINA
+
+DNI 39922816Z
+
+DEL 1r VOCAL: SERRA FERRUS, M CARMEN
+
+DNI 39869277L
+
+DEL 1r VOCAL: MONREAL CALAF, FRANCISCA
+
+DNI 37359931L
+
+DEL 1r VOCAL: SERRA JORDA, NURIA
+
+DNI 77834857M
+
+DEL 1r VOCAL: MONTANA SUNE, LAIA
+
+DNI 77834839X
+
+DEL 1r VOCAL: MONTANA ORENSANZ, JOSE LUIS
+
+DNI 40919241X
+
+DEL 1r VOCAL: TARRAGO PORTA, ELENA
+
+DNI 39731243P
+
+DEL 2n VOCAL: PUBILL AMBROS, IVET
+
+DNI 47856488C
+
+DEL 2n VOCAL: TERAN CASADO, ELENA
+
+DNI 13909469M
+
+DEL 2n VOCAL: MENDOU HABLAJ, ABDELLAZIZ
+
+DNI 49651929N
+
+DEL 2n VOCAL: RODRIGUEZ BORRELL, DAVID
+
+DNI 39913463E
+
+DEL 2n VOCAL: TROYANO GARCIA, ALBERT
+
+DNI 47826788.
+
+DEL 2n VOCAL: MADICO FERRUS, EDUARDO
+
+DNI 39906399L
+
+DEL 2n VOCAL: PARRA PALLISO, ELENA
+
+DNI 47858273B
+
+C/ Hospital, n" 2 - 43791 ASCÓ
+
+. Tel. 977 4050 06 - Fax 977 4061 10 -
+
+ajuntament 8 asco.cat
+
+<!-- pàgina 4 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n. 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ (Ribera d'Ebre)
+
+2.- COMUNICAR AQUEST ACORD A LA JUNTA ELECTORAL DE ZONA, MITJANÇANT
+CERTIFICAT ACREDITATIU DEL MATEIX.
+
+El Sr. Biarnés demana que es faci consulta a la Junta Electoral sobre les càmeres de vigilància
+a fi de protegir el dret de secret de vot del proper dia 24 de maig de 2015.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió essent les 13 hores i 19 minuts, del
+
+contingut de la qual s'aixeca la present acta que signen tots els assistents i jo, la Secretària,
+que dono fe.
+
+Visti plau /
+
+L'ALCALDE LA SECRETÀRIA
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977406110 - ajuntamenteasco.cat
+
