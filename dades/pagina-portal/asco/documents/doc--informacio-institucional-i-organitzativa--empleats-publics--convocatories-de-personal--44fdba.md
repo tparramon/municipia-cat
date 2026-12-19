@@ -1,0 +1,421 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--44fdba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43019"
+titol: "1 plaça d'Auxiliar de servei — Bases específiques. Convocatòria. Temari (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210831&anyp=2021&num=07705&v=i"
+data: "2021-08-31"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210831&anyp=2021&num=07705&v=i"
+fitxa: "https://cido.diba.cat/oposicions/12190478"
+pagines: 14
+paraules: 5847
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+## AJUNTAMENT D’ASCÓ 
+
+## ANUNCI 
+
+de l’Ajuntament d’Ascó, sobre aprovació d’unes bases de procés selectiu i convocatòria 
+
+
+La Junta de Govern Local en sessió de data 17 d’agost de 2021, ha acordat aprovar les bases que han de regir el procés de selecció d’un/a Auxiliar de serveis, grup C2, amb adscripció al Servei de Vigilància, mitjançant concurs oposició, en règim laboral, amb contracte de relleu (50%) i constitució d’una borsa de treball, per substitucions, vacants, períodes de vacances i qualsevol altra causa sobrevinguda d’aquest grup professional que es doni a l’Ajuntament d’Ascó, amb expedient de referència 1317/2021, i convocar aquest procés de selecció regit per les bases aprovades anteriorment esmentades, el text íntegre de les quals es transcriu de manera literal en aquest anunci. 
+
+El termini per a la presentació de sol·licituds començarà a partir de l’endemà hàbil al de la publicació de la convocatòria al Butlletí Oficial de la Província de Tarragona i finalitzarà als 15 dies hàbils comptats a partir de l’endemà de la publicació del seu extracte al Diari Oficial de la Generalitat de Catalunya. 
+
+La resolució per la qual es declari aprovada la llista provisional de persones admeses i excloses, en la qual s’indicarà el lloc on es trobi exposada al públic la llista així com l’hora i el lloc de començament de les proves, i l’ordre d’actuació de les persones aspirants es publicarà, dins del termini d’un mes un cop hagi finalitzat el termini de presentació de sol·licituds, al tauler d’anuncis i a la plana web de l’Ajuntament d’Ascó, No obstant això, la publicació referida pot ser substituïda per una notificació personal a cadascuna de les persones aspirants, d’acord amb la Llei 39/2015, d’1 d’octubre. 
+
+Els successius anuncis relatius a aquesta convocatòria es faran públics al tauler d’anuncis i a la plana web de l’Ajuntament d’Ascó. 
+
+Ascó, document signat electrònicament. 
+
+## <mark>L’Alcalde</mark>
+
+<!-- pàgina 2 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+BASES ESPECÍFIQUES DEL CONCURS OPOSICIÓ PER A LA SELECCIÓ D’UN/A AUXILIAR DE SERVEI, EN RÈGIM LABORAL AMB CONTRACTE DE RELLEU (50%) I CONSTITUCIÓ D’UNA BORSA DE TREBALL 
+
+## **Primera. Lloc de treball** 
+
+El lloc de treball objecte de provisió, mitjançant aquesta convocatòria, és el següent: 
+
+- Lloc: Auxiliar de servei C2 
+
+- Adscripció:  Servei de Vigilància 
+
+- Règim jurídic: Laboral temporal 
+
+- Tipus de contracte: Contracte de relleu 50% jornada (inici contracte des de la jubilació parcial del treballador rellevat. Finalització contracte: jubilació total del treballador rellevat). Així mateix es consitueix Borsa de treball per a cobrir necessitats de personal temporal en la categoria d’auxiliar de servei per subsitucions, vacants, períodes de vacances, i qualsevol altra causa sobrevinguda. 
+
+- Funcions especíiques del lloc de treball: atenció telefònica i presencial vers la ciutadania en relació a l’àmbit del Servei de vigilància i gesió de les corresponents denúncies, queixes i sol·licituds d'informació en relació a l’acivitat municipal; emetre els informes que li siguin requerits per part dels seus/ves superiors; custòdia de les claus dels ediicis municipals; recepció i comunicació d’incidències als departaments corresponents; gesió dels espais municipals; actualització i gesió de bases de dades; digitalitzacions de documentació; servei de missatgeria; tasques de recepció i consergeria; tasques de control i manteniment dels ediicis municipals; vetllar per la seguretat i salut en el seu lloc de treball uilitzant adequadament maquinària, eines o substàncies relacionades amb la seva acivitat, així com els mitjans i equips de protecció posats a la seva disposició, d'acord amb els procediments establerts per la corporació i la normaiva vigent en matèria de prevenció de riscos laborals; i, en general, totes aquelles funcions de caràcter general que li siguin atribuïdes en l'àmbit de la unitat organitzaiva d'adscripció. 
+
+## **Segona. Requisits de paricipació** 
+
+2.1. Per prendre part a aquesta convocatòria les persones aspirants hauran de reunir els requisits següents: 
+
+- Estar en possessió del ítol de Graduat o graduada en educació secundària obligatòria, graduat o graduada escolar, tècnic o tècnica corresponents a cicles formaius de grau mitjà, tècnic o tècnic auxiliar corresponent a la formació professional de primer grau o un altre d’equivalent o superior. Aquelles persones que presenin ítols considerats equivalents als exigits hauran d’acreditar l’equivalència  mitjançant  ceriicació  lliurada pel  Ministeri  d’Educació  o  el  Departament  d’Ensenyament  de  la  Generalitat corresponent. 
+
+- Ceriicat de nivell elemental de català (nivell A elemental) de la Direcció General de Políica Lingüísica o alguna de les itulacions equivalents d’acord amb el Decret 152/2001, de 29 de maig, sobre avaluació i ceriicació de coneixements de català (modiicat pel Decret 3/2014, de 7 de gener) i l’Ordre VCP/491/2009, de 12 de novembre, pel qual es refonen i actualitzen els ítols, diplomes i ceriicats equivalents als ceriicats de
+
+<!-- pàgina 3 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+coneixement de català de la Direcció de Políica Lingüísica (modiicada parcialment per l’Ordre VCP/233/2010, de 12 d’abril) Així mateix, és d’aplicació el Decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya. 
+
+En cas que els candidats i candidates no acrediin documentalment el nivell de català exigit, aquests coneixements s’avaluaran amb una prova, ixant-se a aquests efectes, en la resolució de persones admeses i excloses el dia i hora de la seva realització. 
+
+- Tenir la nacionalitat espanyola, d’acord amb les lleis vigents, o tenir la nacionalitat de qualsevol dels estats membres de la Unió Europea o d'aquells estats als quals, en virtut de tractats internacionals celebrats per la Unió Europea i raiicats per Espanya, sigui d’aplicació la lliure circulació de persones treballadores, de conformitat amb el Reial decret legislaiu 5/2015, pel qual s’aprova el Text refós de la Llei de l’Estatut bàsic de l’empleat públic, i amb el que estableixen la Llei 4/2000 d’11 de gener, sobre drets i llibertats dels estrangers a Espanya, i la Llei 14/2003, de 20 de novembre, sobre els drets i llibertats de les persones estrangeres a Espanya i la seva integració social, i disposicions concordants. Les persones aspirants que siguin estrangeres han d’acreditar la seva nacionalitat. 
+
+Les persones nacionals d’altres estats membres de la Unió Europea podran accedir, com a personal funcionari, en igualtat de condicions que les persones espanyoles a les ocupacions públiques, llevat d’aquells que directament o indirectament impliquin una paricipació en l’exercici del poder públic o en les funcions que tenen per objecte la salvaguarda dels interessos de l’Estat o de les Administracions públiques. 
+
+- Posseir la capacitat funcional per a realitzar les tasques. 
+
+- Haver complert setze anys i no excedir de l’edat de jubilació forçosa ixada per la llei. 
+
+- No pair cap malalia ni disminució que impedeixi el desenvolupament de les corresponents funcions. Les persones aspirants  que  inguin  la  condició  de persones disminuïdes  hauran  d’adjuntar a la instància el ceriicat de l’equip oicial de valoració de disminucions que depèn de l’Insitut Català d’Assistència i Serveis Socials (ICASS) que acredii aquesta condició i la capacitat d’exercir les tasques pròpies de les places de la convocatòria. 
+
+- No haver estat separat/da mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans consitucionals o estatutaris de les comunitats autònomes, ni estar inhabilitat/da absolutament o especialment per a l’ocupació de càrrecs públics per resolució judicial, per a l’accés al cos o escala de personal funcionari, en el que hagués estat separat o inhabilitat. En el cas de ser persona nacional d’un altre estat, no trobar-se inhabilitada o en situació equivalent ni haver estat sotmesa a sanció disciplinària o equivalent que impedeixi, en el seu estat, en els mateixos termes l’accés a l’ocupació pública. 
+
+- En el cas de persones aspirants que no inguin la nacionalitat espanyola i no siguin originàries de països en què el castellà sigui llengua oicial, han d’acreditar un coneixement de nivell intermedi o superior o nivell B2 o C2 del castellà. En cas que les persones
+
+<!-- pàgina 4 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+aspirants no puguin acreditar documentalment la possessió d’un coneixement adequat del castellà, el procés de selecció ha de contenir una prova o l’exercici de coneixements orals i escrits de llengua castellana que han de superar. 
+
+La prova, si escau, s’ha de qualiicar d’apte/a o no apte/a, sent necessari obtenir la valoració d’apte/a per passar a realitzar les proves restants de la fase d’oposició. 
+
+Restaran exemptes de la realització d’aquesta prova les persones aspirants que aporin amb la presentació de la sol·licitud d’algun dels següents documents: 
+
+- Ceriicat conforme s’ha cursat la primària, secundària i/o batxillerat a l’Estat espanyol. 
+
+- Diploma de nivell intermedi o superior d’espanyol que estableix el Reial decret 1137/2002, de 31 d’octubre, o equivalent, o ceriicació acadèmica que acredii haver superat totes les proves adreçades a la seva obtenció. 
+
+- Ceriicat d’apitud en espanyol per a persones estrangeres expedit per les escoles oicials d’idiomes. 
+
+El requisit dels coneixements de castellà es pot complir i s'ha d'acreditar, com a màxim, ins al moment d'inici de la prova dalt esmentada. 
+
+- Permís de conduir de la classe B. 
+
+- En el cas del contracte de relleu, estar inscrit/a com a sol·licitant d’ocupació en l’oicina de treball de la Generalitat de Catalunya i tenir la condició de  desocupat/da  o,  tenir concertat  amb  l’ajuntament  un  contracte  de  duració  determinada.  Aquesta  condició s’ha d’acreditar abans que inalitzi el termini de presentació de sol·licituds i s’ha de mantenir ins a la data de contractació. 
+
+- No  estar  afectat/da  per  cap  dels  moius  d’incompaibilitat  coninguts  a  la  Llei 53/1984,  de  26  de  desembre,  que  es  refereix  al  personal  al  servei  de  les administracions  públiques  i  a  la  Llei  21/1987,  de  26  de  novembre,  d’Incompaibilitats del  personal  al  servei  de  l’Administració  de  la  Generalitat  de  Catalunya.  A  tal  efecte, haurà  de realitzar, abans d’incorporar-se al servei de la Corporació, una declaració de les acivitats que realitza, i si s’escau, sol·licitar la compaibilitat o exercici, altrament, l’opció prevista a l’aricle 10 de la Llei 53/84, l’aricle 10 de la Llei 21/1987 i l’aricle 337 del Decret 214/1990, de 30 de juliol. 
+
+## **Tercera.- Sol·licituds de paricipació** 
+
+## **3.1. Lloc de presentació i termini** 
+
+Les sol·licituds per prendre part en aquesta convocatòria s’han de presentar, mitjançant model normalitzat, en el termini  de 15 dies hàbils comptadors des de l’endemà de la data de publicació de l’aprovació deiniiva de les bases i la convocatòria en el DOGC, que es pot descarregar des de la pàgina web de l’Ajuntament d’Ascó htps://www.asco.cat o bé mitjançant el model que estarà a disposició de les persones interessades a l’Ajuntament d’Ascó, i tramitar-ho d’acord amb el que preveu la Llei 39/2015, d’1 d’octubre, del procediment administraiu comú de les administracions públiques i la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, segons el següent:
+
+<!-- pàgina 5 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+- <mark>Electrònicament:</mark> al registre electrònic de l’Ajuntament d’Ascó, que es troba a la seu electrònica de l’Ajuntament d’Ascó htps://asco.eadministracio.cat . Caldrà fer-ho amb ceriicat digital o signatura electrònica i completar el tràmit electrònic corresponent. 
+
+Les persones que opin per presentar la sol·licitud electrònicament disposen de 10 MB (megabytes) de capacitat per adjuntar la documentació que requereixi la paricipació en la convocatòria. 
+
+Serà suicient amb l’aportació de la documentació adjunta en còpia simple, però si la persona aspirant presenta amb la sol·licitud còpies electròniques autèniques, no serà necessària l’aportació posterior de la documentació original. 
+
+- <mark>Presencialment:</mark> les persones interessades poden presentar l’esmentada instància que ha d’estar signada per la persona aspirant, en horari d’atenció al públic, al Registre General de l’Ajuntament d’Ascó (Carrer Hospital, 2) de dilluns a divendres, de 9 a 14 hores. 
+
+La persona aspirant ha de presentar amb la sol·licitud còpies autèniques o compulsades de la documentació. 
+
+Les persones amb diversitat funcional que necessiin algun ipus d’adaptació o adequació per a la realització de les proves han de presentar el dictamen actualitzat emès per l'Equip de Valoració i Orientació Laboral (EVO) que indiqui les adequacions necessàries durant el procés de selecció en els termes de l’aricle 6 del Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració muliprofessional. 
+
+## **3.2. Documentació** 
+
+Amb la sol·licitud, segons al model normalitzat que conté una declaració responsable conforme es reuneixen els requisits, s’ha d’adjuntar: 
+
+- Fotocòpia del DNI o NIE. 
+
+- Fotocòpia del ceriicat acreditaiu dels coneixements de llengua catalana i castellana, en el seu cas, exigits en la convocatòria. 
+
+- Fotocòpia del ítol de Graduat o graduada en educació secundària obligatòria, graduat o graduada escolar, tècnic o tècnica corresponents a cicles formaius de grau mitjà, tècnic o tècnic auxiliar corresponent a la formació professional de primer grau o un altre d’equivalent o superior. 
+
+- Currículum vitae detallat i actualitzat. 
+
+- Fotocòpia del permís de residència i de treball, si s'escau. 
+
+- Relació detallada dels mèrits al·legats i fotocòpia acreditaiva d’aquests mèrits. 
+
+- Fotocòpia del permís de conduir B. 
+
+- Fotocòpia de la inscripció com a sol·licitant d’ocupació en l’oicina de treball de la Generalitat de Catalunya i tenir la condició de desocupat, en el cas d’optar al contracte de relleu. 
+
+Les persones amb discapacitat que necessiin algun ipus d’adaptació o adequació per a la
+
+<!-- pàgina 6 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+realització de les proves han de presentar el dictamen actualitzat emès per l'Equip de Valoració i Orientació Laboral (EVO) que indiqui les adequacions necessàries durant el procés de selecció en els termes de l’aricle 6 del Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració muliprofessional. 
+
+Les persones aspirants han de manifestar en la sol·licitud que compleixen tots i cadascun dels requisits exigits en aquestes Bases, referits sempre a la data d’expiració del termini assenyalat per a la presentació de les sol·licituds, amb les excepcions indicades del català i castellà, i sens perjudici de la posterior acreditació de tots els requisits mitjançant l’aportació dels originals. 
+
+No es valoraran els mèrits obinguts amb posterioritat a la data de inalització́ del termini de presentació́ de sol·licituds. 
+
+Les persones amb discapacitat podran demanar en la sol·licitud de paricipació́ l’adaptació́ del lloc o llocs de treball sol·licitats sempre que aquesta no impliqui una modiicació́ exorbitant en el context de l’organització́ o sigui incompaible amb el coningut del lloc i el servei públic que s'ha de prestar en els termes de l’aricle 7 del Decret 66/1999. A tal i hauran d’aportar el corresponent dictamen dels equips muli professional o òrgans tècnics competents en relació́ amb la procedència de l'esmentada adaptació́ i de la compaibilitat amb el desenvolupament de les funcions i tasques del lloc concret. 
+
+Totes les persones aspirants podran ser excloses moivadament en qualsevol moment si no compleixen els requisits. 
+
+La sol·licitud i tota documentació adjunta ha de presentar-se dins el termini de presentació d’instàncies indicat en les presents Bases. 
+
+**Quarta.-** Admissió de les persones aspirants 
+
+Expirat el termini de presentació d’instàncies, l’Ajuntament d’Ascó dictarà resolució en el termini màxim d’un mes, declarant aprovada la llista provisional de persones aspirants admeses i excloses i assenyalant un termini de 10 dies hàbils per a la seva esmena. 
+
+Si no es presenten al·legacions el llistat esdevindrà deiniiu transcorregut aquest termini sense necessitat d’una nova publicació. Es podrà prosseguir el tràmit incorporant a l’expedient l’informe del Registre general conforme no s’han presentat al·legacions així com una diligència de la quan se’n donarà la publicitat que correspongui. 
+
+Si es presenten al·legacions, l’alcaldia/presidència les resoldrà en el termini dels trenta dies següents a la inalització del termini per a la seva presentació, noiicarà les resolucions de manera individualitzada a les persones aspirants i es publicarà de nou, si escau, el llistat. 
+
+La llista de persones aspirants admeses i excloses es publicarà a la Seu electrònica de l’Ajuntament, anunciant-se el dia, hora i lloc que hauran de realitzar-se les proves i donarà a conèixer els noms i cognoms dels membres itulars i suplents de la Comissió de Valoració.
+
+<!-- pàgina 7 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+Aquesta publicació subsitueix la noiicació individual a les persones interessades, d’acord amb l’art. 45 de la Llei 39/2015, d’1 d’octubre, del procediment administraiu comú de les administracions públiques. 
+
+Per a més informació podeu trucar a l’Ajuntament d’Ascó, al telèfon 977405006, en horari d’atenció al públic. 
+
+## **Cinquena.** Comissió de Valoració 
+
+La Comissió de Valoració serà col·legiada i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
+
+La Comissió de Valoració serà designada pel President de la Corporació. 
+
+El personal d’elecció o de designació políica, el personal funcionari interí, el personal laboral temporal i el personal eventual no podran formar part de la Comissió de Valoració. 
+
+El pertànyer a la Comissió de Valoració serà sempre a ítol individual, i no es podrà ostentar aquesta perinença en representació o per compte d’altri. 
+
+La Comissió de Valoració que s’ha de consituir per valorar el procés seleciu ha de tenir la següent composició: 
+
+- PRESIDÈNCIA: recaurà en el/la secretari/ària general de l’Ajuntament o persona en qui delegui. 
+
+- Un VOCAL: 1 vocal designat per l’Ajuntament (itular i suplent). Es podrà designar vocal d’una altra administració, si s’escau. 
+
+- Un VOCAL: 1 vocal designat per l’Ajuntament (itular i suplent). Es podrà designar vocal d’una altra administració, si s’escau. 
+
+- SECRETARI/ÀRIA, l’actuació del qual/de la qual és de fedatari/a. Tindrà veu i vot quan alhora sigui membre de la Comissió de Valoració. 
+
+La designació nominal dels membres de la Comissió, que ha d’incloure la dels respecius suplents, correspon a l’alcaldia/presidència de la corporació i s’ha de fer en la resolució per la qual s’aprova la llista de persones admeses i excloses. 
+
+La Comissió pot disposar la incorporació d’assessorament especialitzat per a totes o alguna de les proves. Les persones assessores no tenen vot. L’òrgan seleciu pot servir-se de personal col·laborador per a la logísica del procediment que es limitarà a fer tasques auxiliars en la preparació i realització de les proves o en la comprovació de la documentació. Estarà subjecte al principi d’imparcialitat i sigil. El personal assessor i el col·laborador no tenen la consideració de membres de la Comissió. 
+
+La composició de la Comissió s’ha d’ajustar al principi d’especialitat i tots dels seus membres
+
+<!-- pàgina 8 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+vocals han de tenir una itulació igual o superior a l’exigida per a l’accés a les places de la convocatòria. 
+
+La Comissió no pot consituir-se ni actuar sense l’assistència com a mínim de la meitat dels seus membres, bé siguin itulars, bé suplents, i sempre és necessària la presència de la presidència i de la secretaria. Les decisions s’han d’adoptar per majoria de vots dels membres presents i, en cas d’empat, ha de resoldre el vot de qui actuï com a president/a. Totes les persones membres actuen amb veu i vot, tret del/de la secretari/ària, l’actuació del qual/de la qual és de fedatari/a. No obstant això, indrà veu i vot quan alhora sigui membre de la Comissió de Valoració computant-se com un únic vot. 
+
+D’acord amb el principi d’unitat d’acte en l’actuació dels òrgans col·legiats, les mateixes persones que han paricipant en la consitució a l’inici de la sessió han de inalitzar-la. 
+
+La paricipació en la Comissió pot donar lloc a la indemnització reglamentària, en concepte d’assistència, d’acord amb el que estableix el Reial decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei. 
+
+Els membres de la Comissió de Valoració es poden abstenir i les persones aspirants poden recusar-los si concorre algun dels moius de l’aricle 23 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, en el termini de 10 dies comptats a parir de l’endemà de la publicació a la Seu electrònica de l’Ajuntament d’Ascó de la resolució per la qual es nomenen els membres de la Comissió de Valoració. 
+
+De la sessió que faci la Comissió s’ha d’estendre l’acta corresponent, signada pel/per la secretari/ària, que n’ha de donar fe, amb el visiplau de la presidència, i per tots els membres. 
+
+En tot cas, el funcionament de la Comissió s’ha d’adequar a les normes pròpies dels òrgans col·legiats coningudes a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
+
+**PREVISIÓ SESSIONS A DISTÀNCIA** . La Comissió de Valoració es podrà consituir, convocar, realitzar les sessions, adoptar acords i remetre actes tant de forma presencial com a distància, sempre i quan, en aquest darrer cas, organitzaivament i tècnicament sigui possible. Es podran dur a termes sessions on el personal membre de la Comissió, i en el seu cas les persones assessores corresponents, esiguin en part presencialment i en part a distància. 
+
+En relació amb les sessions que siguin totalment o parcialment a distància, el personal membre itular o suplents podran trobar-se en diferents llocs sempre i quan s’asseguri la seva idenitat, el coningut de les manifestacions, el moment en que es produeixen, així com la interacivitat i intercomunicació a temps real i la disponibilitat dels mitjans durant tota la sessió. Es consideren mitjans vàlids el correu electrònic, les audioconferències i les videoconferències. 
+
+De cada sessió s’aixecarà Acta per la secretaria que especiicarà les persones assistents, l’ordre del dia de la reunió, les circumstàncies del lloc i temps en que s’ha realitzat, amb indicació expressa de si l’assistència dels membres itulars o suplents ha estat presencial o a distància,
+
+<!-- pàgina 9 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+## els punts principals de les deliberacions i el coningut dels acords adoptats. 
+
+En tot cas, en qualsevol moment les persones membres de la Comissió poden requerir a les persones aspirants l’acreditació de la seva idenitat mitjançant la presentació de qualsevol document oicial ideniicaiu. La Comissió adoptarà les mesures necessàries per tal que les persones aspirants discapacitades gaudeixin d’igualtat d’oportunitats per a la realització de les proves que la resta de persones aspirants. La Comissió decidirà sobre les peicions d’adaptacions que s’efectuïn a la vista dels dictàmens emesos pels Equips de Valoració i indrà en consideració que no comporin una despesa excessiva. 
+
+## **Sisena.-** Desenvolupament del procés seleciu 
+
+El procés seleciu consta de quatre fases, fase prèvia de coneixements de llengua catalana i castellana per aquelles persones aspirants que no ho hagin acreditat prèviament segons l’establert en aquestes Bases, fase de valoració de psicotècnic i entrevista, fase d’oposició i fase concreta de valoració dels mèrits aportats. 
+
+COVID19. Per a cadascuna de les proves que s’hagin de realitzar de forma presencial, les persones aspirants hauran d’aportar degudament emplenada i signada “Declaració responsable – COVID-19” segons el model que consta com a ANNEX 1 Model. 
+
+Això sens perjudici de l’obligació de les persones aspirants de complir en tot moment els Protocols derivats de la COVID-19 que l’Ajuntament d’Ascó local ingui establert. L’incompliment d’aquestes obligacions suposarà l’exclusió de la persona aspirant del procés seleciu. 
+
+Llevat que la Comissió de Valoració ho determini, en cap cas, ni tampoc per a ús merament personal o domèsic, es permetrà que les persones aspirants durant la realització de les proves del procés seleciu ni durant la realització de les entrevistes personals uilitzin telèfons mòbils o qualsevol altra disposiiu que permei la gravació, reproducció, transmissió o recepció de dades, imatges o so. L’incompliment d’aquesta norma comportarà l’exclusió de la persona aspirant del procés de selecció i la pèrdua dels drets d’examen. 
+
+**a) Fase prèvia de coneixement de llengües, en cas de que hi hagi persones aspirants que hagin de fer aquestes proves** : 
+
+## 1) Llengua catalana 
+
+Consisteix en la realització d'una prova de coneixements de llengua catalana, que consta de dues parts: 
+
+Primera part. S’hi avaluaran el domini de l’expressió escrita, per mitjà de la redacció d’un text i els coneixements pràcics de llengua, mitjançant preguntes sobre aspectes lingüísics. 
+
+Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d’un text i una conversa sobre temes generals d’actualitat.
+
+<!-- pàgina 10 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+La durada màxima d’aquesta prova serà determinada per la Comissió de Valoració. El resultat de l’exercici serà d’APTE/A o de NO APTE/A, i caldrà obtenir la qualiicació d’APTE/A per a paricipar en el procés seleciu. 
+
+Queden exemptes de la realització d’aquesta prova les persones aspirants que acrediin documentalment, ins el moment de la realització d’aquesta prova, estar en possessió del ceriicat de nivell C1, segons l’establert en aquestes bases i es consideraran com a aptes. 
+
+## 2) Llengua castellana 
+
+Només les persones aspirants que no compleixin els requisits establerts en aquestes  Bases, en relació amb el coneixement de llengua castellana. 
+
+Consisteix en una prova de coneixements de llengua castellana, de caràcter eliminatori, en què les persones aspirants hauran de realitzar un exercici que consisirà en una redacció de 200 paraules, com a mínim, i a mantenir una conversa amb els membres de la Comissió de Valoració. 
+
+La qualiicació de la prova serà APTE/A o NO APTE/A i caldrà obtenir la qualiicació d’APTE/A per a paricipar en el procés seleciu. 
+
+Resten exemptes de la realització d’aquesta prova les persones aspirants que acrediin documentalment, ins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana de nivell intermedi o superior o nivell B2 o C2 i es consideraran com a aptes. 
+
+## **b) Fase primera.** 
+
+Les persones aspirants que no assoleixin una puntuació mínima de 5 punts en aquesta fase primera quedaran excloses del procés seleciu. 
+
+## <mark>A) Psicotècnic i entrevista competencial (puntuació màxima 10 punts)</mark> 
+
+La prova psicotècnica consisirà en una bateria de tests objecius que compleixin els requisits de validesa i iabilitat i hagin estat baremats, estandarditzats i ipiicats en una àmplia mostra de població que permei garanir la coniança en els resultats obinguts. La falsedat demostrada en les respostes comporta l’eliminació de la persona aspirant. 
+
+Aquests tests es complementaran amb una entrevista competencial per tal d’integrar tots els elements explorats anteriorment i els propis del lloc de treball. En aquest cas, a les entrevistes hi ha de ser present, com a mínim, un membre del tribunal. 
+
+Les competències professionals a avaluar seran les següents: 
+
+A) Cooperació i treball en equip
+
+<!-- pàgina 11 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+- B) Orientació de servei (a la ciutadania i a l’organització) 
+
+C) Comunicació 
+
+- D) Competència professional 
+
+E) Lideratge 
+
+F) Resolució de problemes i presa de decisions 
+
+G) Capacitat de planiicació i organització 
+
+## **b) Fase segona** 
+
+Consisirà en la realització d’un exercici escrit o exercicis pràcics sobre les funcions pròpies del lloc de treball, amb l’objecte de comprovar la destresa, habilitats i competències pràciques de les persones aspirants, d’acord amb l’Annex unit a les presents bases. 
+
+Aquest exercici es puntuarà de 0 a 20 punts i s’haurà d’obtenir un mínim de 10 punts per superar l’exercici i quedaran eliminades les persones que obinguin una qualiicació inferior a 10 punts. 
+
+## **c) Fase tercera.** 
+
+- <mark>Experiència professional per serveis prestats desenvolupant funcions iguals o similars al lloc de treball, tant a l</mark> ’ <mark>administració pública com sector privat. (màxim 6 punts)</mark> 
+
+L’experiència acreditada es valora a raó de 0,1 punt per mes treballat, i s’acreditarà mitjançant ceriicat emès per les administracions públiques corresponents on s’hagin prestat serveis o mitjançant informe de vida laboral més contracte de treball en el cas d’empreses del sector privat. 
+
+- <mark>Formació addicional relacionada amb el lloc de treball a cobrir amb un màxim de 2 punts (excepte la que dona accés al procés seleciu):</mark> 
+
+   - Estar en possessió de itulació de FPI o CFGM: 0,50 punts 
+
+   - Estar en possessió de itulació de FPII o CFGS: 1 punt 
+
+- <mark>Formació especíica d</mark> ’ <mark>acord amb les funcions i peril necessaris per desenvolupar el lloc de treball objecte de la convocatòria amb un màxim de 2 punts:</mark> 
+
+   - Cursos a parir de 10 hores: 0,15 punts 
+
+   - Cursos de 10 a 20 hores: 0,25 punts 
+
+   - Cursos de 21 a 50 hores: 0,50 punts 
+
+   - Cursos de més de 50 hores: 0,75 punts 
+
+Es valora l’assistència als cursos, jornades i seminaris de formació, d’especialització o de
+
+<!-- pàgina 12 -->
+
+# AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+perfeccionament, en funció de la seva homologació o nivell acadèmic que versin sobre matèries directament relacionades amb les funcions pròpies del lloc de treball o amb habilitats que aquest lloc requereixi, així com aquells que inguin un coningut transversal valorable pel lloc de treball a criteri de la Comissió. 
+
+Només es computen les acivitats formaives dels darrers 10 anys. 
+
+**Setena.-** Resolució de la convocatòria 
+
+La Comissió de valoració ha d’elaborar la proposta deiniiva de resolució del procés seleciu, que ha d’elevar a l’òrgan convocant per tal que, si escau, l’aprovi i elabori la resolució deiniiva. 
+
+La persona aspirant que hagi obingut la millor valoració, sempre que aquesta sigui igual o superior a la puntuació mínima exigida a les bases,  i compleixi, a més, amb els requisits exigits a la convocatòria, serà la proposada per l’òrgan de selecció per ser contractada en règim laboral amb contracte de relleu. 
+
+Les persones aspirants que no siguin proposades per ser contractades, passaran a consituir una borsa de treball que es podrà uilitzar per totes aquelles baixes i vacants temporals que es produeixin per un lloc de treball equivalent, per rigorós ordre de puntuació globalment obinguda, la qual serà uilitzada ins que no es produeixi una nova convocatòria. La borsa de treball serà vigent durant dos anys. 
+
+L’òrgan convocant ha de resoldre la convocatòria dins el termini màxim de 3 mesos a comptar de l’endemà de la inalització del termini de presentació de sol·licituds, llevat que, per causes moivades, s’acordi prorrogar aquest termini. 
+
+La resolució deiniiva de nomenament s’ha de publicar al tauler d’anuncis de la corporació. 
+
+En el cas de renúncia, la comissió de valoració pot proposar un nou candidat o nova candidata, sempre que es consideri que aquest, següent per ordre de qualiicació, reuneix els requisits i, si escau, la puntuació mínima exigida. 
+
+El nomenament del nou lloc de treball comportarà el cessament en el lloc anterior. 
+
+Abans del seu nomenament, caldrà presentar ceriicat mèdic oicial acreditaiu de no pair cap malalia ni defecte ísic o psíquic que impossibilii el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Les persones aspirants discapacitades proposades hauran d'aportar un informe de l’equip de valoració muli professional competent que acredii el ipus i grau de discapacitat que presenten, així com la capacitat funcional per al  desenvolupament de les funcions pròpies del lloc de treball en els termes previstos al Decret 66/1999, de 9 de març. 
+
+**Vuitena.-** Període de prova
+
+<!-- pàgina 13 -->
+
+AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+
+S’estableix un període de prova de 2 mesos, inalitzats els quals serà necessària l’emissió d’un informe per part de l’Ajuntament en relació a la superació o no d’aquest període. 
+
+## **Novena.** - Incidències 
+
+La Comissió de Valoració resta facultada per a resoldre dubtes o discrepàncies que es produeixin durant el desenvolupament del concurs especíic. 
+
+## **Desena.-** Recursos 
+
+Els actes i les resolucions de la Comissió de Valoració podran ser recorreguts en alçada davant l’Alcaldia de l’Ajuntament d’Ascó en el termini d’un mes comptats a parir de la publicació o la noiicació de l’acte. No obstant, les persones interessades podran interposar qualsevol altre recurs que considerin convenient per a la defensa dels seus interessos. 
+
+L’acord d’aprovació de les bases i de la convocatòria podrà ser recorregut davant la jurisdicció contenciosa administraiva mitjançant la interposició d’un recurs contenciós administraiu en el termini de dos mesos comptats a parir de la publicació o noiicació dels actes, sense perjudici del potestaiu recurs de reposició que es pot interposar en el termini d’un mes des de la data de publicació o noiicació dels actes. 
+
+## **Onzena.** - Dret supletori 
+
+En tot allò no previst en aquestes bases s’aplicarà la normaiva següent: a) Llei 7/1985, de 2 d’abril, de bases de règim local. 
+
+b) Reial decret legislaiu 5/2015, de 30 d’octubre pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic. 
+
+c) Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la funció pública. 
+
+d) Reial decret legislaiu 781/1986, de 18 d’abril, pel qual s’aprova el text refós de les disposicions legals vigents en matèria de règim local
+
+<!-- pàgina 14 -->
+
+AJUNTAMENT D'ASCÓ (Ribera d'Ebre) 
+
+
+## **<mark>Annex temari</mark>** 
+
+|Tema 1.- Coneixement del municipi d’Ascó. Geograia i història.|
+|---|
+|Tema 2.- Serveis públics i serveis municipals d’Ascó.|
+|Tema 3.- Ordenances municipals de l’Ajuntament d’Ascó.|
+|Tema 4.- Acivitat econòmica i comercial del municipi d’Ascó.|
+|Tema 5.- Festes i tradicions d’Ascó.|
+|Tema 6.- Acivitat social i associaiva d’Ascó.|
+|Tema 7.- La Consitució espanyola: principis generals i drets i deures de la ciutadania.|
+|Tema 8.-L’Estatut d’autonomia de Catalunya. El govern local.|
+|Tema 9. L’Administració   local.   El   municipi:   territori   i   població.   l’alcalde.   el   Ple.   la<br>Junta   de   Govern.   Les Comissions Informaives.|
+|Tema 10.- Procediment administraiu local. Principis generals. Pràcica de noiicacions.|
+

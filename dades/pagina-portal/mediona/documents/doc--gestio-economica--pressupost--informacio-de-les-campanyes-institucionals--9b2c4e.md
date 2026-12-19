@@ -1,0 +1,46 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9b2c4e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "08122"
+titol: "CAMPANYA INSTITUCIONAL 2023"
+url: "https://seu-e.cat/documents/712907/22095344/CAMPANYA+INSTITUCIONAL+2023/ea47655c-1034-4e4f-82e9-546250e3e1a0"
+data: "2023"
+pdf: "https://seu-e.cat/documents/712907/22095344/CAMPANYA+INSTITUCIONAL+2023/ea47655c-1034-4e4f-82e9-546250e3e1a0"
+pagines: 1
+paraules: 204
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **CAMPANYES INSTITUCIONALS 2023** 
+
+|**PROVEIDOR**|**CONCEPTE**<br>|**DATA FRA.**|**IMPORT**|
+|---|---|---|---|
+||MEDIMÀGIC|30/04/2023|294,03 €|
+|**Publicacions Penedès SA**|VERGES|31/05/2023|294,03 €|
+|**,**|MOSTRA CERVESA|30/06/2023|294,03 €|
+||ZONA JAZZ<br>|31/07/2023|294,03 €|
+||MEDIMÀGIC|13/04/2023|205,70 €|
+||VERGES|11/05/2023|205,70 €|
+|**El Cargol Publicacions, SL**|MOSTRA CERVESA|08/06/2023|847,00 €|
+||ZONA JAZZ|13/07/2023|169,40 €|
+||CALENDARI 2024<br>|21/12/2023|726,00 €|
+||MODIFICACIÓ POUM<br>|23/01/2023|220,60 €|
+||CODI CONDUCTA ALTS CÀRRECS|06/03/2023|220,60 €|
+||CONTRACTE PERSONAL LABORAL|20/03/2023|220,60 €|
+||CONTRACTE PERSONAL LABORAL|02/05/2023|227,25 €|
+||CONTRACTE PERSONAL LABORAL|31/05/2023|227,25 €|
+||CONTRACTE PERSONAL LABORAL|12/06/2023|227,25 €|
+|**Entitat Autònoma del Diari Oficial i de Publicacions**|ANUNCI PERSONAL LABORAL|16/06/2023|227,25 €|
+||ANUNCI PERSONAL LABORAL|16/06/2023|227,25 €|
+||ANUNCI PERSONAL LABORAL|19/06/2023|227,25 €|
+||ANUNCI PERSONAL LABORAL|19/06/2023|227,25 €|
+||ANUNCI MESTRE LLAR|24/07/2023|227,25 €|
+||ANUNCI TEMPORAL LLAR|17/10/2023|227,25 €|
+||ANUNCI TEMPORAL LLAR|13/11/2023|227,25 €|
+||ANUNCI OPERARIS BRIGADA|28/12/2023|227,25 €|
+|**TOTAL**|||**6.491,47 €**|
+
