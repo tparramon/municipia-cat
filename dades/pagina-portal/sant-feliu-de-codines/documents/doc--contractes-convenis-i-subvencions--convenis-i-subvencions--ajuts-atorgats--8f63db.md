@@ -1,0 +1,81 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--8f63db"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+municipi: "08210"
+titol: "enllaç"
+url: "https://www.seu-e.cat/documents/691779/13422674/NOMINATIVAS+2022-+Aj.+Sant+Feliu+de+Codines.pdf/11c0a9c8-96f9-484a-80d1-1b5ea173a296"
+data: "2022"
+pdf: "https://www.seu-e.cat/documents/691779/13422674/NOMINATIVAS+2022-+Aj.+Sant+Feliu+de+Codines.pdf/11c0a9c8-96f9-484a-80d1-1b5ea173a296"
+pagines: 1
+paraules: 775
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+EXTRACTO   DEL PRESUPUESTO MUNICIPAL PARA EL EJERCICIO 2022 CON LA EXPRESIÓN DE LAS SUBVENCIONES  FINALISTAS EN  ESTE  INCLUIDAS, A  EFECTOS  DE JUSTIFICAR LEGALMENTE  LA CONCESIÓN DE  LAS   PRESENTES    SUBVENCIONES  SIN   LAS  CORRESPONDIENTES   BASES  Y CONVOCATORIA PÚBLICA; LISTADO QUE SERÁ PUBLICADO EN LA RED Y APORTADA SU URL EN LA BDNS. 
+
+|**ÓRGANO**|**PROGRAMA**|**APLICACIÓ**|**N**<br>**CONCEPTO**<br>**Seuridad  mobilidad ciudadana**|**IMPORTE**|
+|---|---|---|---|---|
+|16|135|48901|**g y**<br>Subvención a GRUP DE VOLUNTARIS FORESTALS DE SANT FELIU DE CODINES|1.000,00|
+||||**Sanidad**||
+|05|312|48905|Subvención a FUNDACIÓ D'AJUDA ONCOVALLÈS|800,00|
+||||**Educación**||
+|03|326|48900|Subvención a FEDAC- servei reforçEAP|3.700,00|
+|03|326|48910|Subvención a CANTÀNIA|300,00|
+|03|326|48911|Subvención a AFA INST. MANEL CARRASCO I FORMIGUERA<br>|1.500,00|
+|07<br>17|326<br>326|48919<br>48944|Subvención a ASSOCIACIÓ DE MÚSICA I ARTS SANT FELIU<br>Subvención a VINCLES|4.000,00<br>50000|
+||||<br>**Cultura - Promoción cultural**|,|
+|07|334|48918|Subvención a AGRUPACIÓ SARDANISTA SANT FELIU DE CODINES|3.910,00|
+|07|334|48922|Subvención a GRUP DEL CORREFOC|3.800,00|
+|07|334|48924|Subvención a GREMI DE SANT ANTONI ABAD|3.500,00|
+|07|334|48925|Subvención a CENTRE EXCURSIONISTA SANT FELIU|2.450,00|
+|07|334|48928|Subvención a ASSOCIACIÓ DE MÚSICS DE SANT FELIU DE CODINES - LA CALDERA<br>|1.600,00|
+|07|334|48929|Subvención a ASSOCIACIÓ DE JUBILATS I PENSIONISTES DE SANT FELIU|1.500,00|
+|07|334|48930|Subvención a GRUP DE TEATRE DEIXALLES 81|2.550,00|
+|07|334|48931|Subvención a ESBART CODINENC|1.450,00|
+|07|334|48932|Subvención a ASSOCIACIÓ DE VEÏNS DEL RACÓ DEL BOSC|2.500,00|
+|07|334|48933|Subvención a CASAL CULTURAL CODINENC|2.200,00|
+|07|334|48935|Subvención a SOCIETAT CORAL LA PONCELLA<br>|1.000,00|
+|07|334|48936|Subvención a ASSOCIACIÓ DE SEVILLANES SANT FELIU|1.000,00|
+|07|334|48937|Subvención a GRUP DE TEATRE BLAUGRANA SCENA|1.600,00|
+|07|334|48939|Subvención a ASSOCIACIÓ CULTURAL NO M'ATABALIS|600,00|
+|07|334|48941|Subvención a GRUP DE GEGANTERS|600,00|
+|07|334|48943|Subvención a SENT VEUS|400,00|
+|07|334|48974|Subvención a ATENEU|500,00|
+||||**Cultura - Proteccióny gestión delpatrimonio histórico-artístico**||
+|07|336|48927|Subvención a ASSOCIACIÓ AMICS DEL MUSEU MUNICIPAL<br>|1.800,00|
+|07|338|48902|**Cultura - Fiestaspopulares**<br>Subvención a GRUP GASTRONÒMIC ELS POCA GANA|1.500,00|
+||||**Deporte**||
+|08|341|48960|Subvención a CLUB DE FÚTBOL SANT FELIU|6.450,00|
+|08|341|48961|Subvención a CLUB HOQUEI PATINS SANT FELIU|6.300,00|
+|08|341|48962|Subvención a CLUB DE TENNIS SANT FELIU|3.600,00|
+|08|341|48963|Subvención a CENTRE EXCURSIONISTA SANT FELIU|2.730,00|
+|08|341|48964|Subvención a CLUB BÀSQUET SANT FELIU + SECCIÓ VOLEIBOL|2.255,00|
+|08|341|48965|Subvención a CLUB BILLAR SANT FELIU|1.380,00|
+|08|341|48966|Subvención a CLUB PETANCA LA FONTETA<br>|1.250,00|
+|08|341|48967|Subvención a CLUB ATLÈTIC SANT FELIU|750,00|
+|08|341|48968|Subvención a CLUB TENNIS TAULA|650,00|
+|08|341|48969|Subvención a CLUB ESPORTIU RACÓ DEL BOSC|1.250,00|
+|08|341|48970|Subvención a SOCIETAT DE CAÇADORS LA CODINENCA|600,00|
+|08|341|48971|Subvención a MOTO CLUB CINGLES DE BERTÍ|555,00|
+|08|341|48975|Subvención a MOTO CLUB FUTBOL SALA<br>|250,00|
+|08|341|48976|Subvención a CLUB HOQUEI PATINS SANT FELIU - SECCIÓ PATINATGE|1.800,00|
+|08|341|48977|Subvención a CLUB HOQUEI PATINS SANT FELIU - SECCIÓ CICLISTA|800,00|
+||||**Serveis socialesy promoción**||
+|04|2310|48009|Subvención IBIpara familias monoparentales|6.000,00|
+|04|2310|48020|Transferencias benéficasysociales. Becasparajugar a futbol|3.000,00|
+|04|2310|48902|Subvención a CÀRITAS PARROQUIAL<br>|500,00|
+|04<br>04|2310<br>2310|48904<br>48920|Subvención a PROJECTES FONS CATALÀ COOPERACIÓ<br>Sbnión  ASSEMBLEA LOCAL CREU ROJA|1.675,00<br>250000|
+|04|2310|48921|uvec a<br>Subvención a MANS UNIDES|.,<br>300,00|
+|04|2310|48951|Subvención a FUNDACIÓ ESCLEROSI MÚLTIPLE|15000|
+|04|2310|48952|<br>Subvención a FUNDACIÓ LA MARATÓ DE TV3|,<br>250,00|
+|04|2310|48956|Subvención a ONG - ENTRADAS FIESTA MAYOR<br>**Òrgans degobierno**|2.500,00|
+|01|912|48025|Assignación a GRUPOS POLÍTICOS MUNICIPALES|1.470,00|
+||||**Comercio, turismoy pequeñay mediana empresa - Ferias**||
+|19|4311|48990|Subvención a ASSOCIACIÓ FIRA DEL RELLOTGE DE CATALUNYA|1.475,00|
+|19<br>|4311<br>|48991<br>|Subvención a COLLA DE BOLETAIRES BOINES NEGRES<br>|2.000,00<br>|
+|19|4311|48992|Subvención a BIRREROS ARTESANS CODINENCS<br>**TOTAL**|300,00<br>**99.000,00**|
+
