@@ -1,0 +1,60 @@
+---
+id: "PR-2023-fefbf9"
+tipus: "pressupost"
+municipi: "25206"
+titol: "Pressupost i plantilla per a l'any 2022 — Correcció d'errades — Anunci 21/02/2023 (BOPL 93)"
+data: "2023-05-15"
+font:
+  url: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_93_4128"
+  pdf: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_93_4128"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "de0f5bb048352c5f"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/12619085"
+---
+
+<!-- pàgina 1 -->
+
+Número 93 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dilluns, 15 de maig de 2023 
+
+
+## Número de registre 4016 
+
+# **AJUNTAMENT DEL SOLERÀS** 
+
+_Anunci d’esmena de publicació de la modificació de crèdit 5/2022_ 
+
+En data 21 de febrer de 2023 al BOP de Lleida número 36 es va publicar l’aprovació definitiva de la modificació de crèdit 5/2022. Detectada una errada en el text publicat es procedeix a la seva esmena. 
+
+## On diu 
+
+|INGRESSOS|INICIAL|MODIFICACIONS|DEFINITIU|
+|---|---|---|---|
+|Capítol I|143.100||143.100|
+|Capítol II|10.804,60||10.804,60|
+|Capítol VIII|56.257,51||56.257,51|
+
+
+Ha de dir 
+
+|INGRESSOS|INICIAL|MODIFICACIONS|DEFINITIU|
+|---|---|---|---|
+|Capítol I|151.404,66||151.404,66|
+|Capítol II|2.500,00||2.500,00|
+|Capítol VIII|62.973,53||62.973,53|
+
+
+El Soleràs, 9 de maig de 2023 L’alcalde, Jordi Sarlé Marfull 
+
+Digitally signed by e- BOP Date: 2023.05.12 12:56:07 CEST Reason: Location: es_ca 
+
+Administració Local 
+
+35
