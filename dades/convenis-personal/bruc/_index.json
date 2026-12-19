@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08025",
+  "nom": "Bruc",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.bruc.cat",
+  "slug_portal": "elbruc"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/elbruc/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 13,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2024-1d59d5",
+   "titol": "Ajuntament del Bruc, personal laboral",
+   "data": "2024-02-02",
+   "url": "https://cido.diba.cat/convenis_collectius/9126543",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 16 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2012-67238c",
+   "titol": "Ajuntament del Bruc, empleats públics",
+   "data": "2012-06-04",
+   "url": "https://cido.diba.cat/convenis_collectius/15321",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100122_BOPB_20100122_042_054.pdf",
+   "fitxer": "documents/CV-2012-67238c.md",
+   "pagines": 13,
+   "paraules": 17549,
+   "sha256": "3e27b53cef164c39",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "13 de 13 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
