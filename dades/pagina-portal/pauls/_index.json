@@ -4,14 +4,14 @@
   "nom": "Paüls",
   "comarca": "Baix Ebre",
   "provincia": "Tarragona",
-  "web": "http://www.pauls.cat/",
+  "web": "http://www.pauls.cat",
   "slug_portal": "pauls"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 643,
@@ -11933,5 +11933,6 @@
    "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=371975&idens=4310210007"
   }
  ],
- "pendents": 139
+ "pendents": 547,
+ "en_curs": true
 }

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Actualment, l'Ajuntament de Santa Fe no té cap acte administratiu, declaració responsable o comunicació prèvia amb incidència sobre el domini públic o la gestió dels serveis públic.

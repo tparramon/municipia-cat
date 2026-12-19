@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 185
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament de Santa Fe del Penedès no disposa d'un "Codi de conducta dels alts càrrecs i de bon govern". No obstant els i les membres del consistori treballaran per:
 

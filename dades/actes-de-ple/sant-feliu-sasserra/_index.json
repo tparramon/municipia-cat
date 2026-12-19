@@ -4,7 +4,7 @@
   "nom": "Sant Feliu Sasserra",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.santfeliusasserra.cat",
+  "web": "https://www.santfeliusasserra.cat",
   "slug_portal": "santfeliusasserra"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santfeliusasserra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 217,
   "amb_text": 216,
@@ -1520,7 +1520,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821290004/2020/28a6f709-bbcb-487a-a1e6-aa9877738400/Acta%207%20mar%e7´2020pdf.pdf (https://media.seu-e.cat/acteca/821290004/2020/28a6f709-bbcb-487a-a1e6-aa9877738400/Acta%207%20mar%e7´2020pdf.pdf: 'ascii' codec can't encode character '\\xb4' in posi",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821290004/2020/28a6f709-bbcb-487a-a1e6-aa9877738400/Acta%207%20mar%e7´2020pdf.pdf (https://media.seu-e.cat/acteca/821290004/2020/28a6f709-bbcb-487a-a1e6-aa9877738400/Acta%207%20mar%e7´2020pdf.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

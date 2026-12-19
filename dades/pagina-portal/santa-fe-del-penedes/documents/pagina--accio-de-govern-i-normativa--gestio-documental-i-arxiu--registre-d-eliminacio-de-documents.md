@@ -11,6 +11,6 @@ font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les administracions mantenen un registre on fan constar les eliminacions de documentació. En aquest apartat us mostrem les eliminacions comunicades a la Comissió Nacional d’Accés, Avaluació i Tria Documental, tot i que cal tenir present que algunes eliminacions no precisen aquest requisit.

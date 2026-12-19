@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Inventari de béns mobles de valor històric i artístic](https://patrimonicultural.diba.cat/municipi/santa-fe-del-penedes) Disponible a: Mapa de Patrimoni Cultural de Santa Fe del Penedès - Diputació de Barcelona.
