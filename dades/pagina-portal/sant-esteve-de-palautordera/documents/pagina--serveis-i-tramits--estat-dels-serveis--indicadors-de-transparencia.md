@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2025-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment s'està treballant a través d'un suport tècnic de la Diptuació de Barcelona en l'actualització del Portal de Transparència de l'Ajuntament.
 
 Quan aquest procés estigui més avançat i es tinguin resultats, es faran públics.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

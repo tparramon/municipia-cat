@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2026-10-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 108
+paraules: 105
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament de Sant Esteve de Palautodera no compta amb personal eventual ni alts càrrecs.
 
@@ -24,5 +24,3 @@ Durant l'any 2023 l'Ajuntament de Sant Esteve de Palautodera no va comptar amb p
 Durant l'any 2022 l'Ajuntament de Sant Esteve de Palautodera no va comptar amb personal eventual ni alts càrrecs.
 
 Durant l'any 2021 l'Ajuntament de Sant Esteve de Palautodera no va comptar amb personal eventual ni alts càrrecs.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)
