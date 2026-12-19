@@ -50,7 +50,22 @@
    "finestra": "1–42",
    "pagines_text": 42,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-527ac0",
@@ -69,7 +84,24 @@
    "finestra": "1–216",
    "pagines_text": 216,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-61a0fa",
@@ -88,7 +120,22 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Ordenança general dels preus públics, annex 2025_1, preus públics de l'escola bressol municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-3ec801",
@@ -107,7 +154,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "Preu públic del servei de residència Sant Bernabé",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-5abc2e",
@@ -126,7 +188,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (11, 20 i 31)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-1c35fe",
@@ -145,7 +221,22 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-cc96e9",
@@ -164,7 +255,22 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190372"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190372",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, tarifació social a l'alumnat de l'Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-fb9edf",
@@ -183,7 +289,21 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 3 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-3cb67a",
@@ -202,7 +322,22 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, servei de recàrrega energètica de vehicles elèctrics als punts de recàrrega municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-57047e",
@@ -221,7 +356,21 @@
    "finestra": "1–202",
    "pagines_text": 202,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-698dfa",
@@ -240,7 +389,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 23/12/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-56cb43",
@@ -259,7 +423,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les entrades de l'espectacle Electrobacasis de Camerata Bacasis",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-17a92d",
@@ -278,7 +457,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei de guarda objectes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-7c6328",
@@ -297,7 +491,22 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació del servei de l'escola bressol municipal Flor de Neu",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-6e75f6",
@@ -316,7 +525,22 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20432007"
+   "fitxa": "https://cido.diba.cat/normativa_local/20432007",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic de l'Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-363f50",
@@ -335,7 +559,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22442757"
+   "fitxa": "https://cido.diba.cat/normativa_local/22442757",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-a7b7ff",
@@ -354,7 +592,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22442757"
+   "fitxa": "https://cido.diba.cat/normativa_local/22442757",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   }
  ]
 }

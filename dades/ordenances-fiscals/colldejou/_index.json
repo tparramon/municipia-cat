@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16869123"
+   "fitxa": "https://cido.diba.cat/normativa_local/16869123",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-ca1481",
@@ -65,7 +81,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16869123"
+   "fitxa": "https://cido.diba.cat/normativa_local/16869123",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

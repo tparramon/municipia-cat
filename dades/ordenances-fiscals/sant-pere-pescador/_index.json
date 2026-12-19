@@ -50,7 +50,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-1cdc3e",
@@ -69,7 +82,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2025-2f90c5",
@@ -88,7 +115,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
   },
   {
    "id": "OF-2025-9a8ff0",
@@ -107,7 +147,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 03/11/2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 219
+    }
+   }
   },
   {
    "id": "OF-2025-5f45e7",
@@ -126,7 +179,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
+    }
+   }
   },
   {
    "id": "OF-2026-2f8262",
@@ -145,7 +211,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 26, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
   },
   {
    "id": "OF-2026-c439e8",
@@ -164,7 +245,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 26, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 148
+    }
+   }
   },
   {
    "id": "OF-2026-0d72b8",
@@ -183,7 +279,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa del servei de llar d'infants, casal d'estiu, cursos i serveis organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 157
+    }
+   }
   },
   {
    "id": "OF-2026-fee4da",
@@ -202,7 +315,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa del servei de llar d'infants, casal d'estiu, cursos i serveis organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
   },
   {
    "id": "OF-2026-1678c6",
@@ -221,7 +351,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 28, taxa per al registre de tinença, recollida i acollida d'animals de companyia",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2026-f323eb",
@@ -240,7 +385,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 27, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2026-1e06bc",
@@ -259,7 +419,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   }
  ]
 }

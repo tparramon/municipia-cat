@@ -2525,7 +2525,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22469526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609713.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609713.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609713.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609713.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes per la recollida d'escombraries i pel servei d'aigua potable",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 216
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c59c07",
@@ -2540,7 +2557,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592602",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/214/2025214010246.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/214/2025214010246.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/214/2025214010246.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/214/2025214010246.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--543599",
@@ -2555,7 +2586,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592602",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012043.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012043.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012043.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012043.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7db525",
@@ -2570,7 +2615,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16952501",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/40/20244001425.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/40/20244001425.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/40/20244001425.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/40/20244001425.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals i el text refós",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 40
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d8c0c",

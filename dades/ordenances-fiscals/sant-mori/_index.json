@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 221
+    }
+   }
   },
   {
    "id": "OF-2024-de91b5",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 17
+    }
+   }
   },
   {
    "id": "OF-2024-8c4e7c",
@@ -88,7 +116,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 205
+    }
+   }
   },
   {
    "id": "OF-2024-77da4e",
@@ -107,7 +149,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Of núm.8, taxa per la prestació del servei de recollida i eliminació de residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-a21621",
@@ -126,7 +184,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per a la realització d'activitats juridico-administratives de competència local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 220
+    }
+   }
   }
  ]
 }

@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18358504"
+   "fitxa": "https://cido.diba.cat/normativa_local/18358504",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-73f2a4",
@@ -69,7 +83,21 @@
    "finestra": "1–152",
    "pagines_text": 152,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18358504"
+   "fitxa": "https://cido.diba.cat/normativa_local/18358504",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-f32381",
@@ -88,7 +116,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18358504"
+   "fitxa": "https://cido.diba.cat/normativa_local/18358504",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 20/12/24",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-0ae185",
@@ -107,7 +148,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20582845"
+   "fitxa": "https://cido.diba.cat/normativa_local/20582845",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 19, taxa per la realització de cursos / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-360176",
@@ -126,7 +181,21 @@
    "finestra": "1–92",
    "pagines_text": 92,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20582845"
+   "fitxa": "https://cido.diba.cat/normativa_local/20582845",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 19, taxa per la realització de cursos",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-605846",
@@ -145,7 +214,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20582845"
+   "fitxa": "https://cido.diba.cat/normativa_local/20582845",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 24/12/2025 / Impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-9b8166",
@@ -164,7 +248,22 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20582845"
+   "fitxa": "https://cido.diba.cat/normativa_local/20582845",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 21/1/2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-892900",
@@ -183,7 +282,21 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22468991"
+   "fitxa": "https://cido.diba.cat/normativa_local/22468991",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   }
  ]
 }

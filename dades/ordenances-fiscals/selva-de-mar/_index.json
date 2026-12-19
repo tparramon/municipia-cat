@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986"
+   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (8, 12, 14 i 15)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 202
+    }
+   }
   },
   {
    "id": "OF-2024-6d4dbc",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986"
+   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (8, 12, 14 i 15)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
+    }
+   }
   },
   {
    "id": "OF-2025-c5aee7",
@@ -86,7 +114,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986"
+   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
   },
   {
    "id": "OF-2025-21f245",
@@ -105,7 +149,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20368025"
+   "fitxa": "https://cido.diba.cat/normativa_local/20368025",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
   },
   {
    "id": "OF-2025-5a9b8f",
@@ -124,7 +182,21 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20368025"
+   "fitxa": "https://cido.diba.cat/normativa_local/20368025",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 227
+    }
+   }
   }
  ]
 }

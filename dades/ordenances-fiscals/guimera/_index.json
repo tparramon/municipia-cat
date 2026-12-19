@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374362"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374362",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2024-719ce8",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374362"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374362",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-b1c165",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374362"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374362",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 100
+    }
+   }
   },
   {
    "id": "OF-2025-478dcf",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374362"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374362",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 135
+    }
+   }
   },
   {
    "id": "OF-2025-ccd4e3",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576806"
+   "fitxa": "https://cido.diba.cat/normativa_local/20576806",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
   },
   {
    "id": "OF-2026-95bdc2",
@@ -143,7 +223,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576806"
+   "fitxa": "https://cido.diba.cat/normativa_local/20576806",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per a l'ocupació de terrenys d'ús public amb parades de venda durant la celebració del Mercat Medieval",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 64
+    }
+   }
   }
  ]
 }

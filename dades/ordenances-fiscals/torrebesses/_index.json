@@ -50,7 +50,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374740"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374740",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per a la prestació de serveis en el cementiri local, conducció de cadàvers i altres serveis fúnebres i OF núm. 10, taxa de gestió de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
   },
   {
    "id": "OF-2024-35c598",
@@ -69,7 +86,21 @@
    "finestra": null,
    "pagines_text": 41,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374740"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374740",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i la general de contribucions especials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-8544bb",
@@ -88,7 +119,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20490829"
+   "fitxa": "https://cido.diba.cat/normativa_local/20490829",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preu públic, servei de rellotges d'assistència per la gent gran",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 203
+    }
+   }
   },
   {
    "id": "OF-2026-15b268",
@@ -107,7 +153,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22461472"
+   "fitxa": "https://cido.diba.cat/normativa_local/22461472",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa de de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   }
  ]
 }

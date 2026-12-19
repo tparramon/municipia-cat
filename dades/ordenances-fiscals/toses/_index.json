@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per expedició de documents administratius i OF núm. 14, taxa per utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 222
+    }
+   }
   },
   {
    "id": "OF-2024-75b7f6",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 15
+    }
+   }
   },
   {
    "id": "OF-2026-9d3f6f",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació del servei de gestió de residus municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
   }
  ]
 }

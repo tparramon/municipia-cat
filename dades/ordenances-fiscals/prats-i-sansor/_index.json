@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374702"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374702",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
   },
   {
    "id": "OF-2024-1cbcd8",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374702"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374702",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 250
+    }
+   }
   },
   {
    "id": "OF-2026-27c9f1",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21270305"
+   "fitxa": "https://cido.diba.cat/normativa_local/21270305",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 53
+    }
+   }
   },
   {
    "id": "OF-2026-71521f",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21270305"
+   "fitxa": "https://cido.diba.cat/normativa_local/21270305",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 88
+    }
+   }
   }
  ]
 }

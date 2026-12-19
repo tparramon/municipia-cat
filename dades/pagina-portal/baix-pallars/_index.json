@@ -20014,7 +20014,18 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4147a.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/PRESTACIO+DE+SERVEIS+DE+CEMENTIRI.pdf/ee49f263-7120-4703-b264-602a00428014"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/PRESTACIO+DE+SERVEIS+DE+CEMENTIRI.pdf/ee49f263-7120-4703-b264-602a00428014",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "PRESTACIO DE SERVEIS DE CEMENTIRI"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbfa66",
@@ -20030,7 +20041,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbfa66.md",
    "data": "2018-11-30",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/ANUNCI+BOP+DEFINITIU+MODIFICACIO+ORDENAN%C3%87A+IVTM+30112018.pdf/5e23c20e-a0ab-4415-81b0-6a5113a99f69"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/ANUNCI+BOP+DEFINITIU+MODIFICACIO+ORDENAN%C3%87A+IVTM+30112018.pdf/5e23c20e-a0ab-4415-81b0-6a5113a99f69",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "ANUNCI BOP DEFINITIU MODIFICACIO ORDENANÇA IVTM 30112018"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--259200",
@@ -20045,7 +20067,16 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--259200.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/UTILITZACIO+LOCALS+DE+TITULARITAT+MUNICIPAL.pdf/6c92c902-1e1b-4a10-add9-45db722b94bb"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/UTILITZACIO+LOCALS+DE+TITULARITAT+MUNICIPAL.pdf/6c92c902-1e1b-4a10-add9-45db722b94bb",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "UTILITZACIO LOCALS DE TITULARITAT MUNICIPAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6ea42",
@@ -20061,7 +20092,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6ea42.md",
    "data": "2017-12-18",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/ANUNCI+DEFINITIU+BOP+MODIFICACIO+ORDENAN%C3%87A+IBI+18122017.pdf/d81029c4-d767-47f6-97d9-765b744a380b"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/ANUNCI+DEFINITIU+BOP+MODIFICACIO+ORDENAN%C3%87A+IBI+18122017.pdf/d81029c4-d767-47f6-97d9-765b744a380b",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "ANUNCI DEFINITIU BOP MODIFICACIO ORDENANÇA IBI 18122017"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efcf48",
@@ -20076,7 +20118,17 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efcf48.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/RODATGES.pdf/95931577-7d3f-4f77-883b-72a5e9442df9"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/RODATGES.pdf/95931577-7d3f-4f77-883b-72a5e9442df9",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "RODATGES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b84c0",
@@ -20091,7 +20143,17 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b84c0.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/EXPEDICIO+DE+DOCUMENTS+ADMINISTRATIUS.pdf/a49e041c-df1b-4456-969f-897553f1c761"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/EXPEDICIO+DE+DOCUMENTS+ADMINISTRATIUS.pdf/a49e041c-df1b-4456-969f-897553f1c761",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "EXPEDICIO DE DOCUMENTS ADMINISTRATIUS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92244f",
@@ -20106,7 +20168,15 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92244f.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/IMPOST+SOBRE+L%27INCREMENT+DE+VALORS+DELS+TERRENYS+DE+NATURALESA+URBANA+-+PLUSVALUA.pdf/d3601d53-5bae-4de7-8aaa-a606287ce189"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/IMPOST+SOBRE+L%27INCREMENT+DE+VALORS+DELS+TERRENYS+DE+NATURALESA+URBANA+-+PLUSVALUA.pdf/d3601d53-5bae-4de7-8aaa-a606287ce189",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0c5b3",
@@ -20121,7 +20191,17 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0c5b3.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/GUALS.pdf/c8b21550-2636-49e4-a451-2d31fae6484f"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/GUALS.pdf/c8b21550-2636-49e4-a451-2d31fae6484f",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "GUALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cfbe1b",
@@ -20137,7 +20217,20 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cfbe1b.md",
    "data": "2013",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENANCES+FISCALS+PER+A+L%27EXERCICI+2013+I+SEG%C3%9CENTS.pdf/dd7de056-9089-4362-a7f9-5ea64c00d2b7"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENANCES+FISCALS+PER+A+L%27EXERCICI+2013+I+SEG%C3%9CENTS.pdf/dd7de056-9089-4362-a7f9-5ea64c00d2b7",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2013,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "MODIFICACIO ORDENANCES FISCALS PER A L'EXERCICI 2013 I SEGÜENTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fb8ca",
@@ -20152,7 +20245,18 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fb8ca.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENAN%C3%87A+FISCAL+REGUALDORA+DE+L%27IMPOST+DE+B%C3%89NS+IMMOBLES.pdf/527b6a84-ae27-43ae-9fc0-904f8f7bab94"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENAN%C3%87A+FISCAL+REGUALDORA+DE+L%27IMPOST+DE+B%C3%89NS+IMMOBLES.pdf/527b6a84-ae27-43ae-9fc0-904f8f7bab94",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "MODIFICACIO ORDENANÇA FISCAL REGUALDORA DE L'IMPOST DE BÉNS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--185d03",
@@ -20168,7 +20272,19 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--185d03.md",
    "data": "2014",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENAN%C3%87A+DE+LA+TAXA+DE+MANTENIMENT+I+CONSERVACIO+D%27ABASTAMENT+D%27AIGUA+POTABLE+A+L%27EXERCICI+2014+I+SEG%C3%9CENTS.pdf/eddab27e-c248-4c78-91b8-d33779fc1cc0"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENAN%C3%87A+DE+LA+TAXA+DE+MANTENIMENT+I+CONSERVACIO+D%27ABASTAMENT+D%27AIGUA+POTABLE+A+L%27EXERCICI+2014+I+SEG%C3%9CENTS.pdf/eddab27e-c248-4c78-91b8-d33779fc1cc0",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2014,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "MODIFICACIO ORDENANÇA DE LA TAXA DE MANTENIMENT I CONSERVACIO D'ABASTAMENT D'AIGUA POTABLE A L'EXERCICI 2014 I SEGÜENTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ae7b1",
@@ -20183,7 +20299,16 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ae7b1.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/ORDENAN%C3%87A+DE+LA+TAXA+PEL+SERVEI+DE+MANTENIMENT+I+CONSERVACIO+DE+LES+XARXES+D%27ABASTAMENT+D%27AIGUA+POTABLE+ALS+NUCLIS+DEL+MUNICIPI.pdf/15eacd15-a47c-4d98-8c57-d1135d9ee6b0"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/ORDENAN%C3%87A+DE+LA+TAXA+PEL+SERVEI+DE+MANTENIMENT+I+CONSERVACIO+DE+LES+XARXES+D%27ABASTAMENT+D%27AIGUA+POTABLE+ALS+NUCLIS+DEL+MUNICIPI.pdf/15eacd15-a47c-4d98-8c57-d1135d9ee6b0",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA DE LA TAXA PEL SERVEI DE MANTENIMENT I CONSERVACIO DE LES XARXES D'ABASTAMENT D'AIGUA POTABLE ALS NUCLIS DEL MUNICIPI"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a00195",
@@ -20213,7 +20338,16 @@
    "extraccio": "ocr",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9d358.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9342252/ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+PER+LA+PRESTACIO+DEL+SERVEI+DE+CLAVEGUERAM.pdf/852dc7ed-606c-4e81-b5e4-5880bab85f90"
+   "pdf": "https://seu-e.cat/documents/1578882/9342252/ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+PER+LA+PRESTACIO+DEL+SERVEI+DE+CLAVEGUERAM.pdf/852dc7ed-606c-4e81-b5e4-5880bab85f90",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIO DEL SERVEI DE CLAVEGUERAM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--80ff89",

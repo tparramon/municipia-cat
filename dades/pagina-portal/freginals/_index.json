@@ -2225,7 +2225,22 @@
    "sha256": "4d0a6146e3931b6ad681febd19e7316f5a12754a5f6d869faa5186d0d0ccd871",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--588717.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--588717.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-OVP-MATERIALS",
+     "TX-RASES"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Proposta inicial modificació ordenances fiscals 2024"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f473a",

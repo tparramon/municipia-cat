@@ -50,7 +50,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3. 4, taxa per la prestació del Servei municipal de recollida de deixalles urbanes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 204
+    }
+   }
   },
   {
    "id": "OF-2024-31163e",
@@ -69,7 +85,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.4, taxa per la Prestació del Servei Municipal de Recollida de Deixalles Urbanes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2025-f4f2ae",
@@ -88,7 +120,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 192
+    }
+   }
   },
   {
    "id": "OF-2025-a4f498",
@@ -107,7 +152,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 08/10/2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 207
+    }
+   }
   },
   {
    "id": "OF-2025-387c3d",
@@ -126,7 +184,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
   },
   {
    "id": "OF-2026-f2115b",
@@ -145,7 +216,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.07, taxa per la prestació del servei municipal d'educació complementària",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
   }
  ]
 }

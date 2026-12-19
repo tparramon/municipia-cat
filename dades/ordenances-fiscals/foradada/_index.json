@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 208
+    }
+   }
   },
   {
    "id": "OF-2024-efc528",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
   },
   {
    "id": "OF-2025-0b3b63",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 147
+    }
+   }
   },
   {
    "id": "OF-2025-dbe08c",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18306500"
+   "fitxa": "https://cido.diba.cat/normativa_local/18306500",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 189
+    }
+   }
   },
   {
    "id": "OF-2025-9c7b92",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20525599"
+   "fitxa": "https://cido.diba.cat/normativa_local/20525599",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxes per la prestació del serveis de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 207
+    }
+   }
   },
   {
    "id": "OF-2025-247950",
@@ -143,7 +223,23 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20525599"
+   "fitxa": "https://cido.diba.cat/normativa_local/20525599",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxes per la prestació del serveis de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
   }
  ]
 }

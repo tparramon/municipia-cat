@@ -5669,7 +5669,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010450.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010450.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010450.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010450.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "3 ordenances fiscals sobre taxes (11, 12 i 17)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 223
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--122335",
@@ -5684,7 +5697,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011645.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011645.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011645.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011645.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 13, taxa per la prestació del servei de menjador escolar i OF núm. 15, taxa per l'entrada de matèria orgànica a la planta de compostatge de Boadella i les Escaules",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ac28d",
@@ -5699,7 +5727,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012176.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012176.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012176.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012176.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 11, taxa d'utilització privativa o aprofitament del domini públic municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--313ffd",
@@ -5714,7 +5758,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120181.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120181.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120181.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120181.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 11, taxa d'utilització privativa o aprofitament del domini públic municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 12
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--788c95",
@@ -5729,7 +5789,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200474.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200474.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200474.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200474.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 20
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a5aa3",
@@ -5744,7 +5815,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/57/20265702129.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/57/20265702129.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/57/20265702129.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/57/20265702129.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 13, taxa per la prestació del servei de menjador escolar i OF núm. 15, taxa per l'entrada de matèria orgànica a la planta de compostatge de Boadella i les Escaules",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 57
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac86c0",
@@ -5759,7 +5845,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20664844",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/162/202616207517.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/162/202616207517.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/162/202616207517.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/162/202616207517.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 162
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0097a1",
@@ -5778,7 +5878,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18224619",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808853.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808853.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808853.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808853.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans i OF núm. 10, taxa per l'expedició de documents jurídics-administratius i d'altres serveis generals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 198
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47a28f",
@@ -5797,7 +5914,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18224619",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/231/2024231010468.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/231/2024231010468.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/231/2024231010468.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/231/2024231010468.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c78dd4",
@@ -5816,7 +5946,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18224619",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/151/202515107213.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/151/202515107213.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/151/202515107213.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/151/202515107213.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 7, taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 151
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfaec0",
@@ -5831,7 +5976,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18224619",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808675.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808675.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808675.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808675.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 7, taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de7b27",

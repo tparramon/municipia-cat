@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22117864"
+   "fitxa": "https://cido.diba.cat/normativa_local/22117864",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua potable, ús agrícola",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 155
+    }
+   }
   },
   {
    "id": "OF-2026-f5e43f",
@@ -65,7 +81,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22117864"
+   "fitxa": "https://cido.diba.cat/normativa_local/22117864",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua potable, ús agrícola",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 195
+    }
+   }
   }
  ]
 }

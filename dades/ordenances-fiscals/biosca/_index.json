@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18656520"
+   "fitxa": "https://cido.diba.cat/normativa_local/18656520",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre Construccions, Instal·lacions i Obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2025-924874",
@@ -65,7 +81,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18656520"
+   "fitxa": "https://cido.diba.cat/normativa_local/18656520",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre Construccions, Instal·lacions i Obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 33
+    }
+   }
   }
  ]
 }
