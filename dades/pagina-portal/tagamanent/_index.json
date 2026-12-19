@@ -4,14 +4,14 @@
   "nom": "Tagamanent",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.tagamanent.cat",
+  "web": "https://tagamanent.cat",
   "slug_portal": "tagamanent"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 158,
@@ -2486,20 +2486,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2024/02/20240221_Acta_ACTA-DE-JUNTA-DE-GOVERN-2024-0001-Esborrany-dacta.pdf (https://www.tagamanent.cat/wp-content/uploads/2024/02/20240221_Acta_ACTA-DE-JUNTA-DE-GOVERN-2024-0001-Esborrany-dacta.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b9392c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08276",
-   "titol": "Enllaç acta",
-   "url": "https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf (https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a2e51d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2512,6 +2498,20 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3580720/0/DECRETS+2023/13e4aa8b-ecc2-483f-8a07-8c661f7ce146"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b9392c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08276",
+   "titol": "Enllaç acta",
+   "url": "https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf",
+   "data": "2024",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf (https://www.tagamanent.cat/wp-content/uploads/2024/02/20240104_Acta_012024.pdf: HTTP Error 404: Not Found)"
   }
  ],
  "pendents": 23

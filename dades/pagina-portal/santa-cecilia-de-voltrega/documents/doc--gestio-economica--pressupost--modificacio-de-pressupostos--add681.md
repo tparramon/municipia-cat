@@ -1,0 +1,32 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--add681"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08243"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 3/18 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018006107.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30"
+data: "2018-03-22"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018006107.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30"
+fitxa: "https://cido.diba.cat/normativa_local/7430179"
+pagines: 1
+paraules: 181
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+Aprovat inicialment per l’Ajuntament en Ple, en sessió extraordinària celebrada en data  27 de febrer de 2.018, l’expedient de modificació del pressupost núm. 3/18 resta exposat al públic a la secretaria de la Corporació pel termini de quinze dies hàbils, comptadors des del dia següent a la seva publicació en el Butlletí Oficial de la Província, a l’objecte que qualsevol persona interessada pugui formular les al·legacions i les reclamacions que estimi oportunes d’acord amb l’article 177.2 del RDL 2/2004, de 5 de març, pel qual s’aprova el text refós de la llei reguladora de les hisendes locals. 
+
+En cas que no es presenti cap reclamació, la modificació del pressupost núm. 3/18 es considerarà aprovada definitivament sense necessitat d’adoptar nou acord al respecte. 
+
+Santa Cecília de Voltregà, 13 de març de 2.018. 
+
+L’alcalde 
+
+Joan Senmarti i Escarrà 
+
+PLAÇA DE L’ESGLÉSIA, S/N – 08509 SANTA CECÍLIA DE VOLTREGÀ (OSONA) TEL. 93 8502474 - FAX 93 1179866– c./e.: st.cecilia@diba.cat – CIF P-0824300H
+

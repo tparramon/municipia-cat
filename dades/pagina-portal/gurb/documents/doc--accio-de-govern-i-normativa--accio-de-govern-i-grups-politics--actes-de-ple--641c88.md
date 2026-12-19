@@ -1,0 +1,133 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--641c88"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08100"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/810000000/2019/45f73cf9-70a6-472f-bc3e-84d17b34df2d/ACTA%20DEL%20PLE%20OCTUBRE16102019.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/810000000/2019/45f73cf9-70a6-472f-bc3e-84d17b34df2d/ACTA%20DEL%20PLE%20OCTUBRE16102019.pdf"
+pagines: 19
+paraules: 1262
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA 1032-000010-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 1 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 2 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 3 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 4 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 5 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 6 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 7 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 8 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 8 de 19
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 9 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 10 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 11 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 12 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 13 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 14 -->
+
+REFERÈNCIA 1032-000010-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 14 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 15 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 16 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 16 de 19
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 17 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
+<!-- pàgina 18 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 18 de 19
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: de0127e5-7256-44b5-a9a6-a22d36c72597 Origen: Administració Identificador document original: ES_L01081000_2019_5208303 Data d'impressió: 17/03/2020 11:35:27 Pàgina 19 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA INTERVENCIO 1032-000010-2019 SIGNATURES 1.- MIQUEL COLOM CANAL - DNI 77104159V (TCAT) (Secretari), 21/11/2019 17:55 2.- JOSEP CASASSAS JORDA - DNI 77311725P (TCAT) (Alcalde), 21/11/2019 18:01
+
