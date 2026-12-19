@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2022-12-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per resolució de l'alcaldia del dia 27 de setembre de 2022 es va resoldre el contracte adjudicat a AGBAR per les obres d'urbanització del nucli atès que l'empresa no va comparèixer a l'acta de signatura de l'acta de replanteig i inici de les obres.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

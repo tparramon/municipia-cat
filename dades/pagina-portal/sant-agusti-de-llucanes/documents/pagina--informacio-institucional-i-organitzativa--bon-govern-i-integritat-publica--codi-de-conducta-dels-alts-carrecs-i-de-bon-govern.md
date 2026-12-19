@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 152
+paraules: 149
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Sant Agustí de Lluçanès va aprovar per Ple en sessió ordinària de 29 de maig de 2025 El codi de conducta d'alts càrrecs.
 
@@ -34,5 +34,3 @@ ue el Ple de l'Ajuntament de Sant Agustí de Lluçanès, en sessió ordinària d
 maig de 2025, adoptà per majoria absoluta, l’acord que es transcriu a continuació:
 
 “11.- APROVACIÓ DEL CODI DE CONDUCTA D’ALTS CÀRRECS
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)

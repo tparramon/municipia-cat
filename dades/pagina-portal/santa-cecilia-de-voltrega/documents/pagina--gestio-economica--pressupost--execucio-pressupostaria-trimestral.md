@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2026-04-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 123
+paraules: 120
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 20260331](https://seu-e.cat/documents/3870802/5538652/20260331/834ef2ed-15cb-440b-a9e4-47609b8fc28b)
 
@@ -92,5 +92,3 @@ motor: "3"
 - [Descarrega 20210930](https://seu-e.cat/documents/3870802/5538652/20210930/3f905f02-720b-4f92-8ead-7aef47712030)
 
 - [Descarrega 20211231](https://seu-e.cat/documents/3870802/5538652/20211231/c042dc62-d75c-45f2-885c-d51204258d64)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

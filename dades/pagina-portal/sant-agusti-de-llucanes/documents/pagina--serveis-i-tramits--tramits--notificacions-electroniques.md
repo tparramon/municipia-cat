@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-04-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 237
+paraules: 234
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Quan tingueu una notificació disponible, rebreu un avís al telèfon mòbil o a l'adreça electrònica. Podreu accedir a la notificació a través de l'enllaç que se us proporciona o bé, a través del vostre espai personal de la [Seu electrònica de l'Ajuntament de Sant Agustí de Lluçanès](https://usuari.enotum.cat/?o=819570005) (cal identificació prèvia amb qualsevol dels sistemes descrits a continuació).
 
@@ -30,5 +30,3 @@ Accés a la notificació
 Si sou els destinataris o representants i obriu la notificació dins el termini establert, aquesta es considerarà realitzada (constant com a oberta). Segons cada cas, si no esteu conformes amb el que se us notifica, podreu al·legar o interposar un recurs.
 
 Si no obriu la notificació en el termini establert, s'entendrà igualment com a realitzada (constant com a vençuda) i el procediment administratiu continuarà.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)

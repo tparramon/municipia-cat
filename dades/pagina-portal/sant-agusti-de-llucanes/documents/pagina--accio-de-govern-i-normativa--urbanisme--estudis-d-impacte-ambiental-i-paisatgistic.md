@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-04-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Sant Agustí de Lluçanès no disposa actualment de cap estudi o informe d’impacte i integració paisatgística en l’àmbit del seu territori. En cas que se’n generin o es rebin en el futur, seran degudament publicats en aquest espai per garantir-ne l’accés públic i complir amb els principis de transparència.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)

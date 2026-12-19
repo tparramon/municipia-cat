@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-04-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 141
+paraules: 138
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament de Sant Agustí de Lluçanès no disposa de cap avaluació de les polítiques públiques.
 
@@ -28,5 +28,3 @@ El repositori d’avaluacions és un projecte conjunt de l’Institut Català d�
 [Universitat Pompeu Fabla ](https://www.upf.edu/)
 
 El repositori recull de forma sistemàtica avaluacions de polítiques públiques dutes a terme a Catalunya, ja sigui per part de les administracions públiques o per part del tercer sector social, i ofereix un resum de les principals característiques i resultats de cada avaluació, així com de les conclusions i recomanacions formulades pels seus autors.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)
