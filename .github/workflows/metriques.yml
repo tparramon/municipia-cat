@@ -37,7 +37,10 @@ concurrency:
 jobs:
   metriques:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    # 75 minuts ja no hi cabien: `cerca:global` creix uns 8 minuts cada 12 hores
+    # mentre la ingesta no s'acabi. És un marge, no la solució (vegeu les issues
+    # d'optimització de la cerca).
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:

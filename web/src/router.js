@@ -57,3 +57,26 @@ export const router = createRouter({
     return { top: 0 }
   },
 })
+
+// Cada ruta és la seva pròpia URL canònica. L'HTML no en porta cap (és el
+// mateix per a totes les rutes); aquí es crea i s'actualitza a cada navegació.
+const ORIGEN = 'https://municipia.cat'
+
+function etiqueta(selector, crea) {
+  let el = document.head.querySelector(selector)
+  if (!el) {
+    el = crea()
+    document.head.appendChild(el)
+  }
+  return el
+}
+
+router.afterEach((to) => {
+  const url = `${ORIGEN}${to.path}`
+  etiqueta('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' })).href = url
+  etiqueta('meta[property="og:url"]', () => {
+    const meta = document.createElement('meta')
+    meta.setAttribute('property', 'og:url')
+    return meta
+  }).setAttribute('content', url)
+})

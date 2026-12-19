@@ -46,7 +46,10 @@ export function carregaContext(DADES) {
 // Els documents d'un municipi, tipus a tipus. Es llegeixen només els
 // `_index.json` que existeixen: un municipi sense carpeta no és un error.
 export function serie(ctx, m) {
-  const s = slug(m.nom)
+  // `carpeta` és la de `dades/` quan qui crida la coneix: quatre municipis
+  // (Cornellà, el Prat, Cruïlles, Vilajuïga) no tenen la carpeta igual que
+  // `slug(nom)`.
+  const s = m.carpeta ?? slug(m.nom)
   const anys = new Map()
   const perTipus = new Map()
   let total = 0
