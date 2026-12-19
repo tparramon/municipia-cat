@@ -837,6 +837,6 @@ await import('./estadistiques.mjs')
 
 // I les mètriques de cada municipi també: `indexa` esborra `web/public/dades/`
 // sencer quan arrenca, i si `metriques` corria al seu costat (o abans del
-// build, que torna a llançar `indexa`), el `metriques.json` desapareixia i la
+// build, que torna a llançar `indexa`), les mètriques desapareixien i la
 // secció «Quan publica» de la fitxa no es pintava mai.
 await import('./metriques.mjs')
