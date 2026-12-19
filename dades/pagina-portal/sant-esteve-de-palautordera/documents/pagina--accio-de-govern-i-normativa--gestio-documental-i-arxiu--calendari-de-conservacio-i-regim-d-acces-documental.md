@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2025-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 75
+paraules: 72
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Calendari de conservació: Tots els documents del fons són de titularitat pública i, per tant, estan sotmesos a al normativa d'avaluació, sobre la base de la qual se'n determina la conservació, per raó del valor cultural, informatiu o jurídic, o bé l’eliminació.
 
@@ -20,5 +20,3 @@ Calendari de conservació: Tots els documents del fons són de titularitat públ
 Calendari d’accés documental: La documentació és de lliure accés, seguint els procediments organitzativament establerts, llevat d'algunes sèries que contenen dades considerades sensibles d'especial protecció segons la legislació vigent.
 
 [https://www.diba.cat/documents/99058/249188075/Calendari+d%27Acc%C3%A9s+v.2.0.pdf/c61980e0-cf60-435b-a0c6-67635d92d6e0](https://www.diba.cat/documents/99058/249188075/Calendari+d%27Acc%C3%A9s+v.2.0.pdf/c61980e0-cf60-435b-a0c6-67635d92d6e0)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

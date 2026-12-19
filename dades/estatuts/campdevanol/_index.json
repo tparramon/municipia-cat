@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17036",
+  "nom": "Campdevànol",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "https://campdevanol.cat",
+  "slug_portal": "campdevanol"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/campdevanol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2016-7623f8",
+   "titol": "Estatuts de la Junta de Conservació del Pla Parcial de Niubó",
+   "data": "2016-05-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/89/20168903709.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/89/20168903709.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/89/20168903709.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2003-c2c4ea",
+   "titol": "Estatuts del Patronat de Cultura",
+   "data": "2003-10-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/10/20031007/BOPG_20031007_040_040.pdf&b76534f4eab1443eca08cb8e7817385c43cf1319121df0033b04ac368b76ca74",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_10_20031007_BOPG_20031007_040_040.pdf",
+   "fitxer": "documents/ET-2003-c2c4ea.md",
+   "pagines": 1,
+   "paraules": 756,
+   "sha256": "f86f8b0839729ab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/72887"
+  },
+  {
+   "id": "ET-2003-7c5788",
+   "titol": "Estatuts del Patronat de Cultura — Aprovació inicial de modificació (BOPG 134)",
+   "data": "2003-07-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/07/20030715/BOPG_20030715_016_016.pdf&29c34517a4df300bbebd9dbeb3cbd81be55c9473e407d1cc9beb47a140d1563b",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_07_20030715_BOPG_20030715_016_016.pdf",
+   "fitxer": "documents/ET-2003-7c5788.md",
+   "pagines": 1,
+   "paraules": 765,
+   "sha256": "726007def9af3aa3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/72887"
+  }
+ ]
+}

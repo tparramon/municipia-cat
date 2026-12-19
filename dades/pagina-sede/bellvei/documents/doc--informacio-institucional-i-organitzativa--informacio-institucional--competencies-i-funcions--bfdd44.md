@@ -1,0 +1,74 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bfdd44"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "AGENDA ALCALDIA JULIOL 2023"
+url: "https://bellvei.eadministracio.cat/preview-document/32663b32-07c4-40bd-bc09-e30fe6c24cef"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjtRSqqsGhbseTIvLHy9P8URbRwv9yj7VB4iLXwG9Am3kBGAZkY4PTHoT2TfBqZXy2xBcahb6P1Bdm4H3A-xDMzxyJ0Ak8fOWuSUpixOzoIvtyPwF6a7B3OWmznFDD3xDUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 347
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+## **jul.-23** **_AGENDA D'ACTES  i  REUNIONS  DE L'ALCALDE_** 
+
+## **DATA HORA ASSUMPTE** 
+
+
+|03/07/2023|10:00|CONSELL D’ALCALDES|
+|---|---|---|
+||11:00|HISENDA|
+|04/07/2023|9:30|REUNIÓ VEÍ DEL MUNICIPI<br>|
+||12:00|FORMACIÓ GESTIONA|
+||14:00<br>|VISITA AJUNTAMENT VELL<br>|
+|05/07/2023|10:00|REUNIÓ ITAM FOIX<br>|
+||11:00|REUNIÓ XARXA TECLA|
+|06/07/2023|10:00|OPERACIONS DELIMITACIONS<br>|
+||13:00|REUNIÓ EMPRESA AGBAR|
+||19:00|PLE<br>|
+|07/07/2023|10:00|REUNIÓ XAVI CENDRA<br>|
+||12:00|REUNIÓ ESCOLA LA MUNTANYETA<br>|
+||12:30|REUNIÓ VEÍ DEL MUNICIPI|
+||20:00|AUDITORI PAU CASALS<br>|
+|08/07/23|18:00|CONFERÈNCIA LLAR D’AVIS|
+||20:00|SOPAR AMICS DE LES ALFOMBRES<br>|
+|10/07/23|18:00|REUNIÓ EMPRESA PAIVERD<br>|
+||20:00|REUNIÓ DIPUTAT FÈLIX  ALONSO|
+|12/07/23|10:00|ITG MOSSOS D’ESQUADRA<br>|
+||18:00|ASSOCIACIÓ VEÏNS BARONIA DE MAR<br>|
+|13/07/23|8:00|REUNIÓ EMPRESA RUBATEC<br>|
+||10:00|REUNIÓ VEÍ DEL MUNICIPI<br>|
+||12:00|REUNIÓ JG ECOBP|
+||18:00|JUNTA DE GOVERN|
+|14/07/23|8:00|TREBALLS AMB LA BRIGADA<br>|
+||11:00|REUNIÓ ENTITAT VOLEY LA COMETA BELLVEI<br>|
+|17/07/23|10:00|REUNIÓ PROTECCIÓ CIVIL|
+||12:30|REUNIÓ ECOBP<br>|
+||13:30|REUNIÓ BBVA|
+||20:00|XERRARA A BONASTRE AMB EL CONSELLER RULL<br>|
+|19/07/23|9:15|REUNIÓ EBOVAC|
+||10:00|REUNIÓ EMPRESA DEL MUNICIPI<br>|
+||12:00|PLE CONSTITUCIÓ DIPUTACIÓ|
+||18:00|PLE CONSTITUCIÓ CONSELL COMARCAL<br>|
+|20/07/23|11:00|REUNIÓ EMPRESA PISCINA<br>|
+||12:00|REUNIÓ VEÍ DEL MUNICIPI|
+||13:00|REUNIÓ EMPRESA AGDA|
+|21/07/23|12:00|REUNIÓ INSPECTOR DE POLICIA|
+||19:00|PREGÓ FESTA MAJOR SANT JAUME DELS DOMENYS<br>|
+|26/07/23|9:30|REUNIÓ RIERES ACA|
+|27/07/23|11:00|REUNIÓ EMPRESA ALTA|
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Bellvei** 
+
+- 12:00 REUNIÓ PROTECCIÓ CIVIL 18:00 JUNTA DE GOVERN 19:00 PLE 
+
+- 28/07/23 19:30 REUNIÓ ATH BELLVEI 31/07/23 9:30 REUNIÓ ALCALDES SANTA OLIVA
+

@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2026-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El personal municipal ha de sol·licitar l'autorització o el reconeixement de la compatibilitat per a poder exercir una segona activitat pública o bé una activitat privada
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

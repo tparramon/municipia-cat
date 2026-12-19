@@ -1,0 +1,41 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5ad721"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "JUNY 2022"
+url: "https://bellvei.eadministracio.cat/preview-document/8f6dfd4e-162e-419e-9233-bbedb8e9aeed"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhof1pqoBiDLylBEyni3CTjnIMog1h0GcH5IH5gqN_8tEm1c3id5qRgLRjp6DpgWNWxBcahb6P1Bdm4H3A-xDMzGke9A4iQbcIYcMwAbWddU1d74QQc5vuo61rsc017rWUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 268
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+juny-22 
+
+## <u>AGENDA D'ACTES  i  REUNIONS  DE L'ALCALDE</u> 
+
+## **DATA HORA ASSUMPTE** 
+
+
+01/06/2022 10:00 REUNIÓ DIPUTACIÓ DE TARRAGONA 16:00 CONSELL D’ALCALDES 02/06/2022 9:30 FINAL DE CURS ALFABETITZACIÓ 11:30 REUNIÓ VEÍ DEL MUNICIPI 12:00 REUNIÓ VEÍ DEL MUNICIPI 07/06/2022 12:00 REUNIÓ VEÍ DEL MUNICIPI 09/06/2022 9:00 REUNIÓ EL CASAL 19:00 PRESENTACIÓ INFORME HÍDRIC 10/06/2022 10:00 REUNIÓ VEÍ DEL MUNICIPI ESDEVENIMENT ESPORTIU FINALS CATALANES 11/06/2022 16:00 PAVELLÓ ESDEVENIMENT ESPORTIU FINALS CATALANES 12/06/2022 16:00 PAVELLÓ 13/06/2022 9:30 VIDEOCONFERÈNCIA AMB LA CAIXA 18:00 CONSELL D’ALCALDES 14/06/2022 11:00 WEBINAR ETECNIC PUNTS DE RECÀRREGA 16/06/2022 10:00 REUNIÓ AMB L’EMPRESA AGBAR 17:00 REUNIÓ AMB CREU ROJA REUNIÓ AMB NENS DE L’ESCOLA LA 17/06/2022 9:30 MUNTANYETA 12:00 REUNIÓ EMPRESA PISCINA ENTREGA DIPLOMES TALLER DE MEMÒRIA LLAR 20/06/2022 11:00 D’AVIS 21/06/2022 10:00 REUNIÓ AMB HABITATGE 22/06/2022 10:00 REUNIÓ AMB ECOBP 
+
+12:00 REUNIÓ AMB VEÍ DEL MUNICIPI 
+
+23/06/2022 13:00 REUNIÓ ENS LOCALS MOBILITAT 29/06/2022 12:00 REUNIÓ AMB VEÍ DEL MUNICIPI
+
+<!-- pàgina 2 -->
+
+Ajuntament de Bellvei
+
+Z 9p Z euibed l euon4s89 05ngndss euuo0383eld el 8p Sep jusL1eD1U0.399J9 JeuBIS JUSLuNIOQ
+NEeD'OENSIUILUpLS 1SA1J90//:SdNU :019EDUSA J QVVCCANLMHGINNSOAN69M 19164 :919EPIJLA IPOJ
+
+Ajuntament de Bellvei — C/Jaume Palau, 10, Bellvei. 43719 Tarragona
+Tel. 977168185 Fax. 977168115 vv. bellvei.cat — registreQubellvei.cat
+

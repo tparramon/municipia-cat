@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08127",
+  "nom": "Monistrol de Montserrat",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.monistroldemontserrat.cat",
+  "slug_portal": "monistroldemontserrat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/monistroldemontserrat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 38,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2026-88b8be",
+   "titol": "Ajuntament de Monistrol de Montserrat, personal funcionari",
+   "data": "2026-07-15",
+   "url": "https://cido.diba.cat/convenis_collectius/14893",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_05_20090522_09105092.pdf",
+   "fitxer": "documents/CV-2026-88b8be.md",
+   "pagines": 19,
+   "paraules": 10055,
+   "sha256": "535380279d55fa0c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2022-2044d3",
+   "titol": "Ajuntament de Monistrol de Montserrat, personal laboral",
+   "data": "2022-03-30",
+   "url": "https://cido.diba.cat/convenis_collectius/13432",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_11_20071113_DOGC_20071113_085_103.pdf",
+   "fitxer": "documents/CV-2022-2044d3.md",
+   "pagines": 19,
+   "paraules": 9991,
+   "sha256": "8413fc2279771728",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

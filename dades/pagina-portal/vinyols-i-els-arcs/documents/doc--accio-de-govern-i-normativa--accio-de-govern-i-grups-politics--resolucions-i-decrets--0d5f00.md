@@ -1,0 +1,280 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0d5f00"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "43178"
+titol: "DECRET 232-2024"
+url: "https://seu-e.cat/documents/2353464/16861518/DECRET+232-2024/22ae3e24-bdb2-4604-a11d-ba5028313b73"
+data: "2024"
+pdf: "https://seu-e.cat/documents/2353464/16861518/DECRET+232-2024/22ae3e24-bdb2-4604-a11d-ba5028313b73"
+pagines: 8
+paraules: 2976
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Expedient: 4317850006-2024-0000675 Òrgan competent: Alcaldia 
+
+# **DECRET** 
+
+## **RELACIÓ DE FACTURES 5/24 i 05/24-bis - ordenació del pagament** 
+
+## **Fets** 
+
+Es disposa de la relació comptable de factures núm.05/24 i 05/24-bis per import de 94.999,84€, per ordenar el seu pagament. 
+
+Així mateix, s'acredita que l'objecte detallat de la relació comptable ha estat objecte del reconeixement de l’obligació pels acords de junta de data 25/04/24. 
+
+En la present relació comptable s’han tingut en compte les retencions judicials que afecten a les factures presentades per L'ESCURÇO -VIGILANCIA RURAL atesa la petició de la AEAT amb diligència 432323470008R 
+
+## **Fonaments de dret** 
+
+- Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+- Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol I del Títol VI de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, en matèria de pressupostos. 
+
+- Reial decret 1619/2012, de 30 de novembre, pel qual s’aprova el Reglament pel qual es regulen les obligacions de facturació 
+
+- Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Llei 15/2010 que modifica la Llei 3/2004 de lluita contra la morositat en les operacions comercials. 
+
+- Llei 37/1992, de 28 de desembre, de l’Impost sobre el valor afegit. 
+
+- Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern a les entitats del sector públic local. 
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 2 -->
+
+- Acord del ple de data.12/07/2018 pel qual s'aprova el règim de fiscalització i intervenció limitada prèvia a comprovar en funció de la naturalesa de l'expedient. 
+
+- Bases d’execució del pressupost de 2024 
+
+L’article 187 del TRLRHL i l’article 65.2 del Reial Decret 500/1990, disposen que l’expedició d’ordres de pagament ha d’acomodar-se al pla de disposició de fons de la tresoreria que s’estableixi pel president de la Corporació. Per la qual cosa, per acord de Ple de data 13/04/2023 s’aprova el Pla de disposició de fons de l’Ajuntament. 
+
+## **En conseqüència, RESOLC:** 
+
+**PRIMER.-** Aprovar l’ordenació comptable de pagaments d’acord amb el següent detall: 
+
+## A) Factures domiciliades 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|317|22/03/2024|CANON- COPIES 21/02 A 18/04|702,03|675/24|
+|323|28/03/2024|HERMES-EL PUNT - LES CIUTATS SON CAPITALS-<br>MARÇ|84,45|675/24|
+|335|02/04/2024|CONSELL ESPORTIU - GESTIO PAVELLO - MARÇ|2.335,57|675/24|
+|336|02/04/2024|CONSELL ESPORTIU Monitoratge d'ioga- MARÇ|388,50|675/24|
+|338|03/04/2024|CORREOS - SERVI POSTAL AMRÇ|7,48|675/24|
+|353|11/04/2024|SECOMSA - RECOLLIDA ESTABLIMENTS PAPER/CA-<br>MARÇ|196,24|675/24|
+|354|11/04/2024|SECOMSA - RECOLLIDA PORTA A PORTA- MARÇ|9.508,35|675/24|
+|355|11/04/2024|SECOMSA<br>-<br>NETEJA<br>I<br>MANTENIMENT<br>CONTENIDORS-MARÇ|350,06|675/24|
+|356|17/04/2024|SECOMSA - ENVASOS- MARÇ|4.719,56|675/24|
+|357|11/04/2024|SECOMSA-TRACTAMENT<br>VOLUMINOSOS<br>DEIXALLERIA 1T|1.249,05|675/24|
+|370|25/03/2024|STRIPE- COMISIO TGTA CARREGADORS ELECT-<br>FEB|7,71|675/24|
+|371|25/03/2024|ENDESA<br>C82036037643-<br>FOLCH<br>TORRES,5<br>-<br>JUBILATS-GEN|49,86|675/24|
+|372|25/03/2024|ENDESA- EPU-C82016410146- CAMI VELL REUS- FEB|270,06|675/24|
+|373|25/03/2024|ENDESA- EPU-C82016410638- FONTSERE - FEB|150,63|675/24|
+
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 3 -->
+
+|374|25/03/2024|ENDESA- EPU-C82016411076- RAVAL SANT JOAN-<br>FEB|629,79|675/24|
+|---|---|---|---|---|
+|375|25/03/2024|ENDESA- EPU-C82016411494 - PMOPEU FABRAR-<br>JUL-23|410,95|675/24|
+|376|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-AGO-<br>23|408,59|675/24|
+|377|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-SET-<br>23|430,80|675/24|
+|378|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-OCT-<br>23|574,56|675/24|
+|379|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-NOV-<br>23|568,24|675/24|
+|380|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-DES-<br>23|688,84|675/24|
+|381|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-GEN|563,00|675/24|
+|382|25/03/2024|ENDESA- EPU-C82016411494 POMPEU FABRA-JUNY-<br>23|1.299,42|675/24|
+|383|25/03/2024|ENDESA- EPU-C82016412031 -AV. ERES - FEB|114,67|675/24|
+|384|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA - JUL-23|1.213,61|675/24|
+|385|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA - AGO-<br>23|368,76|675/24|
+|386|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA - SET-23|372,27|675/24|
+|387|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA -oct-23|526,24|675/24|
+|388|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA -nov-23|604,96|675/24|
+|389|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA - des-23|755,21|675/24|
+|390|25/03/2024|ENDESA- EPU-C82016412831- AV ESLGESIA -GEN-24|547,69|675/24|
+|391|25/03/2024|ENDESA EPU-C82033385996 LLEDONERS- FEB|204,85|675/24|
+|420|08/04/2024|STRIPE-<br>COMISIO<br>TGTA<br>CARREGADORS<br>ELECTRICS- MARÇ|8,58|675/24|
+|422|11/04/2024|GOGC-EADOP - BASES GENERALS CONCESSIO DE<br>PREMIS|227,25|675/24|
+|437|18/04/2024|ENDESA C82016417730 - ESCOLA- NOV-23|277,15|675/24|
+|438|18/04/2024|ENDESA EPU-C82016410146-CAMI VELL- DES-23|390,00|675/24|
+|439|18/04/2024|ENDESA C82016418603- LLAR SOCIAL- NOV-23|708,46|675/24|
+|440|18/04/2024|ENDESA C82016418939- CAMRE, 3- SINDICAT-NOV-<br>DES-23|23,76|675/24|
+|441|18/04/2024|ENDESA EPU-C82016410638 - FONTSERE- DES-23|198,54|675/24|
+|442|18/04/2024|ENDESA EPU-C82016411076- RAVAL SANT JOAN-<br>DES-23|996,40|675/24|
+|443|18/04/2024|ENDESA EPU-C82016412031 - AV ERES. DES-23|184,23|675/24|
+|444|18/04/2024|ENDESA EPU-C82016409088-AV BERNAT ARCS -<br>DES-23|1.364,03|675/24|
+|445|18/04/2024|ENDESA EPU-C82033385996 LLEDONERS- DES-23|271,05|675/24|
+|446|18/04/2024|ENDESA C82033387653 - PAVELLO- NOV-|526,59|675/24|
+|447|18/04/2024|ENDESA<br>EPU-C82036037643-FOLCH-TORRES,5-<br>JUBIL-DES-|54,79|675/24|
+
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 4 -->
+
+|448|18/04/2024|ENDESA EPU-C82019971068- METGE- NOV-DES-23|136,28|675/24|
+|---|---|---|---|---|
+|||TOTAL|35.669,11||
+
+
+## B) Factures amb pagament per transferència o fons de caixa efectiu 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|314|20/03/2024|MAUSA- FORMIGO SEC 25Kg|22,75|675/24|
+|315|20/03/2024|TRACTONIN - REVISO TRACTOR|408,25|675/24|
+|316|22/03/2024|TRACTOMECANIC<br>Lloguer<br>martell<br>MAKITA<br>HM1307|29,04|675/24|
+|318|22/03/2024|L'AGULLA - TRACTAMENT MORRUT PALMERES|641,30|675/24|
+|319|17/04/2024|AUTOCARS LLOSA- microbús ESCOLA/PISCINA<br>CAMBRILS|390,50|675/24|
+|320|25/03/2024|EMPRESA PLANA - AUTBUS A BCN-TEATE+SAG.<br>FAMILIA|610,01|675/24|
+|321|26/03/2024|EIXUMARA- MANTENIM CALDERA PAVELLO|170,54|675/24|
+|322|17/04/2024|FICSERLAB- GESTORIA MARÇ|229,16|675/24|
+|324|28/03/2024|L'AS PUBLICITARI -PANCARTES PER VALLES<br>BRIGADA|278,30|675/24|
+|325|28/03/2024|AMBIENT SERVEI-DESINSECTACIO-DESRATIT-<br>PIPICA- TRIM|1.056,63|675/24|
+|326|01/04/2024|TRAMITAPP- SERVEI FITXARGES MARÇ|48,40|675/24|
+|327|02/04/2024|SCHIDELER - MANTNEIMENT ASCENSOR|194,71|675/24|
+|328|17/04/2024|SECE- REPARACIO AVARIES I PUNTS DE LLUM|3.449,25|675/24|
+|329|02/04/2024|TARRACOLIMP- NETES MARÇ|6.416,67|675/24|
+|330|02/04/2024|SEGURIDAD LEON Rondas dinámicas- MARÇ|1.318,90|675/24|
+|331|02/04/2024|ALUVISA- RENOVACIO EPU-FASE 2- quota 95 de<br>109|890,62|675/24|
+|332|02/04/2024|FERRETERIA MARTI -Cerradura TESA 3905 U0<br>NE|27,53|675/24|
+|333|02/04/2024|JARDINAERIA<br>BORDERA-<br>ZONA<br>1<br>MOLI<br>AVALL+CN340|1.512,50|675/24|
+|334|02/04/2024|JARDINERIA BORDERA- Z. VERDES -març-<br>ZONA 2 FC|1.421,75|675/24|
+|337|02/04/2024|VODAFONE - Serveis Mòbils MARÇ|112,92|675/24|
+|339|17/04/2024|MAUSA FORMIGO SEC+PALETS|362,27|675/24|
+|340|03/04/2024|EYSA- SERVI ZONA BLAVA- MARÇ|2.981,82|675/24|
+|341|17/04/2024|TRACTONIN -MASCARILLA 762-S SIN FILTRO|12,48|675/24|
+
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 5 -->
+
+|342|03/04/2024|RANSANZ- SERVEI MÒBIL A VINYOLS- RODA<br>HACKO|91,84|675/24|
+|---|---|---|---|---|
+|343|17/04/2024|CONSORCI AOC T-CAT P programari - M.E.C.L.|23,89|675/24|
+|344|04/04/2024|TOTHIDRO- MODUL BLUETOOTH- CONTROL<br>REG+VARIS|97,67|675/24|
+|345|04/04/2024|NOVA COMERCIAL- PERMANENT+ULTRAFERRO|160,86|675/24|
+|346|04/04/2024|VIVERS GASSO- SUBSTRAT JARDINERES SAC<br>70 L.|199,72|675/24|
+|347|17/04/2024|FAB.SIGNO - SUPORTS INFORMATIS PELS<br>FANALS|750,20|675/24|
+|348|17/04/2024|CINMAQ-<br>ROLLO<br>SECAMANS+HIGIN<br>IND+BB+PIPICAN|587,87|675/24|
+|349|08/04/2024|JARDICAMP - BOTES BRIGADA + ESCOMBRA|228,12|675/24|
+|350|17/04/2024|beeko gestion flotas GPS- MARÇ|72,60|675/24|
+|351|08/04/2024|NOVA CUCUT - GESTIO LLAR INFANTS MARÇ|8.131,66|675/24|
+|352|11/04/2024|COMAIGUA-EXCÉS DOTACIÓ MUNICIPAL-2023|6.152,66|675/24|
+|358|12/04/2024|COMARCIA GLOBLAL - D'ADQUIRENCIA 03/2024|0,60|675/24|
+|359|12/04/2024|IRIF-SUBSCRIPCIÓ REVISTA GUIX D`INFANTIL-<br>LLAR INF|115,50|675/24|
+|360|13/04/2024|FERRER%OJEDA- Zurich Insurance- RC 2024|4.789,44|675/24|
+|361|17/04/2024|GRAU MAQ- CEPILLO LATERAL HAKO|354,53|675/24|
+|362|17/04/2024|FESTACATALUNYA-100 Skylines DE SOBRE<br>TAULA|1.936,00|675/24|
+|363|17/04/2024|COMERCIA- GLOBALL PAY -Manteniment del TPV|55,66|675/24|
+|364|17/04/2024|MAUSA -FORMIGON SEC|42,65|675/24|
+|366|01/03/2024|CONSELL COMARCAL - TRASNP ADAPTAT-<br>OCT-NOV-DES 23|675,70|675/24|
+|367|21/03/2024|EUGENIA MONTALVO - PUNTS DE LLIBRES<br>TALLERS BIBLIO|166,75|675/24|
+|368|18/04/2024|FORN STA CATERIA-CRISTIAN CRUZ-SORTIDA<br>TEATRE+SAFA|72,00|675/24|
+|369|25/03/2024|FORN STA CATERIA-CRISTIAN CRUZ-8M- DIA<br>DONA TREB|32,00|675/24|
+|392|26/03/2024|HIDRO TARRACO- JUNTES- MAT REG|12,20|675/24|
+|393|27/03/2024|GEFAPREVEN- SERV PREV+SALUT 1T-24|452,91|675/24|
+|394|28/03/2024|XAVI BAGES- LA SORT- REMOLC GEGANTS -<br>REPARACIO|545,79|675/24|
+|395|28/03/2024|APPLUS ITV T6950BB - NISSAN|54,98|675/24|
+|396|18/04/2024|MONTSE MOTALVO - ABONAMENT FRA- 66|-902,00|675/24|
+|397|28/03/2024|OFLOGISTICS- CABLE HDMI 5m + JACK 3,5 - 5m|33,15|675/24|
+|398|02/04/2024|MERCHANSERVIS - SERVEI BIBLIOTECA MARÇ|1.558,48|675/24|
+|399|02/04/2024|OFILOGISTCS- PAPER A4 + ETIQUETES|262,11|675/24|
+|400|03/04/2024|AUTORECANVIS ENRIC - PIL.TRAS BLANC-<br>VERMELL|39,07|675/24|
+|401|03/04/2024|GRAFIC CAMBRILS- LONA 25 ANYS FUTBOL<br>SALA|124,27|675/24|
+
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 6 -->
+
+|402|21/03/2024|LOGISTICA<br>COSTA<br>DORADA-<br>PANTALONS+MITGETES LLAR INF|1.085,37|675/24|
+|---|---|---|---|---|
+|406|03/04/2024|ALBERTO VEDRIEL - SUSTI PORTA VESTUARI<br>PAVELLO|344,85|675/24|
+|407|03/04/2024|ANICURA- 3+2 CIRURGIES FELINES|265,00|675/24|
+|408|04/04/2024|ELECTROFONT JASANS- CARTELL EXTERIOR -<br>CASAL AVIS|453,14|675/24|
+|409|04/04/2024|FLORS ELS PINS - SURFINIA|244,94|675/24|
+|410|04/04/2024|SERRALLERIA<br>TORRES-<br>BULÓ<br>MAQUINA<br>ESCOMB- HACKO|223,85|675/24|
+|412|05/04/2024|LA BOTIGUETA -|50,11|675/24|
+|413|05/04/2024|LA BOTIGUETA - 80 CONS XUXES|100,00|675/24|
+|414|05/04/2024|LA BOTIGUETA - 3 VUNYS MAR+ VARIS|27,37|675/24|
+|415|05/04/2024|LA BOTIGUETA - 4 GULLON|4,80|675/24|
+|416|05/04/2024|LA BOTIGUETA - VARIS|62,23|675/24|
+|417|05/04/2024|PEDRASTORE- SORR DE BELLPUIG|5,81|675/24|
+|418|05/04/2024|MERCADONA- MENJAR COLONIES GATS -<br>MARÇ|168,35|675/24|
+|419|08/04/2024|APARACAMENTS<br>BAIX<br>CAMP-<br>PK<br>MAQ<br>ESCOMBRADORA 2T-24|254,10|675/24|
+|421|10/04/2024|CA LA BORRASSA- 10 CIRIS PRECESSIO<br>SETMANA SANTA|65,00|675/24|
+|423|19/04/2024|TRACTOMECANIC Loguer carretilla elevad AUSA<br>CH-200|513,41|675/24|
+|424|19/04/2024|TRACTOMECANIC - martell MAKITA HM1307C<br>elèctric|883,19|675/24|
+|425|19/01/2024|AUTOMATISMOS AMRTOS- MANT PORTA PK<br>1T+ 6 EMISORS|314,28|675/24|
+|426|19/04/2024|AUTOMATISMOS<br>AMRTOS-<br>MANTNEIMENT<br>PORTA PK 2T|115,92|675/24|
+|427|11/04/2024|FERRETERIA CAMBRILS - 5 COPIES CLAUS +<br>CANDAU|24,15|675/24|
+|428|11/04/2024|GAS REUSENSE - REVISIO BOMBOMES GAS<br>ESCOLA|215,40|675/24|
+|429|12/04/2024|ELECTROFONT JASANS- INSTAL. I SANITARIS<br>LLAR INF.|904,72|675/24|
+|430|19/04/2024|GAFA PREVEN- CURS CARRETILEROS x3|297,00|675/24|
+|431|19/04/2024|FLORIPLANT-<br>DECORACIO<br>ACTES<br>SET<br>CULTURALS|89,98|675/24|
+|432|19/04/2024|MIGUEL LOPEZ DE ASSO- DANYS VENT<br>TAULADA BRIGADA|738,00|675/24|
+|433|15/04/2024|AGROPARK AVENTURA -|50,00|675/24|
+|434|17/04/2024|REUS POST- REPARTIMENT CARTES ZONA<br>BLAVA 1/2|433,62|675/24|
+|435|17/04/2024|REUS POST- REPARTIMENT CARTES ZONA<br>BLAVA 2/2|320,89|675/24|
+
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 7 -->
+
+|436|17/04/2024|REGINA-ESTER-CEMENTIRIx6-OCT23-MAR-<br>24+PASQUA+SANG|790,55|675/24|
+|---|---|---|---|---|
+|449|19/04/2024|ESCLATOIL- benzina brigada|70,00|675/24|
+|||TOTAL|58.621,21||
+
+
+## Tgta Prepagament 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|403|03/04/2024|AMAZON - 10 ESTERILLES DE IOGA|146,59|675/24|
+|404|03/04/2024|AMAZON - 1KG DE MAGNESI- GIM PAVELLO|30,70|675/24|
+|405|03/04/2024|AMAZON - MATERIAL PER ABDOMINALS|67,59|675/24|
+|||TOTAL|**244,88**||
+
+
+## C.  Embargaments 
+
+|NUM.<br>REGISTRE<br>DE|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|FACTURES|||||
+|411|04/04/2024|L'ESCURÇO - VIGILANICA RURAL MARÇ|464,64|675/24|
+|||TOTAL|464,64||
+
+
+En la present relació comptable s’han tingut en compte les retencions judicials que afecten a les factures presentades per L'ESCURÇO -VIGILANCIA RURAL atesa la petició de la AEAT amb diligència 432323470008R 
+
+**SEGON** - Practicar les anotacions comptables corresponents a la present ordenació de pagaments a fi que es faci efectiu el pagament ordenat. 
+
+## **Règim de recursos:** 
+
+Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat 
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+
+<!-- pàgina 8 -->
+
+Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
+
+Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
+
+## **L'alcalde, Arnau Guasch Girona** 
+
+Transcripció del decret número 2024-0000232 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2024 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2024 a les 11:39:15`
+

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acord Ple 17/12/2020 PMP 3r trimestre"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/65c1a127-3ec7-4c9d-9e8b-e8f0eb50b6ca"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv_5H_dra0e1HYTa4UdhhRyol01A3_Vv9Z-jBDbJhdO82dqURXiTsyuSRE7NWVki5mxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuz_Y_S9jfjPDkvv3NSJ39H1DenYivXIab6-pARTDu3-NV-vgURsvZe1ObkbNl3B52xBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1867
 extraccio: "text-natiu"

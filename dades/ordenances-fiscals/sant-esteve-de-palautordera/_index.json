@@ -4,7 +4,7 @@
   "nom": "Sant Esteve de Palautordera",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://santestevedepalautordera.cat",
+  "web": "https://www.santestevedepalautordera.cat",
   "slug_portal": "santestevedepalautordera"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 86,
-  "publicacions": 14,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "pagines": 97,
+  "publicacions": 15,
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -296,6 +296,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22353954"
+  },
+  {
+   "id": "OF-2026-e09093",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2026-12-17",
+   "url": "http://bop.diba.cat/anunci/4026811",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026811",
+   "fitxer": "documents/OF-2026-e09093.md",
+   "pagines": 11,
+   "paraules": 5245,
+   "sha256": "f0cd05453ad29709",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22353954"
   }

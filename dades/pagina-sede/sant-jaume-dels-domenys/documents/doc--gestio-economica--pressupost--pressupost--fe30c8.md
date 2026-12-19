@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acod Ple 03/05/2021 PMP 1r trimestre 2021"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/1301260d-9975-411c-85d8-49e5e9161cb6"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmnTOFyeL-U7Qj-Rx8r5DjdsqmeWb3PpE5hQ2ENVzFL-c0nOYYh16ENIw9CEh7kltmxBcahb6P1Bdm4H3A-xDMxTf8q1f_ojtkLIQWkCzsN33sTo3r7RJrPrkN16FLjYSy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr4hEEJFUGgL6yr-KxY6DYBqaJN1ny3FOkIhqM64JkMr3IRhmWR5qcS2Q4HHxvqxQGxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1866
 extraccio: "text-natiu"

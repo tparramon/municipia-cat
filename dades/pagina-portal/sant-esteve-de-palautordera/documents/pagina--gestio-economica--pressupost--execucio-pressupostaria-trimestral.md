@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2026-11-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 214
+paraules: 212
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+AJUNTAMENT
+
 Execució pressupotària 1t 2024
 
 Execució pressupostària 2t 2024
@@ -94,5 +96,3 @@ Execució pressupostària anual 2025
 - [Descarrega Patronat execució pressupostària 4t 2025](https://seu-e.cat/documents/3084174/22041775/Patronat+execuci%C3%B3+pressupost%C3%A0ria+4t+2025/a96a929c-e6f8-44e5-b491-d5c5e993e2ed)
 
 - [Descarrega Patronat execució pressupostària anual 2025](https://seu-e.cat/documents/3084174/22041775/Patronat+execuci%C3%B3+pressupost%C3%A0ria+anual+2025/1eee21b6-2a06-45a2-932f-c6dd95dcfe72)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

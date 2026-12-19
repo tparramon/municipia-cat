@@ -1,0 +1,93 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e520d4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43137"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230315&anyp=2023&num=01828&v=i"
+data: "2023-03-15"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230315&anyp=2023&num=01828&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/14879614"
+pagines: 2
+paraules: 524
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI D'APROVACIÓ DEFINITIVA** 
+
+# **SUMARI** 
+
+Aprovat definitivament el Pressupost General de l'Ajuntament per el exercici 2023 i comprensiu aquell del Pressupost General d'aquest Ajuntament, Bases d'Execució, plantilla de Personal funcionari i laboral, de conformitat amb l'article 169 del Text Refós de la Llei Reguladora d'Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març i l'article 20 del Reial decret 500/1990, de 20 d'abril, es publica el resum d'aquest per capítols: 
+
+
+|**ESTAT DE DESPESES**|||
+|---|---|---|
+|**A) OPERACIONS NO FINANCERES**||**3.175.602,82**|
+|**A.1. OPERACIONS CORRENTS**||**2.903.232,18**|
+|CAPÍTOL 1: Despeses de Personal||876.401,24|
+|CAPÍTOL 2: Despeses Corrents en Béns i Serveis||1.759.802,00|
+|CAPÍTOL 3: Despeses Financeres||5.900,00|
+|CAPÍTOL 4: Transferències Corrents||231.128,94|
+|CAPITOL 5: Fons de Contingència i altres imprevistos||30.000,00|
+|**A.2. OPERACIONS DE CAPITAL**||**272.370,64**|
+|CAPÍTOL 6: Inversions Reals||262.370,64|
+|CAPÍTOL 7: Transferències de Capital||10.000,00|
+|**B) OPERACIONS FINANCERES**||**52.550,00**|
+|CAPÍTOL 8: Actius Financers||0,00|
+|CAPÍTOL 9: Passius Financers||52.550,00|
+||**TOTAL:**|**3.228.152,82**|
+|**ESTAT D'INGRESSOS**|||
+|**A) OPERACIONS NO FINANCERES**||**3.228.152,82**|
+|**A.1. OPERACIONS CORRENTS**||**3.081.134,98**|
+|CAPÍTOL 1: Impostos Directes||1.410.000,00|
+|CAPÍTOL 2: Impostos Indirectes||20.262,68|
+|CAPÍTOL 3: Taxes, Preus Públics i altres Ingressos||547.989,00|
+|CAPÍTOL 4: Transferències Corrents||1.102.883,30|
+|CAPÍTOL 5: Ingressos Patrimonials||0,00|
+|**A.2. OPERACIONS DE CAPITAL**||**147.017,84**|
+|CAPÍTOL 6: Alienació d'Inversions Reals||0,00|
+|CAPÍTOL 7: Transferències de Capital||147.017,84|
+|**B) OPERACIONS FINANCERES**||**0,00**|
+|CAPÍTOL 8: Actius Financers||0,00|
+|CAPÍTOL 9: Passius Financers||0,00|
+||**TOTAL:**|**3.228.152,82**|
+
+
+# **Ajuntament de Sant Jaume dels Domenys** 
+
+PL. JOAN ROIG, 2, SANT JAUME DELS DOMENYS. 43713 (Tarragona). Tel. 977677113. Fax: 977678598
+
+<!-- pàgina 2 -->
+
+**PLANTILLA PERSONAL FUNCIONARI I LABORAL DE L’AJUNTAMENT DE SANT JAUME DELS DOMENYS ANY 2023** 
+
+|**Denominació de la Plaça**|**Nombre**|**Ocupada**|**Vacant**|**Nivell**|**Grup**|
+|---|---|---|---|---|---|
+|**FUNCIONARIS**||||||
+|Secretària-Interventora|1|1|0|30|A1|
+|Administrativa|4|3|1|22|C1|
+|Agutzil|1|1|0|13|AP|
+|Netejadora|2|0|2|7|AP|
+|Peó brigada|2|0|2|11|AP|
+|Auxiliar Administrativa|2|0|2|16|C2|
+|**PERSONAL LABORAL FIX**||||||
+|Administrativa|1|1|0|22|C1|
+|Auxiliar administrativa|2|1|1|16|C2|
+|Bidell escoles|1|1|0|7|AP|
+|Peó brigada|1|0|1|11|AP|
+|Directora Ràdio|1|1|0|20|A1|
+|Encarregada Menjador|1|1|0|12|AP|
+|MonitoresMenjador|4|4|0|7|AP|
+
+
+Dita aprovació podrà ser impugnada davant la Jurisdicció Contenciós-Administrativa, amb els requisits, formalitats i causes assenyalades en l'article 170 i 171 del Text Refós de la Llei Reguladora d'Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i en la forma i terminis que estableixen les normes de dita Jurisdicció. 
+
+Sant Jaume dels Domenys, signat electrònicament al marge del document. 
+
+# **Ajuntament de Sant Jaume dels Domenys** 
+
+PL. JOAN ROIG, 2, SANT JAUME DELS DOMENYS. 43713 (Tarragona). Tel. 977677113. Fax: 977678598
+

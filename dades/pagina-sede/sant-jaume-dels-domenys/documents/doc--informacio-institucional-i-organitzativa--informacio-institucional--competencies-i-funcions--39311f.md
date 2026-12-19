@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "09 ACTA SESSIÓ ORDINÀRIA COMISSIÓ AIGUA 19 SETEMBRE 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/12d719e1-3bac-4e06-a8b5-1825d894728b"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh_1mzk0GHyKHZKFgxpVIONXDMp0mD5kP1YeADgPzTeowjEHniOzevg2cJG7HBXApGxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkr5MU1UMhE_Byv0j52E6CLnSU7e5qioD-INxEFFJszNpkLL3bWhBzaEGr0W4wl_4WxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 9
 paraules: 4176
 extraccio: "mixt"

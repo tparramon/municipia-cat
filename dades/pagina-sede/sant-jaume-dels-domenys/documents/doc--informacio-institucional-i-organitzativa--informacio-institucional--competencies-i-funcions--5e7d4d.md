@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "SEGELL SANT JAUME DELS DOMENYS 2026-0178 [Expd. CA_2025_2 ACTA COMISSIÓ AIGUA 14072025 -aprovada]"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/45986213-6645-4ebe-a150-818c00637a30"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0q_MOOGHfffZPuoWtRHj1WiMFfIt2MHB8vU5mkzFjUGk9R41Tlr8tGNQpkkvB-0WxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgeYsIXrhC9TOijv4v0RnhlP6OuRmLkIYG-Tm2uj1Wfju7GSY60fdcVimRjTe-so4mxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2503
 extraccio: "text-natiu"

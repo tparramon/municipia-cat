@@ -1,0 +1,45 @@
+---
+id: "PR-2020-b2dabe"
+tipus: "pressupost"
+municipi: "43137"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 2/20 (BOPT 0)"
+data: "2020-06-08"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200608&anyp=2020&num=03140&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200608&anyp=2020&num=03140&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "4bf84fd08d36b36f"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/9527118"
+---
+
+<!-- pàgina 1 -->
+
+# **Ajuntament de Sant Jaume dels Domenys** 
+
+## **ANUNCI D'APROVACIÓ INICIAL EN EL** **_BUTLLETÍ OFICIAL DE LA PROVÍNCIA_** 
+
+## **_SUMARI_** 
+
+_Acord del Ple de l'Ajuntament de Sant Jaume dels Domenys pel qual s'aprova inicialment l'expedient de modiicació de crèdit nº 2/2020 del Pressupost en vigor, en la modalitat de crèdit extraordinari i suplement de crèdit inançat amb càrrec a la baixa d’aplicacions de despeses que es consideren reduïbles._ 
+
+
+## **_TEXT_** 
+
+El Ple d'aquest Ajuntament, en sessió extra _ordinària_ celebrada el dia 25 de maig de 2020, va acordar l'aprovació inicial de l'expedient de modiicació de crèdit n.º 2/2020(crèdit extraordinari i suplement de crèdit) 
+
+Aprovat inicialment l'expedient de modiicació de crèdit n.º 2/2020 (crèdit extraordinari i suplement de crèdit), per Acord del Ple de data 25 de maig de 2020, en compliment del que es disposa en l'article 169.1 per remissió del 177.2 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, se sotmet a informació pública pel termini de quinze dies _,_ a comptar des de l'endemà al de publicació del present anunci en aquest _Butlletí Oicial de la Província_ . 
+
+Durant dit termini podrà ser examinat per qualsevol interessat en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició dels interessats a la seu electrònica d'aquest Ajuntament _[http://santjaumedelsdomenys.eadministracio.cat]._ 
+
+Si transcorregut dit termini no s'haguessin presentat al·legacions, es considerarà aprovat deinitivament dit Acord. 
+
+Sant Jaume dels Domenys, signat electrònicament al marge. 
+
+
+**Ajuntament de Sant Jaume dels Domenys** 
+
+Plaça Joan Roig, 2, Sant Jaume dels Domenys. 43713 (Tarragona). Tel. 977677113. Fax: 977678598
