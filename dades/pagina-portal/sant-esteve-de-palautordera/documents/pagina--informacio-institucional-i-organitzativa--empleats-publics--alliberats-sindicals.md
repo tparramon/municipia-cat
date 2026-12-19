@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2025-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aquest Ajuntament no té treballadors alliberats sindicals atès que pel número de treballadors no li correspon.
 
 Hi ha delegats del personal (un representant dels funcionaris i un representant dels treballadors laborals).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

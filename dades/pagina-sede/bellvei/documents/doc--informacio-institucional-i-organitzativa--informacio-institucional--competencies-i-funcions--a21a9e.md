@@ -1,0 +1,58 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a21a9e"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "AGENDA ALCALDIA NOVEMBRE 2023"
+url: "https://bellvei.eadministracio.cat/preview-document/45b1ff42-29a6-4136-8310-74695171a798"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJizk8ie2KPt4EDOsY-p7BAqeS0UK2vTephABdRWqtXIO9wrTSVnsN3TSTLg8kQ27u2xBcahb6P1Bdm4H3A-xDMzGke9A4iQbcIYcMwAbWddU1d74QQc5vuo61rsc017rWUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 346
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+
+|**1/11/23**||**_AGENDA D'ACTES  i  REUNIONS  DE L'ALCALDE_**|
+|---|---|---|
+|**DATA**|**HORA**|**ASSUMPTE**|
+|2/11/23|09:30|REUNIÓ DIPTA<br>|
+|3/11/23|13:00|REUNIÓ CONSELL D’ALCALDES<br>|
+||19:00|EXPOSICIÓ JOAN JOSEP VIDAL DIPUTACIÓ|
+|6/11/23|10:00|REUNIÓ RLT TREBALLADORS<br>|
+||12:00|REUNIÓ MOSSOS D’ESQUADRA|
+||13:00|REUNIÓ VEÏNS C/ PAU CASALS|
+||17:30|REUNIÓ ENTITAT VOLEI|
+|9/11/23|11:00|REUNIÓ AMPLIACIÓ HOSPITAL<br>|
+|10/11/23|18:30|REUNIÓ BELLVEI NEGRE|
+|13/11/23|12:00|REUNIÓ JOCNET|
+|14/11/23|12:30|REUNIÓ ESCOLA LA MUNTANYETA<br>|
+||14:00|REUNIÓ RLT TREBALLADORS|
+|15/11/23|13:00|REUNIÓ PARLAMENT DE CATALUNYA CATIFAIRES|
+|16/11/23|09:30|REUNIÓ VEÏNA DEL MUNICIPI|
+||10:30|REUNIÓ EMPRESA VITICULTURA PLANA|
+||13:00|REUNIÓ AMB EMPRESA BLANCS MINERALS|
+|17/11/23|10:00|REUNIÓ AMB RAMÓN FERRER(BENITO)|
+|20/11/23|10:30|REUNIÓ PCEE ESCOLA LA MUNTANYETA|
+||16:00|VISITA INSTITUCIONAL DELEGACIÓ TERRITORIAL DEL GOVERN AL PENEDES|
+|21/11/23|17:00|REUNIÓ AMB DIPUTACIÓ DE TARRAGONA PRESENTACIÓ PLA CONCERTACIÓ|
+|22/11/23|10:00|REUNIÓ VEÍ DEL MUNICIPI|
+||19:00|REUNIÓ CONSELL D’ALCALDES|
+|23/11/23|11:00|REUNIÓ EMPRESA CARREGADORS ELÈCTRICS<br>e 1|
+|24/11/23|09:30|REUNIÓ EMPRESA ECOBP<br>na 1 d|
+|25/11/23|09:00|DECLARACIO INSTITUCIONAL 25N<br>Pàgi|
+|27/11/23|09:00|REUNIÓ RLT TREBALLADORS<br>ona ||
+||12:00|REUNIÓ JUNTA ECOBP<br>Gesti|
+|28/11/23|10:30|REUNIÓ ASSEMBLEA GENERAL EXTRA PERTE<br>blico|
+||12:00|VISITA ROMÀ CANO<br>esPu|
+||13:30|REUNIÓ EMPRESA GESPA ARTIFICIAL<br>GJ<br>forma|
+|29/11/23|09:00|REUNIÓ RLT TREBALLADORS<br>5J9X<br>/<br>plata|
+|30/11/23|09:00|REUNIÓ VEÍ DEL MUNICIPI<br>5XFL<br>o.cat<br>de la|
+||10:00|OFICINA ENERGETICA CONSELL COMARCAL<br>EWN<br>istraci<br>t des|
+||11:30|REUNIÓ SIVELCO MINERALES<br>KN6<br>dmin<br>men|
+|||Codi Validació: 5FNAAFXTN<br>Verificació: https://bellvei.ea<br>Document signat electrònica|
+

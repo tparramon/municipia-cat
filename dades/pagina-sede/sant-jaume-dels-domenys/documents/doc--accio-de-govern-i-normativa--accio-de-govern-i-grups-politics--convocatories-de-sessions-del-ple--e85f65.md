@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "DECRET 2023-0376 [Decret convocatòria comissió de l&#039;aigua 19-10-2023]"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/534fc377-aabd-4c05-b20a-e1c90785fb76"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmC_Qv4fR5nk0IwBeX5o8goHWZQhVOrBgrfdPdS_AiP7etUR9or9LgbC14Q-gSVE1GxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvhwVgrcP3b6r_k8uOb7rrNBuhHS4htpI5W2uRynSnc_Gi8sbdd50S7_lYE211cFw2xBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 156
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "SEGELL SANT JAUME DELS DOMENYS 2026-0003 [acta comissió aigua 3 de març 2025 TRANSPARÈNCIA]"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/b9e21c44-0004-4d5b-935f-3a0633ab980b"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvPcnFBKFqQrFWR7ftcul9tnISlhcgjkmlT0RiELQ9iWM2l1BskfLc70jIJLjHWlCGxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkUmjOB7ggNW51kLw3sBEhp6qevnrVZEk2j0XQV54moFqbilVZdouPLBndB5VWg0mWxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1125
 extraccio: "text-natiu"

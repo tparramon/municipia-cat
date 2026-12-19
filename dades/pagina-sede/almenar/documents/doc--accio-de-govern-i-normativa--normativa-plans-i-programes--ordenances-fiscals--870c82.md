@@ -1,0 +1,58 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--870c82"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "25021"
+titol: "Anunci d&#039;aprovació definitiva modificació ordenances fiscals num. 21 i 25"
+url: "https://almenar.eadministracio.cat/preview-document/80adf9b1-aecc-4ce8-9908-e4be98dd53ea"
+pdf: "https://almenar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmqQX8vM19ck1lH4dlyKVFUQzOt2nQqxt6mZrLjiSHpTYDD_ff_5jvpfWCWSfbhR7GxBcahb6P1Bdm4H3A-xDMwd_jyrwevz7iUO1821ft68naYsI1Jcl9kvbel4NEO3H0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 511
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament d' Almenar** 
+
+
+**ANUNCI D’APROVACIÓ DEFINITIVA DE LA MODIFICACIÓ DE LES ORDENANÇA FISCAL REGULADORA DE LA TAXA PER EXPEDICIÓ I TRAMITACIÓ DE DOCUMENTS, AUTORITZACIONS ADMINISTRATIVES I LLICÈNCIES I REGULADORA DE LA TAXA PER L’ENTRADA DE VEHICLES A TRAVÉS DE LES VORERS I PER RESERVES DE VIA PÚBLICA PER APARCAMENT EXCLUSIU, PARADA DE VEHICLES I CÀRREGA DESCÀRREGA DE MERCADERIES** 
+
+**Expedient núm.:** 1009/2024 **Procediment:** Imposició i ordenació de tributs **Assumpte:** Modificació de l'ordenança fiscal 21 i l'ordenança fiscal 25 
+
+
+En no haver-se presentat reclamacions durant el termini d'exposició al públic, en data 28 de novembre de 2024 han quedat aprovades definitivament la modificació de les ordenances fiscals número 21, reguladora de la taxa per expedició i tramitació de documents, autoritzacions administratives i llicències i núm. 25 reguladora de la taxa per l’entrada de vehicles a través de les vorers i per reserves de via pública per aparcament exclusiu, parada de vehicles i càrrega descàrrega de mercaderies, amb entrada en vigor l'1 de gener de 2025, el text íntegre de la modificació de la qual es fa públic en compliment de l'article 17.4 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei reguladora de les hisendes locals. 
+
+**Ordenança fiscal núm. 21 reguladora de la taxa per expedició i tramitació de documents, autoritzacions administratives i llicències Article 5.** Tarifes Comunicació prèvia ..........................................12,00 euros 
+
+## **Ordenança fiscal núm. 25 reguladora de la taxa per l’entrada de vehicles a través de les vorers i per reserves de via pública per aparcament exclusiu, parada de vehicles i càrrega descàrrega de mercaderies** 
+
+Immobles unifamiliars i reserva per càrrega descàrrega......... 10 euros per metre lineal l’any 
+
+|Immobles plurifamiliars:|
+|---|
+|Entre 3 i 9 places ......................................................... 13 euros a l’any per metre lineal|
+|Entre 10 i 19 places ..................................................... 24 euros a l’any per metre lineal|
+|20 o més places ........................................................... 36 euros a l’any per metre lineal|
+|Fites de delimitació de finques rústiques i camins municipals............... 8,30 euros/unitat|
+|Taxa per expedició de llicència de reserva d’aparcament exclusiu ..................180 euros|
+|Taxa per expedició de llicència per càrrega descàrrega de mercaderies .........180 euros|
+|Taxa per expedició de llicència de gual ...........................22 euros (més el punt següent)|
+|Col·locació de vorades remuntables als guals per part de la Brigada|
+|Municipal: ............................................................................................................. 45 euros/m.|
+|lineal|
+
+
+Així mateix, el text íntegre actualitzat estarà a la disposició dels interessats a la seu electrònica d'aquesta entitat <u>http://almenar.eadministracio.cat</u>
+
+<!-- pàgina 2 -->
+
+# **Ajuntament d' Almenar** 
+
+Contra el present acord, d’acord a l'article 19 del Text Refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març, es podrà interposar pels interessats recurs contenciós-administratiu, en el termini de dos mesos comptats a partir de l'endemà al de la publicació d'aquest anunci en el Butlletí oficial de la província de Lleida, davant el Tribunal Superior de Justícia de Catalunya. 
+
+## L’Alcaldessa 
+
+Teresa Malla Aigé
+

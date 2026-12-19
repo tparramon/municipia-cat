@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "05 ACTA SESSIÓ ORD COMISSIÓ AIGUA 25 MAIG 2021"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/3dffb7cb-b001-41df-969a-770ea491024a"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0YYiAicOI3InV2VxsBmotsWy0RUIfx1iWMVMXA8cSzoYELstz9AL49uNIAAe4y3WxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiQiaheTzxRpsPZ69wp0W5JdAyxYbnD5b1oB-xr-6L1Q1IE8eWtDwANVZGB9KgvJ42xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 2065
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat d&#039;acord PMP 2º trimestre 2024"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/48aade8f-d6b5-4a25-8f32-8ec248242091"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs2D2pqQbnAMzxy-4Y3O-Du5nQqp1AZJxoBStgj1IUjsmHZ-vgGlbojYe5PtbFKiNWxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsMeRhwQnS9wtuZeK1EW2UQm_VuQ8D_8j0yQfTuY7UmyuwlAAChkIojk1BXrnS5NiWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1859
 extraccio: "text-natiu"

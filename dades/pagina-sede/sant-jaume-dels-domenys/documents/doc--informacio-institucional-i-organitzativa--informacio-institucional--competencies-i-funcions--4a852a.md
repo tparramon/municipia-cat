@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "06 ACTA SESSIÓ EXTR COMISSIÓ AIGUA 14 JUNY 2021"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/d9f3a2fd-acb9-49c9-abd5-00edeeb79fe8"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkYufzY4qmE5EZYohvcJ58fp7HAnPAfonRN6cJKK72ITjARfz2c_N-JzTIdAs8t5EWxBcahb6P1Bdm4H3A-xDMyARwfUC0rXzTWkz0V0nsuCdcXBFaF6LzzCZlvChobkDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgv0aA-nW8X7Q5GtsZd5CcZ0X_JycrlzeOzntyCTD6g1WlHPenvgxpmch5HZwAU6FGxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 82
 paraules: 2883
 extraccio: "text-natiu"

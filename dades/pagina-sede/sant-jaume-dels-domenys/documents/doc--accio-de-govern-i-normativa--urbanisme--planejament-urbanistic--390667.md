@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43137"
 titol: "PUNT 1. Acta comissió urbanisme Ajuntament 1_2026"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/9ead1d03-c2ec-4b55-8e99-f4db5924d752"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrtBIrqVPSG6hd3G25Girs9eBnwmLUjv9_72ziLPYwFuU9P0lUnom3VhDr9Ec1gljWxBcahb6P1Bdm4H3A-xDMxO1f9xv1sklaAzRBcQYKmgKVjJAABLfhppsKT93dAK4f2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu4H3ynfKQRjRe2083fgllkJGpIv2PYz24H1RkUjqkLPThcfHAM3zFS12NCSMesbD2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1407
 extraccio: "text-natiu"

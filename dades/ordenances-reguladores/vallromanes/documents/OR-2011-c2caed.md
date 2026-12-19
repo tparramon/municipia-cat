@@ -1,0 +1,39 @@
+---
+id: "OR-2011-c2caed"
+tipus: "ordenances-reguladores"
+municipi: "08296"
+titol: "Ordenança reguladora de la qualitat del medi urbà — Aprovació inicial de modificació (BOPB 0)"
+data: "2011-12-13"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029335.pdf&e4364b62a52370ec7d36fe8c86a610026bd2ce515d07b63f538da1192e584860"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029335.pdf&e4364b62a52370ec7d36fe8c86a610026bd2ce515d07b63f538da1192e584860"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "31b0af57491ce597"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/22315"
+---
+
+<!-- pàgina 1 -->
+
+Dimarts, 13 de desembre de 2011 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Vallromanes** 
+
+_ANUNCI d’informació pública_ 
+
+El Ple de l’Ajuntament de Vallromanes en sessió ordinària celebrada el dia 17 de novembre de 2011, acordà l’aprovació inicial de la modificació núm.1/11 de l’Ordenança Municipal per a la Qualitat del Medi Urbà i en compliment del que disposen els articles 22 i 49 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, i 60 i següents del Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis de les entitats locals, se sotmet l’expedient a informació pública pel termini de trenta dies, a comptar des del dia següent de la seva publicació mitjançant anunci en el _Butlletí Oficial de la Província,_ en el _Diari Oficial de la Generalitat de Catalunya,_ en un dels mitjans de comunicació escrita diària i en el taulell d’anuncis de la Corporació, perquè els interessats puguin examinar l’expedient i formular les reclamacions i suggeriments que estimin pertinents. 
+
+En el supòsit de que no es presentin reclamacions o suggeriments contra l’aprovació inicial de l’esmentada modificació en el termini d’informació pública i audiència dels interessats, s’entendrà aprovat definitivament l’esmentat Acord. 
+
+El qual es fa públic per al coneixement general, en compliment del que preceptuen els articles 178 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i 63 del Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis de les entitats locals. 
+
+Vallromanes, 22 de novembre de 2011 L’alcaldessa, Lurdes Prims Jané 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

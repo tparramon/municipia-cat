@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acod Ple 09/05/2022 PMP 1er trimestre 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/fe6c04be-b157-4810-a7ae-90af6232d239"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjDouiYXyQfmBsKXTozBXZrk9ZKMlB4LHYi9EDnwX9UYnYg3hOh_l2peQ6wYLvagfGxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkthl24hxGQrBhqUew49dXg6yCSXsMQF3_5JsT7AJnHu8br3WidNwguMXv7nd62SlWxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1856
 extraccio: "text-natiu"

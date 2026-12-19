@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "DECRET 2026-0382 [Decret de la convocatòria comissió informativa urbanisme]13/7/2026"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/d2fed100-678d-4054-86a2-4ad3f4fdaed8"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlWxGdw-SqIfF0z3bmMT2YVXPx5pT4KQN9EHVDrfp2OOsFLzOjdPwvdPoRlDjz-x-2xBcahb6P1Bdm4H3A-xDMxO1f9xv1sklaAzRBcQYKmgKVjJAABLfhppsKT93dAK4f2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs78t3OYpo1_-49lOD66inQdVhzQt-CRdVTsxelNHkFIznxbwZsISuO0s_X2HVu__mxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 167
 extraccio: "text-natiu"

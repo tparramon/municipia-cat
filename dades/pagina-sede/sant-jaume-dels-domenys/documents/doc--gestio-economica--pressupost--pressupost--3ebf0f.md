@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "COMPTES ANUALS Exercici 2016"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/9d8840be-331e-4d6f-af2e-34545df27471"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJovGWYU26ZMl2JhUKThJTSOpRZZkxCOXq0dTWSjrPcKVZV7o-jISd7ZebRo8vUizM2xBcahb6P1Bdm4H3A-xDMxO1f9xv1sklaAzRBcQYKmgKVjJAABLfhppsKT93dAK4f2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJveKH6wCUzWoqePr81UldJL_H5n-dPYHGlNFxVX3e_JPe-k9PFqTFXp7PoNxkCthL2xBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 195
 paraules: 59331
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "certificat acod ple 25052020 Període mig de pagament 1r trimestre 2020"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/c1e181bb-1157-4734-ba35-7ae5743a15c3"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlThmA42TseMCGbDMp8bETB5j2iemppcPHk87LwJnSy0LRHC7Whgw6GJEAb7sqBlRWxBcahb6P1Bdm4H3A-xDMxO1f9xv1sklaAzRBcQYKmgKVjJAABLfhppsKT93dAK4f2o-e4zIBBpQBP6G68WNxc.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkgMvnhZLX8aUMoCDHRIlOwXBhH7ka7CN5Y7fvGtfqiW7nFeHUAoHkON_q0taGGzemxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1842
 extraccio: "text-natiu"

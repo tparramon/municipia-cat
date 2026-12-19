@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat Ple 19-09-2022 informe període mig de pagament 2n. trimestre 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/49e3f0f1-1cbd-487c-b718-65b8dd94299a"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoS92x9DcLku1MJdiubP7w_YMzxa_r0yT82RBmLk-KLiH5FTMogd-uUpIV58lNApmmxBcahb6P1Bdm4H3A-xDMyARwfUC0rXzTWkz0V0nsuCdcXBFaF6LzzCZlvChobkDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr90t2EJueOyoyh7R66vGSD1gdVF9vETS-C1wjDA2kdcy9TwWheM6rQ2QFfkktlvkWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1836
 extraccio: "text-natiu"
