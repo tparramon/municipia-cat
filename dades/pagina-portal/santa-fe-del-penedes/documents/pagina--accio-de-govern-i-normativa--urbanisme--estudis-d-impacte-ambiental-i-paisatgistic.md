@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Els estudis d’impacte i integració paisatgística (EIIP) són instruments previstos per la legislació paisatgística i urbanística de Catalunya que tenen com a objectiu promoure una bona inserció de les activitats en el paisatge.
 

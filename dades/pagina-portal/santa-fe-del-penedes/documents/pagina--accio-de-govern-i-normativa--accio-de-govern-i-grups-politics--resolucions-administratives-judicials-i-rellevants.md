@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 39
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Actualment, l’Ajuntament de Santa Fe del Penedès no ha estat part processal de cap resolució administrativa i/o judicial de rellevància pública, ni cap d’aquestes ha afectat persones que exerceixen funcions públiques en aquest ens (com l’alcalde i els regidors/es).

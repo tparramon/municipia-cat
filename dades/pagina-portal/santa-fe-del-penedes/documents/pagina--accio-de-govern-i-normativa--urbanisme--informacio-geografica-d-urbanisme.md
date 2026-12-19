@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Per accedir a la informació geogràfica del municipi de Santa Fe del Penedès, [cal entrar a l'enllaç](https://sitmun.diba.cat/sitmun2/inicio3.jsp) i clicar sobre l'opció "Accés públic". Del llistat que apareix, cal clicar sobre l'opció "Consulta/Gestió municipal". Clicar sobre el municipi de Santa Fe del Penedès. Font: SITMUN - Diputació de Barcelona.

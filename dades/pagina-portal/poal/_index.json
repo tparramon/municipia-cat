@@ -4,14 +4,14 @@
   "nom": "Poal",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://poal.ddl.net",
+  "web": "https://poal.ddl.net",
   "slug_portal": "elpoal"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 212,
@@ -2264,24 +2264,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9c222c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12b8da",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "25168",
-   "titol": "acta 14.05.15",
-   "url": "https://seu-e.cat/documents/2283695/4810143/acta+14.05.15/b0626808-88a9-4ee2-89a0-ea8e06aa943f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2283695/4810143/acta+14.05.15/b0626808-88a9-4ee2-89a0-ea8e06aa943f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1313,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "ece6f75ce29321099da6f20f8caea34ff704067c47d9fc25e602c739ef93165f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12b8da.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--33b998",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3602,6 +3584,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--0fbed5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12b8da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "25168",
+   "titol": "acta 14.05.15",
+   "url": "https://seu-e.cat/documents/2283695/4810143/acta+14.05.15/b0626808-88a9-4ee2-89a0-ea8e06aa943f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2283695/4810143/acta+14.05.15/b0626808-88a9-4ee2-89a0-ea8e06aa943f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1313,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ece6f75ce29321099da6f20f8caea34ff704067c47d9fc25e602c739ef93165f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12b8da.md"
   }
  ],
  "pendents": 0

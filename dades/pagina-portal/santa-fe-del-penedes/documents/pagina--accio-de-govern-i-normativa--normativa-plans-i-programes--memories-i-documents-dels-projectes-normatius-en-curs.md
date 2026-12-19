@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 197
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Caldera de biomassa i xarxa de calor](https://seu-e.cat/documents/9554567/16929503/Caldera+de+biomassa+i+xarxa+de+calor/bb5d55ae-7aeb-4561-b324-3b0a34fbc7c3)
 
