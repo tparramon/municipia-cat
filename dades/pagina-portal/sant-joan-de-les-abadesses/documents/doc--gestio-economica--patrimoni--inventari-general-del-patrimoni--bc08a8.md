@@ -1,0 +1,4842 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bc08a8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "17167"
+titol: "INVENTARI BÉNS I DRETS AJUNTAMENT 31122019"
+url: "https://seu-e.cat/documents/28131/0/INVENTARI+B%C3%89NS+I+DRETS+AJUNTAMENT+31122019/0d5b5793-8e3f-43a6-ac0f-1c0916457ed8"
+data: "2019-12-31"
+pdf: "https://seu-e.cat/documents/28131/0/INVENTARI+B%C3%89NS+I+DRETS+AJUNTAMENT+31122019/0d5b5793-8e3f-43a6-ac0f-1c0916457ed8"
+pagines: 137
+paraules: 73094
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Sant Joan de les Abadesses** 
+
+**INVENTARI DE BÉNS I DRETS MUNICIPALS DE L’AJUNTAMENT DE SANT JOAN DE LES ABADESSES A 31/12/2019** 
+
+**15 / Abril / 2020**
+
+<!-- pàgina 2 -->
+
+# **ÍNDEX** 
+
+|INTRODUCCIÓ ___________________________________________________________ 3|
+|---|
+|INFORMACIÓ DISPOSADA __________________________________________________ 3|
+|TANCAMENT INVENTARI A 31/12/2019 _______________________________________ 3|
+|_ALTES________________________________________________________________ 4|
+|_BAIXES________________________________________________________________ 4|
+|_MILLORES_____________________________________________________________ 5|
+|ALTRES _________________________________________________________________ 7|
+|INCIDÈNCIES DETECTADES _________________________________________________ 7|
+|ANNEX _________________________________________________________________ 8|
+
+<!-- pàgina 3 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+## **INTRODUCCIÓ** 
+
+Segons el Reglament del patrimoni dels ens locals aprovat per Decret 336/1988, de 17 d’octubre, en l’article 102 s’especifica: “ _L’inventari general s’ha d’actualitzar continuadament, sense perjudici de la seva rectificació i comprovació_ ”. Continua en l’article 103: “ _La rectificació de l’inventari general s’ha de verificar anualment i s’hi ha de reflectir les incidències de tota mena dels béns i drets durant aquest període”._ 
+
+L’inventari de béns de Sant Joan de les Abadesses ha estat sotmès contínuament, fins a 2018, a revisions i rectificacions, fet que li configura una característica de document viu. Des del servei de manteniment ofert per AUDIFILMConsulting (antiga ATC) i contractat a finals del 2013, s’ha incorporant les diferents correccions, esmenes i rectificacions al document aprovat amb anterioritat. Revisions que continuaran efectuant-se durant els anys successius, per així tenir un inventari el més complet i acurat possible, i adaptat al màxim a les necessitats de l’Administració. 
+
+La present memòria exposa els canvis efectuats a la gestió patrimonial del municipi (inversions realitzades, les altes i baixes, etc.) durant el 2019 i la seva repercussió al Pla General Comptable de la Corporació amb data **31/12/2019** a partir de la documentació proporcionada per l’Ajuntament en relació al Capítol 6 de despeses, principalment, de 2019. 
+
+A l’Annex d’aquest document si afegeix el llistat de béns inventariats per epígraf, el balanç per comptes del PGC i per epígrafs. 
+
+## **INFORMACIÓ DISPOSADA** 
+
+Pel desenvolupament de les tasques esmentades anteriorment s’ha disposat de la següent documentació: 
+
+- Liquidació del capítol 6 de despeses del pressupost de 2019 
+
+- Actes de Plens, any 2019 
+
+## **TANCAMENT INVENTARI A 31/12/2019** 
+
+A principis del 2020, amb el pressupost de 2019 tancat, es va facilitar el capítol 6 de despeses de 2019 (Document ADO), que ens ha permès fer el tancament de l’inventari amb data 31/12/2019. Paral·lelament s’han revisat també les actes dels Plens per tal de detectar possibles modificacions en el patrimoni municipal no detectades mitjançant capítol inversions. 
+
+S’han realitzat millores en vials, en béns immobles, s’han adquirit diversos béns mobles. Així que hi ha canvis en la valoració comptable de l’inventari en comparació amb el tancament de l’exercici anterior. 
+
+A l’Annex d’aquest informe i a l’aplicació de gestió patrimonial, podran realitzar les oportunes comprovacions. A continuació es detallen els canvis produïts: 
+
+3
+
+<!-- pàgina 4 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+## _ALTES_ 
+
+## **• Béns immobles** 
+
+**Taula 1. Resum de les altes efectuades de SOLARS de 01/01/2019 a 31/12/2019** 
+
+|**N.Exp/Codi**|**DATA**|**SOLAR**|**DOCUMENTACIÓ**|
+|---|---|---|---|
+|150/155|06-05-2019|APARCAMENT DE LES CINC FONTS|PROJECTE I PLÀNOL.|
+|151/156|01-03-2019|SOLAR PLAÇA SANT LUIS DE POTOSI<br>(PORCIÓ A)|CERTIFICAT ACORD DEL PLE,<br>CERTIFICACIÓ INMATRICULACIÓ<br>FINQUES, PROJECTE VENDA, FITXA<br>CADASRAL I ACTA DE PLE.|
+|152/157|01-03-2019|SOLAR PLAÇA SANT LUIS DE POTOSI<br>(PORCIÓ B)|CERTIFICAT ACORD DEL PLE,<br>CERTIFICACIÓ INMATRICULACIÓ<br>FINQUES, PROJECTE VENDA, FITXA<br>CADASRAL I ACTA PLE.|
+||||VALORACIÓ TÉCNICA, DADES|
+|153/158|31-07-2019|SOLAR CTRA. RIPOLL 10|CADASTRALS, DADES REGISTRALS I<br>ACTA PLE.|
+
+
+**Taula 2. Resum de les altes efectuades de SOLARS amb data abans de 01/01/2019** 
+
+|**N.Exp/Codi**|**DATA**|**SOLAR**|**DOCUMENTACIÓ**|
+|---|---|---|---|
+|33/33|31-12-2000|ESPAI D’ÚS PÚBLIC|IMPORTANT: AQUEST EDIFICI ÉS<br>FICTICI, SERVEIX DE SUPORT PER A<br>DONAR D’ALTA BÉNS DEL PATRIMONI<br>HISTÒRIC UBICATS A LA VIA PÚBLICA.|
+|147/152|02-11-2017|TERRENY POLÍGON 7, PARCEL.LA 164 -<br>HORTS DE SOTA EL PONT|FITXA CADASTRAL I CONVENI<br>URBANÍSTIC|
+|148/153|02-11-2017|TERRENY POLÍGON 7, PARCEL.LA 739 -<br>HORTS DE SOTA EL PONT|FITXA CADASTRAL I CONVENI<br>URBANÍSTIC|
+|149/154|02-11-2017|TERRENY POLÍGON 7, PARCEL.LA 194 -<br>HORTS DE SOTA EL PONT|FITXA CADASTRAL I CONVENI<br>URBANÍSTIC|
+
+
+**Taula 3. Resum de les altes efectuades d’EDIFICIS de 01/01/2019 a 31/12/2019** 
+
+|**N.Exp/Codi**|**DATA**|**SOLAR**|**DOCUMENTACIÓ**|
+|---|---|---|---|
+|33/33|31-12-2000|ESPAI D’ÚS PÚBLIC|IMPORTANT: AQUEST EDIFICI SERVEIX<br>DE SUPORT PER DONAR D’ALTA BÉNS<br>PATRIMONIALS HISTÒRICS UBICATS A|
+||||LA VIA PÚBLICA.|
+||||VALORACIÓ TÉCNICA, DADES|
+|34/34|31-07-2019|EDIFICI CTRA. RIPOLL 10|CADASTRALS, DADES REGISTRALS I<br>ACTA PLE.|
+
+
+**Taula 4. Resum de les altes efectuades de VIALS I PLACES de 01/01/2019 a 31/12/2019** 
+
+|**N.Exp/Codi**|**VIAL**|**LLARGARIA/ SUPERFÍCIE**|
+|---|---|---|
+|128/128|CAMÍ DE BAIXADA DE LA FONT DE LA PUDA|2.300,00 ML|
+|129/129|PLAÇA COMAMALA|6.900,00 M2|
+
+
+4
+
+<!-- pàgina 5 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+## **• Béns mobles** 
+
+**Taula 5. Resum de les altes efectuades de 01/01/2019 a 31/12/2019** 
+
+|**N. Inv**|**N. Etiq**|**U.**|**Descripció**|**Ubicació**|
+|---|---|---|---|---|
+|1776|P1776|1|SISTEMA CONFERENCIES SENSE<br>VOTACIO|AJUNTAMENT|
+|1777|P1777|1|SIST. CONFER. SALON DE PLENOS.|AJUNTAMENT|
+|1778|P1778|1|EQUIP. GRAVACION DE VIDEO|AJUNTAMENT|
+|1779 - 1780|P1779 – P1780|2|PORTERIES HANDBOL|PAVELLÓ ESPORTIU|
+|1781|P1781|1|ESTUDI NORM. PRACTICA TRIAL A ST. JOAN|AJUNTAMENT|
+|1782|P1782|1|PROP. EDUCATIVA I PREP. MAT. ACTIVITAT-<br>RECORD.|AJUNTAMENT|
+|1783|P1783|1|HONORARIS CONFECCIÓ DOC.<br>PROTECCIO CIVIL|AJUNTAMENT|
+|1784|P1784|1|ORDENACIO ESPAI I USOS HORTS MUNICIPI|AJUNTAMENT|
+|1785|P1785|1|ESTUDI CIMENTERES SANT JOAN-OGASSA|AJUNTAMENT|
+|1786|P1786|1|HONORARIS MODIF. PMU2 I PMU3|AJUNTAMENT|
+|1787|P1787|1|HONORARIS PMU3 LA COTOLLA|AJUNTAMENT|
+|1788|P1788|1|PLA INTERN IGUALTAT GÉNERE|AJUNTAMENT|
+|1789|P1789|1|HONORARIS TAX. EDIFICI VEDRUNES|AJUNTAMENT|
+|1790|P1790|1|HONORARIS HABITATGES SUBHASTES. C.R.C.R|AJUNTAMENT|
+|1791|P1791|1|ANALISI POTENCIALITS PROJECTE MINER ST. JOAN<br>- OGASSA|AJUNTAMENT|
+|1792|P1792|1|HONORARIS RED. ODIF. ZONES INDUSTRIALS|AJUNTAMENT|
+|1793|P1793|1|PORSP. DE CAMP PER ESTUDI ESTABIL.<br>PART INF. MUNTANYA  ANTONI|AJUNTAMENT|
+|1794|P1794|1|ESTUDI NORM. PRACTICA TRIAL A ST. JOAN|AJUNTAMENT|
+|1795|P1795|1|MURAL 1000 ANYS D'ABSENCIA|PALAU DE L’ABADIA|
+|1796|P1796|1|FONT MONUMENTAL DEL COMTE ARNAU|ESPAI D’ÚS PÚBLIC|
+
+
+## _BAIXES_ 
+
+## **• Béns immobles** 
+
+No hi ha constància que s’hagin efectuat baixes de béns immobles durant l’exercici 2019. 
+
+## **• Béns mobles** 
+
+No hi ha constància que s’hagin efectuat baixes de béns immobles durant l’exercici 2019. 
+
+## _MILLORES_ 
+
+Segons l’ordre EHA/4041/2004 els costos de renovació, ampliació o millora dels béns de l’immobilitzat material han de ser incorporats en l’actiu com un augment del valor del bé. S’entén com a millores inventariables aquelles que comportin una reforma o gran reparació d’un projecte d’obres. 
+
+Per aquest motiu, i a partir de la informació aportada per Tresoreria-Intervenció s’han actualitzat les dades referents a inversions fetes als béns immobles, vials, parcs i jardins i altres arranjaments que afecten a qualsevol dels béns inventariats, i que repercuteixen en el valor total de l’inventari. 
+
+5
+
+<!-- pàgina 6 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+**Taula 6. Resum de les inversions realitzades en els béns municipals entre 01/01/2019 i 31/12/2019** 
+
+|**DATA**|**COST**|**MILLORA BÉ**|**BÉ IMMOBLE**|
+|---|---|---|---|
+|09/07/2019|37.250,00|EULEN, SA EULEN. EULEN. SEMBRA<br>PLANTACIÓ|32/32 - SOLAR TORRE DE LA<br>PUDA|
+|09/07/2019|39.537,42|EULEN, SA EULEN. CORONAMENTS, PARETS<br>DE PEDRA. TORRE DE LA PUDA<br>|32/32 - SOLAR TORRE DE LA<br>PUDA|
+|12/09/2019|2.730,84|PROFESSIONAL EQUIPMENT CONSULTING,<br>S.L.+ P.E.C. REP. ESCOLA MESTRE ANDREU<br>(DESPLAÇAR LINIA ELECTRICA, ETC.)|15/15 - ESCOLA MESTRE<br>ANDREU|
+|26/09/2019|936,54|PINTLAC 2011 S.C. PINTLAC. TREBALLS<br>EXTRES PINTURA INST. ESCOLA<br>|15/15 - ESCOLA MESTRE<br>ANDREU<br>|
+|28/10/2019|590,04|ABADESSENCA D'OBRES, FORM. I LLOSA<br>ASSENT.|15/15 - ESCOLA MESTRE<br>ANDREU|
+|12/11/2019|5.575,88|UBASART - FORMIGO ARQUITECTONIC, GRC,<br>PEDRA ARTIFICIAL I ESCALES UBASART. PECES<br>FORMIGO PER BASE ESCULTURA|15/15 - ESCOLA MESTRE<br>ANDREU|
+|11/06/2019|17.431,3|CONSELL COMARCAL DEL RIPOLLES CCR.-<br>OBRES REMODELACIÓ JARDINS TORRE DE LA<br>PUDA - PLA|32/32 – JARDINS TORRE DE LA<br>PUDA|
+|26/07/2019|1.010,62|J&S PISCINES, S.L. JS PISCINES. HORES FEINA,<br>TUB, CASQUILLO, VARIS<br>|22/22 - PISCINA I TENNIS -<br>INSTAL.LACIONS DE LA PLANA|
+|26/07/2019|10.680,67|J&S PISCINES, S.L. JS PISCINES. SALVAVIDES,<br>PEU INOS, CORXERES, PANEL CONTROL,<br>VARIS|22/22 - PISCINA I TENNIS -<br>INSTAL.LACIONS DE LA PLANA|
+|15/10/2019|3.379,32|MANEL MULERO LOPEZ M.MULERO. INST.<br>PROD.A.C.S. AL PAVELLÓ  (LEGIONEL.LA)|21/10 - PAVELLÓ ESPORTIU|
+|15/10/2019|16.149,87|MANEL MULERO LOPEZ M.MULERO.<br>M.MULERO. CANVIAR 26 DUTXES PAVELLÓ|21/10 - PAVELLÓ ESPORTIU|
+|31/12/2019|470,81|MOHAMET AHAIK M.AHAIK. REBAIXAR<br>FORMIGÓ A LA PISCINA MUNICIPAL<br>|22/22 - PISCINA I TENNIS -<br>INSTAL.LACIONS DE LA PLANA|
+|31/12/2019|12.928,38|JOSEP VILANOVA, SA J.VILANOVA. PORTADA<br>AIGUA JARDINS PUDA|32 – JARDINS TORRE DE LA PUDA|
+|13/02/2019|43.228,12|JOSEP VILANOVA, SA J.VILANOVA. CERTIF. 2<br>COND. CAMÍ BAIXADA FONT DE LA PUDA|32 – JARDINS TORRE DE LA PUDA|
+|11/11/2019|1.219,38|ILSER, SL ILSER. TREBALLS COMPLEM.<br>FINESTRA GOTICA AJUNTAMENT|1/1 - AJUNTAMENT|
+|12/11/2019|256,07|FUNDACIO MAP F.MAP. MANT. TANCA<br>FUSTA|1/1 - AJUNTAMENT|
+|06/05/2019<br>31/12/2019|972,16<br>12.947,00|RAMON FORTET BRU R.FORTET. HONORARIS<br>CO-DIR. APARCAMENT CAN CREHUET<br>ESTUDI TECNIC DE CONSTRUCCIO<br>CATALUNYA, SLP AD ETC HONORARIS<br>REDACCIÓ PROJECTE<br>"REVITALITZACIÓ ST. ANTONI"|130 - APARCAMENT MUNICIPAL<br>(AMPLIACIÓ)  C. CAN CREHUET<br>25 - ERMITA SANT ANTONI|
+|05/03/2019|10.000,00|ALBERT ISERN TRUJILLO ALBERT ISERN.- 3R<br>PAGAMENT COMPRA PARCEL.LA CTRA.<br>RIPOLL, 8|131 - SOLAR CTRA. RIPOLL, 8|
+|05/03/2019|10.000,00|VICTOR ISERN TRUJILLO VICTOR  ISERN.- 3R<br>PAGAMENT COMPRA PARCEL.LA CTRA.<br>RIPOLL, 8|131 - SOLAR CTRA. RIPOLL, 8|
+|05/03/2019|10.000,00|XAVIER ISERN TRUJILLO XAVIER ISERN.- 3R<br>PAGAMENT COMPRA PARCEL.LA CTRA.<br>RIPOLL, 8|131 - SOLAR CTRA. RIPOLL, 8|
+|16/04/2019|4.961,00|ETC. HONORARIS DOC. TEC. ESTUDI TECNIC<br>DE CONSTRUCCIO CATALUNYA, MILLORA<br>SEGURETAT PASSERA ACCÉS A LA BATLLIA|104 - INVERSIONS EN VIALS|
+|17/06/2019|26.586,04|JOSEP VILANOVA, SA J.VILANOVA.<br>PAVIMENTACIÓ BAIXADA DE LA PUDA<br>|104 - INVERSIONS EN VIALS|
+|12/09/2019|1.204,47|JOSEP CASTAÑER DANES J.CASTAÑER. PROJ.<br>ENNLL. CAMI BAIXADA PUDA|104 - INVERSIONS EN VIALS|
+|16/05/2019|9.217,80|<br>ACTUACIO PONT CAL GAT S/CONVENI|104 - INVERSIONS EN VIALS|
+
+
+6
+
+<!-- pàgina 7 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+|||20/10/2016 FIBRAN.- APORTACIO 2019<br>ACTUACIO PONT CAL GAT S/CONVENI<br>20/10/2016||
+|---|---|---|---|
+|05/12/2019|67.866,87|DIPUTACIÓ DE GIRONA DIPUTACIO: CONVENI<br>VIA VERDA TRAM SANT JOAN - VALL BIANYA<br>|104 - INVERSIONS EN VIALS|
+|||DIPUTACIÓ DE GIRONA DIPUTACIO: CONVENI||
+|05/12/2019|35.000,00|VIA VERDA TRAM SANT JOAN - VALL BIANYA<br>VERDA TRAM SANT JOAN - VALL BIANYA<br>|104 - INVERSIONS EN VIALS|
+|||DIPUTACIÓ DE GIRONA   DIPUTACIO:||
+|05/12/2019|36.743,54|CONVENI VIA VERDA TRAM SANT JOAN -<br>VALL BIANYA DIPUTACIÓ DE GIRONA|104 - INVERSIONS EN VIALS|
+|||COMERCIAL PIRENE, SL C.PIRENE.||
+|16/10/2019|3.759,62|INDEPENDITZAR SECTOR QUADRES MUSICS<br>JARDINS DE LA PUDA|104 - INVERSIONS EN VIALS|
+|13/09/2019|4.961,00|C.O.P. GERMANS MARTI, S.A. COP G.MARTY.-<br>ARRANJAMENT<br>ESLLAVISSADA CTRA. SANTA LLUCIA|104 - INVERSIONS EN VIALS|
+|13/09/2019|6.534,00|JOSEP VILANOVA, SA J.VILANOVA.- OBRA<br>CAMI ACCES DEPURADORA|104 - INVERSIONS EN VIALS|
+|13/09/2019|4.999,72|JOSEP VILANOVA, SA J.VILANOVA.-<br>ENFONSADA CAMI DEL PONT DE PERELLA A<br>CAL MARQUES|104 - INVERSIONS EN VIALS|
+|13/09/2019|5.041,63|FUSTERIA DORCA-SANGLAS, SL FUST.<br>DORCA.- FUSTA TRACTAM. PASSERA RIU TER|104 - INVERSIONS EN VIALS|
+|17/09/2019|1.137,98|EXCAVACIONS DANI, SL APLIC. FRA.<br>EXC.DANI.- REALITZACIO ESCULLERA SANT<br>ANTONI<br>|104 - INVERSIONS EN VIALS|
+|06/05/2019|411,4|ESTUDI TECNIC DE CONSTRUCCIO<br>CATALUNYA, SLP E.T.C. HONORARIS RED.<br>PLAÇA COMAMALA<br>|104 - INVERSIONS EN VIALS|
+|12/09/2019|792,03|JOSEP CASTAÑER DANES J.CASTAÑER. PROJ.<br>ENNLL. CAMI BAIXADA PUDA|104 - INVERSIONS EN VIALS|
+|21/06/2019|9.680,00|MARC GRIFELL VERA MARC GRIFELL.<br>HONORARIS RED. MOD. PUJADA ESTACIO.|104 - INVERSIONS EN VIALS|
+|09/07/2019|1.595,99|RAMON FORTET BRU R.FORTET. MEM.<br>TERRASSES PLAÇA SAN LLUIS POTOSÍ|104 - INVERSIONS EN VIALS|
+|28/10/2019|5.445,00|ENGICO2EN, SLP ENGICO2EN. PROJ. EXEC.<br>REFORMA I MILLORA ENLLUMENAT PUBLIC|105 - MILLORES ENLLUMENAT|
+|26/09/2019|35.693,43|COMERCIAL PIRENE, SL C.PIRENE. MILLORA<br>ENLLUMENAMENT PUBLIC|105 - MILLORES ENLLUMENAT|
+|16/10/2019|2.089,07|COMERCIAL PIRENE, SL C.PIRENE. TREBALLS<br>MILLORA ENLLUMENAT PUBLIC AGOST 2019|105 - MILLORES ENLLUMENAT|
+|11/10/2019|2.178,00|JOSEP CASTAÑER DANES J.CASTAÑER. PROJ.<br>ENLLUMENAT VIA VERDE CRUÏLLA OGASSA<br>|105 - MILLORES ENLLUMENAT|
+|||JOSEP CASTAÑER DANES J.CASTAÑER. PROJ.||
+|11/10/2019|2.783,00|ENLLUMENAT VIA CICLISTA<br>DE COROMINA BAC A PONT PAGES COL.<br>LLAUDET|105 - MILLORES ENLLUMENAT|
+|15/04/2019|12.000,00|SOCADE. ELABORACIÓ PLA DIRECTOR<br>ABASTAMENT D'AIGUA POTABLE.SOLUTIONS<br>|106 - IVERSIONS XARXA<br>D'ABASTAMENT I SANEJAMENT<br>|
+|26/09/2019|38.910,52|JOSEP VILANOVA, SA J.VILANOVA. MILLORA<br>XARXA AIGUA POTABLE. CERTIF 1 UNICA|106 - IVERSIONS XARXA<br>D'ABASTAMENT I SANEJAMENT|
+|12/09/2019|5.214,13|CHAPER, SL CHAPER. 15 FARISTOLS JARDINS<br>DE LA PUDA|107 - MOBILIARI URBÀ|
+|06/06/2019|12.097,56|MONCANUT.- SUBMINISTRE, COL.LOCACIO I<br>REPARACIO BARANES ZONA DE LA PUDA<br>MONCANUT SERRALLERS, SL|107 - MOBILIARI URBÀ|
+|16/04/2019|1.331,00|ETC. HONORARIS RED. MEM. XARXA GAS<br>ROTONDA COL. LLAUDET ESTUDI TECNIC DE<br>CONSTRUCCIO CATALUNYA, SLP|145 - MILLORES INSTAL.LACIONS<br>TÈCNIQUES|
+|31/12/2019|53.215,22|NEDGIA CATALUNYA, SA NEDGIA. 50% OBRES<br>DESVIAMENT CANONADA<br>GAS ROTONDA COLONIA|145 - MILLORES INSTAL.LACIONS<br>TÈCNIQUES|
+
+
+7
+
+<!-- pàgina 8 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+ESTUDI TECNIC DE CONSTRUCCIO 145 - MILLORES INSTAL.LACIONS 06/05/2019 3.630,00 CATALUNYA, E.T.C. HONORARIS COL. FIBRA TÈCNIQUES OPTICA. LERSA-C.C.R 
+
+## **ALTRES** 
+
+**Taula 7. Resum de les modificacions realitzades en els béns municipals entre 01/01/2019 i 31/12/2019** 
+
+|**DATA**|**TIPUS**<br>**DOCUMENT**|**MODIFICACIÓ BÉ**|**N.**<br>**Exp/Codi**|**BÉ IMMOBLE**|
+|---|---|---|---|---|
+|09-07-2019|CAP.6|CANVI DE DENOMINACIÓ PER:<br>JARDINS TORRE DE LA PUDA|32/32|SOLAR TORRE DE LA PUDA|
+|||CANVI DE DENOMINACIÓ PER:|||
+|29-03-2019|ACTA PLE|PISCINA I TENNIS - INSTAL.LACIONS<br>DE LA PLANA|11/11|PISCINA I TENNIS|
+|25-01-2019|ACTA PLE|CANVI DE DENOMINACIÓ PER:<br>SOLAR LLAR D’INFANTS EL MOLÍ<br>LLAR D’INFANTS EL MOLÍ|<br> <br>19/19<br>20/20|<br>SOLAR LLAR D’INFANTS<br>LLAR D’INFANTS|
+
+
+## **INCIDÈNCIES DETECTADES** 
+
+A continuació es llisten un seguit de béns registrats a l’inventari de béns els quals presenten algun tipus d’incidència a nivell cadastral 
+
+**Taula 8. Resum de les incidències detectades** 
+
+|**N. Exp.**|**N. Exp.**|**SOLAR / EDIFICI**|**INCIDÈNCIA CADASTRAL**|**RESOLUCIÓ**|
+|---|---|---|---|---|
+|**Solar**|**Edifici**||||
+|**150**|-|APARCAMENT DE|Dins de la BdD de Cadastre|Cal presentar davant la Gerència de|
+|||LES CINC FONTS|és un espai en blanc, és a|Cadastre el Planejament Urbanístic|
+||||dir, no hi ha cap tipus|d’aquesta zona per tal de donar|
+||||d’informació respecte a|d’alta aquest terreny i que l’assignin|
+||||aquest terreny.|una referència cadastral.|
+
+
+8
+
+<!-- pàgina 9 -->
+
+Informe tancament d’inventari de béns municipals a 31/12/2019 
+
+## **ANNEX** 
+
+S’adjunten a continuació els llistats dels béns i drets de l’Ajuntament de Sant Joan de les Abadesses per epígraf que genera el programa INVENTATC on hi ha totes les dades. En ell podeu consultar les fitxes individualitzades dels béns i tota la documentació vinculada al seus béns. 
+
+A més, s’adjunta el quadre resum de l’import en euros dels moviments patrimonials classificats per comptes comptables amb indicació del valor de cada compte, i el total a 31/12/2019. I el quadre-resum del valor total de l’inventari actualitzat fins a 31/12/2019 i desglossat per epígraf. 
+
+9
+
+<!-- pàgina 10 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.1.A BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PARCS I JARDINS** 
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Subc**<br>**Finca reg.**|**ompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**28**|ZONA VERDA COLÒNIA ESPONA<br>C JOAN MARAGALL, 3,|00000000000000000000||210|158.423,56<br>€<br>€<br>0,00|
+|**29**|SOLAR TERRENY ESTRET A LA ZONA DEL<br>ROSER<br>C VIDABONA, 10,|0863203DG4706S0001DJ||210|646,30<br>€<br>€<br>0,00|
+|**31**|SOLAR SENSE EDIFICAR A CAL GAT<br>COL JORDANA, SN,|9354301DG3795S0001AQ|2880|210|267.338,84<br>€<br>€<br>0,00|
+|**61**|ZONA VERDA PARATGE MARE DE DÉU DEL<br>PRAT<br>C SENSE CARRER, SN,|00000000000000000000||210|0,00<br>€<br>€<br>0,00|
+|**73**|ZONA VERDA 1 CREUANT RIBERA ARSEMALA<br>C SENSE CARRER, SN,|00000000000000000000||210|0,00<br>€<br>€<br>0,00|
+|**75**|ZONA VERDA COROMINA DEL BAC ZV5.1<br>C SENSE CARRER, SN,|00000000000000000000|3185|210|0,00<br>€<br>€<br>0,00|
+|**76**|ZONA VERDA COROMINA DEL BAC ZV5.2<br>C SENSE CARRER, SN,|00000000000000000000|3186|210|0,00<br>€<br>€<br>0,00|
+|**77**|ZONA VERDA COROMINA DEL BAC ZV5.3<br>C SENSE CARRER, SN,|00000000000000000000|3187|210|0,00<br>€<br>€<br>0,00|
+|**78**|ZONA VERDA COROMINA DEL BAC ZV2<br>C SENSE CARRER, SN,|00000000000000000000|3188|210|0,00<br>€<br>€<br>0,00|
+|**79**|ZONA VERDA COROMINA DEL BAC ZV1<br>C SENSE CARRER, SN,|00000000000000000000|3189|210|0,00<br>€<br>€<br>0,00|
+|**80**|ZONA VERDA COROMINA DEL ZV3<br>C SENSE CARRER, SN,|00000000000000000000|3190|210|0,00<br>€<br>€<br>0,00|
+|**81**|ZONA VERDA COROMINA DEL BAC ZV4<br>C SENSE CARRER, SN,|00000000000000000000|3191|210|0,00<br>€<br>€<br>0,00|
+|**96**|SOLAR TERRENY A CARRER OGANÉS<br>C OGANES, SN,|00000000000000000000|1938|210|0,00<br>€<br>€<br>0,00|
+|**99**|SOLAR PARC DE LA MURALLA<br>C SENSE CARRER, SN,|00000000000000000000|494<br>(*)|210|0,00<br>€<br>€<br>0,00|
+|**100**|SOLAR  COROMINA DEL BAC - EQUIPAMENT<br>PÚBLIC<br>C SENSE CARRER, SN,|00000000000000000000|3183|210|0,00<br>€<br>€<br>0,00|
+|**125**|PISTA ESPORTIVA<br>C BERNAT SAULET, 19,|00000000000000000000||210|34.455,50<br>€<br>€<br>0,00|
+|**144**|PARC DE LA MARE DE DÉU DEL PRAT<br>C SENSE CARRER, S/N, ZONA PLAÇA BARCEL|ONA / SECTOR ESCORXAD<br>--------------------|213<br>OR|210|75.000,00<br>€<br>€<br>0,00|
+|||**T**<br>**T**|**otal Valoració:**<br>**otal amortització :**||€<br>535.864,20<br>€<br>0,00|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** © ATC-SIG, S.L. Tots els drets reservats 
+
+1 **/** 1 15/04/20  10:45 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 11 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.1.B BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PLACES I VIALS URBANS** 
+
+|**Exp.**|**Nom**|**Codi Padró**|**Subcompte**|**Valoració**|
+|---|---|---|---|---|
+|**1**|PL ABADESSA EMMA|1|232|0,00<br>€|
+|**2**|PL ABADIA|2|232|0,00<br>€|
+|**3**|C ABAT BERENGUER ARNAU|3|232|0,00<br>€|
+|**4**|C ABAT DE VILLALBA|4|232|0,00<br>€|
+|**5**|C ABAT ISALGUER|5|232|0,00<br>€|
+|**6**|C ABAT RAMON DE LA BISBAL|6|232|0,00<br>€|
+|**7**|C ABAT RAMON DE VALLMANYA|7|232|0,00<br>€|
+|**8**|C ALCALDE PERE ROVIRA|8|232|0,00<br>€|
+|**9**|PL ARGILA (L')|9|232|0,00<br>€|
+|**10**|PLCET ARQUITECTE DURAN Y REYNALS|10|232|0,00<br>€|
+|**11**|C ARQUITECTE PUIG I CADAFALCH|11|232|0,00<br>€|
+|**12**|C ARXIVER MOSSEN MASDEU|12|232|0,00<br>€|
+|**13**|C ASPRER I TALRICH|13|232|0,00<br>€|
+|**14**|C BEAT MIRO|15|232|0,00<br>€|
+|**15**|RBLA BERNAT GUILLEM DE SAMASSO|16|232|0,00<br>€|
+|**16**|C BERNAT SAULET|17|232|0,00<br>€|
+|**17**|C BISBE PONS DE MONELLS|18|232|0,00<br>€|
+|**18**|C BISBE SOLER|19|232|0,00<br>€|
+|**19**|PL BISBE TORRA I BAGES|20|232|0,00<br>€|
+|**20**|C BOVER|21|232|0,00<br>€|
+|**22**|CR CAMPRODON|14|232|0,00<br>€|
+|**23**|PG CAN CREHUET|23|232|0,00<br>€|
+|**24**|PTGE CAN MARTI-TORALLES|24|232|0,00<br>€|
+|**25**|C CANONAIRES|25|232|0,00<br>€|
+|**26**|C COMAMALA|26|232|0,00<br>€|
+|**27**|C COMELLA|27|232|0,00<br>€|
+|**28**|PG COMPTE GUIFRE|28|232|0,00<br>€|
+|**29**|AV COMPTE GUIFRE|29|232|0,00<br>€|
+|**30**|C ERA DE L'ANGEL|30|232|0,00<br>€|
+|**31**|PL ESCULTOR PUJOL|31|232|0,00<br>€|
+|**32**|CM ESTACIO|32|232|0,00<br>€|
+|**33**|PL ESTACIO|35|232|0,00<br>€|
+|**34**|CTRA ESTACIO|34|232|0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 4 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+© ATC-SIG, S.L. Tots els drets reservats 
+
+15/04/20  10:45
+
+<!-- pàgina 12 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.1.B BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PLACES I VIALS URBANS** 
+
+|**Exp.**|**Nom**|**Codi Padró**|**Subcompte**|**Valoració**|
+|---|---|---|---|---|
+|**35**|PG ESTACIO|33|232|0,00<br>€|
+|**36**|C FAURA|36|232|0,00<br>€|
+|**37**|C FERRER I OLZINA|37|232|0,00<br>€|
+|**38**|C FERROCARRIL|38|232|0,00<br>€|
+|**39**|C FONT DELS ESTUDIANTS|39|232|0,00<br>€|
+|**40**|C HDOR PARASSOLS I PI|40|6511|0,00<br>€|
+|**41**|C JACINT VERDAGUER|41|232|0,00<br>€|
+|**43**|PG JAUME I|43|232|0,00<br>€|
+|**44**|C JOAN COROMINAS I CUFI|44|232|0,00<br>€|
+|**45**|C JOAN MARAGALL|45|232|0,00<br>€|
+|**46**|COL JORDANA|46|232|0,00<br>€|
+|**47**|PL JOSEP ANSELM CLAVÉ|47|232|0,00<br>€|
+|**48**|C JURISTA JOAN DE SOCARRATS|48|232|0,00<br>€|
+|**49**|COL LLAUDET|49|232|0,00<br>€|
+|**50**|C MAJOR|50|232|0,00<br>€|
+|**51**|PL MAJOR|51|232|0,00<br>€|
+|**52**|C MALATOSCA|52|232|0,00<br>€|
+|**53**|C MANIGOSTA|53|232|0,00<br>€|
+|**54**|C MARE DE DEU DE MONTSERRAT|54|232|0,00<br>€|
+|**55**|C MARE DE DEU DE NURIA|55|232|0,00<br>€|
+|**56**|C MARE DE DEU DEL PRAT|56|232|0,00<br>€|
+|**57**|C MARQUES PERE PORTUSSA|57|232|0,00<br>€|
+|**58**|C MERCADER PERE PLANES|63|232|0,00<br>€|
+|**59**|C MESTRE GUIU|64|232|0,00<br>€|
+|**60**|C MESTRE JAUME NUNO ROCA|65|232|0,00<br>€|
+|**61**|C MESTRE JOSEP MARIA ANDREU|66|232|0,00<br>€|
+|**62**|C MESTRE RAMON SERRAT|67|232|0,00<br>€|
+|**63**|C MEXIC|68|232|0,00<br>€|
+|**64**|C MUDES|69|232|0,00<br>€|
+|**65**|C NOBLES GIRONELLA|70|232|0,00<br>€|
+|**66**|C OGANES|71|232|0,00<br>€|
+|**67**|CR OGASSA|72|232|0,00<br>€|
+|**68**|CR OLOT|73|232|0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 4 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:45
+
+<!-- pàgina 13 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.1.B BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PLACES I VIALS URBANS** 
+
+|**Exp.**|**Nom**|**Codi Padró**|**Subcompte**|**Valoració**|
+|---|---|---|---|---|
+|**69**|PL PALAIS SUR VIENNE|74|232|0,00<br>€|
+|**70**|C PERE ROCA|75|232|0,00<br>€|
+|**71**|PG PLANA|76|232|0,00<br>€|
+|**72**|URB PLANA DEL MOLÍ PETIT|77|232|0,00<br>€|
+|**73**|PL POMPEU FABRA|78|232|0,00<br>€|
+|**74**|C PONT VELL|79|232|0,00<br>€|
+|**75**|CM PRAT|80|232|0,00<br>€|
+|**76**|C PUIG ESTELA|81|232|0,00<br>€|
+|**77**|C PUJADA MONGES|82|232|0,00<br>€|
+|**78**|C RAIMON CASELLAS I DOU|83|232|0,00<br>€|
+|**79**|CM RAL|84|232|0,00<br>€|
+|**80**|C RAMON DE PALOL|85|232|0,00<br>€|
+|**81**|CR RIPOLL|86|232|0,00<br>€|
+|**82**|C ROSER|87|232|0,00<br>€|
+|**83**|C SANT AMAND|88|232|0,00<br>€|
+|**84**|C SANT ISIDRE|89|232|0,00<br>€|
+|**85**|C SANT JORDI|90|232|0,00<br>€|
+|**86**|C SANT MIQUEL|91|232|0,00<br>€|
+|**87**|C SANT POL|92|232|0,00<br>€|
+|**88**|C SERRA CAVALLERA|93|232|0,00<br>€|
+|**89**|PTGE SERRA CAVALLERA|94|232|0,00<br>€|
+|**90**|C SOMATENISTA RAMON D'URG|95|232|0,00<br>€|
+|**91**|C TAGA|96|232|0,00<br>€|
+|**92**|C TEOLEG JURISTA CORRIOLS|97|232|0,00<br>€|
+|**93**|C TER|98|232|0,00<br>€|
+|**94**|C TINTS|99|232|0,00<br>€|
+|**95**|C TORRA SALTANT|100|232|0,00<br>€|
+|**96**|C TRES CREUS|101|232|0,00<br>€|
+|**97**|C VIDABONA|102|232|0,00<br>€|
+|**98**|C VISTA ALEGRE|103|232|0,00<br>€|
+|**116**|AVING CUBILA, DEL|125|232|0,00<br>€|
+|**117**|PL LLUÍS DE POTOSÍ, DE|126|232|0,00<br>€|
+|**118**|PL ROSER, DEL|127|232|0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 / 4 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:45
+
+<!-- pàgina 14 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.1.B BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PLACES I VIALS URBANS** 
+
+|**Exp.**|**Nom**|**Codi Padró**|**Subcompte**|**Valoració**|
+|---|---|---|---|---|
+|**119**|C JUSSÀ, DE|128|232|0,00<br>€|
+|**120**|PL VINYAL, DEL|129|232|0,00<br>€|
+|**121**|C BAIXADA CAMÍ PETIT|130|232|0,00<br>€|
+|**122**|PL BARCELONA|131|232|0,00<br>€|
+|**123**|PL CAL GAT|134|232|0,00<br>€|
+|**124**|PTGE BASSA DEL MOLÍ, DEL|135|232|0,00<br>€|
+|**125**|PTGE MOLES, DE LES|136|232|0,00<br>€|
+|**126**|PTGE FILATURA, DE LA|137|232|0,00<br>€|
+|**127**|PTGE COTÓ, DEL|138|232|0,00<br>€|
+|**128**|CM  CAMÍ DE BAIXADA DE LA FONT DE LA PUDA|139|232|0,00<br>€|
+|**129**|PL PLAÇA COMAMALA|140|232|0,00<br>€|
+|||**Total Val**|**oració:**|€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** © ATC-SIG, S.L. Tots els drets reservats 
+
+4 / 4 15/04/20  10:45 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 15 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.1.C BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. VIALS NO URBANS** 
+
+|**Exp.**|**Nom**|**Codi Padró**|**Subcompte**|**Valoració**|
+|---|---|---|---|---|
+|**99**|CM TORRENT DE L'ESCAMARC|104|232|0,00<br>€|
+|**100**|CM RODONELLA NOVA|105|232|0,00<br>€|
+|**101**|CM RECLOSA|107|232|0,00<br>€|
+|**102**|CM LES LLANCES|106|232|0,00<br>€|
+|**103**|CM DE LES LLANCES A CAN GRATUNYA|108|232|0,00<br>€|
+|**104**|CM CAN JOMBI|109|232|0,00<br>€|
+|**105**|CM CAN GRATUNYA|110|232|0,00<br>€|
+|**106**|CM ROURES|111|232|0,00<br>€|
+|**107**|CM SANT ANTONI|112|232|0,00<br>€|
+|**108**|CM DE LES AFORES|113|232|0,00<br>€|
+|**109**|CM DEL PLANÀS AL COLOMER|114|232|0,00<br>€|
+|**110**|CM GUILLEMET|115|232|0,00<br>€|
+|**111**|CM SANTA LLÚCIA DE PUIGMAL|116|232|0,00<br>€|
+|**112**|CM DE L'ESCAMARC A STA LLÚCIA DE PUIGMAL|117|232|0,00<br>€|
+|**113**|CM BATLLIA, DE LA|118|232|0,00<br>€|
+|**114**|CM SANTA MAGDALENA DE PARELLA|119|232|0,00<br>€|
+|**115**|CM DEL GRAU A STA MAGDALENA DE PARELLA|120|232|0,00<br>€|
+|||**Total Val**|**oració:**|€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 1 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:45
+
+<!-- pàgina 16 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+**EPÍGRAF : 1.1.D BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. ALTRES BÉNS D'ÚS PÚBLIC** 
+
+
+|**Núm. Ex**|**p.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**74**|POLÍGON 9 PARCEL·LA 30. EL REI DE LES<br>VINYASSES<br>C SENSE CARRER, SN,|17177A009000300000EW||210|0,00<br>€<br>€<br>0,00|
+|**101**|TERRENY COROMINA DEL BAC - SOLAR<br>RÚSTIC<br>C SENSE CARRER, SN,|1567101DG4716N0000QS||210|45,22<br>€<br>€<br>0,00|
+|**103**|APARCAMENT COROMINA DEL BAC<br>C SENSE CARRER, SN, CL ZONA INDUSTRIAL|00000000000000000000||210|94.534,39<br>€<br>€<br>0,00|
+|**105**|INVERSIONS EN ENLLUMENAT<br>C SENSE CARRER, SN,|00000000000000000000||215|0,00<br>€<br>€<br>0,00|
+|**106**|INVERSIONS XARXA D'ABASTAMENT I<br>SANEJAMENT<br>C SENSE CARRER, SN,|00000000000000000000||232|0,00<br>€<br>€<br>0,00|
+|**107**|MOBILIARI URBÀ<br>C SENSE CARRER, SN,|00000000000000000000||219|0,00<br>€<br>€<br>0,00|
+|**130**|APARCAMENT MUNICIPAL (AMPLIACIÓ)  C.<br>CAN CREHUET<br>PG CAN CREHUET, 4,|1360301DG4716S0001FZ|352<br>(*)|210|0,00<br>€<br>€<br>0,00|
+|**132**|ZONA VERDA 2 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|2871109DG4727S0001XL|4121|210|0,00<br>€<br>€<br>0,00|
+|**133**|ZONA VERDA 4 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|2969301DG4726N0001QJ|4123|210|0,00<br>€<br>€<br>0,00|
+|**134**|ZONA VERDA 1 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|2667601DG4726N0001RJ|4120|210|0,00<br>€<br>€<br>0,00|
+|**135**|ZONA VERDA 3 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|2871108DG4727S0001DL|4122|210|0,00<br>€<br>€<br>0,00|
+|**136**|ZONA VERDA 5 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|3170501DG4737S0001UM|4124|210|0,00<br>€<br>€<br>0,00|
+|**137**|ZONA VERDA 6 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|3271109DG4737S0001FM|4125|210|0,00<br>€<br>€<br>0,00|
+|**138**|ZONA VERDA 7 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|3271107DG4737S0001LM|4126|210|0,00<br>€<br>€<br>0,00|
+|**139**|ZONA VERDA 8 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|3271108DG4737S0001TM|4127|210|0,00<br>€<br>€<br>0,00|
+|**140**|ZONA VERDA 9 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|2767201DG4726N0001EJ|4128|210|0,00<br>€<br>€<br>0,00|
+|**143**|SOLAR ERA D'EN SERRALTA<br>C ABAT DE VILLALBA, 9,|0960105DG4706S0001RJ|817|210|0,00<br>€<br>€<br>0,00|
+|**145**|MILLORES INSTAL.LACIONS TÈCNIQUES<br>C SENSE CARRER, S/N,|--------------------||215|0,00<br>€<br>€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** © ATC-SIG, S.L. Tots els drets reservats 
+
+1 **/** 2 15/04/20  10:45 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 17 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+
+## **INVENTARI DE BÉNS I DRETS** 
+
+## **EPÍGRAF : 1.1.D BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. ALTRES BÉNS D'ÚS PÚBLIC** 
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**150**|APARCAMENT DE LES CINC FONTS|00000000000000000000||210|€<br>0,00|
+||PG ESTACIO, S/N,||||0,00<br>€|
+||||**Total amortitzaci**|**ó :**|€<br>0,00|
+||||**Total Valoració:**||€<br>94.579,61|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 **/** 2 15/04/20  10:45 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 18 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.A BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. IMMOBLES** 
+
+|**Núm. Ex**|**p.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**1**|SOLAR DE L'AJUNTAMENT<br>PL MAJOR, 3,|1160101DG4716S0001XZ|228<br>(*)|210|378.780,68<br>€<br>€<br>0,00|
+|1|AJUNTAMENT<br>PL MAJOR, 3,|1160101DG4716S0001XZ|228<br>(*)|211|40.267,81<br>€<br>€<br>21.965,04|
+|**3**|SOLAR ANTIGA LLAR D'INFANTS<br>C PUJADA MONGES, 6,|1260103DG4716S0001OZ|1667|210|173.604,58<br>€<br>€<br>0,00|
+|3|ANTIGA LLAR INFANTS<br>C PUJADA MONGES, 6,|1260103DG4716S0001OZ|1667|211|150.068,93<br>€<br>€<br>150.068,93|
+|**4**|SOLAR BIBLIOTECA MUNICIPAL<br>C ALCALDE PERE ROVIRA, 14,|1261105DG4716S0002PX|2478|210|23.936,37<br>€<br>€<br>0,00|
+|4|BIBLIOTECA MUNICIPAL<br>C ALCALDE PERE ROVIRA, 14,|1261105DG4716S0002PX|2478|211|52.528,46<br>€<br>€<br>28.652,40|
+|**5**|SOLAR CAMP DE FUTBOL<br>C SOMATENISTA RAMON D'URG, 21,|1363108DG4716S0001GS|302|210|893.274,50<br>€<br>€<br>0,00|
+|5|CAMP DE FUTBOL<br>C SOMATENISTA RAMON D'URG, 21,|1363108DG4716S0001GZ||211|1.224.030,61<br>€<br>€<br>778.929,48|
+|**6**|SOLAR ALBERG DE JUVENTUT<br>PL ESTACIO, SN,|1066101DG4716N0001FD|2843|210|719.669,92<br>€<br>€<br>0,00|
+|2|ALBERG DE JOVENTUT<br>PL ESTACIO, SN,|1066101DG4716N0001FD|2843|233|108.182,18<br>€<br>€<br>0,00|
+|**7**|SOLAR CEMENTIRI<br>CM PRAT, S/N,|1566101DG4716N0001BD||210|456.050,23<br>€<br>€<br>0,00|
+|9|CEMENTIRI<br>CM PRAT, SN,|1566101DG4716N0001BD||211|587.787,76<br>€<br>€<br>56.403,78|
+|**8**|SOLAR DEL PALMÀS<br>C MESTRE JAUME NUNO ROCA, 6,|0960112DG4706S0001JJ|577|210|131.615,71<br>€<br>€<br>0,00|
+|14|EL PALMÀS<br>C MESTRE JAUME NUNO ROCA, 6,|0960112DG4706S0001JJ|577|211|60.101,21<br>€<br>€<br>41.129,67|
+|**9**|SOLAR ESCOLA PÚBLICA MESTRE ANDREU<br>C MESTRE JOSEP MARIA ANDREU, 2,|1261401DG4716S0001IZ||210|474.782,24<br>€<br>€<br>0,00|
+|15|ESCOLA PÚBLICA MESTRE ANDREU<br>C MESTRE JOSEP MARIA ANDREU, 2,|1261401DG4716S0001IZ||211|769.210,96<br>€<br>€<br>73.813,10|
+|**10**|SOLAR DEL PAVELLÓ ESPORTIU<br>C BERNAT SAULET, 1,|1465201DG4716N0001RD||210|528.441,84<br>€<br>€<br>0,00|
+|16|ESCORXADOR<br>C BERNAT SAULET, 1,|1465201DG4716N0001RD|536|211|72,12<br>€<br>€<br>72,12|
+|21|PAVELLÓ ESPORTIU<br>C BERNAT SAULET, 1,|1465201DG4716N0001RD|2566|211|1.127.815,48<br>€<br>€<br>1.048.071,36|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 **/** 3 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 19 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.A BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. IMMOBLES** 
+
+|**Núm. Ex**|**p.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finc**|**Su**<br>**a reg.**|**bcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**11**|PISCINA I TENNIS - INSTAL.LACIONS DE LA<br>PLANA<br>PG PLANA, 23,|0958103DG4705N0001FG||1528|210|282.004,17<br>€<br>€<br>0,00|
+|22|PISCINA I TENNIS - INSTAL.LACIONS DE LA<br>PLANA<br>PG PLANA, 23,|0958103DG4705N0001FG||2528|211|2.914,00<br>€<br>€<br>2.914,00|
+|**12**|SOLAR DE LA COOPERATIVA COMAMALA<br>C ASPRER I TALRICH, 6,|1061401DG4716S0001QZ||3646|210|24.313,24<br>€<br>€<br>0,00|
+|23|COOPERATIVA COMAMALA<br>C ASPRER I TALRICH, 6,|1061401DG4716S0001QZ||2642|211|18.030,36<br>€<br>€<br>11.792,27|
+|**13**|SOLAR RADIO<br>PL ESCULTOR PUJOL, SN,|1061111DG4716S0001YZ|(*)|537|210|61.646,04<br>€<br>€<br>0,00|
+|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PL ESCULTOR PUJOL, SN,|1061111DG4716S0001YZ||537|211|1.202,02<br>€<br>€<br>1.070,08|
+|**15**|SOLAR COLÒNIA ESPONA<br>CR CAMPRODON, 17,|1462104DG4716S0001SZ||4021|210|498.455,59<br>€<br>€<br>0,00|
+|11|COLÒNIA ESPONA<br>CR CAMPRODON, 17,|1462104DG4716S0001ZS||4021|211|267.168,00<br>€<br>€<br>70.840,35|
+|**16**|SOLAR FUNDACIÓ PRIVADA MUNICIPAL EMM<br>CR CAMPRODON, 9,|A<br>1362101DG4716S0001HZ||834|210|688.368,48<br>€<br>€<br>0,00|
+|17|FUNDACIÓ PRIVADA MUNICIPAL EMMA<br>CR CAMPRODON, 9,|1362101DG4716S0001HZ||834|211|450,00<br>€<br>€<br>450,00|
+|**17**|SOLAR PALAU DE L'ABADIA<br>PL ABADIA, 09,|1160601DG4716S0001LZ||763|210|270.557,64<br>€<br>€<br>0,00|
+|18|PALAU DE L'ABADIA<br>PL ABADIA, 9,|1160601DG4716S0001LZ||763|233|491.466,56<br>€<br>€<br>0,00|
+|**19**|SOLAR LLAR D'INFANTS EL MOLÍ<br>PG JAUME I, 2,|1764906DG4716S0001WZ||3954|210|92.852,14<br>€<br>€<br>0,00|
+|20|LLAR D'INFANTS EL MOLÍ<br>PG JAUME I, 2,|1764906DG4716S0001WZ||3954|211|267.339,40<br>€<br>€<br>82.362,20|
+|**21**|SOLAR EDIFICI CENTRAL ESTACIÓ<br>PL ESTACIO, SN,|00000000000000000000|||210|0,00<br>€<br>€<br>0,00|
+|**30**|SOLAR CAMÍ ENTRE EDIFICIS<br>C TEOLEG JURISTA CORRIOLS, 13,|0961202DG4706S0007GM|||210|6.392,91<br>€<br>€<br>0,00|
+|**69**|SOLAR PERE ROCA, 16<br>C PERE ROCA, 16,|1060310DG4716S0001MZ|||210|67.125,68<br>€<br>€<br>0,00|
+|**92**|SOLAR DEPURADORA CAL GAT<br>C SENSE CARRER, SN,|00000000000000000000||2877|210|0,00<br>€<br>€<br>0,00|
+|**129**|SOLAR ANTIGA ESTACIÓ DE TORALLES<br>CTRA OGASSA, S/N,|17177A010001500000EP|||210|49.440,00<br>€<br>€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 **/** 3 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 20 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.A BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. IMMOBLES** 
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|28|ANTIGA ESTACIÓ DE TORRALLES - EDIFICI DE<br>VIATGERS<br>CTRA OGASSA, S/N,|17177A010001500001RW||211|0,00<br>€<br>€<br>0,00|
+|29|ANTIGA ESTACIÓ DE TORALLES - AUXILIAR 1<br>CTRA OGASSA, S/N,|17177A010001500000EM||211|0,00<br>€<br>€<br>0,00|
+|30|ANTIGA ESTACIÓ DE TORALLES - AUXILIAR 2<br>CTRA OGASSA, S/N,|17177A010001500000ET||211|0,00<br>€<br>€<br>0,00|
+||||**Total Valoració:**<br>**Total amortitzaci**|**ó :**|€<br>10.989.947,82<br>€<br>2.368.534,78|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 **/** 3 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 21 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P194**|EQUI<br>947<br>1|P INFORMÀTIC<br>NINETEEN<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P195**|Equip<br>946<br>1|informàtic ASOS Vento<br>VENTO<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P196**|Impre<br>439<br>2|sora HP Jet 3005DN<br>HP<br>IMPRESSORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P197**|EQUI<br>6<br>10|P INFORMÀTIC<br>PHILIPS<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P198**|IMPR<br>19<br>7|ESSORA<br>EPSON<br>IMPRESSORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P199**|Impre<br>473<br>1|sora Ricoh Aticio MP C2050<br>RICOH<br>FOTOCOPIADORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|4.012,09<br>0<br>€<br>€|
+|**P207**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P209**|Equip<br>946<br>1|informàtic Vento A8<br>VENTO<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P212**|EQUI<br>941<br>1|P INFORMÀTIC<br>EVO<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P214**|ROUT<br>4<br>266|ER<br>DESCONEGUDA<br>ROUTER|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P217**|EQUI<br>439<br>8|P INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P218**|Impre<br>439<br>2|sora HP LaserJet P1005<br>HP<br>IMPRESSORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P221**|EQUI<br>4<br>5|P INFORMÀTIC<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P222**|Impre<br>439<br>2|sora HP LaserJet 2420N<br>HP<br>IMPRESSORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P223**|Impre<br>8<br>32|sora Canon MG4250<br>CANON<br>IMPRESSORA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P249**|Equip<br>4<br>75|informàtic Comelta<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 22 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P250**|Portà<br>4<br>75|til Invilink Signal ap HACER<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P260**|SERV<br>202<br>1|IDOR<br>D-LINK<br>SERVIDOR|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P384**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P385**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P386**|EQUI<br>940<br>2|P INFORMÀTIC<br>ASUS<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|1.061,01<br>0<br>€<br>€|
+|**P393**|EQUI<br>946<br>1|P INFORMÀTIC<br>VENTO<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P395**|Impre<br>473<br>1|sora Ricoh MP C3002<br>RICOH<br>FOTOCOPIADORA|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P400**|EQUI<br>948<br>1|P INFORMÀTIC<br>APPLE<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P401**|Portàt<br>4<br>297|il Ahtec<br>DESCONEGUDA<br>ORDINADOR PORTÀTIL|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P402**|EQUI<br>940<br>2|P INFORMÀTIC<br>ASUS<br>EQUIP INFORMÀTIC|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P404**|Impre<br>4<br>167|sora Neopost<br>DESCONEGUDA<br>IMPRESSORA|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|217|0,00<br>0<br>€<br>€|
+|**P428**|Equip<br>946<br>1|informàtic Vento A8 dasis<br>VENTO<br>EQUIP INFORMÀTIC|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|217|0,00<br>0<br>€<br>€|
+|**P429**|Impre<br>439<br>2|sora HP Laserjet 1300N<br>HP<br>IMPRESSORA|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|217|0,00<br>0<br>€<br>€|
+|**P441**|EQUI<br>940<br>2|P INFORMÀTIC<br>ASUS<br>EQUIP INFORMÀTIC|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|217|1.427,91<br>0<br>€<br>€|
+|**P442**|Escàn<br>439<br>2|er HP Scanjet G3010<br>HP<br>IMPRESSORA|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|217|0,00<br>0<br>€<br>€|
+|**P443**|Equip<br>4<br>5|informàtic Comelta<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|217|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 23 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P444**|Impresora HP Laserjet 1200<br>HP<br>IMPRESSORA<br>439<br>2|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|217|0,00<br>0<br>€<br>€|
+|**P462**|SERVIDOR<br>DESCONEGUDA<br>SERVIDOR<br>4<br>38|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|3.068,55<br>0<br>€<br>€|
+|**P463**|SERVIDOR<br>DESCONEGUDA<br>SERVIDOR<br>4<br>104|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|11.500,00<br>0<br>€<br>€|
+|**P491**|ESCÀNER<br>EPSON<br>ESCÀNER<br>19<br>6|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P492**|EQUIP INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC<br>322<br>8|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P493**|FOTOCOPIADORA<br>RICOH<br>FOTOCOPIADORA<br>473<br>1|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P497**|EQUIP INFORMÀTIC|18|PALAU DE L'ABADIA|217|0<br>€|
+||HP<br>EQUIP INFORMÀTIC<br>439<br>8|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P820**|PROJECTOR<br>HITACHI<br>PROJECTOR<br>241<br>1|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P821**|PROJECTOR<br>HITACHI<br>PROJECTOR<br>241<br>1|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P822**|Projector Projection Design<br>DESCONEGUDA<br>PROJECTOR<br>4<br>243|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P840**|FOTOCOPIADORA<br>RICOH<br>FOTOCOPIADORA<br>473<br>1|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P843**|IMPRESSORA<br>HP<br>IMPRESSORA<br>439<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P844**|Mòdem Freemono<br>DESCONEGUDA<br>MÒDEM<br>4<br>800|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P845**|MÒDEM|14|EL PALMÀS|217|0<br>€|
+||DESCONEGUDA<br>MÒDEM<br>4<br>800|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P868**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|217|0,00<br>0<br>€<br>€|
+|**P887**|MÒDEM|14|EL PALMÀS|217|0<br>€|
+||MOVISTAR<br>MÒDEM<br>943<br>1|1<br>3|PLANTA BAIXA<br>GIMNÀS||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 24 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P888**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|217|0,00<br>0<br>€<br>€|
+|**P974**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P975**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P976**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P977**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P978**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P979**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P980**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P981**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P982**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P983**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P984**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P985**|EQUIP INFORMÀTIC<br>HP<br>EQUIP INFORMÀTIC<br>439<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P986**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P987**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P988**|WEBCAM|14|EL PALMÀS|217|0<br>€|
+||LOGITECH<br>WEBCAM<br>949<br>1|2<br>2|PRIMERA PLANTA<br>AULA INFORMÀTICA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+4 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 25 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+**EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P989**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P990**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P991**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P992**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P993**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P994**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P995**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P996**|WEBCAM<br>LOGITECH<br>WEBCAM<br>949<br>1|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P1000**|PROJECTOR<br>LG<br>PROJECTOR<br>322<br>9|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P1001**|PROJECTOR<br>EPSON<br>PROJECTOR<br>19<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|217|0,00<br>0<br>€<br>€|
+|**P1076**|PROJECTOR<br>SONY<br>PROJECTOR<br>33<br>9|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P1080**|MÒDEM<br>DESCONEGUDA<br>MÒDEM<br>4<br>800|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P1107**|Impresora HP Packard Vivera<br>HP<br>IMPRESSORA<br>439<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|217|0,00<br>0<br>€<br>€|
+|**P1120**|EQUIP INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC<br>322<br>8|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P1121**|MÒDEM<br>MOVISTAR<br>MÒDEM<br>943<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P1122**|Impresora HP Deskjet 3070A<br>HP<br>IMPRESSORA<br>439<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+5 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 26 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1278**|Equip<br>4<br>75|informàtic APD<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1279**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1280**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1281**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1282**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1283**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1284**|Equip<br>4<br>5|informàtic Cofiman<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1285**|Impre<br>8<br>32|sora Canon MG5450<br>CANON<br>IMPRESSORA|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1286**|Impre<br>439<br>2|sora HP Photosmart<br>HP<br>IMPRESSORA|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|217|0,00<br>0<br>€<br>€|
+|**P1322**|Impre<br>4<br>167|sora Epson Shilus SX125<br>DESCONEGUDA<br>IMPRESSORA|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|217|0,00<br>0<br>€<br>€|
+|**P1323**|Impre<br>4<br>167|sora Infotech<br>DESCONEGUDA<br>IMPRESSORA|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|217|0,00<br>0<br>€<br>€|
+|**P1324**|Fax E<br>19<br>9|pson FX850<br>EPSON<br>FAX|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|217|0,00<br>0<br>€<br>€|
+|**P1325**|EQUI<br>4<br>75|P INFORMÀTIC<br>DESCONEGUDA<br>EQUIP INFORMÀTIC|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|217|0,00<br>0<br>€<br>€|
+|**P1326**|SERV<br>202<br>1|IDOR<br>D-LINK<br>SERVIDOR|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|217|0,00<br>0<br>€<br>€|
+|**P1334**|Impre|sora HP Photosmart C4780|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>Ó|217|0<br>€|
+||439|HP|2|PROTECCI CIVIL)<br>||0,00<br>€|
+||2|IMPRESSORA|1|SEGONA PLANTA<br>OFICINA DE RÀDIO|||
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+6 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 27 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1337**|ROUT<br>502<br>1|ER<br>TELEFÓNICA<br>ROUTER|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|217|0,00<br>0<br>€<br>€|
+|**P1357**|Equip<br>940<br>2|informàtic Asos Vento A8<br>ASUS<br>EQUIP INFORMÀTIC|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1370**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1371**|MÒD<br>4<br>800|EM<br>DESCONEGUDA<br>MÒDEM|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1372**|EQUI<br>947<br>1|P INFORMÀTIC<br>NINETEEN<br>EQUIP INFORMÀTIC|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1373**|DISC<br>4<br>289|DUR<br>DESCONEGUDA<br>DISC DUR|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1377**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|217|0,00<br>0<br>€<br>€|
+|**P1661**|SERV<br>439<br>8|IDOR HP PRLN ML33G6<br>HP<br>EQUIP INFORMÀTIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|5.691,86<br>0<br>€<br>€|
+|**P1662**|SWIT<br>439<br>9|CH HP 48 PORTS V1905<br>HP<br>SWITCH|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|405,78<br>0<br>€<br>€|
+|**P1663**|SAI A<br>4<br>257|PC BE400-SP<br>DESCONEGUDA<br>SAID|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|935,13<br>0<br>€<br>€|
+|**P1687**|EQUI<br>322<br>8|P INFORMÀTIC<br>LG<br>EQUIP INFORMÀTIC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P1739**|PROJ<br>4<br>243|ECTOR<br>DESCONEGUDA<br>PROJECTOR|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|217|340,52<br>0<br>€<br>€|
+|**P1740**|PROJ<br>4<br>243|ECTOR<br>DESCONEGUDA<br>PROJECTOR|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|217|340,52<br>0<br>€<br>€|
+|**P1741**|PROJ<br>4<br>243|ECTOR<br>DESCONEGUDA<br>PROJECTOR|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|217|340,52<br>0<br>€<br>€|
+|**P1745**|ESCÀ<br>8<br>35|NER FOTOGRÀFIC CANON CANOSCAN 9000<br>CANON<br>ESCÀNER|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|217|238,01<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+7 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 28 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS INFORMÀTICS** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**||**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|---|
+|**P1746**|PORT|ÀTIL HP PROBOOK 450 G4|1|AJUNTAMENT||217|0<br>€|
+||439<br>14|HP<br>ORDINADOR PORTÀTIL|1<br>1|PLANTA BAIXA<br>GENERAL|||1.140,00<br>€|
+|**P1747**|ORDI<br>439<br>7|NADOR HP PRODESK 490 G3<br>HP<br>ORDINADOR|1<br>2<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>POLICIA LOCAL||217|832,00<br>0<br>€<br>€|
+|**P1748**|ORDI<br>439<br>7|NADOR HP PRODESK 490 G3<br>HP<br>ORDINADOR|1<br>2<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>OFINCA DE TURISME||217|832,00<br>0<br>€<br>€|
+|**P1751**|ORDI<br>1657<br>1|NADOR CPU INTEL<br>INTEL<br>ORDINADOR|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA||217|1.154,00<br>0<br>€<br>€|
+||||||**Total Valoració:**<br>**Total amortització :**||€<br>33.319,90<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+8 / 8 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 29 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.2 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. VEHICLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**||**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|---|
+|**P1652**|DÚM<br>4<br>387|PER. E1428BCC<br>DESCONEGUDA<br>DÚMPER|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ||218|12.549,14<br>0<br>€<br>€|
+|**P1653**|FURG|O KIA K2500|1|AJUNTAMENT||218|0<br>€|
+||977<br>1|KIA<br>CAMIÓ GRUA|3<br>5|SEGONA PLANTA<br>INTERVENCIÓ|||34.129,00<br>€|
+|**P1654**|PEUG<br>978<br>1|EOT PARTNER FURGON<br>PEUGEOT<br>PARTNER FURGON|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ||218|12.500,00<br>0<br>€<br>€|
+|**P1655**|Ford<br>957<br>1|Ranger (Policia ) 6617CNS<br>FORD<br>VEHICLE|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ||218|40.366,20<br>0<br>€<br>€|
+|**P1656**|Land<br>623<br>1|Rover (brigada) 2047HXW<br>LAND ROVER<br>COTXE|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ||218|41.302,42<br>0<br>€<br>€|
+|**P1689**|MÀQ<br>1057<br>1|UINA ESCOMBRADORA MFH 2200L<br>MFH<br>ESCOMBRADORA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL||218|35.000,00<br>0<br>€<br>€|
+||||||**Total Valoració:**<br>**Total amortització :**||€<br>175.846,76<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 1 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:46
+
+<!-- pàgina 30 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.3 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. MAQUINÀRIA, INSTAL·LACIONS I UTILLATGES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P193**|DEST<br>4<br>34|RUCTOR DE PAPER<br>DESCONEGUDA<br>DESTRUCTOR DE PAPER|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|214|0,00<br>0<br>€<br>€|
+|**P373**|Tritur<br>4<br>34|adora Securio HSM<br>DESCONEGUDA<br>DESTRUCTOR DE PAPER|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|214|589,86<br>0<br>€<br>€|
+|**P430**|RENT<br>4<br>688|ADORA<br>DESCONEGUDA<br>RENTADORA|3<br>6<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>BANY|214|0,00<br>0<br>€<br>€|
+|**P431**|Aspir<br>4<br>238|ador Bosch<br>DESCONEGUDA<br>ASPIRADOR|3<br>6<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>BANY|214|250,92<br>0<br>€<br>€|
+|**P474**|MÀQ<br>161<br>12|UINA DE TICKETS<br>TOSHIBA<br>MÀQUINA DE TICKETS|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|214|0,00<br>0<br>€<br>€|
+|**P479**|Tritur|ador Rexcel|18|PALAU DE L'ABADIA|214|0<br>€|
+||4|DESCONEGUDA|1|PLANTA BAIXA<br>||0,00<br>€|
+||34|DESTRUCTOR DE PAPER|1|PLANTA BAIXA|||
+|**P837**|DESF<br>4<br>304|IBRILADOR<br>DESCONEGUDA<br>DESFIBRILADOR|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|214|0,00<br>0<br>€<br>€|
+|**P1329**|Motos<br>36<br>1|erra Stihl 260<br>STIHL<br>MOTOSERRA|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|214|0,00<br>0<br>€<br>€|
+|**P1657**|Màqu<br>4<br>710|ina neteja E6821BCH<br>DESCONEGUDA<br>MÀQUINA DE NETEJA|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|214|0,00<br>0<br>€<br>€|
+|**P1660**|MÀQ<br>4<br>2024|UINA ESPARCIDORA SAL<br>DESCONEGUDA<br>EXTENEDOR DE SAL|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|214|6.979,70<br>0<br>€<br>€|
+|**P1670**|POLI|DORA|1|AJUNTAMENT|214|0<br>€|
+||4<br>222|DESCONEGUDA<br>POLIDORA|1<br>1|PLANTA BAIXA<br>GENERAL||250,92<br>€|
+|**P1672**|TALL<br>4<br>2032|ADORA LUX I DISC DUO ASPHALT<br>DESCONEGUDA<br>TALLADORA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|214|1.616,69<br>0<br>€<br>€|
+|**P1673**|CÀM<br>8<br>34|ARA CANON EOS 450D I OBJECTIU<br>CANON<br>CÀMERA DIGITAL|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|214|907,00<br>0<br>€<br>€|
+|**P1674**|INVE<br>4<br>369|RTER SOLDADOR<br>DESCONEGUDA<br>MÀQUINA DE SOLDAR|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|214|708,00<br>0<br>€<br>€|
+|**P1675**|SERR|A CINTA HBS-400|1|AJUNTAMENT<br>|214|0<br>€|
+||4<br>382|DESCONEGUDA<br>MÀQUINA DE SERRAR|1<br>1|PLANTA BAIXA<br>GENERAL||1.119,82<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 31 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.3 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. MAQUINÀRIA,** 
+
+## **INSTAL·LACIONS I UTILLATGES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**||**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|---|
+|**P1688**|EXTE|NEDOR DE SAL|1|AJUNTAMENT<br>||214|0<br>€|
+||4|DESCONEGUDA|1|PLANTA BAIXA|||6.572,60<br>€|
+||2024|EXTENEDOR DE SAL|1|GENERAL||||
+|**P1738**|SIST|EMA LECTURA COMPRTADORS RADIO FREQ|1|AJUNTAMENT||214|0<br>€|
+||4<br>2227|DESCONEGUDA<br>COMPTADORS D'AIGUA|2<br>1|PRIMERA PLANTA<br>OFICINES|||6.352,50<br>€|
+|**P1759**|TERM|INAL UNITECH PA 690 LECTURES MANUALS|1|AJUNTAMENT<br>||214|0<br>€|
+||1877|UNITECH|1|PLANTA BAIXA|||1.945,00<br>€|
+||1|TERMINAL LECTURES MANUALS|1|GENERAL||||
+|**P1762**|FREG|ADOR HAKO MODEL B45CL|1|AJUNTAMENT<br>||214|0<br>€|
+||1878|HAKO|1|PLANTA BAIXA|||9.545,69<br>€|
+||1|FREGADOR|1|GENERAL||||
+|**P1763**|RASP|ALLS LATERALS HAKO|1|AJUNTAMENT||214|0<br>€|
+||1878<br>2|HAKO<br>RASPALLS|1<br>1|PLANTA BAIXA<br>GENERAL|||90,86<br>€|
+|**P1764**|RASP|ALLS LATERALS HAKO|1|AJUNTAMENT<br>||214|0<br>€|
+||1878<br>2|HAKO<br>RASPALLS|1<br>1|PLANTA BAIXA<br>GENERAL|||90,86<br>€|
+|**P1765**|RASP|ALLS LATERALS HAKO|1|AJUNTAMENT||214|0<br>€|
+||1878<br>2|HAKO<br>RASPALLS|1<br>1|PLANTA BAIXA<br>GENERAL|||90,86<br>€|
+|**P1766**|RASP|ALLS LATERALS HAKO|1|AJUNTAMENT||214|0<br>€|
+||1878|HAKO|1|PLANTA BAIXA<br>|||90,86<br>€|
+||2|RASPALLS|1|GENERAL||||
+|**P1767**|RASP|ALLS LATERALS HAKO|1|AJUNTAMENT<br>||214|0<br>€|
+||1878|HAKO|1|PLANTA BAIXA|||90,86<br>€|
+||2|RASPALLS|1|GENERAL||||
+|**P1768**|MOTO|RS ARNESSOS CISTELLES BASQUET|21|PAVELLÓ ESPORTIU||214|0<br>€|
+||4|DESCONEGUDA|1|GENERAL|||5.292,54<br>€|
+||242|MOTOR|1|GENERAL||||
+||||||**Total Valoració:**<br>**Total amortització :**||€<br>42.585,54<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 32 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.4 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. ALTRES BÉNS MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P15**|GEGANTS<br>DESCONEGUDA<br>GEGANTS<br>4<br>700|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P16**|GEGANTS<br>DESCONEGUDA<br>GEGANTS<br>4<br>700|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P19**|CAPGROSSOS<br>DESCONEGUDA<br>CAPGROSSOS<br>4<br>701|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P20**|CAPGROSSOS<br>DESCONEGUDA<br>CAPGROSSOS<br>4<br>701|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P21**|CAPGROSSOS<br>DESCONEGUDA<br>CAPGROSSOS<br>4<br>701|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1690**|MICRÒFON DE CONDESADOR<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|109,03<br>0<br>€<br>€|
+|**P1691**|MICRÒFON DE CONDESADOR<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|109,03<br>0<br>€<br>€|
+|**P1692**|MICRÒFON DE CONDESADOR<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|109,03<br>0<br>€<br>€|
+|**P1693**|MICRÒFON DE CONDESADOR<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|109,03<br>0<br>€<br>€|
+|**P1694**|MICRÒFON DE CONDESADOR<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|109,03<br>0<br>€<br>€|
+|**P1695**|MICRÒFON CONDENSADOR NT1 KT<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|310,36<br>0<br>€<br>€|
+|**P1696**|MICRÒFON CONDENSADOR NT1 KT<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|310,36<br>0<br>€<br>€|
+|**P1697**|AURICULARS SENHEISSER HD205<br>SENHEISSER<br>AURICULARS<br>1538<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|56,68<br>0<br>€<br>€|
+|**P1698**|AURICULARS SENHEISSER HD205<br>SENHEISSER<br>1538|2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA|219|56,68<br>0<br>€<br>€|
+||AURICULARS<br>1|1|<br>OFICINA DE RÀDIO|||
+
+
+**INVENTARI DE BÉNS I DRETS** © ATC-SIG, S.L. Tots els drets reservats 
+
+1 / 4 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 33 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.4 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. ALTRES BÉNS MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1699**|AURICULARS SENHEISSER HD205<br>SENHEISSER<br>AURICULARS<br>1538<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|56,68<br>0<br>€<br>€|
+|**P1700**|AURICULARS SENHEISSER HD205<br>SENHEISSER<br>AURICULARS<br>1538<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|56,68<br>0<br>€<br>€|
+|**P1701**|AURICULARS SENHEISSER HD205<br>SENHEISSER<br>AURICULARS<br>1538<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|56,68<br>0<br>€<br>€|
+|**P1702**|GRAVADORA DIGITAL PORTÀTIL DR05<br>TASCAM<br>GRAVADORA<br>1539<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|113,26<br>0<br>€<br>€|
+|**P1703**|GRAVADORA DIGITAL PORTÀTIL DR05<br>TASCAM<br>GRAVADORA<br>1539<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|113,26<br>0<br>€<br>€|
+|**P1704**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1705**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1706**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1707**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1708**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1709**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1710**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1711**|CABLE MICRO (EUROCABLE + NEUTRIK)<br>DESCONEGUDA<br>CABLE MICRO<br>4<br>2246|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|12,70<br>0<br>€<br>€|
+|**P1714**|EQUIP DE MÚSICA RX1202FX<br>MIXER<br>EQUIP DE MÚSICA<br>1540<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|310,69<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 4 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 34 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.4 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. ALTRES BÉNS MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1717**|MICRO LAVALIER PER MÒBIL SMARTLAV+<br>RODE<br>MICRÒFONS<br>1537<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|91,00<br>0<br>€<br>€|
+|**P1718**|MICRO DE MÀ USB DM581<br>PROEL<br>MICRÒFONS<br>1541<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|72,37<br>0<br>€<br>€|
+|**P1721**|MESCLADOR MMX602/SW 6IN MIC/LINE + TALKOVE<br>DESCONEGUDA<br>MESCLADOR<br>4<br>2094|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|192,57<br>0<br>€<br>€|
+|**P1722**|REPRODUCTOR CD+USB+SD+FM CD 112TRS<br>DESCONEGUDA<br>REPRODUCTOR<br>4<br>2248|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|219|314,60<br>0<br>€<br>€|
+|**P1728**|RENTAPLATS MODEL GS-16<br>JEMI<br>RENTAPLATS<br>1542<br>1|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|219|1.905,75<br>0<br>€<br>€|
+|**P1732**|MODEL ELE-31EM ELECTRIC<br>FOGO<br>ENCIMERA<br>1543<br>1|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|219|323,98<br>0<br>€<br>€|
+|**P1733**|PLANXA ELÈCTRICA ELP-62EM<br>DESCONEGUDA<br>PLANXA<br>4<br>2110|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|219|549,04<br>0<br>€<br>€|
+|**P1734**|CAMPANA LUNINTEC 1252*170*550 AMB MOTOR V<br>LUMINTEC<br>CAMPANA<br>1544<br>1|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|219|1.213,33<br>0<br>€<br>€|
+|**P1736**|FORN ELECTRIC MOD.. RX-304 OBERTURA FORNT<br>DESCONEGUDA<br>FORN<br>4<br>2250|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|219|608,02<br>0<br>€<br>€|
+|**P1752**|RENTADORA<br>DESCONEGUDA<br>RENTADORA<br>4<br>688|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|219|2.371,35<br>0<br>€<br>€|
+|**P1753**|MATERIAL ELECTRIC CUINA<br>DESCONEGUDA<br>MATERIAL ELECTRIC CUINA<br>4<br>2312|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|219|2.021,80<br>0<br>€<br>€|
+|**P1755**|ALTAVEU SKYTEC TRIPODE ALUMINI<br>SKYTEC<br>ALTAVEUS<br>1658<br>1|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|219|271,09<br>0<br>€<br>€|
+|**P1756**|DETECTORS MOVIMENT<br>DESCONEGUDA<br>DETECTORS DE MOVIMENT<br>4<br>2313|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|219|234,88<br>0<br>€<br>€|
+|**P1757**|CAMPANA ELECT. CUINA<br>DESCONEGUDA<br>CAMPANA<br>4<br>372|1<br>1<br>15|ESCOLA PÚBLICA MESTRE ANDREU<br>GENERAL<br>GENERAL|219|7.854,49<br>0<br>€<br>€|
+|**P1761**|ORUGA T09|1|AJUNTAMENT<br>|219|0<br>€|
+||DESCONEGUDA<br>ORUGA<br>4<br>2378|1<br>1|PLANTA BAIXA<br>GENERAL||2.420,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 / 4 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 35 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+**EXERCICI : 2019** 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+
+## **EPÍGRAF : 1.2.C.4 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. ALTRES BÉNS MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**||**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1770**|PROJECTORS LED<br>DESCONEGUDA<br>PROJECTOR DE LLUM<br>4<br>156|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL||219|10.909,21<br>0<br>€<br>€|
+|**P1776**|SISTEMA CONFERENCIES SENSE<br>TELEVIC<br>SISTEMA CONFERENCIES<br>2077<br>1|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS||219|1.576,94<br>0<br>€<br>€|
+|**P1777**|SIST. CONFER. SALON DE PLENOS.<br>TELEVIC<br>SISTEMA CONFERENCIES<br>2077<br>1|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS||219|6.529,42<br>0<br>€<br>€|
+|**P1778**|EQUIP. GRAVACION DE VIDEO<br>DESCONEGUDA<br>VIDEO<br>4<br>2375|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS||219|2.022,52<br>0<br>€<br>€|
+|||||**Total Valoració:**<br>**Total amortització :**||€<br>43.570,44<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+4 / 4 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 36 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.D.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. DRETS DE PROPIETAT IMMATERIAL. PROPIETAT INTEL·LECTUAL** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1744**|APORTACIÓ S/CONVENI DESPLEGAMENT XARXA<br>DESCONEGUDA<br>APLICACIONS INFORMÀTIQUES<br>4<br>2201|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|206|35.000,00<br>0<br>€<br>€|
+|**P1749**|VARIADOR FREQUENCIA<br>DESCONEGUDA<br>VARIADOR FREQUENCIA<br>4<br>2310|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|206|786,50<br>0<br>€<br>€|
+|**P1758**|CATÀLEG MASIES I CASES RURALS<br>DESCONEGUDA<br>CATÀLEG<br>4<br>2377|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|203|1.694,00<br>0<br>€<br>€|
+|**P1781**|ESTUDI NORM. PRACTICA TRIAL A ST. JOAN<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|964,72<br>0<br>€<br>€|
+|**P1782**|PROP. EDUCATIVA I PREP. MAT. ACTIVITAT-RECO<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|1.566,95<br>0<br>€<br>€|
+|**P1783**|HONORARIS CONFECCIÓ DOC.<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|7.865,00<br>0<br>€<br>€|
+|**P1784**|ORDENACIO ESPAI I USOS HORTS MUNICIPI<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|4.560,00<br>0<br>€<br>€|
+|**P1785**|ESTUDI CIMENTERES SANT JOAN-OGASSA<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|8.841,91<br>0<br>€<br>€|
+|**P1786**|HONORARIS MODIF. PMU2 I PMU3<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|2.359,50<br>0<br>€<br>€|
+|**P1787**|HONORARIS PMU3 LA COTOLLA<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|6.917,53<br>0<br>€<br>€|
+|**P1788**|PLA INTERN IGUALTAT GÉNERE<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|5.324,00<br>0<br>€<br>€|
+|**P1789**|HONORARIS TAX. EDIFICI VEDRUNES<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|2.662,00<br>0<br>€<br>€|
+|**P1790**|HONORARIS HABITATGES SUBHASTES. C.R.C.R<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|3.025,00<br>0<br>€<br>€|
+|**P1791**|ANALISI POTENCIALITS PROJECTE MINER ST. JOA<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|2.649,90<br>0<br>€<br>€|
+|**P1792**|HONORARIS RED. ODIF. ZONES INDUSTRIALS<br>DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|203|2.178,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 37 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 1.2.D.1 BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. DRETS DE PROPIETAT IMMATERIAL. PROPIETAT INTEL·LECTUAL** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifici**<br>**Planta**<br>**Local**||**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1793**|PORSP. DE CAMP PER ESTUDI ESTABIL.|AJUNTAMENT<br> <br>1||203|0<br>€|
+||DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|SEGONA PLANTA<br>GENERAL<br>3<br>8|||800,40<br>€|
+|**P1794**|ESTUDI NORM. PRACTICA TRIAL A ST. JOAN|AJUNTAMENT<br> <br>1||203|0<br>€|
+||DESCONEGUDA<br>ESTUDIS / PROJECTES<br>4<br>2113|SEGONA PLANTA<br>GENERAL<br>3<br>8|||999,72<br>€|
+||||**Total Valoració:**<br>**Total amortització :**||€<br>88.195,13<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 38 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 2 BÉNS COMUNALS** 
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**26**|SOLAR SANT ANTONI<br>C SENSE CARRER, SN,|17177A005000440000EK|3823|210|12.262,83<br>€<br>€<br>0,00|
+|**33**|POLÍGON 1 PARCEL·LA 10 CASTELL TALLAT<br>C SENSE CARRER, SN,|17177A001000100000EO||210|2.119,22<br>€<br>€<br>0,00|
+|**34**|POLÍGON 2 PARCEL·LA 1 COLLALBOS<br>C SENSE CARRER, SN,|17177A002000010000EH||210|4.433,83<br>€<br>€<br>0,00|
+|**35**|POLÍGON 3 PARCELA 3 COLLALBOS<br>C SENSE CARRER, SN,|17177A003000030000EE||210|5.499,35<br>€<br>€<br>0,00|
+|**36**|POLÍGON 3 PARCEL·LA 44 ELS PLANS<br>C SENSE CARRER, SN,|17177A003000440000EA||210|10.721,62<br>€<br>€<br>0,00|
+|**37**|POLÍGON 4 PARCEL·LA 2 COLLALBOS<br>C SENSE CARRER, SN,|17177A004000020000EO||210|727,71<br>€<br>€<br>0,00|
+|**44**|POLÍGON 8 PARCEL·LA 28 SERRAT MONCOYA<br>C SENSE CARRER, SN,|17177A008000280000EL||210|8.683,11<br>€<br>€<br>0,00|
+|**45**|POLÍGON 9 PARCEL·LA 30 EL REI DE LES<br>VINYASSES<br>C SENSE CARRER, SN,|17177A00900030000EW||210|19,52<br>€<br>€<br>0,00|
+|**46**|POLÍGON 10 PARCEL·LA 125 EL SOLA<br>C SENSE CARRER, SN,|17177A010001250000ER|2543|210|1,69<br>€<br>€<br>0,00|
+|**48**|POLÍGON 11 PARCEL·LA 91 PUIG RUST<br>C SENSE CARRER, SN,|17177A011000910000EY||210|3.995,43<br>€<br>€<br>0,00|
+|**51**|POLÍGON 11 PARCEL·LA 113 PUIG RUST<br>C SENSE CARRER, SN,|17177A011001130000EU||210|117,32<br>€<br>€<br>0,00|
+|**52**|POLÍGON 11 PARCEL·LA 114 PUIG RUST<br>C SENSE CARRER, SN,|17177A011001140000EH||210|2.791,89<br>€<br>€<br>0,00|
+|**53**|POLÍGON 11 PARCEL·LA 116 PUIG RUST<br>C SENSE CARRER, SN,|17177A011001160000EA||210|337,84<br>€<br>€<br>0,00|
+|**55**|POLÍGON 12 PARCEL·LA 29 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000290000EB||210|36,99<br>€<br>€<br>0,00|
+|**56**|POLÍGON 12 PARCEL·LA 30 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000300000EW||210|6,88<br>€<br>€<br>0,00|
+|**57**|POLÍGON 12 PARCEL·LA 31 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000310000EA||210|257,08<br>€<br>€<br>0,00|
+|**58**|POLÍGON 12 PARCEL·LA 33 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000330000EY||210|112,86<br>€<br>€<br>0,00|
+|**59**|POLÍGON 12 PARCEL·LA 44 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000440000EO||210|2.759,73<br>€<br>€<br>0,00|
+|**60**|POLÍGON 12 PARCEL·LA 60 CAN CABRE<br>C SENSE CARRER, SN,|17177A012000600000EU||210|147,03<br>€<br>€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 **/** 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 39 -->
+
+**EXERCICI : 2019** 
+
+
+## **AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+## **EPÍGRAF : 2 BÉNS COMUNALS** 
+
+|**Núm. Exp.**|**Denominació**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**|
+|---|---|---|---|---|---|
+||**Adreça**||||**Valoració**|
+||||**Total amortitzac**|**ió :**|€|
+||||**Total Valoració:**||€<br>55.031,93|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 **/** 2 15/04/20  10:46 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 40 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS EPÍGRAF : 3.1 BÉNS PATRIMONIALS. IMMOBLES** 
+
+**EXERCICI : 2019** 
+
+
+|**Núm. Ex**|**p.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**18**|SOLAR ANTIGA CASERNA GUÀRDIA CIVIL<br>CR CAMPRODON, 33,|1563213DG4716S0001ZZ||210|256.258,30<br>€<br>€<br>0,00|
+|8|ANTIGA CASERNA GUARDIA CIVIL<br>CR CAMPRODON, 33,|1563213DG4716S0001ZZ||211|10.818,22<br>€<br>€<br>7.540,32|
+|**22**|SOLAR ECO MUSEU EL MOLÍ PETIT<br>C SENSE CARRER, SN,|001701500DG47E0001KA||210|76.100,72<br>€<br>€<br>0,00|
+|13|ECO MUSEU EL MOLÍ PETIT<br>C SENSE CARRER, SN,|001701500DG47E0001KA|2308<br>(*)|211|226.804,12<br>€<br>€<br>21.764,12|
+|**24**|SOLAR COROMINA DEL BAC - CAMP DE<br>FUTBOL<br>C SENSE CARRER, SN,|1965602DG4716N0001SD||210|2.243.613,84<br>€<br>€<br>0,00|
+|**25**|SOLAR COROMINA DEL BAC I<br>C SENSE CARRER, SN,|1965603DG4716N0001ZD|4063|210|1.694.194,77<br>€<br>€<br>0,00|
+|**27**|SOLAR EQUIPAMENTS PARC DEL TER<br>CM PRAT, SN,|1566202DG4716N0001PD||210|35.096,67<br>€<br>€<br>0,00|
+|**32**|JARDINS TORRE DE LA PUDA<br>C SENSE CARRER, SN,|17177A007001530000EF|4082|210|1.080,38<br>€<br>€<br>0,00|
+|**38**|POLÍGON 5 PARCEL·LA 53 CASELLES<br>C SENSE CARRER, SN,|17177A005000530000EE|776|210|36,44<br>€<br>€<br>0,00|
+|**39**|POLÍGON 5 PARCEL·LA 130 CASELLES<br>C SENSE CARRER, SN,|17177A005001300000EG||210|55,82<br>€<br>€<br>0,00|
+|**40**|POLÍGON 5 PARCEL·LA 142 SANT ANTONI<br>C SENSE CARRER, SN,|17177A005001420000ER|906|210|537,27<br>€<br>€<br>0,00|
+|**41**|POLÍGON 5 PARCEL·LA 146 SANT ANTONI<br>C SENSE CARRER, SN,|17177A005001460000EJ||210|0,78<br>€<br>€<br>0,00|
+|**42**|POLÍGON 7 PARCEL·LA 34 HORTS DE SOTA EL<br>PONT<br>C SENSE CARRER, SN,|17177A007000340000EI||210|93,67<br>€<br>€<br>0,00|
+|**43**|POLÍGON 7 PARCEL·LA 153 HORTS DE LA<br>CENTRAL<br>C SENSE CARRER, SN,|17177A007001620000EX||210|824,33<br>€<br>€<br>0,00|
+|**47**|POLÍGON 11 PARCEL·LA 78 PUIG RUST<br>C SENSE CARRER, SN,|17177A011000780000ES||210|640,30<br>€<br>€<br>0,00|
+|**49**|POLÍGON 11 PARCEL·LA 105 CEMENTIRI<br>C SENSE CARRER, SN,|17177A011001050000EI||210|58,61<br>€<br>€<br>0,00|
+|**50**|POLÍGON 11 PARCEL·LA 112 PUIG RUST<br>C SENSE CARRER, SN,|17177A011001120000EZ||210|897,19<br>€<br>€<br>0,00|
+|**54**|POLÍGON 11 PARCEL·LA 131 HORTS DE SOTA<br>|17177A011001310000EM|1899|210|€<br>0,00|
+||EL PONT<br>C SENSE CARRER, SN,||||55,28<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** © ATC-SIG, S.L. Tots els drets reservats 
+
+1 **/** 3 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 41 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.1 BÉNS PATRIMONIALS. IMMOBLES** 
+
+|**Núm. Exp**|**.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**<br>**Subcompte**<br>**Finca reg.**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|
+|**70**|SOLAR TERRENY CR ESTACIÓ 28<br>CTRA ESTACIO, 28,|210<br>1165101DG4716N0001QD|264.559,68<br>€<br>€<br>0,00|
+|**94**|POLÍGON 7 PARCEL·LA 83<br>C SENSE CARRER, SN,|772<br>210<br>17177A007000830000EG|119,61<br>€<br>€<br>0,00|
+|**108**|SOLAR DESTINAT A HORT A PLAÇA ABADIA<br>C SENSE CARRER, SN,|210<br>00000000000000000000|0,00<br>€<br>€<br>0,00|
+|**109**|SOLAR EQUIPAMENT MUNICIPAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:SM|3955<br>211<br>1764906DG4716S0002EX|124.180,94<br>€<br>€<br>0,00|
+|**110**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3956<br>211<br>:01<br>1764906DG4716S0003RM|28.829,77<br>€<br>€<br>0,00|
+|**111**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3957<br>211<br>:03<br>1764906DG4716S0005YW|28.789,45<br>€<br>€<br>0,00|
+|**112**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3958<br>211<br>:04<br>1764906DG4716S0006UE|28.813,64<br>€<br>€<br>0,00|
+|**113**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3960<br>211<br>:05<br>1764906DG4716S0007IR|28.813,64<br>€<br>€<br>0,00|
+|**114**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3960<br>211<br>:06<br>1764906DG4716S0008OT|29.100,87<br>€<br>€<br>0,00|
+|**115**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3962<br>211<br>:07<br>1764906DG4716S0009PY|19.337,09<br>€<br>€<br>0,00|
+|**116**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3963<br>211<br>:08<br>1764906DG4716S0010IR|19.337,09<br>€<br>€<br>0,00|
+|**117**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2, CL JAUME I 2 N2-4 Es:1 Pl:00 Pt|3964<br>211<br>:09<br>1764906DG4716S0011OT|19.345,16<br>€<br>€<br>0,00|
+|**118**|HORT RIERA ARSAMALA<br>C SENSE CARRER, SN,|1164<br>210<br>00000000000000000000|0,00<br>€<br>€<br>0,00|
+|**119**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4,|210<br>1764906DG4716S0004TQ|28.789,45<br>€<br>€<br>0,00|
+|**120**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4,|210<br>1764906DG4716S0012PY|21.763,92<br>€<br>€<br>0,00|
+|**121**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4,|210<br>1764906DG4716S0013AU|19.474,16<br>€<br>€<br>0,00|
+|**122**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4,|210<br>1764906DG4716S0014SI|19.490,30<br>€<br>€<br>0,00|
+|**123**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4,|210<br>1764906DG4716S0015DO|19.490,30<br>€<br>€<br>0,00|
+|**124**|SOLAR HABITATGE PROTECCIÓ OFICIAL<br>PG JAUME I, 2-4, CL JAUME I 2 N2-4 Es:1 Pl:01|210<br>Pt:10<br>1764906DG4716S0016FP|19.761,40<br>€<br>€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 **/** 3 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 42 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS EPÍGRAF : 3.1 BÉNS PATRIMONIALS. IMMOBLES** 
+
+**EXERCICI : 2019** 
+
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finc**|**a reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**126**|SOLAR POU PALAU DE L'ABADIA<br>PL ABADESSA EMMA, S/N, CENTRE VILA|--------------------|||210|0,00<br>€<br>€<br>0,00|
+|**131**|SOLAR CTRA RIPOLL, 8<br>CTRA RIPOLL, 8,|0964104DG4706S0001GJ|(*)|1037|210|63.845,00<br>€<br>€<br>0,00|
+|**142**|PARCEL.LA 8 - COLÒNIA LLAUDET<br>COL LLAUDET, S/N,|3271105DG4737S0001QM||4112|210|0,00<br>€<br>€<br>0,00|
+|**146**|SOLAR INSTITUT ESCOLA  MESTRE ANDREU<br>SOLAR COROMINA DEL BAC II<br>C SENSE CARRER, S/N,|-<br>1965603DG4716N0001ZD||4063|210|0,00<br>€<br>€<br>0,00|
+|**147**|TERRENY POLÍGON 7, PARCEL.LA 164 -<br>HORTS DE SOTA EL PONT<br>C SENSE CARRER, S/N, HORTS DE SOTA EL|PONT<br>17177A007001640000EJ|||210|15,68<br>€<br>€<br>0,00|
+|**148**|TERRENY POLÍGON 7, PARCEL.LA 739 -<br>HORTS DE SOTA EL PONT<br>C SENSE CARRER, S/N, HORTS DE SOTA EL|PONT<br>17177A007007390000ES|||210|970,76<br>€<br>€<br>0,00|
+|**149**|TERRENY POLÍGON 7, PARCEL.LA 194 -<br>HORTS DE SOTA EL PONT<br>C SENSE CARRER, S/N, HORTS DE SOTA EL|PONT<br>17177A007001940000EX|||210|434,32<br>€<br>€<br>0,00|
+|**151**|SOLAR PLAÇA SANT LUIS DE POTOSI<br>(PORCIÓ A)<br>C BERNAT SAULET, S/N,|1564224DG4716S0001YZ|||210|0,00<br>€<br>€<br>0,00|
+|**152**|SOLAR PLAÇA SANT LUIS DE POTOSI<br>(PORCIÓ B)<br>C BERNAT SAULET, S/N,|1564225DG4716S0001GZ|||210|0,00<br>€<br>€<br>0,00|
+|**153**|SOLAR CTRA. RIPOLL 10<br>CTRA RIPOLL, 10,|0964105DG4706S0001QJ|(*)|2844|210|160.630,22<br>€<br>€<br>0,00|
+|34|EDIFICI CTRA. RIPOLL 10<br>CTRA RIPOLL, S/N,|0964105DG4706S0001QJ|(*)|2844|211|0,00<br>€<br>€<br>0,00|
+|||**T**<br>**T**|**otal Va**<br>**otal am**|**loració:**<br>**ortització**|**:**|€<br>5.493.059,16<br>€<br>29.304,44|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 **/** 3 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 43 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Marc**<br>**Artic**|**cripció**<br>**a**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1**|PAN<br>4<br>699|ELL INFORMATIU TELEMÀTIC<br>DESCONEGUDA<br>PANELL INFORMATIU TELEMÀTIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P2**|Plafó<br>4<br>295|de vidre<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P3**|Plafó<br>4<br>295|de vidre<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P4**|Plafó<br>4<br>295|de fusta i roba<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P5**|Plafó<br>4<br>295|de fusta i roba<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P6**|Plafó<br>4<br>295|de fusta i roba<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P7**|Plafó<br>4<br>295|de fusta i roba<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P8**|Pape<br>4<br>298|rera negre i metàl·lica<br>DESCONEGUDA<br>PAPERERA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P9**|Cadir<br>4<br>2|a antiga de fusta fosca i pell<br>DESCONEGUDA<br>CADIRES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P10**|Cadir<br>4<br>2|a antiga de fusta fosca i pell<br>DESCONEGUDA<br>CADIRES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P11**|Cadir<br>4<br>2|a antiga de fusta fosca i pell<br>DESCONEGUDA<br>CADIRES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P12**|Cadir<br>4<br>2|a antiga de fusta fosca i pell<br>DESCONEGUDA<br>CADIRES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P13**|Cadir<br>4<br>2|a antiga de fusta fosca i pell<br>DESCONEGUDA<br>CADIRES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P14**|TAU<br>4<br>1|LES<br>DESCONEGUDA<br>TAULES|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P17**|Escu<br>4<br>692|ltura fusta<br>DESCONEGUDA<br>ESCULTURA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P18**|Escu<br>4<br>692|ltura fusta<br>DESCONEGUDA<br>ESCULTURA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 44 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P22**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P23**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P24**|BUFADORA<br>STIHL<br>BUFADORA<br>36<br>3|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|214|0,00<br>0<br>€<br>€|
+|**P25**|CARRETÓ<br>DESCONEGUDA<br>CARRETÓ<br>4<br>374|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P26**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P27**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P28**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P29**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P30**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P31**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P32**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P33**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P34**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P35**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P36**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P37**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 45 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P38**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P39**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P40**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P41**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P42**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P43**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P44**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P45**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P46**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P47**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P48**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P49**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P50**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P51**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P52**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P53**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+3 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 46 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P54**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P55**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P56**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P57**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P58**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P59**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P60**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P61**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P62**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P63**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P64**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P65**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P66**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P67**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P68**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P69**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+4 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 47 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P70**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P71**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P72**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P73**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P74**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P75**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P76**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P77**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P78**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P79**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P80**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P81**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P82**|Cadira de fusta plegable<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P83**|Caballet de fusta<br>DESCONEGUDA<br>CAVALLET<br>4<br>274|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P84**|Caballet de fusta<br>DESCONEGUDA<br>CAVALLET<br>4<br>274|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P85**|Caballet de fusta<br>DESCONEGUDA<br>CAVALLET<br>4<br>274|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+5 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 48 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Mar**<br>**Artic**|**cripció**<br>**ca**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P86**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P87**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P88**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P89**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P90**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P91**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P92**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P93**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P94**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P95**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P96**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P97**|Caba<br>4<br>274|llet de fusta<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P98**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P99**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P100**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P101**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+6 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 49 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Marc**<br>**Artic**|**cripció**<br>**a**<br>**le**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P102**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P103**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P104**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P105**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P106**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P107**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P108**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P109**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P110**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P111**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P112**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P113**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P114**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P115**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P116**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P117**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+7 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 50 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P118**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P119**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P120**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P121**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P122**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P123**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P124**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P125**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P126**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P127**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P128**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P129**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P130**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P131**|SEN<br>4<br>702|YALS DE TRÀFIC<br>DESCONEGUDA<br>SENYALS DE TRÀFIC|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P132**|Barre<br>4<br>381|s grogues<br>DESCONEGUDA<br>TANCA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P133**|Barre<br>4<br>381|s grogues<br>DESCONEGUDA<br>TANCA|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+8 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 51 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P134**|TANQUES METÀL·LIQUES<br>DESCONEGUDA<br>TANQUES METÀL·LIQUES<br>4<br>674|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P135**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P136**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P137**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P138**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P139**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P140**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P141**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P142**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P143**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P144**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P145**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P146**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P147**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P148**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P149**|SENSE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+9 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 52 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Mar**<br>**Artic**|**cripció**<br>**ca**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P150**|SEN<br>4<br>263|SE UTILITZAR<br>DESCONEGUDA<br>EXTINTOR|1<br>1<br>1|AJUNTAMENT<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P151**|Banc<br>4<br>262|tres cadires i tauleta<br>DESCONEGUDA<br>BANC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P152**|Banc<br>4<br>262|tres cadires i tauleta<br>DESCONEGUDA<br>BANC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P153**|Banc<br>4<br>262|tres cadires i tauleta<br>DESCONEGUDA<br>BANC|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P154**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P155**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P156**|Pape<br>4<br>298|rera negre i metàl·lica<br>DESCONEGUDA<br>PAPERERA|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P157**|Taul<br>4<br>87|ell de fusta clara<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P158**|Taul<br>4<br>87|ell de fusta clara<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P159**|Taul<br>4<br>87|ell de fusta clara<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P160**|Taul<br>4<br>87|ell de fusta clara<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P161**|Taul<br>4<br>87|ell de fusta clara<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P162**|Taul<br>4<br>87|ell de fusta clara baix<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P163**|Taul<br>4<br>87|ell de fusta clara baix<br>DESCONEGUDA<br>TAULELL|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P164**|Arma<br>4<br>8|ri de fusta clara alt dos portes<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P165**|Arma<br>4<br>8|ri de fusta clara alt dos portes<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+10 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 53 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P166**|Armari de fusta clara alt dos portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P167**|Armari de fusta clara alt dos portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P168**|Armari de fusta clara alt dos portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P169**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P170**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P171**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P172**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P173**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P174**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P175**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P176**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P177**|Equip informàtic HP Elite<br>HP<br>ORDINADOR<br>439<br>7|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P178**|Buc de tres calaixos<br>DESCONEGUDA<br>BUC<br>4<br>400|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P179**|Armari gris una porta<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P180**|Armari gris dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P181**|Armari gris dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+11 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 54 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P182**|Armari gris dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P183**|Armari gris dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P184**|Plafó de suro<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P185**|Plafó de suro<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P186**|MÀQUINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE<br>4<br>689|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P187**|Armari alt de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P188**|Armari baix quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P189**|Armari baix quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P190**|Armari baix quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P191**|Armari baix quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P192**|Taulell fusta clara<br>DESCONEGUDA<br>TAULELL<br>4<br>87|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P200**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P201**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P202**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P203**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P204**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+12 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 55 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P205**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P206**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P208**|Cadira de pell verda amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P210**|CAIXA FORTA<br>DESCONEGUDA<br>CAIXA FORTA<br>4<br>132|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P211**|Buc de tres calaixos<br>DESCONEGUDA<br>BUC<br>4<br>400|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P213**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P215**|Moble baix sis portes<br>DESCONEGUDA<br>MOBLE BAIX<br>4<br>291|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P216**|Cadira de pell girada blava amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P219**|Calaixera metàl·lica<br>DESCONEGUDA<br>CALAIXERA<br>4<br>102|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P220**|Armari de claus de fusta fosca<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P224**|Calaixos de fusta clara<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P225**|Fax EPSON LQ 300II<br>EPSON<br>FAX<br>19<br>9|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|217|0,00<br>0<br>€<br>€|
+|**P226**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P227**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P228**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P229**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+13 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 56 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P230**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P231**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P232**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P233**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P234**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P235**|Plafó de vidre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P236**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P237**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P238**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P239**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P240**|Plafó de fusta vertical<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P241**|Paperera negre i metàl·lica<br>DESCONEGUDA<br>PAPERERA<br>4<br>298|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P242**|Banc dues cadires i tauleta<br>DESCONEGUDA<br>BANC<br>4<br>262|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P243**|Taula en forma de L gris i fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P244**|Cadira de pell gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P245**|Cadira de pell gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+14 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 57 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P246**|Cadira de pell gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P247**|Cadira de pell gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P248**|Cadira de pell gris i blau amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P251**|Armari de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P252**|Armari de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P253**|Armari de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P254**|Armari de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P255**|Armari de fusta clara dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P256**|PEUS DE MICRO<br>DESCONEGUDA<br>PEUS DE MICRO<br>4<br>108|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P257**|PEUS DE MICRO<br>DESCONEGUDA<br>PEUS DE MICRO<br>4<br>108|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P258**|PEUS DE MICRO<br>DESCONEGUDA<br>PEUS DE MICRO<br>4<br>108|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P259**|PEUS DE MICRO<br>DESCONEGUDA<br>PEUS DE MICRO<br>4<br>108|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P261**|Taules plegables<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P262**|Taules plegables<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>8<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P263**|Sofà individual de pell negre<br>DESCONEGUDA<br>SOFÀ BUTACA<br>4<br>62|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P264**|Sofà doble de pell negre<br>DESCONEGUDA<br>SOFÀ 2 PLACES<br>4<br>63|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+15 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 58 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P265**|Sofà doble de pell negre<br>DESCONEGUDA<br>SOFÀ 2 PLACES<br>4<br>63|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P266**|EQUIP DE SO<br>DESCONEGUDA<br>EQUIP DE SO<br>4<br>119|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P267**|Taula de fusta rodona amb un peu<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P268**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P269**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P270**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P271**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P272**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P273**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P274**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P275**|Cadira de pell grana i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P276**|Taula de fusta ovalada presidencial<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P277**|Cadira de pell grana i metall amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P278**|Buc de tres calaixos<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P279**|Buc de tres calaixos<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P280**|Taula baixa<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+16 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 59 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P281**|Taula amb bucs integrats<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|0,00<br>0<br>€<br>€|
+|**P282**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P283**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P284**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P285**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P286**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P287**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P288**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P289**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P290**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P291**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P292**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P293**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P294**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P295**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P296**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+17 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 60 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P297**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P298**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P299**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P300**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P301**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P302**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P303**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P304**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P305**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P306**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P307**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P308**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P309**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P310**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P311**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P312**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+18 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 61 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P313**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P314**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P315**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P316**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P317**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P318**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P319**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P320**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P321**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P322**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P323**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P324**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P325**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P326**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P327**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P328**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+19 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 62 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P329**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P330**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P331**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P332**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P333**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P334**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P335**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P336**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P337**|Cadira vermella de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P338**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P339**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P340**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P341**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P342**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P343**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P344**|Cadira grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+20 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 63 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Mar**<br>**Artic**|**cripció**<br>**ca**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P345**|Cadi<br>4<br>2|ra grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P346**|Cadi<br>4<br>2|ra grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P347**|Cadi<br>4<br>2|ra grana de pell amb reposabraços<br>DESCONEGUDA<br>CADIRES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P348**|Cadi<br>4<br>2|ra grana de pell amb reposabraços i rodes<br>DESCONEGUDA<br>CADIRES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P349**|Taul<br>4<br>1|a baixa negre de fusta<br>DESCONEGUDA<br>TAULES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P350**|Taul<br>4<br>1|a baixa negre de fusta<br>DESCONEGUDA<br>TAULES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P351**|Taul<br>4<br>1|a baixa negre de fusta<br>DESCONEGUDA<br>TAULES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P352**|Taul<br>4<br>1|a baixa negre de fusta<br>DESCONEGUDA<br>TAULES|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P353**|ALT<br>4<br>174|AVEUS<br>DESCONEGUDA<br>ALTAVEUS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P354**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P355**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P356**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P357**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P358**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P359**|MIC<br>4<br>12|RÒFONS<br>DESCONEGUDA<br>MICRÒFONS|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P360**|Plafó<br>4<br>295|de vire<br>DESCONEGUDA<br>PLAFÓ|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+21 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 64 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P361**|Plafó de vire<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P362**|Plafó de vire<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P363**|Plafó de vire<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P364**|Plafó de vire<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P365**|Plafó de vire<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P366**|SUPORT<br>DESCONEGUDA<br>SUPORT<br>4<br>239|3<br>2<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE PLENS|216|0,00<br>0<br>€<br>€|
+|**P367**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P368**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P369**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P370**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P371**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P372**|Taula forma de L<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P374**|Armari alt sis portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P375**|Armari alt sis portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P376**|Armari alt sis portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P377**|Buc de tres calaixos<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+22 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 65 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P378**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P379**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P380**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P381**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P382**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P383**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P387**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P388**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P389**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P390**|Cadira de pell roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P391**|Cadira de pell roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P392**|Cadira de pell roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P394**|CARRETÓ<br>DESCONEGUDA<br>CARRETÓ<br>4<br>667|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P396**|Armari alt de quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P397**|Armari alt de quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P398**|Armari alt de quatre portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+23 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 66 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P399**|Taulell de quatre portes<br>DESCONEGUDA<br>TAULELL<br>4<br>87|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P403**|Armari de fusta gris de dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>3<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>DESPATX|216|0,00<br>0<br>€<br>€|
+|**P405**|Taula ovalada<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P406**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P407**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P408**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P409**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P410**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P411**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P412**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P413**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P414**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P415**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P416**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P417**|Cadira de pell vermella i gris<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P418**|Prestatgeria de fusta<br><br>|1|AJUNTAMENT<br>SEGONA PLANTA|216|0<br>€<br>|
+||DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|3<br>4|<br>SALA DE REUNIONS||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+24 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 67 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P419**|Prestatgeria de fusta<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|3<br>4<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>SALA DE REUNIONS|216|0,00<br>0<br>€<br>€|
+|**P420**|Cadira de pell blava i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P421**|Cadira de pell blava i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P422**|Taula de fusta en forma de L amb baix gris<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P423**|Cadira de pell blava amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P424**|Buc de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P425**|Buc de tres calaixos blanc<br>DESCONEGUDA<br>BUC<br>4<br>400|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P426**|Armari de dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P427**|Armari de dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>5<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>INTERVENCIÓ|216|0,00<br>0<br>€<br>€|
+|**P432**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P433**|Carro de neteja<br>DESCONEGUDA<br>CARRETÓ<br>4<br>374|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P434**|Armari alt blanc dues portes i calaixos<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P435**|Armari alt blanc dues portes i calaixos<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P436**|Armari alt blanc dues portes i calaixos<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P437**|Taula amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P438**|Taula amb potes de metall grossa<br>DESCONEGUDA<br>TAULES<br>4<br>1|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+25 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 68 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Marc**<br>**Artic**|**cripció**<br>**a**<br>**le**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P439**|Cadir<br>4<br>2|a de rodes negere<br>DESCONEGUDA<br>CADIRES|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P440**|Cadir<br>4<br>2|a de pell verda amb rodes<br>DESCONEGUDA<br>CADIRES|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P445**|Buc<br>4<br>400|de tres calaixos negre i fusta<br>DESCONEGUDA<br>BUC|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P446**|Arma<br>4<br>8|ri per mapes<br>DESCONEGUDA<br>ARMARIS|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P447**|Mobl<br>4<br>103|es blanc per mapes<br>DESCONEGUDA<br>ARXIVADORS|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P448**|Arma<br>4<br>8|ri de fusta dues portes<br>DESCONEGUDA<br>ARMARIS|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P449**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P450**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P451**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P452**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P453**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P454**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P455**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P456**|MÀQ<br>4<br>689|UINA D'ESCRIURE<br>DESCONEGUDA<br>MÀQUINA D'ESCRIURE|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P457**|Vitrin<br>4<br>45|a de vidre<br>DESCONEGUDA<br>VITRINA|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P458**|Mobl<br>4<br>291|e blanc<br>DESCONEGUDA<br>MOBLE BAIX|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+26 / 93 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:47
+
+<!-- pàgina 69 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P459**|Mobl<br>4<br>291|e blanc<br>DESCONEGUDA<br>MOBLE BAIX|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P460**|Mobl<br>4<br>291|e blanc<br>DESCONEGUDA<br>MOBLE BAIX|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P461**|Mobl<br>4<br>291|e blanc<br>DESCONEGUDA<br>MOBLE BAIX|4<br>1<br>1|AJUNTAMENT<br>TERCERA PLANTA<br>ARXIU|216|0,00<br>0<br>€<br>€|
+|**P464**|Plafó<br>4<br>295|informatiu vertical<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P465**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P466**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P467**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P468**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P469**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P470**|Plafó<br>4<br>295|informatiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P471**|Plafó<br>4<br>295|informartiu horitzontal<br>DESCONEGUDA<br>PLAFÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P472**|MOS<br>4<br>319|TRADOR RECEPCIÓ<br>DESCONEGUDA<br>MOSTRADOR RECEPCIÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P473**|MOS<br>4<br>319|TRADOR RECEPCIÓ<br>DESCONEGUDA<br>MOSTRADOR RECEPCIÓ|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P475**|EQUI<br>940<br>2|P INFORMÀTIC<br>ASUS<br>EQUIP INFORMÀTIC|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|217|0,00<br>0<br>€<br>€|
+|**P476**|Cadir<br>4<br>2|a de pell amb forats<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P477**|Buc d<br>|e tres calaixos gris<br>|18|PALAU DE L'ABADIA<br>PLANTA BAIXA|216|0<br>€<br>|
+||4<br>400|DESCONEGUDA<br>BUC|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+27 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 70 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P478**|Taulell baix de fusta<br>DESCONEGUDA<br>TAULELL<br>4<br>87|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P480**|Taula rodona de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P481**|Cadira de plàstic negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P482**|Cadira de plàstic negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P483**|Cadira de plàstic negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P484**|Cadira de plàstic negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P485**|Guixetes de 12<br>DESCONEGUDA<br>GUIXETES<br>4<br>25|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P486**|Guixetes de 12<br>DESCONEGUDA<br>GUIXETES<br>4<br>25|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P487**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P488**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P489**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P490**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P494**|Armari baix llarg<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P495**|Armari amb taula plegable<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P496**|Armari amb taula plegable<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P498**|Cadira de roba negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+28 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 71 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Marc**<br>**Artic**|**cripció**<br>**a**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P499**|Taul<br>4<br>1|a plegable<br>DESCONEGUDA<br>TAULES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P500**|Cadi<br>4<br>2|ra plegable negre<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P501**|Cadi<br>4<br>2|ra plegable negre<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P502**|Cadi<br>4<br>2|ra plegable negre<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P503**|Cadi<br>4<br>2|ra plegable negre<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P504**|Cadi<br>4<br>2|ra plegable negre<br>DESCONEGUDA<br>CADIRES|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P505**|EQU<br>242<br>2|IP DE MÚSICA<br>PHONESTAR<br>EQUIP DE MÚSICA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P506**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P507**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P508**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P509**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P510**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P511**|Expo<br>4<br>150|sitor de vidre baix<br>DESCONEGUDA<br>VITRINA EXPOSITORA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P512**|Expo<br>4<br>45|sitor de vidre mitjà<br>DESCONEGUDA<br>VITRINA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P513**|Expo<br>4<br>45|sitor de vidre mitjà<br>DESCONEGUDA<br>VITRINA|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P514**|Expo<br>|sitor de vidre mitjà<br>|18|PALAU DE L'ABADIA<br>PLANTA BAIXA|216|0<br>€<br>|
+||4<br>45|DESCONEGUDA<br>VITRINA|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+29 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 72 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P515**|Expositor de vidre mitjà<br>DESCONEGUDA<br>VITRINA<br>4<br>45|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P516**|Expositor de vidre alt<br>DESCONEGUDA<br>VITRINA EXPOSITORA<br>4<br>150|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P517**|Expositor de vidre alt<br>DESCONEGUDA<br>VITRINA EXPOSITORA<br>4<br>150|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P518**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P519**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P520**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P521**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P522**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P523**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P524**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P525**|Piano de cua<br>DESCONEGUDA<br>PIANO<br>4<br>106|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P526**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P527**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P528**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P529**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P530**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+30 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 73 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P531**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P532**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P533**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P534**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P535**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P536**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P537**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P538**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P539**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P540**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P541**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P542**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P543**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P544**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P545**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P546**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+31 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 74 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P547**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P548**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P549**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P550**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P551**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P552**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P553**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P554**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P555**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P556**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P557**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P558**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P559**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P560**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P561**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P562**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+32 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 75 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P563**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P564**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P565**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P566**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P567**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P568**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P569**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P570**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P571**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P572**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P573**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P574**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P575**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P576**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P577**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P578**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+33 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 76 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P579**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P580**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P581**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P582**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P583**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P584**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P585**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P586**|Cadira de plàstic gris i blau<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P587**|Taula de fusta llarga<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P588**|Cadira de fusta antiga<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P589**|Cadira de fusta antiga<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P590**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P591**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P592**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P593**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P594**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+34 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 77 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P595**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P596**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P597**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P598**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P599**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P600**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P601**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P602**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P603**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P604**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P605**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P606**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P607**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P608**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P609**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P610**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+35 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 78 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P611**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P612**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P613**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P614**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P615**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P616**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P617**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P618**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P619**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P620**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P621**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P622**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P623**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P624**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P625**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P626**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+36 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 79 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P627**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P628**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P629**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P630**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P631**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P632**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P633**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P634**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P635**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P636**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P637**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P638**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P639**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P640**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P641**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P642**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+37 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 80 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P643**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P644**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P645**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P646**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P647**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P648**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P649**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P650**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P651**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P652**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P653**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P654**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P655**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P656**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P657**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P658**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+38 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 81 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P659**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P660**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P661**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P662**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P663**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P664**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P665**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P666**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P667**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P668**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P669**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P670**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P671**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P672**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P673**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P674**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+39 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 82 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P675**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P676**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P677**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P678**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P679**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P680**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P681**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P682**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P683**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P684**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P685**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P686**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P687**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P688**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P689**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P690**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+40 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 83 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P691**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P692**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P693**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P694**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P695**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P696**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P697**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P698**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P699**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P700**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P701**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P702**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P703**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P704**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P705**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P706**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+41 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 84 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P707**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P708**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P709**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P710**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P711**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P712**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P713**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P714**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P715**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P716**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P717**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P718**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P719**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P720**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P721**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P722**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+42 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 85 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P723**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P724**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P725**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P726**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P727**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P728**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P729**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P730**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P731**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P732**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P733**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P734**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P735**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P736**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P737**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P738**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+43 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 86 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P739**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P740**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P741**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P742**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P743**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P744**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P745**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P746**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P747**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P748**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P749**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P750**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P751**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P752**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P753**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P754**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+44 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 87 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P755**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P756**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P757**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P758**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P759**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P760**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P761**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P762**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P763**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P764**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P765**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P766**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P767**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P768**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P769**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P770**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+45 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 88 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P771**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P772**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P773**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P774**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P775**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P776**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P777**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P778**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P779**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P780**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P781**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P782**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P783**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P784**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P785**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P786**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+46 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 89 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P787**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P788**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P789**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P790**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P791**|Plafó penjat<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P792**|Plafó penjat<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P793**|Plafó penjat<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P794**|Plafó penjat<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P795**|Plafó blanc<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P796**|Plafó blanc<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P797**|Plafó blanc<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P798**|Plafó blanc<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P799**|BANC<br>DESCONEGUDA<br>BANC<br>4<br>262|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P800**|BANC<br>DESCONEGUDA<br>BANC<br>4<br>262|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P801**|BANC<br>DESCONEGUDA<br>BANC<br>4<br>262|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P802**|BANC<br>DESCONEGUDA<br>BANC<br>4<br>262|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+47 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 90 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descr**<br>**Marca**<br>**Articl**|**ipció**<br><br>**e**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P803**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P804**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P805**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P806**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P807**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P808**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P809**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P810**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P811**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P812**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P813**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P814**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P815**|BANC<br>4<br>262|DESCONEGUDA<br>BANC|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P816**|PANT<br>4<br>703|ALLA PER A PROJECTOR<br>DESCONEGUDA<br>PANTALLA PER A PROJECTOR|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|592,47<br>0<br>€<br>€|
+|**P817**|PANT<br>4<br>703|ALLA PER A PROJECTOR<br>DESCONEGUDA<br>PANTALLA PER A PROJECTOR|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|592,47<br>0<br>€<br>€|
+|**P818**|ALTA<br>|VEUS<br>|18|PALAU DE L'ABADIA<br>PRIMERA PLANTA|216|<br>0<br>€<br>|
+||4<br>174|DESCONEGUDA<br>ALTAVEUS|2<br>1|<br>PRIMERA PLANTA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+48 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 91 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P819**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P823**|PANELL INFORMATIU TELEMÀTIC<br>DESCONEGUDA<br>PANELL INFORMATIU TELEMÀTIC<br>4<br>699|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P824**|Altaveu Vista<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P825**|ASPIRADOR<br>DESCONEGUDA<br>ASPIRADOR<br>4<br>238|2<br>1<br>18|PALAU DE L'ABADIA<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P826**|Carro de la neteja<br>DESCONEGUDA<br>CARRETÓ<br>4<br>374|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P827**|Plafó blanc<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P828**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P829**|Taula desmontable gran<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P830**|Taula desmontable gran<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P831**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P832**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P833**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P834**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P835**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P836**|Taula desmontable mitjana<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>18|PALAU DE L'ABADIA<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P838**|Plafó metàl·lic<br><br>|14|EL PALMÀS<br>PLANTA BAIXA|216|<br>0<br>€<br>|
+||DESCONEGUDA<br>PLAFÓ<br>4<br>295|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+49 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 92 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P839**|TAULELL<br>DESCONEGUDA<br>TAULELL<br>4<br>87|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P841**|Cadira negre amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P842**|MICRÒFONS<br>DESCONEGUDA<br>MICRÒFONS<br>4<br>12|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P846**|EQUIP DE MÚSICA<br>DESCONEGUDA<br>EQUIP DE MÚSICA<br>4<br>152|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P847**|TELEVISIÓ<br>TOSHIBA<br>TELEVISIÓ<br>161<br>9|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P848**|Taulell informatiu negre<br>DESCONEGUDA<br>TAULELL<br>4<br>87|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P849**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P850**|Plafó penjat negre<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P851**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P852**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P853**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P854**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P855**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P856**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P857**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P858**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+50 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 93 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P859**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P860**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P861**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P862**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P863**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P864**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P865**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P866**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P867**|Cadira plegable de plàstic blanc<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P869**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P870**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P871**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P872**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P873**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P874**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P875**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+51 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 94 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P876**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P877**|Prestatgeria blanca<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P878**|Taula blanca (ajuntada)<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>2<br>14|EL PALMÀS<br>PLANTA BAIXA<br>PUNT TIC|216|0,00<br>0<br>€<br>€|
+|**P879**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P880**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P881**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P882**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P883**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P884**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P885**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P886**|Cadira plegable negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P889**|Prestatgeria de peses<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P890**|CINTA DE CORRER<br>MAT. ESPORTIU<br>CINTA DE CORRER<br>1<br>7|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P891**|BICICLETA ESTÀTICA<br>MAT. ESPORTIU<br>BICICLETA ESTÀTICA<br>1<br>10|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P892**|BICICLETA ESTÀTICA<br>MAT. ESPORTIU<br>BICICLETA ESTÀTICA<br>1<br>10|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P893**|BANC D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS<br>1<br>26|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+52 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 95 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Marc**<br>**Artic**|**cripció**<br>**a**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P894**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P895**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P896**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P897**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P898**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P899**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P900**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P901**|BAN<br>1<br>26|C D'STEPS<br>MAT. ESPORTIU<br>BANC D'STEPS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P902**|TELE<br>436<br>1|VISIÓ<br>SANYO<br>TELEVISIÓ|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P903**|MINI<br>6<br>4|CADENA MUSICAL<br>PHILIPS<br>MINICADENA MUSICAL|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P904**|MINI<br>6<br>4|CADENA MUSICAL<br>PHILIPS<br>MINICADENA MUSICAL|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P905**|DVD<br>4<br>166|DESCONEGUDA<br>DVD|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P906**|Apar<br>4<br>119|ell de música Lauson<br>DESCONEGUDA<br>EQUIP DE SO|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P907**|Prest<br>4<br>4|atgeria de fusta<br>DESCONEGUDA<br>PRESTATGERIA|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P908**|Guix<br>4<br>25|etes de sis mòduls<br>DESCONEGUDA<br>GUIXETES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P909**|Guix<br>4<br>25|etes de sis mòduls<br>DESCONEGUDA<br>GUIXETES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+53 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 96 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Des**<br>**Mar**<br>**Artic**|**cripció**<br>**ca**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P910**|Taul<br>4<br>1|a petita<br>DESCONEGUDA<br>TAULES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P911**|Taul<br>4<br>1|a petita<br>DESCONEGUDA<br>TAULES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P912**|Taul<br>4<br>1|a petita<br>DESCONEGUDA<br>TAULES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P913**|Taul<br>4<br>1|a petita<br>DESCONEGUDA<br>TAULES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P914**|BAN<br>4<br>184|C DE FUSTA<br>DESCONEGUDA<br>BANC DE FUSTA|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P915**|BAN<br>4<br>184|C DE FUSTA<br>DESCONEGUDA<br>BANC DE FUSTA|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P916**|Carr<br>4<br>374|o de la netaja<br>DESCONEGUDA<br>CARRETÓ|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P917**|Arma<br>4<br>8|ri metàl·lic<br>DESCONEGUDA<br>ARMARIS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P918**|Arma<br>4<br>8|ri metàl·lic<br>DESCONEGUDA<br>ARMARIS|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P919**|Pres<br>4<br>4|tatgeria amb rodes<br>DESCONEGUDA<br>PRESTATGERIA|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P920**|Pres<br>4<br>4|tatgeria amb rodes<br>DESCONEGUDA<br>PRESTATGERIA|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P921**|MIC<br>4<br>856|ROONES<br>DESCONEGUDA<br>MICROONES|1<br>3<br>14|EL PALMÀS<br>PLANTA BAIXA<br>GIMNÀS|216|0,00<br>0<br>€<br>€|
+|**P922**|Arma<br>4<br>8|ri gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P923**|Arma<br>4<br>8|ri gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P924**|Arma<br>4<br>8|ri gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P925**|Arma<br>4<br>8|ri gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+54 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 97 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P926**|Armari gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P927**|Armari gris amb dues portes corredera<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P928**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P929**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P930**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P931**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P932**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P933**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P934**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P935**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P936**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P937**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P938**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P939**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P940**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P941**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+55 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 98 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P942**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P943**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P944**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P945**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P946**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P947**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P948**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P949**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P950**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P951**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P952**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P953**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P954**|Cadira negre de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P955**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P956**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P957**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+56 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 99 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plant**<br>**Loca**|**ci**<br>**a**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P958**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P959**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P960**|Taules blanques amb potes de metall<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P961**|Pissarra Vileda<br>DESCONEGUDA<br>PISSARRA<br>4<br>73|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P962**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P963**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P964**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P965**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P966**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P967**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P968**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P969**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P970**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P971**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P972**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P973**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>PRIMERA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+57 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 100 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P997**|Armari baix de porta corradera<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|216|0,00<br>0<br>€<br>€|
+|**P998**|Armari baix de porta corradera<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|216|0,00<br>0<br>€<br>€|
+|**P999**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>2<br>14|EL PALMÀS<br>PRIMERA PLANTA<br>AULA INFORMÀTICA|216|0,00<br>0<br>€<br>€|
+|**P1002**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1003**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1004**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1005**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1006**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1007**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1008**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1009**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1010**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1011**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1012**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1013**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1014**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+58 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 101 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1015**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1016**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1017**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1018**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1019**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1020**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1021**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1022**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1023**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1024**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1025**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1026**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1027**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1028**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1029**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1030**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+59 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 102 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1031**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1032**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1033**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1034**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1035**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1036**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1037**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1038**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1039**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1040**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1041**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1042**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1043**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1044**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1045**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1046**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+60 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 103 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1047**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1048**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1049**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1050**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1051**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1052**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1053**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1054**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1055**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1056**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1057**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1058**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1059**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1060**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1061**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1062**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+61 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 104 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1063**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1064**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1065**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1066**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1067**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1068**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1069**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1070**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1071**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1072**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1073**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1074**|Cadira de plàstic negre amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1075**|Piano de paret<br>DESCONEGUDA<br>PIANO<br>4<br>106|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1077**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1078**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1079**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+62 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 105 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1081**|Equip de so InterM<br>DESCONEGUDA<br>EQUIP DE SO<br>4<br>119|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1082**|Armari de tres portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1083**|Pisarra de música<br>DESCONEGUDA<br>PISSARRA<br>4<br>73|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1084**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1085**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1086**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1087**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1088**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1089**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1090**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1091**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1092**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1093**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1094**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1095**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1096**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+63 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 106 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1097**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1098**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1099**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1100**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1101**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1102**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1103**|Cadira de plàstic negre amb reposabraços per escriure<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1104**|Armari gris amb dues portes correderes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1105**|Taula amb buC<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1106**|Armari gris baix amb dues portes correderes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1108**|Cadira de roba blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1109**|Taula de fusta amb suport blanc<br>DESCONEGUDA<br>TAULES<br>4<br>1|3<br>1<br>14|EL PALMÀS<br>SEGONA PLANTA<br>SEGONA PLANTA|216|0,00<br>0<br>€<br>€|
+|**P1110**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1111**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1112**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1113**|Cadira vermella de plàstic<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+64 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 107 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1114**|Cadir<br>4<br>2|a vermella de plàstic<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1115**|Cadir<br>4<br>2|a vermella de plàstic<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1116**|Cadir<br>4<br>2|a vermella de plàstic<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1117**|Cadir<br>4<br>2|a vermella de plàstic<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1118**|Cadir<br>4<br>2|a vermella de plàstic<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1119**|Cadir<br>4<br>2|a vermella de plàstic amb rodes<br>DESCONEGUDA<br>CADIRES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1123**|Buc q<br>4<br>400|ue fa conjunt amb la taula de tres calaixos<br>DESCONEGUDA<br>BUC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1124**|Mòdu<br>4<br>291|l amb dues portes correderes<br>DESCONEGUDA<br>MOBLE BAIX|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1125**|Arma<br>4<br>8|ri alt amb dues portes<br>DESCONEGUDA<br>ARMARIS|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1126**|Carro<br>4<br>667|de cuina metàl·lic<br>DESCONEGUDA<br>CARRETÓ|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1127**|NEVE<br>222<br>1|RA<br>ZANUSSI<br>NEVERA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1128**|RENT<br>262<br>6|AVAIXELLES<br>BALAY<br>RENTAVAIXELLES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1129**|Renta<br>4<br>688|dora Aspes<br>DESCONEGUDA<br>RENTADORA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1130**|NEVE<br>668<br>4|RA<br>TEKA<br>NEVERA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1131**|NEVE<br>668<br>4|RA<br>TEKA<br>NEVERA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1132**|MICR<br>|OONES<br>|20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA|216|<br>0<br>€<br>|
+||668<br>5|TEKA<br>MICROONES|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+65 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 108 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1133**|MICROONES<br>TEKA<br>MICROONES<br>668<br>5|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1134**|Taula rodona amb peus metàl·lics<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1135**|Cadira petita de fusta<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1136**|Taula desplegable de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1137**|Taula desplegable de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1138**|Taula desplegable de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1139**|Taula desplegable de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1140**|Taula desplegable de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1141**|1 Taula baixa blanca<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1142**|Cadira de fusta amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1143**|Cadira de plàstic amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1144**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1145**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1146**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1147**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1148**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+66 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 109 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1149**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1150**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1151**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1152**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1153**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1154**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1155**|Cadira de plàstic blanca petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1156**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1157**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1158**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1159**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1160**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1161**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1162**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1163**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1164**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+67 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 110 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1165**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1166**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1167**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1168**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1169**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1170**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1171**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1172**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1173**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1174**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1175**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1176**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1177**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1178**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1179**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1180**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+68 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 111 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1181**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1182**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1183**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1184**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1185**|Cadira de fusta de colors petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1186**|Taula baixa de fusta<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1187**|Cadira de fusta petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1188**|Cadira de fusta petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1189**|Cadira de fusta petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1190**|Cadira de fusta petita<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1191**|Taula desplegable blanca<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1192**|Taula desplegable blanca<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1193**|Taula desplegable blanca<br>DESCONEGUDA<br>TAULES<br>4<br>1|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1194**|EQUIP DE SO<br>DAEWOO<br>EQUIP DE SO<br>42<br>5|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1195**|EQUIP DE SO<br>DAEWOO<br>EQUIP DE SO<br>42<br>5|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1196**|EQUIP DE SO<br><br>|20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA|216|<br>0<br>€<br>|
+||DAEWOO<br>EQUIP DE SO<br>42<br>5|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+69 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 112 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1197**|Mòdu<br>4<br>291|l de fusta<br>DESCONEGUDA<br>MOBLE BAIX|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1198**|Arma<br>4<br>8|ri baix amb dues portes<br>DESCONEGUDA<br>ARMARIS|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1199**|Arma<br>4<br>8|ri baix amb dues portes<br>DESCONEGUDA<br>ARMARIS|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1200**|Mòdu<br>4<br>291|l de fusta<br>DESCONEGUDA<br>MOBLE BAIX|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1201**|MINIC<br>6<br>4|ADENA MUSICAL<br>PHILIPS<br>MINICADENA MUSICAL|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1202**|Taula<br>4<br>1|de fusta blanca baixa<br>DESCONEGUDA<br>TAULES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1203**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1204**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1205**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1206**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1207**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1208**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1209**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1210**|CUN<br>4<br>704|A DE FUSTA<br>DESCONEGUDA<br>CUNA DE FUSTA|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1211**|Taula<br>4<br>1|de llums<br>DESCONEGUDA<br>TAULES|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1212**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+70 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 113 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1213**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1214**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1215**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1216**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1217**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1218**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1219**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1220**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1221**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1222**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1223**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1224**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1225**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1226**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1227**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1228**|LLITE<br>|TS DE PLÀSTIC<br>|20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA|216|<br>0<br>€<br>|
+||4<br>146|DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1|<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+71 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 114 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1229**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1230**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1231**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1232**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1233**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1234**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1235**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1236**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1237**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1238**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1239**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1240**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1241**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1242**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1243**|LLITE<br>4<br>146|TS DE PLÀSTIC<br>DESCONEGUDA<br>LLITETS DE PLÀSTIC|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1244**|Carre<br>4<br>374|tó de fusta<br>DESCONEGUDA<br>CARRETÓ|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+72 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 115 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1245**|Armari amb dues portes blau<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1246**|GRONXADOR<br>DESCONEGUDA<br>GRONXADOR<br>4<br>705|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1247**|CASETA DE FUSTA<br>DESCONEGUDA<br>CASETA DE FUSTA<br>4<br>706|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1248**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1249**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1250**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1251**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1252**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1253**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1254**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1255**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1256**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1257**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1258**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1259**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1260**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+73 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 116 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Lo**|**fici**<br>**nta**<br>**cal**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1261**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1262**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1263**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1264**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1265**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1266**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1267**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1268**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1269**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1270**|Cadira de plàstic marró amb reposabraços<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1271**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1272**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1273**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1274**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1275**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1276**|cadira de plàstic blanca<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+74 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 117 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Artic**|**ripció**<br>**a**<br>**le**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1277**|Cadir<br>4<br>2|a negre de roba amb rodes<br>DESCONEGUDA<br>CADIRES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1287**|Taula<br>4<br>1|de fusta rectangular amb llum<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1288**|Taula<br>4<br>1|de fusta rectangular amb llum<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1289**|Taula<br>4<br>1|de fusta rectangular amb llum<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1290**|Taula<br>4<br>1|de fusta ovalada amb llum<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1291**|Taula<br>4<br>1|de fusta ovalada amb llum<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1292**|Buc d<br>4<br>400|e tres calaixos<br>DESCONEGUDA<br>BUC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1293**|Taula<br>4<br>1|de despatx<br>DESCONEGUDA<br>TAULES|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1294**|Buc o<br>4<br>400|rganitzador de fusta<br>DESCONEGUDA<br>BUC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1295**|Buc o<br>4<br>400|rganitzador de conglomerat<br>DESCONEGUDA<br>BUC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1296**|Buc d<br>4<br>400|e fusta blava<br>DESCONEGUDA<br>BUC|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1297**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1298**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1299**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1300**|EXTI<br>4<br>263|NTOR<br>DESCONEGUDA<br>EXTINTOR|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1301**|Prest<br>4<br>4|atgeria amb vidre<br>DESCONEGUDA<br>PRESTATGERIA|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+75 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 118 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1302**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1303**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1304**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1305**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1306**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1307**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1308**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1309**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1310**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1311**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1312**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1313**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1314**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1315**|Prestatgeria metàl·lica<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1316**|ESTUFA<br>DESCONEGUDA<br>ESTUFA<br>4<br>197|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1317**|Moble blanc amb rodes<br>DESCONEGUDA<br>MOBLE BAIX<br>4<br>291|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+76 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 119 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edi**<br>**Pla**<br>**Loc**|**fici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1318**|Prestatgeries metàl·liques blanques<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1319**|Prestatgeries metàl·liques blanques<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1320**|Plafó de suro gran<br>DESCONEGUDA<br>PLAFÓ<br>4<br>295|1<br>1<br>4|BIBLIOTECA MUNICIPAL<br>PLANTA BAIXA<br>GENERAL|216|0,00<br>0<br>€<br>€|
+|**P1321**|FOCUS<br>DESCONEGUDA<br>FOCUS<br>4<br>158|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|216|0,00<br>0<br>€<br>€|
+|**P1327**|RADIOCASSET<br>SANYO<br>RADIOCASSET<br>436<br>5|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|216|0,00<br>0<br>€<br>€|
+|**P1328**|WALKIES<br>DESCONEGUDA<br>WALKIES<br>4<br>1020|1<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>PLANTA BAIXA<br>PROTECCIÓ CIVIL|216|0,00<br>0<br>€<br>€|
+|**P1330**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1331**|EXTINTOR<br>DESCONEGUDA<br>EXTINTOR<br>4<br>263|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1332**|Equip de música Pioneer PF207<br>PIONEER<br>EQUIP DE MÚSICA<br>13<br>3|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1333**|Equip de música Sony Smart<br>SONY<br>EQUIP DE MÚSICA<br>33<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1335**|Taula forma L gris amb buc<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1336**|Taula gris<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1338**|Cadira negra amb rodes<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1339**|ALTAVEU|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL|216|0<br>€|
+||SAMSUNG<br>17|2|)<br>SEGONA PLANTA||0,00<br>€|
+||ALTAVEU<br>10|1|<br>OFICINA DE RÀDIO|||
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+77 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 120 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1340**|Armari organitzador<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1341**|Armari gris amb calaixos<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|0,00<br>0<br>€<br>€|
+|**P1342**|Taula de ràdio<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1343**|Cadira de roba i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1344**|Cadira de roba i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1345**|Cadira de roba i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1346**|Cadira de roba i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1347**|Cadira de roba i metall<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1348**|cadira de robes blava<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1349**|EQUIP DE RÀDIO<br>DESCONEGUDA<br>EQUIP DE RÀDIO<br>4<br>707|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1350**|Armari gris amb dues portes<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1351**|ALTAVEUS<br>PHILIPS<br>ALTAVEUS<br>6<br>11|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1352**|ALTAVEUS<br>PHILIPS<br>ALTAVEUS<br>6<br>11|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1353**|ASPIRADOR|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>Ó|216|0<br>€|
+||BOSCH<br>ASPIRADOR<br>382<br>14|2<br>2|PROTECCI CIVIL)<br>SEGONA PLANTA<br>LOCUTORI||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+78 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 121 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1354**|TAULA DE SO<br>DESCONEGUDA<br>TAULA DE SO<br>4<br>10|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1355**|PLATS<br>TECHNICS<br>PLATS<br>817<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1356**|PLATS<br>TECHNICS<br>PLATS<br>817<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1358**|EQUIP DE MÚSICA<br>TECHNICS<br>EQUIP DE MÚSICA<br>817<br>1|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1359**|EQUIP DE MÚSICA<br>PIONEER<br>EQUIP DE MÚSICA<br>13<br>3|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1360**|MICRO INALÀMBRIC<br>AKG<br>MICRO INALAMBRIC<br>645<br>1|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1361**|Moble amb portes<br>DESCONEGUDA<br>MOBLE BAIX<br>4<br>291|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1362**|Prestatgeria per a CD's<br>DESCONEGUDA<br>PRESTATGERIA<br>4<br>4|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1363**|EQUIP DE RÀDIO<br>DESCONEGUDA<br>EQUIP DE RÀDIO<br>4<br>707|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1364**|Cadira de cuir<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1365**|Cadira de cuir<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1366**|Cadira de cuir<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1367**|Cadira de cuir<br>DESCONEGUDA<br>CADIRES<br>4<br>2|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1368**|EQUIP DE SO|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>Ó|216|0<br>€|
+||DESCONEGUDA<br>EQUIP DE SO<br>4<br>119|2<br>2|PROTECCI CIVIL)<br>SEGONA PLANTA<br>LOCUTORI||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+79 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 122 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1369**|EQUI<br>4<br>119|P DE SO<br>DESCONEGUDA<br>EQUIP DE SO|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1374**|EQUI|P DE SO|7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>|216|0<br>€|
+||4<br>119|DESCONEGUDA<br>EQUIP DE SO|2<br>2|PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI||0,00<br>€|
+|**P1375**|REPR<br>4<br>337|ODUCTOR VCR (VHS)<br>DESCONEGUDA<br>REPRODUCTOR VCR (VHS)|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1376**|Taula<br>4<br>10|de so Airmat<br>DESCONEGUDA<br>TAULA DE SO|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1378**|Presta<br>4<br>4|tgeria per a CD's petita<br>DESCONEGUDA<br>PRESTATGERIA|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1379**|Equip<br>4<br>1|ament emissora municipal<br>DESCONEGUDA<br>TAULES|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|8.108,31<br>0<br>€<br>€|
+|**P1380**|Conte<br>4<br>2023|nidors d'orgànica<br>DESCONEGUDA<br>CONTENIDOR|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1381**|Conte<br>4<br>2023|nidors d'orgànica<br>DESCONEGUDA<br>CONTENIDOR|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1382**|Conte<br>4<br>2023|nidors d'orgànica<br>DESCONEGUDA<br>CONTENIDOR|2<br>2<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>LOCUTORI|216|0,00<br>0<br>€<br>€|
+|**P1383**|Conte<br>4<br>1022|nidors d'orgànica<br>DESCONEGUDA<br>CONETENIDOR|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1384**|Conte<br>4<br>1022|nidors d'orgànica<br>DESCONEGUDA<br>CONETENIDOR|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1385**|Conte<br>4<br>1022|nidors d'orgànica<br>DESCONEGUDA<br>CONETENIDOR|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1386**|CAVA<br>4<br>274|LLET<br>DESCONEGUDA<br>CAVALLET|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1387**|EXTIN|TOR|16|ESCORXADOR<br>|216|0<br>€|
+||4<br>263|DESCONEGUDA<br>EXTINTOR|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+80 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 123 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1388**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1389**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1390**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1391**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1392**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1393**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1394**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1395**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1396**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1397**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1398**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1399**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1400**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1401**|Cadira negre|16|ESCORXADOR|216|0<br>€|
+||DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P1402**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1403**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+81 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 124 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1404**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1405**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1406**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1407**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1408**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1409**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1410**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1411**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1412**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1413**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1414**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1415**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1416**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1417**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1418**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1419**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+82 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 125 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1420**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1421**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1422**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1423**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1424**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1425**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1426**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1427**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1428**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1429**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1430**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1431**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1432**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1433**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1434**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1435**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+83 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 126 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1436**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1437**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1438**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1439**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1440**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1441**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1442**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1443**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1444**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1445**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1446**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1447**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1448**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1449**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1450**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1451**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+84 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 127 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1452**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1453**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1454**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1455**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1456**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1457**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1458**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1459**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1460**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1461**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1462**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1463**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1464**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1465**|Cadira negre|16|ESCORXADOR|216|0<br>€|
+||DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P1466**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1467**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+85 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 128 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1468**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1469**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1470**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1471**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1472**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1473**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1474**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1475**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1476**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1477**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1478**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1479**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1480**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1481**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1482**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1483**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+86 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 129 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1484**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1485**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1486**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1487**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1488**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1489**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1490**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1491**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1492**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1493**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1494**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1495**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1496**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1497**|Cadira negre|16|ESCORXADOR|216|0<br>€|
+||DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P1498**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1499**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+87 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 130 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1500**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1501**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1502**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1503**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1504**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1505**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1506**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1507**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1508**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1509**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1510**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1511**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1512**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1513**|Cadira negre|16|ESCORXADOR|216|0<br>€|
+||DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1|PLANTA BAIXA<br>PLANTA BAIXA||0,00<br>€|
+|**P1514**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1515**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+88 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 131 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+**EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1516**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1517**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1518**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1519**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1520**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1521**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1522**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1523**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1524**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1525**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1526**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1527**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1528**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1529**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1530**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1531**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+89 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 132 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edif**<br>**Plan**<br>**Loc**|**ici**<br>**ta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1532**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1533**|Cadira negre<br>DESCONEGUDA<br>CADIRES<br>4<br>2|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1534**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1535**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1536**|ALTAVEUS<br>DESCONEGUDA<br>ALTAVEUS<br>4<br>174|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1537**|EQUIP DE SO<br>DESCONEGUDA<br>EQUIP DE SO<br>4<br>119|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1649**|AMARI DE FUSTA MARRÓ<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1650**|AMARI DE FUSTA MARRÓ<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1651**|AMARI DE FUSTA MARRÓ<br>DESCONEGUDA<br>ARMARIS<br>4<br>8|1<br>1<br>16|ESCORXADOR<br>PLANTA BAIXA<br>PLANTA BAIXA|216|0,00<br>0<br>€<br>€|
+|**P1658**|XARXA PORTERIA FUTBIOL<br>DESCONEGUDA<br>XARXA<br>4<br>93|1<br>1<br>5|CAMP DE FUTBOL<br>PLANTA GENERAL<br>GENERAL|219|1.321,93<br>0<br>€<br>€|
+|**P1659**|XARXA PORTERIA FUTBIOL<br>DESCONEGUDA<br>XARXA<br>4<br>93|1<br>1<br>5|CAMP DE FUTBOL<br>PLANTA GENERAL<br>GENERAL|219|1.321,93<br>0<br>€<br>€|
+|**P1676**|Taula en forma de L marró i negre<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1677**|Taula en forma de L marró i negre<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1678**|Taula en forma de L marró i negre<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1679**|Taula en forma de L marró i negre<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1680**|Taula en forma de L marró i negre<br>DESCONEGUDA<br>TAULES<br>4<br>1|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+90 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 133 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1681**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1682**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1683**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1684**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1685**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1686**|Taula<br>4<br>1|en forma de L marró i negre<br>DESCONEGUDA<br>TAULES|2<br>1<br>1|AJUNTAMENT<br>PRIMERA PLANTA<br>OFICINES|216|0,00<br>0<br>€<br>€|
+|**P1712**|MOBL<br>4<br>255|E RACK 8 UNITATS 19" 40CM FONS<br>DESCONEGUDA<br>RACK|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|187,60<br>0<br>€<br>€|
+|**P1713**|CALA<br>4<br>2247|IX RACK 3 UNITATS 38 CM 19"<br>DESCONEGUDA<br>CALAIX RACK|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|81,00<br>0<br>€<br>€|
+|**P1715**|SUPO<br>4<br>239|RT SOBRETAULA PANTALLA UNIVERSAL<br>DESCONEGUDA<br>SUPORT|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|63,16<br>0<br>€<br>€|
+|**P1716**|SUPO<br>4<br>239|RT SOBRETAULA PANTALLA UNIVERSAL<br>DESCONEGUDA<br>SUPORT|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|63,16<br>0<br>€<br>€|
+|**P1719**|MOBL<br>4<br>255|E RACK 4 UNITATS 19" 40CM FONS<br>DESCONEGUDA<br>RACK|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|175,69<br>0<br>€<br>€|
+|**P1720**|CALA<br>4<br>2247|IX RACK 2 UNITATS 40CM 19"<br>DESCONEGUDA<br>CALAIX RACK|2<br>1<br>7|EDIFICI CAN RUS (RÀDIO, JUTJAT DE PAU I<br>PROTECCIÓ CIVIL)<br>SEGONA PLANTA<br>OFICINA DE RÀDIO|216|76,89<br>0<br>€<br>€|
+|**P1723**|PRES<br>4<br>4|TATGERIA INOX AMB 4 NIVELLS<br>DESCONEGUDA<br>PRESTATGERIA|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|464,64<br>0<br>€<br>€|
+|**P1724**|ESTA<br>4<br>4|NT ADICIONAL 1000*400<br>DESCONEGUDA<br>PRESTATGERIA|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|76,23<br>0<br>€<br>€|
+|**P1725**|ESTA|NT ADICIONAL 1000*400|21|PAVELLÓ ESPORTIU<br>|216|0<br>€|
+||4<br>4|DESCONEGUDA<br>PRESTATGERIA|1<br>1|GENERAL<br>GENERAL||76,23<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+91 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 134 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Desc**<br>**Marc**<br>**Articl**|**ripció**<br>**a**<br>**e**|**Edif**<br>**Pla**<br>**Loc**|**ici**<br>**nta**<br>**al**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**P1726**|PICA<br>4<br>2249|AMB 1 CUBETA DE 1200*700 AMB ESCURRED<br>DESCONEGUDA<br>AIGÜERA|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|412,00<br>0<br>€<br>€|
+|**P1727**|SUPO<br>4<br>239|RT PICA AMB ESPAI PER RENTAPLATS I EST<br>DESCONEGUDA<br>SUPORT|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|253,19<br>0<br>€<br>€|
+|**P1729**|CONT<br>4<br>2023|ENIDOR DE PLÀSTIC 60 L GRIS<br>DESCONEGUDA<br>CONTENIDOR|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|47,51<br>0<br>€<br>€|
+|**P1730**|MOBL<br>4<br>2043|E CAFETERA<br>DESCONEGUDA<br>MOBLE|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|669,73<br>0<br>€<br>€|
+|**P1731**|BAIX<br>4<br>87|MOSTRADOR PICA EBFI-2500<br>DESCONEGUDA<br>TAULELL|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|2.504,70<br>0<br>€<br>€|
+|**P1735**|TAUL<br>4<br>1|A INOX MURAL AMB ESTANT<br>DESCONEGUDA<br>TAULES|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|458,29<br>0<br>€<br>€|
+|**P1737**|PRES<br>4<br>4|TATGERIA D'ALUMINI I POLI PROPILE DE 4 NI<br>DESCONEGUDA<br>PRESTATGERIA|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|263,81<br>0<br>€<br>€|
+|**P1742**|PORT<br>4<br>78|ERIES FUTBOL-7<br>DESCONEGUDA<br>PORTERIA DE FUTBOL|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|751,04<br>0<br>€<br>€|
+|**P1743**|MIRA<br>4<br>155|LL 5 MM CR. POLIT 90X60<br>DESCONEGUDA<br>MIRALL|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|277,29<br>0<br>€<br>€|
+|**P1750**|MOBL<br>4<br>2311|ES CUINA<br>DESCONEGUDA<br>MOBLES CUINA|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|216|1.160,10<br>0<br>€<br>€|
+|**P1754**|UNA I<br>4<br>2249|GÜERA AMB DUES PIQUES I ESCORREDOR<br>DESCONEGUDA<br>AIGÜERA|1<br>1<br>2|ALBERG DE JOVENTUT<br>PLANTA BAIXA<br>PLANTA BAIXA|216|1.051,13<br>0<br>€<br>€|
+|**P1769**|CORT<br>4<br>392|INA DIVISIÓ<br>DESCONEGUDA<br>CORTINES SEPARADORES POLIESPORTIU|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|3.102,44<br>0<br>€<br>€|
+|**P1771**|MULT<br>1880<br>1|IJOC SELAYA<br>SELAYA<br>MULTIJOC|1<br>1<br>15|ESCOLA PÚBLICA MESTRE ANDREU<br>GENERAL<br>GENERAL|216|6.202,46<br>0<br>€<br>€|
+|**P1772**|QUAD<br>4<br>292|RE TÍTOL MEXICANOS AL GRITO DE GUERRA<br>DESCONEGUDA<br>QUADRE|3<br>1<br>1|AJUNTAMENT<br>SEGONA PLANTA<br>ALCALDIA|216|95.000,00<br>0<br>€<br>€|
+|**P1773**|PORT<br>1879<br>2|ARIES D'ACER<br>HAPPY LUDIC<br>PORTARIES D'ACER|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|1.205,64<br>0<br>€<br>€|
+|**P1774**|JOC D<br>1879<br>3|E XARXES PER PORTERIES DE FUTBOL SAL<br>HAPPY LUDIC<br>XARXES PORTARIA|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|312,54<br>0<br>€<br>€|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+92 / 93 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+
+15/04/20  10:47
+
+<!-- pàgina 135 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2019** 
+
+
+## **EPÍGRAF : 3.3 BÉNS PATRIMONIALS. MOBLES** 
+
+|**Exp.**|**Descripció**<br>**Marca**<br>**Article**|**Edifi**<br>**Plan**<br>**Loca**|**ci**<br>**ta**<br>**l**|**PGCP**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**P1775**|SORRERA 6X3 AMB SEIENTS CANTONERS<br>HAPPY LUDIC<br>SORRERA<br>1879<br>4|1<br>1<br>20|LLAR D'INFANTS EL MOLÍ<br>PLANTA BAIXA<br>PLANTA BAIXA|216|905,44<br>0<br>€<br>€|
+|**P1779**|PORTERIES HANDBOL<br>DESCONEGUDA<br>PORTERIA DE FUTBOL SALA<br>4<br>2049|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|190,94<br>0<br>€<br>€|
+|**P1780**|PORTERIES HANDBOL<br>DESCONEGUDA<br>PORTERIA DE FUTBOL SALA<br>4<br>2049|1<br>1<br>21|PAVELLÓ ESPORTIU<br>GENERAL<br>GENERAL|216|190,94<br>0<br>€<br>€|
+|**P1795**|MURAL 1000 ANYS D'ABSENCIA<br>DESCONEGUDA<br>MURAL<br>4<br>2547|1<br>1<br>18|PALAU DE L'ABADIA<br>PLANTA BAIXA<br>PLANTA BAIXA|213|7.353,03<br>0<br>€<br>€|
+|**P1796**|FONT MONUMENTAL DEL COMTE ARNAU<br>DESCONEGUDA<br>FONT<br>4<br>2119|00<br>0<br>33|ESPAI ÚS PÚBLIC<br>GENERAL<br>GENERAL|213|12.500,00<br>0<br>€<br>€|
+||||**Total Valoració:**<br>**Total amortització :**||€<br>148.013,93<br>€<br>0|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+93 / 93 15/04/20  10:47 
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES**
+
+<!-- pàgina 136 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+
+## **BALANÇ GENERAL INVENTARI DE BÉNS I DRETS** 
+
+## **EXERCICI : 2019** 
+
+|**EPÍGRAF**|**DESCRIPCIÓ**|**VALORACIÓ**<br>**ANTERIOR**|**IMPORT**<br>**ALTES**|**IMPORT**<br>**MILLORES**|**IMPORT**<br>**BAIXES**|**VALORACIÓ**<br>**EXERCICI**|
+|---|---|---|---|---|---|---|
+|**1.1.A**|BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PARCS I JARDINS|946.196,26<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**946.196,26**<br>**€**|
+|**1.1.B**|BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. PLACES I VIALS URBANS|5.493.661,15<br>€|0,00<br>€|€<br>220.493,09|€<br>0,00|**5.714.154,24**<br>**€**|
+|**1.1.C**|BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. VIALS NO URBANS|0,00<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**0,00**<br>**€**|
+|**1.1.D**|BÉNS DE DOMINI PÚBLIC. ÚS PÚBLIC. ALTRES BÉNS D'ÚS<br>PÚBLIC|1.093.356,76<br>€|0,00<br>€|€<br>179.572,44|€<br>0,00|**1.272.929,20**<br>**€**|
+|**1.2.A**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. IMMOBLES|16.188.988,10<br>€|0,00<br>€|€<br>43.000,04|€<br>0,00|**16.231.988,14**<br>**€**|
+|**1.2.C.1**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. EQUIPS<br>INFORMÀTICS|33.319,90<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**33.319,90**<br>**€**|
+|**1.2.C.2**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. VEHICLES|175.846,76<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**175.846,76**<br>**€**|
+|**1.2.C.3**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES.<br>MAQUINÀRIA, INSTAL·LACIONS I UTILLATGES|42.585,54<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**42.585,54**<br>**€**|
+|**1.2.C.4**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. MOBLES. ALTRES<br>BÉNS MOBLES|33.441,56<br>€|10.128,88<br>€|€<br>0,00|€<br>0,00|**43.570,44**<br>**€**|
+|**1.2.D.1**|BÉNS DE DOMINI PÚBLIC. SERVEI PÚBLIC. DRETS DE<br>PROPIETAT IMMATERIAL. PROPIETAT INTEL·LECTUAL|37.480,50<br>€|50.714,63<br>€|€<br>0,00|€<br>0,00|**88.195,13**<br>**€**|
+|**2**|BÉNS COMUNALS|55.031,93<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**55.031,93**<br>**€**|
+|**3.1**|BÉNS PATRIMONIALS. IMMOBLES|6.480.853,93<br>€|160.630,22<br>€|€<br>193.322,22|€<br>0,00|**6.834.806,37**<br>**€**|
+|**3.3**|BÉNS PATRIMONIALS. MOBLES|127.779,02<br>€|20.234,91<br>€|€<br>0,00|€<br>0,00|**148.013,93**<br>**€**|
+|**3.4.B**|BÉNS PATRIMONIALS. DRETS DE PROPIETAT IMMATERIAL.<br>PROPIETAT INDUSTRIAL|1.531,18<br>€|0,00<br>€|€<br>0,00|€<br>0,00|**1.531,18**<br>**€**|
+||**TOTAL**|**30.710.072,59**<br>**€**|**€**<br>**241.708,64**|**€**<br>**636.387,79**|**€**<br>**0,00**|**€**<br>**31.588.169,02**|
+
+
+**INVENTARI DE BÉNS I DRETS AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+1 / 1 
+
+
+15/04/20  10:37
+
+<!-- pàgina 137 -->
+
+**AJUNTAMENT DE SANT JOAN DE LES ABADESSES INVENTARI DE BÉNS I DRETS** 
+
+
+## **ESTAT DE COMPTES DEL PGCP** 
+
+## **EXERCICI : 2019** 
+
+|**SUBCOMPTE**|**DESCRIPCIÓ PGCP**|**VALORACIÓ**<br>**ANTERIOR**|**IMPORT**<br>**ALTES**|**IMPORT**<br>**BAIXES**|**VALORACIÓ**<br>**EXERCICI**|
+|---|---|---|---|---|---|
+|**203**|PROPIETAT INDUSTRIAL I INTEL·LECTUAL|3.225,18<br>€|50.714,63<br>€|€<br>0,00|**53.939,81**<br>**€**|
+|**206**|APLICACIONS INFORMÀTIQUES|35.786,50<br>€|0,00<br>€|€<br>0,00|**35.786,50**<br>**€**|
+|**210**|TERRENYS I BÉNS NATURALS|12.393.926,54<br>€|341.977,60<br>€|€<br>0,00|**12.735.904,14**<br>**€**|
+|**211**|CONSTRUCCIONS|10.617.062,33<br>€|55.947,04<br>€|€<br>0,00|**10.673.009,37**<br>**€**|
+|**213**|BÉNS PATRIMONI HISTÒRIC|0,00<br>€|19.853,03<br>€|€<br>0,00|**19.853,03**<br>**€**|
+|**214**|MAQUINÀRIA I UTILLATGE|42.585,54<br>€|0,00<br>€|€<br>0,00|**42.585,54**<br>**€**|
+|**215**|INSTAL·LACIONS TÈCNIQUES I ALTRES INSTAL·LACIONS|153.073,88<br>€|58.176,22<br>€|€<br>0,00|**211.250,10**<br>**€**|
+|**216**|MOBILIARI|221.836,55<br>€|17.693,57<br>€|€<br>0,00|**239.530,12**<br>**€**|
+|**217**|EQUIPS PER PROCESSOS D'INFORMACIÓ|33.319,90<br>€|0,00<br>€|€<br>0,00|**33.319,90**<br>**€**|
+|**218**|ELEMENTS DE TRANSPORT|175.846,76<br>€|0,00<br>€|€<br>0,00|**175.846,76**<br>**€**|
+|**219**|ALTRE IMMOBILITZAT MATERIAL|36.085,42<br>€|10.128,88<br>€|€<br>0,00|**46.214,30**<br>**€**|
+|**220**|INVERSIONS EN TERRENY|8.112,45<br>€|4.013,35<br>€|€<br>0,00|**12.125,80**<br>**€**|
+|**221**|INVERSIONS EN CONSTRUCCIONS|3.957,08<br>€|0,00<br>€|€<br>0,00|**3.957,08**<br>**€**|
+|**232**|INFRAESTRUCTURES EN CURS|5.935.693,03<br>€|319.592,11<br>€|€<br>0,00|**6.255.285,14**<br>**€**|
+|**233**|BÉNS DEL PATRIMONI HISTÒRIC EN CURS|1.049.561,43<br>€|0,00<br>€|€<br>0,00|**1.049.561,43**<br>**€**|
+|**6511**|SUBVENCIONS A LA RESTA D'ENTITATS|0,00<br>€|0,00<br>€|€<br>0,00|**0,00**<br>**€**|
+||**TOTAL**|**30.710.072,59**<br>**€**|**€**<br>**878.096,43**|**&P_**<br>**0,00**|**€**<br>**31.588.169,02**|
+
+
+**INVENTARI DE BÉNS I DRETS AJUNTAMENT DE SANT JOAN DE LES ABADESSES** 
+
+1 / 1 
+
+
+15/04/20  10:37
+
