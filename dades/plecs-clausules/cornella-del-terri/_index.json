@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17056",
+  "nom": "Cornellà del Terri",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.cornelladelterri.cat",
+  "slug_portal": "cornelladelterri"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/cornelladelterri/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2020-9e319e",
+   "titol": "Instrucció sobre la tramitació de contractes menors",
+   "data": "2020-06-08",
+   "url": "https://cido.diba.cat/contractacio/10189697",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/contractacio/10189697 (https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103068.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
