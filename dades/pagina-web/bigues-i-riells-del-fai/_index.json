@@ -1,0 +1,91 @@
+{
+ "municipi": {
+  "ine": "08023",
+  "nom": "Bigues i Riells del Fai",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.biguesiriells.cat",
+  "slug_portal": "biguesiriells"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "auto",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.biguesiriells.cat/ca/ajuntament-1/normativa-urbanistica-13.htm"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.biguesiriells.cat/ca/ajuntament-1/organs-govern-10/convenis-contractes-resolucions-contractacio-30.htm"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+    "url": "https://www.biguesiriells.cat/ca/ajuntament-1/gestio-economica-7/projectes-subvencionats-fons-estatals-autonomics-provincials-40.htm"
+   }
+  ]
+ },
+ "revisat": "2026-12-19",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 2037,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 20
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--75c75a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08023",
+   "titol": "Cataleg carnet birjove descomptes",
+   "url": "https://www.biguesiriells.cat/img/galeria//20190101_cataleg_carnet_birjove_descomptes.pdf",
+   "data": "2018-12-13",
+   "pdf": "https://www.biguesiriells.cat/img/galeria//20190101_cataleg_carnet_birjove_descomptes.pdf",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 289,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d31ac6e3cdaa1a724332a64ad45965f1c7b0cf617667a0eb1b3ab91a3d0f9d7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--75c75a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--999f35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08023",
+   "titol": "Manual d estil ajuntament bigues i riells 197 206 218",
+   "url": "https://www.biguesiriells.cat/docs/manual_d_estil_ajuntament_bigues_i_riells_197_206-218.pdf",
+   "data": "2018-12-10",
+   "pdf": "https://www.biguesiriells.cat/docs/manual_d_estil_ajuntament_bigues_i_riells_197_206-218.pdf",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1748,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "26b070a90e5998a34a57d676af338ce85ed43efbaa59ff05f1c46a13e07e0467",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--999f35.md"
+  }
+ ],
+ "pendents": 0
+}
