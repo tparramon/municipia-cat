@@ -1,0 +1,707 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--690d71"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08025"
+titol: "1 plaça de Peó de brigada — Bases específiques. Convocatòria. Temari (DOGC 9818)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061944&type=01&language=ca_ES"
+data: "2026-12-18"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061944&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/22604812"
+pagines: 14
+paraules: 8310
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/14 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9818 - 18.12.2026 
+
+CVE-DOGC-A-26348006-2026 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DEL BRUC** 
+
+### **Anunci sobre bases i convocatòria d'una plaça de peó de brigada de personal laboral pel sistema d'oposició** 
+
+Havent-se aprovat per Resolució d'Alcaldia núm. 2026-0957 de data 11 de desembre de 2026 la convocatòria i les bases reguladores del procés selectiu per a la cobertura definitiva d'una plaça en la categoria de Peó/ona de Brigada, assimilada a Agrupacions Professionals, de personal laboral, mitjançant el sistema d'oposició; inclosa a l'Oferta Pública d'Ocupació de l'any 2026 de l'Ajuntament del Bruc i constitució d'una borsa de treball, s'obre el termini de presentació de sol·licituds, que serà de vint dies hàbils a comptar des de l'endemà a la publicació d'aquest anunci en el Diari Oficial de la Generalitat de Catalunya. 
+
+Així mateix, s'adjunten les bases reguladores que regiran la convocatòria i el procés de selecció: 
+
+“Bases reguladores del procés selectiu per a la cobertura definitiva d'una plaça en la categoria de Peó/ona de Brigada, assimilada a Agrupacions Professionals, de personal laboral, mitjançant el sistema d'oposició; inclosa a l'Oferta Pública d'Ocupació de l'any 2026 de l'Ajuntament del Bruc i constitució d'una borsa de treball. 
+
+#### 1. Objecte i publicitat 
+
+L'objecte d'aquestes bases és regular el procés selectiu per a la cobertura definitiva d'una plaça en la categoria de Peó/ona de Brigada, assimilada a Agrupacions Professionals (en endavant AP), de la plantilla de personal laboral de l'Ajuntament del Bruc, mitjançant el sistema d'oposició i torn lliure, inclosa a l'Oferta Pública d'Ocupació de l'any 2026. 
+
+L'oferta pública d'ocupació es va aprovar per Decret d'Alcaldia de data 9 de febrer de 2026 i s'ha publicat al Diari Oficial de la Generalitat de Catalunya (en endavant DOGC) núm. 9608, de data 19 de febrer de 2026. En data 27 de novembre de 2026 s'aprova per Decret d'Alcaldia la modificació de l'oferta pública d'ocupació per l'any 2026 i s'ha publicat al Butlletí Oficial de la Província de Barcelona (en endavant BOPB), de data 3 de desembre de 2026. 
+
+Les persones candidates que superin les proves de la fase d'oposició però que no obtinguin plaça, s'integraran en una borsa de treball per cobrir necessitats temporals de personal en la categoria de Peó/ona de Brigada de l'ajuntament del Bruc, que tindrà una vigència de 2 anys a partir de la data de publicació del decret d'aprovació de constitució de la borsa. 
+
+Les contractacions que se'n derivin de l'execució de la borsa tindran caràcter temporal i seran en els termes previstos en el RDL 2/2015, de 23 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut dels Treballadors (ET): 
+
+a) Per circumstàncies de la producció amb la durada màxima establerta legalment per a cada cas. 
+
+b) Per substitució, durant el temps necessari previst legalment per a cada modalitat. 
+
+El contingut d'aquestes bases i de la convocatòria es publicarà íntegrament al Butlletí Oficial de la Província de Barcelona (en endavant BOPB), així com un anunci de l'extracte de la convocatòria al DOGC. L'acte d'aprovació de la llista de persones admeses i excloses provisional i, si s'escau definitiva, es publicarà al BOPB i al DOGC. Aquests actes es publicaran també al tauler d’anuncis de la seu electrònica de l'Ajuntament del Bruc. Es podran utilitzar altres mitjans de difusió complementaris. 
+
+Els successius actes de tràmit, s'exposaran al tauler d'anuncis de la seu electrònica de l'Ajuntament del Bruc i la contractació com a personal laboral fix de la persona seleccionada es publicarà en el BOPB. 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+La publicació de determinats actes, com els que resolen al·legacions i/o recursos contra actes derivats del procés, entre d'altres, es podrà substituir per notificacions individualitzades a les persones interessades. 
+
+2. Característiques de la plaça objecte de cobertura definitiva 
+
+Règim jurídic: Personal laboral. 
+
+Assimilat al règim funcionarial AP Categoria: Peó/ona de Brigada. Nombre de places: 1. Sistema de selecció: Oposició. Torn: Lliure. Jornada de treball: 35 hores setmanals. Sou base: AP. 
+
+Sou mensual brut: 1.685,55€ (14 pagues). 
+
+2.1. Funcions generals del lloc de treball 
+
+Les funcions assignades al lloc de treball vinculat a la plaça objecte de convocatòria són les següents: 
+
+- Realitzar els treballs vinculats a la neteja, petites reparacions i manteniment bàsic tant a la via pública com a les dependències municipals i a les zones verdes i camins. 
+
+- Donar suport a les tasques més especialitzades de la brigada, portant i traslladant material, eines, runes, etc. 
+
+- Col·laborar en les tasques que comporten l'ocupació de la via pública i el tancament de carrers així com revisar i informar de les incidències relacionades amb la via pública. 
+
+- Realitzar el transport, càrrega, descàrrega i distribució de materials, eines i equipaments propis de la Brigada així com carregar, descarregar i transportar mobiliari i materials entre dependències municipals quan sigui necessari. 
+
+- Utilitzar les eines manuals i mecàniques així com els vehicles assignats requerits pel desenvolupament dels treballs encomanats, tot tenint cura del seu manteniment i estat de neteja. 
+
+- Col·laborar en el muntatge i desmuntatge de la infraestructura necessària (carpes, tarimes, trasllat de mobiliari, llums, etc.) pel desenvolupament de festes populars i altres esdeveniments. 
+
+- Prestar suport polivalent als altres àmbits de treball de la Brigada quan sigui necessari, així com realitzar els treballs assignats en cas d'emergències o catàstrofes naturals. 
+
+- Vetllar per la seguretat i salut en el seu lloc de treball, utilitzant adequadament maquinària, eines o substàncies relacionades amb la seva activitat, així com els mitjans i equips de protecció posats 
+
+a la seva disposició, d'acord amb els procediments establerts i la normativa vigent en matèria de prevenció de riscos laborals. 
+
+- Adoptar en el tractament de dades de caràcter personal les mesures d'índole tècnica i organitzativa establertes per la Corporació i acomplir la normativa vigent en matèria de protecció de dades de caràcter personal, així com mantenir el deure de secret i confidencialitat en relació a les mateixes, que subsistirà fins i tot una vegada acabada la seva relació laboral amb l'Ajuntament. 
+
+- I, en general, totes aquelles de caràcter similar que li siguin atribuïdes. 
+
+3. Requisits de participació 
+
+Per participar en aquest procés selectiu s'han de complir els requisits següents: 
+
+#### 3.1 Nacionalitat 
+
+Tenir la nacionalitat espanyola o ser nacional d'algun dels estats membres de la Unió Europea.
+
+<!-- pàgina 3 -->
+
+3/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+També poden participar, qualsevol que sigui la seva nacionalitat, el cònjuge dels/de les espanyols/es i dels/de les nacionals d'altres Estats membres de la Unió Europea, sempre que no estiguin separats de dret, així com als seus descendents i els del/de la seu/va cònjuge, sempre que no estiguin separats de dret, siguin menors de 21 anys o majors d'aquesta edat dependents. 
+
+Igualment, poden participar les persones incloses en l'àmbit d'aplicació dels tractats internacionals subscrits per la Unió Europea i ratificats per Espanya en què sigui aplicable la lliure circulació de treballadors. 
+
+També podran ser admesos/ses els/les nacionals de països diferents als que formen part de la Unió Europea, amb permís de residencia i permís de treball a Espanya, d'acord amb la normativa vigent. 
+
+#### 3.2 Edat 
+
+Haver complert 16 anys i no superar l'edat establerta per a la jubilació forçosa. 
+
+#### 3.3 Titulació 
+
+Sense requisits de titulació. 
+
+#### 3.4 Capacitat funcional 
+
+Posseir la capacitat funcional per al desenvolupament de les funcions bàsiques corresponents al lloc de treball vinculat a la plaça de Peó/ona de Brigada, descrites a la base 2.1. És a dir, no patir malaltia ni estar afectat per limitació física o psíquica incompatible amb el desenvolupament de les corresponent funcions. 
+
+#### 3.5 Habilitació 
+
+No haver estat separat/da mitjançant expedient disciplinari del servei de cap administració pública o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l'accés al cos o escala de personal funcionari, o per exercir funcions similars a les que desenvolupaven en el cas del personal laboral, en el que hagués estat separat/da o inhabilitat/da. 
+
+En el cas de ser nacional d'un altre Estat, no trobar-se inhabilitat/da o en situació equivalent ni haver estat sotmès/sa a sanció disciplinària o equivalent que impedeixi, en el seu Estat i en els mateixos termes, l'accés a l'ocupació pública. 
+
+#### 3.6 Coneixements de llengua catalana i de llengua castellana. 
+
+Posseir els coneixements de llengua catalana de nivell bàsic A2, així com de llengua castellana de nivell A2. En el cas del nivell de llengua castellana si no es té la nacionalitat espanyola ni la de cap Estat que tingui com a llengua oficial el castellà o  persones aspirants originàries d'un país de parla espanyola que per a aquest procés de selecció s'identifiquin com a nacionals d'un país que no sigui de parla espanyola. 
+
+Aquests coneixements de llengües, s'han d'acreditar de conformitat amb el que preveu la base 8.1.1. 
+
+#### 3.7 Permís de conducció 
+
+Disposar del permís de conducció de la classe B, en vigor, o permisos equivalents d'acord amb la normativa aplicable, de tipus ordinari, d'acord amb l'article 46 del Reial decret 818/2009, que aprova el Reglament general de conductors. 
+
+#### 3.8 Acompliment dels requisits 
+
+Els requisits de participació s'han de complir amb referència a la data de finalització del termini assenyalat per a la presentació de sol·licituds de participació en la convocatòria i s'han de continuar complint fins a la data de la contractació com a personal laboral. 
+
+L'incompliment de qualsevol dels requisits comporta l'exclusió de les persones aspirants del procés de selecció. 
+
+#### 4. Presentació de sol·licituds 
+
+#### 4.1 Sol·licituds 
+
+La instància per sol·licitar prendre part en el procés selectiu ha de ser en el model normalitzat, que figura en l'annex II, disponible a l'Oficina d'Atenció Ciutadana (OAC) i a la seu electrònica de l'Ajuntament del Bruc (https://bruc.eadministracio.cat/info.1), dirigida a la Presidència de la Corporació.
+
+<!-- pàgina 4 -->
+
+4/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+La sol·licitud conté una declaració responsable conforme són certes les dades consignades i la documentació que s'adjunta, i així mateix que es compleixen els requisits i les condicions de caràcter general que s'estableixen en aquestes bases. 
+
+Amb la formalització i presentació de la sol·licitud la persona aspirant dona el seu consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d'acord amb la normativa vigent i en els termes previstos en aquestes bases. 
+
+#### 4.2 Termini de presentació 
+
+El termini de presentació de les sol·licituds serà de vint dies hàbils comptats des del dia següent al de la publicació de l'anunci al DOGC. 
+
+La presentació de la sol·licitud fora de l'esmentat termini comportarà l'exclusió de la persona aspirant. 
+
+#### 4.3 Tramitació de la sol·licitud 
+
+La presentació de sol·licituds es farà preferentment en forma telemàtica, a través de la seu electrònica de l'Ajuntament del Bruc. 
+
+El model de sol·licitud es presentarà en el registre general de l'Ajuntament a l'adreça següent: C/ Bruc del Mig, 55 o en el registre general electrònic: https://bruc.eadministracio.cat/info.1 
+
+Horari OAC: de dilluns a divendres de 9:00 hores a 14:00h. 
+
+La sol·licitud també es pot presentar per qualsevol dels mitjans que estableix l'article 16.4 de la LPAC. 
+
+En el cas que s'opti per presentar la sol·licitud en altres registres públics habilitats diferents al propi de l'Ajuntament del Bruc o a les oficines de Correus, s'haurà de trametre via correu electrònic a bruc@bruc.cat el mateix dia, còpia de la sol·licitud degudament registrada o segellada. 
+
+#### 4.4 Documentació a aportar amb la sol·licitud de participació: 
+
+La sol·licitud ha d'anar acompanyada de la següent documentació: 
+
+- a) DNI, NIE o passaport en vigor. 
+
+b) Permís de residència i permís de treball en vigor, en el cas de nacionals de països diferents als que formen part de la Unió Europea. 
+
+c) Certificat acreditatiu dels coneixements de català del nivell bàsic A2, en tots els casos. 
+
+d) Certificat acreditatiu dels coneixements de castellà del nivell A2, en els següents casos: 
+
+- persones aspirants que no tinguin nacionalitat espanyola. 
+
+- persones aspirants que no siguin d'un país on l'espanyol és idioma oficial. 
+
+- persones aspirants originàries d'un país de parla espanyola que per a aquest procés de selecció s'identifiquin com a nacionals d'un país que no sigui de parla espanyola. 
+
+e) Permís de conducció classe B. 
+
+f) Documentació acreditativa de la necessitat d'adaptació per fer les proves derivades de discapacitat o per causes mèdiques, embaràs avançat o de risc o lactància, en els termes de la base 4.5 i 4.6, si s'escau. 
+
+g) Currículum vitae amb la informació mínima següent: 
+
+- Dades personals i de contacte 
+
+- Formació acadèmica reglada 
+
+- Formació acadèmica continua 
+
+- Experiència laboral, temps durant el qual es varen ocupar i detall de les funcions desenvolupades 
+
+- 4.5 Adaptacions per a persones participants amb discapacitat. 
+
+Per garantir que les proves es realitzin en igualtat de condicions, les persones aspirants que tinguin reconeguda la condició legal de persona amb discapacitat, poden demanar les adaptacions necessàries per realitzar les proves per raó de discapacitat.
+
+<!-- pàgina 5 -->
+
+5/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+En cas de demanar-ho, caldrà disposar d'un dictamen dels equips de valoració multiprofessional de la Direcció General de l'Autonomia Personal i la Discapacitat del Departament de Drets Socials o de l'òrgan que exerceixi aquesta funció (o òrgan competent equivalent de la resta de comunitats autònomes), emès amb ocasió d'aquesta convocatòria. 
+
+De conformitat amb el Decret 66/1999, de 9 de març, sobre l'accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional, el referit dictamen ha de pronunciar-se sobre els aspectes següents: 
+
+- a. Determinació del grau de discapacitat. 
+
+- b. Compliment de les condicions d'aptitud personal en relació amb el lloc de treball. 
+
+- c. Necessitat d'adaptacions de temps i mitjans materials per a la realització de les proves. 
+
+- d. Necessitat d'adaptació del lloc de treball. 
+
+- e. Existència de dificultats d'integració laboral i d'autonomia personal. 
+
+En el cas que el dictamen declari que no es compleixen les condicions d'aptitud personal o capacitat funcional en relació amb les funcions del lloc, les persones aspirants seran excloses del procés per incompliment d'aquest requisit de participació. 
+
+Correspon al tribunal de selecció decidir sobre les peticions d'adaptacions que s'efectuïn i tindran en consideració que no comportin una despesa excessiva. Amb aquesta finalitat podran demanar un informe sobre la sol·licitud d'adaptació als equips de valoració multiprofessional. 
+
+#### - 4.6 Adaptacions per causes mèdiques, embaràs avançat o de risc o lactància. 
+
+Les persones aspirants que no tenen legalment reconeguda una discapacitat poden sol·licitar adaptacions per a la realització de les proves per causes mèdiques. Caldrà aportar la justificació mèdica acreditativa, als efectes de la seva valoració per part del Tribunal. 
+
+Així mateix, poden sol·licitar adaptacions per a la realització de les proves les aspirants embarassades en estat avançat o de risc amb justificació mèdica, o que siguin mares lactants, per a la seva ubicació en espais adequats. 
+
+#### 4.7 Presentació documentació acreditativa necessitats d'adaptació 
+
+La presentació de la documentació acreditativa de les necessitats d'adaptació previstes en les bases 4.5 i 4.6 s'haurà de realitzar en el moment de presentar la sol·licitud de participació al procés selectiu, juntament amb tota la documentació sol·licitada. 
+
+#### 4.8 Verificació de documentació 
+
+La documentació presentada podrà ser verificada en cas que la persona aspirant sigui proposada per a la contractació. 
+
+#### 5. Llistes de persones admeses i excloses 
+
+Finalitzat el període de presentació d'instàncies es dictarà resolució, mitjançant decret, en el termini màxim d'un mes, en la que es declararà aprovada provisionalment la llista de les persones aspirants admeses i excloses. Aquesta resolució es publicarà al BOPB, al DOGC i en la seu electrònica municipal. 
+
+En l'esmentada resolució s'indicaran les persones exemptes de realitzar les proves de coneixement de les llengües catalana i castellana i la composició del tribunal de selecció. 
+
+També es determinarà la data, l'hora i el lloc de realització de la prova de català i castellà, si escau. 
+
+Per a l'admissió de les persones aspirants, es tindran en compte les dades que aquestes facin constar a la sol·licitud, essent de la seva responsabilitat la veracitat de les mateixes. 
+
+Les persones aspirants disposaran d'un termini de deu dies hàbils a partir de l'endemà de la publicació de les llistes provisionals a la seu electrònica municipal per esmenar, si s'escau, els defectes de la seva sol·licitud de participació que hagin motivat la seva exclusió o omissió. 
+
+Les persones aspirants que constin com a excloses en la llista provisional que no esmenin dins d'aquest termini la causa que hagi motivat la seva exclusió, es considerarà que desisteixen de la seva participació en el procés.
+
+<!-- pàgina 6 -->
+
+6/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+En el termini màxim d'un mes a comptar des de l'endemà de l'acabament del termini previst a l'apartat anterior, l'Alcaldia aprovarà les llistes definitives de les persones admeses i excloses on es donen per resoltes les esmenes presentades i es declararà, si s'escau, el desistiment de participar en el procés a les persones excloses que no han esmenat la sol·licitud o ho han fet fora del termini, d'acord amb l'article 68.1 de la LPACAP. 
+
+Aquesta resolució es publicarà al BOPB, al DOGC i en la seu electrònica municipal. 
+
+No obstant això, la publicació referida podrà ser substituïda per una notificació personal a cadascuna de les persones aspirants, d'acord amb l'article 40 de la LPACAP. 
+
+Es consideraran definitives, i per tant, sense necessitat d'aprovar una nova resolució, les llistes provisionals de persones participants admeses i excloses, en el supòsit que en el termini establert de 10 dies no es presentin esmenes o, si se'n presenten, aquestes no modifiquin les llistes provisionals. 
+
+El fet de figurar en les llistes definitives de candidatures admeses i excloses no implica el reconeixement de la possessió de tots els requisits exigits per a la contractació, el compliment íntegre dels quals, sota la seva responsabilitat, hauran d'acreditar les persones aspirants d'acord amb la base 11, abans de la contractació. 
+
+Qualsevol incompliment dels requisits establerts per aquestes bases i per la resta de normativa d'aplicació donarà lloc a la impossibilitat de la contractació, essent declarades les persones afectades excloses del procés selectiu. 
+
+Els errors materials, de fet i aritmètics en la publicació de les resolucions i anuncis es poden esmenar en qualsevol moment d'ofici o a petició de la persona interessada. 
+
+La identificació de les persones aspirants admeses, les admeses en cada prova del procés i les finalment seleccionades es farà mitjançant la publicació del nom i cognoms i els quatre números del document d'identificació presentat, escollits aleatòriament, d'acord amb els criteris establerts en matèria de protecció de dades. 
+
+La identificació de les persones excloses o les que suspenguin alguna de les proves es farà mitjançant la publicació del número de registre corresponent. 
+
+#### 6. Tribunal qualificador 
+
+El tribunal qualificador del procés selectiu estarà constituït per (5) cinc persones titulars i (5) cinc persones suplents, designades per l'Alcaldia. En la composició i designació del tribunal es vetllarà pel compliment del principi d'imparcialitat i de professionalitat dels seus membres, i perquè tinguin una titulació acadèmica de nivell igual o superior a l'exigida a les persones aspirants. Es tendirà, també, a la paritat entre home i dona. 
+
+La composició del tribunal, amb titulars i suplents, vindrà determinada de la manera següent: 
+
+- Presidència: Una persona funcionària de carrera de l'Ajuntament o la persona que la substitueixi. 
+
+- Vocalies: Persones funcionàries de carrera i/o laborals fixes de l'Ajuntament i/o altres Administracions Públiques o les persones que les substitueixin. Una de les vocalies, titular i suplent, ho serà a proposta de l'Escola d'Administració Pública de Catalunya. 
+
+- Secretaria: Una persona funcionària de carrera i/o laboral fixa de l'Ajuntament o la persona que la substitueixi. 
+
+Totes les persones designades membres del tribunal tindran veu i vot. 
+
+El tribunal qualificador podrà disposar, si així ho creu convenient, de personal tècnic especialista o assessor per a l'elaboració i correcció de les proves. En cas que en alguna prova participi aquest personal tècnic podrà emetre els informes que correspongui i disposarà de veu davant de l'òrgan tècnic de selecció, però no de vot. 
+
+Les persones membres del tribunal qualificador es poden abstenir i les persones aspirants poden recusar-les si concorre algun dels motius dels articles 23 i 24 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic (en endavant LRJSP), en qualsevol moment del procés selectiu. La possibilitat de recusació és extensiva a les persones assessores del tribunal. 
+
+Per a la vàlida constitució del tribunal, i per a la presa d'acords, es requerirà l'assistència de com a mínim la meitat de les persones membres, i sempre és necessària la presència de la Presidència i de la Secretaria. 
+
+Les decisions del tribunal s'adoptaran per majoria de vots de les persones presents, resolent, en cas d'empat,
+
+<!-- pàgina 7 -->
+
+7/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+el vot de qualitat de la presidència. 
+
+El tribunal de selecció podrà excloure del procés selectiu qualsevol persona participant que realitzi alguna conducta contrària a la bona fe o orientada a desvirtuar els principis d'equitat i igualtat o altres comportaments que alterin el normal desenvolupament de qualsevol de les fases establertes en la convocatòria. 
+
+El tribunal haurà d'observar l'oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
+
+Les indemnitzacions per assistència de les persones membres del tribunal s'acreditaran d'acord amb el que disposi la normativa vigent en cada moment. A aquests efectes, la categoria del tribunal serà la que correspongui d'acord amb el grup i subgrup de la plaça a cobrir. 
+
+D'acord amb l'article 17 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic, el Tribunal podrà constituir-se i celebrar les seves sessions, adoptar acords i remetre les actes a distància. 
+
+Les persones membres del Tribunal seleccionador poden estar en llocs diferents sempre que s'asseguri per mitjans electrònics la seva identitat o la de les persones que els supleixin, el contingut de les seves manifestacions, en el moment en què aquestes es produeixen, així com la interactivitat i intercomunicació entre elles en temps real i la disponibilitat dels mitjans durant la sessió. Es consideren inclosos entre els mitjans electrònics vàlids el correu electrònic, els mitjans audiovisuals com les audioconferències i les videoconferències; així com els mitjans telefònics. 
+
+#### 7. Localitat i previsió de dates de realització de les proves 
+
+Totes les proves es realitzaran a la localitat del Bruc. 
+
+Es preveu que les proves de català i/o castellà, si s'escau, i les proves de la fase d'oposició, es realitzin al llarg del mes de gener de 2027. 
+
+#### 8. Desenvolupament del procés selectiu 
+
+El procediment de selecció d'aquesta convocatòria es desenvoluparà pel sistema d'oposició. 
+
+a. Fase d'oposició. 
+
+La puntuació màxima a assolir és de 100 punts. 
+
+#### 8.1.Primera fase: oposició 
+
+La fase d'oposició consistirà en la superació de tres proves de caràcter obligatori i eliminatori. 
+
+El temari general i específic figura a l'Annex I. 
+
+Per a la realització de cadascuna de les proves, el Tribunal convocarà a les persones aspirants mitjançant anunci que es publicarà al tauler de la seu electrònica de l'Ajuntament del Bruc, on s'indicarà el dia, l'hora i el lloc de realització de les mateixes. 
+
+La no presentació de la persona aspirant convocada a qualsevol dels exercicis determinarà automàticament la pèrdua del seu dret a participar en els exercicis successius, restant exclosa del procediment selectiu, llevat dels casos de força major, degudament acreditats i valorats lliurement pel tribunal, el qual podrà efectuar una nova convocatòria quan ho consideri oportú, perquè les persones afectades puguin realitzar la prova. 
+
+Durant la realització del procés selectiu les persones aspirants no podran fer ús de telèfons mòbils ni altres mitjans de comunicació amb l'exterior, ni rellotges intel·ligents. 
+
+L'incompliment d'aquestes normes o bé les actituds de falta de respecte o consideració envers la resta de persones aspirants del procés selectiu o envers el propi tribunal comportaran l'expulsió de l'aspirant en qüestió de forma immediata i la seva exclusió del procés selectiu, la qual cosa es farà constar de forma expressa en l'acta emesa pel tribunal. 
+
+8.1.1 Primera prova: Acreditativa del requisit de participació del coneixement de llengües catalana i/o castellana. 
+
+Les persones aspirants admeses que no hagin acreditat el coneixement de llengua catalana i/o castellana, hauran de realitzar un exercici de comprensió oral i un altre de caràcter escrit, corresponent al nivell bàsic A2
+
+<!-- pàgina 8 -->
+
+8/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+de català i al nivell A2 de castellà, de conformitat amb la base 3.6, als únics efectes d'acreditar aquest requisit de participació, sempre i quan no hagin estat declarades exemptes de realitzar-la. 
+
+#### A. Prova de coneixements de català: 
+
+Aquesta prova és de caràcter obligatori i eliminatori per a les persones aspirants admeses que no estiguin exemptes de realitzar-la i es qualificarà com a apte/a o no apte/a. 
+
+Consisteix a realitzar amb les persones assessores especialistes designades un exercici escrit i un exercici d'expressió oral, corresponent al nivell bàsic A2 de català. 
+
+Les persones que no compareguin el dia de la prova, resten excloses del procés de selecció i no se les convocarà a fer la prova teòrica de coneixements sobre el temari. 
+
+Estan exemptes de realitzar aquestes proves, les persones aspirants que acreditin alguna de les següents situacions: 
+
+a) Estar en possessió del certificat de nivell bàsic A2 o nivells superiors de la Secretaria de Política Lingüística. 
+
+b) Estar en possessió dels títols, diplomes i certificats equivalents establerts l'Ordre VCP/491/2009, de 12 de novembre, i a l'Ordre PLG/58/2025, de 9 d'abril, sobre els certificats, els diplomes i els títols vàlids per acreditar els coneixements de llengua general de català davant les administracions públiques, al marge dels ensenyaments obligatoris i postobligatoris no universitaris. 
+
+c) Haver superat una prova de coneixements de llengua catalana del nivell A2 o nivells superiors, en algun procés de selecció per a l'accés a la condició de personal funcionari o personal laboral, en qualsevol administració o entitat del sector públic. Per acreditar-ho caldrà aportar un certificat o un faig constar expedit per l'òrgan competent de l'administració convocant, on consti de manera clara el procés de selecció de personal en què hagi participat l'aspirant, el nivell de coneixements de llengua catalana requerit a la convocatòria i l'especificació que la persona aspirant ha aprovat la prova de coneixement de català. En el cas que la prova hagués estat convocada per l'Ajuntament del Bruc aquesta exempció es verificarà d'ofici, no caldrà acreditar-la. 
+
+#### B. Prova de coneixements de castellà: 
+
+De caràcter obligatori per a les persones aspirants declarades admeses que no tinguin la nacionalitat espanyola ni la de cap Estat que tingui com a llengua oficial el castellà; així com les persones originàries d'un país de parla espanyola que s'identifiquin per a aquest procés de selecció com a nacionals d'un país que no sigui de parla espanyola, sempre que no estiguin exemptes de realitzar-la. 
+
+Consisteix a realitzar amb les persones assessores especialistes designades un exercici escrit i un exercici d'expressió oral, corresponent al nivell A2 de coneixements de llengua castellana. Aquesta prova es qualificarà com a apte/a o no apte/a. 
+
+Les persones que no compareguin el dia de la realització de la prova, resten excloses del procés de selecció i no se les convocarà a fer la prova teòrica de coneixements sobre el temari. 
+
+Estan exemptes de realitzar la prova de coneixements de llengua castellana les persones aspirants que no tinguin la nacionalitat espanyola i que acreditin, en el termini previst, alguna de les següents situacions: 
+
+a) Haver cursat i superat estudis oficials d'educació primària, secundària obligatòria o batxillerat a l'Estat espanyol. 
+
+b) Posseir el diploma d'espanyol com a llengua estrangera (DELE) de nivell A2, superiors o equivalent, que estableix el RD 1137/2002, de 31 d'octubre, modificat pel Reial decret 264/2008, de 22 de febrer, pel qual es regulen els diplomes d'espanyol com a llengua estrangera. 
+
+c) Posseir el certificat d'aptitud en espanyol per a estrangers/es del nivell A2 expedit per les Escoles Oficials d'Idiomes. 
+
+d) Haver superat una prova de coneixements de llengua castellana del nivell A2 o superiors, en algun procés de selecció per a l'accés a la condició de personal funcionari o personal laboral, en qualsevol administració o entitat del sector públic. Per acreditar-ho caldrà aportar un certificat o un faig constar expedit per l'òrgan competent de l'administració convocant, on consti de manera clara el procés de selecció de personal en què hagi participat l'aspirant, el nivell de coneixements de llengua castellana requerit a la convocatòria i l'especificació que la persona aspirant ha aprovat la prova de coneixement de castellà. En el cas que la prova hagués estat convocada per l'Ajuntament del Bruc aquesta exempció es verificarà d'ofici, no caldrà acreditar-la. 
+
+#### 8.1.2. Segona prova: Coneixements teòrics
+
+<!-- pàgina 9 -->
+
+9/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+La prova de coneixements teòrics té caràcter obligatori i eliminatori. 
+
+La prova consisteix en respondre un qüestionari tipus test amb respostes alternatives, de les quals només una és correcta. 
+
+Aquesta prova té per objectiu valorar el grau de coneixements teòrics i es basarà en el temari (general i específic), contingut en l'Annex I d'aquestes bases. 
+
+La puntuació màxima de la prova tipus test és de 30 punts i cal obtenir una puntuació mínima de 15 punts per superar-la. Les persones aspirants que no superin la prova, quedaran eliminades del procés selectiu. 
+
+Les preguntes que es deixin sense respondre, així com aquelles en que les persones marquin més d'una resposta no seran tingudes en compte. Les respostes errònies descompten a raó d'1/4 part del valor d'una resposta encertada. 
+
+En cas que el tribunal acordi anul·lar alguna/es pregunta/es, s'utilitzarà en la correcció el resultat de la preguntes de reserva en el mateix nombre que preguntes anul·lades i en l'ordre establert. Les preguntes de reserva, en el cas que s'utilitzin, es valoraran igual que la resta de preguntes. 
+
+#### 8.1.3. Tercera prova: pràctica 
+
+La prova pràctica té caràcter obligatori i eliminatori. 
+
+Consistirà en la realització d'una prova pràctica, relacionada amb el temari específic que figura a l'Annex I i/o les funcions a desenvolupar, durant el període de temps que determini l'òrgan de selecció. Aquesta prova podrà incloure la realització d'un o més supòsit/s a desenvolupar en la/les modalitat/s proposada/es el dia de la prova. 
+
+La puntuació màxima de la prova pràctica serà de 70 punts. Serà necessari obtenir un mínim de 35 punts per poder superar la prova pràctica. Les persones aspirants que no superin la prova, quedaran eliminades del procés selectiu. 
+
+#### 9. Qualificació definitiva i criteris de desempat 
+
+L'ordre de qualificació definitiva estarà determinat per la suma de les puntuacions obtingudes en el conjunt dels exercicis de l'oposició, sempre que es superi aquesta fase. 
+
+En cas d'empat prevaldrà la millor puntuació en la prova pràctica. 
+
+Si persisteix l'empat, prevaldrà la millor puntuació en la prova teòrica. 
+
+Si encara persisteix, es resoldrà mitjançant sorteig públic o pels criteris objectius fixats prèviament pel tribunal qualificador determini prèviament, garantint en tot cas els principis d'igualtat, mèrit i capacitat. 
+
+#### 10. Llista de persones aprovades i proposta de contractació 
+
+Acabat el procés selectiu, el tribunal publicarà els resultats a la seu electrònica per ordre de la puntuació obtinguda, de major a menor, i efectuarà la proposta de contractació en favor de les persones aspirants que hagin obtingut la puntuació més alta, així com la proposta de constitució de la borsa de treball amb la relació de persones aprovades per ordre de la puntuació obtinguda. 
+
+El Tribunal no pot proposar la contractació d'un nombre superior de persones aprovades al de les places convocades. 
+
+En cas de renuncia de les persones proposades pel tribunal, abans de l'aprovació de la contractació, l'òrgan convocant podrà contractar a la persona aspirant que segueix en la llista de persones aprovades, i així successivament, per tal d'assegurar la cobertura de la plaça convocada. 
+
+#### 11. Presentació de documents 
+
+En el termini de vint dies hàbils a partir de la publicació dels resultats del procés selectiu les persones aspirants seleccionades presentaran a l'Ajuntament del Bruc la documentació original que acrediti el compliment de les condicions exigides a la base 3, sense que en cap cas estiguin obligades a aportar documentació o informació que l'Ajuntament ja tingui en el seu poder. La documentació a presentar és la següent:
+
+<!-- pàgina 10 -->
+
+10/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+#### a) DNI, NIE o passaport en vigor. 
+
+Les persones aspirants que no tinguin la nacionalitat espanyola ni la dels altres estats membres de la Unió Europea ni la dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors/es, i es trobin inclosos en algun dels supòsits previstos al primer punt de la base 3 han de presentar la corresponent documentació expedida per les autoritats competents que acrediti: 
+
+- El vincle de parentiu amb el/la nacional d'un estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors/es. 
+
+- Pel que fa als/a les descendents majors de vint-i-un anys, el fet de viure a càrrec del/de la nacional d'un estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors/es. 
+
+A més, han de presentar una declaració jurada o promesa efectuada pel/per la nacional de l'estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors/es, en la qual manifesti fefaentment que no està separat/da de dret del/de la seu/va cònjuge. 
+
+Tota la documentació que es presenti en llengua estrangera ha d'anar acompanyada de la corresponent traducció jurada. 
+
+b) Permís de residència i permís de treball en vigor, en el cas de nacionals de països diferents als que formen part de la Unió Europea. 
+
+c) Certificat acreditatiu dels coneixements de català del nivell bàsic A2, en tots els casos. Resten exemptes de presentar el certificat les persones que hagin superat la prova de coneixements de llengua catalana realitzada en el marc del present procés selectiu. 
+
+d) Certificat acreditatiu dels coneixements de castellà del nivell A2, en el cas de persones aspirants que no tinguin nacionalitat espanyola o no siguin d'un país on l'espanyol és idioma oficial o que tot i ser originàries d'un país de parla espanyola per a aquest procés de selecció s'identifiquin com a nacionals d'un país que no sigui de parla espanyola. Resten exemptes de presentar el certificat les persones que hagin superat la prova de coneixements de llengua castellana realitzada en el marc del present procés selectiu. 
+
+#### e) Permís de conducció classe B. 
+
+f) Certificat mèdic oficial acreditatiu de tenir la capacitat funcional necessària per al desenvolupament de les tasques pròpies del lloc a cobrir, expedit dins els tres mesos anteriors a la seva presentació. Aquest certificat es pot sol·licitar en els centres sanitaris autoritzats pel Departament de Salut. Es pot consultar el llistat de centres sanitaris autoritzats a la web del Departament de Salud i concretament al cercador de Centres, serveis i establiments sanitaris autoritzats: https://catsalut.gencat.cat/ca/centres-sanitaris/cercador/index.html 
+
+g) Les persones aspirants que en la sol·licitud de participació hagin demanat adaptació del lloc de treball per raó de discapacitat han de presentar el dictamen de l'equip multiprofessional emès per l'òrgan tècnic competent, en els termes previstos al Decret 66/1999, de 9 de març, sobre l'accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional. 
+
+No es podrà efectuar la contractació de les persones aspirants proposades si aquestes, dins del termini indicat i, llevat de casos de força major, no presenten la documentació exigida, o si del seu examen se'n dedueix que hi manca un o més requisits essencials. 
+
+Si això passa, quedaran anul·lades totes les seves actuacions, sense perjudici de la responsabilitat en què hagin pogut incórrer les persones aspirants per falsedat en la sol·licitud presentada per prendre part en el procés selectiu. 
+
+Si les persones aspirants proposades es declaren excloses del procés selectiu, l'òrgan convocant podrà contractar a la persona aspirant que segueix en la llista de persones aprovades, i així successivament, per tal d'assegurar la cobertura de la plaça convocada. 
+
+#### 12. Contractació i adscripció al lloc de treball 
+
+A la vista de la proposta del tribunal i de la documentació presentada per les persones aspirants, sempre que siguin conformes amb el que disposen aquestes bases, l'Alcaldia resoldrà motivadament el procés selectiu aprovant la contractació indefinida de la persona seleccionada que contindrà el corresponent període de prova.
+
+<!-- pàgina 11 -->
+
+11/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+L'Ajuntament realitzarà l'adscripció al lloc de treball. 
+
+#### 13. Període de prova 
+
+Es preveu un període de prova d'un mes. En aquest supòsit i mentre duri aquest període les persones contractades exerciran la seva tasca normalment i amb dret a percebre les retribucions d'acord amb les previsions establertes als vigents instruments de negociació col·lectiva. El període de prova es realitzarà a la mateixa seu corporativa, sota la tutoria d'una persona que sigui empleada de l'Ajuntament prèviament designada. 
+
+El període de prova es podrà suprimir o la seva durada es podrà reduir, quan la persona hagi ocupat prèviament, a través d'una contractació o nomenament temporal, la mateixa plaça o equivalent en la mateixa administració pel temps treballat a efectes de compliment del període de prova. 
+
+Durant aquest període la persona designada tutora tindrà cura que la persona aspirant adquireixi la formació pràctica i que assumeixi progressivament les funcions que li han de correspondre. 
+
+Una vegada finalitzat aquest període, la persona designada tutora emetrà el seu informe, en el qual haurà de fer constar expressament si la persona aspirant ha superat el període de prova. 
+
+En cas de no superar el període de prova, com a part integrant del procés de selecció, serà declarada no apta per resolució motivada de l'Alcaldia, amb tràmit d'audiència prèvia amb vista de l'informe del tutor/a i, en conseqüència serà causa de rescissió del contracte en no haver superat el període de prova. 
+
+#### 14. Constitució de la borsa 
+
+L'Alcaldia aprovarà la constitució d'una borsa de treball amb la relació de persones aprovades per ordre de la puntuació obtinguda, proposada pel tribunal. 
+
+L'ordre de preferència estarà determinat per la puntuació total obtinguda en el procés de selecció. En cas d'empat, tindrà preferència la persona aspirant que hagi obtingut millor puntuació en la prova o exercici de caràcter pràctic. Si persisteix l'empat, es resoldrà a favor de la persona aspirant que hagi obtingut la puntuació més alta en la fase d'oposició. 
+
+Si encara persisteix l'empat, aquest es resoldrà mitjançant la valoració d'altres criteris objectius que el tribunal qualificador determini prèviament, garantint en tot cas els principis d'igualtat, mèrit i capacitat. 
+
+#### 15. Règim de recursos 
+
+El tribunal està facultat per interpretar i resoldre els dubtes que es presentin en l'aplicació d'aquestes bases i per prendre els acords que siguin necessaris per al desenvolupament del procés selectiu. 
+
+Per impugnar aquesta convocatòria, les bases reguladores d'aquest procés selectiu i les llistes definitives d'admesos i exclosos s'ha d'interposar un recurs contenciós administratiu davant la Secció Contenciosa Administrativa del Tribunal d'Instància de Barcelona, en el termini de dos mesos a comptar des del dia hàbil següent al de la notificació o publicació en els diaris oficials. 
+
+Alternativament i de forma potestativa, es pot interposar un recurs de reposició davant l'Alcaldia de l'Ajuntament del Bruc, en el termini d'un mes a comptar a partir del dia hàbil següent al de la publicació o notificació. 
+
+Contra els actes de tràmit de l'òrgan seleccionador que decideixen directament o indirectament el fons de l'assumpte, que determinen la impossibilitat de continuar en el procés selectiu, que produeixen indefensió o perjudici irreparable als drets i interessos legítims, les persones interessades poden interposar un recurs d'alçada davant la Presidència de la Corporació, en el termini d'un mes a comptar des del dia hàbil següent al de la publicació, exposició en el tauler d'anuncis o notificació individual. 
+
+Contra els actes de tràmit de l'òrgan seleccionador no inclosos en el punt anterior, al llarg del procés selectiu, les persones aspirants poden formular les al·legacions que estimin pertinents perquè es prenguin en consideració. 
+
+Igualment, les persones interessades poden interposar qualsevol altre recurs que considerin convenient per a la defensa dels seus interessos.
+
+<!-- pàgina 12 -->
+
+12/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+#### 16. Tractament de dades personals 
+
+Les dades personals de les persones aspirants es tractaran d'acord amb allò establert a la legislació sobre protecció de dades personals i transparència. 
+
+Identificació del tractament: convocatòries de selecció de personal. 
+
+Responsable del tractament: Ajuntament del Bruc. 
+
+Finalitat del tractament: la gestió dels processos selectius i de recursos humans de l'Ajuntament del Bruc. 
+
+Legitimació: missió realitzada en interès públic. 
+
+Destinataris: no es preveu la cessió de dades a tercers ni transferències internacionals de dades, tret que hi hagi una obligació legal. 
+
+Drets de les persones interessades: sol·licitar l'accés, rectificació o supressió de les dades, i la limitació o oposició al tractament. Cal utilitzar la següent adreça de contacte de l'Ajuntament: bruc@bruc.cat 
+
+Informació addicional: per ampliar aquesta informació i conèixer els detalls del tractament de dades podeu accedir al següent enllaç: https://www.bruc.cat/altres-continguts/proteccio-de-dades 
+
+#### Normativa d'aplicació 
+
+A aquestes bases els serà d'aplicació el Reial Decret Legislatiu 5/2015, de 30 d'octubre, que aprova el Text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic; el Decret Legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya; el RDL 2/2015, de 23 de octubre, pel qual s'aprova el text refós de la Llei de l'Estatut dels Treballadors; el Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament de personal al servei de les entitats locals; la Llei 30/1984, de 2 d'agost, de mesures per a la reforma de la Funció Pública; el DL 2/2003, de 28 d'abril, pel que s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, i altra normativa que resulti d'aplicació; el Decret 37/2024, de 6 de febrer, sobre avaluació i certificació de coneixements de llengua general de català, i el Decret 161/2002, d'11 de juny, sobre l'acreditació del coneixement del català i l'aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya; el Decret 66/1999, de 9 de març, sobre l'accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional i altra normativa que resulti d'aplicació. 
+
+#### Annex I 
+
+#### Temari 
+
+#### Temari general 
+
+1. El municipi: concepte, elements i competències. L'organització municipal. Els serveis mínims obligatoris. 
+
+2. Drets i deures del personal al servei de les administracions públiques. Principis d'actuació del personal municipal. 
+
+#### Temari específic 
+
+3. Manteniment bàsic d'edificis municipals i via pública. Petites reparacions de paleteria, electricitat, lampisteria i ferralleria. Eines i materials bàsics. 
+
+4. Neteja i conservació d'espais públics i dependències municipals. Tasques de neteja d'edificis, equipaments municipals, espais públics i mobiliari urbà. Productes, eines i maquinària de neteja. Gestió bàsica dels residus i bones pràctiques ambientals. 
+
+5. Jardineria i manteniment de zones verdes. Manteniment de parcs, jardins i zones verdes municipals. Tasques de reg, sega, poda i control de males herbes. Eines, materials i maquinària bàsica de jardineria.
+
+<!-- pàgina 13 -->
+
+13/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+6. Conservació de camins, paviments i mobiliari urbà. Coneixements bàsics sobre paviments, voreres, camins i cunetes. Treballs de conservació i reparació d'elements urbans. Detecció i comunicació d'incidències a la via pública. 
+
+7. Senyalització i ocupació de la via pública. Mesures bàsiques de seguretat en treballs a la via pública. Senyalització, abalisament, protecció de les zones de treball, talls de carrers i ocupacions temporals de la via pública. 
+
+8. Organització del magatzem i logística de la brigada. Recepció, emmagatzematge i distribució de materials i eines. Control bàsic d'estocs i reposició de productes. Càrrega, descàrrega i transport de materials i equipaments municipals. 
+
+9. Vehicles, maquinària i eines de treball. Tipus de vehicles, eines i maquinària utilitzats per la brigada municipal. Normes bàsiques d'ús, conservació i manteniment. Verificacions bàsiques de seguretat i neteja dels equips de treball. 
+
+10. Prevenció de riscos laborals, emergències i protecció de dades. Equips de protecció, actuació davant emergències i deures de confidencialitat. 
+
+#### Annex II 
+
+Model de sol·licitud i declaració responsable 
+
+SOL·LICITUD PER PARTICIPAR EN LA CONVOCATÒRIA PER (....)PER A LA COBERTURA DE LA PLAÇA DE L'AJUNTAMENT DEL BRUC 
+
+1. DADES DE LA PERSONA INTERESSADA 
+
+- Nom: (...) 
+
+- Primer cognom: Segon cognom:(...) 
+
+- DNI / NIE / Passaport: (...) 
+
+- Data de naixement: (...) /(...) /(...) 
+
+- Adreça (carrer, número, pis): (...) 
+
+- Codi Postal: Població: Província: (...) 
+
+- Telèfon de contacte: Correu electrònic: (...) 
+
+2. DADES DE LA CONVOCATÒRIA 
+
+- Denominació de la plaça/lloc de treball: (...) 
+
+- Número d'expedient / Codi de convocatòria: (...) 
+
+- Data de publicació oficial (DOGC / BOP / BOE): (...) /(...) /(...) 
+
+3. DECLARO SOTA LA MEVA RESPONSABILITAT 
+
+- Primer. Que conec i accepto íntegrament les bases reguladores d'aquesta convocatòria. 
+
+- Segon. Que, en la data de finalització del termini de presentació de sol·licituds, compleixo tots i cadascun dels requisits exigits en les esmentades bases (titulació, edat, nacionalitat, etc.) i que en puc aportar l'acreditació documental quan es requereixi.
+
+<!-- pàgina 14 -->
+
+14/14 
+
+
+CVE-DOGC-A-26348006-2026 
+
+- Tercer. Que són certes totes les dades consignades en aquesta sol·licitud i en els documents adjunts. 
+
+4. D'ACORD AMB LES BASES, ADJUNTO LA DOCUMENTACIÓ SEGÜENT: 
+
+(Marca amb una X els documents que aportes) 
+
+- [ ] Fotocòpia del DNI / NIE / Passaport 
+
+- [ ] Fotocòpia de la titulació acadèmica requerida 
+
+- [ ] Fotocòpia del certificat de nivell de català exigit 
+
+- [ ] Currículum vitae i justificació dels mèrits al·legats (si escau) 
+
+- [ ] Vida laboral 
+
+#### 5. SOL·LICITO 
+
+Ser admès/esa en aquest procés selectiu per a la provisió de la plaça dalt esmentada. 
+
+Lloc: , Data: d'  (...) de 20 (...) 
+
+(Signatura de la persona sol·licitant) 
+
+A l'Il·lustríssim senyor Alcalde del Bruc.” 
+
+Els successius anuncis d'aquesta convocatòria, quan procedeixin de conformitat amb les bases, es publicaran al tauler d'anuncis de l'Ajuntament del Bruc (https://bruc.eadministracio.cat/board ). 
+
+Contra les presents bases, que posen fi a la via administrativa, es pot interposar alternativament o recurs de reposició potestatiu, en el termini d'un mes a comptar des de l'endemà a la publicació del present anuncio, davant Alcalde d'aquest Ajuntament, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions públiques, o recurs contenciósadministratiu, davant el Jutjat del Contenciós-Administratiu de Barcelona, en el termini de dos mesos a comptar des de l'endemà a la publicació del present anuncio, de conformitat amb l'article 46 de la Llei 29/1998, de 13 de juliol, de la Jurisdicció Contenciós-Administrativa. Si s'optés per interposar el recurs de reposició potestatiu, no podrà interposar recurs contenciós-administratiu fins que aquell sigui resolt expressament o s'hagi produït la seva desestimació per silenci. Tot això sense perjudici de què pugui exercitar qualsevol altre recurs que estimi pertinent. 
+
+El Bruc, 11 de desembre de 2026 
+
+Rafel Galván Rodríguez 
+
+Alcalde 
+
+(26.348.006)
+
