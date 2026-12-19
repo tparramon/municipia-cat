@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "08137",
+  "nom": "Montseny",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.montseny.cat",
+  "slug_portal": "montseny"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montseny/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 17,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-082eb3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 6, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3690832",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690832",
+   "fitxer": "documents/OF-2024-082eb3.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "a31cfb29f9282eee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350240"
+  },
+  {
+   "id": "OF-2024-97013c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3712211",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712211",
+   "fitxer": "documents/OF-2024-97013c.md",
+   "pagines": 7,
+   "paraules": 3206,
+   "sha256": "cfbc667991683b84",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350240"
+  },
+  {
+   "id": "OF-2025-a2e989",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 6, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3844624",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844624",
+   "fitxer": "documents/OF-2025-a2e989.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "dcd0a75ead9ac6ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525728"
+  },
+  {
+   "id": "OF-2025-a5ece6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 6, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3874065",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874065",
+   "fitxer": "documents/OF-2025-a5ece6.md",
+   "pagines": 8,
+   "paraules": 3711,
+   "sha256": "5a051002a94357e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525728"
+  }
+ ]
+}

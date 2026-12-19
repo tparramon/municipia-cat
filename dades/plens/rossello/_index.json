@@ -4,29 +4,71 @@
   "nom": "Rosselló",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.rossello.cat",
+  "web": "https://www.rossello.cat",
   "slug_portal": "rossello"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
-  "sessions": 2,
-  "amb_documents": 0,
-  "documents": 0,
+  "sessions": 5,
+  "amb_documents": 3,
+  "documents": 3,
   "amb_ordre_del_dia": 2,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
+   "2019": 2,
    "2018": 1,
-   "2017": 1
+   "2017": 1,
+   "2011": 1
   }
  },
  "avisos": [],
  "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-15",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/2518980001/2019/5b0179f7-5f67-451e-808f-54cb8181e345/SESSI%d3%20P%daBLICA%20DE%20CONSTITUCI%d3%20DEL%20NOU%20AJUNTAMENT%2015062019%20ESBORRANY.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a71eaa",
+     "paraules": 2549
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-12",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 12 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/2518980001/2019/6f7be2b9-59af-4fe2-ae7f-cff0d9aa0682/ACTA%20DE%20LA%20DARRERA%20SESSI%d3%20DEL%20PLE%20%20DE%2012062019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--05dcfc",
+     "paraules": 369
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-12--ple"
+  },
   {
    "organ": "PLE",
    "numero": "01/2018",
@@ -62,6 +104,26 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2017-09-29--ple--5-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-11",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2518980001/2011/341e010a-dc81-404d-8ce9-c592a730d810/Acta%20sessio%20Constitucio%20Ajuntament.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--67b155",
+     "paraules": 2596
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-11--ple"
   }
  ]
 }
