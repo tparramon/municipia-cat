@@ -4,7 +4,7 @@
   "nom": "Coma i la Pedra",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://www.comapedra.cat",
+  "web": "https://www.comapedra.cat",
   "slug_portal": "lacomailapedra"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/lacomailapedra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 5,
   "amb_text": 5,
@@ -27,34 +27,15 @@
  },
  "documents": [
   {
-   "id": "RP-2023-8dd972",
-   "titol": "1 plaça de Tècnic d'administració general — Resolució de la convocatòria (BOPL 75)",
+   "id": "RP-2023-b6f8b0",
+   "titol": "1 plaça de Tècnic d'administració general",
    "data": "2023-04-18",
    "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_75_3228",
    "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_75_3228",
-   "fitxer": "documents/RP-2023-8dd972.md",
+   "fitxer": "documents/RP-2023-b6f8b0.md",
    "pagines": 1,
    "paraules": 223,
    "sha256": "6c55c9c57175b687",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13628161"
-  },
-  {
-   "id": "RP-2023-57c754",
-   "titol": "1 plaça de Tècnic d'administració general",
-   "data": "2023-04-18",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4361",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4361",
-   "fitxer": "documents/RP-2023-57c754.md",
-   "pagines": 1,
-   "paraules": 463,
-   "sha256": "acedefb409192607",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -118,6 +99,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13628161"
+  },
+  {
+   "id": "RP-2022-f9993d",
+   "titol": "1 plaça de Tècnic d'administració general — Oferta pública (BOPL 103)",
+   "data": "2022-05-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4361",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4361",
+   "fitxer": "documents/RP-2022-f9993d.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "acedefb409192607",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13628161"
   }

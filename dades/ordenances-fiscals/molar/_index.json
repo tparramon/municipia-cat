@@ -1,0 +1,71 @@
+{
+ "municipi": {
+  "ine": "43085",
+  "nom": "Molar",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://molar.altanet.org",
+  "slug_portal": "elmolar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/elmolar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 8,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3be193",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
+   "data": "2024-11-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09762&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09762&v=i",
+   "fitxer": "documents/OF-2024-3be193.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "a755a910a4873549",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365426"
+  },
+  {
+   "id": "OF-2024-b87f1e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
+   "data": "2024-12-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11818&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11818&v=i",
+   "fitxer": "documents/OF-2024-b87f1e.md",
+   "pagines": 7,
+   "paraules": 3104,
+   "sha256": "31d2cac53a84d2bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365426"
+  }
+ ]
+}

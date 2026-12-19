@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "17100"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/masarac/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-16"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 92
