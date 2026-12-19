@@ -1,0 +1,316 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--90a107"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "25119"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/2511930008/2019/0a95443a-37d3-448a-8c82-f6a9b28a68d4/20191213_Acta_Acta%20ple_ACTA%20PLE%202019-0005%20[Esborrany%20d%27acta].pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/2511930008/2019/0a95443a-37d3-448a-8c82-f6a9b28a68d4/20191213_Acta_Acta%20ple_ACTA%20PLE%202019-0005%20[Esborrany%20d%27acta].pdf"
+pagines: 9
+paraules: 1382
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**ACTA**|
+|---|
+
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLN/2019/4|El ple|
+
+
+||**DADES DE CELEBRACIÓ DE LA SESSIÓ**|
+|---|---|
+|**Tipus de**|Extraordinària|
+|**convocatòria**|Motiu: «SORTEIG MESES - ELECCIONS GENERALS<br>10112019»|
+|**Data**|21 / d’octubre / 2019|
+|**Durada**|Des de les 13:30 fins a les 14:10 hores|
+|**Lloc**|Sala de sessions de l'Ajuntament|
+|**Presidida per**|ANTONI VILLAS MIRANDA|
+|**Secretari**|RAIMUNDA ROSINACH MITJANS|
+
+
+||**ASSISTÈNCIA A LA SESSIÓ**||
+|---|---|---|
+|**DNI**|**Nom i Cognoms**|**Assisteix**|
+|43724381R|AIBERT GARRIGA FEIXAT|NO|
+|43718029C|ALBERT CIVIT CAPDEVILA|SÍ|
+|40893562E|ANTONI VILLAS MIRANDA|SÍ|
+|43714798D|EDUARD PORTA JOSA|SÍ|
+|40862444T|JOAN PONS FARRE|SÍ|
+|47682839K|JORDI MONTANÉ CLARISO|SÍ|
+|43741091J|JOSEP LLUIS GARRIDO GIMENEZ|SÍ|
+|40863304D|JOSEP MATEUS SANTANDREU|NO|
+|37668495S|MAGDALENA PERIS MONTSERRAT|NO|
+|47692854P|MARIA TERESA AIXALA SOLE|SÍ|
+
+<!-- pàgina 2 -->
+
+|47680189Q<br>NEUS BELLMUNT CALDERO|NO|
+|---|---|
+|78079026Y<br>Raimunda Rosinach Mitjans|SÍ|
+|**Excuses d'assistència presentades:**<br>1. AIBERT GARRIGA FEIXAT:||
+
+
+|«treball»|
+|---|
+
+
+|1. JOSEP MATEUS SANTANDREU:|
+|---|
+
+
+|«treball»|
+|---|
+
+
+|1. MAGDALENA PERIS MONTSERRAT:|
+|---|
+
+
+|«treball»|
+|---|
+
+
+|1. NEUS BELLMUNT CALDERO:|
+|---|
+|«treball»|
+
+
+Una vegada verificada pel Secretari la constitució vàlida de l’òrgan, el President obre la sessió, procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia 
+
+|**A) PART RESOLUTIVA**||
+|---|---|
+|**SORTEIG MEMBRES MESES ELECTORALS 10-N**||
+|**Favorable**|**Tipus de votació:**<br>Unanimitat/Assentiment|
+
+
+|***             SORTEIG DE MEMBRES DE MESA                             ***|
+|---|
+
+
+|MUNICIPI: JUNEDA<br>|
+|---|
+|DISTRICTE: 01  SECCIÓ: 001   MESA: A|
+|NOM DEL LOCAL ELECTORAL: CEIP MANUEL ORTIZ DE JUNEDA|
+|ADREÇA: CARRE PRAT DE LA RIBA S/N|
+
+
+|PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0068   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: EVA BARRUFET GONZALEZ|
+|Identificador: 48257112F|
+|Adreça: CARRE FONDO 47|
+|<br>Codi Postal: 25430|
+
+
+|PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0097   NIVELL|
+|---|
+|D'ESTUDIS: 4|
+|Nom: SILVIA BATLLE PUIG|
+|Identificador: 40884216Z|
+|Adreça: CARRE BAS 1|
+
+<!-- pàgina 3 -->
+
+- Codi Postal: 25430 
+
+- PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA:A0012   NIVELL D'ESTUDIS: 4 
+
+|Nom: EUGENI AIXALA MOLGO|
+|---|
+|Identificador: 43703377L|
+
+
+- Adreça: CARRE SANT JOAN 54 Codi Postal: 25430 
+
+|VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0396   NIVELL D'ESTUDIS: 4|
+|---|
+
+
+|Nom: MARTA EROLES BERTRAN|
+|---|
+|Identificador: 43721629D|
+
+
+- Adreça: CARRE ANGEL GUIMERA 49 Codi Postal: 25430 
+
+|VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0348   NIVELL D'ESTUDIS: 3|
+|---|
+|Nom: MARIA MONTSERRAT CORNUDELLA GUIU|
+|Identificador: 78075175L|
+|Adreça: CARRE SANT JOAN 52<br>Codi Postal: 25430|
+
+
+|VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0018   NIVELL D'ESTUDIS: 3|
+|---|
+|Nom: FRANCISCO ALAMON ALAMON|
+|Identificador: 37773492V|
+
+
+- Adreça: CARRE BAS 42 Codi Postal: 25430 
+
+- VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0484   NIVELL D'ESTUDIS: 3 Nom: LIDIA GELONCH LARA Identificador: 47675308B Adreça: TRSSI ALCALDE BRUEL 18 Codi Postal: 25430 
+
+- VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0070   NIVELL D'ESTUDIS: 4 Nom: RAMON BARRUFET LLOBERA Identificador: 47934554R Adreça: CARRE GENERAL PRIM S/N Codi Postal: 25430 
+
+- VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0098   NIVELL D'ESTUDIS: 4
+
+<!-- pàgina 4 -->
+
+Nom: ANTONIO BAUTISTA BARRUFET Identificador: 47694467B Adreça: CARRE ANSELM CLAVE 46 Codi Postal: 25430 
+
+********************************************************************************** 
+
+MUNICIPI: JUNEDA DISTRICTE: 01  SECCIÓ: 001   MESA: B NOM DEL LOCAL ELECTORAL: CEIP MANUEL ORTIZ DE JUNEDA ADREÇA: CARRE PRAT DE LA RIBA S/N 
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0492   NIVELL D'ESTUDIS: 4 Nom: JOAN SOLANS BARBERA Identificador: 43712652W Adreça: CARRE PRAT DE LA RIBA 31 Codi Postal: 25430 
+
+- PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0095   NIVELL D'ESTUDIS: 4 
+
+Nom: CARLOS MATEUS GORGUES Identificador: 40876294G 
+
+Adreça: CARRE MAJOR 22 Codi Postal: 25430 
+
+PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA:B0049   NIVELL D'ESTUDIS: 4 
+
+
+Nom: JOAN MARTI OLIVART Identificador: 78103399E 
+
+Adreça: CARRE PINELL 2 Codi Postal: 25430 
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0216   NIVELL D'ESTUDIS: 4 Nom: SALVADOR PALLEROLA RIUS Identificador: 78075181W Adreça: CARRE BAS 3 Codi Postal: 25430 
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0332   NIVELL D'ESTUDIS: 3 Nom: BELEN RIUS SETO Identificador: 43714232H
+
+<!-- pàgina 5 -->
+
+********************************************************************************** MUNICIPI: JUNEDA DISTRICTE: 01  SECCIÓ: 002   MESA: A NOM DEL LOCAL ELECTORAL: CEIP MANUEL ORTIZ DE JUNEDA ADREÇA: CARRE PRAT DE LA RIBA S/N PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0199   NIVELL D'ESTUDIS: 4 Nom: JORDI CAMPANO MONTOYA Identificador: 46355977Y Adreça: CARRE ONZE DE SETEMBRE 2 PISO P03 PTA 2 Codi Postal: 25430 
+
+
+Adreça: CARRE TEULERIA 11 Codi Postal: 25430 
+
+|VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0516   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: MIQUEL SORIA GUIU|
+|Identificador: 40890380Z|
+|Adreça: CARRE ANSELM CLAVE 60 PISO P02|
+|<br>Codi Postal: 25430|
+
+
+|VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0631   NIVELL D'ESTUDIS: 3|
+|---|
+|Nom: CRISTINA VILLANOVA CASTILLO|
+|Identificador: 47935431G|
+|Adreça: PLAÇA ESGLESIA 8 PISO P03 KM. 3|
+|<br>Codi Postal: 25430|
+
+
+|VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0092   NIVELL D'ESTUDIS: 3|
+|---|
+|Nom: ABEL MATEUS CAPDEVILA|
+|Identificador: 40899113F|
+|Adreça: CARRE PRAT DE LA RIBA 43|
+|Codi Postal: 25430|
+
+
+|VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0274   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: JOEL PONT QUER|
+|Identificador: 47687131N|
+|Adreça: CARRE PI I MARGALL 31|
+|<br>Codi Postal: 25430|
+
+<!-- pàgina 6 -->
+
+- PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0247   NIVELL D'ESTUDIS: 4 
+
+Nom: ORIOL CASES PERERA Identificador: 47980170P Adreça: CARRE FONT (LA) 36 Codi Postal: 25430 
+
+- PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA:A0539   NIVELL D'ESTUDIS: 4 
+
+Nom: PALMIRA LOPEZ MUÑOZ Identificador: 46547431P 
+
+- Adreça: CARRE FONT (LA) 8 Codi Postal: 25430 
+
+- VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0002   NIVELL D'ESTUDIS: 3 Nom: MARIA TERESA AGUILA AGUILA Identificador: 40833579T Adreça: CARRE DEMOCRACIA 21 Codi Postal: 25430 
+
+- VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0350   NIVELL D'ESTUDIS: 4 Nom: CRISTINA FARRUS CORNUDELLA Identificador: 43716247D Adreça: CARRE DEMOCRACIA 24 Codi Postal: 25430 
+
+- VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0363   NIVELL D'ESTUDIS: 3 Nom: JOSE FORCADA BANUS Identificador: 35027300W Adreça: CARRE FONT (LA) 92 PISO PBJ PTA 3 Codi Postal: 25430 
+
+- VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0093   NIVELL D'ESTUDIS: 4 Nom: MARIA DOLORS BATALLA BELLET Identificador: 40886526R Adreça: CARRE ANSELM CLAVE 77 Codi Postal: 25430 
+
+- VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0032   NIVELL D'ESTUDIS: 3 Nom: ANTONI ALMENARA MASBERNAT Identificador: 47902918J
+
+<!-- pàgina 7 -->
+
+Adreça: CARRE FONT (LA) 5 PISO P01 Codi Postal: 25430 
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0230   NIVELL D'ESTUDIS: 3 Nom: TERESA CAPELL CARULLA Identificador: 40885878C Adreça: CARRE MN CINTO VERDAGUER 15 Codi Postal: 25430 
+
+********************************************************************************** 
+
+MUNICIPI: JUNEDA DISTRICTE: 01  SECCIÓ: 002   MESA: B NOM DEL LOCAL ELECTORAL: CEIP MANUEL ORTIZ DE JUNEDA ADREÇA: CARRE PRAT DE LA RIBA S/N 
+
+# PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0164   NIVELL D'ESTUDIS: 4 
+
+Nom: MARIA JOSEPA PERERA GRAU Identificador: 40854486T Adreça: CARRE FONT (LA) 36 Codi Postal: 25430 
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0177   NIVELL D'ESTUDIS: 4 
+
+Nom: MAGDALENA PERIS MONTSERRAT Identificador: 37668495S 
+
+
+Adreça: CARRE IGNASI GAVIN 2 PISO P02 PTA 1 Codi Postal: 25430 
+
+PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA:B0054   NIVELL D'ESTUDIS: 4 
+
+Nom: ANTONI MATEUS ESCOLA Identificador: 43744655N Adreça: CARRE FONT DEL GAT 10 Codi Postal: 25430 
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0295   NIVELL D'ESTUDIS: 4 Nom: ELISABET RUESTES MOR Identificador: 78086426T Adreça: CARRE FONT (LA) 32 PISO P01 PTA 2 Codi Postal: 25430
+
+<!-- pàgina 8 -->
+
+- VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0159   NIVELL D'ESTUDIS: 3 Nom: MARIA PEIRO TREGUANY Identificador: 78065499A 
+
+Adreça: CARRE IGNASI GAVIN 6 B Codi Postal: 25430 
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0141   NIVELL D'ESTUDIS: 4 Nom: MARIA MAGDALENA ORTEU CORTES Identificador: 40868492E Adreça: CARRE LLEVANT 4 Codi Postal: 25430 
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0347   NIVELL D'ESTUDIS: 4 Nom: MIQUEL SANTANDREU SOLE Identificador: 40859131E Adreça: CARRE DOMENEC CARDENAL 23 BLQ B Codi Postal: 25430 
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0415   NIVELL D'ESTUDIS: 4 Nom: NURIA TORRENT GUASCH Identificador: 78086486Z Adreça: CARRE RIU FEMOSA 14 Codi Postal: 25430 
+
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0433   NIVELL D'ESTUDIS: 2 Nom: DOLORES URGELL GUILLAMET Identificador: 78054938E 
+
+- Adreça: CARRE PRAT DE LA RIBA 192 PISO P01 Codi Postal: 25430 
+
+********************************************************************************** 
+
+|**B) ACTIVITAT DE CONTROL**|
+|---|
+
+
+|No hi ha assumptes|
+|---|
+
+<!-- pàgina 9 -->
+
+|**C) PRECS I PREGUNTES**|
+|---|
+
+
+|No hi ha assumptes|
+|---|
+
+
+|**DOCUMENT SIGNAT ELECTRÒNICAMENT**|
+|---|
+
