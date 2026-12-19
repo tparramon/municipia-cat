@@ -1,0 +1,29 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--126471"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43055"
+titol: "AGENDA ALCALDE MES DE JULIOL"
+url: "https://falset.eadministracio.cat/preview-document/8548687e-9eec-4f8a-86ce-3c4c243351c7"
+pdf: "https://falset.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuBnBOlNePQc2p_c_ysFVQb8vNs3SvNiaP5E0dc6OM2AhAq4R8HGto814SDMst_dS2xBcahb6P1Bdm4H3A-xDMx2q9DVUuQmNU326qzlb2cfjLdQNh7l_Ghz45qG33D9S9h17ddfua6U6mEBIh4woEM.pdf"
+pagines: 1
+paraules: 331
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>AGENDA D’ACTES DE L’ALCALDE CARLOS BRULL FORNT, MES DE JULIOL</u>** 
+
+|DILLUNS|DIMARTS|DIMECRES|DIJOUS|DIVENDRES|DISSABTE|DIUMENGE|
+|---|---|---|---|---|---|---|
+|1<br>|2|3|4|5|6|7|
+|12:00 H ÀREA D’HISENDA<br>13:00 H SÈT DE PÀDEL<br>18:00 H REUNIÓ DE GRUP|18:00 H JUNTA DE GOVERN<br>LOCAL|||9:00 H VI NOVELL<br>10:00 H GUARDIA CIVIL<br>12:30 H REUNIÓ I DINAR<br>ALCALDE DE GANDESA I<br>MÓRA D’EBRE|||
+|8<br>|9|10|11<br>|12<br>|13|14|
+|9:00 H ÀREA D’URBANISME<br>11:00 H TÈCNIC REDACTOR PROJECTE<br>CASTELL<br>12:30 H REDACTORS PLA LOCAL<br>D’HABITATGE<br>18:00 H REUNIÓ DE GRUP|||11:00 H VEÍ DE FALSET<br>18:00 H SOCIETAT DE<br>CAÇADORS|10:00 VEÍ DE FALSET<br>11:00 H VEÍ DE FALSET<br>12:30 H VEÏNA DE<br>FALSET<br>13:30 H ÀREA<br>D’HISENDA|||
+|15|16|17|18|19|20|21|
+|9:00 H ÀREA D’URBANISME<br>11:00 H REUNIÓ RESPONSABLES<br>SUBVENCIÓ ACD SABORS<br>18:00 H REUNIÓ DE GRUP|17:00 H A BARCELONA<br>PRESENTACIÓ DEL LLIBRE<br>DEL IIII CONGRÈS DE LA JOTA|10:30 H DIRECTOR DE L’ACA<br>18:00 H JUNTA DE GOVERN LOCAL|9:30 H DEPARTAMENT DE<br>CULTURA<br>18:30 H SOCIETAT DE<br>CAÇADORS|10:30 H PRIORAT<br>ENOTURISME<br>11:30 H ESTABLIMENT<br>DE FALSET<br>12:00 H MUSEU|||
+|22|23|24|25|26|27|28|
+|9:00 H ÀREA D’URBANISME<br>11:30 H INCASOL<br>12:30 H VEÏNA DE FALSET<br>18:00 H REUNIÓ DE GRUP<br>20:00 ASSOCIACIÓ SOLCATS<br>29|30|13:00 H VISITA INSTITUCIONAL<br>CONSELLER D’INTERIOR<br>31|9:00 H ÀREA DE CULTURA<br>19:30 H PRESENTACIÓ<br>PROGRAMA FESTA MAJOR||||
+
