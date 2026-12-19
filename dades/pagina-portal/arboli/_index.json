@@ -5513,7 +5513,16 @@
    "sha256": "105a27836a541ffbd848e0f394206355bf08fe4a7406ceb84d80da8991586fea",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad810f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad810f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "ORDENANÇA FISCAL 12"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa94d8",
@@ -5532,7 +5541,23 @@
    "sha256": "d360fa9d4ca8f018871b870543e781af8be80b3be8f2f69d7b3661538b11b1e2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa94d8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa94d8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per les subministradores",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08da9c",
@@ -5551,7 +5576,24 @@
    "sha256": "09d8e36b9f72262c14ffe4b88688c55d48d3fb3b07bfdc3cb81d0898b0c0920f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08da9c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08da9c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bbab8",
@@ -5570,7 +5612,24 @@
    "sha256": "21bb87a4bf50437bd42f1401bdeee0ae4cd9c716022b81dc68bf0ab69f6d2fd1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bbab8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bbab8.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cde533",
@@ -5589,7 +5648,23 @@
    "sha256": "c0aa6f7e2358ad552b9f7669994fabd967b0b737eee737b944b340572f7c04a3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cde533.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cde533.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02c270",
@@ -5608,7 +5683,22 @@
    "sha256": "a9f9fac9ca6106aed5246ced2684bab2365076fc223efd5bce722888913ebbc9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02c270.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02c270.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preu públic per la recollida de matalassos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7173fb",
@@ -5627,7 +5717,22 @@
    "sha256": "991480ba22ae7c21d051c4f945f3305fd09fb6c35b49a7cde565830e08c65edc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7173fb.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7173fb.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la recollida de matalassos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8d38d",
@@ -5646,7 +5751,22 @@
    "sha256": "ab9051fe1c1ff81103989ebc6ffc0d1de134615c3408c9ffdc9e819f0739825d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8d38d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8d38d.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78142f",
@@ -5665,7 +5785,23 @@
    "sha256": "fff0943a6a10eddb0c4e551c1f9d9d271acdcfeff2449a0480e35bcb7638a243",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78142f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78142f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b2c2ff",

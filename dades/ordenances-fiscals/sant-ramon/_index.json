@@ -48,7 +48,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18676060"
+   "fitxa": "https://cido.diba.cat/normativa_local/18676060",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per la concessió de nínxols en els cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-406dcf",
@@ -67,7 +82,22 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18676060"
+   "fitxa": "https://cido.diba.cat/normativa_local/18676060",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la concessió de nínxols en els cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 42
+    }
+   }
   },
   {
    "id": "OF-2025-c0e99f",
@@ -86,7 +116,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20367926"
+   "fitxa": "https://cido.diba.cat/normativa_local/20367926",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 188
+    }
+   }
   },
   {
    "id": "OF-2025-dddf2d",
@@ -105,7 +151,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20367926"
+   "fitxa": "https://cido.diba.cat/normativa_local/20367926",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   }
  ]
 }

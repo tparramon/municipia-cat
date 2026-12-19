@@ -47,7 +47,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18154085"
+   "fitxa": "https://cido.diba.cat/normativa_local/18154085",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 8, taxa pel servei de recollida, transport i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
   },
   {
    "id": "OF-2024-63a59b",
@@ -66,7 +82,23 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18154085"
+   "fitxa": "https://cido.diba.cat/normativa_local/18154085",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 8, taxa pel servei de recollida, transport i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
   },
   {
    "id": "OF-2025-8db713",
@@ -85,7 +117,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458837"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458837",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa pels serveis d'aigua potable i OF núm. 8, taxa pel servei de recollida, transport i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 200
+    }
+   }
   },
   {
    "id": "OF-2025-388845",
@@ -104,7 +153,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458837"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458837",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 200
+    }
+   }
   },
   {
    "id": "OF-2025-926912",
@@ -123,7 +188,21 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458837"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458837",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-f48f34",
@@ -142,7 +221,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458837"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458837",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la celebració de curses esportives que discorrin pel terme municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 12
+    }
+   }
   },
   {
    "id": "OF-2026-062022",
@@ -161,7 +255,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458837"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458837",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la celebració de curses esportives que discorrin pel terme municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 65
+    }
+   }
   }
  ]
 }

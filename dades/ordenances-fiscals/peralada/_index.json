@@ -50,7 +50,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel servei de cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
   },
   {
    "id": "OF-2024-ef4c7c",
@@ -69,7 +85,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 213
+    }
+   }
   },
   {
    "id": "OF-2024-3e08e8",
@@ -88,7 +120,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-c35d9a",
@@ -107,7 +155,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel servei de casal d'estiu i taxa pel servei de piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 37
+    }
+   }
   },
   {
    "id": "OF-2025-965aec",
@@ -126,7 +191,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per la venda d'entrades i/o tiquets per assistir als actes organitzats per l'Ajuntament de Peralada i per l'ús i/o prestació de serveis a l'Oficina de Turisme Sant Domènec",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
   },
   {
    "id": "OF-2025-123089",
@@ -145,7 +226,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 147
+    }
+   }
   },
   {
    "id": "OF-2025-02de66",
@@ -164,7 +261,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per la venda d'entrades i/o tiquets per assistir als actes organitzats per l'Ajuntament de Peralada i per l'ús i/o prestació de serveis a l'Oficina de Turisme Sant Domènec",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 164
+    }
+   }
   },
   {
    "id": "OF-2025-e706ae",
@@ -183,7 +296,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 184
+    }
+   }
   },
   {
    "id": "OF-2025-e0842c",
@@ -202,7 +331,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 206
+    }
+   }
   },
   {
    "id": "OF-2025-24e2cf",
@@ -221,7 +364,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
   },
   {
    "id": "OF-2026-a63218",
@@ -240,7 +397,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes pels serveis municipals de la llar d'infants i pel del casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 76
+    }
+   }
   },
   {
    "id": "OF-2026-824419",
@@ -259,7 +433,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxes pels serveis municipals de la llar d'infants i pel del casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 111
+    }
+   }
   },
   {
    "id": "OF-2026-79b3d0",
@@ -278,7 +469,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 11/6/2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 117
+    }
+   }
   },
   {
    "id": "OF-2026-83e0af",
@@ -297,7 +501,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 126
+    }
+   }
   },
   {
    "id": "OF-2026-d8bb5f",
@@ -316,7 +536,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 147
+    }
+   }
   },
   {
    "id": "OF-2026-f9e62c",
@@ -335,7 +570,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic per la venda d'entrades i/o tiquets per assistir als actes organitzats per l'ajuntament i per a l'ús i/o prestació de serveis a l'Oficina Municipal de Turisme Sant Domènec",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 154
+    }
+   }
   },
   {
    "id": "OF-2026-7949a5",
@@ -354,7 +605,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 160
+    }
+   }
   },
   {
    "id": "OF-2026-c5b2cb",
@@ -373,7 +640,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 182
+    }
+   }
   },
   {
    "id": "OF-2026-f4014b",
@@ -392,7 +674,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
   },
   {
    "id": "OF-2026-ae2b8f",
@@ -411,7 +709,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "Impost sobre despeses sumptuàries per aprofitament de vedat de caça",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
   },
   {
    "id": "OF-2026-6f79e6",
@@ -430,7 +741,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
   },
   {
    "id": "OF-2026-077ba4",
@@ -449,7 +776,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "Impost sobre despeses sumptuàries per aprofitament de vedat de caça",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
   }
  ]
 }

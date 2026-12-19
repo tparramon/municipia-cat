@@ -876,7 +876,16 @@
    "sha256": "10cd1a994d45da28836769f101a2fee0d0c2f1aecc0098bd2a1efd773a203d75",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--168ba6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--168ba6.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "OF 1 ordenança fiscal IBI"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--159666",
@@ -1066,7 +1075,18 @@
    "sha256": "3303c0960359595c01dff58f8c97223256c167cf9c733eb294b881bb658c2ef6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b3dad.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b3dad.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-RASES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Anunci BOP ordenances fiscals 10 i 11"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9bcb1c",

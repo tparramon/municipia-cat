@@ -2280,7 +2280,20 @@
    "sha256": "0aff822e1d0774686929a7f9922172b3b8128ec2297f0ed9aa9564d3037e38c6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--889694.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--889694.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 143
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7265ff",
@@ -2299,7 +2312,20 @@
    "sha256": "e78203017e7b042a5fd0b9c29dde015ff64166fd71a1c6f94595497f0b23772f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7265ff.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7265ff.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "fase": "definitiva",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 99
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6bc0bf",
@@ -2314,7 +2340,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12380865/ordenanca-per-a-la-promocio-de-les-installacions-dautoconsum-amb-energia-fotovoltaica-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211019&anyp=2021&num=08876&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211019&anyp=2021&num=08876&v=i",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ce781",
@@ -2329,7 +2366,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12380865/ordenanca-per-a-la-promocio-de-les-installacions-dautoconsum-amb-energia-fotovoltaica-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211130&anyp=2021&num=10226&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211130&anyp=2021&num=10226&v=i",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "fase": "definitiva",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6332d",
@@ -2348,7 +2396,21 @@
    "sha256": "bdba9f2c9753bab34570d6478e7066369ca5563daff412ec84f41a681b2785b4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6332d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6332d.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 268
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4515e6",
@@ -2367,7 +2429,21 @@
    "sha256": "5b42a51dec57f285992ffe31c34d69a92ef5679d48b3d64acd4635a8099318d9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4515e6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4515e6.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 269
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4c33d",
@@ -2386,7 +2462,21 @@
    "sha256": "9222d794c1180c9984b6940de2b75017e003e94334c590ea46677014d332e3d3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4c33d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4c33d.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 300
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f49d",
@@ -2405,7 +2495,21 @@
    "sha256": "e676336303e5f4121cc1d1b6170fc5e85d174ffbe1e92af2216db07e0c6d2ce2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f49d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f49d.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 266
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0de9b1",
@@ -2424,7 +2528,21 @@
    "sha256": "f257d448fabe807cf85b7f461e04ff2f956b788b640235b06aa94977714a654a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0de9b1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0de9b1.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 69
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--723468",
@@ -2443,7 +2561,21 @@
    "sha256": "4107a592f410734ce6760ba827e606e8a4a95a89bddf63a3cbf463ccbfdbfbd5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--723468.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--723468.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 182
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4f871",
@@ -2462,7 +2594,21 @@
    "sha256": "f8dc5ca92399676cfa3eba8927b0183e4dce44ca3f7d6c95cf0873cfd6cb6c4b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4f871.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4f871.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 230
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9baad8",
@@ -2477,7 +2623,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221213&anyp=2022&num=10731&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221213&anyp=2022&num=10731&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "inicial",
+    "detall": "OF núm. 30, taxa per la prestació de serveis d'ús del Centre Polivalent",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28ed72",
@@ -2492,7 +2653,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221219&anyp=2022&num=11303&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221219&anyp=2022&num=11303&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2023,
+    "fase": "inicial",
+    "detall": "OF núm. 31, preu públic per la venda de tiquets per a dinars i/o sopars, dins dels actes de les Festes Majors o altres actes organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7ecc35",
@@ -2507,7 +2683,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221227&anyp=2022&num=12014&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221227&anyp=2022&num=12014&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "inicial",
+    "detall": "OF núm. 32, preu públic per la utilització del Centre de Dia",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef4646",
@@ -2522,7 +2713,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221228&anyp=2022&num=12071&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221228&anyp=2022&num=12071&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2023,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic pel lloguer d'elements, mobiliari i materials municipals, article 5",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e0373",
@@ -2537,7 +2744,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230213&anyp=2023&num=00862&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230213&anyp=2023&num=00862&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "detall": "OF núm. 30, taxa per la prestació de serveis d'ús del Centre Polivalent",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54588d",
@@ -2552,7 +2774,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230530&anyp=2023&num=04533&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230530&anyp=2023&num=04533&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per a la venda de tiquets per a dinars i/o sopars, dins dels actes de les Festes Majors",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db4db2",
@@ -2567,7 +2805,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230530&anyp=2023&num=04507&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230530&anyp=2023&num=04507&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic pel lloguer d'elements, mobiliari i materials municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffde36",
@@ -2582,7 +2836,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04596&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04596&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, preu públic per visites a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d7882",
@@ -2597,7 +2867,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04594&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04594&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "detall": "Preu públic per a l'assistència a l'activitat sobre la batalla de l'Ebre, juliol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fb428",
@@ -2612,7 +2897,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14419692/ordenances-fiscals-per-a-lany-2023-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04551&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04551&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 32, preu públic per la utilització del Centre de Dia",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2dc1c1",
@@ -2627,7 +2928,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220204&anyp=2022&num=00589&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220204&anyp=2022&num=00589&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, preu públic per visites a les Coves de Benifallet",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8115f",
@@ -2642,7 +2959,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220411&anyp=2022&num=02612&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220411&anyp=2022&num=02612&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, preu públic per visites a les Coves de Benifallet",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3da2bc",
@@ -2657,7 +2990,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220530&anyp=2022&num=04358&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220530&anyp=2022&num=04358&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per la venda de marxandatge de l'Oficina d'Informació i Turisme i a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ac6ad",
@@ -2672,7 +3021,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220901&anyp=2022&num=07615&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220901&anyp=2022&num=07615&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la venda de marxandatge de l'Oficina d'Informació i Turisme i a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5bc13",
@@ -2687,7 +3052,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220928&anyp=2022&num=08245&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220928&anyp=2022&num=08245&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "inicial",
+    "detall": "Preu públic per la prestació de l'esplai d'estiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de648e",
@@ -2702,7 +3082,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12861710/ordenances-fiscals-per-a-lany-2022-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221125&anyp=2022&num=10154&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221125&anyp=2022&num=10154&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació de l'esplai d'estiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04f5d3",
@@ -2717,7 +3112,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12046728/ordenances-fiscals-per-a-lany-2021-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210720&anyp=2021&num=06531&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210720&anyp=2021&num=06531&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic per visites a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ce406",
@@ -2732,7 +3143,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12046728/ordenances-fiscals-per-a-lany-2021-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211110&anyp=2021&num=09629&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211110&anyp=2021&num=09629&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2021,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per visites a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2402b1",
@@ -2747,7 +3174,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/10545734/ordenances-fiscals-per-a-lany-2020-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200814&anyp=2020&num=05605&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200814&anyp=2020&num=05605&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2020,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa de cementiri municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b7332",
@@ -2762,7 +3205,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/10545734/ordenances-fiscals-per-a-lany-2020-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200814&anyp=2020&num=05606&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200814&anyp=2020&num=05606&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2020,
+    "fase": "definitiva",
+    "detall": "Preu públic per a visites a les Coves",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95e433",
@@ -2777,7 +3235,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180614&anyp=2018&num=05061&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180614&anyp=2018&num=05061&v=i",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre activitats econòmiques i preu públic per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 115
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c52f4b",
@@ -2792,7 +3266,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180614&anyp=2018&num=05064&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180614&anyp=2018&num=05064&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "inicial",
+    "detall": "Taxa per l'entrada de vehicles a través de les voreres (Guals) i preu públic pel lloguer d'elements, mobiliari i materials municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 115
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e3184",
@@ -2807,7 +3298,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180822&anyp=2018&num=07279&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180822&anyp=2018&num=07279&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, preu públic per assistència als actes organitzats per a les festes majors",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 162
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e78773",
@@ -2822,7 +3329,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07337&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07337&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "definitiva",
+    "detall": "Preu públic pel lloguer d'elements, mobiliari i materials municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 163
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e42b3",
@@ -2837,7 +3359,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07334&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07334&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2018,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 163
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28985d",
@@ -2852,7 +3389,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07336&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07336&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "definitiva",
+    "detall": "Taxa per l'entrada de vehicles a través de les voreres (Guals)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 163
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b89a99",
@@ -2867,7 +3419,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7891105/ordenances-fiscals-per-a-lany-2018-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07335&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07335&v=i",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 163
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ad164",
@@ -2882,7 +3450,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161024&anyp=2016&num=08381&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161024&anyp=2016&num=08381&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua i del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 202
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--369d24",
@@ -2897,7 +3482,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161222&anyp=2016&num=10125&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161222&anyp=2016&num=10125&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de subministrament d'aigua i del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 242
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--94f691",
@@ -2912,7 +3514,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170619&anyp=2017&num=04919&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170619&anyp=2017&num=04919&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "inicial",
+    "detall": "OF núm. 27, preu públic a pagar per la publicitat al llibre de festes i en les edicions de material turístic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 117
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34624e",
@@ -2927,7 +3544,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170619&anyp=2017&num=04920&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170619&anyp=2017&num=04920&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, preu públic per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 117
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b0ec8",
@@ -2942,7 +3575,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170811&anyp=2017&num=06751&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170811&anyp=2017&num=06751&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "detall": "OF núm. 27, preu públic a pagar per la publicitat al llibre de festes i en les edicions de material turístic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 156
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ea6154",
@@ -2957,7 +3605,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170811&anyp=2017&num=06750&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170811&anyp=2017&num=06750&v=i",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, preu públic per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 156
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9abc73",
@@ -2972,7 +3636,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170928&anyp=2017&num=07842&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170928&anyp=2017&num=07842&v=i",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "derogacio",
+    "detall": "OF núm. 26, impost d'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 188
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c32310",
@@ -2987,7 +3666,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170929&anyp=2017&num=07850&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170929&anyp=2017&num=07850&v=i",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2017,
+    "fase": "correccio",
+    "detall": "Anunci 22/12/2016",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 189
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0499e8",
@@ -3002,7 +3694,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6737932/ordenances-fiscals-per-a-lany-2017-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171212&anyp=2017&num=10190&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171212&anyp=2017&num=10190&v=i",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "derogacio",
+    "detall": "OF núm. 26, impost d'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 237
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63cdf2",
@@ -3017,7 +3724,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160310&anyp=2016&num=01717&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160310&anyp=2016&num=01717&v=i",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2016,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 48
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9591e6",
@@ -3032,7 +3753,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160404&anyp=2016&num=02382&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160404&anyp=2016&num=02382&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2016,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa del servei d'entrada a les Coves i al Llagut",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 63
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffc100",
@@ -3047,7 +3784,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160428&anyp=2016&num=03105&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160428&anyp=2016&num=03105&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 81
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e487e0",
@@ -3062,7 +3815,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160520&anyp=2016&num=03795&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160520&anyp=2016&num=03795&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa del servei d'entrada a les Coves i al Llagut",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 96
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19e382",
@@ -3077,7 +3846,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160916&anyp=2016&num=07261&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160916&anyp=2016&num=07261&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 178
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b2f7ef",
@@ -3092,7 +3877,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6325832/ordenances-fiscals-per-a-lany-2016-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161111&anyp=2016&num=08730&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161111&anyp=2016&num=08730&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 215
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c782dd",
@@ -3107,7 +3908,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141014&anyp=2014&num=10656&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141014&anyp=2014&num=10656&v=i",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2015,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre béns immobles i taxa per l'assistència als actes organitzats per a la Festa Major",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 236
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778850",
@@ -3122,7 +3939,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141107&anyp=2014&num=11425&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141107&anyp=2014&num=11425&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2015,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ocupació del domini públic local",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 256
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--097aa1",
@@ -3137,7 +3971,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141202&anyp=2014&num=12454&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141202&anyp=2014&num=12454&v=i",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2015,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre béns immobles i taxa per l'assistència als actes organitzats per a la Festa Major",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 277
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76ed51",
@@ -3152,7 +4002,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141219&anyp=2014&num=13278&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141219&anyp=2014&num=13278&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2015,
+    "fase": "definitiva",
+    "detall": "OF núm. 25, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 290
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f59f8",
@@ -3167,7 +4032,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150804&anyp=2015&num=07740&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150804&anyp=2015&num=07740&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2015,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència als actes organitzats per a la Festa Major",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 180
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c647ff",
@@ -3182,7 +4063,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150919&anyp=2015&num=08964&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150919&anyp=2015&num=08964&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2015,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència als actes organitzats per a la Festa Major",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 218
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fb265",
@@ -3197,7 +4094,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150919&anyp=2015&num=08966&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150919&anyp=2015&num=08966&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2015,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 218
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29905a",
@@ -3212,7 +4125,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1621205/ordenances-fiscals-per-a-lany-2015-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151110&anyp=2015&num=10302&v=i"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151110&anyp=2015&num=10302&v=i",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2015,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 260
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbf52b",
@@ -3227,7 +4156,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/441931/ordenances-fiscals-per-a-lany-2014-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=12815&ebop_any=2013"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=12815&ebop_any=2013",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2014,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 248
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0edfc",
@@ -3242,7 +4185,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/441931/ordenances-fiscals-per-a-lany-2014-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=14997&ebop_any=2013"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=14997&ebop_any=2013",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2014,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 284
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd49ef",
@@ -3257,7 +4214,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/427137/ordenances-fiscals-per-a-lany-2013-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=1949&ebop_any=2013"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=1949&ebop_any=2013",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2013,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 40
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d967cb",
@@ -3272,7 +4243,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/427137/ordenances-fiscals-per-a-lany-2013-ajuntament-de-benifallet",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=4104&ebop_any=2013"
+   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=4104&ebop_any=2013",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2013,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 79
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a19ef4",
@@ -3291,7 +4276,22 @@
    "sha256": "84456a0beedeb9e6cd3d7a2cd7563a7b90170fdb89b7fa3538761643a249f483",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a19ef4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a19ef4.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2009,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 214
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b02d8f",
@@ -3310,7 +4310,22 @@
    "sha256": "16dda41d2b8556e9f46eb8984f849312fb115403e381f410775d0d54b036ab11",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b02d8f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b02d8f.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2009,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 255
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--371579",
@@ -3329,7 +4344,21 @@
    "sha256": "bd8a8043c5b5509e003637f63bf5dbf464cf0ea8b8736932339178b2612ed766",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--371579.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--371579.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2008,
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 90
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40e481",
@@ -3348,7 +4377,22 @@
    "sha256": "d1bb66ec7eb5e4f2ee16c1ffcd254472379bde0f622cdd784743608c9259048a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40e481.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40e481.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2008,
+    "fase": "definitiva",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 140
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--766129",

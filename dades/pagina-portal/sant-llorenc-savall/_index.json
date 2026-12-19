@@ -2249,7 +2249,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/01.+Ordenan%C3%A7a+general+de+gesti%C3%B3%2C+inspecci%C3%B3+i+recaptaci%C3%B3+dels+ingressos+de+Dret+P%C3%BAblic+municipals/0d90bda7-e378-459d-ba87-bf47102e9357"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/01.+Ordenan%C3%A7a+general+de+gesti%C3%B3%2C+inspecci%C3%B3+i+recaptaci%C3%B3+dels+ingressos+de+Dret+P%C3%BAblic+municipals/0d90bda7-e378-459d-ba87-bf47102e9357",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "01. Ordenança general de gestió, inspecció i recaptació dels ingressos de Dret Públic municipals"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35493b",
@@ -2263,7 +2272,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/02.+Impost+sobre+b%C3%A9ns+immobles/5bd7e769-d348-4a6b-8a73-44b37a98c32e"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/02.+Impost+sobre+b%C3%A9ns+immobles/5bd7e769-d348-4a6b-8a73-44b37a98c32e",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "02. Impost sobre béns immobles"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47c29c",
@@ -2277,7 +2295,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/03.+Impost+sobre+activitats+econ%C3%B2miques/3a91c724-56be-4ae3-a6ec-60e481ededa1"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/03.+Impost+sobre+activitats+econ%C3%B2miques/3a91c724-56be-4ae3-a6ec-60e481ededa1",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "03. Impost sobre activitats econòmiques"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eea5da",
@@ -2291,7 +2318,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/04.+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica/22216e14-31b7-4a0e-8a0e-a37b803b13cb"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/04.+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica/22216e14-31b7-4a0e-8a0e-a37b803b13cb",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "04. Impost sobre vehicles de tracció mecànica"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb04eb",
@@ -2305,7 +2341,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/05.+Import+sobre+construccions%2C+instal%C2%B7lacions+i+obres/b10bf54a-608b-44a5-b9f9-6ce18aa87fba"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/05.+Import+sobre+construccions%2C+instal%C2%B7lacions+i+obres/b10bf54a-608b-44a5-b9f9-6ce18aa87fba",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "05. Import sobre construccions, instal·lacions i obres"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a2fd8",
@@ -2319,7 +2364,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/06.+Import+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana/ea92ccff-968d-4385-b8c6-b26b6c3d9b47"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/06.+Import+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana/ea92ccff-968d-4385-b8c6-b26b6c3d9b47",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "06. Import sobre l'increment de valor dels terrenys de naturalesa urbana"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e90309",
@@ -2337,7 +2391,16 @@
    "sha256": "7a412fc21fa593af7cb9ca7a0a4c2e675e79d07d6893b526f2aee104db6ab291",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e90309.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e90309.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "07. Ordenança Fiscal General Reguladora de Contribucions Especials"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d161e",
@@ -2351,7 +2414,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/08.+Taxa+per+expedici%C3%B3+de+documents+administratius/a80d158a-fdae-4402-8073-94fa0936068d"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/08.+Taxa+per+expedici%C3%B3+de+documents+administratius/a80d158a-fdae-4402-8073-94fa0936068d",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "08. Taxa per expedició de documents administratius"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54f40b",
@@ -2365,7 +2437,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/09.+Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+d%27actes+o+actuacions+comunicades+en+mat%C3%A8ria+d%27urbanisme/21501945-cafc-4637-9dd7-6b8ba30cfae9"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/09.+Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+d%27actes+o+actuacions+comunicades+en+mat%C3%A8ria+d%27urbanisme/21501945-cafc-4637-9dd7-6b8ba30cfae9",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "09. Taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f868b",
@@ -2379,7 +2460,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/10.+Preu+p%C3%BAblic+per+la+prestaci%C3%B3+del+servei+d%27atenci%C3%B3+domicili%C3%A0ria/29f5438d-ee11-4b06-aa1c-a87a668f4ebf"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/10.+Preu+p%C3%BAblic+per+la+prestaci%C3%B3+del+servei+d%27atenci%C3%B3+domicili%C3%A0ria/29f5438d-ee11-4b06-aa1c-a87a668f4ebf",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "10. Preu públic per la prestació del servei d'atenció domiciliària"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--360e9e",
@@ -2397,7 +2487,16 @@
    "sha256": "4a643f974b9a0f37da3cbb639958c31c95083738da91b85ede61eb27b4451d22",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--360e9e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--360e9e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "11. Taxa per prestació de serveis de cementiris"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5640f",
@@ -2415,7 +2514,17 @@
    "sha256": "1a4a87d4a5e3e1572a99492889cd4a83f703eb902f90c42c59257633e8010835",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5640f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5640f.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "13. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46a70c",
@@ -2429,7 +2538,17 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/14.+Taxa+per+Aprofitament+Especial+Domini+P%C3%BAblic/efd4d9d8-d630-402b-be2a-294c12ac5388"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/14.+Taxa+per+Aprofitament+Especial+Domini+P%C3%BAblic/efd4d9d8-d630-402b-be2a-294c12ac5388",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "14. Taxa per Aprofitament Especial Domini Públic"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6449f0",
@@ -2447,7 +2566,16 @@
    "sha256": "dbd1198c9949369717e6e6647d405e491416d8bbc2874ac0a8c108f6afd3d06c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6449f0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6449f0.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "15. Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--932e0b",
@@ -2461,7 +2589,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/16.+Taxa+per+la+prestaci%C3%B3+de+serveis+en+la+piscina+municipal+i+activitats+esportives/f30aaf4b-1a0a-4e82-8947-c03abf7ce947"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/16.+Taxa+per+la+prestaci%C3%B3+de+serveis+en+la+piscina+municipal+i+activitats+esportives/f30aaf4b-1a0a-4e82-8947-c03abf7ce947",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "16. Taxa per la prestació de serveis en la piscina municipal i activitats esportives"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bae1e",
@@ -2475,7 +2612,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/17.+Taxa+per+la+prestaci%C3%B3+del+servei+d%27escola+bressol/6737cd77-3644-4a05-92ba-bd4b9ebfc4cf"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/17.+Taxa+per+la+prestaci%C3%B3+del+servei+d%27escola+bressol/6737cd77-3644-4a05-92ba-bd4b9ebfc4cf",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "17. Taxa per la prestació del servei d'escola bressol"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9daf77",
@@ -2489,7 +2635,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/18.+Taxa+pel+servei+de+clavagueram/a56d562f-b079-4851-8c1d-e8117a730590"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/20865603/18.+Taxa+pel+servei+de+clavagueram/a56d562f-b079-4851-8c1d-e8117a730590",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "18. Taxa pel servei de clavagueram"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11763e",
@@ -2507,7 +2662,17 @@
    "sha256": "726f5acee52f2d9b9e4622dcfe260c947e1533833039c50b0be6792ff5504547",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11763e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11763e.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "19 Taxa per ocupacio de terrenys amb mercaderies i materials"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b422e6",
@@ -2521,7 +2686,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/20.+Taxa+per+Retirada+de+Vehicles+Abandonats+o+Estacionats+Defectuosament+o+Abusivament+a+la+Via+P%C3%BAblica/fe62994c-64d3-4d39-b6e5-f8011d2accb2"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/20.+Taxa+per+Retirada+de+Vehicles+Abandonats+o+Estacionats+Defectuosament+o+Abusivament+a+la+Via+P%C3%BAblica/fe62994c-64d3-4d39-b6e5-f8011d2accb2",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "20. Taxa per Retirada de Vehicles Abandonats o Estacionats Defectuosament o Abusivament a la Via Pública"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e4a3f",
@@ -2535,7 +2709,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/21.+Taxa+per+la+Llic%C3%A8ncia+d%27Autotaxi/da94f40c-b986-4917-a2bf-7de261539119"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/21.+Taxa+per+la+Llic%C3%A8ncia+d%27Autotaxi/da94f40c-b986-4917-a2bf-7de261539119",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "21. Taxa per la Llicència d'Autotaxi"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87b828",
@@ -2549,7 +2732,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/23.+Taxa+per+la+Prestaci%C3%B3+dels+Serveis+d%27Intervenci%C3%B3+Administrativa+en+les+Activitats+dels+Ciutadans/8ba51470-e914-4163-9f1a-25fc4db6ce84"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/23.+Taxa+per+la+Prestaci%C3%B3+dels+Serveis+d%27Intervenci%C3%B3+Administrativa+en+les+Activitats+dels+Ciutadans/8ba51470-e914-4163-9f1a-25fc4db6ce84",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "23. Taxa per la Prestació dels Serveis d'Intervenció Administrativa en les Activitats dels Ciutadans"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663ecf",
@@ -2567,7 +2759,16 @@
    "sha256": "e639ecb91b5f02df546eaa63bee7df5e3f4b4816d8fe41d14c8c54e5bc1fed64",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663ecf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663ecf.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "24. Taxes per la prestació del servei de gestió de residus municipals"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7b38e",
@@ -2581,7 +2782,17 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/25.+Taxa+per+la+Instal%C2%B7laci%C3%B3+d%27Anuncis+que+Ocupen+el+Domini+P%C3%BAblic+Local/cc2511e3-ba43-40a0-b55e-36b7d0f87ae3"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/25.+Taxa+per+la+Instal%C2%B7laci%C3%B3+d%27Anuncis+que+Ocupen+el+Domini+P%C3%BAblic+Local/cc2511e3-ba43-40a0-b55e-36b7d0f87ae3",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "25. Taxa per la Instal·lació d'Anuncis que Ocupen el Domini Públic Local"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7b555",
@@ -2599,7 +2810,16 @@
    "sha256": "dc69faa8bdf92caa782fdb45ae3170688512ab26f7ec90804db4d22f70a5d3d4",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7b555.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7b555.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "26. Preus públics"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51571b",
@@ -2613,7 +2833,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/27.+Taxa+per+l%27Obertura+de+Sondatges+o+Rases+en+Terrenys+d%27%C3%9As+P%C3%BAblic+i+qualsevol+Remoguda+en+la+Via+P%C3%BAblica+del+Paviment+o+de+les+Voreres/1cae8e11-f8a5-449c-add1-cfaa9752a3fc"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/6237335/27.+Taxa+per+l%27Obertura+de+Sondatges+o+Rases+en+Terrenys+d%27%C3%9As+P%C3%BAblic+i+qualsevol+Remoguda+en+la+Via+P%C3%BAblica+del+Paviment+o+de+les+Voreres/1cae8e11-f8a5-449c-add1-cfaa9752a3fc",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "27. Taxa per l'Obertura de Sondatges o Rases en Terrenys d'Ús Públic i qualsevol Remoguda en la Via Pública del Paviment o de les Voreres"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dce70",
@@ -2631,7 +2860,16 @@
    "sha256": "86cae73175ef1833ecfed90269f430eecf1d22c589ea32fe35b9e83c0e2717fc",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dce70.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dce70.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "28. Preu públic per la prestació de serveis en el pavelló municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01c7be",
@@ -2645,7 +2883,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/18531713/29.+Taxa+pel+Subministrament+d%27Aigua/7775c517-6dca-4229-8d39-52ca61d28333"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3032463/18531713/29.+Taxa+pel+Subministrament+d%27Aigua/7775c517-6dca-4229-8d39-52ca61d28333",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "29. Taxa pel Subministrament d'Aigua"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91d3fa",
@@ -2663,7 +2910,16 @@
    "sha256": "1343255160b9f1b96fd149b43d0901998012a83dbf7fa60bec3f89b73f18b367",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91d3fa.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91d3fa.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "30. Ús del servei de recàrrega de vehicles elèctrics i-o híbrits endollables al municipi"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c38c5f",

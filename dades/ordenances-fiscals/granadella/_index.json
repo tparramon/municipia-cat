@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16541130"
+   "fitxa": "https://cido.diba.cat/normativa_local/16541130",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per utilització privativa i aprofitament especial d¿equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 239
+    }
+   }
   },
   {
    "id": "OF-2024-149e6b",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16541130"
+   "fitxa": "https://cido.diba.cat/normativa_local/16541130",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per utilització privativa i aprofitament especial d¿equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 34
+    }
+   }
   },
   {
    "id": "OF-2024-55395e",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18247574"
+   "fitxa": "https://cido.diba.cat/normativa_local/18247574",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 201
+    }
+   }
   },
   {
    "id": "OF-2024-9817fc",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18247574"
+   "fitxa": "https://cido.diba.cat/normativa_local/18247574",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
   }
  ]
 }

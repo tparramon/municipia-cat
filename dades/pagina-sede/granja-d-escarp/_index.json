@@ -2010,7 +2010,17 @@
    "sha256": "b6d8043ecf74f50365611cde714868dcedc864cc4933e46ef652e47e216f25a8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ffc6c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ffc6c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Anunci_BOP_aprovProv_OOFF22"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c48d5",
@@ -2029,7 +2039,19 @@
    "sha256": "db0ffa91b597d212ffbfe61c790821a20c971e61e593b33e1b5245a6f03513a6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c48d5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c48d5.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2022,
+    "detall": "AnunciBOP_AprovDef_OOFF_5-8_2022"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--103fdd",
@@ -2048,7 +2070,18 @@
    "sha256": "46c489f3f83917b4bfe6c321537ca29fa140b7e685111459e6275e3fad7e36b3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--103fdd.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--103fdd.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Text modificació OOFF24"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4fa9",
@@ -2068,7 +2101,18 @@
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4fa9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4fa9.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "detall": "anunci aprov inicial mod OOFF 2024"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91325f",
@@ -2087,7 +2131,18 @@
    "sha256": "04d1bb5e0e6db67f8b3468ef7f52a19204b137e3a62a8c5182de810c997ed84a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91325f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91325f.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Anunci d'aprovació definitiva OOFF 2024"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65e532",
@@ -2106,7 +2161,17 @@
    "sha256": "8db3f61201432542050cefb9ee4279861918f7612107ca2da940d06135a16bd6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65e532.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65e532.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "correccio",
+    "detall": "Anunci correcció errades IMVTM"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--868c95",
@@ -4199,7 +4264,14 @@
    "sha256": "2f9ec0707239faa96ba9c867d3f2a6bfca430d3d869e4642e32d24f1208a6df3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77e78c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77e78c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "Anunci en el Butlletí Oficial de la Província"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9e283",
@@ -4218,7 +4290,14 @@
    "sha256": "30fbc256c8f296277489d253d1b7d7c385a83958a7245ef1f58edbac6179e503",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9e283.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9e283.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "Anunci en el Butlletí Oficial de la Província"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--2abb55",
@@ -4409,7 +4488,19 @@
    "sha256": "4390d39dae53e4c496d60d9f0bc07e069c3dedd89bc6ba5e8e83f55568e19825",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1814cf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1814cf.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2023,
+    "detall": "Annex de Beneficis Fiscals en Tributs Locals_2023"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--4c52c8",
