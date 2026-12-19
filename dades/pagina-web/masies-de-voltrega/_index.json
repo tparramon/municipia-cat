@@ -822,8 +822,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "24"
+     ]
+    }
    }
   },
   {

@@ -54,11 +54,21 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "OGGIR"
+     "OGGIR",
+     "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -90,11 +100,21 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "OGGIR"
+     "OGGIR",
+     "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -124,10 +144,22 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508216",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -157,10 +189,31 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508216",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -190,10 +243,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22444833",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

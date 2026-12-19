@@ -250,8 +250,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
     "detall": "ORD.F NÚM.13 Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -276,11 +282,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9d1da.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-URBANISME"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
     "detall": "ORD.F NÚM. 12 Taxes per llicencies o la comprovacio actes o actuacions comunicades en materia urbanisme"
    }
   },
@@ -308,8 +320,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF1 IMPOST SOBRE BENS IMMOBLES"
    }
   },
@@ -337,8 +355,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORD.F NÚM.2 Impost sobre activitats econòmiques"
    }
   },
@@ -366,8 +390,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORD.F NÚM.3 Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -395,8 +425,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORD F NÚM.4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -424,8 +460,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "OF5 IMPOST SOBRE CONSTRUCCIONS INSTALLACIONS I OBRES"
    }
   },
@@ -453,8 +495,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "ORD.F NÚM.6 Contribucions especials"
    }
   },
@@ -482,8 +530,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
     "detall": "ORD.F NÚM.7 Taxa per expedició de documents administratius"
    }
   },
@@ -511,8 +565,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "8"
+     ]
+    },
     "detall": "ORD.F NÚM.8 Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
    }
   },
@@ -540,8 +600,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
     "detall": "ORD.F NÚM.9 Taxa de clavegueram"
    }
   },
@@ -569,8 +635,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "OF10 TAXES PRESTACIÓ SERVEIS GESTIÓ RESIDUS MUNICIPALS"
    }
   },
@@ -598,8 +670,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ]
+    },
     "detall": "ORD.F NÚM.11 Taxes per a la prestació del servei escola bressol"
    }
   },
@@ -627,8 +705,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
     "detall": "OF14 TAXA PRESTACIÓ SERVEIS PISCINA MUNICIPAL."
    }
   },
@@ -656,8 +740,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "ORD.F NÚM.15 Taxes per serveis generals"
    }
   },
@@ -685,8 +775,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "ORD.F NUM.16 Taxa per la prestació dels serveis d'inspecció i control sanitari dels establiments destinats a la producció, emmagatzematge i comercialització de carn fresca i els seus derivats"
    }
   },
@@ -714,8 +810,9 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORD.F NÚM.17 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
    }
   },
@@ -743,8 +840,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "18"
+     ]
+    },
     "detall": "ORD.F NÚM.18 Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -769,12 +872,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--225e81.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "19"
+     ]
+    },
     "detall": "ORD.F NÚM.19 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -799,11 +907,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13e089.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "ORD.F NÚM.20 Taxes per la prestació dels serveis d'intervenció administrativa en activitat"
    }
   },

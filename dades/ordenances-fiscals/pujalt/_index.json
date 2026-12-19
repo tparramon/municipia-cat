@@ -52,10 +52,22 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18427225",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +97,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18427225",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -120,8 +140,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -151,10 +172,15 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20467132",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
@@ -187,8 +213,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -222,8 +254,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -253,10 +291,30 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22482177",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

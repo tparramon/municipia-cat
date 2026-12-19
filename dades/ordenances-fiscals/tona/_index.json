@@ -50,10 +50,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18287271",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "16"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -83,10 +107,35 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18287271",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "16"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -120,8 +169,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -155,8 +205,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "28"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -190,8 +246,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -225,8 +287,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -260,8 +328,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -295,8 +369,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -326,10 +406,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20567678",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -359,10 +467,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20567678",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -392,10 +528,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20567678",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ],
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -425,10 +577,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20567678",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ],
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

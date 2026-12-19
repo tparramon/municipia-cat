@@ -52,10 +52,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18372677",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +101,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18372677",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +155,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 25, taxa per la prestació de serveis a les pistes de pàdel municipals",
@@ -156,8 +195,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 25, taxa per la prestació de serveis a les pistes de pàdel municipals",
@@ -186,10 +231,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20584221",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -219,10 +288,35 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20584221",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -252,10 +346,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22453326",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "CE",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
     "exercici": 2027,
     "fase": "exposicio",
     "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 de contribucions especials",

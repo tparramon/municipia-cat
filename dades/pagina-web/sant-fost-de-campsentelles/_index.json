@@ -320,13 +320,102 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a7761.md",
    "classificacio": {
     "codis": [
-     "PP-ESCOLA-BRESSOL",
-     "PP-ESPORTS",
-     "PP-EQUIPAMENTS"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "6"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "15"
+     ],
+     "TX-ACTIVITATS": [
+      "18",
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-AUTOTAXI": [
+      "17"
+     ],
+     "TX-ANIMALS": [
+      "23"
+     ],
+     "TX-CASAMENTS": [
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24",
+      "26"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "21"
+     ],
+     "TX-ESPECTACLES": [
+      "14"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "28"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances Fiscals 2026"
    }

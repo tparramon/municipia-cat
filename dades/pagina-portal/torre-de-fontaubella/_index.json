@@ -4991,8 +4991,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "1.05"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -5024,8 +5030,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "1.05"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -5053,10 +5065,13 @@
    "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09736&v=i",
    "fitxa": "https://cido.diba.cat/normativa_local/18332747",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials",
@@ -5083,10 +5098,46 @@
    "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241216&anyp=2024&num=11343&v=i",
    "fitxa": "https://cido.diba.cat/normativa_local/18332747",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IAE": [
+      "1.02"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "ICIO": [
+      "1.04",
+      "4l"
+     ],
+     "IIVTNU": [
+      "1.05",
+      "5d"
+     ],
+     "CE": [
+      "3.01"
+     ],
+     "TX-ESPORTS": [
+      "2.06"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,

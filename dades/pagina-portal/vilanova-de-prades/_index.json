@@ -3914,8 +3914,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Núm. 1 Impost sobre Béns Immobles"
    }
   },
@@ -3941,8 +3942,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Núm. 2 Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -3968,8 +3970,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Núm. 3 Impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -3995,8 +4003,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "4"
+     ]
+    },
     "detall": "Núm. 4 Contribucions especials"
    }
   },
@@ -4021,9 +4035,10 @@
     "codis": [
      "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Núm. 5 Tramitació i atorgament llicencia activitats"
    }
   },
@@ -4049,8 +4064,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ]
+    },
     "detall": "Núm. 6 Taxa de clavegueram"
    }
   },
@@ -4076,8 +4097,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Núm. 7. Taxa pel servei de recollida d'escombraries"
    }
   },
@@ -4100,11 +4127,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f19528.md",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "8"
+     ]
+    },
     "detall": "Núm. 8 Preu públic per l'ocpuació terrenys ús públic"
    }
   },
@@ -4127,12 +4161,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--257c52.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "9"
+     ]
+    },
     "detall": "Núm. 9 Taxa d'ocupació del subsòl, sòl i volada"
    }
   },
@@ -4155,12 +4194,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--802bc4.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "9"
+     ]
+    },
     "detall": "Núm. 9.b_ Taxa aprofitament domini públic local a favor d'empreses"
    }
   },
@@ -4186,8 +4230,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "Núm. 10 Taxa prestació del servei veu pública"
    }
   },
@@ -4213,8 +4263,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Núm. 11 Taxa pel subministrament d'aigua, gas i electricitat"
    }
   },
@@ -4240,8 +4296,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Núm. 13 Impost sobre activitats econòmiques"
    }
   },
@@ -4267,8 +4324,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Núm. 14 Taxa cementiri municipal"
    }
   },

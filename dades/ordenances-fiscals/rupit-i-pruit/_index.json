@@ -56,8 +56,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "fase": "inicial",
     "detall": "Inclou 4 annexos",
     "butlleti": {
@@ -87,8 +88,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "fase": "definitiva",
     "detall": "Inclou 4 annexos",
     "butlleti": {
@@ -116,10 +118,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383913",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "13",
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -149,10 +188,49 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383913",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "13",
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -186,8 +264,14 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 22, del preu públic del servei de recàrrega de vehicles elèctrics",
@@ -220,8 +304,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 30/12/2024 / OF núm. 3, Impost sobre vehicles de tracció mecànica",
@@ -250,10 +340,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20409584",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -283,10 +410,52 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20409584",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -316,10 +485,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22364984",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

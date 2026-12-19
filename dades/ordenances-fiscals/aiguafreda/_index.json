@@ -56,8 +56,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics",
@@ -86,10 +87,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18314933",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-RESIDUS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -119,10 +156,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18314933",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-RESIDUS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -156,8 +229,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "37"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 37, taxa per celebració de matrimonis i cerimònies civils",
@@ -186,10 +265,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20525422",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-RESIDUS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -220,11 +327,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20525422",
    "classificacio": {
     "codis": [
+     "TX-AIGUA",
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "37"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 37, taxa per celebració de matrimonis i cerimònies civils",
@@ -253,10 +367,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20525422",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-RESIDUS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -286,10 +428,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22402548",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-CLAVEGUERAM": [
+      "25"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -319,10 +497,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22402548",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "27"
+     ],
+     "TX-CLAVEGUERAM": [
+      "25"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

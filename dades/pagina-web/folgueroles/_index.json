@@ -247,11 +247,22 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2026/INDEX_ORDENANCES_FISCALS_ANY_2026.pdf",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "CE",
+     "OGGIR",
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "18"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "detall": "Índex Ordenances fiscals 2026"
    }
@@ -276,8 +287,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "0. TEXT REFOS ORDENANÇA GENERAL DE GESTIO"
    }
   },
@@ -301,8 +313,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "1. TEXT REFOS OF 1 IBI"
    }
   },
@@ -326,8 +344,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "2 TEXT REFOS OF 2 IAE"
    }
   },
@@ -351,8 +375,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "3. TEXT REFOS OF 3 IVTM"
    }
   },
@@ -376,8 +406,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "4. TEXT REFOS OF 4 IVTNU"
    }
   },
@@ -401,8 +437,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "TEXT REFOS OF 5 ICIO"
    }
   },
@@ -423,12 +465,17 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2025/5.6._TEXT_REFOS_ORDENANcA_FISCAL_6_APROFITAMENT_ESPECIAL_DOMINI_PUBLIC_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
     "detall": "6. TEXT REFOS OF 6 APROFITAMENT ESPECIAL DOMINI PUBLIC"
    }
   },
@@ -449,12 +496,17 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2025/5.7._TEXT_REFOS_ORDENANcA_FISCAL_7_OCUPACIO_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "7"
+     ]
+    },
     "detall": "7. TEXT REFOS OF 7 OCUPACIO"
    }
   },
@@ -475,16 +527,17 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2026/5.8._TEXT_REFOS_ORDENANcA_FISCAL_8_TAXA_LLICENCIES_O_COMPROVACIONS_URBANISTIQUES_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-URBANISME",
-     "TX-GUALS",
-     "TX-RASES"
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
     "detall": "8. TEXT REFOS OF 8 LLICENCIES URB"
    }
   },
@@ -505,12 +558,17 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2026/5.9._TEXT_REFOS_ORDENANcA_FISCAL_9_TAXA_RESIDUS_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "detall": "9. TEXT REFOS OF 9 RESIDU"
    }
   },
@@ -534,8 +592,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "10"
+     ]
+    },
     "detall": "10. TEXT REFOS OF 10 EXPEDICIO DOCUMENTS"
    }
   },
@@ -556,11 +620,18 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2025/5.11._TEXT_REFOS_ORDENANcA_FISCAL_11_TAXA_ENTRADA_DE_VEHICLES_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "11"
+     ]
+    },
     "detall": "11. TEXT REFOS OF 11 ENTRADA VEHICLES"
    }
   },
@@ -584,8 +655,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "12"
+     ]
+    },
     "detall": "12. TEXT REFOS OF 12 OCUPACIO TAULES"
    }
   },
@@ -609,8 +686,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "detall": "13. TEXT REFOS OF 13 PARADES I ALTRES"
    }
   },
@@ -634,8 +717,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
     "detall": "14. TEXT REFOS OF 14 CEMENTIRI"
    }
   },
@@ -656,13 +745,17 @@
    "pdf": "https://www.folgueroles.cat/media/repository/documents_oficials/normativa_fiscal/2025/5.15._TEXT_REFOS_ORDENANcA_REGULADORA_15_NO_PATRIMONIAL_AIGUA_SIGNADA.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-PUBLICITAT",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "detall": "TEXT REFOS ORDENANÇA REGULADORA 15 NO PATRIMONIAL AIGUA"
    }
   },
@@ -686,8 +779,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
     "detall": "16. TEXT REFOS OF 16 INTERVENCIO ADMINISTRATIVA ACTIVITATS"
    }
   },
@@ -711,8 +810,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "17"
+     ]
+    },
     "detall": "17. TEXT REFOS OF 17 CLAVEGUERAM"
    }
   },
@@ -736,8 +841,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "18"
+     ]
+    },
     "detall": "18. TEXT REFOS OF 18 CONTRIBUCIONS ESPECIALS"
    }
   },

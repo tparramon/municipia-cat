@@ -1633,10 +1633,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2cca8.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
     "detall": "0.- Ordenança fiscal general"
    }
   },
@@ -1663,8 +1671,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "1.- IBI"
    }
   },
@@ -1688,11 +1697,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52a314.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "38"
+     ]
+    },
     "detall": "BOP-785745542"
    }
   },
@@ -1715,12 +1738,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--398391.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "BOP-414275949"
    }
   },
@@ -1747,8 +1769,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "2.- IVTM"
    }
   },
@@ -1772,11 +1795,46 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--910c5a.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2",
+      "5"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-AUTOTAXI": [
+      "1"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "15"
+     ]
+    },
     "exercici": 2008,
     "detall": "CIDO_bopl_2008_12_20081223_BOPL_20081223_022_025"
    }
@@ -1804,8 +1862,9 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "5.- Taxa llicències urbanístiques"
    }
   },
@@ -1829,11 +1888,46 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f58f67.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2",
+      "5"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-AUTOTAXI": [
+      "1"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "15"
+     ]
+    },
     "exercici": 2008,
     "detall": "CIDO_bopl_2008_12_20081223_BOPL_20081223_022_025"
    }
@@ -1861,8 +1955,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "6.- Taxa recollida d'escombreries"
    }
   },
@@ -1888,13 +1983,23 @@
     "codis": [
      "TX-RESIDUS",
      "TX-CEMENTIRI",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "15"
+     ]
+    },
     "detall": "BOP-762059928"
    }
   },
@@ -1919,13 +2024,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7867.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-PARADES",
-     "TX-EQUIPAMENTS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    }
    }
   },
   {
@@ -1951,8 +2060,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
     "detall": "20261030_Uns altres_Ordenanc a fiscal nu mero 12 taxa cementiri"
    }
   },
@@ -1978,9 +2093,15 @@
     "codis": [
      "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
     "fase": "inicial",
     "detall": "Anunci aprovació provisional BOP"
    }
@@ -2005,14 +2126,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0d980.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "38"
+     ]
+    },
     "fase": "definitiva",
     "detall": "Aprovació definitiva Ordenança Fiscal n´mro 38 BOP 110 de data 110626"
    }
@@ -2037,12 +2161,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9b012.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "fase": "definitiva",
     "detall": "Anunci BOP aprovació definitiva ordenança"
    }

@@ -2337,8 +2337,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF-1 Impost sobre bens immobles"
    }
   },
@@ -2362,8 +2368,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "OF-2 Impost sobre activitats econòmiques"
    }
   },
@@ -2386,8 +2398,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "OF-3 Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -2411,8 +2429,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "OF-4 Impost sobre l'increment de valors dels terrenys de naturalesa urbana"
    }
   },
@@ -2435,9 +2459,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "OF-5 Impost sobre construccions,instal·lacions i obres"
    }
   },
@@ -2461,8 +2491,9 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF-6 Contribucions especials"
    }
   },
@@ -2486,8 +2517,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF-7 Taxa per llicència d'obertura d'establiments"
    }
   },
@@ -2511,8 +2543,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "OF-8 Taxa per prestació de serveis, en cementiris locals,conducció de cadàvers i altres serveis fúnebres de caràcter local."
    }
   },
@@ -2533,12 +2571,12 @@
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/OF9.pdf",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "OF-9 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
    }
   },
@@ -2558,12 +2596,12 @@
    "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF-10+Taxa+per+parades%2C+barraques%2C+casetes+de+venda%2C+espectacles+o+atraccions+situats+en+terrenys+d%27%C3%BAs+p%C3%BAblic+i+ind%C3%BAstries+del+carrer+i+ambulants/69ce636e-83a9-45a1-8b68-6004f29d9441",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF-10 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants"
    }
   },
@@ -2584,11 +2622,18 @@
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/OF11.pdf",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-GENERAL",
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "detall": "OF-11 Taxa per la utilització de la bàscula pública"
    }
   },
@@ -2607,11 +2652,17 @@
    "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
     "exercici": 2024,
     "detall": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024"
    }
@@ -2633,11 +2684,18 @@
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/OF14.pdf",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-GENERAL",
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "detall": "OF-14 Taxa per la prestació del serveis de fotocopiadora i fax"
    }
   },
@@ -2661,8 +2719,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
     "detall": "OF-12 Taxa per la prestació del servei d'escola bressol"
    }
   },
@@ -2686,8 +2750,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "detall": "OF-15 Taxa per expedició de documents administratius"
    }
   },
@@ -2711,8 +2781,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "1"
+     ]
+    },
     "detall": "OF-16 Taxa per l'aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministrament d'interès general"
    }
   },
@@ -2730,10 +2806,18 @@
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF17_PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA+2025/6547e79d-1326-4f4a-bbab-9bcdf8affc72",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "PP-ESPORTS": [
+      "17"
+     ]
+    },
     "exercici": 2025,
     "detall": "OF17_PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA+2025"
    }
@@ -2757,8 +2841,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "OF-17 Preu públic per la prestació de serveis en la piscina municipal"
    }
   },
@@ -2782,8 +2872,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "18"
+     ]
+    },
     "detall": "OF-18 Taxa per la prestació del servei de gestió de residus municipals"
    }
   },
@@ -2807,8 +2903,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "OF-19 Preu públic per la prestació del servei de trituradors municipal"
    }
   },
@@ -2832,8 +2929,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "20"
+     ]
+    },
     "detall": "OF-20 Preu públic per la prestació del servei de buidat de les fosses sèptiques"
    }
   },
@@ -2857,8 +2960,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "21"
+     ]
+    },
     "detall": "OF-21 Taxa per llicències a la comprovació d'activitats comunicades en matèria d'urbanisme"
    }
   },
@@ -2879,12 +2988,17 @@
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/OF22.pdf",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
     "detall": "OF-22 Taxa per l'ocupació de terrenys públics"
    }
   },
@@ -2908,8 +3022,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
     "detall": "OF-23 Taxa pels serveis relacionats amb els animals de companyia (Derogada)"
    }
   },
@@ -2930,11 +3050,17 @@
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/OF24_TAXA-PRESTACIO-DELS-SERVEIS-DINTERVENCIO-ADMINISTRATIVA-10102017.pdf",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "24"
+     ]
+    },
     "detall": "OF-24 Taxa per la prestació del servei d'intervenció administrativa"
    }
   },
@@ -2957,8 +3083,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
     "detall": "OF-25 Taxa per la prestació dels serveis esportius"
    }
   },
@@ -2982,8 +3114,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "26"
+     ]
+    },
     "detall": "OF-26 Taxa per l'assistència a l'esplai d'estiu"
    }
   },
@@ -3004,11 +3142,17 @@
    "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF27_TAXA+PRESTACI%C3%93+SERVEIS+ENSENYAMENT+ESPECIAL+EN+ESTABLIMENTS+MUNICIPALS+I+ATRES+2024.pdf/2fd0ab1a-3e5a-4cef-8da4-062b6ee1fc55",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
     "detall": "OF-27 Taxa per la prestació dels serveis d'ensenyament especials en establiments municipals i altres organitzades per l'ajuntament"
    }
   },
@@ -3028,11 +3172,12 @@
    "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF-28++Preu+p%C3%BAblic+servei+de+teleassist%C3%A8ncia+domicili%C3%A0ria/80df8cd1-b5cd-4e21-a8b0-a3248cd6607c",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF-28 Preu públic servei de teleassistència domiciliària"
    }
   },
@@ -3056,8 +3201,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "29"
+     ]
+    },
     "detall": "OF-29 Taxa per la instal·lació de caixers automàtics a les façanes dels immobles amb accés directe a la via pública."
    }
   },
@@ -3081,8 +3232,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "30"
+     ]
+    },
     "detall": "OF-30 Ordenança de recàrrec sobre l'IBI dels immobles d'ús residencial que es troben desocupats amb caràcter permanent."
    }
   },
@@ -3105,9 +3262,10 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "general de gestió, inspecció i repacaptació dels ingres de dret públic municipals."
    }
   },
@@ -3131,8 +3289,17 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "32"
+     ],
+     "TX-ESPORTS": [
+      "32"
+     ]
+    },
     "detall": "OF-32 Taxa de publicitat i patrocini a les instal·lacions esportives municipals."
    }
   },
@@ -3156,8 +3323,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "18"
+     ]
+    },
     "detall": "OF-18 Taxa per la prestació del servei de gestió de residus municipals"
    }
   },

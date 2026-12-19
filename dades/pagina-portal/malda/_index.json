@@ -2210,11 +2210,63 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fada21.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-GUALS": [
+      "19"
+     ],
+     "TX-OVP-MATERIALS": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-RASES": [
+      "5"
+     ],
+     "TX-EQUIPAMENTS": [
+      "5"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "14"
+     ]
+    },
     "exercici": 2024,
     "detall": "Ordenances 2024"
    }

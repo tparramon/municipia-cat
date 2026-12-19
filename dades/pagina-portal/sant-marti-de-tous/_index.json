@@ -3821,8 +3821,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
   },
@@ -3848,8 +3849,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 1 IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -3875,8 +3882,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 2 IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -3902,8 +3915,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 3 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -3929,8 +3948,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 4 IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -3957,8 +3982,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -3984,8 +4015,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 6 TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL"
    }
   },
@@ -4008,12 +4045,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd8dfc.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 8 TAXA PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D’ÚS PÚBLIC I INDÚSTRIES DEL CARRER I AMBULANTS I RODATGE CINEMATOGRÀFIC"
    }
   },
@@ -4039,8 +4081,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 9 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -4066,8 +4114,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 10 TAXA PER LLICÈNCIES O LA COMPROVACIÓ D’ACTES O ACTUACIONS COMUNICADES EN MATÈRIA D’URBANISME"
    }
   },
@@ -4093,8 +4147,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "11"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 11 TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L’ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVÉS DEL SOTMETIMENT A LLICÈNCIA O COMUNICACIÓ, AIXÍ COM PELS CONTROLS POSTERIORS A L’INICI DE L’ACTIVITAT, ELS CONTROLS PERIÒDICS I LES REVISIONS PERIÒDIQUES"
    }
   },
@@ -4120,8 +4180,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 12 TAXA PER LA PRESTACIÓ DEL SERVEI D’ESCOLA BRESSOL"
    }
   },
@@ -4147,8 +4213,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 13 TAXA PER LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL"
    }
   },
@@ -4174,8 +4246,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 14 TAXA PER PRESTACIÓ DE SERVEIS DE CEMENTIRIS"
    }
   },
@@ -4201,8 +4279,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 15 TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS"
    }
   },
@@ -4228,8 +4312,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "16"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 16 TAXA PEL SUBMINISTRAMENT D’AIGUA"
    }
   },
@@ -4255,8 +4345,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 17 TAXA PER LA UTILITZACIÓ DE L’ESCOLA FILLOL"
    }
   },
@@ -4282,8 +4378,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "18"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 18 TAXA APROFITAMENT ESPECIAL AMB MOTIU DE LA CELEBRACIÓ CIVIL DE CASAMENTS A L'AJUNTAMENT"
    }
   },
@@ -4309,8 +4411,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "19"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 19 ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -4336,8 +4444,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "20"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 20 TAXA PEL SERVEI DE TINENÇA D’ANIMALS DOMÈSTICS"
    }
   },
@@ -4363,8 +4477,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "21"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 21 TAXA PEL LLOGUER DE TAULES I CADIRES I ESTRIS MUNICIPALS"
    }
   },
@@ -4390,8 +4510,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "23"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 23 PREU PÚBLIC PER ASSISTÈNCIA A ACTIVITATS ARTÍSTIQUES I CULTURALS QUE ES REALITZIN A L’ATENEU MUNICIPAL"
    }
   },
@@ -4417,8 +4543,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "24"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 24 TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA"
    }
   },

@@ -881,8 +881,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 1.- REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -910,8 +916,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -939,8 +951,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 3.- REGULADORA DE L’IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -967,8 +985,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    }
    }
   },
   {
@@ -994,8 +1018,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5.- REGULADORA DE L'IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -1022,8 +1052,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 6.- REGULADORA DE LA TAXA PER L'EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS I REALITZACIÓ D'ACTIVITATS JURÍDIC I ADMINISTRATIVES DE COMPETÈNCIA MUNICIPAL"
    }
   },
@@ -1051,8 +1087,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 7 .- REGULADORA DE LA TAXA PER LES LLICENCIES RELATIVES A AUTOTAXIS i ALTRES VEHICLES DE LLOGUER"
    }
   },
@@ -1079,8 +1121,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 8.- REGULADORA DE LA TAXA PER LLICÈNCIES URBANÍSTIQUES"
    }
   },
@@ -1108,8 +1156,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 9 .- REGULADORA DE LA TAXA PER LLICÈNCIA D'OBERTURA D'ESTABLIMENTS"
    }
   },
@@ -1136,8 +1190,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.10.- REGULADORA DE LES TAXES DEL CEMENTIRI MUNICIPAL"
    }
   },
@@ -1165,8 +1225,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 11 .- REGULADORA DE LA TAXA PER CLAVEGUERAM"
    }
   },
@@ -1193,8 +1259,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 12.- REGULADORA DE LA TAXA PER RECOLLIDA D'ESCOMBRARIES"
    }
   },
@@ -1222,8 +1294,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 13 .- REGULADORA DE LA TAXA PER L’ÚS DE LA SALA DE VETLLA I SALA POLIVALENT DEL TANATORI MUNICIPAL DE BELLVER DE CERDANYA"
    }
   },
@@ -1251,8 +1329,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 14 .- REGULADORA DE LA TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O DE FORMA ABUSIVA A LA VIA PUBLICA."
    }
   },
@@ -1277,11 +1361,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a8fb2.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "OGGIR"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 15 .-GENERAL REGULADORA DELS PREUS PÚBLICS I ANNEXOS RELATIUS A LES TARIFES DELS PREUS IMPOSATS"
    }
   },
@@ -1306,12 +1396,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9731ef.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 17 .- REGULADORA DE LA TAXA PER LA INSTAL·LACIÓ DE QUIOSCOS EN LA VIA PUBLICA"
    }
   },
@@ -1339,8 +1434,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 18 .- REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES, TANQUES, PUNTALS, BASTIDES, GRUES I ALTRES INSTAL·LACIONS ANÀLOGUES."
    }
   },
@@ -1368,8 +1469,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "19"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 19 .- REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES, CADIRES, TRIBUNES, TAULELLS I ALTRES ELEMENTS SIMILARS AMB FINALITAT LUCRATIVA"
    }
   },
@@ -1395,12 +1502,17 @@
    "classificacio": {
     "codis": [
      "TX-PARADES",
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 20.- REGULADORA DE LA TAXA PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D’US PÚBLIC I INDÚSTRIES DEL CARRER I AMBULANTS I RODATGES CINEMATOGRÀFICS I ACTIVITATS ESPORTIVES"
    }
   },
@@ -1428,8 +1540,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "21"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 21.- REGULADORA DE LATAXA PER LES ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES I LES RESERVES DE VIA PUBLICA PER A APARCAMENT, CARREGA I DESCARREGA DE MERCADERIES DE QUALSEVOL MENA"
    }
   },
@@ -1514,8 +1632,14 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "35"
+     ]
+    },
     "detall": "ORDENANÇA REGULADORA DE PREUS PÚBLICS PER LA PRESTACIÓ DEL SERVEI DE RECÀRREGA DE VEHICLES ELÈCTRICS ALS PUNTS DE RECÀRREGA DE TITULARITAT MUNICIPAL"
    }
   },
@@ -3163,9 +3287,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "3.- ANUNCI CONSULTA PÚBLICA PRÈVIA"
    }
   },
@@ -3192,8 +3322,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL PLUSVÀLUA"
    }
@@ -3218,12 +3349,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81091b.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -3248,8 +3384,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 27.- 892 -10.02.2026"
    }
@@ -3277,8 +3414,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true
    }
@@ -3304,8 +3447,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 61.- 2324 -30.03.2026"
    }
@@ -3330,11 +3474,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9896c7.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "22"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA DEL SERVEI PÚBLIC D’ABASTAMENT D’AIGUA."
    }
   },
@@ -3358,11 +3508,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72ed50.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "detall": "INFORME DE SECRETARIA 2025-0406 [5.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L'ORDENANÇA]"
    }
@@ -3388,8 +3544,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3416,8 +3573,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA PRÈVIA A LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TAXA PER LA UTILITZACIÓ D’ESPAIS D’EQUIPAMENTS I EDIFICIS MUNICIPALS"
@@ -3445,9 +3608,15 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "exercici": 2025,
     "detall": "INFORME DE SECRETARIA 2025-0409 [5.- Informe de secretaria sobre la consulta pública prèvia de l'Ordenança Fiscal]"
    }
@@ -3472,11 +3641,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af24b6.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL TAXA UTILITZACIÓ D'ESPAIS"
    }
@@ -3501,12 +3676,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--556e7f.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -3531,8 +3711,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3556,12 +3737,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85d958.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "definitiva",
     "detall": "ANUNCI DE L APROVACIÓ DEFINITIVA"
    }
@@ -3589,8 +3775,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA PRÈVIA A LA MODIFICACIÓ DE L'ORDENANÇA REGULADORA DEL CEMENTIRI MUNICIPAL"
@@ -3618,9 +3810,15 @@
     "codis": [
      "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "5.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L'ORDENANÇA"
    }
   },
@@ -3643,13 +3841,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d9f5b.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI",
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Certificat d'acord"
    }
   },
@@ -3676,8 +3872,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL ORDENANÇA CEMENTIRI"
    }
@@ -3703,8 +3905,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3731,8 +3934,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "11.- ANUNCI DE L’APROVACIÓ DEFINITIVA DE LA MODIFICACIÓ L’ORDENANÇA FISCAL NÚMERO 10, REGULADORA DE LES TAXES DEL CEMENTIRI MUNICIPAL."
@@ -3759,8 +3968,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 57.- 2195 -23.04.2026"
    }
@@ -3919,12 +4129,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f0beb.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA"
    }
   },
@@ -3950,9 +4165,15 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "detall": "CERTIFICAT 2026-0028 [5.- CERTIFICAT DE SECRETARIA DE LES AL·LEGACIONS PRESENTADES]"
    }
@@ -3977,11 +4198,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4824f.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "31"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA"
    }
   },
@@ -4008,8 +4235,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Anunci sobre la consulta pública prèvia a la modificació de l’ordenança fiscal núm. 31, reguladora del preu públic per a la prestació de serveis a la piscina municipal"
@@ -4038,8 +4266,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "detall": "Aprovació inicial de la modificació ORDENANÇA FISCAL NÚM. 31, REGULADORA DEL PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL de Bellver de Cerdanya"
@@ -4065,11 +4294,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac8a1.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "31"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -4096,9 +4331,10 @@
     "codis": [
      "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2026,
     "detall": "BOP 98-4201-26.05.2026"
    }
@@ -4124,8 +4360,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 163-7243-26.08.2026"
    }
@@ -4152,9 +4389,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL"
    }
@@ -4180,8 +4423,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },
@@ -4207,9 +4451,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL_1047"
    }
@@ -4235,8 +4485,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },
@@ -4262,9 +4513,15 @@
     "codis": [
      "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL_1039"
    }
@@ -4290,8 +4547,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },

@@ -5711,13 +5711,20 @@
    "classificacio": {
     "codis": [
      "TX-AIGUA",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal domini públic"
    }
   },
@@ -5743,8 +5750,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2025,
     "detall": "Ordenança gimnàs (mod. 2025)"
    }
@@ -5768,12 +5776,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27f25f.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de les pistes de pàdel"
    }
   },

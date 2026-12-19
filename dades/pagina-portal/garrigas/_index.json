@@ -2429,8 +2429,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Certificat acord"
    }
   },
@@ -2456,8 +2457,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "detall": "Anunci aprovació provisional bopg iivtnu"
    }
@@ -2484,8 +2486,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "13"
+     ]
+    },
     "fase": "definitiva",
     "detall": "Aprovació definitiva ordenança fisca IIVTNU"
    }

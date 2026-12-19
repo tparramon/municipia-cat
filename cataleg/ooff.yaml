@@ -20,7 +20,7 @@
 # `base_legal`: articles del TRLRHL (RDL 2/2004) verificats al text consolidat
 #   del BOE, o la llei que correspongui.
 
-versio: 1
+versio: 2
 
 entrades:
   # --- Impostos (arts. 60-110 TRLRHL) ---
@@ -33,7 +33,7 @@ entrades:
     ordre: 1
     alias:
       - '\bibi\b'
-      - 'bens? (i )?immobles'
+      - 'bens? (i )?(?:in|im)?mobles'
     exclou:
       - 'vehicles de traccio'
 
@@ -72,8 +72,10 @@ entrades:
     ordre: 4
     alias:
       - '\bicio\b'
-      - 'construccions,? (i )?installacions'
+      - 'construccions,? (i )?(?:installacions|intal\.?lacions)'
+      - 'contruccions,? (i )?(?:installacions|intal\.?lacions)'
       - 'construccions,? installacions i obres'
+      - '(?:construccions|installacions),? (?:i |,? )?(?:construccions|installacions)(?: i obres)?'
     exclou:
       - 'llicencies? urbanistiques'
 
@@ -90,6 +92,9 @@ entrades:
       - '\bivt\b'
       - 'plusvalua'
       - 'increment (de |del )?valors? (dels )?(terrenys|terrenos)'
+      - 'increment .*terrenys'
+      - 'terrenys de naturalesa urbana'
+      - 'plusvalue'
     exclou: []
 
   - codi: IEET
@@ -128,9 +133,11 @@ entrades:
     ordre: 1
     alias:
       - 'ordenanca general .*gestio'
-      - 'gestio,? inspeccio i recaptacio'
-      - 'ordenanca .*gestio'
+      - 'gestio,? (?:liquidacio,? )?(?:inspeccio i )?recaptacio'
+      - 'inspeccio i recaptacio'
       - '\boggir\b'
+      - 'ordenanca (?:de |reguladora de )?gestio'
+      - 'ordenanca fiscal general'
     exclou: []
 
   # --- Taxes (art. 20 TRLRHL) ---
@@ -160,6 +167,7 @@ entrades:
     ordre: 2
     alias:
       - 'clavegue'
+      - 'clavaguer'
       - 'aigues residuals'
       - 'sanejament'
     exclou: []
@@ -174,11 +182,14 @@ entrades:
     alias:
       - '(subministrament|distribucio|abastament|proveiment|consum) (de |d.)?aigua'
       - 'aigua potable'
+      - '\baigua\b'
       - 'taxa .*aigua'
       - 'canon .*aigua'
     exclou:
       - 'aigues residuals'
       - 'clavegue'
+      - 'clavaguer'
+      - 'pluvial'
 
   - codi: TX-CEMENTIRI
     nom: Taxa de cementiri
@@ -192,7 +203,7 @@ entrades:
       - 'ninxol'
       - 'funerari'
       - 'tanatori'
-      - 'sala de vetlla'
+      - 'sala de vetlles?'
     exclou: []
 
   - codi: TX-DOCUMENTS
@@ -204,6 +215,7 @@ entrades:
     ordre: 2
     alias:
       - 'expedicio .*documents'
+      - 'expedicio de documents'
       - 'documents administratius'
       - 'compuls'
       - 'fotocopies'
@@ -294,7 +306,8 @@ entrades:
       - 'materials de construccio'
       - 'tanques,? puntals'
       - 'estintols'
-    exclou: []
+    exclou:
+      - 'retirada'
 
   - codi: TX-PARADES
     nom: Taxa per parades, fires, venda ambulant i mercat
@@ -321,6 +334,7 @@ entrades:
     alias:
       - 'empreses .*subministra'
       - 'aprofitament especial .*subministra'
+      - 'aprofitament especial .*empreses'
       - 'serveis .*interes (general|gral)'
     exclou: []
 
@@ -400,7 +414,9 @@ entrades:
       - 'zona blava'
       - 'estacionament (regulat|de vehicles|en superficie|a la via)'
       - '\borellot\b'
-    exclou: []
+      - '\baparcament\b'
+    exclou:
+      - 'reserves? .*aparcament'
 
   - codi: TX-ESCOLA-BRESSOL
     nom: Taxa d'escola bressol
@@ -430,6 +446,7 @@ entrades:
       - 'pistes? de tenis'
       - '\bpadel\b'
       - '\bgimnas\b'
+      - 'futbol'
     exclou: []
 
   - codi: TX-ENSENYAMENT
@@ -448,6 +465,11 @@ entrades:
       - 'escola de dibuix'
       - 'activitats educatives'
       - 'cursos? (de|d.)'
+      - 'ensenyaments? (?:especials?|artistics?|musicals?)'
+      - 'conservatori'
+      - 'drets? d.examen'
+      - 'proves? d.examen'
+      - 'taxa .*examen'
     exclou: []
 
   - codi: TX-AUTOTAXI
@@ -498,10 +520,14 @@ entrades:
     base_legal: "TRLRHL arts. 20.3 i 20.4"
     ordre: 5
     alias:
-      - 'utilitzacio (de )?(locals|espais|sales)'
-      - 'utilitzacio .*locals'
+      - 'utilitzacio (?:de |d.)?(?:locals?|espais?|sales?|installacions?|equipaments?)'
+      - 'utilitzacio .*(?:locals?|espais?|sales?|installacions?|equipaments?|teatre|auditori|casino)'
+      - 'utilitzacio .*per part dels particulars'
       - 'locals de titularitat municipal'
-      - 'utilitzacio privativa .*(locals|espais|sales|instal·lacions|equipaments)'
+      - 'utilitzacio privativa .*(locals|espais|sales|installacions|equipaments)'
+      - '\bus (?:de )?(?:locals|espais|installacions|equipaments)'
+      - 'installacions i equipaments'
+      - 'cessio .*material'
       - 'cessio .*locals'
       - 'equipaments i edificis municipals'
       - 'lloguer (de )?(local|locals|material|materials)'
@@ -512,7 +538,11 @@ entrades:
       - 'lloguer d.elements'
       - 'cessio temporal de quotes'
       - 'sales? d.equipaments'
-    exclou: []
+    exclou:
+      - 'piscin'
+      - 'esportiv'
+      - 'tenis'
+      - 'padel'
 
   - codi: TX-SERVEIS-SOCIALS
     nom: Taxa de serveis socials
@@ -525,6 +555,9 @@ entrades:
       - 'ajuda a domicili'
       - '\bsad\b'
       - 'centre de dia'
+      - 'residencia (?:d.avis|assistida|de gent gran|gent gran)'
+      - 'residencia d.avis'
+      - 'atencio domiciliaria'
       - 'serveis socials'
       - 'teleassistencia'
       - 'serveis socials i culturals'
@@ -548,7 +581,14 @@ entrades:
       - 'transports? de viatgers'
       - 'transport de viatgers'
       - 'transport urba'
-    exclou: []
+      - 'prevencio i extincio d.incendis'
+      - 'prevencio d.incendis'
+      - 'extincio d.incendis'
+      - 'servei de prevencio'
+    exclou:
+      - 'parades'
+      - 'barraques'
+      - 'casetes de venda'
 
   - codi: TX-GENERAL
     nom: Altres taxes municipals
@@ -558,6 +598,7 @@ entrades:
     base_legal: "TRLRHL art. 20"
     ordre: 99
     generic: true
+    calaix: true
     alias:
       - '\btaxes?\b'
       - '\btaxa\b'
@@ -591,6 +632,7 @@ entrades:
       - 'poliesportiu'
       - 'pistes? de tenis'
       - '\bpadel\b'
+      - 'futbol'
     exclou: []
 
   - codi: PP-ACTIVITATS
@@ -604,6 +646,7 @@ entrades:
       - 'centre civic'
       - 'casals? d.estiu'
       - 'escola de musica'
+      - '\bmusica\b'
       - 'activitats culturals'
       - 'activitats dirigides'
       - 'programacio'
@@ -633,6 +676,7 @@ entrades:
       - 'punts? de recarrega'
       - 'cessio d.us'
       - 'transport urba'
+      - 'casals? municipals'
     exclou: []
 
   - codi: PP-GENERAL
@@ -643,7 +687,13 @@ entrades:
     base_legal: "TRLRHL arts. 41-47"
     ordre: 99
     generic: true
+    calaix: true
     alias:
       - 'preus? publics?'
       - 'preu public'
+      - 'preus? privats?'
+      - 'preus? de serveis'
+      - 'prestaci(?:o|ons) patrimonials?(?: de caracter public)?(?: no tributari(?:a|es|s)?)?'
+      - '\bpppnt\b'
+      - '\bopp\b'
     exclou: []

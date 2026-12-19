@@ -52,10 +52,22 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18407370",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -90,8 +102,17 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -121,10 +142,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20602116",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -154,10 +211,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20602116",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ],
+     "PP-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -191,8 +285,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -222,10 +317,22 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20602116",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "17"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -255,10 +362,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20602116",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-PARADES",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "PP-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -288,10 +411,43 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22459595",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10",
+      "33"
+     ],
+     "TX-OVP-MATERIALS": [
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "22"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ],
+     "PP-EQUIPAMENTS": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,

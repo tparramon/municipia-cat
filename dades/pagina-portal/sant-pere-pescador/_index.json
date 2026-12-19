@@ -3614,11 +3614,88 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffefa8.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "23"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-RASES": [
+      "18"
+     ],
+     "TX-GRUA": [
+      "22"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "24",
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
     "exercici": 2023,
     "detall": "Text refòs de les ordenances fiscals del 2023"
    }
@@ -4017,11 +4094,91 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae8b31.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "23"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-RASES": [
+      "18"
+     ],
+     "TX-GRUA": [
+      "22"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "24",
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
     "exercici": 2024,
     "detall": "Text refós de les ordenances fiscals del 2024"
    }

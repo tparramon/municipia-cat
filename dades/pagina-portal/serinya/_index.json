@@ -2231,8 +2231,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenança fiscal 01 impost sobre béns immobles 2025"
    }
@@ -2259,8 +2265,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenança fiscal 02 Impost sobre vehicles de tracció mecànica 2023"
    }
@@ -2287,8 +2299,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "3"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenança fiscal 03 Taxes per la realització d'activitats jurídico-administrarives de competència local 2023"
    }
@@ -2315,8 +2333,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenança fiscal 04 Taxa pel servei de gestió de residus municipals 2025"
    }
@@ -2343,8 +2367,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenança fiscal 05 Impost sobre Activitats Econòmiques 2026"
    }
@@ -2371,8 +2401,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenança fiscal 06 Impost sobre construccions, instal·lacions i obres 2025"
    }
@@ -2396,12 +2432,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58458b.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2025,
     "detall": "Ordenança fiscal 09 Taxa per ocupacions del subsòl, sòl i la volada de la via pública. utilització privativa o aprofitament especial del domini públic local 2025"
    }
@@ -2428,8 +2464,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenança fiscal 10 Taxa per la utilització de les instal·lacions esportives 2023"
    }
@@ -2456,8 +2498,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenança fiscal 11 Taxa pel subministrament d'aigua 2025"
    }
@@ -2484,8 +2532,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "12"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenança fiscal 12 Impost sobre l'increment del valor dels terrenys de naturalesa urbana 2023"
    }
@@ -2512,8 +2566,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal 13 ORDENANÇA FISCAL TAXA APROFITAMENT ESPECIAL DOMINI PÚBLIC EMPRESES EXPLOTADORES SERVEIS DE SUBMINISTRAMENTS"
    }
   },
@@ -2539,8 +2599,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "14"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenança fiscal 14 Reguladora de les taxes per la prestació del servei de la llar d'infants municipal 2023"
    }
@@ -2567,8 +2633,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal 15 Taxa per la prestació del servei de cementiri municipal"
    }
   },
@@ -2594,8 +2666,14 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "detall": "Ordenanca fiscal 16 Establiment i ordenació del preu públic per la prestació del servei de recàrrega de vehicles elèctrics en estacions municipals"
    }
   },

@@ -67,11 +67,50 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--673ef8.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    }
    }
   },
   {
@@ -95,11 +134,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d5e99.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IBI",
+     "IVTM",
+     "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    }
    }
   },
   {
@@ -123,11 +176,33 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f1e52.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    }
    }
   },
   {
@@ -154,8 +229,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "4"
+     ]
+    }
    }
   },
   {
@@ -182,8 +263,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "31"
+     ]
+    }
    }
   },
   {
@@ -207,11 +294,37 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbc461.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ]
+    }
    }
   },
   {
@@ -235,11 +348,49 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a24256.md",
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "39"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ]
+    }
    }
   },
   {
@@ -263,11 +414,41 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1aeb9d.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    }
    }
   },
   {
@@ -295,12 +476,29 @@
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
-     "TX-PUBLICITAT",
-     "TX-EQUIPAMENTS"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    }
    }
   },
   {
@@ -324,11 +522,47 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e5aef.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -352,11 +586,62 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--305097.md",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-AUTOTAXI",
+     "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9",
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -380,11 +665,78 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eaa77a.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "39"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "46"
+     ]
+    }
    }
   },
   {
@@ -408,11 +760,83 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e97a43.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "PP-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "27",
+      "28",
+      "35"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "39"
+     ],
+     "TX-ESPORTS": [
+      "22"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -437,11 +861,49 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0d24f.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2017,
     "fase": "modificacio",
     "modificacio": true
@@ -468,11 +930,41 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b4d57.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS"
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -496,11 +988,41 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--323d49.md",
    "classificacio": {
     "codis": [
-     "TX-TAULES"
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -524,12 +1046,45 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ea43f4.md",
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
      "TX-PARADES",
-     "TX-ESPECTACLES"
+     "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -553,12 +1108,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2ecbf.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    }
    }
   },
   {
@@ -585,8 +1145,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    }
    }
   },
   {
@@ -610,11 +1176,65 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1a169.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-AUTOTAXI",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "27"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "46"
+     ]
+    }
    }
   },
   {
@@ -638,12 +1258,65 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--558ad9.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI",
+     "PP-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "27"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "39"
+     ],
+     "TX-AUTOTAXI": [
+      "6"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -667,11 +1340,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cabd47.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    }
    }
   },
   {
@@ -696,11 +1379,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bf8e5.md",
    "classificacio": {
     "codis": [
+     "TX-AIGUA",
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "27",
+      "28",
+      "35"
+     ]
+    }
    }
   },
   {
@@ -725,11 +1420,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66088d.md",
    "classificacio": {
     "codis": [
-     "TX-PUBLICITAT"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -753,11 +1479,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df7f85.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    }
    }
   },
   {
@@ -784,8 +1516,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "30"
+     ]
+    }
    }
   },
   {
@@ -812,8 +1550,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "32"
+     ]
+    }
    }
   },
   {
@@ -838,11 +1582,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4722bb.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-AIGUA",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "39"
+     ]
+    }
    }
   },
   {
@@ -869,8 +1628,14 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "34"
+     ]
+    }
    }
   },
   {
@@ -895,11 +1660,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab6c0f.md",
    "classificacio": {
     "codis": [
-     "TX-PUBLICITAT"
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    }
    }
   },
   {
@@ -927,8 +1707,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "45"
+     ]
+    }
    }
   },
   {
@@ -953,11 +1739,46 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec971e.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-PUBLICITAT": [
+      "27",
+      "28"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "46"
+     ]
+    }
    }
   },
   {
@@ -984,8 +1805,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "37"
+     ]
+    }
    }
   },
   {
@@ -1010,11 +1837,53 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1a9e4.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PUBLICITAT",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PUBLICITAT": [
+      "35"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    }
    }
   },
   {
@@ -1039,11 +1908,59 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0df196.md",
    "classificacio": {
     "codis": [
-     "PP-ESCOLA-BRESSOL"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "PP-ESCOLA-BRESSOL",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "28",
+      "35"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42",
+      "46"
+     ]
+    }
    }
   },
   {
@@ -1071,8 +1988,14 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    },
     "exercici": 2015,
     "fase": "modificacio",
     "modificacio": true
@@ -1102,8 +2025,14 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true
@@ -1134,8 +2063,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "41"
+     ]
+    }
    }
   },
   {
@@ -1160,11 +2095,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd186d.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CEMENTIRI",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    }
    }
   },
   {
@@ -1188,11 +2133,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb1a2c.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -1217,11 +2168,29 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7eb7d6.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-PUBLICITAT": [
+      "35"
+     ],
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    }
    }
   },
   {
@@ -1245,11 +2214,29 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dfdfd5.md",
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "PP-ESCOLA-BRESSOL",
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ],
+     "PP-EQUIPAMENTS": [
+      "46"
+     ]
+    }
    }
   },
   {
@@ -1273,11 +2260,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6820c9.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "40"
+     ]
+    }
    }
   },
   {
@@ -1301,11 +2294,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f23c1c.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS",
+     "TX-AIGUA"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ]
+    }
    }
   },
   {
@@ -1330,8 +2333,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Text de: Ordenança reguladora del bon ús de la via pública i dels espais públics de Gandesa (PDF, 876 kB)(s'obre en una finestra nova)"
    }
   },
@@ -1359,8 +2363,9 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "detall": "Text de: Ordenança Tinença animals domèstics (PDF, 135 kB)(s'obre en una finestra nova)"
    }
   },
