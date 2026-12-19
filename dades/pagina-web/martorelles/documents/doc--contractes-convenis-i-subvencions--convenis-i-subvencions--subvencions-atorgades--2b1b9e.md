@@ -1,0 +1,177 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2b1b9e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+municipi: "08115"
+titol: "AjutsSocials Resum"
+url: "https://www.martorelles.cat/media/repository/documents_oficials/Informacio_economica/SUBVENCIONS/3127_2019_AjutsSocials_Resum.pdf"
+pdf: "https://www.martorelles.cat/media/repository/documents_oficials/Informacio_economica/SUBVENCIONS/3127_2019_AjutsSocials_Resum.pdf"
+pagines: 3
+paraules: 291
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+N2 AJUTS
+
+RESUM ANUAL BENESTAR I FAMILIA 2019
+
+TOTAL DÍES LABORABLES: 186
+
+ALIMENTS
+
+31.539,17 €l
+
+838
+
+96/BOLQUERS 896,54 €
+20/BEQUES MENJADOR AJ 2.814,80 €
+SOIMEDICAMENTS 1.981,78 €
+26JDESPESES ESCOLARS 4.977,12 €
+15/LLOGUER 9.219,10 €
+1/PRODUCTES NETEJA 19,50 €
+GJLLUM 1.128,01 €
+SIAIGUA 428,91 €
+38I TRANSPORT 1.403,00 €
+1I/GAS 108,57 €
+8JESPORTS 1.830,00 €
+1IJREFORMA H. 900,00 €
+21 HELICICULTURA 195,00 €
+1/DENTISTA 36,00 €
+16)JCASAL ESTIU 5.061,00 €
+SIALLOTJAMENT 1.186,60 €
+TOTALS 63.725,10 €
+
+<!-- pàgina 2 -->
+
+RESUM ANUAL BENESTAR I FAMILIA 2019
+
+TIPOLOGIA D'AJUTS
+
+HELICICULTURA
+DENTISTA ESPORTS B
+096 Be is
+REFORMA H. ALLOTJAMENT
+194 294
+
+TRANSPORT
+
+LLUM 294,
+
+296 GAS
+OO AGUA
+
+ALIMENTS
+4996
+
+196
+
+(PRODUCTES. /
+
+NETEJA
+096
+
+LLOGUER
+1496
+
+DESPESES
+ESCOLARS
+
+890
+BEQUES
+MEDICAMENTS
+
+MENJADOR AJ
+34 494
+
+— BOLQUERS
+196
+
+ATENCIONS F
+TÈCNIQUES ATENCIÓ CIUTADANA
+692 ATENCIONS
+1396 TELEFÒNIQUES
+1999
+3996
+
+ATENCIO
+PERSONALM
+T 2488
+
+48296
+
+rora, AJUTS PER SEXES
+
+ECONÒMI TOTAL
+C AJUTS ECONÒMI
+SOCIALS C AJUTS
+HOMES SOCIALS
+
+3936 DONES
+94
+
+<!-- pàgina 3 -->
+
+35.000,00 €
+30.000,00 €
+25.000,00 €
+20.000,00 €
+15.000,00 €
+10.000,00 €
+5.000,00 €
+0,00 €
+
+TIPOLOGIA D'AJUTS
+
+LLOGUER qm
+
+PRODUCTES NETEJA 4
+
+ALIMENTS (EE
+
+BOLQUERS 4
+BEQUES MENJADOR...
+MEDICAMENTS g
+DESPESES ESCOLARS qm
+
+83896 20 50 26 15
+
+MM
+
+LLUM 4
+AIGUA 4
+
+TRANSPORT q
+
+GAS 3
+ESPORTS g
+
+REFORMA H. 4
+HELICICULTURA 4
+
+MN
+
+DENTISTA 4
+CASAL ESTIU qm
+
+ALLOTJAMENT 4
+
+n
+
+40.000,00 €
+35.000,00 €
+30.000,00 €
+25.000,00 €
+20.000,00 €
+15.000,00 €
+10.000,00 €
+5.000,00 €
+0,00 €
+
+AJUTS SEGONS GÈNERE
+
+TOTAL ECONÒMIC TOTAL ECONÒMIC
+AJUTS SOCIALS DONES AJUTS SOCIALS HOMES
+
