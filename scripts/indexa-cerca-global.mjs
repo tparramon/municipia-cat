@@ -8,10 +8,21 @@
 //
 // Sortida (a `web/public/text/tothom/`):
 //
-//   index.json    municipis + tots els documents + la llista de porcions
-//   <xx>.json     { termes: { paraula: postings } }  (postings = índexs del
-//                 manifest, delta-codificats i en base64 com a la resta)
-//   docs-<n>.json blocs de 10.000 documents del manifest
+//   index.json       municipis, la llista de porcions i on és cada una
+//                    (`paquets`: porció -> [paquet, inici, llargada])
+//   paquet-<n>.bin   porcions comprimides amb gzip, una darrere l'altra. Cada
+//                    porció és `{ termes: { paraula: postings } }` (postings =
+//                    índexs del manifest, delta-codificats i en base64 com a la
+//                    resta) i el navegador en baixa només el tros amb `Range`.
+//   docs-<n>.json    blocs de 10.000 documents del manifest
+//
+// **Per què paquets i no un fitxer per porció.** Cloudflare Pages accepta
+// 20.000 fitxers per desplegament i les porcions ja eren 4.960 i en sumaven
+// ~1.600 al dia: el desplegament es va aturar a la guarda de 19.000 (issue
+// #60). Amb paquets de 8 MiB són un centenar de fitxers. Van comprimits per
+// nosaltres i amb extensió `.bin` (`application/octet-stream`) perquè
+// Cloudflare només respon `206` a un `Range` quan no comprimeix el fitxer ell
+// mateix: amb JSON (Brotli) torna el fitxer sencer amb un `200`.
 //
 // Els fitxers són generats: no es versionen (`web/public/text/` és al
 // .gitignore) i es reconstrueixen a cada desplegament.
@@ -50,13 +61,14 @@
 // l'ordre de sempre, i després els compartits agrupats per fitxer. L'ordre del
 // manifest és intern; el client només el fa servir per numerar els resultats.
 
-import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, statSync } from 'node:fs'
+import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, statSync, unlinkSync } from 'node:fs'
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { StringDecoder } from 'node:string_decoder'
 import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parellesDe, termesDe, varints } from './lib/termes.mjs'
+import { empaquetador } from './lib/porcions.mjs'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 // `TEXT` es pot canviar per provar l'índex sobre una còpia sense tocar el
@@ -245,6 +257,11 @@ if (MEMORIA) {
 // --- Passada 2: cada pila, un índex ----------------------------------------
 
 await mkdir(SORTIDA, { recursive: true })
+// Fora el que hi hagi d'abans: les porcions soltes del format 1 (una cau vella
+// les pot haver restaurat) comptarien per al límit de fitxers de Pages.
+for (const f of readdirSync(SORTIDA)) unlinkSync(join(SORTIDA, f))
+
+const paquet = empaquetador(SORTIDA)
 
 // Una porció per les dues primeres lletres no sempre és prou petita. «co»
 // (com, contracte, con...), «re», «pr», «in», «de» i «ca» són el 40% dels
@@ -391,7 +408,7 @@ async function desem(camins, clauInicial) {
     }
     const json = `${JSON.stringify({ termes: cos })}\n`
     bytes += Buffer.byteLength(json)
-    await writeFile(join(SORTIDA, `${clauPorcio}.json`), json, 'utf8')
+    paquet.afegeix(clauPorcio, json)
     porcions.push(clauPorcio)
   }
 
@@ -461,6 +478,7 @@ if (processades !== fitxersPila.length) {
 }
 
 await rm(PILES, { recursive: true, force: true })
+const { nombre: nombrePaquets, bytes: bytesComprimits } = paquet.tanca()
 porcions.sort()
 
 // El manifest porta una entrada per document i cada entrada pesa el mateix
@@ -508,7 +526,15 @@ const manifest = {
   generat: new Date().toISOString().slice(0, 10),
   municipis: municipis.municipis.length,
   documents: docs.length,
+  // 2: les porcions són dins de `paquet-<n>.bin` (vegeu el capçal). El client
+  // encara llegeix el format 1, d'un fitxer per porció, per si es restaura una
+  // cau vella.
+  format: 2,
+  // Va a l'URL dels paquets (`?v=`): `/text/*` es cacheja una hora i un
+  // manifest nou amb un paquet vell donaria trossos que no són porcions.
+  versio: Date.now().toString(36),
   porcions,
+  paquets: paquet.paquets,
   // El navegador en té prou amb aquests dos números per saber a quin bloc cau
   // cada índex de les porcions.
   perBloc: PER_BLOC,
@@ -529,8 +555,9 @@ if (blocMesGran > TOPALL) {
 }
 
 console.log(
-  `Cerca global: ${docs.length} documents, ${termes} termes, ${porcions.length} porcions, ` +
-    `${(bytes / 1e6).toFixed(1)} MB de termes + ${(bytesManifest / 1e6).toFixed(1)} MB de manifest ` +
+  `Cerca global: ${docs.length} documents, ${termes} termes, ${porcions.length} porcions ` +
+    `en ${nombrePaquets} paquets, ${(bytes / 1e6).toFixed(1)} MB de termes ` +
+    `(${(bytesComprimits / 1e6).toFixed(1)} MB comprimits) + ${(bytesManifest / 1e6).toFixed(1)} MB de manifest ` +
     `en ${trossos.length} blocs (el més gran, ${(blocMesGran / 1048576).toFixed(1)} MiB)`
 )
 if (saltats) console.log(`  (${saltats} documents sense fitxer de text, fora de l'índex)`)

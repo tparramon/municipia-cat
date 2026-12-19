@@ -31,3 +31,9 @@
 /text/*
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
+
+# Els paquets de la cerca global ja van comprimits amb gzip i el navegador en
+# demana trossos amb `Range`. Cloudflare només respon `206` quan no comprimeix
+# ell el fitxer, i no comprimeix `application/octet-stream` (issue #60).
+/text/tothom/*.bin
+  Content-Type: application/octet-stream

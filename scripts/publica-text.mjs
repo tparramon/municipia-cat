@@ -1,5 +1,5 @@
 // Publica el corpus en text pla a `web/public/text/`, perque qualsevol agent
-// (o persona) el pugui baixar sense executar JavaScript ni passar pel MCP.
+// (o persona) el pugui baixar sense executar JavaScript ni cap client especial.
 //
 // Sortida:
 //   web/public/text/<ine>/index.json   cataleg del municipi (una entrada per document)
@@ -294,7 +294,7 @@ const linies = [
   '## Més',
   '',
   `- Web: ${SITE}/`,
-  `- Ús per a agents (MCP): ${SITE}/mcp`,
+  `- Ús per a agents d'IA: ${SITE}/agents`,
   `- Codi i dades: https://github.com/tparramon/municipia-cat`,
   '',
   'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
@@ -309,7 +309,7 @@ await writeFile(resolve(PUBLIC, 'llms.txt'), linies.join('\n'), 'utf8')
 // i els `.md` s'hi afegeixen mentre hi hagi lloc. Els cercadors tambe els
 // troben pel cataleg de cada municipi.
 const TOPALL = 45000
-const urls = [`${SITE}/`, `${SITE}/mcp`, `${SITE}/text/index.json`]
+const urls = [`${SITE}/`, `${SITE}/agents`, `${SITE}/text/index.json`]
 for (const m of resumMunicipis) {
   urls.push(`${SITE}/municipi/${m.ine}`, `${SITE}${m.index}`)
 }
