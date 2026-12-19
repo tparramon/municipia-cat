@@ -2239,7 +2239,16 @@
    "sha256": "86f5583968212a97b33d867abef2b106152f198c18a540a33db12a8173806b4d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b4e18.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b4e18.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal impost sobre l'increment de valor els terrenys de naturalesa urbana (IIVTNU)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5588d",
@@ -2257,7 +2266,16 @@
    "sha256": "b1938b8466a652bb622c4603961f605aac6611b706ec406b4dc2075c951ec860",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5588d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5588d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal reguladora de l'impost sobre activitats econòmiques (IAE)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66aa27",
@@ -2275,7 +2293,16 @@
    "sha256": "2d100d34d00dfc10e318cb9c3889c4bdb3095a80e944623407e98765452f138b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66aa27.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66aa27.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal reguladora del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbd540",
@@ -2293,7 +2320,16 @@
    "sha256": "19b339eb10d900c0d3f95f1fd7adeef2f36fefe2e122e653f56d2f78a98c1436",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbd540.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbd540.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal taxa pel servei de clavegueram"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cdf19",
@@ -2311,7 +2347,16 @@
    "sha256": "d20b7ecd90a805be69b24744a46d0bb71f4bb966bd805142bac8bd5947f53ce1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cdf19.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cdf19.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal taxa per ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4ca2",
@@ -2329,7 +2374,23 @@
    "sha256": "6952495104b638b2133f3ae1c3869ea2bc1ff7ed3218a88dede2dd42232efd21",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4ca2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4ca2.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Ordenança municipal policia i bon govern"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28f68b",
@@ -2347,7 +2408,16 @@
    "sha256": "a36fe2e7d133841c9579787c2cca0f65ec227a9930753f7b0761f5497947260d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28f68b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28f68b.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres (ICIO)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d45ae",
@@ -2365,7 +2435,16 @@
    "sha256": "7a965f4bfb746e03a94663860a6ac8acc32043bcae1dcef2ab99849edc4e6ee5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d45ae.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d45ae.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal reguladora de la Taxa per recollida d'escombraries o residus sòlids urbans"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a59d5",
@@ -2383,7 +2462,16 @@
    "sha256": "82d4e73672aaa2b0bff1e48be734c90e6abf5dd5e78633bafad272689f5cabaf",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a59d5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a59d5.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança reguladora de la taxa pel subministrament d'aigua"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f28e71",
@@ -2401,7 +2489,16 @@
    "sha256": "17e29f548fb04bf0dd95dc8ecfa30aeff7486792e594a8d490a3fdb80f49ceab",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f28e71.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f28e71.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança reguladora de la taxa per expedició de documents administratius"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--949970",
@@ -2419,7 +2516,16 @@
    "sha256": "15bf96ffaf78d9c7f0827bc9759162e5b3c304666f15eab0fa5b34fc136ed550",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--949970.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--949970.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança reguladora de l’impost sobre béns immobles (IBI)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24aa6c",
@@ -2437,7 +2543,17 @@
    "sha256": "0a03bcf20c0d4d89049b1d36f3abee086eed162b89fa188a93b299b486c0f7eb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24aa6c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24aa6c.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "Taxa per ocupacions del subsòl, sòl i volada de la via pública"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb90b5",
@@ -2455,7 +2571,16 @@
    "sha256": "28e2db0bf28d2a1eb15bfee8511b59bfdacff4e60e207ca7fe2c7f1e03c29870",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb90b5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb90b5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per a aparcament exclusiu, parada de vehicles, carrega i descarrega de mercaderies de qualsevol mena fonament i naturalesa"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0d635",
@@ -2469,7 +2594,17 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1147946/19154160/Taxa+per+la+utilitzaci%C3%B3+privativa+o+aprofitament+especial+de+domini+p%C3%BAblic+local/8fa5d40e-bded-453c-9762-49c3a4473803"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1147946/19154160/Taxa+per+la+utilitzaci%C3%B3+privativa+o+aprofitament+especial+de+domini+p%C3%BAblic+local/8fa5d40e-bded-453c-9762-49c3a4473803",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "Taxa per la utilització privativa o aprofitament especial de domini públic local"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d3fca",
@@ -2483,7 +2618,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1147946/20439798/Impost+sobre+vehicles+tracci%C3%B3+mec%C3%A0nica/b7fd1c11-e113-45f2-bbe4-59ffe3608e0c"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1147946/20439798/Impost+sobre+vehicles+tracci%C3%B3+mec%C3%A0nica/b7fd1c11-e113-45f2-bbe4-59ffe3608e0c",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Impost sobre vehicles tracció mecànica"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20259d",
@@ -2501,7 +2645,17 @@
    "sha256": "93e54beab230755acbe7ac7c43573b95b91da888d2334e4c70195825654b1ce5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20259d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20259d.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "Ordenança fiscal reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions i béns municipals"
+   }
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3e0c6e",

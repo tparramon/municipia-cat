@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18347737"
+   "fitxa": "https://cido.diba.cat/normativa_local/18347737",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
   },
   {
    "id": "OF-2024-621b8e",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18347737"
+   "fitxa": "https://cido.diba.cat/normativa_local/18347737",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2025-96c82f",
@@ -88,7 +116,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592703"
+   "fitxa": "https://cido.diba.cat/normativa_local/20592703",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-5959a5",
@@ -107,7 +151,22 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592703"
+   "fitxa": "https://cido.diba.cat/normativa_local/20592703",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 5, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2026-4b37f0",
@@ -126,7 +185,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22453142"
+   "fitxa": "https://cido.diba.cat/normativa_local/22453142",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
   }
  ]
 }

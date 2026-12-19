@@ -7061,7 +7061,16 @@
    "sha256": "d5077a6e2bf0b71959813c2372d9fefd72bddf426daa0b476652cb6839325004",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8ffeb.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8ffeb.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança general de gestió, liquidació, inspecció i recaptació dels ingresos de dret públic municipals"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--042e0b",
@@ -7080,7 +7089,21 @@
    "sha256": "672d3b06fa4455fadb5b100af480e63c474ddecf52a4bc8769ca01117cc6d2f7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--042e0b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--042e0b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 20 i l'OF núm. 22",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e07584",
@@ -7099,7 +7122,24 @@
    "sha256": "9e1c161ebf5a6c3fbbf64d6ae3db25e3115075d0e15c6ba1395261cc331183cd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e07584.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e07584.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació i taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89256f",
@@ -7119,7 +7159,24 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Seva (pàg. 1–46); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89256f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89256f.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació i taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e95574",
@@ -7138,7 +7195,23 @@
    "sha256": "d3c4b74739418dc333a523afb0b39903a47534aea8643afc640ca11e10b41866",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e95574.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e95574.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per la prestació del servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86710a",
@@ -7157,7 +7230,23 @@
    "sha256": "f4070515bb922072dbf824cec766a2bd61055e8f25671773527fa873c598a915",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86710a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86710a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per la prestació del servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0818ad",
@@ -7176,7 +7265,21 @@
    "sha256": "54dc168182cede149daedf70f8f32a6bf04545ab7e39c311965565c894a9f388",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0818ad.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0818ad.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6978c",
@@ -7196,7 +7299,21 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (90 pàgines). S'ha transcrit el que fa referència a Seva (pàg. 1–90); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6978c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6978c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81fcf5",
@@ -7215,7 +7332,23 @@
    "sha256": "fe6c698b2dcc71bb0f93066420464c052d7774233c5b22b1eb7814f8f6668396",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81fcf5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81fcf5.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 30, preu públic per la prestació dels serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91228f",
@@ -7234,7 +7367,23 @@
    "sha256": "83fe5d0679b51775982da8393a8e5f330c1326975ae9b3639ba224849cb135ca",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91228f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91228f.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 30, preu públic per la prestació dels serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d18c6c",
@@ -7253,7 +7402,22 @@
    "sha256": "5ee739693d464bd122414c7c0fd16945b31ff85fdef5fdfdffdff33b6e3af74d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d18c6c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d18c6c.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 12, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52bbed",
@@ -7272,7 +7436,22 @@
    "sha256": "7fc2d1ed22c30a2343e6d45e0fc5139617dff0d7c44b6b319637430bec5b330a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52bbed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52bbed.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad90a8",

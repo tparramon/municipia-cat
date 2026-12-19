@@ -46,7 +46,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22307364"
+   "fitxa": "https://cido.diba.cat/normativa_local/22307364",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 193
+    }
+   }
   },
   {
    "id": "OF-2026-76567d",
@@ -65,7 +80,22 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22307364"
+   "fitxa": "https://cido.diba.cat/normativa_local/22307364",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 230
+    }
+   }
   }
  ]
 }

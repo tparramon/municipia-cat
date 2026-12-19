@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
   },
   {
    "id": "OF-2024-c2984e",
@@ -69,7 +83,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa pel subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-0fdc8c",
@@ -88,7 +118,23 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-793fe7",
@@ -107,7 +153,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa piscines municipals i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-308ad7",
@@ -126,7 +188,23 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 50, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-34fb5e",
@@ -145,7 +223,23 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-ba2555",
@@ -164,7 +258,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per l'entrada de vehicles a través de les voreres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-27c916",
@@ -183,7 +293,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per l'entrada de vehicles a través de les voreres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 33
+    }
+   }
   },
   {
    "id": "OF-2025-7f229e",
@@ -202,7 +328,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 53, cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 108
+    }
+   }
   },
   {
    "id": "OF-2025-28581c",
@@ -221,7 +362,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343609"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343609",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 53, cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 144
+    }
+   }
   },
   {
    "id": "OF-2025-aaa8ce",
@@ -240,7 +396,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594026"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594026",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa recollida escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-8aaffd",
@@ -259,7 +431,23 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594026"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594026",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa recollida escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2026-5a6dd2",
@@ -278,7 +466,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594026"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594026",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 56, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 73
+    }
+   }
   },
   {
    "id": "OF-2026-3e7ad2",
@@ -297,7 +500,22 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594026"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594026",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 56, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 108
+    }
+   }
   },
   {
    "id": "OF-2026-eb039b",
@@ -316,7 +534,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22292503"
+   "fitxa": "https://cido.diba.cat/normativa_local/22292503",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 57, taxa pel manteniment de l'estació depuradora d'aigües residuals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 191
+    }
+   }
   }
  ]
 }

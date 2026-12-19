@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2024-7d331c",
@@ -69,7 +83,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 223
+    }
+   }
   },
   {
    "id": "OF-2025-8640c0",
@@ -88,7 +118,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 18
+    }
+   }
   },
   {
    "id": "OF-2025-d36920",
@@ -107,7 +151,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 207
+    }
+   }
   },
   {
    "id": "OF-2025-4a14be",
@@ -126,7 +184,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
+    }
+   }
   },
   {
    "id": "OF-2026-b45fa1",
@@ -145,7 +217,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (8, 9 i 15)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 206
+    }
+   }
   }
  ]
 }

@@ -2240,7 +2240,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",

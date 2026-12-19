@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 19 sobre taxes i 4 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-219b16",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": 77,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 19 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-d67140",
@@ -88,7 +116,24 @@
    "finestra": null,
    "pagines_text": 44,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573"
+   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 27/12/2024",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-54a68c",
@@ -107,7 +152,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22229929"
+   "fitxa": "https://cido.diba.cat/normativa_local/22229929",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-fee9ce",
@@ -126,7 +187,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22229929"
+   "fitxa": "https://cido.diba.cat/normativa_local/22229929",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost de construccions, instal·lacions i obres / Article 3",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-89d9f6",
@@ -145,7 +222,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22605214"
+   "fitxa": "https://cido.diba.cat/normativa_local/22605214",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Taxes per llicència urbanística i per ús privatiu de locals i espais públics municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

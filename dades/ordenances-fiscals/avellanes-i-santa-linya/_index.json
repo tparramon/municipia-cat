@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213335"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213335",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 197
+    }
+   }
   },
   {
    "id": "OF-2024-6aaeb3",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213335"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213335",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 229
+    }
+   }
   },
   {
    "id": "OF-2025-bbcf08",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20474277"
+   "fitxa": "https://cido.diba.cat/normativa_local/20474277",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 201
+    }
+   }
   },
   {
    "id": "OF-2025-a50310",
@@ -105,7 +153,22 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20474277"
+   "fitxa": "https://cido.diba.cat/normativa_local/20474277",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 6, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
   }
  ]
 }

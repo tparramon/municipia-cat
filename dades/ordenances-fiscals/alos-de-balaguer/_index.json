@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18349711"
+   "fitxa": "https://cido.diba.cat/normativa_local/18349711",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la concessió de places d'aparcament individuals i exclusives de cotxes de minusvalidesa i els adaptats",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-5e3056",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18349711"
+   "fitxa": "https://cido.diba.cat/normativa_local/18349711",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-8dad08",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18349711"
+   "fitxa": "https://cido.diba.cat/normativa_local/18349711",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-f8ca95",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18349711"
+   "fitxa": "https://cido.diba.cat/normativa_local/18349711",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la concessió de places d'aparcament individuals i exclusives de cotxes de minusvalidesa i els adaptats",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2025-7c1056",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20600626"
+   "fitxa": "https://cido.diba.cat/normativa_local/20600626",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2025-8ec7d0",
@@ -143,7 +223,23 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20600626"
+   "fitxa": "https://cido.diba.cat/normativa_local/20600626",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   }
  ]
 }

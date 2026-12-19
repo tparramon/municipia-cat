@@ -181,7 +181,23 @@
    "sha256": "a7379168777b6231ef93f62bea546bbd91ea7f3149f7fc1a84ea3e3b1366bc12",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9d022.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9d022.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2022,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificació ordenances fiscals 2022"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d35c3",
@@ -200,7 +216,17 @@
    "sha256": "46a10bb24f55b9d0d78d78630f12d7b248369a6a0a29af313b922736e658be7f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d35c3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d35c3.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "detall": "Aprovació definitiva ordenança fiscal IVTNU"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8876d",
@@ -219,7 +245,18 @@
    "sha256": "16258985951f3fd8784d346f6dc731f9ee4ce9cabbf3afebab68ea1b6d6a6bba",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8876d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8876d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificació ordenança fiscal taxa llar d'infants"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643753",
@@ -238,7 +275,20 @@
    "sha256": "fe8f8a8a92e90d1f044d8bde7100481c5000585dee1ba9598a6f0b89d01e1f91",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643753.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643753.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2023,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificació ordenances fiscals 2023"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1758e9",
@@ -314,7 +364,18 @@
    "sha256": "6be5c3bbaf67720bb51f5bfeff934fe30e4a46e6dc664a17d726743d6e73b4fc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9e2c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9e2c.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificacio ordenança fiscal de la taxa pel servei municipal de subministrament d'aigua potable"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b5f74",
@@ -371,7 +432,19 @@
    "sha256": "d07e15aec5c1a54c2c30c2d36c961014c75de10328dd5d27e1ab17814fb4caa3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--870c82.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--870c82.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificació ordenances fiscals num. 21 i 25"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039d8a",
@@ -390,7 +463,19 @@
    "sha256": "ca014ec2f6f3b5542a2841d6c628d872d34f98b825d3f6ab8071cebed59c852a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039d8a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039d8a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Anunci d'aprovació definitiva modificació de les ordenances fiscals de l’IBI i IVTM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c53fcf",

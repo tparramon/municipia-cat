@@ -2425,7 +2425,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/27999/13193694/Certificat+acord/060c7495-ef3a-44e4-931d-c48d9508a5c9"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/27999/13193694/Certificat+acord/060c7495-ef3a-44e4-931d-c48d9508a5c9",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "Certificat acord"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0362",
@@ -2443,7 +2450,17 @@
    "sha256": "654452f82c17e611836cc438b859ae1bd4e5e1c3945130b087330b7cf848dd96",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0362.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0362.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "detall": "Anunci aprovació provisional bopg iivtnu"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da4a4b",
@@ -2461,7 +2478,17 @@
    "sha256": "32624d2971f2daed4a253c746dd652bf4df8f5fa80ef3ebff82cbbba36ba93ef",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da4a4b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da4a4b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "detall": "Aprovació definitiva ordenança fisca IIVTNU"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--f02f48",

@@ -58,7 +58,24 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2016,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 254
+    }
+   }
   },
   {
    "id": "OF-2015-0b0641",
@@ -77,7 +94,25 @@
    "finestra": null,
    "pagines_text": 42,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 297
+    }
+   }
   },
   {
    "id": "OF-2016-f98720",
@@ -96,7 +131,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives, activitats culturals i actes festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 113
+    }
+   }
   },
   {
    "id": "OF-2016-e7683b",
@@ -115,7 +166,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "detall": "Preu públic pel servei de casal d'estiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 128
+    }
+   }
   },
   {
    "id": "OF-2016-a8e0dc",
@@ -134,7 +200,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives, activitats culturals i actes festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 147
+    }
+   }
   },
   {
    "id": "OF-2016-53e7cb",
@@ -153,7 +235,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6206466"
+   "fitxa": "https://cido.diba.cat/normativa_local/6206466",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2016,
+    "fase": "correccio",
+    "detall": "Anunci 24/12/2015 / OF núm. 4, ICIO",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 224
+    }
+   }
   },
   {
    "id": "OF-2016-2a3aa3",
@@ -172,7 +269,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per expedició de documents",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 198
+    }
+   }
   },
   {
    "id": "OF-2016-94550a",
@@ -191,7 +304,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per expedició de documents",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 238
+    }
+   }
   },
   {
    "id": "OF-2017-002f5c",
@@ -210,7 +339,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres, text íntegre del art. 3",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 110
+    }
+   }
   },
   {
    "id": "OF-2017-09956d",
@@ -229,7 +374,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2017,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació de serveis de piscina municipal, instal·lacions esportives, activitats culturals i actes festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 113
+    }
+   }
   },
   {
    "id": "OF-2017-57b086",
@@ -248,7 +409,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "detall": "Preu públic per la realització del parc de Nadal, 2017",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 239
+    }
+   }
   },
   {
    "id": "OF-2017-a3f6db",
@@ -267,7 +443,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'assistència al Casal de Nadal i Casal de Pasqua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 239
+    }
+   }
   },
   {
    "id": "OF-2017-5dab32",
@@ -286,7 +477,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6612890"
+   "fitxa": "https://cido.diba.cat/normativa_local/6612890",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2017,
+    "fase": "definitiva",
+    "detall": "Preu públic per la realització de la revetlla de cap d'any 2017-2018",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 239
+    }
+   }
   },
   {
    "id": "OF-2017-0e4897",
@@ -305,7 +511,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7341432"
+   "fitxa": "https://cido.diba.cat/normativa_local/7341432",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 208
+    }
+   }
   },
   {
    "id": "OF-2017-a22264",
@@ -324,7 +546,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7341432"
+   "fitxa": "https://cido.diba.cat/normativa_local/7341432",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2018,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 242
+    }
+   }
   },
   {
    "id": "OF-2020-4a9afa",
@@ -343,7 +581,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10873978"
+   "fitxa": "https://cido.diba.cat/normativa_local/10873978",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 2 i 4)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2020-9d63c6",
@@ -362,7 +614,21 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10873978"
+   "fitxa": "https://cido.diba.cat/normativa_local/10873978",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2021,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 2 i 4)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2023-aea1f3",
@@ -381,7 +647,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm.11, taxa per la prestació de serveis de piscina municipal i per la realització d'actes culturals i festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2023-6b804e",
@@ -400,7 +682,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Preu públic del carnet Vilalba Activa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2023-dc59f3",
@@ -419,7 +716,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació de serveis de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-44d452",
@@ -438,7 +751,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm.11, taxa per la prestació de serveis de piscina municipal i per la realització d'actes culturals i festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-fcb4dc",
@@ -457,7 +786,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic del carnet Vilalba Activa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-d068ed",
@@ -476,7 +820,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació de serveis de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-26d0b2",
@@ -495,7 +855,22 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'esdeveniment Tasta Vilalba",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-d48bd6",
@@ -514,7 +889,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda del conte del 800 aniversari de la carta de poblament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-546562",
@@ -533,7 +923,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-ab1bd9",
@@ -552,7 +958,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic del casal d'estiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-3f2fd6",
@@ -571,7 +993,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16616765"
+   "fitxa": "https://cido.diba.cat/normativa_local/16616765",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-87e56e",
@@ -590,7 +1028,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585274"
+   "fitxa": "https://cido.diba.cat/normativa_local/18585274",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa de per la prestació de serveis de piscina municipal i per a la realització d'actes culturals i festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-2b218b",
@@ -609,7 +1063,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585274"
+   "fitxa": "https://cido.diba.cat/normativa_local/18585274",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic del carnet Vilalba Activa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-bdf611",
@@ -628,7 +1098,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585274"
+   "fitxa": "https://cido.diba.cat/normativa_local/18585274",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic del carnet Vilalba Activa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-8bd431",
@@ -647,7 +1133,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585274"
+   "fitxa": "https://cido.diba.cat/normativa_local/18585274",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa de per la prestació de serveis de piscina municipal i per a la realització d'actes culturals i festius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-843c8d",
@@ -666,7 +1168,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585274"
+   "fitxa": "https://cido.diba.cat/normativa_local/18585274",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per la venda del conte i de l'objecte commemoratiu del 800 aniversari de la carta de poblament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-09e52e",
@@ -685,7 +1203,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20703222"
+   "fitxa": "https://cido.diba.cat/normativa_local/20703222",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-2681c5",
@@ -704,7 +1238,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20703222"
+   "fitxa": "https://cido.diba.cat/normativa_local/20703222",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

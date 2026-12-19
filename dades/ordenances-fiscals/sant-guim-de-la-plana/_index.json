@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 200
+    }
+   }
   },
   {
    "id": "OF-2023-17aeaf",
@@ -65,7 +81,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ús del Local Social",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 200
+    }
+   }
   },
   {
    "id": "OF-2024-29cd74",
@@ -84,7 +116,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16201180"
+   "fitxa": "https://cido.diba.cat/normativa_local/16201180",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ús del Local Social",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 1
+    }
+   }
   }
  ]
 }

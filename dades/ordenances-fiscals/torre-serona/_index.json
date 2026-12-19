@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18483490"
+   "fitxa": "https://cido.diba.cat/normativa_local/18483490",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals sobre 2 impostos, sobre 3 taxes i 1 preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
   },
   {
    "id": "OF-2025-43efe5",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698601"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698601",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 224
+    }
+   }
   },
   {
    "id": "OF-2025-39bef8",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698601"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698601",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
   }
  ]
 }

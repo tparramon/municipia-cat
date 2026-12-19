@@ -4282,7 +4282,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22452890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59a83d",
@@ -4297,7 +4311,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109877.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre bens immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--350ecf",
@@ -4312,7 +4342,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011811.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre bens immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--394e70",
@@ -4327,7 +4373,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705828.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 18, taxa per la utilització d'instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 127
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--097d70",
@@ -4342,7 +4403,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507503.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 18, taxa per la utilització d'instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 165
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d90f3f",
@@ -4357,7 +4433,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308488.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--625b44",
@@ -4372,7 +4464,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308491.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per la utilització o l'aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aaeec5",
@@ -4387,7 +4496,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409774.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c389cb",
@@ -4402,7 +4527,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/92/20259204143.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 17, quotes de participació de la instal·lació solar fotovoltaica municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 92
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d34cb",
@@ -4417,7 +4555,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306276.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 17, quotes de participació de la instal·lació solar fotovoltaica municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 133
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b398e0",
@@ -4432,7 +4583,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18178056",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508550.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre bens immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 185
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--568e39",

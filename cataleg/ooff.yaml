@@ -1,0 +1,649 @@
+# Cataleg canonic de les ordenances fiscals (OOFF).
+#
+# Es la font de veritat per classificar documents i per muntar la vista
+# estandarditzada i la matriu de municipis (issues #75 i #76). Quan canvia el
+# cataleg, s'incrementa `versio` i es torna a passar el classificador sobre tot
+# el corpus (`municipia-cat-ops`: `npm run classifica`).
+#
+# Els `alias` i `exclou` son expressions regulars aplicades al titol NORMALITZAT:
+# minúscules, sense accents ni diacritics, `l·l` -> `ll`, entitats HTML
+# desfetes i espais col·lapsats. Per aixo son noms que es poden llegir.
+#
+# `naturalesa`: impost | taxa | preu-public | contribucio | general
+# `familia`: agrupacio de la vista (impostos, residus-i-aigua, via-publica,
+#   activitats-i-territori, serveis-a-les-persones, serveis-generals,
+#   preus-publics, contribucions, general)
+# `obligatori`: si l'ordenanca es pot exigir per llei (art. 59.1 o 20 TRLRHL).
+# `generic`: calaix de sastre; el classificador nomes el fa servir si cap altre
+#   codi especific ha coincidit.
+# `pare`: codi pare (jerarquia opcional).
+# `base_legal`: articles del TRLRHL (RDL 2/2004) verificats al text consolidat
+#   del BOE, o la llei que correspongui.
+
+versio: 1
+
+entrades:
+  # --- Impostos (arts. 60-110 TRLRHL) ---
+  - codi: IBI
+    nom: Impost sobre béns immobles
+    naturalesa: impost
+    familia: impostos
+    obligatori: true
+    base_legal: "TRLRHL arts. 60-77"
+    ordre: 1
+    alias:
+      - '\bibi\b'
+      - 'bens? (i )?immobles'
+    exclou:
+      - 'vehicles de traccio'
+
+  - codi: IAE
+    nom: Impost sobre activitats econòmiques
+    naturalesa: impost
+    familia: impostos
+    obligatori: true
+    base_legal: "TRLRHL arts. 78-91"
+    ordre: 2
+    alias:
+      - '\biae\b'
+      - 'activitats economiques'
+    exclou: []
+
+  - codi: IVTM
+    nom: Impost sobre vehicles de tracció mecànica
+    naturalesa: impost
+    familia: impostos
+    obligatori: true
+    base_legal: "TRLRHL arts. 92-99"
+    ordre: 3
+    alias:
+      - '\bivtm\b'
+      - 'vehicles de traccio mecanica'
+      - 'impost (sobre )?(els )?vehicles'
+    exclou:
+      - 'retirada'
+
+  - codi: ICIO
+    nom: Impost sobre construccions, instal·lacions i obres
+    naturalesa: impost
+    familia: impostos
+    obligatori: false
+    base_legal: "TRLRHL arts. 100-103"
+    ordre: 4
+    alias:
+      - '\bicio\b'
+      - 'construccions,? (i )?installacions'
+      - 'construccions,? installacions i obres'
+    exclou:
+      - 'llicencies? urbanistiques'
+
+  - codi: IIVTNU
+    nom: Impost sobre l'increment de valor dels terrenys de naturalesa urbana
+    naturalesa: impost
+    familia: impostos
+    obligatori: false
+    base_legal: "TRLRHL arts. 104-110"
+    ordre: 5
+    alias:
+      - '\biivtnu\b'
+      - '\bivtnu\b'
+      - '\bivt\b'
+      - 'plusvalua'
+      - 'increment (de |del )?valors? (dels )?(terrenys|terrenos)'
+    exclou: []
+
+  - codi: IEET
+    nom: Recàrrec sobre l'impost d'estades en establiments turístics
+    naturalesa: impost
+    familia: impostos
+    obligatori: false
+    base_legal: "Llei 5/2017, de 28 de marc, de mesures fiscals i administratives"
+    ordre: 6
+    alias:
+      - '\bieet\b'
+      - 'estades (en )?establiments turistics'
+      - 'recarrec .*estades'
+      - 'taxa turistica'
+    exclou: []
+
+  # --- Contribucions especials (arts. 28-37 TRLRHL) ---
+  - codi: CE
+    nom: Contribucions especials
+    naturalesa: contribucio
+    familia: contribucions
+    obligatori: false
+    base_legal: "TRLRHL arts. 28-37"
+    ordre: 1
+    alias:
+      - 'contribucions? especials'
+    exclou: []
+
+  # --- Ordenanca general de gestio (art. 15.3 TRLRHL) ---
+  - codi: OGGIR
+    nom: Ordenança general de gestió, inspecció i recaptació
+    naturalesa: general
+    familia: general
+    obligatori: false
+    base_legal: "TRLRHL art. 15.3"
+    ordre: 1
+    alias:
+      - 'ordenanca general .*gestio'
+      - 'gestio,? inspeccio i recaptacio'
+      - 'ordenanca .*gestio'
+      - '\boggir\b'
+    exclou: []
+
+  # --- Taxes (art. 20 TRLRHL) ---
+  - codi: TX-RESIDUS
+    nom: Taxa de residus i escombraries
+    naturalesa: taxa
+    familia: residus-i-aigua
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 1
+    alias:
+      - 'escombr'
+      - 'residus'
+      - 'deixalle'
+      - 'brossa'
+      - 'voluminos'
+    exclou:
+      - 'aigues residuals'
+      - 'residus sanitaris'
+
+  - codi: TX-CLAVEGUERAM
+    nom: Taxa de clavegueram i sanejament
+    naturalesa: taxa
+    familia: residus-i-aigua
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 2
+    alias:
+      - 'clavegue'
+      - 'aigues residuals'
+      - 'sanejament'
+    exclou: []
+
+  - codi: TX-AIGUA
+    nom: Taxa de subministrament d'aigua
+    naturalesa: taxa
+    familia: residus-i-aigua
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 3
+    alias:
+      - '(subministrament|distribucio|abastament|proveiment|consum) (de |d.)?aigua'
+      - 'aigua potable'
+      - 'taxa .*aigua'
+      - 'canon .*aigua'
+    exclou:
+      - 'aigues residuals'
+      - 'clavegue'
+
+  - codi: TX-CEMENTIRI
+    nom: Taxa de cementiri
+    naturalesa: taxa
+    familia: serveis-generals
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 1
+    alias:
+      - 'cementi'
+      - 'ninxol'
+      - 'funerari'
+      - 'tanatori'
+      - 'sala de vetlla'
+    exclou: []
+
+  - codi: TX-DOCUMENTS
+    nom: Taxa per expedició de documents
+    naturalesa: taxa
+    familia: serveis-generals
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 2
+    alias:
+      - 'expedicio .*documents'
+      - 'documents administratius'
+      - 'compuls'
+      - 'fotocopies'
+      - 'reproduccio de documents'
+    exclou: []
+
+  - codi: TX-URBANISME
+    nom: Taxa de llicències i comunicacions urbanístiques
+    naturalesa: taxa
+    familia: activitats-i-territori
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 1
+    alias:
+      - 'llicencies? .*urbanist'
+      - 'materia d.urbanisme'
+      - 'comunicacions? urbanistiques?'
+      - 'informacio urbanistica'
+      - 'certificat .*urbanism'
+      - 'instrument .*urbanistic'
+      - 'llicencia d.obres'
+      - 'taxa .*urbanism'
+    exclou: []
+
+  - codi: TX-ACTIVITATS
+    nom: Taxa d'intervenció en activitats
+    naturalesa: taxa
+    familia: activitats-i-territori
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 2
+    alias:
+      - 'intervencio .*activitats'
+      - 'taxa activitats'
+      - 'taxa (per |de )?intervencio'
+      - 'obertura d.establiment'
+      - 'apertura d.establiment'
+      - 'activitats (comunicades|ambientals|classificades)'
+      - 'llicenci(?:a|es) .*activitats'
+      - 'intervencio administrativa en activitats'
+      - 'activitat dels ciutadans'
+      - 'prevencio d.incendis'
+      - 'installacions i activitats'
+    exclou:
+      - 'urbanisme'
+      - 'urbanist'
+
+  - codi: TX-GUALS
+    nom: Taxa per entrada de vehicles i reserves d'aparcament
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 1
+    alias:
+      - '\bguals?\b'
+      - 'entrad(a|es) (de )?vehicles'
+      - 'entrada vehicles'
+      - 'reserves? de (la )?via publica'
+      - 'reserva .*aparcament'
+    exclou: []
+
+  - codi: TX-TAULES
+    nom: Taxa de taules i cadires (terrasses)
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 2
+    alias:
+      - 'taules i cadires'
+      - 'terrass'
+      - 'vetlladors'
+      - 'ocupacio .*taules'
+    exclou: []
+
+  - codi: TX-OVP-MATERIALS
+    nom: Taxa per runes, bastides i contenidors a la via pública
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 3
+    alias:
+      - 'runes'
+      - 'bastides'
+      - 'contenidors'
+      - 'materials de construccio'
+      - 'tanques,? puntals'
+      - 'estintols'
+    exclou: []
+
+  - codi: TX-PARADES
+    nom: Taxa per parades, fires, venda ambulant i mercat
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 4
+    alias:
+      - 'parades'
+      - 'fires?'
+      - 'venda ambulant'
+      - 'mercat'
+      - 'mercadet'
+    exclou: []
+
+  - codi: TX-SUBMINISTRAMENTS
+    nom: Taxa per aprofitament especial d'empreses subministradores
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 24.1.c"
+    ordre: 5
+    alias:
+      - 'empreses .*subministra'
+      - 'aprofitament especial .*subministra'
+      - 'serveis .*interes (general|gral)'
+    exclou: []
+
+  - codi: TX-RASES
+    nom: Taxa per rases, cales i remoguda del paviment
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 6
+    alias:
+      - 'rases?'
+      - 'cales?'
+      - 'remoguda del paviment'
+      - 'sondatges'
+      - 'apertura de zanjas'
+      - 'calicatas'
+    exclou: []
+
+  - codi: TX-OVP-GENERAL
+    nom: Taxa per altres ocupacions del domini públic
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 20
+    generic: true
+    alias:
+      - 'ocupacio'
+      - 'aprofitament especial'
+      - 'subsol'
+      - 'volada'
+      - 'domini public'
+      - 'sola? i la volada'
+      - 'quiosc'
+    exclou: []
+
+  - codi: TX-GRUA
+    nom: Taxa per retirada de vehicles
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 7
+    alias:
+      - 'retirada de vehicles'
+      - '\bgrua\b'
+      - 'vehicles abandonats'
+      - 'vehicles estacionats .*abusiv'
+      - 'retirada .*mobles i estris'
+    exclou: []
+
+  - codi: TX-PUBLICITAT
+    nom: Taxa per rètols, aparadors i publicitat
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 8
+    alias:
+      - 'portades,? aparadors'
+      - 'aparadors'
+      - 'retols'
+      - 'vitrines'
+      - 'publicitat'
+      - 'insercio de publicitat'
+    exclou: []
+
+  - codi: TX-ESTACIONAMENT
+    nom: Taxa d'estacionament (zona blava)
+    naturalesa: taxa
+    familia: via-publica
+    obligatori: false
+    base_legal: "TRLRHL art. 20.3"
+    ordre: 9
+    alias:
+      - 'zona blava'
+      - 'estacionament (regulat|de vehicles|en superficie|a la via)'
+      - '\borellot\b'
+    exclou: []
+
+  - codi: TX-ESCOLA-BRESSOL
+    nom: Taxa d'escola bressol
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 1
+    alias:
+      - 'escola(?:s)? bressol'
+      - 'llar(?:s)? d.infants'
+      - 'llar(?:s)? infants'
+    exclou: []
+
+  - codi: TX-ESPORTS
+    nom: Taxa d'instal·lacions esportives
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 2
+    alias:
+      - 'piscin'
+      - 'esportiv'
+      - 'poliesportiu'
+      - 'pavello'
+      - 'pistes? de tenis'
+      - '\bpadel\b'
+      - '\bgimnas\b'
+    exclou: []
+
+  - codi: TX-ENSENYAMENT
+    nom: Taxa d'ensenyament, escola de música i casals
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 3
+    alias:
+      - 'escola (municipal )?de musica'
+      - 'aula (municipal )?de musica'
+      - 'aules municipals de musica'
+      - 'casals? d.estiu'
+      - 'tallers d.estiu'
+      - 'escola de dibuix'
+      - 'activitats educatives'
+      - 'cursos? (de|d.)'
+    exclou: []
+
+  - codi: TX-AUTOTAXI
+    nom: Taxa de llicència d'autotaxi
+    naturalesa: taxa
+    familia: activitats-i-territori
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 3
+    alias:
+      - 'autotaxi'
+      - '\btaxi\b'
+    exclou: []
+
+  - codi: TX-ANIMALS
+    nom: Taxa d'animals de companyia
+    naturalesa: taxa
+    familia: activitats-i-territori
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 4
+    alias:
+      - 'animals'
+      - 'gossos'
+      - '\bgats\b'
+      - 'animals de companyia'
+    exclou:
+      - 'soroll'
+
+  - codi: TX-CASAMENTS
+    nom: Taxa per matrimonis civils
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 4
+    alias:
+      - 'matrimoni'
+      - 'casaments'
+      - 'cerimonia civil'
+    exclou: []
+
+  - codi: TX-EQUIPAMENTS
+    nom: Taxa per ús de locals i equipaments municipals
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL arts. 20.3 i 20.4"
+    ordre: 5
+    alias:
+      - 'utilitzacio (de )?(locals|espais|sales)'
+      - 'utilitzacio .*locals'
+      - 'locals de titularitat municipal'
+      - 'utilitzacio privativa .*(locals|espais|sales|instal·lacions|equipaments)'
+      - 'cessio .*locals'
+      - 'equipaments i edificis municipals'
+      - 'lloguer (de )?(local|locals|material|materials)'
+      - 'sales? (municipals|d.equipaments|polivalents?)'
+      - 'locals? (municipals|socials|municipal)'
+      - 'espais? municipals'
+      - 'mobiliari municipal'
+      - 'lloguer d.elements'
+      - 'cessio temporal de quotes'
+      - 'sales? d.equipaments'
+    exclou: []
+
+  - codi: TX-SERVEIS-SOCIALS
+    nom: Taxa de serveis socials
+    naturalesa: taxa
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL arts. 20.4 i 41"
+    ordre: 6
+    alias:
+      - 'ajuda a domicili'
+      - '\bsad\b'
+      - 'centre de dia'
+      - 'serveis socials'
+      - 'teleassistencia'
+      - 'serveis socials i culturals'
+      - 'gent gran'
+      - '\bsaiar\b'
+    exclou: []
+
+  - codi: TX-ESPECTACLES
+    nom: Taxa per serveis especials, espectacles i transports
+    naturalesa: taxa
+    familia: serveis-generals
+    obligatori: false
+    base_legal: "TRLRHL art. 20.4"
+    ordre: 3
+    alias:
+      - 'serveis especials'
+      - 'espectacles'
+      - 'serveis festius'
+      - 'serveis relacionats amb .*fest'
+      - 'transports? (public|escolar|urba)'
+      - 'transports? de viatgers'
+      - 'transport de viatgers'
+      - 'transport urba'
+    exclou: []
+
+  - codi: TX-GENERAL
+    nom: Altres taxes municipals
+    naturalesa: taxa
+    familia: serveis-generals
+    obligatori: false
+    base_legal: "TRLRHL art. 20"
+    ordre: 99
+    generic: true
+    alias:
+      - '\btaxes?\b'
+      - '\btaxa\b'
+    exclou: []
+
+  # --- Preus publics (arts. 41-47 TRLRHL) ---
+  - codi: PP-ESCOLA-BRESSOL
+    nom: Preu públic d'escola bressol
+    naturalesa: preu-public
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL arts. 41-47"
+    ordre: 1
+    alias:
+      - 'escola(?:s)? bressol'
+      - 'llar(?:s)? d.infants'
+      - 'llar(?:s)? infants'
+    exclou: []
+
+  - codi: PP-ESPORTS
+    nom: Preu públic d'activitats físiques i esportives
+    naturalesa: preu-public
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL arts. 41-47"
+    ordre: 2
+    alias:
+      - 'piscin'
+      - 'esportiv'
+      - 'activitat fisica'
+      - 'poliesportiu'
+      - 'pistes? de tenis'
+      - '\bpadel\b'
+    exclou: []
+
+  - codi: PP-ACTIVITATS
+    nom: Preu públic d'activitats i serveis culturals
+    naturalesa: preu-public
+    familia: serveis-a-les-persones
+    obligatori: false
+    base_legal: "TRLRHL arts. 41-47"
+    ordre: 3
+    alias:
+      - 'centre civic'
+      - 'casals? d.estiu'
+      - 'escola de musica'
+      - 'activitats culturals'
+      - 'activitats dirigides'
+      - 'programacio'
+      - 'festes majors'
+      - 'apats populars'
+      - 'espectacle'
+      - 'festival'
+      - 'cursos,? tallers'
+    exclou:
+      - 'parades'
+      - 'barraques'
+
+  - codi: PP-EQUIPAMENTS
+    nom: Preu públic de lloguer d'espais i materials
+    naturalesa: preu-public
+    familia: serveis-generals
+    obligatori: false
+    base_legal: "TRLRHL arts. 41-47"
+    ordre: 4
+    alias:
+      - 'lloguer d.elements'
+      - 'mobiliari i materials'
+      - 'serveis,? materials i bens'
+      - 'carregadors? electric'
+      - 'recarrega .*vehicle'
+      - 'recarrega .*electric'
+      - 'punts? de recarrega'
+      - 'cessio d.us'
+      - 'transport urba'
+    exclou: []
+
+  - codi: PP-GENERAL
+    nom: Preus publics
+    naturalesa: preu-public
+    familia: preus-publics
+    obligatori: false
+    base_legal: "TRLRHL arts. 41-47"
+    ordre: 99
+    generic: true
+    alias:
+      - 'preus? publics?'
+      - 'preu public'
+    exclou: []

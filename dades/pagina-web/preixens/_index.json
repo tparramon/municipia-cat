@@ -362,7 +362,16 @@
    "sha256": "bd6f327bfefc43815fa0439da23d8c67fdc98183c3c9d67f89850d10d5d6bb2b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e63cce.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e63cce.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "View"
+   }
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7780dd",
@@ -418,7 +427,14 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.preixens.cat/cartell-llar-infants-2018-2019.docx/view (https://www.preixens.cat/cartell-llar-infants-2018-2019.docx/view: File is not a zip file)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.preixens.cat/cartell-llar-infants-2018-2019.docx/view (https://www.preixens.cat/cartell-llar-infants-2018-2019.docx/view: File is not a zip file)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "View"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--88d483",
