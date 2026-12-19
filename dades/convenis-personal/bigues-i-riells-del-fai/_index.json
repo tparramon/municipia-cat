@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08023",
+  "nom": "Bigues i Riells del Fai",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.biguesiriells.cat",
+  "slug_portal": "biguesiriells"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 76,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2025-b2b610",
+   "titol": "Ajuntament de Bigues i Riells del Fai, empleats públics",
+   "data": "2025-11-07",
+   "url": "https://cido.diba.cat/convenis_collectius/20574020",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849535",
+   "fitxer": "documents/CV-2025-b2b610.md",
+   "pagines": 54,
+   "paraules": 7564,
+   "sha256": "faf80019aea0c699",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (54 pàgines). S'ha transcrit el que fa referència a Bigues i Riells del Fai (pàg. 1–3, 34–35, 37–38, 46–47, 50–54); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–3, 34–35, 37–38, 46–47, 50–54",
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2018-a18311",
+   "titol": "Ajuntament de Bigues i Riells, personal laboral",
+   "data": "2018-08-07",
+   "url": "https://cido.diba.cat/convenis_collectius/13314",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_09_20070928_DOGC_20070928_048_073.pdf",
+   "fitxer": "documents/CV-2018-a18311.md",
+   "pagines": 26,
+   "paraules": 14257,
+   "sha256": "840f662e8ead117f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "26 de 26 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2018-fd3c67",
+   "titol": "Ajuntament de Bigues i Riells, personal funcionari",
+   "data": "2018-08-07",
+   "url": "https://cido.diba.cat/convenis_collectius/16944",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&10/062011002897.pdf&9ba7791aa08c5c470008b9423dad251789d0fdd153d841d25dffd23ee440910d",
+   "fitxer": "documents/CV-2018-fd3c67.md",
+   "pagines": 24,
+   "paraules": 13230,
+   "sha256": "f08575f0103f6058",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2018-212d4e",
+   "titol": "Ajuntament de Bigues i Riells, Policia Local",
+   "data": "2018-08-07",
+   "url": "https://cido.diba.cat/convenis_collectius/7035763",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008484.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
+   "fitxer": "documents/CV-2018-212d4e.md",
+   "pagines": 12,
+   "paraules": 6538,
+   "sha256": "d54247f3af93f5e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

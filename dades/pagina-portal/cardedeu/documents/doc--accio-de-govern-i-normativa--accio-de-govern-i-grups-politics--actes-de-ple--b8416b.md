@@ -1,0 +1,1838 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8416b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08046"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/804620002/2010/ecfa28c6-3575-40c4-a2f3-54abbf65f39c/101030.doc"
+data: "2010"
+pdf: "https://media.seu-e.cat/acteca/804620002/2010/ecfa28c6-3575-40c4-a2f3-54abbf65f39c/101030.doc"
+pagines: 1
+paraules: 1889
+extraccio: "doc (textutil)"
+motor: "6"
+---
+SESSIÓ EXTRAORDINÀRIA DEL PLE MUNICIPAL
+
+DEL DIA 30 D’OCTUBRE DE 2010
+
+Lloc: Sala de Plens de l’Ajuntament.
+
+Data: 30 d’octubre de 2010
+
+Horari: inici: 9:00 h. Fi: 9:30 hores.
+
+Caràcter: extraordinari
+
+Regidors assistents:
+
+Sra. Calamanda Vila Borralleras, alcaldessa, que presideix la sessió. (CiU)
+
+Sr. Jordi Cots Domínguez (Esquerra-AM)
+
+Sr. Jaume Fort Mauri (CiU)
+
+Sr. Pere Freixas Puigdomenech (CiU)
+
+Sr. Joan Serra Ferrer (CiU)
+
+Sra. Maria Carmen Mallorques Pont (CiU)
+
+Sra. Sonia Bartres Sanuy (CiU)
+
+Sr. Miquel Pujadas Subiranas (Esquerra-AM)
+
+Sra. Montserrat Cots Alvarez (PSC-PM)
+
+Sr. Benjamin Tous Casajuana (PSC-PM)
+
+Sra. Isabel Borràs Latre (PSC-PM)
+
+Sr. José Ramón Hurtado Castro (PSC-PM)
+
+Sr. Carles Guinart Sanchez (ICV-EViA-EPM)
+
+Sr. Alfredo Preñanosa Acosta (PP)
+
+Sr. Carles Roca Franquesa (CUP)
+
+Actua de secretari, el Sr. Miquel Sallés i Puig.
+
+Excusen degudament la seva assistència la Sra. Maria Teresa Masó Agramunt i el Sr. Esteve Palaus Pol.
+
+Ordre del dia:
+
+Sorteig per a la designació dels membres de les meses electorals per a les Eleccions al Parlament de Catalunya del 28 de novembre de 2010.
+
+Desenvolupament de la sessió
+
+El Secretari manifesta que per la present es procedeix al sorteig públic per a la designació de les Meses electorals, tenint en compte les llistes censals tancades el dia 1 de setembre de 2010 facilitades per l’INE. D’altra banda manifestar que de conformitat amb el que disposa l’article 26 de la Llei orgànica 5/1985, de 19 de juny, del règim electoral general el sorteig es celebra entre les persones majors de 18 anys i menors de 65 anys garantint que els presidents de taula tinguin el títol de Batxiller o de Formació Professional de segon grau, o subsidiàriament el de Graduat escolar o equivalent.
+
+SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LES MESES ELECTORALS PER A LES ELECCIONS AL PARLAMENT DE CATALUNYA DEL DIA 28 DE NOVEMBRE DE 2010.
+
+Seguidament, i de conformitat amb allò establert per la Llei Orgànica del Règim Electoral General vigent, l'article 26 de la qual estableix que la formació de les taules correspon als Ajuntaments, sota la supervisió de les Juntes Electorals de Zona, es procedeix a efectuar el sorteig dels membres de les meses electorals per a les eleccions al Parlament de Catalunya, que tindran lloc el dia 28 de novembre de 2010, el qual dóna el següent resultat:
+
+DISTRICTE 01
+
+Secció 001
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+ANA MARIA
+
+ESTANY
+
+IBORRA
+
+1r. VOCAL
+
+NIL
+
+ESTANY
+
+COSTA
+
+2n. VOCAL
+
+MARTA
+
+CORDOMI
+
+FORNS
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ANTONI
+
+GINER
+
+ARBUSA
+
+PRESIDENT/A 2n. Suplent
+
+CARLOS
+
+ALCARAZ
+
+SUAY
+
+1r. VOCAL 1r. Suplent
+
+ROSA MARIA
+
+GALINDO
+
+PEREZ
+
+1r. VOCAL 2n. Suplent
+
+MONTSERRAT
+
+GRISET
+
+SOLE
+
+2n. VOCAL 1r. Suplent
+
+JOANA
+
+ESTAFANELL
+
+CELMA
+
+2n. VOCAL 2n. Suplent
+
+CRISTINA
+
+GALETO
+
+BRAVO
+
+DISTRICTE 01
+
+Secció 001
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+MARIA CARMEN
+
+RODRIGUEZ
+
+LOPERENA
+
+1r. VOCAL
+
+RAMON
+
+ROIG
+
+RIERA
+
+2n. VOCAL
+
+ISMAEL
+
+RODRIGUEZ
+
+HERRERA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+JULIA
+
+TOUS
+
+CASAJUANA
+
+PRESIDENT/A 2n. Suplent
+
+ANNA
+
+MARTINEZ
+
+FRANCO
+
+1r. VOCAL 1r. Suplent
+
+GEMMA
+
+SARMIENTO
+
+ARIAS
+
+1r. VOCAL 2n. Suplent
+
+PAULA
+
+VALENZUELA
+
+MAMBLONA
+
+2n. VOCAL 1r. Suplent
+
+CRISTIAN ALFONSO
+
+SANCHEZ
+
+TORRES
+
+2n. VOCAL 2n. Suplent
+
+MARTA
+
+TORRONTERAS
+
+MORALES
+
+DISTRICTE 01
+
+Secció 002
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+MARIA
+
+CUESTA
+
+MUSSARRA
+
+1r. VOCAL
+
+ESTER ANA
+
+CHECKLEY
+
+MALONEY
+
+2n. VOCAL
+
+ESTEVE
+
+BOSCH
+
+VALLALTA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MIQUEL
+
+FONT
+
+NAVARRO
+
+PRESIDENT/A 2n. Suplent
+
+NATALIA
+
+GUIMERA
+
+CASTELLS
+
+1r. VOCAL 1r. Suplent
+
+RAMON
+
+ESPARGARO
+
+CASTELLS
+
+1r. VOCAL 2n. Suplent
+
+MARC
+
+FREIXAS
+
+CASANOVAS
+
+2n. VOCAL 1r. Suplent
+
+MARIA NIEVES
+
+CASAJUANA
+
+FILELLA
+
+2n. VOCAL 2n. Suplent
+
+ANDREU
+
+CODINA
+
+COLOME
+
+DISTRICTE 01
+
+Secció 002
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+ENRIQUE
+
+PRATS
+
+SANTIGOSA
+
+1r. VOCAL
+
+JOSEP
+
+PIQUE
+
+LLORENS
+
+2n. VOCAL
+
+SONIA
+
+MEDINA
+
+MASUET
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ELISABET
+
+ROIG
+
+PALANQUES
+
+PRESIDENT/A 2n. Suplent
+
+ALICIA
+
+TEJEDOR
+
+ABAD
+
+1r. VOCAL 1r. Suplent
+
+SILVIA
+
+RAFI
+
+GRACIA
+
+1r. VOCAL 2n. Suplent
+
+BERNARDO
+
+RODRIGUEZ
+
+SANTANA
+
+2n. VOCAL 1r. Suplent
+
+DAVID
+
+MOSCAT
+
+GOMEZ
+
+2n. VOCAL 2n. Suplent
+
+ROSA MARIA
+
+OLIVERAS
+
+ARIZA
+
+DISTRICTE 01
+
+Secció 003
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JORDI
+
+DURAN
+
+LLOBET
+
+1r. VOCAL
+
+CARMEN
+
+DOMINGUEZ
+
+PEREZ
+
+2n. VOCAL
+
+VICTORIA
+
+CARRILLO
+
+FARRAS
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MERCE
+
+GAVALDA
+
+MONEDERO
+
+PRESIDENT/A 2n. Suplent
+
+OSCAR
+
+AL.LES
+
+PEREZ
+
+1r. VOCAL 1r. Suplent
+
+JAIME
+
+FORNS
+
+GIRBAU
+
+1r. VOCAL 2n. Suplent
+
+JUAN
+
+GERMAIN
+
+ALFONSO
+
+2n. VOCAL 1r. Suplent
+
+JOAN
+
+CUCURELLA
+
+FABREGAT
+
+2n. VOCAL 2n. Suplent
+
+FRANCISCO
+
+FERNANDEZ
+
+CAPEL
+
+DISTRICTE 01
+
+Secció 003
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JORDI
+
+RIBO
+
+MONCUSI
+
+1r. VOCAL
+
+REBECA ESTHER
+
+REMESEIRO
+
+ALFONSO
+
+2n. VOCAL
+
+MARIA
+
+PARERA
+
+JANE
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MARIA CONCEPCION
+
+SERRATO
+
+COEDO
+
+PRESIDENT/A 2n. Suplent
+
+ANA ISABEL
+
+VIGARA
+
+CUENCA
+
+1r. VOCAL 1r. Suplent
+
+ROSA MARIA
+
+RUIZ
+
+PRIEGO
+
+1r. VOCAL 2n. Suplent
+
+JOSE ANTONIO
+
+SERRANO
+
+RODRIGUEZ
+
+2n. VOCAL 1r. Suplent
+
+JORGE
+
+PLANAS
+
+SUAREZ
+
+2n. VOCAL 2n. Suplent
+
+FRANCISCO
+
+RODRIGUEZ
+
+GOMEZ
+
+DISTRICTE 02
+
+Secció 001
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JORDI
+
+DOMINGO
+
+SANCHEZ
+
+1r. VOCAL
+
+VICTOR
+
+CENTELLAS
+
+HOM
+
+2n. VOCAL
+
+MARIANO
+
+CARMONA
+
+ROLDAN
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MONICA
+
+ANELL
+
+PANES
+
+PRESIDENT/A 2n. Suplent
+
+JUAN MANUEL
+
+CABRERA
+
+ALIAGA
+
+1r. VOCAL 1r. Suplent
+
+EDUARDO
+
+COSME
+
+RAMIREZ
+
+1r. VOCAL 2n. Suplent
+
+PEDRO
+
+ESLAVA
+
+GARCIA
+
+2n. VOCAL 1r. Suplent
+
+MARIA TERESA
+
+COLOMER
+
+RIBALTA
+
+2n. VOCAL 2n. Suplent
+
+DAVID
+
+DELGADO
+
+LEGRAN
+
+DISTRICTE 02
+
+Secció 001
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+CRISTINA
+
+MARTINEZ
+
+MONFORT
+
+1r. VOCAL
+
+JULIO
+
+LOPEZ
+
+GARCIA
+
+2n. VOCAL
+
+MANUEL
+
+GUALDA
+
+GARCIA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ANGEL
+
+NAVALPOTRO
+
+BEATERIO
+
+PRESIDENT/A 2n. Suplent
+
+GEMMA
+
+GARCIA
+
+SANCHEZ
+
+1r. VOCAL 1r. Suplent
+
+ANTONIO
+
+MARQUEZ
+
+BUSCA
+
+1r. VOCAL 2n. Suplent
+
+MONTSERRAT
+
+MASIP
+
+OLLE
+
+2n. VOCAL 1r. Suplent
+
+JOSEP ORIOL
+
+JANSANA
+
+GARCIA
+
+2n. VOCAL 2n. Suplent
+
+ANDRES
+
+LEVA
+
+MORAL DEL
+
+DISTRICTE 02
+
+Secció 001
+
+Mesa C
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+Mª ASSUMPTA
+
+SERRA
+
+FELIP
+
+1r. VOCAL
+
+ANDREA
+
+RUIZ
+
+SANCHEZ
+
+2n. VOCAL
+
+XAVIER
+
+PRUNA
+
+CARDONA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+JAUME
+
+VILARDELL
+
+SANCHEZ
+
+PRESIDENT/A 2n. Suplent
+
+LAURA
+
+PEREZ
+
+VELLVE
+
+1r. VOCAL 1r. Suplent
+
+JOAQUIM
+
+SANCHEZ
+
+PUIGAGUT
+
+1r. VOCAL 2n. Suplent
+
+MARIA LUISA
+
+SIMON
+
+ALCAINE
+
+2n. VOCAL 1r. Suplent
+
+FRANCISCO
+
+REYES
+
+MORALES
+
+2n. VOCAL 2n. Suplent
+
+MIGUEL ANGEL
+
+ROSALES
+
+LORENZO
+
+DISTRICTE 02
+
+Secció 002
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JOSE MARIA
+
+DIEZ
+
+RODRIGUEZ
+
+1r. VOCAL
+
+JOAN
+
+DEUMAL
+
+ALVAREZ
+
+2n. VOCAL
+
+MARTA
+
+BORRAS
+
+CESENA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MONTSERRAT
+
+GARRIGA
+
+COLL
+
+PRESIDENT/A 2n. Suplent
+
+YUNESSE
+
+JRIFA
+
+OUARFA
+
+1r. VOCAL 1r. Suplent
+
+JOAN RAMON
+
+FITO
+
+GUIX
+
+1r. VOCAL 2n. Suplent
+
+JOSE LUIS
+
+GARCIA
+
+SERNA
+
+2n. VOCAL 1r. Suplent
+
+JESSICA
+
+CASTRO
+
+OSES DE
+
+2n. VOCAL 2n. Suplent
+
+CRISTINA
+
+DALMAU
+
+SOLER
+
+DISTRICTE 02
+
+Secció 002
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+DAVID
+
+ROSAS
+
+LOPEZ
+
+1r. VOCAL
+
+JOSEP
+
+REQUENA
+
+MARTI
+
+2n. VOCAL
+
+JESUS
+
+PEREZ
+
+ALMANSA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+JOAN
+
+TORRUELLA
+
+LOPEZ
+
+PRESIDENT/A 2n. Suplent
+
+JOSEFINA PILAR
+
+MARTIN
+
+GONZALEZ
+
+1r. VOCAL 1r. Suplent
+
+JORDI
+
+RUAIX
+
+ARGELICH
+
+1r. VOCAL 2n. Suplent
+
+CAROLINA
+
+SANZ
+
+RAYO
+
+2n. VOCAL 1r. Suplent
+
+ALBERT
+
+PUIGSEGUR
+
+EDO
+
+2n. VOCAL 2n. Suplent
+
+LUCIA
+
+RODRIGUEZ
+
+MARTINEZ
+
+DISTRICTE 02
+
+Secció 003
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+LAURA
+
+CELA
+
+VIURE
+
+1r. VOCAL
+
+JOSEP
+
+CODERCH
+
+CLUSELLAS
+
+2n. VOCAL
+
+ARTUR
+
+ARTIGAS
+
+TIZON
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ENRIC
+
+FARRIOL
+
+PEREZ
+
+PRESIDENT/A 2n. Suplent
+
+ROSA MARIA
+
+GODINO
+
+GOMEZ
+
+1r. VOCAL 1r. Suplent
+
+YOUNES
+
+DELLAL
+
+JBARI
+
+1r. VOCAL 2n. Suplent
+
+FERNANDO
+
+FERIA
+
+RUIZ
+
+2n. VOCAL 1r. Suplent
+
+ESTER
+
+BENGUEREL
+
+ALSINA
+
+2n. VOCAL 2n. Suplent
+
+CARLES
+
+CABOT
+
+COLILLAS
+
+DISTRICTE 02
+
+Secció 003
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+MONTSERRAT
+
+ROS
+
+SAFONT
+
+1r. VOCAL
+
+ALOHA
+
+PUNTES
+
+SIERRA
+
+2n. VOCAL
+
+FRANCISCO
+
+MUÑOZ
+
+MORA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ROSA MARIA
+
+TAMARIT
+
+BLANCO
+
+PRESIDENT/A 2n. Suplent
+
+ANA
+
+MANZANO
+
+ADAN
+
+1r. VOCAL 1r. Suplent
+
+FRANCISCO
+
+ROPERO
+
+RUBIO
+
+1r. VOCAL 2n. Suplent
+
+AUGUSTO
+
+SANTOS
+
+FARIÑES
+
+2n. VOCAL 1r. Suplent
+
+EMILIO
+
+PEDROSA
+
+GONZALEZ
+
+2n. VOCAL 2n. Suplent
+
+ESTHER
+
+PRADILLOS
+
+GARCES
+
+DISTRICTE 02
+
+Secció 004
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+LIDIA
+
+CASALED
+
+GAVIN
+
+1r. VOCAL
+
+JUAN ANGEL
+
+CAPEL
+
+CORTES
+
+2n. VOCAL
+
+JOSE ANTONIO
+
+ALVAREZ
+
+GALVAN
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+MARTHA ROCIO
+
+CONTRERAS
+
+CASTRO
+
+PRESIDENT/A 2n. Suplent
+
+JOSE MANUEL
+
+ESTEBAN
+
+PASCUAL
+
+1r. VOCAL 1r. Suplent
+
+ADOLFO
+
+CATA
+
+FUENTES
+
+1r. VOCAL 2n. Suplent
+
+MONTSERRAT
+
+COLLET
+
+SABE
+
+2n. VOCAL 1r. Suplent
+
+MATIAS
+
+AYUSO
+
+MARTINEZ
+
+2n. VOCAL 2n. Suplent
+
+EUDALD
+
+BLANCHE
+
+COLLET
+
+DISTRICTE 02
+
+Secció 004
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JORGE
+
+LOPEZ
+
+ARIAS
+
+1r. VOCAL
+
+JOSE LUIS
+
+LABRADOR
+
+MARTINEZ
+
+2n. VOCAL
+
+MARIA MERCEDES
+
+GARCIA
+
+COGOLLUDO
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+INGRID
+
+MARIN
+
+ILLA
+
+PRESIDENT/A 2n. Suplent
+
+BERNAT
+
+MAYOL
+
+MIRO
+
+1r. VOCAL 1r. Suplent
+
+RAMON
+
+LOPEZ
+
+REMON
+
+1r. VOCAL 2n. Suplent
+
+JUAN ANDRES
+
+MACIA
+
+VALLDEPERAS
+
+2n. VOCAL 1r. Suplent
+
+MARIA TERESA
+
+GAREA
+
+AMPUDIA
+
+2n. VOCAL 2n. Suplent
+
+ANDREA
+
+GONZALEZ
+
+GRAELLS
+
+DISTRICTE 02
+
+Secció 004
+
+Mesa C
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+MONTSERRAT
+
+ROMERO
+
+DUQUE
+
+1r. VOCAL
+
+ROCIO DEL MAR
+
+RODRIGUEZ
+
+GARCIA
+
+2n. VOCAL
+
+MUHAMMAD
+
+ZIDANE
+
+BUKAEI
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+PILAR
+
+SANCHEZ
+
+DUARTE
+
+PRESIDENT/A 2n. Suplent
+
+JESUS FERNANDO
+
+SOLER
+
+CABEZAS
+
+1r. VOCAL 1r. Suplent
+
+ADRIANA
+
+RUIZ
+
+ARTEU
+
+1r. VOCAL 2n. Suplent
+
+JOSE
+
+SALMERON
+
+PUYO
+
+2n. VOCAL 1r. Suplent
+
+MARIA CARMEN
+
+PEREIRA
+
+OLIVER
+
+2n. VOCAL 2n. Suplent
+
+MARIA CARMEN
+
+PIZARRO
+
+ALVAREZ
+
+DISTRICTE 03
+
+Secció 001
+
+Mesa A
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+JOSE
+
+CADENA
+
+FRANCH
+
+1r. VOCAL
+
+JORGE
+
+BONET
+
+GUAL
+
+2n. VOCAL
+
+ROSARIO
+
+ARIAS
+
+BENITEZ
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+ANA ISABEL
+
+CELA
+
+BRUY
+
+PRESIDENT/A 2n. Suplent
+
+JORDI
+
+DENCAS
+
+MARTINEZ
+
+1r. VOCAL 1r. Suplent
+
+ESTELA
+
+CALONGE
+
+RODRIGO
+
+1r. VOCAL 2n. Suplent
+
+GUILLERMO
+
+CARRETERO
+
+SANZ
+
+2n. VOCAL 1r. Suplent
+
+JUANA
+
+BAREA
+
+BARROSO
+
+2n. VOCAL 2n. Suplent
+
+CRISTINA LAURA
+
+BELLA
+
+BUSTAMANTE
+
+DISTRICTE 03
+
+Secció 001
+
+Mesa B
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+LAURA
+
+GONZALEZ
+
+CALERO
+
+1r. VOCAL
+
+RAQUEL ESPERANZA
+
+GIL
+
+HERNANDEZ
+
+2n. VOCAL
+
+ANTONIO
+
+FERNANDEZ
+
+ALIAGA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+JUAN MANUEL
+
+HIDALGO
+
+FRAGUA
+
+PRESIDENT/A 2n. Suplent
+
+MERCEDES
+
+LOPEZ
+
+MARTINEZ
+
+1r. VOCAL 1r. Suplent
+
+JUAN CARLOS
+
+GONZALEZ
+
+PERANDONES
+
+1r. VOCAL 2n. Suplent
+
+MARIA DEL CARMEN
+
+GURRI
+
+PELEGRI
+
+2n. VOCAL 1r. Suplent
+
+DANIEL
+
+FLORES
+
+CORREDERAS
+
+2n. VOCAL 2n. Suplent
+
+JORDI
+
+GALBANY
+
+SOLANA
+
+DISTRICTE 03
+
+Secció 001
+
+Mesa C
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+MARTA
+
+NUET
+
+BLANCH
+
+1r. VOCAL
+
+CRISTINA
+
+MORRAL
+
+LOPEZ
+
+2n. VOCAL
+
+JOAN
+
+MASNOU
+
+JUBANY
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+CAROLINA
+
+PEDRO DE
+
+PASCUAL
+
+PRESIDENT/A 2n. Suplent
+
+MIGUEL
+
+PUIG
+
+PLACIS
+
+1r. VOCAL 1r. Suplent
+
+JORDI
+
+NOGUERA
+
+SAU
+
+1r. VOCAL 2n. Suplent
+
+JAUME
+
+PALAUS
+
+PELEGRI
+
+2n. VOCAL 1r. Suplent
+
+CARLOS ENRIQUE
+
+MIRA
+
+GINER
+
+2n. VOCAL 2n. Suplent
+
+MARIA DEL MAR
+
+MORALES
+
+MOLINA
+
+DISTRICTE 03
+
+Secció 001
+
+Mesa D
+
+TITULARS
+
+NOM
+
+1r COGNOM
+
+2n COGNOM
+
+PRESIDENT/A
+
+SERGIO
+
+SERRA
+
+MORTE
+
+1r. VOCAL
+
+JOSE
+
+ANCHO
+
+RAMISA
+
+2n. VOCAL
+
+EVA MARIA
+
+RODRIGUEZ
+
+MAYA
+
+SUPLENTS
+
+PRESIDENT/A 1r. Suplent
+
+NURIA
+
+URGELL
+
+MONTANE
+
+PRESIDENT/A 2n. Suplent
+
+MONTSERRAT
+
+RAMON
+
+ABARCA
+
+1r. VOCAL 1r. Suplent
+
+DOMINGO
+
+SILLERO
+
+CASTRO
+
+1r. VOCAL 2n. Suplent
+
+EULALIA
+
+SUEIRAS
+
+LLISTERRI
+
+2n. VOCAL 1r. Suplent
+
+RAUL
+
+ROSALES
+
+REVERTE
+
+2n. VOCAL 2n. Suplent
+
+XAVIER
+
+SALES
+
+ROSELLO
+
+I en no haver-hi més assumptes a tractar, la Sra. Alcaldessa aixeca la sessió, de la qual s’aixeca la present acta que signa la Sra. Alcaldessa, juntament amb mi, el secretari acctal. que en dono fe.
+
+PAGE 1

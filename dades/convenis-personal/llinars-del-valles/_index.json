@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08106",
+  "nom": "Llinars del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.llinarsdelvalles.cat",
+  "slug_portal": "llinarsdelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/llinarsdelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 34,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-1a241e",
+   "titol": "Ajuntament de Llinars del Vallès, empleats públics",
+   "data": "2025-10-27",
+   "url": "https://cido.diba.cat/convenis_collectius/20030576",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3811035",
+   "fitxer": "documents/CV-2025-1a241e.md",
+   "pagines": 55,
+   "paraules": 7950,
+   "sha256": "394562d6ee9d2954",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (55 pàgines). S'ha transcrit el que fa referència a Llinars del Vallès (pàg. 1–2, 4–7, 41–42, 45–46, 50–54); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 4–7, 41–42, 45–46, 50–54",
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-c88b0a",
+   "titol": "Ajuntament de Llinars del Vallès, personal funcionari",
+   "data": "2007-08-22",
+   "url": "https://cido.diba.cat/convenis_collectius/13218",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070822_DOGC_20070822_021_030.pdf",
+   "fitxer": "documents/CV-2007-c88b0a.md",
+   "pagines": 10,
+   "paraules": 13615,
+   "sha256": "ec535c3d73744d62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-5f9081",
+   "titol": "Ajuntament de Llinars del Vallès, personal laboral",
+   "data": "2007-08-17",
+   "url": "https://cido.diba.cat/convenis_collectius/13182",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070817_DOGC_20070817_040_048.pdf",
+   "fitxer": "documents/CV-2007-5f9081.md",
+   "pagines": 9,
+   "paraules": 12168,
+   "sha256": "315186fb97fbf857",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

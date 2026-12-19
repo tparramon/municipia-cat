@@ -1,0 +1,505 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2d3bd9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08086"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/808630008/2014/bbe1784d-db57-41ee-81ff-6758d56b579a/28%2004%202014.pdf"
+data: "2014"
+pdf: "https://media.seu-e.cat/acteca/808630008/2014/bbe1784d-db57-41ee-81ff-6758d56b579a/28%2004%202014.pdf"
+pagines: 10
+paraules: 1380
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Ple 28/04/2014 – pàg. 1_ 
+
+**_ACTA DE SESSIÓ DEL PLE DE L’AJUNTAMENT_** 
+
+**_Data: 28 d'abril de 2014 Caràcter: Extraordinari Horari: 12:00 a 12:15 hores Lloc: Sala d’Actes de la Casa Consistorial_** 
+
+# **_Hi assisteixen:_** 
+
+_FRANCESC COLOMÉ TENAS, alcalde ESTEVE RIBALTA SÁNCHEZ, 1r tinent d’alcalde ROSA MARIA PRUNA ESTEVE, 2a tinenta d’Alcalde GISELA SANTOS GONÇALVES, 4a tinenta d’Alcalde VANESA GARCÍA DOMÍNGUEZ, 5a tinenta d’Alcalde JOSÉ RAMÍREZ ALAYA, regidor JUAN A. MARÍN MARTÍNEZ, regidor JOSEP RANDOS PARÉS,  regidor FRANCESC TORNÉ VENTURA, regidor MARTÍ ROSÀS PUJOL, regidor RAFAEL BERNABÉ PÉREZ, regidor JOSÉ ALEXANDER VEGA SABUGUEIRO, regidor ÀNGEL PROFITÓS MARTÍ, regidor JOSEP BADIA TORRENTS, regidor_ 
+
+_JOAQUIM BACH FABREGÓ, interventor accidental JOSEP MARIA AMORÓS BOSCH, secretari_ 
+
+# **_S’han excusat:_** 
+
+_JAVIER ÁLVAREZ ÁLVAREZ, 3r tinent d’Alcalde ROSA MARIA ISIDRO ORTEGA, regidora NÚRIA CLAVERIA SOLER, regidora_ 
+
+**1. APROVAR LA RELACIÓ D'ELECTORS/ES I PROCEDIR AL SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES QUE HAURAN DE FORMAR PART DE LES MESES ELECTORALS, QUE HAN DE CONSTITUIR-SE AMB MOTIU DE LES ELECCIONS AL PARLAMENT EUROPEU QUE TINDRAN LLOC EL DIA 25 DE MAIG DE 2014** 
+
+El Senyor PRESIDENT obre la sessió i dóna pas al procediment de sorteig a seguir, que es fa a partir de les dades informatitzades de les llistes del Cens Electoral vigents, enviat per l’Institut Nacional d’Estadística, i que, d’entre les persones que les formen,
+
+<!-- pàgina 2 -->
+
+es designaran els components de les MESES per a les eleccions locals. El sistema de sorteig que proposem consisteix en triar als Presidents de MESA i als vocals primer i segon i als seus substituts. El sistema emprat serà el següent: un comandament de programació busca números aleatoris entre l’1 i el número total de registres que hi ha a cada taula; quan surt un número queda marcat perquè no pugui tornar a ésser seleccionat. 
+
+Així mateix, es procedeix a l’aprovació per unanimitat dels assistents, de les llistes del cens abans esmentades. 
+
+Seguidament i de conformitat amb el què disposa el número 2, de l’article 26 de la Llei Orgànica 5/1985, de 19 de juny, de règim electoral general, es procedeix a efectuar el sorteig amb el següent resultat: 
+
+# **<u>DISTRICTE 1r. SECCIÓ 1a.  MESA A:</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- JAIME BERNALDEZ JIMENEZ 
+
+- 1r.   VOCAL.- JUAN JOSE GALLEGO JIMENEZ 
+
+- 2n.  VOCAL.- FRANCISCO JAVIER ARIAS REINA 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- CRISTINA JACAS RODRIGUEZ 
+
+- 1r.   VOCAL.-FRANCISCO ALTIMIRA PASCUAL 
+
+- 2n.  VOCAL.- OLGA CLAVERIA ALIAS 
+
+# -2ns. SUPLENTS- 
+
+- PRESIDENT.- MARIA LOURDES ALTIMIRA FORTEZA 
+
+- 1r.   VOCAL.-ANGELA GARCIA VILLASECA 
+
+- 2n.  VOCAL.- MERCEDES JIMENEZ RESINA 
+
+# **<u>DISTRICTE 1r. SECCIÓ 1a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- CRISTINA ANGELES OCHOA 
+
+- 1r.   VOCAL.- MAGDALENA SANTOS SANCHEZ 
+
+- 2n.  VOCAL.- MIQUEL OLLE BUFI
+
+<!-- pàgina 3 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- JOAN CARLES PONS DOMENECH 
+
+- 1r.   VOCAL.- ESTHER MAS SOLER 
+
+- 2n.  VOCAL.- CARLOS MELLADO RUBIO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- BERNARDO SANTANO LUNA 
+
+- 1r.   VOCAL.- JUAN RUFETE MARTINEZ 
+
+- 2n.  VOCAL.- FRANCISCO JAVIER IRANZO 
+
+# **<u>DISTRICTE 1r. SECCIÓ 2a. MESA A</u>** 
+
+- -TITULARS- 
+
+- PRESIDENT.- FRANCISCO CRESPO ROJANO 
+
+- 1r.   VOCAL.- PILAR ENRIQUE FERNANDEZ 
+
+- 2n.  VOCAL.- ANTONIO CASTAÑO TORRES 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- MONTSERRAT DIAZ PADILLA 
+
+- 1r.   VOCAL.- ABDELHAMID AMARANI KALLIDOU 
+
+- 2n.  VOCAL.- SONIA GARCIA UJAQUE 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- JOSE MANUEL COLOMBO SANCHEZ 
+
+- 1r.   VOCAL.- RUT DE ARGILA CUADRAT 
+
+- 2n.  VOCAL.- JORDI JESUS GARCIA GARCIA 
+
+# **<u>DISTRICTE 1r. SECCIÓ 2a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- LORENA PAOLA PINEDA NEGREIRA 
+
+- 1r.   VOCAL.- JOSE PORRAS PEREZ 
+
+- 2n.  VOCAL.- MARIA FELISA RODRIGUEZ GRIJOTA
+
+<!-- pàgina 4 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- ALBERT VILAMALA MUÑOZ 
+
+- • 1r.   VOCAL.- NURIA PAVON CARMONA 
+
+- 2n.  VOCAL.- GEMA RODRIGUEZ SANCHEZ 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- MANUEL LOPEZ MARTINEZ 
+
+- 1r.  VOCAL.- MIGUEL ANGEL DE LA MAYA GASTON 
+
+- 2n. VOCAL.- MARINA LOPEZ CAÑAS 
+
+# **<u>DISTRICTE 1r. SECCIÓ 3a. MESA A</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- JONATAN CABALLERO GONZALEZ 
+
+- 1r.   VOCAL.- NURIA BOLUDA GUERRERO 
+
+- 2n.  VOCAL.- MARIA ESTHER CORROTO PANIAGUA 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- JUAN RAMON CUSI BATLLE 
+
+- 1r.   VOCAL.- SANTIAGO AZOR PEREZ 
+
+- 2n.  VOCAL.- MANUEL CALDERON PRADO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- LIDIA GUASCH COBLES 
+
+- 1r.   VOCAL.- MONTSERRAT ANGLADA POCURULL 
+
+- 2n.  VOCAL.- SARA EL ASRI SABIR 
+
+# **<u>DISTRICTE 1r. SECCIÓ 3a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- RAUL LUCENA CARDENAS 
+
+- 1r.  VOCAL.- INMACULADA SERRANO VALERO 
+
+- 2n.  VOCAL.- JORDI MARTINEZ TARRADELLAS
+
+<!-- pàgina 5 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- DANIEL LOPEZ GUTIERREZ 
+
+- 1r.   VOCAL.- MARC PORTET MANY 
+
+- 2n.  VOCAL.- DIOSCORIDES MARIN CASTRO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- JOSEP MESTRES CRIVILLES 
+
+- 1r. VOCAL.- MARIA VALLE RAMIREZ ALAYA 
+
+- 2n.  VOCAL.- ALBA PARRA CHECA 
+
+# **<u>DISTRICTE 1r. SECCIÓ 4a. MESA A</u>** 
+
+- -TITULARS- 
+
+- PRESIDENT.- PEDRO JOAQUIN GIL ALVAREZ 
+
+- 1r.   VOCAL.- MARIA DEL CARMEN GEA AUDOUARD 
+
+- 2n.  VOCAL.- MIQUEL FORTUNY OLIVERES 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- JOSE GARCIA ARRUÑADA 
+
+- 1r.   VOCAL.- YOLANDA FERNANDEZ RUIZ 
+
+- 2n.  VOCAL.- JORDI ARGEMI HERNANDEZ 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- MIGUEL GALINDO ROCA 
+
+- • 1r.   VOCAL.- PILAR CASTELLANO MANSIO 
+
+- 2n.  VOCAL.- LUISA DAVILA BENITEZ 
+
+# **<u>DISTRICTE 1r. SECCIÓ 4a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- MARIA ESTER MARTINEZ PEÑA 
+
+- 1r.   VOCAL.- ANTONIA MUÑOZ LOPEZ 
+
+- 2n.  VOCAL.- ROSA SANJACINTO REDO
+
+<!-- pàgina 6 -->
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- JOANA PASCUAL VICTORIA 
+
+- 1r.   VOCAL.- MERITXELL RIERA GUARDIA 
+
+- 2n.  VOCAL.- RAFAEL MARTINEZ ROMERO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- MARIA CARMEN NAVARRO TERRAGA 
+
+- 1r.   VOCAL.- JOSEFA LLOVERAS MARTI 
+
+- 2n.  VOCAL.- ANNA MARIA MORENO SANCHEZ 
+
+# **<u>DISTRICTE 1r. SECCIÓ 5a. MESA A</u>** 
+
+- -TITULARS- 
+
+- PRESIDENT.- CRISTIAN CASTILLO GUTIERREZ 
+
+- 1r.   VOCAL.- JOSE BOTE NEVADO 
+
+- 2n.  VOCAL.- CARLA GONZALEZ CASTAÑO 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- SERGIO FRANCA CABELLO 
+
+- • 1r.   VOCAL.- YOLANDA GARCIA PARRAS 
+
+- 2n.  VOCAL.- MANUEL HERNANDEZ LOZANO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- ANTONIO DELGADO CESTERO 
+
+- 1r.   VOCAL.- EUGENIO GARCIA RECIO 
+
+- 2n.  VOCAL.- MARIA CARMEN JORDAN MARTIN 
+
+# **<u>DISTRICTE 1r. SECCIÓ 5a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- MERCEDES MIRANDA GARCIA 
+
+- 1r.   VOCAL.- MONTSERRAT DE LA TORRE LOPEZ 
+
+- 2n.  VOCAL.- ANGELA SOTO ADAN
+
+<!-- pàgina 7 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- ERICKA RUEDA FERNANDEZ 
+
+- 1r.   VOCAL.- MONICA VEGAS ALVAREZ 
+
+- 2n.  VOCAL.- ANA MARIA CONCEPCION RODRIGUEZ RUIZ 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- MARIBEL TAMAYO PINTADO 
+
+- 1r.   VOCAL.- CRISTINA PASCUAL RAMAL 
+
+- 2n.  VOCAL.- ILUMINADA PAEZ GARRE 
+
+# **<u>DISTRICTE 1r. SECCIÓ 6a. MESA A</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- FABIOLA ALCARAZ MUÑOZ 
+
+- 1r.   VOCAL.- MARGARIDA BOSQUE OLIVERAS 
+
+- 2n.  VOCAL.- DIEGO CAMACHO MARTINEZ 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- MARTA CLARAVALLS ITUARTE 
+
+- 1r.   VOCAL.- JOSE MARIA GIRALT CORBELLA 
+
+- 2n.  VOCAL.- JOSEP MARIA ARUMI AMBLAS 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- ENRIQUE DOMENE DOMENE 
+
+- 1r.   VOCAL.- JUDITH CORTES VIÑALS 
+
+- 2n.  VOCAL.- HILARIO CUEVAS GALAN 
+
+# **<u>DISTRICTE 1r. SECCIÓ 6a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- RAMON SECO REGAÑA 
+
+- 1r.   VOCAL.- ANDREA IGNACIA RODRIGUEZ RUBIO 
+
+- 2n.  VOCAL.- MANUEL SANCHEZ DIAZ
+
+<!-- pàgina 8 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- JUAN RODRIGUEZ MENDEZ 
+
+- 1r.   VOCAL.- MARIA CONCEPCIO OLIVERAS ZAMBRANO 
+
+- 2n.  VOCAL.- JOSE NOVELL NOFRE 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- VERONICA PEÑA PASTOR 
+
+- 1r.   VOCAL.- JOSE JULIO TIJERAS PEREZ 
+
+- 2n.  VOCAL.- JUAN RODRIGUEZ ESCRIBANO 
+
+# **<u>DISTRICTE 1r. SECCIÓ 7a. MESA A</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- SARA MARIA CIRERA ANDREU 
+
+- 1r.   VOCAL.- MARIA ISABEL CABA LORENZO 
+
+- 2n.  VOCAL.- EDUARD FERNANDEZ ESTEVE 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- ORIOL GONZALEZ PARRA 
+
+- 1r.   VOCAL.- RUBEN GASA PERNIA 
+
+- 2n.  VOCAL.- ANTONIO COLLADO CAMACHO 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- BOUCHRA AFRIKH NIGADI 
+
+- 1r.   VOCAL.- CEFERINA HILLERAS PEREZ 
+
+- 2n.  VOCAL.- CONCEPCION BLANCH MARTIN 
+
+# **<u>DISTRICTE 1r. SECCIÓ 7a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- EVA MARINA MOLEON MARTINEZ 
+
+- 1r.   VOCAL.- ALEJANDRINA TURBI MORA 
+
+- 2n.  VOCAL.- ANA MARIA LORENTE MOLERO
+
+<!-- pàgina 9 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- RAFAEL MAGDALENO MADUEÑO 
+
+- 1r.   VOCAL.- JESUS SANCHEZ PEREA 
+
+- 2n.  VOCAL.- PILAR PONCE DE LEON ORTEGA 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- CONCEPCION RODRIGUEZ CARMONA 
+
+- 1r.   VOCAL.- TERESA SANCHEZ GIMENEZ 
+
+- 2n. VOCAL.- EMILIANO MARTIN VICENTE 
+
+# **<u>DISTRICTE 2n. SECCIÓ 1a. MESA A</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- ALBERT PARES ISANTA 
+
+- 1r.   VOCAL.- SUSANA MIRANDA ALLOZA 
+
+- 2n.  VOCAL.- RAMONA JIMENEZ PARDO 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- ELENA POYATO FERRARONS 
+
+- 1r.   VOCAL.- GUADALUPE VALLEJO LOZANO 
+
+- 2n.  VOCAL.- ISIDRE ROQUERIAS CASSA 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- MANUEL MORA NUÑEZ 
+
+- 1r.   VOCAL.- PEDRO AGUSTI COLL 
+
+- 2n.  VOCAL.- MIRIAM RUIZ CAÑAS 
+
+# **<u>DISTRICTE 2n. SECCIÓ 1a. MESA B</u>** 
+
+# -TITULARS- 
+
+- PRESIDENT.- PRUDENCIA PANADES ANTON 
+
+- 1r.   VOCAL.- JOSE GOMEZ BOUZAS 
+
+- 2n.  VOCAL.- CRISTINA CONESA UBEDA
+
+<!-- pàgina 10 -->
+
+# -1rs. SUPLENTS- 
+
+- PRESIDENT.- CARLOS FERNANDEZ ROURA 
+
+- • 1r.   VOCAL.- DIONISIO BRAVO HERNANDEZ 
+
+- 2n.  VOCAL.- MIGUEL ANGEL MOYA LUNA 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- FRANCISCO JAVIER MARTINEZ PEREZ 
+
+- 1r.   VOCAL.- ROSARIO ONTIVEROS GALERA 
+
+- 2n.  VOCAL.- JOSEP JUNOY APARICI 
+
+# **<u>DISTRICTE 2n. SECCIÓ 1a. MESA C</u>** 
+
+- -TITULARS- 
+
+- PRESIDENT.- MONTSERRAT RODOREDA LLOREDA 
+
+- 1r.   VOCAL.- JOSE SAIZ GARCIA 
+
+- 2n.  VOCAL.- MARC VERGARA TARRASON 
+
+- -1rs. SUPLENTS- 
+
+- PRESIDENT.- NURIA PUERTO ESCAYOLA 
+
+- 1r.   VOCAL.- MONICA VERGARA TARRASON 
+
+- 2n.  VOCAL.- JOSE FORNS GIRBAU 
+
+- -2ns. SUPLENTS- 
+
+- PRESIDENT.- JOSE LLOREDA ESPINASA 
+
+- 1r.   VOCAL.- JOFRE MASCLANS LATORRE 
+
+- 2n.  VOCAL.- ELISEO RUIZ RODRIGUEZ 
+
+_El President aixeca la sessió, de la qual, com a secretari estenc aquesta acta._
+

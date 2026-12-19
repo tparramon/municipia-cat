@@ -1,0 +1,292 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5ba836"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08902"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/890240003/2015/5b6da9c1-a05c-450c-bf3c-1a094556ae85/ex25112015.docx"
+data: "2015"
+pdf: "https://media.seu-e.cat/acteca/890240003/2015/5b6da9c1-a05c-450c-bf3c-1a094556ae85/ex25112015.docx"
+pagines: 1
+paraules: 961
+extraccio: "docx"
+motor: "6"
+---
+ACTA
+
+ASSISTENTS
+
+Sra. Yolanda Lorenzo García
+
+Sra. Sandra Álvarez Torné
+
+Sr. Sergi Trilla Calvo
+
+Sr. Ramon Majà i Esteve
+
+Sra. Roser Colomé Soler
+
+Sr. Lluis García Pera
+
+Sr. Roger Matute Cots
+
+Sra. Marialluïsa Ferré Garcia
+
+Sra. Maria Junquera Trillo Atán
+
+EXCUSES
+
+Sr. Sergi Ruiz i Vilar
+
+Sr. Jordi Vall-llovera Calmet
+
+Sra. Mercedes Blanco Somoza
+
+A la primera planta de l’edifici consistorial, essent les catorze hores del dia vint-i-cinc de novembre de dos mil quinze, es reuneixen sota la presidència del Sr. Alcalde, els regidors anomenats al marge, assistits per la Secretària Accidental Sra. Rosa Samon i Martínez, amb l’objecte de dur a terme sessió extraordinària de primera convocatòria de l’Ajuntament Ple.
+
+Tot seguit s’entra a conèixer l’únic punt de l’ordre del dia:
+
+1.- SORTEIG MEMBRES MESES ELECTORALS ELECCIONS GENERALS 2015
+
+Es procedeix a realitzar el corresponent sorteig utilitzant el programa informàtic facilitat a tal efecte pel l’INE, obtenint-se el següent resultat:
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: A
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0656
+
+Nom: JESICA GARRIDO PEDROSA
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0726
+
+Nom: LUIS GRACIA ATIENZA
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0573
+
+Nom: YOLANDA GALBANY CLAVERAS
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0593
+
+Nom: ALFONSO GALLIFA DORCA
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:
+
+Nom: RICARDO DIAZ VELASCO
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0654
+
+Nom: MARIA DEL CASTILLO GARRIDO GARCIA
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0403
+
+Nom: ALBERT COT CASTILLO
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0816
+
+Nom: JOSE MANUEL ISLA ALFARO
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0546
+
+Nom: JORDI FORNS CASACUBERTA
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: B
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:
+
+Nom: DAVID LORENTE BARROS
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0091 Nom: ARTURO VICENTE MAGAÑA CAJIGOS
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0467
+
+Nom: MIREIA PUIG CORELLA
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0744
+
+Nom: ROSER SIMONA CORTES
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0682
+
+Nom: FERNANDO SANCHEZ MORA
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0026
+
+Nom: MARIA ANGELES LLONCH CALAFELL
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0503
+
+Nom: DIEGO RAMA MORENTE
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:
+
+Nom: RAMON JUAN RUBIO ESCUDER
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0008
+
+Nom: LAURA LAVALL TORRENTS
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: A
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0107
+
+Nom: CRISTINA ARÉVALO MUÑOZ
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0454
+
+Nom: JOSE MANUEL DACAL SALGADO
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0430
+
+Nom: M JESUS CORONAS ESCALONA
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0168
+
+Nom: JUDITH BARGO BAILON
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0357
+
+Nom: MARIA DEL CARMEN CASTILLO CIFUENTES
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0579
+
+Nom: ISABEL FERNANDEZ SANCHEZ
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0605
+
+Nom: ORIOL FONTANET RUIZ
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0544
+
+Nom: IVAN FELIPE ASENSIO
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:
+
+Nom: EMILIA BELLONCH LLOP
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: B
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0101
+
+Nom: OSCAR GIMENEZ FORMOSO
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0437
+
+Nom: JORGE MARTINEZ BARTOLI
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0587
+
+Nom: ANDRES MORENO HITA
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0423
+
+Nom: ALFREDO MARTÍN MARTÍN
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:
+
+Nom: MARIA CARMEN NUÑEZ HIDALGO
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:
+
+Nom: JOAQUÍN GONZÁLEZ JUSTÍCIA
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0501
+
+Nom: MARÍA ROSARIO MEDINA GUIRADO
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0438
+
+Nom: LUIS MARTINEZ BERNABEU
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0458
+
+Nom: RAFAEL MARTINEZ MARTINEZ
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: C
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:C0686
+
+Nom: OSCAR YELAMOS TORRES
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0458
+
+Nom: CONCEPCION SERRA SERRA
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:C0660
+
+Nom: GERARD VILARO CASCALES
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:C0122
+
+Nom: ROSA PLANAS MOGAS
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0209
+
+Nom: AGUSTIN REJAS MARTINEZ
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0484
+
+Nom: MARÍA DE LOS DOLORES SOLÉ RODRÍGUEZ
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:C0052
+
+Nom: ENRIQUE PEÑA SERRA
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:
+
+Nom: SONIA JUSTA PEDROSA ROJO
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:
+
+Nom: MARC VILARDELL SANCHEZ
+
+**********************************************************************************
+
+Arribats en aquest punt i sense més assumptes per a tractar, s’aixeca la sessió quan són les catorze hores vuit minuts, de la qual s’estén la presenta acta que legitimen amb les seves signatures el propi Sr. Alcalde i la infrascrita Secretària, de tot el qual en dóna fe.

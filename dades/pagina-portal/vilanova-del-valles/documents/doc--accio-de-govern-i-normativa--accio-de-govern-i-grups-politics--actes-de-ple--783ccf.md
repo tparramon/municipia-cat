@@ -1,0 +1,656 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--783ccf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08902"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/890240003/2015/7f374a43-7c58-4038-816e-6d5cebb7addb/ex02092015.doc"
+data: "2015"
+pdf: "https://media.seu-e.cat/acteca/890240003/2015/7f374a43-7c58-4038-816e-6d5cebb7addb/ex02092015.doc"
+pagines: 1
+paraules: 1817
+extraccio: "doc (textutil)"
+motor: "6"
+---
+ACTA
+
+ASSISTENTS
+
+Sra. Yolanda Lorenzo García
+
+Sra. Sandra Álvarez Torné
+
+Sr. Sergi Trilla Calvo
+
+Sr. Jordi Vall-llovera Calmet
+
+Sr. Ramon Majà i Esteve
+
+Sra. Mercedes Blanco Somoza
+
+Sra. Roser Colomé Soler
+
+Sr. Lluis García Pera
+
+Sr. Roger Matute Cots
+
+Sra. Núria Tresserras Ribó
+
+Sra. Marialluïsa Ferré Garcia
+
+Sra. Maria Junquera Trillo Atán
+
+EXCUSES
+
+Sr. Sergi Ruiz Vilar
+
+Al despatx de Secretaria de la primera planta de l’Ajuntament, essent les catorze hores del dia dos de setembre de dos mil quinze, es reuneixen sota la presidència de la Sra. Alcaldessa, els regidors anomenats al marge, assistits per la Secretària Accidental Sra. Rosa Samon Martínez, amb l’objecte de dur a terme sessió extra-ordinària de primera convocatòria de l’Ajuntament Ple.
+
+Tot seguit s’entra a conèixer l’únic punt inclòs en el següent Ordre del dia:
+
+1.- SORTEIG MEMBRES MESES ELECTORALS ELECCIONS PARLAMENT CATALUNYA
+
+La Sra. Alcaldessa informa als assistents que el sorteig es realitza a través d’un programa informàtic que facilita l’Oficina del Cens Electoral i que per aquestes properes eleccions hi haurà cinc meses enlloc de les quatre que hi havia fins ara. La Sra. Colomé pregunta quina és la mesa que es divideix essent informada per la infrascrita Secretària que la divisió es produeix a la darrera de les meses que és la de barris i que passava dels 1.000 electors des de feina cert temps.
+
+Tot seguit es procedeix al sorteig obtenint-se el següent resultat:
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: A
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0687 NIVELL D'ESTUDIS: 4
+
+Nom: MARIA MERCEDES GOMEZ LOPEZ
+
+Identificador: 46054186K
+
+Adreça: PG JOAN COROMINES (DE) 16 B
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0769 NIVELL D'ESTUDIS: 4
+
+Nom: XAVIER HERNANDEZ NADAL
+
+Identificador: 47700719F
+
+Adreça: PG VERGE DE NURIA 30 PISO P01 PTA 1
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0609 NIVELL D'ESTUDIS: 4
+
+Nom: ISMAEL GARCIA GARCIA
+
+Identificador: 46717400F
+
+Adreça: C FREDERIC MOMPOU (DE) 11 PISO P02 PTA 2
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0629 NIVELL D'ESTUDIS: 4
+
+Nom: MARTA GARCIA PUIGPEY
+
+Identificador: 79270870J
+
+Adreça: C CORREDOR 4 PISO P01 PTA 2
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0472 NIVELL D'ESTUDIS: 4
+
+Nom: LAIA FEIXAS EUGENIO
+
+Identificador: 48131183A
+
+Adreça: PG JOAN COROMINES (DE) 36
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0693 NIVELL D'ESTUDIS: 3
+
+Nom: ALBERTO GOMEZ PALOS
+
+Identificador: 47706282G
+
+Adreça: C SOL 2 PISO P02 PTA 9
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0441 NIVELL D'ESTUDIS: 3
+
+Nom: MONTSERRAT ESCALE AREGAY
+
+Identificador: 77098490Y
+
+Adreça: C MOGENT 21
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0020 NIVELL D'ESTUDIS: 2
+
+Nom: JOSEP AGUSTI CAMBRAS
+
+Identificador: 77292753B
+
+Adreça: C JAUME GINESTI 2 PISO P04 PTA 1
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0589 NIVELL D'ESTUDIS: 4
+
+Nom: ANTONIO GANDARA SABORIT
+
+Identificador: 52160672F
+
+Adreça: C MONTSERRAT ROIG (DE) 9
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: B
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0749 NIVELL D'ESTUDIS: 4
+
+Nom: CECILIA SOLA LOPEZ FELIU
+
+Identificador: 46346077L
+
+Adreça: C TISNER AVEL.LI ARTIS I GENER 22
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0764 NIVELL D'ESTUDIS: 4
+
+Nom: SANDRA SOTOMAYOR ALEGRET
+
+Identificador: 34737404K
+
+Adreça: C M. AURÈLIA CAPMANY (DE) 47
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0261 NIVELL D'ESTUDIS: 4
+
+Nom: FRANCISCO JAVIER MORENO ARCO
+
+Identificador: 43506159A
+
+Adreça: C SOL 2 PISO P02 PTA 3
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0523 NIVELL D'ESTUDIS: 4
+
+Nom: MARIA JOSEFA REVERTER COMAS
+
+Identificador: 37688707X
+
+Adreça: C MOGENT 30
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0460 NIVELL D'ESTUDIS: 2
+
+Nom: FRANCISCO JAVIER PRIETO CAUBET
+
+Identificador: 53069908F
+
+Adreça: PG JOSEP PLA (DE) 1 PTA B000
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0716 NIVELL D'ESTUDIS: 4
+
+Nom: JORGE SARRIA MARTINEZ
+
+Identificador: 38113311B
+
+Adreça: C SIS DE DESEMBRE 10 PISO PBJ PTA 5
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0286 NIVELL D'ESTUDIS: 4
+
+Nom: ANGEL MURO ROSILLO
+
+Identificador: 52274886A
+
+Adreça: C M. AURÈLIA CAPMANY (DE) 11 D
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0390 NIVELL D'ESTUDIS: 4
+
+Nom: SILVIA PEIRO GARCIA
+
+Identificador: 52141971M
+
+Adreça: PG CENTENARI 33 PISO P02 PTA 1
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0695 NIVELL D'ESTUDIS: 4
+
+Nom: LAURA SANCHEZ VELASCO
+
+Identificador: 77315882W
+
+Adreça: C M. AURÈLIA CAPMANY (DE) 27
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: A
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0580 NIVELL D'ESTUDIS: 4
+
+Nom: DOMÈNEC FERNÁNDEZ RÓDENAS
+
+Identificador: 40970039R
+
+Adreça: C CAL SERENO 15
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0166 NIVELL D'ESTUDIS: 4
+
+Nom: EMMA BAÑO DEL ROLLÍN
+
+Identificador: 44006728T
+
+Adreça: CAMI ANTIC DE FRANÇA 5
+
+BARRI RODES
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0141 NIVELL D'ESTUDIS: 4
+
+Nom: NEUS ASTIGARRA MOMPART
+
+Identificador: 47705343P
+
+Adreça: C CERDANYA 15
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0007 NIVELL D'ESTUDIS: 3
+
+Nom: CARMEN ABELLAN AVILES
+
+Identificador: 40940862B
+
+Adreça: C GARRIGUES 3
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0074 NIVELL D'ESTUDIS: 4
+
+Nom: XAVIER ALPISTE SANCHEZ
+
+Identificador: 47808276Q
+
+Adreça: C ALOSA (L') 8
+
+CAN NADAL
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0298 NIVELL D'ESTUDIS: 4
+
+Nom: JOAN CARALT CASTELLA
+
+Identificador: 77111178K
+
+Adreça: C URGELL 33
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0324 NIVELL D'ESTUDIS: 3
+
+Nom: JOSEP CARRERAS MORAGAS
+
+Identificador: 79270406D
+
+Adreça: CAMI ANTIC DE FRANÇA 22
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0263 NIVELL D'ESTUDIS: 3
+
+Nom: MARIA CABEZUELO ROIGET
+
+Identificador: 47974613V
+
+Adreça: C RIERA D'ARDENYA 6
+
+CA L'ALEGRE
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0540 NIVELL D'ESTUDIS: 3
+
+Nom: JOSE EXPOSITO VILELA
+
+Identificador: 37736275Z
+
+Adreça: C MAGNOLIA 19
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: B
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0426 NIVELL D'ESTUDIS: 4
+
+Nom: MARIA CRISTINA MARTIN PACO
+
+Identificador: 45465830M
+
+Adreça: C CAL SERENO 49
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0101 NIVELL D'ESTUDIS: 4
+
+Nom: OSCAR GIMENEZ FORMOSO
+
+Identificador: 37386160M
+
+Adreça: CAMI CAN NADAL 32
+
+CAN NADAL
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0252 NIVELL D'ESTUDIS: 4
+
+Nom: ANA JARA DIAZ-AGUADO
+
+Identificador: 52169493L
+
+Adreça: PG CENTENARI S/N PTA C
+
+NUCLI URBÀ
+
+Codi Postal: 08410
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0077 NIVELL D'ESTUDIS: 2
+
+Nom: JUAN JOSE GARCIA SANTOS
+
+Identificador: 30028721J
+
+Adreça: C PIRINEUS 8
+
+CA L'ALEGRE
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0300 NIVELL D'ESTUDIS: 3
+
+Nom: CRISTIAN LARA GUSTEMS
+
+Identificador: 47977576J
+
+Adreça: C SOLSONÈS 1
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0490 NIVELL D'ESTUDIS: 4
+
+Nom: JAVIER MATEUS MARIN
+
+Identificador: 49641174K
+
+Adreça: C RIBERA D'EBRE 8
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0152 NIVELL D'ESTUDIS: 3
+
+Nom: AITOR GONZÁLEZ GÓMEZ
+
+Identificador: 48021605C
+
+Adreça: C SANT ESTEVE 9
+
+CAN RABASSA
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0093 NIVELL D'ESTUDIS: 3
+
+Nom: JUANA GEBANI NAVARRO
+
+Identificador: 46502219Z
+
+Adreça: C BARCELONÉS 6
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0113 NIVELL D'ESTUDIS: 2
+
+Nom: MARIA DEL PILAR GOMEZ CABALLERO
+
+Identificador: 44013984B
+
+Adreça: C GIRONES 15
+
+BARRI RODES
+
+Codi Postal: 08410
+
+**********************************************************************************
+
+MUNICIPI: VILANOVA DEL VALLÈS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: C
+
+NOM DEL LOCAL ELECTORAL: CEIP MESTRES MUNGUET-CORTES
+
+ADREÇA: PG CENTENARI S/N
+
+NUCLI URBÀ
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:C0397 NIVELL D'ESTUDIS: 4
+
+Nom: TRINIDAD SANCHEZ LLORENS
+
+Identificador: 46543345Q
+
+Adreça: AV CATALUNYA 45
+
+CA L'ALEGRE
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0143 NIVELL D'ESTUDIS: 4
+
+Nom: ALBA POVEDANO RODRIGUEZ
+
+Identificador: 53331990G
+
+Adreça: C CLAVELL 3
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:C0490 NIVELL D'ESTUDIS: 4
+
+Nom: CLARA SOLER GIMBERNAT
+
+Identificador: 38146431B
+
+Adreça: C CERDANYA 68
+
+BARRI RODES
+
+Codi Postal: 08410
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:C0509 NIVELL D'ESTUDIS: 4
+
+Nom: CARLOS ALBERTO SUÑEN LIESA
+
+Identificador: 43395175V
+
+Adreça: C GRALLA (LA) 6
+
+CAN NADAL
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0031 NIVELL D'ESTUDIS: 4
+
+Nom: MIRIAM PARRA FERNANDEZ
+
+Identificador: 53066396Z
+
+Adreça: C PERDIU 6
+
+CAN NADAL
+
+Codi Postal: 08410
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0299 NIVELL D'ESTUDIS: 4
+
+Nom: MARIA ISABEL ROMAN REGUEIRO
+
+Identificador: 46054771P
+
+Adreça: C CAN RABASSA 47
+
+CAN RABASSA
+
+Codi Postal: 08410
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:C0440 NIVELL D'ESTUDIS: 4
+
+Nom: ENRIQUE SANZ BASCUÑANA
+
+Identificador: 33912730N
+
+Adreça: C VALLÉS 7
+
+CA L'ALEGRE
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0558 NIVELL D'ESTUDIS: 4
+
+Nom: MIREIA TORRENTS VIDAL
+
+Identificador: 53033069Z
+
+Adreça: C LLIRI 14
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0485 NIVELL D'ESTUDIS: 4
+
+Nom: ESTHER SOLARES GONZALEZ
+
+Identificador: 53080882X
+
+Adreça: C GERANI 8
+
+ROQUETES 1 (LES)
+
+Codi Postal: 08410
+
+Arribats en aquest punt i sense més assumptes per a tractar, la Sra. Alcaldessa aixeca la sessió quan són les catorze hores sis minuts, de la qual s’estén la present acta que legitimen amb les seves signatures la pròpia Presidenta i la Secretària, de tot el qual en dóna fe.

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08086",
+  "nom": "Franqueses del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.lesfranqueses.cat",
+  "slug_portal": "lesfranquesesdelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2009-6358d2",
+   "titol": "Ajuntament de les Franqueses del Vallès, personal laboral",
+   "data": "2009-12-17",
+   "url": "https://cido.diba.cat/convenis_collectius/7639",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_12_20011219_DOGC_20011219_012_016.pdf",
+   "fitxer": "documents/CV-2009-6358d2.md",
+   "pagines": 5,
+   "paraules": 6372,
+   "sha256": "d4b7e34b481a8295",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-9d786f",
+   "titol": "Ajuntament de les Franqueses del Vallès, personal funcionari",
+   "data": "2009-12-04",
+   "url": "https://cido.diba.cat/convenis_collectius/7587",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_11_20011127_DOGC_20011127_027_031.pdf",
+   "fitxer": "documents/CV-2009-9d786f.md",
+   "pagines": 5,
+   "paraules": 6275,
+   "sha256": "a478962ddc054363",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

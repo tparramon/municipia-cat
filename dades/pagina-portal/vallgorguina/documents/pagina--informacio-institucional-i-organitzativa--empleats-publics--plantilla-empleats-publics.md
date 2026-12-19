@@ -1,0 +1,46 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+municipi: "08294"
+titol: "Plantilla d'empleats públics"
+url: "https://seu-e.cat/ca/web/vallgorguina/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+data: "2026-12-19"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 399
+extraccio: "html"
+motor: "6"
+---
+Organigrama 2025
+
+- [Descarrega Organigrama 2025](https://seu-e.cat/documents/748828/4800151/Organigrama+2025/edc8a268-4d08-4775-8a10-98b0add94cfb)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2025 | 2026-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18655347) | True |
+| Pressupost i plantilla per a l'any 2026 | 2026-06-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20863406) | True |
+| Pressupost i plantilla per a l'any 2024 | 2025-07-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17126378) | False |
+| Pressupost i plantilla per a l'any 2023 | 2024-05-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14695033) | False |
+| Pressupost i plantilla per a l'any 2022 | 2023-03-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12842040) | False |
+| Pressupost i plantilla per a l'any 2021 | 2022-08-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11116403) | False |
+| Pressupost i plantilla per a l'any 2020 | 2021-07-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9613944) | False |
+| Pressupost i plantilla per a l'any 2019 | 2020-07-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8378127) | False |
+| Pressupost i plantilla per a l'any 2018 | 2019-05-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7478712) | False |
+| Pressupost i plantilla per a l'any 2017 | 2018-07-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6764523) | False |
+| Pressupost i plantilla per a l'any 2016 | 2017-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6272257) | False |
+| Pressupost i plantilla per a l'any 2015 | 2016-02-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1680716) | False |
+| Pressupost i plantilla per a l'any 2014 | 2015-06-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/447297) | False |
+| Pressupost i plantilla per a l'any 2013 | 2014-06-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/422178) | False |
+| Pressupost i plantilla per a l'any 2012 | 2013-07-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/397475) | False |
+| Pressupost i plantilla per a l'any 2011 | 2012-07-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/368985) | False |
+| Pressupost i plantilla per a l'any 2010 | 2011-08-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/345280) | False |
+| Pressupost i plantilla per a l'any 2009 | 2010-08-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/332089) | False |
+| Pressupost i plantilla per a l'any 2008 | 2009-09-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/282457) | False |
+| Pressupost i plantilla per a l'any 2007 | 2008-11-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/240848) | False |
+| Pressupost i plantilla per a l'any 2006 | 2007-06-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/258778) | False |
+| Pressupost i plantilla per a l'any 2005 | 2006-06-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/140562) | False |
+| Pressupost i plantilla per a l'any 2004 | 2005-06-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/99928) | False |
+| Pressupost i plantilla per a l'any 2003 | 2004-06-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/74434) | False |
+| Pressupost i plantilla per a l'any 2002 | 2003-08-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/74435) | False |
