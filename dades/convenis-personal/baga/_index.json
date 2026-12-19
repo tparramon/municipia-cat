@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08016",
+  "nom": "Bagà",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.baga.cat",
+  "slug_portal": "baga"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/baga/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-9404a2",
+   "titol": "Ajuntament de Bagà, empleats públics",
+   "data": "2024-10-24",
+   "url": "https://cido.diba.cat/convenis_collectius/17703762",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-fa5e3c",
+   "titol": "Ajuntament de Bagà, personal laboral",
+   "data": "2010-11-11",
+   "url": "https://cido.diba.cat/convenis_collectius/16201",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/16201 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/062010005322.pdf&6124df4e290a336dc8b7a6554b0736e637f3aa68fccfbf021e5690266a7933d5: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

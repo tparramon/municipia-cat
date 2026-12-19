@@ -1,0 +1,44 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--391d71"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43056"
+titol: "Anunci de la convocatòria 2022/9"
+url: "https://lafatarella.eadministracio.cat/preview-document/e8d4c4a7-64dc-41ae-8cdd-000f1fc021ef"
+pdf: "https://lafatarella.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh2JEkpsZOXXv-zjJi4Re7am7umK9vCQ7sRnKGeYP75orqE5WAdVJO6ALEjHQ4vODGxBcahb6P1Bdm4H3A-xDMzp0EY9jS2ahwuOxRqxW6E_udWPk6I0MXflo8YLHAhLzkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 201
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+Julita Begoña Sevilla Pérez (1 de 1) Secretària/Interventora Data Signatura: 25/10/2022HASH: 591cab27c05b80c33c598995f448ed6d<br><!-- End of picture text -->
+
+## **Ajuntament de La Fatarella** 
+
+# **ANUNCI** 
+
+
+<!-- Start of picture text -->
+Expedient núm.: Òrgan col·legiat:<br>PLE/2022/9  El Ple<br>DADES DE LA CONVOCATÒRIA<br>Tipus de  Extraordinària<br>convocatòria Motiu: «Urgència en la tramitació d'expedients»<br>Data i hora 28 / d’octubre / 2022 a les 8:15<br>Lloc Sala de Sessions de la Casa Consistorial (Plaça Major, 7)<br>No admet participació a distància<br><!-- End of picture text -->
+
+### **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+### **A) Part resolutiva** 
+
+1. Expedient 602/2022. ACORD PER LA PRESTACIÓ D’ASSISTÈNCIA TÈCNICA EN MATÈRIA DE SERVEIS FORESTALS I ENERGIA PRESTADA PEL COPATE A L’AJUNTAMENT DE LA FATARELLA: APROVACIÓ, SI ESCAU. 
+
+2. Expedient 638/2022. EXPEDIENT 6/2022 DE MODIFICACIÓ DE PLANTILLA DE PERSONAL, 2022: APROVACIÓ INICIAL, SI ESCAU 
+
+3. Expedient 641/2022. PLA COMARCAL DE POLÍTIQUES LGTBI+ CONSELL COMARCAL DE LA TERRA ALTA, 2022-2026: ADHESIÓ, SI ESCAU 
+
+**B) Activitat de control** --- **C) Precs i preguntes** --- 
+
+### **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de La Fatarella** Plaça Major, 7, La Fatarella. 43781 (Tarragona). Tel. 977413518/977413609. Fax: 977413521
+
