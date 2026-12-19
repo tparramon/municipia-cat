@@ -4126,8 +4126,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -4153,8 +4159,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Taxa per la recollida d'escombraries"
    }
   },
@@ -4180,8 +4192,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança municipal reguladora de la recollida de residus de jardineria"
    }
   },

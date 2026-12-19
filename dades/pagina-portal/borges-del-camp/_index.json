@@ -5234,11 +5234,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce8f64.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "derogacio",
     "detall": "https://seu-e.cat/documents/635351/20591155/20-DEROGACI%C3%93+TAXA+EXAMENS.pdf/1a67cc7b-3281-4f8a-bdaa-79d2b540c39c"
    }
   },
@@ -5264,8 +5266,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "19"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/19-IAE.pdf/f6628cb0-366c-40f1-958a-229c3d6104b5"
    }
   },
@@ -5288,13 +5296,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4206bc.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
-     "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/18-UTILITZACI%C3%93+SALA+POLIV.pdf/716ff8b0-a604-4b93-873f-4aa20a6ff76e"
    }
   },
@@ -5317,13 +5329,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f20f5a.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-GUALS",
-     "TX-EQUIPAMENTS"
+     "TX-ESTACIONAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "17"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/17-RESERVA+APARCAMENT.pdf/c94cbbbb-3cd9-42b8-b1ce-5c9c28f1428e"
    }
   },
@@ -5346,17 +5363,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--591454.md",
    "classificacio": {
     "codis": [
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-GRUA",
-     "TX-PUBLICITAT",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/16-OCUPACI%C3%93+VIA.pdf/0ae508b6-1df3-4a7b-bd2c-fbbce62032c2"
    }
   },
@@ -5379,12 +5396,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--079006.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "15"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/15-TAXI.pdf/19503d18-c7ab-4d6a-8170-3727193dbcbf"
    }
   },
@@ -5409,9 +5431,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "14"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/14-LLAR.pdf/a4124751-d703-4b7b-ae11-680a55d7106e"
    }
   },
@@ -5434,11 +5462,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e8cee.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "13"
+     ]
+    },
+    "fase": "derogacio",
     "detall": "https://seu-e.cat/documents/635351/20591155/13-+DEROGACI%C3%93+TAXA+RESIDENCIA.pdf/9015b477-4137-42cd-ba95-66322cb43fee"
    }
   },
@@ -5458,13 +5493,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/12-ACTIVITATS.pdf/2a520950-1629-476b-a44e-64dca6a4f5d8",
    "classificacio": {
     "codis": [
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/12-ACTIVITATS.pdf/2a520950-1629-476b-a44e-64dca6a4f5d8"
    }
   },
@@ -5484,14 +5523,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/11-EXPEDICIODOC.pdf/56894499-e25d-4b07-8140-ed5b55f26c32",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-GRUA",
-     "TX-ANIMALS"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "11"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/11-EXPEDICIODOC.pdf/56894499-e25d-4b07-8140-ed5b55f26c32"
    }
   },
@@ -5511,12 +5553,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/10-LLIC+URBAN.pdf/8aa8df86-27ec-43c2-8e93-6b1e76f164ed",
    "classificacio": {
     "codis": [
-     "TX-URBANISME",
-     "TX-EQUIPAMENTS"
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/10-LLIC+URBAN.pdf/8aa8df86-27ec-43c2-8e93-6b1e76f164ed"
    }
   },
@@ -5536,12 +5583,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/09-CEMENTIRI.pdf/d10ea11a-337d-419c-9e0d-8b0179082d45",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-EQUIPAMENTS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/09-CEMENTIRI.pdf/d10ea11a-337d-419c-9e0d-8b0179082d45"
    }
   },
@@ -5561,12 +5613,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/08-AIGUA.pdf/f9fb8256-3eac-4a2b-96cb-db8fa976a47a",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/08-AIGUA.pdf/f9fb8256-3eac-4a2b-96cb-db8fa976a47a"
    }
   },
@@ -5586,12 +5643,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/07-CLAVEGUERAM.pdf/4677ce10-ddd4-4f3a-a07f-200e3ac1e5d0",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-EQUIPAMENTS"
+     "TX-CLAVEGUERAM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/07-CLAVEGUERAM.pdf/4677ce10-ddd4-4f3a-a07f-200e3ac1e5d0"
    }
   },
@@ -5611,15 +5673,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/06-+ESCOMBRARIES.pdf/f409d634-27e5-49cb-97e1-5cbb32308b07",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-OVP-MATERIALS",
-     "TX-RASES",
-     "TX-SERVEIS-SOCIALS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/06-+ESCOMBRARIES.pdf/f409d634-27e5-49cb-97e1-5cbb32308b07"
    }
   },
@@ -5641,9 +5705,15 @@
     "codis": [
      "CE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/05-CONTRIBUCIONS+ESPECIALS.pdf/34e65630-4908-4e5e-b08e-21fda09996fd"
    }
   },
@@ -5663,12 +5733,17 @@
    "pdf": "https://seu-e.cat/documents/635351/20591155/04-PLUSVALUES.pdf/b19b6c94-f5cc-41ab-aba9-82d5238985d1",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/04-PLUSVALUES.pdf/b19b6c94-f5cc-41ab-aba9-82d5238985d1"
    }
   },
@@ -5691,8 +5766,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/03-ICIO.pdf/2487cf2d-341f-4eba-9d1b-d15472721237"
    }
   },
@@ -5715,8 +5796,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/02-IVTM.pdf/3ed78964-f4a5-40f4-84fb-42a9d78dd9ac"
    }
   },
@@ -5739,8 +5826,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "https://seu-e.cat/documents/635351/20591155/01-+IBI.pdf/7f6785e1-22f8-40fd-953e-532248926d07"
    }
   },

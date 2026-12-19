@@ -58,12 +58,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1cc65.md",
    "classificacio": {
-    "codis": [
-     "TX-GUALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "DECRET D’ALCALDIA: Suspensió de l’atorgament de reserves d’aparcament per a persones amb mobilitat reduïda."
    }
   },
@@ -88,12 +87,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bcb45.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "20261113_ANNEX_PMAS0001_PMAS0001_100097568_Horari_lapobla_PNDS_1_12_2026"
    }
@@ -121,8 +119,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "20261113_ANNEX_PMAS0001_PMAS0001_100097568_Horari_lapobla_PNDS_1_12_2026"
    }
@@ -147,12 +146,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82e48e.md",
    "classificacio": {
-    "codis": [
-     "TX-GUALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases del concurs  de la baixada de trastos de La Pobla de Montornès 2026"
    }
@@ -179,8 +177,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases del concurs  de la baixada de trastos de La Pobla de Montornès 2026"
    }
@@ -207,8 +206,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 51 JULIOL"
    }
   },
@@ -233,12 +233,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b6298.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "20260727_Uns altres_Model sol·licitud servei de transport escolar curs 2026-2027."
    }
@@ -266,8 +265,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "20260727_Uns altres_Model sol·licitud servei de transport escolar curs 2026-2027."
    }
@@ -292,12 +292,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68c3d8.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "cartell mercat"
    }
   },
@@ -323,8 +322,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "cartell mercat"
    }
   },
@@ -348,10 +348,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18a7ef.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "CARTELL CORREUS"
    }
   },
@@ -377,8 +380,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "CARTELL CORREUS"
    }
   },
@@ -402,10 +406,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f98575.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "La pigota 50 MARÇ 26"
    }
   },
@@ -431,8 +438,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "BASES REGULADORES DE LA I GALA DE L’ESPORT DE LA POBLA DE MONTORNÈS"
    }
   },
@@ -458,8 +466,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases Concurs Literari Sant Jordi 2026"
    }
@@ -486,8 +495,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases Concurs Literari Sant Jordi 2026"
    }
@@ -514,8 +524,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases Concurs Literari Sant Jordi 2026"
    }
@@ -542,8 +553,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "Bases Concurs Literari Sant Jordi 2026"
    }
@@ -568,13 +580,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ea3563.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BASES CARNAVAL 2026"
    }
@@ -601,8 +611,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BASES CARNAVAL 2026"
    }
@@ -629,8 +640,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BASES CARNAVAL 2026"
    }
@@ -655,14 +667,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--191b44.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES",
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BASES CARNAVAL 2026"
    }
@@ -691,8 +700,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "detall": "27.-ordenança 27 preu públic per l’assitència a activitats artístiques i culturals"
    }
   },
@@ -720,8 +730,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "detall": "26.-ordenaná fiscall núm 26 preu públic venda de llibre i altres publicacions"
    }
   },
@@ -749,8 +760,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "25"
+     ]
+    },
     "detall": "25.-ordenaná fiscal núm 25 taxa per l’ocupació de les parades del mercat setmanal de venda no sedentària"
    }
   },
@@ -775,12 +792,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee0ea4.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "detall": "24.-ordenança fiscal núm. 24 reguladora del preu de publicitat del poliesportiu municipal"
    }
   },
@@ -809,8 +826,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
     "detall": "23.-ordenança fiscal núm. 23 taxa per la prestació de serveis relacionats amb els animals de companyia"
    }
   },
@@ -838,8 +861,14 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "detall": "20.-ordenança fiscal núm. 20 taxa per a la prestació de serveis de transports de viatgers"
    }
   },
@@ -868,8 +897,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "19.-ordenança fiscal núm. 19 taxa per a la prestació de serveis d’educació infamtil"
    }
   },
@@ -895,11 +930,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47a58f.md",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "18"
+     ]
+    },
     "detall": "18.-ordenança fiscal núm. 18 taxa per usos exepcionals dels camins i vies rurals"
    }
   },
@@ -927,8 +969,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "17.-ordenança fiscal núm. 17 taxa per la prestació de serveis d’instal·lacions esportives"
    }
   },
@@ -956,8 +1004,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
     "detall": "14.-ordenança fiscal 14 bis taxa utilització domini públic per empreses o entitats explotadores de serveis de subministrament"
    }
   },
@@ -983,12 +1037,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40c619.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ]
+    },
     "detall": "12.-ordenança fiscal núm. 12 taxa per ocupació privativa i aprotitament especial del domini públic local"
    }
   },
@@ -1016,8 +1075,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "detall": "11.-ordenança fiscal núm 11  taxa d’escombraries"
    }
   },
@@ -1043,11 +1108,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8e470.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    },
     "detall": "10.-ordenança fiscal núm. 10 taxa de clavagueram"
    }
   },
@@ -1072,11 +1143,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4c97a.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
     "detall": "9.-ordenança fiscal núm 9 taxa del cemtnriri municipal"
    }
   },
@@ -1105,8 +1182,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
     "detall": "8.-ordenança fiscal núm. 8 taxa per llicència ambiental i activitats subjectes a règim de comunicació"
    }
   },
@@ -1135,8 +1218,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
     "detall": "7.-ORDENANÇA FISCAL N.7 TAXA PER LLICÈNCIES URBANÍSTIQUES"
    }
   },
@@ -1165,8 +1254,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "6.-ordenança fiscal núm. 6 Contribucions Especials"
    }
   },
@@ -1195,8 +1290,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
     "detall": "5.-ordenança fiscal núm. 5 IAE"
    }
   },
@@ -1224,8 +1325,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "4.-ordenança fiscal núm. 4 plusvàlua"
    }
   },
@@ -1254,8 +1361,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "3.-Ordenança fiscal núm.3 ICIO"
    }
   },
@@ -1283,8 +1396,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "2.-ordenança fiscal núm 2 ivtm"
    }
   },
@@ -1308,13 +1427,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5fbce.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.01-Ord. Mun. D’edificació i ús del sòl"
    }
   },
@@ -1342,8 +1459,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
     "detall": "OR.02-Ord. Reguladora del servei d’abastament d’aigua"
    }
   },
@@ -1367,14 +1490,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee094d.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.03-Ord. Reguladora de la venda no sedentària al municipi"
    }
   },
@@ -1402,8 +1522,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "2"
+     ]
+    },
     "detall": "OR.04-Ord. Mun. Sobre obertura d’establiments per a activitats i instal·lacions"
    }
   },
@@ -1429,8 +1555,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.05-Ord. Camins municipals"
    }
   },
@@ -1455,12 +1582,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a84f60.md",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.06-Ord. Mun. Tipus sorolls i vibracions_"
    }
   },
@@ -1488,8 +1614,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "3"
+     ]
+    },
     "detall": "OR.07-Ord. Mun. Tinença d’animals"
    }
   },
@@ -1513,14 +1645,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67905e.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI",
-     "TX-ESPORTS",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.08-Ord. Mun. Sobre la creació de fitxers per a la protecció de dades"
    }
   },
@@ -1544,12 +1673,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bf69a.md",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.09-Ord. Mun. De convivència i bon govern_"
    }
   },
@@ -1574,12 +1702,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--185213.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-PUBLICITAT"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
     "detall": "OR.10-Ord. De circulació de vehicles i vianants a les vies públiques"
    }
   },
@@ -1603,14 +1736,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4dfc5.md",
    "classificacio": {
-    "codis": [
-     "TX-GUALS",
-     "TX-ESTACIONAMENT",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "OR.11-Ord. Mun. Per al pas de vehicles per sobre les voreres"
    }
   },
@@ -1636,8 +1766,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "R.15.-Normes sanitàries aplicables a les piscines d’ús públic"
    }
   },
@@ -1662,12 +1793,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--192129.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "R.14.-Reglament Zones Esportives Municipals"
    }
   },
@@ -1694,9 +1825,15 @@
     "codis": [
      "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "4"
+     ]
+    },
     "detall": "R.13.-Reglament del servei de cemintiri 2"
    }
   },
@@ -1722,8 +1859,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "R.12.-Reglament servei Llar d’infants Municipal 1"
    }
   },
@@ -1749,8 +1887,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 49"
    }
   },
@@ -1774,12 +1913,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cb626.md",
    "classificacio": {
-    "codis": [
-     "TX-GUALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2025,
     "detall": "Bases del concurs  de la baixada de trastos de La Pobla de Montornès 2025"
    }
@@ -1806,8 +1944,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Programa festa Major"
    }
   },
@@ -1833,8 +1972,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 48"
    }
   },
@@ -1859,12 +1999,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f41e4c.md",
    "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "BASES CARTELL FESTA MAJOR"
    }
   },
@@ -1888,12 +2027,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8926a4.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2025,
     "detall": "20250718_Uns altres_Sol·licitud inscripció al servei de transport escolar monitoritzat curs 2025_2026."
    }
@@ -1919,12 +2057,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66e7c6.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
      "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "detall": "20250725_Publicació_Anunci_ANUNCI_Decret d’Alcaldia d’aprovació del protocol de la gestió del servei de monitoratge de transport escolar curs 2025-2026."
    }
@@ -1949,12 +2087,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8f038.md",
    "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "COMUNICAT POBLE I POBLAMAR 170625 (2) (1)"
    }
   },
@@ -1978,12 +2115,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--738948.md",
    "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "COMUNICAT"
    }
   },
@@ -2010,8 +2146,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Comunicació superació VP PFOA"
    }
   },
@@ -2037,8 +2174,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Carta convocatòria reunió"
    }
   },
@@ -2064,8 +2202,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La Pigota 47"
    }
   },
@@ -2091,8 +2230,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 46"
    }
   },
@@ -2118,8 +2258,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Bases Actua III Concurs de microteatre"
    }
   },
@@ -2143,14 +2284,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f62b9f.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES",
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2025,
     "detall": "BASES CARNAVAL 2025"
    }
@@ -2175,12 +2313,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--940c89.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "20240819_Acord_Acord de Junta de Govern_Proposta acord aprovació bases del concurs l home i la dona més fort de La Pobla de Montornès 2024.docx"
    }
@@ -2207,8 +2344,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Autorització menors d’edat"
    }
   },
@@ -2234,8 +2372,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Full d’inscripció"
    }
   },
@@ -2261,8 +2400,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "BASES BAIXADA DE TRASTOS"
    }
   },
@@ -2287,12 +2427,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54cd6.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "Anunci convocatòria ajuts economics en matèria educació curs 2024 2025"
    }
@@ -2319,8 +2458,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "MODEL SOL·LICITUD D’AJUST EN MATÈRIA EDUCATIVA CURS 2024_2025"
    }
@@ -2347,8 +2487,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "MODEL SOL·LICITUD D’AJUST EN MATÈRIA EDUCATIVA CURS 2024_2025"
    }
@@ -2373,12 +2514,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee39fe.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "20240712_Uns altres_MODEL_Sol·licitud inscripció servei de transport escolar monitoritzat curs 2024-2025. (1)"
    }
@@ -2405,8 +2545,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "20240712_Uns altres_MODEL_Sol·licitud inscripció servei de transport escolar monitoritzat curs 2024-2025. (1)"
    }
@@ -2433,8 +2574,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "20240712_Uns altres_MODEL_Sol·licitud inscripció servei de transport escolar monitoritzat curs 2024-2025. (1)"
    }
@@ -2461,8 +2603,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "A5_programació Landfest_La Pobla de Montornés (1)-1 (2)"
    }
   },
@@ -2488,8 +2631,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "calendari (8)"
    }
   },
@@ -2515,8 +2659,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 45 maig"
    }
   },
@@ -2540,12 +2685,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf18f9.md",
    "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Model sol·licitud"
    }
   },
@@ -2571,8 +2715,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ANUNCI_Bases convocatòria del procés selectiu per a la provisió mitjançant concurs oposició de dues places de Vigilant municipal i constitució de borsa de treball"
    }
   },
@@ -2598,8 +2743,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ANUNCI_Bases convocatòria del procés selectiu per a la provisió mitjançant concurs oposició de dues places de Vigilant municipal i constitució de borsa de treball. (2)"
    }
   },
@@ -2623,19 +2769,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84c7f8.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 44"
    }
   },
@@ -2661,8 +2799,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "padel"
    }
   },
@@ -2686,13 +2825,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f3fb2.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "Bases Carnaval 2024"
    }
@@ -2719,8 +2856,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "vi_pobla"
    }
   },
@@ -2746,8 +2884,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Pigota_43"
    }
   },
@@ -2773,8 +2912,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "Bases campionat força 2023 (1)"
    }
@@ -2801,8 +2941,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Pigota 42"
    }
   },
@@ -2828,8 +2969,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Pigota_42"
    }
   },
@@ -2855,8 +2997,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La Pigota 41"
    }
   },
@@ -2880,12 +3023,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a640a.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "Sol·licitud_transport escolar curs 2023-2024 (1)"
    }
@@ -2911,19 +3053,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--753d4e.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "La Pigota 40"
    }
   },
@@ -2949,8 +3084,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Bases d’Actua, I Concurs de Microteatre de la Pobla de Montornès"
    }
   },
@@ -2974,13 +3110,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f7a04.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "Proposta d’acord aprovació bases carnaval 2023 (1)"
    }
@@ -3007,11 +3141,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a5f9.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "La Pigota 39"
    }
   },
@@ -3035,13 +3170,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8322a.md",
    "classificacio": {
-    "codis": [
-     "TX-CASAMENTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci convocatòria vigilant"
    }
   },
@@ -3067,8 +3200,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Sol·licitud genèrica procés selecció personal_LaPobla v3"
    }
   },
@@ -3094,8 +3228,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "20220811_Sol·licitud procés selecció personal"
    }
   },
@@ -3119,12 +3254,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37e358.md",
    "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "20220811_Publicació_Anunci bases proces selectiu conserge CEIP Els Ametllers"
    }
   },
@@ -3149,21 +3283,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a90f0d.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-TAULES",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-SERVEIS-SOCIALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La pigota 38"
    }
   },
@@ -3187,12 +3311,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16e464.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "Model sol·licitud TRANSPORT ESCOLAR 2022-2023"
    }
@@ -3219,18 +3342,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--815488.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-TAULES",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
+     "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Pigota_37"
    }
   },
@@ -3254,19 +3371,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b96ea.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Pigota_36"
    }
   },
@@ -3290,18 +3399,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb7f61.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "LA PIGOTA revista 35 (1)"
    }
   },
@@ -3325,12 +3427,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60a7c2.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "SOL·LICITUD BUS ESCOLAR 2021-2022"
    }
@@ -3356,10 +3457,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--30f594.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "LA PIGOTA revista 34"
    }
   },
@@ -3385,8 +3489,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "Inscripcioì Campus POBLA 2021"
    }
@@ -3413,8 +3518,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "Inscripcioì Campus POBLA 2021"
    }
@@ -3441,8 +3547,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "CAMPUS SETMANA SANTA 2021"
    }
@@ -3467,20 +3574,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d936aa.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-PARADES",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "LA PIGOTA 33"
    }
   },
@@ -3506,8 +3604,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "CAMPUS SETMANA SANTA 2021"
    }
@@ -3534,8 +3633,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "carnavaltiktok-autorització-menors-convertido"
    }
   },
@@ -3561,8 +3661,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2020,
     "detall": "patge VIRTUAL 2020"
    }
@@ -3588,10 +3689,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e03c0e.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "la pigota revista 32"
    }
   },
@@ -3620,8 +3724,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "4. ORDENANÇA NÚM. 16 REGULADORA DE LA TAXA DEXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -3650,8 +3760,14 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "detall": "1. ORDENANÇA NÚM. 20 REGULADORA DE LA TAXA PER A LA PRESTACIÓ DEL SERVEI DE TRANSPORT DE VIATGERS"
    }
   },
@@ -3680,8 +3796,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "2. ORDENANÇA NÚM 19 REGULADORA DE LA TAXA PER A LA PRESTACIÓ DE SERVEIS A LESCOLA DEDUCACUÓ INFANTIL"
    }
   },
@@ -3710,8 +3832,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "3. ORDENANÇA NÚM. 17 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS DINSTAL·LACIONS ESPORTIVES"
    }
   },
@@ -3737,8 +3865,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "pigota_31_oct20"
    }
   },
@@ -3764,8 +3893,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "pigota_oct20"
    }
   },
@@ -3791,8 +3921,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "pigota_oct20"
    }
   },
@@ -3818,8 +3949,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "24420_FESTA MAJOR POBLA"
    }
   },
@@ -3844,12 +3976,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3438e.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "SOL·LICITUD SERVEI DE TRANSPORT ESCOLAR MONITORITZAT"
    }
   },
@@ -3873,10 +4004,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--038ca7.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "balanç per pagines"
    }
   },
@@ -3902,8 +4036,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "julivert"
    }
   },
@@ -3929,8 +4064,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Proposta d’acord aprovació concurs de cartell i portada del programa de la festa major de La Pobla de Montornès"
    }
   },
@@ -3956,8 +4092,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2019,
     "detall": "web subvenció ACTIVITATS ESPORTIVES 2019"
    }
@@ -3983,10 +4120,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e22236.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "La Pigota, núm 30"
    }
   },
@@ -4012,8 +4152,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "cartell anna (1)"
    }
   },
@@ -4039,8 +4180,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Full d’inscripció"
    }
   },
@@ -4066,8 +4208,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Declaració responsable famílies"
    }
   },
@@ -4093,8 +4236,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Declaració responsable famílies"
    }
   },
@@ -4119,13 +4263,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a74cd.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2020,
     "detall": "Calendari recollida de voluminosos 2020"
    }
@@ -4151,13 +4293,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--585c6c.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2020,
     "detall": "Calendari deixalleria mòbil 2020"
    }
@@ -4185,8 +4325,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2020,
     "detall": "Calendari deixalleria mòbil 2020"
    }
@@ -4211,12 +4352,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89b8ac.md",
    "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Comerços de la pobla"
    }
   },
@@ -4242,8 +4382,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Directori de comerços"
    }
   },
@@ -4268,13 +4409,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99d144.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "bus-urba-horaris"
    }
   },
@@ -4301,8 +4440,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201912"
    }
   },
@@ -4328,8 +4468,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201910"
    }
   },
@@ -4355,8 +4496,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201907"
    }
   },
@@ -4383,8 +4525,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201904"
    }
   },
@@ -4411,8 +4554,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "La Pigota 26"
    }
   },
@@ -4439,8 +4583,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201812"
    }
   },
@@ -4467,8 +4612,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201810"
    }
   },
@@ -4495,8 +4641,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201806"
    }
   },
@@ -4523,8 +4670,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201804"
    }
   },
@@ -4551,8 +4699,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201712"
    }
   },
@@ -4578,8 +4727,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201710"
    }
   },
@@ -4603,10 +4753,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53eb90.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "revista-la-pigota-201706"
    }
   },
@@ -4631,18 +4784,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a3b03f.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-SERVEIS-SOCIALS",
-     "TX-ESPECTACLES"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201704"
    }
   },
@@ -4667,11 +4814,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83f106.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201612"
    }
   },
@@ -4697,8 +4845,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201610"
    }
   },
@@ -4724,8 +4873,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201606"
    }
   },
@@ -4750,19 +4900,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da2b2a.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-SUBMINISTRAMENTS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201603"
    }
   },
@@ -4788,8 +4931,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201512"
    }
   },
@@ -4815,8 +4959,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201510"
    }
   },
@@ -4842,8 +4987,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201506"
    }
   },
@@ -4870,8 +5016,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201503"
    }
   },
@@ -4897,8 +5044,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201412"
    }
   },
@@ -4924,8 +5072,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201410"
    }
   },
@@ -4950,10 +5099,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bf2ff.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201405"
    }
   },
@@ -4978,10 +5130,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec482d.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201311"
    }
   },
@@ -5006,10 +5161,14 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2fd27.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "revista-la-pigota-201307"
    }
   },
@@ -5035,8 +5194,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201303"
    }
   },
@@ -5062,8 +5222,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-201212"
    }
   },
@@ -5088,16 +5249,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--949b8e.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-PUBLICITAT",
-     "TX-SERVEIS-SOCIALS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "revista-la-pigota-201207"
    }
   },
@@ -5124,8 +5281,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-200810"
    }
   },
@@ -5151,8 +5309,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-200807"
    }
   },
@@ -5179,8 +5338,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "revista-la-pigota-200803"
    }
   }

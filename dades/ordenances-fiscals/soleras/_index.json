@@ -58,8 +58,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "inicial",
     "detall": "Taxa per l'ús de la pista de pàdel municipal",
@@ -92,8 +93,9 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -127,8 +129,9 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "inicial",
     "detall": "Taxa per la instal·lació de portades, aparadors i vidrieres i per la instal·lació d'anuncis que ocupen el domini públic local",
@@ -161,8 +164,9 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2024,
     "fase": "definitiva",
     "detall": "Taxa per la instal·lació de portades, aparadors i vidrieres i per la instal·lació d'anuncis que ocupen el domini públic local",
@@ -195,8 +199,9 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -230,8 +235,9 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -263,8 +269,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -294,10 +301,14 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18365405",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -328,11 +339,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20589959",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -363,11 +381,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20589959",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -401,8 +426,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -436,8 +467,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
@@ -470,8 +502,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
@@ -504,8 +537,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -539,8 +578,9 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Taxa per a reserves de guals de la via pública i l'entrada de vehicles dins la propietat del posseïdor del gual",
@@ -573,8 +613,9 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Taxa per a reserves de guals de la via pública i l'entrada de vehicles dins la propietat del posseïdor del gual",
@@ -607,8 +648,9 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Taxa per a reserves de guals de la via pública i l'entrada de vehicles dins la propietat del posseïdor del gual",
@@ -641,8 +683,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
@@ -675,8 +718,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -710,8 +754,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "Taxa pel servei de recollida i tractament de residus",
@@ -744,8 +789,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -779,8 +825,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "Preus públics als punts de recàrrega de titularitat municipal",
@@ -813,8 +860,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -848,8 +896,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "Preu públic, servei de caseta de lavabo públic i dutxa",
@@ -882,8 +931,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "Preu públic, servei de rentat de vehicles",
@@ -916,8 +966,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2027,
     "fase": "definitiva",
     "detall": "Preus públics als punts de recàrrega de titularitat municipal",
@@ -950,8 +1001,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -985,8 +1037,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -1020,8 +1073,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -1055,8 +1109,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

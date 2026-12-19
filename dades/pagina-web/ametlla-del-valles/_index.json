@@ -483,11 +483,100 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aba764.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-ACTIVITATS": [
+      "17",
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-CASAMENTS": [
+      "8"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "detall": "exercici 2026"
    }
@@ -514,11 +603,98 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa49e3.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenances fiscals 2025"
    }
@@ -545,11 +721,61 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce7a6c.md",
    "classificacio": {
     "codis": [
-     "TX-ENSENYAMENT"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3"
+     ]
+    },
     "exercici": 2024,
     "detall": "Ordenances fiscals 2024"
    }
@@ -576,11 +802,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e54b3.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2022,
     "detall": "Ordenances fiscals 2022"
    }
@@ -607,11 +916,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2bb66.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2021,
     "detall": "Ordenances fiscals 2021"
    }
@@ -638,11 +1030,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adfcbd.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2020,
     "detall": "Ordenances fiscals 2020"
    }
@@ -669,11 +1144,98 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b09c6e.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "3"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2019,
     "detall": "Ordenances fiscals 2019"
    }
@@ -700,11 +1262,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70abeb.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2018,
     "detall": "Ordenances fiscals 2018"
    }
@@ -731,11 +1376,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--355b33.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2017,
     "detall": "Ordenances Fiscals 2017"
    }
@@ -762,11 +1490,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5233e8.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2016,
     "detall": "Ordenances fiscals 2016"
    }
@@ -793,11 +1604,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c4b80.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ]
+    },
     "exercici": 2015,
     "detall": "Ordenances fiscals 2015"
    }

@@ -56,8 +56,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 4, taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids",
@@ -90,8 +96,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 4, taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids",
@@ -124,8 +136,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -159,8 +177,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -191,11 +215,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20601580",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -231,8 +266,17 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -266,8 +310,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "Taxa de recollida, tractament i eliminació d'escombraries i altres residus sòlids",

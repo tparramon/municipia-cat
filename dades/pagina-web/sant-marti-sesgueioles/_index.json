@@ -81,9 +81,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 3 PER ANY 2024"
    }
@@ -109,12 +115,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "13"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 13 PER ANY 2024"
    }
@@ -140,16 +151,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-ESPORTS",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 23 PER ANY 2024"
    }
@@ -178,8 +190,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIO INSPECCIO I REC DELS INGRESSOS DE DRET PUBLIC MUNICIPAL"
    }
   },
@@ -204,11 +217,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
     "detall": "ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL"
    }
   },
@@ -235,8 +254,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDEN_20_CAMINS_VIES_RURALS_14022023 (1)"
    }
   },
@@ -262,17 +282,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
      "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "ORDEN_24_TINENÇA_ANIMALS"
    }
   },
@@ -297,10 +312,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "25"
+     ]
+    },
     "detall": "ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL"
    }
   },
@@ -327,9 +350,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "15"
+     ]
+    },
     "detall": "ORDEN_15_IMPOST_ACT_ECONOM"
    }
   },
@@ -354,11 +383,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS"
    }
   },
@@ -387,8 +422,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES"
    }
   },
@@ -413,11 +454,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
     "detall": "ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO"
    }
   },
@@ -446,8 +493,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS"
    }
   },
@@ -472,12 +525,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "9"
+     ]
+    },
     "detall": "ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023"
    }
   },
@@ -502,11 +560,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-TAULES"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "10"
+     ]
+    },
     "detall": "ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA"
    }
   },
@@ -531,12 +595,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
     "detall": "ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB"
    }
   },
@@ -564,8 +633,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ]
+    },
     "detall": "ADJUNT_TAXA_OF NUMERO 14 SUBMINISTRAMENT AIGUA"
    }
   },
@@ -592,9 +667,15 @@
     "codis": [
      "CE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "1"
+     ]
+    },
     "detall": "ORDEN_1_CONTRIBUC_ESPECIALS"
    }
   },
@@ -621,9 +702,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES"
    }
   },
@@ -649,12 +736,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA"
    }
   },
@@ -682,8 +774,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
     "detall": "ADJUNT_OF NUMERO 2 IBI"
    }
   },
@@ -711,8 +809,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "detall": "ADJUNT_OF NUMERO 6 TAXA PER LA PRESTACIO DEL SERVEI DE GESTIO DE RESIDUS MUNICIPALS"
    }
   },
@@ -740,8 +844,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
     "detall": "ADJUNT_OF NUMERO 7 TAXA PEL SERVEI DE CLAVEGUERAM"
    }
   },
@@ -766,11 +876,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51f61b.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "12"
+     ]
+    },
     "detall": "ADJUNT_OF NUMERO 12 ENTRADA DE VEHICLES"
    }
   }

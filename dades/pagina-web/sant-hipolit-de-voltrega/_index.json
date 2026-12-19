@@ -2107,8 +2107,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDENANÇA FISCAL NÚM. 4: Impost sobre l'increment de valor dels terrenys de naturalesa urbana (modif. 2024)"
    }
@@ -2137,8 +2143,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "detall": "ORDENANÇA FISCAL NÚM. 1: Impost sobre Béns Immobles (modif. 2026)"
    }
@@ -2164,11 +2176,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b95467.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "10"
+     ]
+    },
     "exercici": 2025
    }
   },
@@ -2196,8 +2214,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "11"
+     ]
+    }
    }
   },
   {
@@ -2224,8 +2248,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    }
    }
   },
   {
@@ -2249,11 +2279,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--94fb4e.md",
    "classificacio": {
     "codis": [
-     "IAE"
+     "IAE",
+     "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    }
    }
   },
   {
@@ -2280,8 +2317,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "detall": "ORDENANÇA FISCAL NÚM. 3: Impost sobre Vehicles de Tracció Mecànica (modif. 2026)"
    }
@@ -2310,8 +2353,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "detall": "ORDENANÇA FISCAL NÚM. 5: Impost sobre construccions, instal·lacions i obres (modif. 2026)"
    }
@@ -2341,8 +2390,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "exercici": 2026
    }
   },
@@ -2370,8 +2425,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    }
    }
   },
   {
@@ -2398,8 +2459,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDENANÇA FISCAL NÚM. 8: Taxa per la utilització (modif. 2024)"
    }
@@ -2428,8 +2495,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "detall": "ORDENANÇA FISCAL NÚM. 9: Taxa per a la realització serveis generals (modif. 2025)"
    }

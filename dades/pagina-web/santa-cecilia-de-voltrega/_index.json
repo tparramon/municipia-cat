@@ -308,8 +308,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Document Word OF_Ordenança de gestió"
    }
   },
@@ -338,8 +339,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Document Word OF.1 IMPOST SOBRE BENS IMMOBLES"
    }
   },
@@ -368,8 +375,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Document Word OF02. Impost sobre activitats econòmiques"
    }
   },
@@ -398,8 +411,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Document Word OF03. Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -428,8 +447,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Document Word OF04. Impost plusvàlua"
    }
   },
@@ -457,9 +482,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Document Word OF05. Impost construccions"
    }
   },
@@ -485,12 +516,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e880ab.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Document Word OF07. Aprofitament domini públic"
    }
   },
@@ -519,8 +555,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "detall": "Document Word OF18. Taxa per la llicència autotaxi"
    }
   },
@@ -549,8 +591,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "detall": "Document Word OF20 . Taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme"
    }
   },
@@ -579,8 +627,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "detall": "Document Word OF21. Taxa activitats"
    }
   },
@@ -606,13 +660,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95f821.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-SERVEIS-SOCIALS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "detall": "Document Word OF26. Servei cementiri"
    }
   },
@@ -641,8 +699,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "detall": "Document Word OF28. Taxa per la prestació del servei de gestió de residus municipals"
    }
   },
@@ -670,8 +734,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "30"
+     ]
+    },
     "detall": "OF30. Taxa aigua"
    }
   },
@@ -699,8 +769,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "39"
+     ]
+    },
     "detall": "OF39. Preu públic casal social"
    }
   },

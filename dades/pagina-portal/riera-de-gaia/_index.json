@@ -2213,8 +2213,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "IBI"
    }
   },
@@ -2240,8 +2246,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "IAE"
    }
   },
@@ -2266,9 +2278,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "IMPOST DE VEHICLE TRACCIO MECANICA"
    }
   },
@@ -2293,9 +2311,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "IMPOST DE CONSTRUCCIONS I INSTAL.LACIONS"
    }
   },
@@ -2321,8 +2345,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5d"
+     ]
+    },
     "detall": "PLUSVALUA"
    }
   },
@@ -2348,8 +2378,9 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -2372,13 +2403,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e4e14.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-SUBMINISTRAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "7"
+     ]
+    },
     "detall": "TOP"
    }
   },
@@ -2401,18 +2436,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc85d9.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "detall": "EXPEDICIO DE DOCUMENTS"
    }
   },
@@ -2435,14 +2469,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f1520a.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
      "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
     "detall": "TRAMITACIO LLICENCIES URBANISTIQUES"
    }
   },
@@ -2465,11 +2502,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50c098.md",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
     "detall": "ACTIVITAT"
    }
   },
@@ -2492,13 +2535,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0efddd.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-SERVEIS-SOCIALS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
     "detall": "MANTENIMENT CEMENTIRI"
    }
   },
@@ -2521,13 +2568,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b0d9a.md",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-RASES",
-     "TX-EQUIPAMENTS"
+     "TX-CLAVEGUERAM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "12"
+     ]
+    },
     "detall": "CLAVEGUERAM"
    }
   },
@@ -2553,8 +2604,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
     "detall": "TAXA RECOLLIDA ESCOMBRARIES"
    }
   },
@@ -2579,9 +2636,15 @@
     "codis": [
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
     "detall": "RETIRADA DE VEHICLES"
    }
   },
@@ -2604,12 +2667,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb6d50.md",
    "classificacio": {
     "codis": [
-     "TX-TAULES",
-     "TX-EQUIPAMENTS"
+     "TX-TAULES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "15"
+     ]
+    },
     "detall": "OCUPACIO AMB TAULES I CADIRES I ANÀLEGS"
    }
   },
@@ -2632,13 +2700,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02c601.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "16"
+     ]
+    },
     "detall": "OCUPACIO PARADES I ANALEGS"
    }
   },
@@ -2661,11 +2733,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--684bf7.md",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "TAXA ESTESA CANONADES"
    }
   },
@@ -2690,9 +2769,15 @@
     "codis": [
      "TX-GUALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "18"
+     ]
+    },
     "detall": "ENTRADA DE VEHICLES"
    }
   },
@@ -2714,10 +2799,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b9185.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "SERVEI DE VEU PUBLICA"
    }
   },
@@ -2742,9 +2835,15 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
     "detall": "SUBMINISTRAMENT AIGUA"
    }
   },
@@ -2767,12 +2866,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9489cb.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "21"
+     ]
+    },
     "detall": "LLICENCIA D'AUTOTAXI"
    }
   },
@@ -2797,9 +2901,15 @@
     "codis": [
      "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
     "detall": "T.OCUPACIO VIA PUBLICA"
    }
   },
@@ -2824,9 +2934,15 @@
     "codis": [
      "TX-CASAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "24"
+     ]
+    },
     "detall": "MATRIMONI CIVIL"
    }
   },
@@ -2851,9 +2967,15 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "detall": "US INSTAL.LACIONS ESPORTIVES"
    }
   },
@@ -2876,12 +2998,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--047d46.md",
    "classificacio": {
     "codis": [
-     "TX-TAULES",
-     "TX-EQUIPAMENTS"
+     "IBI",
+     "TX-TAULES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "26"
+     ]
+    },
     "detall": "US DE BENS MOBLES I IMMOBLES"
    }
   },
@@ -2904,11 +3032,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b8eed.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "27"
+     ]
+    },
     "detall": "ACTIVITATS SENSE REGULACIO ESPECIFICA"
    }
   },
@@ -2933,9 +3067,15 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "28"
+     ]
+    },
     "detall": "SERVEI DE PISCINA"
    }
   },

@@ -98,8 +98,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 1 Reguladora de l'Impost de Béns Immobles."
    }
   },
@@ -127,8 +133,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança General de Gestió, Liquidació, Inspecció i Recaptació dels ingressos de dret públic municipals"
    }
   },
@@ -157,8 +164,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 3 Reguladora de l'Impost sobre Construccions, instal·lacions i obres."
    }
   },
@@ -186,8 +199,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 2 Reguladora de l'Impost sobre Vehicles de Tracció mecànica."
    }
   },
@@ -215,8 +234,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 4 Reguladora de l'Impost sobre l'increment de valor dels terrenys de naturalesa urbana (Plusvàlua)."
    }
   },
@@ -244,8 +269,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    }
    }
   },
   {
@@ -272,8 +303,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    }
    }
   },
   {
@@ -300,8 +337,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
     "detall": "Ordenança Fiscal 07, taxa llicència autotaxi Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -329,8 +372,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 8 Reguladora de la Taxa per la intervenció integral en activitats i instal·lacions"
    }
   },
@@ -358,8 +407,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
     "detall": "Ordenança Fiscal 09, taxa pel servei de cementiri municipal Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -387,8 +442,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 10 Reguladora de la Taxa per la prestació del servei de gestió de residus municipals."
    }
   },
@@ -413,12 +474,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6b2c8.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "12"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 12 Reguladora de la Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -446,8 +512,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "11"
+     ]
+    },
     "detall": "Ordenança Fiscal 11, taxa per transport de carns Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -475,8 +547,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 14 Reguladora de la Taxa per entrades de vehicles a través de les voreres i les reserves de via publica per a aparcament, carrega i descarrega de mercaderies de qualsevol mena"
    }
   },
@@ -501,12 +579,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e294e3.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 13 Reguladora de la Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
    }
   },
@@ -534,8 +617,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "15"
+     ]
+    }
    }
   },
   {
@@ -559,11 +648,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--128c1f.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ]
+    },
     "detall": "Ordenança Fiscal 16, taxa per aprofitaments especials Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -591,8 +686,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "Preu públic per a la prestació dels serveis a les piscines municipals"
    }
   },
@@ -617,11 +718,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c0aa.md",
    "classificacio": {
     "codis": [
+     "IAE",
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ],
+     "CE": [
+      "18"
+     ]
+    }
    }
   },
   {
@@ -648,8 +759,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "19"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 19 Reguladora de la Taxa per Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
    }
   },
@@ -677,8 +794,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "21"
+     ]
+    },
     "detall": "Ordenança 21, preu públic per realització d'espectacles o activitats programades"
    }
   },
@@ -706,8 +829,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
     "detall": "Ordenança Fiscal 22, taxa pel servei d'escola d'adults municipal Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -735,8 +864,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
     "detall": "Ordenança Fiscal 23, taxa per la difusió d'anuncis en les publicacions municipals Ajuntament de Santa Maria de Palautordera"
    }
   },
@@ -764,8 +899,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "24"
+     ]
+    }
    }
   },
   {
@@ -793,8 +934,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "25"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 25 Reguladora de la Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
    }
   },
@@ -4020,8 +4167,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ES NADAL A PALAU"
    }
   },
@@ -4045,12 +4193,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--855c10.md",
    "classificacio": {
-    "codis": [
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "04. cartell gossos 2"
    }
   }

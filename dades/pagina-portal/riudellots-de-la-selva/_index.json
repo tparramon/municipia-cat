@@ -7253,13 +7253,89 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--caf4f2.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "ICIO"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2017,
     "detall": "Llibre Ordenances fiscals 2017"
    }
@@ -7284,11 +7360,93 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "IAE"
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2019,
     "detall": "Llibre Ordenances fiscals 2019"
    }
@@ -7313,11 +7471,93 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "IAE"
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2018,
     "detall": "Llibre Ordenances fiscals 2018"
    }
@@ -7342,13 +7582,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75030b.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
+     "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2020,
     "detall": "Llibre Ordenances fiscals 2020"
    }
@@ -7373,13 +7694,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88bd70.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
+     "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2022,
     "detall": "Llibre Ordenances fiscals 2022"
    }
@@ -7404,13 +7806,94 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--880d52.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
+     "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2021,
     "detall": "Llibre Ordenances fiscals 2021"
    }
@@ -7435,12 +7918,95 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b3ef1.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "ICIO"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8",
+      "30"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2023,
     "detall": "Llibre Ordenances fiscals 2023"
    }
@@ -7465,12 +8031,95 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a33ba.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "ICIO"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8",
+      "29"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "27"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "detall": "Llibre Ordenances fiscals 2025"
    }
@@ -7495,12 +8144,95 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a8130.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "ICIO"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8",
+      "29"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "27"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2024,
     "detall": "Llibre Ordenances fiscals 2024"
    }
@@ -7525,12 +8257,95 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38d583.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "ICIO"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1",
+      "24",
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "8",
+      "29"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "20"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "18"
+     ],
+     "TX-AUTOTAXI": [
+      "27"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2026,
     "detall": "Llibre Ordenances fiscals 2026"
    }

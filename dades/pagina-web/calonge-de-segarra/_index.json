@@ -74,8 +74,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
   },
@@ -103,8 +104,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF 1_IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -132,8 +139,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "OF 2_IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -161,8 +174,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "OF 3_IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -190,8 +209,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "OF 4_IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -219,8 +244,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "OF 5_IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -245,12 +276,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c869fd.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
     "detall": "OF 6_TAXA PER OCUPACIONS DEL SUBSÒL, EL SÒL I LA VOLADA DE LA VIA PÚBLICA"
    }
   },
@@ -278,8 +314,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "OF 7_TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL"
    }
   },
@@ -307,8 +349,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "OF 8_TAXA REGULADORA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS"
    }
   },
@@ -336,8 +384,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "9"
+     ]
+    },
     "detall": "OF 9_TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -365,8 +419,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "OF 10_TAXA DE PRESTACIÓ DE SERVEIS DE CEMENTIRIS"
    }
   },
@@ -394,8 +454,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "OF 11_TAXA PEL SUBMINISTRAMENT D'AIGUA"
    }
   },
@@ -423,8 +489,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
     "detall": "OF 12_ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -452,8 +524,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "14"
+     ]
+    },
     "detall": "OF 14_TAXA PEL SERVEI DE TINENÇA D'ANIMALS DOMÈSTICS I DE COMPANYIA"
    }
   },
@@ -481,8 +559,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "OF 15_TAXA PER LA PRESTACIÓ D'ACTIVITATS FORMATIVES I RECREATIVES"
    }
   },
@@ -510,8 +594,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "OF 16_TAXA PER PRESTACIÓ DE SERVEU DE MÀQUINA BIOTRITURADORA DE RESTES VEGETALS"
    }
   }

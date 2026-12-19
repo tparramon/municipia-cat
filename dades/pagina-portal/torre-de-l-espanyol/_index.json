@@ -5839,11 +5839,44 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--260bdc.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "OGGIR",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "3.2"
+     ],
+     "IVTM": [
+      "3",
+      "3.3"
+     ],
+     "ICIO": [
+      "4",
+      "4.1"
+     ],
+     "CE": [
+      "3",
+      "5",
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2",
+      "6.2"
+     ]
+    },
     "exercici": 2021
    }
   },

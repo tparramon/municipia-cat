@@ -3020,8 +3020,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "1. Impost sobre bèns immobles"
    }
   },
@@ -3047,8 +3053,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "2.Impost sobre activitats economiques"
    }
   },
@@ -3074,8 +3086,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "3. Ordenança reguladora de l'impost sobre vehicles de tracció mecànica"
    }
   },
@@ -3101,8 +3119,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "4. Impost sobre construccions, Instal·lacions i Obres"
    }
   },
@@ -3128,8 +3152,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "5. Impost sobre l'increment del valor dels terrenys urbans (derogada)"
    }
   },
@@ -3155,8 +3185,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "5.1. Impost sobre l'increment del valor dels terrenys urbans"
    }
   },
@@ -3182,8 +3218,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "6.Ordenança reguladora de contribucions especials"
    }
   },
@@ -3209,8 +3251,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
     "detall": "7. Taxa pel servei de clavegueram"
    }
   },
@@ -3236,8 +3284,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "8. Ordenança taxes recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (derogada)"
    }
   },
@@ -3263,8 +3317,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8.1"
+     ]
+    },
     "detall": "8.1 Reguladora de la taxa per recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (derogada)"
    }
   },
@@ -3290,8 +3350,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8.2"
+     ]
+    },
     "detall": "8.2 Reguladora de la taxa per recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans"
    }
   },
@@ -3317,8 +3383,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
     "detall": "9.Ordenança reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -3344,8 +3416,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
     "detall": "10. Ordenança fiscal Taxa per la prestació de serveis en la piscina municipal"
    }
   },
@@ -3368,12 +3446,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57a977.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
     "detall": "11.Ordenança de la taxa per la utilitzacio privativa o aprofitament especial del domini public local"
    }
   },
@@ -3396,11 +3479,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74ab09.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
     "detall": "12.Ordenança de la taxa per prestacio de serveis en cemetiris locals,conduccio de cadavers i altres"
    }
   },
@@ -3423,11 +3512,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12e826.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI"
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "15.2"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Modificació Art.6 de l'Ordenança Fiscal 12 reguladora de la taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local"
@@ -3455,8 +3554,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
     "detall": "13.Ordenança de la taxa per les entrades de vehicles a les voreres, reserves, carrega i descarrega via publica"
    }
   },
@@ -3482,8 +3587,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "15. Ordenança reguladora de la taxa pels serveis de l'escola d'educació infantil de primer cicle ( derogada)"
    }
   },
@@ -3509,8 +3620,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "15.1"
+     ]
+    },
     "detall": "15.1. Ordenança reguladora de la taxa pels serveis de la llar d'infants Els Picarols i de l'escola Sant Mateu de Riudecanyes"
    }
   },
@@ -3536,8 +3653,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "15.1"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Modificació Art. 6 de l'Ordenança Fiscal 15.1 Reguladora taxes Llar d'infants i Menjador escolar"
@@ -3565,8 +3688,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "15.2 Reguladora de la taxa pels serveis de la llar d’infants “Els picarols” i de l'escola Sant Mateu de Riudecanyes"
    }
   },
@@ -3589,12 +3713,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d79fde.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "16"
+     ]
+    },
     "detall": "16.Ordenança de la taxa per l ocupacio de terrenys d us public amb mercaderies, i d altres"
    }
   },
@@ -3617,11 +3746,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4b1cc.md",
    "classificacio": {
     "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ]
+    },
     "detall": "17. Taxa per expedició de documents administratius (derogada)"
    }
   },
@@ -3647,8 +3790,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "17"
+     ]
+    },
     "detall": "17.1 Taxa per expedició de documents administratius"
    }
   },

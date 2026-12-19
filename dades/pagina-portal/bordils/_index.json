@@ -9309,13 +9309,95 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2025+CB.pdf/b68208c2-8ab3-480b-b8aa-92f50dff8c11",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19",
+      "21"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenances fiscals exercici 2025"
    }
@@ -9337,14 +9419,95 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2026+actualitzat.pdf/8905f9af-3863-41f5-87ff-fe0d4d15dec7",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
+     "ICIO",
      "IIVTNU",
-     "IEET"
+     "IEET",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "IEET": [
+      "22"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19",
+      "21"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances fiscals exercici 2026"
    }
@@ -9366,13 +9529,95 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2024_modif2.pdf/85eba794-03ac-4060-bdd0-e8434cd08e53",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19",
+      "21"
+     ]
+    },
     "exercici": 2024,
     "detall": "Ordenances fiscals exercici 2024"
    }
@@ -9394,13 +9639,93 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/ORDENANCES+FISCALS+2022+modificat.pdf/d0d8e2f3-5d18-4556-bbfa-7aa5a1ea3680",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2022,
     "detall": "Ordenances fiscals exercici 2022"
    }
@@ -9422,13 +9747,89 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2023ok.pdf/6a6421b6-c780-49da-b8d4-d8230eb5a359",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2023,
     "detall": "Ordenances fiscals exercici 2023"
    }
@@ -9450,13 +9851,93 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2021correcte2.pdf/56059abc-ca28-45cf-8a11-908353755515",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2021,
     "detall": "Ordenances fiscals exercici 2021"
    }
@@ -9478,13 +9959,93 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2019.pdf/23e113d1-e5a2-4205-bc62-c67f3630c05d",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2019,
     "detall": "Ordenances fiscals exercici 2019"
    }
@@ -9506,13 +10067,93 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2020.pdf/5d607a81-8a9d-4cda-a59e-4420f29bf862",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2020,
     "detall": "Ordenances fiscals exercici 2020"
    }
@@ -9534,13 +10175,89 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2018.pdf/f6582f88-72d3-4833-9ee5-a83bfa107c63",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2018,
     "detall": "Ordenances fiscals exercici 2018"
    }
@@ -9562,13 +10279,93 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/TEXT+ORDENANCES+FISCALS+2016.pdf/8d0bc35c-6c44-4006-8680-9d5ffc8bd0f4",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2016,
     "detall": "Ordenances fiscals exercici 2016"
    }
@@ -9590,13 +10387,85 @@
    "pdf": "https://seu-e.cat/documents/3221084/0/Ordenances+fiscals+exercici+2017/77ba1250-804c-458e-af4d-e59c5c50e3bf",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "18"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2017,
     "detall": "Ordenances fiscals exercici 2017"
    }

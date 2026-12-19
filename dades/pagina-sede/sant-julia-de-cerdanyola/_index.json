@@ -365,13 +365,29 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b6b5c.md",
    "classificacio": {
     "codis": [
+     "ICIO",
      "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "detall": "21-12.20 ANUNCI Aprovació definitiva ordenances fiscals 2022"
@@ -397,11 +413,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0373b.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2023,
     "fase": "definitiva",
     "detall": "22-12.20 ANUNCI Aprovació definitiva ordenances fiscals 2023"

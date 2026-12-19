@@ -50,10 +50,28 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18367018",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ANIMALS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "30"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ],
+     "PP-ESPORTS": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -83,10 +101,32 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18367018",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ANIMALS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "30"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ],
+     "TX-ANIMALS": [
+      "31"
+     ],
+     "PP-ESPORTS": [
+      "8",
+      "18"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -120,8 +160,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -155,8 +201,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

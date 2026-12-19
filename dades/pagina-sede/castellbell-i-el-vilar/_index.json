@@ -1312,11 +1312,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c420f3.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -1340,11 +1346,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e9a0e.md",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2025,
     "detall": "ORDENANCES I REGLAMENTS 2025-0002 [ORDENANÇA REGULADORA PRESTACIÓ PATRIMONIAL DE CARÀCTER PÚBLIC NO TRIBUTARI, SERVEI MUNICIPAL SUBM AIGUA 2025]"
    }
@@ -1505,8 +1512,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "detall": "Certificat d'acord aprovació inicial modificació ordenança fiscal num 30. Preu públic per la prestació de serveis a la Piscina Municipal"

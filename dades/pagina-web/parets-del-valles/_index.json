@@ -644,11 +644,54 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbf772.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-TAULES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenances fiscals 2025"
    }
@@ -675,11 +718,110 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21e4a8.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "33"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "21"
+     ],
+     "TX-URBANISME": [
+      "23"
+     ],
+     "TX-ACTIVITATS": [
+      "15"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "24"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "40"
+     ],
+     "TX-AUTOTAXI": [
+      "22"
+     ],
+     "TX-ANIMALS": [
+      "25"
+     ],
+     "TX-ESPECTACLES": [
+      "20",
+      "35"
+     ],
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances fiscals 2026"
    }
@@ -705,11 +847,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcd191.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ENSENYAMENT",
+     "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "detall": "2025 Preus públics Escola Municipal de Música"
    }
@@ -738,8 +887,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2025,
     "detall": "2025 Preus públics servei d'escoles bressol"
    }
@@ -765,11 +915,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--303169.md",
    "classificacio": {
     "codis": [
+     "TX-ENSENYAMENT",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "4"
+     ]
+    },
     "exercici": 2024,
     "detall": "2024-Preus públics escola de música"
    }
@@ -798,8 +955,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2024,
     "detall": "2024-Preus públics escoles bressol"
    }
@@ -825,11 +983,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ae88a.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ENSENYAMENT",
+     "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "1",
+      "4"
+     ]
+    },
     "detall": "Esmena i actualització dels preus públics de les escoles bressol i de l'Escola Municipal de Música"
    }
   },
@@ -854,11 +1020,36 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c03a99.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ],
+     "PP-ESPORTS": [
+      "2",
+      "3",
+      "5",
+      "6"
+     ]
+    },
     "detall": "Ordenança General de Preus Públics"
    }
   },
@@ -883,11 +1074,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--054085.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "2018"
+     ]
+    },
     "exercici": 2018,
     "fase": "modificacio",
     "modificacio": true
@@ -914,13 +1111,34 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c7a33.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
+     "TX-RASES",
+     "TX-PUBLICITAT",
      "TX-ENSENYAMENT",
-     "TX-SERVEIS-SOCIALS"
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ],
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2018,
     "detall": "2018-Ordenances Fiscals-Tarifes Preus Publics-01 _Actualit…18-1-2018)"
    }
@@ -946,11 +1164,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f2b29.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "2018"
+     ]
+    },
     "exercici": 2018,
     "fase": "modificacio",
     "modificacio": true
@@ -977,13 +1201,34 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d7338.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
+     "TX-RASES",
+     "TX-PUBLICITAT",
      "TX-ENSENYAMENT",
-     "TX-SERVEIS-SOCIALS"
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ],
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2018,
     "detall": "2018-Ordenances Fiscals-Tarifes Preus Publics-02 _Actualit…25-01-2018)"
    }
@@ -1091,11 +1336,110 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00ba79.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "33"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "18"
+     ],
+     "TX-CEMENTIRI": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "21"
+     ],
+     "TX-URBANISME": [
+      "23"
+     ],
+     "TX-ACTIVITATS": [
+      "15"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "24"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-AUTOTAXI": [
+      "22"
+     ],
+     "TX-ANIMALS": [
+      "25"
+     ],
+     "TX-ESPECTACLES": [
+      "20",
+      "35"
+     ],
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2024,
     "detall": "Ordenances fiscals 2024"
    }

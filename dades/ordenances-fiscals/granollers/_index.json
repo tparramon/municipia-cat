@@ -54,8 +54,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,11 +86,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18342895",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -120,11 +122,111 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18342895",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "1.5"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "ICIO": [
+      "1.3"
+     ],
+     "IIVTNU": [
+      "1.4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "2.21",
+      "2.7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.6"
+     ],
+     "TX-CEMENTIRI": [
+      "2.5"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-ACTIVITATS": [
+      "2.3"
+     ],
+     "TX-GUALS": [
+      "2.12"
+     ],
+     "TX-TAULES": [
+      "2.14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "2.13"
+     ],
+     "TX-PARADES": [
+      "2.23"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "2.22"
+     ],
+     "TX-RASES": [
+      "2.17"
+     ],
+     "TX-GRUA": [
+      "2.8"
+     ],
+     "TX-PUBLICITAT": [
+      "2.16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.11"
+     ],
+     "TX-ESPORTS": [
+      "2.18"
+     ],
+     "TX-ENSENYAMENT": [
+      "2.18"
+     ],
+     "TX-AUTOTAXI": [
+      "2.4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.23"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -154,12 +256,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18342895",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "2.10"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -193,8 +300,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -225,12 +333,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18342895",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "2.10"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -260,10 +373,13 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18342895",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Tarifes de l'aparcament soterrat ubicat a la plaça Barangé",
@@ -296,8 +412,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -331,8 +448,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -366,8 +489,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.7"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -399,8 +528,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -434,8 +564,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -465,10 +596,81 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18855692",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "1.5"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "ICIO": [
+      "1.3"
+     ],
+     "IIVTNU": [
+      "1.4"
+     ],
+     "TX-RESIDUS": [
+      "2.21",
+      "2.7"
+     ],
+     "TX-CEMENTIRI": [
+      "2.5"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-ACTIVITATS": [
+      "2.3"
+     ],
+     "TX-GUALS": [
+      "2.12"
+     ],
+     "TX-TAULES": [
+      "2.14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "2.13"
+     ],
+     "TX-GRUA": [
+      "2.8"
+     ],
+     "TX-PUBLICITAT": [
+      "2.16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.11"
+     ],
+     "TX-ENSENYAMENT": [
+      "2.18"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -502,8 +704,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -537,8 +740,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -572,8 +776,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -607,8 +812,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -638,10 +844,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18855692",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-GUALS": [
+      "2.12"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -675,8 +898,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -706,10 +930,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18855692",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-GUALS": [
+      "2.12"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -741,8 +982,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -775,8 +1017,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -807,11 +1050,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22428766",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

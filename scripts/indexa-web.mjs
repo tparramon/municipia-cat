@@ -261,6 +261,9 @@ const normalitza = (doc, tipus, origen) => {
       metode: c.metode ?? 'cap',
       versio_cataleg: c.versio_cataleg,
       ...(c.confianca != null ? { confianca: c.confianca } : {}),
+      ...(c.contingut ? { contingut: c.contingut } : {}),
+      ...(c.numeros && Object.keys(c.numeros).length ? { numeros: c.numeros } : {}),
+      ...(c.detall ? { detall: c.detall } : {}),
       ...(c.fase ? { fase: c.fase } : {}),
       ...(c.modificacio ? { modificacio: true } : {}),
       ...(c.butlleti ? { butlleti: c.butlleti } : {}),
@@ -584,7 +587,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           const docsPortal = []
           for (const doc of pagina.documents) {
             const net = normalitza(doc, 'pagina-portal', origenPagines)
-            if (jaHiEs.has(net.url)) continue
+            if (net.url && jaHiEs.has(net.url)) continue
+            if (net.url) jaHiEs.add(net.url)
             if (net.ruta) totalDocs += 1
             docsPortal.push(net)
             if (net.estat === 'extret' || net.estat === 'duplicat') {
@@ -615,7 +619,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           const docsWeb = []
           for (const doc of pagina.web) {
             const net = normalitza(doc, 'pagina-web', origenWeb)
-            if (jaHiEs.has(net.url)) continue
+            if (net.url && jaHiEs.has(net.url)) continue
+            if (net.url) jaHiEs.add(net.url)
             if (net.ruta) totalDocs += 1
             docsWeb.push(net)
             if (net.estat === 'extret' || net.estat === 'duplicat') {
@@ -642,7 +647,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           const docsSede = []
           for (const doc of pagina.seu) {
             const net = normalitza(doc, 'pagina-sede', origenSede)
-            if (jaHiEs.has(net.url)) continue
+            if (net.url && jaHiEs.has(net.url)) continue
+            if (net.url) jaHiEs.add(net.url)
             if (net.ruta) totalDocs += 1
             docsSede.push(net)
             if (net.estat === 'extret' || net.estat === 'duplicat') {
