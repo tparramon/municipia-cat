@@ -6386,10 +6386,15 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e1993.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://seu-e.cat/documents/1918719/5641639/Modificaci%C3%B3+de+l%27ordenan%C3%A7a+reguladora+del+preu+p%C3%BAblic+de+la+festa+de+les+paelles/d34ff178-b515-4b4f-b16e-7e690d00193d"
    }
   },
@@ -6412,11 +6417,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48c2e7.md",
    "classificacio": {
     "codis": [
-     "PP-EQUIPAMENTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
     "detall": "https://seu-e.cat/documents/1918719/5641639/Ordenan%C3%A7a+reguladora+del+preu+p%C3%BAblic+i+les+condicions+d%27%C3%BAs+del+servei+de+carregadors+de+vehicles+el%C3%A8ctrics/a19c6fd8-fa78-4f56-a3f7-935dfa6335a4"
    }
   },
@@ -6443,8 +6449,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -6478,8 +6485,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6513,8 +6521,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6548,8 +6557,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6583,8 +6593,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6618,8 +6629,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6653,8 +6665,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6688,8 +6701,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6723,8 +6737,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6758,8 +6773,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6793,8 +6809,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics per la Festa de les Paelles",
@@ -6827,8 +6844,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,

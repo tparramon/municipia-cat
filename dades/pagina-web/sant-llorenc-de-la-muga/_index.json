@@ -66,8 +66,14 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 1. Ordenança fiscal general de gestió, inspecció i recaptació. (PDF)"
    }
   },
@@ -95,8 +101,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 2. Reguladora de l’Impost sobre Béns Immobles. (PDF)"
    }
   },
@@ -124,8 +136,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 3 Reguladora de l’Impost sobre Vehicles de Tracció Mecànica. (PDF)"
    }
   },
@@ -153,8 +171,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 4 Reguladora de l’Impost sobre Construccions, Instal·lacions i Obres. (PDF)"
    }
   },
@@ -182,8 +206,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5 De Contribucions Especials. (PDF)"
    }
   },
@@ -211,8 +241,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 6 Taxa de Cementiri Municipal (PDF)"
    }
   },
@@ -240,8 +276,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 7 Taxa de Clavegueram (PDF)"
    }
   },
@@ -269,8 +311,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 8 REGLUADORA DE LA TAXA PER LA RECOLLIDA D’ESCOMBRARIES (PDF)"
    }
   },
@@ -298,8 +346,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 9 Reguladora de l’Impost sobre l’Increment de Valor dels Terrenys de Naturale (PDF)"
    }
   },
@@ -327,8 +381,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 10 Sobre Expedició de Documents Administratius i Llicències. (PDF)"
    }
   },
@@ -353,13 +413,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6206b6.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES",
-     "TX-PUBLICITAT"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 11 Sobre Ocupació i Utilització Privativa o Aprofitament Especial del Domini. (PDF)"
    }
   },
@@ -387,8 +451,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 12 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SUBMINISTRAMENT D’AIGUA POTABLE (PDF)"
    }
   },
@@ -413,12 +483,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610c86.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.13. Reguladora de la taxa per l'aprofitament especial del domini públic local, (PDF)"
    }
   },
@@ -443,11 +518,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91d2c9.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL NÚM. 14. Reguladora del preu públic per a la utilització de les sales i dependèncie (PDF)"
    }
   },
@@ -475,8 +551,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 15. Reguladora de la taxa per a la prestació dels serveis d'obertura i manteni (PDF)"
    }
   },
@@ -504,8 +586,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 16. Reglamentació general dels preus públics municipals (PDF)"
    }
   },
@@ -533,8 +621,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ANIMALS": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 17. Reguladora de la taxa per la tinença d'animals de companya (PDF)"
    }
   },
@@ -562,8 +656,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
     "detall": "ORDENAÇA FISCAL NÚM. 18. Reguladora de la taxa per la cessió temporal de quotes de participació. (PDF)"
    }
   },
@@ -589,8 +689,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDENANÇA MUNICIPAL REGULADORA DE LES NORMES BÀSIQUES DE CONVIVÈNCIA CIUTADANA I ÚS DE VIA PÚBLICA (PDF)"
    }
   },
@@ -614,12 +715,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d65bff.md",
    "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "MODIFICACIÓ DE L’ORDENANÇA MUNICIPAL REGULADORA DE LES NORMES BÀSIQUES DE CONVIVÈNCIA CIUTADANA I ÚS (PDF)"
@@ -646,12 +746,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--515836.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-ANIMALS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "REGLAMENT CEMENTIRI MUNICIPAL (PDF)"
    }
   },
@@ -675,10 +775,14 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49038e.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "detall": "REGLAMENT SERVEI PREVENCIÓ D'INCENDIS (PDF)"
    }
   },
@@ -702,12 +806,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a30f06.md",
    "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "REGLAMENT BIBLIOTECA MUNICIPAL (PDF)"
    }
   },

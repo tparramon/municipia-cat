@@ -2012,13 +2012,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ffc6c.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI",
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci_BOP_aprovProv_OOFF22"
    }
   },
@@ -2043,12 +2041,20 @@
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI",
-     "TX-ESCOLA-BRESSOL",
-     "TX-EQUIPAMENTS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "5"
+     ]
+    },
     "exercici": 2022,
     "detall": "AnunciBOP_AprovDef_OOFF_5-8_2022"
    }
@@ -2073,11 +2079,37 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--103fdd.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Text modificació OOFF24"
@@ -2104,12 +2136,38 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4fa9.md",
    "classificacio": {
     "codis": [
-     "IAE",
-     "IVTM"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2",
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "detall": "anunci aprov inicial mod OOFF 2024"
    }
@@ -2134,11 +2192,37 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91325f.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "detall": "Anunci d'aprovació definitiva OOFF 2024"
@@ -2166,9 +2250,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "fase": "correccio",
     "detall": "Anunci correcció errades IMVTM"
    }
@@ -4266,10 +4356,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77e78c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "detall": "Anunci en el Butlletí Oficial de la Província"
    }
   },
@@ -4292,10 +4385,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9e283.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "detall": "Anunci en el Butlletí Oficial de la Província"
    }
   },
@@ -4491,13 +4587,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1814cf.md",
    "classificacio": {
     "codis": [
-     "IAE",
-     "IVTM",
-     "ICIO"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "Annex de Beneficis Fiscals en Tributs Locals_2023"
    }

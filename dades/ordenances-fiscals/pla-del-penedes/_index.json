@@ -52,10 +52,66 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18295592",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "36"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +141,63 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18295592",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "36"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +231,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -157,8 +272,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -192,8 +313,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -224,11 +351,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20547550",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "ICIO"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Preu públic núm. 5, utilització de bústies per a la recollida de correu postal als barris on són instal·lades",
@@ -257,10 +390,31 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20547550",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -294,8 +448,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol",
@@ -325,11 +485,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20547550",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "ICIO"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic núm. 5, utilització de bústies per a la recollida de correu postal als barris on són instal·lades",
@@ -358,10 +524,54 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22453334",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "37"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

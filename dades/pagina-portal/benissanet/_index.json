@@ -2247,12 +2247,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a81217.md",
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE"
+     "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA 1"
    }
   },
@@ -2277,9 +2282,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA 2"
    }
   },
@@ -2304,9 +2315,10 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "ORDENANÇA 3 OBRES"
    }
   },
@@ -2332,8 +2344,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA 4 CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -2359,8 +2377,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA 5 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -2383,11 +2407,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d85ee0.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "ORDENANÇA 6 TAXA PER LLICENCIA D'OBERTURA ESTABLIMENTS"
    }
   },
@@ -2413,8 +2438,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA 7 TAXA DEL CEMENTIRI MUNICIPAL"
    }
   },
@@ -2440,8 +2471,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA 8 TAXA DE CLAVEGUERAM"
    }
   },
@@ -2467,8 +2504,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA 9 TAXA DE RECOLLIDA ESCOMBRARIES"
    }
   },
@@ -2491,12 +2534,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17022c.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA 10 TAXA PER OCUPACIÓ DE TERRENYS D'US PUBLIC PER MATERIAL DE CONSTRUCCIÓ"
    }
   },
@@ -2519,11 +2567,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbde4b.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "ORDENANÇA 12 PREUS PUBLICS RELACIONATS AMB LES FESTES LOCALS"
    }
   },
@@ -2549,8 +2599,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA 13 TAXA PER L'OCUPACIÓ DE TERRENYS D'US PUBLIC AMB TAULES, CADIRES I ALTRES ELEMENTS AMB FINALITAT LUCRATIVA"
    }
   },
@@ -2576,8 +2632,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "14"
+     ]
+    },
     "detall": "ORDENANÇA 14 IMPOST SOBRE ACTIVITATS ECONOMIQUES"
    }
   },
@@ -2603,8 +2665,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA 15 TAXA PER US PRIVATIU ESPECIAL DE SÒL, SUBSOL I VOL DE LES VIES PÚBLIQUES DE TITULARITAT MUNICIPAL PER EMPRESES SUBMINISTRADORES DE SERVEIS PUBLICS"
    }
   },
@@ -2630,8 +2698,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "ORDENANÇA 16 TAXA PER LA PRESTACIÓ DEL SERVEI DE VEU PÚBLICA"
    }
   },
@@ -2657,8 +2731,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA 17 TAXA PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL"
    }
   },
@@ -2684,8 +2764,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "18"
+     ]
+    },
     "detall": "ORDENANÇA 18 TAXA PEL SUBMINISTRAMENT D'AIGUA"
    }
   },
@@ -2708,12 +2794,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--735d06.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "22"
+     ]
+    },
     "detall": "ORDENANÇA 22 TAXA PER L'OCUPACIÓ DE TERRENYS D'US PUBLIC AMB PARADES, CASETES DE VENDA, ESPECTACLES,ATRACCIONS O ESBARJO SITUAT EN TERRENYS D'ÚS PUBLIC AIXÍ COM INDUSTRIES DE CARRER I AMBULANTS I RODATGES CINEMATOGRAFIC"
    }
   },
@@ -2736,11 +2827,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5820fa.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA 23 PREUS PUBLICS FOTOCOPIES"
    }
   },
@@ -2763,11 +2855,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce22f7.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENAÇNA 26 PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DE TRANSPORT ESCOLAR COL·LECTIU DE CARÀCTER NO GRATUIT, LINIA BENISSANET-MORA D'EBRE"
    }
   },
@@ -2793,8 +2886,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA 27 REGULADORA SOBRE EL PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DEL CENTRE TELEMATIC"
    }
   },
@@ -2820,8 +2914,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "28"
+     ]
+    },
     "detall": "ORDENANÇA 28 REGULADORA SOBRE EL PREU PUBLIC PER L'US DE LA SALA DEL CASAL MUNICIPAL, I D'ALTRES DEPENDENCIES MUNICIPALS I MATERIAL DE SERVEIS"
    }
   },
@@ -2847,8 +2947,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "29"
+     ]
+    },
     "detall": "ORDENANÇA 29 TAXA PER L'ENTRADA DE VEHICLES A TRAVÉS DE LES VORERES I RESERVES DE LA VIA PUBLICA PER APARCAMENT EXCLUSIU, PARADA DE VEHICLES, CARREGA I DESCARREGA DE MERCADERIES DE QUALSEVOL MENA"
    }
   },
@@ -2874,8 +2980,14 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "30"
+     ]
+    },
     "detall": "ORDENANÇA 30 TAXA PRESTACIÓ DEL SERVEI D'ASSISTENCIA A L'ESCOLA DE MUSICA MUNICIPAL DE BENISSANET"
    }
   },
@@ -2901,8 +3013,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "31"
+     ]
+    },
     "detall": "ORDENANÇA 31 TAXA REGULADORA PER A LA PRESTACIÓ DEL SERVEI INTEGRAL A LA GENT GRAN EN L'AMBIT RURAL DE BENISSANET"
    }
   },
@@ -2928,8 +3046,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "32"
+     ]
+    },
     "detall": "TAXA 32 ABOCAMENT DE DEIXALLES"
    }
   },
@@ -2955,8 +3079,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA 33 PREU PUBLIC PER AL MANTENIMENT DE LES BUSTIES DE LES VIVENDES DISSEMINADES DEL TERME MUNICIPAL DE BENISSANET"
    }
   },
@@ -2982,8 +3107,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA 34 PREU PUBLIC PER A L'US DEL TRACTOR I REMOLC MUNICIPALS"
    }
   },
@@ -3009,8 +3135,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "35"
+     ]
+    },
     "detall": "ORDENANÇA 35 TAXA D'ENTRADA AL REFUGI DE LA FONT GRAN"
    }
   },
@@ -3036,8 +3168,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "36"
+     ]
+    },
     "detall": "ORDENANÇA 36 TAXA DE LLICENCIA DE TAXI"
    }
   },
@@ -3064,8 +3202,17 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "37"
+     ],
+     "TX-GRUA": [
+      "37"
+     ]
+    },
     "detall": "REGULADORA DE LA TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT EN UN ESPAI DE LA VIA PÚBLICA DESTINAT A GUAL Article 1r"
    }
   },
@@ -3090,9 +3237,15 @@
     "codis": [
      "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "39"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NUMERO 39"
    }
   },

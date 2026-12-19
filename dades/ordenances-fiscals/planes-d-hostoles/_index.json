@@ -52,10 +52,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360569",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +121,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360569",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12",
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +195,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 27/12/2024 / OF 1, Impost de Béns Immobles",
@@ -152,10 +231,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586013",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -185,10 +300,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586013",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -218,10 +370,50 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22428703",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-CASAMENTS": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

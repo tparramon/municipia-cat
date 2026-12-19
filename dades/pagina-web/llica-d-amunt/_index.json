@@ -71,11 +71,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd7f21.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS",
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Ordenança preus públics Ajuntament"
    }
   },
@@ -100,12 +103,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f966f.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
+     "TX-ESPORTS",
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança preus instal·lacions esportives"
    }
   },
@@ -133,8 +137,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Impost vehicles"
    }
   },
@@ -159,12 +169,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb3e75.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
     "detall": "Retirada i immobilització vehicles"
    }
   },
@@ -192,8 +207,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "detall": "Taxa escombraries Ajuntament"
    }
   },
@@ -218,14 +239,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b70d49.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS",
-     "TX-RASES",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Ocupació terrenys d'ús públic mercaderies"
    }
   },
@@ -250,11 +269,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9c236.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-ESTACIONAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Entrades vehicles i aparcament"
    }
   },
@@ -282,8 +303,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança servei municipal aigua potable"
    }
   },
@@ -308,11 +330,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--232775.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-AIGUA"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Taxa aprofitament transport d'energia elèctrica"
    }
   },
@@ -340,8 +363,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança IBI"
    }
   },
@@ -1192,8 +1221,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Programa Nadal 26 27"
    }
   }

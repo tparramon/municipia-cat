@@ -6184,12 +6184,81 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--033574.md",
    "classificacio": {
     "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "16"
+     ],
+     "TX-ANIMALS": [
+      "17"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ],
+     "TX-ESPECTACLES": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "detall": "TR Ordenances Fiscals 2024"
    }
@@ -6213,8 +6282,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6244,8 +6319,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6275,8 +6356,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6307,8 +6394,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -6339,8 +6435,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,

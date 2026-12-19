@@ -52,10 +52,43 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18169040",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "15"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -89,8 +122,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -120,10 +159,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18169040",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "15"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -153,10 +229,35 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20390653",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23",
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -186,10 +287,35 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20390653",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23",
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -223,8 +349,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Preu públic per l'ús de les pistes de pàdel",
@@ -257,8 +384,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic per l'ús de les pistes de pàdel",
@@ -287,10 +415,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22292278",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "15"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -320,10 +484,51 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22292278",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "15"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8",
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

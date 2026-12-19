@@ -7309,12 +7309,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d95327.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "5.07"
+     ]
+    },
     "exercici": 2018,
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/28743/7744122/Modificaci%C3%B3+preus+p%C3%BAblics+2018.pdf/43cbcf0e-f1f0-415a-819d-4b65f9d3392c"
    }
   },

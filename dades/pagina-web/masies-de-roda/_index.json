@@ -89,8 +89,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals."
    }
   },
@@ -113,8 +114,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança num 1. Impost sobre bens immobles"
    }
   },
@@ -137,8 +144,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "2-Impost sobre activitats econòmiques"
    }
   },
@@ -159,11 +172,26 @@
    "pdf": "https://www.lesmasiesderoda.cat/media/repository/ajuntament/documentacio_oficial/ordenances/ordenances_2024/ANUNCI_BOPB_APROV_DEF_7_12_2023.pdf",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-CEMENTIRI": [
+      "16"
+     ]
+    },
     "exercici": 2023,
     "fase": "definitiva",
     "detall": "Anunci BOP de 7 de desembre de 2023, d'aprovació definitiva"
@@ -188,8 +216,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -212,8 +246,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança 4. Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -235,9 +275,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Impost sobre construccions, instal.lacions i obres"
    }
   },
@@ -260,8 +306,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
    }
   },
@@ -284,8 +331,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Taxa per aprotitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
    }
   },
@@ -308,8 +361,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "8"
+     ]
+    },
     "detall": "Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena."
    }
   },
@@ -329,12 +388,17 @@
    "pdf": "https://www.lesmasiesderoda.cat/media/repository/ajuntament/documentacio_oficial/ordenances/ordenances_2021/ORDEN_9_PARADES_AMBULANTS_RODATGES.pdf",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "9"
+     ]
+    },
     "detall": "Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic."
    }
   },
@@ -357,8 +421,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "10"
+     ]
+    },
     "detall": "Odenança número 10. Taxa expedició documents"
    }
   },
@@ -381,8 +451,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "detall": "Ordenança número 11. Taxes per la prestació del servei de gestió de residus municipals."
    }
   },
@@ -405,8 +481,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
     "detall": "Contribucions especials"
    }
   },
@@ -429,8 +511,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
     "detall": "Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública."
    }
   },
@@ -453,8 +541,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "detall": "Taxa per la prestació dels serveis d'inspecció i control sanitari dels establiments destinats a la producció, emmagatzematge i comercialització de carn fresca i els seus derivats."
    }
   },
@@ -477,8 +571,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "15"
+     ]
+    },
     "detall": "Taxa per la llicència d'autotaxi."
    }
   },
@@ -501,8 +601,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "16"
+     ]
+    },
     "detall": "Ordenança 16. Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local."
    }
   },
@@ -525,8 +631,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "17"
+     ]
+    },
     "detall": "Taxa pel subministrament d'aigua."
    }
   },
@@ -549,8 +661,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "18"
+     ]
+    },
     "detall": "Ordenança número 18. Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable"
    }
   },
@@ -573,8 +691,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "19"
+     ]
+    },
     "detall": "Ordenança número 19. Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme."
    }
   },
@@ -597,8 +721,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "20"
+     ]
+    },
     "detall": "Ordenança núm. 20. Taxa per la prestació del servei d'escola bressol"
    }
   },
@@ -621,9 +751,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "20"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "detall": "Anunci BOP de 31 maig de 2024, d'aprovació definitiva de l'ordenança núm. 20"
@@ -648,8 +784,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
     "detall": "Ordenança número 21. Taxa per la prestació del servei d'ús de la sala polivalent"
    }
   },

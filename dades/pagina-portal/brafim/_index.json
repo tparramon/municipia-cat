@@ -2245,8 +2245,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal impost sobre l'increment de valor els terrenys de naturalesa urbana (IIVTNU)"
    }
   },
@@ -2272,8 +2273,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'impost sobre activitats econòmiques (IAE)"
    }
   },
@@ -2299,8 +2301,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -2326,8 +2329,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal taxa pel servei de clavegueram"
    }
   },
@@ -2353,8 +2357,9 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal taxa per ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues"
    }
   },
@@ -2376,19 +2381,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4ca2.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Ordenança municipal policia i bon govern"
    }
   },
@@ -2414,8 +2411,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres (ICIO)"
    }
   },
@@ -2441,8 +2439,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per recollida d'escombraries o residus sòlids urbans"
    }
   },
@@ -2468,8 +2467,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -2495,8 +2495,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de la taxa per expedició de documents administratius"
    }
   },
@@ -2522,8 +2523,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de l’impost sobre béns immobles (IBI)"
    }
   },
@@ -2546,12 +2548,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24aa6c.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Taxa per ocupacions del subsòl, sòl i volada de la via pública"
    }
   },
@@ -2577,8 +2579,9 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per a aparcament exclusiu, parada de vehicles, carrega i descarrega de mercaderies de qualsevol mena fonament i naturalesa"
    }
   },
@@ -2597,12 +2600,12 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1147946/19154160/Taxa+per+la+utilitzaci%C3%B3+privativa+o+aprofitament+especial+de+domini+p%C3%BAblic+local/8fa5d40e-bded-453c-9762-49c3a4473803",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
     "detall": "Taxa per la utilització privativa o aprofitament especial de domini públic local"
    }
   },
@@ -2624,8 +2627,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "Impost sobre vehicles tracció mecànica"
    }
   },
@@ -2648,12 +2652,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20259d.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions i béns municipals"
    }
   },

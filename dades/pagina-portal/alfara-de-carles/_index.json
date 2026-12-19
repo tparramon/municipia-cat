@@ -2819,8 +2819,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -2951,8 +2957,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -3077,8 +3089,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics",
@@ -3203,8 +3216,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -3330,8 +3349,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -3470,8 +3495,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "8"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -3609,8 +3640,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
     "detall": "10 ORDENANÇA FISCAL NÚMERO 10 REGULADORA DE LA TAXA PER LLICÈNCIES D’OBERTURA D’ESTABLIMENTS"
    }
   },
@@ -3741,8 +3778,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "23"
+     ]
+    },
     "detall": "23. ORDENANÇA MUNICIPAL NÚMERO 23, REGULADORA DE LES ACTIVITATS ECONÒMIQUES SOTMESES A COMUNICACIÓ PRÈVIA O DECLARACIÓ RESPONSABLE"
    }
   },
@@ -3869,12 +3912,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44374c.md",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "21.ORDENANÇA FISCAL NÚMERO 21 REGULADORA DE L’ADMINISTRACIÓ ELECTRÒNICA"
    }
   },
@@ -4023,8 +4065,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "detall": "20. ORDENANÇA FISCAL NÚMERO 20 REGULADORA DE LA TAXA PER LA UTILITZACIÓ DEL GIMNÀS MUNICIPAL"
    }
   },
@@ -4139,11 +4187,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06cca1.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "19. ORDENANÇA FISCAL NÚMERO 19 REGULADORA DEL PREU PÚBLIC DE LES DIFERENTS ACTIVITATS DE FESTES I FIRES"
    }
   },
@@ -4242,8 +4293,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "18"
+     ]
+    },
     "detall": "18. ORDENANÇA FISCAL NÚMERO 18 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS O DE REALITZACIÓ D’ACTIVITATS ADMINISTRATIVES"
    }
   },
@@ -4339,8 +4396,17 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "17"
+     ]
+    },
     "detall": "17. ORDENANÇA FISCAL NÚMERO 17 REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES I CADIRES TRIBUNES, TAULATS I ALTRES ELEMENTS ANÀLEGS, PARADES DE MERCAT O LLOCS AMBULANTS AMB FINALITAT LUCRATIVA"
    }
   },
@@ -4436,8 +4502,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "detall": "15. ORDENANÇA FISCAL NÚMERO 15 REGULADORA DE TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -4533,8 +4605,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "14"
+     ]
+    },
     "detall": "14. ORDENANÇA FISCAL NÚMERO 14 REGULADORA DE L’IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -4648,8 +4726,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "13"
+     ]
+    },
     "detall": "13. ORDENANÇA FISCAL NÚMERO 13 REGULADORA DE L'IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -4768,8 +4852,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "12. ORDENANÇA FISCAL NÚMERO 12 REGULADORA DEL PREU PÚBLIC DEL SERVEI DE FOTOCOPIADORA"
    }
   },
@@ -4867,11 +4952,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6de607.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "11. ORDENANÇA FISCAL NÚMERO 11 REGULADORA DEL PREU PÚBLIC PEL SUBMINISTRAMENT D’AIGUA POTABLE"
    }
   },
@@ -4990,8 +5076,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "9. ORDENANÇA FISCAL NÚMERO 9 REGULADORA DEL PREU PÚBLIC PER LA PRESTACIÓ DEL SERVEI DE VEU PÚBLICA"
    }
   },
@@ -5092,8 +5179,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "8"
+     ]
+    },
     "detall": "8. ORDENANÇA FISCAL NÚMERO 8 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS I ACTIVITATS ESPORTIVES, LÚDIQUES I D’OCI"
    }
   },
@@ -5190,11 +5283,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aeb08f.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS"
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "7. ORDENANÇA FISCAL NÚMERO 7 REGULADORA DE LA TAXA PER LA UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL PER EMPRESES O ENTITATS EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENT"
    }
   },
@@ -5294,8 +5397,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ]
+    },
     "detall": "6. ORDENANÇA FISCAL NÚMERO 6, REGULADORA DE LA TAXA PER CONSERVACIÓ DE CLAVEGUERAM"
    }
   },
@@ -5394,8 +5503,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "detall": "5. ORDENANÇA FISCAL NÚMERO 5 REGULADORA DE LA TAXA PER RECOLLIDA I ELIMINACIÓ D’ESCOMBRARIES"
    }
   },
@@ -5512,8 +5627,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "4"
+     ]
+    },
     "detall": "4. ORDENANÇA FISCAL NÚMERO 4 REGULADORA DE LA TAXA PER AUTORITZACIONS I SERVEIS EN EL CEMENTERI MUNICIPAL"
    }
   },
@@ -5612,8 +5733,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "3"
+     ]
+    },
     "detall": "3. ORDENANÇA FISCAL NÚMERO 3 GENERAL REGULADORA DE LES CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -5712,8 +5839,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "2"
+     ]
+    },
     "detall": "2. ORDENANÇA FISCAL NUMERO 2 REGULADORA DE L'IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (AUTOLIQUIDACIÓ)"
    }
   },
@@ -5812,8 +5945,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "1. ORDENANÇA FISCAL NÚMERO 1 REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -5936,8 +6075,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "fase": "definitiva",
     "detall": "0. ORDENANÇA FISCAL REGULADORA DELS PREUS PUBLICS EN DEFINITIVA"
    }

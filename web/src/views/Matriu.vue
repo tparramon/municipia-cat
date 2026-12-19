@@ -96,8 +96,9 @@ const filesFiltrades = computed(() => {
         Matriu de Catalunya amb les ordenances fiscals que hem identificat a cada
         municipi, classificades amb el catàleg canònic
         <template v-if="cataleg">(versió {{ cataleg.versio }})</template>.
-        Cada punt indica que el municipi té un document publicat d'aquella
-        ordenança; el nom del municipi enllaça a la seva secció d'ordenances.
+        Cada punt indica que el municipi té el text d'aquella ordenança (publicat
+        o dins d'un anunci de modificació); el nom del municipi enllaça a la
+        seva secció d'ordenances.
       </p>
     </header>
 

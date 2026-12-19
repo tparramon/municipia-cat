@@ -2229,12 +2229,37 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19151f.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IVTM",
-     "ICIO"
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "20"
+     ]
+    },
     "exercici": 2020,
     "fase": "definitiva",
     "detall": "13. Anunci d'aprovació definitiva Ordenances fiscals 2020"

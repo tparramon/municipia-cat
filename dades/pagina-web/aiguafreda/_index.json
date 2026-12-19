@@ -226,8 +226,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ord.1 Impost sobre bèns immobles IBI."
    }
   },
@@ -255,8 +261,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Ord.2 Impost sobre Activitats Econòmiques IAE"
    }
   },
@@ -284,8 +296,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ord.3 Impost sobre Vehicles de Tracció Mecànica IVTM"
    }
   },
@@ -314,8 +332,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "Ord.4 Impost sobre Construccions Instal·lacions i Obres ICIO"
    }
   },
@@ -343,8 +367,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "Ord.5 Impost sobre increment del valor dels terrenys de naturalesa urbana IIVTNU"
    }
   },
@@ -372,8 +402,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "Ord.6 Ordenança fiscal general_reguladora de contribucions especials"
    }
   },
@@ -398,12 +434,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb6e99.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "7"
+     ]
+    },
     "detall": "Ord.7 Taxa per ocupacions del subsol el sol i la volada de la via pública"
    }
   },
@@ -431,8 +472,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "8"
+     ]
+    },
     "detall": "Ord.8 Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general."
    }
   },
@@ -980,8 +1027,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
     "detall": "Ord.14 Taxa per prestació de serveis en cementiris locals conducció de cadàvers i altres serveis fúnebres de caràcter local."
    }
   },
@@ -1009,8 +1062,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "16"
+     ]
+    },
     "detall": "Ord.16 Taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme."
    }
   },
@@ -1038,8 +1097,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "detall": "Ord.21 Taxa per la utilització de la piscina municipal."
    }
   },
@@ -1064,11 +1129,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--102cd5.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "22"
+     ]
+    },
     "detall": "Ord.22 Preu públic per la utilització de les instal·lacions municipals i la cessió temporal de béns mobles de titularitat municipal."
    }
   },
@@ -1096,8 +1167,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    },
     "detall": "Ord.23 Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicen."
    }
   },
@@ -1126,8 +1203,17 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "24"
+     ],
+     "ICIO": [
+      "24"
+     ]
+    },
     "detall": "Ord.24 Ordenança fiscal reguladora de la conservació de solars construccions instal·lacions i altres béns immobles."
    }
   },
@@ -1155,8 +1241,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "25"
+     ]
+    },
     "detall": "Ord.25 Taxa de Clavegueram."
    }
   },
@@ -1184,8 +1276,14 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
     "detall": "Ord.27 Ordenança general de gestió inspecció i recaptació dels ingressos de dret públic municipal."
    }
   },
@@ -1213,8 +1311,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "32"
+     ]
+    },
     "detall": "Ord.32 Taxa per la tinença captura manutenció i eliminació d'animals domèstics."
    }
   },
@@ -1239,11 +1343,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--acbda1.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "34"
+     ]
+    },
     "detall": "Ord.34 Taxa per drets d'examen."
    }
   },

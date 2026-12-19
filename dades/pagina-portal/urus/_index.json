@@ -8198,13 +8198,38 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bc40b.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
-     "IIVTNU"
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
     "detall": "ÍNDEX ORDENANCES"
    }
   },
@@ -8252,8 +8277,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 2 ORDENANÇA FISCAL REGULADORA DE L IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -8279,8 +8305,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 1 ORDENANÇA GENERAL DE GESTIÓ, LIQUIDACIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
   },
@@ -8306,8 +8333,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 3 ORDENANÇA FISCAL REGULADORA DE L IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -8330,12 +8358,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d89ead.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "OF.5. ORDENANÇA FISCAL REGULADORA DE L'IMPOST SOBRE L'INCREMENT DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -8360,9 +8393,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2023,
     "detall": "OF. 4 IMPOST SOBRE CONSTRUCCIONS, INSTAL LACIONS I OBRES 2023"
    }
@@ -8389,8 +8428,9 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 7 ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LLICÈNCIES URBANÍSTIQUES"
    }
   },
@@ -8416,8 +8456,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 9 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CLAVEGUERAM"
    }
   },
@@ -8443,8 +8484,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 1998,
     "detall": "OF. 8 ORDENANÇA REGULADORA DE LES LLICÈNCIES MUNICIPALS D OBERTURA D ESTABLIMENTS PER ACTIVITAT I O INSTAL LACIONS INCLOSES A L ANNEX III DE LA LLEI 3 1998, DE 27 DE FEBRER DE LA INTERVENCIÓ INTEGRAL DE L ADMINISTRACIÓ AMBIENTAL, I PER ACTIVITATS INNÒCUES"
    }
@@ -8468,11 +8510,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b38869.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "2",
+      "10"
+     ]
+    },
     "exercici": 2025,
     "detall": "OF.10. ORDENANÇA FISCAL REGULADORA DE LA TAXA D'ESCOMBRARIES 2025"
    }
@@ -8499,8 +8552,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 12 ORDENANÇA FISCAL REGULADORA DE L IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -8526,8 +8580,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 11 ORDENANÇA REGULADORA DE LA TAXA PER LA PRESTACIÓ DEL SERVEI PÚBLIC DE SUBMINISTRAMENT D AIGUA"
    }
   },
@@ -8553,8 +8608,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 13 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CEMENTIRI MUNICIPAL"
    }
   },
@@ -8580,8 +8636,9 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "OF. 15 ORDENANÇA FISCAL REGULADORA DE LA TAXA PER L OCUPACIÓ DE TERRENYS D ÚS PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES,TANQUES, PUNTALS, BASTIDES, GRUES I ALTRES INSTAL LACIONS ANÀLOGUES"
    }
   },
@@ -8605,8 +8662,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8637,8 +8695,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8669,8 +8728,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -8701,8 +8769,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -8735,8 +8812,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
     "detall": "OF. 14 TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL"
    }
   },

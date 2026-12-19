@@ -102,8 +102,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2018,
     "detall": "00.- Ordenança general de gestió 2018"
    }
@@ -132,8 +133,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2018,
     "detall": "01.- Impost sobre béns immobles 2018"
    }
@@ -162,8 +169,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2018,
     "detall": "02.- Impost activitats econòmiques 2018"
    }
@@ -192,8 +205,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2018,
     "detall": "03.- Muntanyola IVTM (vigent 2018)"
    }
@@ -222,8 +241,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2018,
     "detall": "04.- Muntanyola IVTNU (vigent 2018)"
    }
@@ -252,8 +277,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2018,
     "detall": "05.- Muntanyola ICIO (vigent 2018)"
    }
@@ -279,12 +310,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b8681.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
     "exercici": 2018,
     "detall": "06.- Muntanyola Aprofitament Domini Públic Local (vigent 2018)"
    }
@@ -310,13 +346,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db0858.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "7"
+     ]
+    },
     "exercici": 2018,
     "detall": "07.- Muntanyola Ocupació via pública materials (vigent 2018)"
    }
@@ -345,8 +385,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "8"
+     ]
+    },
     "exercici": 2018,
     "detall": "08.- Muntanyola Taxa installació parades ... (vigent 2018)"
    }
@@ -375,8 +421,14 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "9"
+     ]
+    },
     "exercici": 2018,
     "detall": "09.- Muntanyola Taxa cartells publicitat (vigent 2018)"
    }
@@ -402,13 +454,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f78f9.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-ANIMALS",
-     "TX-ESPECTACLES"
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "10"
+     ]
+    },
     "exercici": 2018,
     "detall": "10.- Muntanyola Tinença animals domèstics (vigent 2018)"
    }
@@ -437,8 +493,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "11"
+     ]
+    },
     "exercici": 2018,
     "detall": "11.- Muntanyola Taxa expedició documents (vigent 2018)"
    }
@@ -467,8 +529,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2018,
     "detall": "12.- Muntanyola Taxa bústies (vigent 2018)"
    }
@@ -497,8 +560,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "13"
+     ]
+    },
     "exercici": 2018,
     "detall": "13.- Muntanyola Taxa llicències urbanístiques (vigent 2018)"
    }
@@ -527,8 +596,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "14"
+     ]
+    },
     "exercici": 2018,
     "detall": "14.- Muntanyola Taxa activitats (vigent 2018)"
    }
@@ -554,11 +629,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b399b5.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ]
+    },
     "exercici": 2018,
     "detall": "15.- Muntanyola Gestió Runes (vigent 2018)"
    }
@@ -584,11 +669,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05958e.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "16"
+     ]
+    },
     "exercici": 2018,
     "detall": "16.- Preu públic per la prestació de serveis prevenció incendis forestals (vigent 2018)"
    }
@@ -614,12 +705,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa2680.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
-     "TX-SERVEIS-SOCIALS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ]
+    },
     "exercici": 2018,
     "detall": "17.- Muntanyola Servei Escola Bressol i Educatius (vigent 2018)"
    }
@@ -648,8 +744,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "18"
+     ]
+    },
     "exercici": 2018,
     "detall": "18.- Muntanyola Taxa cementiris (vigent 2018)"
    }
@@ -678,8 +780,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "19"
+     ]
+    },
     "exercici": 2018,
     "detall": "19.- Muntanyola Taxa deixalles (vigent 2018)"
    }
@@ -705,12 +813,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--384330.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
     "exercici": 2018,
     "detall": "20.- Subministrament aigua 2018"
    }
@@ -738,9 +851,15 @@
     "codis": [
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
     "exercici": 2018,
     "detall": "21.- Muntanyola Vehicles abandonats (vigent 2018)"
    }
@@ -769,8 +888,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2018,
     "detall": "22.- Muntanyola Taxa Piscina esports i locals (vigent 2018)"
    }
@@ -799,8 +924,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "23"
+     ]
+    },
     "exercici": 2018,
     "detall": "23.- Muntanyola Contribucions especials (vigents 2018)"
    }
@@ -826,11 +957,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--983545.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2017,
     "detall": "01.- Ordenança general de gestió 2017"
    }
@@ -859,8 +997,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2017,
     "detall": "02.- Muntanyola IAE 2017"
    }
@@ -889,8 +1033,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "03.- Muntanyola IVTM 2017"
    }
@@ -919,8 +1064,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "04.- Muntanyola IVTNU 2017"
    }
@@ -949,8 +1095,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "05.- Muntanyola ICIO 2017"
    }
@@ -975,10 +1122,13 @@
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b8681).",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "06.- Muntanyola Aprofitament Domini Públic Local 2017"
    }
@@ -1003,10 +1153,13 @@
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db0858).",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "07.- Muntanyola Ocupació via pública materials 2017"
    }
@@ -1035,8 +1188,9 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "08.- Muntanyola Taxa installació parades ... 2017"
    }
@@ -1065,8 +1219,9 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "09.- Muntanyola Taxa cartells publicitat 2017"
    }
@@ -1093,8 +1248,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "10.- Muntanyola Tinença animals domèstics 2017"
    }
@@ -1123,8 +1279,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "11.- Muntanyola Taxa expedició documents 2017"
    }
@@ -1153,8 +1310,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "12.- Muntanyola Taxa bústies 2017"
    }
@@ -1183,8 +1341,9 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "13.- Muntanyola Taxa llicències urbanístiques 2017"
    }
@@ -1213,8 +1372,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "14.- Muntanyola Taxa activitats 2017"
    }
@@ -1241,8 +1401,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "15.- Muntanyola Gestió Runes 2017"
    }
@@ -1268,11 +1429,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d94ad.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "16"
+     ]
+    },
     "detall": "16.- Preu públic per la prestació de serveis prevenció incendies forestals"
    }
   },
@@ -1298,8 +1465,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "17.- Muntanyola Servei Escola Bressol i Educatius 2017"
    }
@@ -1328,8 +1496,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "18.- Muntanyola Taxa cementiris 2017"
    }
@@ -1358,8 +1527,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "19.- Muntanyola Taxa deixalles 2017"
    }
@@ -1385,12 +1555,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d1337.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
     "exercici": 2017,
     "detall": "20.- Muntanyola Subministrament aigua 2017"
    }
@@ -1417,8 +1592,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "21.- Muntanyola Vehicles abandonats 2017"
    }
@@ -1447,8 +1623,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2017,
     "detall": "22.- Muntanyola Taxa Piscina esports i locals 2017"
    }
@@ -1477,8 +1659,9 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2017,
     "detall": "23.- Muntanyola Contribucions especials 2017"
    }
@@ -1508,8 +1691,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança sobre tinença d'animals domèstics"
    }
   },
@@ -1534,13 +1723,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77dc4c.md",
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE",
-     "IVTM"
+     "TX-RASES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2021,
     "detall": "Calendari fiscal 2021"
    }
@@ -1566,12 +1754,35 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--927bdc.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IVTM"
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-RASES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "2"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "16"
+     ]
+    },
     "exercici": 2020,
     "detall": "Calendari fiscal 2020"
    }

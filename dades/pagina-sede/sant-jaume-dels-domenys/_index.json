@@ -3948,8 +3948,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 2 REGULADORA DE L’IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -3976,8 +3982,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "01 IMPOST DE BÉNS IMMOBLES"
    }
   },
@@ -4004,8 +4016,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 3 REGULADORA DE L’IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -4032,8 +4050,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 6 REGULADORA DE LES CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -4060,8 +4084,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 8 REGULADORA TAXA PER LLICENCIES URBANÍSTIQUES"
    }
   },
@@ -4088,8 +4118,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
     "detall": "9. Reguladora de la taxa del cementiri municipal"
    }
   },
@@ -4117,8 +4153,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
     "detall": "7. Reguladora de la taxa per l'expedició de documents administratius"
    }
   },
@@ -4143,8 +4185,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "base",
     "detall": "13. Reguladora de l'impost sobre despeses suntuàries"
    }
   },
@@ -4171,8 +4214,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 12 REGULADORA DE LA TAXA PEL SUBMINISTRAMENT D’AIGUA, GAS I ELECTRICITAT"
    }
   },
@@ -4199,8 +4248,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "15"
+     ]
+    },
     "detall": "15. Reguladora de la taxa per entrada de vehicles a través de les voreres i les reserves de la via pública per aparcament esclusiu, càrrega i descàrrega de mercaderies de qualsevol classe"
    }
   }

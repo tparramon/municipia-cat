@@ -1568,3 +1568,57 @@ regles noves quan aparegui un cas; no es toca la vista per fer-ho. Els tests
 dels dos repositoris han de passar abans de fusionar un canvi de catàleg, i el
 workflow d'ingesta continua classificant en escriure cada índex gràcies a
 `classifica_index`.
+
+## 60. Ordenances fiscals: intel·ligència documental sobre el text i catàleg versió 2
+
+**El problema.** La classificació v1 mirava gairebé només el títol. Als
+municipis reals el títol no sempre diu l'ordenança («Ord_22», «Ordenança fiscal
+5», un enllaç truncat) i, quan sí que la diu, el document pot ser una cosa molt
+diferent: el text propi de l'ordenança, un anunci que només la cita, un anunci
+que porta el text complet annex, un resum anual o una ordenança reguladora que
+no és fiscal. A més, el número que un ajuntament posa a la seva ordenança
+(«Ordenança fiscal núm. 11») només té sentit dins d'aquell municipi i sovint la
+ordenança publicada porta un altre número o un altre títol.
+
+**Decisió.**
+
+1. **El classificador llegeix el text sencer, no només el títol**
+   (`analitza_document` a `classifica.py`). Neteja frontmatter, HTML i
+   markdown, detecta encapçalaments i articles, troba mencions numerades
+   («ordenança fiscal núm. X reguladora de…»), encapçalaments fiscals sense la
+   paraula ordenança («IMPOST SOBRE BÉNS IMMOBLES», «TAXA PER…»), i continua
+   les mencions tallades en dues línies. El mapa local número → codi es
+   construeix per municipi amb totes les fonts alhora: només s'accepta si és
+   unànime i, si dues ordenances es disputen un número, s'ignora.
+2. **Cada document declara quin paper fa** a `classificacio.contingut`:
+   `base` (text propi → `publicada`), `annex` (text complet dins d'un anunci →
+   `dins-anunci`), `anunci` (només el cita → `referenciada`), `resum` (resum o
+   paquet sense text propi) i `fora` (no és una ordenança fiscal, p. ex.
+   ordenances de soroll, camins o administració electrònica). La rellevància es
+   decideix per la substància fiscal del text, no perquè el títol digui
+   «ordenança fiscal». El text sencer es classifica amb aquesta llista de
+   papers, mai s'amaga una ordenança citada.
+3. **El número local s'emmagatzema per codi** a `classificacio.numeros`
+   (p. ex. `{"TX-RESIDUS": ["11"]}`), no al títol; la vista el mostra a la
+   columna «Núm.». Quan el tema no encaixa amb cap codi específic però el cos
+   diu clarament que és una taxa o un preu públic, va al calaix corresponent
+   (`TX-GENERAL`, `PP-GENERAL`) amb el número local.
+4. **Catàleg versió 2** (`cataleg/ooff.yaml`): s'han revisat i ampliat els
+   àlies i les exclusions amb els casos reals del corpus (p. ex. «sala de
+   vetlles», «terrenys de naturalesa urbana», errades d'OCR com
+   «intal·lacions», «utilització d'espais», preus públics patrimonials) i els
+   calaixos `TX-GENERAL`/`PP-GENERAL` porten `calaix: true`. La vista tradueix
+   `contingut` als estats `publicada`, `dins-anunci`, `nomes-modificacio`,
+   `referenciada` i `no-publicada`, esborra de la taula els `resum` i `fora`, i
+   la matriu compta els codis amb text complet (`publicada` o `dins-anunci`).
+   `indexa-web` deduplica els documents repetits de les pàgines del portal/web.
+5. **El mateix procés de refactorització**: pujar `versio`, `npm run
+   classifica`, `npm run classifica:comprova`, tests dels dos repositoris i PR.
+   El test de dades continua sent el guardià que cap índex queda amb la versió
+   anterior.
+
+**Què s'ha descartat.** Assignar un codi només perquè el títol diu «ordenança
+fiscal» (ompliria la taula de normes que no són fiscals), desar el número local
+com un camp del títol (es perdria en canviar la font), i fer que la vista
+decideixi la rellevància: això és feina del classificador i queda versionat a
+l'índex.

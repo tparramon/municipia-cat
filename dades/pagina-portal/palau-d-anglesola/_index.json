@@ -7647,15 +7647,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/6736904/ORDENAN%C3%87A+FISCAL+NUM.+53+CESSIO+TEMPORAL+QUOTES+PARTICIPACIO+INSTALLACIONS+SOLARS+FOTOVOLTAIQUES+MUNICIPALS/823f269e-b107-49c4-a8da-aef5e2b30d53",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "53"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NUM. 53 CESSIO TEMPORAL QUOTES PARTICIPACIO INSTALLACIONS SOLARS FOTOVOLTAIQUES MUNICIPALS"
    }
   },
@@ -7678,8 +7680,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "2.- Ordenança fiscal reguladora de l'Impost sobre Activitats Econòmiques (IAE)"
    }
   },
@@ -7703,8 +7711,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "50"
+     ]
+    },
     "exercici": 2025
    }
   },
@@ -7727,8 +7741,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -7752,8 +7767,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "detall": "ORDENANÇA FISCAL NÚMERO 5 REGULADORA DE LA TAXA PEL SERVEI DE SUBMINISTRAMENT D’AIGUA POTABLE -2025"
    }
@@ -7774,11 +7795,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/0/TAXA+PEL+SERVEI+DE+CLAVAGUERAM/243d7a13-5d2f-45b9-b938-376f3daef595",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ]
+    },
     "detall": "TAXA PEL SERVEI DE CLAVAGUERAM"
    }
   },
@@ -7801,8 +7828,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Núm. 7 Taxa reguladora servei recollida escombraries"
    }
   },
@@ -7825,8 +7858,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "TAXA SERVEI CEMENTIRI MUNICIPAL"
    }
   },
@@ -7850,8 +7889,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "detall": "TAXA PEL SERVEI DE PISCINES MUNICIPALS I INSTAL·LACIONS ANÀLOGUES-2025"
    }
@@ -7876,8 +7921,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "detall": "REGULADORA DE L’IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (ICIO-2025)"
    }
@@ -7898,11 +7949,21 @@
    "pdf": "https://seu-e.cat/documents/2227215/6736904/56.-+Preu+p%C3%BAblic+per+a+la+prestaci%C3%B3+del+servei+de+rec%C3%A0rrega+de+vehicles+el%C3%A8ctrics+als+punts+de+rec%C3%A0rrega+de+titularitat+municipal/b5b52e4b-7df2-4509-bcfe-dd4af5e8baac",
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "PP-EQUIPAMENTS": [
+      "56"
+     ]
+    },
     "detall": "56.- Preu públic per a la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal"
    }
   },
@@ -7925,8 +7986,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DEL SERVEI DE BÀSCULA PÚBLICA"
    }
   },
@@ -7949,8 +8016,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
     "detall": "TAXA PER LLICÈNCIA D'OBERTURA D'ESTABLIMENTS"
    }
   },
@@ -7970,12 +8043,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/0/TAXA+PEL+TR%C3%80NSIT+DE+BESTIAR+PER+LES+VIES+P%C3%9ABLIQUES+O+TERRENYS+DE+DOMINI+P%C3%9ABLIC+LOCAL/9ac2fbe2-0631-4437-bc5d-b65292e36be5",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "TAXA PEL TRÀNSIT DE BESTIAR PER LES VIES PÚBLIQUES O TERRENYS DE DOMINI PÚBLIC LOCAL"
    }
   },
@@ -7995,11 +8073,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/0/TAXA+PER+LA+UTILITZACI%C3%93+DE+CARTELLS+I+ALTRES+INSTAL%E2%80%A2LACIONS+PER+A+L%E2%80%99EXHIBICI%C3%93+PUBLICIT%C3%80RIA/be25afa2-350d-44d4-b3b4-c7f5c3729259",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
     "detall": "TAXA PER LA UTILITZACIÓ DE CARTELLS I ALTRES INSTAL•LACIONS PER A L’EXHIBICIÓ PUBLICITÀRIA"
    }
   },
@@ -8022,8 +8106,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "19"
+     ]
+    },
     "detall": "TAXA PER LA RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA"
    }
   },
@@ -8043,12 +8133,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/0/TAXA+PER+PARADES%2C+BARRAQUES%2C+CASETES+DE+VENDA%2C+ESPECTACLES+O+ATRACCIONS%2C+SITUATS+EN+TERRENYS+D%E2%80%99%C3%9AS+P%C3%9ABLIC+LOCAL+I+IND%C3%9ASTRIES+DEL+CARRER+I+AMBULANTS+I+RODATGE+CINEMATOGR%C3%80FIC/2a9f7668-ca8f-4c9c-bd15-dec9e09895ea",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ]
+    },
     "detall": "TAXA PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS, SITUATS EN TERRENYS D’ÚS PÚBLIC LOCAL I INDÚSTRIES DEL CARRER I AMBULANTS I RODATGE CINEMATOGRÀFIC"
    }
   },
@@ -8071,8 +8166,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "21"
+     ]
+    },
     "detall": "TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES O ENTITATS QUE UTILITZEN EL DOMINI PÚBLIC PER PRESTAR ELS SERVEIS DE SUBMINISTRAMENTS"
    }
   },
@@ -8095,8 +8196,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "22"
+     ]
+    },
     "detall": "TAXA PER A LA INSTAL•LACIÓ DE TERRASSES, VETLLADORS I MOBILIARI A LA VIA PÚBLICA AMB FINALITAT LUCRATIVA"
    }
   },
@@ -8119,8 +8226,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "23"
+     ]
+    },
     "detall": "TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC, AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES, TANQUES, PUNTALS, ESTINTOLS, BASTIDES I ALTRES INSTAL•LACIONS ANÀLOGUES"
    }
   },
@@ -8143,8 +8256,14 @@
      "TX-RASES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "24"
+     ]
+    },
     "detall": "TAXA PER L’OBERTURA DE SONDATGES O RASES EN TERRENYS D’ÚS PÚBLIC I QUALSEVOL REMOGUDA EN LA VIA PÚBLICA DEL PAVIMENT O DE LES VORERES"
    }
   },
@@ -8167,8 +8286,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "32"
+     ]
+    },
     "detall": "TAXA PER LLICÈNCIA D'AUTO-TAXI I ALTRES VEHICLES DE LLOGUER"
    }
   },
@@ -8191,8 +8316,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "35"
+     ]
+    },
     "detall": "TAXA PER L’ÚS DE LES INSTAL•LACIONS DEL TANATORI MUNICIPAL"
    }
   },
@@ -8212,11 +8343,17 @@
    "pdf": "https://seu-e.cat/documents/2227215/6736904/Taxa+per+utilitzaci%C3%B3+d%E2%80%99instal%E2%80%A2lacions+i+equipaments+municipals/38a9e50e-9544-46e1-924e-4a4a1710c3d6",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "37"
+     ]
+    },
     "detall": "Taxa per utilització d’instal•lacions i equipaments municipals"
    }
   },
@@ -8236,11 +8373,12 @@
    "pdf": "https://seu-e.cat/documents/2227215/0/PREU+P%C3%9ABLIC+APARCAMENT+CAMIONS/8a2b1235-5ffe-45ce-88dc-9d630427e9d9",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "PREU PÚBLIC APARCAMENT CAMIONS"
    }
   },
@@ -8263,8 +8401,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "14.- Taxa expedició documents i llicències"
    }
   },
@@ -8287,8 +8426,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "12"
+     ]
+    },
     "detall": "12.- Taxa ordenança veu pública"
    }
   },
@@ -8315,8 +8460,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "57"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "detall": "OF núm. 57, taxa pel manteniment de l'estació depuradora d'aigües residuals",
@@ -8349,8 +8500,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -8384,8 +8541,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -8416,11 +8579,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90fadf.md",
    "classificacio": {
     "codis": [
+     "TX-EQUIPAMENTS",
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "53"
+     ],
+     "PP-EQUIPAMENTS": [
+      "56"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 56, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
@@ -8450,11 +8623,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2700e.md",
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "PP-EQUIPAMENTS": [
+      "56"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 56, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
@@ -8483,10 +8666,38 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--30e49c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "TX-AIGUA",
+     "TX-GUALS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "50"
+     ],
+     "TX-AIGUA": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8520,8 +8731,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8555,8 +8772,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8590,8 +8813,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8625,8 +8854,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "50"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8660,8 +8895,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8695,8 +8936,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8730,8 +8977,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8765,8 +9018,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "53"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 53, cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
@@ -8799,8 +9058,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "53"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 53, cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",

@@ -2300,8 +2300,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "ORDENANÇA REGULADORA MESURES APLICABLES ABASTAMENT D'AIGUA POTALBE I ALS USOS EN SITUACIÓ DE SEQUERA"
    }
   },
@@ -2327,8 +2328,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DEL COBRAMENT FRACCIONAT IBI"
    }
   },
@@ -2354,8 +2356,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "1. IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -2381,8 +2389,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "2. IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -2408,8 +2422,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "3. IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -2435,8 +2455,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "4. IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -2462,8 +2488,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
     "detall": "5. IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -2489,8 +2521,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
     "detall": "TAXA EXPEDICIO DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -2513,11 +2551,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49838e.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
     "detall": "7. TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA"
    }
   },
@@ -2543,8 +2587,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "OF8. TAXA RECOLLIDA, TRACTAMENT I ELIMINACIÓ RESIDUS"
    }
   },
@@ -2571,8 +2621,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "9"
+     ]
+    },
     "detall": "9. TAXA PER NETEJA DE PARCEL·LES PER COMPLIR LES CONDICIONS DE SEGURETAT, SALUBRITAT I ORNAT PÚBLIC"
    }
   },
@@ -2598,8 +2654,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "10. TAXA PER PRESTACIÓ DE SERVEIS EN EL CEMENTIRI LOCAL, CONDUCCIÓ DE CADÀVERS I ALTRES SERVEIS FÚNEBRES DE CARÀCTER LOCAL"
    }
   },
@@ -2625,8 +2687,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "11"
+     ]
+    },
     "detall": "OF 11.TAXA RETIRADA VEHICLES ABANDONATS"
    }
   },
@@ -2652,8 +2720,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "detall": "12. TAXA PER LA UTILITZACIÓ DE LA MAQUINA DESBROSSADORA MUNICIPAL INCLÒS EL CONDUCTOR"
    }
   },
@@ -2676,12 +2750,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce2181.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "OF 13.TAXA US ESPECIAL DOMINI PUBLIC MUNICIPAL"
    }
   },
@@ -2707,8 +2786,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ]
+    },
     "detall": "14. TAXA PEL SUBMINISTRAMENT D'AIGUA"
    }
   },
@@ -2734,8 +2819,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "15"
+     ]
+    },
     "detall": "15. TAXA PER LA PRESTACIÓ DE SERVEIS D'ESCOLA BRESSOL"
    }
   },
@@ -2761,8 +2852,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "16"
+     ]
+    },
     "detall": "16. TAXA PER LA PRESTACIÓ DEL SERVEI DEL CENTRE DE SERVEIS DATENCIÓ INTEGRAL A LA GENT GRAN EN LÀMBIT RURAL"
    }
   },
@@ -2788,8 +2885,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "17. TAXA PER A LA UTILITZACIÓ DE LES INSTAL.LACIONS ESPORTIVES"
    }
   },
@@ -2815,8 +2918,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "18"
+     ]
+    },
     "detall": "18. PREU PÚBLIC PER LES VISITES AL MUSEU DE LA PAGESIA"
    }
   },
@@ -2842,8 +2951,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "19. TAXA PER LA PRESTACIO DEL SERVEI DE L'EMISSORA RADIOFONICA MUNICIPAL"
    }
   },
@@ -2869,8 +2984,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
     "detall": "20. TAXA APROFITAMENT CINEGÈTIC VEDAT DE CAÇA"
    }
   },
@@ -2896,8 +3017,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
     "detall": "21. TAXA PRESTACIO SERVEIS MANTENIMENT FRANGES"
    }
   },
@@ -2923,8 +3050,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "22"
+     ]
+    },
     "detall": "22. TAXA PER L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL"
    }
   },

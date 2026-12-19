@@ -208,8 +208,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 19 Taxa per la prestació del servei de la llar d'infants"
    }
   },
@@ -233,8 +239,14 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL 27 Taxa per l’ensenyament a l’Aula Municipal de Música"
    }
   },
@@ -261,8 +273,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DEL PREU PÚBLIC DELS ÀPATS DE LA FESTA MAJOR"
    }
   },
