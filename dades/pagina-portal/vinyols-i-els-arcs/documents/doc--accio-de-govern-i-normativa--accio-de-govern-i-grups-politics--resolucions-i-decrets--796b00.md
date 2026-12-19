@@ -1,0 +1,311 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--796b00"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "43178"
+titol: "DECRET 2025-308"
+url: "https://seu-e.cat/documents/2353464/19382266/DECRET+2025-308/a053bae2-0266-43d8-9329-b90cb0965a21"
+data: "2025"
+pdf: "https://seu-e.cat/documents/2353464/19382266/DECRET+2025-308/a053bae2-0266-43d8-9329-b90cb0965a21"
+pagines: 9
+paraules: 3547
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Expedient: 4317850006-2025-0001172 Òrgan competent: Alcaldia 
+
+# **DECRET** 
+
+## **Ordenació del pagament relació de factures 06/25 i 06/25-bis** 
+
+## **Fets** 
+
+Es disposa de la relació comptable de factures núm.06/25 i 06/25-bis per import de 108.633,68€, per ordenar el seu pagament. 
+
+Així mateix, s'acredita que l'objecte detallat de la relació comptable ha estat objecte del reconeixement de l’obligació pels acords de junta de data 28/05/25. 
+
+## **Fonaments de dret** 
+
+- Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+- Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol I del Títol VI de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, en matèria de pressupostos. 
+
+- Reial decret 1619/2012, de 30 de novembre, pel qual s’aprova el Reglament pel qual es regulen les obligacions de facturació 
+
+- Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Llei 15/2010 que modifica la Llei 3/2004 de lluita contra la morositat en les operacions comercials. 
+
+- Llei 37/1992, de 28 de desembre, de l’Impost sobre el valor afegit. 
+
+- Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern a les entitats del sector públic local. 
+
+- Acord del ple de data.12/07/2018 pel qual s'aprova el règim de 
+
+- fiscalització i intervenció limitada prèvia a comprovar en funció de la 
+
+- naturalesa de l'expedient. 
+
+- Bases d’execució del pressupost de 2025 
+
+L’article 187 del TRLRHL i l’article 65.2 del Reial Decret 500/1990, disposen que l’expedició d’ordres de pagament ha d’acomodar-se al pla de disposició de 
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 2 -->
+
+fons de la tresoreria que s’estableixi pel president de la Corporació. Per la qual cosa, per acord de Ple de data 25/04/2025 s’aprova el Pla de disposició de fons de l’Ajuntament. 
+
+## **En conseqüència, RESOLC:** 
+
+**PRIMER.-** Aprovar l’ordenació comptable de pagaments d’acord amb el següent detall: 
+
+## a.  Factures domiciliades 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|552|30/04/2025|CANON COPIES ABRIL|483,37|1172/25|
+|567|06/05/2025|CONSELL ESPORTIU - GESTIO PAVELLO<br>ABRIL|2.335,57|1172/25|
+|568|06/05/2025|CONSELL ESPORTIU oga dimarts i dijous<br>ABRIL|499,50|1172/25|
+|683|05/05/2025|ENDESA- ABONAMENT 82016412831- EPU<br>AV ESLGEISA|-24,45|1172/25|
+|584|07/05/2025|CORREOS - SERV POSTAL ABRIL|83,64|1172/25|
+|589|10/05/2025|ENEDSA<br>-82016418335-<br>ESCOAL<br>STA<br>CATERIAN ABRIL|533,01|1172/25|
+|635|12/05/2025|NEWNEREGIES GASOIL A - ESCOLA|1.050,18|1172/25|
+|636|12/05/2025|SIEMENS<br>RENTING<br>FOTOCOPIADORES<br>2025-05|99,22|1172/25|
+|626|12/05/2025|ENDESA -82016411076 RAVAL SANT JOAN -<br>EPU - ABR|444,75|1172/25|
+|628|12/05/2025|ENDESA - 82016417730 -DEL CENTRE-<br>LLAR INF - ABR|114,36|1172/25|
+|627|12/05/2025|ENDESA- 82016410146 CAMI VELL DE<br>REUS - ABR|211,68|1172/25|
+|625|12/05/2025|ENDESA -82006330754 D'ARNAU RENART -<br>EPU- ABR|271,17|1172/25|
+|632|12/05/2025|ENDESA- 82033385996 DELS LLEDONERS-<br>EPU- ABR|174,36|1172/25|
+|630|12/05/2025|ENDESA- 82016409088 AV BERNAT DELS<br>ARCS- EPU- ABR|270,50|1172/25|
+|629|12/05/2025|ENDESA- 82016412031 AV DE LES ERES -<br>EPU- ABR|92,89|1172/25|
+|633|12/05/2025|ENDESA<br>-82016410638<br>PZ<br>JOSEP<br>FONTSERE - EPU- ABR|122,56|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 3 -->
+
+|631|12/05/2025|ENDESA - 82016411494 - POMPEU FABRA -<br>EPU- ABR|365,27|1172/25|
+|---|---|---|---|---|
+|652|14/05/2025|SECOMSA - RECOLLIDA ESTABLIMENTS<br>PAPER/CA ABR|168,85|1172/25|
+|651|14/05/2025|SECOMSA - NETEJA I MANTENIMENT<br>CONTENIDORS- ABR|120,03|1172/25|
+|654|14/05/2025|SECOMSA -ENVASOS PAPER-VIDRE-RSU+<br>TRACTAMENT - ABR|5.923,16|1172/25|
+|653|14/05/2025|SECOMSA - PORTA PORTA DOMÈSTICA-<br>ABR|15.300,46|1172/25|
+|648|14/05/2025|ENDESA 82016418939 - CARME 3 - COOP<br>MARÇ-ABR|13,69|1172/25|
+|644|14/05/2025|ENDESA - 82038338334- NAU BRIGADA -<br>ABR|120,96|1172/25|
+|642|14/05/2025|ENDESA- 82016419455 CEMENTERI,- ABR|22,31|1172/25|
+|645|14/05/2025|ENDESA - 82016420887 MAJOR 2 DUP -<br>SERV SOC - ABR|42,57|1172/25|
+|643|14/05/2025|ENDESA- 82016412831 AV DE L'ESGLESIA -<br>EPU|379,96|1172/25|
+|641|14/05/2025|ENDESA- 82035891129 CARME 1- JOVES-<br>ABR|35,16|1172/25|
+|647|14/05/2025|ENDESA<br>-<br>82016421589<br>MAJOR<br>2-<br>AJUTAMENT ABR|424,83|1172/25|
+|646|14/05/2025|ENDESA<br>-<br>82016414121<br>VERGE<br>DE<br>MONTSERRAT - EPU ABR|397,87|1172/25|
+|661|17/05/2025|ENDESA - 82033387653 - PAVELLO - ABR|365,25|1172/25|
+|660|17/05/2025|ENDESA - 82016418603 LLAR SOCIAL - ABR|605,11|1172/25|
+|655|15/05/2025|ENDESA - 82016414438 MALLA 1000 - PEU-<br>ABR|130,75|1172/25|
+|649|15/05/2025|ENDESA - 82019941068 PZ ESGLESIA-<br>METGA- ABR|67,20|1172/25|
+|685|13/05/2025|CANON SIST OGICANA- COPIES GENER-<br>PEND JGL<br>TOTAL|350,84<br>31.596,58|1172/25|
+
+
+## B) Factures amb pagament per transferència o fons de caixa efectiu 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|671|29/04/2025|FLORS ELS PIND - begonies|1.512,00|1172/25|
+|672|30/04/2025|AS PUBLICITARI - PANCARTA DONACIO<br>SANG|423,50|1172/25|
+|673|30/04/2025|EUGENIA MONTALVO - DETALL DONACIO<br>DE SANG|92,75|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 4 -->
+
+|674|30/04/2025|EUGENIA MONTALVO - DETALLS DINAR<br>GENT GRAN|322,00|1172/25|
+|---|---|---|---|---|
+|675|02/05/2025|MILRATLLES- DETALL VERMUT GENT GRAN|770,00|1172/25|
+|676|02/05/2025|COMERCIAL<br>DISCAM<br>-<br>GOTS<br>TRANSÀRENTS 220ml|141,57|1172/25|
+|546|29/04/2025|ICARIA - Dinamització Espai Jove ABRIL 2025|600,00|1172/25|
+|545|08/05/2025|FICSER- SERVEI GESTORIA ABRIL|302,50|1172/25|
+|551|30/04/2025|B43827971) CANON AIGUA ACA (Generalitat<br>Catalunya)|14,39|1172/25|
+|549|30/04/2025|COMAIGUA- CANON ACA- 23/01-28/04- PERE<br>ALBALAT- FC|2,98|1172/25|
+|548|30/04/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>FOLCH-TORRES 1|14,86|1172/25|
+|547|30/04/2025|B43827971) CANON AIGUA ACA (Generalitat<br>Catalunya)|2,98|1172/25|
+|550|30/04/2025|COMAIGUA- CANON ACA- 23/01-28/04- CAMI<br>VILAFORTUNY|9,59|1172/25|
+|556|30/04/2025|XAROP DE CANYA- ESPECTACLE SANT<br>JORDI|1.270,50|1172/25|
+|559|30/04/2025|ALUVISA- RENTING EPU FASE 2- quota 108<br>DE 109|890,62|1172/25|
+|561|08/05/2025|AMBIENT SERVEI -DESRATIT-ESCOAL STA<br>CATERIAN|237,16|1172/25|
+|557|30/04/2025|SERNET - NETEJA ABRIL|7.693,60|1172/25|
+|562|30/04/2025|FERRETERIA MARTI - MATERIAL BRIGADA|236,70|1172/25|
+|555|30/04/2025|SERV VIALS VALLES- SENYALS BICICLETES<br>994/25|171,46|1172/25|
+|554|30/04/2025|SEGURIDAD LEON- RONDES NOCTURES -<br>ABRIL|1.318,90|1172/25|
+|558|30/04/2025|NEWENERGIES-PETROCAT-<br>GASOIL<br>B<br>ESCOLA|423,56|1172/25|
+|560|30/04/2025|AMBIENT<br>SERVEI-<br>RECOLLIDA<br>GAVIES<br>COLOMS|2.606,34|1172/25|
+|553|30/04/2025|NOCA<br>CUCUT<br>GESTIÓ<br>ABRIL<br>LLAR<br>D'INFANTS|8.296,66|1172/25|
+|677|02/05/2025|NURI MARINE- TALLER ROSES ABRIL SET<br>CULTURAL|363,00|1172/25|
+|564|02/05/2025|AUTOCARS<br>LLOSA<br>-<br>microbus<br>piscina<br>Cambrils-ABRIL|297,00|1172/25|
+|577|06/05/2025|L'AGULLA ROSES SANT JORDI 2025|363,00|1172/25|
+|578|06/05/2025|L'AGULLA ROSES SANT JORDI 2024|363,00|1172/25|
+|573|06/05/2025|EGARA-IVEMON - 26/04/2025:: JIU-JITSU|577,50|1172/25|
+|678|08/05/2025|GYM COMPANY - REPAR MAQ POLITXES<br>PAVELLO|200,60|1172/25|
+|576|06/05/2025|ELISABET FERRANT- VINIL CARTELLERES|278,30|1172/25|
+|586|09/05/2025|ADAMO - SERVEI TELEFONIA FIXA ABRIL|294,40|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 5 -->
+
+|580|07/05/2025|MUNICONBEL- SUSCRIPCIO REVISTA VIURE<br>EN FAMILIA|64,99|1172/25|
+|---|---|---|---|---|
+|579|07/05/2025|SRCL- DESTRUCCIO DOCUMENTACIO|593,03|1172/25|
+|581|07/05/2025|ECOSTUDI SIMA Implantació del DUPROCIM<br>1321/24|2.854,39|1172/25|
+|565|02/05/2025|RANSANZ- RODA 7001-CVT|147,70|1172/25|
+|563|02/05/2025|TRACTOMECANIC LIoguer carretilla elev.<br>AUSA CH-200|262,27|1172/25|
+|566|02/05/2025|NEOSALUS- BATERIA DEA CONSULTORI|589,88|1172/25|
+|679|05/05/2025|FLORS<br>ELS<br>PINS-<br>SOLER<br>SANZ-<br>SURIFNIA+BEGONIA|520,13|1172/25|
+|680|05/05/2025|MERCADONA MENJAR COLONIES GATS -<br>ABRIL|260,00|1172/25|
+|681|06/05/2025|REPSOL GAS REUSENSE- GAS PROPA<br>CUINA ESCOLA|392,25|1172/25|
+|682|07/05/2025|EL RACO DEL PAU- 3 VAL DONACIO DE<br>SANG|90,00|1172/25|
+|571|05/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>REUS -REG|2,98|1172/25|
+|570|05/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>ESGLESIA REG|2,98|1172/25|
+|569|05/05/2025|WONDERDANCE- TANIA CARNICER- FESTA<br>GENT GRAN|2.722,50|1172/25|
+|575|06/05/2025|HERMES-EL PUNT- LES CIUTATS SON<br>CAPITALS ABRIL|86,97|1172/25|
+|572|06/05/2025|NOVA COMERCIAL - KYLEO ADBOB|219,34|1172/25|
+|583|07/05/2025|SERV VIALS VALLES - SENYALS DE<br>REPOSICIO|150,96|1172/25|
+|582|07/05/2025|SERV VIALS VALLES - 4 SENYALS- GOSSOS|220,14|1172/25|
+|585|08/05/2025|ELISABET<br>FERRANT<br>ADHESIUS<br>(Ref.<br>Bolquers)|67,76|1172/25|
+|587|09/05/2025|TALLER BAIX CAMP - PINTAR PLAÇA<br>MINUSVALID|332,75|1172/25|
+|588|09/05/2025|BEEKO- MOVERTIS CONTROL FLOTES GPS-<br>MAIG|193,60|1172/25|
+|590|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>GRACIA S/N REG|12,74|1172/25|
+|591|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>BERNAT ARCS|2,98|1172/25|
+|593|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- PL<br>CONCORDIA-REG|2,98|1172/25|
+|594|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>CAMRE 3 SINDICAT|14,86|1172/25|
+|598|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>FLOCH-TORRES, 1|20,64|1172/25|
+|601|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>CATALUNYA-REG|2,98|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 6 -->
+
+|603|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- CAMI<br>BARENYS|4,96|1172/25|
+|---|---|---|---|---|
+|602|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>REUS-REG|2,98|1172/25|
+|600|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- PÇ.<br>FONTSERE-FONT|2,98|1172/25|
+|596|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- PÇ.<br>FONTSERE-REG|2,98|1172/25|
+|599|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>ESGLASIA S/N-REG|2,98|1172/25|
+|597|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>LLEDONERS- REG|2,98|1172/25|
+|609|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>MAJOR, 2 AJ|16,51|1172/25|
+|612|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>REUS-REG|2,98|1172/25|
+|611|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>ARCS. REG|49,79|1172/25|
+|610|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>CARME, 1 JOVES|14,86|1172/25|
+|613|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- vge.<br>montserrat|2,98|1172/25|
+|607|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- AV.<br>REUS- REG|2,98|1172/25|
+|608|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- DE<br>LES ERES-reg|2,98|1172/25|
+|606|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>MALLA. reg|4,96|1172/25|
+|605|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- av.<br>esglesia-reg|2,98|1172/25|
+|614|11/05/2025|B43827971) CANON AIGUA ACA (Generalitat<br>Catalunya)|2,98|1172/25|
+|622|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04-ctra<br>riudmons REG|2,98|1172/25|
+|621|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>FONCOBERTA -REG|2,98|1172/25|
+|624|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- PÇ<br>PRE. COMPANYS|3,80|1172/25|
+|623|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04-|2,98|1172/25|
+|620|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- major,<br>2 reg|2,98|1172/25|
+|618|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>ESGLESIA STA CAT|14,86|1172/25|
+|619|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>VENTURA-GASSOL 6|2,98|1172/25|
+|615|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- CAMI<br>SANT JOAN|2,98|1172/25|
+|617|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>PAVELLO|228,60|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 7 -->
+
+|616|11/05/2025|COMAIGUA- CANON ACA- 23/01-28/04- CM<br>M. PISCINA|52,43|1172/25|
+|---|---|---|---|---|
+|595|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>CENTRE, 20 -LLAR|482,97|1172/25|
+|604|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>ESCOLA STA CATER|371,36|1172/25|
+|592|11/05/2025|COMAIGUA-<br>CANON<br>ACA-<br>23/01-28/04-<br>CEMENTIRI|77,61|1172/25|
+|634|12/05/2025|COMERCAI GLOEBAL SERVEIS TPV 04/2025|6,10|1172/25|
+|638|12/05/2025|JARDI MORTUORI BC Gat mort per incinerar|23,10|1172/25|
+|637|12/05/2025|SERV VIALS VALLES - 3 SENYALS ALUMINI<br>ESCOLES|217,61|1172/25|
+|639|13/05/2025|GRUP VIADA- 5 CARPES PER FESTES|2.988,02|1172/25|
+|640|13/05/2025|NEXTEC - PAVELLO Altaveu autoamplificat|4.818,22|1172/25|
+|657|16/05/2025|LOLI<br>BELTRAN-<br>CONTACONTES<br>BIBLIOTECA conte Llum|132,00|1172/25|
+|650|19/05/2025|EYSA - SERVEI ZB- 2025 - ABRIL|10.132,06|1172/25|
+|656|15/05/2025|JARDICAMP - REPARACIONS MAQUINA¡ES|274,75|1172/25|
+|658|16/05/2025|TRAMITAPP - SERVI FITXATGES - Digital Plus<br>ABR|49,91|1172/25|
+|659|16/05/2025|SERV<br>VIAL<br>VALLES-<br>2<br>SENYALS<br>PROPIETARIS GOSSOS|257,96|1172/25|
+|662|19/05/2025|MAUSDA FORMIGO SEC x10 SACS|29,04|1172/25|
+|687|15/05/2025|VIGIRMAR- CONTROL SORTIDA CAMIONS -<br>ABRIL|326,70|1172/25|
+|691|20/05/2025|GPH- ARMARI CALENT 5 SAFATES LLAR<br>INFANTS|1.704,22|1172/25|
+|692|19/05/2025|ANICURA SERVEI VETERIAN COLONIES<br>GATS- MAIG|410,14|1172/25|
+|699|26/05/2025|MARIA PEREZ- MARIETA- espectacle infantil|181,50|1172/25|
+|700|22/05/2025|PAU SERRAMIA SERRAHIMA|230,00|1172/25|
+|701|22/05/2025|HIDROTARRACO- ABRAÇADERA|14,76|1172/25|
+|702|26/05/2025|ALBERT CAÑELLAS- GERBERA AFA ESCOLA|44,55|1172/25|
+|663|19/05/2025|MADACSA-EIXUMARA- MANT CALDERES -<br>GENER|174,81|1172/25|
+|664|19/05/2025|MADACSA-EIXUMARA- MANT CALDERES -<br>FEBRER|174,81|1172/25|
+|665|19/05/2025|MADACSA-EIXUMARA- MANT CALDERES -<br>MARÇ|174,81|1172/25|
+|666|19/05/2025|MADACSA-EIXUMARA- MANT CALDERES -<br>ABRIL|174,81|1172/25|
+|695|23/05/2025|CONSELL COMARCAL servei de transport<br>adaptat 1T-25|506,76|1172/25|
+|693|21/05/2025|VICTOR LLAMAS - MENUS 134 PAX GENT<br>GRAN|6.633,00|1172/25|
+|668|19/05/2025|L'AGULLA<br>-TRACTAMENT<br>FITOSANITARI<br>MORRUT PALMERES|756,25|1172/25|
+
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 8 -->
+
+|669|20/05/2025|BENITO URBAN -CLAU ARMARI PILONA<br>AUTOMATICA|36,66|1172/25|
+|---|---|---|---|---|
+|694|22/05/2025|SCHINDLER- REPACIO ASCENSOR|199,38|1172/25|
+|697|25/05/2025|GERARD VILALTA- Direcció obra renovacio<br>EPU- FONTC|2.178,00|1172/25|
+|667|19/05/2025|SEGURMON - CAMARA moli d'avall OFICINA|1.883,11|1172/25|
+|696|23/05/2025|VODAFONE- Maig - Serveis Mòbils|135,76|1172/25|
+|698|25/05/2025|GRUP SERV IGUALADA - Festa al Casal dia<br>25 de maig|96,80|1172/25|
+|703|27/05/2025|VIAJES HALOCN- PREMI COMERCOS|455,00|1172/25|
+|684|19/05/2025|MARTA AUBAO- km+toquets forum viles florides|38,67|1172/25|
+|686|15/05/2025|CAL TEIO- JM SABATE - DINAR MUSICS<br>GENT GRAN|60,00|1172/25|
+|690|20/05/2025|BUNZL - PLATS+GOTS+COBERTS LLAR INF|81,51|1172/25|
+|||TOTAL|76.897,37||
+
+
+## Targeta de Prepagament 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|688|19/05/2025|AMAZON - SUPORT ELEVA PANTALLES PCs|119,59|1172/25|
+|689|19/05/2025|AMAZON - DVD SHALL WE DANCE|10,50|1172/25|
+|||TOTAL|130,09||
+
+
+## C.  Embargaments 
+
+|NUM.<br>REGISTRE<br>DE|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|FACTURES|||||
+|670|29/04/2025|L'ESCURÇO- VIGILANCIA RURAL ABRIL|464,64|1172/25|
+|||TOTAL|464,64||
+
+
+En la present relació comptable s’han tingut en compte les retencions judicials que afecten a les factures presentades per L'ESCURÇO -VIGILANCIA RURAL atesa la petició de la AEAT amb diligència 432323470008R 
+
+**SEGON** - Practicar les anotacions comptables corresponents a la present ordenació de pagaments a fi que es faci efectiu el pagament ordenat. 
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
+<!-- pàgina 9 -->
+
+## **Règim de recursos:** 
+
+Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
+
+Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació 
+
+## **L'alcalde, Arnau Guasch Girona** 
+
+Transcripció del decret número 2025-0000308 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (SIG) en data: 03/06/2025 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 03/06/2025 a les 14:58:13`
+
