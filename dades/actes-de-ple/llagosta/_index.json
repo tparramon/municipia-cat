@@ -4,7 +4,7 @@
   "nom": "Llagosta",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.llagosta.cat",
+  "web": "https://www.llagosta.cat",
   "slug_portal": "lallagosta"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 110,
   "amb_text": 110,
@@ -825,25 +825,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2016-d24bca",
-   "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
-   "data": "2016-05-30",
-   "url": "https://media.seu-e.cat/acteca/810560009/2016/28eec578-a3b9-4d7b-ace3-ae5db57ff556/AP%204-2016%20(30-05-2016)%20Meses%20electorals.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/810560009/2016/28eec578-a3b9-4d7b-ace3-ae5db57ff556/AP%204-2016%20(30-05-2016)%20Meses%20electorals.pdf",
-   "fitxer": "documents/AP-2016-d24bca.md",
-   "pagines": 19,
-   "paraules": 4648,
-   "sha256": "98178fbf319cbf2b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 19,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2016-9717f7",
    "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
    "data": "2016-05-30",
@@ -859,6 +840,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2016-d24bca",
+   "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
+   "data": "2016-05-30",
+   "url": "https://media.seu-e.cat/acteca/810560009/2016/28eec578-a3b9-4d7b-ace3-ae5db57ff556/AP%204-2016%20(30-05-2016)%20Meses%20electorals.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/810560009/2016/28eec578-a3b9-4d7b-ace3-ae5db57ff556/AP%204-2016%20(30-05-2016)%20Meses%20electorals.pdf",
+   "fitxer": "documents/AP-2016-d24bca.md",
+   "pagines": 19,
+   "paraules": 4648,
+   "sha256": "98178fbf319cbf2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
    "motor": "3",
    "fitxa": null
   },

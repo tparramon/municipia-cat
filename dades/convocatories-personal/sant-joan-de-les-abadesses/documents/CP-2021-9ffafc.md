@@ -1,0 +1,52 @@
+---
+id: "CP-2021-9ffafc"
+tipus: "convocatories-personal"
+municipi: "17167"
+titol: "1 plaça d'Arquitecte tècnic — Convocatòria (BOE 76)"
+data: "2021-03-30"
+font:
+  url: "https://www.boe.es/boe/dias/2021/03/30/pdfs/BOE-A-2021-4965.pdf"
+  pdf: "https://www.boe.es/boe/dias/2021/03/30/pdfs/BOE-A-2021-4965.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "818a97bb49c373ea"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/11282150"
+---
+
+<!-- pàgina 1 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 76** 
+
+**Sec. II.B.   Pág. 36084** 
+
+**Martes 30 de marzo de 2021** 
+
+
+## **II. AUTORIDADES Y PERSONAL** 
+
+## **B. Oposiciones y concursos** 
+
+# ADMINISTRACIÓN LOCAL 
+
+**4965** _Resolución de 23 de marzo de 2021, del Ayuntamiento de Sant Joan de les Abadesses (Girona), referente a la convocatoria para proveer una plaza._ 
+
+En el «Boletín Oficial de la Provincia de Girona» número 44, de 3 de marzo de 2021, se han publicado íntegramente las bases que han de regir la convocatoria para proveer: 
+
+Una plaza de Arquitecto Técnico, perteneciente a la escala de Administración Especial, subescala Técnica, mediante el sistema concurso-oposición, en turno libre. 
+
+El plazo de presentación de solicitudes será de 20 días naturales contar desde el siguiente al de la publicación en el «Boletín Oficial de la Provincia de Girona». 
+
+Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en el en el tablón de anuncios de la sede electrónica de la Corporación y en el «Boletín Oficial de la Provincia de Girona». 
+
+Sant Joan de les Abadesses, 23 de marzo de 2021.–El Alcalde, Ramon Roque Riu. 
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**https://www.boe.es** 
+
+**D. L.: M-1/1958 - ISSN: 0212-033X**

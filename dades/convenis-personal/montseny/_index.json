@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08137",
+  "nom": "Montseny",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.montseny.cat",
+  "slug_portal": "montseny"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/montseny/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-3af3e0",
+   "titol": "Ajuntament de Montseny, empleats públics",
+   "data": "2025-12-24",
+   "url": "https://cido.diba.cat/convenis_collectius/20831637",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877242",
+   "fitxer": "documents/CV-2025-3af3e0.md",
+   "pagines": 3,
+   "paraules": 2015,
+   "sha256": "6409e4de6a92ac4e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

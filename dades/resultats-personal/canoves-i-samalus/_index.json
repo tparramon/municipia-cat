@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08042",
+  "nom": "Cànoves i Samalús",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.canovesisamalus.cat",
+  "slug_portal": "canovesisamalus"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/canovesisamalus/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 22,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-ddb711",
+   "titol": "Borsa de treball de places de Educador infantil d'Escola Bressol",
+   "data": "2026-08-13",
+   "url": "http://bop.diba.cat/anunci/3981661",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3981661",
+   "fitxer": "documents/RP-2026-ddb711.md",
+   "pagines": 4,
+   "paraules": 804,
+   "sha256": "17dc71f76cde81a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21192390"
+  },
+  {
+   "id": "RP-2026-15c030",
+   "titol": "Borsa de treball de places de Educador infantil d'Escola Bressol — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2026-03-05",
+   "url": "http://bop.diba.cat/anunci/3904009",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3904009",
+   "fitxer": "documents/RP-2026-15c030.md",
+   "pagines": 18,
+   "paraules": 8938,
+   "sha256": "cfb38f1a3ef9712c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21192390"
+  }
+ ]
+}
