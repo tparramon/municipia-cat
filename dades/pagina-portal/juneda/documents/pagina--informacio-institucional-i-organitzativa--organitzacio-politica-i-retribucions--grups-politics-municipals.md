@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia/informacio-in
 data: "2022-01-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 218
+paraules: 278
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,9 @@ Portaveu de JST: Lluïsa Rosinach Buira (des del 6-11-2020 per substitució d'Al
 Portaveu del grup PSC-CP: Joan Pons Farré
 
 Tercer.- Constituir la Junta de Portaveus, que quedarà integrada, per l’Alcalde de la Corporació i els portaveus del grups municipals.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2024-04-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15884204) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-07-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9042638) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-08-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6128265) | False |

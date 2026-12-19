@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08032",
+  "nom": "Caldes d'Estrac",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://caldetes.cat",
+  "slug_portal": "caldetes"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/caldetes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2024-379805",
+   "titol": "Ajuntament de Caldes d'Estrac, personal municipal",
+   "data": "2024-09-26",
+   "url": "https://cido.diba.cat/convenis_collectius/15005",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_07_20090720_BOPB_20090720_056_056.pdf",
+   "fitxer": "documents/CV-2024-379805.md",
+   "pagines": 1,
+   "paraules": 933,
+   "sha256": "0273c9aa84ec2cf7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

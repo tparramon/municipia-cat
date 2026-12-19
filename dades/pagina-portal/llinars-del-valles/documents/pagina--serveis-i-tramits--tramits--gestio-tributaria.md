@@ -23,7 +23,7 @@ Telf. 93 472 91 39
 
 Horari: 8:30 a 14 h.
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#523d2035267c3e3e3b3c33202112363b30337c3721)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#79160b1e0d5715151017180b0a391d101b18571c0a)
 
 Seu electrònica: [https://orgt.diba.cat/ca](https://orgt.diba.cat/ca)
 

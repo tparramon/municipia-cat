@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08039",
+  "nom": "Campins",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://campins.cat",
+  "slug_portal": "campins"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/campins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 49,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2022-a0f55c",
+   "titol": "Ajuntament de Campins, empleats públics",
+   "data": "2022-03-28",
+   "url": "https://cido.diba.cat/convenis_collectius/13103771",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3209283",
+   "fitxer": "documents/CV-2022-a0f55c.md",
+   "pagines": 49,
+   "paraules": 20280,
+   "sha256": "6dc7e2098b6f7129",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (49 pàgines). S'ha transcrit el que fa referència a Campins (pàg. 1–49); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–49",
+   "pagines_text": 49,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
