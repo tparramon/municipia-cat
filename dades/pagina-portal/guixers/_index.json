@@ -3045,8 +3045,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -3118,8 +3119,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -3191,8 +3193,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -3264,8 +3267,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -3337,8 +3341,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -3410,8 +3415,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -3483,8 +3489,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -3579,8 +3586,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Taxa de clavegueram",
@@ -3674,8 +3682,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -3770,8 +3779,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -3866,8 +3881,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -3962,8 +3983,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -4054,8 +4076,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -4146,8 +4169,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -4242,8 +4266,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -4338,8 +4363,9 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER OCUPACIÓ DEL DOMINI PÚBLIC AMB AUTOCARAVANES ALS ESPAIS HABILITATS, I PER L’OCUPACIÓ AMB TAULES, I BARBACOES A L’AREA RECREATIVA DEL CODÓ"
    }
   },

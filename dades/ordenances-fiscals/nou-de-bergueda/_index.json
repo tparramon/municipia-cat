@@ -52,10 +52,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18304138",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IIVTNU",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "25"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +109,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18304138",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IIVTNU",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "25"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "1 ordenança fiscal sobre impostos i 4 sobre taxes",
@@ -117,10 +165,42 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20601701",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-DOCUMENTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -150,10 +230,88 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20601701",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "11"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "21"
+     ],
+     "TX-AIGUA": [
+      "10",
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "22"
+     ],
+     "TX-EQUIPAMENTS": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "17"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -185,11 +343,24 @@
    "classificacio": {
     "codis": [
      "IVTM",
-     "IIVTNU"
+     "IIVTNU",
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 31/12/2025",
@@ -223,8 +394,17 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 31/12/2025 / OF núm. 7, taxa per prestació de serveis de cementiris i OF núm. 11, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
@@ -253,10 +433,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22476193",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "3"
+     ],
+     "IVTM": [
+      "2",
+      "3"
+     ],
+     "ICIO": [
+      "2",
+      "3",
+      "4"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

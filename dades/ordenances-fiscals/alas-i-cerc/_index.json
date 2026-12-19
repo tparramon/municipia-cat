@@ -50,10 +50,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18341871",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -83,10 +99,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18341871",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -120,8 +152,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -155,8 +193,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
@@ -189,8 +233,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -224,8 +274,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

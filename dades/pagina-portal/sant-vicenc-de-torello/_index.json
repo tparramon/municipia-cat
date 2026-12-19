@@ -7784,8 +7784,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, LIQUIDACIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
   },
@@ -7811,8 +7812,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -7838,8 +7845,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -7865,8 +7878,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "OF-03.+IVTM.pdf"
    }
   },
@@ -7892,8 +7911,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -7919,8 +7944,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -7946,8 +7977,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -7969,12 +8006,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06b6fe.md",
    "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "Determinació de la base imposable"
    }
   },
@@ -8000,8 +8036,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -8027,8 +8069,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL"
    }
   },
@@ -8054,8 +8102,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
     "detall": "TAXA PEL SERVEI DE CLAVEGUERAM"
    }
   },
@@ -8081,8 +8135,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
     "detall": "TAXA PER L’OCUPACIÓ DE TERRENYS D’US PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES, TANQUES, PUNTALS, ESTÍNTOLS, BASTIDES I ALTRES INSTAL·LACIONS ANÀLOGUES"
    }
   },
@@ -8105,11 +8165,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4fa3b.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "detall": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES O DE QUALSEVOL ALTRE ESPAI DE DOMINI PÚBLIC LOCAL I LES RESERVES DE VIA PÚBLICA PER A APARCAMENT, CÀRREGA I DESCÀRREGA DE MERCADERIES DE QUALSEVOL MENA"
    }
   },
@@ -8135,8 +8205,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "11"
+     ]
+    },
     "detall": "TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -8162,8 +8238,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L’ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVÉS DEL SOTMETIMENT A PRÈVIA LLICÈNCIA, COMUNICACIÓ PRÈVIA O DECLARACIÓ RESPONSABLE, AIXÍ COM PELS CONTROLS POSTERIORS A L’INICI DE L’ACTIVITAT, ELS CONTROLS PERIODICS I LES REVISIONS PE"
    }
   },
@@ -8189,8 +8271,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
     "detall": "TAXA PER PRESTACIÓ DE SERVEIS EN CEMENTIRIS LOCALS, CONDUCCIÓ DE CADÀVERS I ALTRES SERVEIS FÚNEBRES DE CARÀCTER LOCAL"
    }
   },
@@ -8216,8 +8304,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
     "detall": "TAXES PER RECOLLIDA, TRACTAMENT I ELIMINACIÓ D'ESCOMBRARIES I ALTRES RESIDUS URBANS"
    }
   },
@@ -8243,8 +8337,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "detall": "TAXA PEL SUBMINISTRAMENT D’AIGUA"
    }
   },
@@ -8270,8 +8370,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL"
    }
   },
@@ -8294,13 +8400,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b0606.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
      "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DEL PAVELLÓ PER PART DELS PARTICULARS"
    }
   },
@@ -8325,9 +8436,15 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DE LA SALA POLIVALENT PER PART DELS PARTICULARS"
    }
   },
@@ -8350,13 +8467,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31d5fe.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
-     "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DEL TEATRE CASINO PER PART DELS PARTICULARS"
    }
   },
@@ -8382,8 +8503,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DELS SERVEIS D'INSPECCIO I CONTROL SANITARI DELS ESTABLIMENTS DESTINATS A LA PRODUCCIO, EMMAGATZEMATGEI COMERCIALITZACIO DE CARN FRESCA I ELS SEUS DERIVATS"
    }
   },
@@ -8406,11 +8533,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bac516.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DEL SERVEI DE CENTRE DE SERVEIS I ALTRES SERVEIS ASSISTENCIALS DE SANT VICENÇ DE TORELLÓ"
    }
   },
@@ -8436,8 +8569,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DEL SERVEI DE LLAR D’INFANTS"
    }
   },
@@ -8463,8 +8602,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
     "detall": "TAXA PER LA PRESTACIÓ DEL SERVEI DE LLAR D'INFANTS"
    }
   },
@@ -8488,11 +8633,17 @@
    "classificacio": {
     "codis": [
      "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "23"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DE LA PISTA DE LA ZONA ESPORTIVA PER PART DELS PARTICULARS"
    }
   },
@@ -8518,8 +8669,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "24"
+     ]
+    },
     "detall": "TAXA PER LA LLICÈNCIA D'AUTOTAXI"
    }
   },
@@ -8545,8 +8702,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "25"
+     ]
+    },
     "detall": "PREU PÚBLIC PER LA PRESTACIÓ DEL SERVEI DE CASAL D’ESTIU PER A JOVES"
    }
   },
@@ -8569,11 +8732,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0bdfe.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RASES"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "PREU PÚBLIC PER A LA REALITZACIÓ D’ACTIVITATS EXTRAESCOLARS"
    }
   },
@@ -8599,8 +8763,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
     "detall": "TAXA PER LA UTILITZACIÓ DEL PARC DEL VIVER"
    }
   },
@@ -8626,8 +8796,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "28"
+     ]
+    },
     "detall": "PREU PÚBLIC PER LA UTILITZACIÓ DE CADIRES I TAULES"
    }
   },
@@ -8653,8 +8829,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "29"
+     ]
+    },
     "detall": "PREU PÚBLIC PER LA VENDA DE LLIBRES"
    }
   },
@@ -8677,11 +8859,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a8068.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "PREU PÚBLIC D’INSERCIÓ DE PUBLICITAT"
    }
   },
@@ -8703,10 +8886,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ce22c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "31"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DE LA TORRE DE LES MONGES PER PART DELS PARTICULARS"
    }
   },
@@ -8729,13 +8920,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da9e9f.md",
    "classificacio": {
     "codis": [
-     "TX-RASES",
      "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "32"
+     ]
+    },
     "detall": "REGULADORA PER LA UTILITZACIÓ DEL CASAL DE LA GENT GRAN DE BORGONYÀ PER PART DELS PARTICULARS"
    }
   },
@@ -8758,11 +8955,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf35d0.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "33"
+     ]
+    },
     "detall": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSOS"
    }
   },
@@ -8785,11 +8988,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d6ac4.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "32"
+     ]
+    },
     "detall": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSES DE MUNTANYA"
    }
   },
@@ -8815,8 +9024,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "33"
+     ]
+    },
     "detall": "PREU PÚBLIC PER LA PRESTACIÓ DEL SERVEI DE CASAL D’ESTIU DE 2 A 12 ANYS"
    }
   },
@@ -8842,8 +9057,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "34"
+     ]
+    },
     "detall": "Ordenança Reguladora Del Preu Públic per a la utilització privativa de conduccions subterrànies susceptibles de passar-hi la fibra òptica"
    }
   },
@@ -8869,8 +9090,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora del preu públic del servei de recàrrega de vehicles elèctrics"
    }
   },
@@ -8895,8 +9117,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "CATEGORIES DE CARRERS"
    }
   },

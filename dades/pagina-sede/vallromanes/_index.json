@@ -5668,8 +5668,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ]
+    },
     "detall": "Ordenança fiscal número 27 reguladora de la taxa per a la prestació del servei d'Escola Bressol"
    }
   },
@@ -5751,11 +5757,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe9568.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "IIVTNU",
+     "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ANUNCI_BOPB_ORDENANÇA FISCAL NÚM.4 IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -5858,8 +5871,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "detall": "Aprovació de l'establiment de preus públics de les activitats esportives de la Zona Esportiva Municipal ZEM."
    }
   },
@@ -5944,8 +5958,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ]
+    },
     "fase": "definitiva",
     "detall": "Aprovació definitiva de l'Ordenança fiscal núm. 27 reguladora de la taxa per la prestació del servei d'escola bressol."
    }
@@ -6011,8 +6031,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "fase": "definitiva",
     "detall": "Aprovació definitiva de l'Ordenança fiscal núm. 2, reguladora de l'impost sobre vehicles de tracció mecànica."
    }
@@ -6094,11 +6120,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba6dd5.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ]
+    },
     "detall": "06_Annex de Beneficis Fiscals en Tributs Locals per a l'any"
    }
   },
@@ -6125,8 +6157,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança general de gestió liquidació inspecció i recaptació dels ingressos de dret públic municipal"
    }
   },
@@ -6267,8 +6300,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "17"
+     ]
+    },
     "detall": "OF17_Impost_sobre_activitats_economiques"
    }
   },
@@ -6333,8 +6372,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "OF2. Ordenança general reguladora de IVTM"
    }
   },
@@ -6513,8 +6558,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF1. Impost sobre béns immobles"
    }
   },
@@ -6581,8 +6632,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "OF. 3 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -6685,8 +6742,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "detall": "OF 11 reguladora de la taxa del servei de gestió de residus municipals"
    }
   },
@@ -6749,11 +6812,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a294b1.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "ICIO",
+     "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2019,
     "detall": "Ordenança ICIO_text_refòs_aprovat_Ple_28.02.2019"
    }
@@ -6896,8 +6966,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "30"
+     ]
+    },
     "detall": "Ordenança_fiscal_núm.30_reguladora_taxa_ús_pista_coberta"
    }
   },
@@ -11253,8 +11329,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL núm.4_Increment del valor dels terrenys de naturalesa urbana"
    }
   },
@@ -11434,8 +11516,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2023,
     "detall": "ORDENANÇA 11 FISCAL_REGULADORA_TAXA_SERVEI_GESTIÓ_RESIDUS MUNICIPALS_2023 (1)"
    }

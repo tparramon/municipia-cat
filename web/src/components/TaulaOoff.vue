@@ -20,6 +20,7 @@ const ESTATS = {
   publicada: 'Publicada',
   'dins-anunci': "Dins d'un anunci",
   'nomes-modificacio': 'Només la modificació',
+  referenciada: 'Citada en un anunci',
   'no-publicada': 'No publicada',
 }
 
@@ -38,9 +39,12 @@ const grups = computed(() =>
       <h2 id="ooff-titol" class="subtitular">Ordenances fiscals estandarditzades</h2>
       <p class="nota-ooff">
         {{ formataNombre(ooff.resum?.trobades ?? 0) }} ordenances identificades
-        · {{ formataNombre(ooff.resum?.publiques ?? 0) }} amb el text publicat.
-        Cada fila és un codi del catàleg canònic (versió {{ ooff.versio }}) i
-        enllaça al document que l'acompanya.
+        · {{ formataNombre(ooff.resum?.publiques ?? 0) }} amb el text publicat
+        <template v-if="ooff.resum?.referenciades">
+          · {{ formataNombre(ooff.resum.referenciades) }} només citades en un anunci</template
+        >. Cada fila és un codi del catàleg canònic (versió {{ ooff.versio }}) i
+        enllaça al document que l'acompanya; el número és el que li dona
+        l'ajuntament quan el document el fa constar.
       </p>
     </div>
 
@@ -53,6 +57,7 @@ const grups = computed(() =>
         <thead>
           <tr>
             <th scope="col">Codi</th>
+            <th scope="col">Núm.</th>
             <th scope="col">Ordenança</th>
             <th scope="col">Estat</th>
             <th scope="col">Document</th>
@@ -61,6 +66,7 @@ const grups = computed(() =>
         <tbody>
           <tr v-for="e in grup.entrades" :key="e.codi">
             <td class="mono codi">{{ e.codi }}</td>
+            <td class="mono num-local">{{ e.numeros?.join(', ') ?? '—' }}</td>
             <td>
               {{ e.nom }}
               <span v-if="e.generic" class="generic mono">genèrica</span>
@@ -179,6 +185,12 @@ const grups = computed(() =>
   font-size: 0.72rem;
   white-space: nowrap;
   color: var(--ink-soft);
+}
+
+.num-local {
+  font-size: 0.68rem;
+  white-space: nowrap;
+  color: var(--ink-faint);
 }
 
 .generic {

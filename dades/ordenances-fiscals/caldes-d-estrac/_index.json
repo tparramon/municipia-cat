@@ -52,10 +52,50 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "19"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +125,47 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "19"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -119,11 +196,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
     "codis": [
+     "TX-PARADES",
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "31"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -157,8 +241,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 20/12/24 / OF núm. 22, taxes per la prestació del servei de residus municipals",
@@ -191,8 +281,14 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "31"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -223,11 +319,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "OGGIR",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "30"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -261,8 +367,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -292,10 +404,35 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -326,11 +463,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
     "codis": [
-     "TX-EQUIPAMENTS"
+     "TX-ESTACIONAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Tarifes del servei públic d'aparcament municipal del Parc Joan Maragall",
@@ -359,10 +497,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -392,10 +546,23 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -429,8 +596,14 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -463,9 +636,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 24/12/25 / OF núm. 26",
@@ -498,8 +677,14 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
@@ -532,8 +717,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -567,8 +753,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -598,10 +790,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 24/08/2026",
@@ -634,8 +834,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

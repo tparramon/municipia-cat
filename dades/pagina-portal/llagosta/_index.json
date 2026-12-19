@@ -11913,12 +11913,81 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7f50f.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IVTM"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "14"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ],
+     "TX-PARADES": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
     "detall": "https://www.llagosta.cat/media/repository/seu-electronica/documents/ordenances-fiscals/0301170100_ordenancesfiscals2017"
    }
   },
@@ -11942,12 +12011,80 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68ec43.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IVTM"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "14"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ],
+     "TX-PARADES": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
     "detall": "https://www.llagosta.cat/media/repository/seu-electronica/documents/ordenances-fiscals/0401161234_ordenancesfiscals2016"
    }
   },
@@ -11972,8 +12109,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -12004,10 +12142,54 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce0254.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-ANIMALS": [
+      "28"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -12040,9 +12222,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 19/12/2025 / OF núm. 1",
@@ -12075,8 +12263,9 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Preus públics pel servei d'escola bressol municipal, curs 2026-2027",
@@ -12106,13 +12295,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405d4f.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-RASES"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 19/12/2025 / OF núm. 7",
@@ -12145,8 +12338,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -12180,8 +12374,9 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pel servei d'escola bressol municipal, curs 2026-2027",
@@ -12212,8 +12407,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -12242,10 +12438,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ca691.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -12277,8 +12481,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -12307,10 +12512,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78168e.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -12340,10 +12553,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b062f.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -12374,10 +12595,54 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f568e.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ],
+     "TX-PARADES": [
+      "27"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -12411,8 +12676,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -12443,11 +12714,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d20b3.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -12478,11 +12759,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5583f.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,

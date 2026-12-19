@@ -4528,8 +4528,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDENANÇA FISCAL REGULADORA DEL SERVEI D’ÚS D’EDIFICIS O BÉNS PÚBLICS"
    }
   },
@@ -4555,8 +4556,9 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "MODIFICACIÓ DE LA TAXA PER L’ÚS PRIVATIU D’ESTABLIMENTS O LOCALS MUNICIPALS"
@@ -4582,8 +4584,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDENANÇA FISCAL REGULADORA DEL SERVEI D’ÚS D’EDIFICIS O BÉNS PÚBLICS A/ ENTRADA I VISITA AL MAS DE BUROT"
    }
   },
@@ -4609,8 +4612,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIÓ DEL SERVEI DE VISITES TURÍSTIQUES GUIADES I ALTRES SERVEIS"
    }
   },
@@ -4633,12 +4637,12 @@
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42c17a).",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "MODIFICACIÓ ORDENANÇA FISCAL REGULADORA DE LA TAXA PER OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB PARADES, MERCAT, BARRAQUES, CASETES DE VENDA, ESPECTACLES, ATRACCIONS O ESBARJO SITUATS EN TERRENYS D’ÚS PÚBLIC LOCAL AIXÍ COM INDÚSTRIES DE CARRERS I AMBULANTS."
@@ -4667,8 +4671,17 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "MODIFICACIÓ DE L’ORDENANÇA FISCAL NÚMERO 5 REGULADORA DE LA TAXA PER LA RECOLLIDA DE RESIDUS SÒLIDS URBANS, TRACTAMENT I ELIMINACIÓ D’AQUESTS RESIDUS I CLAVEGUERAM"
@@ -4696,8 +4709,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DEL PREU PÚBLIC PEL SERVEI DE RECÀRREGA DE VEHICLES ELÈCTRICS EN ESTACIONS PÚBLIQUES."
    }
   },
@@ -4724,8 +4738,17 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ]
+    },
     "exercici": 2024,
     "fase": "modificacio",
     "modificacio": true

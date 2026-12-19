@@ -2591,8 +2591,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "fase": "derogacio",
     "detall": "Proposta Derogació de l'Ordenança fiscal núm.9 reguladora de la taxa per recollida d'escombrariesacord d'aprovació inicial"
    }
@@ -2614,12 +2620,17 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-PARADES": [
+      "15"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Proposta d'acord Modificació ordenança fiscal número 15 taxa ocupació per parades, casetes venda, espectacles o atraccions situats en terrenys d'ús públici indústries del carrer i ambulants i rodatges cinemàtogràfic i tall de carrers"

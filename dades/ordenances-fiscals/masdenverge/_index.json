@@ -52,10 +52,21 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18304400",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +96,48 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18304400",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -118,10 +167,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20448637",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -151,10 +216,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20448637",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -184,10 +265,30 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22383296",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-TAULES": [
+      "28"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

@@ -3722,11 +3722,39 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efc597.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6",
+      "36"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "2"
+     ]
+    },
     "detall": "Text integre ordenances"
    }
   },

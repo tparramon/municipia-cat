@@ -256,8 +256,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Document Word OF00 Ordenança general de gestió liquidació inspecció i recaptació dels ingressos de dret públic municipal"
    }
   },
@@ -286,8 +287,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Document Word OF01. Impost sobre béns immobles"
    }
   },
@@ -316,8 +323,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Document Word OF02. Impost sobre activitats econòmiques"
    }
   },
@@ -346,8 +359,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Document Word OF03. Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -373,12 +392,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b40459.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Document Word OF04. Impost sobre l'increment de valor del terrenys de naturalesa urbana"
    }
   },
@@ -407,8 +431,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Document Word OF05-ICIO"
    }
   },
@@ -434,12 +464,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54aa45.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Document Word OF07. Taxa aprofitament especial domini public"
    }
   },
@@ -468,8 +503,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
     "detall": "Document Word OF09. Taxa ocupacio terrenys d'us public amb mercaderies materials de construcció runes tanques puntals estintols bastides i altres installacions anàlogues"
    }
   },
@@ -498,8 +539,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "Document Word OF16. Taxa expedició de documents"
    }
   },
@@ -528,8 +575,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "detall": "Document Word OF20. Taxa llicencies comprovacio activitats materia urbanisme"
    }
   },
@@ -555,11 +608,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc3dce.md",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "detall": "Document Word OF21. dels serveis intervenció administrativa en activitat dels ciutadans i les empreses a través del sotmetiment"
    }
   },
@@ -588,8 +647,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "detall": "Document Word OF26. Taxa per prestació de serveis de cementiris"
    }
   },
@@ -618,8 +683,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "detall": "Document Word OF28. Taxa per la prestació del servei de gestió de residus municipals"
    }
   },
@@ -647,9 +718,15 @@
     "codis": [
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "32"
+     ]
+    },
     "detall": "Document Word OF32. TaxaRetiradaVehicles"
    }
   },
@@ -677,9 +754,15 @@
     "codis": [
      "CE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "37"
+     ]
+    },
     "detall": "Document Word OF37. OrdenançaContribucionEspecials"
    }
   },

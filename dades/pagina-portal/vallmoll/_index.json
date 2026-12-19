@@ -10882,12 +10882,91 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d52ab.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IIVTNU"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "6"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "2",
+      "3",
+      "23"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "20"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-AUTOTAXI": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances Fiscals 2026"
    }

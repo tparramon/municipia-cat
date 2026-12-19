@@ -2247,14 +2247,82 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--470226.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "detall": "Descarrega les Ordenances Fiscals per a 2026"
    }

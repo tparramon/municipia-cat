@@ -54,8 +54,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Taxa per la prestació del servei de piscina municipal",
@@ -88,8 +89,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Taxa per la prestació del servei de piscina municipal",
@@ -122,8 +124,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Taxa per la prestació del servei de piscina municipal",
@@ -152,10 +160,53 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20499111",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "17"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16",
+      "18",
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -185,10 +236,54 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20499111",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "17"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16",
+      "18",
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

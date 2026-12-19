@@ -76,8 +76,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Organigrama polític"
    }
   },
@@ -103,8 +104,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Competències dels òrgans"
    }
   },
@@ -128,15 +130,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb211c.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI",
-     "TX-ESPORTS",
-     "TX-SERVEIS-SOCIALS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Relacio de llocs de treball"
    }
   },
@@ -162,8 +160,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Llocs de treball per categoria i retribucions"
    }
   },
@@ -190,9 +189,15 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
     "exercici": 2026,
     "detall": "0G 2026 OF.NUM00 GENERAL"
    }
@@ -221,8 +226,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF.NUM01 IBI"
    }
   },
@@ -250,8 +261,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "OF.NUM02 IVTM"
    }
   },
@@ -279,8 +296,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "OF.NUM03 ICIO"
    }
   },
@@ -308,8 +331,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "OF.NUM04 IVTNU"
    }
   },
@@ -337,8 +366,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
     "detall": "OF.NUM05 IAE"
    }
   },
@@ -363,15 +398,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2af196.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-PARADES",
-     "TX-RASES",
-     "TX-ESPECTACLES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "OF.NUM10 ACT JUR"
    }
   },
@@ -396,12 +433,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--795e1d.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME",
-     "TX-GRUA"
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
     "detall": "OF.NUM11 LLIC URB"
    }
   },
@@ -426,13 +468,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b296c6.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-EQUIPAMENTS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
     "detall": "OF.NUM12 CEM"
    }
   },
@@ -457,12 +503,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--006271.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "13"
+     ]
+    },
     "detall": "OF.NUM13 TAXIS"
    }
   },
@@ -487,12 +538,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1927b4.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "14"
+     ]
+    },
     "detall": "OF.NUM14 LLIC ACT"
    }
   },
@@ -520,8 +576,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "15"
+     ]
+    },
     "detall": "OF.NUM15 ANIMALS"
    }
   },
@@ -546,13 +608,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19128c.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-RASES"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ]
+    },
     "detall": "OF.NUM16 ESCOMB"
    }
   },
@@ -580,8 +646,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "17"
+     ]
+    },
     "detall": "OF.NUM17 GUAL"
    }
   },
@@ -606,14 +678,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db807.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-ACTIVITATS",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "OF.NUM19 OC SUBSOL"
    }
   },
@@ -638,13 +713,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0af5bb.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-PARADES",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "20"
+     ]
+    },
     "detall": "OF.NUM20 I BRUTS"
    }
   },
@@ -669,13 +748,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66095f.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "21"
+     ]
+    },
     "detall": "OF.NUM21 OC US MAT CONST"
    }
   },
@@ -700,12 +783,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c814a.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-TAULES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "22"
+     ]
+    },
     "detall": "OF.NUM22 OC US TAULES"
    }
   },
@@ -733,8 +821,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
     "detall": "OF.NUM23 PARADES MERC"
    }
   },
@@ -759,12 +853,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c594d9.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "24"
+     ]
+    },
     "detall": "OF.NUM24 QUIOSCOS"
    }
   },
@@ -792,8 +891,14 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "25"
+     ]
+    },
     "detall": "OF.NUM25 APARADORS"
    }
   },
@@ -820,9 +925,15 @@
     "codis": [
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "26"
+     ]
+    },
     "detall": "OF.NUM26 RET VEH"
    }
   },
@@ -847,12 +958,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dec8de.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "27"
+     ]
+    },
     "detall": "OF.NUM27 AIGUA"
    }
   },
@@ -877,16 +993,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09a770.md",
    "classificacio": {
     "codis": [
-     "TX-TAULES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-ENSENYAMENT",
-     "TX-CASAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "28"
+     ]
+    },
     "detall": "OF.NUM28 PISCINES"
    }
   },
@@ -911,13 +1028,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--beacae.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
     "detall": "OF.NUM29 POLIESPORTIU"
    }
   },
@@ -944,9 +1066,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ]
+    },
     "detall": "OF.NUM30 ESC BRESSOL"
    }
   },
@@ -974,8 +1102,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "31"
+     ]
+    },
     "detall": "OF.NUM31 CASAMENTS"
    }
   },
@@ -1000,11 +1134,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f46abb.md",
    "classificacio": {
     "codis": [
-     "TX-ESTACIONAMENT"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "32"
+     ]
+    },
     "detall": "OF.NUM32 PK PL CATALUNYA"
    }
   },
@@ -1029,15 +1169,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--680145.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "33"
+     ]
+    },
     "detall": "OF.NUM33 PISTA A.E. TEIA"
    }
   },
@@ -1062,12 +1204,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a52859.md",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "34"
+     ]
+    },
     "detall": "OF.NUM34 INSTAL MUN"
    }
   },
@@ -1094,9 +1241,15 @@
     "codis": [
      "TX-PUBLICITAT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "60"
+     ]
+    },
     "detall": "OPP.NUM60 PUBLICITAT"
    }
   },
@@ -1123,9 +1276,15 @@
     "codis": [
      "CE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "40"
+     ]
+    },
     "detall": "OCE NUM40 CE"
    }
   },
@@ -1149,10 +1308,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05522f.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "50"
+     ]
+    },
     "detall": "OPP.NUM50 ATENCIO DOM 1"
    }
   },
@@ -1176,10 +1343,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7700c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "51"
+     ]
+    },
     "detall": "OPP.NUM51 PUBLICACIONS"
    }
   },
@@ -1203,10 +1378,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f2e95.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "OPP.NUM52 CASALS MUNICIPALS"
    }
   },
@@ -1230,10 +1408,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a8cb6.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "OPP.NUM53 PREV INC"
    }
   },
@@ -1257,10 +1438,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--375336.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "54"
+     ]
+    },
     "detall": "OPP.NUM54 CMC"
    }
   },
@@ -1284,10 +1473,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe3a0f.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "55"
+     ]
+    },
     "detall": "OPP.NUM55 CORRESPONSALS"
    }
   },
@@ -1314,9 +1511,15 @@
     "codis": [
      "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "56"
+     ]
+    },
     "exercici": 2023,
     "detall": "56.1 2023 OF. NUM 56 REC RREGA DE VEHICLES"
    }
@@ -1341,10 +1544,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--770396.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "57"
+     ]
+    },
     "detall": "OPP.NUM57 FUTBOL"
    }
   },
@@ -1368,10 +1579,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--145839.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "OPP.NUM58 TELEASSISTENCIA"
    }
   },
@@ -1395,10 +1609,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b394b.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "59"
+     ]
+    },
     "detall": "OPP.NUM59 MUSICA"
    }
   },
@@ -2654,12 +2876,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--949ba0.md",
    "classificacio": {
-    "codis": [
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "IdCorp AjTeia"
    }
   },
@@ -2686,8 +2907,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Logo ajteia 1"
    }
   },
@@ -2714,8 +2936,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Logo ajteia 2"
    }
   },
@@ -2739,12 +2962,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf3b31.md",
    "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "PMU 11 DOGC 11.07.19"
    }
   },
@@ -2768,12 +2990,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d1300.md",
    "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "PMU 12 DOGC 17.09.19"
    }
   },
@@ -2797,14 +3018,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--609935.md",
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "PMU 7 DOGC 17.09.19"
    }
   },
@@ -2829,12 +3047,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b68ae8.md",
    "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "PlaLocalSeguretatViaria2019"
    }
   },
@@ -2858,12 +3075,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d11cbf.md",
    "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "COMUNICACI PR VIA DE PRIMERA UTILIZACI I OCUPACI D EDIFICIS"
    }
   },
@@ -2890,9 +3106,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "INST BONIF ITVM CLASSIC"
    }
   },
@@ -2918,8 +3140,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "INST COMUNICACIO CONSTRUCTOR OBRA"
    }
   },
@@ -2945,8 +3168,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "INST FRACCIONAMENT AJORNAMENT"
    }
   },
@@ -2974,8 +3198,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "INST PLUSVALUA"
    }
   },
@@ -2999,12 +3224,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b6044.md",
    "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "INST SOLICITUD DEVOLUCIO INGRESSOS INDEGUTS ITVM"
    }
   },
@@ -3028,12 +3252,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db963b.md",
    "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "fase": "definitiva",
     "detall": "INST SOLICITUD DEVOLUCIO PART PROP ITVM BAIXA DEFINITIVA"
    }
@@ -3058,12 +3281,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66603f.md",
    "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "INST NCIA AUTORITZACI SUBMINISTRAMENT AIG A"
    }
   },
@@ -3087,12 +3309,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3d127.md",
    "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "LLICENCIA OBRES MENORS"
    }
   },
@@ -3118,8 +3339,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "TRAMIT EN NOM ALTRA PERSONA"
    }
   },
@@ -3145,15 +3367,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab33b9.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2012,
     "detall": "PLE 2012 03 15 ACTA"
    }
@@ -3178,10 +3397,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f0068.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "55"
+     ]
+    },
     "exercici": 2018,
     "detall": "ACTA 1 2018 gener rv"
    }
@@ -3206,10 +3433,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93c135.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "51"
+     ]
+    },
     "exercici": 2018,
     "detall": "ACTA 2 2018 mar rv"
    }
@@ -3236,8 +3471,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "ACTA 3 2018 abril rv"
    }
@@ -3264,8 +3500,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "ACTA 4 2018 maig rv"
    }
@@ -3292,11 +3529,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c760f3.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "ACTA 5 PLE 20180626 MENYS DENSITAT"
    }
   },
@@ -3321,14 +3559,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dadb47.md",
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-SUBMINISTRAMENTS",
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ACTA 6 PLE 20180719"
    }
   },
@@ -3353,10 +3588,22 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1705fd.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
     "detall": "ACTA 7 PLE 20180920"
    }
   },
@@ -3381,11 +3628,39 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b2347.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "IBI",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-ANIMALS": [
+      "33"
+     ],
+     "TX-EQUIPAMENTS": [
+      "34"
+     ]
+    },
     "exercici": 2018,
     "detall": "ACTA 8 2018 OCTUBRE RV"
    }
@@ -3412,8 +3687,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "ACTA 9 2018 NOVEMBRE RV"
    }
@@ -3440,13 +3716,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fe9ef.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-GUALS",
-     "TX-ESPORTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "ACTA PLE9 20171218"
    }
   },
@@ -3471,10 +3746,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6db857.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "ACTA PLE 1 20170209 FINAL"
    }
   },
@@ -3501,8 +3779,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ACTA REVISADA PD PL2 20160317 FINAL"
    }
   },
@@ -3527,11 +3806,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87338d.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "ICIO",
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 4 2016 07 19"
    }
@@ -3557,11 +3846,46 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34c6d2.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-ACTIVITATS": [
+      "53"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "29",
+      "34"
+     ],
+     "TX-ESPECTACLES": [
+      "53"
+     ]
+    },
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 6 2016 10 27"
    }
@@ -3587,10 +3911,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--526a21.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "27"
+     ]
+    },
     "exercici": 2016,
     "detall": "ACTA REVISADA PD ACTA PLE 3 2016 05 31"
    }
@@ -3615,12 +3947,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7637f.md",
    "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 1 2016 01 28"
    }
@@ -3645,10 +3976,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--472e0b.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 1 2015 01 22"
    }
@@ -3673,12 +4007,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71fafa.md",
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 10 2015 09 01"
    }
@@ -3705,8 +4038,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 11 2015 09 28 FINAL"
    }
@@ -3732,11 +4066,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39068e.md",
    "classificacio": {
     "codis": [
-     "TX-SERVEIS-SOCIALS"
+     "IBI",
+     "IAE",
+     "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 12 2015 10 22"
    }
@@ -3764,8 +4112,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 13 2015 11 25"
    }
@@ -3792,11 +4141,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--989a71.md",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 14 2015 12 22"
    }
@@ -3821,10 +4171,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b92bd0.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 2 2015 02 19"
    }
@@ -3851,8 +4204,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 4 2015 04 28"
    }
@@ -3879,8 +4233,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 5 2015 05 21"
    }
@@ -3907,8 +4262,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 6 2015 06 10"
    }
@@ -3933,12 +4289,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99a0b9.md",
    "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 7 2016 11 29"
    }
@@ -3963,13 +4318,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cff988.md",
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 8 2016 12 21"
    }
@@ -3996,12 +4349,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a0c68.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES"
+     "ICIO",
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 9 2015 07 16"
    }
@@ -4028,8 +4390,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 3 2015 03 19"
    }
@@ -4057,8 +4420,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 7 2015 06 13 CONSTITUCIO"
    }
@@ -4085,8 +4449,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2015,
     "detall": "ACTA REVISADA PD PLE 8 2015 07 01"
    }
@@ -4113,8 +4478,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2016,
     "detall": "ACTA REVISADA PD PLE 5 2016 09 29"
    }
@@ -4142,8 +4508,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2011,
     "detall": "PDF 11 PLE 2011 11 17 s"
    }
@@ -4170,8 +4537,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "TRANSPARENCIA ACTA PLE 3 2017 05 18 ordin ria"
    }
@@ -4197,12 +4565,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d5138.md",
    "classificacio": {
     "codis": [
-     "TX-ANIMALS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-PUBLICITAT",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "60"
+     ]
+    },
     "detall": "TRANSPARENCIA ACTA PLE 4 20170720"
    }
   },
@@ -4228,8 +4602,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Transparencia ACTA PLE 5 20170925"
    }
   },
@@ -4256,8 +4631,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2017,
     "detall": "Transparencia ACTA PLE 2 2017 03 16 ordin ria"
    }
@@ -4284,8 +4660,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Transparencia ACTA PLE 6 20171025"
    }
   },
@@ -4309,10 +4686,27 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e2682.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-GUALS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-GUALS": [
+      "17"
+     ],
+     "PP-ACTIVITATS": [
+      "59"
+     ]
+    },
     "detall": "Transparencia ACTA PLE 7 20171026"
    }
   },
@@ -4339,8 +4733,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Transparencia ACTA ple 8 20171123"
    }
   },
@@ -4366,8 +4761,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2011,
     "detall": "Annexe Proposta al Merit Esportiu Vila de Teia 2011"
    }
@@ -4394,8 +4790,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Bases Distincio Merit Esportiu Vila de Teia"
    }
   },
@@ -4419,12 +4816,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43a817.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "C15"
    }
   },
@@ -4448,12 +4844,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1037a.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Classificacio Final Scratx"
    }
   },
@@ -4479,8 +4874,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Classificacio Final per Categories"
    }
   },
@@ -4504,12 +4900,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f68fc.md",
    "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "FullDInscripcioIDAutoritzacioMenorsEdat"
    }
   },
@@ -4535,8 +4930,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "LineaN81"
    }
   },
@@ -4562,8 +4958,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament"
    }
   },
@@ -4587,12 +4984,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98aaa4.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "RondaMaresme"
    }
   },
@@ -4618,8 +5014,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Volta a volta"
    }
   },
@@ -4645,8 +5042,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Escriptures notarials"
    }
   },
@@ -4670,12 +5068,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9aafb.md",
    "classificacio": {
-    "codis": [
-     "TX-CASAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Plets i causes judicials"
    }
   },
@@ -4699,13 +5096,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16615f.md",
    "classificacio": {
-    "codis": [
-     "TX-ANIMALS",
-     "TX-CASAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Gestio economica"
    }
   },
@@ -4731,8 +5126,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Collites"
    }
   },
@@ -4756,12 +5152,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8c7b3.md",
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "base",
     "detall": "Pagament impostos"
    }
   },
@@ -4785,12 +5180,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca1df3.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Correspondencia escrits personals"
    }
   },
@@ -4816,8 +5210,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Documents escrits diversos"
    }
   },
@@ -4841,13 +5236,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d1478.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Ensenyament"
    }
   },
@@ -4871,12 +5264,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009f33.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Impresos"
    }
   },
@@ -4903,8 +5295,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Butlleta de sol licitud documents"
    }
   },
@@ -4930,8 +5323,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Fitxa d investigador usuari"
    }
   },
@@ -4957,8 +5351,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Normativa sala de consulta"
    }
   },
@@ -4983,11 +5378,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0219a.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "TaxesCanBarrera"
    }
   },
@@ -5013,8 +5409,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Carta acreditacio alumnes secundaria i batx"
    }
   },
@@ -5038,12 +5435,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2620c0.md",
    "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Sol licitud reproduccio"
    }
   },
@@ -5069,8 +5465,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2012,
     "detall": "Premi ma 2012 mail mail"
    }
@@ -5095,12 +5492,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3e62b.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Triptic retru www"
    }
   },
@@ -5127,8 +5523,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "X133 12 Itineraris avis ORTO A 3"
    }
   },
@@ -5152,12 +5549,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43c689.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Botiguescoronavirus"
    }
   },
@@ -5181,12 +5577,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed327b.md",
    "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Directori aaee"
    }
   },
@@ -5212,8 +5607,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Planol teia"
    }
   },
@@ -5238,12 +5634,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38f82e.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "RUTABATLLORI"
    }
   },
@@ -5270,8 +5665,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "VermutsCulturals"
    }
   },
@@ -5293,8 +5689,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2021,
     "detall": "Ajt programa cultura 1 2021"
    }

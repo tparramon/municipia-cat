@@ -7598,8 +7598,15 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "5"
+     ]
+    },
     "detall": "Ordenança nº 1 IBI"
    }
   },
@@ -7625,8 +7632,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Ordenança nº 2 IAE"
    }
   },
@@ -7652,8 +7665,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenança nº 3 IVTM"
    }
   },
@@ -7676,12 +7695,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a8e6.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança nº 4 PLUSVALUES"
    }
   },
@@ -7707,8 +7731,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Ordenança nº 5 ICIO"
    }
   },
@@ -7731,15 +7761,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df3f51.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
     "detall": "Ordenança nº 6 SUBSOL, SOL I VOLADA"
    }
   },
@@ -7765,8 +7797,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança nº 7 EMPRESES SERVEIS INTERES GRAL"
    }
   },
@@ -7792,8 +7830,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "8"
+     ]
+    },
     "detall": "Ordenança nº 8 GUALS"
    }
   },
@@ -7819,8 +7863,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "9"
+     ]
+    },
     "detall": "Ordenança nº 9 EXPEDICIÓ DOCUMENTS"
    }
   },
@@ -7846,8 +7896,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "10"
+     ]
+    },
     "detall": "Ordenança nº 10 TAXI"
    }
   },
@@ -7873,8 +7929,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
     "detall": "Ordenança nº 11 LLICENCIES URBANISTIQUES"
    }
   },
@@ -7897,11 +7959,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcab99.md",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
     "detall": "Ordenança nº 12 INTERVENCIÓ INTEGRAL"
    }
   },
@@ -7927,8 +7995,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "13"
+     ]
+    },
     "detall": "Ordenança nº 13 TAXA CLAVEGUERAM"
    }
   },
@@ -7954,8 +8028,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança nº 14 TAXA ESCOMBRERIES"
    }
   },
@@ -7981,8 +8061,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "detall": "Ordenança nº 15 TAXA SUBMINISTRAMENT AIGUA"
    }
   },
@@ -8008,8 +8094,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "16"
+     ]
+    },
     "detall": "Ordenança nº 16 TINENÇA D'ANIMALS"
    }
   },
@@ -8034,9 +8126,10 @@
     "codis": [
      "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança nº 17 PISCINA"
    }
   },
@@ -8062,8 +8155,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "18"
+     ]
+    },
     "detall": "Ordenanca nº 18 TAXA CEMENTIRI"
    }
   },
@@ -8086,13 +8185,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3175e1.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES",
-     "TX-EQUIPAMENTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "Ordenança nº 19 MATERIAL AJUNTAMENT"
    }
   },

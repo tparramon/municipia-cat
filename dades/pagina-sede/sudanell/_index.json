@@ -288,17 +288,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--07eaaf.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS",
+     "IBI",
      "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
     "exercici": 2021,
     "detall": "Anunci Ordenances fiscals defintives per al 2021"
    }
@@ -326,8 +330,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "exercici": 2021,
     "fase": "definitiva",
     "detall": "Ordenança fiscal definitiva per al 2021 i següents de la Taxa reguladora de l'accés a la piscina"

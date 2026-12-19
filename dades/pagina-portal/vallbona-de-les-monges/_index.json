@@ -2786,8 +2786,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IAE": [
+      "18"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF18_IAE"
    }
   },
@@ -2807,8 +2813,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF15_VEHICLES_VIA_PUBLICA"
    }
   },
@@ -2830,8 +2837,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//12_PREUS_PUBLICS"
    }
   },
@@ -2849,10 +2857,18 @@
    "paraules": 0,
    "motiu": "HTTPError: HTTP Error 404: Not Found",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF11_DOMINI_PUBLIC"
    }
   },
@@ -2874,8 +2890,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//10_TAXA_DOCUMENTS_ADMINISTRATIUS"
    }
   },
@@ -2893,10 +2910,18 @@
    "paraules": 0,
    "motiu": "HTTPError: HTTP Error 404: Not Found",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF9_AIGUA"
    }
   },
@@ -2918,8 +2943,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//8_TAXA_SERVEI_RECOLLIDA_D_ESCOMBRARIES"
    }
   },
@@ -2941,8 +2967,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//7_TAXA_PRESTACI__SERVEI_CEMENTIRI_LOCAL"
    }
   },
@@ -2962,8 +2989,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//Serveis_Urban_stics_Vigents"
    }
   },
@@ -2983,8 +3011,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF5_ESPECIALS"
    }
   },
@@ -3006,8 +3035,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF4_IVTNU"
    }
   },
@@ -3029,8 +3064,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//icio_3"
    }
   },
@@ -3052,8 +3088,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF2_IVTM"
    }
   },
@@ -3075,8 +3117,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF1_IBI"
    }
   },

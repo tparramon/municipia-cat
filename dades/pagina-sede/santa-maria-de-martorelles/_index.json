@@ -328,8 +328,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
     "detall": "2.Ordenança_núm._2,_reguladora_del_l_Impost_sobre_bens_immobles(1)"
    }
   },
@@ -356,8 +362,14 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "detall": "1.Ordenança_General_núm._1_de_Gestio,_Inspeccio_i_Recaptacio_dels_ingressos_de_dret_public_municipals(3)"
    }
   },
@@ -384,8 +396,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
     "detall": "3.Ordenança_núm._3,_reguladora_de_l_Impost_sobre_Activitats_Economiques"
    }
   },
@@ -411,9 +429,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "5.Ordenança_núm._ 5,_ Impost construcions instal·lacions obres"
    }
   },
@@ -440,8 +464,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "4"
+     ]
+    },
     "detall": "4.Ordenança_núm._4,_reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica"
    }
   },
@@ -468,8 +498,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "6"
+     ]
+    },
     "detall": "6.Ordenança_núm._6,_reguladora_de_l_Impost_sobre_l_increment_de_valor_dels_terrenys_de_naturalesa_urbana"
    }
   },
@@ -492,10 +528,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad44a4.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
     "detall": "8.Ordenança_núm._8,_ reguladora autoritzacions utilitzar plaques ,patents"
    }
   },
@@ -522,8 +566,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "7"
+     ]
+    },
     "detall": "7.Ordenança_núm._7,_reguladora contribucions especials"
    }
   },
@@ -550,8 +600,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
     "detall": "9.Ordenança_fiscal_num._9,_reguladora_de_la_taxa_per_llicencies_o_la_comprovacio_d_activitats_en_materia_d_urbanisme"
    }
   },
@@ -578,8 +634,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "11"
+     ]
+    },
     "detall": "11.O.F.Taxa_per_la_prestacio_dels_serveis_d_intervencio_administrativa_en_l_activitat_dels_ciutadans_i_les_empreses"
    }
   },
@@ -606,8 +668,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "10.Ordenança_núm._10,_reguladora taxa sol·licitud i emissió d'inform"
    }
   },
@@ -634,8 +702,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
     "detall": "13.O.F. Reguladora servei recollida tractament i eliminacio d'escombreries"
    }
   },
@@ -662,8 +736,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "detall": "15.O.F. Reguladora taxa per expedició de documents"
    }
   },
@@ -690,8 +770,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "14"
+     ]
+    },
     "detall": "14.O.F. Reguladora taxa pel servei de clavegueram"
    }
   },
@@ -715,12 +801,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--351ec4.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ]
+    },
     "detall": "17.O.F. Taxa aprofitament especial domini public local a favor d'empresa"
    }
   },
@@ -747,8 +838,14 @@
      "TX-RASES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "18"
+     ]
+    },
     "detall": "18.O.F. Reguladora taxa obertura sondatges o rases en terrenys"
    }
   },
@@ -772,12 +869,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c2e3.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "16.O.F. Reguladora taxa ocupació subsol sol volada via pública"
    }
   },
@@ -801,12 +903,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19fa28.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "19"
+     ]
+    },
     "detall": "19.O.F. Reguladora taxa ocupació terrenys"
    }
   },
@@ -830,12 +937,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ecb1.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-TAULES"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "21"
+     ]
+    },
     "detall": "21.O.F.Taxa ocupació terrenys ús públic"
    }
   },
@@ -862,8 +974,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
     "detall": "20.O.F. Reguladora taxas entrada vehicles a través vorera"
    }
   },

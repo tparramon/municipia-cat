@@ -2799,12 +2799,70 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fba6d7.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IVTM"
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "5"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11",
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
     "detall": "Relació ordenances fiscals"
    }
   },

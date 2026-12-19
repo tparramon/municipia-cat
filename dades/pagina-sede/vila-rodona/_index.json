@@ -535,8 +535,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2023,
     "detall": "Exp. 2023-0882. Anunci Acord preus públics Aj. Vila-rodona"
    }
@@ -982,14 +983,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c79452.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "1"
+     ]
+    },
     "exercici": 2022,
     "detall": "CALENDARI COBRAMENT TRIBUTS ANY 2022"
    }
@@ -1034,11 +1038,93 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6155f6.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "20"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "25"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "9",
+      "30"
+     ],
+     "TX-CLAVEGUERAM": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "22"
+     ],
+     "TX-ACTIVITATS": [
+      "6",
+      "23"
+     ],
+     "TX-GUALS": [
+      "28"
+     ],
+     "TX-PARADES": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "39"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "33",
+      "44"
+     ],
+     "TX-ANIMALS": [
+      "38"
+     ]
+    },
     "exercici": 2022,
     "detall": "ORDENANCES FISCALS 2022"
    }
@@ -1868,8 +1954,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2023,
     "detall": "Exp. 2023-0871. Anunci Acord delegació d'atribucions del Ple a la JGL. Preus públics"
    }
@@ -2948,11 +3035,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23a512.md",
    "classificacio": {
     "codis": [
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2021,
     "fase": "definitiva",
     "detall": "Exp. 2021-0872. Anunci aprovació definitiva OF Ús privatiu domini públic SNU"
@@ -3075,8 +3163,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "1. OOFF vigents"
    }
   },
@@ -3103,9 +3192,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "detall": "2. Provisio dAlcaldia"
    }
   },
@@ -3132,8 +3227,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "detall": "3. OF IIVTNU Vila-rodona 2022"
    }
@@ -3179,9 +3280,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "detall": "5. INFORMES JURIDICS 2022-0009 Informe de Secretaria"
    }
@@ -3208,9 +3315,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "detall": "4. INFORMES INTERVENCIO 2022-0003 Informe-proposta de Tresoreria"
    }
@@ -3237,9 +3350,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "detall": "6. INFORMES INTERVENCIO 2022-0004 Informe dIntervencio"
    }
@@ -3266,9 +3385,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "detall": "Anunci"
    }
   },
@@ -3294,9 +3419,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "detall": "8. CERTIFICAT 2022-0002 Exp. 259-2022. Certificat acord Ple"
    }
@@ -3324,8 +3455,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "definitiva"
    }
   },
@@ -3352,8 +3484,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -3858,11 +3996,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34df55.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2022
    }
   },
@@ -3885,10 +4024,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7eff2.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "exposicio",
     "detall": "04. Exp. 272-2022. Certificat exposicio publica"
@@ -3913,10 +4055,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5c44c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "06. OF drets examen"
    }
   },
@@ -3940,11 +4085,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa182d.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2022,
     "fase": "definitiva",
     "detall": "Exp. 2022-0272. Anunci aprovació definitiva OF Taxa drets examen"
@@ -3971,8 +4117,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "fase": "definitiva",
     "detall": "31-08-2022"
@@ -3998,11 +4145,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bafa95.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "detall": "Anunci aprovació provisional OF taxa drets examen"
    }
@@ -4144,8 +4292,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2022
    }
   },
@@ -4169,12 +4323,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b517bb.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-ESCOLA-BRESSOL"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "01. Exp. 2022-0836. Linies fonamentals pressupost 2023. Memoria dAlcal"
    }
@@ -4202,8 +4356,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2023
    }
   },
@@ -4231,8 +4391,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true
@@ -4260,9 +4421,10 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "07. INFORMES INTERVENCIO 2022-0026 Informe dIntervencio"
    }
@@ -4292,8 +4454,20 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "20"
+     ],
+     "IVTM": [
+      "2"
+     ]
+    },
     "fase": "inicial",
     "modificacio": true,
     "detall": "Anunci aprovació provisional modificació OOFF (IBI, IAE, IVTM)"
@@ -4322,8 +4496,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "fase": "definitiva"
    }
   },
@@ -4348,8 +4528,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "01. Exp. 2022-0836. Linies fonamentals pressupost 2023. Memoria dAlcal"
    }
@@ -4377,8 +4558,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -4406,8 +4593,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "05. 2022-937 Vialer fiscalplanol"
    }
@@ -4435,8 +4623,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "20"
+     ]
+    },
     "exercici": 2022
    }
   },
@@ -4462,9 +4656,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "20"
+     ]
+    },
     "exercici": 2022,
     "detall": "06. 2022-937 Vialer fiscal V2"
    }
@@ -4492,8 +4692,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "20"
+     ]
+    },
     "exercici": 2023
    }
   },
@@ -4520,8 +4726,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true
@@ -4549,9 +4756,10 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "09. INFORMES INTERVENCIO 2022-0027 Informe dIntervencio"
    }
@@ -4581,8 +4789,20 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "20"
+     ],
+     "IVTM": [
+      "2"
+     ]
+    },
     "fase": "inicial",
     "modificacio": true,
     "detall": "12. Anunci aprovacio provisional modificacio OOFF IBI IAE IVTM"
@@ -4611,8 +4831,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "20"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva"
    }
@@ -4638,8 +4864,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "01. Exp. 2022-0836. Linies fonamentals pressupost 2023. Memoria dAlcal"
    }
@@ -4667,8 +4894,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "20"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -4698,8 +4931,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "exercici": 2022
    }
   },
@@ -4725,9 +4964,10 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "07. INFORMES INTERVENCIO 2022-0028 Informe dIntervencio"
    }
@@ -4757,8 +4997,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "detall": "12. Anunci aprovacio provisional modificacio OOFF IBI IAE IVTM"
@@ -4787,8 +5028,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "exercici": 2023
    }
   },
@@ -4815,8 +5062,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true,
@@ -4846,8 +5094,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "fase": "definitiva"
    }
   },
@@ -4874,8 +5128,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -4962,8 +5222,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true,
@@ -4993,8 +5254,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial"
    }
@@ -5022,8 +5284,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true,
@@ -5053,8 +5316,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -5081,13 +5350,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db03d8.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "33"
+     ]
+    },
     "exercici": 2023,
     "fase": "definitiva",
     "modificacio": true,
@@ -5116,9 +5389,15 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "33"
+     ]
+    },
     "exercici": 2023,
     "fase": "inicial",
     "modificacio": true,
@@ -5393,11 +5672,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--007066.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "modificacio": true,
@@ -5444,8 +5724,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "4.1 OF drets examen (2022)"
    }
@@ -5470,11 +5751,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5169a9.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL"
+     "TX-ENSENYAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "3.2. Informe tècnic econòmic_(2023)"
    }
@@ -5499,11 +5781,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f9b81.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "modificacio": true,
@@ -5529,10 +5812,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8038d3.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "4.2 OF drets examen (2023)"
    }
@@ -5594,10 +5880,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d81e0d.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2023,
     "fase": "definitiva",
     "detall": "Exp. 2023-0661. Modif OF drets examen. Anunci aprovació definitiva"
@@ -5698,12 +5987,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f1506d.md",
    "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora"
    }
   },
   {
@@ -5745,11 +6033,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fe03f.md",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2024,
     "detall": "CERTIFICAT 2024-0017 [Certificat d'acord]"
    }
@@ -5777,8 +6066,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "definitiva"
    }
@@ -5825,9 +6115,10 @@
     "codis": [
      "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "detall": "7.- Anunci aprovació provisional a tramitació i l'atorgament de la llicència de les activitats"
    }

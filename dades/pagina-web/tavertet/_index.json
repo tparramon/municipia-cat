@@ -60,11 +60,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6dc3b2.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.01 IMPOST SOBRE BÉNS IMMOBLES",
     "butlleti": {
      "nom": "BOPB",
@@ -97,8 +111,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.02 IMPOST SOBRE ACTIVITATS ECONÒMIQUES",
     "butlleti": {
      "nom": "BOPB",
@@ -130,8 +150,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.03 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
     "butlleti": {
      "nom": "BOPB",
@@ -161,12 +187,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--538b6f.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.04 IMPOST SOBRE L'INCREMENT DE VALOR DE TERRENYS DE NATURALESA URBANA",
     "butlleti": {
      "nom": "BOPB",
@@ -199,8 +230,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.05 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
     "butlleti": {
      "nom": "BOPB",
@@ -233,8 +270,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.07 TAXA APROFITAMENT ESPECIAL DOMINI PUBLIC LOCAL EMPRESES EXPLOTADORES DE SERVEIS SUBMINISTRAMENT INTERES GENERAL (BOPB 20131231-20130930)"
    }
   },
@@ -260,12 +303,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64e051.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.13 TAXA PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS AMBULANTS I RODATGE CINEMATOGRÀFIC",
     "butlleti": {
      "nom": "BOPB",
@@ -298,8 +346,14 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.15 TAXA PER L'ESTACIONAMENT DE VEHICLES DE TRACCIÓ MECÀNICA EN LES VIES PÚBLIQUES MUNICIPALS",
     "butlleti": {
      "nom": "BOPB",
@@ -328,11 +382,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c980b7.md",
    "classificacio": {
     "codis": [
+     "TX-AIGUA",
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.16 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS",
     "butlleti": {
      "nom": "BOPB",
@@ -362,11 +426,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c637dd.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.20 TAXA PER LLICÈNCIES O LA COMPROVACIÓ D'ACTIVITATS COMUNICADES EN MATÈRIA D'URBANISME",
     "butlleti": {
      "nom": "BOPB",
@@ -399,8 +470,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.21 TAXA PER PRESTACIÓ SERVEIS INTERVENCIÓ ...",
     "butlleti": {
      "nom": "BOPB",
@@ -433,8 +510,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.25 TAXA PER LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL",
     "butlleti": {
      "nom": "BOPB",
@@ -464,11 +547,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e7025.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.28 TAXA PEL SERVEI DE RESIDUS MUNICIPALS",
     "butlleti": {
      "nom": "BOPB",
@@ -501,8 +594,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.29 TAXA PEL SUBMINISTRAMENT D'AIGUA POTABLE",
     "butlleti": {
      "nom": "BOPB",
@@ -532,11 +631,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ac4c5.md",
    "classificacio": {
     "codis": [
+     "TX-DOCUMENTS",
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "32",
+      "33"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.33 TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA (BOPB 20091231-20110929)"
    }
   },
@@ -565,8 +675,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "42"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.42 TAXA PER AUTOCARAVANES I PROHIBICIÓ ACAMPADA LLIURE",
     "butlleti": {
      "nom": "BOPB",
@@ -599,8 +715,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "detall": "ORDENANÇA FISCAL PREU PÚBLIC PEL LLOGUER D'ELEMENTS, MOBILIARI I MATERIALS MUNICIPALS",
     "butlleti": {
      "nom": "BOPB",
@@ -633,8 +750,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "detall": "ORDENANÇA FISCAL PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS EN L'ÀREA RECREATIVA I ZONA D'ACAMPADA",
     "butlleti": {
      "nom": "BOPB",
@@ -667,8 +785,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "fase": "inicial",
     "detall": "ORDENANÇA FISCAL PREU PÚBLIC RECÀRREGA COTXES ELÈCTRICS _ANUNCI APROVACIÓ PROVISIONAL_",
     "butlleti": {
@@ -699,11 +818,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78f1ef.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL TAXA PER DRETS D'EXÀMEN PER A LES PROVES D'ACCÉS A LES PLACES CONVOCADES PER L'AJUNTAMENT DE TAVERTET",
     "butlleti": {
      "nom": "BOPB",
@@ -733,11 +858,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95fe7c.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS",
     "butlleti": {
      "nom": "BOPB",

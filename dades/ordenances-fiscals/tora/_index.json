@@ -55,8 +55,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -92,8 +93,20 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -129,8 +142,20 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -160,10 +185,30 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22482222",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "28"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

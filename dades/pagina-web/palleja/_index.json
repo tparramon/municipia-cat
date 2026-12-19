@@ -68,11 +68,113 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c0a74.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "1.1"
+     ],
+     "IAE": [
+      "1.2",
+      "2"
+     ],
+     "IVTM": [
+      "1.3",
+      "3"
+     ],
+     "ICIO": [
+      "1.5",
+      "5"
+     ],
+     "IIVTNU": [
+      "1.4",
+      "4"
+     ],
+     "CE": [
+      "2.26"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "2.30",
+      "2.36"
+     ],
+     "TX-CEMENTIRI": [
+      "2.21"
+     ],
+     "TX-DOCUMENTS": [
+      "2.38"
+     ],
+     "TX-URBANISME": [
+      "2.18",
+      "18"
+     ],
+     "TX-ACTIVITATS": [
+      "2.20"
+     ],
+     "TX-GUALS": [
+      "2.10"
+     ],
+     "TX-TAULES": [
+      "2.11",
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "2.9"
+     ],
+     "TX-PARADES": [
+      "2.13",
+      "2.24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "2.28",
+      "2.7"
+     ],
+     "TX-RASES": [
+      "2.8",
+      "8"
+     ],
+     "TX-GRUA": [
+      "2.25"
+     ],
+     "TX-ESPORTS": [
+      "2.23",
+      "2.39"
+     ],
+     "TX-ENSENYAMENT": [
+      "2.32"
+     ],
+     "TX-ANIMALS": [
+      "2.27"
+     ]
+    },
     "exercici": 2025,
     "detall": "Text refós de les ordenances fiscals i preus públics 2025"
    }
@@ -101,8 +203,14 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
     "detall": "Ordenança fiscal núm 0. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
    }
   },
@@ -130,8 +238,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 1 sobre béns immobles"
    }
   },
@@ -159,8 +273,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 2 sobre activitats econòmiques"
    }
   },
@@ -188,8 +308,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 3 vehicles de tracció mecànica IVTM"
    }
   },
@@ -217,8 +343,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 4 sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -247,8 +379,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 5 sobre construccions, instal·lacions i obres"
    }
   },
@@ -273,12 +411,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9c95.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal núm 6. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
    }
   },
@@ -306,8 +449,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
    }
   },
@@ -335,8 +484,14 @@
      "TX-RASES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 8 Taxa per l'obertura de sondatges o rases en terrenys d'ús públic i qualsevol remoguda en la via pública del paviment de les voreres"
    }
   },
@@ -364,8 +519,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
     "detall": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
    }
   },
@@ -393,8 +554,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 10 Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -422,8 +589,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal núm 11. Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
    }
   },
@@ -448,12 +621,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3a407.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 12 Taxa per la instal·lació de quioscos en la via pública"
    }
   },
@@ -478,12 +656,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f73caf.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 13 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
    }
   },
@@ -511,8 +694,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 18 Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme"
    }
   },
@@ -540,8 +729,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 20 Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació p"
    }
   },
@@ -569,8 +764,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "38"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 38 Taxa per l'expedició de documents administratius i prestació d'altres serveis administratius"
    }
   },
@@ -598,8 +799,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 21 Taxa cementiri municipal"
    }
   },
@@ -627,8 +834,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "23"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 23 Taxa per la prestació dels serveis de les instal·lacions esportives"
    }
   },
@@ -656,8 +869,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "24"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 24 Taxa per al manteniment i ús privatiu de l'edifici i serveis del Mercat Municipal d'abastament"
    }
   },

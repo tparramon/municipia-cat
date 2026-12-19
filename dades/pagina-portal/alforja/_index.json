@@ -2520,8 +2520,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    },
     "detall": "1.1.- Ordenança Reguladora de l'Impost de Bens Immobles (IBI)"
    }
   },
@@ -2547,8 +2553,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "1.2"
+     ]
+    },
     "detall": "1.2. Ordenança reguladora de L'Impost de Vehicles de Tracció Mecànica"
    }
   },
@@ -2574,8 +2586,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "1.3"
+     ]
+    },
     "detall": "1.3. Ordenança reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
    }
   },
@@ -2601,8 +2619,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "1.4"
+     ]
+    },
     "detall": "1.4. Ordenança reguladora del Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -2628,8 +2652,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "1.5"
+     ]
+    },
     "detall": "1.5 Ordenança Reguladora de l'impost d'Activitats Econòmiques.doc"
    }
   },
@@ -2655,8 +2685,15 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "1.2",
+      "2.1"
+     ]
+    },
     "detall": "2.1.- Ordenança taxa de recollida de les escombraries"
    }
   },
@@ -2682,8 +2719,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "2.2"
+     ]
+    },
     "detall": "2.2. Ordenança reguladora de la taxa per la utilització del gimnàs municipal"
    }
   },
@@ -2709,8 +2752,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "2.3"
+     ]
+    },
     "detall": "2.3.- Ordenança fiscal reguladora de la taxa per guals"
    }
   },
@@ -2736,8 +2785,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "2.4"
+     ]
+    },
     "detall": "2.4. Ordenança fiscal reguladora de la taxa de la llar d'infants municipal"
    }
   },
@@ -2763,8 +2818,14 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "2.5"
+     ]
+    },
     "detall": "2.5. Ordenança reguladora de la taxa per l'entrada a activitats, dinars, sopars i espectacles organitzats per l'Ajuntament d'Alforja"
    }
   },
@@ -2790,8 +2851,14 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "2.6"
+     ]
+    },
     "detall": "2.6. Ordenança reguladora de la taxa per la inserció de publicitat al progarama de festes municipal"
    }
   },
@@ -2814,11 +2881,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0140e6.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "2.7"
+     ]
+    },
     "detall": "2.7. Ordenança reguladora de la taxa per la utilització de les instal·lacions municipals"
    }
   },
@@ -2844,8 +2917,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.8"
+     ]
+    },
     "detall": "2.8. Ordenança reguladora de la taxa de la utilització del complex esportiu municipal"
    }
   },
@@ -2871,8 +2950,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "2.9"
+     ]
+    },
     "detall": "2.9. Ordenança Reguladora de la taxa per llicències o la comprovació de les activitats comunicades en matèria d'urbanisme._compressed"
    }
   },
@@ -2895,12 +2980,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--995bb8.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "2.17"
+     ]
+    },
     "detall": "2.10. Ordenança reguladora de la taxa per l'ús privatiu o aprofitament especial del sòl, subsòl i vol de les vies públiques de titularitat municipal"
    }
   },
@@ -2926,8 +3016,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "2.11"
+     ]
+    },
     "detall": "2.11. Ordenança fiscal reguladora de la taxa per l'expedició de documents administratius"
    }
   },
@@ -2950,12 +3046,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a3e0d.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "2.12"
+     ]
+    },
     "detall": "2.12. Ordenança reguladora de la taxa per ocupació espai públic material construcció i anàlogues vf"
    }
   },
@@ -2981,8 +3082,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "2.13"
+     ]
+    },
     "detall": "2.13. Ordenança reguladora taxa ocupació terrenys ús públic amb taules i cadires amb finalitat lucrativa"
    }
   },
@@ -3005,11 +3112,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fc8ed.md",
    "classificacio": {
     "codis": [
+     "TX-EQUIPAMENTS",
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "2.14"
+     ],
+     "TX-ESPECTACLES": [
+      "2.14"
+     ]
+    },
     "detall": "2.14. Ordenança Reguladora de la taxa instal.lació casetes venda, espectacles"
    }
   },
@@ -3035,8 +3152,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "2.15"
+     ]
+    },
     "detall": "2.15. Ordenança Reguladora de la taxa del cementiri municipal vf"
    }
   },
@@ -3063,8 +3186,17 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "2.16"
+     ],
+     "TX-ESPORTS": [
+      "2.16"
+     ]
+    },
     "detall": "2.16. Ordenança reguladora de la taxa per publicitat a les instal.acions esportives municipals"
    }
   },
@@ -3087,11 +3219,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4236d8.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "2.17"
+     ]
+    },
     "detall": "2.17. Ordenança reguladora de la taxa peper llicència obertura establiments._compressed"
    }
   },
@@ -3117,8 +3255,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.18"
+     ]
+    },
     "detall": "2.18. Ordenança fiscal reguladora de la taxa per a la utilització de bústies de recollida de correspondència"
    }
   },
@@ -3144,8 +3288,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "2.19"
+     ]
+    },
     "detall": "2.19. Ordenança fiscal reguladora de la taxa per casaments civils"
    }
   },
@@ -3168,11 +3318,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6cffa.md",
    "classificacio": {
     "codis": [
+     "TX-GENERAL",
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.1"
+     ],
+     "PP-GENERAL": [
+      "3.1"
+     ]
+    },
     "detall": "3.1. Ordenança reguladora dels preus públics"
    }
   },
@@ -3198,8 +3358,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "3.2"
+     ]
+    },
     "detall": "3.2. Ordenança Reguladora dels preus públics per la prestació de serveis o realització d'activitats d'interès cultural o social"
    }
   },
@@ -3222,11 +3388,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9d8d4.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "3.3. Ordenança fiscal reguladora del preu públic del servei de teleassistència domiciliària"
    }
   },
@@ -3252,8 +3419,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "3.4. Ordenança reguladora del Preu públic pel servei de càrrega de vehicles elèctrics al municipi d'alforja"
    }
   },
@@ -3279,8 +3447,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2026,
     "detall": "TARIFES SUBMINISTRAMENT AIGUA POTABLE EXERCICI 2026"
    }
@@ -3308,8 +3477,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ACORD REGULADOR DELS PREUS PÚBLICS DE LA PISCINA MUNICIPAL"
    }
   },

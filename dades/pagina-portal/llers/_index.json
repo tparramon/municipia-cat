@@ -2538,11 +2538,96 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c84559.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "5"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "8"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "13",
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "19"
+     ],
+     "TX-TAULES": [
+      "20"
+     ],
+     "TX-OVP-MATERIALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "22"
+     ],
+     "TX-PUBLICITAT": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "18"
+     ],
+     "TX-ENSENYAMENT": [
+      "16"
+     ],
+     "TX-ANIMALS": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "detall": "ORDENANCES FISCALS 2026"
    }

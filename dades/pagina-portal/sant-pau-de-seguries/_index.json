@@ -2283,11 +2283,73 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce69f1.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-RASES": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
     "exercici": 2023,
     "detall": "Refosa Ordenances Fiscals 2023"
    }

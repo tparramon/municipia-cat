@@ -3664,11 +3664,86 @@
    "pdf": "https://seu-e.cat/documents/1286230/20597505/ORDENANCES+2023/3883c37d-4ec0-4553-acd4-05554290fa88",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "12"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "22"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15",
+      "23"
+     ],
+     "TX-GRUA": [
+      "21"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "exercici": 2023,
     "detall": "ORDENANCES 2023"
    }
@@ -3690,13 +3765,29 @@
    "pdf": "https://seu-e.cat/documents/1286230/20597505/ORDENANCES+2022/cb050b0c-bb3a-4a01-8037-41671aa1c521",
    "classificacio": {
     "codis": [
-     "PP-ESCOLA-BRESSOL",
-     "PP-ESPORTS",
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES",
      "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2022,
     "detall": "ORDENANCES 2022"
    }
@@ -3718,11 +3809,90 @@
    "pdf": "https://seu-e.cat/documents/1286230/20597505/ORDENANCES+2021/d9dbff45-c721-431c-8fdc-3c42efcee9fe",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "12"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "22"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15",
+      "23"
+     ],
+     "TX-GRUA": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "exercici": 2021,
     "detall": "ORDENANCES 2021"
    }
@@ -3747,11 +3917,81 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5542b9.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "12"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "exercici": 2020,
     "detall": "ORDENANCES 2020"
    }
@@ -3775,8 +4015,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal 1 Reguladora de l'Impost sobre Béns Immobles"
    }
   },
@@ -3799,8 +4045,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal 2 Reguladora de l'Impost sobre vehicles de Tracció Mecànica"
    }
   },
@@ -3823,8 +4075,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal 3 Reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
    }
   },
@@ -3847,8 +4105,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal 4 Reguladora de l'Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -3871,8 +4135,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal 5 Reguladora de la taxa per expedició de documents administratius"
    }
   },
@@ -3895,8 +4165,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal 6 Reguladora de la taxa per llicències urbanístiques"
    }
   },
@@ -3919,8 +4195,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal 7 Reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions municipals, serveis complementaris i cessió de mobiliari municipal"
    }
   },
@@ -3943,8 +4225,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal 8 Reguladora de taxa de cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -3964,11 +4252,17 @@
    "pdf": "https://seu-e.cat/documents/1286230/9634989/ORDENAN%C3%87A+CLAVAGUERAM/16fe4cee-86b4-4dbc-8e2c-ab9ac5c320d6",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
     "detall": "Ordenança fiscal 9 Reguladora de la taxa de clavagueram"
    }
   },
@@ -3991,8 +4285,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal 10 Reguladora de la taxa per recollida domiciliària d'escombraries i residus sòlids urbans i pel seu tractament en planta"
    }
   },
@@ -4015,8 +4315,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal 11 Reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -4039,8 +4345,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal 12 Reguladora de l'Impost sobre Activitats Econòmiques"
    }
   },
@@ -4063,8 +4375,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal 13 Reguladora de la Taxa per la Llicència d'Auto taxis i altres Vehicles de lloguer"
    }
   },
@@ -4087,8 +4405,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança fiscal 14 Reguladora de la Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -4109,12 +4433,20 @@
    "classificacio": {
     "codis": [
      "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal 15 Reguladora de la taxa per l'ocupació de terrenys d'ús públic amb materials, runes, parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -4134,12 +4466,17 @@
    "pdf": "https://seu-e.cat/documents/1286230/9634989/ORDENAN%C3%87A+SUBSOL/7540c88c-3257-4c13-9f2b-06ef376d7e29",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "Ordenança fiscal 16 Reguladora de taxa per ocupacions del subsòl, sol i volada de la via pública"
    }
   },
@@ -4162,8 +4499,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal 17 Reguladora preu públic per la prestació dels serveis de cases de banys, dutxes, piscines i instal·lacions anàlogues"
    }
   },
@@ -4186,8 +4524,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal 18 Reguladora de la taxa per la prestació del servei de l'Escola Bressol"
    }
   },
@@ -4210,8 +4554,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ]
+    },
     "detall": "Ordenança fiscal 19 Reguladora de la taxa per la prestació dels serveis d'intervenció integral de l'administració municipal en les activitats i instal·lacions"
    }
   },
@@ -4235,8 +4585,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal 20 Reguladora del preu públic per l'assistència a cursos, jornades, tallers, casals o altres activitats culturals, de lleure, esportives, formatives o lúdiques"
    }
   },
@@ -4259,8 +4615,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal 21 Reguladora de les taxes per la retirada de vehicles abandonats o estacionats irregularment"
    }
   },
@@ -4283,8 +4645,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "22"
+     ]
+    },
     "detall": "Ordenança fiscal 22 Reguladora de contribucions especials"
    }
   },
@@ -4307,8 +4675,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
     "detall": "Ordenança fiscal 23 Reguladora de la venda no sedentària en mercats del municipi de Llorenç del Penedès."
    }
   },
@@ -4327,12 +4701,11 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1aadfe.md",
    "pdf": "https://seu-e.cat/documents/1286230/9634989/ORDENAN%C3%87A+HORARIS+COMERCIALS/3aa8cc17-fbca-4c32-b7ed-1893fa8c8dca",
    "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Ordenança fiscal 24 Reguladora dels horaris dels establiments oberts al públic"
    }
   },
@@ -4355,8 +4728,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal 1 Reguladora de l'Impost sobre Béns Immobles"
    }
   },
@@ -4379,8 +4758,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal 2 Reguladora de l'Impost sobre vehicles de Tracció Mecànica"
    }
   },
@@ -4404,8 +4789,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal 3 Reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
    }
   },
@@ -4428,8 +4819,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal 4 Reguladora de l'Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -4452,8 +4849,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal 5 Reguladora de la taxa per expedició de documents administratius"
    }
   },
@@ -4476,8 +4879,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal 6 Reguladora de la taxa per llicències urbanístiques"
    }
   },
@@ -4500,8 +4909,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal 7 Reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions municipals, serveis complementaris i cessió de mobiliari municipal"
    }
   },
@@ -4524,8 +4939,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal 8 Reguladora de taxa de cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -4545,11 +4966,17 @@
    "pdf": "https://seu-e.cat/documents/1286230/8056252/9+taxa+clavegueram.pdf/718099fa-f636-4f4b-845e-90ff307151b1",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
     "detall": "Ordenança fiscal 9 Reguladora de la taxa de clavagueram"
    }
   },
@@ -4572,8 +4999,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal 10 Reguladora de la taxa per recollida domiciliària d'escombraries i residus sòlids urbans i pel seu tractament en planta"
    }
   },
@@ -4597,8 +5030,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal 11 Reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -4621,8 +5060,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal 12 Reguladora de l'Impost sobre Activitats Econòmiques"
    }
   },
@@ -4645,8 +5090,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal 13 Reguladora de la Taxa per la Llicència d'Auto taxis i altres Vehicles de lloguer"
    }
   },
@@ -4670,8 +5121,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança fiscal 14 Reguladora de la Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -4693,12 +5150,20 @@
    "classificacio": {
     "codis": [
      "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal 15 Reguladora de la taxa per l'ocupació de terrenys d'ús públic amb materials, runes, parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -4719,11 +5184,21 @@
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-GENERAL",
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ],
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "Ordenança fiscal 16 Reguladora de taxa per ocupacions del subsòl, sol i volada de la via pública"
    }
   },
@@ -4746,8 +5221,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal 17 Reguladora preu públic per la prestació dels serveis de cases de banys, dutxes, piscines i instal·lacions anàlogues"
    }
   },
@@ -4771,8 +5247,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal 18 Reguladora de la taxa per la prestació del servei de l'Escola Bressol"
    }
   },
@@ -4795,8 +5277,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ]
+    },
     "detall": "Ordenança fiscal 19 Reguladora de la taxa per la prestació dels serveis d'intervenció integral de l'administració municipal en les activitats i instal·lacions"
    }
   },
@@ -4821,8 +5309,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal 20 Reguladora del preu públic per l'assistència a cursos, jornades, tallers, casals o altres activitats culturals, de lleure, esportives, formatives o lúdiques"
    }
   },
@@ -4845,8 +5339,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal 21 Reguladora de les taxes per la retirada de vehicles abandonats o estacionats irregularment"
    }
   },
@@ -4869,8 +5369,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "22"
+     ]
+    },
     "detall": "Ordenança fiscal 22 Reguladora de contribucions especials"
    }
   },
@@ -4893,8 +5399,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal 1 Reguladora de l'Impost sobre Béns Immobles"
    }
   },
@@ -4917,8 +5429,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal 2 Reguladora de l'Impost sobre vehicles de Tracció Mecànica"
    }
   },
@@ -4941,8 +5459,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal 3 Reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
    }
   },
@@ -4965,8 +5489,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal 4 Reguladora de l'Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -4989,8 +5519,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal 5 Reguladora de la taxa per expedició de documents administratius"
    }
   },
@@ -5013,8 +5549,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenançaf iscal 7 Reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions municipals, serveis complementaris i cessió de mobiliari municipal"
    }
   },
@@ -5037,8 +5579,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal 6 Reguladora de la taxa per llicències urbanístiques"
    }
   },
@@ -5061,8 +5609,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal 8 Reguladora de taxa de cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -5082,11 +5636,21 @@
    "pdf": "https://seu-e.cat/documents/1286230/6541525/9+clavagueram.pdf/94833101-b63f-4ba3-b039-ce85e0ed19dc",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal 9 Reguladora de la taxa de clavagueram"
    }
   },
@@ -5109,8 +5673,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal 10 Reguladora de la taxa per recollida domiciliària d'escombraries i residus sòlids urbans i pel seu tractament en planta"
    }
   },
@@ -5133,8 +5703,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal 11 Reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -5157,8 +5733,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal 12 Reguladora de l'Impost sobre Activitats Econòmiques"
    }
   },
@@ -5181,8 +5763,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal 13 Reguladora de la Taxa per la Llicència d'Auto taxis i altres Vehicles de lloguer"
    }
   },
@@ -5205,8 +5793,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança fiscal 14 Reguladora de la Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -5227,12 +5821,20 @@
    "classificacio": {
     "codis": [
      "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal 15 Reguladora de la taxa per l'ocupació de terrenys d'ús públic amb materials, runes, parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -5253,11 +5855,17 @@
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "Ordenança fiscal 16 Reguladora de taxa per ocupacions del subsòl, sol i volada de la via pública"
    }
   },
@@ -5280,8 +5888,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal 17 Reguladora preu públic per la prestció dels serveis de cases de banys, dutxes, piscines i instal·lacions anàlogues"
    }
   },
@@ -5304,8 +5913,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal 18 Reguladora de la taxa per la prestació del servei de l'Escola Bressol"
    }
   },
@@ -5328,8 +5943,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ]
+    },
     "detall": "Ordenança fiscal 19 Reguladora de la taxa per la prestació dels serveis d'intervenció integral de l'administració municipal en les activitats i instal·lacions"
    }
   },
@@ -5353,8 +5974,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal 20 Reguladora del preu públic per l'assistència a cursos, jornades, tallers, casals o altres activitats culturals, de lleure, esportives, formatives o lúdiques"
    }
   },
@@ -5377,8 +6004,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal 21 Reguladora de les taxes per la retirada de vehicles abandonats o estacionats irregularment"
    }
   },
@@ -5401,8 +6034,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "22"
+     ]
+    },
     "detall": "Ordenança fiscal 22 Reguladora de contribucions especials"
    }
   },
@@ -5425,8 +6064,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal 1 Reguladora de l'Impost sobre Béns Immobles"
    }
   },
@@ -5449,8 +6094,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal 2 Reguladora de l'Impost sobre vehicles de Tracció Mecànica"
    }
   },
@@ -5477,8 +6128,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal 3 Reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
    }
   },
@@ -5505,8 +6162,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal 4 Reguladora de l'Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -5529,8 +6192,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal 5 Reguladora de la taxa per expedició de documents administratius"
    }
   },
@@ -5557,8 +6226,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal 6 Reguladora de la taxa per llicències urbanístiques"
    }
   },
@@ -5581,8 +6256,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenançaf iscal 7 Reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions municipals, serveis complementaris i cessió de mobiliari municipal"
    }
   },
@@ -5609,8 +6290,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal 8 Reguladora de taxa de cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -5634,11 +6321,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1480b.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CLAVEGUERAM",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal 9 Reguladora de la taxa de clavagueram"
    }
   },
@@ -5665,8 +6362,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal 10 Reguladora de la taxa per recollida domiciliària d'escombraries i residus sòlids urbans i pel seu tractament en planta"
    }
   },
@@ -5689,8 +6392,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal 11 Reguladora de la taxa pel subministrament d'aigua"
    }
   },
@@ -5717,8 +6426,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal 12 Reguladora de l'Impost sobre Activitats Econòmiques"
    }
   },
@@ -5745,8 +6460,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal 13 Reguladora de la Taxa per la Llicència d'Auto taxis i altres Vehicles de lloguer"
    }
   },
@@ -5773,8 +6494,14 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança fiscal 14 Reguladora de la Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -5795,12 +6522,20 @@
    "classificacio": {
     "codis": [
      "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal 15 Reguladora de la taxa per l'ocupació de terrenys d'ús públic amb materials, runes, parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatges cinematogràfics"
    }
   },
@@ -5825,11 +6560,17 @@
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "Ordenança fiscal 16 Reguladora de taxa per ocupacions del subsòl, sol i volada de la via pública"
    }
   },
@@ -5852,8 +6593,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal 17 Reguladora preu públic per la prestció dels serveis de cases de banys, dutxes, piscines i instal·lacions anàlogues"
    }
   },
@@ -5880,8 +6622,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal 18 Reguladora de la taxa per la prestació del servei de l'Escola Bressol"
    }
   },
@@ -5908,8 +6656,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ]
+    },
     "detall": "Ordenança fiscal 19 Reguladora de la taxa per la prestació dels serveis d'intervenció integral de l'administració municipal en les activitats i instal·lacions"
    }
   },
@@ -5933,8 +6687,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal 20 Reguladora del preu públic per l'assistència a cursos, jornades, tallers, casals o altres activitats culturals, de lleure, esportives, formatives o lúdiques"
    }
   },
@@ -5961,8 +6721,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal 21 Reguladora de les taxes per la retirada de vehicles abandonats o estacionats irregularment"
    }
   },
@@ -5989,8 +6755,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "22"
+     ]
+    },
     "detall": "Ordenança fiscal 22 Reguladora de contribucions especials"
    }
   },
@@ -6016,9 +6788,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança 1"
    }
   },
