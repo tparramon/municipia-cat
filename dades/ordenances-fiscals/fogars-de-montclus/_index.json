@@ -1,0 +1,132 @@
+{
+ "municipi": {
+  "ine": "08081",
+  "nom": "Fogars de Montclús",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.fogarsdemontclus.cat",
+  "slug_portal": "fogarsdemontclus"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/fogarsdemontclus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2025,
+   2027
+  ],
+  "pagines": 17,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2024,
+  2025,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-7bf094",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 12, taxa per la recollida d'escombraries (BOPB 0)",
+   "data": "2023-10-31",
+   "url": "http://bop.diba.cat/anunci/3546093",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546093",
+   "fitxer": "documents/OF-2023-7bf094.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "70361dc468a1de32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16286800"
+  },
+  {
+   "id": "OF-2023-f7effd",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 12, taxa per la recollida d'escombraries (BOPB 0)",
+   "data": "2023-12-22",
+   "url": "http://bop.diba.cat/anunci/3565969",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3565969",
+   "fitxer": "documents/OF-2023-f7effd.md",
+   "pagines": 7,
+   "paraules": 2499,
+   "sha256": "6eb92cfdbdd9d5a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16286800"
+  },
+  {
+   "id": "OF-2024-78f846",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3691184",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691184",
+   "fitxer": "documents/OF-2024-78f846.md",
+   "pagines": 1,
+   "paraules": 214,
+   "sha256": "86338a0526bd252c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350009"
+  },
+  {
+   "id": "OF-2024-90d173",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, taxa per la recollida, tractament i eliminació de residus municipals (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3712250",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712250",
+   "fitxer": "documents/OF-2024-90d173.md",
+   "pagines": 7,
+   "paraules": 3000,
+   "sha256": "ad35bc4fde21781c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350009"
+  },
+  {
+   "id": "OF-2026-8452c9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4007760",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007760",
+   "fitxer": "documents/OF-2026-8452c9.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "bd257b9e13780b9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413508"
+  }
+ ]
+}

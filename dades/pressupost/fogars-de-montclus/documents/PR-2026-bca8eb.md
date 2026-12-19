@@ -1,0 +1,31 @@
+---
+id: "PR-2026-bca8eb"
+tipus: "pressupost"
+municipi: "08081"
+titol: "Pressupost i plantilla per a l'any 2026 — Aprovació inicial (BOPB 0)"
+data: "2026-03-30"
+font:
+  url: "http://bop.diba.cat/anunci/3915297"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3915297"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "9a373bf8ea43d55d"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/21333621"
+---
+
+<!-- pàgina 1 -->
+
+# ANUNCI 
+
+El Ple municipal en sessió extraordinària celebrada el dia 25 de març de 2026 ha aprovat inicialment el Pressupost General de l’exercici econòmic 2026, així com les Bases d’Execució i la plantilla de personal comprensiva de tots els llocs de treball. 
+
+El corresponent expedient, s’exposa al públic per un termini de quinze dies hàbils, a partir de l’endemà de la seva publicació al Butlletí Oficial de la Província, durant els quals els interessats poden examinar-lo i presentar al·legacions davant el Ple municipal, d’acord amb allò establert a l’article 169 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les hisendes locals. 
+
+De conformitat amb l’acord adoptat el Pressupost es considerarà definitivament aprovat, si transcorregut l’esmentat termini no es presenten reclamacions. 
+
+L’Alcalde, Albert Rovira Rovira 
+
+Fogars de Montclús, 25 de març de 2026
