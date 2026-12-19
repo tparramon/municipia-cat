@@ -1,0 +1,380 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b6cffd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08285"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1283/2020_5_1283_0.pdf"
+data: "2020"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1283/2020_5_1283_0.pdf"
+pagines: 6
+paraules: 2467
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+N Generalitat de Catalunya
+
+Departament
+
+El de Cultura
+
+CONVENI DE COL-LABORACIÓ ENTRE L'AJUNTAMENT DE TORELLÓ I
+L'INSTITUT CATALÀ DE LES EMPRESES CULTURALS EN EL MARC DE LA
+CAMPANYA "ESCENA 25"
+
+REUNITS
+
+D'una banda, l'AJUNTAMENT DE TORELLÓ, representat pel senyor Marçal Ortufio i
+Jolis en qualitat d'Alcalde, amb domicili a. 08570 de Torelló, i CIF
+P0828500I actuant en virtut de les atribucions delegades per decret de l'Alcaldia de
+data 21 de juny de 2019,
+
+I, de l'altra, el Sr. Miquel Curanta i Girona, que intervé en aquest acte com a
+director de l'INSTITUT CATALÀ DE LES EMPRESES CULTURALS, amb
+domicili al 08002 - Barcelona, en virtut de les
+atribucions pròpies del seu càrrec, nomenat per Resolució CLT/2667/2018, de
+13 de novembre, i d'acord amb la delegació de competències atorgada pel
+Consell d'Administració de l'ICEC el 28 de gener de 2009, publicada mitjançant
+Resolució CMC/189/2009, de 29 de gener (DOGC núm. 5316, d'11.2.2009).
+
+MANIFESTEN
+
+ll. Que l'AJUNTAMENT DE TORELLÓ (d'ara endavant, l'ENTITAT) té com a finalitat
+el foment de la creació i la difusió artística i per això gestiona i programa les
+activitats artístiques que es duen a terme a l'equipament seguent (d'ara endavant,
+l'EQUIPAMENT):
+
+1. TEATRE CIRVIANUM
+
+III. Que l'ICEC ha desenvolupat una programa social que vol afavorir l'accés dels
+joves de 18 a 25 anys als espectacles de teatre, dansa, circ i concerts, amb la
+col-laboració dels teatres i sales de Catalunya, anomenat "Escena 25". "Escena
+25" vol crear millors condicions que possibilitin l'accés dels joves a la cultura, en
+aquest cas, a les arts en viu, i la possibilitat de descobrir els equipaments culturals,
+així com donar a conèixer la seva programació i les polítiques de públics
+adreçades a aquest col-lectiu. L'objectiu final és crear i consolidar l'hàbit de gaudir
+de les arts escèniques i la música en viu.
+
+IV. Que és voluntat de l'ENTITAT col-laborar en la realització del programa "Escena
+25", motiu pel qual les parts, de comú acord i reconeixent-se plena capacitat per a
+aquest acte, formalitzen aquest conveni, que es regirà pels seguents:
+
+Doc.original signat per. Document electrònic garantit amb signatura electrònica. Podeu verificar la
+
+Administració
+Electrònica Generalitat de
+
+Catalunya 26/05/2021 Original electrònic / Còpia electrònica autèntica
+
+CODI SEGUR DE VERIFICACIÓ
+
+Data creació còpia:
+26/05/2021 13:10:51
+
+26/05/2024 00:00:00
+
+Pàgina 1 de 8
+
+<!-- pàgina 2 -->
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+
+de Cultura
+
+PACTES
+
+Primer.- Objecte del conveni
+
+És objecte d'aquest conveni la participació de l'ENTITAT, pet mità de
+l'EQUIPAMENT, en el programa "Escena 25", en els termes i condicions que estableix
+aquest conveni, amb l'objectiu d'apropar l'equipament i les arts escèniques als més
+joves.
+
+Segon.- Actuacions objecte del conveni
+
+Accions — terminis i dates
+
+La campanya "Escena 25" s'obrirà cada any en els terminis i dates que s'indiquen a
+continuació, a través del vveb d'"Escena 25", perquè els joves que s'hi registrin o que ja
+hi estiguin registrats puguin comprar entrades per als espectacles del mes seguent, a
+un preu no superior a 10€, en les condicions que s'estableixen en el present conveni.
+
+- De manera continua: de l'1 d'octubre al 30 de novembre.
+- Els dies 25 i 26 de cada mes, de les 00:0 del dia 25 i fins a les 23:59 del dia 26.
+
+Puntualment, durant la vigència del present conveni, l'ICEC podrà realitzar altres
+accions addicionals a les establertes anteriorment, que comunicarà a l'ENTITAT
+perquè s'hi pugui adherir voluntàriament a través dels mecanismes que s'estableixin
+per a cada cas.
+
+Preus
+
+Els preus a què es posaran a disposició les entrades en el marc de la campanya són
+els que s'indiquen a continuació, en funció del preu de venda al públic que les
+entrades tinguin al marge de la campanya:
+
+- Entrades fins a 10 € - Preu màxim Escena 25: 5€
+
+- Entrades de més de 10 € i fins a 20 € - Preu màxim Escena 25: 7€
+- Entrades de més de 20 € i fins a 30 € - Preu màxim Escena 25: 9€
+- Entrades de més de 30 € i fins a 40€ - Preu màxim Escena 25: 12€
+- Entrades de mes de 40€ - Preu màxim Escena 25: 15€
+
+Funcionament
+
+Per gaudir d'aquestes condicions cal que els joves s'inscriguin en la plataforma
+
+vyy.escena25.cat, gestionada per l'IGEC, i els espectacles oferts són els seleccionats
+
+pels equipaments col-laboradors, els quals fixen el preu de l'entrada fins a l'import
+màxim establert.
+
+La campanya s'instrumenta per mitjà de la plataforma vimy.escena25.cat, a través de
+la qual es fa publicitat dels espectacles que s'ofereixen, es realitzen les inscripcions
+dels joves que hi vulguin participar i es gestiona el cobrament de les entrades.
+
+2
+
+rginal signat pe rant natura elecirònica
+Catalunya 26/05/202 Original electrònic / Còpia electrònica autèntica Dar
+CODI SEGUR DE VERIFICACIÓ sa ra
+
+16/05/2024 00:00:00
+
+<!-- pàgina 3 -->
+
+de Cultura
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+L'ICEC assumeix el cost de la comissió de gestió del cobrament de les entrades que
+apliqui l'entitat amb qui contracti aquesta gestió, i garanteix que liquidarà i pagarà als
+equipaments/promotors el preu integre de les respectives entrades venudes, sense
+repercutir-hi comissions.
+
+A més de la publicitat a través de la plataforma, l'ICEC realitzarà una campanya de
+
+publicitat d'Escena 25" a través dels mitjans gestionats per la Corporació Catalana de
+Mitjans Audiovisuals, SA (CCMA).
+
+Avantatges per als equipaments adherits a la campanya
+
+Els equipaments/promotors que col-laborin en la campanya "Escena 25" podran gaudir
+dels paquets publicitaris oferts en condicions més avantatjoses per la CCMA
+especialment per a la campanya "Escena 25", d'acord amb el conveni signat entre
+l'ICEC i la CCMA. La contractació del paquet publicitari corresponent es realitzarà
+mitjançant la subscripció d'un contracte d'adhesió entre l'equipament, com a
+anunciant, i la CCMA, com a anunciadora, en les condicions econòmiques negociades
+per l'ICEC, a banda de les condicions restants que estableixin les parts. La subscripció
+de qualssevol dels paquets publicitaris oferts en el marc d'aquesta campanya
+comporta l'obligació per part de l'equipament/promotor d'incloure el logotip oficial
+— Escena 25" en els materials publicitaris audiovisuals que es difonguin.
+
+"reer,- Compromisos de les parts
+
+mpromisos de l'ENTITAT
+
+a) L'ENTITAT facilitarà a l'ICEC la programació que inicialment posi a disposició
+de la campanya d'"Escena 25" perquè l'ICEC la posi a disposició dels usuaris a
+través del vveb vmyv.escena25.cat, sens perjudici de la posterior autogestió per
+part de l'ENTITAT dels espectacles i nombre d'entrades que es posin a
+disposició dels usuaris de la plataforma.
+
+b) El preu de venda d'entrades que fixi l'ENTITAT no pot superar el de l'escalat
+establert al pacte segon.
+
+c) L'ENTITAT facilitarà a l'ICEC el núm, de compte en què l'ICEC haurà
+d'ingressar l'import derivat de la venda d'entrades dels espectacles que
+corresponguin als EQUIPAMENTS de l'ENTITAT adherits a la campanya.
+realitzada per mitjà de la plataforma d'"Escena 25".
+
+d) L'ENTITAT es compromet a incloure el logo d'Escena 25" en els suports
+audiovisuals de difusió dels EQUIPAMENTS o programació adherits a la
+campanya que emeti dintre dels paquets publicitaris contractats amb la CCMA
+a què fa referència el pacte segon.
+
+atalunya 26/05/2021 Onginal electrònic / Còpia electrònica autèntica
+CONI SFGUR DF VFRIFICACIÓ
+
+Data creació còpia:
+26/05/2021 13:10:51
+
+26/05/2024 00:00:00
+
+<!-- pàgina 4 -->
+
+) Departament
+Ei de Cultura
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+Compromisos de l'ICEC
+
+a) L'ICEC assumeix la responsabilitat de gestionar, al seu càrrec, la plataforma
+vyv.escena25.cat i la APP a través de la qual s'oferiran els serveis esmentats
+anteriorment.
+
+b) L'ICEC posarà a disposició de l'ENTITAT una eina informàtica que li permetrà
+gestionar en temps real l'alta i baixa dels seus EQUIPAMENTS o espectacles,
+així com el nombre d'entrades que ofereixi als usuaris de la campanya en cada
+moment. Mitjançant aquesta eina, l'ENTITAT podà consultar, en temps real, el
+nombre d'entrades venudes per als seus espectacles i el preu abonat, així com
+obtenir les dades personals dels compradors.
+
+c) L'ICEC pagarà a l'ENTITAT el preu íntegre de les entrades venudes dels seus
+espectacles a través de la plataforma. Les entrades venudes fins al dia 15
+(inclòs) de cada mes seran pagades l'últim dia laborable del mateix mes. Les
+venudes entre el dia 16 i l'últim dia del mes es pagaran l'últim dia laborable del
+mes segúent. El pagament es farà mitiancant inarés en el número de compte
+seguent, indicat per l'ENTITAT:
+
+d) L'ICEC es compromet a facilitar a l'ENTITAT, per mitjà de la CCMA, el logo
+d'"Escena 25" en el format i resolució òptims per als usos previstos, en cas de
+contractar paquets publicitaris de la CCMA.
+
+Quart.- Protecció de dades
+
+CEC cedirà a l'ENTITAT les dades personals dels usuaris que comprin entrades
+dels espectacles dels seus equipaments a través de la plataforma d'"EscenazZ5", per a
+a seva utilització amb la finalitat de gestionar el servei contractat per l'usuari i per a la
+ramesa d'informació promocional sobre les activitats dels seus equipaments, d'acord
+amb l'advertiment legal que es farà constar en el formulari de recollida de dades,
+
+Respecte de les dades anteriors que li siguin cedides, l'ENTITAT esdevé responsable
+jel tractament que en faci i es compromet a no fer-les servir amb finalitats diferents a
+es que s'indiquen en el paràgraf anterior i a no cedir-les a terceres persones no
+autoritzades, així com a tractar-les d'acord amb la Llei Orgànica 3/2018, de 5 de
+desembre, de protecció de dades personals i garantia dels drets digitals, el Reglament
+General de protecció de dades (UE) 2016/679, i la legislació restant d'aplicació.
+
+Des del primer moment en què l'ENTITAT utilitzi les dades per a comunicar-se amb els
+seus titulars es compromet a advertir-los sobre les condicions en què realitza aquest
+tractament, dels drets dels titulars i de la manera i adreça a través de la qual exercir-
+los (es facilita un model que les ENTITATS poden utilitzar amb aquesta finalitat, en
+l'annex al present conveni).
+
+L'ENTITAT es compromet a destruir, modificar o seguir qualsevol altra instrucció de
+l'ICEC respecte de les dades que li hagin estat cedides, quan aquestes derivin de
+l'exercici dels seus drets per part dels seus titulars o de les condicions amb què van
+ser obtingudes.
+
+Electrònica Generalitat de
+Catalunya 26/05/202 Onginal electrònic / Còpia electrònica autèntica
+CODI SEGUR DE VERIFICACIÓ
+
+Data creació còpia:
+26/05/2021 13:10:51
+
+Data caducitat còpia:
+26/05/2024 00:00:00
+
+<!-- pàgina 5 -->
+
+de Cultura
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+Cinquè.- Termini de vigència del conveni
+
+La vigència d'aquest conveni s'estableix des del moment de la seva signatura i fins al
+31 de desembre de 2020, data en què es prorrogarà de manera automàtica per
+anualitats naturals successives i, com a màxim fins al 31 de desembre de 2022, tret
+que qualssevol de les parts el denuncil amb anterioritat a la data del seu venciment o
+de qualssevol de les seves pròrrogues. Aquesta extinció no afectarà la validesa de les
+entrades venudes durant la vigència del conveni.
+
+L'extinció del contracte per les causes anteriors no extingirà l'obligació de
+l'EQUIPAMENT d'incloure el logotip d'Escena 25" en el material de difusió dels
+espectacles que s'emeti en el marc dels paquets promocionals contractats amb la
+CCMA en virtut del que estableix el pacte segon, que seguirà vigent mentre durí
+aquesta promoció,
+
+Aquest conveni constitueix una novació del conveni anterior signat entre les parts per
+al mateix objecte, el qual s'extingirà amb l'entrada en vigor del present conveni.
+
+Sisè.- Causes i formes d'extinció
+
+Aquest conveni quedarà sense efecte per qualsevol de les causes previstes per la Llei
+i en particular:
+
+a) Per l'extinció del termini de vigència establert,
+
+b) Per la impossibilitat sobrevinguda de realitzar l'objecte del conveni.
+
+c) Per incompliment manifest de les obligacions contretes per alguna de les parts
+signants, amb l'avís previ a la part incomplidora, a través de qualsevol dels
+seus representants que integrin, si escau, la comissió que regula el pacte
+seguent, per tal que aquesta comissió actuí com a mediadora per esmenar
+l'incompliment,
+
+Qualsevol incompliment de les obligacions del present conveni facultarà la part
+complidora per optar entre exigir el compliment o la resolució del conveni, sense
+periudici de la possible reclamació per danys i perjudicis, en el seu cas.
+
+Setè.- En el supòsit que les parts ho estimin convenient per debatre propostes o
+resoldre conflictes originats en el si de la campanya objecte d'aquest acard,
+constituiran una Comissió mixta, a la qual correspondrà vetllar pel desenvolupament
+correcte del que s'hi estableix i dels acords que se'n derivin, així com resoldre els
+conflictes d'interpretació i execució que es produeixin. La Comissió, de composició
+paritària, integrarà un representant de cadascun dels equipaments que s'adhereixin a
+la campanya (nomenat per l'entitat a la qual pertanyin), i es reunirà tantes vegades
+com els seus membres estimin convenient. Un cop constituída, la Comissió aprovarà
+les seves normes internes de funcionament.
+
+Vuitè,- Litigis i controvèrsies
+
+Qualsevol divergència que pugui sorgir sobre la interpretació o execució d'aquest
+conveni s'intentarà resoldre de forma amistosa, sense perjudici de la jurisdicció
+
+: 26/05/2021 Original electrònic / Còpia electrònica autèntica
+CODI CCOO DC VCPITIÓ A IA
+
+Data creació còpia:
+26/05/2021 13:10:51
+
+jucitat còpia:
+5/2024 00:00:00
+
+àgina 5 de 8
+
+<!-- pàgina 6 -->
+
+P de Cultura
+
+INSTITUT CATALA DE LES EMPRESES CULTURALS
+
+Y Generalitat de Catalunya
+
+competent aplicable al present conveni, que vindrà referida als jutjats i tribunals de la
+ciutat de Barcelona,
+
+l, en prova de conformitat, les persones que l'atorguen signen aquest conveni, per
+duplicat exemplar, en el lloc i data que consten a l'encapçalament.
+
+Per l'AJUNTAMENT DE TORELLÓ Per l'ICEC
+
+Nom: Marçal Ortufio i Jolis Miquel Curanta i Girona
+
+Càrrec: Alcalde INSTITUT CATALÀ DE LES EMPRESES
+CULTURALS
+Director
+
+Per delegació
+Reanturià CMCI/1R0/2009 da 20 da nanar
+
+actrònica Generalitat de
+talunya 26/05/2021 Onginal electrònic / Còpia electrònica autèntica
+CODI SEGUR DE VERIFICACIÓ
+
+Data creació còpia:
+26/05/2021 13:10:51
+
+Data caducitat còpia:
+26/05/2024 00:00:00
+

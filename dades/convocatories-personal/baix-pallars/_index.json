@@ -4,7 +4,7 @@
   "nom": "Baix Pallars",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://baixpallars.ddl.net",
+  "web": "https://baixpallars.ddl.net",
   "slug_portal": "baixpallars"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 35,
   "amb_text": 24,
@@ -570,7 +570,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://baixpallars.ddl.net/fotos/baixpallars//noticies/OFERTA_LABORAL_2018.pdf (http://baixpallars.ddl.net/fotos/baixpallars//noticies/OFERTA_LABORAL_2018.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir http://baixpallars.ddl.net/fotos/baixpallars//noticies/OFERTA_LABORAL_2018.pdf (http://baixpallars.ddl.net/fotos/baixpallars//noticies/OFERTA_LABORAL_2018.pdf: HTTP Error 503: Service Unavailable)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
