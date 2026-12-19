@@ -1,0 +1,34 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8e491"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43150"
+titol: "Planejament urbanístic — Aprovació inicial — Pla parcial urbanístic supramunicipal del sector d'activitat econòmica El Molló (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240716&anyp=2024&num=06112&v=i"
+data: "2024-07-16"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240716&anyp=2024&num=06112&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/6867268"
+pagines: 1
+paraules: 190
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Tivissa** 
+
+
+# **ANUNCI** 
+
+La Junta de Govern Local de l’Ajuntament de Tivissa, en la sessió celebrada el 26 de juny de 2024, ha aprovat inicialment la Modificació puntual del Pla parcial urbanístic supramunicipal del sector d’activitat econòmica “El Molló”, promogut pels Ajuntaments de Móra la Nova i Tivissa conjuntament. 
+
+Mitjançant aquest anunci es sotmet a informació pública durant el termini d’un mes, a comptar des de l’endemà de l’última de les publicacions d’aquest anunci en el BOPT; en el DOGC; en un diari de premsa periòdica de més divulgació en l’àmbit provincial; en el Tauler d’anuncis de l’Ajuntament, i, a la seu electrònica. Durant aquest termini es podrà consultar l’expedient a les dependències municipals i a la seu electrònica d'aquesta Corporació <mark>(https://tivissa.cat/ajuntament/informacio/urbanisme/)</mark> , per presentar les al·legacions que s’estimin oportunes. 
+
+
+Aquesta aprovació inicial no comporta la suspensió de llicències en els àmbits afectats per la modificació puntual, atès que les noves determinacions no comporten una modificació del règim urbanístic existent. 
+
+L’alcalde 
+
+Tivissa, document signat electrònicament al marge
+

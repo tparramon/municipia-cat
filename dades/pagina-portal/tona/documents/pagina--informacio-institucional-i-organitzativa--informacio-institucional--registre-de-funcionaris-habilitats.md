@@ -1,0 +1,19 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
+municipi: "08283"
+titol: "Registre de funcionaris habilitats"
+url: "https://seu-e.cat/ca/web/tona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
+data: "2026-12-19"
+font_ens: "https://www.aoc.cat/"
+pagines: 1
+paraules: 46
+extraccio: "html"
+motor: "6"
+---
+| NOM | DATA_ALTA | DATA_BAIXA | ASSISTIR_INTERESSATS | EXPEDIR_COPIES_AUTENTIQUES |
+| --- | --- | --- | --- | --- |
+| ROCIO LOPEZ MARTINEZ | 2025-08-22T00:00:00 |  | SÍ | SÍ |
+| ROSA COLOMER ORTIZ | 2025-08-22T00:00:00 |  | SÍ | SÍ |

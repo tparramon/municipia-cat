@@ -1,0 +1,74 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b3f470"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+municipi: "17132"
+titol: "EDICTE MEMBRES DE LA JGL"
+url: "https://seu-e.cat/documents/2154496/9819200/EDICTE+MEMBRES+DE+LA+JGL.pdf/2a62375d-0bd7-47d7-8030-314b1f970b02"
+pdf: "https://seu-e.cat/documents/2154496/9819200/EDICTE+MEMBRES+DE+LA+JGL.pdf/2a62375d-0bd7-47d7-8030-314b1f970b02"
+pagines: 2
+paraules: 645
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**EDICTE SOBRE DESIGNACIÓ DELS MEMBRES DE LA JUNTA DE GOVERN LOCAL I DELEGACIÓ DE COMPETÈNCIES DE L’ALCALDIA A LA JUNTA DE GOVERN.** 
+
+En compliment del que disposa l’article 46 del Reglament d’organització, funcionament i règim jurídic de les entitats locals, es fa públic que mitjançant el Decret número 219DECR000318, de 4 de juliol de 2019, aquesta Alcaldia ha resolt el següent; 
+
+**Primer** .- Que, la Junta de Govern Local, presidida per aquesta Alcaldia, estigui integrada per l’alcalde i un nombre de regidors no superior al terç del nombre legal dels mateixos, i que a continuació s’indiquen: 
+
+- Senyora Rosa CORTADA SÁNCHEZ, primer tinent d’alcalde. 
+
+- Senyor Miquel BRUGAT VILANOVA, segon tinent d’alcalde. 
+
+- Senyor Josep TOR PRUNELL, tercer tinent d’alcalde. 
+
+S’entendrà que accepten tàcitament el seu càrrec  si no presenten la seva renúncia expressa en el termini de tres dies hàbils des de la notificació del nomenament: 
+
+**Segon.-** Delegar a favor de la Junta de Govern Local, les competències de gestió i resolució que tot seguit es detallaran, 
+
+# **En matèria d’obres i urbanisme:** 
+
+- Les aprovacions dels instruments de planejament urbanístic derivats no expressament atribuïdes al Ple, així com la dels instruments de gestió urbanística i dels projectes d’urbanització. 
+
+- L’aprovació dels projectes d’obres i de serveis quan sigui competent per la seva contractació o concessió i estiguin previstos en el pressupost, així com les seves modificacions. 
+
+- L’atorgament, denegació, modificació o pròrroga de les llicències urbanístiques, i de primera ocupació, llevat que les lleis sectorials ho atribueixin expressament al Ple, i excepte les subjectes al règim de comunicació. 
+
+# **En matèria d’activitats classificades:** 
+
+- Atorgament i l'autorització de les seves modificacions posteriors de les llicències ambientals previstes a la Llei 20/2009, de 4 de desembre de prevenció i control ambiental de les activitats, tret que les lleis sectorials els atribueixin a altres òrgans. Llevat de les subjectes al règim de comunicació.
+
+<!-- pàgina 2 -->
+
+# **En matèria d'activitats recreatives i d'espectacles:** 
+
+- Atorgament i l'autorització de les seves modificacions posteriors de les llicències previstes a la Llei 11/2009 de 6 de juliol, de regulació administrativa dels espectacles públics i les activitats recreatives. Llevat de les subjectes al règim de comunicació. 
+
+# **En matèria d’Hisenda:** 
+
+- El desenvolupament de la gestió econòmica d’acord amb el pressupost aprovat, disposar les despeses dins els límits de la seva competència, ordenar pagaments i retre comptes;  tot allò de conformitat amb el disposat amb la legislació relativa a les hisendes locals. 
+
+Igualment, la Junta de Govern exercirà com a òrgan d’assistència permanent de l’Alcalde i desenvoluparà les funcions que li puguin conferir expressament el Ple municipal i les disposicions legals. 
+
+**Tercer.-** Les atribucions delegades poder ser avocades per l'Alcaldia quan, per raons d'urgència, oportunitat, o supòsit especial, s'estimi necessari. 
+
+Les atribucions delegades s’hauran d’exercir per la Junta de Govern en els termes i dins dels límits d’aquesta delegació, no essent susceptibles de ser delegades en cap altra òrgan. 
+
+Els acords que s’adoptin per delegació s’entendran dictats per aquest Alcaldia com a titular de la competència originària, i seran immediatament executius i presumptament legítims. 
+
+**Quart.-** Es convoca la sessió constitutiva de la Junta de Govern pel **dimecres dia 10 de juliol de 2019, a les 13.30 hores** , al Despatx de l’Alcaldia de la Casa Consistorial, i sessió ordinària el mateix dia a les 14:00 hores. 
+
+**Cinquè.-** Comunicar aquesta resolució a tots els Regidors afectats pel seu coneixement i efectes. 
+
+**Sisè.-** Publicar aquesta resolució en el Butlletí Oficial de la Província. 
+
+**Setè.-** Donar compte al Ple d’aquesta resolució en la propera sessió se celebri. 
+
+**Vuitè.-** L’eficàcia de la present resolució queda condicionada a l’aprovació pel Ple de la Corporació de la creació de la Junta de Govern Local. 
+
+Peralada, document datat i signat electrònicament,
+
